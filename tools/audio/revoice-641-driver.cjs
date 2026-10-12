@@ -11,7 +11,11 @@ const { spawnSync } = require('child_process')
 const { Client } = require('pg')
 const CAP = Number(process.env.CAP || 260000), MARGIN = Number(process.env.MARGIN || 10000)
 // English known lines first (Tom 2026-10-12 02:03Z, job #669: the xAI English is what he is hearing), Charlotte-reuse is free via the library; then the target voices.
-const STAGES = [['spa_for_eng', 'known-charlotte'], ['fra_for_eng', 'known-charlotte'], ['spa_mx_for_eng', 'known-charlotte'], ['spa_for_eng', 'spa-target1'], ['spa_for_eng', 'spa-target2'], ['fra_for_eng', 'fra-target1'], ['fra_for_eng', 'fra-target2'], ['spa_mx_for_eng', 'spa_mx-target1'], ['spa_mx_for_eng', 'spa_mx-target2']]
+// Spanish (spa_for_eng) ONLY until done (Tom 2026-10-12 02:15Z), in COURSE ORDER: widening seed scopes, each running English known then both target voices, so what a learner hears first flips first.
+const SCOPES = (process.env.SCOPES || '5,10,25,50,100').split(',')
+const PASS_ORDER = ['known-charlotte', 'spa-target1', 'spa-target2']
+const COURSES = (process.env.COURSES || 'spa_for_eng').split(',')
+const STAGES = COURSES.flatMap(c => SCOPES.flatMap(sc => PASS_ORDER.map(p => [c, p, sc])))
 const TOOL = path.join(__dirname, 'charlotte-backfill.cjs')
 const log = (...a) => console.log(`[${new Date().toISOString()}]`, ...a)
 const sleep = ms => new Promise(r => setTimeout(r, ms))
@@ -26,9 +30,9 @@ async function spentToday() {
   for (;;) {
     let budget = Math.max(0, CAP - (await spentToday()) - MARGIN), outstanding = 0, stopped = false
     log(`round start: budget ${budget}`)
-    for (const [course, pass] of STAGES) {
+    for (const [course, pass, scope] of STAGES) {
       if (budget < 300) { stopped = true; break }
-      const r = spawnSync('node', [TOOL, '--course', course, '--voices', pass, '--seeds', '1-100', '--budget', String(budget), ...(process.env.RENDER_ONLY ? ['--render-only'] : [])], { encoding: 'utf8', maxBuffer: 1 << 28, env: { ...process.env, CONCURRENCY: process.env.CONCURRENCY || '3' } })
+      const r = spawnSync('node', [TOOL, '--course', course, '--voices', pass, '--seeds', `1-${scope}`, '--budget', String(budget), ...(process.env.RENDER_ONLY ? ['--render-only'] : [])], { encoding: 'utf8', maxBuffer: 1 << 28, env: { ...process.env, CONCURRENCY: process.env.CONCURRENCY || '3' } })
       const out = (r.stdout || '') + (r.stderr || '')
       console.log(out.split('\n').filter(l => /^(done|REFUSED|FAIL|VERIFY-FAIL|NO CAST|Error)|old clips linked|5 failures/.test(l)).join('\n'))
       const spent = /(\d+) chars spent/.exec(out); budget -= spent ? Number(spent[1]) : 0
@@ -41,9 +45,9 @@ async function spentToday() {
     }
     log(`round over: outstanding ${outstanding}, stopped ${stopped}`)
     if (!outstanding && !stopped) { log('ALL RENDERED'); return }
-    if (!stopped && ++stuck > 6) { log('same work outstanding after 6 retries: giving up for a human'); process.exit(2) }
+    if (!stopped && ++stuck > 40) { log('same work outstanding after 6 retries: giving up for a human'); process.exit(2) }
     if (stopped) stuck = 0
-    const wait = stopped ? msToNextUtcDay() : 5 * 60e3
+    const wait = stopped ? msToNextUtcDay() : 20e3
     log(`sleeping ${Math.round(wait / 60e3)} min`); await sleep(wait)
   }
 })().catch(e => { console.error(e); process.exit(1) })

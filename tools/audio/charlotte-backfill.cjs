@@ -153,7 +153,14 @@ async function workFor(pg, course, roles, voiceSql = BAD_VOICE, maxSeed, langs =
   return inSeedScope(out, maxSeed).sort((a, b) => (a.pos ?? 1e9) - (b.pos ?? 1e9) || a.oldId.localeCompare(b.oldId))
 }
 
+// A thrown fetch (Popty restarting mid-deploy: 'fetch failed') never reached the route, so nothing was spent: retry it with backoff (job #669).
 async function render(course, w, dryRun, target = CHARLOTTE, language = 'eng') {
+  for (let attempt = 0; ; attempt++) {
+    try { return await renderOnce(course, w, dryRun, target, language) }
+    catch (e) { if (attempt >= 7) throw e; await new Promise(r => setTimeout(r, Math.min(60e3, 2e3 * 2 ** attempt))) }
+  }
+}
+async function renderOnce(course, w, dryRun, target = CHARLOTTE, language = 'eng') {
   const res = await fetch(`${POPTY}/api/audio/render`, {
     method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': 'job-573-charlotte-backfill' },
     body: JSON.stringify({ courseCode: course, role: w.role, text: w.text, language, voiceId: target, job: JOB, dryRun,
