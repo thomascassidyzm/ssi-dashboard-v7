@@ -358,6 +358,9 @@ async function main() {
     budget, dryRun, gender: pass.gender, concurrency: Number(process.env.CONCURRENCY || 1),
     render: w => render(course, w, dryRun, target, language), verify: r => verifyNew(pg, r.audioId, target), commit,
   })
+  // The app keeps the whole bundle in IndexedDB keyed on courses.content_version, and pointer swaps never move it: bump once per run
+  // that moved pointers so phones holding the old bundle refetch (job #669, from #683).
+  if (!RENDER_ONLY && !dryRun && slotsMoved > 0) console.log(`content_version bumped to ${await require('../../services/shared/course-version.cjs').bumpCourseVersion(db, course, 'patch')}`)
   // machine line for the daily driver: work still owed in THIS scope (budget-skipped, failed, verify-failed, refused, unreached); never-doable gender skips excluded
   // SKIPPED-BUDGET is the part of OUTSTANDING that is merely unaffordable today (not a failure): the daily driver sleeps to the next UTC day on it
   console.log(`OUTSTANDING ${Math.max(0, work.length - done - genderSkipped) + slotRefused}`)
