@@ -305,6 +305,7 @@ function checkVocabViolations(phrases, vocabSet, courseCode, opts = {}) {
       chunksByFirstWord.get(first).push(words);
     }
 
+    let welshKeys = null;
     for (const phrase of phrases) {
       const normalized = normalizeForContainment(phrase.target);
       const phraseWords = normalized.split(' ').filter(w => w);
@@ -328,6 +329,16 @@ function checkVocabViolations(phrases, vocabSet, courseCode, opts = {}) {
           }
           if (match) dp[i + len] = true;
         }
+      }
+
+      if (!dp[n] && isWelshTarget(courseCode)) {
+        // Welsh: any word taught earlier counts, inside a bigger chunk or soft-mutated (Aran,
+        // 2026-10-13, job #504; welsh-mutation.cjs welshUntaughtWords). Only the words no earlier
+        // LEGO, component or seed sentence carries are a violation.
+        welshKeys = welshKeys || welshTaughtKeys(vocabSet);
+        const untaught = welshUntaughtWords(phrase.target, welshKeys);
+        if (untaught.length) violations.push({ phrase: phrase.target, unknown: untaught.join(' ') });
+        continue;
       }
 
       if (!dp[n]) {
@@ -583,7 +594,7 @@ function _clearGenderVariantLicenceCache() { _genderLicenceCache.clear(); }
 // these functions have always run. sector-helix §5b/§6; course-family.cjs.
 const { zutScope } = require('./course-family.cjs');
 const { loadRunningOrder, filterSeedsBefore } = require('../../shared/running-order.cjs');
-const { isSoftMutationVariant } = require('./welsh-mutation.cjs');
+const { isSoftMutationVariant, isWelshTarget, welshTaughtKeys, welshUntaughtWords } = require('./welsh-mutation.cjs');
 
 /**
  * Check for LEGO conflicts before insertion.
@@ -975,7 +986,20 @@ function checkMetadataGloss(legos) {
 // A bracket or brace is how a label is written ("[progressive]" as the gloss of a
 // particle component reached ara_lb_for_eng S0372L01C03 this way, and the audio
 // pass sent it to the voice). Hard reject at the door of the content, not a warn.
-const NON_EXAMPLE_TEXT = /[\[\]{}]/;
+//
+// #486 (Tom, r-2026-10-13 no brackets: "No brackets anywhere!!!! ... We do not explain anything."): the
+// same door now refuses ( ) too, half- and full-width, and a slash between two glosses ("very/a lot").
+// Until then afr_for_eng went in with 132 LEGOs glossed "interesting (predicative)" / "to make/do": the
+// zero-explanation gate in apml/services/course-builder-api.apml was never wired into code, this check
+// covered only [] and {}, and the standard TTS path (phase8-audio-from-baskets) quietly stripped (...) so
+// no ear caught it — until the Tom-voice intros spoke the LEGO text verbatim. Disambiguate with natural
+// English words in the prompt, never a note. A slash with a digit on BOTH sides (3/4, 24/7) is a number, not a list; "one/1" and "1/one" are lists (#528).
+const NON_EXAMPLE_TEXT = /[\[\]{}()（）［］｛｝]|(?<![0-9])\/|\/(?![0-9])/;
+
+/** True when one string holds a bracket, parenthesis or slash-separated alternatives — the shared test for every content-writing surface. */
+function hasNonExampleText(text) {
+  return text != null && NON_EXAMPLE_TEXT.test(String(text));
+}
 
 function checkNonExampleText(legos) {
   const bad = [];
@@ -1262,6 +1286,7 @@ module.exports = {
   checkTiling,
   checkMetadataGloss,
   checkNonExampleText,
+  hasNonExampleText,
   stemKnownGloss,
   tokenizeKnown,
   compileKnownContract,

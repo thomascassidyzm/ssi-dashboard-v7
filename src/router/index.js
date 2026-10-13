@@ -682,6 +682,27 @@ const routes = [
     meta: { title: 'Basket Lab - Admin', requiresAuth: true, requiresAdmin: true }
   },
   {
+    // Intro Lab (job #488): the #348 splice lab as a Popty tool, with the LEGO played as the player plays a debut. Read-only.
+    path: '/admin/labs/intro',
+    name: 'IntroLab',
+    component: () => import('../views/admin/IntroLab.vue'),
+    meta: { title: 'Intro Lab - Admin' }
+  },
+  {
+    // LEGO proof (job #496): Aran flags Welsh relaunch LEGOs with an issue. Saves each tick at once; no course writes.
+    path: '/proof/legos',
+    name: 'LegoProof',
+    component: () => import('../views/admin/LegoProof.vue'),
+    meta: { title: 'LEGO proof', requiresAuth: true }
+  },
+  {
+    // Phrase proof (job #562): Aran flags Welsh relaunch practice phrases with an issue. Saves each tick at once; no course writes.
+    path: '/proof/phrases',
+    name: 'PhraseProof',
+    component: () => import('../views/admin/PhraseProof.vue'),
+    meta: { title: 'Phrase proof', requiresAuth: true }
+  },
+  {
     // Capture A/B — record the same line under each mic profile and measure
     // both, on the phone that actually does the recording. It joins the labs
     // here because it IS one; before this it was linked from nowhere in src/.
