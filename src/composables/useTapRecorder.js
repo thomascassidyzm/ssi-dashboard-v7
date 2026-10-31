@@ -607,10 +607,17 @@ export function useTapRecorder() {
     const detected = classifyTrack(track)
     micKind.value = detected.kind
     if (auto && setupForMicKind(detected.kind) !== chosen) {
+      const fallback = chosen
       chosen = setupForMicKind(detected.kind)
       const onDevice = (track && track.getSettings && track.getSettings().deviceId) || deviceId
       stream.getTracks().forEach(t => t.stop())
-      stream = await acquire(onDevice, chosen)
+      try {
+        stream = await acquire(onDevice, chosen)
+      } catch {
+        // Detection is a refinement, never a reason the mic fails to open.
+        chosen = fallback
+        stream = await acquire(deviceId, chosen)
+      }
       track = stream.getAudioTracks()[0]
     }
     profile.value = chosen
