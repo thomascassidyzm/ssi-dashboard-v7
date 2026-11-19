@@ -12,10 +12,19 @@
   "他得保持安静": "tā děi bǎochí ānjìng",
   "她坚持不了更久": "tā jiānchí bu liǎo gèng jiǔ",
   "他坚持不了更久": "tā jiānchí bu liǎo gèng jiǔ",
-  "我们不能待更久": "wǒmen bù néng dāi gèng jiǔ",
+  "我们坚持不了更久": "wǒmen jiānchí bu liǎo gèng jiǔ",
   "最后一班车": "zuìhòu yī bān chē",
   "听起来你需要睡一觉": "tīngqǐlái nǐ xūyào shuì yī jiào",
   "夜已经很深了，你需要睡一觉": "yè yǐjīng hěn shēn le, nǐ xūyào shuì yī jiào",
+  "我觉得那只狗又脏又湿": "wǒ juéde nà zhī gǒu yòu zāng yòu shī",
+  "因为那只狗又脏又湿": "yīnwèi nà zhī gǒu yòu zāng yòu shī",
+  "她说那只狗一直在泥里玩": "tā shuō nà zhī gǒu yīzhí zài ní lǐ wán",
+  "我知道我得保持安静": "wǒ zhīdào wǒ děi bǎochí ānjìng",
+  "她得保持安静": "tā děi bǎochí ānjìng",
+  "她说她坚持不了更久": "tā shuō tā jiānchí bu liǎo gèng jiǔ",
+  "我觉得他坚持不了更久": "wǒ juéde tā jiānchí bu liǎo gèng jiǔ",
+  "她说她不想说出那样的话": "tā shuō tā bù xiǎng shuō chū nàyàng de huà",
+  "我不知道你为什么说出那样的话": "wǒ bù zhīdào nǐ wèishénme shuō chū nàyàng de huà",
   "说出那样的话": "shuō chū nàyàng de huà",
   "我不想说出那样的话": "wǒ bù xiǎng shuō chū nàyàng de huà",
   "你为什么说出那样的话？": "nǐ wèishénme shuō chū nàyàng de huà?",
@@ -66,10 +75,7 @@
      "say what they wanted to do",
      "说他们想做的事"
     ],
-    "B03": [
-     "what they want to do",
-     "他们想做的事"
-    ],
+    "B03": "del",
     "U01": "keep",
     "U02": [
      "I told her what they wanted to do",
@@ -105,6 +111,18 @@
     [
      "thing",
      "的事"
+    ]
+   ],
+   "add": [
+    [
+     "b",
+     "know what they wanted to do",
+     "知道他们想做的事"
+    ],
+    [
+     "b",
+     "this is what they wanted to do",
+     "这是他们想做的事"
     ]
    ]
   },
@@ -175,6 +193,23 @@
      "six o'clock",
      "六点"
     ]
+   ],
+   "add": [
+    [
+     "b",
+     "come at about six o'clock",
+     "大约六点来"
+    ],
+    [
+     "b",
+     "about six o'clock today",
+     "今天大约六点"
+    ],
+    [
+     "b",
+     "about six o'clock tomorrow",
+     "明天大约六点"
+    ]
    ]
   },
   {
@@ -184,19 +219,29 @@
    "why": "而 is the second half of the 因为…而… frame and has no English of its own; \"and so\" is not in the seed. L22: the bound element grows to the verb in its own seed, 累了而离开 (5 syllables, contiguous) = the seed's \"leave because … tired\". The full frame 因为孩子们累了而离开 is 10 syllables, too long for one LEGO. Rows that taught 而 = \"yet\" go.",
    "add": [
     [
-     "u",
+     "b",
      "she left because she was tired",
      "她因为累了而离开"
     ],
     [
-     "u",
-     "the children left because they were tired",
-     "孩子们因为累了而离开"
+     "b",
+     "we left because we were tired",
+     "我们因为累了而离开"
+    ],
+    [
+     "b",
+     "he left because he was tired",
+     "他因为累了而离开"
     ],
     [
      "u",
-     "he left because he was tired",
-     "他因为累了而离开"
+     "I left because I was tired yesterday",
+     "我昨天因为累了而离开"
+    ],
+    [
+     "u",
+     "she said she left because she was tired",
+     "她说她因为累了而离开"
     ]
    ],
    "id": "S0455L04",
@@ -240,7 +285,17 @@
    "why": "\"possible\" is not in the seed; \"might\" is, and \"might | 可能\" is already taught (S0024L02), so this not-new LEGO takes that pair and stays not-new. The seed's \"not very likely | 不太可能\" still has no LEGO of its own (coverage, not item 10).",
    "add": [
     [
-     "u",
+     "b",
+     "might be there",
+     "可能会在那里"
+    ],
+    [
+     "b",
+     "might come",
+     "可能会来"
+    ],
+    [
+     "b",
      "she might be there",
      "她可能会在那里"
     ],
@@ -278,14 +333,19 @@
      "现在容易得多"
     ],
     [
-     "u",
+     "b",
      "it was much easier in the past",
      "过去容易得多"
     ],
     [
-     "u",
+     "b",
      "I think this way is much easier",
      "我觉得这样容易得多"
+    ],
+    [
+     "u",
+     "she thinks it is much easier now",
+     "她觉得现在容易得多"
     ]
    ],
    "id": "S0458L01",
@@ -333,17 +393,17 @@
      "即使是免费的"
     ],
     [
-     "u",
+     "b",
      "I don't even want it as a free offer",
      "即使是免费的，我也不想要"
     ],
     [
-     "u",
+     "b",
      "she doesn't even want it as a free offer",
      "即使是免费的，她也不想要"
     ],
     [
-     "u",
+     "b",
      "he doesn't even want it as a free offer",
      "即使是免费的，他也不想要"
     ],
@@ -361,6 +421,16 @@
      "u",
      "I don't even like it as a free offer",
      "即使是免费的，我也不喜欢"
+    ],
+    [
+     "u",
+     "she said she doesn't even want it as a free offer",
+     "她说即使是免费的，她也不想要"
+    ],
+    [
+     "u",
+     "I think he doesn't even want it as a free offer",
+     "我觉得即使是免费的，他也不想要"
     ]
    ],
    "knock": "L13: L02 \"free | 免费\" sits after this LEGO in the seed and should be taught first.",
@@ -406,6 +476,25 @@
    "target": "值得考虑等待",
    "type": "M",
    "why": "\"for\" is not in the seed, and \"to wait | 等待\" would clash with S0082L01 \"to wait | 等\" (ZUT). Grows to the seed span 值得考虑等待 \"to consider waiting\" (6 syllables), taking in 值得 (L02, deleted). L03 \"to consider | 考虑\" is taught before it.",
+   "extra": [
+    {
+     "op": "phrase.delete",
+     "phrase_id": "zho_for_eng:S0520L01U06",
+     "expect": {
+      "known_text": "she spent the whole day there",
+      "target_text": "她在那里待了整个白天"
+     }
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "zho_for_eng:S0567L01U03",
+     "expect": {
+      "known_text": "nobody wants to be outdoors in bad weather",
+      "target_text": "没有人想在糟糕的天气里待在户外"
+     }
+    }
+   ],
+   "knock": "Two later rows (S0520L01U06, S0567L01U03) say 待 dāi \"to stay\", a word no LEGO teaches; they passed the vocabulary check only because the old LEGO listed 待 (the dài of 等待) as a loose component. With 等待 kept whole they fail it, so they are deleted as extras (S5).",
    "add": [
     [
      "b",
@@ -418,9 +507,14 @@
      "理由值得考虑等待"
     ],
     [
-     "u",
+     "b",
      "there are reasons to consider waiting",
      "有理由值得考虑等待"
+    ],
+    [
+     "b",
+     "are there reasons to consider waiting?",
+     "有理由值得考虑等待吗？"
     ],
     [
      "u",
@@ -439,8 +533,8 @@
     ],
     [
      "u",
-     "are there reasons to consider waiting?",
-     "有理由值得考虑等待吗？"
+     "I know there are reasons to consider waiting",
+     "我知道有理由值得考虑等待"
     ]
    ],
    "id": "S0475L04",
@@ -499,14 +593,19 @@
    "why": "\"at\" is not in the seed; the seed's \"the least I could do\" is 我至少能做的事 (7 syllables, contiguous). \"at least | 至少\" stays a component (K29).",
    "add": [
     [
-     "u",
+     "b",
      "that's the least I could do",
      "那是我至少能做的事"
     ],
     [
-     "u",
+     "b",
      "but it's the least I could do",
      "但是这是我至少能做的事"
+    ],
+    [
+     "b",
+     "helping you is the least I could do",
+     "帮你是我至少能做的事"
     ],
     [
      "u",
@@ -520,8 +619,13 @@
     ],
     [
      "u",
-     "helping you is the least I could do",
-     "帮你是我至少能做的事"
+     "I know it's the least I could do",
+     "我知道这是我至少能做的事"
+    ],
+    [
+     "u",
+     "because it's the least I could do",
+     "因为这是我至少能做的事"
     ]
    ],
    "id": "S0479L01",
@@ -567,7 +671,12 @@
    "why": "\"remaining\" is not in the seed; the seed says \"we have left\". Plain \"left\" would clash with S0185L01 \"left | 落\" (ZUT), so the gloss is the seed's two words \"have left\".",
    "add": [
     [
-     "u",
+     "b",
+     "what we have left",
+     "我们剩下的"
+    ],
+    [
+     "b",
      "it's the only hope we have left",
      "这是我们唯一剩下的希望"
     ]
@@ -606,17 +715,17 @@
    "why": "\"originally\" is not in the seed; the seed's \"meant to be\" is 本来就应该是 (6 syllables). The earlier pair \"originally | 本来\" stays a component and the LEGO becomes NEW (L31).",
    "add": [
     [
-     "u",
+     "b",
      "this is meant to be easy",
      "这本来就应该是容易的"
     ],
     [
-     "u",
+     "b",
      "it's meant to be difficult",
      "它本来就应该是很难的"
     ],
     [
-     "u",
+     "b",
      "she said it's meant to be that way",
      "她说本来就应该是这样"
     ],
@@ -624,6 +733,16 @@
      "u",
      "I think it's meant to be that way",
      "我觉得本来就应该是这样"
+    ],
+    [
+     "u",
+     "but it's meant to be that way",
+     "但是本来就应该是这样"
+    ],
+    [
+     "u",
+     "I know it's meant to be difficult",
+     "我知道它本来就应该是很难的"
     ]
    ],
    "id": "S0484L01",
@@ -684,12 +803,12 @@
      "没有什么更让我开心"
     ],
     [
-     "u",
+     "b",
      "that would make me happier",
      "那会更让我开心"
     ],
     [
-     "u",
+     "b",
      "what would make me happier?",
      "什么会更让我开心？"
     ],
@@ -702,6 +821,16 @@
      "u",
      "nothing would make me happier than to see her",
      "没有什么比见她更让我开心的了"
+    ],
+    [
+     "u",
+     "she said that would make me happier",
+     "她说那会更让我开心"
+    ],
+    [
+     "u",
+     "I think that would make me happier",
+     "我觉得那会更让我开心"
     ]
    ],
    "id": "S0485L02",
@@ -755,7 +884,7 @@
      "给我泡浓咖啡"
     ],
     [
-     "u",
+     "b",
      "she made me a coffee",
      "她给我泡了咖啡"
     ],
@@ -768,6 +897,11 @@
      "u",
      "can you make me a strong cup of coffee?",
      "你能给我泡一杯浓咖啡吗？"
+    ],
+    [
+     "u",
+     "can you make me a coffee now?",
+     "你现在能给我泡咖啡吗？"
     ]
    ],
    "id": "S0489L03",
@@ -811,9 +945,19 @@
    "why": "\"happen\" is not in the seed; the seed's \"what's going to come\" is 会发生什么 (5 syllables). Two English prompts for one Chinese chunk is fine (S0012 teaches \"what's going to happen\"); \"to happen | 发生\" stays a component. NEW (L31).",
    "add": [
     [
-     "u",
+     "b",
+     "know what's going to come",
+     "知道会发生什么"
+    ],
+    [
+     "b",
      "she asked what's going to come next",
      "她问接下来会发生什么"
+    ],
+    [
+     "b",
+     "I want to know what's going to come next",
+     "我想知道接下来会发生什么"
     ],
     [
      "u",
@@ -869,14 +1013,19 @@
    "why": "\"important\" is not in the seed; the seed's \"when it matters\" is 重要的时候 (5 syllables). \"important | 重要\" stays a component; NEW (L31). 真正 \"really\" in this seed still has no LEGO (coverage, not item 10).",
    "add": [
     [
-     "u",
-     "I want to be there when it matters",
-     "我想在重要的时候在那里"
+     "b",
+     "he helps me when it matters",
+     "他在重要的时候帮我"
+    ],
+    [
+     "b",
+     "she helps me when it matters",
+     "她在重要的时候帮我"
     ],
     [
      "u",
-     "he helps me when it matters",
-     "他在重要的时候帮我"
+     "I want to be there when it matters",
+     "我想在重要的时候在那里"
     ],
     [
      "u",
@@ -937,14 +1086,19 @@
      "听起来你需要"
     ],
     [
-     "u",
-     "that sounds as though you need to get some sleep",
-     "听起来你需要睡一觉"
+     "b",
+     "it sounds as though he's tired",
+     "听起来他累了"
+    ],
+    [
+     "b",
+     "that sounds as though she wants to go",
+     "听起来她想去"
     ],
     [
      "u",
-     "it sounds as though he's tired",
-     "听起来他累了"
+     "that sounds as though you need to get some sleep",
+     "听起来你需要睡一觉"
     ],
     [
      "u",
@@ -953,8 +1107,8 @@
     ],
     [
      "u",
-     "that sounds as though she wants to go",
-     "听起来她想去"
+     "it sounds as though she's tired",
+     "听起来她累了"
     ]
    ],
    "id": "S0497L01",
@@ -991,9 +1145,9 @@
      "一起玩而不吵架"
     ],
     [
-     "u",
-     "I want you to play without arguing",
-     "我想让你们玩而不吵架"
+     "b",
+     "I want them to play without arguing",
+     "我想让他们玩而不吵架"
     ],
     [
      "u",
@@ -1002,8 +1156,13 @@
     ],
     [
      "u",
-     "if only you could play together without arguing",
-     "要是你们能一起玩而不吵架就好了"
+     "if only they could play together without arguing",
+     "要是他们能一起玩而不吵架就好了"
+    ],
+    [
+     "u",
+     "they want to play together without arguing",
+     "他们想一起玩而不吵架"
     ]
    ],
    "id": "S0501L02",
@@ -1121,19 +1280,19 @@
      "多年前我们搬走之前"
     ],
     [
-     "u",
-     "I lived here before we moved",
-     "我们搬走之前，我住在这里"
-    ],
-    [
-     "u",
+     "b",
      "it was much easier before we moved",
      "我们搬走之前容易得多"
     ],
     [
-     "u",
+     "b",
      "we lived here before we moved",
      "我们搬走之前住在这里"
+    ],
+    [
+     "u",
+     "I lived here before we moved",
+     "我们搬走之前，我住在这里"
     ],
     [
      "u",
@@ -1144,6 +1303,16 @@
      "u",
      "she came back before we moved",
      "我们搬走之前，她回来了"
+    ],
+    [
+     "u",
+     "she said it was much easier before we moved",
+     "她说我们搬走之前容易得多"
+    ],
+    [
+     "u",
+     "I saw her before we moved",
+     "我们搬走之前，我见了她"
     ]
    ],
    "id": "S0506L02",
@@ -1189,17 +1358,17 @@
      "我一抬头"
     ],
     [
-     "u",
+     "b",
      "it hurts when I move my head up and down",
      "我一抬头就疼"
     ],
     [
-     "u",
+     "b",
      "it hurts most when I move my head up and down",
      "我一抬头就最疼"
     ],
     [
-     "u",
+     "b",
      "it hurts a lot when I move my head up and down",
      "我一抬头就很疼"
     ],
@@ -1212,6 +1381,21 @@
      "u",
      "but it hurts when I move my head up and down",
      "但是我一抬头就疼"
+    ],
+    [
+     "u",
+     "she knows it hurts when I move my head up and down",
+     "她知道我一抬头就疼"
+    ],
+    [
+     "u",
+     "because it hurts when I move my head up and down",
+     "因为我一抬头就疼"
+    ],
+    [
+     "u",
+     "I think it hurts most when I move my head up and down",
+     "我觉得我一抬头就最疼"
     ]
    ],
    "knock": "The rows use L02 \"to hurt | 疼\", taught after this LEGO in the same seed (L13).",
@@ -1258,12 +1442,12 @@
      "找到了那所完美的房子"
     ],
     [
-     "u",
+     "b",
      "she found the perfect house",
      "她找到了那所完美的房子"
     ],
     [
-     "u",
+     "b",
      "I want to see the perfect house",
      "我想看那所完美的房子"
     ],
@@ -1276,6 +1460,16 @@
      "u",
      "where is the perfect house?",
      "那所完美的房子在哪里？"
+    ],
+    [
+     "u",
+     "she said she found the perfect house",
+     "她说她找到了那所完美的房子"
+    ],
+    [
+     "u",
+     "I think we found the perfect house",
+     "我觉得我们找到了那所完美的房子"
     ]
    ],
    "knock": "L13: L03 \"house | 房子\" sits after this LEGO in the seed.",
@@ -1299,6 +1493,16 @@
    "is_new": true,
    "why": "\"together\" is not in the seed; the seed says \"with each other\". A new English for 一起 (no LEGO is glossed \"with each other\"; \"each other | 互相\" is a different prompt), so the LEGO becomes NEW with a played basket (L31).",
    "add": [
+    [
+     "b",
+     "left with each other",
+     "一起离开"
+    ],
+    [
+     "b",
+     "came back with each other",
+     "一起回来"
+    ],
     [
      "u",
      "they came with each other",
@@ -1343,9 +1547,14 @@
    "why": "\"unable\" is not in the seed; the seed says \"couldn't\". No LEGO is glossed \"couldn't\". Known side only.",
    "add": [
     [
-     "u",
+     "b",
      "I couldn't imagine",
      "我无法想象"
+    ],
+    [
+     "u",
+     "he said he couldn't explain it",
+     "他说他无法解释"
     ]
    ],
    "id": "S0518L01",
@@ -1392,6 +1601,11 @@
    "why": "\"completely\" is not in the seed; the seed says \"exactly the same\". No LEGO is glossed \"exactly\". Rows that need \"completely\" to make sense go.",
    "add": [
     [
+     "b",
+     "it looks exactly the same",
+     "看起来完全一样"
+    ],
+    [
      "u",
      "I have exactly the same problem",
      "我有完全一样的问题"
@@ -1403,13 +1617,13 @@
     ],
     [
      "u",
-     "it looks exactly the same",
-     "看起来完全一样"
+     "she said exactly the same",
+     "她说的完全一样"
     ],
     [
      "u",
-     "she said exactly the same",
-     "她说的完全一样"
+     "I think it is exactly the same",
+     "我觉得完全一样"
     ]
    ],
    "id": "S0518L04",
@@ -1443,12 +1657,12 @@
      "发生在整个家庭身上"
     ],
     [
-     "u",
+     "b",
      "it happened to the whole family",
      "这发生在整个家庭身上了"
     ],
     [
-     "u",
+     "b",
      "I don't want that to happen to the whole family",
      "我不想这发生在整个家庭身上"
     ],
@@ -1461,6 +1675,16 @@
      "u",
      "what happened to the whole family?",
      "什么发生在整个家庭身上了？"
+    ],
+    [
+     "u",
+     "I think it happened to the whole family",
+     "我觉得这发生在整个家庭身上了"
+    ],
+    [
+     "u",
+     "I know it happened to the whole family",
+     "我知道这发生在整个家庭身上了"
     ]
    ],
    "id": "S0520L03",
@@ -1537,6 +1761,23 @@
      "to raise up",
      "举起来"
     ]
+   ],
+   "add": [
+    [
+     "b",
+     "all put your hands up",
+     "都把手举起来"
+    ],
+    [
+     "b",
+     "can put your hands up",
+     "能把手举起来"
+    ],
+    [
+     "b",
+     "want to put your hands up",
+     "想把手举起来"
+    ]
    ]
   },
   {
@@ -1546,19 +1787,24 @@
    "why": "\"luck\" is not in the seed; the seed says \"lucky\" = 运气好, but \"lucky | 运气好\" would clash with S0379L02 \"lucky | 幸运\" (ZUT), so it grows to \"they're lucky\" = 他们运气好 (5 syllables).",
    "add": [
     [
-     "u",
-     "I think they're lucky",
-     "我觉得他们运气好"
-    ],
-    [
-     "u",
+     "b",
      "she said they're lucky",
      "她说他们运气好"
     ],
     [
-     "u",
+     "b",
      "if they're lucky",
      "如果他们运气好"
+    ],
+    [
+     "b",
+     "but they're lucky",
+     "但是他们运气好"
+    ],
+    [
+     "u",
+     "I think they're lucky",
+     "我觉得他们运气好"
     ],
     [
      "u",
@@ -1569,6 +1815,11 @@
      "u",
      "do you think they're lucky?",
      "你觉得他们运气好吗？"
+    ],
+    [
+     "u",
+     "I know they're lucky",
+     "我知道他们运气好"
     ]
    ],
    "id": "S0532L02",
@@ -1608,6 +1859,21 @@
    "why": "\"sentence\" is not in the seed; 句 is a measure word here and the seed's \"every word\" is 每一句话 (4 syllables).",
    "add": [
     [
+     "b",
+     "every word you say",
+     "你说的每一句话"
+    ],
+    [
+     "b",
+     "listen to every word",
+     "听每一句话"
+    ],
+    [
+     "b",
+     "remember every word",
+     "记得每一句话"
+    ],
+    [
      "u",
      "she listens to every word you say",
      "她听你说的每一句话"
@@ -1621,6 +1887,11 @@
      "u",
      "every word is important",
      "每一句话都很重要"
+    ],
+    [
+     "u",
+     "she said she remembers every word",
+     "她说她记得每一句话"
     ]
    ],
    "knock": "L13: L03 \"words | 话\" sits after this LEGO in the seed.",
@@ -1709,6 +1980,13 @@
      "matter",
      "事"
     ]
+   ],
+   "add": [
+    [
+     "b",
+     "used to think that was bad",
+     "以前以为那是坏事"
+    ]
    ]
   },
   {
@@ -1723,29 +2001,39 @@
    "why": "\"early\" is not in the seed; the seed's \"it's getting late\" is 时间不早了 (5 syllables). \"early | 早\" stays a literal component (K29).",
    "add": [
     [
+     "b",
+     "she said it's getting late",
+     "她说时间不早了"
+    ],
+    [
+     "b",
+     "because it's getting late",
+     "因为时间不早了"
+    ],
+    [
+     "b",
+     "it's getting late now",
+     "现在时间不早了"
+    ],
+    [
      "u",
      "I think it's getting late",
      "我觉得时间不早了"
     ],
     [
      "u",
-     "she said it's getting late",
-     "她说时间不早了"
-    ],
-    [
-     "u",
-     "because it's getting late",
-     "因为时间不早了"
-    ],
-    [
-     "u",
-     "it's getting late now",
-     "现在时间不早了"
-    ],
-    [
-     "u",
      "it's getting late, I want to go home",
      "时间不早了，我想回家"
+    ],
+    [
+     "u",
+     "but I think it's getting late",
+     "但是我觉得时间不早了"
+    ],
+    [
+     "u",
+     "I know it's getting late",
+     "我知道时间不早了"
     ]
    ],
    "knock": "S0606L01 \"early | 早\" (not-new on this LEGO) loses its pair; it is re-cut at seed 606 in this plan.",
@@ -1793,6 +2081,16 @@
    "why": "\"drive\" is not in the seed; the seed's \"without the car\" is 不开车 (3 syllables). \"to drive a car | 开车\" stays a component. NEW (L31).",
    "add": [
     [
+     "b",
+     "go without the car",
+     "不开车去"
+    ],
+    [
+     "b",
+     "want to leave without the car",
+     "想不开车离开"
+    ],
+    [
      "u",
      "I want to leave without the car",
      "我想不开车离开"
@@ -1811,6 +2109,11 @@
      "u",
      "I don't mind going without the car",
      "我不介意不开车去"
+    ],
+    [
+     "u",
+     "she wants to go without the car",
+     "她想不开车去"
     ]
    ],
    "id": "S0540L01",
@@ -1848,6 +2151,21 @@
    "why": "\"who\" is not in the seed; the seed says \"whoever said\" = 谁说 (2 syllables). \"who | 谁\" stays a component. NEW (L31).",
    "add": [
     [
+     "b",
+     "whoever said he would come",
+     "谁说他会来"
+    ],
+    [
+     "b",
+     "whoever said that",
+     "谁说那个"
+    ],
+    [
+     "b",
+     "whoever said this",
+     "谁说这个"
+    ],
+    [
      "u",
      "whoever said it would be difficult",
      "谁说这会很难"
@@ -1866,6 +2184,16 @@
      "u",
      "whoever said it would be difficult was absolutely right",
      "谁说这会很难，那个人完全说对了"
+    ],
+    [
+     "u",
+     "whoever said it would be difficult was right",
+     "谁说这会很难，那个人说对了"
+    ],
+    [
+     "u",
+     "whoever said it would be easy was wrong",
+     "谁说这会很容易，那个人就错了"
     ]
    ],
    "id": "S0544L01",
@@ -1905,6 +2233,16 @@
      "把衣服拿到楼上"
     ],
     [
+     "b",
+     "I want to take it upstairs",
+     "我想把它拿到楼上"
+    ],
+    [
+     "b",
+     "she wants to take it upstairs",
+     "她想把它拿到楼上"
+    ],
+    [
      "u",
      "can you take this upstairs?",
      "你能把这个拿到楼上吗？"
@@ -1921,13 +2259,13 @@
     ],
     [
      "u",
-     "I want to take it upstairs",
-     "我想把它拿到楼上"
+     "I'll take the clean clothes upstairs",
+     "我会把干净的衣服拿到楼上"
     ],
     [
      "u",
-     "I'll take the clean clothes upstairs",
-     "我会把干净的衣服拿到楼上"
+     "can you take the clean clothes upstairs?",
+     "你能把干净的衣服拿到楼上吗？"
     ]
    ],
    "knock": "L13: L06 \"upstairs | 楼上\" sits after this LEGO in the seed.",
@@ -1976,6 +2314,16 @@
      "那只狗又脏又湿"
     ],
     [
+     "b",
+     "the car is dirty and wet",
+     "车又脏又湿"
+    ],
+    [
+     "b",
+     "the child is dirty and wet",
+     "孩子又脏又湿"
+    ],
+    [
      "u",
      "my clothes are dirty and wet",
      "我的衣服又脏又湿"
@@ -1987,18 +2335,18 @@
     ],
     [
      "u",
-     "the car is dirty and wet",
-     "车又脏又湿"
-    ],
-    [
-     "u",
      "why is the dog dirty and wet?",
      "那只狗为什么又脏又湿？"
     ],
     [
      "u",
-     "the children are dirty and wet",
-     "孩子们又脏又湿"
+     "I think the dog is dirty and wet",
+     "我觉得那只狗又脏又湿"
+    ],
+    [
+     "u",
+     "because the dog is dirty and wet",
+     "因为那只狗又脏又湿"
     ]
    ],
    "knock": "L13: L05 \"wet | 湿\" sits after this LEGO in the seed.",
@@ -2041,6 +2389,21 @@
      "一直在泥里玩"
     ],
     [
+     "b",
+     "she has been playing in the mud",
+     "她一直在泥里玩"
+    ],
+    [
+     "b",
+     "the child has been playing in the mud",
+     "孩子一直在泥里玩"
+    ],
+    [
+     "b",
+     "who has been playing in the mud?",
+     "谁一直在泥里玩？"
+    ],
+    [
      "u",
      "because he has been playing in the mud",
      "因为它一直在泥里玩"
@@ -2052,23 +2415,18 @@
     ],
     [
      "u",
-     "she has been playing in the mud",
-     "她一直在泥里玩"
-    ],
-    [
-     "u",
-     "the children have been playing in the mud",
-     "孩子们一直在泥里玩"
-    ],
-    [
-     "u",
-     "who has been playing in the mud?",
-     "谁一直在泥里玩？"
-    ],
-    [
-     "u",
      "he is dirty because he has been playing in the mud",
      "它很脏，因为它一直在泥里玩"
+    ],
+    [
+     "u",
+     "she said the dog has been playing in the mud",
+     "她说那只狗一直在泥里玩"
+    ],
+    [
+     "u",
+     "I think he has been playing in the mud",
+     "我觉得它一直在泥里玩"
     ]
    ],
    "knock": "L13: L02 \"mud | 泥\" sits after this LEGO in the seed.",
@@ -2115,19 +2473,29 @@
    "why": "\"maintain\" is not in the seed (and 保持 is already \"to remain\", S0403L01). The seed's \"to be quiet\" is 保持安静 (4 syllables).",
    "add": [
     [
-     "u",
+     "b",
      "you have got to be quiet",
      "你得保持安静"
     ],
     [
-     "u",
+     "b",
      "he has got to be quiet",
      "他得保持安静"
+    ],
+    [
+     "b",
+     "she has got to be quiet",
+     "她得保持安静"
     ],
     [
      "u",
      "she said we have got to be quiet",
      "她说我们得保持安静"
+    ],
+    [
+     "u",
+     "I know I have got to be quiet",
+     "我知道我得保持安静"
     ]
    ],
    "id": "S0549L02",
@@ -2176,21 +2544,16 @@
    "add": [
     [
      "b",
-     "it's so late at night",
-     "夜已经很深了"
-    ],
-    [
-     "u",
      "but it's so late at night",
      "但是夜已经很深了"
     ],
     [
-     "u",
+     "b",
      "because it's so late at night",
      "因为夜已经很深了"
     ],
     [
-     "u",
+     "b",
      "she said it's so late at night",
      "她说夜已经很深了"
     ],
@@ -2203,6 +2566,21 @@
      "u",
      "it's so late at night, you need to get some sleep",
      "夜已经很深了，你需要睡一觉"
+    ],
+    [
+     "u",
+     "I know it's so late at night",
+     "我知道夜已经很深了"
+    ],
+    [
+     "u",
+     "I think it's so late at night",
+     "我觉得夜已经很深了"
+    ],
+    [
+     "u",
+     "it's so late at night, I want to go home",
+     "夜已经很深了，我想回家"
     ]
    ],
    "id": "S0558L01",
@@ -2367,12 +2745,12 @@
    "why": "\"arrive\" is not in the seed; the seed says \"get there\". No LEGO is glossed \"to get there\". Known side only; rows about arriving AT a place go.",
    "add": [
     [
-     "u",
+     "b",
      "when did you get there?",
      "你什么时候到达的？"
     ],
     [
-     "u",
+     "b",
      "we got there yesterday",
      "我们昨天到达了"
     ]
@@ -2419,19 +2797,29 @@
    "why": "\"time\" is not in the seed; the seed says \"any longer\" = 更久 (2 syllables). \"longer | 更久\" is S0275L01, and a second English for the same Chinese is fine. 久 stays a literal component.",
    "add": [
     [
-     "u",
+     "b",
      "she couldn't keep going any longer",
      "她坚持不了更久"
     ],
     [
-     "u",
+     "b",
      "he can't keep going any longer",
      "他坚持不了更久"
     ],
     [
      "u",
-     "we can't stay any longer",
-     "我们不能待更久"
+     "we can't keep going any longer",
+     "我们坚持不了更久"
+    ],
+    [
+     "u",
+     "she said she can't keep going any longer",
+     "她说她坚持不了更久"
+    ],
+    [
+     "u",
+     "I think he can't keep going any longer",
+     "我觉得他坚持不了更久"
     ]
    ],
    "id": "S0563L03",
@@ -2513,14 +2901,19 @@
    "why": "\"for a bit\" is not in the seed; the seed says \"thought more\" = 多想想 (3 syllables; think/thought, K6).",
    "add": [
     [
-     "u",
+     "b",
      "I'd have thought more",
      "我会多想想"
     ],
     [
-     "u",
+     "b",
      "you need to think more",
      "你需要多想想"
+    ],
+    [
+     "b",
+     "please think more",
+     "请多想想"
     ],
     [
      "u",
@@ -2529,13 +2922,13 @@
     ],
     [
      "u",
-     "please think more",
-     "请多想想"
+     "I think we should think more",
+     "我觉得我们应该多想想"
     ],
     [
      "u",
-     "I think we should think more",
-     "我觉得我们应该多想想"
+     "he said he needs to think more",
+     "他说他需要多想想"
     ]
    ],
    "id": "S0566L01",
@@ -2584,6 +2977,21 @@
    "why": "\"believe\" is not in the seed; the seed's \"I'm not convinced\" is 我不太相信 (5 syllables). \"to believe | 相信\" stays a component. NEW (L31).",
    "add": [
     [
+     "b",
+     "I'm not convinced it's difficult",
+     "我不太相信这很难"
+    ],
+    [
+     "b",
+     "I'm not convinced it's easy",
+     "我不太相信这很容易"
+    ],
+    [
+     "b",
+     "I'm not convinced she's coming",
+     "我不太相信她会来"
+    ],
+    [
      "u",
      "I'm not convinced she's right",
      "我不太相信她是对的"
@@ -2597,6 +3005,11 @@
      "u",
      "but I'm not convinced",
      "但是我不太相信"
+    ],
+    [
+     "u",
+     "she knows I'm not convinced",
+     "她知道我不太相信"
     ]
    ],
    "id": "S0571L01",
@@ -2645,17 +3058,17 @@
      "让假期变得特别"
     ],
     [
-     "u",
+     "b",
      "this makes the holidays very special",
      "这让假期变得特别"
     ],
     [
-     "u",
+     "b",
      "she makes the holidays very special",
      "她让假期变得特别"
     ],
     [
-     "u",
+     "b",
      "what makes the holidays very special?",
      "什么让假期变得特别？"
     ],
@@ -2673,6 +3086,16 @@
      "u",
      "it's the kind of thing that makes the holidays very special",
      "这正是让假期变得特别的那种事情"
+    ],
+    [
+     "u",
+     "I think this makes the holidays very special",
+     "我觉得这让假期变得特别"
+    ],
+    [
+     "u",
+     "she said this makes the holidays very special",
+     "她说这让假期变得特别"
     ]
    ],
    "knock": "L13: L04 \"special | 特别\" sits after this LEGO in the seed.",
@@ -2715,6 +3138,21 @@
    "why": "\"someone\" is not in the seed; 对…来说 is a frame that needs its middle (L32). The seed's \"for everyone\" is 对每个人来说 (6 syllables), like S0429L01 \"for them | 对他们来说\".",
    "add": [
     [
+     "b",
+     "important for everyone",
+     "对每个人来说很重要"
+    ],
+    [
+     "b",
+     "very special for everyone",
+     "对每个人来说很特别"
+    ],
+    [
+     "b",
+     "good for everyone",
+     "对每个人来说很好"
+    ],
+    [
      "u",
      "for everyone it is very special",
      "对每个人来说都很特别"
@@ -2728,6 +3166,11 @@
      "u",
      "it is difficult for everyone",
      "对每个人来说都很难"
+    ],
+    [
+     "u",
+     "I think it is important for everyone",
+     "我觉得对每个人来说都很重要"
     ]
    ],
    "id": "S0574L01",
@@ -2770,14 +3213,19 @@
    "why": "\"truly\" is not in the seed, and \"very | 真的\" would clash with S0013L02 \"very | 很\" (ZUT). Grows to the seed's \"very upsetting\" = 真的让人很难过 (7 syllables); \"upsetting | 让人很难过\" is S0575L01.",
    "add": [
     [
-     "u",
+     "b",
      "that is very upsetting",
      "那真的让人很难过"
     ],
     [
-     "u",
+     "b",
      "she said it has been very upsetting",
      "她说这真的让人很难过"
+    ],
+    [
+     "b",
+     "the weather has been very upsetting",
+     "天气真的让人很难过"
     ],
     [
      "u",
@@ -2786,13 +3234,18 @@
     ],
     [
      "u",
-     "the weather has been very upsetting",
-     "天气真的让人很难过"
+     "it has been very upsetting for everyone",
+     "对每个人来说这真的让人很难过"
     ],
     [
      "u",
-     "it has been very upsetting for everyone",
-     "对每个人来说这真的让人很难过"
+     "I know it has been very upsetting",
+     "我知道这真的让人很难过"
+    ],
+    [
+     "u",
+     "but it has been very upsetting",
+     "但是这真的让人很难过"
     ]
    ],
    "id": "S0576L01",
@@ -2835,14 +3288,19 @@
      "长大是什么感觉"
     ],
     [
-     "u",
+     "b",
      "what's it like to grow up there?",
      "在那里长大是什么感觉？"
     ],
     [
-     "u",
+     "b",
      "what's it like to grow up in a village?",
      "在村子里长大是什么感觉？"
+    ],
+    [
+     "b",
+     "tell me what it's like to grow up here",
+     "告诉我在这里长大是什么感觉"
     ],
     [
      "u",
@@ -2858,6 +3316,11 @@
      "u",
      "do you know what it's like to grow up here?",
      "你知道在这里长大是什么感觉吗？"
+    ],
+    [
+     "u",
+     "I know what it's like to grow up here",
+     "我知道在这里长大是什么感觉"
     ]
    ],
    "id": "S0582L02",
@@ -2939,6 +3402,23 @@
      "vehicle",
      "车"
     ]
+   ],
+   "add": [
+    [
+     "b",
+     "seen the last bus",
+     "看到最后一班车"
+    ],
+    [
+     "b",
+     "take the last bus",
+     "坐最后一班车"
+    ],
+    [
+     "b",
+     "just seen the last bus",
+     "刚看到最后一班车"
+    ]
    ]
   },
   {
@@ -2946,7 +3426,7 @@
    "why": "\"then\" is not in the seed; the seed says \"and\". \"and | 和\" (S0639L01) is re-cut to \"with you | 和你\" in this plan, so no LEGO is glossed \"and\" but this one; \"and then | 然后\" (S0221L02) keeps its own English.",
    "add": [
     [
-     "u",
+     "b",
      "and along the main road",
      "然后沿着主干道走"
     ]
@@ -3001,14 +3481,24 @@
    "why": "\"regarding\" is not in the seed, and \"about | 关于\" would clash with S0038L02 \"about | 大概\" (ZUT). Grows to the seed's \"about it\" = 关于这件事 (5 syllables). NEW (L31).",
    "add": [
     [
-     "u",
+     "b",
+     "a hundred stories about it",
+     "一百个关于这件事的故事"
+    ],
+    [
+     "b",
      "I heard a story about it",
      "我听过一个关于这件事的故事"
     ],
     [
+     "b",
+     "I want to hear a story about it",
+     "我想听一个关于这件事的故事"
+    ],
+    [
      "u",
-     "she told me a story about it",
-     "她给我讲了一个关于这件事的故事"
+     "he told me a story about it",
+     "他告诉我一个关于这件事的故事"
     ]
    ],
    "id": "S0597L03",
@@ -3049,14 +3539,14 @@
    "why": "\"chat\" is not in the seed; the seed says \"talking about\". No LEGO is glossed \"to talk about\" (\"to talk | 说话\" is a different prompt). Rows built on 聊天 \"chatting\" go.",
    "add": [
     [
-     "u",
-     "what were you talking about?",
-     "你们在聊什么？"
+     "b",
+     "they were talking about the holidays",
+     "他们在聊假期"
     ],
     [
      "u",
-     "they were talking about the holidays",
-     "他们在聊假期"
+     "what were they talking about?",
+     "他们在聊什么？"
     ]
    ],
    "id": "S0601L01",
@@ -3094,14 +3584,19 @@
    "why": "\"everything\" is not in the seed; the seed's \"it all\" is 这一切 (3 syllables). \"everything | 一切\" stays a component. NEW (L31).",
    "add": [
     [
-     "u",
+     "b",
      "when did it all start?",
      "这一切是什么时候开始的？"
     ],
     [
-     "u",
+     "b",
      "I know how it all started",
      "我知道这一切是怎么开始的"
+    ],
+    [
+     "b",
+     "it all started yesterday",
+     "这一切是昨天开始的"
     ],
     [
      "u",
@@ -3110,8 +3605,13 @@
     ],
     [
      "u",
-     "it all started yesterday",
-     "这一切是昨天开始的"
+     "do you know how it all started?",
+     "你知道这一切是怎么开始的吗？"
+    ],
+    [
+     "u",
+     "I want to know how it all started",
+     "我想知道这一切是怎么开始的"
     ]
    ],
    "id": "S0601L02",
@@ -3157,14 +3657,19 @@
    "why": "\"early\" is not in the seed; the seed's \"I'd known then\" is 我早知道 (4 syllables). 早 stays a literal component. NEW (its pair S0539L03 is re-cut in this plan, L31).",
    "add": [
     [
-     "u",
+     "b",
      "if I'd known then",
      "如果我早知道"
     ],
     [
-     "u",
+     "b",
      "if I'd known then, I'd have waited",
      "如果我早知道，我会等的"
+    ],
+    [
+     "b",
+     "if I'd known then, I'd have come",
+     "如果我早知道，我会来的"
     ],
     [
      "u",
@@ -3173,13 +3678,18 @@
     ],
     [
      "u",
-     "if I'd known then, I'd have come",
-     "如果我早知道，我会来的"
+     "if I'd known then, I wouldn't have gone",
+     "如果我早知道，我不会去的"
     ],
     [
      "u",
-     "if I'd known then, I wouldn't have gone",
-     "如果我早知道，我不会去的"
+     "if I'd known then, I'd have told you",
+     "如果我早知道，我会告诉你的"
+    ],
+    [
+     "u",
+     "if I'd known then, I'd have asked",
+     "如果我早知道，我会问的"
     ]
    ],
    "id": "S0606L01",
@@ -3222,24 +3732,24 @@
    "why": "\"these\" is not in the seed; the seed's \"what I know now\" is 现在知道的这些 (7 syllables). \"these | 这些\" stays a component. NEW (L31).",
    "add": [
     [
-     "u",
-     "if I'd known then what I know now",
-     "如果我早知道现在知道的这些"
-    ],
-    [
-     "u",
+     "b",
      "what I know now is important",
      "现在知道的这些很重要"
     ],
     [
-     "u",
+     "b",
      "what I know now is different",
      "现在知道的这些不一样"
     ],
     [
-     "u",
+     "b",
      "she doesn't know what I know now",
      "她不知道我现在知道的这些"
+    ],
+    [
+     "u",
+     "if I'd known then what I know now",
+     "如果我早知道现在知道的这些"
     ],
     [
      "u",
@@ -3250,6 +3760,16 @@
      "u",
      "I want to tell you what I know now",
      "我想告诉你我现在知道的这些"
+    ],
+    [
+     "u",
+     "I told her what I know now",
+     "我告诉了她我现在知道的这些"
+    ],
+    [
+     "u",
+     "she wants to know what I know now",
+     "她想知道我现在知道的这些"
     ]
    ],
    "id": "S0606L02",
@@ -3300,17 +3820,17 @@
      "做得不一样"
     ],
     [
-     "u",
+     "b",
      "I'd have done things differently",
      "我会做得不一样"
     ],
     [
-     "u",
+     "b",
      "she'd have done things differently",
      "她会做得不一样"
     ],
     [
-     "u",
+     "b",
      "we'd have done things differently",
      "我们会做得不一样"
     ],
@@ -3328,6 +3848,16 @@
      "u",
      "if I'd known I'd have done things differently",
      "如果我知道，我会做得不一样"
+    ],
+    [
+     "u",
+     "she said she'd have done things differently",
+     "她说她会做得不一样"
+    ],
+    [
+     "u",
+     "I know I'd have done things differently",
+     "我知道我会做得不一样"
     ]
    ],
    "id": "S0607L01",
@@ -3361,14 +3891,19 @@
    "why": "\"originally\" is not in the seed; the seed's \"it would have been\" is 那本来是 (4 syllables). \"originally | 本来\" stays a component. NEW (L31).",
    "add": [
     [
-     "u",
+     "b",
      "it would have been a good idea",
      "那本来是个好主意"
     ],
     [
-     "u",
+     "b",
      "it would have been a challenge",
      "那本来是个挑战"
+    ],
+    [
+     "b",
+     "it would have been difficult",
+     "那本来是很难的"
     ],
     [
      "u",
@@ -3382,8 +3917,13 @@
     ],
     [
      "u",
-     "it would have been difficult",
-     "那本来是很难的"
+     "I know it would have been difficult",
+     "我知道那本来是很难的"
+    ],
+    [
+     "u",
+     "but it would have been a good idea",
+     "但是那本来是个好主意"
     ]
    ],
    "id": "S0608L01",
@@ -3427,17 +3967,17 @@
    "why": "\"way of doing\" is not in the seed; the seed's \"the sensible thing to do\" is 明智的做法 (5 syllables). L02 \"sensible\" is taught before it.",
    "add": [
     [
-     "u",
+     "b",
      "that's the sensible thing to do",
      "那是明智的做法"
     ],
     [
-     "u",
+     "b",
      "that's not the sensible thing to do",
      "那不是明智的做法"
     ],
     [
-     "u",
+     "b",
      "what's the sensible thing to do?",
      "明智的做法是什么？"
     ],
@@ -3450,6 +3990,11 @@
      "u",
      "I think waiting is the sensible thing to do",
      "我觉得等待是明智的做法"
+    ],
+    [
+     "u",
+     "she said that's the sensible thing to do",
+     "她说那是明智的做法"
     ]
    ],
    "id": "S0608L03",
@@ -3497,17 +4042,17 @@
      "准备去别的地方找"
     ],
     [
-     "u",
+     "b",
      "I'm ready to look somewhere else",
      "我准备去别的地方找"
     ],
     [
-     "u",
+     "b",
      "she's ready to look somewhere else",
      "她准备去别的地方找"
     ],
     [
-     "u",
+     "b",
      "are you ready to look somewhere else?",
      "你准备去别的地方找吗？"
     ],
@@ -3520,6 +4065,16 @@
      "u",
      "he said he was ready to look somewhere else",
      "他说他准备去别的地方找"
+    ],
+    [
+     "u",
+     "I think she's ready to look somewhere else",
+     "我觉得她准备去别的地方找"
+    ],
+    [
+     "u",
+     "I know you're ready to look somewhere else",
+     "我知道你准备去别的地方找"
     ]
    ],
    "id": "S0611L01",
@@ -3570,17 +4125,17 @@
    "why": "\"stuff\" is not in the seed, and \"something | 东西\" would clash with S0004L02 \"something | 点什么\" (ZUT). Grows to the seed's \"bought something\" = 买点东西 (4 syllables; buy/bought, K6); L01 \"to buy\" is taught before it.",
    "add": [
     [
-     "u",
+     "b",
      "I want to buy something",
      "我想买点东西"
     ],
     [
-     "u",
+     "b",
      "let's go buy something",
      "我们去买点东西"
     ],
     [
-     "u",
+     "b",
      "she went to buy something",
      "她去买点东西了"
     ],
@@ -3593,6 +4148,16 @@
      "u",
      "we would have bought something there",
      "我们本来会在那里买点东西"
+    ],
+    [
+     "u",
+     "he said he wants to buy something",
+     "他说他想买点东西"
+    ],
+    [
+     "u",
+     "I went to buy something yesterday",
+     "我昨天去买点东西了"
     ]
    ],
    "id": "S0612L02",
@@ -3664,7 +4229,14 @@
      "I'll probably need your help",
      "我可能需要你的帮助"
     ]
-   }
+   },
+   "add": [
+    [
+     "b",
+     "will probably come",
+     "可能会来"
+    ]
+   ]
   },
   {
    "known": "where your family live",
@@ -3678,14 +4250,19 @@
      "离你家人住的地方"
     ],
     [
-     "u",
+     "b",
      "it's near where your family live",
      "那里离你家人住的地方很近"
     ],
     [
-     "u",
+     "b",
      "it's not far from where your family live",
      "离你家人住的地方不远"
+    ],
+    [
+     "b",
+     "is it far from where your family live?",
+     "离你家人住的地方远吗？"
     ],
     [
      "u",
@@ -3699,26 +4276,36 @@
     ],
     [
      "u",
-     "is it far from where your family live?",
-     "离你家人住的地方远吗？"
+     "I live near where your family live",
+     "我住的地方离你家人住的地方很近"
     ],
     [
      "u",
-     "I live near where your family live",
-     "我住的地方离你家人住的地方很近"
+     "she said it's near where your family live",
+     "她说那里离你家人住的地方很近"
+    ],
+    [
+     "u",
+     "I think it's near where your family live",
+     "我觉得那里离你家人住的地方很近"
     ]
    ],
    "extra": [
     {
-     "op": "phrase.delete",
+     "op": "phrase.update",
      "phrase_id": "zho_for_eng:S0614L02B03",
+     "set": {
+      "known_text": "your family live there",
+      "target_text": "你家人住在那里",
+      "target_text_roman": "nǐ jiārén zhù zài nàlǐ"
+     },
      "expect": {
       "known_text": "where your family live",
       "target_text": "你家人住的地方"
      }
     }
    ],
-   "knock": "L13: L02 \"your family | 你家人\" sits after this LEGO in the seed. Its row B03 prompted \"where your family live\" for 你家人住的地方 (without 离), the same English as this LEGO: deleted as an extra (ZUT).",
+   "knock": "L13: L02 \"your family | 你家人\" sits after this LEGO in the seed. Its row B03 prompted \"where your family live\" for 你家人住的地方 (without 离), the same English as this LEGO: re-made as \"your family live there | 你家人住在那里\" in an extra (ZUT).",
    "id": "S0614L01",
    "verdict": "grow",
    "basket": {
@@ -3761,24 +4348,24 @@
    "why": "\"out loud\" is not in the seed; the seed's \"to say that\" is 说出那样的话 (6 syllables).",
    "add": [
     [
-     "u",
+     "b",
      "I didn't want to say that",
      "我不想说出那样的话"
+    ],
+    [
+     "b",
+     "he shouldn't say that",
+     "他不应该说出那样的话"
+    ],
+    [
+     "b",
+     "nobody wanted to say that",
+     "没有人想说出那样的话"
     ],
     [
      "u",
      "why did you say that?",
      "你为什么说出那样的话？"
-    ],
-    [
-     "u",
-     "he shouldn't say that",
-     "他不应该说出那样的话"
-    ],
-    [
-     "u",
-     "nobody wanted to say that",
-     "没有人想说出那样的话"
     ],
     [
      "u",
@@ -3789,6 +4376,16 @@
      "u",
      "I thought you were very brave to say that",
      "我觉得你能说出那样的话很勇敢"
+    ],
+    [
+     "u",
+     "she said she didn't want to say that",
+     "她说她不想说出那样的话"
+    ],
+    [
+     "u",
+     "I don't know why you said that",
+     "我不知道你为什么说出那样的话"
     ]
    ],
    "knock": "The last two rows use L04 \"brave | 勇敢\", taught after this LEGO in the same seed (L13).",
@@ -3850,17 +4447,17 @@
      "已经很久没见了"
     ],
     [
-     "u",
+     "b",
      "it's a very long time since we last saw each other",
      "我们已经很久没见了"
     ],
     [
-     "u",
+     "b",
      "but it's a very long time since we last saw each other",
      "但是我们已经很久没见了"
     ],
     [
-     "u",
+     "b",
      "because it's a very long time since we last saw each other",
      "因为我们已经很久没见了"
     ],
@@ -3878,6 +4475,16 @@
      "u",
      "I think it's a very long time since we last saw each other",
      "我觉得我们已经很久没见了"
+    ],
+    [
+     "u",
+     "he said it's a very long time since we last saw each other",
+     "他说我们已经很久没见了"
+    ],
+    [
+     "u",
+     "you know it's a very long time since we last saw each other",
+     "你知道我们已经很久没见了"
     ]
    ],
    "id": "S0620L01",
@@ -3925,24 +4532,24 @@
    "why": "\"drink\" is not in the seed; the seed's words for 想喝 are \"want a cup of\" (2 syllables). \"to drink | 喝\" stays a component; every row names the drink, so the prompt is never ambiguous (K23). NEW (L31).",
    "add": [
     [
-     "u",
-     "do you want a cup of coffee?",
-     "你想喝咖啡吗？"
-    ],
-    [
-     "u",
+     "b",
      "I want a cup of coffee",
      "我想喝咖啡"
     ],
     [
-     "u",
+     "b",
      "she wants a cup of coffee",
      "她想喝咖啡"
     ],
     [
-     "u",
+     "b",
      "I don't want a cup of coffee",
      "我不想喝咖啡"
+    ],
+    [
+     "u",
+     "do you want a cup of coffee?",
+     "你想喝咖啡吗？"
     ],
     [
      "u",
@@ -3953,6 +4560,16 @@
      "u",
      "he wants a cup of strong coffee",
      "他想喝浓咖啡"
+    ],
+    [
+     "u",
+     "she said she wants a cup of coffee",
+     "她说她想喝咖啡"
+    ],
+    [
+     "u",
+     "I think he wants a cup of coffee",
+     "我觉得他想喝咖啡"
     ]
    ],
    "id": "S0623L01",
@@ -3989,14 +4606,19 @@
    "why": "\"thank\" is not in the seed; the seed's word is \"please\", but \"please | 谢谢\" alone would be prompted wherever the course says \"please\" for 请 (K23). It grows to the seed span that carries the sense, 那太好了，谢谢 \"that would be great, please\" (6 syllables).",
    "add": [
     [
-     "u",
+     "b",
      "tea? that would be great, please",
      "茶？那太好了，谢谢"
     ],
     [
-     "u",
+     "b",
      "water? that would be great, please",
      "水？那太好了，谢谢"
+    ],
+    [
+     "b",
+     "coffee? that would be great, please",
+     "咖啡？那太好了，谢谢"
     ],
     [
      "u",
@@ -4007,6 +4629,16 @@
      "u",
      "a strong coffee? that would be great, please",
      "一杯浓咖啡？那太好了，谢谢"
+    ],
+    [
+     "u",
+     "a cup of tea? that would be great, please",
+     "一杯茶？那太好了，谢谢"
+    ],
+    [
+     "u",
+     "a glass of water? that would be great, please",
+     "一杯水？那太好了，谢谢"
     ]
    ],
    "id": "S0624L02",
@@ -4057,14 +4689,19 @@
      "我喜欢加牛奶"
     ],
     [
-     "u",
-     "do you like it with milk?",
-     "你喜欢加牛奶吗？"
+     "b",
+     "she likes it with milk",
+     "她喜欢加牛奶"
+    ],
+    [
+     "b",
+     "coffee with milk",
+     "加牛奶的咖啡"
     ],
     [
      "u",
-     "she likes it with milk",
-     "她喜欢加牛奶"
+     "do you like it with milk?",
+     "你喜欢加牛奶吗？"
     ],
     [
      "u",
@@ -4073,13 +4710,18 @@
     ],
     [
      "u",
-     "coffee with milk",
-     "加牛奶的咖啡"
+     "I like it with milk but without sugar",
+     "我喜欢加牛奶，不加糖"
     ],
     [
      "u",
-     "I like it with milk but without sugar",
-     "我喜欢加牛奶，不加糖"
+     "he said he likes it with milk",
+     "他说他喜欢加牛奶"
+    ],
+    [
+     "u",
+     "I think she likes it with milk",
+     "我觉得她喜欢加牛奶"
     ]
    ],
    "knock": "L13: L02 \"milk | 牛奶\" sits after this LEGO in the seed.",
@@ -4112,7 +4754,7 @@
    "why": "\"just\" is not in the seed; the seed says \"would be fine\". Known side only.",
    "add": [
     [
-     "u",
+     "b",
      "tea would be fine",
      "茶就好"
     ],
@@ -4120,6 +4762,11 @@
      "u",
      "a coffee would be fine",
      "一杯咖啡就好"
+    ],
+    [
+     "u",
+     "she said tea would be fine",
+     "她说茶就好"
     ]
    ],
    "id": "S0633L01",
@@ -4177,24 +4824,23 @@
      "u",
      "she wants to speak with you",
      "她想和你说话"
-    ],
-    [
-     "u",
-     "with you sir",
-     "和你一起，先生"
     ]
    ],
    "extra": [
     {
-     "op": "phrase.delete",
+     "op": "phrase.update",
      "phrase_id": "zho_for_eng:S0639L03B02",
+     "set": {
+      "target_text": "和你一起，先生",
+      "target_text_roman": "hé nǐ yīqǐ, xiānsheng"
+     },
      "expect": {
       "known_text": "with you, sir",
       "target_text": "和你，先生"
      }
     }
    ],
-   "knock": "This was the course's only LEGO glossed \"and | 和\" (rows: \"she and I\", \"tea and water\"); 和 stays a component here. S0592L01 takes \"and\" for 然后 in this plan. Row S0639L03B02 prompted the seed's exact English \"with you, sir\" for 和你，先生 (the seed is 和你一起，先生): deleted as an extra (ZUT against the seed).",
+   "knock": "This was the course's only LEGO glossed \"and | 和\" (rows: \"she and I\", \"tea and water\"); 和 stays a component here. S0592L01 takes \"and\" for 然后 in this plan. Row S0639L03B02 prompted the seed's exact English \"with you, sir\" for 和你，先生 (the seed is 和你一起，先生): its Chinese is corrected to the seed's in an extra (ZUT against the seed).",
    "id": "S0639L01",
    "verdict": "grow",
    "basket": {
@@ -4237,17 +4883,17 @@
    "why": "\"currently\" is not in the seed; 正在 is the seed's \"-ing\" and the seed's \"doing\" is 正在做 (3 syllables). No LEGO is glossed \"doing\". NEW (L31).",
    "add": [
     [
-     "u",
+     "b",
      "what is she doing?",
      "她正在做什么？"
     ],
     [
-     "u",
+     "b",
      "what are they doing?",
      "他们正在做什么？"
     ],
     [
-     "u",
+     "b",
      "I know what he is doing",
      "我知道他正在做什么"
     ],
@@ -4255,6 +4901,16 @@
      "u",
      "what are you doing, madam?",
      "女士，您正在做什么？"
+    ],
+    [
+     "u",
+     "do you know what she is doing?",
+     "你知道她正在做什么吗？"
+    ],
+    [
+     "u",
+     "I want to know what they are doing",
+     "我想知道他们正在做什么"
     ]
    ],
    "id": "S0646L01",
@@ -4304,6 +4960,16 @@
      "我能不能帮"
     ],
     [
+     "b",
+     "she asked if I can come",
+     "她问我能不能来"
+    ],
+    [
+     "b",
+     "he asked if I can help",
+     "他问我能不能帮忙"
+    ],
+    [
      "u",
      "I'm not sure if I can come",
      "我不确定我能不能来"
@@ -4317,11 +4983,6 @@
      "u",
      "I'm not sure if I can help you",
      "我不确定我能不能帮你"
-    ],
-    [
-     "u",
-     "she asked if I can come",
-     "她问我能不能来"
     ],
     [
      "u",
@@ -4367,8 +5028,18 @@
    "add": [
     [
      "b",
-     "what are you all doing",
-     "你们正在做什么"
+     "he asked what you are all doing",
+     "他问你们正在做什么"
+    ],
+    [
+     "b",
+     "she asked what you are all doing",
+     "她问你们正在做什么"
+    ],
+    [
+     "b",
+     "I asked what you are all doing",
+     "我问你们正在做什么"
     ],
     [
      "u",
@@ -4377,13 +5048,13 @@
     ],
     [
      "u",
-     "he asked what you are all doing",
-     "他问你们正在做什么"
+     "but what are you all doing?",
+     "但是你们正在做什么？"
     ],
     [
      "u",
-     "but what are you all doing?",
-     "但是你们正在做什么？"
+     "I know what you are all doing",
+     "我知道你们正在做什么"
     ]
    ],
    "id": "S0661L01",
@@ -4427,8 +5098,18 @@
    "add": [
     [
      "b",
-     "what you all said",
-     "你们刚才说的"
+     "I agree with what you all said",
+     "我同意你们刚才说的"
+    ],
+    [
+     "b",
+     "I remember what you all said",
+     "我记得你们刚才说的"
+    ],
+    [
+     "b",
+     "I know what you all said",
+     "我知道你们刚才说的"
     ],
     [
      "u",
@@ -4437,23 +5118,23 @@
     ],
     [
      "u",
-     "I agree with what you all said",
-     "我同意你们刚才说的"
-    ],
-    [
-     "u",
      "she didn't hear what you all said",
      "她没有听到你们刚才说的"
     ],
     [
      "u",
-     "I remember what you all said",
-     "我记得你们刚才说的"
+     "is that what you all said?",
+     "那是你们刚才说的吗？"
     ],
     [
      "u",
-     "is that what you all said?",
-     "那是你们刚才说的吗？"
+     "she remembers what you all said",
+     "她记得你们刚才说的"
+    ],
+    [
+     "u",
+     "he agrees with what you all said",
+     "他同意你们刚才说的"
     ]
    ],
    "id": "S0663L01",

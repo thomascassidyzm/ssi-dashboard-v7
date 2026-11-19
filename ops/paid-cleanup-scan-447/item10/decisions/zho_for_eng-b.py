@@ -30,7 +30,7 @@ C = 'zho_for_eng:'
 D('S0451L01', 'grow', known='what they wanted to do', target='他们想做的事', type='M',
   comps=[['they', '他们'], ['want', '想'], ['do', '做'], ['thing', '的事']],
   why='"thing" is not in the seed; the seed\'s "what they wanted to do" is 他们想做的事 (6 syllables, contiguous). "thing | 的事" stays a literal component.',
-  b={'B01': ('what they wanted to do', '他们想做的事'), 'B02': ('say what they wanted to do', '说他们想做的事'), 'B03': ('what they want to do', '他们想做的事'),
+  b={'B01': ('what they wanted to do', '他们想做的事'), 'B02': ('say what they wanted to do', '说他们想做的事'), 'B03': 'd',
      'U01': 'k', 'U02': ('I told her what they wanted to do', '我告诉她他们想做的事'), 'U03': ('do you know what they want to do?', '你知道他们想做的事吗？'),
      'U04': ('she said what they wanted to do', '她说了他们想做的事'), 'U05': 'k', 'U06': ('let me know what they want to do', '告诉我他们想做的事')},
   extra=[{'op': 'phrase.update', 'phrase_id': C + 'S0642L02B04', 'set': {'known_text': 'what they want to do now'},
@@ -57,14 +57,14 @@ D('S0455L04', 'grow', known='to leave because tired', target='累了而离开', 
   why='而 is the second half of the 因为…而… frame and has no English of its own; "and so" is not in the seed. L22: the bound element grows to the verb in its own seed, 累了而离开 (5 syllables, contiguous) = the seed\'s "leave because … tired". The full frame 因为孩子们累了而离开 is 10 syllables, too long for one LEGO. Rows that taught 而 = "yet" go.',
   b={'B01': 'd', 'B02': ('to leave because tired', '累了而离开'), 'B03': 'd', 'U01': 'k', 'U02': 'd', 'U04': 'k',
      'U06': ('they left because they were tired', '他们因为累了而离开')},
-  add=[('u', 'she left because she was tired', '她因为累了而离开'), ('u', 'the children left because they were tired', '孩子们因为累了而离开'),
+  add=[('u', 'she left because she was tired', '她因为累了而离开'), ('u', 'we left because we were tired', '我们因为累了而离开'),
        ('u', 'he left because he was tired', '他因为累了而离开')])
 
 # ---- 456 "he might be there but it's not very likely | 他可能会在那里，但是不太可能"
 D('S0456L01', 'regloss', known='might',
   why='"possible" is not in the seed; "might" is, and "might | 可能" is already taught (S0024L02), so this not-new LEGO takes that pair and stays not-new. The seed\'s "not very likely | 不太可能" still has no LEGO of its own (coverage, not item 10).',
   b={'B01': ('might', '可能'), 'B03': 'd', 'U01': 'k', 'U02': 'd', 'U03': 'k', 'U04': 'd', 'U05': 'd', 'U06': 'k'},
-  add=[('u', 'she might be there', '她可能会在那里'), ('u', "he might come but it's not very likely", '他可能会来，但是不太可能')])
+  add=[('b', 'might be there', '可能会在那里'), ('b', 'might come', '可能会来'), ('u', 'she might be there', '她可能会在那里'), ('u', "he might come but it's not very likely", '他可能会来，但是不太可能')])
 
 # ---- 458 "it was all much easier in the past | 过去一切都容易得多"
 D('S0458L01', 'grow', known='much easier', target='容易得多', type='M', comps=[['easy', '容易'], ['much more', '得多']],
@@ -92,6 +92,9 @@ D('S0475L04', 'grow', known='to consider waiting', target='值得考虑等待', 
   comps=[['worth', '值得'], ['to consider', '考虑'], ['to wait', '等待']],
   why='"for" is not in the seed, and "to wait | 等待" would clash with S0082L01 "to wait | 等" (ZUT). Grows to the seed span 值得考虑等待 "to consider waiting" (6 syllables), taking in 值得 (L02, deleted). L03 "to consider | 考虑" is taught before it.',
   b={'B01': 'd', 'B02': 'd', 'B03': 'd', 'U01': 'k', 'U02': 'd', 'U03': 'd', 'U04': 'd', 'U05': 'd', 'U06': 'd', 'U07': 'd'},
+  extra=[{'op': 'phrase.delete', 'phrase_id': C + 'S0520L01U06', 'expect': {'known_text': 'she spent the whole day there', 'target_text': '她在那里待了整个白天'}},
+         {'op': 'phrase.delete', 'phrase_id': C + 'S0567L01U03', 'expect': {'known_text': 'nobody wants to be outdoors in bad weather', 'target_text': '没有人想在糟糕的天气里待在户外'}}],
+  knock='Two later rows (S0520L01U06, S0567L01U03) say 待 dāi "to stay", a word no LEGO teaches; they passed the vocabulary check only because the old LEGO listed 待 (the dài of 等待) as a loose component. With 等待 kept whole they fail it, so they are deleted as extras (S5).',
   add=[('b', 'to consider waiting', '值得考虑等待'), ('b', 'reasons to consider waiting', '理由值得考虑等待'),
        ('u', 'there are reasons to consider waiting', '有理由值得考虑等待'), ('u', 'we have many reasons to consider waiting', '我们有很多理由值得考虑等待'),
        ('u', 'I think there are reasons to consider waiting', '我觉得有理由值得考虑等待'), ('u', 'she said there are many reasons to consider waiting', '她说有很多理由值得考虑等待'),
@@ -117,7 +120,7 @@ D('S0481L02', 'regloss', known='have left',
   b={'B01': ('have left', '剩下'), 'B02': 'd', 'B03': ('the only one we have left', '我们唯一剩下的'),
      'U01': 'k', 'U02': ("she's the only one we have left", '她是我们唯一剩下的'), 'U03': 'k',
      'U04': ('the only thing we have left is hope', '我们唯一剩下的就是希望'), 'U05': 'd', 'U06': 'k'},
-  add=[('u', "it's the only hope we have left", '这是我们唯一剩下的希望')])
+  add=[('b', 'what we have left', '我们剩下的'), ('u', "it's the only hope we have left", '这是我们唯一剩下的希望')])
 
 # ---- 484 "it's meant to be a challenge | 它本来就应该是个挑战"
 D('S0484L01', 'grow', known='meant to be', target='本来就应该是', type='M', is_new=True,
@@ -157,7 +160,7 @@ D('S0493L02', 'grow', known="what's going to come", target='会发生什么', ty
   b={'B01': 'd', 'B02': 'd', 'B03': ("what's going to come", '会发生什么'), 'U01': 'k', 'U02': 'd', 'U03': 'd',
      'U04': ("I don't know what's going to come", '我不知道会发生什么'), 'U05': ("nobody knows what's going to come next", '没有人知道接下来会发生什么'),
      'U06': ("what's going to come now?", '现在会发生什么？')},
-  add=[('u', "she asked what's going to come next", '她问接下来会发生什么'), ('u', "do you know what's going to come next?", '你知道接下来会发生什么吗？')])
+  add=[('b', "know what's going to come", '知道会发生什么'), ('u', "she asked what's going to come next", '她问接下来会发生什么'), ('u', "do you know what's going to come next?", '你知道接下来会发生什么吗？')])
 
 # ---- 495 "when it matters | 在真正重要的时候"
 D('S0495L01', 'grow', known='when it matters', target='重要的时候', type='M', is_new=True,
@@ -183,9 +186,9 @@ D('S0497L01', 'regloss', known='sounds as though',
 D('S0501L02', 'grow', known='without arguing', target='而不吵架', type='M', comps=[['and', '而'], ['not', '不'], ['to quarrel', '吵架']],
   why='"quarrel" is not in the seed, and "to argue | 吵架" would clash with S0593L02 "to argue | 争论" (ZUT). Grows to the seed\'s "without arguing" = 而不吵架 (4 syllables).',
   b={'B01': 'd', 'B02': 'd', 'B03': 'k', 'U01': 'd', 'U02': 'd', 'U03': 'd', 'U04': 'd', 'U05': 'k', 'U06': 'k'},
-  add=[('b', 'play together without arguing', '一起玩而不吵架'), ('u', 'I want you to play without arguing', '我想让你们玩而不吵架'),
+  add=[('b', 'play together without arguing', '一起玩而不吵架'), ('u', 'I want them to play without arguing', '我想让他们玩而不吵架'),
        ('u', 'can they play together without arguing?', '他们能一起玩而不吵架吗？'),
-       ('u', 'if only you could play together without arguing', '要是你们能一起玩而不吵架就好了')])
+       ('u', 'if only they could play together without arguing', '要是他们能一起玩而不吵架就好了')])
 
 # ---- 503 "I hate making trouble but that one's mine | 我讨厌惹麻烦，但是那个是我的"
 D('S0503L02', 'regloss', known='to make trouble',
@@ -329,7 +332,7 @@ D('S0546L04', 'grow', known='dirty and wet', target='又脏又湿', type='M', co
   b=dl('B01', 'B02', 'B03', 'U01', 'U02', 'U03', 'U05', 'U06'),
   add=[('b', 'dirty and wet', '又脏又湿'), ('b', 'the dog is dirty and wet', '那只狗又脏又湿'), ('u', 'my clothes are dirty and wet', '我的衣服又脏又湿'),
        ('u', 'she said the dog is dirty and wet', '她说那只狗又脏又湿'), ('u', 'the car is dirty and wet', '车又脏又湿'),
-       ('u', 'why is the dog dirty and wet?', '那只狗为什么又脏又湿？'), ('u', 'the children are dirty and wet', '孩子们又脏又湿')],
+       ('u', 'why is the dog dirty and wet?', '那只狗为什么又脏又湿？'), ('u', 'the child is dirty and wet', '孩子又脏又湿')],
   knock='L13: L05 "wet | 湿" sits after this LEGO in the seed.')
 
 # ---- 547 "because he has been playing in the mud | 因为它一直在泥里玩"
@@ -339,7 +342,7 @@ D('S0547L01', 'grow', known='has been playing in the mud', target='一直在泥�
   b=dl('B01', 'B02', 'B03', 'U01', 'U02', 'U03', 'U04', 'U05', 'U06'),
   add=[('b', 'has been playing in the mud', '一直在泥里玩'), ('u', 'because he has been playing in the mud', '因为它一直在泥里玩'),
        ('u', 'the dog has been playing in the mud', '那只狗一直在泥里玩'), ('u', 'she has been playing in the mud', '她一直在泥里玩'),
-       ('u', 'the children have been playing in the mud', '孩子们一直在泥里玩'), ('u', 'who has been playing in the mud?', '谁一直在泥里玩？'),
+       ('u', 'the child has been playing in the mud', '孩子一直在泥里玩'), ('u', 'who has been playing in the mud?', '谁一直在泥里玩？'),
        ('u', 'he is dirty because he has been playing in the mud', '它很脏，因为它一直在泥里玩')],
   knock='L13: L02 "mud | 泥" sits after this LEGO in the seed.')
 
@@ -359,7 +362,7 @@ D('S0558L01', 'grow', known="it's so late at night", target='夜已经很深了'
   comps=[['night', '夜'], ['already', '已经'], ['very', '很'], ['deep', '深'], ['(change of state)', '了']],
   why='"already" is not in the seed and no part of 夜已经很深了 maps onto a part of "it\'s so late at night"; the seed is one idiom of 6 syllables, taught whole. "already | 已经" stays a component. NEW (L31).',
   b={'B01': 'd', 'B03': 'd', 'U01': 'k', 'U02': 'd', 'U05': 'd', 'U06': 'd'},
-  add=[('b', "it's so late at night", '夜已经很深了'), ('u', "but it's so late at night", '但是夜已经很深了'), ('u', "because it's so late at night", '因为夜已经很深了'),
+  add=[('u', "but it's so late at night", '但是夜已经很深了'), ('u', "because it's so late at night", '因为夜已经很深了'),
        ('u', "she said it's so late at night", '她说夜已经很深了'), ('u', "it's so late at night and I'm tired", '夜已经很深了，我累了'),
        ('u', "it's so late at night, you need to get some sleep", '夜已经很深了，你需要睡一觉')])
 
@@ -397,7 +400,7 @@ D('S0563L03', 'grow', known='any longer', target='更久', type='M', comps=[['mo
   why='"time" is not in the seed; the seed says "any longer" = 更久 (2 syllables). "longer | 更久" is S0275L01, and a second English for the same Chinese is fine. 久 stays a literal component.',
   b={'B01': 'd', 'B02': ('any longer', '更久'), 'B03': ("can't keep going any longer", '坚持不了更久'), 'U01': 'k', 'U02': 'd', 'U04': 'd', 'U05': 'd',
      'U06': ("I couldn't keep going any longer", '我坚持不了更久了'), 'U08': 'd', 'U09': 'd', 'U10': 'd'},
-  add=[('u', "she couldn't keep going any longer", '她坚持不了更久'), ('u', "he can't keep going any longer", '他坚持不了更久'), ('u', "we can't stay any longer", '我们不能待更久')])
+  add=[('u', "she couldn't keep going any longer", '她坚持不了更久'), ('u', "he can't keep going any longer", '他坚持不了更久'), ('u', "we can't keep going any longer", '我们坚持不了更久')])
 
 # ---- 564 "I wouldn't have been able to without your help | 没有你的帮助，我做不到"
 D('S0564L01', 'regloss', known="wouldn't have been able to",
@@ -489,14 +492,15 @@ D('S0597L03', 'grow', known='about it', target='关于这件事', type='M', is_n
   comps=[['regarding', '关于'], ['this', '这'], ['(measure word)', '件'], ['matter', '事']],
   why='"regarding" is not in the seed, and "about | 关于" would clash with S0038L02 "about | 大概" (ZUT). Grows to the seed\'s "about it" = 关于这件事 (5 syllables). NEW (L31).',
   b={'B01': 'd', 'B02': ('about it', '关于这件事'), 'B03': 'd', 'U01': 'k', 'U02': 'k', 'U03': 'k', 'U07': 'k'},
-  add=[('u', 'I heard a story about it', '我听过一个关于这件事的故事'), ('u', 'she told me a story about it', '她给我讲了一个关于这件事的故事')])
+  add=[('b', 'a hundred stories about it', '一百个关于这件事的故事'), ('u', 'I heard a story about it', '我听过一个关于这件事的故事'),
+       ('u', 'he told me a story about it', '他告诉我一个关于这件事的故事')])
 
 # ---- 601 "we were talking about how it all started | 我们在聊这一切是怎么开始的"
 D('S0601L01', 'regloss', known='to talk about',
   why='"chat" is not in the seed; the seed says "talking about". No LEGO is glossed "to talk about" ("to talk | 说话" is a different prompt). Rows built on 聊天 "chatting" go.',
   b={'B01': ('to talk about', '聊'), 'B02': 'k', 'B03': 'k', 'U01': 'd', 'U02': 'd', 'U03': ('I want to talk about it', '我想聊这个'), 'U04': 'd',
      'U05': ('she talked about it', '她聊了这件事'), 'U06': ('I was talking about how it started', '我在聊它是怎么开始的'), 'U07': 'k'},
-  add=[('u', 'what were you talking about?', '你们在聊什么？'), ('u', 'they were talking about the holidays', '他们在聊假期')])
+  add=[('u', 'what were they talking about?', '他们在聊什么？'), ('u', 'they were talking about the holidays', '他们在聊假期')])
 D('S0601L02', 'grow', known='it all', target='这一切', type='M', is_new=True, comps=[['this', '这'], ['everything', '一切']],
   why='"everything" is not in the seed; the seed\'s "it all" is 这一切 (3 syllables). "everything | 一切" stays a component. NEW (L31).',
   b={'B01': 'd', 'B02': ('it all', '这一切'), 'B03': 'd', 'U01': 'k', 'U02': 'd', 'U03': 'd', 'U04': 'd', 'U05': ("it's all upsetting", '这一切让人很难过'), 'U06': 'd'},
@@ -577,8 +581,9 @@ D('S0614L01', 'grow', known='where your family live', target='离你家人住的
        ('u', "it's not far from where your family live", '离你家人住的地方不远'), ('u', 'the school is near where your family live', '学校离你家人住的地方很近'),
        ('u', 'the village is near where your family live', '那个村子离你家人住的地方很近'), ('u', 'is it far from where your family live?', '离你家人住的地方远吗？'),
        ('u', 'I live near where your family live', '我住的地方离你家人住的地方很近')],
-  extra=[{'op': 'phrase.delete', 'phrase_id': C + 'S0614L02B03', 'expect': {'known_text': 'where your family live', 'target_text': '你家人住的地方'}}],
-  knock='L13: L02 "your family | 你家人" sits after this LEGO in the seed. Its row B03 prompted "where your family live" for 你家人住的地方 (without 离), the same English as this LEGO: deleted as an extra (ZUT).')
+  extra=[{'op': 'phrase.update', 'phrase_id': C + 'S0614L02B03', 'set': {'known_text': 'your family live there', 'target_text': '你家人住在那里', 'target_text_roman': 'nǐ jiārén zhù zài nàlǐ'},
+          'expect': {'known_text': 'where your family live', 'target_text': '你家人住的地方'}}],
+  knock='L13: L02 "your family | 你家人" sits after this LEGO in the seed. Its row B03 prompted "where your family live" for 你家人住的地方 (without 离), the same English as this LEGO: re-made as "your family live there | 你家人住在那里" in an extra (ZUT).')
 
 # ---- 615 "I thought you were very brave to say that | 我觉得你能说出那样的话很勇敢"
 D('S0615L02', 'grow', known='to say that', target='说出那样的话', type='M', comps=[['to say out', '说出'], ['like that', '那样'], ['(of)', '的'], ['words', '话']],
@@ -645,9 +650,10 @@ D('S0638L01', 'keep', why='"am thinking": "am" is the seed\'s "I\'m" (the scan s
 D('S0639L01', 'grow', known='with you', target='和你', type='M', is_new=False, comps=[['and', '和'], ['you', '你']],
   why='"and" is not in the seed; the seed says "with you" and "with you | 和你" is the course\'s very first seed (S0001L04). "with | 和" would clash with S0088L02 "with | 跟" (ZUT). The LEGO takes the S0001L04 pair and goes not-new.',
   b={'B01': 'd', 'B02': 'k', 'B03': 'd', 'U01': 'd', 'U02': 'd', 'U03': 'd', 'U04': 'd', 'U05': 'd', 'U06': 'd'},
-  add=[('u', 'I want to go with you', '我想和你一起去'), ('u', 'she wants to speak with you', '她想和你说话'), ('u', 'with you sir', '和你一起，先生')],
-  extra=[{'op': 'phrase.delete', 'phrase_id': C + 'S0639L03B02', 'expect': {'known_text': 'with you, sir', 'target_text': '和你，先生'}}],
-  knock='This was the course\'s only LEGO glossed "and | 和" (rows: "she and I", "tea and water"); 和 stays a component here. S0592L01 takes "and" for 然后 in this plan. Row S0639L03B02 prompted the seed\'s exact English "with you, sir" for 和你，先生 (the seed is 和你一起，先生): deleted as an extra (ZUT against the seed).')
+  add=[('u', 'I want to go with you', '我想和你一起去'), ('u', 'she wants to speak with you', '她想和你说话')],
+  extra=[{'op': 'phrase.update', 'phrase_id': C + 'S0639L03B02', 'set': {'target_text': '和你一起，先生', 'target_text_roman': 'hé nǐ yīqǐ, xiānsheng'},
+          'expect': {'known_text': 'with you, sir', 'target_text': '和你，先生'}}],
+  knock='This was the course\'s only LEGO glossed "and | 和" (rows: "she and I", "tea and water"); 和 stays a component here. S0592L01 takes "and" for 然后 in this plan. Row S0639L03B02 prompted the seed\'s exact English "with you, sir" for 和你，先生 (the seed is 和你一起，先生): its Chinese is corrected to the seed\'s in an extra (ZUT against the seed).')
 
 # ---- 642 / 644: a not-new word of the Chinese seed that the English seed never says, wholly inside the seed's whole-sentence LEGO
 D('S0642L02', 'delete',
@@ -677,16 +683,115 @@ D('S0661L01', 'grow', known='what are you all doing', target='你们正在做什
   comps=[['you all', '你们'], ['currently', '正在'], ['to do', '做'], ['what', '什么']],
   why='"currently" is not in the seed; the seed\'s "what are you all doing" is 你们正在做什么 whole (7 syllables), like its neighbours ("do you all want | 你们想要").',
   b={'B01': 'd', 'B02': 'd', 'B03': 'd', 'B04': 'd', 'U01': 'k', 'U02': 'k', 'U03': 'k', 'U04': 'd', 'U05': 'd', 'U06': 'd'},
-  add=[('b', 'what are you all doing', '你们正在做什么'), ('u', 'I want to know what you are all doing', '我想知道你们正在做什么'),
+  add=[('u', 'I want to know what you are all doing', '我想知道你们正在做什么'),
        ('u', 'he asked what you are all doing', '他问你们正在做什么'), ('u', 'but what are you all doing?', '但是你们正在做什么？')])
 
 # ---- 663 "what you all said | 你们刚才说的"
 D('S0663L01', 'grow', known='what you all said', target='你们刚才说的', type='M', comps=[['you all', '你们'], ['just now', '刚才'], ['said', '说的']],
   why='"was just" is not in the seed; the seed\'s "what you all said" is 你们刚才说的 whole (6 syllables).',
   b={'B01': 'd', 'B02': 'd', 'B03': 'd', 'U01': 'k', 'U02': 'd', 'U03': 'd', 'U04': 'd', 'U05': 'd', 'U06': 'd', 'U07': 'd'},
-  add=[('b', 'what you all said', '你们刚才说的'), ('u', 'I heard what you all said', '我听到你们刚才说的了'), ('u', 'I agree with what you all said', '我同意你们刚才说的'),
+  add=[('u', 'I heard what you all said', '我听到你们刚才说的了'), ('u', 'I agree with what you all said', '我同意你们刚才说的'),
        ('u', "she didn't hear what you all said", '她没有听到你们刚才说的'), ('u', 'I remember what you all said', '我记得你们刚才说的'),
        ('u', 'is that what you all said?', '那是你们刚才说的吗？')])
+
+# Top-up rows (cs #742·AI): the validator's gate is 3 BUILD + 5 USE rows that hold the LEGO inside a phrase. Each is the
+# LEGO in a frame the course taught long before seed 451 (she said / I think / I know / but / because / do you know).
+TOPUP = {
+    'S0451L01': [('b', 'know what they wanted to do', '知道他们想做的事'), ('b', 'this is what they wanted to do', '这是他们想做的事')],
+    'S0454L01': [('b', "come at about six o'clock", '大约六点来'), ('b', "about six o'clock today", '今天大约六点'), ('b', "about six o'clock tomorrow", '明天大约六点')],
+    'S0455L04': [('u', 'I left because I was tired yesterday', '我昨天因为累了而离开'), ('u', 'she said she left because she was tired', '她说她因为累了而离开')],
+    'S0458L01': [('u', 'she thinks it is much easier now', '她觉得现在容易得多')],
+    'S0474L01': [('u', "she said she doesn't even want it as a free offer", '她说即使是免费的，她也不想要'),
+                 ('u', "I think he doesn't even want it as a free offer", '我觉得即使是免费的，他也不想要')],
+    'S0475L04': [('u', 'I know there are reasons to consider waiting', '我知道有理由值得考虑等待')],
+    'S0479L01': [('u', "I know it's the least I could do", '我知道这是我至少能做的事'), ('u', "because it's the least I could do", '因为这是我至少能做的事')],
+    'S0484L01': [('u', "but it's meant to be that way", '但是本来就应该是这样'), ('u', "I know it's meant to be difficult", '我知道它本来就应该是很难的')],
+    'S0485L02': [('u', 'she said that would make me happier', '她说那会更让我开心'), ('u', 'I think that would make me happier', '我觉得那会更让我开心')],
+    'S0489L03': [('u', 'can you make me a coffee now?', '你现在能给我泡咖啡吗？')],
+    'S0493L02': [('u', "I want to know what's going to come next", '我想知道接下来会发生什么')],
+    'S0495L01': [('u', 'she helps me when it matters', '她在重要的时候帮我')],
+    'S0497L01': [('u', "it sounds as though she's tired", '听起来她累了')],
+    'S0501L02': [('u', 'they want to play together without arguing', '他们想一起玩而不吵架')],
+    'S0506L02': [('u', 'she said it was much easier before we moved', '她说我们搬走之前容易得多'), ('u', 'I saw her before we moved', '我们搬走之前，我见了她')],
+    'S0513L01': [('u', 'she knows it hurts when I move my head up and down', '她知道我一抬头就疼'),
+                 ('u', 'because it hurts when I move my head up and down', '因为我一抬头就疼'),
+                 ('u', 'I think it hurts most when I move my head up and down', '我觉得我一抬头就最疼')],
+    'S0514L02': [('u', 'she said she found the perfect house', '她说她找到了那所完美的房子'), ('u', 'I think we found the perfect house', '我觉得我们找到了那所完美的房子')],
+    'S0517L01': [('b', 'left with each other', '一起离开'), ('b', 'came back with each other', '一起回来')],
+    'S0518L01': [('u', "he said he couldn't explain it", '他说他无法解释')],
+    'S0518L04': [('u', 'I think it is exactly the same', '我觉得完全一样')],
+    'S0520L03': [('u', 'I think it happened to the whole family', '我觉得这发生在整个家庭身上了'), ('u', 'I know it happened to the whole family', '我知道这发生在整个家庭身上了')],
+    'S0529L02': [('b', 'all put your hands up', '都把手举起来'), ('b', 'can put your hands up', '能把手举起来'), ('b', 'want to put your hands up', '想把手举起来')],
+    'S0532L02': [('u', "but they're lucky", '但是他们运气好'), ('u', "I know they're lucky", '我知道他们运气好')],
+    'S0533L02': [('b', 'every word you say', '你说的每一句话'), ('b', 'listen to every word', '听每一句话'), ('b', 'remember every word', '记得每一句话'), ('u', 'she said she remembers every word', '她说她记得每一句话')],
+    'S0536L03': [('b', 'used to think that was bad', '以前以为那是坏事')],
+    'S0539L03': [('u', "but I think it's getting late", '但是我觉得时间不早了'), ('u', "I know it's getting late", '我知道时间不早了')],
+    'S0540L01': [('b', 'go without the car', '不开车去'), ('b', 'want to leave without the car', '想不开车离开'), ('u', 'she wants to go without the car', '她想不开车去')],
+    'S0544L01': [('b', 'whoever said he would come', '谁说他会来'), ('b', 'whoever said that', '谁说那个'), ('b', 'whoever said this', '谁说这个'), ('u', 'whoever said it would be difficult was right', '谁说这会很难，那个人说对了'),
+                 ('u', 'whoever said it would be easy was wrong', '谁说这会很容易，那个人就错了')],
+    'S0545L05': [('u', 'she wants to take it upstairs', '她想把它拿到楼上'), ('u', 'can you take the clean clothes upstairs?', '你能把干净的衣服拿到楼上吗？')],
+    'S0546L04': [('u', 'I think the dog is dirty and wet', '我觉得那只狗又脏又湿'), ('u', 'because the dog is dirty and wet', '因为那只狗又脏又湿')],
+    'S0547L01': [('u', 'she said the dog has been playing in the mud', '她说那只狗一直在泥里玩'), ('u', 'I think he has been playing in the mud', '我觉得它一直在泥里玩')],
+    'S0549L02': [('u', 'I know I have got to be quiet', '我知道我得保持安静'), ('u', 'she has got to be quiet', '她得保持安静')],
+    'S0558L01': [('u', "I know it's so late at night", '我知道夜已经很深了'), ('u', "I think it's so late at night", '我觉得夜已经很深了'),
+                 ('u', "it's so late at night, I want to go home", '夜已经很深了，我想回家')],
+    'S0563L03': [('u', "she said she can't keep going any longer", '她说她坚持不了更久'), ('u', "I think he can't keep going any longer", '我觉得他坚持不了更久')],
+    'S0566L01': [('u', 'he said he needs to think more', '他说他需要多想想')],
+    'S0571L01': [('b', "I'm not convinced it's difficult", '我不太相信这很难'), ('b', "I'm not convinced it's easy", '我不太相信这很容易'), ('b', "I'm not convinced she's coming", '我不太相信她会来'), ('u', "she knows I'm not convinced", '她知道我不太相信')],
+    'S0573L03': [('u', 'I think this makes the holidays very special', '我觉得这让假期变得特别'), ('u', 'she said this makes the holidays very special', '她说这让假期变得特别')],
+    'S0574L01': [('b', 'important for everyone', '对每个人来说很重要'), ('b', 'very special for everyone', '对每个人来说很特别'), ('b', 'good for everyone', '对每个人来说很好'), ('u', 'I think it is important for everyone', '我觉得对每个人来说都很重要')],
+    'S0576L01': [('u', 'I know it has been very upsetting', '我知道这真的让人很难过'), ('u', 'but it has been very upsetting', '但是这真的让人很难过')],
+    'S0582L02': [('u', "tell me what it's like to grow up here", '告诉我在这里长大是什么感觉'), ('u', "I know what it's like to grow up here", '我知道在这里长大是什么感觉')],
+    'S0589L03': [('b', 'seen the last bus', '看到最后一班车'), ('b', 'take the last bus', '坐最后一班车'), ('b', 'just seen the last bus', '刚看到最后一班车')],
+    'S0597L03': [('u', 'I want to hear a story about it', '我想听一个关于这件事的故事')],
+    'S0601L02': [('u', 'do you know how it all started?', '你知道这一切是怎么开始的吗？'), ('u', 'I want to know how it all started', '我想知道这一切是怎么开始的')],
+    'S0606L01': [('u', "if I'd known then, I'd have told you", '如果我早知道，我会告诉你的'), ('u', "if I'd known then, I'd have asked", '如果我早知道，我会问的')],
+    'S0606L02': [('u', 'I told her what I know now', '我告诉了她我现在知道的这些'), ('u', 'she wants to know what I know now', '她想知道我现在知道的这些')],
+    'S0607L01': [('u', "she said she'd have done things differently", '她说她会做得不一样'), ('u', "I know I'd have done things differently", '我知道我会做得不一样')],
+    'S0608L01': [('u', 'I know it would have been difficult', '我知道那本来是很难的'), ('u', 'but it would have been a good idea', '但是那本来是个好主意')],
+    'S0608L03': [('u', "she said that's the sensible thing to do", '她说那是明智的做法')],
+    'S0611L01': [('u', "I think she's ready to look somewhere else", '我觉得她准备去别的地方找'), ('u', "I know you're ready to look somewhere else", '我知道你准备去别的地方找')],
+    'S0612L02': [('u', 'he said he wants to buy something', '他说他想买点东西'), ('u', 'I went to buy something yesterday', '我昨天去买点东西了')],
+    'S0613L01': [('b', 'will probably come', '可能会来')],
+    'S0614L01': [('u', "she said it's near where your family live", '她说那里离你家人住的地方很近'), ('u', "I think it's near where your family live", '我觉得那里离你家人住的地方很近')],
+    'S0615L02': [('u', "she said she didn't want to say that", '她说她不想说出那样的话'), ('u', "I don't know why you said that", '我不知道你为什么说出那样的话')],
+    'S0620L01': [('u', "he said it's a very long time since we last saw each other", '他说我们已经很久没见了'),
+                 ('u', "you know it's a very long time since we last saw each other", '你知道我们已经很久没见了')],
+    'S0623L01': [('u', 'she said she wants a cup of coffee', '她说她想喝咖啡'), ('u', 'I think he wants a cup of coffee', '我觉得他想喝咖啡')],
+    'S0624L02': [('u', 'coffee? that would be great, please', '咖啡？那太好了，谢谢'), ('u', 'a cup of tea? that would be great, please', '一杯茶？那太好了，谢谢'),
+                 ('u', 'a glass of water? that would be great, please', '一杯水？那太好了，谢谢')],
+    'S0629L01': [('u', 'he said he likes it with milk', '他说他喜欢加牛奶'), ('u', 'I think she likes it with milk', '我觉得她喜欢加牛奶')],
+    'S0633L01': [('u', 'she said tea would be fine', '她说茶就好')],
+    'S0646L01': [('u', 'do you know what she is doing?', '你知道她正在做什么吗？'), ('u', 'I want to know what they are doing', '我想知道他们正在做什么')],
+    'S0654L02': [('u', 'he asked if I can help', '他问我能不能帮忙')],
+    'S0661L01': [('u', 'I know what you are all doing', '我知道你们正在做什么'), ('u', 'she asked what you are all doing', '她问你们正在做什么'),
+                 ('u', 'I asked what you are all doing', '我问你们正在做什么')],
+    'S0663L01': [('u', 'I know what you all said', '我知道你们刚才说的'), ('u', 'she remembers what you all said', '她记得你们刚才说的'),
+                 ('u', 'he agrees with what you all said', '他同意你们刚才说的')],
+}
+_ids = {d['id'] for d in OUT}
+assert set(TOPUP) <= _ids, set(TOPUP) - _ids
+for d in OUT:
+    d['add'] = list(d.get('add', [])) + TOPUP.get(d['id'], []) if d['id'] in TOPUP else d.get('add', [])
+    if not d['add']:
+        d.pop('add')
+
+# The course-builder validator wants 3+ BUILD rows per LEGO that use the LEGO inside a phrase (the bare LEGO does not count).
+# Back-fill rows are authored above in teaching order; here the shortest ones take the build role until there are three.
+for d in OUT:
+    if d['verdict'] not in ('grow', 'regloss') or not d.get('add') or d.get('is_new') is False:
+        continue
+    nk = d.get('known')
+    nb = sum(1 for k, v in d.get('basket', {}).items() if k.startswith('B') and v != 'del' and not (isinstance(v, list) and v[0] == nk))
+    nb += sum(1 for r, k, t in d['add'] if r == 'b' and k != nk)
+    for row in sorted((x for x in d['add'] if x[0] == 'u'), key=lambda x: len(x[2])):
+        if nb >= 3:
+            break
+        d['add'][d['add'].index(row)] = ('b', row[1], row[2])
+        nb += 1
+    d['add'] = [x for x in d['add'] if x[0] == 'b'] + [x for x in d['add'] if x[0] == 'u']
+    if nb < 3:
+        print('  build rows still short:', d['id'], nb)
 
 # Romanisation read by hand where tools/roman.py picked the wrong reading of a polyphone (只 zhī measure word, 得 děi "have to",
 # 待 dāi "stay", 不了 bu liǎo, 觉 jiào in 睡一觉) or joined 的话; spellings follow the course's own rows.
@@ -694,8 +799,13 @@ ROMAN = {
     '那只狗又脏又湿': 'nà zhī gǒu yòu zāng yòu shī', '她说那只狗又脏又湿': 'tā shuō nà zhī gǒu yòu zāng yòu shī',
     '那只狗为什么又脏又湿？': 'nà zhī gǒu wèishénme yòu zāng yòu shī?', '那只狗一直在泥里玩': 'nà zhī gǒu yīzhí zài ní lǐ wán',
     '那只狗非常丑': 'nà zhī gǒu fēicháng chǒu', '你得保持安静': 'nǐ děi bǎochí ānjìng', '她说我们得保持安静': 'tā shuō wǒmen děi bǎochí ānjìng', '他得保持安静': 'tā děi bǎochí ānjìng',
-    '她坚持不了更久': 'tā jiānchí bu liǎo gèng jiǔ', '他坚持不了更久': 'tā jiānchí bu liǎo gèng jiǔ', '我们不能待更久': 'wǒmen bù néng dāi gèng jiǔ', '最后一班车': 'zuìhòu yī bān chē',
+    '她坚持不了更久': 'tā jiānchí bu liǎo gèng jiǔ', '他坚持不了更久': 'tā jiānchí bu liǎo gèng jiǔ', '我们坚持不了更久': 'wǒmen jiānchí bu liǎo gèng jiǔ', '最后一班车': 'zuìhòu yī bān chē',
     '听起来你需要睡一觉': 'tīngqǐlái nǐ xūyào shuì yī jiào', '夜已经很深了，你需要睡一觉': 'yè yǐjīng hěn shēn le, nǐ xūyào shuì yī jiào',
+    '我觉得那只狗又脏又湿': 'wǒ juéde nà zhī gǒu yòu zāng yòu shī', '因为那只狗又脏又湿': 'yīnwèi nà zhī gǒu yòu zāng yòu shī',
+    '她说那只狗一直在泥里玩': 'tā shuō nà zhī gǒu yīzhí zài ní lǐ wán', '我知道我得保持安静': 'wǒ zhīdào wǒ děi bǎochí ānjìng',
+    '她得保持安静': 'tā děi bǎochí ānjìng', '她说她坚持不了更久': 'tā shuō tā jiānchí bu liǎo gèng jiǔ',
+    '我觉得他坚持不了更久': 'wǒ juéde tā jiānchí bu liǎo gèng jiǔ', '她说她不想说出那样的话': 'tā shuō tā bù xiǎng shuō chū nàyàng de huà',
+    '我不知道你为什么说出那样的话': 'wǒ bù zhīdào nǐ wèishénme shuō chū nàyàng de huà',
     '说出那样的话': 'shuō chū nàyàng de huà', '我不想说出那样的话': 'wǒ bù xiǎng shuō chū nàyàng de huà',
     '你为什么说出那样的话？': 'nǐ wèishénme shuō chū nàyàng de huà?', '他不应该说出那样的话': 'tā bù yīnggāi shuō chū nàyàng de huà',
     '没有人想说出那样的话': 'méiyǒu rén xiǎng shuō chū nàyàng de huà', '她能说出那样的话很勇敢': 'tā néng shuō chū nàyàng de huà hěn yǒnggǎn',

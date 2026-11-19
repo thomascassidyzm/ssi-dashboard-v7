@@ -36,6 +36,27 @@ def comps(seed):
     return json.load(open(f))
 
 
+import re
+_NUM = re.compile(r'^(L\d+): (BUILD: need 3\+, got|USE: need \d+\+, got|vocab violations in) (\d+)')
+
+
+def worse(issue, baseline):
+    """cs #742·AI: an issue is NEW only if the live course did not already have it at least as badly. The counted
+    issues ("BUILD … got N", "vocab violations in N") change their text when the count changes, so they are compared
+    by count: fewer build rows, or more vocab violations, than live = new; the same or better = not blamed."""
+    if issue in baseline:
+        return False
+    m = _NUM.match(issue)
+    if not m:
+        return True
+    for b in baseline:
+        mb = _NUM.match(b)
+        if mb and mb.group(1) == m.group(1) and mb.group(2) == m.group(2):
+            n, nb = int(m.group(3)), int(mb.group(3))
+            return n > nb if 'vocab' in m.group(2) else n < nb
+    return True
+
+
 base = post({'fromSeed': 0})
 basefail = {f['seed']: f['issues'] for f in base.get('failures', [])}
 ops = plan['ops']
@@ -76,7 +97,7 @@ for n in plan['touched_seeds']:
     fails = {f['seed']: f['issues'] for f in ans.get('failures', [])}
     new = {}
     for sd, iss in fails.items():
-        extra = [i for i in iss if i not in basefail.get(sd, [])]
+        extra = [i for i in iss if worse(i, basefail.get(sd, []))]
         if extra:
             new[sd] = extra
     results[n] = {'seed_issues_planned': fails.get(n, []), 'seed_issues_live': basefail.get(n, []), 'new_issues_anywhere': new, 'error': ans.get('error')}
