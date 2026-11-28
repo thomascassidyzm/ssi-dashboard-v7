@@ -1,0 +1,30 @@
+{
+ "lego": {
+  "seed_number": 599,
+  "lego_index": 3,
+  "known": "would have driven",
+  "target": "운전했을 거예요"
+ },
+ "at": "2026-11-28T18:10:09.195Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "buildUseFloors",
+  "containment"
+ ],
+ "attempts": 2,
+ "secs": 161,
+ "floorsOnly": false,
+ "lastReasons": [
+  "buildUseFloors: USE: need 5+, got 4 (2 component phrases excluded)",
+  "containment: 3 phrase(s) do not contain the LEGO's target: 그가 운전했을 거라고 생각해요 | 그가 밤늦게 해변까지 운전했을 거라고 생각해요 | 학생은 모두에게 도시로 운전했을 거라고 말했어요",
+  "BUILD \"I think he would have driven\" → \"그가 운전했을 거라고 생각해요\": popty:containment {\"pass\":false,\"failing\":1,\"examples\":[\"그가 운전했을 거라고 생각해요\"],\"reasons\":[]}",
+  "USE \"I think he would have driven to the beach late at night\" → \"그가 밤늦게 해변까지 운전했을 거라고 생각해요\": popty:containment {\"pass\":false,\"failing\":1,\"examples\":[\"그가 밤늦게 해변까지 운전했을 거라고 생각해요\"],\"reasons\":[]}",
+  "USE \"the student told everyone he would have driven to the city\" → \"학생은 모두에게 도시로 운전했을 거라고 말했어요\": popty:containment {\"pass\":false,\"failing\":1,\"examples\":[\"학생은 모두에게 도시로 운전했을 거라고 말했어요\"],\"reasons\":[]}"
+ ],
+ "rows": [],
+ "keep": false
+}

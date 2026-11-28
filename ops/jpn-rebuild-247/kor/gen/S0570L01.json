@@ -1,0 +1,28 @@
+{
+ "lego": {
+  "seed_number": 570,
+  "lego_index": 1,
+  "known": "ticket",
+  "target": "표를"
+ },
+ "at": "2026-11-28T16:53:39.195Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "vocab",
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 218,
+ "floorsOnly": false,
+ "lastReasons": [
+  "vocab: 1 phrase(s) use target words not yet introduced: [{\"phrase\":\"첫날에 표를 잊어버릴 뻔했어요\",\"unknown\":\"잊어버릴\"}]",
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"I almost forgot the ticket on the first day\" (unknown gloss \"forgot\")",
+  "USE \"I almost forgot the ticket on the first day\" → \"첫날에 표를 잊어버릴 뻔했어요\": popty:vocab {\"pass\":false,\"violations\":[{\"phrase\":\"첫날에 표를 잊어버릴 뻔했어요\",\"unknown\":\"잊어버릴\"}],\"total\":1}; popty:knownSide [{\"known\":\"I almost forgot the ticket on the first day\",\"target\":\"첫날에 표를 잊어버릴 뻔했어요\",\"problem\":\"unknown gloss \\\"forgot\\\"\"}]"
+ ],
+ "rows": [],
+ "keep": false
+}

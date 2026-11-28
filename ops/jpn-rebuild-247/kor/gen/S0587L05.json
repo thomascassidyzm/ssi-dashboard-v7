@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 587,
+  "lego_index": 5,
+  "known": "saying that",
+  "target": "한다고"
+ },
+ "at": "2026-11-28T17:39:01.518Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 192,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"saying that\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "build",
+   "known_text": "that the children must sleep",
+   "target_text": "아이들이 자야 한다고",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "build",
+   "known_text": "that the dog must eat some eggs",
+   "target_text": "개가 달걀을 먹어야 한다고",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "build",
+   "known_text": "used to think that you must close the door",
+   "target_text": "문을 닫아야 한다고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "build",
+   "known_text": "would have thought that you must book",
+   "target_text": "예약해야 한다고 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "use",
+   "known_text": "my mother used to think that the children must eat some eggs in the evening",
+   "target_text": "제 어머니는 아이들이 저녁에 달걀을 먹어야 한다고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "use",
+   "known_text": "I'm not convinced that the children have to catch the train themselves",
+   "target_text": "아이들이 기차를 직접 타야 한다고 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "use",
+   "known_text": "my grandfather would have thought that you had to reserve a table",
+   "target_text": "할아버지는 자리를 예약해야 한다고 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "use",
+   "known_text": "I used to think that the dog had to sleep outdoors but I was wrong",
+   "target_text": "개가 밖에서 자야 한다고 생각했었어요 하지만 틀렸어요",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "use",
+   "known_text": "my father used to think that you should store those things in the room",
+   "target_text": "제 아버지는 그것들을 방에 보관해야 한다고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 587,
+   "lego_index": 5,
+   "lego_known": "saying that",
+   "lego_target": "한다고",
+   "phrase_role": "use",
+   "known_text": "I'm not convinced that the dog must eat boiled eggs every morning",
+   "target_text": "개가 매일 아침 삶은 달걀을 먹어야 한다고 확신하지 못해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 571,
+  "lego_index": 3,
+  "known": "good idea it would be",
+  "target": "좋은 생각일"
+ },
+ "at": "2026-11-28T16:56:46.401Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 177,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"good idea it would be\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "build",
+   "known_text": "would be a very good idea",
+   "target_text": "아주 좋은 생각일",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "build",
+   "known_text": "would be a good idea for them",
+   "target_text": "그들에게 좋은 생각일",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "build",
+   "known_text": "might be a good idea for us",
+   "target_text": "우리에게 좋은 생각일 수도",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "build",
+   "known_text": "could that one be a good idea",
+   "target_text": "그게 좋은 생각일 수 있을까요",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "use",
+   "known_text": "it might be a good idea but it's getting late",
+   "target_text": "좋은 생각일 수도 있지만 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "use",
+   "known_text": "i didn't think that one would be a good idea",
+   "target_text": "그게 좋은 생각일 거라고 생각하지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "use",
+   "known_text": "i would have thought it would be a very good idea",
+   "target_text": "아주 좋은 생각일 거라고 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "use",
+   "known_text": "it seems like it would be a good idea for us",
+   "target_text": "우리에게 좋은 생각일 것 같네요",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "use",
+   "known_text": "maybe it would be a good idea next time",
+   "target_text": "아마 다음에 좋은 생각일 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 571,
+   "lego_index": 3,
+   "lego_known": "good idea it would be",
+   "lego_target": "좋은 생각일",
+   "phrase_role": "use",
+   "known_text": "could that one be a good idea for them",
+   "target_text": "그게 그들에게 좋은 생각일 수 있을까요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,116 @@
+{
+ "lego": {
+  "seed_number": 594,
+  "lego_index": 1,
+  "known": "with sister",
+  "target": "여동생과"
+ },
+ "at": "2026-11-28T17:57:02.812Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 173,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"with sister\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "build",
+   "known_text": "every morning with my sister",
+   "target_text": "매일 아침 여동생과",
+   "pad": []
+  },
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "build",
+   "known_text": "must share with my sister",
+   "target_text": "여동생과 나눠야",
+   "pad": []
+  },
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "build",
+   "known_text": "need to talk with my sister in the evening",
+   "target_text": "저녁에 여동생과 이야기해야",
+   "pad": []
+  },
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "build",
+   "known_text": "with my sister to the beach",
+   "target_text": "여동생과 해변까지",
+   "pad": []
+  },
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "use",
+   "known_text": "on wednesday the children went to the city with my sister",
+   "target_text": "수요일에 아이들이 여동생과 도시로 갔어요",
+   "pad": []
+  },
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "use",
+   "known_text": "why do you still fight with your sister",
+   "target_text": "왜 아직도 여동생과 싸워요",
+   "pad": []
+  },
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "use",
+   "known_text": "it was lovely spending time with my sister",
+   "target_text": "여동생과 시간을 보내니 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "use",
+   "known_text": "if you go with your sister you can see the mountains",
+   "target_text": "여동생과 가면 산이 보여요",
+   "pad": []
+  },
+  {
+   "seed_number": 594,
+   "lego_index": 1,
+   "lego_known": "with sister",
+   "lego_target": "여동생과",
+   "phrase_role": "use",
+   "known_text": "would you like to come with your sister next month",
+   "target_text": "다음 달에 여동생과 오고 싶어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

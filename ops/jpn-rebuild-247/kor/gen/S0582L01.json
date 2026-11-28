@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 582,
+  "lego_index": 1,
+  "known": "here from",
+  "target": "여기서"
+ },
+ "at": "2026-11-28T17:23:04.896Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 216,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"here from\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "build",
+   "known_text": "often here",
+   "target_text": "자주 여기서",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "build",
+   "known_text": "not far from here",
+   "target_text": "여기서 멀지",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "build",
+   "known_text": "while watching the children play here",
+   "target_text": "아이들이 여기서 노는 걸 보면서",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "build",
+   "known_text": "so that I can park here safely",
+   "target_text": "안전하게 여기서 주차할 수 있게요",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "use",
+   "known_text": "I used to live here for three or four years",
+   "target_text": "여기서 삼사 년 살았었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "use",
+   "known_text": "are you willing to buy a ticket here?",
+   "target_text": "표를 여기서 살 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "use",
+   "known_text": "it was lovely spending time watching the children play here",
+   "target_text": "아이들이 여기서 노는 걸 보면서 시간을 보내니 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "use",
+   "known_text": "because you've got to be quiet here",
+   "target_text": "여기서 조용히 해야 하니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "use",
+   "known_text": "I'm expecting that when we meet here next time I'll be able to see an improvement",
+   "target_text": "다음에 여기서 만나면 나아진 걸 보게 될 거라고 기대해요",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "use",
+   "known_text": "if you eat here it would be better",
+   "target_text": "여기서 먹으면 나을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 582,
+   "lego_index": 1,
+   "lego_known": "here from",
+   "lego_target": "여기서",
+   "phrase_role": "use",
+   "known_text": "they play music here late at night",
+   "target_text": "밤늦게 여기서 음악을 틀어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,115 @@
+{
+ "lego": {
+  "seed_number": 569,
+  "lego_index": 2,
+  "known": "to pay",
+  "target": "낼"
+ },
+ "at": "2026-11-28T16:50:15.348Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 158,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.28 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.33 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "build",
+   "known_text": "how much to pay",
+   "target_text": "얼마나 낼",
+   "pad": []
+  },
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "build",
+   "known_text": "it's your turn to pay",
+   "target_text": "낼 차례예요",
+   "pad": []
+  },
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "build",
+   "known_text": "to pay half",
+   "target_text": "반만 낼",
+   "pad": []
+  },
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "build",
+   "known_text": "I might pay carefully but",
+   "target_text": "신중하게 낼 수도 있지만",
+   "pad": []
+  },
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "use",
+   "known_text": "next time it's your turn to pay",
+   "target_text": "다음에 낼 차례예요",
+   "pad": []
+  },
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "use",
+   "known_text": "whenever I pay I feel sad",
+   "target_text": "낼 때마다 슬퍼요",
+   "pad": []
+  },
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "use",
+   "known_text": "could I pay half tonight",
+   "target_text": "오늘 밤에 반만 낼 수 있을까요",
+   "pad": []
+  },
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "use",
+   "known_text": "I couldn't pay without help",
+   "target_text": "도움 없이는 낼 수 없었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 569,
+   "lego_index": 2,
+   "lego_known": "to pay",
+   "lego_target": "낼",
+   "phrase_role": "use",
+   "known_text": "I used to think anyone could pay",
+   "target_text": "아무나 낼 수 있다고 생각했었어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

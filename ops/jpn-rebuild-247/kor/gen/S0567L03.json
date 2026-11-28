@@ -1,0 +1,116 @@
+{
+ "lego": {
+  "seed_number": 567,
+  "lego_index": 3,
+  "known": "watching play",
+  "target": "노는 걸 보면서"
+ },
+ "at": "2026-11-28T16:45:05.940Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 181,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"watching play\" initially, medially AND finally.",
+  "NEIGH 0.11 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.11 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "build",
+   "known_text": "watching the children play in the mud",
+   "target_text": "아이들이 진흙에서 노는 걸 보면서",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "build",
+   "known_text": "feeling sad watching play",
+   "target_text": "노는 걸 보면서 슬퍼요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "build",
+   "known_text": "watching the children play happily",
+   "target_text": "아이들이 행복하게 노는 걸 보면서",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "build",
+   "known_text": "I feel sad watching the children play",
+   "target_text": "아이들이 노는 걸 보면서 슬퍼요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "use",
+   "known_text": "why do you feel sad watching the children play in the mud",
+   "target_text": "왜 아이들이 진흙에서 노는 걸 보면서 슬퍼요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "use",
+   "known_text": "try to breathe slowly watching the children play happily",
+   "target_text": "아이들이 행복하게 노는 걸 보면서 천천히 숨을 쉬어 봐요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "use",
+   "known_text": "it's a good idea to try to breathe slowly outdoors watching the children play",
+   "target_text": "밖에서 아이들이 노는 걸 보면서 천천히 숨을 쉬어 보는 게 좋아요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "use",
+   "known_text": "on sunday I drank water watching the children play outdoors",
+   "target_text": "일요일에 아이들이 밖에서 노는 걸 보면서 물 마셨어요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 3,
+   "lego_known": "watching play",
+   "lego_target": "노는 걸 보면서",
+   "phrase_role": "use",
+   "known_text": "because I was tired I just drank water watching the children play",
+   "target_text": "피곤해서 그냥 아이들이 노는 걸 보면서 물 마셨어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

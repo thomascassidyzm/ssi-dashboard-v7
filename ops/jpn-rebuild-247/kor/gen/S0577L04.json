@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 577,
+  "lego_index": 4,
+  "known": "waiting and continuing",
+  "target": "기다리고"
+ },
+ "at": "2026-11-28T17:11:51.858Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 133,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"waiting and continuing\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "build",
+   "known_text": "waiting for the news",
+   "target_text": "소식을 기다리고",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "build",
+   "known_text": "if you want to wait",
+   "target_text": "기다리고 싶으면",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "build",
+   "known_text": "I'm waiting quietly",
+   "target_text": "조용히 기다리고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "build",
+   "known_text": "waiting alone",
+   "target_text": "혼자 기다리고",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "use",
+   "known_text": "it's okay if you want to wait",
+   "target_text": "기다리고 싶으면 괜찮아요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "use",
+   "known_text": "she said that she doesn't want to wait",
+   "target_text": "기다리고 싶지 않다고 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "use",
+   "known_text": "because I was waiting at the hospital",
+   "target_text": "병원에서 기다리고 있었으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "use",
+   "known_text": "the children are still waiting",
+   "target_text": "아이들이 아직도 기다리고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "use",
+   "known_text": "why are you waiting alone?",
+   "target_text": "왜 혼자 기다리고 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 4,
+   "lego_known": "waiting and continuing",
+   "lego_target": "기다리고",
+   "phrase_role": "use",
+   "known_text": "because I have to be waiting outdoors",
+   "target_text": "밖에서 기다리고 있어야 하니까요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

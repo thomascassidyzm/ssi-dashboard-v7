@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 589,
+  "lego_index": 4,
+  "known": "saying she had seen",
+  "target": "봤다고"
+ },
+ "at": "2026-11-28T17:45:00.272Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 192,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"saying she had seen\" initially, medially AND finally.",
+  "NEIGH 0.15 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.20 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "build",
+   "known_text": "saying she had seen twenty boiled eggs",
+   "target_text": "삶은 달걀 스무 개를 봤다고",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "build",
+   "known_text": "saying she had seen the ticket",
+   "target_text": "표를 봤다고",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "build",
+   "known_text": "not convinced she had seen",
+   "target_text": "봤다고 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "build",
+   "known_text": "nobody told me she had seen the baby",
+   "target_text": "아기를 봤다고 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "use",
+   "known_text": "I used to think she'd seen the mountains from the window",
+   "target_text": "창문에서 산을 봤다고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "use",
+   "known_text": "I'm not convinced she'd seen their baby yesterday",
+   "target_text": "어제 그들의 아기를 봤다고 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "use",
+   "known_text": "nobody told me she'd seen a kitten on the road",
+   "target_text": "아무도 저한테 말 안 했어요 길에서 새끼 고양이를 봤다고",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "use",
+   "known_text": "I would have thought she'd seen that place",
+   "target_text": "그곳을 봤다고 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "use",
+   "known_text": "I didn't say she'd seen that suitcase near the hotel",
+   "target_text": "호텔 근처에서 그 가방을 봤다고 말한 적 없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 589,
+   "lego_index": 4,
+   "lego_known": "saying she had seen",
+   "lego_target": "봤다고",
+   "phrase_role": "use",
+   "known_text": "why had she been insisting she'd seen a person I know in the evening",
+   "target_text": "왜 저녁에 아는 사람을 봤다고 고집했었어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

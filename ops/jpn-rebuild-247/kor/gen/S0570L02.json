@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 570,
+  "lego_index": 2,
+  "known": "how much for",
+  "target": "얼마에"
+ },
+ "at": "2026-11-28T16:53:48.957Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 214,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"how much for\" initially, medially AND finally.",
+  "NEIGH 0.10 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.10 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "build",
+   "known_text": "how much for the ticket",
+   "target_text": "표를 얼마에",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "build",
+   "known_text": "how much to sell those things for",
+   "target_text": "그것들을 얼마에 팔",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "build",
+   "known_text": "how much you're willing to sell the clothes for",
+   "target_text": "얼마에 옷을 팔 의향이 있는지",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "build",
+   "known_text": "how much they're willing to sell the company for",
+   "target_text": "회사를 얼마에 팔 의향이 있는지",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "use",
+   "known_text": "I wonder how much you're willing to sell the ticket for",
+   "target_text": "얼마에 표를 팔 의향이 있는지 궁금해요",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "use",
+   "known_text": "I have to find out how much they're willing to sell the bed for",
+   "target_text": "침대를 얼마에 팔 의향이 있는지 알아내야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "use",
+   "known_text": "nobody told me how much they're willing to sell that suitcase for",
+   "target_text": "그 가방을 얼마에 팔 의향이 있는지 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "use",
+   "known_text": "have you decided how much you're willing to sell those things for?",
+   "target_text": "그것들을 얼마에 팔 의향이 있는지 결정했어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "use",
+   "known_text": "next time I have to find out how much you're willing to sell the postcards for",
+   "target_text": "다음에 얼마에 엽서를 팔 의향이 있는지 알아내야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 2,
+   "lego_known": "how much for",
+   "lego_target": "얼마에",
+   "phrase_role": "use",
+   "known_text": "when we meet I have to find out how much you're willing to sell the clean clothes for",
+   "target_text": "만나면 깨끗한 옷을 얼마에 팔 의향이 있는지 알아내야 해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

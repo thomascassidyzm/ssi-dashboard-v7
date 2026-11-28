@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 574,
+  "lego_index": 3,
+  "known": "is special",
+  "target": "특별해요"
+ },
+ "at": "2026-11-28T17:08:01.645Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 149,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"is special\" initially, medially AND finally.",
+  "NEIGH 0.10 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.10 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "build",
+   "known_text": "it's special for us",
+   "target_text": "우리에게 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "build",
+   "known_text": "when we meet it's special",
+   "target_text": "만나면 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "build",
+   "known_text": "is that one special?",
+   "target_text": "그게 특별해요?",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "build",
+   "known_text": "this year it's certainly special",
+   "target_text": "올해 분명 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "use",
+   "known_text": "why is that one special for everyone?",
+   "target_text": "그게 왜 모두에게 특별해요?",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "use",
+   "known_text": "the church is ugly but it's very special",
+   "target_text": "교회는 못생겼어요 하지만 아주 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "use",
+   "known_text": "when we meet outdoors it's special for the whole family",
+   "target_text": "밖에서 만나면 가족 전체에게 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "use",
+   "known_text": "the church that is next to the hotel is special",
+   "target_text": "호텔 옆에 있는 교회는 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "use",
+   "known_text": "this year are the holidays special for them?",
+   "target_text": "올해 휴가는 그들에게 특별해요?",
+   "pad": []
+  },
+  {
+   "seed_number": 574,
+   "lego_index": 3,
+   "lego_known": "is special",
+   "lego_target": "특별해요",
+   "phrase_role": "use",
+   "known_text": "if we go to the beach late at night it's special",
+   "target_text": "밤늦게 해변까지 가면 특별해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

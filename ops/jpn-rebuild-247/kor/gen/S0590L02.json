@@ -1,0 +1,115 @@
+{
+ "lego": {
+  "seed_number": 590,
+  "lego_index": 2,
+  "known": "bus station",
+  "target": "정류장을"
+ },
+ "at": "2026-11-28T17:47:58.312Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 173,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.22 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.33 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "build",
+   "known_text": "a child who left the bus station",
+   "target_text": "정류장을 떠난 아이",
+   "pad": []
+  },
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "build",
+   "known_text": "the road through the bus station",
+   "target_text": "정류장을 지나는 길을",
+   "pad": []
+  },
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "build",
+   "known_text": "the dog will run across the bus station",
+   "target_text": "개가 정류장을 가로질러 뛸",
+   "pad": []
+  },
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "build",
+   "known_text": "every morning looking for the bus station and",
+   "target_text": "매일 아침 정류장을 찾고",
+   "pad": []
+  },
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "use",
+   "known_text": "did our friends find the bus station?",
+   "target_text": "친구들이 정류장을 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "use",
+   "known_text": "the children told everyone they had seen the bus station",
+   "target_text": "아이들이 모두에게 정류장을 봤다고 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "use",
+   "known_text": "the dog has never seen the bus station before",
+   "target_text": "개가 전에 정류장을 본 적 없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "use",
+   "known_text": "in the evening the children went to check the bus station",
+   "target_text": "저녁에 아이들이 정류장을 확인하려고 갔어요",
+   "pad": []
+  },
+  {
+   "seed_number": 590,
+   "lego_index": 2,
+   "lego_known": "bus station",
+   "lego_target": "정류장을",
+   "phrase_role": "use",
+   "known_text": "our friends quickly went to look for the bus station",
+   "target_text": "친구들이 빨리 정류장을 찾으러 갔어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

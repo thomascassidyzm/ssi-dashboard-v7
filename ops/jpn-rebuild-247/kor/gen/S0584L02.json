@@ -1,0 +1,29 @@
+{
+ "lego": {
+  "seed_number": 584,
+  "lego_index": 2,
+  "known": "to wake up",
+  "target": "일어나서"
+ },
+ "at": "2026-11-28T17:27:50.599Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 184,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"the dog wakes up and is wet\" (unknown gloss \"wakes\")",
+  "USE \"the dog wakes up and is wet\" → \"개가 일어나서 젖어 있어요\": popty:knownSide [{\"known\":\"the dog wakes up and is wet\",\"target\":\"개가 일어나서 젖어 있어요\",\"problem\":\"unknown gloss \\\"wakes\\\"\"}]",
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"to wake up\" initially, medially AND finally.",
+  "NEIGH 0.10 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.10 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

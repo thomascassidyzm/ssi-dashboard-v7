@@ -1,0 +1,155 @@
+{
+ "lego": {
+  "seed_number": 554,
+  "lego_index": 2,
+  "known": "isn't dry",
+  "target": "마르지 않았어요"
+ },
+ "at": "2026-11-28T16:19:07.030Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 181,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.27 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.46 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "build",
+   "known_text": "still isn't dry",
+   "target_text": "아직도 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "build",
+   "known_text": "the yellow towel isn't dry",
+   "target_text": "노란 수건은 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "build",
+   "known_text": "is dirty and isn't dry",
+   "target_text": "더럽고 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "build",
+   "known_text": "isn't dry but it's your turn",
+   "target_text": "마르지 않았어요 하지만 차례예요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "this towel still isn't dry",
+   "target_text": "이 수건은 아직도 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "why isn't this towel dry",
+   "target_text": "이 수건은 왜 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "it's getting late but this towel still isn't dry",
+   "target_text": "늦어지고 있어요 하지만 이 수건은 아직도 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "don't go outside, this towel still isn't dry",
+   "target_text": "밖에 나가지 말아요 이 수건은 아직도 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "I promised but the clean towel isn't dry",
+   "target_text": "약속했어요 하지만 깨끗한 수건은 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "she was right, this towel still isn't dry",
+   "target_text": "그녀가 맞았어요 이 수건은 아직도 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "the green towel isn't dry but it's your turn",
+   "target_text": "초록색 수건은 마르지 않았어요 하지만 차례예요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "the small towel is dirty and isn't dry",
+   "target_text": "작은 수건은 더럽고 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 554,
+   "lego_index": 2,
+   "lego_known": "isn't dry",
+   "lego_target": "마르지 않았어요",
+   "phrase_role": "use",
+   "known_text": "this towel certainly isn't dry",
+   "target_text": "이 수건은 분명 마르지 않았어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

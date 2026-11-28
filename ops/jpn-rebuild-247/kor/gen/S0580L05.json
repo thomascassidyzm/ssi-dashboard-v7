@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 580,
+  "lego_index": 5,
+  "known": "times wanted",
+  "target": "싶었던 적이"
+ },
+ "at": "2026-11-28T17:19:28.478Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 254,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"times wanted\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "build",
+   "known_text": "times I wanted to wait for news",
+   "target_text": "소식을 기다리고 싶었던 적이",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "build",
+   "known_text": "times I wanted to climb high",
+   "target_text": "높이 오르고 싶었던 적이",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "build",
+   "known_text": "times I wanted to send a message",
+   "target_text": "메시지를 보내고 싶었던 적이",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "build",
+   "known_text": "there were times I wanted to walk alone but",
+   "target_text": "혼자 걷고 싶었던 적이 있지만",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "use",
+   "known_text": "because there were times the children wanted to play outdoors",
+   "target_text": "아이들이 밖에서 놀고 싶었던 적이 있었으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "use",
+   "known_text": "have you ever wanted to reserve a table?",
+   "target_text": "자리를 예약하고 싶었던 적이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "use",
+   "known_text": "the children have never wanted to grow tomatoes",
+   "target_text": "아이들이 토마토를 키우고 싶었던 적이 없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "use",
+   "known_text": "last year I never once wanted to travel",
+   "target_text": "작년에 여행하고 싶었던 적이 한 번도 없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "use",
+   "known_text": "there have been times I wanted to find a shop near the hotel",
+   "target_text": "호텔 근처에서 가게를 찾고 싶었던 적이 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 5,
+   "lego_known": "times wanted",
+   "lego_target": "싶었던 적이",
+   "phrase_role": "use",
+   "known_text": "my mother said there were times she wanted to go out alone",
+   "target_text": "제 어머니는 혼자 나가고 싶었던 적이 있다고 했어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

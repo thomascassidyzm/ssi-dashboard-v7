@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 552,
+  "lego_index": 1,
+  "known": "the other end of",
+  "target": "반대편 끝에"
+ },
+ "at": "2026-11-28T16:12:08.176Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 248,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"the other end of\" initially, medially AND finally.",
+  "NEIGH 0.14 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.18 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "build",
+   "known_text": "if you go to the other end of the bridge",
+   "target_text": "다리 반대편 끝에 가면",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "build",
+   "known_text": "to park at the other end of the car park",
+   "target_text": "주차장 반대편 끝에 주차할",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "build",
+   "known_text": "the boy who's sitting at the other end of the room",
+   "target_text": "방 반대편 끝에 앉아 있는 남자아이",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "build",
+   "known_text": "slowly to the other end of the shop",
+   "target_text": "천천히 가게 반대편 끝에",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "use",
+   "known_text": "why did you go to the other end of the bridge",
+   "target_text": "왜 다리 반대편 끝에 갔어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "use",
+   "known_text": "on wednesday the children came to the other end of the field",
+   "target_text": "수요일에 아이들이 운동장 반대편 끝에 왔어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "use",
+   "known_text": "our friends have gone to look for a place to park at the other end of the village",
+   "target_text": "친구들이 마을 반대편 끝에 주차할 곳을 찾으러 갔어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "use",
+   "known_text": "let me throw the keys to the other end of the room",
+   "target_text": "열쇠를 방 반대편 끝에 던질게요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "use",
+   "known_text": "it's okay if you want to sit down at the other end of the shop",
+   "target_text": "가게 반대편 끝에 앉고 싶으면 괜찮아요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "use",
+   "known_text": "i wonder if the children will be at the other end of the car park",
+   "target_text": "아이들이 주차장 반대편 끝에 있을지 궁금해요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 1,
+   "lego_known": "the other end of",
+   "lego_target": "반대편 끝에",
+   "phrase_role": "use",
+   "known_text": "my grandfather used to live at the other end of the village",
+   "target_text": "할아버지는 마을 반대편 끝에 살았었어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,29 @@
+{
+ "lego": {
+  "seed_number": 553,
+  "lego_index": 2,
+  "known": "church as subject",
+  "target": "교회가"
+ },
+ "at": "2026-11-28T16:15:34.098Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "zut"
+ ],
+ "attempts": 2,
+ "secs": 206,
+ "floorsOnly": false,
+ "lastReasons": [
+  "zut: 2 phrase(s) collide with an existing known->target mapping: [{\"known\":\"the church is ugly\",\"new_target\":\"교회가 못생겼어요\",\"existing_target\":\"교회는 못생겼어요\",\"existing_seed\":551},{\"known\":\"the church is ugly\",\"new_target\":\"교회가 못생겼어요\",\"existing_target\":\"그 교회는 못생겼어요\",\"existing_seed\":551}]",
+  "BUILD \"the church is ugly\" → \"교회가 못생겼어요\": popty:zut {\"pass\":false,\"collisions\":[{\"known\":\"the church is ugly\",\"new_target\":\"교회가 못생겼어요\",\"existing_target\":\"교회는 못생겼어요\",\"existing_seed\":551},{\"known\":\"the church is ugly\",\"new_target\":\"교회가 못생겼어요\",\"existing_t; ZUT whole course: \"the church is ugly\" is \"교회는 못생겼어요\" at seed 551",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"church as subject\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

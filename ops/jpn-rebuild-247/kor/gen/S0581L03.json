@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 581,
+  "lego_index": 3,
+  "known": "to know and continue",
+  "target": "알고"
+ },
+ "at": "2026-11-28T17:21:30.239Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 154,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"to know and continue\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "build",
+   "known_text": "to know what it's like",
+   "target_text": "어떤지 알고",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "build",
+   "known_text": "if you want to know a little more",
+   "target_text": "조금 더 알고 싶으면",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "build",
+   "known_text": "who wants to know",
+   "target_text": "알고 싶어하는",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "build",
+   "known_text": "he said that he wants to know",
+   "target_text": "알고 싶다고 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "use",
+   "known_text": "would they want to know what it's like",
+   "target_text": "어떤지 알고 싶어할까요",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "use",
+   "known_text": "it's okay if you want to know the news",
+   "target_text": "소식을 알고 싶으면 괜찮아요",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "use",
+   "known_text": "she said that she doesn't want to know the news",
+   "target_text": "소식을 알고 싶지 않다고 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "use",
+   "known_text": "he wants to know but it's getting late",
+   "target_text": "알고 싶어하지만 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "use",
+   "known_text": "would they want to know a little more next time",
+   "target_text": "다음에 조금 더 알고 싶어할까요",
+   "pad": []
+  },
+  {
+   "seed_number": 581,
+   "lego_index": 3,
+   "lego_known": "to know and continue",
+   "lego_target": "알고",
+   "phrase_role": "use",
+   "known_text": "I wonder if they know what it's like",
+   "target_text": "어떤지 알고 있는지 궁금해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

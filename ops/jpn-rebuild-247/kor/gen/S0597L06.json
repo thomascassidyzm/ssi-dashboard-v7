@@ -1,0 +1,28 @@
+{
+ "lego": {
+  "seed_number": 597,
+  "lego_index": 6,
+  "known": "I think he would have",
+  "target": "거라고 생각해요"
+ },
+ "at": "2026-11-28T18:03:53.693Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 185,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"if he hadn't listened I think he would have thought carefully\" (unknown gloss \"listened\")",
+  "USE \"if he hadn't listened I think he would have thought carefully\" → \"듣지 않았으면 신중하게 생각했을 거라고 생각해요\": popty:knownSide [{\"known\":\"if he hadn't listened I think he would have thought carefully\",\"target\":\"듣지 않았으면 신중하게 생각했을 거라고 생각해요\",\"problem\":\"unknown gloss \\\"listened\\\"\"}]",
+  "NEIGH 0.23 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.36 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

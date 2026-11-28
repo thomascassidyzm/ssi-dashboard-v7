@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 551,
+  "lego_index": 1,
+  "known": "church",
+  "target": "교회는"
+ },
+ "at": "2026-11-28T16:10:34.411Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 154,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"church\" initially, medially AND finally.",
+  "NEIGH 0.20 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.30 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "build",
+   "known_text": "the church was quiet",
+   "target_text": "교회는 조용했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "build",
+   "known_text": "the church of the village",
+   "target_text": "마을의 교회는",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "build",
+   "known_text": "why was the church quiet",
+   "target_text": "교회는 왜 조용했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "build",
+   "known_text": "the church was absolutely quiet",
+   "target_text": "교회는 완전히 조용했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "use",
+   "known_text": "I have never seen the church of the village",
+   "target_text": "마을의 교회는 본 적 없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "use",
+   "known_text": "the church was beautiful last year",
+   "target_text": "교회는 작년에 아름다웠어요",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "use",
+   "known_text": "was the church of the village quiet on wednesday",
+   "target_text": "마을의 교회는 수요일에 조용했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "use",
+   "known_text": "maybe the church was beautiful in the past",
+   "target_text": "아마 교회는 과거에는 아름다웠어요",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "use",
+   "known_text": "in italy the church was beautiful",
+   "target_text": "이탈리아에서 교회는 아름다웠어요",
+   "pad": []
+  },
+  {
+   "seed_number": 551,
+   "lego_index": 1,
+   "lego_known": "church",
+   "lego_target": "교회는",
+   "phrase_role": "use",
+   "known_text": "I used to think that the church was beautiful",
+   "target_text": "교회는 아름다웠다고 생각했었어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

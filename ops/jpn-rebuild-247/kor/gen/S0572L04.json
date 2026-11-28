@@ -1,0 +1,26 @@
+{
+ "lego": {
+  "seed_number": 572,
+  "lego_index": 4,
+  "known": "what thing",
+  "target": "무슨 일이"
+ },
+ "at": "2026-11-28T17:01:29.881Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 158,
+ "floorsOnly": false,
+ "lastReasons": [
+  "USE \"what happens outdoors?\": too short to be a complete sentence",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"what thing\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

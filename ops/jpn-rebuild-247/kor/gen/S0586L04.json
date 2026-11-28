@@ -1,0 +1,26 @@
+{
+ "lego": {
+  "seed_number": 586,
+  "lego_index": 4,
+  "known": "counter",
+  "target": "개를"
+ },
+ "at": "2026-11-28T17:33:20.270Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 175,
+ "floorsOnly": false,
+ "lastReasons": [
+  "BUILD \"twenty boiled eggs\" → \"삶은 달걀 스무 개를\": ZUT whole course: \"twenty boiled eggs\" is \"삶은 달걀 스무\" at seed 586",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"counter\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

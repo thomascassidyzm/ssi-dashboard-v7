@@ -1,0 +1,125 @@
+{
+ "lego": {
+  "seed_number": 563,
+  "lego_index": 2,
+  "known": "to keep going",
+  "target": "계속할 수"
+ },
+ "at": "2026-11-28T16:38:08.345Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 189,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.20 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.30 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "build",
+   "known_text": "slowly so that I can keep going",
+   "target_text": "천천히 계속할 수 있게요",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "build",
+   "known_text": "if we can keep going safely",
+   "target_text": "안전하게 계속할 수 있다면",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "build",
+   "known_text": "is it still possible to keep going?",
+   "target_text": "아직도 계속할 수 있을까요",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "build",
+   "known_text": "a dog that can't keep going",
+   "target_text": "계속할 수 없는 개가",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "use",
+   "known_text": "I wonder if I'll be able to keep going",
+   "target_text": "계속할 수 있을지 궁금해요",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "use",
+   "known_text": "is it possible to keep going without the car?",
+   "target_text": "차 없이 계속할 수 있을까요",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "use",
+   "known_text": "that doesn't mean that we can't keep going",
+   "target_text": "계속할 수 없다는 뜻은 아니에요",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "use",
+   "known_text": "my grandfather used to think that he could keep going",
+   "target_text": "제 할아버지는 계속할 수 있다고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "use",
+   "known_text": "the children promised that they could keep going",
+   "target_text": "아이들이 계속할 수 있다고 약속했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 563,
+   "lego_index": 2,
+   "lego_known": "to keep going",
+   "lego_target": "계속할 수",
+   "phrase_role": "use",
+   "known_text": "the children who can't keep going are too tired",
+   "target_text": "계속할 수 없는 아이들이 너무 피곤해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

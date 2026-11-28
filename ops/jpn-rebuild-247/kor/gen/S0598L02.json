@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 598,
+  "lego_index": 2,
+  "known": "they what",
+  "target": "그들이 뭘"
+ },
+ "at": "2026-11-28T18:04:31.760Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 154,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"they what\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "build",
+   "known_text": "what did they find?",
+   "target_text": "그들이 뭘 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "build",
+   "known_text": "what they saw yesterday",
+   "target_text": "어제 그들이 뭘 봤는지",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "build",
+   "known_text": "what have they forgotten?",
+   "target_text": "그들이 뭘 잊었어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "build",
+   "known_text": "what did they hear in the hospital?",
+   "target_text": "병원에서 그들이 뭘 들었어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "use",
+   "known_text": "I wonder what they saw outdoors",
+   "target_text": "밖에서 그들이 뭘 봤는지 궁금해요",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "use",
+   "known_text": "nobody told me what they saw in the evening",
+   "target_text": "저녁에 그들이 뭘 봤는지 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "use",
+   "known_text": "when they came what had they forgotten?",
+   "target_text": "왔을 때 그들이 뭘 잊었어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "use",
+   "known_text": "I have to find out what they saw from the window",
+   "target_text": "창문에서 그들이 뭘 봤는지 알아내야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "use",
+   "known_text": "what did they find on the road?",
+   "target_text": "길에서 그들이 뭘 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 598,
+   "lego_index": 2,
+   "lego_known": "they what",
+   "lego_target": "그들이 뭘",
+   "phrase_role": "use",
+   "known_text": "I still wonder what they saw",
+   "target_text": "그들이 뭘 봤는지 아직도 궁금해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

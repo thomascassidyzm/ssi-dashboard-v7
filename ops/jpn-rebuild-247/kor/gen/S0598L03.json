@@ -1,0 +1,28 @@
+{
+ "lego": {
+  "seed_number": 598,
+  "lego_index": 3,
+  "known": "were doing regarding",
+  "target": "하고 있었는지에"
+ },
+ "at": "2026-11-28T18:07:02.405Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "buildUseFloors"
+ ],
+ "attempts": 2,
+ "secs": 233,
+ "floorsOnly": false,
+ "lastReasons": [
+  "buildUseFloors: 1 duplicate phrase(s) within this LEGO: \"그들이 뭘 하고 있었는지에 동의했어요?\"",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"were doing regarding\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

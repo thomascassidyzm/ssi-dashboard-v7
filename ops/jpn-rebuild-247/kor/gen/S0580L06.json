@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 580,
+  "lego_index": 6,
+  "known": "are many",
+  "target": "많아요"
+ },
+ "at": "2026-11-28T17:18:55.881Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 184,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"are many\" initially, medially AND finally.",
+  "NEIGH 0.20 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.30 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "build",
+   "known_text": "there are very many",
+   "target_text": "아주 많아요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "build",
+   "known_text": "there are many but",
+   "target_text": "많아요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "build",
+   "known_text": "there are still many",
+   "target_text": "아직도 많아요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "build",
+   "known_text": "there are many children in the room",
+   "target_text": "방에 아이들이 많아요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "use",
+   "known_text": "are there still many children?",
+   "target_text": "아직도 아이들이 많아요?",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "use",
+   "known_text": "there are very many children but I'm too tired",
+   "target_text": "아이들이 아주 많아요 하지만 너무 피곤해요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "use",
+   "known_text": "if you go to the beach there are many children",
+   "target_text": "해변까지 가면 아이들이 많아요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "use",
+   "known_text": "there are many times I've wanted to live in a city",
+   "target_text": "도시에서 살고 싶었던 적이 많아요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "use",
+   "known_text": "there have been many times I've wanted to eat outdoors",
+   "target_text": "밖에서 먹고 싶었던 적이 많아요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 6,
+   "lego_known": "are many",
+   "lego_target": "많아요",
+   "phrase_role": "use",
+   "known_text": "why are there many children in the room?",
+   "target_text": "왜 방에 아이들이 많아요?",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

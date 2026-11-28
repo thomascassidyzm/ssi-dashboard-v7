@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 593,
+  "lego_index": 2,
+  "known": "even if argued",
+  "target": "말해도"
+ },
+ "at": "2026-11-28T17:54:09.980Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 145,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"even if argued\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "build",
+   "known_text": "however much I argued",
+   "target_text": "아무리 말해도",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "build",
+   "known_text": "even if I argued slowly",
+   "target_text": "천천히 말해도",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "build",
+   "known_text": "even if I argued there's no point",
+   "target_text": "말해도 소용없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "build",
+   "known_text": "even if I argued quickly she was right",
+   "target_text": "빨리 말해도 그녀가 맞았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "use",
+   "known_text": "however much you argued I'm not convinced",
+   "target_text": "아무리 말해도 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "use",
+   "known_text": "however much I argued I was wrong",
+   "target_text": "아무리 말해도 틀렸어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "use",
+   "known_text": "even if you argued carefully I'm still not convinced",
+   "target_text": "신중하게 말해도 아직도 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "use",
+   "known_text": "even if I argued she was right",
+   "target_text": "말해도 그녀가 맞았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "use",
+   "known_text": "however much I argued quickly there's no point",
+   "target_text": "아무리 빨리 말해도 소용없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 2,
+   "lego_known": "even if argued",
+   "lego_target": "말해도",
+   "phrase_role": "use",
+   "known_text": "even if I argued carefully there's no point",
+   "target_text": "신중하게 말해도 소용없어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

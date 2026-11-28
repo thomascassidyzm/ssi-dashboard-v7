@@ -1,0 +1,29 @@
+{
+ "lego": {
+  "seed_number": 593,
+  "lego_index": 4,
+  "known": "must share",
+  "target": "나눠야"
+ },
+ "at": "2026-11-28T17:54:53.161Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 164,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"I hated it but I had to share the room\" (unknown gloss \"hated\")",
+  "USE \"I hated it but I had to share the room\" → \"싫지만 방을 나눠야 했어요\": popty:knownSide [{\"known\":\"I hated it but I had to share the room\",\"target\":\"싫지만 방을 나눠야 했어요\",\"problem\":\"unknown gloss \\\"hated\\\"\"}]",
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"must share\" initially, medially AND finally.",
+  "NEIGH 0.10 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.10 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

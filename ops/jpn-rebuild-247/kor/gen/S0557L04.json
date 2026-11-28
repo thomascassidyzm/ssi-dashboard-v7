@@ -1,0 +1,127 @@
+{
+ "lego": {
+  "seed_number": 557,
+  "lego_index": 4,
+  "known": "if hadn't",
+  "target": "않았으면"
+ },
+ "at": "2026-11-28T16:29:10.038Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 297,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.30 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 41. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"if hadn't\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "build",
+   "known_text": "if the children hadn't fought",
+   "target_text": "아이들이 싸우지 않았으면",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "build",
+   "known_text": "if you hadn't gone outside",
+   "target_text": "밖에 나가지 않았으면",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "build",
+   "known_text": "if our friends hadn't fought on the road",
+   "target_text": "친구들이 길에서 싸우지 않았으면",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "build",
+   "known_text": "if you hadn't gone outside late at night",
+   "target_text": "밤늦게 밖에 나가지 않았으면",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "use",
+   "known_text": "what would you do if the children hadn't gone outside",
+   "target_text": "아이들이 밖에 나가지 않았으면 어떻게 하겠어요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "use",
+   "known_text": "if our friends hadn't gone outside, I would almost have got angry",
+   "target_text": "친구들이 밖에 나가지 않았으면 화가 날 뻔했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "use",
+   "known_text": "if the children hadn't fought, I would help",
+   "target_text": "아이들이 싸우지 않았으면 도와줄 텐데요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "use",
+   "known_text": "what would you do if you hadn't asked",
+   "target_text": "물어보지 않았으면 어떻게 하겠어요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "use",
+   "known_text": "if you hadn't fought on the road on tuesday, I would help",
+   "target_text": "화요일에 길에서 싸우지 않았으면 도와줄 텐데요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 4,
+   "lego_known": "if hadn't",
+   "lego_target": "않았으면",
+   "phrase_role": "use",
+   "known_text": "if the children hadn't gone outside in dreadful weather, I would almost have got angry",
+   "target_text": "아이들이 끔찍한 날씨에 밖에 나가지 않았으면 화가 날 뻔했어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

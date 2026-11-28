@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 593,
+  "lego_index": 5,
+  "known": "had to obligated",
+  "target": "했어요"
+ },
+ "at": "2026-11-28T17:55:05.039Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 145,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"had to obligated\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "build",
+   "known_text": "had to share",
+   "target_text": "나눠야 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "build",
+   "known_text": "still had to share",
+   "target_text": "아직도 나눠야 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "build",
+   "known_text": "had to catch the train",
+   "target_text": "기차를 타야 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "build",
+   "known_text": "had to sleep but",
+   "target_text": "자야 했어요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "use",
+   "known_text": "I had to turn at the corner but I was wrong",
+   "target_text": "모퉁이에서 돌아야 했어요 하지만 틀렸어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "use",
+   "known_text": "I had to run around the field but it was lovely",
+   "target_text": "운동장 주위를 뛰어야 했어요 하지만 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "use",
+   "known_text": "when they came I had to close the door",
+   "target_text": "왔을 때 문을 닫아야 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "use",
+   "known_text": "in the evening I had to read the same book",
+   "target_text": "저녁에 같은 책을 읽어야 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "use",
+   "known_text": "the children had to sleep because they were tired",
+   "target_text": "아이들이 피곤해서 자야 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "use",
+   "known_text": "however much I argued I still had to eat some eggs",
+   "target_text": "아무리 말해도 아직도 달걀을 먹어야 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 593,
+   "lego_index": 5,
+   "lego_known": "had to obligated",
+   "lego_target": "했어요",
+   "phrase_role": "use",
+   "known_text": "I had to book a table",
+   "target_text": "자리를 예약해야 했어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 560,
+  "lego_index": 2,
+  "known": "it goes down",
+  "target": "내려가요"
+ },
+ "at": "2026-11-28T16:31:44.176Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 147,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"it goes down\" initially, medially AND finally.",
+  "NEIGH 0.27 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.45 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "build",
+   "known_text": "it goes down alone",
+   "target_text": "혼자 내려가요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "build",
+   "known_text": "it goes down to school",
+   "target_text": "학교까지 내려가요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "build",
+   "known_text": "it goes down but it's getting late",
+   "target_text": "내려가요 하지만 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "build",
+   "known_text": "it goes down safely towards the beach",
+   "target_text": "해변 쪽으로 안전하게 내려가요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "use",
+   "known_text": "why do the children go down to the beach late at night",
+   "target_text": "왜 아이들이 밤늦게 해변까지 내려가요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "use",
+   "known_text": "it goes down slowly but the children are too tired",
+   "target_text": "천천히 내려가요 하지만 아이들이 너무 피곤해요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "use",
+   "known_text": "it goes down but it's so late at night",
+   "target_text": "내려가요 하지만 밤이 너무 늦었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "use",
+   "known_text": "the children go down directly but it's getting late",
+   "target_text": "아이들이 바로 내려가요 하지만 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "use",
+   "known_text": "the children go down towards the village because they're tired",
+   "target_text": "아이들이 피곤해서 마을 쪽으로 내려가요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "use",
+   "known_text": "our friends go down across the grass right now",
+   "target_text": "친구들이 당장 잔디밭을 가로질러 내려가요",
+   "pad": []
+  },
+  {
+   "seed_number": 560,
+   "lego_index": 2,
+   "lego_known": "it goes down",
+   "lego_target": "내려가요",
+   "phrase_role": "use",
+   "known_text": "go down to the city right now",
+   "target_text": "당장 도시로 내려가요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

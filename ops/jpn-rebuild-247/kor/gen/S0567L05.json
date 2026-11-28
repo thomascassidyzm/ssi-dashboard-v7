@@ -1,0 +1,134 @@
+{
+ "lego": {
+  "seed_number": 567,
+  "lego_index": 5,
+  "known": "it was lovely",
+  "target": "좋았어요"
+ },
+ "at": "2026-11-28T16:45:45.020Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 127,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"it was lovely\" initially, medially AND finally."
+ ],
+ "rows": [
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "build",
+   "known_text": "it was lovely outdoors",
+   "target_text": "밖에서 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "build",
+   "known_text": "it was lovely but I was wrong",
+   "target_text": "좋았어요 하지만 틀렸어요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "build",
+   "known_text": "it was lovely yesterday",
+   "target_text": "어제 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "build",
+   "known_text": "was it lovely to relax?",
+   "target_text": "쉬니까 좋았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "use",
+   "known_text": "it was lovely spending time outdoors but it's getting late",
+   "target_text": "밖에서 시간을 보내니 좋았어요 하지만 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "use",
+   "known_text": "why was it lovely yesterday?",
+   "target_text": "어제 왜 좋았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "use",
+   "known_text": "it was lovely to relax last year",
+   "target_text": "작년에 쉬니까 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "use",
+   "known_text": "it was lovely while watching the children play in the mud",
+   "target_text": "아이들이 진흙에서 노는 걸 보면서 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "use",
+   "known_text": "it was fairly lovely spending time alone",
+   "target_text": "혼자 시간을 보내니 꽤 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "use",
+   "known_text": "was it lovely spending time outdoors without the car?",
+   "target_text": "차 없이 밖에서 시간을 보내니 좋았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 567,
+   "lego_index": 5,
+   "lego_known": "it was lovely",
+   "lego_target": "좋았어요",
+   "phrase_role": "use",
+   "known_text": "it was lovely but she was right",
+   "target_text": "좋았어요 하지만 그녀가 맞았어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

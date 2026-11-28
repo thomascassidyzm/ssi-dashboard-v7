@@ -1,0 +1,116 @@
+{
+ "lego": {
+  "seed_number": 599,
+  "lego_index": 1,
+  "known": "if you had given me",
+  "target": "말해 줬으면"
+ },
+ "at": "2026-11-28T18:08:51.317Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 200,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"if you had given me\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "build",
+   "known_text": "if you'd told me about it",
+   "target_text": "그것에 대해 말해 줬으면",
+   "pad": []
+  },
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "build",
+   "known_text": "if you'd told me the news",
+   "target_text": "소식을 말해 줬으면",
+   "pad": []
+  },
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "build",
+   "known_text": "if you'd told me I would have thought",
+   "target_text": "말해 줬으면 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "build",
+   "known_text": "if you'd told me yesterday",
+   "target_text": "어제 말해 줬으면",
+   "pad": []
+  },
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "use",
+   "known_text": "if you'd told me yesterday I'd have thought carefully",
+   "target_text": "어제 말해 줬으면 신중하게 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "use",
+   "known_text": "I think he would have heard if you'd told me",
+   "target_text": "말해 줬으면 그가 들었을 거라고 생각해요",
+   "pad": []
+  },
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "use",
+   "known_text": "I was wrong but I think he would have heard if you'd told me",
+   "target_text": "틀렸어요 하지만 말해 줬으면 그가 들었을 거라고 생각해요",
+   "pad": []
+  },
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "use",
+   "known_text": "if you'd told me the news I'd have thought it would be difficult",
+   "target_text": "소식을 말해 줬으면 어려울 거라고 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 599,
+   "lego_index": 1,
+   "lego_known": "if you had given me",
+   "lego_target": "말해 줬으면",
+   "phrase_role": "use",
+   "known_text": "if you'd told me quickly I'd have thought about it carefully",
+   "target_text": "빨리 말해 줬으면 그것에 대해 신중하게 생각했을 거예요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

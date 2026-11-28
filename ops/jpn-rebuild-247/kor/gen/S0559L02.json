@@ -1,0 +1,26 @@
+{
+ "lego": {
+  "seed_number": 559,
+  "lego_index": 2,
+  "known": "through the path",
+  "target": "지나는 길을"
+ },
+ "at": "2026-11-28T16:31:22.710Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 140,
+ "floorsOnly": false,
+ "lastReasons": [
+  "USE \"I want to find the path through the wood\" → \"숲을 지나는 길을 찾고 싶어요\": ZUT whole course: \"I want to find the path through the wood\" is \"숲을 지나는 길을 가고 싶어요\" at seed 559",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"through the path\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

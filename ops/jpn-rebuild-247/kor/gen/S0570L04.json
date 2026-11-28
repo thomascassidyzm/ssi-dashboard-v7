@@ -1,0 +1,156 @@
+{
+ "lego": {
+  "seed_number": 570,
+  "lego_index": 4,
+  "known": "are you willing?",
+  "target": "의향이 있어요?"
+ },
+ "at": "2026-11-28T16:55:34.158Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 126,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.31 < 0.34: your matrix clauses collapse to 4 shape(s) against a declared pool of 41. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "NEIGH 0.19 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.31 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "build",
+   "known_text": "are you willing to count?",
+   "target_text": "셀 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "build",
+   "known_text": "are you still willing?",
+   "target_text": "아직도 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "build",
+   "known_text": "are you willing to park?",
+   "target_text": "주차할 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "build",
+   "known_text": "are you willing to build a new life?",
+   "target_text": "새로운 삶을 만들 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "how much are you willing to sell the company for?",
+   "target_text": "회사를 얼마에 팔 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "when we meet are you willing to discuss the problems?",
+   "target_text": "만나면 문제를 논의할 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "next time are you willing to drive?",
+   "target_text": "다음에 데려다줄 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "are you willing to take the clean clothes?",
+   "target_text": "깨끗한 옷을 가져갈 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "are you willing to consider a new approach?",
+   "target_text": "새로운 접근법을 고려할 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "are you willing to spend a few days with the group?",
+   "target_text": "모임과 며칠 보낼 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "are you willing to run across the grass?",
+   "target_text": "잔디밭을 가로질러 뛸 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "are you willing to buy a ticket this year?",
+   "target_text": "올해 표를 살 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 570,
+   "lego_index": 4,
+   "lego_known": "are you willing?",
+   "lego_target": "의향이 있어요?",
+   "phrase_role": "use",
+   "known_text": "are you willing to carry that suitcase?",
+   "target_text": "그 가방을 들 의향이 있어요?",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

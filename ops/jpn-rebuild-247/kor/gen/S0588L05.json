@@ -1,0 +1,114 @@
+{
+ "lego": {
+  "seed_number": 588,
+  "lego_index": 5,
+  "known": "and leave",
+  "target": "떠나고"
+ },
+ "at": "2026-11-28T17:41:38.733Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 157,
+ "floorsOnly": true,
+ "lastReasons": [
+  "JUNCT 0.44 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "build",
+   "known_text": "grow up quickly and leave",
+   "target_text": "빨리 자라서 떠나고",
+   "pad": []
+  },
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "build",
+   "known_text": "stop by and leave quickly",
+   "target_text": "들러서 빨리 떠나고",
+   "pad": []
+  },
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "build",
+   "known_text": "grow up and leave for a warmer place",
+   "target_text": "자라서 더 따뜻한 곳으로 떠나고",
+   "pad": []
+  },
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "build",
+   "known_text": "if you want to grow up and leave",
+   "target_text": "자라서 떠나고 싶으면",
+   "pad": []
+  },
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "use",
+   "known_text": "he said he wants to grow up and leave",
+   "target_text": "자라서 떠나고 싶다고 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "use",
+   "known_text": "the children said they don't want to grow up quickly and leave",
+   "target_text": "아이들이 빨리 자라서 떠나고 싶지 않다고 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "use",
+   "known_text": "it's okay if you want to stop by and leave quickly",
+   "target_text": "들러서 빨리 떠나고 싶으면 괜찮아요",
+   "pad": []
+  },
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "use",
+   "known_text": "would they want to grow up and leave for a warmer place?",
+   "target_text": "자라서 더 따뜻한 곳으로 떠나고 싶어할까요",
+   "pad": []
+  },
+  {
+   "seed_number": 588,
+   "lego_index": 5,
+   "lego_known": "and leave",
+   "lego_target": "떠나고",
+   "phrase_role": "use",
+   "known_text": "he wants to stop by and leave quickly but it's getting late",
+   "target_text": "들러서 빨리 떠나고 싶어하지만 늦어지고 있어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 566,
+  "lego_index": 1,
+  "known": "my choice if",
+  "target": "제 선택이었다면"
+ },
+ "at": "2026-11-28T16:43:37.732Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 184,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"my choice if\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "build",
+   "known_text": "this time if it had been my choice",
+   "target_text": "이번에는 제 선택이었다면",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "build",
+   "known_text": "if it had been my choice i would have thought",
+   "target_text": "제 선택이었다면 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "build",
+   "known_text": "if it had been my choice the children",
+   "target_text": "제 선택이었다면 아이들이",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "build",
+   "known_text": "that it would be difficult if it had been my choice",
+   "target_text": "제 선택이었다면 어려울 거라고",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "use",
+   "known_text": "if it had been my choice i would have thought carefully",
+   "target_text": "제 선택이었다면 신중하게 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "use",
+   "known_text": "this time if it had been my choice i would have thought carefully",
+   "target_text": "이번에는 제 선택이었다면 신중하게 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "use",
+   "known_text": "i used to think it would be difficult if it had been my choice",
+   "target_text": "제 선택이었다면 어려울 거라고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "use",
+   "known_text": "maybe if it had been my choice i couldn't have done it without help",
+   "target_text": "아마 제 선택이었다면 도움 없이는 할 수 없었을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "use",
+   "known_text": "if it had been my choice the children would have thought carefully",
+   "target_text": "제 선택이었다면 아이들이 신중하게 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 566,
+   "lego_index": 1,
+   "lego_known": "my choice if",
+   "lego_target": "제 선택이었다면",
+   "phrase_role": "use",
+   "known_text": "this time if it had been my choice i couldn't have done it without help",
+   "target_text": "이번에는 제 선택이었다면 도움 없이는 할 수 없었을 거예요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

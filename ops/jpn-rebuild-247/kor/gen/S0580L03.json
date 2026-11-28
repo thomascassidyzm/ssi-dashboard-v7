@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 580,
+  "lego_index": 3,
+  "known": "to a warmer place",
+  "target": "곳으로"
+ },
+ "at": "2026-11-28T17:15:51.670Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 143,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"to a warmer place\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "build",
+   "known_text": "to a place a little warmer",
+   "target_text": "좀 더 따뜻한 곳으로",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "build",
+   "known_text": "if you go to a place a little warmer",
+   "target_text": "좀 더 따뜻한 곳으로 가면",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "build",
+   "known_text": "often went to a place a little warmer",
+   "target_text": "자주 좀 더 따뜻한 곳으로 갔어요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "build",
+   "known_text": "need to move to a place a little warmer",
+   "target_text": "좀 더 따뜻한 곳으로 이사해야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "use",
+   "known_text": "our friends moved to a place a little warmer last year",
+   "target_text": "친구들이 작년에 좀 더 따뜻한 곳으로 이사했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "use",
+   "known_text": "why did you move to a place a little warmer",
+   "target_text": "왜 좀 더 따뜻한 곳으로 이사했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "use",
+   "known_text": "I hate moving house but I need to move to a place a little warmer",
+   "target_text": "이사하기 싫지만 좀 더 따뜻한 곳으로 이사해야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "use",
+   "known_text": "this year our friends need to move to a place a little warmer",
+   "target_text": "올해 친구들이 좀 더 따뜻한 곳으로 이사해야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "use",
+   "known_text": "did you go to a place a little warmer on wednesday",
+   "target_text": "수요일에 좀 더 따뜻한 곳으로 갔어요",
+   "pad": []
+  },
+  {
+   "seed_number": 580,
+   "lego_index": 3,
+   "lego_known": "to a warmer place",
+   "lego_target": "곳으로",
+   "phrase_role": "use",
+   "known_text": "our friends went to a place a little warmer to rest",
+   "target_text": "친구들이 쉬려고 좀 더 따뜻한 곳으로 갔어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

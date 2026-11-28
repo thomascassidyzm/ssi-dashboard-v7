@@ -1,0 +1,27 @@
+{
+ "lego": {
+  "seed_number": 568,
+  "lego_index": 4,
+  "known": "an improvement",
+  "target": "나아진 걸"
+ },
+ "at": "2026-11-28T16:48:29.447Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 164,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"I couldn't have imagined an improvement\" (unknown gloss \"imagined\")",
+  "USE \"I couldn't have imagined an improvement\" → \"나아진 걸 상상할 수 없었을 거예요\": popty:knownSide [{\"known\":\"I couldn't have imagined an improvement\",\"target\":\"나아진 걸 상상할 수 없었을 거예요\",\"problem\":\"unknown gloss \\\"imagined\\\"\"}]",
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"an improvement\" initially, medially AND finally."
+ ],
+ "rows": [],
+ "keep": false
+}

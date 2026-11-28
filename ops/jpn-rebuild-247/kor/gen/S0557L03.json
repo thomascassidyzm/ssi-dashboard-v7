@@ -1,0 +1,116 @@
+{
+ "lego": {
+  "seed_number": 557,
+  "lego_index": 3,
+  "known": "not play",
+  "target": "틀지"
+ },
+ "at": "2026-11-28T16:26:32.384Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 212,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"not play\" initially, medially AND finally.",
+  "NEIGH 0.11 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.11 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "build",
+   "known_text": "if they don't play",
+   "target_text": "틀지 않으면",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "build",
+   "known_text": "so that the children don't play music",
+   "target_text": "아이들이 음악을 틀지 않도록",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "build",
+   "known_text": "not play music late at night",
+   "target_text": "밤늦게 음악을 틀지",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "build",
+   "known_text": "so that they never play music",
+   "target_text": "음악을 절대 틀지 않도록",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "use",
+   "known_text": "never play loud music late at night",
+   "target_text": "밤늦게 시끄러운 음악을 절대 틀지 말아요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "use",
+   "known_text": "if you don't play music right now the children feel sad",
+   "target_text": "음악을 당장 틀지 않으면 아이들이 슬퍼요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "use",
+   "known_text": "the children are tired so don't play music",
+   "target_text": "아이들이 피곤해서 음악을 틀지 말아요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "use",
+   "known_text": "never play music at home again",
+   "target_text": "집에서 음악을 다시는 틀지 말아요",
+   "pad": []
+  },
+  {
+   "seed_number": 557,
+   "lego_index": 3,
+   "lego_known": "not play",
+   "lego_target": "틀지",
+   "phrase_role": "use",
+   "known_text": "should we make sure they don't play loud music late at night",
+   "target_text": "시끄러운 음악을 밤늦게 틀지 않도록 할까요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

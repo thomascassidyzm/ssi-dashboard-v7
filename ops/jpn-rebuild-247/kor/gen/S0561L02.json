@@ -1,0 +1,27 @@
+{
+ "lego": {
+  "seed_number": 561,
+  "lego_index": 2,
+  "known": "whether it's a car",
+  "target": "차인지는"
+ },
+ "at": "2026-11-28T16:33:59.179Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "buildUseFloors"
+ ],
+ "attempts": 2,
+ "secs": 156,
+ "floorsOnly": false,
+ "lastReasons": [
+  "buildUseFloors: 1 duplicate phrase(s) within this LEGO: \"차인지는 중요해요?\"",
+  "BUILD \"in my opinion whether it's a car is important\": stapled opener (a detachable interjection at the front earns no frame and is refused) — rewrite it without",
+  "USE \"maybe whether it's a car is important\": stapled opener (a detachable interjection at the front earns no frame and is refused) — rewrite it without"
+ ],
+ "rows": [],
+ "keep": false
+}

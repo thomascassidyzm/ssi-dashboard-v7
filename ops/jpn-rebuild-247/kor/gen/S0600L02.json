@@ -1,0 +1,125 @@
+{
+ "lego": {
+  "seed_number": 600,
+  "lego_index": 2,
+  "known": "if you'd mentioned it",
+  "target": "말해줬으면"
+ },
+ "at": "2026-11-28T18:11:30.503Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 159,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.25 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.40 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "build",
+   "known_text": "if you'd mentioned it before",
+   "target_text": "전에 말해줬으면",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "build",
+   "known_text": "if our friends had mentioned it",
+   "target_text": "친구들이 말해줬으면",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "build",
+   "known_text": "if you'd mentioned it I'd have thought",
+   "target_text": "말해줬으면 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "build",
+   "known_text": "if you'd mentioned how tired you were",
+   "target_text": "얼마나 피곤한지 말해줬으면",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "use",
+   "known_text": "if you'd mentioned it I'd have driven to the shops",
+   "target_text": "말해줬으면 가게까지 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "use",
+   "known_text": "if the children had mentioned it I'd have driven to the beach",
+   "target_text": "아이들이 말해줬으면 해변까지 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "use",
+   "known_text": "I was wrong but if you'd mentioned it I'd have driven",
+   "target_text": "틀렸어요 하지만 말해줬으면 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "use",
+   "known_text": "if you'd mentioned it when they came I'd have thought carefully",
+   "target_text": "왔을 때 말해줬으면 신중하게 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "use",
+   "known_text": "if our friends had mentioned it on tuesday I'd have driven safely",
+   "target_text": "친구들이 화요일에 말해줬으면 안전하게 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 600,
+   "lego_index": 2,
+   "lego_known": "if you'd mentioned it",
+   "lego_target": "말해줬으면",
+   "phrase_role": "use",
+   "known_text": "if you'd mentioned how tired you were I'd have driven slowly",
+   "target_text": "얼마나 피곤한지 말해줬으면 천천히 운전했을 거예요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

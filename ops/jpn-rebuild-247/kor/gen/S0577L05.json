@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 577,
+  "lego_index": 5,
+  "known": "was happening",
+  "target": "있었어요"
+ },
+ "at": "2026-11-28T17:13:28.355Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 149,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"was happening\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "build",
+   "known_text": "was waiting",
+   "target_text": "기다리고 있었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "build",
+   "known_text": "was standing over there",
+   "target_text": "저기 서 있었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "build",
+   "known_text": "was getting weak",
+   "target_text": "약해지고 있었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "build",
+   "known_text": "was walking towards the hotel",
+   "target_text": "호텔 쪽으로 걷고 있었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "use",
+   "known_text": "the children were walking outdoors but it was getting late",
+   "target_text": "아이들이 밖에서 걷고 있었어요 하지만 늦어지고 있었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "use",
+   "known_text": "when they came our friends were standing near the entrance",
+   "target_text": "왔을 때 친구들이 입구 근처에 서 있었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "use",
+   "known_text": "was the dog sitting next to the car park?",
+   "target_text": "개가 주차장 옆에 앉아 있었어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "use",
+   "known_text": "late at night the dog was walking in the mud",
+   "target_text": "밤늦게 개가 진흙에서 걷고 있었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "use",
+   "known_text": "the student was holding the keys",
+   "target_text": "학생은 열쇠를 들고 있었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 577,
+   "lego_index": 5,
+   "lego_known": "was happening",
+   "lego_target": "있었어요",
+   "phrase_role": "use",
+   "known_text": "we were losing hope but she was right",
+   "target_text": "희망을 잃고 있었어요 하지만 그녀가 맞았어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

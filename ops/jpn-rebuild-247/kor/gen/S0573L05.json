@@ -1,0 +1,125 @@
+{
+ "lego": {
+  "seed_number": 573,
+  "lego_index": 5,
+  "known": "that kind of",
+  "target": "종류의"
+ },
+ "at": "2026-11-28T17:05:41.376Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 182,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.25 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.30 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "build",
+   "known_text": "that kind of ticket",
+   "target_text": "종류의 표를",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "build",
+   "known_text": "a loud kind of music",
+   "target_text": "시끄러운 종류의 음악",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "build",
+   "known_text": "a beautiful kind of dress",
+   "target_text": "아름다운 종류의 원피스를",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "build",
+   "known_text": "the kind of clothes the children like",
+   "target_text": "아이들이 좋아하는 종류의 옷을",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "use",
+   "known_text": "are you willing to buy that kind of ticket?",
+   "target_text": "종류의 표를 살 의향이 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "use",
+   "known_text": "I've never seen that kind of film",
+   "target_text": "종류의 영화를 본 적 없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "use",
+   "known_text": "they play a dreadful kind of music late at night",
+   "target_text": "밤늦게 끔찍한 종류의 음악을 틀어요",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "use",
+   "known_text": "have you found a beautiful kind of shop?",
+   "target_text": "아름다운 종류의 가게를 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "use",
+   "known_text": "could the children win a crazy kind of game?",
+   "target_text": "아이들이 미친 종류의 게임을 이길 수 있을까요",
+   "pad": []
+  },
+  {
+   "seed_number": 573,
+   "lego_index": 5,
+   "lego_known": "that kind of",
+   "lego_target": "종류의",
+   "phrase_role": "use",
+   "known_text": "it seems like the kind of music the children like",
+   "target_text": "아이들이 좋아하는 종류의 음악 같네요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,32 @@
+{
+ "lego": {
+  "seed_number": 557,
+  "lego_index": 5,
+  "known": "would be nice",
+  "target": "좋겠어요"
+ },
+ "at": "2026-11-28T16:27:50.674Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 187,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 5 phrase(s) use English the learner has not been given. \"I wish they wouldn't play music\" (unknown gloss \"wish\"); \"I wish you could win\" (unknown gloss \"wish\"); \"I wish they wouldn't play loud music late at night\" (unknown gloss \"wish\"); \"I wish we could win the game\" (unknown gloss \"wish\"); \"I wish you would help me before you go\" (unknown gloss \"wish\")",
+  "BUILD \"I wish they wouldn't play music\" → \"음악을 틀지 않았으면 좋겠어요\": popty:knownSide [{\"known\":\"I wish they wouldn't play music\",\"target\":\"음악을 틀지 않았으면 좋겠어요\",\"problem\":\"unknown gloss \\\"wish\\\"\"}]",
+  "BUILD \"I wish you could win\" → \"이길 수 있으면 좋겠어요\": popty:knownSide [{\"known\":\"I wish you could win\",\"target\":\"이길 수 있으면 좋겠어요\",\"problem\":\"unknown gloss \\\"wish\\\"\"}]",
+  "USE \"I wish they wouldn't play loud music late at night\" → \"밤늦게 시끄러운 음악을 틀지 않았으면 좋겠어요\": popty:knownSide [{\"known\":\"I wish they wouldn't play loud music late at night\",\"target\":\"밤늦게 시끄러운 음악을 틀지 않았으면 좋겠어요\",\"problem\":\"unknown gloss \\\"wish\\\"\"}]",
+  "USE \"I wish we could win the game\" → \"게임을 이길 수 있으면 좋겠어요\": popty:knownSide [{\"known\":\"I wish we could win the game\",\"target\":\"게임을 이길 수 있으면 좋겠어요\",\"problem\":\"unknown gloss \\\"wish\\\"\"}]",
+  "USE \"I wish you would help me before you go\" → \"가기 전에 도와주면 좋겠어요\": popty:knownSide [{\"known\":\"I wish you would help me before you go\",\"target\":\"가기 전에 도와주면 좋겠어요\",\"problem\":\"unknown gloss \\\"wish\\\"\"}]",
+  "NEIGH 0.20 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.20 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

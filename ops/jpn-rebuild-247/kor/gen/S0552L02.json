@@ -1,0 +1,127 @@
+{
+ "lego": {
+  "seed_number": 552,
+  "lego_index": 2,
+  "known": "the church that is there",
+  "target": "있는 교회는"
+ },
+ "at": "2026-11-28T16:13:03.403Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 149,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.30 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 41. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"the church that is there\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "build",
+   "known_text": "the church next to the car park",
+   "target_text": "주차장 옆에 있는 교회는",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "build",
+   "known_text": "the church opposite the post office",
+   "target_text": "우체국 맞은편에 있는 교회는",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "build",
+   "known_text": "the church under the bridge is ugly",
+   "target_text": "다리 아래에 있는 교회는 못생겼어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "build",
+   "known_text": "the church in front of the hotel was quiet",
+   "target_text": "호텔 앞에 있는 교회는 조용했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "use",
+   "known_text": "the church at the other end of the village was beautiful in the past",
+   "target_text": "마을 반대편 끝에 있는 교회는 과거에는 아름다웠어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "use",
+   "known_text": "why is the church near the entrance ugly",
+   "target_text": "입구 근처에 있는 교회는 왜 못생겼어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "use",
+   "known_text": "the church next to the car park is ugly but the church under the bridge was beautiful",
+   "target_text": "주차장 옆에 있는 교회는 못생겼어요 하지만 다리 아래에 있는 교회는 아름다웠어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "use",
+   "known_text": "I used to think that the church on the other side was beautiful",
+   "target_text": "반대편에 있는 교회는 아름다웠다고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "use",
+   "known_text": "the church opposite the post office is still ugly",
+   "target_text": "우체국 맞은편에 있는 교회는 아직도 못생겼어요",
+   "pad": []
+  },
+  {
+   "seed_number": 552,
+   "lego_index": 2,
+   "lego_known": "the church that is there",
+   "lego_target": "있는 교회는",
+   "phrase_role": "use",
+   "known_text": "the church under the bridge is absolutely ugly",
+   "target_text": "다리 아래에 있는 교회는 완전히 못생겼어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}
