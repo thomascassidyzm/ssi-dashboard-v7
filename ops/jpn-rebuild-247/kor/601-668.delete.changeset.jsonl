@@ -1,0 +1,1054 @@
+{"format":"ssi-changeset/1","id":"kor_for_eng-cs247-601-668-delete","course":"kor_for_eng","job":"#247·AL","why":"rebuilt baskets 601-668: old rows of LEGOs whose new basket landed fully voiced (109); 0 LEGOs kept old","computed_from":"601-668.insert.changeset.jsonl.applied.jsonl + plan-601-668.json","created_at":"2026-11-29T22:21:46.353Z","ops":1053,"kai_go":"kai:2026-11-24T17:26Z \"sounds like we need to build first, then rescan to make sure we're up to date with the fixes\""}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01B01","expect":{"seed_number":601,"lego_index":1,"known_text":"how","target_text":"어떻게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01B02","expect":{"seed_number":601,"lego_index":1,"known_text":"how she went","target_text":"교회가 어떻게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01B03","expect":{"seed_number":601,"lego_index":1,"known_text":"how they did it","target_text":"어떻게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01U01","expect":{"seed_number":601,"lego_index":1,"known_text":"she knew how to do it","target_text":"어떻게 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01U02","expect":{"seed_number":601,"lego_index":1,"known_text":"so he knew how tired","target_text":"그래서 어떻게 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01U03","expect":{"seed_number":601,"lego_index":1,"known_text":"still she knew how","target_text":"아직도 어떻게 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01U04","expect":{"seed_number":601,"lego_index":1,"known_text":"together they understood how","target_text":"같이 어떻게 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01U05","expect":{"seed_number":601,"lego_index":1,"known_text":"the children knew how it worked","target_text":"아이들을 어떻게 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L01U06","expect":{"seed_number":601,"lego_index":1,"known_text":"he suspected how it happened","target_text":"그가 어떻게 거라고 생각해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03B01","expect":{"seed_number":601,"lego_index":3,"known_text":"was talking","target_text":"이야기하고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03B02","expect":{"seed_number":601,"lego_index":3,"known_text":"talking about how it started","target_text":"어떻게 다 시작됐는지 이야기하고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03B03","expect":{"seed_number":601,"lego_index":3,"known_text":"talking about it","target_text":"교회가 이야기하고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03U01","expect":{"seed_number":601,"lego_index":3,"known_text":"she was talking about how it started","target_text":"어떻게 다 시작됐는지 이야기하고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03U02","expect":{"seed_number":601,"lego_index":3,"known_text":"so he was talking about how it all started","target_text":"그래서 어떻게 다 시작됐는지 이야기하고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03U03","expect":{"seed_number":601,"lego_index":3,"known_text":"still she was talking about it","target_text":"아직도 이야기하고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03U04","expect":{"seed_number":601,"lego_index":3,"known_text":"together they were talking about how it started","target_text":"같이 어떻게 다 시작됐는지 이야기하고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03U05","expect":{"seed_number":601,"lego_index":3,"known_text":"the children were talking about it","target_text":"아이들을 이야기하고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0601L03U06","expect":{"seed_number":601,"lego_index":3,"known_text":"he was talking about how it all started","target_text":"그가 어떻게 다 시작됐는지 이야기하고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01B01","expect":{"seed_number":602,"lego_index":1,"known_text":"first","target_text":"처음에"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01B02","expect":{"seed_number":602,"lego_index":1,"known_text":"first of all","target_text":"교회가 처음에"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01B03","expect":{"seed_number":602,"lego_index":1,"known_text":"at first","target_text":"처음에"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01U01","expect":{"seed_number":602,"lego_index":1,"known_text":"at first she went","target_text":"처음에 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01U02","expect":{"seed_number":602,"lego_index":1,"known_text":"so at first she went to the shops","target_text":"그래서 처음에 가게까지 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01U03","expect":{"seed_number":602,"lego_index":1,"known_text":"still at first she was there","target_text":"아직도 처음에 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01U04","expect":{"seed_number":602,"lego_index":1,"known_text":"together at first they were talking","target_text":"같이 처음에 이야기하고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01U05","expect":{"seed_number":602,"lego_index":1,"known_text":"the children at first didn't know","target_text":"아이들을 처음에 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L01U06","expect":{"seed_number":602,"lego_index":1,"known_text":"he at first suspected","target_text":"그가 처음에 거라고 생각해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03B01","expect":{"seed_number":602,"lego_index":3,"known_text":"started","target_text":"시작됐는지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03B02","expect":{"seed_number":602,"lego_index":3,"known_text":"how it started","target_text":"어떻게 시작됐는지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03B03","expect":{"seed_number":602,"lego_index":3,"known_text":"all started at first","target_text":"교회가 처음에 시작됐는지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03U01","expect":{"seed_number":602,"lego_index":3,"known_text":"how it started in the first place","target_text":"처음에 어떻게 시작됐는지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03U02","expect":{"seed_number":602,"lego_index":3,"known_text":"she knew how it started","target_text":"어떻게 시작됐는지 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03U03","expect":{"seed_number":602,"lego_index":3,"known_text":"so he knew how it started","target_text":"그래서 어떻게 시작됐는지 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03U04","expect":{"seed_number":602,"lego_index":3,"known_text":"still she knew how it first started","target_text":"아직도 처음에 어떻게 시작됐는지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03U05","expect":{"seed_number":602,"lego_index":3,"known_text":"together they wondered how it started","target_text":"같이 어떻게 시작됐는지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0602L03U06","expect":{"seed_number":602,"lego_index":3,"known_text":"the children were talking about how it started","target_text":"아이들을 어떻게 시작됐는지 이야기하고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02B01","expect":{"seed_number":603,"lego_index":2,"known_text":"place to live","target_text":"살 곳이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02B02","expect":{"seed_number":603,"lego_index":2,"known_text":"anywhere to live","target_text":"살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02B03","expect":{"seed_number":603,"lego_index":2,"known_text":"a place to live back then","target_text":"그때 살 곳이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02U01","expect":{"seed_number":603,"lego_index":2,"known_text":"she had a place to live","target_text":"살 곳이 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02U02","expect":{"seed_number":603,"lego_index":2,"known_text":"so back then she had no place to live","target_text":"그래서 그때 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02U03","expect":{"seed_number":603,"lego_index":2,"known_text":"still she found a place to live","target_text":"아직도 살 곳이 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02U04","expect":{"seed_number":603,"lego_index":2,"known_text":"together they needed a place to live","target_text":"같이 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02U05","expect":{"seed_number":603,"lego_index":2,"known_text":"the children had a place to live","target_text":"아이들을 살 곳이 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L02U06","expect":{"seed_number":603,"lego_index":2,"known_text":"back then there was no place to live","target_text":"그때 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03B01","expect":{"seed_number":603,"lego_index":3,"known_text":"didn't have","target_text":"없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03B02","expect":{"seed_number":603,"lego_index":3,"known_text":"no place to live","target_text":"살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03B03","expect":{"seed_number":603,"lego_index":3,"known_text":"together no place","target_text":"같이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03U01","expect":{"seed_number":603,"lego_index":3,"known_text":"we didn't have anywhere to live at the time","target_text":"그때 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03U02","expect":{"seed_number":603,"lego_index":3,"known_text":"so there was no place","target_text":"그래서 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03U03","expect":{"seed_number":603,"lego_index":3,"known_text":"together there was no place to live","target_text":"같이 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03U04","expect":{"seed_number":603,"lego_index":3,"known_text":"the children had no place back then","target_text":"아이들을 그때 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03U05","expect":{"seed_number":603,"lego_index":3,"known_text":"at first there was no place","target_text":"처음에 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0603L03U06","expect":{"seed_number":603,"lego_index":3,"known_text":"still there was no place back then","target_text":"아직도 그때 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L03B01","expect":{"seed_number":604,"lego_index":3,"known_text":"it's okay that","target_text":"된다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L03B02","expect":{"seed_number":604,"lego_index":3,"known_text":"may stay it's okay","target_text":"있어도 된다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L03B03","expect":{"seed_number":604,"lego_index":3,"known_text":"together stay okay","target_text":"같이 있어도 된다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L03U07","expect":{"seed_number":604,"lego_index":3,"known_text":"I think it's okay to stay together","target_text":"같이 있어도 된다고 생각해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L03U08","expect":{"seed_number":604,"lego_index":3,"known_text":"I know it's okay to stay together","target_text":"같이 있어도 된다고 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L03U09","expect":{"seed_number":604,"lego_index":3,"known_text":"so I think it's okay to stay","target_text":"그래서 있어도 된다고 생각해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L03U10","expect":{"seed_number":604,"lego_index":3,"known_text":"I still believe it's okay to stay together","target_text":"아직도 같이 있어도 된다고 믿어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L03U11","expect":{"seed_number":604,"lego_index":3,"known_text":"I think it's okay to stay","target_text":"있어도 된다고 생각해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04B01","expect":{"seed_number":604,"lego_index":4,"known_text":"said","target_text":"했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04B02","expect":{"seed_number":604,"lego_index":4,"known_text":"said it was okay","target_text":"됐다고 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04B03","expect":{"seed_number":604,"lego_index":4,"known_text":"she offered","target_text":"그녀는 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04U01","expect":{"seed_number":604,"lego_index":4,"known_text":"she offered to let us stay with her","target_text":"그녀는 같이 있어도 된다고 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04U02","expect":{"seed_number":604,"lego_index":4,"known_text":"so she offered","target_text":"그래서 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04U03","expect":{"seed_number":604,"lego_index":4,"known_text":"still she offered to stay together","target_text":"아직도 같이 있어도 된다고 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04U04","expect":{"seed_number":604,"lego_index":4,"known_text":"together they said it was okay","target_text":"같이 있어도 된다고 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04U05","expect":{"seed_number":604,"lego_index":4,"known_text":"the children said they could stay","target_text":"아이들을 있어도 된다고 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0604L04U06","expect":{"seed_number":604,"lego_index":4,"known_text":"back then she said okay","target_text":"그때 된다고 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01B01","expect":{"seed_number":605,"lego_index":1,"known_text":"help","target_text":"도움이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01B02","expect":{"seed_number":605,"lego_index":1,"known_text":"the help","target_text":"교회가 도움이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01B03","expect":{"seed_number":605,"lego_index":1,"known_text":"she needed help","target_text":"도움이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01U01","expect":{"seed_number":605,"lego_index":1,"known_text":"there was help","target_text":"도움이 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01U02","expect":{"seed_number":605,"lego_index":1,"known_text":"so she got help","target_text":"그래서 도움이 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01U03","expect":{"seed_number":605,"lego_index":1,"known_text":"still she needed help","target_text":"아직도 도움이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01U04","expect":{"seed_number":605,"lego_index":1,"known_text":"together they had help","target_text":"같이 도움이 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01U05","expect":{"seed_number":605,"lego_index":1,"known_text":"at that time help was needed","target_text":"그때 도움이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L01U06","expect":{"seed_number":605,"lego_index":1,"known_text":"at first help was available","target_text":"처음에 도움이 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02B01","expect":{"seed_number":605,"lego_index":2,"known_text":"was needed because","target_text":"필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02B02","expect":{"seed_number":605,"lego_index":2,"known_text":"we needed because","target_text":"그녀는 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02B03","expect":{"seed_number":605,"lego_index":2,"known_text":"all needed because","target_text":"교회가 도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02U01","expect":{"seed_number":605,"lego_index":2,"known_text":"because we needed help","target_text":"도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02U02","expect":{"seed_number":605,"lego_index":2,"known_text":"so we needed help","target_text":"그래서 도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02U03","expect":{"seed_number":605,"lego_index":2,"known_text":"still help was needed","target_text":"아직도 도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02U04","expect":{"seed_number":605,"lego_index":2,"known_text":"together help was needed","target_text":"같이 도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02U05","expect":{"seed_number":605,"lego_index":2,"known_text":"at first help was needed","target_text":"처음에 도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0605L02U06","expect":{"seed_number":605,"lego_index":2,"known_text":"back then we needed help","target_text":"그때 도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02B01","expect":{"seed_number":606,"lego_index":2,"known_text":"knowing the thing","target_text":"알고 있는 걸"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02B02","expect":{"seed_number":606,"lego_index":2,"known_text":"now knowing","target_text":"지금 알고 있는 걸"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02B03","expect":{"seed_number":606,"lego_index":2,"known_text":"she knows the thing","target_text":"교회가 알고 있는 걸"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02U01","expect":{"seed_number":606,"lego_index":2,"known_text":"she knows the thing now","target_text":"지금 알고 있는 걸 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02U02","expect":{"seed_number":606,"lego_index":2,"known_text":"so she knows the thing","target_text":"그래서 알고 있는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02U03","expect":{"seed_number":606,"lego_index":2,"known_text":"still she knows the thing","target_text":"아직도 알고 있는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02U04","expect":{"seed_number":606,"lego_index":2,"known_text":"together they know the thing","target_text":"같이 알고 있는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02U05","expect":{"seed_number":606,"lego_index":2,"known_text":"back then she was aware of the thing","target_text":"그때 알고 있는 걸 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L02U06","expect":{"seed_number":606,"lego_index":2,"known_text":"the children know the thing now","target_text":"아이들을 지금 알고 있는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03B01","expect":{"seed_number":606,"lego_index":3,"known_text":"back then","target_text":"그때"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03B02","expect":{"seed_number":606,"lego_index":3,"known_text":"back then it","target_text":"교회가 그때"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03B03","expect":{"seed_number":606,"lego_index":3,"known_text":"at that time","target_text":"그때"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03U01","expect":{"seed_number":606,"lego_index":3,"known_text":"back then she was there","target_text":"그때 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03U02","expect":{"seed_number":606,"lego_index":3,"known_text":"so back then she got help","target_text":"그래서 그때 도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03U03","expect":{"seed_number":606,"lego_index":3,"known_text":"still back then she went","target_text":"아직도 그때 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03U04","expect":{"seed_number":606,"lego_index":3,"known_text":"together back then they had no place","target_text":"같이 그때 살 곳이 없었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03U05","expect":{"seed_number":606,"lego_index":3,"known_text":"at first back then she started","target_text":"처음에 그때 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L03U06","expect":{"seed_number":606,"lego_index":3,"known_text":"back then she needed help","target_text":"그때 도움이 필요했으니까요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04B01","expect":{"seed_number":606,"lego_index":4,"known_text":"if had known then","target_text":"알았더라면"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04B02","expect":{"seed_number":606,"lego_index":4,"known_text":"if had known back then","target_text":"그때 알았더라면"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04B03","expect":{"seed_number":606,"lego_index":4,"known_text":"what know now if had known","target_text":"알고 있는 걸 그때 알았더라면"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04U01","expect":{"seed_number":606,"lego_index":4,"known_text":"if she'd known she would have been there","target_text":"알았더라면 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04U02","expect":{"seed_number":606,"lego_index":4,"known_text":"so if she'd known back then she would have","target_text":"그래서 그때 알았더라면 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04U03","expect":{"seed_number":606,"lego_index":4,"known_text":"still if she'd known she would have gone","target_text":"아직도 알았더라면 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04U04","expect":{"seed_number":606,"lego_index":4,"known_text":"together if they'd known they would have gone","target_text":"같이 알았더라면 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04U05","expect":{"seed_number":606,"lego_index":4,"known_text":"if she'd known what she knows now","target_text":"지금 알고 있는 걸 알았더라면 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L04U06","expect":{"seed_number":606,"lego_index":4,"known_text":"back then if she'd known what she knows now","target_text":"그때 지금 알고 있는 걸 알았더라면 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05B01","expect":{"seed_number":606,"lego_index":5,"known_text":"would have waited","target_text":"기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05B02","expect":{"seed_number":606,"lego_index":5,"known_text":"she would have waited","target_text":"그녀는 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05B03","expect":{"seed_number":606,"lego_index":5,"known_text":"if known would have waited","target_text":"알고 있는 걸 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05U01","expect":{"seed_number":606,"lego_index":5,"known_text":"if I'd known then what I know now I'd have waited","target_text":"지금 알고 있는 걸 그때 알았더라면 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05U02","expect":{"seed_number":606,"lego_index":5,"known_text":"so if she'd known back then she would have waited","target_text":"그래서 그때 알았더라면 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05U03","expect":{"seed_number":606,"lego_index":5,"known_text":"together if they'd known they would have waited","target_text":"같이 알았더라면 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05U04","expect":{"seed_number":606,"lego_index":5,"known_text":"still if she'd known she would have waited","target_text":"아직도 알았더라면 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05U05","expect":{"seed_number":606,"lego_index":5,"known_text":"back then if she'd known what she knows now she would have waited","target_text":"그때 지금 알고 있는 걸 알았더라면 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0606L05U06","expect":{"seed_number":606,"lego_index":5,"known_text":"the children would have waited if they'd known","target_text":"아이들을 알았더라면 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01B01","expect":{"seed_number":607,"lego_index":1,"known_text":"differently","target_text":"다르게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01B02","expect":{"seed_number":607,"lego_index":1,"known_text":"she did it differently","target_text":"교회가 다르게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01B03","expect":{"seed_number":607,"lego_index":1,"known_text":"things differently","target_text":"다르게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01U01","expect":{"seed_number":607,"lego_index":1,"known_text":"she knows things differently","target_text":"그녀는 다르게 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01U02","expect":{"seed_number":607,"lego_index":1,"known_text":"together they think differently","target_text":"같이 다르게 생각해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01U03","expect":{"seed_number":607,"lego_index":1,"known_text":"the children see things differently","target_text":"아이들이 다르게 봐요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01U04","expect":{"seed_number":607,"lego_index":1,"known_text":"still differently she went","target_text":"아직도 다르게 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01U05","expect":{"seed_number":607,"lego_index":1,"known_text":"back then she thought differently","target_text":"그때 다르게 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L01U06","expect":{"seed_number":607,"lego_index":1,"known_text":"he responded differently","target_text":"그가 다르게 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02B01","expect":{"seed_number":607,"lego_index":2,"known_text":"would have done","target_text":"했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02B02","expect":{"seed_number":607,"lego_index":2,"known_text":"she would have done it","target_text":"그녀는 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02B03","expect":{"seed_number":607,"lego_index":2,"known_text":"done things differently","target_text":"다르게 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02U01","expect":{"seed_number":607,"lego_index":2,"known_text":"if I'd known I'd have done things differently","target_text":"알았더라면 다르게 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02U02","expect":{"seed_number":607,"lego_index":2,"known_text":"so she would have done it differently","target_text":"그래서 다르게 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02U03","expect":{"seed_number":607,"lego_index":2,"known_text":"together they would have done it differently","target_text":"같이 다르게 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02U04","expect":{"seed_number":607,"lego_index":2,"known_text":"still she would have done it","target_text":"아직도 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02U05","expect":{"seed_number":607,"lego_index":2,"known_text":"back then they would have done it differently","target_text":"그때 다르게 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0607L02U06","expect":{"seed_number":607,"lego_index":2,"known_text":"the children would have done things differently","target_text":"아이들을 다르게 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01B01","expect":{"seed_number":608,"lego_index":1,"known_text":"sensible","target_text":"현명한"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01B02","expect":{"seed_number":608,"lego_index":1,"known_text":"a sensible thing","target_text":"현명한 일"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01B03","expect":{"seed_number":608,"lego_index":1,"known_text":"the sensible choice","target_text":"교회가 현명한"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01U01","expect":{"seed_number":608,"lego_index":1,"known_text":"that was a sensible method","target_text":"현명한 방법이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01U02","expect":{"seed_number":608,"lego_index":1,"known_text":"together they took the sensible approach","target_text":"같이 현명한 방법이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01U03","expect":{"seed_number":608,"lego_index":1,"known_text":"the children all agreed it was sensible","target_text":"아이들을 현명한 방법이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01U04","expect":{"seed_number":608,"lego_index":1,"known_text":"she knew what was sensible","target_text":"현명한 방법을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01U05","expect":{"seed_number":608,"lego_index":1,"known_text":"back then the sensible approach was clear","target_text":"그때 현명한 방법을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L01U06","expect":{"seed_number":608,"lego_index":1,"known_text":"he also had a sensible approach","target_text":"그가 현명한 방법이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02B01","expect":{"seed_number":608,"lego_index":2,"known_text":"it would have been","target_text":"일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02B02","expect":{"seed_number":608,"lego_index":2,"known_text":"she said it would have been sensible","target_text":"그녀가 현명한 일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02B03","expect":{"seed_number":608,"lego_index":2,"known_text":"the sensible thing would have been","target_text":"그가 현명한 일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02U01","expect":{"seed_number":608,"lego_index":2,"known_text":"it would have been the sensible thing to do","target_text":"현명한 일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02U02","expect":{"seed_number":608,"lego_index":2,"known_text":"so it would have been sensible","target_text":"그래서 현명한 일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02U03","expect":{"seed_number":608,"lego_index":2,"known_text":"together it would have been the right thing","target_text":"같이 일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02U04","expect":{"seed_number":608,"lego_index":2,"known_text":"still it would have been the sensible thing","target_text":"아직도 현명한 일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02U05","expect":{"seed_number":608,"lego_index":2,"known_text":"back then it would have been sensible","target_text":"그때 현명한 일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0608L02U06","expect":{"seed_number":608,"lego_index":2,"known_text":"the children knew it would have been sensible","target_text":"아이들을 현명한 일이었을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01B01","expect":{"seed_number":609,"lego_index":1,"known_text":"to ask","target_text":"물어보는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01B02","expect":{"seed_number":609,"lego_index":1,"known_text":"she's asking","target_text":"교회가 물어보는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01B03","expect":{"seed_number":609,"lego_index":1,"known_text":"asking around","target_text":"물어보는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01U01","expect":{"seed_number":609,"lego_index":1,"known_text":"asking is the sensible approach","target_text":"물어보는 방법이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01U02","expect":{"seed_number":609,"lego_index":1,"known_text":"together they are asking","target_text":"같이 물어보는 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01U03","expect":{"seed_number":609,"lego_index":1,"known_text":"the children kept asking","target_text":"아이들을 물어보는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01U04","expect":{"seed_number":609,"lego_index":1,"known_text":"still she was asking","target_text":"아직도 물어보는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01U05","expect":{"seed_number":609,"lego_index":1,"known_text":"back then she was asking","target_text":"그때 물어보는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0609L01U06","expect":{"seed_number":609,"lego_index":1,"known_text":"he was asking different questions","target_text":"그가 다르게 물어보는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02B01","expect":{"seed_number":610,"lego_index":2,"known_text":"to look for","target_text":"찾아야"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02B02","expect":{"seed_number":610,"lego_index":2,"known_text":"he needs to look for","target_text":"그는 찾아야"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02B03","expect":{"seed_number":610,"lego_index":2,"known_text":"she needs to look for a job","target_text":"그녀가 찾아야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02U01","expect":{"seed_number":610,"lego_index":2,"known_text":"she needs to look for a place","target_text":"찾아야 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02U02","expect":{"seed_number":610,"lego_index":2,"known_text":"together they need to look for help","target_text":"같이 찾아야 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02U03","expect":{"seed_number":610,"lego_index":2,"known_text":"the children need to look for","target_text":"아이들을 찾아야 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02U04","expect":{"seed_number":610,"lego_index":2,"known_text":"still she needs to look for","target_text":"아직도 찾아야 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02U05","expect":{"seed_number":610,"lego_index":2,"known_text":"back then he needed to look for","target_text":"그때 그는 찾아야 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L02U06","expect":{"seed_number":610,"lego_index":2,"known_text":"he really needs to look for","target_text":"그는 정말 찾아야 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03B01","expect":{"seed_number":610,"lego_index":3,"known_text":"a job","target_text":"일을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03B02","expect":{"seed_number":610,"lego_index":3,"known_text":"look for a job","target_text":"일을 찾아야"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03B03","expect":{"seed_number":610,"lego_index":3,"known_text":"needs a job","target_text":"그는 일을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03U01","expect":{"seed_number":610,"lego_index":3,"known_text":"he needs to look for work","target_text":"그는 일을 찾아야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03U02","expect":{"seed_number":610,"lego_index":3,"known_text":"she found a job","target_text":"그녀가 일을 찾아야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03U03","expect":{"seed_number":610,"lego_index":3,"known_text":"together they need a job","target_text":"같이 일을 찾아야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03U04","expect":{"seed_number":610,"lego_index":3,"known_text":"still she's looking for a job","target_text":"아직도 일을 찾아야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03U05","expect":{"seed_number":610,"lego_index":3,"known_text":"back then she was looking for a job","target_text":"그때 일을 찾아야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0610L03U06","expect":{"seed_number":610,"lego_index":3,"known_text":"the children need to look for a job","target_text":"아이들을 일을 찾아야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01B01","expect":{"seed_number":611,"lego_index":1,"known_text":"another place","target_text":"다른 곳을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01B02","expect":{"seed_number":611,"lego_index":1,"known_text":"there is another place","target_text":"교회가 다른 곳을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01B03","expect":{"seed_number":611,"lego_index":1,"known_text":"she went to another place","target_text":"다른 곳을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01U01","expect":{"seed_number":611,"lego_index":1,"known_text":"she found another place","target_text":"다른 곳을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01U02","expect":{"seed_number":611,"lego_index":1,"known_text":"together they looked for another place","target_text":"같이 다른 곳을 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01U03","expect":{"seed_number":611,"lego_index":1,"known_text":"the children need another place","target_text":"아이들을 다른 곳을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01U04","expect":{"seed_number":611,"lego_index":1,"known_text":"still she was looking for another place","target_text":"아직도 다른 곳을 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01U05","expect":{"seed_number":611,"lego_index":1,"known_text":"he went to another place","target_text":"그는 다른 곳을 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L01U06","expect":{"seed_number":611,"lego_index":1,"known_text":"back then they found another place","target_text":"그때 다른 곳을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03B01","expect":{"seed_number":611,"lego_index":3,"known_text":"preparation","target_text":"준비가"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03B02","expect":{"seed_number":611,"lego_index":3,"known_text":"ready to look","target_text":"찾을 준비가"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03B03","expect":{"seed_number":611,"lego_index":3,"known_text":"ready to look for","target_text":"찾을 준비가"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03U01","expect":{"seed_number":611,"lego_index":3,"known_text":"she was ready to look for another place","target_text":"다른 곳을 찾을 준비가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03U02","expect":{"seed_number":611,"lego_index":3,"known_text":"together they were ready to look","target_text":"같이 찾을 준비가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03U03","expect":{"seed_number":611,"lego_index":3,"known_text":"the children were ready to look","target_text":"아이들을 찾을 준비가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03U04","expect":{"seed_number":611,"lego_index":3,"known_text":"still she was ready","target_text":"아직도 준비가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03U05","expect":{"seed_number":611,"lego_index":3,"known_text":"he was ready to look for another place","target_text":"그는 다른 곳을 찾을 준비가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0611L03U06","expect":{"seed_number":611,"lego_index":3,"known_text":"back then she was already ready","target_text":"그때 찾을 준비가 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03B01","expect":{"seed_number":612,"lego_index":3,"known_text":"would have bought","target_text":"샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03B02","expect":{"seed_number":612,"lego_index":3,"known_text":"she would have bought something","target_text":"그녀는 뭔가를 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03B03","expect":{"seed_number":612,"lego_index":3,"known_text":"something he would have bought","target_text":"그가 뭔가를 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03U01","expect":{"seed_number":612,"lego_index":3,"known_text":"we would have bought something","target_text":"우리는 뭔가를 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03U02","expect":{"seed_number":612,"lego_index":3,"known_text":"so she would have bought something","target_text":"그래서 뭔가를 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03U03","expect":{"seed_number":612,"lego_index":3,"known_text":"together they would have bought something","target_text":"같이 뭔가를 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03U04","expect":{"seed_number":612,"lego_index":3,"known_text":"still she would have bought something","target_text":"아직도 뭔가를 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03U05","expect":{"seed_number":612,"lego_index":3,"known_text":"back then they would have bought something different","target_text":"그때 다르게 뭔가를 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0612L03U06","expect":{"seed_number":612,"lego_index":3,"known_text":"the children would have bought something","target_text":"아이들을 뭔가를 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01B01","expect":{"seed_number":613,"lego_index":1,"known_text":"there there","target_text":"거기서"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01B02","expect":{"seed_number":613,"lego_index":1,"known_text":"she went there","target_text":"교회가 거기서"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01B03","expect":{"seed_number":613,"lego_index":1,"known_text":"they are there","target_text":"거기서"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01U01","expect":{"seed_number":613,"lego_index":1,"known_text":"she found it there","target_text":"거기서 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01U02","expect":{"seed_number":613,"lego_index":1,"known_text":"together they went there","target_text":"같이 거기서 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01U03","expect":{"seed_number":613,"lego_index":1,"known_text":"the children went there","target_text":"아이들을 거기서 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01U04","expect":{"seed_number":613,"lego_index":1,"known_text":"still she was there","target_text":"아직도 거기서 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01U05","expect":{"seed_number":613,"lego_index":1,"known_text":"he found something there","target_text":"그는 거기서 뭔가를 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01U06","expect":{"seed_number":613,"lego_index":1,"known_text":"we can look there","target_text":"우리는 거기서 찾을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0613L01U07","expect":{"seed_number":613,"lego_index":1,"known_text":"we probably would have bought a house there","target_text":"아마 거기서 집을 샀을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01B01","expect":{"seed_number":614,"lego_index":1,"known_text":"the family","target_text":"가족이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01B02","expect":{"seed_number":614,"lego_index":1,"known_text":"the family knows","target_text":"가족이 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01B03","expect":{"seed_number":614,"lego_index":1,"known_text":"the family went","target_text":"교회가 가족이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01U01","expect":{"seed_number":614,"lego_index":1,"known_text":"the family went there","target_text":"가족이 거기서 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01U02","expect":{"seed_number":614,"lego_index":1,"known_text":"together the family looked for a house","target_text":"같이 가족이 집을 찾을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01U03","expect":{"seed_number":614,"lego_index":1,"known_text":"the family found something there","target_text":"가족이 거기서 뭔가를 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01U04","expect":{"seed_number":614,"lego_index":1,"known_text":"still the family is here","target_text":"아직도 가족이 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01U05","expect":{"seed_number":614,"lego_index":1,"known_text":"the family needs to look for work","target_text":"가족이 일을 찾아야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L01U06","expect":{"seed_number":614,"lego_index":1,"known_text":"he told the family","target_text":"그는 가족이 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L02B01","expect":{"seed_number":614,"lego_index":2,"known_text":"where one lives","target_text":"사는 곳"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L02B03","expect":{"seed_number":614,"lego_index":2,"known_text":"the place where she lives","target_text":"교회가 사는 곳"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L02U01","expect":{"seed_number":614,"lego_index":2,"known_text":"the family lives somewhere different","target_text":"가족이 다른 곳을 사는 곳 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L02U02","expect":{"seed_number":614,"lego_index":2,"known_text":"together they found where she lives","target_text":"같이 가족이 사는 곳 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L02U03","expect":{"seed_number":614,"lego_index":2,"known_text":"the children know where the family lives","target_text":"아이들을 가족이 사는 곳 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L02U04","expect":{"seed_number":614,"lego_index":2,"known_text":"still she knows where they live","target_text":"아직도 가족이 사는 곳 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L02U05","expect":{"seed_number":614,"lego_index":2,"known_text":"he found the place where the family lives","target_text":"그는 가족이 사는 곳 찾을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L02U06","expect":{"seed_number":614,"lego_index":2,"known_text":"we found where they live","target_text":"우리는 가족이 사는 곳 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L03B01","expect":{"seed_number":614,"lego_index":3,"known_text":"it's near","target_text":"근처에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L03B02","expect":{"seed_number":614,"lego_index":3,"known_text":"it's near the house","target_text":"집 근처에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L03U01","expect":{"seed_number":614,"lego_index":3,"known_text":"it's near where your family live","target_text":"가족이 사는 곳 근처에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L03U02","expect":{"seed_number":614,"lego_index":3,"known_text":"so it's near the house","target_text":"그래서 집 근처에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0614L03U03","expect":{"seed_number":614,"lego_index":3,"known_text":"it's near where I live","target_text":"제가 사는 곳 근처에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01B01","expect":{"seed_number":615,"lego_index":1,"known_text":"like that","target_text":"그렇게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01B02","expect":{"seed_number":615,"lego_index":1,"known_text":"she did it like that","target_text":"교회가 그렇게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01B03","expect":{"seed_number":615,"lego_index":1,"known_text":"to say it like that","target_text":"그렇게"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01U01","expect":{"seed_number":615,"lego_index":1,"known_text":"she knows to do it like that","target_text":"그렇게 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01U02","expect":{"seed_number":615,"lego_index":1,"known_text":"together they went there like that","target_text":"같이 그렇게 갔어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01U03","expect":{"seed_number":615,"lego_index":1,"known_text":"the children did it like that","target_text":"아이들을 그렇게 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01U04","expect":{"seed_number":615,"lego_index":1,"known_text":"still she said it like that","target_text":"아직도 그렇게 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01U05","expect":{"seed_number":615,"lego_index":1,"known_text":"he looked for it like that","target_text":"그는 그렇게 찾을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L01U06","expect":{"seed_number":615,"lego_index":1,"known_text":"we knew to do it like that","target_text":"우리는 그렇게 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02B01","expect":{"seed_number":615,"lego_index":2,"known_text":"to say something brave like that","target_text":"말하다니"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02B02","expect":{"seed_number":615,"lego_index":2,"known_text":"to say that","target_text":"그렇게 말하다니"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02B03","expect":{"seed_number":615,"lego_index":2,"known_text":"how brave to say that","target_text":"그녀가 그렇게 말하다니"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02U01","expect":{"seed_number":615,"lego_index":2,"known_text":"she was brave to say it like that","target_text":"그렇게 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02U02","expect":{"seed_number":615,"lego_index":2,"known_text":"together to say it like that took courage","target_text":"같이 그렇게 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02U03","expect":{"seed_number":615,"lego_index":2,"known_text":"the children were brave to say that","target_text":"아이들을 그렇게 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02U04","expect":{"seed_number":615,"lego_index":2,"known_text":"still she was brave to say that","target_text":"아직도 그렇게 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02U05","expect":{"seed_number":615,"lego_index":2,"known_text":"he was brave to say it like that","target_text":"그는 그렇게 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L02U06","expect":{"seed_number":615,"lego_index":2,"known_text":"we knew she was brave to say that","target_text":"우리는 그렇게 말하다니 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03B01","expect":{"seed_number":615,"lego_index":3,"known_text":"very brave","target_text":"아주 용감하다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03B02","expect":{"seed_number":615,"lego_index":3,"known_text":"brave to say that","target_text":"그렇게 말하다니 아주 용감하다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03B03","expect":{"seed_number":615,"lego_index":3,"known_text":"she was very brave","target_text":"교회가 아주 용감하다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03U01","expect":{"seed_number":615,"lego_index":3,"known_text":"she was very brave","target_text":"아주 용감하다고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03U02","expect":{"seed_number":615,"lego_index":3,"known_text":"together they were very brave to say that","target_text":"같이 그렇게 말하다니 아주 용감하다고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03U03","expect":{"seed_number":615,"lego_index":3,"known_text":"the children were very brave","target_text":"아이들을 아주 용감하다고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03U04","expect":{"seed_number":615,"lego_index":3,"known_text":"still she was very brave to say that","target_text":"아직도 그렇게 말하다니 아주 용감하다고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03U05","expect":{"seed_number":615,"lego_index":3,"known_text":"he was very brave to say it like that","target_text":"그는 그렇게 말하다니 아주 용감하다고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L03U06","expect":{"seed_number":615,"lego_index":3,"known_text":"we know she was very brave","target_text":"우리는 아주 용감하다고 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04B01","expect":{"seed_number":615,"lego_index":4,"known_text":"I thought","target_text":"생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04B02","expect":{"seed_number":615,"lego_index":4,"known_text":"I thought it was brave","target_text":"아주 용감하다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04B03","expect":{"seed_number":615,"lego_index":4,"known_text":"I thought she was brave to say that","target_text":"그녀가 그렇게 말하다니 아주 용감하다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04U01","expect":{"seed_number":615,"lego_index":4,"known_text":"I thought you were very brave to say that","target_text":"그렇게 말하다니 아주 용감하다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04U02","expect":{"seed_number":615,"lego_index":4,"known_text":"so I thought she was very brave","target_text":"그래서 아주 용감하다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04U03","expect":{"seed_number":615,"lego_index":4,"known_text":"together I thought they were brave","target_text":"같이 아주 용감하다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04U04","expect":{"seed_number":615,"lego_index":4,"known_text":"still I thought she was brave to say that","target_text":"아직도 그렇게 말하다니 아주 용감하다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04U05","expect":{"seed_number":615,"lego_index":4,"known_text":"back then I thought","target_text":"그때 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0615L04U06","expect":{"seed_number":615,"lego_index":4,"known_text":"the children thought she was very brave","target_text":"아이들을 아주 용감하다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02B01","expect":{"seed_number":617,"lego_index":2,"known_text":"is a mistake","target_text":"실수라고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02B02","expect":{"seed_number":617,"lego_index":2,"known_text":"it is a mistake","target_text":"그건 실수라고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02B03","expect":{"seed_number":617,"lego_index":2,"known_text":"she said it's a mistake","target_text":"교회가 실수라고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02U01","expect":{"seed_number":617,"lego_index":2,"known_text":"she thought it was a mistake","target_text":"실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02U02","expect":{"seed_number":617,"lego_index":2,"known_text":"together they said it was a mistake","target_text":"같이 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02U03","expect":{"seed_number":617,"lego_index":2,"known_text":"the children thought it was a mistake","target_text":"아이들을 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02U04","expect":{"seed_number":617,"lego_index":2,"known_text":"still she thought it was a mistake","target_text":"아직도 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02U05","expect":{"seed_number":617,"lego_index":2,"known_text":"he told the family it was a mistake","target_text":"가족이 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L02U06","expect":{"seed_number":617,"lego_index":2,"known_text":"we thought it was a mistake","target_text":"우리는 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L03B01","expect":{"seed_number":617,"lego_index":3,"known_text":"thought that","target_text":"생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L03B02","expect":{"seed_number":617,"lego_index":3,"known_text":"thought it was a mistake","target_text":"실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L03B03","expect":{"seed_number":617,"lego_index":3,"known_text":"she thought that it was","target_text":"그녀는 그건 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L03U02","expect":{"seed_number":617,"lego_index":3,"known_text":"so she thought it was a mistake","target_text":"그래서 그건 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L03U03","expect":{"seed_number":617,"lego_index":3,"known_text":"together they thought that was a mistake","target_text":"같이 그건 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L03U04","expect":{"seed_number":617,"lego_index":3,"known_text":"still she thought that it was","target_text":"아직도 그건 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L03U05","expect":{"seed_number":617,"lego_index":3,"known_text":"back then he thought that was a mistake","target_text":"그때 그는 그건 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0617L03U06","expect":{"seed_number":617,"lego_index":3,"known_text":"the children thought that was a mistake","target_text":"아이들을 그건 실수라고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0618L01B01","expect":{"seed_number":618,"lego_index":1,"known_text":"a long time","target_text":"오래된"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0618L01U07","expect":{"seed_number":618,"lego_index":1,"known_text":"it feels like a long time","target_text":"오래된 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0618L01U08","expect":{"seed_number":618,"lego_index":1,"known_text":"but it feels like a long time","target_text":"하지만 오래된 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01B01","expect":{"seed_number":619,"lego_index":1,"known_text":"each other","target_text":"서로"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01B02","expect":{"seed_number":619,"lego_index":1,"known_text":"they saw each other","target_text":"교회가 서로"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01B03","expect":{"seed_number":619,"lego_index":1,"known_text":"together each other","target_text":"서로"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01U01","expect":{"seed_number":619,"lego_index":1,"known_text":"they know each other","target_text":"서로 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01U02","expect":{"seed_number":619,"lego_index":1,"known_text":"together they see each other","target_text":"같이 서로 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01U03","expect":{"seed_number":619,"lego_index":1,"known_text":"the family knows each other","target_text":"가족이 서로 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01U04","expect":{"seed_number":619,"lego_index":1,"known_text":"still they see each other","target_text":"아직도 서로 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01U05","expect":{"seed_number":619,"lego_index":1,"known_text":"he saw each other with the family","target_text":"그는 가족이 서로 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L01U06","expect":{"seed_number":619,"lego_index":1,"known_text":"we met each other there","target_text":"우리는 거기서 서로 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02B01","expect":{"seed_number":619,"lego_index":2,"known_text":"since meeting","target_text":"본 지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02B02","expect":{"seed_number":619,"lego_index":2,"known_text":"since we saw each other","target_text":"서로 본 지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02B03","expect":{"seed_number":619,"lego_index":2,"known_text":"we saw each other","target_text":"우리가 서로 본 지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02U01","expect":{"seed_number":619,"lego_index":2,"known_text":"since we saw each other it was long","target_text":"서로 본 지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02U02","expect":{"seed_number":619,"lego_index":2,"known_text":"together since they saw each other","target_text":"같이 서로 본 지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02U03","expect":{"seed_number":619,"lego_index":2,"known_text":"the family hasn't seen each other since","target_text":"가족이 서로 본 지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02U04","expect":{"seed_number":619,"lego_index":2,"known_text":"still they haven't seen each other since","target_text":"아직도 서로 본 지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02U05","expect":{"seed_number":619,"lego_index":2,"known_text":"he hasn't seen her since they met","target_text":"그는 서로 본 지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L02U06","expect":{"seed_number":619,"lego_index":2,"known_text":"we know how long since we saw each other","target_text":"우리는 서로 본 지 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03B01","expect":{"seed_number":619,"lego_index":3,"known_text":"it's been a long time","target_text":"오래됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03B02","expect":{"seed_number":619,"lego_index":3,"known_text":"long time since seeing","target_text":"본 지 오래됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03B03","expect":{"seed_number":619,"lego_index":3,"known_text":"since they met it's been long","target_text":"그녀가 서로 본 지 오래됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03U01","expect":{"seed_number":619,"lego_index":3,"known_text":"it's a long time since we saw each other","target_text":"우리가 서로 본 지 오래됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03U02","expect":{"seed_number":619,"lego_index":3,"known_text":"so it's been a long time","target_text":"그래서 오래됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03U03","expect":{"seed_number":619,"lego_index":3,"known_text":"together it's been a long time since they saw each other","target_text":"같이 서로 본 지 오래됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03U04","expect":{"seed_number":619,"lego_index":3,"known_text":"still it's been a long time","target_text":"아직도 오래됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03U05","expect":{"seed_number":619,"lego_index":3,"known_text":"the family hasn't seen each other for a long time","target_text":"가족이 서로 본 지 오래됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0619L03U06","expect":{"seed_number":619,"lego_index":3,"known_text":"he thinks it's been a long time","target_text":"그는 오래됐어요 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02B01","expect":{"seed_number":621,"lego_index":2,"known_text":"was broken","target_text":"부서졌다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02B02","expect":{"seed_number":621,"lego_index":2,"known_text":"she said it was broken","target_text":"교회가 부서졌다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02B03","expect":{"seed_number":621,"lego_index":2,"known_text":"that was broken","target_text":"그것이 부서졌다고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02U01","expect":{"seed_number":621,"lego_index":2,"known_text":"she said it was broken","target_text":"부서졌다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02U02","expect":{"seed_number":621,"lego_index":2,"known_text":"together they knew it was broken","target_text":"같이 부서졌다고 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02U03","expect":{"seed_number":621,"lego_index":2,"known_text":"the children saw it was broken","target_text":"아이들을 부서졌다고 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02U04","expect":{"seed_number":621,"lego_index":2,"known_text":"still she thought it was broken","target_text":"아직도 부서졌다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02U05","expect":{"seed_number":621,"lego_index":2,"known_text":"he told the family it was broken","target_text":"가족이 부서졌다고 생각했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L02U06","expect":{"seed_number":621,"lego_index":2,"known_text":"we knew that was broken","target_text":"우리는 그것이 부서졌다고 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04B01","expect":{"seed_number":621,"lego_index":4,"known_text":"dare","target_text":"감히"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04B02","expect":{"seed_number":621,"lego_index":4,"known_text":"dare to tell her","target_text":"그녀한테 감히"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04B03","expect":{"seed_number":621,"lego_index":4,"known_text":"dare to say that","target_text":"그것이 감히"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04U01","expect":{"seed_number":621,"lego_index":4,"known_text":"she dared to say that","target_text":"그렇게 감히 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04U02","expect":{"seed_number":621,"lego_index":4,"known_text":"together they dared to tell her","target_text":"같이 그녀한테 감히 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04U03","expect":{"seed_number":621,"lego_index":4,"known_text":"the children dared to tell her","target_text":"아이들을 그녀한테 감히 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04U04","expect":{"seed_number":621,"lego_index":4,"known_text":"still she dared to say that","target_text":"아직도 감히 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04U05","expect":{"seed_number":621,"lego_index":4,"known_text":"he dared to say that","target_text":"그는 감히 말하다니 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L04U06","expect":{"seed_number":621,"lego_index":4,"known_text":"we dared to tell her it was broken","target_text":"우리는 그녀한테 감히 부서졌다고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05B01","expect":{"seed_number":621,"lego_index":5,"known_text":"couldn't say","target_text":"말하지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05B02","expect":{"seed_number":621,"lego_index":5,"known_text":"dared to say","target_text":"감히 말하지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05B03","expect":{"seed_number":621,"lego_index":5,"known_text":"tell her couldn't","target_text":"그녀한테 감히 말하지"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05U01","expect":{"seed_number":621,"lego_index":5,"known_text":"she couldn't say it to her","target_text":"그녀한테 감히 말하지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05U02","expect":{"seed_number":621,"lego_index":5,"known_text":"together they couldn't say that","target_text":"같이 감히 말하지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05U03","expect":{"seed_number":621,"lego_index":5,"known_text":"the children couldn't say it","target_text":"아이들을 말하지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05U04","expect":{"seed_number":621,"lego_index":5,"known_text":"still she couldn't say that bravely","target_text":"아직도 감히 말하지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05U05","expect":{"seed_number":621,"lego_index":5,"known_text":"he couldn't say it to her","target_text":"그는 그녀한테 감히 말하지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L05U06","expect":{"seed_number":621,"lego_index":5,"known_text":"we couldn't say to her","target_text":"우리는 그녀한테 말하지 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06B01","expect":{"seed_number":621,"lego_index":6,"known_text":"wasn't able","target_text":"못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06B02","expect":{"seed_number":621,"lego_index":6,"known_text":"couldn't tell","target_text":"말하지 못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06B03","expect":{"seed_number":621,"lego_index":6,"known_text":"dared couldn't tell","target_text":"감히 말하지 못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06U01","expect":{"seed_number":621,"lego_index":6,"known_text":"I wouldn't have dared to tell her that it was broken","target_text":"그것이 부서졌다고 그녀한테 감히 말하지 못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06U02","expect":{"seed_number":621,"lego_index":6,"known_text":"so she wouldn't have been able to say","target_text":"그래서 말하지 못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06U03","expect":{"seed_number":621,"lego_index":6,"known_text":"together they wouldn't have been able to tell her","target_text":"같이 그녀한테 말하지 못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06U04","expect":{"seed_number":621,"lego_index":6,"known_text":"still she wouldn't have dared to say","target_text":"아직도 감히 말하지 못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06U05","expect":{"seed_number":621,"lego_index":6,"known_text":"he wouldn't have dared to tell her it was broken","target_text":"그는 그녀한테 부서졌다고 감히 말하지 못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0621L06U06","expect":{"seed_number":621,"lego_index":6,"known_text":"the children wouldn't have been able to tell her","target_text":"아이들을 그녀한테 감히 말하지 못했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02B01","expect":{"seed_number":622,"lego_index":2,"known_text":"it","target_text":"그것을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02B02","expect":{"seed_number":622,"lego_index":2,"known_text":"she saw it","target_text":"교회가 그것을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02B03","expect":{"seed_number":622,"lego_index":2,"known_text":"that thing","target_text":"그것을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02U01","expect":{"seed_number":622,"lego_index":2,"known_text":"she found it","target_text":"그것을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02U02","expect":{"seed_number":622,"lego_index":2,"known_text":"together they looked for it","target_text":"같이 그것을 찾을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02U03","expect":{"seed_number":622,"lego_index":2,"known_text":"the children broke it","target_text":"아이들이 그것을 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02U04","expect":{"seed_number":622,"lego_index":2,"known_text":"still she saw it","target_text":"아직도 그것을 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02U05","expect":{"seed_number":622,"lego_index":2,"known_text":"he knew about it","target_text":"그는 그것을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L02U06","expect":{"seed_number":622,"lego_index":2,"known_text":"we saw it was broken","target_text":"우리는 그것을 부서졌다고 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03B01","expect":{"seed_number":622,"lego_index":3,"known_text":"had broken","target_text":"부쉈다는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03B02","expect":{"seed_number":622,"lego_index":3,"known_text":"had broken it","target_text":"그것을 부쉈다는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03B03","expect":{"seed_number":622,"lego_index":3,"known_text":"the children broke","target_text":"아이들이 그것을 부쉈다는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03U01","expect":{"seed_number":622,"lego_index":3,"known_text":"she said the children had broken it","target_text":"아이들이 그것을 부쉈다는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03U02","expect":{"seed_number":622,"lego_index":3,"known_text":"together they knew someone had broken it","target_text":"같이 그것을 부쉈다는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03U03","expect":{"seed_number":622,"lego_index":3,"known_text":"the family knew the children had broken it","target_text":"가족이 아이들이 그것을 부쉈다는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03U04","expect":{"seed_number":622,"lego_index":3,"known_text":"still she didn't know who had broken it","target_text":"아직도 그것을 부쉈다는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03U05","expect":{"seed_number":622,"lego_index":3,"known_text":"he told her the children had broken it","target_text":"그는 아이들이 그것을 부쉈다는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L03U06","expect":{"seed_number":622,"lego_index":3,"known_text":"we knew she had broken it","target_text":"우리는 그것을 부쉈다는 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04B01","expect":{"seed_number":622,"lego_index":4,"known_text":"the fact that","target_text":"걸"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04B02","expect":{"seed_number":622,"lego_index":4,"known_text":"the fact that it was broken","target_text":"부쉈다는 걸"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04B03","expect":{"seed_number":622,"lego_index":4,"known_text":"the children broke it","target_text":"아이들이 그것을 부쉈다는 걸"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04U01","expect":{"seed_number":622,"lego_index":4,"known_text":"she knew the fact that the children had broken it","target_text":"아이들이 그것을 부쉈다는 걸 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04U02","expect":{"seed_number":622,"lego_index":4,"known_text":"so she knew the fact that","target_text":"그래서 부쉈다는 걸 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04U03","expect":{"seed_number":622,"lego_index":4,"known_text":"together they found the fact that the children had broken it","target_text":"같이 아이들이 그것을 부쉈다는 걸 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04U04","expect":{"seed_number":622,"lego_index":4,"known_text":"still she knew that fact","target_text":"아직도 부쉈다는 걸 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04U05","expect":{"seed_number":622,"lego_index":4,"known_text":"he told her the fact that the children had broken it","target_text":"그는 아이들이 그것을 부쉈다는 걸 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L04U06","expect":{"seed_number":622,"lego_index":4,"known_text":"we were aware of that fact","target_text":"우리는 부쉈다는 걸 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05B01","expect":{"seed_number":622,"lego_index":5,"known_text":"knew out","target_text":"알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05B02","expect":{"seed_number":622,"lego_index":5,"known_text":"I knew the fact","target_text":"부쉈다는 걸 알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05B03","expect":{"seed_number":622,"lego_index":5,"known_text":"she knew the children broke it","target_text":"그녀가 아이들이 그것을 부쉈다는 걸 알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05U01","expect":{"seed_number":622,"lego_index":5,"known_text":"I knew that the children had broken it","target_text":"아이들이 그것을 부쉈다는 걸 알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05U02","expect":{"seed_number":622,"lego_index":5,"known_text":"so she knew","target_text":"그래서 알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05U03","expect":{"seed_number":622,"lego_index":5,"known_text":"together they knew the children had broken it","target_text":"같이 아이들이 그것을 부쉈다는 걸 알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05U04","expect":{"seed_number":622,"lego_index":5,"known_text":"still she knew","target_text":"아직도 알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05U05","expect":{"seed_number":622,"lego_index":5,"known_text":"back then he knew the children had broken it","target_text":"그때 아이들이 그것을 부쉈다는 걸 알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0622L05U06","expect":{"seed_number":622,"lego_index":5,"known_text":"the family knew that the children had broken it","target_text":"가족이 아이들이 그것을 부쉈다는 걸 알았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01B01","expect":{"seed_number":623,"lego_index":1,"known_text":"tea","target_text":"차"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01B02","expect":{"seed_number":623,"lego_index":1,"known_text":"or tea","target_text":"차 한 잔"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01B03","expect":{"seed_number":623,"lego_index":1,"known_text":"tea please","target_text":"교회가 차"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01U01","expect":{"seed_number":623,"lego_index":1,"known_text":"she enjoys a cup of tea","target_text":"차 한 잔 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01U02","expect":{"seed_number":623,"lego_index":1,"known_text":"together they had a cup of tea","target_text":"같이 차 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01U03","expect":{"seed_number":623,"lego_index":1,"known_text":"the family had tea there","target_text":"가족이 거기서 차 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01U04","expect":{"seed_number":623,"lego_index":1,"known_text":"still she prefers tea","target_text":"아직도 차 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01U05","expect":{"seed_number":623,"lego_index":1,"known_text":"he knows she prefers tea","target_text":"그는 차 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L01U06","expect":{"seed_number":623,"lego_index":1,"known_text":"we had tea together","target_text":"우리는 같이 차 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L02B01","expect":{"seed_number":623,"lego_index":2,"known_text":"a cup of","target_text":"한 잔"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L02B03","expect":{"seed_number":623,"lego_index":2,"known_text":"a cup of coffee","target_text":"커피 한 잔"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L02U01","expect":{"seed_number":623,"lego_index":2,"known_text":"she had a cup of tea","target_text":"차 한 잔 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L02U02","expect":{"seed_number":623,"lego_index":2,"known_text":"together they had a cup of tea","target_text":"같이 차 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L02U03","expect":{"seed_number":623,"lego_index":2,"known_text":"the family had a cup there","target_text":"가족이 거기서 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L02U04","expect":{"seed_number":623,"lego_index":2,"known_text":"still she had a cup of tea","target_text":"아직도 차 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L02U05","expect":{"seed_number":623,"lego_index":2,"known_text":"he offered a cup of tea","target_text":"그는 차 한 잔 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L02U06","expect":{"seed_number":623,"lego_index":2,"known_text":"we had a cup of tea together","target_text":"우리는 같이 차 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L03B01","expect":{"seed_number":623,"lego_index":3,"known_text":"coffee or","target_text":"커피나"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L03B03","expect":{"seed_number":623,"lego_index":3,"known_text":"coffee or a cup of tea","target_text":"커피나 차 한 잔"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L03U01","expect":{"seed_number":623,"lego_index":3,"known_text":"she had coffee or tea","target_text":"커피나 차 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L03U02","expect":{"seed_number":623,"lego_index":3,"known_text":"together they had coffee or tea","target_text":"같이 커피나 차 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L03U03","expect":{"seed_number":623,"lego_index":3,"known_text":"the family had coffee or tea","target_text":"가족이 커피나 차 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L03U04","expect":{"seed_number":623,"lego_index":3,"known_text":"still she wants coffee or tea","target_text":"아직도 커피나 차 한 잔 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L03U05","expect":{"seed_number":623,"lego_index":3,"known_text":"he knows she had coffee or tea","target_text":"그는 커피나 차 한 잔 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L03U06","expect":{"seed_number":623,"lego_index":3,"known_text":"we had coffee or tea there","target_text":"우리는 거기서 커피나 차 한 잔 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04B01","expect":{"seed_number":623,"lego_index":4,"known_text":"shall I get you?","target_text":"드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04B02","expect":{"seed_number":623,"lego_index":4,"known_text":"shall I get you a cup?","target_text":"한 잔 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04B03","expect":{"seed_number":623,"lego_index":4,"known_text":"shall I offer you coffee or tea?","target_text":"그녀가 커피나 차 한 잔 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04U01","expect":{"seed_number":623,"lego_index":4,"known_text":"do you want a cup of coffee or tea?","target_text":"커피나 차 한 잔 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04U02","expect":{"seed_number":623,"lego_index":4,"known_text":"so shall I get you a cup of tea?","target_text":"그래서 차 한 잔 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04U03","expect":{"seed_number":623,"lego_index":4,"known_text":"together shall I get you a cup?","target_text":"같이 한 잔 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04U04","expect":{"seed_number":623,"lego_index":4,"known_text":"still shall I get you a cup of coffee?","target_text":"아직도 커피나 한 잔 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04U05","expect":{"seed_number":623,"lego_index":4,"known_text":"shall the children have a cup?","target_text":"아이들이 한 잔 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0623L04U06","expect":{"seed_number":623,"lego_index":4,"known_text":"shall I get you a cup of tea there?","target_text":"거기서 차 한 잔 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01B01","expect":{"seed_number":625,"lego_index":1,"known_text":"to drink","target_text":"마시고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01B02","expect":{"seed_number":625,"lego_index":1,"known_text":"drink something","target_text":"뭔가를 마시고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01B03","expect":{"seed_number":625,"lego_index":1,"known_text":"she wants to drink","target_text":"교회가 마시고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01U01","expect":{"seed_number":625,"lego_index":1,"known_text":"she wants to drink something","target_text":"뭔가를 마시고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01U02","expect":{"seed_number":625,"lego_index":1,"known_text":"together they are drinking","target_text":"같이 마시고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01U03","expect":{"seed_number":625,"lego_index":1,"known_text":"the family had something to drink","target_text":"가족이 마시고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01U04","expect":{"seed_number":625,"lego_index":1,"known_text":"still she wants to drink something","target_text":"아직도 뭔가를 마시고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01U05","expect":{"seed_number":625,"lego_index":1,"known_text":"he had coffee to drink","target_text":"커피나 마시고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L01U06","expect":{"seed_number":625,"lego_index":1,"known_text":"we had tea to drink together","target_text":"우리는 같이 차 한 잔 마시고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02B01","expect":{"seed_number":625,"lego_index":2,"known_text":"want","target_text":"싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02B02","expect":{"seed_number":625,"lego_index":2,"known_text":"want to drink?","target_text":"마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02B03","expect":{"seed_number":625,"lego_index":2,"known_text":"she wants to","target_text":"그녀가 마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02U01","expect":{"seed_number":625,"lego_index":2,"known_text":"do you want something to drink?","target_text":"뭔가 마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02U02","expect":{"seed_number":625,"lego_index":2,"known_text":"so do you want something to drink?","target_text":"그래서 뭔가 마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02U03","expect":{"seed_number":625,"lego_index":2,"known_text":"together do you want to drink?","target_text":"같이 마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02U04","expect":{"seed_number":625,"lego_index":2,"known_text":"do the children want something to drink?","target_text":"아이들이 뭔가 마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02U05","expect":{"seed_number":625,"lego_index":2,"known_text":"do you want coffee or tea to drink?","target_text":"커피나 차 한 잔 마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0625L02U06","expect":{"seed_number":625,"lego_index":2,"known_text":"do you want something different to drink?","target_text":"다르게 뭔가 마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02B01","expect":{"seed_number":626,"lego_index":2,"known_text":"throat is not","target_text":"목이 안"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02B02","expect":{"seed_number":626,"lego_index":2,"known_text":"no not","target_text":"아니요 목이 안"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02B03","expect":{"seed_number":626,"lego_index":2,"known_text":"she's not","target_text":"교회가 목이 안"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02U01","expect":{"seed_number":626,"lego_index":2,"known_text":"she's not tired at all","target_text":"목이 안 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02U02","expect":{"seed_number":626,"lego_index":2,"known_text":"together they are not at all","target_text":"같이 목이 안 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02U03","expect":{"seed_number":626,"lego_index":2,"known_text":"the family is not worried","target_text":"가족이 목이 안 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02U04","expect":{"seed_number":626,"lego_index":2,"known_text":"still she was not ready","target_text":"아직도 목이 안 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02U05","expect":{"seed_number":626,"lego_index":2,"known_text":"he said he was not there","target_text":"그는 목이 안 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L02U06","expect":{"seed_number":626,"lego_index":2,"known_text":"we are not ready","target_text":"우리는 목이 안 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03B01","expect":{"seed_number":626,"lego_index":3,"known_text":"dry","target_text":"마르니까"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03B02","expect":{"seed_number":626,"lego_index":3,"known_text":"not dry","target_text":"목이 안 마르니까"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03B03","expect":{"seed_number":626,"lego_index":3,"known_text":"no not dry","target_text":"아니요 목이 안 마르니까"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03U01","expect":{"seed_number":626,"lego_index":3,"known_text":"she's not thirsty","target_text":"목이 안 마르니까 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03U02","expect":{"seed_number":626,"lego_index":3,"known_text":"together they are not thirsty","target_text":"같이 목이 안 마르니까 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03U03","expect":{"seed_number":626,"lego_index":3,"known_text":"the family is not thirsty","target_text":"가족이 목이 안 마르니까 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03U04","expect":{"seed_number":626,"lego_index":3,"known_text":"still she's not thirsty","target_text":"아직도 목이 안 마르니까 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03U05","expect":{"seed_number":626,"lego_index":3,"known_text":"he said he's not thirsty","target_text":"그는 목이 안 마르니까 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L03U06","expect":{"seed_number":626,"lego_index":3,"known_text":"we are not thirsty","target_text":"우리는 목이 안 마르니까 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04B01","expect":{"seed_number":626,"lego_index":4,"known_text":"it's fine","target_text":"괜찮아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04B02","expect":{"seed_number":626,"lego_index":4,"known_text":"not thirsty so fine","target_text":"목이 안 마르니까 괜찮아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04B03","expect":{"seed_number":626,"lego_index":4,"known_text":"no it's fine","target_text":"아니요 마르니까 괜찮아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04U01","expect":{"seed_number":626,"lego_index":4,"known_text":"no, I'm not thirsty, thank you","target_text":"아니요, 목이 안 마르니까 괜찮아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04U02","expect":{"seed_number":626,"lego_index":4,"known_text":"she said it's fine","target_text":"그녀가 괜찮아요 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04U03","expect":{"seed_number":626,"lego_index":4,"known_text":"together it's fine since not thirsty","target_text":"같이 목이 안 마르니까 괜찮아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04U04","expect":{"seed_number":626,"lego_index":4,"known_text":"still it's fine she's not thirsty","target_text":"아직도 목이 안 마르니까 괜찮아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04U05","expect":{"seed_number":626,"lego_index":4,"known_text":"he said it's fine","target_text":"그는 괜찮아요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0626L04U06","expect":{"seed_number":626,"lego_index":4,"known_text":"the children said it's fine","target_text":"아이들이 괜찮아요 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01B01","expect":{"seed_number":627,"lego_index":1,"known_text":"coffee","target_text":"커피가"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01B02","expect":{"seed_number":627,"lego_index":1,"known_text":"the coffee is","target_text":"커피가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01B03","expect":{"seed_number":627,"lego_index":1,"known_text":"the coffee is ready","target_text":"교회가 커피가"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01U01","expect":{"seed_number":627,"lego_index":1,"known_text":"the coffee is there","target_text":"커피가 거기서 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01U02","expect":{"seed_number":627,"lego_index":1,"known_text":"together the coffee is good","target_text":"같이 커피가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01U03","expect":{"seed_number":627,"lego_index":1,"known_text":"the family had coffee","target_text":"가족이 커피가 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01U04","expect":{"seed_number":627,"lego_index":1,"known_text":"still the coffee is here","target_text":"아직도 커피가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01U05","expect":{"seed_number":627,"lego_index":1,"known_text":"he drinks coffee","target_text":"그는 커피가 마시고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0627L01U06","expect":{"seed_number":627,"lego_index":1,"known_text":"we have coffee together","target_text":"우리는 같이 커피가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01B01","expect":{"seed_number":628,"lego_index":1,"known_text":"tea","target_text":"차를"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01B02","expect":{"seed_number":628,"lego_index":1,"known_text":"drinking tea","target_text":"차를 마시고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01B03","expect":{"seed_number":628,"lego_index":1,"known_text":"she has tea","target_text":"교회가 차를"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01U01","expect":{"seed_number":628,"lego_index":1,"known_text":"she likes tea","target_text":"차를 마시고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01U02","expect":{"seed_number":628,"lego_index":1,"known_text":"together they drink tea","target_text":"같이 차를 마시고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01U03","expect":{"seed_number":628,"lego_index":1,"known_text":"the family prefers tea","target_text":"가족이 차를 마시고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01U04","expect":{"seed_number":628,"lego_index":1,"known_text":"still she drinks tea","target_text":"아직도 차를 마시고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01U05","expect":{"seed_number":628,"lego_index":1,"known_text":"he offered her tea","target_text":"그는 차를 마시고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0628L01U06","expect":{"seed_number":628,"lego_index":1,"known_text":"we drink tea together","target_text":"우리는 같이 차를 마시고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01B01","expect":{"seed_number":629,"lego_index":1,"known_text":"with milk","target_text":"우유는 넣고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01B02","expect":{"seed_number":629,"lego_index":1,"known_text":"she has it with milk","target_text":"교회가 우유는 넣고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01B03","expect":{"seed_number":629,"lego_index":1,"known_text":"like it with milk","target_text":"우유는 넣고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01U01","expect":{"seed_number":629,"lego_index":1,"known_text":"she has it with milk","target_text":"우유는 넣고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01U02","expect":{"seed_number":629,"lego_index":1,"known_text":"together they drink it with milk","target_text":"같이 우유는 넣고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01U03","expect":{"seed_number":629,"lego_index":1,"known_text":"the family has coffee with milk","target_text":"가족이 커피가 우유는 넣고 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01U04","expect":{"seed_number":629,"lego_index":1,"known_text":"still she wants it with milk","target_text":"아직도 우유는 넣고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01U05","expect":{"seed_number":629,"lego_index":1,"known_text":"he has tea with milk","target_text":"그는 차를 우유는 넣고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L01U06","expect":{"seed_number":629,"lego_index":1,"known_text":"we have it with milk","target_text":"우리는 우유는 넣고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02B01","expect":{"seed_number":629,"lego_index":2,"known_text":"removing sugar","target_text":"설탕은 빼는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02B02","expect":{"seed_number":629,"lego_index":2,"known_text":"no sugar","target_text":"교회가 설탕은 빼는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02B03","expect":{"seed_number":629,"lego_index":2,"known_text":"sugar out","target_text":"설탕은 빼는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02U01","expect":{"seed_number":629,"lego_index":2,"known_text":"she prefers it without sugar","target_text":"설탕은 빼는 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02U02","expect":{"seed_number":629,"lego_index":2,"known_text":"together they want it without sugar","target_text":"같이 설탕은 빼는 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02U03","expect":{"seed_number":629,"lego_index":2,"known_text":"the family prefers coffee without sugar","target_text":"가족이 커피가 설탕은 빼는 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02U04","expect":{"seed_number":629,"lego_index":2,"known_text":"still she wants it without sugar","target_text":"아직도 설탕은 빼는 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02U05","expect":{"seed_number":629,"lego_index":2,"known_text":"he drinks tea without sugar","target_text":"그는 차를 설탕은 빼는 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0629L02U06","expect":{"seed_number":629,"lego_index":2,"known_text":"we drink it with milk but without sugar","target_text":"우리는 우유는 넣고 설탕은 빼는 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0630L01B01","expect":{"seed_number":630,"lego_index":1,"known_text":"something to drink","target_text":"뭔가 마실 걸"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0630L01B02","expect":{"seed_number":630,"lego_index":1,"known_text":"and something to drink","target_text":"그리고 뭔가 마실 걸"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0630L02B01","expect":{"seed_number":630,"lego_index":2,"known_text":"could you give","target_text":"주실 수 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0630L02B02","expect":{"seed_number":630,"lego_index":2,"known_text":"can I have something to drink?","target_text":"뭔가 마실 걸 주실 수 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0630L02U01","expect":{"seed_number":630,"lego_index":2,"known_text":"can I have something to drink please?","target_text":"뭔가 마실 걸 주실 수 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0630L02U02","expect":{"seed_number":630,"lego_index":2,"known_text":"so can I have something to drink?","target_text":"그래서 뭔가 마실 걸 주실 수 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0630L02U05","expect":{"seed_number":630,"lego_index":2,"known_text":"could you give the children something to drink?","target_text":"아이들한테 뭔가 마실 걸 주실 수 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0631L01B01","expect":{"seed_number":631,"lego_index":1,"known_text":"what","target_text":"뭘"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0631L01B02","expect":{"seed_number":631,"lego_index":1,"known_text":"what do you know?","target_text":"뭘 알아요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0631L01U01","expect":{"seed_number":631,"lego_index":1,"known_text":"what do you want to drink?","target_text":"뭘 마시고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0631L01U02","expect":{"seed_number":631,"lego_index":1,"known_text":"what do you want to do?","target_text":"뭘 하고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0631L01U03","expect":{"seed_number":631,"lego_index":1,"known_text":"what did you do?","target_text":"뭘 했어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01B01","expect":{"seed_number":632,"lego_index":1,"known_text":"water","target_text":"물"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01B02","expect":{"seed_number":632,"lego_index":1,"known_text":"some water","target_text":"교회가 물"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01B03","expect":{"seed_number":632,"lego_index":1,"known_text":"she drinks water","target_text":"물"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01U01","expect":{"seed_number":632,"lego_index":1,"known_text":"she drinks water every day","target_text":"물 마시고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01U02","expect":{"seed_number":632,"lego_index":1,"known_text":"together they need some water","target_text":"같이 물 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01U03","expect":{"seed_number":632,"lego_index":1,"known_text":"the family had some water","target_text":"가족이 물 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01U04","expect":{"seed_number":632,"lego_index":1,"known_text":"still she drinks water","target_text":"아직도 물 마시고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01U05","expect":{"seed_number":632,"lego_index":1,"known_text":"he asked for some water","target_text":"그는 물 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L01U06","expect":{"seed_number":632,"lego_index":1,"known_text":"we had water together","target_text":"우리는 같이 물 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02B01","expect":{"seed_number":632,"lego_index":2,"known_text":"one glass please","target_text":"한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02B02","expect":{"seed_number":632,"lego_index":2,"known_text":"one glass of water","target_text":"그녀가 물 한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02B03","expect":{"seed_number":632,"lego_index":2,"known_text":"she asked for a glass","target_text":"그가 한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02U01","expect":{"seed_number":632,"lego_index":2,"known_text":"a glass of water","target_text":"물 한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02U02","expect":{"seed_number":632,"lego_index":2,"known_text":"so a glass of water please","target_text":"그래서 물 한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02U03","expect":{"seed_number":632,"lego_index":2,"known_text":"together a glass of water","target_text":"같이 물 한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02U04","expect":{"seed_number":632,"lego_index":2,"known_text":"still a glass of water please","target_text":"아직도 물 한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02U05","expect":{"seed_number":632,"lego_index":2,"known_text":"the children each want a glass of water","target_text":"아이들이 물 한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0632L02U06","expect":{"seed_number":632,"lego_index":2,"known_text":"the family wants a glass of water","target_text":"가족이 물 한 잔이요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0633L01B01","expect":{"seed_number":633,"lego_index":1,"known_text":"a large glass","target_text":"큰 컵으로"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0633L01U07","expect":{"seed_number":633,"lego_index":1,"known_text":"would you like a large glass?","target_text":"큰 컵으로 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0633L01U08","expect":{"seed_number":633,"lego_index":1,"known_text":"so would you like a large glass?","target_text":"그래서 큰 컵으로 드릴까요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01B01","expect":{"seed_number":634,"lego_index":1,"known_text":"those","target_text":"저것"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01B02","expect":{"seed_number":634,"lego_index":1,"known_text":"one of those","target_text":"교회가 저것"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01B03","expect":{"seed_number":634,"lego_index":1,"known_text":"those items","target_text":"저것"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01U01","expect":{"seed_number":634,"lego_index":1,"known_text":"she picked one from those over there","target_text":"저것 중에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01U02","expect":{"seed_number":634,"lego_index":1,"known_text":"together they chose from those","target_text":"같이 저것 중에 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01U03","expect":{"seed_number":634,"lego_index":1,"known_text":"the family selected one of those","target_text":"가족이 저것 중에 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01U04","expect":{"seed_number":634,"lego_index":1,"known_text":"still she prefers those items","target_text":"아직도 저것 중에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01U05","expect":{"seed_number":634,"lego_index":1,"known_text":"he knows about those over there","target_text":"그는 저것 중에 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L01U06","expect":{"seed_number":634,"lego_index":1,"known_text":"we looked at those items","target_text":"우리는 저것 중에 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02B01","expect":{"seed_number":634,"lego_index":2,"known_text":"from of those","target_text":"중에"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02B02","expect":{"seed_number":634,"lego_index":2,"known_text":"from among those","target_text":"저것 중에"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02B03","expect":{"seed_number":634,"lego_index":2,"known_text":"she chose from among those","target_text":"교회가 저것 중에"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02U01","expect":{"seed_number":634,"lego_index":2,"known_text":"she chose from among those","target_text":"저것 중에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02U02","expect":{"seed_number":634,"lego_index":2,"known_text":"together they found from among those","target_text":"같이 저것 중에 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02U03","expect":{"seed_number":634,"lego_index":2,"known_text":"the family chose from among those items","target_text":"가족이 저것 중에 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02U04","expect":{"seed_number":634,"lego_index":2,"known_text":"still she wants from among those","target_text":"아직도 저것 중에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02U05","expect":{"seed_number":634,"lego_index":2,"known_text":"he chose from among those","target_text":"그는 저것 중에 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L02U06","expect":{"seed_number":634,"lego_index":2,"known_text":"we selected from among those","target_text":"우리는 저것 중에 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04B01","expect":{"seed_number":634,"lego_index":4,"known_text":"please give me","target_text":"주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04B02","expect":{"seed_number":634,"lego_index":4,"known_text":"she asked for one please","target_text":"그녀가 저것 중에 주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04B03","expect":{"seed_number":634,"lego_index":4,"known_text":"please give me just one","target_text":"그가 하나 주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04U01","expect":{"seed_number":634,"lego_index":4,"known_text":"I'd like one of those","target_text":"저것 중에 하나 주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04U02","expect":{"seed_number":634,"lego_index":4,"known_text":"so please give me one of those","target_text":"그래서 저것 중에 하나 주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04U03","expect":{"seed_number":634,"lego_index":4,"known_text":"together please give us one","target_text":"같이 저것 중에 하나 주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04U04","expect":{"seed_number":634,"lego_index":4,"known_text":"still please give me one of those","target_text":"아직도 저것 중에 하나 주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04U05","expect":{"seed_number":634,"lego_index":4,"known_text":"the children want one of those please","target_text":"아이들이 저것 중에 하나 주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0634L04U06","expect":{"seed_number":634,"lego_index":4,"known_text":"please give the family one of those","target_text":"가족이 저것 중에 하나 주세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02B01","expect":{"seed_number":635,"lego_index":2,"known_text":"bag","target_text":"가방이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02B02","expect":{"seed_number":635,"lego_index":2,"known_text":"jane's bag","target_text":"제인의 가방이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02B03","expect":{"seed_number":635,"lego_index":2,"known_text":"that bag","target_text":"그건 가방이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02U01","expect":{"seed_number":635,"lego_index":2,"known_text":"that is Jane's bag","target_text":"그건 제인의 가방이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02U02","expect":{"seed_number":635,"lego_index":2,"known_text":"so that is Jane's bag","target_text":"그래서 그건 제인의 가방이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02U03","expect":{"seed_number":635,"lego_index":2,"known_text":"together they know that's Jane's bag","target_text":"같이 그게 제인의 가방이라는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02U04","expect":{"seed_number":635,"lego_index":2,"known_text":"still that is Jane's bag","target_text":"아직도 그건 제인의 가방이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02U05","expect":{"seed_number":635,"lego_index":2,"known_text":"he knows that is Jane's bag","target_text":"그는 그게 제인의 가방이라는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0635L02U06","expect":{"seed_number":635,"lego_index":2,"known_text":"the children know that's Jane's bag","target_text":"아이들이 그게 제인의 가방이라는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02B01","expect":{"seed_number":636,"lego_index":2,"known_text":"jane's bag","target_text":"제인의 가방인"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02B02","expect":{"seed_number":636,"lego_index":2,"known_text":"that over there is Jane's bag","target_text":"저건 제인의 가방인"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02B03","expect":{"seed_number":636,"lego_index":2,"known_text":"I think that is Jane's bag","target_text":"교회가 제인의 가방인"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02U01","expect":{"seed_number":636,"lego_index":2,"known_text":"she thinks that's Jane's bag","target_text":"제인의 가방인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02U02","expect":{"seed_number":636,"lego_index":2,"known_text":"together they know that's Jane's bag","target_text":"같이 그게 제인의 가방이라는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02U03","expect":{"seed_number":636,"lego_index":2,"known_text":"the family thinks that's Jane's bag","target_text":"가족이 제인의 가방인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02U04","expect":{"seed_number":636,"lego_index":2,"known_text":"still she thinks that's Jane's bag","target_text":"아직도 제인의 가방인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02U05","expect":{"seed_number":636,"lego_index":2,"known_text":"he thinks that over there is Jane's bag","target_text":"그는 저건 제인의 가방인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0636L02U06","expect":{"seed_number":636,"lego_index":2,"known_text":"we think that's Jane's bag","target_text":"우리는 제인의 가방인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01B01","expect":{"seed_number":637,"lego_index":1,"known_text":"her","target_text":"그녀의"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01B02","expect":{"seed_number":637,"lego_index":1,"known_text":"her way","target_text":"그녀의 방법이에요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01B03","expect":{"seed_number":637,"lego_index":1,"known_text":"it belongs to her","target_text":"교회가 그녀의 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01U01","expect":{"seed_number":637,"lego_index":1,"known_text":"that's hers","target_text":"그녀의 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01U02","expect":{"seed_number":637,"lego_index":1,"known_text":"I think it's hers","target_text":"그녀의 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01U03","expect":{"seed_number":637,"lego_index":1,"known_text":"still she has her thing","target_text":"아직도 그녀의 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01U04","expect":{"seed_number":637,"lego_index":1,"known_text":"together they found hers","target_text":"같이 그녀의 찾았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01U05","expect":{"seed_number":637,"lego_index":1,"known_text":"she said that's hers","target_text":"그녀의 거라고 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L01U06","expect":{"seed_number":637,"lego_index":1,"known_text":"she knows it's hers","target_text":"그녀의 거라고 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02B01","expect":{"seed_number":637,"lego_index":2,"known_text":"bag","target_text":"가방은"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02B02","expect":{"seed_number":637,"lego_index":2,"known_text":"her bag","target_text":"그녀의 가방은"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02B03","expect":{"seed_number":637,"lego_index":2,"known_text":"the bag is hers","target_text":"교회가 가방은 그녀의 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02U01","expect":{"seed_number":637,"lego_index":2,"known_text":"her bag is still here","target_text":"아직도 그녀의 가방은 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02U02","expect":{"seed_number":637,"lego_index":2,"known_text":"I think the bag is hers","target_text":"가방은 그녀의 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02U03","expect":{"seed_number":637,"lego_index":2,"known_text":"together they found the bag","target_text":"같이 가방은 찾았어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02U04","expect":{"seed_number":637,"lego_index":2,"known_text":"the bag belongs to her","target_text":"가방은 그녀의 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02U05","expect":{"seed_number":637,"lego_index":2,"known_text":"I know her bag","target_text":"그녀의 가방은 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L02U06","expect":{"seed_number":637,"lego_index":2,"known_text":"the bag is still over there","target_text":"가방은 아직도 저건 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03B01","expect":{"seed_number":637,"lego_index":3,"known_text":"where is it?","target_text":"어디에 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03B02","expect":{"seed_number":637,"lego_index":3,"known_text":"where is the bag?","target_text":"가방은 어디에 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03B03","expect":{"seed_number":637,"lego_index":3,"known_text":"still where is it?","target_text":"아직도 어디에 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03U01","expect":{"seed_number":637,"lego_index":3,"known_text":"where is her bag?","target_text":"그녀의 가방은 어디에 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03U02","expect":{"seed_number":637,"lego_index":3,"known_text":"where is her family?","target_text":"그녀의 가족이 어디에 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03U03","expect":{"seed_number":637,"lego_index":3,"known_text":"where are the children?","target_text":"아이들이 어디에 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03U04","expect":{"seed_number":637,"lego_index":3,"known_text":"together they know where the bag is","target_text":"같이 가방은 어디에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03U05","expect":{"seed_number":637,"lego_index":3,"known_text":"where is the bag now?","target_text":"지금 가방은 어디에 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0637L03U06","expect":{"seed_number":637,"lego_index":3,"known_text":"together they know where it is","target_text":"같이 어디에 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01B01","expect":{"seed_number":638,"lego_index":1,"known_text":"I'm doing it","target_text":"해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01B02","expect":{"seed_number":638,"lego_index":1,"known_text":"she's doing it now","target_text":"지금 그녀가 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01B03","expect":{"seed_number":638,"lego_index":1,"known_text":"they're doing it carefully","target_text":"잘 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01U01","expect":{"seed_number":638,"lego_index":1,"known_text":"together they're doing it","target_text":"같이 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01U02","expect":{"seed_number":638,"lego_index":1,"known_text":"still doing it","target_text":"아직도 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01U03","expect":{"seed_number":638,"lego_index":1,"known_text":"now she's doing it","target_text":"지금 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01U04","expect":{"seed_number":638,"lego_index":1,"known_text":"she knows she's doing it","target_text":"그녀가 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01U05","expect":{"seed_number":638,"lego_index":1,"known_text":"she's doing it a little bit","target_text":"좀 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L01U06","expect":{"seed_number":638,"lego_index":1,"known_text":"she's doing it very well","target_text":"아주 잘 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02B01","expect":{"seed_number":638,"lego_index":2,"known_text":"trying to think","target_text":"생각하려고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02B02","expect":{"seed_number":638,"lego_index":2,"known_text":"she's trying to think","target_text":"그녀가 생각하려고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02B03","expect":{"seed_number":638,"lego_index":2,"known_text":"now she's trying to think","target_text":"지금 생각하려고"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02U01","expect":{"seed_number":638,"lego_index":2,"known_text":"I'm trying to think","target_text":"생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02U02","expect":{"seed_number":638,"lego_index":2,"known_text":"she's trying to think about that","target_text":"그게 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02U03","expect":{"seed_number":638,"lego_index":2,"known_text":"together they're trying to think","target_text":"같이 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02U04","expect":{"seed_number":638,"lego_index":2,"known_text":"now she's trying to think","target_text":"지금 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02U05","expect":{"seed_number":638,"lego_index":2,"known_text":"still she's trying to think","target_text":"아직도 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0638L02U06","expect":{"seed_number":638,"lego_index":2,"known_text":"a lot she's trying to think","target_text":"많이 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01B01","expect":{"seed_number":639,"lego_index":1,"known_text":"sir","target_text":"선생님과"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01B02","expect":{"seed_number":639,"lego_index":1,"known_text":"she learned with the teacher","target_text":"교회가 선생님과 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01B03","expect":{"seed_number":639,"lego_index":1,"known_text":"she's with the teacher","target_text":"그녀가 선생님과 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01U01","expect":{"seed_number":639,"lego_index":1,"known_text":"she learned with the teacher","target_text":"선생님과 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01U02","expect":{"seed_number":639,"lego_index":1,"known_text":"together with the teacher","target_text":"선생님과 같이 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01U03","expect":{"seed_number":639,"lego_index":1,"known_text":"still with the teacher","target_text":"아직도 선생님과 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01U04","expect":{"seed_number":639,"lego_index":1,"known_text":"she thought about the teacher","target_text":"선생님과 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01U05","expect":{"seed_number":639,"lego_index":1,"known_text":"now she's with the teacher","target_text":"지금 선생님과 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01U06","expect":{"seed_number":639,"lego_index":1,"known_text":"she did it with the teacher","target_text":"선생님과 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0639L01U07","expect":{"seed_number":639,"lego_index":1,"known_text":"with you sir","target_text":"선생님과 같이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01B01","expect":{"seed_number":640,"lego_index":1,"known_text":"red-colored","target_text":"빨간"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01B02","expect":{"seed_number":640,"lego_index":1,"known_text":"red-colored bag","target_text":"교회가 빨간 가방은 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01B03","expect":{"seed_number":640,"lego_index":1,"known_text":"the red-colored one","target_text":"교회가 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01U01","expect":{"seed_number":640,"lego_index":1,"known_text":"that one is red-colored","target_text":"저건 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01U02","expect":{"seed_number":640,"lego_index":1,"known_text":"together they chose the red-colored one","target_text":"같이 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01U03","expect":{"seed_number":640,"lego_index":1,"known_text":"her bag is the red-colored one","target_text":"그녀의 가방은 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01U04","expect":{"seed_number":640,"lego_index":1,"known_text":"I know it's red-colored","target_text":"빨간색이라는 걸 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01U05","expect":{"seed_number":640,"lego_index":1,"known_text":"now she thinks it's red-colored","target_text":"지금 빨간 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L01U06","expect":{"seed_number":640,"lego_index":1,"known_text":"still she likes the red-colored one","target_text":"아직도 빨간 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02B01","expect":{"seed_number":640,"lego_index":2,"known_text":"it is","target_text":"거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02B02","expect":{"seed_number":640,"lego_index":2,"known_text":"she said it's that one","target_text":"교회가 그게 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02B03","expect":{"seed_number":640,"lego_index":2,"known_text":"she said it's her thing","target_text":"그녀의 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02U01","expect":{"seed_number":640,"lego_index":2,"known_text":"it's the red-colored one","target_text":"빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02U02","expect":{"seed_number":640,"lego_index":2,"known_text":"that's it over there","target_text":"저건 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02U03","expect":{"seed_number":640,"lego_index":2,"known_text":"together they said it's this one","target_text":"같이 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02U04","expect":{"seed_number":640,"lego_index":2,"known_text":"now she chose it","target_text":"지금 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02U05","expect":{"seed_number":640,"lego_index":2,"known_text":"still she said it's the right one","target_text":"아직도 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0640L02U06","expect":{"seed_number":640,"lego_index":2,"known_text":"she said it's the one she thought about","target_text":"생각하려고 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01B01","expect":{"seed_number":641,"lego_index":1,"known_text":"that over there","target_text":"저"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01B02","expect":{"seed_number":641,"lego_index":1,"known_text":"that chair over there","target_text":"교회가 저 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01B03","expect":{"seed_number":641,"lego_index":1,"known_text":"she found that one","target_text":"그녀가 저 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01U01","expect":{"seed_number":641,"lego_index":1,"known_text":"that one is there","target_text":"저 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01U02","expect":{"seed_number":641,"lego_index":1,"known_text":"she knows about that","target_text":"그녀는 그것에 대해 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01U03","expect":{"seed_number":641,"lego_index":1,"known_text":"together they chose that","target_text":"같이 저 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01U04","expect":{"seed_number":641,"lego_index":1,"known_text":"now that one is hers","target_text":"지금 저 그녀의 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01U05","expect":{"seed_number":641,"lego_index":1,"known_text":"she wants that","target_text":"저 하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L01U06","expect":{"seed_number":641,"lego_index":1,"known_text":"she thought about that","target_text":"저 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02B01","expect":{"seed_number":641,"lego_index":2,"known_text":"on that chair","target_text":"의자에 있는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02B02","expect":{"seed_number":641,"lego_index":2,"known_text":"on that chair","target_text":"저 의자에 있는"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02B03","expect":{"seed_number":641,"lego_index":2,"known_text":"red one on that chair","target_text":"저 의자에 있는 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02U01","expect":{"seed_number":641,"lego_index":2,"known_text":"the red one on the chair","target_text":"의자에 있는 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02U02","expect":{"seed_number":641,"lego_index":2,"known_text":"she found the one on the chair","target_text":"의자에 있는 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02U03","expect":{"seed_number":641,"lego_index":2,"known_text":"together they know the one on the chair","target_text":"같이 의자에 있는 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02U04","expect":{"seed_number":641,"lego_index":2,"known_text":"now she chose the red one on the chair","target_text":"지금 의자에 있는 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02U05","expect":{"seed_number":641,"lego_index":2,"known_text":"that one on the chair is hers","target_text":"의자에 있는 그녀의 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L02U06","expect":{"seed_number":641,"lego_index":2,"known_text":"still the red one on the chair","target_text":"아직도 의자에 있는 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03B01","expect":{"seed_number":641,"lego_index":3,"known_text":"being the red one","target_text":"빨간 거인"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03B02","expect":{"seed_number":641,"lego_index":3,"known_text":"the red one on the chair","target_text":"의자에 있는 빨간 거인"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03B03","expect":{"seed_number":641,"lego_index":3,"known_text":"it's the red one on that chair","target_text":"저 의자에 있는 빨간 거인"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03U01","expect":{"seed_number":641,"lego_index":3,"known_text":"I think that it's the red one on that chair","target_text":"저 의자에 있는 빨간 거인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03U02","expect":{"seed_number":641,"lego_index":3,"known_text":"I think the red one on the chair is hers","target_text":"의자에 있는 빨간 거인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03U03","expect":{"seed_number":641,"lego_index":3,"known_text":"together they think it's the red one","target_text":"같이 빨간 거인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03U04","expect":{"seed_number":641,"lego_index":3,"known_text":"now she thinks it's the red one on the chair","target_text":"지금 의자에 있는 빨간 거인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03U05","expect":{"seed_number":641,"lego_index":3,"known_text":"still she thinks it's the red one","target_text":"아직도 빨간 거인 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0641L03U06","expect":{"seed_number":641,"lego_index":3,"known_text":"she knows it's the red one on that chair","target_text":"저 의자에 있는 빨간 거인 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01B01","expect":{"seed_number":642,"lego_index":1,"known_text":"madam","target_text":"여사님"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01B02","expect":{"seed_number":642,"lego_index":1,"known_text":"she asked the madam","target_text":"교회가 여사님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01B03","expect":{"seed_number":642,"lego_index":1,"known_text":"the madam is here","target_text":"그녀가 여사님 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01U01","expect":{"seed_number":642,"lego_index":1,"known_text":"the madam is here","target_text":"여사님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01U02","expect":{"seed_number":642,"lego_index":1,"known_text":"she asked the madam","target_text":"여사님 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01U03","expect":{"seed_number":642,"lego_index":1,"known_text":"together they found the madam","target_text":"같이 여사님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01U04","expect":{"seed_number":642,"lego_index":1,"known_text":"now the madam knows","target_text":"지금 여사님 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01U05","expect":{"seed_number":642,"lego_index":1,"known_text":"still she thought about the madam","target_text":"아직도 여사님 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01U06","expect":{"seed_number":642,"lego_index":1,"known_text":"she told the madam","target_text":"여사님 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0642L01U07","expect":{"seed_number":642,"lego_index":1,"known_text":"how do you feel madam?","target_text":"여사님 기분이 어떠세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01B01","expect":{"seed_number":643,"lego_index":1,"known_text":"sir","target_text":"선생님"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01B02","expect":{"seed_number":643,"lego_index":1,"known_text":"sir is here","target_text":"교회가 선생님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01B03","expect":{"seed_number":643,"lego_index":1,"known_text":"the sir knows","target_text":"그가 선생님 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01U01","expect":{"seed_number":643,"lego_index":1,"known_text":"sir is here","target_text":"선생님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01U02","expect":{"seed_number":643,"lego_index":1,"known_text":"sir thinks about it","target_text":"선생님 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01U03","expect":{"seed_number":643,"lego_index":1,"known_text":"still sir is here","target_text":"아직도 선생님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01U04","expect":{"seed_number":643,"lego_index":1,"known_text":"sir found the red one","target_text":"선생님 빨간 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01U05","expect":{"seed_number":643,"lego_index":1,"known_text":"now sir knows","target_text":"지금 선생님 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L01U06","expect":{"seed_number":643,"lego_index":1,"known_text":"the madam found the sir","target_text":"여사님 선생님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02B01","expect":{"seed_number":643,"lego_index":2,"known_text":"do you want?","target_text":"원하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02B02","expect":{"seed_number":643,"lego_index":2,"known_text":"she knows what you want","target_text":"교회가 원하세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02B03","expect":{"seed_number":643,"lego_index":2,"known_text":"sir wants it","target_text":"선생님 원하세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02U01","expect":{"seed_number":643,"lego_index":2,"known_text":"do you want sir?","target_text":"선생님 원하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02U02","expect":{"seed_number":643,"lego_index":2,"known_text":"does the madam want it?","target_text":"여사님 원하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02U03","expect":{"seed_number":643,"lego_index":2,"known_text":"still she wants it","target_text":"아직도 원하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02U04","expect":{"seed_number":643,"lego_index":2,"known_text":"now does sir want it?","target_text":"지금 선생님 원하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02U05","expect":{"seed_number":643,"lego_index":2,"known_text":"how does she want it?","target_text":"기분이 원하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0643L02U06","expect":{"seed_number":643,"lego_index":2,"known_text":"she found out what the madam wants","target_text":"여사님 원하세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03B01","expect":{"seed_number":644,"lego_index":3,"known_text":"please say","target_text":"말씀해"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03B02","expect":{"seed_number":644,"lego_index":3,"known_text":"she asked sir to say that","target_text":"교회가 선생님 그거 말씀해 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03B03","expect":{"seed_number":644,"lego_index":3,"known_text":"the church asked to say","target_text":"교회가 말씀해 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03U01","expect":{"seed_number":644,"lego_index":3,"known_text":"sir please say that","target_text":"선생님 그거 말씀해"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03U02","expect":{"seed_number":644,"lego_index":3,"known_text":"she asked sir to say it","target_text":"선생님 말씀해 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03U03","expect":{"seed_number":644,"lego_index":3,"known_text":"she knows sir will say it","target_text":"선생님 그거 말씀해 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03U04","expect":{"seed_number":644,"lego_index":3,"known_text":"now sir please say","target_text":"지금 선생님 말씀해"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03U05","expect":{"seed_number":644,"lego_index":3,"known_text":"still she asked sir to say it","target_text":"아직도 선생님 말씀해 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03U06","expect":{"seed_number":644,"lego_index":3,"known_text":"she thought about what sir said","target_text":"선생님 말씀해 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0644L03U07","expect":{"seed_number":644,"lego_index":3,"known_text":"could you say that sir?","target_text":"선생님 그거 말해 주실 수 있어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01B01","expect":{"seed_number":645,"lego_index":1,"known_text":"madam","target_text":"여사님을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01B02","expect":{"seed_number":645,"lego_index":1,"known_text":"sir helped the madam","target_text":"교회가 선생님 여사님을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01B03","expect":{"seed_number":645,"lego_index":1,"known_text":"she knows the madam","target_text":"교회가 여사님을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U01","expect":{"seed_number":645,"lego_index":1,"known_text":"sir helped the madam","target_text":"선생님 여사님을 했어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U02","expect":{"seed_number":645,"lego_index":1,"known_text":"she knows the madam","target_text":"여사님을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U03","expect":{"seed_number":645,"lego_index":1,"known_text":"now she found the madam","target_text":"지금 여사님을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U04","expect":{"seed_number":645,"lego_index":1,"known_text":"the children helped the madam","target_text":"아이들이 여사님을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U05","expect":{"seed_number":645,"lego_index":1,"known_text":"still she found the madam","target_text":"아직도 여사님을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U06","expect":{"seed_number":645,"lego_index":1,"known_text":"she said the madam is here","target_text":"여사님을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U07","expect":{"seed_number":645,"lego_index":1,"known_text":"I can help you madam after you finish","target_text":"끝난 후에 여사님 도와드릴 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U08","expect":{"seed_number":645,"lego_index":1,"known_text":"I can help you madam tomorrow if you're able to come","target_text":"올 수 있으면 내일 여사님 도와드릴 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0645L01U09","expect":{"seed_number":645,"lego_index":1,"known_text":"I can help you madam","target_text":"여사님 도와드릴 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03B01","expect":{"seed_number":646,"lego_index":3,"known_text":"is doing","target_text":"하고 계세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03B02","expect":{"seed_number":646,"lego_index":3,"known_text":"the madam is doing something","target_text":"교회가 여사님을 하고 계세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03B03","expect":{"seed_number":646,"lego_index":3,"known_text":"she is doing it","target_text":"교회가 뭔가를 하고 계세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03U01","expect":{"seed_number":646,"lego_index":3,"known_text":"you're doing something sir","target_text":"선생님 뭔가를 하고 계세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03U02","expect":{"seed_number":646,"lego_index":3,"known_text":"the madam is doing something","target_text":"여사님을 뭔가를 하고 계세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03U03","expect":{"seed_number":646,"lego_index":3,"known_text":"she knows sir is doing something","target_text":"선생님 뭔가를 하고 계세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03U04","expect":{"seed_number":646,"lego_index":3,"known_text":"now sir is doing something","target_text":"지금 선생님 뭔가를 하고 계세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03U05","expect":{"seed_number":646,"lego_index":3,"known_text":"still she is doing something","target_text":"아직도 뭔가를 하고 계세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0646L03U06","expect":{"seed_number":646,"lego_index":3,"known_text":"together they are doing something","target_text":"같이 뭔가를 하고 계세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01B01","expect":{"seed_number":647,"lego_index":1,"known_text":"madam","target_text":"여사님"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01B02","expect":{"seed_number":647,"lego_index":1,"known_text":"the madam knows","target_text":"교회가 여사님 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01B03","expect":{"seed_number":647,"lego_index":1,"known_text":"sir knows the madam","target_text":"교회가 선생님 여사님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01U01","expect":{"seed_number":647,"lego_index":1,"known_text":"the madam is here","target_text":"여사님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01U02","expect":{"seed_number":647,"lego_index":1,"known_text":"the madam knows something","target_text":"여사님 뭔가를 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01U03","expect":{"seed_number":647,"lego_index":1,"known_text":"the madam can help","target_text":"여사님 도와드릴 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01U04","expect":{"seed_number":647,"lego_index":1,"known_text":"still the madam is here","target_text":"아직도 여사님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01U05","expect":{"seed_number":647,"lego_index":1,"known_text":"now the madam knows","target_text":"지금 여사님 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L01U06","expect":{"seed_number":647,"lego_index":1,"known_text":"sir found the madam","target_text":"선생님 여사님 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03B01","expect":{"seed_number":647,"lego_index":3,"known_text":"speak","target_text":"말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03B02","expect":{"seed_number":647,"lego_index":3,"known_text":"the madam speaks","target_text":"교회가 여사님 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03B03","expect":{"seed_number":647,"lego_index":3,"known_text":"madam please say that","target_text":"교회가 여사님 그거 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03U01","expect":{"seed_number":647,"lego_index":3,"known_text":"you speak it madam","target_text":"여사님 그거 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03U02","expect":{"seed_number":647,"lego_index":3,"known_text":"now she speaks","target_text":"지금 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03U03","expect":{"seed_number":647,"lego_index":3,"known_text":"still she speaks","target_text":"아직도 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03U04","expect":{"seed_number":647,"lego_index":3,"known_text":"the madam spoke something","target_text":"여사님 뭔가를 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03U05","expect":{"seed_number":647,"lego_index":3,"known_text":"sir asked the madam to speak","target_text":"선생님 여사님 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0647L03U06","expect":{"seed_number":647,"lego_index":3,"known_text":"she asked to speak that","target_text":"그거 말하세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01B01","expect":{"seed_number":648,"lego_index":1,"known_text":"madam","target_text":"여사님이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01B02","expect":{"seed_number":648,"lego_index":1,"known_text":"the madam knows","target_text":"여사님이 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01B03","expect":{"seed_number":648,"lego_index":1,"known_text":"sir knows the madam","target_text":"교회가 선생님 여사님이 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01U01","expect":{"seed_number":648,"lego_index":1,"known_text":"the madam is here","target_text":"여사님이 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01U02","expect":{"seed_number":648,"lego_index":1,"known_text":"the madam can help","target_text":"여사님이 도와드릴 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01U03","expect":{"seed_number":648,"lego_index":1,"known_text":"still the madam knows","target_text":"아직도 여사님이 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01U04","expect":{"seed_number":648,"lego_index":1,"known_text":"now the madam speaks","target_text":"지금 여사님이 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01U05","expect":{"seed_number":648,"lego_index":1,"known_text":"sir found that the madam was there","target_text":"선생님 여사님이 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01U06","expect":{"seed_number":648,"lego_index":1,"known_text":"the madam said something","target_text":"여사님이 뭔가를 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0648L01U07","expect":{"seed_number":648,"lego_index":1,"known_text":"what you said madam","target_text":"여사님이 말씀하신 것"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02B01","expect":{"seed_number":649,"lego_index":2,"known_text":"ready?","target_text":"준비되셨어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02B02","expect":{"seed_number":649,"lego_index":2,"known_text":"sir ready?","target_text":"교회가 선생님 준비되셨어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02B03","expect":{"seed_number":649,"lego_index":2,"known_text":"she knows if sir is ready","target_text":"선생님이 준비되셨는지 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02U01","expect":{"seed_number":649,"lego_index":2,"known_text":"are you ready sir?","target_text":"선생님 준비되셨어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02U02","expect":{"seed_number":649,"lego_index":2,"known_text":"now is she ready?","target_text":"지금 준비되셨어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02U03","expect":{"seed_number":649,"lego_index":2,"known_text":"still is she ready?","target_text":"아직도 준비되셨어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02U04","expect":{"seed_number":649,"lego_index":2,"known_text":"she knows if the madam is ready","target_text":"여사님 준비되셨어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02U05","expect":{"seed_number":649,"lego_index":2,"known_text":"she asked if sir was ready","target_text":"선생님이 준비되셨는지 물어봤어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0649L02U06","expect":{"seed_number":649,"lego_index":2,"known_text":"she wonders if she's ready","target_text":"준비되셨어요 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02B01","expect":{"seed_number":650,"lego_index":2,"known_text":"want to go","target_text":"가시고 싶으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02B02","expect":{"seed_number":650,"lego_index":2,"known_text":"sir asked if he wants to go","target_text":"교회가 선생님 가시고 싶으세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02B03","expect":{"seed_number":650,"lego_index":2,"known_text":"she wonders if she wants to go","target_text":"교회가 가시고 싶으세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02U01","expect":{"seed_number":650,"lego_index":2,"known_text":"do you want to go madam?","target_text":"여사님 가고 싶으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02U02","expect":{"seed_number":650,"lego_index":2,"known_text":"sir asked if the madam wants to go","target_text":"선생님 여사님 가시고 싶으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02U03","expect":{"seed_number":650,"lego_index":2,"known_text":"now does she want to go?","target_text":"지금 가시고 싶으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02U04","expect":{"seed_number":650,"lego_index":2,"known_text":"still does she want to go?","target_text":"아직도 가시고 싶으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02U05","expect":{"seed_number":650,"lego_index":2,"known_text":"she wonders if the madam wants to go","target_text":"여사님 가시고 싶으세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0650L02U06","expect":{"seed_number":650,"lego_index":2,"known_text":"does sir want to go?","target_text":"선생님 가시고 싶으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03B01","expect":{"seed_number":651,"lego_index":3,"known_text":"do you think?","target_text":"생각하세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03B02","expect":{"seed_number":651,"lego_index":3,"known_text":"how do you think?","target_text":"어떻게 생각하세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03B03","expect":{"seed_number":651,"lego_index":3,"known_text":"sir how do you think?","target_text":"선생님 어떻게 생각하세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03U01","expect":{"seed_number":651,"lego_index":3,"known_text":"what do you think madam?","target_text":"여사님 어떻게 생각하세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03U02","expect":{"seed_number":651,"lego_index":3,"known_text":"now how does she think?","target_text":"지금 어떻게 생각하세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03U03","expect":{"seed_number":651,"lego_index":3,"known_text":"still how does she think?","target_text":"아직도 어떻게 생각하세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03U04","expect":{"seed_number":651,"lego_index":3,"known_text":"she wonders how the madam thinks","target_text":"여사님 어떻게 생각하세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03U05","expect":{"seed_number":651,"lego_index":3,"known_text":"sir asked the madam what she thinks","target_text":"선생님 여사님 어떻게 생각하세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0651L03U06","expect":{"seed_number":651,"lego_index":3,"known_text":"she told sir what she thinks","target_text":"선생님 어떻게 생각하세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02B01","expect":{"seed_number":652,"lego_index":2,"known_text":"what","target_text":"무엇이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02B02","expect":{"seed_number":652,"lego_index":2,"known_text":"what does she know?","target_text":"교회가 무엇이 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02B03","expect":{"seed_number":652,"lego_index":2,"known_text":"what is it?","target_text":"교회가 무엇이 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02U01","expect":{"seed_number":652,"lego_index":2,"known_text":"what does sir need?","target_text":"선생님 무엇이 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02U02","expect":{"seed_number":652,"lego_index":2,"known_text":"what is over there?","target_text":"저건 무엇이 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02U03","expect":{"seed_number":652,"lego_index":2,"known_text":"what does the madam know?","target_text":"여사님 무엇이 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02U04","expect":{"seed_number":652,"lego_index":2,"known_text":"now what does she need?","target_text":"지금 무엇이 필요해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02U05","expect":{"seed_number":652,"lego_index":2,"known_text":"still what does she know?","target_text":"아직도 무엇이 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02U06","expect":{"seed_number":652,"lego_index":2,"known_text":"she knows what it is","target_text":"무엇이 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0652L02U07","expect":{"seed_number":652,"lego_index":2,"known_text":"what do you need sir?","target_text":"선생님 뭐가 필요하세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02B01","expect":{"seed_number":653,"lego_index":2,"known_text":"okay?","target_text":"괜찮으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02B02","expect":{"seed_number":653,"lego_index":2,"known_text":"she asked if she's okay","target_text":"교회가 괜찮으세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02B03","expect":{"seed_number":653,"lego_index":2,"known_text":"sir asked if he's okay","target_text":"교회가 선생님 괜찮으세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02U01","expect":{"seed_number":653,"lego_index":2,"known_text":"do you mind madam?","target_text":"여사님 괜찮으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02U02","expect":{"seed_number":653,"lego_index":2,"known_text":"sir asked the madam if she's okay","target_text":"선생님 여사님 괜찮으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02U03","expect":{"seed_number":653,"lego_index":2,"known_text":"now is she okay?","target_text":"지금 괜찮으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02U04","expect":{"seed_number":653,"lego_index":2,"known_text":"still is she okay?","target_text":"아직도 괜찮으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02U05","expect":{"seed_number":653,"lego_index":2,"known_text":"she wonders if the madam is okay","target_text":"여사님 괜찮으세요 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02U06","expect":{"seed_number":653,"lego_index":2,"known_text":"sir asked if sir is okay","target_text":"선생님 괜찮으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0653L02B04","expect":{"seed_number":653,"lego_index":2,"known_text":"are you okay now?","target_text":"지금 괜찮으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01B01","expect":{"seed_number":654,"lego_index":1,"known_text":"sir","target_text":"선생님을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01B02","expect":{"seed_number":654,"lego_index":1,"known_text":"she told sir something","target_text":"교회가 선생님을 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01B03","expect":{"seed_number":654,"lego_index":1,"known_text":"sir knows","target_text":"교회가 선생님을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01U01","expect":{"seed_number":654,"lego_index":1,"known_text":"she knows sir","target_text":"선생님을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01U02","expect":{"seed_number":654,"lego_index":1,"known_text":"now she found sir","target_text":"지금 선생님을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01U03","expect":{"seed_number":654,"lego_index":1,"known_text":"still she's with sir","target_text":"아직도 선생님을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01U04","expect":{"seed_number":654,"lego_index":1,"known_text":"she told sir something","target_text":"선생님을 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01U05","expect":{"seed_number":654,"lego_index":1,"known_text":"she asked sir if he's okay","target_text":"선생님을 괜찮으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01U06","expect":{"seed_number":654,"lego_index":1,"known_text":"she wonders what sir thinks","target_text":"선생님을 어떻게 생각하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0654L01U07","expect":{"seed_number":654,"lego_index":1,"known_text":"I'm not sure if I can help you, sir","target_text":"선생님 도와드릴 수 있을지 모르겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02B01","expect":{"seed_number":655,"lego_index":2,"known_text":"very formal","target_text":"매우"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02B02","expect":{"seed_number":655,"lego_index":2,"known_text":"very well","target_text":"매우 잘"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02B03","expect":{"seed_number":655,"lego_index":2,"known_text":"the madam does it very well","target_text":"여사님이 매우 잘"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02U01","expect":{"seed_number":655,"lego_index":2,"known_text":"she does it very well","target_text":"매우 잘 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02U02","expect":{"seed_number":655,"lego_index":2,"known_text":"sir does it very well","target_text":"선생님을 매우 잘 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02U03","expect":{"seed_number":655,"lego_index":2,"known_text":"now she does it very well","target_text":"지금 매우 잘 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02U04","expect":{"seed_number":655,"lego_index":2,"known_text":"still she does it very well","target_text":"아직도 매우 잘 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02U05","expect":{"seed_number":655,"lego_index":2,"known_text":"she knows something very well","target_text":"매우 잘 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02U06","expect":{"seed_number":655,"lego_index":2,"known_text":"she thinks very well","target_text":"매우 잘 생각하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0655L02U07","expect":{"seed_number":655,"lego_index":2,"known_text":"I think that you're doing very well, madam","target_text":"여사님 아주 잘 하고 계신 것 같아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01B01","expect":{"seed_number":656,"lego_index":1,"known_text":"everyone","target_text":"여러분과"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01B02","expect":{"seed_number":656,"lego_index":1,"known_text":"with you all","target_text":"여러분과 같이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01B03","expect":{"seed_number":656,"lego_index":1,"known_text":"she told everyone","target_text":"교회가 여러분과 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U01","expect":{"seed_number":656,"lego_index":1,"known_text":"she told everyone","target_text":"여러분과 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U02","expect":{"seed_number":656,"lego_index":1,"known_text":"sir spoke to everyone","target_text":"선생님을 여러분과 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U03","expect":{"seed_number":656,"lego_index":1,"known_text":"now she knows everyone","target_text":"지금 여러분과 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U04","expect":{"seed_number":656,"lego_index":1,"known_text":"she helps everyone","target_text":"여러분과 도와드릴 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U05","expect":{"seed_number":656,"lego_index":1,"known_text":"still she thinks about everyone","target_text":"아직도 여러분과 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U06","expect":{"seed_number":656,"lego_index":1,"known_text":"the madam speaks to everyone","target_text":"여사님이 여러분과 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U07","expect":{"seed_number":656,"lego_index":1,"known_text":"I want to speak with you all","target_text":"여러분과 말하고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U08","expect":{"seed_number":656,"lego_index":1,"known_text":"I want to learn Korean with you all","target_text":"여러분과 한국어를 배우고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U09","expect":{"seed_number":656,"lego_index":1,"known_text":"I wanted to speak with you all","target_text":"여러분과 말하고 싶었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U10","expect":{"seed_number":656,"lego_index":1,"known_text":"I'm going to practice speaking with you all","target_text":"여러분과 말하는 연습을 할 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U11","expect":{"seed_number":656,"lego_index":1,"known_text":"I'm going to practice speaking with you all tomorrow","target_text":"내일 여러분과 말하는 연습을 할 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U12","expect":{"seed_number":656,"lego_index":1,"known_text":"I need to talk with you all","target_text":"여러분과 이야기해야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U13","expect":{"seed_number":656,"lego_index":1,"known_text":"I have to practice speaking with you all","target_text":"여러분과 말하는 연습을 해야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U14","expect":{"seed_number":656,"lego_index":1,"known_text":"I need to talk with you all today","target_text":"오늘 여러분과 이야기해야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U15","expect":{"seed_number":656,"lego_index":1,"known_text":"I must practice speaking with you all today","target_text":"오늘 여러분과 말하는 연습을 해야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U16","expect":{"seed_number":656,"lego_index":1,"known_text":"I hope I can speak with you all","target_text":"여러분과 말할 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U17","expect":{"seed_number":656,"lego_index":1,"known_text":"I hope I can speak with you all soon","target_text":"곧 여러분과 말할 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U18","expect":{"seed_number":656,"lego_index":1,"known_text":"after you finish, I want to speak with you all","target_text":"끝난 후에 여러분과 말하고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U19","expect":{"seed_number":656,"lego_index":1,"known_text":"I want to speak more with you all","target_text":"여러분과 더 말하고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U20","expect":{"seed_number":656,"lego_index":1,"known_text":"I want to practice more with you all","target_text":"여러분과 더 연습을 하고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U21","expect":{"seed_number":656,"lego_index":1,"known_text":"I want to speak with you all as often as possible","target_text":"가능한 한 자주 여러분과 말하고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U22","expect":{"seed_number":656,"lego_index":1,"known_text":"I enjoy doing interesting things with you all","target_text":"여러분과 재미있는 걸 하는 게 즐거워요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01B04","expect":{"seed_number":656,"lego_index":1,"known_text":"want to meet you all","target_text":"여러분과 만나고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U23","expect":{"seed_number":656,"lego_index":1,"known_text":"we should discuss the problem with you all","target_text":"우리는 여러분과 그 문제를 논의해야 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U24","expect":{"seed_number":656,"lego_index":1,"known_text":"I know a young man who wants to work with you all","target_text":"여러분과 같이 일하고 싶어하는 젊은 남자를 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U25","expect":{"seed_number":656,"lego_index":1,"known_text":"I met someone who works with you all","target_text":"여러분과 같이 일하는 사람을 만났어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U26","expect":{"seed_number":656,"lego_index":1,"known_text":"I know someone who wants to meet with you all","target_text":"여러분과 만나고 싶어하는 사람을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U27","expect":{"seed_number":656,"lego_index":1,"known_text":"I would have waited with you all if I had known","target_text":"알았더라면 여러분과 같이 기다렸을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U28","expect":{"seed_number":656,"lego_index":1,"known_text":"I would have done it with you all if I had known","target_text":"알았더라면 여러분과 같이 했을 거예요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U29","expect":{"seed_number":656,"lego_index":1,"known_text":"it's important to talk with you all","target_text":"여러분과 말하는 게 중요해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U30","expect":{"seed_number":656,"lego_index":1,"known_text":"it's not difficult to talk with you all","target_text":"여러분과 말하는 게 어렵지 않아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U31","expect":{"seed_number":656,"lego_index":1,"known_text":"there are many people who want to work with you all","target_text":"여러분과 같이 일하고 싶어하는 사람들이 많아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U32","expect":{"seed_number":656,"lego_index":1,"known_text":"if there is time I want to speak with you all","target_text":"시간이 있다면 여러분과 말하고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01B05","expect":{"seed_number":656,"lego_index":1,"known_text":"there was a meeting with you all","target_text":"여러분과 회의가 있었어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U33","expect":{"seed_number":656,"lego_index":1,"known_text":"I've learnt a lot with you all","target_text":"여러분과 많이 배웠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0656L01U34","expect":{"seed_number":656,"lego_index":1,"known_text":"with you all","target_text":"여러분과 같이"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01B01","expect":{"seed_number":657,"lego_index":1,"known_text":"you all","target_text":"여러분"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01B02","expect":{"seed_number":657,"lego_index":1,"known_text":"she told everyone","target_text":"교회가 여러분 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01B03","expect":{"seed_number":657,"lego_index":1,"known_text":"the madam speaks to everyone","target_text":"교회가 여사님이 여러분 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01U01","expect":{"seed_number":657,"lego_index":1,"known_text":"she told everyone","target_text":"여러분 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01U02","expect":{"seed_number":657,"lego_index":1,"known_text":"sir spoke to everyone","target_text":"선생님을 여러분 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01U03","expect":{"seed_number":657,"lego_index":1,"known_text":"now she knows everyone","target_text":"지금 여러분 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01U04","expect":{"seed_number":657,"lego_index":1,"known_text":"she helps everyone","target_text":"여러분 도와드릴 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01U05","expect":{"seed_number":657,"lego_index":1,"known_text":"still she thinks about everyone","target_text":"아직도 여러분 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01U06","expect":{"seed_number":657,"lego_index":1,"known_text":"the madam speaks to everyone","target_text":"여사님이 여러분 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0657L01U07","expect":{"seed_number":657,"lego_index":1,"known_text":"how do you all feel?","target_text":"여러분 기분이 어때요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03B01","expect":{"seed_number":659,"lego_index":3,"known_text":"please say","target_text":"말해"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03B02","expect":{"seed_number":659,"lego_index":3,"known_text":"she asked everyone to say","target_text":"교회가 여러분 말해 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03B03","expect":{"seed_number":659,"lego_index":3,"known_text":"sir asked everyone to say","target_text":"교회가 선생님을 여러분 그거 말해"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03U01","expect":{"seed_number":659,"lego_index":3,"known_text":"everyone say that","target_text":"여러분 그거 말해"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03U02","expect":{"seed_number":659,"lego_index":3,"known_text":"sir asked everyone to say it","target_text":"선생님을 여러분 그거 말해 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03U03","expect":{"seed_number":659,"lego_index":3,"known_text":"now she says","target_text":"지금 말해 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03U04","expect":{"seed_number":659,"lego_index":3,"known_text":"still she says","target_text":"아직도 말해 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03U05","expect":{"seed_number":659,"lego_index":3,"known_text":"the madam said that","target_text":"여사님이 그거 말해 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03U06","expect":{"seed_number":659,"lego_index":3,"known_text":"she asked everyone to say it","target_text":"여러분 말해 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0659L03U07","expect":{"seed_number":659,"lego_index":3,"known_text":"could you all say that?","target_text":"여러분 그거 말해 줄 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01B01","expect":{"seed_number":660,"lego_index":1,"known_text":"you all","target_text":"여러분을"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01B02","expect":{"seed_number":660,"lego_index":1,"known_text":"sir told everyone","target_text":"교회가 선생님을 여러분을 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01B03","expect":{"seed_number":660,"lego_index":1,"known_text":"the madam helps everyone","target_text":"교회가 여사님이 여러분을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01U01","expect":{"seed_number":660,"lego_index":1,"known_text":"sir told everyone","target_text":"선생님을 여러분을 말하세요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01U02","expect":{"seed_number":660,"lego_index":1,"known_text":"now she found everyone","target_text":"지금 여러분을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01U03","expect":{"seed_number":660,"lego_index":1,"known_text":"she thinks about everyone","target_text":"여러분을 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01U04","expect":{"seed_number":660,"lego_index":1,"known_text":"still she knows everyone","target_text":"아직도 여러분을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01U05","expect":{"seed_number":660,"lego_index":1,"known_text":"the madam helps everyone","target_text":"여사님이 여러분을 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01U06","expect":{"seed_number":660,"lego_index":1,"known_text":"she asked everyone","target_text":"여러분을 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01U07","expect":{"seed_number":660,"lego_index":1,"known_text":"after you finish, I can help you all","target_text":"끝난 후에 여러분을 도와줄 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01B04","expect":{"seed_number":660,"lego_index":1,"known_text":"I can help you all today","target_text":"오늘 여러분을 도와줄 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0660L01U08","expect":{"seed_number":660,"lego_index":1,"known_text":"I can help you all","target_text":"여러분을 도와줄 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02B01","expect":{"seed_number":661,"lego_index":2,"known_text":"something","target_text":"뭔가"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02B02","expect":{"seed_number":661,"lego_index":2,"known_text":"everyone does something","target_text":"교회가 여러분 뭔가 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02B03","expect":{"seed_number":661,"lego_index":2,"known_text":"sir knows something","target_text":"교회가 선생님을 뭔가 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02U01","expect":{"seed_number":661,"lego_index":2,"known_text":"everyone knows something","target_text":"여러분 뭔가 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02U02","expect":{"seed_number":661,"lego_index":2,"known_text":"sir knows something","target_text":"선생님을 뭔가 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02U03","expect":{"seed_number":661,"lego_index":2,"known_text":"now she does something","target_text":"지금 뭔가 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02U04","expect":{"seed_number":661,"lego_index":2,"known_text":"still she does something","target_text":"아직도 뭔가 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02U05","expect":{"seed_number":661,"lego_index":2,"known_text":"she thinks about something","target_text":"뭔가 생각하려고 해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02U06","expect":{"seed_number":661,"lego_index":2,"known_text":"she noticed something there","target_text":"저건 뭔가 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0661L02U07","expect":{"seed_number":661,"lego_index":2,"known_text":"you're all doing something","target_text":"여러분 다 뭔가 하고 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0662L01B01","expect":{"seed_number":662,"lego_index":1,"known_text":"you all","target_text":"여러분 다"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0662L01U01","expect":{"seed_number":662,"lego_index":1,"known_text":"you all know","target_text":"여러분 다 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0662L01U02","expect":{"seed_number":662,"lego_index":1,"known_text":"do you all want to learn?","target_text":"여러분 다 배우고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02B01","expect":{"seed_number":664,"lego_index":2,"known_text":"ready?","target_text":"준비됐어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02B02","expect":{"seed_number":664,"lego_index":2,"known_text":"is everyone ready?","target_text":"교회가 여러분 준비됐어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02B03","expect":{"seed_number":664,"lego_index":2,"known_text":"sir asked if everyone is ready","target_text":"교회가 선생님을 여러분 준비됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02U01","expect":{"seed_number":664,"lego_index":2,"known_text":"are you all ready?","target_text":"여러분 다 준비됐어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02U02","expect":{"seed_number":664,"lego_index":2,"known_text":"sir asked if everyone is ready","target_text":"선생님을 여러분 준비됐어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02U03","expect":{"seed_number":664,"lego_index":2,"known_text":"now is she ready?","target_text":"지금 준비됐어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02U04","expect":{"seed_number":664,"lego_index":2,"known_text":"still is she ready?","target_text":"아직도 준비됐어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02U05","expect":{"seed_number":664,"lego_index":2,"known_text":"the madam is ready","target_text":"여사님이 준비됐어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0664L02U06","expect":{"seed_number":664,"lego_index":2,"known_text":"she asked if sir is ready","target_text":"선생님을 준비됐어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02B01","expect":{"seed_number":665,"lego_index":2,"known_text":"want to go","target_text":"가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02B02","expect":{"seed_number":665,"lego_index":2,"known_text":"does everyone want to go?","target_text":"교회가 여러분 가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02B03","expect":{"seed_number":665,"lego_index":2,"known_text":"sir asked if everyone wants to go","target_text":"교회가 선생님을 여러분 가고 싶어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02U01","expect":{"seed_number":665,"lego_index":2,"known_text":"do you all want to go?","target_text":"여러분 다 가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02U02","expect":{"seed_number":665,"lego_index":2,"known_text":"does everyone want to go?","target_text":"다들 가고 싶으세요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02U03","expect":{"seed_number":665,"lego_index":2,"known_text":"now does she want to go?","target_text":"지금 가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02U04","expect":{"seed_number":665,"lego_index":2,"known_text":"still does she want to go?","target_text":"아직도 가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02U05","expect":{"seed_number":665,"lego_index":2,"known_text":"sir asked if everyone wants to go","target_text":"선생님을 여러분 가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02U06","expect":{"seed_number":665,"lego_index":2,"known_text":"she asked the madam if she wants to go","target_text":"여사님이 가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02U07","expect":{"seed_number":665,"lego_index":2,"known_text":"after we finish, do you all want to go?","target_text":"끝나면 여러분 다 가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0665L02U08","expect":{"seed_number":665,"lego_index":2,"known_text":"if there is time, do you all want to go?","target_text":"시간이 있다면 여러분 다 가고 싶어요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03B01","expect":{"seed_number":666,"lego_index":3,"known_text":"do you think?","target_text":"생각해요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03B02","expect":{"seed_number":666,"lego_index":3,"known_text":"how does she think?","target_text":"어떻게 생각해요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03B03","expect":{"seed_number":666,"lego_index":3,"known_text":"everyone how do you think?","target_text":"교회가 여러분은 어떻게 생각해요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03U01","expect":{"seed_number":666,"lego_index":3,"known_text":"what do you all think?","target_text":"여러분은 어떻게 생각해요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03U02","expect":{"seed_number":666,"lego_index":3,"known_text":"now how does she think?","target_text":"지금 어떻게 생각해요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03U03","expect":{"seed_number":666,"lego_index":3,"known_text":"still how does she think?","target_text":"아직도 어떻게 생각해요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03U04","expect":{"seed_number":666,"lego_index":3,"known_text":"sir asked everyone what they think","target_text":"선생님을 여러분은 어떻게 생각해요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03U05","expect":{"seed_number":666,"lego_index":3,"known_text":"the madam said what she thinks","target_text":"여사님이 어떻게 생각해요?"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0666L03U06","expect":{"seed_number":666,"lego_index":3,"known_text":"she told sir what she thinks","target_text":"선생님을 어떻게 생각해요 말해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01B01","expect":{"seed_number":668,"lego_index":1,"known_text":"you all together","target_text":"여러분 다"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01B02","expect":{"seed_number":668,"lego_index":1,"known_text":"you all are here","target_text":"교회가 여러분 다 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01B03","expect":{"seed_number":668,"lego_index":1,"known_text":"sir sees you all","target_text":"교회가 선생님을 여러분 다 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01U01","expect":{"seed_number":668,"lego_index":1,"known_text":"you all are together","target_text":"여러분 다 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01U02","expect":{"seed_number":668,"lego_index":1,"known_text":"sir told you all","target_text":"선생님을 여러분 다 말해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01U03","expect":{"seed_number":668,"lego_index":1,"known_text":"together with you all","target_text":"같이 여러분 다 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01U04","expect":{"seed_number":668,"lego_index":1,"known_text":"she helped you all","target_text":"여러분 다 도와드릴 수 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01U05","expect":{"seed_number":668,"lego_index":1,"known_text":"still you all are here","target_text":"아직도 여러분 다 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L01U06","expect":{"seed_number":668,"lego_index":1,"known_text":"she knows all of you","target_text":"여러분 다 알아요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02B01","expect":{"seed_number":668,"lego_index":2,"known_text":"to be able to go","target_text":"갈 수 있으면"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02B02","expect":{"seed_number":668,"lego_index":2,"known_text":"if you can go","target_text":"여러분 다 갈 수 있으면"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02B03","expect":{"seed_number":668,"lego_index":2,"known_text":"she can go if","target_text":"교회가 갈 수 있으면 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02U01","expect":{"seed_number":668,"lego_index":2,"known_text":"if she can go","target_text":"갈 수 있으면 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02U02","expect":{"seed_number":668,"lego_index":2,"known_text":"if you all can go","target_text":"여러분 다 갈 수 있으면 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02U03","expect":{"seed_number":668,"lego_index":2,"known_text":"if sir can go","target_text":"선생님을 갈 수 있으면 말해요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02U04","expect":{"seed_number":668,"lego_index":2,"known_text":"she hopes to be able to go","target_text":"갈 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02U05","expect":{"seed_number":668,"lego_index":2,"known_text":"still if she can go","target_text":"아직도 갈 수 있으면 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02U06","expect":{"seed_number":668,"lego_index":2,"known_text":"now if she can go","target_text":"지금 갈 수 있으면 있어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02U07","expect":{"seed_number":668,"lego_index":2,"known_text":"I'd like to be able to go more often","target_text":"더 자주 갈 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L02U08","expect":{"seed_number":668,"lego_index":2,"known_text":"I'd like to be able to go as soon as possible","target_text":"가능한 한 빨리 갈 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03B01","expect":{"seed_number":668,"lego_index":3,"known_text":"that would be nice","target_text":"좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03B02","expect":{"seed_number":668,"lego_index":3,"known_text":"going would be nice","target_text":"교회가 갈 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03B03","expect":{"seed_number":668,"lego_index":3,"known_text":"all going would be nice","target_text":"교회가 여러분 다 갈 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03U01","expect":{"seed_number":668,"lego_index":3,"known_text":"I hope you'll all be able to go","target_text":"여러분 다 갈 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03U02","expect":{"seed_number":668,"lego_index":3,"known_text":"I hope sir can go","target_text":"선생님을 갈 수 있으면 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03U03","expect":{"seed_number":668,"lego_index":3,"known_text":"now that would be nice","target_text":"지금 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03U04","expect":{"seed_number":668,"lego_index":3,"known_text":"still that would be nice","target_text":"아직도 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03U05","expect":{"seed_number":668,"lego_index":3,"known_text":"together that would be nice","target_text":"같이 좋겠어요"}}
+{"op":"phrase.delete","phrase_id":"kor_for_eng:S0668L03U06","expect":{"seed_number":668,"lego_index":3,"known_text":"she knows that would be nice","target_text":"갈 수 있으면 알아요 좋겠어요"}}
+{"op":"seed.update","seed_number":601,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":602,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":603,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":604,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":605,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":606,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":607,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":608,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":609,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":610,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":611,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":612,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":613,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":614,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":615,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":617,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":618,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":619,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":621,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":622,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":623,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":625,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":626,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":627,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":628,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":629,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":630,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":631,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":632,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":633,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":634,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":635,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":636,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":637,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":638,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":639,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":640,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":641,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":642,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":643,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":644,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":645,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":646,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":647,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":648,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":649,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":650,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":651,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":652,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":653,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":654,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":655,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":656,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":657,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":659,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":660,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":661,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":662,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":664,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":665,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":666,"set":{"approved_at":null}}
+{"op":"seed.update","seed_number":668,"set":{"approved_at":null}}
