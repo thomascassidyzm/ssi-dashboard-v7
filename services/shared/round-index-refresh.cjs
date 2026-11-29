@@ -105,6 +105,7 @@ const DEBOUNCE_MS = Number(process.env.ROUND_INDEX_DEBOUNCE_MS || 2000);
  */
 const MIN_INTERVAL_MS = Number(process.env.ROUND_INDEX_MIN_INTERVAL_MS || 60000);
 let lastWholeStarted = 0;       // when this process last started a whole-view REFRESH
+let lastWholeOkStart = 0;       // start time of the last whole-view REFRESH that SUCCEEDED -- only that covers a batch
 
 /**
  * The secret lives in .env.psql, gitignored and provisioned per machine, so a
@@ -156,12 +157,16 @@ async function rebuildOn(client, courseCode, gate) {
   }
   // ── FALLBACK: the migration has not run; course_round_index is still a matview.
   if (gate) {
-    if (lastWholeStarted >= gate.since) return { scope, mode: 'whole-view', covered: true };
+    // A failed or still-running REFRESH covers nothing (review dd7634f9): only a start time
+    // recorded after the statement resolved counts. lastWholeStarted stays the rate floor.
+    if (lastWholeOkStart >= gate.since) return { scope, mode: 'whole-view', covered: true };
     const wait = lastWholeStarted + MIN_INTERVAL_MS - Date.now();
     if (wait > 0 && !gate.immediate) return { scope, mode: 'whole-view', retryInMs: wait };
   }
-  lastWholeStarted = Date.now();
+  const started = Date.now();
+  lastWholeStarted = started;
   await client.query(REFRESH_SQL);
+  if (started > lastWholeOkStart) lastWholeOkStart = started;
   return { scope, mode: 'whole-view' };
 }
 
@@ -328,7 +333,7 @@ function __setRefreshImpl(fn, log) {
   impl = fn || refreshNow;
   if (log) logger = log;
   for (const s of slots.values()) if (s.timer) clearTimeout(s.timer);
-  slots.clear(); runCount = 0; lastWholeStarted = 0;
+  slots.clear(); runCount = 0; lastWholeStarted = 0; lastWholeOkStart = 0;
 }
 const __runCount = () => runCount;
 

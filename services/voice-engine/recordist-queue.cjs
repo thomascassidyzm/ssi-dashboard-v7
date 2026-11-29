@@ -4604,7 +4604,16 @@ async function clipsGrantedTo(db, ids, recordist) {
   }).map((r) => r.id))
 }
 
-const GRANT_SLOT_TABLES = [['course_seeds', ['target1_audio_id', 'target2_audio_id']], ['course_legos', ['target1_audio_id', 'target2_audio_id']]]
+// Every target slot a granted clip can be serving from. A seed/LEGO/phrase take never
+// touches pod lines (fillSameWordsSlots) or other phrase rows, so a pod-1 line or a practice
+// phrase still pointing at the old clip must KEEP its grant -- archiving it would leave that
+// line playing the faulty take under an archived voice, off the reader's list (review dd7634f9).
+const GRANT_SLOT_TABLES = [
+  ['course_seeds', ['target1_audio_id', 'target2_audio_id']],
+  ['course_legos', ['target1_audio_id', 'target2_audio_id']],
+  ['course_practice_phrases', ['target1_audio_id', 'target2_audio_id']],
+  ['listening_pod_sentences', ['target_audio_id']],
+]
 
 /**
  * RETIRE A SEED / LEGO RE-QUEUE GRANT once the reader's new take has landed (cs #896·AK, Kai
@@ -4615,7 +4624,7 @@ const GRANT_SLOT_TABLES = [['course_seeds', ['target1_audio_id', 'target2_audio_
  * want grants a re-queue to this reader:
  *   - the take IS that clip (the script-take seam swapped it in place; course_audio_revisions
  *     keeps the old object): the grant is cleared, and that is all -- every slot already plays it;
- *   - the take is another clip and NO seed/LEGO target slot points at the old one any more: the
+ *   - the take is another clip and NO target slot (seed, LEGO, phrase, pod line) points at the old one: the
  *     old clip is archived as Re-record all archives (recordist-rerecord-all.cjs: voice_id tagged
  *     'human_archived-<id>-<voice>', row and bytes kept) and its grant cleared;
  *   - a slot still points at it: the grant STAYS, so the line stays on the list. Never forced.
