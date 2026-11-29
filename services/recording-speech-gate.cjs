@@ -199,6 +199,8 @@ const MESSAGES = {
     "That take starts right on your first word, so the beginning of it is cut off. It hasn't been saved — press record, take a breath, then read the line again.",
   speech_truncated_at_end:
     "That take runs off the end, so your last word is cut off. It hasn't been saved — leave a beat after the line before you stop recording, then read the line again.",
+  two_reads_in_one_take:
+    "That take has a long silence in the middle of it, which usually means the line was read twice into one take. It hasn't been saved — read the line once more, then stop.",
   speech_truncated_at_both_ends:
     "That take is cut off at both ends, the first word and the last. It hasn't been saved — press record, take a breath, read the line again, then wait a beat before you stop.",
 }
@@ -368,6 +370,26 @@ const BOUNDARY_MIN_MARGIN_SEC = Number(process.env.RECORDING_GATE_BOUNDARY_MARGI
 const BOUNDARY_MIN_RANGE_DB = Number(process.env.RECORDING_GATE_BOUNDARY_MIN_RANGE_DB || 12)
 
 /**
+ * The longest silence a take may hold BETWEEN its first and last word.
+ *
+ * Job #242·AM, 2026-11-29. North Welsh Pod 1 Scene 5, Sarah's last line, shipped
+ * as one 18.9 s take holding the line twice: a first read, ~6 s of room, then a
+ * second read. Tom heard it in the player ("it plays it twice"). Every check
+ * above passes such a take — it has speech, room at both ends, and at 0.86 s a
+ * syllable it sits under the room-take ceiling — so nothing refused it. The
+ * booth moves on by itself after 1.2 s of quiet, so a take only grows a gap
+ * like that when the room never measured as quiet and the reader, seeing the
+ * line not move, read it again.
+ *
+ * 3.0 s. Calibrated on the 961 human pod-1 clips live on 2026-11-29 (North and
+ * South Welsh, whole lines and Drill pieces), measured by this function: the
+ * longest internal silence in any of them, scripted "…" pauses included, is
+ * 1.39 s; the doubled take's is 7.45 s. None of the 960 would be refused.
+ * DEFAULT, not a ruling.
+ */
+const MAX_INTERNAL_GAP_SEC = Number(process.env.RECORDING_GATE_MAX_INTERNAL_GAP_SEC || 3.0)
+
+/**
  * How long a near-speech run has to be before it counts as the FIRST or LAST
  * word rather than a tick.
  *
@@ -450,9 +472,17 @@ function boundaryMargins (samples, sampleRate, opts = {}) {
   }
   if (first < 0) return { ...base, nearSpeechDb, leadSec: null, tailSec: null, found: false }
   const hopSec = fr.hopMs / 1000
+  // Longest run of frames under the near-speech line between the first and the
+  // last near-speech frame: the biggest silence INSIDE the read.
+  let run = 0
+  let longest = 0
+  for (let i = first; i <= last; i++) {
+    if (fr.db[i] >= nearSpeechDb) { run = 0 } else { run++; if (run > longest) longest = run }
+  }
   return {
     ...base,
     nearSpeechDb,
+    internalGapSec: longest * hopSec,
     // Frame i covers [i*hop, i*hop + window). The lead is the time before the
     // first near-speech frame opens; the tail is the time after the last one
     // closes, measured at its hop edge so the two are symmetric.
@@ -513,6 +543,8 @@ async function checkTakeBoundaries ({ buffer, filePath, minMarginSec } = {}) {
     detail.nearSpeechDb = m.nearSpeechDb == null ? null : +m.nearSpeechDb.toFixed(1)
     detail.leadMarginSec = m.leadSec == null ? null : +m.leadSec.toFixed(3)
     detail.tailMarginSec = m.tailSec == null ? null : +m.tailSec.toFixed(3)
+    detail.internalGapSec = m.internalGapSec == null ? null : +m.internalGapSec.toFixed(3)
+    detail.maxInternalGapSec = MAX_INTERNAL_GAP_SEC
 
     // Nothing that reads as a voice in here at all. That is checkTakeHasSpeech's
     // verdict to give, not this one's — this check has no opinion on it.
@@ -523,6 +555,11 @@ async function checkTakeBoundaries ({ buffer, filePath, minMarginSec } = {}) {
     // No usable dynamic range: the near-speech line cannot separate anything.
     if (m.rangeDb == null || m.rangeDb < BOUNDARY_MIN_RANGE_DB) {
       return { pass: null, checked: false, reason: 'unchecked_low_dynamic_range', message: null, detail }
+    }
+
+    // Two reads in one take: a long silence between the first word and the last.
+    if (m.internalGapSec != null && m.internalGapSec >= MAX_INTERNAL_GAP_SEC) {
+      return { pass: false, checked: true, reason: 'two_reads_in_one_take', message: MESSAGES.two_reads_in_one_take, detail }
     }
 
     const startCut = m.leadSec < minMargin
