@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 640,
+  "lego_index": 1,
+  "known": "red-colored",
+  "target": "빨간"
+ },
+ "at": "2026-11-29T01:13:19.478Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 144,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"red-colored\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "build",
+   "known_text": "small red",
+   "target_text": "작은 빨간",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "build",
+   "known_text": "a red dress",
+   "target_text": "빨간 원피스를",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "build",
+   "known_text": "it's jane's red bag",
+   "target_text": "제인의 빨간 가방이에요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "build",
+   "known_text": "wearing a red shirt",
+   "target_text": "빨간 셔츠를 입은",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "use",
+   "known_text": "the red towel isn't dry",
+   "target_text": "빨간 수건은 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "use",
+   "known_text": "do you like red clothes?",
+   "target_text": "빨간 옷을 좋아해요?",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "use",
+   "known_text": "could you give me the red toys?",
+   "target_text": "빨간 장난감을 주실 수 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "use",
+   "known_text": "I'd have bought the red dress if I'd known",
+   "target_text": "알았더라면 빨간 원피스를 샀을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "use",
+   "known_text": "where is jane's red bag?",
+   "target_text": "제인의 빨간 가방은 어디에 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 1,
+   "lego_known": "red-colored",
+   "lego_target": "빨간",
+   "phrase_role": "use",
+   "known_text": "the red church that is at the other end of the village is ugly",
+   "target_text": "마을의 반대편 끝에 있는 빨간 교회는 못생겼어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

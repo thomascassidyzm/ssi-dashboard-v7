@@ -1,0 +1,26 @@
+{
+ "lego": {
+  "seed_number": 628,
+  "lego_index": 2,
+  "known": "do you like?",
+  "target": "좋아해요?"
+ },
+ "at": "2026-11-28T20:08:49.899Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 143,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"do you like the family living nearby?\" (unknown gloss \"nearby\")",
+  "USE \"do you like the family living nearby?\" → \"근처에 사는 가족을 좋아해요?\": popty:knownSide [{\"known\":\"do you like the family living nearby?\",\"target\":\"근처에 사는 가족을 좋아해요?\",\"problem\":\"unknown gloss \\\"nearby\\\"\"}]"
+ ],
+ "rows": [],
+ "keep": false
+}

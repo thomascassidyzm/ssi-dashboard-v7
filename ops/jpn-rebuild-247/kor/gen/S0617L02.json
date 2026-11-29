@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 617,
+  "lego_index": 2,
+  "known": "is a mistake",
+  "target": "실수라고"
+ },
+ "at": "2026-11-28T18:45:44.684Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 164,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"is a mistake\" initially, medially AND finally.",
+  "NEIGH 0.10 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.10 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "build",
+   "known_text": "I'd heard it was a mistake",
+   "target_text": "실수라고 들었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "build",
+   "known_text": "the plan is a mistake",
+   "target_text": "계획은 실수라고",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "build",
+   "known_text": "I used to think the news was a mistake",
+   "target_text": "그 소식이 실수라고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "build",
+   "known_text": "I'm not convinced it's a mistake",
+   "target_text": "실수라고 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "use",
+   "known_text": "I used to think that was a mistake but I was wrong",
+   "target_text": "그건 실수라고 생각했었어요 하지만 틀렸어요",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "use",
+   "known_text": "if you'd mentioned it was a mistake I would have done it differently",
+   "target_text": "실수라고 말해줬으면 다르게 했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "use",
+   "known_text": "maybe I would have thought it was a mistake",
+   "target_text": "아마 실수라고 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "use",
+   "known_text": "the family told everyone that one was a mistake",
+   "target_text": "가족이 모두에게 그게 실수라고 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "use",
+   "known_text": "last year our friends had heard it was a mistake",
+   "target_text": "작년에 친구들이 실수라고 들었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 617,
+   "lego_index": 2,
+   "lego_known": "is a mistake",
+   "lego_target": "실수라고",
+   "phrase_role": "use",
+   "known_text": "I'm still not convinced it was a mistake",
+   "target_text": "아직도 실수라고 확신하지 못해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

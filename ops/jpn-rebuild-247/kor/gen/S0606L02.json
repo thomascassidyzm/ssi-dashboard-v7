@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 606,
+  "lego_index": 2,
+  "known": "knowing the thing",
+  "target": "알고 있는 걸"
+ },
+ "at": "2026-11-28T18:24:02.932Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 205,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"knowing the thing\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "build",
+   "known_text": "what the children know",
+   "target_text": "아이들이 알고 있는 걸",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "build",
+   "known_text": "told what our friends know",
+   "target_text": "친구들이 알고 있는 걸 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "build",
+   "known_text": "not convinced of what I know",
+   "target_text": "알고 있는 걸 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "build",
+   "known_text": "have you forgotten what you know?",
+   "target_text": "알고 있는 걸 잊었어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "use",
+   "known_text": "the children told everyone what they know",
+   "target_text": "아이들이 모두에게 알고 있는 걸 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "use",
+   "known_text": "I think he must have heard what the children know",
+   "target_text": "그가 아이들이 알고 있는 걸 들었을 거라고 생각해요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "use",
+   "known_text": "if you'd mentioned what you know I would have driven",
+   "target_text": "알고 있는 걸 말해줬으면 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "use",
+   "known_text": "I had heard what our friends know",
+   "target_text": "친구들이 알고 있는 걸 들었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "use",
+   "known_text": "have you forgotten what the children know?",
+   "target_text": "아이들이 알고 있는 걸 잊었어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 2,
+   "lego_known": "knowing the thing",
+   "lego_target": "알고 있는 걸",
+   "phrase_role": "use",
+   "known_text": "I'm not convinced of what our friends know",
+   "target_text": "친구들이 알고 있는 걸 확신하지 못해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 601,
+  "lego_index": 1,
+  "known": "how what way",
+  "target": "어떻게"
+ },
+ "at": "2026-11-28T18:14:19.443Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 162,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"how what way\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "build",
+   "known_text": "how did you find?",
+   "target_text": "어떻게 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "build",
+   "known_text": "how could we win",
+   "target_text": "어떻게 이길 수 있을까요",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "build",
+   "known_text": "how we must share the toys",
+   "target_text": "장난감을 어떻게 나눠야",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "build",
+   "known_text": "without help how",
+   "target_text": "도움 없이는 어떻게",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "use",
+   "known_text": "how did you find the path through the wood?",
+   "target_text": "숲을 지나는 길을 어떻게 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "use",
+   "known_text": "I wonder how they saw it",
+   "target_text": "그걸 어떻게 봤는지 궁금해요",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "use",
+   "known_text": "without help how could I do it",
+   "target_text": "도움 없이는 어떻게 할 수 있을까요",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "use",
+   "known_text": "how should we share the toys with our sister",
+   "target_text": "여동생과 어떻게 장난감을 나눠야 할까요",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "use",
+   "known_text": "how should we do it next time",
+   "target_text": "다음에 어떻게 할까요",
+   "pad": []
+  },
+  {
+   "seed_number": 601,
+   "lego_index": 1,
+   "lego_known": "how what way",
+   "lego_target": "어떻게",
+   "phrase_role": "use",
+   "known_text": "how did you find the keys?",
+   "target_text": "어떻게 열쇠를 찾았어요?",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

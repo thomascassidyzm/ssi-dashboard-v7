@@ -1,0 +1,25 @@
+{
+ "lego": {
+  "seed_number": 621,
+  "lego_index": 3,
+  "known": "to her",
+  "target": "그녀한테"
+ },
+ "at": "2026-11-28T18:53:43.409Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 165,
+ "floorsOnly": false,
+ "lastReasons": [
+  "USE \"nobody told her\": too short to be a complete sentence",
+  "NEIGH 0.28 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.33 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

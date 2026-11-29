@@ -1,0 +1,125 @@
+{
+ "lego": {
+  "seed_number": 633,
+  "lego_index": 1,
+  "known": "a large glass",
+  "target": "큰 컵으로"
+ },
+ "at": "2026-11-28T23:27:56.053Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 11569,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.25 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.40 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "build",
+   "known_text": "next time a large glass",
+   "target_text": "다음에 큰 컵으로",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "build",
+   "known_text": "could you give a large glass?",
+   "target_text": "큰 컵으로 주실 수 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "build",
+   "known_text": "water in a large glass right now",
+   "target_text": "당장 큰 컵으로 물",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "build",
+   "known_text": "could you give milk in a large glass?",
+   "target_text": "우유는 큰 컵으로 주실 수 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "use",
+   "known_text": "next time could you give water in a large glass?",
+   "target_text": "다음에 큰 컵으로 물 주실 수 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "use",
+   "known_text": "what could you give in a large glass?",
+   "target_text": "큰 컵으로 뭘 주실 수 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "use",
+   "known_text": "do you like tea in a large glass?",
+   "target_text": "차를 큰 컵으로 좋아해요?",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "use",
+   "known_text": "the children like tea in a large glass",
+   "target_text": "아이들이 큰 컵으로 차를 좋아해요",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "use",
+   "known_text": "because the children are tired could you give water in a large glass?",
+   "target_text": "아이들이 피곤해서 큰 컵으로 물 주실 수 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 633,
+   "lego_index": 1,
+   "lego_known": "a large glass",
+   "lego_target": "큰 컵으로",
+   "phrase_role": "use",
+   "known_text": "could you give coffee or tea in a large glass?",
+   "target_text": "커피나 차를 큰 컵으로 주실 수 있어요?",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

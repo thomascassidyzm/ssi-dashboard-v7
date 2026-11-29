@@ -1,0 +1,114 @@
+{
+ "lego": {
+  "seed_number": 634,
+  "lego_index": 4,
+  "known": "please give me",
+  "target": "주세요"
+ },
+ "at": "2026-11-28T23:32:19.140Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 136,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"please give me\" initially, medially AND finally."
+ ],
+ "rows": [
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "build",
+   "known_text": "next time please give me water",
+   "target_text": "다음에 물 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "build",
+   "known_text": "because i'm tired please give me water",
+   "target_text": "피곤해서 물 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "build",
+   "known_text": "if you go please give me the keys",
+   "target_text": "가면 열쇠를 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "build",
+   "known_text": "right now please give me the keys",
+   "target_text": "당장 열쇠를 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "use",
+   "known_text": "the children are tired so please give me something to drink",
+   "target_text": "아이들이 피곤해서 뭔가 마실 걸 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "use",
+   "known_text": "if there is tea please give me a cup of tea",
+   "target_text": "차 있다면 차 한 잔 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "use",
+   "known_text": "if you go to the shops please give me the keys",
+   "target_text": "가게까지 가면 열쇠를 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "use",
+   "known_text": "next time please give me a new one",
+   "target_text": "다음에 새 걸 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 4,
+   "lego_known": "please give me",
+   "lego_target": "주세요",
+   "phrase_role": "use",
+   "known_text": "with milk please give me a cup of tea",
+   "target_text": "우유는 넣고 차 한 잔 주세요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

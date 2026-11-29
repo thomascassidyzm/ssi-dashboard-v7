@@ -1,0 +1,128 @@
+{
+ "lego": {
+  "seed_number": 641,
+  "lego_index": 1,
+  "known": "that over there",
+  "target": "저"
+ },
+ "at": "2026-11-29T01:14:36.517Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 165,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"that over there\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "build",
+   "known_text": "under that bridge over there",
+   "target_text": "저 다리 아래에",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "build",
+   "known_text": "in front of that sign over there",
+   "target_text": "저 표지판 앞에",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "build",
+   "known_text": "it's near that car park over there",
+   "target_text": "저 주차장 근처에 있어요",
+   "pad": [
+    "kor: dangling 있어요 after a particle/connective"
+   ]
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "build",
+   "known_text": "that dog over there is wet",
+   "target_text": "저 개가 젖어 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "use",
+   "known_text": "that towel over there isn't dry",
+   "target_text": "저 수건은 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "use",
+   "known_text": "if I had known then I would have bought that bed over there",
+   "target_text": "알았더라면 저 침대를 샀을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "use",
+   "known_text": "do you like that hotel over there?",
+   "target_text": "저 호텔 좋아해요?",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "use",
+   "known_text": "our friends need to look for that shop over there",
+   "target_text": "친구들이 저 가게를 찾아야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "use",
+   "known_text": "let me throw it over that wall over there",
+   "target_text": "그걸 저 담 너머로 던질게요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 1,
+   "lego_known": "that over there",
+   "lego_target": "저",
+   "phrase_role": "use",
+   "known_text": "I used to think that church over there was very ugly",
+   "target_text": "저 교회가 아주 못생겼다고 생각했었어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

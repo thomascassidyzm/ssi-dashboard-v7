@@ -1,0 +1,157 @@
+{
+ "lego": {
+  "seed_number": 622,
+  "lego_index": 5,
+  "known": "knew out",
+  "target": "알았어요"
+ },
+ "at": "2026-11-28T18:58:52.303Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 157,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.23 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 41. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"knew out\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "build",
+   "known_text": "I knew it",
+   "target_text": "그걸 알았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "build",
+   "known_text": "I knew but",
+   "target_text": "알았어요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "build",
+   "known_text": "the family knew",
+   "target_text": "가족이 알았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "build",
+   "known_text": "the children knew it but",
+   "target_text": "아이들이 그걸 알았어요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "I knew but I agreed",
+   "target_text": "알았어요 하지만 동의했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "I knew it but nobody told me",
+   "target_text": "그걸 알았어요 하지만 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "the children knew but they were quiet",
+   "target_text": "아이들이 알았어요 하지만 조용했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "did you know that he had broken it?",
+   "target_text": "그가 그걸 부쉈다는 걸 알았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "I knew what they were doing",
+   "target_text": "그들이 뭘 하고 있었는지 알았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "I knew how tired you were",
+   "target_text": "얼마나 피곤한지 알았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "when they came I knew that the children had broken it",
+   "target_text": "왔을 때 아이들이 그걸 부쉈다는 걸 알았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "the family knew but nobody told me",
+   "target_text": "가족이 알았어요 하지만 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 5,
+   "lego_known": "knew out",
+   "lego_target": "알았어요",
+   "phrase_role": "use",
+   "known_text": "I knew who they saw",
+   "target_text": "누구를 봤는지 알았어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

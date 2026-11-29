@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 615,
+  "lego_index": 1,
+  "known": "like that that way",
+  "target": "그렇게"
+ },
+ "at": "2026-11-28T18:40:03.231Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 174,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"like that that way\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "build",
+   "known_text": "just that way",
+   "target_text": "그냥 그렇게",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "build",
+   "known_text": "would have done it that way",
+   "target_text": "그렇게 했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "build",
+   "known_text": "that loud music late at night",
+   "target_text": "밤늦게 그렇게 시끄러운 음악",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "build",
+   "known_text": "grandfather used to think that way",
+   "target_text": "할아버지는 그렇게 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "use",
+   "known_text": "if it had been my choice i'd have done it that way",
+   "target_text": "제 선택이었다면 그렇게 했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "use",
+   "known_text": "did you find it that quickly?",
+   "target_text": "그렇게 빨리 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "use",
+   "known_text": "this towel isn't that dry",
+   "target_text": "이 수건은 그렇게 마르지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "use",
+   "known_text": "i think the family would have done it that way",
+   "target_text": "가족이 그렇게 했을 거라고 생각해요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "use",
+   "known_text": "i used to think that way but i was wrong",
+   "target_text": "그렇게 생각했었어요 하지만 틀렸어요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 1,
+   "lego_known": "like that that way",
+   "lego_target": "그렇게",
+   "phrase_role": "use",
+   "known_text": "the children grew up that quickly and it's been upsetting",
+   "target_text": "아이들이 그렇게 빨리 자라서 속상했어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

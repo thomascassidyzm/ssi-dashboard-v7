@@ -1,0 +1,127 @@
+{
+ "lego": {
+  "seed_number": 646,
+  "lego_index": 3,
+  "known": "is doing",
+  "target": "하고 계세요"
+ },
+ "at": "2026-11-29T01:20:56.724Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 148,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.30 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 42. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"is doing\" initially, medially AND finally.",
+  "NEIGH 0.10 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.10 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "build",
+   "known_text": "you're doing it slowly",
+   "target_text": "천천히 하고 계세요",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "build",
+   "known_text": "you're doing it carefully",
+   "target_text": "신중하게 하고 계세요",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "build",
+   "known_text": "grandfather is doing it alone",
+   "target_text": "할아버지는 혼자 하고 계세요",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "build",
+   "known_text": "are you still doing it?",
+   "target_text": "아직도 하고 계세요?",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "use",
+   "known_text": "you're doing it alone but it's getting late",
+   "target_text": "혼자 하고 계세요 하지만 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "use",
+   "known_text": "are you doing it differently this time?",
+   "target_text": "이번에는 다르게 하고 계세요?",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "use",
+   "known_text": "grandfather is still doing it outdoors",
+   "target_text": "할아버지는 아직도 밖에서 하고 계세요",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "use",
+   "known_text": "every morning you're doing it quietly",
+   "target_text": "매일 아침 조용히 하고 계세요",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "use",
+   "known_text": "grandfather is doing it at the hospital",
+   "target_text": "할아버지는 병원에서 하고 계세요",
+   "pad": []
+  },
+  {
+   "seed_number": 646,
+   "lego_index": 3,
+   "lego_known": "is doing",
+   "lego_target": "하고 계세요",
+   "phrase_role": "use",
+   "known_text": "you're doing it very quickly",
+   "target_text": "아주 빨리 하고 계세요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

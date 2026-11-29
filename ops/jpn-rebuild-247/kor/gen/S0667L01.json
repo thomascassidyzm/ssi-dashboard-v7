@@ -1,0 +1,26 @@
+{
+ "lego": {
+  "seed_number": 667,
+  "lego_index": 1,
+  "known": "do you all mind?",
+  "target": "여러분 다 괜찮아요?"
+ },
+ "at": "2026-11-29T03:01:56.442Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "vocab"
+ ],
+ "attempts": 2,
+ "secs": 196,
+ "floorsOnly": false,
+ "lastReasons": [
+  "vocab: 1 phrase(s) use target words not yet introduced: [{\"phrase\":\"차이면 여러분 다 괜찮아요?\",\"unknown\":\"차이면\"}]",
+  "BUILD \"if it's tea, do you all mind?\" → \"차이면 여러분 다 괜찮아요?\": popty:vocab {\"pass\":false,\"violations\":[{\"phrase\":\"차이면 여러분 다 괜찮아요?\",\"unknown\":\"차이면\"}],\"total\":1}"
+ ],
+ "rows": [],
+ "keep": false
+}

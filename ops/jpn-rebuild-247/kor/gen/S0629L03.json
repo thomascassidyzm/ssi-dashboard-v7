@@ -1,0 +1,30 @@
+{
+ "lego": {
+  "seed_number": 629,
+  "lego_index": 3,
+  "known": "that is good",
+  "target": "게 좋아요"
+ },
+ "at": "2026-11-28T20:11:33.786Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 164,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"it's good to receive news from the hospital\" (unknown gloss \"receive\")",
+  "USE \"it's good to receive news from the hospital\" → \"병원에서 소식을 받는 게 좋아요\": popty:knownSide [{\"known\":\"it's good to receive news from the hospital\",\"target\":\"병원에서 소식을 받는 게 좋아요\",\"problem\":\"unknown gloss \\\"receive\\\"\"}]",
+  "FRAME 0.30 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 42. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"that is good\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

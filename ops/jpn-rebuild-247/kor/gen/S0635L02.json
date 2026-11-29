@@ -1,0 +1,124 @@
+{
+ "lego": {
+  "seed_number": 635,
+  "lego_index": 2,
+  "known": "is Jane's bag",
+  "target": "제인의 가방이에요"
+ },
+ "at": "2026-11-28T23:33:28.790Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 153,
+ "floorsOnly": true,
+ "lastReasons": [
+  "JUNCT 0.40 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "build",
+   "known_text": "that one is jane's bag",
+   "target_text": "그게 제인의 가방이에요",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "build",
+   "known_text": "it's jane's bag but",
+   "target_text": "제인의 가방이에요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "build",
+   "known_text": "the small thing is jane's bag",
+   "target_text": "작은 것은 제인의 가방이에요",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "build",
+   "known_text": "is that one still jane's bag?",
+   "target_text": "그게 아직도 제인의 가방이에요?",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "use",
+   "known_text": "that is jane's bag but it is very ugly",
+   "target_text": "그건 제인의 가방이에요 하지만 아주 못생겼어요",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "use",
+   "known_text": "why is that one jane's bag?",
+   "target_text": "왜 그게 제인의 가방이에요?",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "use",
+   "known_text": "the yellow thing is still jane's bag",
+   "target_text": "노란 것은 아직도 제인의 가방이에요",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "use",
+   "known_text": "is the black thing jane's bag?",
+   "target_text": "검은 것은 제인의 가방이에요?",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "use",
+   "known_text": "it's jane's bag so it is special",
+   "target_text": "제인의 가방이에요 그래서 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 635,
+   "lego_index": 2,
+   "lego_known": "is Jane's bag",
+   "lego_target": "제인의 가방이에요",
+   "phrase_role": "use",
+   "known_text": "that is jane's bag and the dog is wet",
+   "target_text": "그건 제인의 가방이에요 그리고 개가 젖어 있어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

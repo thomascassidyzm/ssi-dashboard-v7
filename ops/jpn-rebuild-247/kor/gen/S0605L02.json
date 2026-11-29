@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 605,
+  "lego_index": 2,
+  "known": "was needed because",
+  "target": "필요했으니까요"
+ },
+ "at": "2026-11-28T18:23:07.959Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 200,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"was needed because\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "build",
+   "known_text": "because a place to live was needed",
+   "target_text": "살 곳이 필요했으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "build",
+   "known_text": "because it was needed every morning",
+   "target_text": "매일 아침 필요했으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "build",
+   "known_text": "because a minimum number of people was needed",
+   "target_text": "최소 인원이 필요했으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "build",
+   "known_text": "because it was needed, so we moved",
+   "target_text": "필요했으니까요 그래서 이사했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "use",
+   "known_text": "we moved to the city because a place to live was needed",
+   "target_text": "도시로 이사했어요 살 곳이 필요했으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "use",
+   "known_text": "on wednesday I went to look for one because a place to park was needed",
+   "target_text": "수요일에 찾으러 갔어요 주차할 곳이 필요했으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "use",
+   "known_text": "I had been insisting because a minimum number of people was needed",
+   "target_text": "고집했었어요 최소 인원이 필요했으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "use",
+   "known_text": "it's been upsetting because we needed a place to live",
+   "target_text": "속상했어요 살 곳이 필요했으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "use",
+   "known_text": "because we needed somewhere a little warmer, so last year we moved to the city",
+   "target_text": "좀 더 따뜻한 곳이 필요했으니까요 그래서 작년에 도시로 이사했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "use",
+   "known_text": "because it was needed for everyone, so I promised",
+   "target_text": "모두에게 필요했으니까요 그래서 약속했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 605,
+   "lego_index": 2,
+   "lego_known": "was needed because",
+   "lego_target": "필요했으니까요",
+   "phrase_role": "use",
+   "known_text": "because it was needed, so I had been insisting",
+   "target_text": "필요했으니까요 그래서 고집했었어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

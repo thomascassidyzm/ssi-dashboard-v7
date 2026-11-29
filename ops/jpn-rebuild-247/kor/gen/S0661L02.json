@@ -1,0 +1,135 @@
+{
+ "lego": {
+  "seed_number": 661,
+  "lego_index": 2,
+  "known": "you're all doing something",
+  "target": "여러분 다 뭔가 하고 있어요"
+ },
+ "at": "2026-11-29T02:56:03.772Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 163,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.27 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 42. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "NEIGH 0.27 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket."
+ ],
+ "rows": [
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "build",
+   "known_text": "you're all still doing something",
+   "target_text": "아직도 여러분 다 뭔가 하고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "build",
+   "known_text": "outdoors you're all doing something",
+   "target_text": "밖에서 여러분 다 뭔가 하고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "build",
+   "known_text": "you're all doing something but",
+   "target_text": "여러분 다 뭔가 하고 있어요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "build",
+   "known_text": "late at night you're all doing something",
+   "target_text": "밤늦게 여러분 다 뭔가 하고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "use",
+   "known_text": "you're all doing something but I can help you all",
+   "target_text": "여러분 다 뭔가 하고 있어요 하지만 여러분을 도와줄 수 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "use",
+   "known_text": "outdoors you're all doing something but how do you all feel?",
+   "target_text": "밖에서 여러분 다 뭔가 하고 있어요 하지만 여러분 기분이 어때요?",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "use",
+   "known_text": "it's been a long time but you're all still doing something",
+   "target_text": "오래됐어요 하지만 아직도 여러분 다 뭔가 하고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "use",
+   "known_text": "you're all doing something because help was needed",
+   "target_text": "여러분 다 뭔가 하고 있어요 도움이 필요했으니까요",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "use",
+   "known_text": "you're all doing something but give me water please",
+   "target_text": "여러분 다 뭔가 하고 있어요 하지만 물 주세요",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "use",
+   "known_text": "late at night you're all doing something but there's no point",
+   "target_text": "밤늦게 여러분 다 뭔가 하고 있어요 하지만 소용없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 661,
+   "lego_index": 2,
+   "lego_known": "you're all doing something",
+   "lego_target": "여러분 다 뭔가 하고 있어요",
+   "phrase_role": "use",
+   "known_text": "every morning you're all still doing something",
+   "target_text": "매일 아침 아직도 여러분 다 뭔가 하고 있어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

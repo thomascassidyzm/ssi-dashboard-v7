@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 615,
+  "lego_index": 2,
+  "known": "to say something brave like that",
+  "target": "말하다니"
+ },
+ "at": "2026-11-28T18:43:00.846Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 198,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"to say something brave like that\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "build",
+   "known_text": "for him to say something like that",
+   "target_text": "그가 말하다니",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "build",
+   "known_text": "to say something like that to everyone",
+   "target_text": "모두에게 말하다니",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "build",
+   "known_text": "it was upsetting to say that",
+   "target_text": "그렇게 말하다니 속상했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "build",
+   "known_text": "I'm sad you'd say something like that",
+   "target_text": "말하다니 슬퍼요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "use",
+   "known_text": "it was upsetting that he said something like that",
+   "target_text": "그가 말하다니 속상했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "use",
+   "known_text": "I used to think it was stupid to say something like that",
+   "target_text": "말하다니 어리석었다고 생각했었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "use",
+   "known_text": "I told them it was stupid of him to say something like that",
+   "target_text": "그가 말하다니 어리석었다고 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "use",
+   "known_text": "was it upsetting that they said something like that to everyone?",
+   "target_text": "그들이 모두에게 말하다니 속상했어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "use",
+   "known_text": "I didn't think it was stupid to say that",
+   "target_text": "그렇게 말하다니 어리석었다고 생각하지 않았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 615,
+   "lego_index": 2,
+   "lego_known": "to say something brave like that",
+   "lego_target": "말하다니",
+   "phrase_role": "use",
+   "known_text": "it was very upsetting that he said something like that late at night",
+   "target_text": "그가 밤늦게 말하다니 아주 속상했어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

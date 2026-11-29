@@ -1,0 +1,116 @@
+{
+ "lego": {
+  "seed_number": 626,
+  "lego_index": 2,
+  "known": "throat is not",
+  "target": "목이 안"
+ },
+ "at": "2026-11-28T19:04:55.407Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 136,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"throat is not\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "build",
+   "known_text": "my throat doesn't hurt",
+   "target_text": "목이 안 아파요",
+   "pad": []
+  },
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "build",
+   "known_text": "the throat isn't visible",
+   "target_text": "목이 안 보여요",
+   "pad": []
+  },
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "build",
+   "known_text": "the dog's throat doesn't hurt",
+   "target_text": "개가 목이 안 아파요",
+   "pad": []
+  },
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "build",
+   "known_text": "the throat still isn't visible",
+   "target_text": "아직도 목이 안 보여요",
+   "pad": []
+  },
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "use",
+   "known_text": "when I move, my throat doesn't hurt",
+   "target_text": "움직이면 목이 안 아파요",
+   "pad": []
+  },
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "use",
+   "known_text": "every morning my throat doesn't hurt",
+   "target_text": "매일 아침 목이 안 아파요",
+   "pad": []
+  },
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "use",
+   "known_text": "doesn't the student's throat hurt?",
+   "target_text": "학생은 목이 안 아파요?",
+   "pad": []
+  },
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "use",
+   "known_text": "I'm tired but my throat doesn't hurt",
+   "target_text": "피곤해요 하지만 목이 안 아파요",
+   "pad": []
+  },
+  {
+   "seed_number": 626,
+   "lego_index": 2,
+   "lego_known": "throat is not",
+   "lego_target": "목이 안",
+   "phrase_role": "use",
+   "known_text": "grandfather's throat still doesn't hurt",
+   "target_text": "할아버지는 아직도 목이 안 아파요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,125 @@
+{
+ "lego": {
+  "seed_number": 621,
+  "lego_index": 2,
+  "known": "was broken",
+  "target": "부서졌다고"
+ },
+ "at": "2026-11-28T18:51:13.703Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 139,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.20 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.30 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "build",
+   "known_text": "that one was badly broken",
+   "target_text": "그게 심하게 부서졌다고",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "build",
+   "known_text": "had heard that it was broken",
+   "target_text": "그것이 부서졌다고 들었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "build",
+   "known_text": "must have heard that that one was badly broken",
+   "target_text": "그게 심하게 부서졌다고 들었을",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "build",
+   "known_text": "not convinced that that one was broken",
+   "target_text": "그게 부서졌다고 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "use",
+   "known_text": "i told everyone that that one was badly broken",
+   "target_text": "모두에게 그게 심하게 부서졌다고 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "use",
+   "known_text": "nobody told me that it was broken",
+   "target_text": "그것이 부서졌다고 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "use",
+   "known_text": "i'm still not convinced that it was badly broken",
+   "target_text": "아직도 그게 심하게 부서졌다고 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "use",
+   "known_text": "the family must have heard that it was broken",
+   "target_text": "가족이 그것이 부서졌다고 들었을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "use",
+   "known_text": "i used to think that that one was broken but i was wrong",
+   "target_text": "그게 부서졌다고 생각했었어요 하지만 틀렸어요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 2,
+   "lego_known": "was broken",
+   "lego_target": "부서졌다고",
+   "phrase_role": "use",
+   "known_text": "the children had heard that that one was broken",
+   "target_text": "아이들이 그게 부서졌다고 들었어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

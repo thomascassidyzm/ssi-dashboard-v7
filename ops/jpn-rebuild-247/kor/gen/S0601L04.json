@@ -1,0 +1,26 @@
+{
+ "lego": {
+  "seed_number": 601,
+  "lego_index": 4,
+  "known": "were",
+  "target": "있었어요"
+ },
+ "at": "2026-11-28T18:15:57.441Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 152,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"were you living in a city last year?\" (unknown gloss \"living\")",
+  "USE \"were you living in a city last year?\" → \"작년에 도시에서 살고 있었어요?\": popty:knownSide [{\"known\":\"were you living in a city last year?\",\"target\":\"작년에 도시에서 살고 있었어요?\",\"problem\":\"unknown gloss \\\"living\\\"\"}]"
+ ],
+ "rows": [],
+ "keep": false
+}

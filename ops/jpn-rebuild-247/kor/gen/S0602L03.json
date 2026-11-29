@@ -1,0 +1,125 @@
+{
+ "lego": {
+  "seed_number": 602,
+  "lego_index": 3,
+  "known": "started",
+  "target": "시작됐는지"
+ },
+ "at": "2026-11-28T18:17:17.323Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 178,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.25 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.40 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "build",
+   "known_text": "why it started",
+   "target_text": "왜 시작됐는지",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "build",
+   "known_text": "if the second half started",
+   "target_text": "후반전이 시작됐는지",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "build",
+   "known_text": "i wonder why it started",
+   "target_text": "왜 시작됐는지 궁금해요",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "build",
+   "known_text": "must ask if it started",
+   "target_text": "시작됐는지 물어봐야",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "use",
+   "known_text": "i have to find out why it started in the first place",
+   "target_text": "처음에 왜 시작됐는지 알아내야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "use",
+   "known_text": "nobody told me if the second half started",
+   "target_text": "후반전이 시작됐는지 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "use",
+   "known_text": "try and guess why it started",
+   "target_text": "왜 시작됐는지 맞춰 봐요",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "use",
+   "known_text": "i still wonder if the second half started",
+   "target_text": "아직도 후반전이 시작됐는지 궁금해요",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "use",
+   "known_text": "i went to check if it had started",
+   "target_text": "시작됐는지 확인하려고 갔어요",
+   "pad": []
+  },
+  {
+   "seed_number": 602,
+   "lego_index": 3,
+   "lego_known": "started",
+   "lego_target": "시작됐는지",
+   "phrase_role": "use",
+   "known_text": "nobody told me why it started in the first place",
+   "target_text": "처음에 왜 시작됐는지 아무도 저한테 말 안 했어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

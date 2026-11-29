@@ -1,0 +1,156 @@
+{
+ "lego": {
+  "seed_number": 614,
+  "lego_index": 2,
+  "known": "where one lives",
+  "target": "사는 곳"
+ },
+ "at": "2026-11-28T18:40:06.059Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 200,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"where one lives\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "build",
+   "known_text": "where the family lives",
+   "target_text": "가족이 사는 곳",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "build",
+   "known_text": "near where you live",
+   "target_text": "사는 곳 근처에",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "build",
+   "known_text": "near where the children live",
+   "target_text": "아이들이 사는 곳 근처에",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "build",
+   "known_text": "I need to look for where you live",
+   "target_text": "사는 곳 찾아야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "did you find where our friends live?",
+   "target_text": "친구들이 사는 곳 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "if you go near where the family lives you can see the mountains",
+   "target_text": "가족이 사는 곳 근처에 가면 산이 보여요",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "if I'd known where the family lives I'd have waited",
+   "target_text": "가족이 사는 곳 알았더라면 기다렸을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "nobody told me where the children live",
+   "target_text": "아이들이 사는 곳 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "I have never once seen where you live",
+   "target_text": "사는 곳 한 번도 본 적 없어요",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "I'd have bought something near where you live",
+   "target_text": "사는 곳 근처에서 뭔가를 샀을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "from the bedroom window you can see where my family lives",
+   "target_text": "침실 창문에서 제 가족이 사는 곳 보여요",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "I used to live alone near where my family lives",
+   "target_text": "제 가족이 사는 곳 근처에 혼자 살았었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 614,
+   "lego_index": 2,
+   "lego_known": "where one lives",
+   "lego_target": "사는 곳",
+   "phrase_role": "use",
+   "known_text": "I went to see where our friends live",
+   "target_text": "친구들이 사는 곳 보러 갔어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 619,
+  "lego_index": 3,
+  "known": "it's been a long time",
+  "target": "오래됐어요"
+ },
+ "at": "2026-11-28T18:50:58.088Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 161,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"it's been a long time\" initially, medially AND finally.",
+  "NEIGH 0.15 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.20 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "build",
+   "known_text": "it's been a very long time",
+   "target_text": "아주 오래됐어요",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "build",
+   "known_text": "it's been a long time since meeting",
+   "target_text": "본 지 오래됐어요",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "build",
+   "known_text": "it's been a long time but",
+   "target_text": "오래됐어요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "build",
+   "known_text": "it's been a very long time but",
+   "target_text": "아주 오래됐어요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "use",
+   "known_text": "it's been a long time but it still hurts",
+   "target_text": "오래됐어요 하지만 아직도 아파요",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "use",
+   "known_text": "it's been a long time since meeting the family but it doesn't feel like a long time",
+   "target_text": "가족을 본 지 오래됐어요 하지만 오래된 것 같지 않아요",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "use",
+   "known_text": "has it been a long time since meeting their baby?",
+   "target_text": "그들의 아기를 본 지 오래됐어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "use",
+   "known_text": "it's been a very long time since meeting each other",
+   "target_text": "서로 본 지 아주 오래됐어요",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "use",
+   "known_text": "it's been a long time since meeting each other but it's still special",
+   "target_text": "서로 본 지 오래됐어요 하지만 아직도 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 619,
+   "lego_index": 3,
+   "lego_known": "it's been a long time",
+   "lego_target": "오래됐어요",
+   "phrase_role": "use",
+   "known_text": "it's been a very long time since meeting my brother",
+   "target_text": "제 남동생을 본 지 아주 오래됐어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

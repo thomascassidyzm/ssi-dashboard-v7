@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 622,
+  "lego_index": 2,
+  "known": "it thing",
+  "target": "그것을"
+ },
+ "at": "2026-11-28T18:56:44.977Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 152,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"it thing\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "build",
+   "known_text": "should store it in the room",
+   "target_text": "그것을 방에 보관해야",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "build",
+   "known_text": "the children need to look for it",
+   "target_text": "아이들이 그것을 찾아야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "build",
+   "known_text": "the family would have bought it",
+   "target_text": "가족이 그것을 샀을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "build",
+   "known_text": "to park it safely",
+   "target_text": "그것을 안전하게 주차할",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "use",
+   "known_text": "our friends had heard it",
+   "target_text": "친구들이 그것을 들었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "use",
+   "known_text": "the student is holding it up",
+   "target_text": "학생은 그것을 들고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "use",
+   "known_text": "the children play it late at night",
+   "target_text": "아이들이 밤늦게 그것을 틀어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "use",
+   "known_text": "did you find it?",
+   "target_text": "그것을 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "use",
+   "known_text": "I couldn't hear it",
+   "target_text": "그것을 못 들었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "use",
+   "known_text": "if I had known it then I would have waited",
+   "target_text": "그것을 알았더라면 기다렸을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 622,
+   "lego_index": 2,
+   "lego_known": "it thing",
+   "lego_target": "그것을",
+   "phrase_role": "use",
+   "known_text": "let me throw it over the wall",
+   "target_text": "그것을 담 너머로 던질게요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

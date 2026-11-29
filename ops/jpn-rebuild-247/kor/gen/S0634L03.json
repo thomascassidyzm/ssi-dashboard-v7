@@ -1,0 +1,29 @@
+{
+ "lego": {
+  "seed_number": 634,
+  "lego_index": 3,
+  "known": "one one",
+  "target": "하나"
+ },
+ "at": "2026-11-28T23:31:23.783Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "zut"
+ ],
+ "attempts": 2,
+ "secs": 142,
+ "floorsOnly": false,
+ "lastReasons": [
+  "zut: 1 phrase(s) collide with an existing known->target mapping: [{\"known\":\"the last one\",\"new_target\":\"마지막 하나\",\"existing_target\":\"마지막\",\"existing_seed\":589}]",
+  "BUILD \"the last one\" → \"마지막 하나\": popty:zut {\"pass\":false,\"collisions\":[{\"known\":\"the last one\",\"new_target\":\"마지막 하나\",\"existing_target\":\"마지막\",\"existing_seed\":589}],\"total\":1}; ZUT whole course: \"the last one\" is \"마지막\" at seed 589",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"one one\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

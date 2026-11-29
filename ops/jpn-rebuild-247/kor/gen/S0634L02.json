@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 634,
+  "lego_index": 2,
+  "known": "from of those",
+  "target": "중에"
+ },
+ "at": "2026-11-28T23:30:55.921Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 180,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"from of those\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "build",
+   "known_text": "of those",
+   "target_text": "저것 중에",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "build",
+   "known_text": "of the family",
+   "target_text": "가족 중에",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "build",
+   "known_text": "of the family, nobody",
+   "target_text": "가족 중에 아무도",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "build",
+   "known_text": "of those, that one",
+   "target_text": "저것 중에 그게",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "use",
+   "known_text": "of the family, nobody told me",
+   "target_text": "가족 중에 아무도 저한테 말 안 했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "use",
+   "known_text": "of the family, anyone can win the game",
+   "target_text": "가족 중에 아무나 게임을 이길 수 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "use",
+   "known_text": "of the places, he needs to look for another place",
+   "target_text": "그는 장소들 중에 다른 곳을 찾아야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "use",
+   "known_text": "of those, that one is very special",
+   "target_text": "저것 중에 그게 아주 특별해요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "use",
+   "known_text": "of the family, she was right",
+   "target_text": "가족 중에 그녀가 맞았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "use",
+   "known_text": "of the places, that one is near",
+   "target_text": "장소들 중에 그게 근처에 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 634,
+   "lego_index": 2,
+   "lego_known": "from of those",
+   "lego_target": "중에",
+   "phrase_role": "use",
+   "known_text": "of those, I like tea",
+   "target_text": "저것 중에 차를 좋아해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

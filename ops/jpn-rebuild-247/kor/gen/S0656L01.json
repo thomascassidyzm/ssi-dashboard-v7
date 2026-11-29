@@ -1,0 +1,125 @@
+{
+ "lego": {
+  "seed_number": 656,
+  "lego_index": 1,
+  "known": "you all",
+  "target": "여러분과"
+ },
+ "at": "2026-11-29T02:52:28.529Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 227,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.25 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.40 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "build",
+   "known_text": "need to talk with you all",
+   "target_text": "여러분과 이야기해야",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "build",
+   "known_text": "need to talk with you all every morning",
+   "target_text": "매일 아침 여러분과 이야기해야",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "build",
+   "known_text": "when we meet with you all",
+   "target_text": "여러분과 만나면",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "build",
+   "known_text": "that it's okay to stay together with you all",
+   "target_text": "여러분과 같이 있어도 된다고",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "use",
+   "known_text": "if i had known then i would have waited with you all",
+   "target_text": "알았더라면 여러분과 같이 기다렸을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "use",
+   "known_text": "our friends said they had seen the mountains with you all",
+   "target_text": "친구들이 여러분과 같이 산을 봤다고 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "use",
+   "known_text": "did the family find another place with you all?",
+   "target_text": "가족이 여러분과 다른 곳을 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "use",
+   "known_text": "i'm expecting that next time when we meet with you all i'll see an improvement",
+   "target_text": "다음에 여러분과 만나면 나아진 걸 보게 될 거라고 기대해요",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "use",
+   "known_text": "spending time outdoors with you all, it was lovely",
+   "target_text": "밖에서 여러분과 시간을 보내니 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 656,
+   "lego_index": 1,
+   "lego_known": "you all",
+   "lego_target": "여러분과",
+   "phrase_role": "use",
+   "known_text": "i didn't have a place to live with you all",
+   "target_text": "여러분과 살 곳이 없었어요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

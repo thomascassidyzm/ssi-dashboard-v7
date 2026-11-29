@@ -1,0 +1,127 @@
+{
+ "lego": {
+  "seed_number": 606,
+  "lego_index": 4,
+  "known": "if had known then",
+  "target": "알았더라면"
+ },
+ "at": "2026-11-28T18:26:23.186Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 195,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.30 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 41. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"if had known then\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "build",
+   "known_text": "if I'd known it then",
+   "target_text": "그걸 알았더라면",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "build",
+   "known_text": "if I'd known then what it was like",
+   "target_text": "어떤지 알았더라면",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "build",
+   "known_text": "if I'd known then I'd have driven",
+   "target_text": "알았더라면 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "build",
+   "known_text": "if I'd known then who they saw",
+   "target_text": "누구를 봤는지 알았더라면",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "use",
+   "known_text": "if I'd known then how tired you were I'd have driven",
+   "target_text": "얼마나 피곤한지 알았더라면 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "use",
+   "known_text": "I think that he'd have driven if he'd known then",
+   "target_text": "그가 알았더라면 운전했을 거라고 생각해요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "use",
+   "known_text": "she was right but if I'd known then I'd have thought carefully",
+   "target_text": "그녀가 맞았어요 하지만 알았더라면 신중하게 생각했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "use",
+   "known_text": "I'd have driven safely if I'd known then",
+   "target_text": "알았더라면 안전하게 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "use",
+   "known_text": "if I'd known then I'd have driven in the evening",
+   "target_text": "알았더라면 저녁에 운전했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 606,
+   "lego_index": 4,
+   "lego_known": "if had known then",
+   "lego_target": "알았더라면",
+   "phrase_role": "use",
+   "known_text": "if I'd known then who they saw I'd have thought carefully",
+   "target_text": "누구를 봤는지 알았더라면 신중하게 생각했을 거예요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

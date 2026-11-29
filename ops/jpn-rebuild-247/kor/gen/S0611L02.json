@@ -1,0 +1,26 @@
+{
+ "lego": {
+  "seed_number": 611,
+  "lego_index": 2,
+  "known": "to look",
+  "target": "찾을"
+ },
+ "at": "2026-11-28T18:34:16.586Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 158,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 1 phrase(s) use English the learner has not been given. \"I was tired so I never intended to look again\" (unknown gloss \"intended\")",
+  "USE \"I was tired so I never intended to look again\" → \"피곤해서 다시는 찾을 의향이 없었어요\": popty:knownSide [{\"known\":\"I was tired so I never intended to look again\",\"target\":\"피곤해서 다시는 찾을 의향이 없었어요\",\"problem\":\"unknown gloss \\\"intended\\\"\"}]"
+ ],
+ "rows": [],
+ "keep": false
+}

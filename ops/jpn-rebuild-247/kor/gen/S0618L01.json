@@ -1,0 +1,124 @@
+{
+ "lego": {
+  "seed_number": 618,
+  "lego_index": 1,
+  "known": "a long time",
+  "target": "오래된"
+ },
+ "at": "2026-11-28T18:47:45.306Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 165,
+ "floorsOnly": true,
+ "lastReasons": [
+  "JUNCT 0.40 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "build",
+   "known_text": "it seems like a long time",
+   "target_text": "오래된 것 같네요",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "build",
+   "known_text": "it would have been a long time ago",
+   "target_text": "오래된 일이었을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "build",
+   "known_text": "the church that has been there a long time",
+   "target_text": "오래된 교회는",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "build",
+   "known_text": "the church that has been there a long time is ugly",
+   "target_text": "오래된 교회는 못생겼어요",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "use",
+   "known_text": "I'm not convinced it would have been a long time ago",
+   "target_text": "오래된 일이었을 거라고 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "use",
+   "known_text": "maybe that one would have been a very long time ago",
+   "target_text": "아마 그게 아주 오래된 일이었을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "use",
+   "known_text": "in my opinion it seems like a very long time",
+   "target_text": "제 생각에는 아주 오래된 것 같네요",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "use",
+   "known_text": "the church that has been there a long time is very ugly",
+   "target_text": "오래된 교회는 아주 못생겼어요",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "use",
+   "known_text": "I think it would have been a long time ago",
+   "target_text": "오래된 일이었을 거라고 생각해요",
+   "pad": []
+  },
+  {
+   "seed_number": 618,
+   "lego_index": 1,
+   "lego_known": "a long time",
+   "lego_target": "오래된",
+   "phrase_role": "use",
+   "known_text": "for us it would have been a long time ago",
+   "target_text": "우리에게 오래된 일이었을 거예요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

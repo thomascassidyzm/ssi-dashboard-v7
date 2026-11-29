@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 668,
+  "lego_index": 1,
+  "known": "you all + all",
+  "target": "여러분 다"
+ },
+ "at": "2026-11-29T03:01:38.972Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 173,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"you all + all\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "build",
+   "known_text": "last time you all",
+   "target_text": "마지막으로 여러분 다",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "build",
+   "known_text": "in the evening you're all too tired",
+   "target_text": "저녁에 여러분 다 너무 피곤해요",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "build",
+   "known_text": "you're all not convinced",
+   "target_text": "여러분 다 확신하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "build",
+   "known_text": "you all want to go to the shops",
+   "target_text": "여러분 다 가게까지 가고 싶어요",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "use",
+   "known_text": "when you all came last time it was lovely",
+   "target_text": "마지막으로 여러분 다 왔을 때 좋았어요",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "use",
+   "known_text": "if you'd all known you would have waited",
+   "target_text": "여러분 다 알았더라면 기다렸을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "use",
+   "known_text": "the family told me you had all seen the last bus",
+   "target_text": "가족이 여러분 다 마지막 버스를 봤다고 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "use",
+   "known_text": "you can all win the game",
+   "target_text": "여러분 다 게임을 이길 수 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "use",
+   "known_text": "you all must lie down in the garden",
+   "target_text": "정원에 여러분 다 누워야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "use",
+   "known_text": "have you all forgotten?",
+   "target_text": "여러분 다 잊었어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 668,
+   "lego_index": 1,
+   "lego_known": "you all + all",
+   "lego_target": "여러분 다",
+   "phrase_role": "use",
+   "known_text": "do you all like tea?",
+   "target_text": "여러분 다 차를 좋아해요?",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

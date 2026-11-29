@@ -1,0 +1,30 @@
+{
+ "lego": {
+  "seed_number": 616,
+  "lego_index": 1,
+  "known": "thought that that",
+  "target": "생각한다고"
+ },
+ "at": "2026-11-28T18:44:59.901Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 168,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 2 phrase(s) use English the learner has not been given. \"however much you argue that you thought that way\" (unknown gloss \"argue\"); \"even if you argue that you think it's right I'm not convinced\" (unknown gloss \"argue\")",
+  "BUILD \"however much you argue that you thought that way\" → \"아무리 그렇게 생각한다고 말해도\": popty:knownSide [{\"known\":\"however much you argue that you thought that way\",\"target\":\"아무리 그렇게 생각한다고 말해도\",\"problem\":\"unknown gloss \\\"argue\\\"\"}]",
+  "USE \"even if you argue that you think it's right I'm not convinced\" → \"맞다고 생각한다고 말해도 확신하지 못해요\": popty:knownSide [{\"known\":\"even if you argue that you think it's right I'm not convinced\",\"target\":\"맞다고 생각한다고 말해도 확신하지 못해요\",\"problem\":\"unknown gloss \\\"argue\\\"\"}]",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"thought that that\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

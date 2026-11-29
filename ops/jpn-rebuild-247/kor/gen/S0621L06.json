@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 621,
+  "lego_index": 6,
+  "known": "wasn't able",
+  "target": "못했을 거예요"
+ },
+ "at": "2026-11-28T18:56:14.884Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 151,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"wasn't able\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "build",
+   "known_text": "I wouldn't have been able to trust",
+   "target_text": "믿지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "build",
+   "known_text": "he wouldn't have been able to ask",
+   "target_text": "그는 물어보지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "build",
+   "known_text": "we wouldn't have been able to choose",
+   "target_text": "우리는 선택하지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "build",
+   "known_text": "late at night they wouldn't have been able to find out",
+   "target_text": "밤늦게 그들이 알아내지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "use",
+   "known_text": "if I had known then I wouldn't have been able to choose another place",
+   "target_text": "알았더라면 다른 곳을 선택하지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "use",
+   "known_text": "the children were tired so they wouldn't have been able to listen",
+   "target_text": "아이들이 피곤해서 듣지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "use",
+   "known_text": "the family living there wouldn't have been able to find out",
+   "target_text": "거기서 사는 가족이 알아내지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "use",
+   "known_text": "he wouldn't have been able to find out who they saw",
+   "target_text": "그는 그들이 누구를 봤는지 알아내지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "use",
+   "known_text": "when they came she wouldn't have been able to go outside",
+   "target_text": "그들이 왔을 때 그녀는 밖에 나가지 못했을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 6,
+   "lego_known": "wasn't able",
+   "lego_target": "못했을 거예요",
+   "phrase_role": "use",
+   "known_text": "in the first place I wouldn't have been convinced",
+   "target_text": "처음에 확신하지 못했을 거예요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

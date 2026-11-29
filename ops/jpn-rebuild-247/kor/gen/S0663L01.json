@@ -1,0 +1,26 @@
+{
+ "lego": {
+  "seed_number": 663,
+  "lego_index": 1,
+  "known": "what you all said",
+  "target": "여러분이 말한 것"
+ },
+ "at": "2026-11-29T02:58:46.406Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "buildUseFloors"
+ ],
+ "attempts": 2,
+ "secs": 163,
+ "floorsOnly": false,
+ "lastReasons": [
+  "buildUseFloors: 2 duplicate phrase(s) within this LEGO: \"여러분이 말한 것 중요해요?\", \"여러분이 말한 것 맞았어요?\"",
+  "FRAME 0.20 < 0.34: your matrix clauses collapse to 2 shape(s) against a declared pool of 42. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again."
+ ],
+ "rows": [],
+ "keep": false
+}

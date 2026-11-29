@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 641,
+  "lego_index": 3,
+  "known": "being the red one",
+  "target": "빨간 거인"
+ },
+ "at": "2026-11-29T01:15:55.505Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 133,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"being the red one\" initially, medially AND finally.",
+  "NEIGH 0.10 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.10 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "build",
+   "known_text": "it seems to be the red one",
+   "target_text": "빨간 거인 것 같아요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "build",
+   "known_text": "being the red one on that chair",
+   "target_text": "의자에 있는 빨간 거인",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "build",
+   "known_text": "that one over there seems to be the red one",
+   "target_text": "저건 빨간 거인 것 같아요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "build",
+   "known_text": "it's good that it's the red one",
+   "target_text": "빨간 거인 게 좋아요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "use",
+   "known_text": "her bag seems to be the red one on that chair",
+   "target_text": "그녀의 가방은 의자에 있는 빨간 거인 것 같아요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "use",
+   "known_text": "jane's bag doesn't seem to be the red one",
+   "target_text": "제인의 가방은 빨간 거인 것 같지 않아요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "use",
+   "known_text": "it's good that her bag is the red one",
+   "target_text": "그녀의 가방은 빨간 거인 게 좋아요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "use",
+   "known_text": "that one over there still seems to be the red one",
+   "target_text": "저건 아직도 빨간 거인 것 같아요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "use",
+   "known_text": "it certainly seems to be the red one",
+   "target_text": "분명 빨간 거인 것 같아요",
+   "pad": []
+  },
+  {
+   "seed_number": 641,
+   "lego_index": 3,
+   "lego_known": "being the red one",
+   "lego_target": "빨간 거인",
+   "phrase_role": "use",
+   "known_text": "it doesn't feel like that one over there is the red one",
+   "target_text": "저건 빨간 거인 것 같지 않아요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

@@ -1,0 +1,27 @@
+{
+ "lego": {
+  "seed_number": 616,
+  "lego_index": 2,
+  "known": "were very brave",
+  "target": "아주 용감했어요"
+ },
+ "at": "2026-11-28T18:44:32.730Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 135,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 2 phrase(s) use English the learner has not been given. \"the family who live nearby were very brave\" (unknown gloss \"nearby\"); \"the family who live nearby were very brave last year\" (unknown gloss \"nearby\")",
+  "BUILD \"the family who live nearby were very brave\" → \"근처에 사는 가족이 아주 용감했어요\": popty:knownSide [{\"known\":\"the family who live nearby were very brave\",\"target\":\"근처에 사는 가족이 아주 용감했어요\",\"problem\":\"unknown gloss \\\"nearby\\\"\"}]",
+  "USE \"the family who live nearby were very brave last year\" → \"근처에 사는 가족이 작년에 아주 용감했어요\": popty:knownSide [{\"known\":\"the family who live nearby were very brave last year\",\"target\":\"근처에 사는 가족이 작년에 아주 용감했어요\",\"problem\":\"unknown gloss \\\"nearby\\\"\"}]"
+ ],
+ "rows": [],
+ "keep": false
+}

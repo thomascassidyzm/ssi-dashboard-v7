@@ -1,0 +1,125 @@
+{
+ "lego": {
+  "seed_number": 632,
+  "lego_index": 2,
+  "known": "one glass please",
+  "target": "한 잔이요"
+ },
+ "at": "2026-11-28T23:27:46.485Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 11623,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.20 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.20 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "build",
+   "known_text": "a glass of red wine please",
+   "target_text": "레드 와인 한 잔이요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "build",
+   "known_text": "a glass of clean water please",
+   "target_text": "깨끗한 물 한 잔이요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "build",
+   "known_text": "for everyone, one glass please",
+   "target_text": "모두에게 한 잔이요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "build",
+   "known_text": "one glass please, it's getting late",
+   "target_text": "한 잔이요 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "use",
+   "known_text": "a glass of water please, it's getting late",
+   "target_text": "물 한 잔이요 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "use",
+   "known_text": "a glass of red wine please, it's been a long time",
+   "target_text": "레드 와인 한 잔이요 오래됐어요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "use",
+   "known_text": "one glass please, it's been a long time",
+   "target_text": "한 잔이요 오래됐어요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "use",
+   "known_text": "next time, a glass of red wine please",
+   "target_text": "다음에 레드 와인 한 잔이요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "use",
+   "known_text": "right now, a glass of water for them please",
+   "target_text": "당장 그들에게 물 한 잔이요",
+   "pad": []
+  },
+  {
+   "seed_number": 632,
+   "lego_index": 2,
+   "lego_known": "one glass please",
+   "lego_target": "한 잔이요",
+   "phrase_role": "use",
+   "known_text": "for everyone, a glass of warmer water please",
+   "target_text": "모두에게 더 따뜻한 물 한 잔이요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

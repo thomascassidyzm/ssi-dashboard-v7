@@ -1,0 +1,115 @@
+{
+ "lego": {
+  "seed_number": 623,
+  "lego_index": 2,
+  "known": "a cup of",
+  "target": "한 잔"
+ },
+ "at": "2026-11-28T18:59:52.393Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 162,
+ "floorsOnly": true,
+ "lastReasons": [
+  "NEIGH 0.28 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.44 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "build",
+   "known_text": "a cup of tea",
+   "target_text": "차 한 잔",
+   "pad": []
+  },
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "build",
+   "known_text": "a strong cup of tea",
+   "target_text": "진한 차 한 잔",
+   "pad": []
+  },
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "build",
+   "known_text": "would have bought a cup of tea",
+   "target_text": "차 한 잔 샀을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "build",
+   "known_text": "if you'd given me a cup",
+   "target_text": "한 잔 줬으면",
+   "pad": []
+  },
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "use",
+   "known_text": "could you please give me a cup of tea?",
+   "target_text": "차 한 잔 주실 수 있을까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "use",
+   "known_text": "if you'd given me a cup I'd have waited",
+   "target_text": "한 잔 줬으면 기다렸을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "use",
+   "known_text": "if it had been my choice I'd have bought a cup of tea",
+   "target_text": "제 선택이었다면 차 한 잔 샀을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "use",
+   "known_text": "I'm too tired to fetch a cup of tea",
+   "target_text": "차 한 잔 가져오기엔 너무 피곤해요",
+   "pad": []
+  },
+  {
+   "seed_number": 623,
+   "lego_index": 2,
+   "lego_known": "a cup of",
+   "lego_target": "한 잔",
+   "phrase_role": "use",
+   "known_text": "could you please give me a strong cup of tea right now?",
+   "target_text": "당장 진한 차 한 잔 주실 수 있을까요?",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

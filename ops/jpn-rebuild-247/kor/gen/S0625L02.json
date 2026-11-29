@@ -1,0 +1,147 @@
+{
+ "lego": {
+  "seed_number": 625,
+  "lego_index": 2,
+  "known": "want",
+  "target": "싶어요?"
+ },
+ "at": "2026-11-28T19:04:43.957Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 126,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.25 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 42. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"want\" initially, medially AND finally.",
+  "NEIGH 0.08 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.08 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "build",
+   "known_text": "do you want to sit down?",
+   "target_text": "앉고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "build",
+   "known_text": "do you want to drink tea?",
+   "target_text": "차 마시고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "build",
+   "known_text": "do you want to send a message?",
+   "target_text": "메시지를 보내고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "build",
+   "known_text": "do you want to grow tomatoes?",
+   "target_text": "토마토를 키우고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "use",
+   "known_text": "do you want to take your brother somewhere a little warmer?",
+   "target_text": "남동생을 좀 더 따뜻한 곳으로 데려가고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "use",
+   "known_text": "do you want to reserve a table on wednesday?",
+   "target_text": "수요일에 자리를 예약하고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "use",
+   "known_text": "do you want to look for a shop near the hotel?",
+   "target_text": "호텔 근처에서 가게를 찾고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "use",
+   "known_text": "do you want to develop a new approach?",
+   "target_text": "새로운 접근법을 개발하고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "use",
+   "known_text": "do you want to eat boiled eggs in the evening?",
+   "target_text": "저녁에 삶은 달걀을 먹고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "use",
+   "known_text": "do you want to go out alone late at night?",
+   "target_text": "밤늦게 혼자 나가고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "use",
+   "known_text": "do you want to lead the way this time?",
+   "target_text": "이번에는 앞장서고 싶어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 625,
+   "lego_index": 2,
+   "lego_known": "want",
+   "lego_target": "싶어요?",
+   "phrase_role": "use",
+   "known_text": "do you want to drink a cup of coffee or tea?",
+   "target_text": "커피나 차 한 잔 마시고 싶어요?",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

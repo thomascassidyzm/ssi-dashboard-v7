@@ -1,0 +1,146 @@
+{
+ "lego": {
+  "seed_number": 613,
+  "lego_index": 1,
+  "known": "there there",
+  "target": "거기서"
+ },
+ "at": "2026-11-28T18:36:53.371Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 157,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"there there\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "build",
+   "known_text": "maybe there",
+   "target_text": "아마 거기서",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "build",
+   "known_text": "the children there",
+   "target_text": "아이들이 거기서",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "build",
+   "known_text": "must lie down there",
+   "target_text": "거기서 누워야",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "build",
+   "known_text": "she must eat there in the evening",
+   "target_text": "그녀는 거기서 저녁에 먹어야",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "use",
+   "known_text": "maybe we would have bought something there",
+   "target_text": "아마 우리는 거기서 뭔가를 샀을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "use",
+   "known_text": "he needs to look for another place there",
+   "target_text": "그는 거기서 다른 곳을 찾아야 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "use",
+   "known_text": "if I'd known then I'd have waited there",
+   "target_text": "알았더라면 거기서 기다렸을 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "use",
+   "known_text": "did you find the road through the wood there?",
+   "target_text": "거기서 숲을 지나는 길을 찾았어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "use",
+   "known_text": "we didn't have a place to live there",
+   "target_text": "우리는 거기서 살 곳이 없었어요",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "use",
+   "known_text": "from there you can see the mountains",
+   "target_text": "거기서 산이 보여요",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "use",
+   "known_text": "she told me she had seen the last bus there",
+   "target_text": "그녀는 거기서 마지막 버스를 봤다고 말했어요",
+   "pad": []
+  },
+  {
+   "seed_number": 613,
+   "lego_index": 1,
+   "lego_known": "there there",
+   "lego_target": "거기서",
+   "phrase_role": "use",
+   "known_text": "I think he would have waited there",
+   "target_text": "그가 거기서 기다렸을 거라고 생각해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

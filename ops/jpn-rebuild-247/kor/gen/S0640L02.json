@@ -1,0 +1,126 @@
+{
+ "lego": {
+  "seed_number": 640,
+  "lego_index": 2,
+  "known": "it is",
+  "target": "거예요"
+ },
+ "at": "2026-11-29T01:13:42.756Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 166,
+ "floorsOnly": true,
+ "lastReasons": [
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"it is\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "build",
+   "known_text": "it's the red one",
+   "target_text": "빨간 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "build",
+   "known_text": "it's jane's",
+   "target_text": "제인의 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "build",
+   "known_text": "that one over there is the warmer one",
+   "target_text": "저건 더 따뜻한 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "build",
+   "known_text": "it's the small yellow one",
+   "target_text": "작은 노란 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "use",
+   "known_text": "it's the red one but that one is jane's bag",
+   "target_text": "빨간 거예요 하지만 그게 제인의 가방이에요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "use",
+   "known_text": "it's jane's but where is it?",
+   "target_text": "제인의 거예요 하지만 어디에 있어요?",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "use",
+   "known_text": "it's the one that left last time",
+   "target_text": "마지막으로 떠난 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "use",
+   "known_text": "it's one you can't sell",
+   "target_text": "팔 수 없는 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "use",
+   "known_text": "her bag is still the red one",
+   "target_text": "그녀의 가방은 아직도 빨간 거예요",
+   "pad": []
+  },
+  {
+   "seed_number": 640,
+   "lego_index": 2,
+   "lego_known": "it is",
+   "lego_target": "거예요",
+   "phrase_role": "use",
+   "known_text": "jane's bag is the clean one",
+   "target_text": "제인의 가방은 깨끗한 거예요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

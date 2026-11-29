@@ -1,0 +1,27 @@
+{
+ "lego": {
+  "seed_number": 658,
+  "lego_index": 2,
+  "known": "do you all want?",
+  "target": "여러분 원해요?"
+ },
+ "at": "2026-11-29T02:53:20.940Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "vocab"
+ ],
+ "attempts": 2,
+ "secs": 147,
+ "floorsOnly": false,
+ "lastReasons": [
+  "vocab: 2 phrase(s) use target words not yet introduced: [{\"phrase\":\"물이면 한 잔 여러분 원해요?\",\"unknown\":\"물이면\"},{\"phrase\":\"의자에 있는 가방 여러분 원해요?\",\"unknown\":\"가방\"}]",
+  "USE \"if it's water do you all want a cup of it?\" → \"물이면 한 잔 여러분 원해요?\": popty:vocab {\"pass\":false,\"violations\":[{\"phrase\":\"물이면 한 잔 여러분 원해요?\",\"unknown\":\"물이면\"}],\"total\":1}",
+  "USE \"do you all want the bag on that chair?\" → \"의자에 있는 가방 여러분 원해요?\": popty:vocab {\"pass\":false,\"violations\":[{\"phrase\":\"의자에 있는 가방 여러분 원해요?\",\"unknown\":\"가방\"}],\"total\":1}"
+ ],
+ "rows": [],
+ "keep": false
+}

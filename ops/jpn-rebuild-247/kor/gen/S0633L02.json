@@ -1,0 +1,29 @@
+{
+ "lego": {
+  "seed_number": 633,
+  "lego_index": 2,
+  "known": "a glass of water would be fine",
+  "target": "물 한 잔이면 괜찮아요"
+ },
+ "at": "2026-11-28T23:29:01.656Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "bareLego",
+  "buildRecombination"
+ ],
+ "attempts": 2,
+ "secs": 169,
+ "floorsOnly": false,
+ "lastReasons": [
+  "bareLego: 1 bare BUILD + 0 bare USE row(s) are copies of the LEGO itself and teach nothing",
+  "buildRecombination: only 3 of the BUILD phrases recombine with previously-taught material (2 required)",
+  "BUILD \"would a glass of water be fine?\" → \"물 한 잔이면 괜찮아요?\": popty:bareLego {\"pass\":false,\"dropped\":1,\"detail\":\"1 bare BUILD + 0 bare USE row(s) are copies of the LEGO itself and teach nothing\"}",
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"a glass of water would be fine\" initially, medially AND finally."
+ ],
+ "rows": [],
+ "keep": false
+}

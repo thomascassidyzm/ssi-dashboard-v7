@@ -1,0 +1,124 @@
+{
+ "lego": {
+  "seed_number": 631,
+  "lego_index": 2,
+  "known": "would you like?",
+  "target": "드릴까요?"
+ },
+ "at": "2026-11-28T20:15:06.694Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 131,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.30 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 42. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again."
+ ],
+ "rows": [
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "build",
+   "known_text": "would you like tea?",
+   "target_text": "차 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "build",
+   "known_text": "would you like a cup of tea?",
+   "target_text": "차 한 잔 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "build",
+   "known_text": "would you like coffee or tea?",
+   "target_text": "커피나 차 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "build",
+   "known_text": "would you like something to drink?",
+   "target_text": "뭔가 마실 걸 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "use",
+   "known_text": "while you wait would you like a cup of tea?",
+   "target_text": "기다리는 동안 차 한 잔 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "use",
+   "known_text": "would you like warmer clothes?",
+   "target_text": "더 따뜻한 옷을 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "use",
+   "known_text": "would you like some eggs in the evening?",
+   "target_text": "저녁에 달걀을 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "use",
+   "known_text": "would you like it with milk?",
+   "target_text": "우유는 넣고 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "use",
+   "known_text": "would you like a cup of tea for everyone?",
+   "target_text": "모두에게 차 한 잔 드릴까요?",
+   "pad": []
+  },
+  {
+   "seed_number": 631,
+   "lego_index": 2,
+   "lego_known": "would you like?",
+   "lego_target": "드릴까요?",
+   "phrase_role": "use",
+   "known_text": "would you like something to drink right now?",
+   "target_text": "당장 뭔가 마실 걸 드릴까요?",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

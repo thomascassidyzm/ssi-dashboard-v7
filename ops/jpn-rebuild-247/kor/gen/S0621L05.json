@@ -1,0 +1,137 @@
+{
+ "lego": {
+  "seed_number": 621,
+  "lego_index": 5,
+  "known": "couldn't say",
+  "target": "말하지"
+ },
+ "at": "2026-11-28T18:54:12.768Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 179,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.18 < 0.34: your matrix clauses collapse to 2 shape(s) against a declared pool of 41. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "POS 0.33 < 0.34: the LEGO sits in 1 position(s). Put \"couldn't say\" initially, medially AND finally.",
+  "NEIGH 0.23 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.36 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "build",
+   "known_text": "I couldn't say it that way",
+   "target_text": "그렇게 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "build",
+   "known_text": "I couldn't say it differently",
+   "target_text": "다르게 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "build",
+   "known_text": "I couldn't say it quickly",
+   "target_text": "빨리 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "build",
+   "known_text": "I couldn't say that it was broken",
+   "target_text": "그것이 부서졌다고 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "use",
+   "known_text": "even if I wanted to I couldn't say it",
+   "target_text": "원하더라도 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "use",
+   "known_text": "our friends couldn't say that it is a mistake",
+   "target_text": "친구들이 그것이 실수라고 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "use",
+   "known_text": "I couldn't say that you are very brave",
+   "target_text": "아주 용감하다고 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "use",
+   "known_text": "we couldn't say it to each other",
+   "target_text": "서로 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "use",
+   "known_text": "I couldn't say that the small church is very ugly",
+   "target_text": "작은 교회가 아주 못생겼다고 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "use",
+   "known_text": "I couldn't say that it's right",
+   "target_text": "맞다고 말하지 못해요",
+   "pad": []
+  },
+  {
+   "seed_number": 621,
+   "lego_index": 5,
+   "lego_known": "couldn't say",
+   "lego_target": "말하지",
+   "phrase_role": "use",
+   "known_text": "I couldn't say that it was stupid",
+   "target_text": "그것이 어리석었다고 말하지 못해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}

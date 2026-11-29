@@ -1,0 +1,30 @@
+{
+ "lego": {
+  "seed_number": 611,
+  "lego_index": 4,
+  "known": "was would have been",
+  "target": "됐었을 거예요"
+ },
+ "at": "2026-11-28T18:35:18.019Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [
+  "knownSide"
+ ],
+ "attempts": 2,
+ "secs": 176,
+ "floorsOnly": false,
+ "lastReasons": [
+  "knownSide: 2 phrase(s) use English the learner has not been given. \"it would have worked out but\" (unknown gloss \"worked\"); \"it would have worked out but nobody told me\" (unknown gloss \"worked\")",
+  "BUILD \"it would have worked out but\" → \"됐었을 거예요 하지만\": popty:knownSide [{\"known\":\"it would have worked out but\",\"target\":\"됐었을 거예요 하지만\",\"problem\":\"unknown gloss \\\"worked\\\"\"}]",
+  "USE \"it would have worked out but nobody told me\" → \"됐었을 거예요 하지만 아무도 저한테 말 안 했어요\": popty:knownSide [{\"known\":\"it would have worked out but nobody told me\",\"target\":\"됐었을 거예요 하지만 아무도 저한테 말 안 했어요\",\"problem\":\"unknown gloss \\\"worked\\\"\"}]",
+  "POS 0.00 < 0.34: the LEGO sits in 0 position(s). Put \"was would have been\" initially, medially AND finally.",
+  "NEIGH 0.00 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.00 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [],
+ "keep": false
+}

@@ -1,0 +1,136 @@
+{
+ "lego": {
+  "seed_number": 638,
+  "lego_index": 1,
+  "known": "I'm trying",
+  "target": "해요"
+ },
+ "at": "2026-11-29T01:10:56.661Z",
+ "job": "#247·AL",
+ "http": 200,
+ "ok": false,
+ "blocked": true,
+ "error": null,
+ "failing": [],
+ "attempts": 2,
+ "secs": 144,
+ "floorsOnly": true,
+ "lastReasons": [
+  "FRAME 0.27 < 0.34: your matrix clauses collapse to 3 shape(s) against a declared pool of 42. Vary the MATRIX CLAUSE, not the tail — a swapped tail is the same frame stamped again.",
+  "NEIGH 0.27 < 0.3: too few distinct words touch the LEGO. Give it different left and right neighbours across the basket.",
+  "JUNCT 0.45 < 0.5: the same neighbour pair repeats. Change what comes immediately before AND after the LEGO together."
+ ],
+ "rows": [
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "build",
+   "known_text": "i'm trying to check",
+   "target_text": "확인하려고 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "build",
+   "known_text": "i'm trying to rest alone",
+   "target_text": "혼자 쉬려고 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "build",
+   "known_text": "i'm trying to create a new life",
+   "target_text": "새로운 삶을 만들려고 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "build",
+   "known_text": "i'm trying to help but",
+   "target_text": "도와주려고 해요 하지만",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "use",
+   "known_text": "because i'm tired i'm trying to rest",
+   "target_text": "피곤해서 쉬려고 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "use",
+   "known_text": "i'm trying to check but it's getting late",
+   "target_text": "확인하려고 해요 하지만 늦어지고 있어요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "use",
+   "known_text": "i'm trying to help but i'm too tired",
+   "target_text": "도와주려고 해요 하지만 너무 피곤해요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "use",
+   "known_text": "every morning i'm trying to check the news",
+   "target_text": "매일 아침 소식을 확인하려고 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "use",
+   "known_text": "i'm trying to check and i will call back",
+   "target_text": "확인하려고 해요 그리고 전화할게요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "use",
+   "known_text": "this year i'm trying to create a happy family",
+   "target_text": "올해 행복한 가족을 만들려고 해요",
+   "pad": []
+  },
+  {
+   "seed_number": 638,
+   "lego_index": 1,
+   "lego_known": "I'm trying",
+   "lego_target": "해요",
+   "phrase_role": "use",
+   "known_text": "this time i'm trying to help",
+   "target_text": "이번에는 도와주려고 해요",
+   "pad": []
+  }
+ ],
+ "keep": true
+}
