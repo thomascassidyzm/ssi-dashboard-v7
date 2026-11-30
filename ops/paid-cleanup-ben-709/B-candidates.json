@@ -1,0 +1,1656 @@
+{
+ "course": "eng_for_ben",
+ "db": "ssi_copy_20261130t033000z_b",
+ "template": "ইংরেজিে — '{X}' — হয়:",
+ "groups": [
+  {
+   "group": "edit:S0133L01U03",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0133L01U03",
+     "set": {
+      "target_text": "we will do better together"
+     },
+     "expect": {
+      "known_text": "আমরা একসাথে আরও ভালো করব",
+      "target_text": "we'll do better together"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will do better together",
+     "old": "be8f59c6-1860-415f-9e91-0a66d142a98d",
+     "phraseId": "eng_for_ben:S0133L01U03"
+    },
+    {
+     "role": "target2",
+     "text": "we will do better together",
+     "old": "162384b9-5e03-4898-bfab-2223399cf7ff",
+     "phraseId": "eng_for_ben:S0133L01U03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0133L01",
+     "known_text": "একসাথে",
+     "target_text": "together",
+     "seed_number": 133,
+     "seed": {
+      "known_text": "যখন তুমি একসাথে কাজ কর তখন তুমি কাউকে খুব ভালোভাবে চিনতে পার।",
+      "target_text": "You get to know someone very well when you work together."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0157L01U03",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0157L01U03",
+     "set": {
+      "target_text": "we will meet there"
+     },
+     "expect": {
+      "known_text": "আমরা সেখানে দেখা করব",
+      "target_text": "we'll meet there"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will meet there",
+     "old": "812e1e11-c423-4a3a-b5f0-e49a3af70537",
+     "phraseId": "eng_for_ben:S0157L01U03"
+    },
+    {
+     "role": "target2",
+     "text": "we will meet there",
+     "old": "fdf5edde-b9bf-4e9b-a877-8ef844ca52b4",
+     "phraseId": "eng_for_ben:S0157L01U03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0157L01",
+     "known_text": "সেখানে",
+     "target_text": "there",
+     "seed_number": 157,
+     "seed": {
+      "known_text": "আমি আগামী মাসে সেখানে থাকতে পারব না।",
+      "target_text": "I won't be able to be there next month."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0168L01B02",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0168L01B02",
+     "set": {
+      "target_text": "and then we will talk"
+     },
+     "expect": {
+      "known_text": "এবং তারপরে আমরা কথা বলব",
+      "target_text": "and then we'll talk"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "and then we will talk",
+     "old": "1649910f-4fa8-4980-928d-2f5b2f19b191",
+     "phraseId": "eng_for_ben:S0168L01B02"
+    },
+    {
+     "role": "target2",
+     "text": "and then we will talk",
+     "old": "57dc9513-ecc0-4bf1-b52e-e1d1982dfc2e",
+     "phraseId": "eng_for_ben:S0168L01B02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0168L01",
+     "known_text": "এবং তারপরে",
+     "target_text": "and then",
+     "seed_number": 168,
+     "seed": {
+      "known_text": "এবং তারপরে আমি পরে এসে সাহায্য করতে পারব।",
+      "target_text": "And then I'll be able to come and help later on."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0168L01B03",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0168L01B03",
+     "set": {
+      "target_text": "and then we will meet"
+     },
+     "expect": {
+      "known_text": "এবং তারপরে আমরা দেখা করব",
+      "target_text": "and then we'll meet"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "and then we will meet",
+     "old": "913f5db2-9176-452a-8498-3b4423292c3b",
+     "phraseId": "eng_for_ben:S0168L01B03"
+    },
+    {
+     "role": "target2",
+     "text": "and then we will meet",
+     "old": "f99ee47c-f68d-4f6e-8e19-41c327da6ba3",
+     "phraseId": "eng_for_ben:S0168L01B03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0168L01",
+     "known_text": "এবং তারপরে",
+     "target_text": "and then",
+     "seed_number": 168,
+     "seed": {
+      "known_text": "এবং তারপরে আমি পরে এসে সাহায্য করতে পারব।",
+      "target_text": "And then I'll be able to come and help later on."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0168L01U01",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0168L01U01",
+     "set": {
+      "target_text": "and then we will read the book"
+     },
+     "expect": {
+      "known_text": "এবং তারপরে আমরা বই পড়ব",
+      "target_text": "and then we'll read the book"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "and then we will read the book",
+     "old": "d5b21b41-e120-461b-ba2d-872756f7c977",
+     "phraseId": "eng_for_ben:S0168L01U01"
+    },
+    {
+     "role": "target2",
+     "text": "and then we will read the book",
+     "old": "fbb821ae-47da-4eab-8fea-f4b0736ad8cb",
+     "phraseId": "eng_for_ben:S0168L01U01"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0168L01",
+     "known_text": "এবং তারপরে",
+     "target_text": "and then",
+     "seed_number": 168,
+     "seed": {
+      "known_text": "এবং তারপরে আমি পরে এসে সাহায্য করতে পারব।",
+      "target_text": "And then I'll be able to come and help later on."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0168L01U02",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0168L01U02",
+     "set": {
+      "target_text": "and then we will talk in English"
+     },
+     "expect": {
+      "known_text": "এবং তারপরে আমরা ইংরেজিতে কথা বলব",
+      "target_text": "and then we'll talk in English"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "and then we will talk in English",
+     "old": "8bc2c57d-aef1-47af-a631-12783347dcf8",
+     "phraseId": "eng_for_ben:S0168L01U02"
+    },
+    {
+     "role": "target2",
+     "text": "and then we will talk in English",
+     "old": "61c534f6-28d9-4250-8dec-8fd1fb85137e",
+     "phraseId": "eng_for_ben:S0168L01U02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0168L01",
+     "known_text": "এবং তারপরে",
+     "target_text": "and then",
+     "seed_number": 168,
+     "seed": {
+      "known_text": "এবং তারপরে আমি পরে এসে সাহায্য করতে পারব।",
+      "target_text": "And then I'll be able to come and help later on."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0168L01U05",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0168L01U05",
+     "set": {
+      "target_text": "and then later on we will be able to talk together"
+     },
+     "expect": {
+      "known_text": "এবং তারপরে পরে আমরা একসাথে কথা বলতে পারব",
+      "target_text": "and then later on we'll be able to talk together"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "and then later on we will be able to talk together",
+     "old": "a3af1701-9280-41cf-b153-e78b23cb35c9",
+     "phraseId": "eng_for_ben:S0168L01U05"
+    },
+    {
+     "role": "target2",
+     "text": "and then later on we will be able to talk together",
+     "old": "b2948db4-e5f1-48e3-87bb-9fc84c390d70",
+     "phraseId": "eng_for_ben:S0168L01U05"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0168L01",
+     "known_text": "এবং তারপরে",
+     "target_text": "and then",
+     "seed_number": 168,
+     "seed": {
+      "known_text": "এবং তারপরে আমি পরে এসে সাহায্য করতে পারব।",
+      "target_text": "And then I'll be able to come and help later on."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0176L01U01",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0176L01U01",
+     "set": {
+      "target_text": "we will be able to meet next year"
+     },
+     "expect": {
+      "known_text": "আগামী বছর আমরা দেখা করতে পারব",
+      "target_text": "we'll be able to meet next year"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will be able to meet next year",
+     "old": "a2c0e118-5da2-40bd-85de-e72d91b32983",
+     "phraseId": "eng_for_ben:S0176L01U01"
+    },
+    {
+     "role": "target2",
+     "text": "we will be able to meet next year",
+     "old": "cf41a492-2be2-4186-b33f-9dfaab5d3308",
+     "phraseId": "eng_for_ben:S0176L01U01"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0176L01",
+     "known_text": "আগামী বছর",
+     "target_text": "next year",
+     "seed_number": 176,
+     "seed": {
+      "known_text": "আমি তাকে জিজ্ঞেস করব সে আগামী বছর সাহায্য করতে পারবে কিনা।",
+      "target_text": "I'll ask him if he'll be able to help next year."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0179L01B01",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0179L01B01",
+     "set": {
+      "target_text": "we will meet on Sunday afternoon"
+     },
+     "expect": {
+      "known_text": "রবিবার বিকেলে আমরা দেখা করব",
+      "target_text": "we'll meet on Sunday afternoon"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will meet on Sunday afternoon",
+     "old": "9c5005a1-ef8e-4877-a70e-519fe40dbe0a",
+     "phraseId": "eng_for_ben:S0179L01B01"
+    },
+    {
+     "role": "target2",
+     "text": "we will meet on Sunday afternoon",
+     "old": "5e6f08df-0371-4901-9579-a30e2dcd8956",
+     "phraseId": "eng_for_ben:S0179L01B01"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0179L01",
+     "known_text": "রবিবার বিকেলে",
+     "target_text": "on Sunday afternoon",
+     "seed_number": 179,
+     "seed": {
+      "known_text": "রবিবার বিকেলে তুমি কী করতে যাচ্ছ?",
+      "target_text": "What are you going to do on Sunday afternoon?"
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0508L01U04",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0508L01U04",
+     "set": {
+      "target_text": "we will pay here"
+     },
+     "expect": {
+      "known_text": "আমরা এখানে দেব।",
+      "target_text": "we'll pay here"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will pay here",
+     "old": "6a4f8fde-bf16-4fec-91c2-54f706dbde65",
+     "phraseId": "eng_for_ben:S0508L01U04"
+    },
+    {
+     "role": "target2",
+     "text": "we will pay here",
+     "old": "9d64ce90-326b-411b-b0d7-de18805be437",
+     "phraseId": "eng_for_ben:S0508L01U04"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0508L01",
+     "known_text": "দেবে",
+     "target_text": "pay",
+     "seed_number": 508,
+     "seed": {
+      "known_text": "কীভাবে দেবে তা নিয়ে চিন্তা করার কোনো মানে নেই।",
+      "target_text": "There's no point worrying about how you're going to pay."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0515L01U02",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0515L01U02",
+     "set": {
+      "target_text": "she said we will come on the first day of the new year"
+     },
+     "expect": {
+      "known_text": "সে বলেছিল আমরা নতুন বছরের প্রথম দিনে আসব।",
+      "target_text": "she said we'll come on the first day of the new year"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "she said we will come on the first day of the new year",
+     "old": "100ca43c-2faf-4ff2-a447-43c57ce305f7",
+     "phraseId": "eng_for_ben:S0515L01U02"
+    },
+    {
+     "role": "target2",
+     "text": "she said we will come on the first day of the new year",
+     "old": "34ef8508-83e7-467c-a4aa-64c0a962bd23",
+     "phraseId": "eng_for_ben:S0515L01U02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0515L01",
+     "known_text": "নতুন বছরের প্রথম দিনে",
+     "target_text": "on the first day of the new year",
+     "seed_number": 515,
+     "seed": {
+      "known_text": "নতুন বছরের প্রথম দিনে।",
+      "target_text": "On the first day of the new year."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0515L01U04",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0515L01U04",
+     "set": {
+      "target_text": "I know we will be together on the first day of the new year"
+     },
+     "expect": {
+      "known_text": "আমি জানি নতুন বছরের প্রথম দিনে আমরা একসাথে থাকব।",
+      "target_text": "I know we'll be together on the first day of the new year"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "I know we will be together on the first day of the new year",
+     "old": "ca137329-4947-4763-a80f-2916c58063bf",
+     "phraseId": "eng_for_ben:S0515L01U04"
+    },
+    {
+     "role": "target2",
+     "text": "I know we will be together on the first day of the new year",
+     "old": "4ad61c01-dda5-46c4-b5a0-5811ec710c1e",
+     "phraseId": "eng_for_ben:S0515L01U04"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0515L01",
+     "known_text": "নতুন বছরের প্রথম দিনে",
+     "target_text": "on the first day of the new year",
+     "seed_number": 515,
+     "seed": {
+      "known_text": "নতুন বছরের প্রথম দিনে।",
+      "target_text": "On the first day of the new year."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0521L01B03",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0521L01B03",
+     "set": {
+      "target_text": "we will forget"
+     },
+     "expect": {
+      "known_text": "আমরা ভুলে যাব",
+      "target_text": "we'll forget"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will forget",
+     "old": "aaa8e941-d2b1-4d03-9db5-e344463a18f0",
+     "phraseId": "eng_for_ben:S0521L01B03"
+    },
+    {
+     "role": "target2",
+     "text": "we will forget",
+     "old": "df66466d-a8a5-4e1d-addc-97b46caaa584",
+     "phraseId": "eng_for_ben:S0521L01B03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0521L01",
+     "known_text": "ভুলে যাবে",
+     "target_text": "forget",
+     "seed_number": 521,
+     "seed": {
+      "known_text": "আমি ভয় পাচ্ছি যে তুমি ভুলে যাবে কেন আমাদের এখানে থাকতে হয়েছিল।",
+      "target_text": "I'm afraid that you'll forget why we needed to stay here."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0522L01U02",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0522L01U02",
+     "set": {
+      "target_text": "let's agree we will see their new baby"
+     },
+     "expect": {
+      "known_text": "চলো একমত হই আমরা তাদের নতুন শিশুকে দেখব।",
+      "target_text": "let's agree we'll see their new baby"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "let's agree we will see their new baby",
+     "old": "4e55777d-3e96-4366-9bcf-8db3f1f20067",
+     "phraseId": "eng_for_ben:S0522L01U02"
+    },
+    {
+     "role": "target2",
+     "text": "let's agree we will see their new baby",
+     "old": "d0fdcfa4-69fd-4275-a86c-77282cad5fc4",
+     "phraseId": "eng_for_ben:S0522L01U02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0522L01",
+     "known_text": "চলো একমত হই",
+     "target_text": "let's agree",
+     "seed_number": 522,
+     "seed": {
+      "known_text": "চলো একমত হই যে সত্য বলাটা বোকামি ছিল।",
+      "target_text": "Let's agree that it was stupid to tell the truth."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0524L01B03",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0524L01B03",
+     "set": {
+      "target_text": "we will call you back"
+     },
+     "expect": {
+      "known_text": "আমরা ফোন করব",
+      "target_text": "we'll call you back"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will call you back",
+     "old": "08fb426a-c15e-4aba-9e33-89df67111ec3",
+     "phraseId": "eng_for_ben:S0524L01B03"
+    },
+    {
+     "role": "target2",
+     "text": "we will call you back",
+     "old": "a4ab1922-233b-43de-bd7f-e2cc5ab39448",
+     "phraseId": "eng_for_ben:S0524L01B03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0524L01",
+     "known_text": "ফোন করব",
+     "target_text": "call you back",
+     "seed_number": 524,
+     "seed": {
+      "known_text": "আমি তিন বা চার মিনিটের মধ্যে তোমাকে ফোন করব।",
+      "target_text": "I'll call you back in three or four minutes."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0524L01U02",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0524L01U02",
+     "set": {
+      "target_text": "we will call you back today"
+     },
+     "expect": {
+      "known_text": "আমরা আজ ফোন করব।",
+      "target_text": "we'll call you back today"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will call you back today",
+     "old": "3bbd4ac1-e527-43c7-9dee-38c3685f7147",
+     "phraseId": "eng_for_ben:S0524L01U02"
+    },
+    {
+     "role": "target2",
+     "text": "we will call you back today",
+     "old": "e2b04f43-4e49-4a10-ae1a-00f4eb6c00bd",
+     "phraseId": "eng_for_ben:S0524L01U02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0524L01",
+     "known_text": "ফোন করব",
+     "target_text": "call you back",
+     "seed_number": 524,
+     "seed": {
+      "known_text": "আমি তিন বা চার মিনিটের মধ্যে তোমাকে ফোন করব।",
+      "target_text": "I'll call you back in three or four minutes."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0524L01U05",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0524L01U05",
+     "set": {
+      "target_text": "I know we will call you back"
+     },
+     "expect": {
+      "known_text": "আমি জানি আমরা ফোন করব।",
+      "target_text": "I know we'll call you back"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "I know we will call you back",
+     "old": "a9fb4702-c00c-4717-88d4-349d16478337",
+     "phraseId": "eng_for_ben:S0524L01U05"
+    },
+    {
+     "role": "target2",
+     "text": "I know we will call you back",
+     "old": "ea111625-c8d5-4c78-9d82-644a98220ea7",
+     "phraseId": "eng_for_ben:S0524L01U05"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0524L01",
+     "known_text": "ফোন করব",
+     "target_text": "call you back",
+     "seed_number": 524,
+     "seed": {
+      "known_text": "আমি তিন বা চার মিনিটের মধ্যে তোমাকে ফোন করব।",
+      "target_text": "I'll call you back in three or four minutes."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0524L02U02",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0524L02U02",
+     "set": {
+      "target_text": "we will call you back in three or four minutes"
+     },
+     "expect": {
+      "known_text": "আমরা তিন বা চার মিনিটের মধ্যে ফোন করব।",
+      "target_text": "we'll call you back in three or four minutes"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will call you back in three or four minutes",
+     "old": "3b1f1269-cf59-4d71-a6d7-faa3045e6d35",
+     "phraseId": "eng_for_ben:S0524L02U02"
+    },
+    {
+     "role": "target2",
+     "text": "we will call you back in three or four minutes",
+     "old": "97560bd6-681d-44cc-a687-167002dc49ee",
+     "phraseId": "eng_for_ben:S0524L02U02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0524L02",
+     "known_text": "তিন বা চার মিনিটের মধ্যে",
+     "target_text": "in three or four minutes",
+     "seed_number": 524,
+     "seed": {
+      "known_text": "আমি তিন বা চার মিনিটের মধ্যে তোমাকে ফোন করব।",
+      "target_text": "I'll call you back in three or four minutes."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0524L02U05",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0524L02U05",
+     "set": {
+      "target_text": "I know we will call you back in three or four minutes"
+     },
+     "expect": {
+      "known_text": "আমি জানি আমরা তিন বা চার মিনিটের মধ্যে ফোন করব।",
+      "target_text": "I know we'll call you back in three or four minutes"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "I know we will call you back in three or four minutes",
+     "old": "25e07b7b-4940-47ad-8069-e74c608d1397",
+     "phraseId": "eng_for_ben:S0524L02U05"
+    },
+    {
+     "role": "target2",
+     "text": "I know we will call you back in three or four minutes",
+     "old": "4aec4191-87b1-44e0-a5a2-e33245122f5d",
+     "phraseId": "eng_for_ben:S0524L02U05"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0524L02",
+     "known_text": "তিন বা চার মিনিটের মধ্যে",
+     "target_text": "in three or four minutes",
+     "seed_number": 524,
+     "seed": {
+      "known_text": "আমি তিন বা চার মিনিটের মধ্যে তোমাকে ফোন করব।",
+      "target_text": "I'll call you back in three or four minutes."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0568L01B02",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0568L01B02",
+     "set": {
+      "target_text": "we will meet"
+     },
+     "expect": {
+      "known_text": "আমরা দেখা করব",
+      "target_text": "we'll meet"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will meet",
+     "old": "f97734fc-eab2-4f83-828e-8a060e098257",
+     "phraseId": "eng_for_ben:S0568L01B02"
+    },
+    {
+     "role": "target2",
+     "text": "we will meet",
+     "old": "523bcfb6-8906-4df5-b6d0-2435ea37aa6c",
+     "phraseId": "eng_for_ben:S0568L01B02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0568L01",
+     "known_text": "দেখা করব",
+     "target_text": "meet",
+     "seed_number": 568,
+     "seed": {
+      "known_text": "আগামীবার আমরা যখন দেখা করব, তখন উন্নতি দেখার আশা করছি।",
+      "target_text": "I'm expecting to see an improvement next time we meet."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0568L01U01",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0568L01U01",
+     "set": {
+      "target_text": "we will meet here"
+     },
+     "expect": {
+      "known_text": "আমরা এখানে দেখা করব।",
+      "target_text": "we'll meet here"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will meet here",
+     "old": "f14a2099-d634-4dae-a47b-628c022e96b7",
+     "phraseId": "eng_for_ben:S0568L01U01"
+    },
+    {
+     "role": "target2",
+     "text": "we will meet here",
+     "old": "06ac993e-a381-42c8-95d2-3c8bef070d39",
+     "phraseId": "eng_for_ben:S0568L01U01"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0568L01",
+     "known_text": "দেখা করব",
+     "target_text": "meet",
+     "seed_number": 568,
+     "seed": {
+      "known_text": "আগামীবার আমরা যখন দেখা করব, তখন উন্নতি দেখার আশা করছি।",
+      "target_text": "I'm expecting to see an improvement next time we meet."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0568L01U02",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0568L01U02",
+     "set": {
+      "target_text": "she said we will meet"
+     },
+     "expect": {
+      "known_text": "সে বলেছিল আমরা দেখা করব।",
+      "target_text": "she said we'll meet"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "she said we will meet",
+     "old": "7e50ab9c-aa2a-4c67-9b4e-bab5af21910c",
+     "phraseId": "eng_for_ben:S0568L01U02"
+    },
+    {
+     "role": "target2",
+     "text": "she said we will meet",
+     "old": "3e30ac3a-4d5d-4ed6-af9b-0704d5b0fd19",
+     "phraseId": "eng_for_ben:S0568L01U02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0568L01",
+     "known_text": "দেখা করব",
+     "target_text": "meet",
+     "seed_number": 568,
+     "seed": {
+      "known_text": "আগামীবার আমরা যখন দেখা করব, তখন উন্নতি দেখার আশা করছি।",
+      "target_text": "I'm expecting to see an improvement next time we meet."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0568L01U04",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0568L01U04",
+     "set": {
+      "target_text": "I know we will meet"
+     },
+     "expect": {
+      "known_text": "আমি জানি আমরা দেখা করব।",
+      "target_text": "I know we'll meet"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "I know we will meet",
+     "old": "0cd9dd1f-fef3-429c-80bc-71547a47e550",
+     "phraseId": "eng_for_ben:S0568L01U04"
+    },
+    {
+     "role": "target2",
+     "text": "I know we will meet",
+     "old": "976d604d-aebd-4520-90c4-c5e51ed90358",
+     "phraseId": "eng_for_ben:S0568L01U04"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0568L01",
+     "known_text": "দেখা করব",
+     "target_text": "meet",
+     "seed_number": 568,
+     "seed": {
+      "known_text": "আগামীবার আমরা যখন দেখা করব, তখন উন্নতি দেখার আশা করছি।",
+      "target_text": "I'm expecting to see an improvement next time we meet."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0568L01U05",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0568L01U05",
+     "set": {
+      "target_text": "we will meet again"
+     },
+     "expect": {
+      "known_text": "আমরা আবার দেখা করব।",
+      "target_text": "we'll meet again"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we will meet again",
+     "old": "7d0fdf2e-411f-4ba8-be48-75900abe9e1e",
+     "phraseId": "eng_for_ben:S0568L01U05"
+    },
+    {
+     "role": "target2",
+     "text": "we will meet again",
+     "old": "14b40126-a811-4192-9946-b1f631246f84",
+     "phraseId": "eng_for_ben:S0568L01U05"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0568L01",
+     "known_text": "দেখা করব",
+     "target_text": "meet",
+     "seed_number": 568,
+     "seed": {
+      "known_text": "আগামীবার আমরা যখন দেখা করব, তখন উন্নতি দেখার আশা করছি।",
+      "target_text": "I'm expecting to see an improvement next time we meet."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0568L01U06",
+   "family": "2",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0568L01U06",
+     "set": {
+      "target_text": "we're friends and we will meet here"
+     },
+     "expect": {
+      "known_text": "আমরা বন্ধুরা এবং আমরা এখানে দেখা করব",
+      "target_text": "we're friends and we'll meet here"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "we're friends and we will meet here",
+     "old": "b8509314-eb37-45dd-8553-e8ff3cf6cec8",
+     "phraseId": "eng_for_ben:S0568L01U06"
+    },
+    {
+     "role": "target2",
+     "text": "we're friends and we will meet here",
+     "old": "804b6d6d-a08c-42ca-87b1-110bb807ec67",
+     "phraseId": "eng_for_ben:S0568L01U06"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0568L01",
+     "known_text": "দেখা করব",
+     "target_text": "meet",
+     "seed_number": 568,
+     "seed": {
+      "known_text": "আগামীবার আমরা যখন দেখা করব, তখন উন্নতি দেখার আশা করছি।",
+      "target_text": "I'm expecting to see an improvement next time we meet."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0064L03B03",
+   "family": "4",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0064L03B03",
+     "set": {
+      "target_text": "learning English isn't easy"
+     },
+     "expect": {
+      "known_text": "ইংরেজি শেখা সহজ নয়",
+      "target_text": "it's not easy to learn English"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "learning English isn't easy",
+     "old": "dca2f0b8-6969-471d-b7ca-a0dcca66ab64",
+     "phraseId": "eng_for_ben:S0064L03B03"
+    },
+    {
+     "role": "target2",
+     "text": "learning English isn't easy",
+     "old": "2f77982c-5b25-49e1-a2de-be9f1431195f",
+     "phraseId": "eng_for_ben:S0064L03B03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0064L03",
+     "known_text": "নয়",
+     "target_text": "isn't",
+     "seed_number": 64,
+     "seed": {
+      "known_text": "ইংরেজি শেখা সহজ নয় কিন্তু এটা মজার।",
+      "target_text": "Learning English isn't easy but it is fun."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0170L01B04",
+   "family": "4",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0170L01B04",
+     "set": {
+      "target_text": "I'd like you to help me"
+     },
+     "expect": {
+      "known_text": "আমি চাই তুমি আমাকে সাহায্য করো",
+      "target_text": "I want you to help me"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "I'd like you to help me",
+     "old": "029323d3-490a-4aa0-a84b-299aca74e1a5",
+     "phraseId": "eng_for_ben:S0170L01B04"
+    },
+    {
+     "role": "target2",
+     "text": "I'd like you to help me",
+     "old": "71e920cd-62b1-4629-bd50-ca1f9c143025",
+     "phraseId": "eng_for_ben:S0170L01B04"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0170L01",
+     "known_text": "আমি চাই তুমি",
+     "target_text": "I'd like you to",
+     "seed_number": 170,
+     "seed": {
+      "known_text": "আমি চাই তুমি আমাকে বলো তোমার কী দরকার।",
+      "target_text": "I'd like you to tell me what you need."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0180L01B03",
+   "family": "4",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0180L01B03",
+     "set": {
+      "target_text": "I'd like to read a book today"
+     },
+     "expect": {
+      "known_text": "আমি আজ একটা বই পড়তে চাই",
+      "target_text": "I want to read a book today"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "target1",
+     "text": "I'd like to read a book today",
+     "old": "6c502b15-fdc4-4a33-a2db-71da3ae637f1",
+     "phraseId": "eng_for_ben:S0180L01B03"
+    },
+    {
+     "role": "target2",
+     "text": "I'd like to read a book today",
+     "old": "05670581-08a0-403d-87d9-2c0c34635d9e",
+     "phraseId": "eng_for_ben:S0180L01B03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0180L01",
+     "known_text": "পড়তে চাই",
+     "target_text": "I'd like to read",
+     "seed_number": 180,
+     "seed": {
+      "known_text": "আমি কিছুক্ষণ আমার বই পড়তে চাই।",
+      "target_text": "I'd like to read my book for a while."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0226L01U02",
+   "family": "4",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0226L01U02",
+     "set": {
+      "known_text": "লোকটা কোথায়?",
+      "target_text": "where is the man?"
+     },
+     "expect": {
+      "known_text": "সেই লোকটা কোথায়?",
+      "target_text": "where is that man?"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "known",
+     "text": "লোকটা কোথায়?",
+     "old": "368a629c-8c1f-4702-914c-49cf006a4d57",
+     "phraseId": "eng_for_ben:S0226L01U02"
+    },
+    {
+     "role": "target1",
+     "text": "where is the man?",
+     "old": "fd3eb18e-3c87-4664-b4e1-92e7c9b27b45",
+     "phraseId": "eng_for_ben:S0226L01U02"
+    },
+    {
+     "role": "target2",
+     "text": "where is the man?",
+     "old": "cd59e923-651b-42b8-a7c3-22b3556da2b2",
+     "phraseId": "eng_for_ben:S0226L01U02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0226L01",
+     "known_text": "লোকটা",
+     "target_text": "the man",
+     "seed_number": 226,
+     "seed": {
+      "known_text": "লোকটা আমাকে সাহায্য করার চেষ্টা করছে।",
+      "target_text": "The man is trying to help me."
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0021L02B03",
+   "family": "5",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0021L02B03",
+     "set": {
+      "known_text": "তুমি কি দ্রুত শিখছ?"
+     },
+     "expect": {
+      "known_text": "তুমি দ্রুত শিখছ",
+      "target_text": "are you learning quickly?"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "known",
+     "text": "তুমি কি দ্রুত শিখছ?",
+     "old": "f303b2ac-9aeb-420f-8d58-f85e6d2a745f",
+     "phraseId": "eng_for_ben:S0021L02B03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0021L02",
+     "known_text": "তুমি শিখছ",
+     "target_text": "are you learning",
+     "seed_number": 21,
+     "seed": {
+      "known_text": "তুমি তার নাম কেন শিখছ?",
+      "target_text": "Why are you learning her name?"
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0033L02B02",
+   "family": "5",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0033L02B02",
+     "set": {
+      "known_text": "তুমি কি সারাদিন শিখছিলে?"
+     },
+     "expect": {
+      "known_text": "তুমি সারাদিন শিখছিলে",
+      "target_text": "have you been learning all day?"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "known",
+     "text": "তুমি কি সারাদিন শিখছিলে?",
+     "old": "15e6bba4-8a75-4479-b063-dc1f0ba955f7",
+     "phraseId": "eng_for_ben:S0033L02B02"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0033L02",
+     "known_text": "তুমি শিখছিলে",
+     "target_text": "have you been learning",
+     "seed_number": 33,
+     "seed": {
+      "known_text": "তুমি কতদিন ধরে ইংরেজি শিখছ?",
+      "target_text": "How long have you been learning English?"
+     }
+    }
+   ]
+  },
+  {
+   "group": "edit:S0278L01B03",
+   "family": "5",
+   "ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0278L01B03",
+     "set": {
+      "known_text": "গত রাতে কি শেষ করতে হয়েছিল?"
+     },
+     "expect": {
+      "known_text": "গত রাতে শেষ করতে হয়েছিল",
+      "target_text": "did you have to finish last night?"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "known",
+     "text": "গত রাতে কি শেষ করতে হয়েছিল?",
+     "old": "a4232c17-fe69-4f49-be97-aba4853f5334",
+     "phraseId": "eng_for_ben:S0278L01B03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0278L01",
+     "known_text": "শেষ করতে হয়েছিল",
+     "target_text": "did you have to finish",
+     "seed_number": 278,
+     "seed": {
+      "known_text": "তোমাকে কি গত রাতে সব শেষ করতে হয়েছিল?",
+      "target_text": "Did you have to finish everything last night?"
+     }
+    }
+   ]
+  },
+  {
+   "group": "l32:S0608L03",
+   "family": "3",
+   "ops": [
+    {
+     "op": "lego.update",
+     "lego_id": "S0608L03",
+     "set": {
+      "known_text": "এটাই করার বুদ্ধিমানের কাজ হত",
+      "target_text": "it would have been the sensible thing to do"
+     },
+     "expect": {
+      "known_text": "এটাই ... কাজ হত",
+      "target_text": "would have been the thing"
+     }
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "eng_for_ben:S0608L03B01",
+     "expect": {
+      "known_text": "এটাই ... কাজ হত",
+      "target_text": "would have been the thing"
+     },
+     "why": "L32: row of the gapped LEGO S0608L03, cannot carry the whole chunk"
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "eng_for_ben:S0608L03B02",
+     "expect": {
+      "known_text": "এখন এটাই কাজ হত",
+      "target_text": "would have been the thing now"
+     },
+     "why": "L32: row of the gapped LEGO S0608L03, cannot carry the whole chunk"
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "eng_for_ben:S0608L03B03",
+     "expect": {
+      "known_text": "আজ এটাই কাজ হত",
+      "target_text": "would have been the thing today"
+     },
+     "why": "L32: row of the gapped LEGO S0608L03, cannot carry the whole chunk"
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "eng_for_ben:S0608L03U05",
+     "expect": {
+      "known_text": "আমি জানি এটাই কাজ হত।",
+      "target_text": "I know would have been the thing"
+     },
+     "why": "L32: row of the gapped LEGO S0608L03, cannot carry the whole chunk"
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0608L03U04",
+     "set": {
+      "known_text": "আমার বাবা জানেন এটাই করার বুদ্ধিমানের কাজ হত।",
+      "target_text": "my father knows it would have been the sensible thing to do"
+     },
+     "expect": {
+      "known_text": "আমার বাবা জানেন এটাই কাজ হত।",
+      "target_text": "my father knows would have been the thing"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "known",
+     "text": "এটাই করার বুদ্ধিমানের কাজ হত",
+     "legoId": "S0608L03",
+     "old": "d7db763e-cd06-48d9-815e-78f3ec9e8827"
+    },
+    {
+     "role": "target1",
+     "text": "it would have been the sensible thing to do",
+     "legoId": "S0608L03",
+     "old": "da71c222-e376-40c5-9370-0132f37f5641"
+    },
+    {
+     "role": "target2",
+     "text": "it would have been the sensible thing to do",
+     "legoId": "S0608L03",
+     "old": "a960791b-de4f-49e4-a268-2ad7157c67e2"
+    },
+    {
+     "role": "presentation",
+     "text": "ইংরেজিে — 'এটাই করার বুদ্ধিমানের কাজ হত' — হয়:",
+     "legoId": "S0608L03",
+     "old": "df5c25bc-4f22-4bd2-8479-1a8e72f8eae2",
+     "intro": true
+    },
+    {
+     "role": "known",
+     "text": "আমার বাবা জানেন এটাই করার বুদ্ধিমানের কাজ হত।",
+     "old": "b132d6de-48b9-4cb5-b2d1-2eff869b67c5",
+     "phraseId": "eng_for_ben:S0608L03U04"
+    },
+    {
+     "role": "target1",
+     "text": "my father knows it would have been the sensible thing to do",
+     "old": "b663b829-8aba-43fd-98b3-5d4b8ce75f19",
+     "phraseId": "eng_for_ben:S0608L03U04"
+    },
+    {
+     "role": "target2",
+     "text": "my father knows it would have been the sensible thing to do",
+     "old": "686c5407-6350-40c6-a3ea-16980d0a08e6",
+     "phraseId": "eng_for_ben:S0608L03U04"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0608L03",
+     "known_text": "এটাই ... কাজ হত",
+     "target_text": "would have been the thing",
+     "seed_number": 608,
+     "seed": {
+      "known_text": "এটাই করার বুদ্ধিমানের কাজ হত।",
+      "target_text": "It would have been the sensible thing to do."
+     },
+     "alt": {
+      "known_text": "এটাই করার বুদ্ধিমানের কাজ হত",
+      "target_text": "it would have been the sensible thing to do"
+     }
+    }
+   ]
+  },
+  {
+   "group": "l32:S0615L02",
+   "family": "3",
+   "ops": [
+    {
+     "op": "lego.update",
+     "lego_id": "S0615L02",
+     "set": {
+      "known_text": "আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে",
+      "target_text": "I thought you were very brave to say that"
+     },
+     "expect": {
+      "known_text": "মনে করতাম তুমি এটা বলতে ... ছিলে",
+      "target_text": "I thought you were to say that"
+     }
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "eng_for_ben:S0615L02B01",
+     "expect": {
+      "known_text": "মনে করতাম তুমি এটা বলতে ... ছিলে",
+      "target_text": "I thought you were to say that"
+     },
+     "why": "L32: row of the gapped LEGO S0615L02, cannot carry the whole chunk"
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "eng_for_ben:S0615L02B03",
+     "expect": {
+      "known_text": "আজ মনে করতাম তুমি এটা বলতে",
+      "target_text": "I thought you were to say that today"
+     },
+     "why": "L32: row of the gapped LEGO S0615L02, cannot carry the whole chunk"
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "eng_for_ben:S0615L02U04",
+     "expect": {
+      "known_text": "আমার বাবা জানেন মনে করতাম তুমি এটা বলতে।",
+      "target_text": "my father knows I thought you were to say that"
+     },
+     "why": "L32: row of the gapped LEGO S0615L02, cannot carry the whole chunk"
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "eng_for_ben:S0615L02U05",
+     "expect": {
+      "known_text": "আমি জানি মনে করতাম তুমি এটা বলতে।",
+      "target_text": "I know I thought you were to say that"
+     },
+     "why": "L32: row of the gapped LEGO S0615L02, cannot carry the whole chunk"
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0615L02U02",
+     "set": {
+      "known_text": "কিন্তু আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে।",
+      "target_text": "but I thought you were very brave to say that"
+     },
+     "expect": {
+      "known_text": "আমরা জানি মনে করতাম তুমি এটা বলতে।",
+      "target_text": "we know I thought you were to say that"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "eng_for_ben:S0615L02U03",
+     "set": {
+      "known_text": "এবং আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে।",
+      "target_text": "and I thought you were very brave to say that"
+     },
+     "expect": {
+      "known_text": "সে বলেছিল মনে করতাম তুমি এটা বলতে।",
+      "target_text": "she said I thought you were to say that"
+     }
+    }
+   ],
+   "renders": [
+    {
+     "role": "known",
+     "text": "আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে",
+     "legoId": "S0615L02",
+     "old": "6801177c-b3c1-42b6-9ec3-2f1beeb8bf34"
+    },
+    {
+     "role": "target1",
+     "text": "I thought you were very brave to say that",
+     "legoId": "S0615L02",
+     "old": "b5f6d6b3-47bc-4923-ac95-e5389e3ea9a5"
+    },
+    {
+     "role": "target2",
+     "text": "I thought you were very brave to say that",
+     "legoId": "S0615L02",
+     "old": "c3c31628-662b-458d-ba25-2c25195d8cde"
+    },
+    {
+     "role": "presentation",
+     "text": "ইংরেজিে — 'আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে' — হয়:",
+     "legoId": "S0615L02",
+     "old": "40069991-6f4e-4921-aca6-ceeefc2da9b4",
+     "intro": true
+    },
+    {
+     "role": "known",
+     "text": "কিন্তু আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে।",
+     "old": "05509699-7399-49f1-917e-4e53cd242781",
+     "phraseId": "eng_for_ben:S0615L02U02"
+    },
+    {
+     "role": "target1",
+     "text": "but I thought you were very brave to say that",
+     "old": "b7ccc0b9-fb00-4dc4-a328-d8ca145b0fc0",
+     "phraseId": "eng_for_ben:S0615L02U02"
+    },
+    {
+     "role": "target2",
+     "text": "but I thought you were very brave to say that",
+     "old": "745ff018-bfdc-4a85-8140-c1213aba11c3",
+     "phraseId": "eng_for_ben:S0615L02U02"
+    },
+    {
+     "role": "known",
+     "text": "এবং আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে।",
+     "old": "6915c7be-d473-41cd-9052-87c34b5642e0",
+     "phraseId": "eng_for_ben:S0615L02U03"
+    },
+    {
+     "role": "target1",
+     "text": "and I thought you were very brave to say that",
+     "old": "b9a9042e-2ba5-4e7d-a54f-4d8c7a55f636",
+     "phraseId": "eng_for_ben:S0615L02U03"
+    },
+    {
+     "role": "target2",
+     "text": "and I thought you were very brave to say that",
+     "old": "506deea5-1bd2-4380-a726-e118c7c834fa",
+     "phraseId": "eng_for_ben:S0615L02U03"
+    }
+   ],
+   "guard": [
+    {
+     "lego_id": "S0615L02",
+     "known_text": "মনে করতাম তুমি এটা বলতে ... ছিলে",
+     "target_text": "I thought you were to say that",
+     "seed_number": 615,
+     "seed": {
+      "known_text": "আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে।",
+      "target_text": "I thought you were very brave to say that."
+     },
+     "alt": {
+      "known_text": "আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে",
+      "target_text": "I thought you were very brave to say that"
+     }
+    }
+   ]
+  }
+ ]
+}

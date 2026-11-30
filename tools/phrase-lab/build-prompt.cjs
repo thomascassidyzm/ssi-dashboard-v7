@@ -122,7 +122,7 @@ function renderBlocked(inv, limit = 400) {
  *   the lab does when it re-authors existing content.
  */
 async function buildPrompt(supabase, courseCode, seedNumber, legoIndex, opts = {}) {
-  const inv = await buildInventory(supabase, courseCode, seedNumber, legoIndex);
+  const inv = await buildInventory(supabase, courseCode, seedNumber, legoIndex, { seedLegos: opts.seedLegos });
   if (!inv.targetLego && opts.proposedLego) {
     const p = opts.proposedLego;
     if (!p.known || !p.target) throw new Error('proposedLego needs both known and target');
