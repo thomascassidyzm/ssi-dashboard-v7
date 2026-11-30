@@ -26,7 +26,7 @@ const KIT = path.join(R, 'ops/paid-cleanup-scan-447') // detect.cjs only: it rea
 
 // Which families answer which of Kai's five questions (brief, 24 Nov). Everything else detect.cjs finds is ignored here.
 const CATEGORY = {
-  untaught_target: '1 untaught word (target)', untaught_known: '1 untaught word (known)',
+  untaught_target: '1 untaught word (target)', untaught_target_harder_mutation: '1 untaught word (target): Breton hard/spirant/mixed mutation of a taught word (Kai 30 Nov: new until that type is introduced)', untaught_known: '1 untaught word (known)',
   gloss_absent: '2 English does not say what the target says', qmark_mismatch: '2 English does not say what the target says',
   digits_mismatch: '2 English does not say what the target says',
   garble_tail: '3 garbled generator line', garble_doubled: '3 garbled generator line', garble_punct: '3 garbled generator line',
