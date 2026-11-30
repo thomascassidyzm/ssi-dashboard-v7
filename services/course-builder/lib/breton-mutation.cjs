@@ -35,9 +35,16 @@
  * of a taught mutated form stays untaught unless it is itself taught. Two forms never meet at a
  * radical neither side shows (the looser scan tolerance of cs #342·AL did that).
  *
+ * FRENCH LOOK-ALIKE GUARD (cs #567): a common French function word never passes AS A MUTATION.
+ * The specimen: "fin de sizhun" in bre_for_fra — "de" (French, leaked into the Breton) was
+ * accepted as the soft mutation of the taught Breton "te" in 4 rows, hiding the leak. The guard is
+ * a short fixed list (FRENCH_FUNCTION_WORDS) rather than a length floor, because short real Breton
+ * mutations must keep passing (va from ma, vo from bo). A listed word that is itself taught still
+ * counts — the guard only stops it arriving through the mutation tables.
+ *
  * KNOWN HAZARD, kept because the ruling names the mutation and the tables are mechanical: a short
- * untaught word that happens to be a mutation-shaped spelling of a taught one is accepted (taught
- * "da" licenses "ta", "za"). The nightly scan counts every word accepted only by this rule
+ * untaught Breton-looking word of mutation shape is accepted (taught "da" licenses "ta", "za").
+ * The nightly scan counts every word accepted only by this rule
  * (untaught_target_mutation_only, info) so what it waves through stays auditable.
  *
  * Applies only to courses whose TARGET is Breton ("bre_…"); every other course is untouched.
@@ -59,6 +66,10 @@ const MUTATIONS = [
 function isBretonTarget(courseCode) {
   return typeof courseCode === 'string' && courseCode.startsWith('bre_');
 }
+
+// French function words that a Breton mutation table could otherwise produce (de/du/des from te/tu/tes).
+// le/la/les/et cannot be produced by any table today; they are listed so the guard reads as the rule it is.
+const FRENCH_FUNCTION_WORDS = new Set(['de', 'du', 'des', 'le', 'la', 'les', 'et']);
 
 const norm = (w) => String(w || '').normalize('NFC').toLowerCase().replace(/[’‘`´]/g, "'");
 
@@ -102,6 +113,7 @@ function bretonLicensedForms(taught) {
     out.add(r);
     for (const m of bretonMutations(r)) out.add(m);
   }
+  for (const f of FRENCH_FUNCTION_WORDS) if (f !== t) out.delete(f);
   return out;
 }
 
@@ -110,4 +122,4 @@ function isBretonMutationOf(taught, surface) {
   return bretonLicensedForms(taught).has(norm(surface));
 }
 
-module.exports = { MUTATIONS, isBretonTarget, bretonMutations, bretonRadicalsOf, bretonLicensedForms, isBretonMutationOf };
+module.exports = { MUTATIONS, FRENCH_FUNCTION_WORDS, isBretonTarget, bretonMutations, bretonRadicalsOf, bretonLicensedForms, isBretonMutationOf };
