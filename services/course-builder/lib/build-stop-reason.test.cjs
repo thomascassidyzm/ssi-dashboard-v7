@@ -4,7 +4,7 @@
  */
 import { describe, it, expect } from 'vitest'
 
-const { parseUsageLimit, classifyBuildExit, describeStop } = require('./build-stop-reason.cjs')
+const { parseUsageLimit, parseWeeklyPace, classifyBuildExit, describeStop } = require('./build-stop-reason.cjs')
 
 // The exact tail of the fry_for_eng run that stopped at 294/300 on 28 Oct (Build Team log).
 const FRY_LIMIT_TAIL = `I restarted the monitor after its 10-minute window ran out. As of the last report, 291 of 300 seeds were done.
@@ -65,6 +65,30 @@ describe('classifyBuildExit', () => {
     expect(r.status).toBe('stopped')
     expect(r.stop_reason).toBe('ended_early')
   })
+  // cs #499: slk_for_eng sat at seed 7 from 27 to 30 Nov because a WEEKLY_PACE pause was
+  // booked ended_early with no auto_resume. A pace stop must be named so the service restarts it.
+  it('a WEEKLY_PACE pause is weekly_pace with the latest resume time, never ended_early', () => {
+    const log = 'door said {"ok":false,"code":"WEEKLY_PACE","pipeline":"v4","resume_at":"2026-11-27T10:57:00.000Z"}\n' +
+      'The weekly limit refused seed 13 again.\nWEEKLY_PACE resume_at=2026-11-28T15:00:00.000Z\n'
+    const r = classifyBuildExit({ logText: log, exitCode: 0, completed: 7, total: 668, now })
+    expect(r.status).toBe('stopped')
+    expect(r.stop_reason).toBe('weekly_pace')
+    expect(r.reset_at).toBe('2026-11-28T15:00:00.000Z')
+  })
+  it('the real 27 Nov prose (no marker, no JSON) is still weekly_pace, time left to the live gauge', () => {
+    const r = classifyBuildExit({ logText: 'the phrase generator refused every request for seed 1 with a `WEEKLY_PACE` pause. The pause lifts at 14:16:48 UTC.', exitCode: 0, completed: 0, total: 668, now })
+    expect(r.stop_reason).toBe('weekly_pace')
+    expect(r.reset_at).toBe(null)
+  })
+  it('a finished course is complete even if the run met WEEKLY_PACE', () => {
+    expect(classifyBuildExit({ logText: 'WEEKLY_PACE resume_at=2026-11-28T15:00:00.000Z', exitCode: 0, completed: 668, total: 668, now }).status).toBe('complete')
+  })
+  it('a CLI usage limit still wins over a pace mention (the limit ended the process)', () => {
+    expect(classifyBuildExit({ logText: 'WEEKLY_PACE earlier\n' + FRY_LIMIT_TAIL, exitCode: 1, completed: 294, total: 300, now }).stop_reason).toBe('usage_limit')
+  })
+  it('parseWeeklyPace is null when the run never met the pace', () => {
+    expect(parseWeeklyPace('All done for now.')).toBe(null)
+  })
   it('passes with no seed target (translate, final-pass) still complete on a clean exit', () => {
     expect(classifyBuildExit({ logText: 'ok', exitCode: 0, completed: 0, total: 300, pass: 'final-pass', now }).status).toBe('complete')
   })
@@ -80,6 +104,10 @@ describe('describeStop — the sentence on the Course Manager page', () => {
   it('usage limit switching account says so', () => {
     const msg = describeStop(job({ stop_reason: 'usage_limit', auto_resume: { state: 'scheduled', at: '2026-10-28T23:34:00Z', switch_account: true } }), { completed: 294, now })
     expect(msg).toMatch(/^Paused: usage limit reached on one Claude account at seed 294 of 300 — restarting on another SSi account at 23:34 UTC\.$/)
+  })
+  it('a weekly-pace pause with a scheduled resume says it restarts by itself', () => {
+    const msg = describeStop(job({ stop_reason: 'weekly_pace', reset_at: '2026-10-29T15:00:00.000Z', auto_resume: { state: 'scheduled', at: '2026-10-29T15:01:00.000Z', reason: 'weekly_pace' } }), { completed: 7, now })
+    expect(msg).toBe('Paused: every SSi account is ahead of its weekly pace at seed 7 of 300 — resumes automatically at 15:01 UTC tomorrow.')
   })
   it('a human stop names who', () => {
     expect(describeStop(job({ stop_reason: 'human', stopped_by: 'kai.claude@saysomethingin.com' }), { completed: 4, now }))

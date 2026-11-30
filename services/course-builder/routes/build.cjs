@@ -17,7 +17,7 @@ const { emitProgress } = require('../../shared/emit-progress.cjs');
 const { wipeSeedTeaching } = require('../../shared/wipe-seed-teaching.cjs');
 const { finalizeJob, isProcessAlive, ownsPid } = require('../lib/build-job-runtime.cjs');
 const { cancelScheduledResumes } = require('../lib/build-manager.cjs');
-const { alternativeAccount } = require('../../shared/claude-config.cjs');
+const { alternativeAccount, bulkPace } = require('../../shared/claude-config.cjs');
 
 /**
  * Names the first seed-grid read that cannot be trusted (errored or no data
@@ -66,6 +66,7 @@ module.exports = function (ctx) {
    */
   function decideBuildResume(job, outcome, now = new Date()) {
     if (job.pass !== 'build-team') return null;
+    if (outcome.stop_reason === 'weekly_pace') return decidePaceResume(outcome, now);
     const meta = job.metadata || {};
     const spent = meta.account || null;
     const madeProgress = (meta.seeds_at_stop ?? 0) > (meta.seeds_at_start ?? -1);
@@ -78,6 +79,31 @@ module.exports = function (ctx) {
       return { state: 'scheduled', at: new Date(new Date(outcome.reset_at).getTime() + 60e3).toISOString(), switch_account: false, exclude: [], decided_at: now.toISOString() };
     }
     return null;
+  }
+  /**
+   * WEEKLY_PACE stop (cs #499): the v4 phrase door held the build because EVERY SSi account
+   * is ahead of its weekly pace. Never fast-switch — the pace covers claude@ and kai-gmail
+   * alike, so another account hits the same wall. Restart at the pace's resume_at + 1 min,
+   * any account. Time from the run's own log if printed; else the live gauge (bulkPace(),
+   * the same function the door asks); if the gauge says go, a minute from now; if the gauge
+   * cannot be read, retry in 6 hours rather than leave the build stopped for days (27-30 Nov
+   * slk_for_eng sat at seed 7 that way). A restart that meets the pace again is held again
+   * with a new later resume_at, so this cannot loop fast.
+   */
+  const PACE_UNKNOWN_RETRY_MS = 6 * 3600e3;
+  function decidePaceResume(outcome, now) {
+    let atMs = outcome.reset_at ? Date.parse(outcome.reset_at) : NaN;
+    let source = 'log';
+    if (Number.isNaN(atMs)) {
+      try {
+        const pace = (ctx.bulkPace || bulkPace)();
+        atMs = pace ? Date.parse(pace.resumeAt) : now.getTime();
+        source = pace ? 'live_pace' : 'pace_lifted';
+      } catch { atMs = NaN; }
+      if (Number.isNaN(atMs)) { atMs = now.getTime() + PACE_UNKNOWN_RETRY_MS - 60e3; source = 'default_6h'; }
+    }
+    atMs = Math.max(atMs, now.getTime());
+    return { state: 'scheduled', at: new Date(atMs + 60e3).toISOString(), switch_account: false, exclude: [], reason: 'weekly_pace', at_source: source, decided_at: now.toISOString() };
   }
   ctx.decideBuildResume = decideBuildResume;
 
@@ -915,7 +941,7 @@ module.exports = function (ctx) {
   });
 
   /**
-   * AUTO-RESUME SWEEP (job #482). Once a minute: restart any usage-limit stop whose
+   * AUTO-RESUME SWEEP (job #482). Once a minute: restart any usage-limit or weekly-pace stop whose
    * auto_resume time has come, and settle running rows whose process has vanished.
    * State lives in build_jobs.metadata.auto_resume, so a service restart loses nothing:
    * the next tick picks it up. Off in tests (no timer under vitest) and when
@@ -938,7 +964,7 @@ module.exports = function (ctx) {
       try {
         r = await startBuildTeam(job.course_code, {
           terminal: 'headless', targetSeeds: job.total_seeds, resumedFrom: job.id,
-          resumedVia: ar.switch_account ? 'account_switch' : 'reset_time',
+          resumedVia: ar.switch_account ? 'account_switch' : (ar.reason === 'weekly_pace' ? 'weekly_pace' : 'reset_time'),
           excludeAccounts: ar.exclude || [], requestedBy: 'auto-resume',
         });
       } catch (e) {

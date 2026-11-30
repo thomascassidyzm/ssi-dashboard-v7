@@ -20,6 +20,10 @@
  * column for it, and red/agent work never writes schema):
  *   done            all target seeds built
  *   usage_limit     Claude account hit its 5-hour / weekly limit; reset_at parsed if printed
+ *   weekly_pace     the phrase door answered WEEKLY_PACE (every SSi account ahead of its weekly
+ *                   pace) and the builder ended; reset_at = the pace's resume_at when the run
+ *                   printed it. The service restarts it then, on any account (never a fast
+ *                   switch: the pace covers both SSi accounts).
  *   background_kill the CLI's background-task ceiling reaped the builder
  *   crashed         non-zero exit or an API error, with the last error line as detail
  *   human           someone pressed Stop (stopped_by records who, when we know)
@@ -100,6 +104,34 @@ function parseUsageLimit(text, now = new Date()) {
 
 const BG_KILL_RE = /Background tasks still running [^\n]*stopping them/i;
 
+/**
+ * Did this run end on a WEEKLY_PACE answer from the v4 phrase door (routes/phrases-v4.cjs)?
+ * The builder runs under `claude --print`, so its log holds the session's PROSE, not the raw
+ * 429 body: the 27 Nov slk_for_eng log says "a `WEEKLY_PACE` pause ... lifts at 14:16:48 UTC".
+ * So three shapes are read, latest wins:
+ *   - the marker line the builder brief asks for: `WEEKLY_PACE resume_at=<ISO>`;
+ *   - a raw door body echoed into the log: `"code":"WEEKLY_PACE", ... "resume_at":"<ISO>"`;
+ *   - the bare word WEEKLY_PACE with no parseable time → { resumeAt: null } (the scheduler
+ *     then asks the live pace gauge for the time).
+ * Null when the run never mentioned WEEKLY_PACE.
+ */
+const PACE_MARKER_RE = /WEEKLY_PACE\W{0,4}resume_at\W{0,4}(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?Z)/g;
+const PACE_BODY_RE = /"code"\s*:\s*"WEEKLY_PACE"[^{}]*?"resume_at"\s*:\s*"([^"]+)"/g;
+function parseWeeklyPace(text) {
+  const s = String(text || '');
+  if (!/WEEKLY_PACE/.test(s)) return null;
+  let best = null;
+  for (const re of [PACE_MARKER_RE, PACE_BODY_RE]) {
+    re.lastIndex = 0;
+    let m;
+    while ((m = re.exec(s))) {
+      const t = Date.parse(m[1]);
+      if (!Number.isNaN(t) && (!best || m.index > best.index)) best = { index: m.index, resumeAt: new Date(t) };
+    }
+  }
+  return { resumeAt: best ? best.resumeAt : null };
+}
+
 /** Last line that looks like an error, for the crash detail (trimmed, single line). */
 function lastErrorLine(text) {
   const lines = String(text || '').split('\n').map((l) => l.trim()).filter(Boolean);
@@ -128,6 +160,13 @@ function classifyBuildExit({ logText = '', exitCode = null, completed = 0, total
   const usage = parseUsageLimit(logText, now);
   if (usage) {
     return { status: 'stopped', stop_reason: 'usage_limit', reset_at: usage.resetAt ? usage.resetAt.toISOString() : null, detail: usage.raw, limit: usage.limit };
+  }
+  // After usage_limit (the CLI's own limit is what actually ended the process when both
+  // appear), before background_kill/crash: a builder told "stop and end on WEEKLY_PACE" exits 0
+  // and would otherwise be booked ended_early with nothing to restart it (27-30 Nov slk_for_eng).
+  const pace = seedCounted ? parseWeeklyPace(logText) : null;
+  if (pace) {
+    return { status: 'stopped', stop_reason: 'weekly_pace', reset_at: pace.resumeAt ? pace.resumeAt.toISOString() : null, detail: 'WEEKLY_PACE', limit: 'weekly_pace' };
   }
   if (BG_KILL_RE.test(logText) && seedCounted) {
     return { status: 'stopped', stop_reason: 'background_kill', reset_at: null, detail: null, limit: null };
@@ -186,6 +225,14 @@ function describeStop(job, { completed = null, now = new Date() } = {}) {
       if (m.reset_at) return `Stopped: usage limit reached${at} — the limit resets at ${whenUtc(m.reset_at, now)}. Press Start to continue.`;
       return `Stopped: usage limit reached${at} (reset time not shown). Press Start to continue.`;
     }
+    case 'weekly_pace': {
+      if (ar && ar.state === 'scheduled' && ar.at) return `Paused: every SSi account is ahead of its weekly pace${at} — resumes automatically at ${whenUtc(ar.at, now)}.`;
+      if (ar && ar.state === 'starting') return `Paused for the weekly pace${at} — resuming now.`;
+      if (ar && ar.state === 'resumed') return `Paused for the weekly pace${at}; resumed automatically at ${whenUtc(ar.resumed_at || ar.at, now)}.`;
+      if (ar && ar.state === 'cancelled') return `Stopped: weekly pace${at}; the automatic resume was cancelled${ar.cancelled_by ? ` by ${ar.cancelled_by}` : ''}. Press Start to continue.`;
+      if (ar && ar.state === 'failed') return `Stopped: weekly pace${at}; the automatic resume failed (${ar.error || 'unknown error'}). Press Start to continue.`;
+      return `Stopped: every SSi account is ahead of its weekly pace${at}${m.reset_at ? ` until ${whenUtc(m.reset_at, now)}` : ''}. Press Start to continue.`;
+    }
     case 'background_kill':
       return `Stopped: the builder was cut off by the Claude CLI's 10-minute background-task limit${at}. Press Start to continue from where it stopped.`;
     case 'crashed':
@@ -203,4 +250,4 @@ function describeStop(job, { completed = null, now = new Date() } = {}) {
   }
 }
 
-module.exports = { parseUsageLimit, classifyBuildExit, describeStop, lastErrorLine, BG_KILL_RE };
+module.exports = { parseUsageLimit, parseWeeklyPace, classifyBuildExit, describeStop, lastErrorLine, BG_KILL_RE };

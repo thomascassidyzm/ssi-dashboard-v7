@@ -112,7 +112,7 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
     reset_at: outcome.reset_at || null,
     usage_limit: outcome.limit || null,
   };
-  if (outcome.stop_reason === 'usage_limit' && typeof decideResume === 'function') {
+  if ((outcome.stop_reason === 'usage_limit' || outcome.stop_reason === 'weekly_pace') && typeof decideResume === 'function') {
     newMeta.auto_resume = decideResume({ ...job, metadata: newMeta }, outcome, now);
   }
   const update = {
