@@ -1,0 +1,122 @@
+{"format":"ssi-changeset/1","id":"eng_for_ben-709-B","course":"eng_for_ben","job":"#714·AM (Kai #709)","why":"eng_for_ben ruled text edits (P27 we will, P17, ZUT/K8, L32) with their new clips linked","computed_from":"B-candidates.json (copy) + renders.jsonl","created_at":"2026-11-30T22:15:18.703Z","ops":121}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0021L02B03","set":{"known_text":"তুমি কি দ্রুত শিখছ?"},"expect":{"known_text":"তুমি দ্রুত শিখছ","target_text":"are you learning quickly?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0021L02B03","slot":"known","audio_id":"7c987a8f-480e-4526-88c5-9a5de724b7a0"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0033L02B02","set":{"known_text":"তুমি কি সারাদিন শিখছিলে?"},"expect":{"known_text":"তুমি সারাদিন শিখছিলে","target_text":"have you been learning all day?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0033L02B02","slot":"known","audio_id":"2b711a55-a32b-49ba-baa2-71f14e8e8dda"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0278L01B03","set":{"known_text":"গত রাতে কি শেষ করতে হয়েছিল?"},"expect":{"known_text":"গত রাতে শেষ করতে হয়েছিল","target_text":"did you have to finish last night?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0278L01B03","slot":"known","audio_id":"30780cd3-8a33-49af-8569-d7b2861b8716"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0170L01B04","set":{"target_text":"I'd like you to help me"},"expect":{"known_text":"আমি চাই তুমি আমাকে সাহায্য করো","target_text":"I want you to help me"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0170L01B04","slot":"target1","audio_id":"0887d360-3cf9-45a2-a7d2-e87cc68b65da"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0170L01B04","slot":"target2","audio_id":"aedaba3e-d4a2-404a-882b-d2a254d8aede"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0180L01B03","set":{"target_text":"I'd like to read a book today"},"expect":{"known_text":"আমি আজ একটা বই পড়তে চাই","target_text":"I want to read a book today"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0180L01B03","slot":"target1","audio_id":"73531c33-637c-4af7-9b8d-737b5a204a14"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0180L01B03","slot":"target2","audio_id":"3d20181e-0c95-497f-b5da-8b0c27f20441"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0226L01U02","set":{"known_text":"লোকটা কোথায়?","target_text":"where is the man?"},"expect":{"known_text":"সেই লোকটা কোথায়?","target_text":"where is that man?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0226L01U02","slot":"known","audio_id":"ae133d74-69e5-452d-bb40-a3f0422d9090"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0226L01U02","slot":"target1","audio_id":"10a129f6-9220-4ae9-8012-b17714eec3f6"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0226L01U02","slot":"target2","audio_id":"a22fcb20-059b-429a-9c5c-14d55e4a9d46"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0133L01U03","set":{"target_text":"we will do better together"},"expect":{"known_text":"আমরা একসাথে আরও ভালো করব","target_text":"we'll do better together"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0133L01U03","slot":"target1","audio_id":"4eb50383-c296-4653-869d-c8bbe56d1b99"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0133L01U03","slot":"target2","audio_id":"f54bb06f-afc7-457a-9d4a-c214ce4936bd"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0157L01U03","set":{"target_text":"we will meet there"},"expect":{"known_text":"আমরা সেখানে দেখা করব","target_text":"we'll meet there"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0157L01U03","slot":"target1","audio_id":"ba981975-7026-47fb-8a0d-a2c740fddfe0"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0157L01U03","slot":"target2","audio_id":"27f192f9-c672-457f-9cd4-84dac1a42d1b"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0168L01B02","set":{"target_text":"and then we will talk"},"expect":{"known_text":"এবং তারপরে আমরা কথা বলব","target_text":"and then we'll talk"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01B02","slot":"target1","audio_id":"9d1ab2d8-c3ed-4979-8ede-4d4374498fd6"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01B02","slot":"target2","audio_id":"79b36793-16c8-4cfe-84f3-7c60d94b2ecb"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0168L01B03","set":{"target_text":"and then we will meet"},"expect":{"known_text":"এবং তারপরে আমরা দেখা করব","target_text":"and then we'll meet"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01B03","slot":"target1","audio_id":"725d312b-41d6-4388-bf9c-c1b5242b6f60"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01B03","slot":"target2","audio_id":"6968de20-01d1-40f1-a6bf-05aca05a3711"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0168L01U01","set":{"target_text":"and then we will read the book"},"expect":{"known_text":"এবং তারপরে আমরা বই পড়ব","target_text":"and then we'll read the book"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01U01","slot":"target1","audio_id":"51577a5f-0367-499d-ba73-c783709cbef6"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01U01","slot":"target2","audio_id":"e13c93d2-26e3-4e93-b67d-858b1e1bd2a2"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0168L01U02","set":{"target_text":"and then we will talk in English"},"expect":{"known_text":"এবং তারপরে আমরা ইংরেজিতে কথা বলব","target_text":"and then we'll talk in English"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01U02","slot":"target1","audio_id":"ffe10f41-ec59-4243-aac4-4817e5b8dee0"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01U02","slot":"target2","audio_id":"d4fd9eef-cb87-4bb8-87d7-dea49976e33f"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0168L01U05","set":{"target_text":"and then later on we will be able to talk together"},"expect":{"known_text":"এবং তারপরে পরে আমরা একসাথে কথা বলতে পারব","target_text":"and then later on we'll be able to talk together"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01U05","slot":"target1","audio_id":"c99af5f9-05c7-461b-a897-baf6e68f93df"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0168L01U05","slot":"target2","audio_id":"f38bd750-4d3e-4f42-a984-0b61becf4b17"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0176L01U01","set":{"target_text":"we will be able to meet next year"},"expect":{"known_text":"আগামী বছর আমরা দেখা করতে পারব","target_text":"we'll be able to meet next year"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0176L01U01","slot":"target1","audio_id":"ab2cdb3a-3ca2-4bc0-a871-0cf0ef3e268b"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0176L01U01","slot":"target2","audio_id":"9bef9920-e68b-4391-a962-cee6831d70f5"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0179L01B01","set":{"target_text":"we will meet on Sunday afternoon"},"expect":{"known_text":"রবিবার বিকেলে আমরা দেখা করব","target_text":"we'll meet on Sunday afternoon"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0179L01B01","slot":"target1","audio_id":"3e1026e4-5fc6-4239-a4c1-002fd410c16b"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0179L01B01","slot":"target2","audio_id":"67ba1624-d80e-427b-9369-3385ec0a34d4"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0508L01U04","set":{"target_text":"we will pay here"},"expect":{"known_text":"আমরা এখানে দেব।","target_text":"we'll pay here"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0508L01U04","slot":"target1","audio_id":"b2bb01b9-69dd-4352-a481-70e5195d128e"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0508L01U04","slot":"target2","audio_id":"3bbc0c40-f0b1-4f74-a973-b6a2d9f799e6"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0515L01U02","set":{"target_text":"she said we will come on the first day of the new year"},"expect":{"known_text":"সে বলেছিল আমরা নতুন বছরের প্রথম দিনে আসব।","target_text":"she said we'll come on the first day of the new year"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0515L01U02","slot":"target1","audio_id":"d9cdb05d-ac53-4510-9451-58fca6106c8a"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0515L01U02","slot":"target2","audio_id":"81b0efd5-7028-4ef8-ab5b-e2512ce6ce98"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0515L01U04","set":{"target_text":"I know we will be together on the first day of the new year"},"expect":{"known_text":"আমি জানি নতুন বছরের প্রথম দিনে আমরা একসাথে থাকব।","target_text":"I know we'll be together on the first day of the new year"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0515L01U04","slot":"target1","audio_id":"effa6394-e31f-446f-8829-2223c148c470"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0515L01U04","slot":"target2","audio_id":"470d7298-c5d2-4293-bb49-d7adbc84b2d6"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0521L01B03","set":{"target_text":"we will forget"},"expect":{"known_text":"আমরা ভুলে যাব","target_text":"we'll forget"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0521L01B03","slot":"target1","audio_id":"ff94e8ea-1bee-4751-93ca-1bed2c128f8b"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0521L01B03","slot":"target2","audio_id":"72412737-f73d-4c5e-b6b4-962f97b01561"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0522L01U02","set":{"target_text":"let's agree we will see their new baby"},"expect":{"known_text":"চলো একমত হই আমরা তাদের নতুন শিশুকে দেখব।","target_text":"let's agree we'll see their new baby"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0522L01U02","slot":"target1","audio_id":"ef75abf7-d2eb-4ac1-8759-a15dfaa932f9"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0522L01U02","slot":"target2","audio_id":"ac948512-f5e1-4abf-a509-3f9a93ddbe02"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0524L01B03","set":{"target_text":"we will call you back"},"expect":{"known_text":"আমরা ফোন করব","target_text":"we'll call you back"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L01B03","slot":"target1","audio_id":"16b24f8b-9870-4824-a13d-c019b0ad1a9d"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L01B03","slot":"target2","audio_id":"b3cc363e-9afc-4fad-a8bd-622bade08e88"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0524L01U02","set":{"target_text":"we will call you back today"},"expect":{"known_text":"আমরা আজ ফোন করব।","target_text":"we'll call you back today"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L01U02","slot":"target1","audio_id":"69502389-2255-47e2-a648-617bff541379"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L01U02","slot":"target2","audio_id":"9fa3be31-5e84-4986-beff-2c89c20bd232"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0524L01U05","set":{"target_text":"I know we will call you back"},"expect":{"known_text":"আমি জানি আমরা ফোন করব।","target_text":"I know we'll call you back"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L01U05","slot":"target1","audio_id":"304d1dab-2ee5-4497-b680-5dd25a017ef1"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L01U05","slot":"target2","audio_id":"d9f49a2c-18c7-442c-bda5-f200444dd122"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0524L02U02","set":{"target_text":"we will call you back in three or four minutes"},"expect":{"known_text":"আমরা তিন বা চার মিনিটের মধ্যে ফোন করব।","target_text":"we'll call you back in three or four minutes"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L02U02","slot":"target1","audio_id":"19ab4973-9c12-417d-b471-92999b36cdfa"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L02U02","slot":"target2","audio_id":"fe234e09-a11d-40a4-8931-c3bec840fa1e"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0524L02U05","set":{"target_text":"I know we will call you back in three or four minutes"},"expect":{"known_text":"আমি জানি আমরা তিন বা চার মিনিটের মধ্যে ফোন করব।","target_text":"I know we'll call you back in three or four minutes"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L02U05","slot":"target1","audio_id":"284b0fb6-b098-479d-9e81-49358ff07d27"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0524L02U05","slot":"target2","audio_id":"f6aa16e4-0cc8-4757-971e-ba9e10d97587"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0568L01B02","set":{"target_text":"we will meet"},"expect":{"known_text":"আমরা দেখা করব","target_text":"we'll meet"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01B02","slot":"target1","audio_id":"a8e1da65-a753-4a67-bdc7-9c4b6f2a46a3"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01B02","slot":"target2","audio_id":"ef1e48d9-926e-4d55-b224-978ca787b6b9"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0568L01U01","set":{"target_text":"we will meet here"},"expect":{"known_text":"আমরা এখানে দেখা করব।","target_text":"we'll meet here"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U01","slot":"target1","audio_id":"52770390-b708-4bc2-8686-f6c82b04cc74"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U01","slot":"target2","audio_id":"7a70f627-66b0-43e7-91f9-a18440495009"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0568L01U02","set":{"target_text":"she said we will meet"},"expect":{"known_text":"সে বলেছিল আমরা দেখা করব।","target_text":"she said we'll meet"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U02","slot":"target1","audio_id":"bfee9005-2b45-4160-902b-6328bf87f81f"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U02","slot":"target2","audio_id":"fdb08f2a-ef34-49fc-8063-664b522b2872"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0568L01U04","set":{"target_text":"I know we will meet"},"expect":{"known_text":"আমি জানি আমরা দেখা করব।","target_text":"I know we'll meet"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U04","slot":"target1","audio_id":"c4380afe-aba4-4924-b4b4-83a464f72c6e"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U04","slot":"target2","audio_id":"da6b5254-e403-4a67-adb2-9ed179d06fb4"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0568L01U05","set":{"target_text":"we will meet again"},"expect":{"known_text":"আমরা আবার দেখা করব।","target_text":"we'll meet again"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U05","slot":"target1","audio_id":"c0408870-56ad-4371-955d-bbcb3d89498f"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U05","slot":"target2","audio_id":"04667f94-0048-49c8-80cd-57a03c30b362"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0568L01U06","set":{"target_text":"we're friends and we will meet here"},"expect":{"known_text":"আমরা বন্ধুরা এবং আমরা এখানে দেখা করব","target_text":"we're friends and we'll meet here"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U06","slot":"target1","audio_id":"6a2b5f44-d3a3-4e7e-8fc1-843f0c82fdc6"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0568L01U06","slot":"target2","audio_id":"4a720ed6-6fb8-4b9d-9ece-4322048c6578"}
+{"op":"lego.update","lego_id":"S0608L03","set":{"known_text":"এটাই করার বুদ্ধিমানের কাজ হত","target_text":"it would have been the sensible thing to do"},"expect":{"known_text":"এটাই ... কাজ হত","target_text":"would have been the thing"}}
+{"op":"phrase.delete","phrase_id":"eng_for_ben:S0608L03B01","expect":{"known_text":"এটাই ... কাজ হত","target_text":"would have been the thing"},"why":"L32: row of the gapped LEGO S0608L03, cannot carry the whole chunk"}
+{"op":"phrase.delete","phrase_id":"eng_for_ben:S0608L03B02","expect":{"known_text":"এখন এটাই কাজ হত","target_text":"would have been the thing now"},"why":"L32: row of the gapped LEGO S0608L03, cannot carry the whole chunk"}
+{"op":"phrase.delete","phrase_id":"eng_for_ben:S0608L03B03","expect":{"known_text":"আজ এটাই কাজ হত","target_text":"would have been the thing today"},"why":"L32: row of the gapped LEGO S0608L03, cannot carry the whole chunk"}
+{"op":"phrase.delete","phrase_id":"eng_for_ben:S0608L03U05","expect":{"known_text":"আমি জানি এটাই কাজ হত।","target_text":"I know would have been the thing"},"why":"L32: row of the gapped LEGO S0608L03, cannot carry the whole chunk"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0608L03U04","set":{"known_text":"আমার বাবা জানেন এটাই করার বুদ্ধিমানের কাজ হত।","target_text":"my father knows it would have been the sensible thing to do"},"expect":{"known_text":"আমার বাবা জানেন এটাই কাজ হত।","target_text":"my father knows would have been the thing"}}
+{"op":"audio.link","target":"lego","lego_id":"S0608L03","slot":"known","audio_id":"fe01c73b-c79c-4835-a324-59266fc0b502"}
+{"op":"audio.link","target":"lego","lego_id":"S0608L03","slot":"target1","audio_id":"f83e37e9-d99f-4e8d-81b0-93ca1a155d65"}
+{"op":"audio.link","target":"lego","lego_id":"S0608L03","slot":"target2","audio_id":"c0ffbdc5-c91e-4e37-9ba3-33f1f14c6821"}
+{"op":"audio.link","target":"lego","lego_id":"S0608L03","slot":"presentation","audio_id":"629cc5d5-875e-479e-aff4-f8284ab50c8b"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0608L03U04","slot":"known","audio_id":"8696e8a5-e97a-4855-805a-ada61657a63f"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0608L03U04","slot":"target1","audio_id":"2a8ca442-fc00-4b98-91cd-9379074fc4db"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0608L03U04","slot":"target2","audio_id":"086d9cb6-9afa-4c10-ba5c-91efa9801658"}
+{"op":"lego.update","lego_id":"S0615L02","set":{"known_text":"আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে","target_text":"I thought you were very brave to say that"},"expect":{"known_text":"মনে করতাম তুমি এটা বলতে ... ছিলে","target_text":"I thought you were to say that"}}
+{"op":"phrase.delete","phrase_id":"eng_for_ben:S0615L02B01","expect":{"known_text":"মনে করতাম তুমি এটা বলতে ... ছিলে","target_text":"I thought you were to say that"},"why":"L32: row of the gapped LEGO S0615L02, cannot carry the whole chunk"}
+{"op":"phrase.delete","phrase_id":"eng_for_ben:S0615L02B03","expect":{"known_text":"আজ মনে করতাম তুমি এটা বলতে","target_text":"I thought you were to say that today"},"why":"L32: row of the gapped LEGO S0615L02, cannot carry the whole chunk"}
+{"op":"phrase.delete","phrase_id":"eng_for_ben:S0615L02U04","expect":{"known_text":"আমার বাবা জানেন মনে করতাম তুমি এটা বলতে।","target_text":"my father knows I thought you were to say that"},"why":"L32: row of the gapped LEGO S0615L02, cannot carry the whole chunk"}
+{"op":"phrase.delete","phrase_id":"eng_for_ben:S0615L02U05","expect":{"known_text":"আমি জানি মনে করতাম তুমি এটা বলতে।","target_text":"I know I thought you were to say that"},"why":"L32: row of the gapped LEGO S0615L02, cannot carry the whole chunk"}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0615L02U02","set":{"known_text":"কিন্তু আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে।","target_text":"but I thought you were very brave to say that"},"expect":{"known_text":"আমরা জানি মনে করতাম তুমি এটা বলতে।","target_text":"we know I thought you were to say that"}}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0615L02U03","set":{"known_text":"এবং আমি মনে করতাম তুমি এটা বলতে খুব সাহসী ছিলে।","target_text":"and I thought you were very brave to say that"},"expect":{"known_text":"সে বলেছিল মনে করতাম তুমি এটা বলতে।","target_text":"she said I thought you were to say that"}}
+{"op":"audio.link","target":"lego","lego_id":"S0615L02","slot":"known","audio_id":"7ec83b21-5885-46a6-9150-180352aa2cb8"}
+{"op":"audio.link","target":"lego","lego_id":"S0615L02","slot":"target1","audio_id":"837c9963-6a86-484a-82ef-dd8b47969c07"}
+{"op":"audio.link","target":"lego","lego_id":"S0615L02","slot":"target2","audio_id":"126ef0ff-ddc8-408b-aa1c-f006c2da6c70"}
+{"op":"audio.link","target":"lego","lego_id":"S0615L02","slot":"presentation","audio_id":"b43d76c8-fa83-46ac-9604-65d38302efbb"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0615L02U02","slot":"known","audio_id":"1bacf21a-6622-46ea-a4e1-21815d8efb5a"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0615L02U02","slot":"target1","audio_id":"659c568b-911b-4dae-aae5-e421ff01629c"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0615L02U02","slot":"target2","audio_id":"c72340c9-06b9-45de-ace6-69126a034840"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0615L02U03","slot":"known","audio_id":"367fb762-fb4b-4d72-9205-b06c1d1deb86"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0615L02U03","slot":"target1","audio_id":"07d1cb9b-a2a6-41b8-a77f-75aa63c8f566"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0615L02U03","slot":"target2","audio_id":"b64a2c0a-5c92-4b4a-a01a-8ad0d36cee84"}
