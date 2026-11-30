@@ -1,0 +1,473 @@
+{
+ "course_code": "jpn_for_eng",
+ "event_id": "efb8e171-02a2-4b2c-8e4b-b1b6797d0431",
+ "actor": "kai-712-jpn-open-end",
+ "server_undo_file": "2026-11-30T16-55-49-247Z-efb8e171-02a2-4b2c-8e4b-b1b6797d0431.json",
+ "how_to_undo": "POST /api/production/jpn_for_eng/edit-batch {\"ops\": <undo_ops>, \"apply\": true} (or {\"undo_file\":\"2026-11-30T16-55-49-247Z-efb8e171-02a2-4b2c-8e4b-b1b6797d0431.json\",\"apply\":true})",
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0626L01B03",
+   "set": {
+    "known_text": "not feeling thirsty",
+    "known_audio_id": "aed1c805-a626-49d4-bec2-9395dc7a0201"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0622L02U04",
+   "set": {
+    "known_text": "she already knew that the children broke it",
+    "known_audio_id": "24d22c55-a427-47e5-a85b-69055cf28650"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0618L02U04",
+   "set": {
+    "known_text": "she doesn't feel like it's been long",
+    "known_audio_id": "5ed7424a-fbac-450a-b1e8-e9563b8f8e1b"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0618L02B03",
+   "set": {
+    "known_text": "can't feel",
+    "known_audio_id": "7996886f-7432-4cb7-bfb5-9bc708b11701"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0595L01U02",
+   "set": {
+    "known_text": "she's in the garden",
+    "known_audio_id": "95a2c855-8e34-4b94-8146-73036831a262"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0595L01B01",
+   "set": {
+    "known_text": "garden",
+    "known_audio_id": "a13f5e4c-3675-46fc-b652-dac79937a168"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0594L03U03",
+   "set": {
+    "known_text": "she had to share her toys with her sister",
+    "known_audio_id": "0f0389a2-b2f6-417a-87b6-c64ec2170c9a"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0594L03B03",
+   "set": {
+    "known_text": "had to share toys with sister",
+    "known_audio_id": "5a4f272d-99ef-4be1-b5ec-1bbf8d157442"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0589L01U02",
+   "set": {
+    "known_text": "she knows",
+    "known_audio_id": "fce309d2-2473-4d3b-9fda-cfba3e02b69e"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0585L01U02",
+   "set": {
+    "known_text": "she's in the bedroom",
+    "known_audio_id": "0283bec5-8214-4839-bca6-a2988a3e2200"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0585L01B01",
+   "set": {
+    "known_text": "bedroom",
+    "known_audio_id": "e297d42a-e5be-429a-ad1c-ad412c2e0fec"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0583L01U03",
+   "set": {
+    "known_text": "it's quiet around here",
+    "known_audio_id": "dded08e6-25b9-4ab6-865e-21fdf5d647d4"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0581L01U02",
+   "set": {
+    "known_text": "that's a nice feeling",
+    "known_audio_id": "a7f533db-3f7b-4000-9a1e-3eef0ebd4125"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0578L02U04",
+   "set": {
+    "known_text": "a warmer place would be better",
+    "known_audio_id": "fab70306-9335-45ac-ab0c-6e0e0bca7cce"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0574L02U03",
+   "set": {
+    "known_text": "the holidays are meaningful for everyone",
+    "known_audio_id": "5d9ed610-18f5-453c-b116-c90a5ac6c2bb"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0571L01U02",
+   "set": {
+    "known_text": "she had a good idea",
+    "known_audio_id": "c4ef0e0d-62d1-4550-8e37-239bc1bc3462"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0566L01U03",
+   "set": {
+    "known_text": "she made her own choice",
+    "known_audio_id": "6f1536e6-9d8a-4b27-817f-af6f1e431b12"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0564L01U04",
+   "set": {
+    "known_text": "she's glad you helped",
+    "known_audio_id": "786f7502-a904-42ab-8369-22bb961fb161"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0562L01U03",
+   "set": {
+    "known_text": "she wants to do it safely",
+    "known_audio_id": "c210f248-deef-435a-920e-45b1df15c361"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0561L02U03",
+   "set": {
+    "known_text": "even a fast car is fine",
+    "known_audio_id": "b9e66129-09ef-4686-8c5a-0ab6162a5a5a"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0559L02U03",
+   "set": {
+    "known_text": "pass through there",
+    "known_audio_id": "feb26be6-e7fc-4e19-a514-d14c99b78fbd"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0559L02B02",
+   "set": {
+    "known_text": "go through the forest",
+    "known_audio_id": "9c27ae59-1e8b-4d5c-973b-26b27c404172"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0557L04U03",
+   "set": {
+    "known_text": "it would be nice",
+    "known_audio_id": "049724eb-1d34-4769-a7be-c893887b7459"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0555L02U03",
+   "set": {
+    "known_text": "she went to fetch one",
+    "known_audio_id": "d03a3b55-4580-4fc8-9600-dc623da61a56"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0555L02B03",
+   "set": {
+    "known_text": "go to fetch another one",
+    "known_audio_id": "54a177bc-8ee5-46f9-8e41-5e6e524cb8a4"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0540L03B02",
+   "set": {
+    "known_text": "don't mind if you leave",
+    "known_audio_id": "0cc315c9-fb8a-4692-8f4c-762b5786c98d"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0540L01B03",
+   "set": {
+    "known_text": "leave without the car",
+    "known_audio_id": "42ee281c-e579-42b6-9d20-e0103ddc46bf"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0531L02U03",
+   "set": {
+    "known_text": "it's not that anyone can win",
+    "known_audio_id": "787bb21d-cbd6-4239-a1d0-b8e4336a2b5d"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0529L01U03",
+   "set": {
+    "known_text": "put your hand there",
+    "known_audio_id": "62f10f61-54e3-4694-a06c-80b3776b93e9"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0529L01B02",
+   "set": {
+    "known_text": "put your hand up",
+    "known_audio_id": "53618b49-6a48-44bb-98e2-95e55d12cf44"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0528L03U03",
+   "set": {
+    "known_text": "put it in another room",
+    "known_audio_id": "e77fed7b-cdd2-4c51-aff6-3aaed5842021"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0528L03B02",
+   "set": {
+    "known_text": "keep in another room",
+    "known_audio_id": "9ea86daa-5795-481a-a668-02fb27bf881c"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0522L01U04",
+   "set": {
+    "known_text": "it was stupid to tell the truth",
+    "known_audio_id": "2866ef06-87d5-4a9d-8338-dee781ed1df7"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0521L02U04",
+   "set": {
+    "known_text": "the reason for staying here",
+    "known_audio_id": "c3734923-24d4-4592-8a41-aa129199d6a2"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0510L03U03",
+   "set": {
+    "known_text": "she went to look for a place",
+    "known_audio_id": "e9b11ac2-e4a6-408a-bfac-d1b149a532a0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0510L03B03",
+   "set": {
+    "known_text": "she's gone to look for a place",
+    "known_audio_id": "113fbd62-c0ad-4050-a462-03fadb8004d0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0504L02B01",
+   "set": {
+    "known_text": "on top",
+    "known_audio_id": "7d138d65-1b7b-4f01-aee1-b146c130fd0e"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0500L01B02",
+   "set": {
+    "known_text": "girl",
+    "known_audio_id": "bb6720b4-d267-4bb2-a2c4-d965423469e0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0499L03B03",
+   "set": {
+    "known_text": "open the door",
+    "known_audio_id": "859d6c14-548f-48d4-9339-52ca5e09609b"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0499L03B02",
+   "set": {
+    "known_text": "open",
+    "known_audio_id": "51a6d921-cf7f-4e0f-9c0e-7559ad6b50d0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0498L01B02",
+   "set": {
+    "known_text": "entrance",
+    "known_audio_id": "5f3abc73-b2b7-4df4-b7b3-4cc41345d35d"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0494L03B03",
+   "set": {
+    "known_text": "because happens",
+    "known_audio_id": "ac3e8cab-55b4-4da9-b0f9-022a0cfd4e4b"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0492L04U04",
+   "set": {
+    "known_text": "he thinks it's interesting",
+    "known_audio_id": "2d0c3165-02ff-4030-b1de-986ff89d3964"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0486L04U04",
+   "set": {
+    "known_text": "he thinks it's good",
+    "known_audio_id": "86b1fa80-4aaf-4f48-9f0a-63735088347e"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0486L04B02",
+   "set": {
+    "known_text": "I think her eyes are beautiful",
+    "known_audio_id": "371260bf-61eb-4940-b0bf-16a3b6fc9a81"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0482L02B03",
+   "set": {
+    "known_text": "they're not serious",
+    "known_audio_id": "c5e55e8e-c167-4e0f-87fd-a9ca6af9f3a0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0477L01B01",
+   "set": {
+    "known_text": "holiday",
+    "known_audio_id": "892e4a13-5d0d-487b-81af-224879d9bfce"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0475L03U05",
+   "set": {
+    "known_text": "he said there are many waiting",
+    "known_audio_id": "003c9e8b-704a-4cd9-9c3d-f66f706c8204"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0475L02B01",
+   "set": {
+    "known_text": "the reason",
+    "known_audio_id": "8925e948-5368-42b8-9fe8-eb7d391e1ec4"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0472L03U04",
+   "set": {
+    "known_text": "he's not aware of part of it",
+    "known_audio_id": "ef81a453-67b7-42d1-a61c-e80b5c16858a"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0465L01B01",
+   "set": {
+    "known_text": "next time",
+    "known_audio_id": "08fdf55e-854f-4b56-aa3e-0d5db9563057"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0462L04U04",
+   "set": {
+    "known_text": "my grandfather fought",
+    "known_audio_id": "d85e3c8e-d253-475f-9c66-5daf437d7b65"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0462L04B03",
+   "set": {
+    "known_text": "grandfather fought",
+    "known_audio_id": "b7feb540-cd08-4fb5-a35f-8c614c56aac7"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0460L03B01",
+   "set": {
+    "known_text": "a shop",
+    "known_audio_id": "64862ec5-cf73-4bdf-826a-84836ad94f7b"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0458L01B02",
+   "set": {
+    "known_text": "long ago",
+    "known_audio_id": "3d670f0a-59e6-4cfc-ae14-bdeb8f9e1a74"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0456L01U05",
+   "set": {
+    "known_text": "there's not much of it",
+    "known_audio_id": "d94b48a2-9db3-4c32-8467-6bb24071a32d"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0456L01B03",
+   "set": {
+    "known_text": "not too much",
+    "known_audio_id": "09dffd6e-75f5-4e84-bfef-fd3e6927c96f"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0456L01B02",
+   "set": {
+    "known_text": "not very likely",
+    "known_audio_id": "ccdbf417-da6c-40ba-aeef-fb562ee55942"
+   }
+  }
+ ]
+}

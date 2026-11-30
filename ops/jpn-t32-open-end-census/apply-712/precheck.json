@@ -1,0 +1,1233 @@
+{
+ "at": "2026-11-30T16:35:59.699Z",
+ "live": "live-pre.json",
+ "counts": {
+  "deletes": {
+   "in_rescan": 82,
+   "ready": 82,
+   "held": 0
+  },
+  "rewords": {
+   "in_rescan": 60,
+   "ready": 60,
+   "held": 0
+  },
+  "addend": {
+   "in_rescan": 37,
+   "ready": 37,
+   "held": 0
+  }
+ },
+ "held": [
+  {
+   "kind": "rewords",
+   "phrase_id": "jpn_for_eng:S0475L03B01",
+   "english_expected": "many reasons",
+   "japanese_expected": "理由はたくさんあるから",
+   "live_now": null,
+   "english_new": "because there are many reasons",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"because there are many reasons\" is already recorded in eng — 1 clip(s): 67c52e57-a287-47b9-9cee-0483e07abba4 (voice cartesia_71a7ad14-091c-4e8e-a314-022ece01c121, ara_eg_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voic"
+  },
+  {
+   "kind": "rewords",
+   "phrase_id": "jpn_for_eng:S0603L01B01",
+   "english_expected": "that time",
+   "japanese_expected": "その時から",
+   "live_now": null,
+   "english_new": "since that time",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"since that time\" is already recorded in eng — 6 clip(s): d3378c31-21b2-4c13-8e64-c82ea092a9b7 (voice azure_en-GB-OliverNeural, eng_for_sin target2); 0c30b8fc-bf82-4aa8-bbe4-4f96874ef0d1 (voice azure_en-GB-SoniaNeural, hin_for_eng known); 758e8254-d6f2-4cb0-b5e4-e2398bef08d7 (voice bedd6226, eng_for"
+  },
+  {
+   "kind": "addend",
+   "phrase_id": "jpn_for_eng:S0473L01B01",
+   "english_expected": "don't want it",
+   "japanese_expected": "いらないから",
+   "live_now": null,
+   "english_new": "because I don't want it",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"because I don't want it\" is already recorded in eng — 1 clip(s): fa94c25e-0f36-4127-8134-e311e20aa500 (voice cartesia_71a7ad14-091c-4e8e-a314-022ece01c121, ara_eg_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice quest"
+  },
+  {
+   "kind": "addend",
+   "phrase_id": "jpn_for_eng:S0492L04B01",
+   "english_expected": "interesting",
+   "japanese_expected": "面白いから",
+   "live_now": null,
+   "english_new": "because it's interesting",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"because it's interesting\" is already recorded in eng — 3 clip(s): aa7861c1-c757-4ca0-92ab-1fa293df8f76 (voice cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef, cym_sv2_for_eng known); 0cd5915b-caf6-4506-8d9f-47beeb2549d9 (voice legacy_import, cym_n_for_eng known); 9e36b2af-b232-401c-97cd-4c39d1cb9619 "
+  },
+  {
+   "kind": "addend",
+   "phrase_id": "jpn_for_eng:S0626L01B02",
+   "english_expected": "not thirsty",
+   "japanese_expected": "喉乾いてないから",
+   "live_now": null,
+   "english_new": "because I'm not thirsty",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"because I'm not thirsty\" is already recorded in eng — 2 clip(s): dea3628b-115a-4ece-a725-18d96d809666 (voice cartesia_71a7ad14-091c-4e8e-a314-022ece01c121, ara_lb_for_eng known); 94b8f87f-448a-4543-9d9e-666de27e338f (voice cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef, cym_nv2_for_eng known). Recor"
+  }
+ ],
+ "pre_audio": {
+  "jpn_for_eng:S0457L02B01": {
+   "known": "ffcf10b9-a824-4935-882c-472c76ed6425",
+   "target1": "d298c599-cc95-4313-a421-84aff2f05292",
+   "target2": "3abf8a94-cfb7-4fbf-9b47-097b2a522a3a"
+  },
+  "jpn_for_eng:S0457L02B03": {
+   "known": "584e8d52-b236-4143-8ede-030a291a5cfe",
+   "target1": "88e43f92-0d0b-449a-b06b-720084c85841",
+   "target2": "30599977-ed73-4abf-86d7-f5edd8898f50"
+  },
+  "jpn_for_eng:S0472L02B01": {
+   "known": "ffa3e3e9-66e9-4ef7-af27-c9fb23fe8f5c",
+   "target1": "7846a918-0b56-4532-ad3d-b222013f1923",
+   "target2": "b6f339d0-405b-4139-9277-ef42cafa06d4"
+  },
+  "jpn_for_eng:S0472L03B03": {
+   "known": "e839d63a-030a-41c8-abeb-1073bcacd776",
+   "target1": "339e6779-8369-4a8a-9d1d-6ceaf1c74b2c",
+   "target2": "865bb1bf-8360-4eb8-8679-2808b9400fe4"
+  },
+  "jpn_for_eng:S0473L01B02": {
+   "known": "467de33b-1459-4b96-860c-2966f15916c3",
+   "target1": "ceac8ed7-65f7-4a89-8d4b-6114e930c9ed",
+   "target2": "a4028ee8-6848-4747-8537-368e0c3a71e8"
+  },
+  "jpn_for_eng:S0475L03B02": {
+   "known": "78ae1552-2fa7-4f08-8f7d-7016ebccd16a",
+   "target1": "d15c2351-2907-440f-ad0f-735d5abf8d71",
+   "target2": "58a8812f-c135-41b1-b6f5-ebf0f2d4604c"
+  },
+  "jpn_for_eng:S0477L03B02": {
+   "known": "06b9498d-ddfc-48b8-b2cc-cb50ed573ccc",
+   "target1": "0bba4994-2f57-4212-aa2f-d07fb37e522c",
+   "target2": "7cdde704-4a4b-45cd-9594-b4e5f8f4598b"
+  },
+  "jpn_for_eng:S0479L03B04": {
+   "known": "005030e8-2072-4f25-a962-c5f3244a762c",
+   "target1": "204cb1db-5100-459e-96a1-321729aae56a",
+   "target2": "350ceea7-d90c-4aa3-9864-2adb644e8fd3"
+  },
+  "jpn_for_eng:S0480L02B04": {
+   "known": "6c89c534-ad63-42cc-8a2f-c7f47b298f92",
+   "target1": "1b5f9368-b8ca-4b8a-9f35-6e19591f76d6",
+   "target2": "c6d16ba6-c357-4aa0-b373-dc9543ea6314"
+  },
+  "jpn_for_eng:S0486L04B03": {
+   "known": "df7fe920-acb6-4777-b7c5-10a337e38e7d",
+   "target1": "ef2c5196-b76c-4506-a926-e92860687708",
+   "target2": "851e3c12-f023-451d-b442-e65ae7dda0c6"
+  },
+  "jpn_for_eng:S0491L01B01": {
+   "known": "8507300e-45df-4b0d-a558-8a0e890a3fcb",
+   "target1": "d1385bc8-d1a2-4fac-8949-bfef14d95ca0",
+   "target2": "fc503d70-92aa-4cd5-a020-6510c51b3792"
+  },
+  "jpn_for_eng:S0492L03B02": {
+   "known": "3cad236d-9e13-4496-b3a6-5823bf90c5de",
+   "target1": "04a7cb3a-4a32-44b0-a719-a7d05dbb2508",
+   "target2": "e2d74e43-7b22-4e93-8823-8eae6b29e03c"
+  },
+  "jpn_for_eng:S0492L04B02": {
+   "known": "5b4dc948-5cc7-4949-a842-502312c7ae58",
+   "target1": "7d7ba5ca-50ed-4164-9e04-c5bfae659b3b",
+   "target2": "c136a292-926b-4e6c-9266-ec69d189f5d2"
+  },
+  "jpn_for_eng:S0494L03B02": {
+   "known": "43dcc409-a402-4c54-8686-c1b20356cd89",
+   "target1": "0c663b55-1e05-480a-9e8e-e006f6177fa5",
+   "target2": "81a78f32-c131-49b3-ac41-40ccfe482fc9"
+  },
+  "jpn_for_eng:S0499L03U04": {
+   "known": "85d4b0e8-5ceb-4746-9f0a-a33e169ae874",
+   "target1": "48335bf4-ca36-41eb-abbf-7d9e5f3607dc",
+   "target2": "57dd1ab1-23b1-49d5-a43f-a298de8efd7c"
+  },
+  "jpn_for_eng:S0506L01B01": {
+   "known": "3d670f0a-59e6-4cfc-ae14-bdeb8f9e1a74",
+   "target1": "4dd79545-0998-4672-866c-b8cdd274bd04",
+   "target2": "b17e6668-1a17-45d9-83b9-1038683b18e7"
+  },
+  "jpn_for_eng:S0508L02B01": {
+   "known": "f1776c97-c2fe-4222-aee7-220998f2d004",
+   "target1": "d7ed1348-1a89-4f2f-923d-c20473f32be8",
+   "target2": "192656e3-caf8-4c08-a79d-3025b65da269"
+  },
+  "jpn_for_eng:S0508L03B04": {
+   "known": "5725d43b-f501-4828-9dec-e4a63daffaa8",
+   "target1": "02bb3980-f162-4e74-a825-bb4dd36162d0",
+   "target2": "848c6030-12ae-44c7-8b09-cc381fef61c9"
+  },
+  "jpn_for_eng:S0519L02B02": {
+   "known": "d1746d48-4473-417a-9b00-bcc3e667db08",
+   "target1": "5157c6d5-fdf1-42e5-a6a2-e4dc4058fd18",
+   "target2": "aa6fb8b2-830f-4cb2-b136-aa64a492ffd1"
+  },
+  "jpn_for_eng:S0521L02B01": {
+   "known": "8f3b26b3-deaa-4e8c-8081-996a8078902b",
+   "target1": "5f918406-cf8c-4aa8-b7a0-02fff0910ec1",
+   "target2": "9c5faffb-b923-40bb-8adb-d324e1a91b3d"
+  },
+  "jpn_for_eng:S0521L02B03": {
+   "known": "02bb3628-1e6e-4ec0-850b-e987823eaccd",
+   "target1": "f7bb233c-eff1-43ed-91e3-cbfdd7f29fac",
+   "target2": "4beee6e0-1ab7-4506-be38-54afdda74f92"
+  },
+  "jpn_for_eng:S0522L01B03": {
+   "known": "2866ef06-87d5-4a9d-8338-dee781ed1df7",
+   "target1": "9b509155-7d8f-4fca-aee1-2b462972290e",
+   "target2": "ffd54728-5207-4d09-b1c9-52a66221f2b0"
+  },
+  "jpn_for_eng:S0525L02B01": {
+   "known": "911a118c-3d0b-4622-848f-9c5d550da7b7",
+   "target1": "85636946-86f6-432a-848f-e71d46a1b568",
+   "target2": "b36528bc-f91b-450b-9573-0023bb1f0800"
+  },
+  "jpn_for_eng:S0525L02U03": {
+   "known": "2a3af4ef-bd6a-416d-a888-2d305d318973",
+   "target1": "9ad2634a-cfc4-41aa-be0d-30d29770f9a2",
+   "target2": "f659b27f-9261-4731-9d44-27a6b8948d5b"
+  },
+  "jpn_for_eng:S0526L02B03": {
+   "known": "65528920-62be-4860-a282-a33eb89710e6",
+   "target1": "633a966b-2c46-4b21-8e26-431c26c76d1d",
+   "target2": "7cda47e3-e835-4a77-a63a-03e9bcae4aeb"
+  },
+  "jpn_for_eng:S0529L01B01": {
+   "known": "bf3526c2-73be-4509-9c04-fb43eeaab692",
+   "target1": "d8d7cbab-abba-42a2-9995-d771ef3edddc",
+   "target2": "e0cb4f84-c6d7-45ed-b085-e8e095985646"
+  },
+  "jpn_for_eng:S0530L01B01": {
+   "known": "5470c00c-c83b-49c4-a6cd-841357a597a7",
+   "target1": "8c5704e4-fd55-42c6-8026-3dfc95eb0834",
+   "target2": "d3f6527f-e412-4f0c-a07c-082f1068668f"
+  },
+  "jpn_for_eng:S0531L02B03": {
+   "known": "cea007a9-738e-4071-9d74-9992a5d20111",
+   "target1": "770e35cc-23b1-4775-bed4-5fc91e0a2dcf",
+   "target2": "7d636f8a-dbef-4f14-993d-69a9a3c64ee1"
+  },
+  "jpn_for_eng:S0531L02U04": {
+   "known": "4f3687bd-05bd-4848-87ae-4371cfdc5322",
+   "target1": "9e060956-c8cc-4b07-aabb-3c92e18eecb4",
+   "target2": "8dfa14c8-11d3-4f38-8e23-7b30f317ae24"
+  },
+  "jpn_for_eng:S0540L01B02": {
+   "known": "a4f980c0-9e47-4477-add1-275496d9c83f",
+   "target1": "95fc35c8-b67d-4a92-bdbc-f9eeb3052b7c",
+   "target2": "d2d1d011-ded3-4cb4-8269-6d751ac65aa6"
+  },
+  "jpn_for_eng:S0540L02B02": {
+   "known": "e02a7a87-383e-44fc-9a8f-a16f35d9ce85",
+   "target1": "bd3538b7-7e92-4350-abc1-ad70390e3940",
+   "target2": "601083b8-e8d5-4781-9419-cf3be838b968"
+  },
+  "jpn_for_eng:S0540L02B03": {
+   "known": "81e43261-66fc-4367-abf6-64b671f9e044",
+   "target1": "3bc1b797-5436-4b35-9275-eef70e7338dc",
+   "target2": "e6dd5a51-aaf0-4a51-a3eb-6f800b101cb4"
+  },
+  "jpn_for_eng:S0540L02U02": {
+   "known": "81e43261-66fc-4367-abf6-64b671f9e044",
+   "target1": "cf93a8d1-35f8-4a23-97fe-a2e98e8dc1b4",
+   "target2": "3af4322a-8e8b-4ad1-a290-1fd0948117d8"
+  },
+  "jpn_for_eng:S0545L01B01": {
+   "known": "411345a3-0506-4940-9d6a-092ca4c2e2da",
+   "target1": "721c1dd6-e6ac-44a0-b00b-2dd7e67b8d96",
+   "target2": "5e535d39-261c-4c9e-98aa-70ad73c7a99d"
+  },
+  "jpn_for_eng:S0545L01B03": {
+   "known": "b19b9e81-db09-400f-a1e7-b2d591031527",
+   "target1": "842f4d76-5df6-4ece-954f-7f406365d44b",
+   "target2": "0373a1c3-574f-4237-8d23-b78135fffc91"
+  },
+  "jpn_for_eng:S0545L01U04": {
+   "known": "a9305512-deec-49fb-9408-00162f01978d",
+   "target1": "b44cc3be-73f1-4ff3-b9a8-9c07bd28749a",
+   "target2": "556f4aec-e54e-4b2c-8ce1-ff329490dedb"
+  },
+  "jpn_for_eng:S0550L02B01": {
+   "known": "6c37d3e9-a6b4-4a5b-ad06-4feff78298be",
+   "target1": "e0f420e4-bca1-446b-8e0f-29711f87d7fc",
+   "target2": "ab6a3dc6-2011-40e4-bf64-70b801aeb138"
+  },
+  "jpn_for_eng:S0550L02B03": {
+   "known": "e056729f-1cc9-4055-b2c9-890402334b37",
+   "target1": "4fbf4eda-b82e-49bb-be53-f7601b16d1c5",
+   "target2": "f306b009-2d13-4f52-a37d-082d6ea9839b"
+  },
+  "jpn_for_eng:S0553L01B01": {
+   "known": "03ebb5d0-c930-4ce0-ac4a-2d5dd1cda42e",
+   "target1": "20fd461b-566f-4677-9ad2-591f86003f18",
+   "target2": "e1ae93d1-228c-485f-902e-295538d0ed04"
+  },
+  "jpn_for_eng:S0553L01B03": {
+   "known": "b4ecffa3-034d-42c9-b6fb-0faedc99fd33",
+   "target1": "30481bb5-b6e4-43b5-bc68-c87a737fe960",
+   "target2": "a34488ab-fe21-4420-a8a8-56110380995b"
+  },
+  "jpn_for_eng:S0553L01U04": {
+   "known": "42ebd8e3-e426-45f4-a31c-5dda25d1d775",
+   "target1": "79668078-2182-475e-a04a-2a0b10b82b6d",
+   "target2": "7320d2db-c2e8-482e-9896-cb48b7675fd9"
+  },
+  "jpn_for_eng:S0561L02B02": {
+   "known": "ec903d3c-8e8b-46bf-83ea-ac4c28137bee",
+   "target1": "9d0d4e14-8307-4f8b-908c-05eb6fce620c",
+   "target2": "0de3f32e-00dd-4fc3-b9c3-9c1ed1a6d169"
+  },
+  "jpn_for_eng:S0561L02B03": {
+   "known": "b299cfbc-d91e-4bd4-a53f-8d83db8fde76",
+   "target1": "983ff6db-4f78-49c3-8b8b-fd6ef900cb46",
+   "target2": "64a37aec-4fe6-4f1f-af40-42fa800ad7cf"
+  },
+  "jpn_for_eng:S0562L01B02": {
+   "known": "958528f8-de1d-416d-bb5d-87916fa377a7",
+   "target1": "d005ea3a-600b-498e-b2a5-a7d4b133f200",
+   "target2": "0d227225-aa46-4bed-99bf-987c8d8b5f5b"
+  },
+  "jpn_for_eng:S0564L01B01": {
+   "known": "4a791ff0-1f31-43fe-93ad-d75d492d841f",
+   "target1": "0d20fed1-9b4f-4fa4-ac3b-5c7648ac3dd2",
+   "target2": "abb8490a-58e1-4ff2-9939-e4fd7056ade8"
+  },
+  "jpn_for_eng:S0564L01B02": {
+   "known": "73833a83-57cd-495d-9727-68db5be94df9",
+   "target1": "84b371bd-b080-4a5c-a0f4-34cf3203f3a9",
+   "target2": "73f6c6c8-1db7-44c2-9f09-9b8621dd99e2"
+  },
+  "jpn_for_eng:S0565L02B02": {
+   "known": "3b029500-e98f-4387-b541-dcc2f77fc1f5",
+   "target1": "38859d02-0f46-4276-a84c-8a69a73193d9",
+   "target2": "4a2981e9-9e6b-4cf4-9d21-4e26b9003460"
+  },
+  "jpn_for_eng:S0565L02B03": {
+   "known": "1803bbfb-f663-4a55-a984-dc517d368187",
+   "target1": "3fe0a447-575b-40f6-b907-5626730b8118",
+   "target2": "f0d2c061-1742-4407-acd2-82a2097238c4"
+  },
+  "jpn_for_eng:S0565L02U04": {
+   "known": "51910230-3c9d-45c3-aebe-1a3810e1fd87",
+   "target1": "e8b9b745-a587-4698-a3df-5c3c80b6168c",
+   "target2": "a4180565-da9a-4e37-8c62-ad256b86f86c"
+  },
+  "jpn_for_eng:S0566L01B01": {
+   "known": "0977c4cd-83b0-40fb-8f8a-96f371407409",
+   "target1": "944c7985-4c6f-4fc1-8299-ce857cfc7788",
+   "target2": "6b54df73-36bb-4724-af66-5fc7751ada12"
+  },
+  "jpn_for_eng:S0566L01B02": {
+   "known": "22d83383-032f-4978-af6e-ab7983b45431",
+   "target1": "d378caec-b673-44e2-b6c3-5177db19bb5b",
+   "target2": "a8568147-7576-40c7-aeb7-417d3f30720b"
+  },
+  "jpn_for_eng:S0571L01B01": {
+   "known": "3438dfe5-2805-4bd0-88e0-9e15a8b4cd82",
+   "target1": "47cf4e07-8241-443b-9942-c90d1b4e0265",
+   "target2": "f563461c-27fe-4e28-9f63-fb3d24fd3be8"
+  },
+  "jpn_for_eng:S0571L01B02": {
+   "known": "1746d937-1cf4-4486-957b-f50c951c86e6",
+   "target1": "e7e22173-26a4-4fc4-b76e-80516337b2d5",
+   "target2": "a6c2df4f-b37f-4dba-9977-88ce7bab0abe"
+  },
+  "jpn_for_eng:S0573L01B01": {
+   "known": "f416a2fe-bc25-42be-bba3-456d42adc022",
+   "target1": "c58aa6fd-b8b5-4211-93d6-6bac076a76c8",
+   "target2": "9c7f5906-a254-471e-a02c-e19ab0ddde00"
+  },
+  "jpn_for_eng:S0573L01B02": {
+   "known": "8714edb7-423d-459d-922f-c4c679eb4c9f",
+   "target1": "73daff7f-19a1-4c34-98ec-0b4540f18bc3",
+   "target2": "ac5c8ff6-bfeb-45a6-b50d-b7f69e310a42"
+  },
+  "jpn_for_eng:S0574L02B02": {
+   "known": "80a71429-78ae-4ed8-91d8-8b2e488b52f6",
+   "target1": "38ca45c1-d66e-4366-b2cc-75f25ae81b0f",
+   "target2": "822e798b-ff7e-41fe-b57f-bb150415ef24"
+  },
+  "jpn_for_eng:S0574L02B03": {
+   "known": "665d22e9-a3cf-4551-9d2e-35615f7e83e6",
+   "target1": "5478e1f8-1c56-4ad0-98a8-222c44c14ba0",
+   "target2": "78d5aa36-31cb-4a97-96c6-4e023603bbec"
+  },
+  "jpn_for_eng:S0578L02B02": {
+   "known": "216645f5-45ee-444c-a98f-93bdf702c275",
+   "target1": "64cf8361-5747-4279-8322-fc067c64822a",
+   "target2": "e9cb764e-ad8d-4974-a393-043568f63309"
+  },
+  "jpn_for_eng:S0578L02B03": {
+   "known": "f84f65c8-b8d5-460e-96bc-0aa410e32c3a",
+   "target1": "833b8b5a-8ef2-4181-9454-b5ff24f4ac94",
+   "target2": "bf88ae29-f85e-4d4c-b833-c38886061b59"
+  },
+  "jpn_for_eng:S0581L01B01": {
+   "known": "41b5b6de-b3e3-4e4c-8c08-2884f183df3c",
+   "target1": "1e226d36-1a2d-4e48-aa6e-c4b2438a4fb5",
+   "target2": "a0a0e6e7-6129-436f-bedb-9ff6a554a985"
+  },
+  "jpn_for_eng:S0581L01B02": {
+   "known": "a60bf53c-627c-46e3-a408-841be3c3ff05",
+   "target1": "0fbcaeb8-962e-4a13-922b-d57e9d1f9447",
+   "target2": "b57e14a7-8a52-4bf5-ad18-ea5a280ee4ff"
+  },
+  "jpn_for_eng:S0583L01B01": {
+   "known": "99da1685-9f86-44b8-b5bf-3dbe919799d3",
+   "target1": "c53de84d-651c-4468-8ecf-fd898739b898",
+   "target2": "19adf5e2-28a0-470f-9ec2-b850d87f11c5"
+  },
+  "jpn_for_eng:S0583L01B02": {
+   "known": "76d1adda-0913-4088-988a-78f5cc8ecafd",
+   "target1": "a92fc7e1-d905-43ca-bff2-f6e6e91456b5",
+   "target2": "076e584c-194c-4183-831c-aa91a93658d0"
+  },
+  "jpn_for_eng:S0589L01B01": {
+   "known": "043af4f9-e21e-4ba7-9035-ba88bb2e0d1b",
+   "target1": "ced14b8f-1c48-4447-802a-b0c02d06abe2",
+   "target2": "5c17b5de-7664-4542-84c7-f1c9bbff42ce"
+  },
+  "jpn_for_eng:S0589L01B02": {
+   "known": "6518df0b-f1d4-4b0f-bf0b-0e8f1d89e92c",
+   "target1": "126064a9-8dc0-4cfb-858f-424108e22af4",
+   "target2": "855b2935-f125-45c6-a9cb-a6d68f3c7965"
+  },
+  "jpn_for_eng:S0595L01B02": {
+   "known": "14fb78a1-25d1-499f-9134-71a5335f1107",
+   "target1": "dd220f34-8969-434f-9d99-11554ab62082",
+   "target2": "b2d214a9-8923-447a-ad2f-5eff13e71c72"
+  },
+  "jpn_for_eng:S0603L01B02": {
+   "known": "19cc0a81-0a09-4311-be23-2278c11e5386",
+   "target1": "b4d9b468-bcb0-4fb6-8dcf-2906c8cde0ff",
+   "target2": "175d4e7b-5fa4-4362-8a38-ef1f90a22442"
+  },
+  "jpn_for_eng:S0611L01B01": {
+   "known": "70e9ffab-e6ca-4577-ad1a-c4ec88d1c0c4",
+   "target1": "7896f550-a32d-4e63-97fb-9dcacc1c0813",
+   "target2": "85ef5f06-b043-45d7-8702-2d7a0f4113f1"
+  },
+  "jpn_for_eng:S0622L02B03": {
+   "known": "d0ddfd52-ab60-41e9-bdab-e6bfe3b11c75",
+   "target1": "4b5c02fb-8479-47d0-b137-c907f5f06681",
+   "target2": "71d81c65-16dd-4d54-878b-af05a1a8d0e5"
+  },
+  "jpn_for_eng:S0628L01B02": {
+   "known": "c8b99ea4-5825-4252-b1c6-eeb187bba116",
+   "target1": "b61820bb-0356-452f-bf4c-94bfcf035a6c",
+   "target2": "93d8ccb6-6119-4865-ac5b-efa531c8bc96"
+  },
+  "jpn_for_eng:S0642L03B02": {
+   "known": "a5339162-9d58-4003-b66c-b2cf18a8e5e1",
+   "target1": "b4a22f10-6171-4479-8399-80cc89ca7afa",
+   "target2": "a4a6ca0f-51ce-4dd4-965c-dd3439c83644"
+  },
+  "jpn_for_eng:S0642L03B03": {
+   "known": "239a013b-3e55-46c1-a842-da0eb5e9528d",
+   "target1": "c54c0068-5419-4c29-86a0-73f7689c1e24",
+   "target2": "bd85ca78-f4e2-4372-a662-a16868d43536"
+  },
+  "jpn_for_eng:S0645L01B01": {
+   "known": "4a791ff0-1f31-43fe-93ad-d75d492d841f",
+   "target1": "fa387c53-7eee-4e63-8aeb-6e8dc427ba83",
+   "target2": "15299408-4d50-4c85-bdde-630e4942aa34"
+  },
+  "jpn_for_eng:S0645L01B02": {
+   "known": "92d9e3dc-24e3-4f39-bbc4-308d75174af9",
+   "target1": "28052418-dca7-4c9e-9127-4402f0f01938",
+   "target2": "363be0e9-b6d0-49c3-85a9-f2d9847573a7"
+  },
+  "jpn_for_eng:S0651L01B02": {
+   "known": "01cc9ebf-1e5a-45be-9a1f-974a0b51bdde",
+   "target1": "efe273db-e327-4484-a7ba-3ec9d4d2c1ee",
+   "target2": "5881f14d-8405-480f-904d-a017cafd17d3"
+  },
+  "jpn_for_eng:S0651L01B03": {
+   "known": "beb9820a-c6f9-43ac-9a15-57a22b8a77a0",
+   "target1": "d8819af0-33aa-43d1-8bfe-7948e0a705e6",
+   "target2": "7be5dae8-9070-4981-9446-62a9429a02cd"
+  },
+  "jpn_for_eng:S0652L01B02": {
+   "known": "2053a613-0795-445e-b69c-99c62ab071d6",
+   "target1": "1a4c066f-a5dd-4051-b11c-ef9f226e718e",
+   "target2": "24f72308-0476-4dab-94f9-61bb5e652e0b"
+  },
+  "jpn_for_eng:S0652L01B03": {
+   "known": "2c4c32a6-f7fc-4d2b-adfd-553c1b671c81",
+   "target1": "d4e5d019-c5f0-436c-8208-1d482bd13762",
+   "target2": "bc291815-3321-4a3e-a7ad-f6451f90dc7d"
+  },
+  "jpn_for_eng:S0656L01B03": {
+   "known": "451c578c-1db8-412a-9fca-d59936497592",
+   "target1": "300343b9-1d69-4516-8590-a312bd92d8e3",
+   "target2": "7a36c4bb-fe30-4e87-8b2c-ce4c41e1391b"
+  },
+  "jpn_for_eng:S0658L01B02": {
+   "known": "a3e17567-8bb6-44e0-9552-1ebf09b8627f",
+   "target1": "5e3ff29b-bd5b-4568-810d-a550014ae81b",
+   "target2": "cc87fbf5-9474-4b56-829c-350700bcc838"
+  },
+  "jpn_for_eng:S0658L01B03": {
+   "known": "9ddab25e-7a5e-4842-a376-cd556543f68f",
+   "target1": "70c0232f-4c8f-4fc8-845a-44f9a01b56d6",
+   "target2": "b412a939-6182-411f-b344-11000c6f2a73"
+  },
+  "jpn_for_eng:S0658L01B04": {
+   "known": "69700859-8e4d-460d-af24-5cb98019ae3e",
+   "target1": "01c0a096-ac8d-4479-babc-5a9543270b01",
+   "target2": "a6fc2170-891d-4dfd-b249-30d85f1d0b20"
+  },
+  "jpn_for_eng:S0456L01B02": {
+   "known": "ccdbf417-da6c-40ba-aeef-fb562ee55942",
+   "target1": "985e8d7e-531c-463c-aba3-e6cbc821bdd8",
+   "target2": "0bff50cd-dd8b-4349-8ea4-462b07dacaf0"
+  },
+  "jpn_for_eng:S0456L01B03": {
+   "known": "09dffd6e-75f5-4e84-bfef-fd3e6927c96f",
+   "target1": "da17aadc-07fe-493d-b521-46bc919b8ae4",
+   "target2": "0a7d66ee-fdf8-497f-91f4-c24b937bb0ca"
+  },
+  "jpn_for_eng:S0456L01U05": {
+   "known": "d94b48a2-9db3-4c32-8467-6bb24071a32d",
+   "target1": "8c70ff70-8515-4a0e-a9ba-8fec29316319",
+   "target2": "b8bec8c5-bb28-4e4e-be1e-6d60abf35504"
+  },
+  "jpn_for_eng:S0458L01B02": {
+   "known": "3d670f0a-59e6-4cfc-ae14-bdeb8f9e1a74",
+   "target1": "36e11832-f35c-4249-a201-87ad53272b49",
+   "target2": "600503fb-d36d-4f12-9897-857d2070ef0f"
+  },
+  "jpn_for_eng:S0460L03B01": {
+   "known": "64862ec5-cf73-4bdf-826a-84836ad94f7b",
+   "target1": "bd018f8a-613a-4672-86ce-1e2ed98c4299",
+   "target2": "fbc1d197-d9f8-4e6d-854d-ef80006defe1"
+  },
+  "jpn_for_eng:S0462L04B03": {
+   "known": "b7feb540-cd08-4fb5-a35f-8c614c56aac7",
+   "target1": "096ef825-4bae-454b-8aa4-c57b171806e1",
+   "target2": "7e66fd5f-771b-435a-b382-df94a9d81563"
+  },
+  "jpn_for_eng:S0462L04U04": {
+   "known": "d85e3c8e-d253-475f-9c66-5daf437d7b65",
+   "target1": "b61cf1f3-665b-429d-975a-ec6bc0e3b4e0",
+   "target2": "d0075ce3-3677-4c31-842e-599f8e116104"
+  },
+  "jpn_for_eng:S0465L01B01": {
+   "known": "08fdf55e-854f-4b56-aa3e-0d5db9563057",
+   "target1": "31d2f788-3ea0-4f81-8f44-04c0a698303c",
+   "target2": "77c25151-08c4-4ff7-8768-0526ab8a47c4"
+  },
+  "jpn_for_eng:S0472L03U04": {
+   "known": "ef81a453-67b7-42d1-a61c-e80b5c16858a",
+   "target1": "9b7accfe-fc16-4b7d-adf2-8625ff79636a",
+   "target2": "8d12828f-68f1-4fa6-a92a-89a06b48f1d0"
+  },
+  "jpn_for_eng:S0475L02B01": {
+   "known": "8925e948-5368-42b8-9fe8-eb7d391e1ec4",
+   "target1": "ea60cb87-20c6-46e7-b836-86eea39cdfad",
+   "target2": "809d709f-8698-4bf7-af87-6cd343f7765a"
+  },
+  "jpn_for_eng:S0475L03B01": {
+   "known": "ba752103-1c27-406f-9c83-e35a05cea577",
+   "target1": "bcd58d78-d9ce-40bc-be31-1384748fcbd5",
+   "target2": "1836fbeb-8fa5-47e4-883e-6089f951febd"
+  },
+  "jpn_for_eng:S0475L03U05": {
+   "known": "003c9e8b-704a-4cd9-9c3d-f66f706c8204",
+   "target1": "e4a933f9-4808-4654-b216-f61a95cfb58e",
+   "target2": "c40cc723-6d1f-4180-9eec-294be4e4c93a"
+  },
+  "jpn_for_eng:S0477L01B01": {
+   "known": "892e4a13-5d0d-487b-81af-224879d9bfce",
+   "target1": "0f0d5153-aaaf-4585-b0b1-49dfa7a3b402",
+   "target2": "e081904b-dd52-46e6-82da-e3dae1b8f8bf"
+  },
+  "jpn_for_eng:S0482L02B03": {
+   "known": "c5e55e8e-c167-4e0f-87fd-a9ca6af9f3a0",
+   "target1": "a42bd32d-e65b-4457-a02c-b39200793746",
+   "target2": "c1d14cc8-949d-4282-a4f4-ec15d258ab0f"
+  },
+  "jpn_for_eng:S0486L04B02": {
+   "known": "371260bf-61eb-4940-b0bf-16a3b6fc9a81",
+   "target1": "96622dcf-513f-456a-9c78-7a21c795d439",
+   "target2": "836b0f8a-2a6e-478e-acf8-366ade7d910b"
+  },
+  "jpn_for_eng:S0486L04U04": {
+   "known": "86b1fa80-4aaf-4f48-9f0a-63735088347e",
+   "target1": "6a4b89a1-ceca-4fc2-b43a-1fdbc3a6574b",
+   "target2": "61dcecdd-d787-4c15-bad8-ba91d0164f45"
+  },
+  "jpn_for_eng:S0492L04U04": {
+   "known": "2d0c3165-02ff-4030-b1de-986ff89d3964",
+   "target1": "d6693d04-cbd9-4dfc-a8f6-03d7055b8b59",
+   "target2": "8e119ee9-6d9f-4bf4-88ba-4cf15cca1062"
+  },
+  "jpn_for_eng:S0494L03B03": {
+   "known": "ac3e8cab-55b4-4da9-b0f9-022a0cfd4e4b",
+   "target1": "312f2646-034d-4887-abe1-f7a5b5b2bb5e",
+   "target2": "8f82c9b3-4586-435b-86a5-630767ddaa3f"
+  },
+  "jpn_for_eng:S0498L01B02": {
+   "known": "5f3abc73-b2b7-4df4-b7b3-4cc41345d35d",
+   "target1": "97b2bbb7-02ed-4030-bec8-6d3dca191851",
+   "target2": "7aa6100f-2432-498c-918e-cc7e7f0b472d"
+  },
+  "jpn_for_eng:S0499L03B02": {
+   "known": "51a6d921-cf7f-4e0f-9c0e-7559ad6b50d0",
+   "target1": "29ee0383-57ca-4d1a-ba1a-41a407445fd2",
+   "target2": "4ce89730-a5b4-4c32-875b-59f76c39d700"
+  },
+  "jpn_for_eng:S0499L03B03": {
+   "known": "859d6c14-548f-48d4-9339-52ca5e09609b",
+   "target1": "8b7372f0-749a-4c73-8161-68b31be1e4eb",
+   "target2": "50a928bf-16ed-4670-9460-6ad5539780c7"
+  },
+  "jpn_for_eng:S0500L01B02": {
+   "known": "bb6720b4-d267-4bb2-a2c4-d965423469e0",
+   "target1": "652a157d-4c67-4487-9789-57c9bb0ef095",
+   "target2": "658f60a9-b7e2-490d-8de4-c77218ecd678"
+  },
+  "jpn_for_eng:S0504L02B01": {
+   "known": "7d138d65-1b7b-4f01-aee1-b146c130fd0e",
+   "target1": "fb6946c0-b20a-4ca0-a19d-a0dbcf7fb45a",
+   "target2": "8fde4d87-1a69-49a1-9ea6-d5591e907e1c"
+  },
+  "jpn_for_eng:S0510L03B03": {
+   "known": "113fbd62-c0ad-4050-a462-03fadb8004d0",
+   "target1": "e252f440-d7da-43a2-93bd-08dc0b012790",
+   "target2": "10c1c9f4-b9fa-4f7b-9875-7fe14f5472a9"
+  },
+  "jpn_for_eng:S0510L03U03": {
+   "known": "e9b11ac2-e4a6-408a-bfac-d1b149a532a0",
+   "target1": "be07374a-b9c8-488e-8dc9-b6f5f9e83e9f",
+   "target2": "06220251-7918-4255-b31a-932278215636"
+  },
+  "jpn_for_eng:S0521L02U04": {
+   "known": "c3734923-24d4-4592-8a41-aa129199d6a2",
+   "target1": "e03abbf1-fe49-472e-a2d8-a74b0f6f4e35",
+   "target2": "9648e840-25d2-404f-9cbf-80412f26e1ab"
+  },
+  "jpn_for_eng:S0522L01U04": {
+   "known": "2866ef06-87d5-4a9d-8338-dee781ed1df7",
+   "target1": "71c355d5-6318-455d-8a98-3fcd41c5ef24",
+   "target2": "32e25a3f-9143-41cf-a03d-c67e3be2456f"
+  },
+  "jpn_for_eng:S0528L03B02": {
+   "known": "9ea86daa-5795-481a-a668-02fb27bf881c",
+   "target1": "97edc5b9-d90a-4871-b4c3-9d6866a0d73e",
+   "target2": "a8ed136d-ecb7-4884-9c27-80829476e8d3"
+  },
+  "jpn_for_eng:S0528L03U03": {
+   "known": "e77fed7b-cdd2-4c51-aff6-3aaed5842021",
+   "target1": "19910c69-856d-41f1-8e75-5c3e32149e76",
+   "target2": "08b188cb-3734-492b-9aa1-77cc3431d06b"
+  },
+  "jpn_for_eng:S0529L01B02": {
+   "known": "53618b49-6a48-44bb-98e2-95e55d12cf44",
+   "target1": "d3736fcf-75c9-496b-85b1-775d22f79886",
+   "target2": "e4179935-3b1b-408d-a787-4680af7b0b5f"
+  },
+  "jpn_for_eng:S0529L01U03": {
+   "known": "62f10f61-54e3-4694-a06c-80b3776b93e9",
+   "target1": "b92ee49a-77b9-4d60-9e4c-420e6f5958a5",
+   "target2": "340f7653-7919-4096-b3f3-665289fd1c37"
+  },
+  "jpn_for_eng:S0531L02U03": {
+   "known": "787bb21d-cbd6-4239-a1d0-b8e4336a2b5d",
+   "target1": "aae6b388-cb66-4da1-a6ac-d96a887e42d5",
+   "target2": "9d6180a4-a502-4bf3-9599-47a29e05af21"
+  },
+  "jpn_for_eng:S0540L01B03": {
+   "known": "42ee281c-e579-42b6-9d20-e0103ddc46bf",
+   "target1": "7dabf28d-88fb-49d8-a54e-fb1f05acc790",
+   "target2": "23f68e5f-f155-446e-8700-009483e9f22a"
+  },
+  "jpn_for_eng:S0540L03B02": {
+   "known": "0cc315c9-fb8a-4692-8f4c-762b5786c98d",
+   "target1": "c84891ed-1edb-4c97-ac04-839d7e6a69c4",
+   "target2": "ca7d7790-48c0-412a-a5c9-cdbc444584fc"
+  },
+  "jpn_for_eng:S0555L02B03": {
+   "known": "54a177bc-8ee5-46f9-8e41-5e6e524cb8a4",
+   "target1": "f85d0847-1e6e-4b90-8111-47c95b949686",
+   "target2": "e3d98f10-f21a-4fa1-9019-d7aa02654e05"
+  },
+  "jpn_for_eng:S0555L02U03": {
+   "known": "d03a3b55-4580-4fc8-9600-dc623da61a56",
+   "target1": "f7599dbd-55c9-4bd4-a857-0ff486d25ea8",
+   "target2": "b82803e5-11ba-4a83-93a4-7223d9e704c6"
+  },
+  "jpn_for_eng:S0557L04U03": {
+   "known": "049724eb-1d34-4769-a7be-c893887b7459",
+   "target1": "2287a6ef-2fee-4518-a01a-2ee1c72355a9",
+   "target2": "d1871425-6bdb-4c9e-9457-227293105861"
+  },
+  "jpn_for_eng:S0559L02B02": {
+   "known": "9c27ae59-1e8b-4d5c-973b-26b27c404172",
+   "target1": "194981e9-cf40-4f9f-b2e2-757939381865",
+   "target2": "e613a200-c80f-455f-bc9f-dc0827625d54"
+  },
+  "jpn_for_eng:S0559L02U03": {
+   "known": "feb26be6-e7fc-4e19-a514-d14c99b78fbd",
+   "target1": "57e9d8cf-107b-4208-9b1c-1cd9c9161906",
+   "target2": "cac9b7cb-496b-44ed-98f9-a18b95f98ac8"
+  },
+  "jpn_for_eng:S0561L02U03": {
+   "known": "b9e66129-09ef-4686-8c5a-0ab6162a5a5a",
+   "target1": "8e94dc26-2d39-4685-966a-6d83a3f4bf9f",
+   "target2": "1a8e76d0-ece7-478b-a91c-454d3481a977"
+  },
+  "jpn_for_eng:S0562L01U03": {
+   "known": "c210f248-deef-435a-920e-45b1df15c361",
+   "target1": "074149e5-8179-42d9-93ed-36e569ac8887",
+   "target2": "f6769b59-2265-4121-b5e2-57dcafd2b378"
+  },
+  "jpn_for_eng:S0564L01U04": {
+   "known": "786f7502-a904-42ab-8369-22bb961fb161",
+   "target1": "cb11a3f8-f6f1-4318-b397-e0e6af254fca",
+   "target2": "7b09afc1-2e94-40e7-b8bb-e271968fd4bd"
+  },
+  "jpn_for_eng:S0566L01U03": {
+   "known": "6f1536e6-9d8a-4b27-817f-af6f1e431b12",
+   "target1": "b8e21de8-63d8-421d-bc75-9e0e5d409e6b",
+   "target2": "26abfa49-af9a-490d-834c-2c84898365d8"
+  },
+  "jpn_for_eng:S0571L01U02": {
+   "known": "c4ef0e0d-62d1-4550-8e37-239bc1bc3462",
+   "target1": "31e502e8-edd4-4558-abf5-ad04c993c19b",
+   "target2": "4f78bc31-eae9-499a-ae8e-efa3a6041cb8"
+  },
+  "jpn_for_eng:S0574L02U03": {
+   "known": "5d9ed610-18f5-453c-b116-c90a5ac6c2bb",
+   "target1": "eefdde16-2f58-43b0-af1e-2b75eaeee82a",
+   "target2": "bfd58929-a600-4622-9274-4b84ab4930f5"
+  },
+  "jpn_for_eng:S0578L02U04": {
+   "known": "fab70306-9335-45ac-ab0c-6e0e0bca7cce",
+   "target1": "fe34b512-2c62-4e14-9a8c-40b0e6bafc9b",
+   "target2": "14cf93ee-f2f4-4195-b2c2-6cbaaa8b459b"
+  },
+  "jpn_for_eng:S0581L01U02": {
+   "known": "a7f533db-3f7b-4000-9a1e-3eef0ebd4125",
+   "target1": "8ffdb21e-4d56-4fef-9292-de138ac6a16b",
+   "target2": "f461e7e1-5c17-4953-a532-9258131266ae"
+  },
+  "jpn_for_eng:S0583L01U03": {
+   "known": "dded08e6-25b9-4ab6-865e-21fdf5d647d4",
+   "target1": "f7e0b07f-2f62-4450-bfe0-0f904ace94ac",
+   "target2": "8fcc2fd6-fd2b-463a-86cb-7613f48f3fec"
+  },
+  "jpn_for_eng:S0585L01B01": {
+   "known": "e297d42a-e5be-429a-ad1c-ad412c2e0fec",
+   "target1": "9372a06b-1262-404d-842f-251c34456e37",
+   "target2": "97bbc25e-846e-410a-9d51-7ce0bd65a9ed"
+  },
+  "jpn_for_eng:S0585L01U02": {
+   "known": "0283bec5-8214-4839-bca6-a2988a3e2200",
+   "target1": "f589c2c1-136c-41dd-bb75-a76b78e3cfda",
+   "target2": "91c3a898-06e5-458d-8177-cd982525d890"
+  },
+  "jpn_for_eng:S0589L01U02": {
+   "known": "fce309d2-2473-4d3b-9fda-cfba3e02b69e",
+   "target1": "9ce3447f-f984-4b74-9e9e-6dfc626a5ec5",
+   "target2": "555d55fb-86f7-4133-98dd-2dfb8cb2ada0"
+  },
+  "jpn_for_eng:S0594L03B03": {
+   "known": "5a4f272d-99ef-4be1-b5ec-1bbf8d157442",
+   "target1": "f38415be-99a3-407d-ac54-1418d32ee236",
+   "target2": "17ad3aea-6c5a-43d6-af3a-20adb5a8fcc7"
+  },
+  "jpn_for_eng:S0594L03U03": {
+   "known": "0f0389a2-b2f6-417a-87b6-c64ec2170c9a",
+   "target1": "2a8802df-c984-4b78-aaf4-fbdb08eafd35",
+   "target2": "0d54ddf2-9b5e-4f2d-b3e8-21642b0be7bf"
+  },
+  "jpn_for_eng:S0595L01B01": {
+   "known": "a13f5e4c-3675-46fc-b652-dac79937a168",
+   "target1": "001982af-1964-4418-b03d-0029b22d9dce",
+   "target2": "3e06bc93-23bd-46ce-973b-74134845a8da"
+  },
+  "jpn_for_eng:S0595L01U02": {
+   "known": "95a2c855-8e34-4b94-8146-73036831a262",
+   "target1": "f3f59397-c223-4e7b-aa7b-0f31522a2f18",
+   "target2": "e83998c4-7eaf-4f57-855e-f9b6c38f1593"
+  },
+  "jpn_for_eng:S0603L01B01": {
+   "known": "cdb3f56e-4887-4be5-906a-da182de73b3e",
+   "target1": "2b62fbda-e9f8-4e55-b653-33dab2c3d917",
+   "target2": "c4da67c1-8828-45ae-a27c-8496675b410d"
+  },
+  "jpn_for_eng:S0618L02B03": {
+   "known": "7996886f-7432-4cb7-bfb5-9bc708b11701",
+   "target1": "1f4ea28b-db5a-4e00-bce5-0ef61a40d2db",
+   "target2": "c1bd8ec2-01b3-43d5-9799-818a0e6a96b8"
+  },
+  "jpn_for_eng:S0618L02U04": {
+   "known": "5ed7424a-fbac-450a-b1e8-e9563b8f8e1b",
+   "target1": "22583571-f80c-43b6-976d-3c82857a32e8",
+   "target2": "3be4e473-4bb1-4e7a-94b6-a8db3c11bd97"
+  },
+  "jpn_for_eng:S0622L02U04": {
+   "known": "24d22c55-a427-47e5-a85b-69055cf28650",
+   "target1": "9fa43e82-f2dc-49b5-a2ae-862509342651",
+   "target2": "8ff995a4-fc5c-4752-9c97-909c3c4817fb"
+  },
+  "jpn_for_eng:S0626L01B03": {
+   "known": "aed1c805-a626-49d4-bec2-9395dc7a0201",
+   "target1": "1163d4a6-0e7c-4481-95b0-313a772244c8",
+   "target2": "e8af41af-c244-4f18-aacc-34d5dba3af9b"
+  },
+  "jpn_for_eng:S0451L01B01": {
+   "known": "0142668b-f02c-44e6-bd85-85d215be318f",
+   "target1": "60cdbbe9-531b-4242-98bd-ad209db5bab2",
+   "target2": "ea754ef7-9574-4f13-9fa6-3775984ad2b4"
+  },
+  "jpn_for_eng:S0456L01B01": {
+   "known": "5825f9ab-5725-4f1f-b568-63fa1164e486",
+   "target1": "8c95fd31-607b-402a-88bd-9dde7ad66303",
+   "target2": "4a1713e5-9c2d-4e35-ab26-9b02b9232228"
+  },
+  "jpn_for_eng:S0462L04B01": {
+   "known": "9806e712-0628-4f32-a001-84dfd8530d4d",
+   "target1": "d28f176e-6ce4-4fa9-ad08-9196423e0ad9",
+   "target2": "d9db0bd4-fd4d-4c1a-a69f-01004801f929"
+  },
+  "jpn_for_eng:S0465L01B02": {
+   "known": "823d237f-abe5-490a-88a6-aae4936d59fc",
+   "target1": "49cc48b1-d29d-4747-8b90-fd3d1e11e52f",
+   "target2": "a43810a1-d4c5-4dc8-b39a-7fe03e0e7842"
+  },
+  "jpn_for_eng:S0472L02B03": {
+   "known": "8ca27482-5ea3-4416-b960-d709c77f1062",
+   "target1": "c324cbd3-a37d-47c7-9011-1740534b0216",
+   "target2": "cfe54389-3ceb-4829-a0ef-c062225f2d0a"
+  },
+  "jpn_for_eng:S0472L03B02": {
+   "known": "f71e2363-2626-43e7-9f7c-f1155657447b",
+   "target1": "e98aae09-07bd-4729-b1ca-a9fc88173c37",
+   "target2": "20fd0881-fcab-435f-89a4-cf95b078751e"
+  },
+  "jpn_for_eng:S0473L01B01": {
+   "known": "0146bf9e-f847-43dc-9e91-0d436c5fe4ca",
+   "target1": "fce5d28b-58bc-4b0e-8e45-c1fbcd442872",
+   "target2": "03df22ab-f680-4ab7-b3cb-550cadb3164c"
+  },
+  "jpn_for_eng:S0479L03B02": {
+   "known": "ee92254e-b338-423b-8ca0-24c6e23b6488",
+   "target1": "c557124c-e26d-4dec-bdc6-6c9449077f1d",
+   "target2": "3f75b4d6-3d2d-461f-a1f9-eb0c5c7c73ed"
+  },
+  "jpn_for_eng:S0479L03B03": {
+   "known": "4eb0a0a9-4652-4279-a3a2-ef77781250d1",
+   "target1": "d2152d05-42ae-44da-836b-742709d20302",
+   "target2": "3e2c52b7-3e05-40dd-b697-1abc37973424"
+  },
+  "jpn_for_eng:S0480L02B03": {
+   "known": "ef633153-4cbd-4cbc-8380-9fda2e741d43",
+   "target1": "15c2f3c6-a037-4575-b8ee-17e11f3df7e0",
+   "target2": "e681f33b-5b38-4dc0-8f1d-e6a357dab393"
+  },
+  "jpn_for_eng:S0482L02B02": {
+   "known": "80dc5c36-1d1b-43a6-a872-85a01e0cdd2b",
+   "target1": "eb083f3f-dafa-4808-8acc-0ad9ec0b6ed7",
+   "target2": "d1da5630-c062-460c-896e-dcb99e462a4e"
+  },
+  "jpn_for_eng:S0486L04B01": {
+   "known": "a487bc0f-cb56-496a-a2e7-acb9b5f0011f",
+   "target1": "1c6a6022-bbf1-454c-865f-498aca44532e",
+   "target2": "d4442d74-327c-4e05-b531-e4d86ecdd561"
+  },
+  "jpn_for_eng:S0492L03B04": {
+   "known": "77570386-09dc-48d9-b612-6a3321b2a23e",
+   "target1": "cd0b9a8f-4eba-436b-b921-c76d2b916f04",
+   "target2": "22314f3a-ff2a-4425-94e0-ad756c4928e8"
+  },
+  "jpn_for_eng:S0492L04B01": {
+   "known": "1e6b91e3-40ba-4333-9f01-ee6a4d7629c7",
+   "target1": "475f880c-7833-43a2-a44c-5781d6d764f1",
+   "target2": "684c7e2a-3297-4963-b689-f84743dddbdb"
+  },
+  "jpn_for_eng:S0494L03B01": {
+   "known": "7f5a044e-e7de-4fb3-8a0d-4ac7e44c1cdb",
+   "target1": "99fbef61-48a2-4301-894e-36c0233aea0b",
+   "target2": "095f5fee-e468-4925-be3a-9d386e6b70f5"
+  },
+  "jpn_for_eng:S0506L01B03": {
+   "known": "82752b21-0137-4755-9c52-5776662ce319",
+   "target1": "5cdcd526-98eb-4545-9b54-9a50ea00d788",
+   "target2": "999fb352-4e13-41ec-9c3b-8d04cf8d0b92"
+  },
+  "jpn_for_eng:S0508L03B02": {
+   "known": "37441845-19a7-41ce-aa1c-65c9761c6d83",
+   "target1": "61493fe7-ef4c-45b4-87e6-25fea00b52ee",
+   "target2": "dc031f0b-9207-4aea-9330-a12584be7ddf"
+  },
+  "jpn_for_eng:S0508L03B03": {
+   "known": "b563289e-7dc6-482d-a022-b2ce024bbed0",
+   "target1": "0123b5da-a0a8-4f91-8328-995427568835",
+   "target2": "36de149b-97d4-47a5-9851-ab9d0996a104"
+  },
+  "jpn_for_eng:S0510L03B02": {
+   "known": "5c3d1bf3-e83a-4a21-b9e3-4f49693c0d8e",
+   "target1": "4f58800a-64e6-4e69-839c-72dead0733f0",
+   "target2": "a6ed2141-1055-4af2-8c4d-d954899bde37"
+  },
+  "jpn_for_eng:S0519L02B01": {
+   "known": "f980a23f-91ee-4ad3-a2a4-e6507a286d49",
+   "target1": "34e5285b-294a-45a0-9bee-18b355d66530",
+   "target2": "fbfabda2-919e-460d-afb8-75eb72dce5ca"
+  },
+  "jpn_for_eng:S0522L01B02": {
+   "known": "3e2860bf-fa81-4804-b4b4-04d93182ae52",
+   "target1": "33dcf56d-7389-4454-a261-25e04d5ed59b",
+   "target2": "60d8969c-b7b1-4474-a683-760b0e017604"
+  },
+  "jpn_for_eng:S0526L02B02": {
+   "known": "ddce3bc6-ab84-46d0-8a04-597d4fd266a2",
+   "target1": "7cc965b5-3563-4849-a547-cc115c7ed2a0",
+   "target2": "09e6fe7c-b365-4e2d-9495-8def67a13077"
+  },
+  "jpn_for_eng:S0528L03B01": {
+   "known": "827b0220-04bf-48e6-83f7-fccb08748361",
+   "target1": "7b8bf38c-fd41-4aba-8974-ee2748998aee",
+   "target2": "0ab5e3fc-1f8d-4432-bd20-9b04c8f98969"
+  },
+  "jpn_for_eng:S0530L01U01": {
+   "known": "08715842-6dd9-4db9-bc40-e70fcb0e6cb1",
+   "target1": "35605bdb-9972-4274-a2f1-db19c3ef1d43",
+   "target2": "609d1b62-bded-402d-913f-4e0eb9e20532"
+  },
+  "jpn_for_eng:S0531L02B02": {
+   "known": "3df4c7ae-5970-4e71-956f-84ef5172fa43",
+   "target1": "8d53eaec-821f-4135-a4b1-1f5f358e54a5",
+   "target2": "082b28cb-1001-45f0-94eb-45f1d93516b6"
+  },
+  "jpn_for_eng:S0540L03B01": {
+   "known": "4ebd0d00-5509-46fa-8d0c-7ad3749a13d0",
+   "target1": "0e6884fc-667b-4531-8a7a-a32519b69aec",
+   "target2": "c310f35c-55d5-4192-9ce6-9c41930542d9"
+  },
+  "jpn_for_eng:S0555L02B02": {
+   "known": "725403a1-4760-47e0-a396-0f7806d6417f",
+   "target1": "fca94041-b7f8-4873-b80f-0c64f4480bb7",
+   "target2": "1491e127-75e5-4c7d-8c8e-7b46897668e8"
+  },
+  "jpn_for_eng:S0559L02B01": {
+   "known": "0bb155b7-1047-44e2-a64c-e345524964c5",
+   "target1": "9a809d5b-d06d-402a-b18f-0dee2459f480",
+   "target2": "f50bb5f0-c30c-4dcb-8e95-05a60ce30474"
+  },
+  "jpn_for_eng:S0594L03B02": {
+   "known": "99cdbff0-3169-4397-a73a-a9880a517d20",
+   "target1": "aedba473-b325-4e36-aa0a-97f06d0bca34",
+   "target2": "8b58e499-cc9b-4aff-8756-efe5e2ab3a10"
+  },
+  "jpn_for_eng:S0618L02B02": {
+   "known": "663b5a7b-cfad-4b66-b5e8-6bef5db4d23c",
+   "target1": "ae6270aa-299c-4575-a340-eaf9ed9f53d0",
+   "target2": "369c5b20-18df-43ca-ac86-be6596e94628"
+  },
+  "jpn_for_eng:S0622L02B02": {
+   "known": "89b553b3-c164-4b0d-8c9b-a1c3a1868e0c",
+   "target1": "9220fede-1d98-4e8b-b7aa-0c42c2a4c0d2",
+   "target2": "6b7b0b81-9a6c-4c42-b3c1-5d5dcb879428"
+  },
+  "jpn_for_eng:S0626L01B02": {
+   "known": "2336ec03-8e50-43d1-bf34-c5746de694d0",
+   "target1": "807a08d0-35b5-433c-b7d6-fe250f050f41",
+   "target2": "21f748d0-96b7-4f17-8549-1fae5ae16958"
+  },
+  "jpn_for_eng:S0656L01B02": {
+   "known": "c106e68a-e4bc-42df-b268-8e7bbdbcdfe7",
+   "target1": "73866063-358f-45af-856e-568492e54001",
+   "target2": "5a2bdf84-ba09-404f-9643-43ff613aa4c3"
+  },
+  "jpn_for_eng:S0656L01B04": {
+   "known": "bae5c4a8-b20c-409e-8bfc-54eaf2aae9ec",
+   "target1": "e9c97f14-5392-461a-a9d8-016b14393018",
+   "target2": "835912bb-a655-4dd3-992f-773e502e1ecb"
+  },
+  "jpn_for_eng:S0657L01B01": {
+   "known": "03d5390c-d1e4-45af-ab98-021f2e8cada8",
+   "target1": "0ac825b8-d69e-49e7-a209-d931d01b650f",
+   "target2": "5048c027-afee-4ef2-a68b-f936fb6e0fb4"
+  },
+  "jpn_for_eng:S0657L01B02": {
+   "known": "8da9a43d-19ec-4611-b2c9-3d7f5bdbb69a",
+   "target1": "b638ac6b-c29f-4298-9f56-a22fccdda6f3",
+   "target2": "7a2a3937-9357-494f-80f2-74acc34014e2"
+  },
+  "jpn_for_eng:S0657L01B03": {
+   "known": "7f0737da-d225-442c-9643-dc48c80f357b",
+   "target1": "2e514b83-0743-4590-b930-5c10812fb0d3",
+   "target2": "5f78e895-e26b-4008-b9cd-19aa317305a9"
+  }
+ },
+ "lego_after_deletes": [
+  {
+   "lego": "457:2",
+   "before": 9,
+   "after": 7
+  },
+  {
+   "lego": "472:2",
+   "before": 8,
+   "after": 7
+  },
+  {
+   "lego": "472:3",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "473:1",
+   "before": 7,
+   "after": 6
+  },
+  {
+   "lego": "475:3",
+   "before": 7,
+   "after": 6
+  },
+  {
+   "lego": "477:3",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "479:3",
+   "before": 11,
+   "after": 10
+  },
+  {
+   "lego": "480:2",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "486:4",
+   "before": 8,
+   "after": 7
+  },
+  {
+   "lego": "491:1",
+   "before": 7,
+   "after": 6
+  },
+  {
+   "lego": "492:3",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "492:4",
+   "before": 8,
+   "after": 7
+  },
+  {
+   "lego": "494:3",
+   "before": 8,
+   "after": 7
+  },
+  {
+   "lego": "499:3",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "506:1",
+   "before": 8,
+   "after": 7
+  },
+  {
+   "lego": "508:3",
+   "before": 11,
+   "after": 10
+  },
+  {
+   "lego": "508:2",
+   "before": 7,
+   "after": 6
+  },
+  {
+   "lego": "519:2",
+   "before": 7,
+   "after": 6
+  },
+  {
+   "lego": "521:2",
+   "before": 7,
+   "after": 5
+  },
+  {
+   "lego": "522:1",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "525:2",
+   "before": 6,
+   "after": 4
+  },
+  {
+   "lego": "526:2",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "529:1",
+   "before": 8,
+   "after": 7
+  },
+  {
+   "lego": "530:1",
+   "before": 6,
+   "after": 5
+  },
+  {
+   "lego": "531:2",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lego": "540:2",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lego": "540:1",
+   "before": 9,
+   "after": 8
+  },
+  {
+   "lego": "545:1",
+   "before": 7,
+   "after": 4
+  },
+  {
+   "lego": "550:2",
+   "before": 7,
+   "after": 5
+  },
+  {
+   "lego": "553:1",
+   "before": 9,
+   "after": 6
+  },
+  {
+   "lego": "561:2",
+   "before": 9,
+   "after": 7
+  },
+  {
+   "lego": "562:1",
+   "before": 6,
+   "after": 5
+  },
+  {
+   "lego": "564:1",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lego": "565:2",
+   "before": 10,
+   "after": 7
+  },
+  {
+   "lego": "566:1",
+   "before": 7,
+   "after": 5
+  },
+  {
+   "lego": "571:1",
+   "before": 7,
+   "after": 5
+  },
+  {
+   "lego": "573:1",
+   "before": 7,
+   "after": 5
+  },
+  {
+   "lego": "574:2",
+   "before": 9,
+   "after": 7
+  },
+  {
+   "lego": "578:2",
+   "before": 9,
+   "after": 7
+  },
+  {
+   "lego": "581:1",
+   "before": 7,
+   "after": 5
+  },
+  {
+   "lego": "583:1",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lego": "589:1",
+   "before": 7,
+   "after": 5
+  },
+  {
+   "lego": "595:1",
+   "before": 13,
+   "after": 12
+  },
+  {
+   "lego": "603:1",
+   "before": 7,
+   "after": 6
+  },
+  {
+   "lego": "611:1",
+   "before": 14,
+   "after": 13
+  },
+  {
+   "lego": "622:2",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "628:1",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "642:3",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lego": "645:1",
+   "before": 8,
+   "after": 6
+  },
+  {
+   "lego": "651:1",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lego": "652:1",
+   "before": 10,
+   "after": 8
+  },
+  {
+   "lego": "656:1",
+   "before": 10,
+   "after": 9
+  },
+  {
+   "lego": "658:1",
+   "before": 11,
+   "after": 8
+  }
+ ],
+ "legos_emptied": []
+}

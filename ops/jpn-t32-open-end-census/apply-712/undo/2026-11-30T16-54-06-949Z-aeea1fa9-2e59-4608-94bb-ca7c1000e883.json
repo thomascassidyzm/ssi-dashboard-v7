@@ -1,0 +1,281 @@
+{
+ "course_code": "jpn_for_eng",
+ "event_id": "aeea1fa9-2e59-4608-94bb-ca7c1000e883",
+ "actor": "kai-712-jpn-open-end",
+ "server_undo_file": "2026-11-30T16-54-06-949Z-aeea1fa9-2e59-4608-94bb-ca7c1000e883.json",
+ "how_to_undo": "POST /api/production/jpn_for_eng/edit-batch {\"ops\": <undo_ops>, \"apply\": true} (or {\"undo_file\":\"2026-11-30T16-54-06-949Z-aeea1fa9-2e59-4608-94bb-ca7c1000e883.json\",\"apply\":true})",
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0657L01B03",
+   "set": {
+    "known_text": "everyone together",
+    "known_audio_id": "7f0737da-d225-442c-9643-dc48c80f357b"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0657L01B02",
+   "set": {
+    "known_text": "everyone is doing well",
+    "known_audio_id": "8da9a43d-19ec-4611-b2c9-3d7f5bdbb69a"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0657L01B01",
+   "set": {
+    "known_text": "with everyone today",
+    "known_audio_id": "03d5390c-d1e4-45af-ab98-021f2e8cada8"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0656L01B04",
+   "set": {
+    "known_text": "with you all at work",
+    "known_audio_id": "bae5c4a8-b20c-409e-8bfc-54eaf2aae9ec"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0656L01B02",
+   "set": {
+    "known_text": "with you all today",
+    "known_audio_id": "c106e68a-e4bc-42df-b268-8e7bbdbcdfe7"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0622L02B02",
+   "set": {
+    "known_text": "knew that",
+    "known_audio_id": "89b553b3-c164-4b0d-8c9b-a1c3a1868e0c"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0618L02B02",
+   "set": {
+    "known_text": "doesn't feel",
+    "known_audio_id": "663b5a7b-cfad-4b66-b5e8-6bef5db4d23c"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0594L03B02",
+   "set": {
+    "known_text": "shared toys with sister",
+    "known_audio_id": "99cdbff0-3169-4397-a73a-a9880a517d20"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0559L02B01",
+   "set": {
+    "known_text": "pass through",
+    "known_audio_id": "0bb155b7-1047-44e2-a64c-e345524964c5"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0555L02B02",
+   "set": {
+    "known_text": "go to fetch",
+    "known_audio_id": "725403a1-4760-47e0-a396-0f7806d6417f"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0540L03B01",
+   "set": {
+    "known_text": "don't mind",
+    "known_audio_id": "4ebd0d00-5509-46fa-8d0c-7ad3749a13d0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0531L02B02",
+   "set": {
+    "known_text": "it's not that",
+    "known_audio_id": "3df4c7ae-5970-4e71-956f-84ef5172fa43"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0530L01U01",
+   "set": {
+    "known_text": "so I can count them",
+    "known_audio_id": "08715842-6dd9-4db9-bc40-e70fcb0e6cb1"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0528L03B01",
+   "set": {
+    "known_text": "put",
+    "known_audio_id": "827b0220-04bf-48e6-83f7-fccb08748361"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0526L02B02",
+   "set": {
+    "known_text": "can't believe",
+    "known_audio_id": "ddce3bc6-ab84-46d0-8a04-597d4fd266a2"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0522L01B02",
+   "set": {
+    "known_text": "was stupid",
+    "known_audio_id": "3e2860bf-fa81-4804-b4b4-04d93182ae52"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0519L02B01",
+   "set": {
+    "known_text": "haven't seen",
+    "known_audio_id": "f980a23f-91ee-4ad3-a2a4-e6507a286d49"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0510L03B02",
+   "set": {
+    "known_text": "gone to look for",
+    "known_audio_id": "5c3d1bf3-e83a-4a21-b9e3-4f49693c0d8e"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0508L03B03",
+   "set": {
+    "known_text": "worrying has no point",
+    "known_audio_id": "b563289e-7dc6-482d-a022-b2ce024bbed0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0508L03B02",
+   "set": {
+    "known_text": "no point",
+    "known_audio_id": "37441845-19a7-41ce-aa1c-65c9761c6d83"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0506L01B03",
+   "set": {
+    "known_text": "long ago is important",
+    "known_audio_id": "82752b21-0137-4755-9c52-5776662ce319"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0494L03B01",
+   "set": {
+    "known_text": "happens",
+    "known_audio_id": "7f5a044e-e7de-4fb3-8a0d-4ac7e44c1cdb"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0492L03B04",
+   "set": {
+    "known_text": "because the most",
+    "known_audio_id": "77570386-09dc-48d9-b612-6a3321b2a23e"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0486L04B01",
+   "set": {
+    "known_text": "I think",
+    "known_audio_id": "a487bc0f-cb56-496a-a2e7-acb9b5f0011f"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0482L02B02",
+   "set": {
+    "known_text": "not serious",
+    "known_audio_id": "80dc5c36-1d1b-43a6-a872-85a01e0cdd2b"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0480L02B03",
+   "set": {
+    "known_text": "whatever he says it's almost time",
+    "known_audio_id": "ef633153-4cbd-4cbc-8380-9fda2e741d43"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0479L03B03",
+   "set": {
+    "known_text": "only that much couldn't do",
+    "known_audio_id": "4eb0a0a9-4652-4279-a3a2-ef77781250d1"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0479L03B02",
+   "set": {
+    "known_text": "couldn't do",
+    "known_audio_id": "ee92254e-b338-423b-8ca0-24c6e23b6488"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0472L03B02",
+   "set": {
+    "known_text": "not aware of",
+    "known_audio_id": "f71e2363-2626-43e7-9f7c-f1155657447b"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0472L02B03",
+   "set": {
+    "known_text": "the facts are important",
+    "known_audio_id": "8ca27482-5ea3-4416-b960-d709c77f1062"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0465L01B02",
+   "set": {
+    "known_text": "next is important",
+    "known_audio_id": "823d237f-abe5-490a-88a6-aae4936d59fc"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0462L04B01",
+   "set": {
+    "known_text": "fought during the war",
+    "known_audio_id": "9806e712-0628-4f32-a001-84dfd8530d4d"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0456L01B01",
+   "set": {
+    "known_text": "not very much",
+    "known_audio_id": "5825f9ab-5725-4f1f-b568-63fa1164e486"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "jpn_for_eng:S0451L01B01",
+   "set": {
+    "known_text": "they want to do",
+    "known_audio_id": "0142668b-f02c-44e6-bd85-85d215be318f"
+   }
+  }
+ ]
+}
