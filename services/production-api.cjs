@@ -12191,6 +12191,36 @@ end tell`
 
 // generateGenderPrepBrief removed — brief generation now lives in gender-prep-coordinator.cjs
 
+// GET /api/production/:courseCode/gender-expansions?text=<exact>  |  ?contains=<substring>   [&side=target|known]
+// READ-ONLY. The course_gender_expansions row(s) for a text, WITH their ids — the key the edit ops gender.update /
+// gender.delete need (services/shared/course-edit-ops.cjs). Before this (cs #507, 30 Nov; #473·AM's gap) nothing
+// exposed a row or its id, so a wrong female reading could be seen only through the render route's dryRun echo.
+// `text` is the exact key the render route reads (course, original_text, text_side). `contains` is a case-insensitive
+// substring search for census work, capped at 200 rows so one call never sweeps a course.
+app.get('/api/production/:courseCode/gender-expansions', async (req, res) => {
+  try {
+    const { courseCode } = req.params
+    const text = typeof req.query.text === 'string' ? req.query.text : null
+    const contains = typeof req.query.contains === 'string' ? req.query.contains.trim() : null
+    const side = typeof req.query.side === 'string' ? req.query.side : 'target'
+    if (!text && !contains) return res.status(400).json({ error: 'give ?text=<exact original_text> or ?contains=<substring>' })
+    if (contains && contains.length < 3) return res.status(400).json({ error: 'contains needs at least 3 characters' })
+    if (!['target', 'known'].includes(side)) return res.status(400).json({ error: "side is 'target' or 'known'" })
+    if (!supabaseClient.isInitialized()) return res.status(503).json({ error: 'Supabase not initialized' })
+    const supabase = supabaseClient.getClient()
+    let q = supabase.from('course_gender_expansions')
+      .select('id, course_code, original_text, language, expanded_f, expanded_m, text_side, processed_at')
+      .eq('course_code', courseCode).eq('text_side', side)
+    q = text ? q.eq('original_text', text) : q.ilike('original_text', `%${contains.replace(/[%_\\]/g, (c) => '\\' + c)}%`)
+    const { data, error } = await q.order('original_text').limit(200)
+    if (error) return res.status(500).json({ error: error.message })
+    res.json({ courseCode, side, query: text ? { text } : { contains }, count: data.length, capped: data.length === 200, rows: data })
+  } catch (error) {
+    logger.error('Error reading gender expansions:', error)
+    res.status(500).json({ error: error.message })
+  }
+})
+
 // GET /api/production/:courseCode/gender-prep/flag-count
 // Count audio flags with reason 'gender-expansion-regen'
 app.get('/api/production/:courseCode/gender-prep/flag-count', async (req, res) => {
