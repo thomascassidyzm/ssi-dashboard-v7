@@ -1,199 +1,29 @@
 {
  "checker": "services/course-builder/lib pure functions (as POST /api/seed/complete), offline; ZUT in memory over 1-300 new rows + held seeds' old live rows",
  "totals": {
-  "seeds": 290,
-  "legos": 636,
-  "new_legos": 636,
-  "build": 1886,
-  "use": 3330,
+  "seeds": 300,
+  "legos": 661,
+  "new_legos": 661,
+  "build": 1960,
+  "use": 3466,
   "hard": 0,
-  "warn": 71,
-  "zut_vs_held_old": 4,
-  "known_side": 64
+  "warn": 70,
+  "zut_vs_held_old": 0,
+  "known_side": 65
  },
- "held": {
-  "20": {
-   "call": "à elle",
-   "why": "French 'son prénom' rendered masculine e anv by the unruled default (son/sa → masculine when no subject owns it)"
-  },
-  "21": {
-   "call": "à elle",
-   "why": "'son prénom à elle' → hec'h anv: the à elle marking itself"
-  },
-  "52": {
-   "call": "à elle",
-   "why": "'son ami' → d'e vignon by the unruled possessor-is-the-subject convention"
-  },
-  "53": {
-   "call": "à elle",
-   "why": "'sa lettre … son sac' → he lizher / he sac'h by the unruled possessor-is-the-subject convention"
-  },
-  "136": {
-   "call": "à elle",
-   "why": "'lui demander' → diganti, gender taken from the sentence's own elle (part of the unruled convention)"
-  },
-  "176": {
-   "call": "à elle",
-   "why": "'lui demander' → digantañ, gender taken from the sentence's own il (part of the unruled convention)"
-  },
-  "177": {
-   "call": "à elle",
-   "why": "'lui demander' → diganti, gender taken from the sentence's own elle (part of the unruled convention)"
-  },
-  "241": {
-   "call": "à elle",
-   "why": "'le lui donner' → dezhañ by the unruled masculine default"
-  },
-  "242": {
-   "call": "à elle",
-   "why": "'lui donner … à elle' → dezhi: the à elle marking itself"
-  },
-  "244": {
-   "call": "ZUT vs live S0076L03",
-   "why": "seed sentence 'Desket em eus kalz dija.' | 'J'ai déjà beaucoup appris.' clashes with the live, already-applied S0076L03 build phrase 'kalz am eus desket dija' (same French); the fix (reword the seed-76 row or the 244 French) touches a live seed or a seed pair, so it is held for Kai, not forced (cs #447·AL)"
-  }
- },
- "dropped": [
-  {
-   "lego": "S0022L01",
-   "target": "komz a ran brezhoneg peogwir e fell din deskiñ buan",
-   "known": "je parle breton parce que je veux apprendre rapidement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0023L02",
-   "target": "fellout a ra dit komz muioc'h",
-   "known": "tu veux parler plus",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0024L02",
-   "target": "emaon o vont da c'hallout kaout soñj eus e anv",
-   "known": "je vais pouvoir me souvenir de son prénom",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0024L02",
-   "target": "n'emaon ket o vont da c'hallout kaout soñj eus hec'h anv",
-   "known": "je ne vais pas pouvoir me souvenir de son prénom à elle",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0024L03",
-   "target": "emaout o teskiñ aes",
-   "known": "tu apprends facilement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0024L03",
-   "target": "emaon o vont da c'hallout kaout soñj eus hec'h anv aes",
-   "known": "je vais pouvoir me souvenir de son prénom à elle facilement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0025L02",
-   "target": "fellout a ra dit sikour ac'hanon",
-   "known": "tu veux m'aider",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0025L02",
-   "target": "fellout a ra dit sikour ac'hanon bremañ",
-   "known": "tu veux m'aider maintenant",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0025L03",
-   "target": "fellout a ra dit mont kuit buan",
-   "known": "tu veux partir rapidement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0026L03",
-   "target": "n'on ket prest da vont kuit buan",
-   "known": "je ne suis pas prêt à partir rapidement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0027L01",
-   "target": "ne blij ket din komz buan",
-   "known": "je n'aime pas parler rapidement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0027L01",
-   "target": "ne blij ket din mont kuit buan",
-   "known": "je n'aime pas partir rapidement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0027L03",
-   "target": "fellout a ra dit kemer re a amzer",
-   "known": "tu veux prendre trop de temps",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0027L04",
-   "target": "emaon o vont da bleustriñ evit respont buan",
-   "known": "je vais m'entraîner pour répondre rapidement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0028L01",
-   "target": "talvoudus eo gallout komz buan",
-   "known": "c'est utile de pouvoir parler rapidement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0028L02",
-   "target": "fellout a ra dit kregiñ da gomz brezhoneg",
-   "known": "tu veux commencer à parler breton",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0028L02",
-   "target": "talvoudus eo kregiñ da gomz buan",
-   "known": "c'est utile de commencer à parler rapidement",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0029L02",
-   "target": "emaout o teskiñ gwelloc'h",
-   "known": "tu apprends mieux",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0029L02",
-   "target": "fellout a ra dit komz gwelloc'h",
-   "known": "tu veux parler mieux",
-   "why": "needs a LEGO of a held seed"
-  },
-  {
-   "lego": "S0030L01",
-   "target": "fellout a rae din dont en-dro buan",
-   "known": "je voulais revenir rapidement",
-   "why": "needs a LEGO of a held seed"
-  }
- ],
+ "held": {},
+ "dropped": [],
  "below_floor": [
   "S0001L02 USE: need 1+, got 0",
-  "S0022L01 USE: need 5+, got 4",
-  "S0023L02 USE: need 5+, got 4",
-  "S0024L02 USE: need 5+, got 3",
-  "S0024L03 USE: need 5+, got 3",
-  "S0025L02 BUILD: need 3+, got 2",
-  "S0025L03 USE: need 5+, got 4",
-  "S0026L03 USE: need 5+, got 4",
-  "S0027L01 BUILD: need 3+, got 2",
-  "S0027L03 USE: need 5+, got 4",
-  "S0027L04 USE: need 5+, got 4",
-  "S0028L01 USE: need 5+, got 4",
-  "S0028L02 USE: need 5+, got 3",
-  "S0029L02 USE: need 5+, got 3",
-  "S0030L01 USE: need 5+, got 4",
+  "S0053L02 USE: need 5+, got 3",
+  "S0076L03 BUILD: need 3+, got 2",
   "S0087L01 USE: need 5+, got 3 (1 bare-LEGO phrase(s) don't count — a BUILD/USE phrase is the LEGO used IN a phrase with prior vocabulary, never the LEGO alone)",
   "S0094L02 USE: need 5+, got 4",
   "S0122L04 USE: need 5+, got 0",
+  "S0176L01 USE: need 5+, got 3",
+  "S0176L02 USE: need 5+, got 3",
+  "S0177L01 BUILD: need 3+, got 2",
+  "S0177L02 BUILD: need 3+, got 2",
   "S0201L01 USE: need 5+, got 4"
  ],
  "seeds": [
@@ -1001,6 +831,92 @@
    ]
   },
   {
+   "seed": 20,
+   "target": "Fellout a ra dit deskiñ e anv buan.",
+   "known": "Tu veux apprendre son prénom à lui rapidement.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0020L01",
+     "target": "fellout a ra dit",
+     "known": "tu veux",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 5,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0020L02",
+     "target": "e anv",
+     "known": "son prénom à lui",
+     "is_new": true,
+     "hard": [],
+     "warn": [
+      "KNOWN-SIDE untaught French in \"nous voulons savoir quel est son prénom à lui\": quel"
+     ],
+     "syllables": 1,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0020L03",
+     "target": "buan",
+     "known": "rapidement",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 1,
+     "build": 3,
+     "use": 5
+    }
+   ]
+  },
+  {
+   "seed": 21,
+   "target": "Perak emaout o teskiñ hec'h anv ?",
+   "known": "Pourquoi tu apprends son prénom à elle ?",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0021L01",
+     "target": "emaout o teskiñ",
+     "known": "tu apprends",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 4,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0021L02",
+     "target": "perak",
+     "known": "pourquoi",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 1,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0021L03",
+     "target": "hec'h anv",
+     "known": "son prénom à elle",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 2,
+     "build": 3,
+     "use": 5
+    }
+   ]
+  },
+  {
    "seed": 22,
    "target": "Peogwir e fell din kejañ gant tud a gomz brezhoneg.",
    "known": "Parce que je veux rencontrer des gens qui parlent breton.",
@@ -1016,8 +932,7 @@
      "warn": [],
      "syllables": 5,
      "build": 3,
-     "use": 4,
-     "floor": "USE: need 5+, got 4"
+     "use": 5
     },
     {
      "id": "S0022L02",
@@ -1081,8 +996,7 @@
      "warn": [],
      "syllables": 2,
      "build": 3,
-     "use": 4,
-     "floor": "USE: need 5+, got 4"
+     "use": 5
     },
     {
      "id": "S0023L03",
@@ -1124,8 +1038,7 @@
      "warn": [],
      "syllables": 6,
      "build": 3,
-     "use": 3,
-     "floor": "USE: need 5+, got 3"
+     "use": 5
     },
     {
      "id": "S0024L03",
@@ -1136,8 +1049,7 @@
      "warn": [],
      "syllables": 1,
      "build": 3,
-     "use": 3,
-     "floor": "USE: need 5+, got 3"
+     "use": 5
     }
    ]
   },
@@ -1170,9 +1082,8 @@
      "hard": [],
      "warn": [],
      "syllables": 4,
-     "build": 2,
-     "use": 4,
-     "floor": "BUILD: need 3+, got 2"
+     "build": 3,
+     "use": 5
     },
     {
      "id": "S0025L03",
@@ -1183,8 +1094,7 @@
      "warn": [],
      "syllables": 3,
      "build": 3,
-     "use": 4,
-     "floor": "USE: need 5+, got 4"
+     "use": 5
     },
     {
      "id": "S0025L04",
@@ -1237,8 +1147,7 @@
      "warn": [],
      "syllables": 3,
      "build": 3,
-     "use": 4,
-     "floor": "USE: need 5+, got 4"
+     "use": 5
     },
     {
      "id": "S0026L04",
@@ -1292,9 +1201,8 @@
      "hard": [],
      "warn": [],
      "syllables": 4,
-     "build": 2,
-     "use": 4,
-     "floor": "BUILD: need 3+, got 2"
+     "build": 3,
+     "use": 5
     },
     {
      "id": "S0027L02",
@@ -1316,8 +1224,7 @@
      "warn": [],
      "syllables": 1,
      "build": 3,
-     "use": 4,
-     "floor": "USE: need 5+, got 4"
+     "use": 5
     },
     {
      "id": "S0027L04",
@@ -1328,8 +1235,7 @@
      "warn": [],
      "syllables": 3,
      "build": 3,
-     "use": 4,
-     "floor": "USE: need 5+, got 4"
+     "use": 5
     }
    ]
   },
@@ -1351,8 +1257,7 @@
      ],
      "syllables": 3,
      "build": 3,
-     "use": 4,
-     "floor": "USE: need 5+, got 4"
+     "use": 5
     },
     {
      "id": "S0028L02",
@@ -1363,8 +1268,7 @@
      "warn": [],
      "syllables": 4,
      "build": 3,
-     "use": 3,
-     "floor": "USE: need 5+, got 3"
+     "use": 5
     },
     {
      "id": "S0028L03",
@@ -1406,8 +1310,7 @@
      "warn": [],
      "syllables": 2,
      "build": 3,
-     "use": 3,
-     "floor": "USE: need 5+, got 3"
+     "use": 5
     },
     {
      "id": "S0029L03",
@@ -1438,8 +1341,7 @@
      "warn": [],
      "syllables": 5,
      "build": 3,
-     "use": 4,
-     "floor": "USE: need 5+, got 4"
+     "use": 5
     },
     {
      "id": "S0030L02",
@@ -1529,9 +1431,7 @@
      "known": "tu apprends",
      "is_new": true,
      "hard": [],
-     "warn": [
-      "ZUT vs held old LEGO S0021L02 (held, old) \"e teskes\""
-     ],
+     "warn": [],
      "syllables": 4,
      "build": 3,
      "use": 6
@@ -2170,6 +2070,102 @@
      "syllables": 5,
      "build": 3,
      "use": 6
+    }
+   ]
+  },
+  {
+   "seed": 52,
+   "target": "Fellout a rae dezhañ skrivañ ul lizher d'e vignon ar sizhun dremenet.",
+   "known": "Il voulait écrire une lettre à son ami à lui la semaine dernière.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0052L01",
+     "target": "fellout a rae dezhañ",
+     "known": "il voulait",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 6,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0052L02",
+     "target": "skrivañ ul lizher",
+     "known": "écrire une lettre",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 5,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0052L03",
+     "target": "d'e vignon",
+     "known": "à son ami à lui",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 3,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0052L04",
+     "target": "ar sizhun dremenet",
+     "known": "la semaine dernière",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 5,
+     "build": 3,
+     "use": 6
+    }
+   ]
+  },
+  {
+   "seed": 53,
+   "target": "Fellout a rae dezhi lakaat he lizher en he sac'h.",
+   "known": "Elle voulait mettre sa lettre à elle dans son sac à elle.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0053L01",
+     "target": "fellout a rae dezhi",
+     "known": "elle voulait",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 5,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0053L02",
+     "target": "lakaat he lizher",
+     "known": "mettre sa lettre à elle",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 5,
+     "build": 3,
+     "use": 3,
+     "floor": "USE: need 5+, got 3"
+    },
+    {
+     "id": "S0053L03",
+     "target": "en he sac'h",
+     "known": "dans son sac à elle",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 3,
+     "build": 3,
+     "use": 5
     }
    ]
   },
@@ -2994,12 +2990,11 @@
      "known": "j'ai déjà appris",
      "is_new": true,
      "hard": [],
-     "warn": [
-      "ZUT vs held old phrase bre_for_fra:S0244L01B02 (held, old): \"j'ai déjà beaucoup appris\" → \"kalz am eus desket dija\" / \"desket am eus kalz dija\""
-     ],
+     "warn": [],
      "syllables": 5,
-     "build": 3,
-     "use": 6
+     "build": 2,
+     "use": 6,
+     "floor": "BUILD: need 3+, got 2"
     }
    ]
   },
@@ -5103,6 +5098,50 @@
    ]
   },
   {
+   "seed": 136,
+   "target": "Evel-just e c'hallez goulenn diganti peogwir eo ma mignonez.",
+   "known": "Bien sûr tu peux lui demander parce qu'elle est mon amie.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0136L01",
+     "target": "evel-just",
+     "known": "bien sûr",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 2,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0136L02",
+     "target": "e c'hallez goulenn diganti",
+     "known": "tu peux lui demander à elle",
+     "is_new": true,
+     "hard": [],
+     "warn": [
+      "L26 known word not in seed: à"
+     ],
+     "syllables": 7,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0136L03",
+     "target": "peogwir eo ma mignonez",
+     "known": "parce qu'elle est mon amie",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 6,
+     "build": 3,
+     "use": 5
+    }
+   ]
+  },
+  {
    "seed": 137,
    "target": "Pouezusoc'h eo komz alies eget bezañ peurvat.",
    "known": "C'est plus important de parler souvent que d'être parfait.",
@@ -5805,9 +5844,7 @@
      "known": "tu veux",
      "is_new": true,
      "hard": [],
-     "warn": [
-      "ZUT vs held old LEGO S0020L01 (held, old) \"c'hoant ac'hanout\""
-     ],
+     "warn": [],
      "syllables": 5,
      "build": 3,
      "use": 5
@@ -6044,7 +6081,7 @@
   },
   {
    "seed": 164,
-   "target": "ul levr dedennus",
+   "target": "Ul levr dedennus",
    "known": "Un livre intéressant",
    "hard": [],
    "warn": [],
@@ -6389,6 +6426,85 @@
      "syllables": 6,
      "build": 3,
      "use": 5
+    }
+   ]
+  },
+  {
+   "seed": 176,
+   "target": "Emaon o vont da c'houlenn digantañ hag-eñ e c'hallo sikour ar bloaz a zeu.",
+   "known": "Je vais lui demander s'il pourra aider l'année prochaine.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0176L01",
+     "target": "da c'houlenn digantañ hag-eñ",
+     "known": "lui demander s'il",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 7,
+     "build": 3,
+     "use": 3,
+     "floor": "USE: need 5+, got 3"
+    },
+    {
+     "id": "S0176L02",
+     "target": "e c'hallo sikour",
+     "known": "pourra aider",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 4,
+     "build": 3,
+     "use": 3,
+     "floor": "USE: need 5+, got 3"
+    },
+    {
+     "id": "S0176L03",
+     "target": "ar bloaz a zeu",
+     "known": "l'année prochaine",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 4,
+     "build": 3,
+     "use": 5
+    }
+   ]
+  },
+  {
+   "seed": 177,
+   "target": "Emaon o vont da c'houlenn diganti pelec'h e fell dezhi mont.",
+   "known": "Je vais lui demander où elle veut aller.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0177L01",
+     "target": "da c'houlenn diganti pelec'h",
+     "known": "lui demander à elle où",
+     "is_new": true,
+     "hard": [],
+     "warn": [
+      "L26 known word not in seed: à"
+     ],
+     "syllables": 7,
+     "build": 2,
+     "use": 1,
+     "floor": "BUILD: need 3+, got 2"
+    },
+    {
+     "id": "S0177L02",
+     "target": "e fell dezhi mont",
+     "known": "elle veut aller",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 5,
+     "build": 2,
+     "use": 4,
+     "floor": "BUILD: need 3+, got 2"
     }
    ]
   },
@@ -8310,9 +8426,7 @@
      "known": "il voulait",
      "is_new": true,
      "hard": [],
-     "warn": [
-      "ZUT vs held old LEGO S0052L01 (held, old) \"c'hoant en deus bet\""
-     ],
+     "warn": [],
      "syllables": 6,
      "build": 3,
      "use": 6
@@ -8360,6 +8474,57 @@
    ]
   },
   {
+   "seed": 241,
+   "target": "Ne fell ket din reiñ anezhañ dezhañ.",
+   "known": "Je ne veux pas le lui donner, à lui.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0241L01",
+     "target": "reiñ anezhañ dezhañ",
+     "known": "le lui donner à lui",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 5,
+     "build": 3,
+     "use": 6
+    }
+   ]
+  },
+  {
+   "seed": 242,
+   "target": "Fellout a ra din reiñ muioc'h a amzer dezhi.",
+   "known": "Je veux lui donner plus de temps, à elle.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0242L01",
+     "target": "reiñ muioc'h a amzer",
+     "known": "donner plus de temps",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 5,
+     "build": 3,
+     "use": 5
+    },
+    {
+     "id": "S0242L02",
+     "target": "dezhi",
+     "known": "à elle",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 1,
+     "build": 3,
+     "use": 6
+    }
+   ]
+  },
+  {
    "seed": 243,
    "target": "Emaon o vont da c'houlenn ar memes tra da zebriñ.",
    "known": "Je vais demander la même chose à manger.",
@@ -8396,6 +8561,26 @@
      "hard": [],
      "warn": [],
      "syllables": 3,
+     "build": 3,
+     "use": 6
+    }
+   ]
+  },
+  {
+   "seed": 244,
+   "target": "Desket em eus kalz dija.",
+   "known": "J'ai déjà beaucoup appris.",
+   "hard": [],
+   "warn": [],
+   "legos": [
+    {
+     "id": "S0244L01",
+     "target": "desket em eus kalz dija",
+     "known": "j'ai déjà beaucoup appris",
+     "is_new": true,
+     "hard": [],
+     "warn": [],
+     "syllables": 7,
      "build": 3,
      "use": 6
     }
