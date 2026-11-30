@@ -1,5 +1,5 @@
 {
-  "_readme": "Order of the nightly read-only course scan (cs #237·AL, Kai approved 24 Nov 2026). Three a night from Wed 25 Nov. Derivation: GET :3470/api/estate-map at 24 Nov 17:10Z, released (new_app_status live|beta), minus jpn_for_eng, fry_for_eng, cym_for_kor (fixed this fortnight; Kai). Paid = target language in the app's BIG_10 or Welsh (ssi-learning-app api/_utils/audioAccess.ts). GAP: no read route or committed tool gives learner traffic per course, so within paid/unpaid the order is live before beta, then estate-map order (traffic proxy, not traffic). Progress is NOT kept here: ~/.cs-long/nightly-course-scan/scanned.txt. Welsh (cym_*) is placed after the other paid courses (canon R0.12). The 16 Nov fold-in items are handled on NIGHT 1 whatever their course position (carry Kai's answer forward, else data only). Reordered 25 Nov 2026 (cs #381·AL, Kai 25 Nov ~14:47Z): paid first, big targets Italian, Spanish, French, German, Arabic, Chinese (every course with that target, _for_eng first); Korean and Japanese targets parked (see \"parked\", which scan.cjs ignores) until their full course is built; then remaining paid, then Welsh, then the 35 non-paid.",
+  "_readme": "Order of the nightly read-only course scan (cs #237·AL, Kai approved 24 Nov 2026). Three a night from Wed 25 Nov. Derivation: GET :3470/api/estate-map at 24 Nov 17:10Z, released (new_app_status live|beta), minus jpn_for_eng, fry_for_eng, cym_for_kor (fixed this fortnight; Kai). Paid = target language in the app's BIG_10 or Welsh (ssi-learning-app api/_utils/audioAccess.ts). GAP: no read route or committed tool gives learner traffic per course, so within paid/unpaid the order is live before beta, then estate-map order (traffic proxy, not traffic). Progress is NOT kept here: ~/.cs-long/nightly-course-scan/scanned.txt. Welsh (cym_*) is placed after the other paid courses (canon R0.12). The 16 Nov fold-in items are handled on NIGHT 1 whatever their course position (carry Kai's answer forward, else data only). Reordered 25 Nov 2026 (cs #381·AL, Kai 25 Nov ~14:47Z): paid first, big targets Italian, Spanish, French, German, Arabic, Chinese (every course with that target, _for_eng first); Korean and Japanese targets parked (see \"parked\", which scan.cjs ignores) until their full course is built; then remaining paid, then Welsh, then the 35 non-paid. jpn_for_eng and kor_for_eng re-added 30 Nov after full rebuilds 29 Nov (Kai), directly after the three Italian courses and behind the gate (cs #675·AL); kor_for_hin/kor_for_tam stay parked.",
   "not_fold_in": {
     "fry_for_eng": "16 Nov items seed 126 (wize/manier) and word order after I think/I know (115 rows): fry stays out of the scan; night 1 worker checks Kai's answer first, else reads them as data only, ruling Kai's.",
     "naltun": "16 Nov: wants to build a variant in Popty - Kai's reply, not a course scan item."
@@ -22,6 +22,20 @@
       "paid": true,
       "status": "beta",
       "seeds": 300
+    },
+    {
+      "course": "jpn_for_eng",
+      "paid": true,
+      "status": "live",
+      "seeds": 668,
+      "note": "re-added 30 Nov after full rebuilds 29 Nov (Kai); behind the Italian gate"
+    },
+    {
+      "course": "kor_for_eng",
+      "paid": true,
+      "status": "live",
+      "seeds": 668,
+      "note": "re-added 30 Nov after full rebuilds 29 Nov (Kai); behind the Italian gate"
     },
     {
       "course": "spa_for_eng",
@@ -507,13 +521,6 @@
   ],
   "parked": [
     {
-      "course": "kor_for_eng",
-      "paid": true,
-      "status": "live",
-      "seeds": 668,
-      "reason": "Kai 25 Nov — scanned only once the full course is built; jpn_for_eng rebuild 451-668 in progress (#338·AL); then they go in after the big six, before the remaining paid courses."
-    },
-    {
       "course": "kor_for_hin",
       "paid": true,
       "status": "beta",
@@ -525,10 +532,6 @@
       "paid": true,
       "status": "beta",
       "seeds": 668,
-      "reason": "Kai 25 Nov — scanned only once the full course is built; jpn_for_eng rebuild 451-668 in progress (#338·AL); then they go in after the big six, before the remaining paid courses."
-    },
-    {
-      "course": "jpn_for_eng",
       "reason": "Kai 25 Nov — scanned only once the full course is built; jpn_for_eng rebuild 451-668 in progress (#338·AL); then they go in after the big six, before the remaining paid courses."
     }
   ]
