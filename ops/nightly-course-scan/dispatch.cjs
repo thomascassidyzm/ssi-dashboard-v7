@@ -4,7 +4,7 @@
 // curl -d, #323) and reads the conversation token from a 0600 FILE, never argv (job #801).
 //   node ops/nightly-course-scan/dispatch.cjs worker <night-label> <course> [<course> ...]   the night hand-check worker
 //   node ops/nightly-course-scan/dispatch.cjs notice "<text>"                               a short relay of a skip/failure
-//   node ops/nightly-course-scan/dispatch.cjs judge [--dry-run]       (cs #387·AL) the one-shot Thu 26 Nov BIG/NOT BIG judge;
+//   node ops/nightly-course-scan/dispatch.cjs judge [--dry-run]       (cs #387·AL/#675·AL) the BIG/NOT BIG judge of the 3 Italian tables; refuses loudly if any is unpublished;
 //        parent JUDGE_ROOM; retries ~10 min, then exits 1 so its OnFailure unit relays; --dry-run prints the body, sends nothing
 //   node ops/nightly-course-scan/dispatch.cjs judge-notice "<text>"   that relay, into JUDGE_ROOM (never toPerson: Kai is away)
 // Both are dispatched with parent = Kai's room, so the report lands there. Token: $SCAN_TOK_FILE or ~/.cs-long/nightly-course-scan/.tok
@@ -60,19 +60,34 @@ async function main() {
     body = { cwd: POPTY, label: 'nightly course scan: notice for Kai', parent: KAI_ROOM, kind: 'check',
       prompt: `Relay this notice from the nightly read-only course scan (cs #237·AL) to Kai in ONE short plain-English paragraph, then stop. Do not fix, re-run or investigate anything beyond reading the log it names, and do not dispatch anything. Notice: ${a.join(' ')}` }
   } else if (mode === 'judge') {
-    body = { cwd: POPTY, label: 'nightly course scan: BIG / NOT BIG judgement on the three Italian tables (Thu 26 Nov)',
+    // cs #675·AL: no verdict without tables. The gating courses are the first three in the queue (Italian); if any has no
+    // published.tsv row the judge is NOT dispatched and Kai's room is told loudly; the runner's pause branch dispatches it
+    // later, once all three are published (it checks $D/judge-dispatched, written below on a successful dispatch).
+    const gate = JSON.parse(fs.readFileSync(path.join(__dirname, 'queue.json'), 'utf8')).queue.slice(0, 3).map((q) => q.course)
+    const pubF = path.join(D, 'published.tsv')
+    const pub = new Set((fs.existsSync(pubF) ? fs.readFileSync(pubF, 'utf8') : '').split('\n').map((l) => l.split('\t')[1]).filter(Boolean))
+    const missing = gate.filter((c) => !pub.has(c))
+    if (missing.length && !a.includes('--dry-run')) {
+      const msg = `[nightly course scan] LOUD: the BIG/NOT BIG judge was NOT dispatched at ${new Date().toISOString()}: no published table yet for ${missing.join(', ')} (published.tsv). No verdict, the scan stays paused after ${gate.join(', ')}; the night runner dispatches the judge itself once all three are published.`
+      const r = await post({ cwd: POPTY, label: 'nightly course scan: notice for Kai', parent: KAI_ROOM, kind: 'check',
+        prompt: `Relay this notice from the nightly read-only course scan (cs #237·AL) to Kai in ONE short plain-English paragraph, then stop. Do not fix, re-run or investigate anything beyond reading ~/.cs-long/nightly-course-scan/published.tsv and the latest night-*.log there, and do not dispatch anything. Notice: ${msg}` })
+      console.log(`judge refused, notice: ${r.code} ${r.text}`)
+      if (r.code < 200 || r.code >= 300) { fallbackWake(msg); process.exit(1) }
+      return
+    }
+    body = { cwd: POPTY, label: 'nightly course scan: BIG / NOT BIG judgement on the three Italian tables',
       prompt: fs.readFileSync(path.join(__dirname, 'judge-brief.md'), 'utf8'), parent: JUDGE_ROOM, kind: 'judgement', model: 'opus',
       requiresWatson: 'creates the scan CONTINUE flag in ~/.cs-long on watson-1' }
     if (a.includes('--dry-run')) { console.log(JSON.stringify({ ...body, prompt: body.prompt.slice(0, 400) + ` … [${body.prompt.length} chars]` }, null, 2)); console.log(`x-cs-conv: [redacted, ${tok.length} chars from file]`); return }
     for (let i = 1; i <= 20; i++) {   // ~10 minutes, then fail loudly through OnFailure (judge-notice)
       const r = await post(body); console.log(`dispatch judge try ${i}: ${r.code} ${r.text}`)
-      if (r.code >= 200 && r.code < 300) return
+      if (r.code >= 200 && r.code < 300) { fs.writeFileSync(path.join(D, 'judge-dispatched'), `${new Date().toISOString()} ${r.text.slice(0, 200)}\n`); return }
       await sleep(30000)
     }
     process.exit(1)
   } else if (mode === 'judge-notice') {
     body = { cwd: POPTY, label: 'nightly course scan judge: failure notice', parent: JUDGE_ROOM, kind: 'check',
-      prompt: `Relay this notice from the nightly course scan's Thursday judge timer (cs #387·AL) in ONE short plain-English paragraph into this room, then stop. Kai is away until Mon 30 Nov: do NOT message him (no toPerson, nothing to his inbox), do not fix, re-run or dispatch anything. The scan stays PAUSED (no ~/.cs-long/nightly-course-scan/CONTINUE) until someone judges the Italian tables. Notice: ${a.join(' ')}` }
+      prompt: `Relay this notice from the nightly course scan's judge timer (cs #387·AL/#675·AL) in ONE short plain-English paragraph into this room, then stop. No toPerson; do not fix, re-run or dispatch anything. The scan stays PAUSED (no ~/.cs-long/nightly-course-scan/CONTINUE) until someone judges the Italian tables. Notice: ${a.join(' ')}` }
   } else { console.error('usage: dispatch.cjs worker <night> <course>... | notice "<text>" | judge [--dry-run] | judge-notice "<text>"'); process.exit(2) }
   const r = await post(body)
   console.log(`dispatch ${mode}: ${r.code} ${r.text}`)

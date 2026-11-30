@@ -1,8 +1,8 @@
 [Unit]
-Description=One-shot BIG/NOT BIG judge of the three Italian scan tables (cs #387·AL), Thu 26 Nov 2026 09:00 UTC
+Description=One-shot BIG/NOT BIG judge of the three Italian scan tables (cs #387·AL, re-armed cs #675·AL), Tue 1 Dec 2026 09:00 UTC; refuses loudly if any table is unpublished
 
 [Timer]
-OnCalendar=2026-11-26 09:00:00 UTC
+OnCalendar=2026-12-01 09:00:00 UTC
 Persistent=true
 
 [Install]
