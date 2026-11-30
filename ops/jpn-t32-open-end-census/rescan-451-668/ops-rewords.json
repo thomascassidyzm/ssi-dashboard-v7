@@ -1,0 +1,782 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0456L01B02",
+  "set": {
+   "known_text": "because it's not very good"
+  },
+  "expect": {
+   "seed_number": 456,
+   "lego_index": 1,
+   "known_text": "not very likely",
+   "target_text": "あまりよくないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0456L01B03",
+  "set": {
+   "known_text": "because I don't do it much"
+  },
+  "expect": {
+   "seed_number": 456,
+   "lego_index": 1,
+   "known_text": "not too much",
+   "target_text": "あまりしないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0456L01U05",
+  "set": {
+   "known_text": "she was saying there isn't much"
+  },
+  "expect": {
+   "seed_number": 456,
+   "lego_index": 1,
+   "known_text": "there's not much of it",
+   "target_text": "あまりないと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0458L01B02",
+  "set": {
+   "known_text": "because it was good in the old days"
+  },
+  "expect": {
+   "seed_number": 458,
+   "lego_index": 1,
+   "known_text": "long ago",
+   "target_text": "昔はよかったから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0460L03B01",
+  "set": {
+   "known_text": "because there's a shop"
+  },
+  "expect": {
+   "seed_number": 460,
+   "lego_index": 3,
+   "known_text": "a shop",
+   "target_text": "店があるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0462L04B03",
+  "set": {
+   "known_text": "my grandfather has fought before"
+  },
+  "expect": {
+   "seed_number": 462,
+   "lego_index": 4,
+   "known_text": "grandfather fought",
+   "target_text": "祖父が戦ったことがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0462L04U04",
+  "set": {
+   "known_text": "he was saying my grandfather fought"
+  },
+  "expect": {
+   "seed_number": 462,
+   "lego_index": 4,
+   "known_text": "my grandfather fought",
+   "target_text": "祖父が戦ったと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0465L01B01",
+  "set": {
+   "known_text": "because there's a next time"
+  },
+  "expect": {
+   "seed_number": 465,
+   "lego_index": 1,
+   "known_text": "next time",
+   "target_text": "次があるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0472L03U04",
+  "set": {
+   "known_text": "he was saying he doesn't know part of it"
+  },
+  "expect": {
+   "seed_number": 472,
+   "lego_index": 3,
+   "known_text": "he's not aware of part of it",
+   "target_text": "一部を知らないと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0475L02B01",
+  "set": {
+   "known_text": "because there's a reason"
+  },
+  "expect": {
+   "seed_number": 475,
+   "lego_index": 2,
+   "known_text": "the reason",
+   "target_text": "理由があるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0475L03B01",
+  "set": {
+   "known_text": "because there are many reasons"
+  },
+  "expect": {
+   "seed_number": 475,
+   "lego_index": 3,
+   "known_text": "many reasons",
+   "target_text": "理由はたくさんあるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0475L03U05",
+  "set": {
+   "known_text": "he was saying there are many reasons to wait"
+  },
+  "expect": {
+   "seed_number": 475,
+   "lego_index": 3,
+   "known_text": "he said there are many waiting",
+   "target_text": "待つ理由はたくさんあると話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0477L01B01",
+  "set": {
+   "known_text": "because there's a holiday"
+  },
+  "expect": {
+   "seed_number": 477,
+   "lego_index": 1,
+   "known_text": "holiday",
+   "target_text": "休みがあるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0482L02B03",
+  "set": {
+   "known_text": "there are times they're not serious"
+  },
+  "expect": {
+   "seed_number": 482,
+   "lego_index": 2,
+   "known_text": "they're not serious",
+   "target_text": "彼らが本気じゃないことがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0486L04B02",
+  "set": {
+   "known_text": "because I think your eyes are beautiful"
+  },
+  "expect": {
+   "seed_number": 486,
+   "lego_index": 4,
+   "known_text": "I think her eyes are beautiful",
+   "target_text": "君の目はきれいだと思うから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0486L04U04",
+  "set": {
+   "known_text": "he was saying he thinks it's good"
+  },
+  "expect": {
+   "seed_number": 486,
+   "lego_index": 4,
+   "known_text": "he thinks it's good",
+   "target_text": "いいと思うと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0492L04U04",
+  "set": {
+   "known_text": "he was saying it's interesting"
+  },
+  "expect": {
+   "seed_number": 492,
+   "lego_index": 4,
+   "known_text": "he thinks it's interesting",
+   "target_text": "面白いと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0494L03B03",
+  "set": {
+   "known_text": "there are times it happens"
+  },
+  "expect": {
+   "seed_number": 494,
+   "lego_index": 3,
+   "known_text": "because happens",
+   "target_text": "起きることがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0498L01B02",
+  "set": {
+   "known_text": "because there's an entrance"
+  },
+  "expect": {
+   "seed_number": 498,
+   "lego_index": 1,
+   "known_text": "entrance",
+   "target_text": "入り口があるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0499L03B02",
+  "set": {
+   "known_text": "after opening it"
+  },
+  "expect": {
+   "seed_number": 499,
+   "lego_index": 3,
+   "known_text": "open",
+   "target_text": "開けてから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0499L03B03",
+  "set": {
+   "known_text": "after opening the door"
+  },
+  "expect": {
+   "seed_number": 499,
+   "lego_index": 3,
+   "known_text": "open the door",
+   "target_text": "ドアを開けてから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0500L01B02",
+  "set": {
+   "known_text": "because there's a girl"
+  },
+  "expect": {
+   "seed_number": 500,
+   "lego_index": 1,
+   "known_text": "girl",
+   "target_text": "女の子がいるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0504L02B01",
+  "set": {
+   "known_text": "because it's on top"
+  },
+  "expect": {
+   "seed_number": 504,
+   "lego_index": 2,
+   "known_text": "on top",
+   "target_text": "上にあるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0510L03B03",
+  "set": {
+   "known_text": "she's gone to look for a place before"
+  },
+  "expect": {
+   "seed_number": 510,
+   "lego_index": 3,
+   "known_text": "she's gone to look for a place",
+   "target_text": "場所を探しに行ったことがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0510L03U03",
+  "set": {
+   "known_text": "she was saying she went to look for a place"
+  },
+  "expect": {
+   "seed_number": 510,
+   "lego_index": 3,
+   "known_text": "she went to look for a place",
+   "target_text": "場所を探しに行ったと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0521L02U04",
+  "set": {
+   "known_text": "she was saying it's the reason for staying here"
+  },
+  "expect": {
+   "seed_number": 521,
+   "lego_index": 2,
+   "known_text": "the reason for staying here",
+   "target_text": "ここにいる理由だと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0522L01U04",
+  "set": {
+   "known_text": "she was saying it was stupid to tell the truth"
+  },
+  "expect": {
+   "seed_number": 522,
+   "lego_index": 1,
+   "known_text": "it was stupid to tell the truth",
+   "target_text": "本当のことを言うのはバカだったと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0528L03B02",
+  "set": {
+   "known_text": "there are times I keep it in another room"
+  },
+  "expect": {
+   "seed_number": 528,
+   "lego_index": 3,
+   "known_text": "keep in another room",
+   "target_text": "別の部屋に置くことがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0528L03U03",
+  "set": {
+   "known_text": "she was saying she'll put it in another room"
+  },
+  "expect": {
+   "seed_number": 528,
+   "lego_index": 3,
+   "known_text": "put it in another room",
+   "target_text": "別の部屋に置くと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0529L01B02",
+  "set": {
+   "known_text": "there are times I put my hand up"
+  },
+  "expect": {
+   "seed_number": 529,
+   "lego_index": 1,
+   "known_text": "put your hand up",
+   "target_text": "手を上げることがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0529L01U03",
+  "set": {
+   "known_text": "she was saying she'll put her hand there"
+  },
+  "expect": {
+   "seed_number": 529,
+   "lego_index": 1,
+   "known_text": "put your hand there",
+   "target_text": "手を置くと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0531L02U03",
+  "set": {
+   "known_text": "she was saying it's not that anyone can win"
+  },
+  "expect": {
+   "seed_number": 531,
+   "lego_index": 2,
+   "known_text": "it's not that anyone can win",
+   "target_text": "誰でも勝てるわけじゃないと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0540L01B03",
+  "set": {
+   "known_text": "there are times I leave without the car"
+  },
+  "expect": {
+   "seed_number": 540,
+   "lego_index": 1,
+   "known_text": "leave without the car",
+   "target_text": "車なしで帰ることがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0540L03B02",
+  "set": {
+   "known_text": "there are times I don't mind if you leave"
+  },
+  "expect": {
+   "seed_number": 540,
+   "lego_index": 3,
+   "known_text": "don't mind if you leave",
+   "target_text": "帰っても気にしないことがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0555L02B03",
+  "set": {
+   "known_text": "there are times I go to fetch another one"
+  },
+  "expect": {
+   "seed_number": 555,
+   "lego_index": 2,
+   "known_text": "go to fetch another one",
+   "target_text": "もう一枚取りに行くことがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0555L02U03",
+  "set": {
+   "known_text": "she was saying she'll go and fetch one"
+  },
+  "expect": {
+   "seed_number": 555,
+   "lego_index": 2,
+   "known_text": "she went to fetch one",
+   "target_text": "一枚取りに行くと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0557L04U03",
+  "set": {
+   "known_text": "she was saying it would be nice"
+  },
+  "expect": {
+   "seed_number": 557,
+   "lego_index": 4,
+   "known_text": "it would be nice",
+   "target_text": "いいのにと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0559L02B02",
+  "set": {
+   "known_text": "there are times I go through the forest"
+  },
+  "expect": {
+   "seed_number": 559,
+   "lego_index": 2,
+   "known_text": "go through the forest",
+   "target_text": "森を通ることがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0559L02U03",
+  "set": {
+   "known_text": "she was saying she'll pass through"
+  },
+  "expect": {
+   "seed_number": 559,
+   "lego_index": 2,
+   "known_text": "pass through there",
+   "target_text": "通ると話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0561L02U03",
+  "set": {
+   "known_text": "she was saying she doesn't mind even a fast car"
+  },
+  "expect": {
+   "seed_number": 561,
+   "lego_index": 2,
+   "known_text": "even a fast car is fine",
+   "target_text": "速い車でも気にしないと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0562L01U03",
+  "set": {
+   "known_text": "she was saying she wants to do it safely"
+  },
+  "expect": {
+   "seed_number": 562,
+   "lego_index": 1,
+   "known_text": "she wants to do it safely",
+   "target_text": "安全にやりたいと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0564L01U04",
+  "set": {
+   "known_text": "she was saying she's glad you helped"
+  },
+  "expect": {
+   "seed_number": 564,
+   "lego_index": 1,
+   "known_text": "she's glad you helped",
+   "target_text": "助けてよかったと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0566L01U03",
+  "set": {
+   "known_text": "she was saying she made her own choice"
+  },
+  "expect": {
+   "seed_number": 566,
+   "lego_index": 1,
+   "known_text": "she made her own choice",
+   "target_text": "自分の選択をしたと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0571L01U02",
+  "set": {
+   "known_text": "she was saying she had a good idea"
+  },
+  "expect": {
+   "seed_number": 571,
+   "lego_index": 1,
+   "known_text": "she had a good idea",
+   "target_text": "良い考えがあったと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0574L02U03",
+  "set": {
+   "known_text": "she was saying the holidays are special for everyone"
+  },
+  "expect": {
+   "seed_number": 574,
+   "lego_index": 2,
+   "known_text": "the holidays are meaningful for everyone",
+   "target_text": "休みはみんなにとって特別だと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0578L02U04",
+  "set": {
+   "known_text": "she was saying a warmer place would be better"
+  },
+  "expect": {
+   "seed_number": 578,
+   "lego_index": 2,
+   "known_text": "a warmer place would be better",
+   "target_text": "もっと暖かい場所がいいと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0581L01U02",
+  "set": {
+   "known_text": "she was saying it's a nice feeling"
+  },
+  "expect": {
+   "seed_number": 581,
+   "lego_index": 1,
+   "known_text": "that's a nice feeling",
+   "target_text": "いい感じだと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0583L01U03",
+  "set": {
+   "known_text": "she was saying it's quiet around here"
+  },
+  "expect": {
+   "seed_number": 583,
+   "lego_index": 1,
+   "known_text": "it's quiet around here",
+   "target_text": "この辺は静かだと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0585L01B01",
+  "set": {
+   "known_text": "from the bedroom"
+  },
+  "expect": {
+   "seed_number": 585,
+   "lego_index": 1,
+   "known_text": "bedroom",
+   "target_text": "寝室から"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0585L01U02",
+  "set": {
+   "known_text": "she was saying she's in the bedroom"
+  },
+  "expect": {
+   "seed_number": 585,
+   "lego_index": 1,
+   "known_text": "she's in the bedroom",
+   "target_text": "寝室にいると話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0589L01U02",
+  "set": {
+   "known_text": "she was saying she knows"
+  },
+  "expect": {
+   "seed_number": 589,
+   "lego_index": 1,
+   "known_text": "she knows",
+   "target_text": "彼女は知ってると話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0594L03B03",
+  "set": {
+   "known_text": "I've shared toys with my sister"
+  },
+  "expect": {
+   "seed_number": 594,
+   "lego_index": 3,
+   "known_text": "had to share toys with sister",
+   "target_text": "妹とおもちゃを分けたことがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0594L03U03",
+  "set": {
+   "known_text": "she was saying she shared her toys with her sister"
+  },
+  "expect": {
+   "seed_number": 594,
+   "lego_index": 3,
+   "known_text": "she had to share her toys with her sister",
+   "target_text": "妹とおもちゃを分けたと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0595L01B01",
+  "set": {
+   "known_text": "from the garden"
+  },
+  "expect": {
+   "seed_number": 595,
+   "lego_index": 1,
+   "known_text": "garden",
+   "target_text": "庭から"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0595L01U02",
+  "set": {
+   "known_text": "she was saying she's in the garden"
+  },
+  "expect": {
+   "seed_number": 595,
+   "lego_index": 1,
+   "known_text": "she's in the garden",
+   "target_text": "庭にいると話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0603L01B01",
+  "set": {
+   "known_text": "since that time"
+  },
+  "expect": {
+   "seed_number": 603,
+   "lego_index": 1,
+   "known_text": "that time",
+   "target_text": "その時から"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0618L02B03",
+  "set": {
+   "known_text": "there are times I can't feel it"
+  },
+  "expect": {
+   "seed_number": 618,
+   "lego_index": 2,
+   "known_text": "can't feel",
+   "target_text": "感じないことがある"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0618L02U04",
+  "set": {
+   "known_text": "she was saying it doesn't feel like a long time"
+  },
+  "expect": {
+   "seed_number": 618,
+   "lego_index": 2,
+   "known_text": "she doesn't feel like it's been long",
+   "target_text": "長い時間に感じないと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0622L02U04",
+  "set": {
+   "known_text": "she was saying she knew the children broke it"
+  },
+  "expect": {
+   "seed_number": 622,
+   "lego_index": 2,
+   "known_text": "she already knew that the children broke it",
+   "target_text": "子どもが壊したって知ってたと話してた"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0626L01B03",
+  "set": {
+   "known_text": "there are times I'm not thirsty"
+  },
+  "expect": {
+   "seed_number": 626,
+   "lego_index": 1,
+   "known_text": "not feeling thirsty",
+   "target_text": "喉乾いてないことがある"
+  }
+ }
+]

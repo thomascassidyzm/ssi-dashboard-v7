@@ -1,0 +1,6 @@
+Read-only rescan (cs #696, 30 Nov 2026) of jpn_for_eng seeds 451-668 after the #247/#338 rebuild; nothing applied.
+Source: nightly QA copy ssi_copy_20261130t033000z_b (30 Nov 03:30Z, after the 29 Nov end of the rebuild), dumped with
+tools/course-optimization/course-dump-readonly-2026-10-14.cjs run unchanged. Same scope as #225: non-component phrases whose
+Japanese ends から / ことがある or carries と話して. 227 rows, each read by hand; build.cjs records the judgements (OVR) and
+writes rows.csv, ops-*.json (apply-346 shape, expect = text on the 30 Nov copy) and summary.json. The judgements are not
+regenerable by script: rerunning build.cjs on a newer dump only re-checks them.
