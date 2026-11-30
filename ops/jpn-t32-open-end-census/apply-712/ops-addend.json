@@ -3,7 +3,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0451L01B01",
   "set": {
-   "known_text": "because they want to"
+   "known_text": "because they want to",
+   "known_audio_id": "bffb9680-42d6-4f9e-b802-4779a05b2a3a"
   },
   "expect": {
    "seed_number": 451,
@@ -16,7 +17,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0456L01B01",
   "set": {
-   "known_text": "because there isn't much"
+   "known_text": "because there isn't much",
+   "known_audio_id": "670c34a0-70bf-4872-b14f-7bf9002cb5df"
   },
   "expect": {
    "seed_number": 456,
@@ -29,7 +31,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0462L04B01",
   "set": {
-   "known_text": "because he fought during the war"
+   "known_text": "because he fought during the war",
+   "known_audio_id": "806fa45e-4ab7-443e-9be7-3c4240e0fc9d"
   },
   "expect": {
    "seed_number": 462,
@@ -42,7 +45,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0465L01B02",
   "set": {
-   "known_text": "because the next one is important"
+   "known_text": "because the next one is important",
+   "known_audio_id": "d2e63928-7df7-4247-875b-f7d3e05511d6"
   },
   "expect": {
    "seed_number": 465,
@@ -55,7 +59,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0472L02B03",
   "set": {
-   "known_text": "because the facts are important"
+   "known_text": "because the facts are important",
+   "known_audio_id": "9931f78a-ba23-4dac-b33d-4bc11b7170ba"
   },
   "expect": {
    "seed_number": 472,
@@ -68,7 +73,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0472L03B02",
   "set": {
-   "known_text": "because I'm not aware of it"
+   "known_text": "because I'm not aware of it",
+   "known_audio_id": "49561df5-943f-4b53-ab0f-b84f2bf78eb8"
   },
   "expect": {
    "seed_number": 472,
@@ -79,22 +85,10 @@
  },
  {
   "op": "phrase.update",
-  "phrase_id": "jpn_for_eng:S0473L01B01",
-  "set": {
-   "known_text": "because I don't want it"
-  },
-  "expect": {
-   "seed_number": 473,
-   "lego_index": 1,
-   "known_text": "don't want it",
-   "target_text": "いらないから"
-  }
- },
- {
-  "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0479L03B02",
   "set": {
-   "known_text": "because I couldn't do it"
+   "known_text": "because I couldn't do it",
+   "known_audio_id": "032bd71e-5b68-47f4-a07b-33e1837d7133"
   },
   "expect": {
    "seed_number": 479,
@@ -107,7 +101,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0479L03B03",
   "set": {
-   "known_text": "because I could only do that much"
+   "known_text": "because I could only do that much",
+   "known_audio_id": "f634b85f-f5d1-4dc9-892a-a7e330f0654a"
   },
   "expect": {
    "seed_number": 479,
@@ -120,7 +115,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0480L02B03",
   "set": {
-   "known_text": "because whatever he says, it's almost time"
+   "known_text": "because whatever he says, it's almost time",
+   "known_audio_id": "12eab9b2-dcbd-4833-bcff-03c3b2186d93"
   },
   "expect": {
    "seed_number": 480,
@@ -133,7 +129,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0482L02B02",
   "set": {
-   "known_text": "because they're not serious"
+   "known_text": "because they're not serious",
+   "known_audio_id": "6063d46b-cc09-417a-a8c0-0fe4494babc6"
   },
   "expect": {
    "seed_number": 482,
@@ -146,7 +143,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0486L04B01",
   "set": {
-   "known_text": "because I think"
+   "known_text": "because I think",
+   "known_audio_id": "cbb09e79-0f5f-463b-b6e2-5795c41834a7"
   },
   "expect": {
    "seed_number": 486,
@@ -159,7 +157,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0492L03B04",
   "set": {
-   "known_text": "because it's the best"
+   "known_text": "because it's the best",
+   "known_audio_id": "b3cd5816-19a4-4d9e-b50e-8a6323033f4b"
   },
   "expect": {
    "seed_number": 492,
@@ -170,22 +169,10 @@
  },
  {
   "op": "phrase.update",
-  "phrase_id": "jpn_for_eng:S0492L04B01",
-  "set": {
-   "known_text": "because it's interesting"
-  },
-  "expect": {
-   "seed_number": 492,
-   "lego_index": 4,
-   "known_text": "interesting",
-   "target_text": "面白いから"
-  }
- },
- {
-  "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0494L03B01",
   "set": {
-   "known_text": "because it happens"
+   "known_text": "because it happens",
+   "known_audio_id": "754cf890-e0b1-4b6d-ad2f-dcc38682d919"
   },
   "expect": {
    "seed_number": 494,
@@ -198,7 +185,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0506L01B03",
   "set": {
-   "known_text": "because the past is important"
+   "known_text": "because the past is important",
+   "known_audio_id": "6e4b8921-c0fa-4359-8056-d4821ccec4d2"
   },
   "expect": {
    "seed_number": 506,
@@ -211,7 +199,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0508L03B02",
   "set": {
-   "known_text": "because there's no point"
+   "known_text": "because there's no point",
+   "known_audio_id": "ad84b181-807a-4dae-a8b5-6d27abee4a2b"
   },
   "expect": {
    "seed_number": 508,
@@ -224,7 +213,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0508L03B03",
   "set": {
-   "known_text": "because worrying has no point"
+   "known_text": "because worrying has no point",
+   "known_audio_id": "e5495ff8-6045-4307-a8c0-56b6e0247806"
   },
   "expect": {
    "seed_number": 508,
@@ -237,7 +227,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0510L03B02",
   "set": {
-   "known_text": "because she's gone to look for it"
+   "known_text": "because she's gone to look for it",
+   "known_audio_id": "6765608b-df19-4782-b7b7-f25cdb1832c6"
   },
   "expect": {
    "seed_number": 510,
@@ -250,7 +241,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0519L02B01",
   "set": {
-   "known_text": "because I haven't seen it"
+   "known_text": "because I haven't seen it",
+   "known_audio_id": "e99fd20d-1be9-40e6-8fd6-2e8e9faa3631"
   },
   "expect": {
    "seed_number": 519,
@@ -263,7 +255,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0522L01B02",
   "set": {
-   "known_text": "because it was stupid"
+   "known_text": "because it was stupid",
+   "known_audio_id": "92c4464e-7023-4f53-a966-1d8a51ff0c00"
   },
   "expect": {
    "seed_number": 522,
@@ -276,7 +269,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0526L02B02",
   "set": {
-   "known_text": "because I can't believe it"
+   "known_text": "because I can't believe it",
+   "known_audio_id": "c61cc2ec-1976-4214-b53e-d3845b6abc40"
   },
   "expect": {
    "seed_number": 526,
@@ -289,7 +283,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0528L03B01",
   "set": {
-   "known_text": "because I'll put it"
+   "known_text": "because I'll put it",
+   "known_audio_id": "f587109e-e725-41c1-957e-ecc2cdf78c25"
   },
   "expect": {
    "seed_number": 528,
@@ -302,7 +297,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0530L01U01",
   "set": {
-   "known_text": "because I'll count them"
+   "known_text": "because I'll count them",
+   "known_audio_id": "4bab0e70-904b-470c-b634-d680965a5521"
   },
   "expect": {
    "seed_number": 530,
@@ -315,7 +311,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0531L02B02",
   "set": {
-   "known_text": "because it's not that"
+   "known_text": "because it's not that",
+   "known_audio_id": "7eb9d9fe-d788-4703-a1f4-fec4c2e45f8b"
   },
   "expect": {
    "seed_number": 531,
@@ -328,7 +325,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0540L03B01",
   "set": {
-   "known_text": "because I don't mind"
+   "known_text": "because I don't mind",
+   "known_audio_id": "3038bd27-cf0a-4ca9-9057-2dfcc1163fe4"
   },
   "expect": {
    "seed_number": 540,
@@ -341,7 +339,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0555L02B02",
   "set": {
-   "known_text": "because I'll go and fetch it"
+   "known_text": "because I'll go and fetch it",
+   "known_audio_id": "5e382db2-63cb-4c01-b76d-3a35132b389a"
   },
   "expect": {
    "seed_number": 555,
@@ -354,7 +353,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0559L02B01",
   "set": {
-   "known_text": "because I'll pass through"
+   "known_text": "because I'll pass through",
+   "known_audio_id": "22912778-a342-404d-ba48-eaa2f120ef66"
   },
   "expect": {
    "seed_number": 559,
@@ -367,7 +367,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0594L03B02",
   "set": {
-   "known_text": "because I shared toys with my sister"
+   "known_text": "because I shared toys with my sister",
+   "known_audio_id": "1fb8b91d-6d14-4330-9f70-6a973f88d359"
   },
   "expect": {
    "seed_number": 594,
@@ -380,7 +381,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0618L02B02",
   "set": {
-   "known_text": "because I don't feel it"
+   "known_text": "because I don't feel it",
+   "known_audio_id": "28addfdd-7579-4485-a465-34c856628628"
   },
   "expect": {
    "seed_number": 618,
@@ -393,7 +395,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0622L02B02",
   "set": {
-   "known_text": "because I knew that"
+   "known_text": "because I knew that",
+   "known_audio_id": "2a6339aa-f6a2-48c3-826a-0daa3b75ec12"
   },
   "expect": {
    "seed_number": 622,
@@ -404,22 +407,10 @@
  },
  {
   "op": "phrase.update",
-  "phrase_id": "jpn_for_eng:S0626L01B02",
-  "set": {
-   "known_text": "because I'm not thirsty"
-  },
-  "expect": {
-   "seed_number": 626,
-   "lego_index": 1,
-   "known_text": "not thirsty",
-   "target_text": "喉乾いてないから"
-  }
- },
- {
-  "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0656L01B02",
   "set": {
-   "known_text": "because I can be with you all today"
+   "known_text": "because I can be with you all today",
+   "known_audio_id": "c94d8ff3-e3e3-4881-a785-dccef4c765f3"
   },
   "expect": {
    "seed_number": 656,
@@ -432,7 +423,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0656L01B04",
   "set": {
-   "known_text": "because I can be with you all at work"
+   "known_text": "because I can be with you all at work",
+   "known_audio_id": "9a67ab72-3072-4a13-a699-4afd9a649c64"
   },
   "expect": {
    "seed_number": 656,
@@ -445,7 +437,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0657L01B01",
   "set": {
-   "known_text": "because I can be with everyone today"
+   "known_text": "because I can be with everyone today",
+   "known_audio_id": "b9260c8e-e1bd-4986-83c9-0589112d8271"
   },
   "expect": {
    "seed_number": 657,
@@ -458,7 +451,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0657L01B02",
   "set": {
-   "known_text": "because everyone is doing very well"
+   "known_text": "because everyone is doing very well",
+   "known_audio_id": "2ad0bd9c-23e8-4096-a4fa-4eff41d4193b"
   },
   "expect": {
    "seed_number": 657,
@@ -471,7 +465,8 @@
   "op": "phrase.update",
   "phrase_id": "jpn_for_eng:S0657L01B03",
   "set": {
-   "known_text": "because I can be together with everyone"
+   "known_text": "because I can be together with everyone",
+   "known_audio_id": "3c668b6c-843c-4060-9893-367726977f3a"
   },
   "expect": {
    "seed_number": 657,

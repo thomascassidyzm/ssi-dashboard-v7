@@ -1,0 +1,2022 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0451L01B01",
+    "set": {
+     "known_text": "because they want to"
+    },
+    "expect": {
+     "seed_number": 451,
+     "lego_index": 1,
+     "known_text": "they want to do",
+     "target_text": "彼らがしたいから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01B01",
+    "set": {
+     "known_text": "because there isn't much"
+    },
+    "expect": {
+     "seed_number": 456,
+     "lego_index": 1,
+     "known_text": "not very much",
+     "target_text": "あまりないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0462L04B01",
+    "set": {
+     "known_text": "because he fought during the war"
+    },
+    "expect": {
+     "seed_number": 462,
+     "lego_index": 4,
+     "known_text": "fought during the war",
+     "target_text": "戦争中に戦ったから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0465L01B02",
+    "set": {
+     "known_text": "because the next one is important"
+    },
+    "expect": {
+     "seed_number": 465,
+     "lego_index": 1,
+     "known_text": "next is important",
+     "target_text": "次は大事だから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0472L02B03",
+    "set": {
+     "known_text": "because the facts are important"
+    },
+    "expect": {
+     "seed_number": 472,
+     "lego_index": 2,
+     "known_text": "the facts are important",
+     "target_text": "事実は大事だから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0472L03B02",
+    "set": {
+     "known_text": "because I'm not aware of it"
+    },
+    "expect": {
+     "seed_number": 472,
+     "lego_index": 3,
+     "known_text": "not aware of",
+     "target_text": "知らないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0473L01B01",
+    "set": {
+     "known_text": "because I don't want it"
+    },
+    "expect": {
+     "seed_number": 473,
+     "lego_index": 1,
+     "known_text": "don't want it",
+     "target_text": "いらないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0479L03B02",
+    "set": {
+     "known_text": "because I couldn't do it"
+    },
+    "expect": {
+     "seed_number": 479,
+     "lego_index": 3,
+     "known_text": "couldn't do",
+     "target_text": "できなかったから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0479L03B03",
+    "set": {
+     "known_text": "because I could only do that much"
+    },
+    "expect": {
+     "seed_number": 479,
+     "lego_index": 3,
+     "known_text": "only that much couldn't do",
+     "target_text": "それくらいしかできなかったから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0480L02B03",
+    "set": {
+     "known_text": "because whatever he says, it's almost time"
+    },
+    "expect": {
+     "seed_number": 480,
+     "lego_index": 2,
+     "known_text": "whatever he says it's almost time",
+     "target_text": "彼が何を言っても、もうすぐだから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0482L02B02",
+    "set": {
+     "known_text": "because they're not serious"
+    },
+    "expect": {
+     "seed_number": 482,
+     "lego_index": 2,
+     "known_text": "not serious",
+     "target_text": "本気じゃないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0486L04B01",
+    "set": {
+     "known_text": "because I think"
+    },
+    "expect": {
+     "seed_number": 486,
+     "lego_index": 4,
+     "known_text": "I think",
+     "target_text": "思うから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0492L03B04",
+    "set": {
+     "known_text": "because it's the best"
+    },
+    "expect": {
+     "seed_number": 492,
+     "lego_index": 3,
+     "known_text": "because the most",
+     "target_text": "一番だから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0492L04B01",
+    "set": {
+     "known_text": "because it's interesting"
+    },
+    "expect": {
+     "seed_number": 492,
+     "lego_index": 4,
+     "known_text": "interesting",
+     "target_text": "面白いから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0494L03B01",
+    "set": {
+     "known_text": "because it happens"
+    },
+    "expect": {
+     "seed_number": 494,
+     "lego_index": 3,
+     "known_text": "happens",
+     "target_text": "起きるから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0506L01B03",
+    "set": {
+     "known_text": "because the past is important"
+    },
+    "expect": {
+     "seed_number": 506,
+     "lego_index": 1,
+     "known_text": "long ago is important",
+     "target_text": "昔は大事だから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0508L03B02",
+    "set": {
+     "known_text": "because there's no point"
+    },
+    "expect": {
+     "seed_number": 508,
+     "lego_index": 3,
+     "known_text": "no point",
+     "target_text": "意味がないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0508L03B03",
+    "set": {
+     "known_text": "because worrying has no point"
+    },
+    "expect": {
+     "seed_number": 508,
+     "lego_index": 3,
+     "known_text": "worrying has no point",
+     "target_text": "心配をしても意味がないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0510L03B02",
+    "set": {
+     "known_text": "because she's gone to look for it"
+    },
+    "expect": {
+     "seed_number": 510,
+     "lego_index": 3,
+     "known_text": "gone to look for",
+     "target_text": "探しに行ったから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0519L02B01",
+    "set": {
+     "known_text": "because I haven't seen it"
+    },
+    "expect": {
+     "seed_number": 519,
+     "lego_index": 2,
+     "known_text": "haven't seen",
+     "target_text": "見てないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0522L01B02",
+    "set": {
+     "known_text": "because it was stupid"
+    },
+    "expect": {
+     "seed_number": 522,
+     "lego_index": 1,
+     "known_text": "was stupid",
+     "target_text": "バカだったから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0526L02B02",
+    "set": {
+     "known_text": "because I can't believe it"
+    },
+    "expect": {
+     "seed_number": 526,
+     "lego_index": 2,
+     "known_text": "can't believe",
+     "target_text": "信じられないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0528L03B01",
+    "set": {
+     "known_text": "because I'll put it"
+    },
+    "expect": {
+     "seed_number": 528,
+     "lego_index": 3,
+     "known_text": "put",
+     "target_text": "置くから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0530L01U01",
+    "set": {
+     "known_text": "because I'll count them"
+    },
+    "expect": {
+     "seed_number": 530,
+     "lego_index": 1,
+     "known_text": "so I can count them",
+     "target_text": "数えるから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0531L02B02",
+    "set": {
+     "known_text": "because it's not that"
+    },
+    "expect": {
+     "seed_number": 531,
+     "lego_index": 2,
+     "known_text": "it's not that",
+     "target_text": "わけじゃないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0540L03B01",
+    "set": {
+     "known_text": "because I don't mind"
+    },
+    "expect": {
+     "seed_number": 540,
+     "lego_index": 3,
+     "known_text": "don't mind",
+     "target_text": "気にしないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0555L02B02",
+    "set": {
+     "known_text": "because I'll go and fetch it"
+    },
+    "expect": {
+     "seed_number": 555,
+     "lego_index": 2,
+     "known_text": "go to fetch",
+     "target_text": "取りに行くから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0559L02B01",
+    "set": {
+     "known_text": "because I'll pass through"
+    },
+    "expect": {
+     "seed_number": 559,
+     "lego_index": 2,
+     "known_text": "pass through",
+     "target_text": "通るから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0594L03B02",
+    "set": {
+     "known_text": "because I shared toys with my sister"
+    },
+    "expect": {
+     "seed_number": 594,
+     "lego_index": 3,
+     "known_text": "shared toys with sister",
+     "target_text": "妹とおもちゃを分けたから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0618L02B02",
+    "set": {
+     "known_text": "because I don't feel it"
+    },
+    "expect": {
+     "seed_number": 618,
+     "lego_index": 2,
+     "known_text": "doesn't feel",
+     "target_text": "感じないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0622L02B02",
+    "set": {
+     "known_text": "because I knew that"
+    },
+    "expect": {
+     "seed_number": 622,
+     "lego_index": 2,
+     "known_text": "knew that",
+     "target_text": "って知ってたから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0626L01B02",
+    "set": {
+     "known_text": "because I'm not thirsty"
+    },
+    "expect": {
+     "seed_number": 626,
+     "lego_index": 1,
+     "known_text": "not thirsty",
+     "target_text": "喉乾いてないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0656L01B02",
+    "set": {
+     "known_text": "because I can be with you all today"
+    },
+    "expect": {
+     "seed_number": 656,
+     "lego_index": 1,
+     "known_text": "with you all today",
+     "target_text": "今日ご一緒にできますから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0656L01B04",
+    "set": {
+     "known_text": "because I can be with you all at work"
+    },
+    "expect": {
+     "seed_number": 656,
+     "lego_index": 1,
+     "known_text": "with you all at work",
+     "target_text": "仕事でご一緒にできますから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0657L01B01",
+    "set": {
+     "known_text": "because I can be with everyone today"
+    },
+    "expect": {
+     "seed_number": 657,
+     "lego_index": 1,
+     "known_text": "with everyone today",
+     "target_text": "今日皆さんとご一緒にできますから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0657L01B02",
+    "set": {
+     "known_text": "because everyone is doing very well"
+    },
+    "expect": {
+     "seed_number": 657,
+     "lego_index": 1,
+     "known_text": "everyone is doing well",
+     "target_text": "皆さんとてもよくやっておられますから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0657L01B03",
+    "set": {
+     "known_text": "because I can be together with everyone"
+    },
+    "expect": {
+     "seed_number": 657,
+     "lego_index": 1,
+     "known_text": "everyone together",
+     "target_text": "皆さんとご一緒にできますから"
+    }
+   }
+  ],
+  "apply": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs712-addend",
+   "batch": 1
+  }
+ },
+ "status": 200,
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0451L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0451L01B01",
+     "seed_number": 451,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they want to do",
+     "target_text": "彼らがしたいから",
+     "known_audio_id": "0142668b-f02c-44e6-bd85-85d215be318f",
+     "target1_audio_id": "60cdbbe9-531b-4242-98bd-ad209db5bab2",
+     "target2_audio_id": "ea754ef7-9574-4f13-9fa6-3775984ad2b4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0451L01B01",
+     "seed_number": 451,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because they want to",
+     "target_text": "彼らがしたいから",
+     "known_audio_id": null,
+     "target1_audio_id": "60cdbbe9-531b-4242-98bd-ad209db5bab2",
+     "target2_audio_id": "ea754ef7-9574-4f13-9fa6-3775984ad2b4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0456L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0456L01B01",
+     "seed_number": 456,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "not very much",
+     "target_text": "あまりないから",
+     "known_audio_id": "5825f9ab-5725-4f1f-b568-63fa1164e486",
+     "target1_audio_id": "8c95fd31-607b-402a-88bd-9dde7ad66303",
+     "target2_audio_id": "4a1713e5-9c2d-4e35-ab26-9b02b9232228",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0456L01B01",
+     "seed_number": 456,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because there isn't much",
+     "target_text": "あまりないから",
+     "known_audio_id": null,
+     "target1_audio_id": "8c95fd31-607b-402a-88bd-9dde7ad66303",
+     "target2_audio_id": "4a1713e5-9c2d-4e35-ab26-9b02b9232228",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0462L04B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0462L04B01",
+     "seed_number": 462,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "fought during the war",
+     "target_text": "戦争中に戦ったから",
+     "known_audio_id": "9806e712-0628-4f32-a001-84dfd8530d4d",
+     "target1_audio_id": "d28f176e-6ce4-4fa9-ad08-9196423e0ad9",
+     "target2_audio_id": "d9db0bd4-fd4d-4c1a-a69f-01004801f929",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0462L04B01",
+     "seed_number": 462,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "because he fought during the war",
+     "target_text": "戦争中に戦ったから",
+     "known_audio_id": null,
+     "target1_audio_id": "d28f176e-6ce4-4fa9-ad08-9196423e0ad9",
+     "target2_audio_id": "d9db0bd4-fd4d-4c1a-a69f-01004801f929",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0465L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0465L01B02",
+     "seed_number": 465,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "next is important",
+     "target_text": "次は大事だから",
+     "known_audio_id": "823d237f-abe5-490a-88a6-aae4936d59fc",
+     "target1_audio_id": "49cc48b1-d29d-4747-8b90-fd3d1e11e52f",
+     "target2_audio_id": "a43810a1-d4c5-4dc8-b39a-7fe03e0e7842",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0465L01B02",
+     "seed_number": 465,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because the next one is important",
+     "target_text": "次は大事だから",
+     "known_audio_id": null,
+     "target1_audio_id": "49cc48b1-d29d-4747-8b90-fd3d1e11e52f",
+     "target2_audio_id": "a43810a1-d4c5-4dc8-b39a-7fe03e0e7842",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0472L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0472L02B03",
+     "seed_number": 472,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the facts are important",
+     "target_text": "事実は大事だから",
+     "known_audio_id": "8ca27482-5ea3-4416-b960-d709c77f1062",
+     "target1_audio_id": "c324cbd3-a37d-47c7-9011-1740534b0216",
+     "target2_audio_id": "cfe54389-3ceb-4829-a0ef-c062225f2d0a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0472L02B03",
+     "seed_number": 472,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because the facts are important",
+     "target_text": "事実は大事だから",
+     "known_audio_id": null,
+     "target1_audio_id": "c324cbd3-a37d-47c7-9011-1740534b0216",
+     "target2_audio_id": "cfe54389-3ceb-4829-a0ef-c062225f2d0a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0472L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0472L03B02",
+     "seed_number": 472,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "not aware of",
+     "target_text": "知らないから",
+     "known_audio_id": "f71e2363-2626-43e7-9f7c-f1155657447b",
+     "target1_audio_id": "e98aae09-07bd-4729-b1ca-a9fc88173c37",
+     "target2_audio_id": "20fd0881-fcab-435f-89a4-cf95b078751e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0472L03B02",
+     "seed_number": 472,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because I'm not aware of it",
+     "target_text": "知らないから",
+     "known_audio_id": null,
+     "target1_audio_id": "e98aae09-07bd-4729-b1ca-a9fc88173c37",
+     "target2_audio_id": "20fd0881-fcab-435f-89a4-cf95b078751e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0473L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0473L01B01",
+     "seed_number": 473,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "don't want it",
+     "target_text": "いらないから",
+     "known_audio_id": "0146bf9e-f847-43dc-9e91-0d436c5fe4ca",
+     "target1_audio_id": "fce5d28b-58bc-4b0e-8e45-c1fbcd442872",
+     "target2_audio_id": "03df22ab-f680-4ab7-b3cb-550cadb3164c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0473L01B01",
+     "seed_number": 473,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because I don't want it",
+     "target_text": "いらないから",
+     "known_audio_id": null,
+     "target1_audio_id": "fce5d28b-58bc-4b0e-8e45-c1fbcd442872",
+     "target2_audio_id": "03df22ab-f680-4ab7-b3cb-550cadb3164c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0479L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0479L03B02",
+     "seed_number": 479,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "couldn't do",
+     "target_text": "できなかったから",
+     "known_audio_id": "ee92254e-b338-423b-8ca0-24c6e23b6488",
+     "target1_audio_id": "c557124c-e26d-4dec-bdc6-6c9449077f1d",
+     "target2_audio_id": "3f75b4d6-3d2d-461f-a1f9-eb0c5c7c73ed",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0479L03B02",
+     "seed_number": 479,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because I couldn't do it",
+     "target_text": "できなかったから",
+     "known_audio_id": null,
+     "target1_audio_id": "c557124c-e26d-4dec-bdc6-6c9449077f1d",
+     "target2_audio_id": "3f75b4d6-3d2d-461f-a1f9-eb0c5c7c73ed",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0479L03B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0479L03B03",
+     "seed_number": 479,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "only that much couldn't do",
+     "target_text": "それくらいしかできなかったから",
+     "known_audio_id": "4eb0a0a9-4652-4279-a3a2-ef77781250d1",
+     "target1_audio_id": "d2152d05-42ae-44da-836b-742709d20302",
+     "target2_audio_id": "3e2c52b7-3e05-40dd-b697-1abc37973424",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0479L03B03",
+     "seed_number": 479,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because I could only do that much",
+     "target_text": "それくらいしかできなかったから",
+     "known_audio_id": null,
+     "target1_audio_id": "d2152d05-42ae-44da-836b-742709d20302",
+     "target2_audio_id": "3e2c52b7-3e05-40dd-b697-1abc37973424",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0480L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0480L02B03",
+     "seed_number": 480,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "whatever he says it's almost time",
+     "target_text": "彼が何を言っても、もうすぐだから",
+     "known_audio_id": "ef633153-4cbd-4cbc-8380-9fda2e741d43",
+     "target1_audio_id": "15c2f3c6-a037-4575-b8ee-17e11f3df7e0",
+     "target2_audio_id": "e681f33b-5b38-4dc0-8f1d-e6a357dab393",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0480L02B03",
+     "seed_number": 480,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because whatever he says, it's almost time",
+     "target_text": "彼が何を言っても、もうすぐだから",
+     "known_audio_id": null,
+     "target1_audio_id": "15c2f3c6-a037-4575-b8ee-17e11f3df7e0",
+     "target2_audio_id": "e681f33b-5b38-4dc0-8f1d-e6a357dab393",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0482L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0482L02B02",
+     "seed_number": 482,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "not serious",
+     "target_text": "本気じゃないから",
+     "known_audio_id": "80dc5c36-1d1b-43a6-a872-85a01e0cdd2b",
+     "target1_audio_id": "eb083f3f-dafa-4808-8acc-0ad9ec0b6ed7",
+     "target2_audio_id": "d1da5630-c062-460c-896e-dcb99e462a4e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0482L02B02",
+     "seed_number": 482,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because they're not serious",
+     "target_text": "本気じゃないから",
+     "known_audio_id": null,
+     "target1_audio_id": "eb083f3f-dafa-4808-8acc-0ad9ec0b6ed7",
+     "target2_audio_id": "d1da5630-c062-460c-896e-dcb99e462a4e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0486L04B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0486L04B01",
+     "seed_number": 486,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think",
+     "target_text": "思うから",
+     "known_audio_id": "a487bc0f-cb56-496a-a2e7-acb9b5f0011f",
+     "target1_audio_id": "1c6a6022-bbf1-454c-865f-498aca44532e",
+     "target2_audio_id": "d4442d74-327c-4e05-b531-e4d86ecdd561",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0486L04B01",
+     "seed_number": 486,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "because I think",
+     "target_text": "思うから",
+     "known_audio_id": null,
+     "target1_audio_id": "1c6a6022-bbf1-454c-865f-498aca44532e",
+     "target2_audio_id": "d4442d74-327c-4e05-b531-e4d86ecdd561",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0492L03B04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0492L03B04",
+     "seed_number": 492,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because the most",
+     "target_text": "一番だから",
+     "known_audio_id": "77570386-09dc-48d9-b612-6a3321b2a23e",
+     "target1_audio_id": "cd0b9a8f-4eba-436b-b921-c76d2b916f04",
+     "target2_audio_id": "22314f3a-ff2a-4425-94e0-ad756c4928e8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0492L03B04",
+     "seed_number": 492,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because it's the best",
+     "target_text": "一番だから",
+     "known_audio_id": null,
+     "target1_audio_id": "cd0b9a8f-4eba-436b-b921-c76d2b916f04",
+     "target2_audio_id": "22314f3a-ff2a-4425-94e0-ad756c4928e8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0492L04B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0492L04B01",
+     "seed_number": 492,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "interesting",
+     "target_text": "面白いから",
+     "known_audio_id": "1e6b91e3-40ba-4333-9f01-ee6a4d7629c7",
+     "target1_audio_id": "475f880c-7833-43a2-a44c-5781d6d764f1",
+     "target2_audio_id": "684c7e2a-3297-4963-b689-f84743dddbdb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0492L04B01",
+     "seed_number": 492,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "because it's interesting",
+     "target_text": "面白いから",
+     "known_audio_id": null,
+     "target1_audio_id": "475f880c-7833-43a2-a44c-5781d6d764f1",
+     "target2_audio_id": "684c7e2a-3297-4963-b689-f84743dddbdb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0494L03B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0494L03B01",
+     "seed_number": 494,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "happens",
+     "target_text": "起きるから",
+     "known_audio_id": "7f5a044e-e7de-4fb3-8a0d-4ac7e44c1cdb",
+     "target1_audio_id": "99fbef61-48a2-4301-894e-36c0233aea0b",
+     "target2_audio_id": "095f5fee-e468-4925-be3a-9d386e6b70f5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0494L03B01",
+     "seed_number": 494,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because it happens",
+     "target_text": "起きるから",
+     "known_audio_id": null,
+     "target1_audio_id": "99fbef61-48a2-4301-894e-36c0233aea0b",
+     "target2_audio_id": "095f5fee-e468-4925-be3a-9d386e6b70f5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0506L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0506L01B03",
+     "seed_number": 506,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "long ago is important",
+     "target_text": "昔は大事だから",
+     "known_audio_id": "82752b21-0137-4755-9c52-5776662ce319",
+     "target1_audio_id": "5cdcd526-98eb-4545-9b54-9a50ea00d788",
+     "target2_audio_id": "999fb352-4e13-41ec-9c3b-8d04cf8d0b92",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0506L01B03",
+     "seed_number": 506,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because the past is important",
+     "target_text": "昔は大事だから",
+     "known_audio_id": null,
+     "target1_audio_id": "5cdcd526-98eb-4545-9b54-9a50ea00d788",
+     "target2_audio_id": "999fb352-4e13-41ec-9c3b-8d04cf8d0b92",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0508L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0508L03B02",
+     "seed_number": 508,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "no point",
+     "target_text": "意味がないから",
+     "known_audio_id": "37441845-19a7-41ce-aa1c-65c9761c6d83",
+     "target1_audio_id": "61493fe7-ef4c-45b4-87e6-25fea00b52ee",
+     "target2_audio_id": "dc031f0b-9207-4aea-9330-a12584be7ddf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0508L03B02",
+     "seed_number": 508,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because there's no point",
+     "target_text": "意味がないから",
+     "known_audio_id": null,
+     "target1_audio_id": "61493fe7-ef4c-45b4-87e6-25fea00b52ee",
+     "target2_audio_id": "dc031f0b-9207-4aea-9330-a12584be7ddf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0508L03B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0508L03B03",
+     "seed_number": 508,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "worrying has no point",
+     "target_text": "心配をしても意味がないから",
+     "known_audio_id": "b563289e-7dc6-482d-a022-b2ce024bbed0",
+     "target1_audio_id": "0123b5da-a0a8-4f91-8328-995427568835",
+     "target2_audio_id": "36de149b-97d4-47a5-9851-ab9d0996a104",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0508L03B03",
+     "seed_number": 508,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because worrying has no point",
+     "target_text": "心配をしても意味がないから",
+     "known_audio_id": null,
+     "target1_audio_id": "0123b5da-a0a8-4f91-8328-995427568835",
+     "target2_audio_id": "36de149b-97d4-47a5-9851-ab9d0996a104",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0510L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0510L03B02",
+     "seed_number": 510,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "gone to look for",
+     "target_text": "探しに行ったから",
+     "known_audio_id": "5c3d1bf3-e83a-4a21-b9e3-4f49693c0d8e",
+     "target1_audio_id": "4f58800a-64e6-4e69-839c-72dead0733f0",
+     "target2_audio_id": "a6ed2141-1055-4af2-8c4d-d954899bde37",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0510L03B02",
+     "seed_number": 510,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because she's gone to look for it",
+     "target_text": "探しに行ったから",
+     "known_audio_id": null,
+     "target1_audio_id": "4f58800a-64e6-4e69-839c-72dead0733f0",
+     "target2_audio_id": "a6ed2141-1055-4af2-8c4d-d954899bde37",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0519L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0519L02B01",
+     "seed_number": 519,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "haven't seen",
+     "target_text": "見てないから",
+     "known_audio_id": "f980a23f-91ee-4ad3-a2a4-e6507a286d49",
+     "target1_audio_id": "34e5285b-294a-45a0-9bee-18b355d66530",
+     "target2_audio_id": "fbfabda2-919e-460d-afb8-75eb72dce5ca",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0519L02B01",
+     "seed_number": 519,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because I haven't seen it",
+     "target_text": "見てないから",
+     "known_audio_id": null,
+     "target1_audio_id": "34e5285b-294a-45a0-9bee-18b355d66530",
+     "target2_audio_id": "fbfabda2-919e-460d-afb8-75eb72dce5ca",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0522L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0522L01B02",
+     "seed_number": 522,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "was stupid",
+     "target_text": "バカだったから",
+     "known_audio_id": "3e2860bf-fa81-4804-b4b4-04d93182ae52",
+     "target1_audio_id": "33dcf56d-7389-4454-a261-25e04d5ed59b",
+     "target2_audio_id": "60d8969c-b7b1-4474-a683-760b0e017604",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0522L01B02",
+     "seed_number": 522,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because it was stupid",
+     "target_text": "バカだったから",
+     "known_audio_id": null,
+     "target1_audio_id": "33dcf56d-7389-4454-a261-25e04d5ed59b",
+     "target2_audio_id": "60d8969c-b7b1-4474-a683-760b0e017604",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0526L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0526L02B02",
+     "seed_number": 526,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "can't believe",
+     "target_text": "信じられないから",
+     "known_audio_id": "ddce3bc6-ab84-46d0-8a04-597d4fd266a2",
+     "target1_audio_id": "7cc965b5-3563-4849-a547-cc115c7ed2a0",
+     "target2_audio_id": "09e6fe7c-b365-4e2d-9495-8def67a13077",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0526L02B02",
+     "seed_number": 526,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because I can't believe it",
+     "target_text": "信じられないから",
+     "known_audio_id": null,
+     "target1_audio_id": "7cc965b5-3563-4849-a547-cc115c7ed2a0",
+     "target2_audio_id": "09e6fe7c-b365-4e2d-9495-8def67a13077",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0528L03B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0528L03B01",
+     "seed_number": 528,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "put",
+     "target_text": "置くから",
+     "known_audio_id": "827b0220-04bf-48e6-83f7-fccb08748361",
+     "target1_audio_id": "7b8bf38c-fd41-4aba-8974-ee2748998aee",
+     "target2_audio_id": "0ab5e3fc-1f8d-4432-bd20-9b04c8f98969",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0528L03B01",
+     "seed_number": 528,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because I'll put it",
+     "target_text": "置くから",
+     "known_audio_id": null,
+     "target1_audio_id": "7b8bf38c-fd41-4aba-8974-ee2748998aee",
+     "target2_audio_id": "0ab5e3fc-1f8d-4432-bd20-9b04c8f98969",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0530L01U01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0530L01U01",
+     "seed_number": 530,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "so I can count them",
+     "target_text": "数えるから",
+     "known_audio_id": "08715842-6dd9-4db9-bc40-e70fcb0e6cb1",
+     "target1_audio_id": "35605bdb-9972-4274-a2f1-db19c3ef1d43",
+     "target2_audio_id": "609d1b62-bded-402d-913f-4e0eb9e20532",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0530L01U01",
+     "seed_number": 530,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because I'll count them",
+     "target_text": "数えるから",
+     "known_audio_id": null,
+     "target1_audio_id": "35605bdb-9972-4274-a2f1-db19c3ef1d43",
+     "target2_audio_id": "609d1b62-bded-402d-913f-4e0eb9e20532",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0531L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0531L02B02",
+     "seed_number": 531,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "it's not that",
+     "target_text": "わけじゃないから",
+     "known_audio_id": "3df4c7ae-5970-4e71-956f-84ef5172fa43",
+     "target1_audio_id": "8d53eaec-821f-4135-a4b1-1f5f358e54a5",
+     "target2_audio_id": "082b28cb-1001-45f0-94eb-45f1d93516b6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0531L02B02",
+     "seed_number": 531,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because it's not that",
+     "target_text": "わけじゃないから",
+     "known_audio_id": null,
+     "target1_audio_id": "8d53eaec-821f-4135-a4b1-1f5f358e54a5",
+     "target2_audio_id": "082b28cb-1001-45f0-94eb-45f1d93516b6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0540L03B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0540L03B01",
+     "seed_number": 540,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "don't mind",
+     "target_text": "気にしないから",
+     "known_audio_id": "4ebd0d00-5509-46fa-8d0c-7ad3749a13d0",
+     "target1_audio_id": "0e6884fc-667b-4531-8a7a-a32519b69aec",
+     "target2_audio_id": "c310f35c-55d5-4192-9ce6-9c41930542d9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0540L03B01",
+     "seed_number": 540,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because I don't mind",
+     "target_text": "気にしないから",
+     "known_audio_id": null,
+     "target1_audio_id": "0e6884fc-667b-4531-8a7a-a32519b69aec",
+     "target2_audio_id": "c310f35c-55d5-4192-9ce6-9c41930542d9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0555L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0555L02B02",
+     "seed_number": 555,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "go to fetch",
+     "target_text": "取りに行くから",
+     "known_audio_id": "725403a1-4760-47e0-a396-0f7806d6417f",
+     "target1_audio_id": "fca94041-b7f8-4873-b80f-0c64f4480bb7",
+     "target2_audio_id": "1491e127-75e5-4c7d-8c8e-7b46897668e8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0555L02B02",
+     "seed_number": 555,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because I'll go and fetch it",
+     "target_text": "取りに行くから",
+     "known_audio_id": null,
+     "target1_audio_id": "fca94041-b7f8-4873-b80f-0c64f4480bb7",
+     "target2_audio_id": "1491e127-75e5-4c7d-8c8e-7b46897668e8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0559L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0559L02B01",
+     "seed_number": 559,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "pass through",
+     "target_text": "通るから",
+     "known_audio_id": "0bb155b7-1047-44e2-a64c-e345524964c5",
+     "target1_audio_id": "9a809d5b-d06d-402a-b18f-0dee2459f480",
+     "target2_audio_id": "f50bb5f0-c30c-4dcb-8e95-05a60ce30474",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0559L02B01",
+     "seed_number": 559,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because I'll pass through",
+     "target_text": "通るから",
+     "known_audio_id": null,
+     "target1_audio_id": "9a809d5b-d06d-402a-b18f-0dee2459f480",
+     "target2_audio_id": "f50bb5f0-c30c-4dcb-8e95-05a60ce30474",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0594L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0594L03B02",
+     "seed_number": 594,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "shared toys with sister",
+     "target_text": "妹とおもちゃを分けたから",
+     "known_audio_id": "99cdbff0-3169-4397-a73a-a9880a517d20",
+     "target1_audio_id": "aedba473-b325-4e36-aa0a-97f06d0bca34",
+     "target2_audio_id": "8b58e499-cc9b-4aff-8756-efe5e2ab3a10",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0594L03B02",
+     "seed_number": 594,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because I shared toys with my sister",
+     "target_text": "妹とおもちゃを分けたから",
+     "known_audio_id": null,
+     "target1_audio_id": "aedba473-b325-4e36-aa0a-97f06d0bca34",
+     "target2_audio_id": "8b58e499-cc9b-4aff-8756-efe5e2ab3a10",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0618L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0618L02B02",
+     "seed_number": 618,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "doesn't feel",
+     "target_text": "感じないから",
+     "known_audio_id": "663b5a7b-cfad-4b66-b5e8-6bef5db4d23c",
+     "target1_audio_id": "ae6270aa-299c-4575-a340-eaf9ed9f53d0",
+     "target2_audio_id": "369c5b20-18df-43ca-ac86-be6596e94628",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0618L02B02",
+     "seed_number": 618,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because I don't feel it",
+     "target_text": "感じないから",
+     "known_audio_id": null,
+     "target1_audio_id": "ae6270aa-299c-4575-a340-eaf9ed9f53d0",
+     "target2_audio_id": "369c5b20-18df-43ca-ac86-be6596e94628",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0622L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0622L02B02",
+     "seed_number": 622,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "knew that",
+     "target_text": "って知ってたから",
+     "known_audio_id": "89b553b3-c164-4b0d-8c9b-a1c3a1868e0c",
+     "target1_audio_id": "9220fede-1d98-4e8b-b7aa-0c42c2a4c0d2",
+     "target2_audio_id": "6b7b0b81-9a6c-4c42-b3c1-5d5dcb879428",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0622L02B02",
+     "seed_number": 622,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because I knew that",
+     "target_text": "って知ってたから",
+     "known_audio_id": null,
+     "target1_audio_id": "9220fede-1d98-4e8b-b7aa-0c42c2a4c0d2",
+     "target2_audio_id": "6b7b0b81-9a6c-4c42-b3c1-5d5dcb879428",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0626L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0626L01B02",
+     "seed_number": 626,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "not thirsty",
+     "target_text": "喉乾いてないから",
+     "known_audio_id": "2336ec03-8e50-43d1-bf34-c5746de694d0",
+     "target1_audio_id": "807a08d0-35b5-433c-b7d6-fe250f050f41",
+     "target2_audio_id": "21f748d0-96b7-4f17-8549-1fae5ae16958",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0626L01B02",
+     "seed_number": 626,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because I'm not thirsty",
+     "target_text": "喉乾いてないから",
+     "known_audio_id": null,
+     "target1_audio_id": "807a08d0-35b5-433c-b7d6-fe250f050f41",
+     "target2_audio_id": "21f748d0-96b7-4f17-8549-1fae5ae16958",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0656L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0656L01B02",
+     "seed_number": 656,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "with you all today",
+     "target_text": "今日ご一緒にできますから",
+     "known_audio_id": "c106e68a-e4bc-42df-b268-8e7bbdbcdfe7",
+     "target1_audio_id": "73866063-358f-45af-856e-568492e54001",
+     "target2_audio_id": "5a2bdf84-ba09-404f-9643-43ff613aa4c3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0656L01B02",
+     "seed_number": 656,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because I can be with you all today",
+     "target_text": "今日ご一緒にできますから",
+     "known_audio_id": null,
+     "target1_audio_id": "73866063-358f-45af-856e-568492e54001",
+     "target2_audio_id": "5a2bdf84-ba09-404f-9643-43ff613aa4c3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0656L01B04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0656L01B04",
+     "seed_number": 656,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "with you all at work",
+     "target_text": "仕事でご一緒にできますから",
+     "known_audio_id": "bae5c4a8-b20c-409e-8bfc-54eaf2aae9ec",
+     "target1_audio_id": "e9c97f14-5392-461a-a9d8-016b14393018",
+     "target2_audio_id": "835912bb-a655-4dd3-992f-773e502e1ecb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0656L01B04",
+     "seed_number": 656,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because I can be with you all at work",
+     "target_text": "仕事でご一緒にできますから",
+     "known_audio_id": null,
+     "target1_audio_id": "e9c97f14-5392-461a-a9d8-016b14393018",
+     "target2_audio_id": "835912bb-a655-4dd3-992f-773e502e1ecb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0657L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0657L01B01",
+     "seed_number": 657,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "with everyone today",
+     "target_text": "今日皆さんとご一緒にできますから",
+     "known_audio_id": "03d5390c-d1e4-45af-ab98-021f2e8cada8",
+     "target1_audio_id": "0ac825b8-d69e-49e7-a209-d931d01b650f",
+     "target2_audio_id": "5048c027-afee-4ef2-a68b-f936fb6e0fb4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0657L01B01",
+     "seed_number": 657,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because I can be with everyone today",
+     "target_text": "今日皆さんとご一緒にできますから",
+     "known_audio_id": null,
+     "target1_audio_id": "0ac825b8-d69e-49e7-a209-d931d01b650f",
+     "target2_audio_id": "5048c027-afee-4ef2-a68b-f936fb6e0fb4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0657L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0657L01B02",
+     "seed_number": 657,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "everyone is doing well",
+     "target_text": "皆さんとてもよくやっておられますから",
+     "known_audio_id": "8da9a43d-19ec-4611-b2c9-3d7f5bdbb69a",
+     "target1_audio_id": "b638ac6b-c29f-4298-9f56-a22fccdda6f3",
+     "target2_audio_id": "7a2a3937-9357-494f-80f2-74acc34014e2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0657L01B02",
+     "seed_number": 657,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because everyone is doing very well",
+     "target_text": "皆さんとてもよくやっておられますから",
+     "known_audio_id": null,
+     "target1_audio_id": "b638ac6b-c29f-4298-9f56-a22fccdda6f3",
+     "target2_audio_id": "7a2a3937-9357-494f-80f2-74acc34014e2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0657L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0657L01B03",
+     "seed_number": 657,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "everyone together",
+     "target_text": "皆さんとご一緒にできますから",
+     "known_audio_id": "7f0737da-d225-442c-9643-dc48c80f357b",
+     "target1_audio_id": "2e514b83-0743-4590-b930-5c10812fb0d3",
+     "target2_audio_id": "5f78e895-e26b-4008-b9cd-19aa317305a9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0657L01B03",
+     "seed_number": 657,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because I can be together with everyone",
+     "target_text": "皆さんとご一緒にできますから",
+     "known_audio_id": null,
+     "target1_audio_id": "2e514b83-0743-4590-b930-5c10812fb0d3",
+     "target2_audio_id": "5f78e895-e26b-4008-b9cd-19aa317305a9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0657L01B03",
+    "set": {
+     "known_text": "everyone together",
+     "known_audio_id": "7f0737da-d225-442c-9643-dc48c80f357b"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0657L01B02",
+    "set": {
+     "known_text": "everyone is doing well",
+     "known_audio_id": "8da9a43d-19ec-4611-b2c9-3d7f5bdbb69a"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0657L01B01",
+    "set": {
+     "known_text": "with everyone today",
+     "known_audio_id": "03d5390c-d1e4-45af-ab98-021f2e8cada8"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0656L01B04",
+    "set": {
+     "known_text": "with you all at work",
+     "known_audio_id": "bae5c4a8-b20c-409e-8bfc-54eaf2aae9ec"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0656L01B02",
+    "set": {
+     "known_text": "with you all today",
+     "known_audio_id": "c106e68a-e4bc-42df-b268-8e7bbdbcdfe7"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0626L01B02",
+    "set": {
+     "known_text": "not thirsty",
+     "known_audio_id": "2336ec03-8e50-43d1-bf34-c5746de694d0"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0622L02B02",
+    "set": {
+     "known_text": "knew that",
+     "known_audio_id": "89b553b3-c164-4b0d-8c9b-a1c3a1868e0c"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0618L02B02",
+    "set": {
+     "known_text": "doesn't feel",
+     "known_audio_id": "663b5a7b-cfad-4b66-b5e8-6bef5db4d23c"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0594L03B02",
+    "set": {
+     "known_text": "shared toys with sister",
+     "known_audio_id": "99cdbff0-3169-4397-a73a-a9880a517d20"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0559L02B01",
+    "set": {
+     "known_text": "pass through",
+     "known_audio_id": "0bb155b7-1047-44e2-a64c-e345524964c5"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0555L02B02",
+    "set": {
+     "known_text": "go to fetch",
+     "known_audio_id": "725403a1-4760-47e0-a396-0f7806d6417f"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0540L03B01",
+    "set": {
+     "known_text": "don't mind",
+     "known_audio_id": "4ebd0d00-5509-46fa-8d0c-7ad3749a13d0"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0531L02B02",
+    "set": {
+     "known_text": "it's not that",
+     "known_audio_id": "3df4c7ae-5970-4e71-956f-84ef5172fa43"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0530L01U01",
+    "set": {
+     "known_text": "so I can count them",
+     "known_audio_id": "08715842-6dd9-4db9-bc40-e70fcb0e6cb1"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0528L03B01",
+    "set": {
+     "known_text": "put",
+     "known_audio_id": "827b0220-04bf-48e6-83f7-fccb08748361"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0526L02B02",
+    "set": {
+     "known_text": "can't believe",
+     "known_audio_id": "ddce3bc6-ab84-46d0-8a04-597d4fd266a2"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0522L01B02",
+    "set": {
+     "known_text": "was stupid",
+     "known_audio_id": "3e2860bf-fa81-4804-b4b4-04d93182ae52"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0519L02B01",
+    "set": {
+     "known_text": "haven't seen",
+     "known_audio_id": "f980a23f-91ee-4ad3-a2a4-e6507a286d49"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0510L03B02",
+    "set": {
+     "known_text": "gone to look for",
+     "known_audio_id": "5c3d1bf3-e83a-4a21-b9e3-4f49693c0d8e"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0508L03B03",
+    "set": {
+     "known_text": "worrying has no point",
+     "known_audio_id": "b563289e-7dc6-482d-a022-b2ce024bbed0"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0508L03B02",
+    "set": {
+     "known_text": "no point",
+     "known_audio_id": "37441845-19a7-41ce-aa1c-65c9761c6d83"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0506L01B03",
+    "set": {
+     "known_text": "long ago is important",
+     "known_audio_id": "82752b21-0137-4755-9c52-5776662ce319"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0494L03B01",
+    "set": {
+     "known_text": "happens",
+     "known_audio_id": "7f5a044e-e7de-4fb3-8a0d-4ac7e44c1cdb"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0492L04B01",
+    "set": {
+     "known_text": "interesting",
+     "known_audio_id": "1e6b91e3-40ba-4333-9f01-ee6a4d7629c7"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0492L03B04",
+    "set": {
+     "known_text": "because the most",
+     "known_audio_id": "77570386-09dc-48d9-b612-6a3321b2a23e"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0486L04B01",
+    "set": {
+     "known_text": "I think",
+     "known_audio_id": "a487bc0f-cb56-496a-a2e7-acb9b5f0011f"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0482L02B02",
+    "set": {
+     "known_text": "not serious",
+     "known_audio_id": "80dc5c36-1d1b-43a6-a872-85a01e0cdd2b"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0480L02B03",
+    "set": {
+     "known_text": "whatever he says it's almost time",
+     "known_audio_id": "ef633153-4cbd-4cbc-8380-9fda2e741d43"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0479L03B03",
+    "set": {
+     "known_text": "only that much couldn't do",
+     "known_audio_id": "4eb0a0a9-4652-4279-a3a2-ef77781250d1"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0479L03B02",
+    "set": {
+     "known_text": "couldn't do",
+     "known_audio_id": "ee92254e-b338-423b-8ca0-24c6e23b6488"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0473L01B01",
+    "set": {
+     "known_text": "don't want it",
+     "known_audio_id": "0146bf9e-f847-43dc-9e91-0d436c5fe4ca"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0472L03B02",
+    "set": {
+     "known_text": "not aware of",
+     "known_audio_id": "f71e2363-2626-43e7-9f7c-f1155657447b"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0472L02B03",
+    "set": {
+     "known_text": "the facts are important",
+     "known_audio_id": "8ca27482-5ea3-4416-b960-d709c77f1062"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0465L01B02",
+    "set": {
+     "known_text": "next is important",
+     "known_audio_id": "823d237f-abe5-490a-88a6-aae4936d59fc"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0462L04B01",
+    "set": {
+     "known_text": "fought during the war",
+     "known_audio_id": "9806e712-0628-4f32-a001-84dfd8530d4d"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01B01",
+    "set": {
+     "known_text": "not very much",
+     "known_audio_id": "5825f9ab-5725-4f1f-b568-63fa1164e486"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0451L01B01",
+    "set": {
+     "known_text": "they want to do",
+     "known_audio_id": "0142668b-f02c-44e6-bd85-85d215be318f"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

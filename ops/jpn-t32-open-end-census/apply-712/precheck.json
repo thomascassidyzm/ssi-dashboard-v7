@@ -18,7 +18,53 @@
    "held": 0
   }
  },
- "held": [],
+ "held": [
+  {
+   "kind": "rewords",
+   "phrase_id": "jpn_for_eng:S0475L03B01",
+   "english_expected": "many reasons",
+   "japanese_expected": "理由はたくさんあるから",
+   "live_now": null,
+   "english_new": "because there are many reasons",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"because there are many reasons\" is already recorded in eng — 1 clip(s): 67c52e57-a287-47b9-9cee-0483e07abba4 (voice cartesia_71a7ad14-091c-4e8e-a314-022ece01c121, ara_eg_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voic"
+  },
+  {
+   "kind": "rewords",
+   "phrase_id": "jpn_for_eng:S0603L01B01",
+   "english_expected": "that time",
+   "japanese_expected": "その時から",
+   "live_now": null,
+   "english_new": "since that time",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"since that time\" is already recorded in eng — 6 clip(s): d3378c31-21b2-4c13-8e64-c82ea092a9b7 (voice azure_en-GB-OliverNeural, eng_for_sin target2); 0c30b8fc-bf82-4aa8-bbe4-4f96874ef0d1 (voice azure_en-GB-SoniaNeural, hin_for_eng known); 758e8254-d6f2-4cb0-b5e4-e2398bef08d7 (voice bedd6226, eng_for"
+  },
+  {
+   "kind": "addend",
+   "phrase_id": "jpn_for_eng:S0473L01B01",
+   "english_expected": "don't want it",
+   "japanese_expected": "いらないから",
+   "live_now": null,
+   "english_new": "because I don't want it",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"because I don't want it\" is already recorded in eng — 1 clip(s): fa94c25e-0f36-4127-8134-e311e20aa500 (voice cartesia_71a7ad14-091c-4e8e-a314-022ece01c121, ara_eg_for_eng known). Recordings are per language: link an existing clip (POST /api/production/jpn_for_eng/link-clip), or take the voice quest"
+  },
+  {
+   "kind": "addend",
+   "phrase_id": "jpn_for_eng:S0492L04B01",
+   "english_expected": "interesting",
+   "japanese_expected": "面白いから",
+   "live_now": null,
+   "english_new": "because it's interesting",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"because it's interesting\" is already recorded in eng — 3 clip(s): aa7861c1-c757-4ca0-92ab-1fa293df8f76 (voice cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef, cym_sv2_for_eng known); 0cd5915b-caf6-4506-8d9f-47beeb2549d9 (voice legacy_import, cym_n_for_eng known); 9e36b2af-b232-401c-97cd-4c39d1cb9619 "
+  },
+  {
+   "kind": "addend",
+   "phrase_id": "jpn_for_eng:S0626L01B02",
+   "english_expected": "not thirsty",
+   "japanese_expected": "喉乾いてないから",
+   "live_now": null,
+   "english_new": "because I'm not thirsty",
+   "reason": "no live clip for the new English: EXISTS_IN_LANGUAGE \"because I'm not thirsty\" is already recorded in eng — 2 clip(s): dea3628b-115a-4ece-a725-18d96d809666 (voice cartesia_71a7ad14-091c-4e8e-a314-022ece01c121, ara_lb_for_eng known); 94b8f87f-448a-4543-9d9e-666de27e338f (voice cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef, cym_nv2_for_eng known). Recor"
+  }
+ ],
  "pre_audio": {
   "jpn_for_eng:S0457L02B01": {
    "known": "ffcf10b9-a824-4935-882c-472c76ed6425",
