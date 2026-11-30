@@ -1,0 +1,87 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01B02",
+    "set": {
+     "known_text": "because it's not very good",
+     "known_audio_id": "4a70c4af-ddf5-4d18-b959-28b5d1b0f3a3"
+    },
+    "expect": {
+     "seed_number": 456,
+     "lego_index": 1,
+     "known_text": "not very likely",
+     "target_text": "あまりよくないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01B03",
+    "set": {
+     "known_text": "because I don't do it much",
+     "known_audio_id": "0ad00b27-27df-461a-b903-8f4d1b3128eb"
+    },
+    "expect": {
+     "seed_number": 456,
+     "lego_index": 1,
+     "known_text": "not too much",
+     "target_text": "あまりしないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01U05",
+    "set": {
+     "known_text": "she was saying there isn't much",
+     "known_audio_id": "185b15d9-8fa7-4e77-b697-99d227f067e4"
+    },
+    "expect": {
+     "seed_number": 456,
+     "lego_index": 1,
+     "known_text": "there's not much of it",
+     "target_text": "あまりないと話してた"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0458L01B02",
+    "set": {
+     "known_text": "because it was good in the old days",
+     "known_audio_id": "15b00b09-d29b-4021-87f7-228e8f5ef20a"
+    },
+    "expect": {
+     "seed_number": 458,
+     "lego_index": 1,
+     "known_text": "long ago",
+     "target_text": "昔はよかったから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0460L03B01",
+    "set": {
+     "known_text": "because there's a shop",
+     "known_audio_id": "47ed47f3-87d5-4608-828f-b0a2a9053f42"
+    },
+    "expect": {
+     "seed_number": 460,
+     "lego_index": 3,
+     "known_text": "a shop",
+     "target_text": "店があるから"
+    }
+   }
+  ],
+  "apply": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs712-rewords",
+   "batch": 1
+  }
+ },
+ "status": 409,
+ "response": {
+  "error": "canceling statement due to statement timeout",
+  "code": "57014",
+  "applied": false
+ }
+}

@@ -1,0 +1,419 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0457L02B01",
+    "expect": {
+     "seed_number": 457,
+     "lego_index": 2,
+     "known_text": "a field",
+     "target_text": "分野があるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0457L02B03",
+    "expect": {
+     "seed_number": 457,
+     "lego_index": 2,
+     "known_text": "about the area",
+     "target_text": "分野があることがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0472L02B01",
+    "expect": {
+     "seed_number": 472,
+     "lego_index": 2,
+     "known_text": "the facts",
+     "target_text": "事実があるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0472L03B03",
+    "expect": {
+     "seed_number": 472,
+     "lego_index": 3,
+     "known_text": "not aware of the facts",
+     "target_text": "事実を知らないことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0473L01B02",
+    "expect": {
+     "seed_number": 473,
+     "lego_index": 1,
+     "known_text": "it's not needed",
+     "target_text": "いらないことがある"
+    }
+   }
+  ],
+  "apply": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs712-deletes",
+   "batch": 1
+  }
+ },
+ "status": 200,
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0457L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0457L02B01",
+     "seed_number": 457,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "a field",
+     "target_text": "分野があるから",
+     "known_audio_id": "ffcf10b9-a824-4935-882c-472c76ed6425",
+     "target1_audio_id": "d298c599-cc95-4313-a421-84aff2f05292",
+     "target2_audio_id": "3abf8a94-cfb7-4fbf-9b47-097b2a522a3a",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0457L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0457L02B03",
+     "seed_number": 457,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "about the area",
+     "target_text": "分野があることがある",
+     "known_audio_id": "584e8d52-b236-4143-8ede-030a291a5cfe",
+     "target1_audio_id": "88e43f92-0d0b-449a-b06b-720084c85841",
+     "target2_audio_id": "30599977-ed73-4abf-86d7-f5edd8898f50",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0472L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0472L02B01",
+     "seed_number": 472,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the facts",
+     "target_text": "事実があるから",
+     "known_audio_id": "ffa3e3e9-66e9-4ef7-af27-c9fb23fe8f5c",
+     "target1_audio_id": "7846a918-0b56-4532-ad3d-b222013f1923",
+     "target2_audio_id": "b6f339d0-405b-4139-9277-ef42cafa06d4",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0472L03B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0472L03B03",
+     "seed_number": 472,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "not aware of the facts",
+     "target_text": "事実を知らないことがある",
+     "known_audio_id": "e839d63a-030a-41c8-abeb-1073bcacd776",
+     "target1_audio_id": "339e6779-8369-4a8a-9d1d-6ceaf1c74b2c",
+     "target2_audio_id": "865bb1bf-8360-4eb8-8679-2808b9400fe4",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0473L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0473L01B02",
+     "seed_number": 473,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "it's not needed",
+     "target_text": "いらないことがある",
+     "known_audio_id": "467de33b-1459-4b96-860c-2966f15916c3",
+     "target1_audio_id": "ceac8ed7-65f7-4a89-8d4b-6114e930c9ed",
+     "target2_audio_id": "a4028ee8-6848-4747-8537-368e0c3a71e8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0473L01B02",
+     "seed_number": 473,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "it's not needed",
+     "target_text": "いらないことがある",
+     "word_count": 9,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:50:23.033Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "467de33b-1459-4b96-860c-2966f15916c3",
+     "target1_audio_id": "ceac8ed7-65f7-4a89-8d4b-6114e930c9ed",
+     "target2_audio_id": "a4028ee8-6848-4747-8537-368e0c3a71e8",
+     "qa_checked": null,
+     "target1_duration_ms": 2688,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0472L03B03",
+     "seed_number": 472,
+     "lego_index": 3,
+     "position": 5,
+     "known_text": "not aware of the facts",
+     "target_text": "事実を知らないことがある",
+     "word_count": 12,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:50:08.332Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "e839d63a-030a-41c8-abeb-1073bcacd776",
+     "target1_audio_id": "339e6779-8369-4a8a-9d1d-6ceaf1c74b2c",
+     "target2_audio_id": "865bb1bf-8360-4eb8-8679-2808b9400fe4",
+     "qa_checked": null,
+     "target1_duration_ms": 1680,
+     "target2_duration_ms": 1840,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0472L02B01",
+     "seed_number": 472,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "the facts",
+     "target_text": "事実があるから",
+     "word_count": 7,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:50:08.235Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "ffa3e3e9-66e9-4ef7-af27-c9fb23fe8f5c",
+     "target1_audio_id": "7846a918-0b56-4532-ad3d-b222013f1923",
+     "target2_audio_id": "b6f339d0-405b-4139-9277-ef42cafa06d4",
+     "qa_checked": null,
+     "target1_duration_ms": 2664,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0457L02B03",
+     "seed_number": 457,
+     "lego_index": 2,
+     "position": 3,
+     "known_text": "about the area",
+     "target_text": "分野があることがある",
+     "word_count": 10,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:39:25.017Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "584e8d52-b236-4143-8ede-030a291a5cfe",
+     "target1_audio_id": "88e43f92-0d0b-449a-b06b-720084c85841",
+     "target2_audio_id": "30599977-ed73-4abf-86d7-f5edd8898f50",
+     "qa_checked": null,
+     "target1_duration_ms": 2976,
+     "target2_duration_ms": 2832,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0457L02B01",
+     "seed_number": 457,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "a field",
+     "target_text": "分野があるから",
+     "word_count": 7,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:39:25.017Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "ffcf10b9-a824-4935-882c-472c76ed6425",
+     "target1_audio_id": "d298c599-cc95-4313-a421-84aff2f05292",
+     "target2_audio_id": "3abf8a94-cfb7-4fbf-9b47-097b2a522a3a",
+     "qa_checked": null,
+     "target1_duration_ms": 2592,
+     "target2_duration_ms": 2472,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

@@ -1,0 +1,6516 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0457L02B01",
+    "expect": {
+     "seed_number": 457,
+     "lego_index": 2,
+     "known_text": "a field",
+     "target_text": "分野があるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0457L02B03",
+    "expect": {
+     "seed_number": 457,
+     "lego_index": 2,
+     "known_text": "about the area",
+     "target_text": "分野があることがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0472L02B01",
+    "expect": {
+     "seed_number": 472,
+     "lego_index": 2,
+     "known_text": "the facts",
+     "target_text": "事実があるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0472L03B03",
+    "expect": {
+     "seed_number": 472,
+     "lego_index": 3,
+     "known_text": "not aware of the facts",
+     "target_text": "事実を知らないことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0473L01B02",
+    "expect": {
+     "seed_number": 473,
+     "lego_index": 1,
+     "known_text": "it's not needed",
+     "target_text": "いらないことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0475L03B02",
+    "expect": {
+     "seed_number": 475,
+     "lego_index": 3,
+     "known_text": "there are many",
+     "target_text": "たくさんあることがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0477L03B02",
+    "expect": {
+     "seed_number": 477,
+     "lego_index": 3,
+     "known_text": "second day",
+     "target_text": "二日目があるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0479L03B04",
+    "expect": {
+     "seed_number": 479,
+     "lego_index": 3,
+     "known_text": "because couldn't do",
+     "target_text": "できなかったことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0480L02B04",
+    "expect": {
+     "seed_number": 480,
+     "lego_index": 2,
+     "known_text": "because almost",
+     "target_text": "もうすぐあるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0486L04B03",
+    "expect": {
+     "seed_number": 486,
+     "lego_index": 4,
+     "known_text": "because I think",
+     "target_text": "思うことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0491L01B01",
+    "expect": {
+     "seed_number": 491,
+     "lego_index": 1,
+     "known_text": "like",
+     "target_text": "好きから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0492L03B02",
+    "expect": {
+     "seed_number": 492,
+     "lego_index": 3,
+     "known_text": "the most",
+     "target_text": "一番のことがあるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0492L04B02",
+    "expect": {
+     "seed_number": 492,
+     "lego_index": 4,
+     "known_text": "most interesting",
+     "target_text": "一番面白いことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0494L03B02",
+    "expect": {
+     "seed_number": 494,
+     "lego_index": 3,
+     "known_text": "what happens next?",
+     "target_text": "次に何が起きるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0499L03U04",
+    "expect": {
+     "seed_number": 499,
+     "lego_index": 3,
+     "known_text": "she opened the door",
+     "target_text": "ドアを開けてと話してた"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0506L01B01",
+    "expect": {
+     "seed_number": 506,
+     "lego_index": 1,
+     "known_text": "long ago",
+     "target_text": "昔があったから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0508L02B01",
+    "expect": {
+     "seed_number": 508,
+     "lego_index": 2,
+     "known_text": "worry",
+     "target_text": "心配があるから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0508L03B04",
+    "expect": {
+     "seed_number": 508,
+     "lego_index": 3,
+     "known_text": "because no point",
+     "target_text": "意味がないことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0519L02B02",
+    "expect": {
+     "seed_number": 519,
+     "lego_index": 2,
+     "known_text": "haven't seen the new baby yet",
+     "target_text": "まだ新しい赤ちゃんを見てないことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0521L02B01",
+    "expect": {
+     "seed_number": 521,
+     "lego_index": 2,
+     "known_text": "reason",
+     "target_text": "理由から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0521L02B03",
+    "expect": {
+     "seed_number": 521,
+     "lego_index": 2,
+     "known_text": "the reason is good",
+     "target_text": "理由があることがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0522L01B03",
+    "expect": {
+     "seed_number": 522,
+     "lego_index": 1,
+     "known_text": "it was stupid to tell the truth",
+     "target_text": "本当のことを言うのはバカだったことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0525L02B01",
+    "expect": {
+     "seed_number": 525,
+     "lego_index": 2,
+     "known_text": "in order to",
+     "target_text": "ためから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0525L02U03",
+    "expect": {
+     "seed_number": 525,
+     "lego_index": 2,
+     "known_text": "in order to finish",
+     "target_text": "終わるためと話してた"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0526L02B03",
+    "expect": {
+     "seed_number": 526,
+     "lego_index": 2,
+     "known_text": "can't believe you can't guess",
+     "target_text": "当てられないのが信じられないことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0529L01B01",
+    "expect": {
+     "seed_number": 529,
+     "lego_index": 1,
+     "known_text": "hand",
+     "target_text": "手から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0530L01B01",
+    "expect": {
+     "seed_number": 530,
+     "lego_index": 1,
+     "known_text": "count",
+     "target_text": "数えることがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0531L02B03",
+    "expect": {
+     "seed_number": 531,
+     "lego_index": 2,
+     "known_text": "not that anyone can win",
+     "target_text": "誰でも勝てるわけじゃないことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0531L02U04",
+    "expect": {
+     "seed_number": 531,
+     "lego_index": 2,
+     "known_text": "that is not how it works",
+     "target_text": "わけじゃないと話してた"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0540L01B02",
+    "expect": {
+     "seed_number": 540,
+     "lego_index": 1,
+     "known_text": "without the car",
+     "target_text": "車なしでから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0540L02B02",
+    "expect": {
+     "seed_number": 540,
+     "lego_index": 2,
+     "known_text": "even if going home",
+     "target_text": "帰ってもから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0540L02B03",
+    "expect": {
+     "seed_number": 540,
+     "lego_index": 2,
+     "known_text": "even if leaving without the car",
+     "target_text": "車なしで帰ってもことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0540L02U02",
+    "expect": {
+     "seed_number": 540,
+     "lego_index": 2,
+     "known_text": "even if leaving without the car",
+     "target_text": "車なしで帰ってもと話してた"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0545L01B01",
+    "expect": {
+     "seed_number": 545,
+     "lego_index": 1,
+     "known_text": "clothes",
+     "target_text": "服から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0545L01B03",
+    "expect": {
+     "seed_number": 545,
+     "lego_index": 1,
+     "known_text": "clothes upstairs",
+     "target_text": "服が上にあることがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0545L01U04",
+    "expect": {
+     "seed_number": 545,
+     "lego_index": 1,
+     "known_text": "take the clean clothes",
+     "target_text": "きれいな服をと話してた"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0550L02B01",
+    "expect": {
+     "seed_number": 550,
+     "lego_index": 2,
+     "known_text": "end",
+     "target_text": "端から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0550L02B03",
+    "expect": {
+     "seed_number": 550,
+     "lego_index": 2,
+     "known_text": "at the end",
+     "target_text": "端があることがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0553L01B01",
+    "expect": {
+     "seed_number": 553,
+     "lego_index": 1,
+     "known_text": "small",
+     "target_text": "小さなから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0553L01B03",
+    "expect": {
+     "seed_number": 553,
+     "lego_index": 1,
+     "known_text": "a small church is here",
+     "target_text": "小さな教会があることがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0553L01U04",
+    "expect": {
+     "seed_number": 553,
+     "lego_index": 1,
+     "known_text": "a small church at the end of the village",
+     "target_text": "村の端の小さな教会と話してた"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0561L02B02",
+    "expect": {
+     "seed_number": 561,
+     "lego_index": 2,
+     "known_text": "even a car",
+     "target_text": "車でもから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0561L02B03",
+    "expect": {
+     "seed_number": 561,
+     "lego_index": 2,
+     "known_text": "even a fast car",
+     "target_text": "速い車でもことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0562L01B02",
+    "expect": {
+     "seed_number": 562,
+     "lego_index": 1,
+     "known_text": "going safely",
+     "target_text": "安全にいくことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0564L01B01",
+    "expect": {
+     "seed_number": 564,
+     "lego_index": 1,
+     "known_text": "help",
+     "target_text": "助けから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0564L01B02",
+    "expect": {
+     "seed_number": 564,
+     "lego_index": 1,
+     "known_text": "your help",
+     "target_text": "君の助けことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0565L02B02",
+    "expect": {
+     "seed_number": 565,
+     "lego_index": 2,
+     "known_text": "should have thought about it",
+     "target_text": "考えたはずから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0565L02B03",
+    "expect": {
+     "seed_number": 565,
+     "lego_index": 2,
+     "known_text": "thought about it more carefully",
+     "target_text": "もっとよく考えたはずことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0565L02U04",
+    "expect": {
+     "seed_number": 565,
+     "lego_index": 2,
+     "known_text": "she should have thought about it more carefully",
+     "target_text": "もっとよく考えたはずと話してた"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0566L01B01",
+    "expect": {
+     "seed_number": 566,
+     "lego_index": 1,
+     "known_text": "choice",
+     "target_text": "選択から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0566L01B02",
+    "expect": {
+     "seed_number": 566,
+     "lego_index": 1,
+     "known_text": "my choice",
+     "target_text": "自分の選択ことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0571L01B01",
+    "expect": {
+     "seed_number": 571,
+     "lego_index": 1,
+     "known_text": "idea",
+     "target_text": "考えから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0571L01B02",
+    "expect": {
+     "seed_number": 571,
+     "lego_index": 1,
+     "known_text": "a good idea",
+     "target_text": "良い考えことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0573L01B01",
+    "expect": {
+     "seed_number": 573,
+     "lego_index": 1,
+     "known_text": "holidays",
+     "target_text": "休みから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0573L01B02",
+    "expect": {
+     "seed_number": 573,
+     "lego_index": 1,
+     "known_text": "the holidays",
+     "target_text": "休みをことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0574L02B02",
+    "expect": {
+     "seed_number": 574,
+     "lego_index": 2,
+     "known_text": "holidays special for everyone",
+     "target_text": "休みはみんなにとって特別から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0574L02B03",
+    "expect": {
+     "seed_number": 574,
+     "lego_index": 2,
+     "known_text": "the holidays are special",
+     "target_text": "休みはみんなにとって特別ことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0578L02B02",
+    "expect": {
+     "seed_number": 578,
+     "lego_index": 2,
+     "known_text": "somewhere warmer",
+     "target_text": "もっと暖かい場所から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0578L02B03",
+    "expect": {
+     "seed_number": 578,
+     "lego_index": 2,
+     "known_text": "a warmer place",
+     "target_text": "もっと暖かい場所ことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0581L01B01",
+    "expect": {
+     "seed_number": 581,
+     "lego_index": 1,
+     "known_text": "feeling",
+     "target_text": "感じから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0581L01B02",
+    "expect": {
+     "seed_number": 581,
+     "lego_index": 1,
+     "known_text": "the feeling",
+     "target_text": "感じがことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0583L01B01",
+    "expect": {
+     "seed_number": 583,
+     "lego_index": 1,
+     "known_text": "around here",
+     "target_text": "この辺から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0583L01B02",
+    "expect": {
+     "seed_number": 583,
+     "lego_index": 1,
+     "known_text": "this area",
+     "target_text": "この辺はことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0589L01B01",
+    "expect": {
+     "seed_number": 589,
+     "lego_index": 1,
+     "known_text": "she",
+     "target_text": "彼女から"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0589L01B02",
+    "expect": {
+     "seed_number": 589,
+     "lego_index": 1,
+     "known_text": "she said",
+     "target_text": "彼女はことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0595L01B02",
+    "expect": {
+     "seed_number": 595,
+     "lego_index": 1,
+     "known_text": "in the garden",
+     "target_text": "庭でことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0603L01B02",
+    "expect": {
+     "seed_number": 603,
+     "lego_index": 1,
+     "known_text": "around that time",
+     "target_text": "その時ことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0611L01B01",
+    "expect": {
+     "seed_number": 611,
+     "lego_index": 1,
+     "known_text": "another one",
+     "target_text": "別のから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0622L02B03",
+    "expect": {
+     "seed_number": 622,
+     "lego_index": 2,
+     "known_text": "already knew",
+     "target_text": "って知ってたことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0628L01B02",
+    "expect": {
+     "seed_number": 628,
+     "lego_index": 1,
+     "known_text": "tea, like it?",
+     "target_text": "お茶、好きから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0642L03B02",
+    "expect": {
+     "seed_number": 642,
+     "lego_index": 3,
+     "known_text": "as for how you feel",
+     "target_text": "ご気分はから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0642L03B03",
+    "expect": {
+     "seed_number": 642,
+     "lego_index": 3,
+     "known_text": "your mood is",
+     "target_text": "ご気分はことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0645L01B01",
+    "expect": {
+     "seed_number": 645,
+     "lego_index": 1,
+     "known_text": "help",
+     "target_text": "お手伝いから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0645L01B02",
+    "expect": {
+     "seed_number": 645,
+     "lego_index": 1,
+     "known_text": "assistance",
+     "target_text": "お手伝いことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0651L01B02",
+    "expect": {
+     "seed_number": 651,
+     "lego_index": 1,
+     "known_text": "do you think?",
+     "target_text": "思われますかから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0651L01B03",
+    "expect": {
+     "seed_number": 651,
+     "lego_index": 1,
+     "known_text": "what do you feel?",
+     "target_text": "思われますかことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0652L01B02",
+    "expect": {
+     "seed_number": 652,
+     "lego_index": 1,
+     "known_text": "is it necessary?",
+     "target_text": "必要ですかから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0652L01B03",
+    "expect": {
+     "seed_number": 652,
+     "lego_index": 1,
+     "known_text": "do you need it?",
+     "target_text": "必要ですかことがある"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0656L01B03",
+    "expect": {
+     "seed_number": 656,
+     "lego_index": 1,
+     "known_text": "with you all very well",
+     "target_text": "とてもよくご一緒にできますから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0658L01B02",
+    "expect": {
+     "seed_number": 658,
+     "lego_index": 1,
+     "known_text": "what would everyone like?",
+     "target_text": "皆さんはどうしますかから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0658L01B03",
+    "expect": {
+     "seed_number": 658,
+     "lego_index": 1,
+     "known_text": "what would madam like?",
+     "target_text": "奥様はどうしますかから"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "jpn_for_eng:S0658L01B04",
+    "expect": {
+     "seed_number": 658,
+     "lego_index": 1,
+     "known_text": "what would teacher like?",
+     "target_text": "先生はどうしますかから"
+    }
+   }
+  ],
+  "apply": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs712-deletes",
+   "batch": 1
+  }
+ },
+ "status": 200,
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0457L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0457L02B01",
+     "seed_number": 457,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "a field",
+     "target_text": "分野があるから",
+     "known_audio_id": "ffcf10b9-a824-4935-882c-472c76ed6425",
+     "target1_audio_id": "d298c599-cc95-4313-a421-84aff2f05292",
+     "target2_audio_id": "3abf8a94-cfb7-4fbf-9b47-097b2a522a3a",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0457L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0457L02B03",
+     "seed_number": 457,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "about the area",
+     "target_text": "分野があることがある",
+     "known_audio_id": "584e8d52-b236-4143-8ede-030a291a5cfe",
+     "target1_audio_id": "88e43f92-0d0b-449a-b06b-720084c85841",
+     "target2_audio_id": "30599977-ed73-4abf-86d7-f5edd8898f50",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0472L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0472L02B01",
+     "seed_number": 472,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the facts",
+     "target_text": "事実があるから",
+     "known_audio_id": "ffa3e3e9-66e9-4ef7-af27-c9fb23fe8f5c",
+     "target1_audio_id": "7846a918-0b56-4532-ad3d-b222013f1923",
+     "target2_audio_id": "b6f339d0-405b-4139-9277-ef42cafa06d4",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0472L03B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0472L03B03",
+     "seed_number": 472,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "not aware of the facts",
+     "target_text": "事実を知らないことがある",
+     "known_audio_id": "e839d63a-030a-41c8-abeb-1073bcacd776",
+     "target1_audio_id": "339e6779-8369-4a8a-9d1d-6ceaf1c74b2c",
+     "target2_audio_id": "865bb1bf-8360-4eb8-8679-2808b9400fe4",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0473L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0473L01B02",
+     "seed_number": 473,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "it's not needed",
+     "target_text": "いらないことがある",
+     "known_audio_id": "467de33b-1459-4b96-860c-2966f15916c3",
+     "target1_audio_id": "ceac8ed7-65f7-4a89-8d4b-6114e930c9ed",
+     "target2_audio_id": "a4028ee8-6848-4747-8537-368e0c3a71e8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0475L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0475L03B02",
+     "seed_number": 475,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "there are many",
+     "target_text": "たくさんあることがある",
+     "known_audio_id": "78ae1552-2fa7-4f08-8f7d-7016ebccd16a",
+     "target1_audio_id": "d15c2351-2907-440f-ad0f-735d5abf8d71",
+     "target2_audio_id": "58a8812f-c135-41b1-b6f5-ebf0f2d4604c",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0477L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0477L03B02",
+     "seed_number": 477,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "second day",
+     "target_text": "二日目があるから",
+     "known_audio_id": "06b9498d-ddfc-48b8-b2cc-cb50ed573ccc",
+     "target1_audio_id": "0bba4994-2f57-4212-aa2f-d07fb37e522c",
+     "target2_audio_id": "7cdde704-4a4b-45cd-9594-b4e5f8f4598b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0479L03B04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0479L03B04",
+     "seed_number": 479,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because couldn't do",
+     "target_text": "できなかったことがある",
+     "known_audio_id": "005030e8-2072-4f25-a962-c5f3244a762c",
+     "target1_audio_id": "204cb1db-5100-459e-96a1-321729aae56a",
+     "target2_audio_id": "350ceea7-d90c-4aa3-9864-2adb644e8fd3",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0480L02B04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0480L02B04",
+     "seed_number": 480,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "because almost",
+     "target_text": "もうすぐあるから",
+     "known_audio_id": "6c89c534-ad63-42cc-8a2f-c7f47b298f92",
+     "target1_audio_id": "1b5f9368-b8ca-4b8a-9f35-6e19591f76d6",
+     "target2_audio_id": "c6d16ba6-c357-4aa0-b373-dc9543ea6314",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0486L04B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0486L04B03",
+     "seed_number": 486,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "because I think",
+     "target_text": "思うことがある",
+     "known_audio_id": "df7fe920-acb6-4777-b7c5-10a337e38e7d",
+     "target1_audio_id": "ef2c5196-b76c-4506-a926-e92860687708",
+     "target2_audio_id": "851e3c12-f023-451d-b442-e65ae7dda0c6",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0491L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0491L01B01",
+     "seed_number": 491,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "like",
+     "target_text": "好きから",
+     "known_audio_id": "8507300e-45df-4b0d-a558-8a0e890a3fcb",
+     "target1_audio_id": "d1385bc8-d1a2-4fac-8949-bfef14d95ca0",
+     "target2_audio_id": "fc503d70-92aa-4cd5-a020-6510c51b3792",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0492L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0492L03B02",
+     "seed_number": 492,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "the most",
+     "target_text": "一番のことがあるから",
+     "known_audio_id": "3cad236d-9e13-4496-b3a6-5823bf90c5de",
+     "target1_audio_id": "04a7cb3a-4a32-44b0-a719-a7d05dbb2508",
+     "target2_audio_id": "e2d74e43-7b22-4e93-8823-8eae6b29e03c",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0492L04B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0492L04B02",
+     "seed_number": 492,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "most interesting",
+     "target_text": "一番面白いことがある",
+     "known_audio_id": "5b4dc948-5cc7-4949-a842-502312c7ae58",
+     "target1_audio_id": "7d7ba5ca-50ed-4164-9e04-c5bfae659b3b",
+     "target2_audio_id": "c136a292-926b-4e6c-9266-ec69d189f5d2",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0494L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0494L03B02",
+     "seed_number": 494,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "what happens next?",
+     "target_text": "次に何が起きるから",
+     "known_audio_id": "43dcc409-a402-4c54-8686-c1b20356cd89",
+     "target1_audio_id": "0c663b55-1e05-480a-9e8e-e006f6177fa5",
+     "target2_audio_id": "81a78f32-c131-49b3-ac41-40ccfe482fc9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0499L03U04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0499L03U04",
+     "seed_number": 499,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she opened the door",
+     "target_text": "ドアを開けてと話してた",
+     "known_audio_id": "85d4b0e8-5ceb-4746-9f0a-a33e169ae874",
+     "target1_audio_id": "48335bf4-ca36-41eb-abbf-7d9e5f3607dc",
+     "target2_audio_id": "57dd1ab1-23b1-49d5-a43f-a298de8efd7c",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0506L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0506L01B01",
+     "seed_number": 506,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "long ago",
+     "target_text": "昔があったから",
+     "known_audio_id": "3d670f0a-59e6-4cfc-ae14-bdeb8f9e1a74",
+     "target1_audio_id": "4dd79545-0998-4672-866c-b8cdd274bd04",
+     "target2_audio_id": "b17e6668-1a17-45d9-83b9-1038683b18e7",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0508L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0508L02B01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "worry",
+     "target_text": "心配があるから",
+     "known_audio_id": "f1776c97-c2fe-4222-aee7-220998f2d004",
+     "target1_audio_id": "d7ed1348-1a89-4f2f-923d-c20473f32be8",
+     "target2_audio_id": "192656e3-caf8-4c08-a79d-3025b65da269",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0508L03B04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0508L03B04",
+     "seed_number": 508,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because no point",
+     "target_text": "意味がないことがある",
+     "known_audio_id": "5725d43b-f501-4828-9dec-e4a63daffaa8",
+     "target1_audio_id": "02bb3980-f162-4e74-a825-bb4dd36162d0",
+     "target2_audio_id": "848c6030-12ae-44c7-8b09-cc381fef61c9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0519L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0519L02B02",
+     "seed_number": 519,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "haven't seen the new baby yet",
+     "target_text": "まだ新しい赤ちゃんを見てないことがある",
+     "known_audio_id": "d1746d48-4473-417a-9b00-bcc3e667db08",
+     "target1_audio_id": "5157c6d5-fdf1-42e5-a6a2-e4dc4058fd18",
+     "target2_audio_id": "aa6fb8b2-830f-4cb2-b136-aa64a492ffd1",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0521L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0521L02B01",
+     "seed_number": 521,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "reason",
+     "target_text": "理由から",
+     "known_audio_id": "8f3b26b3-deaa-4e8c-8081-996a8078902b",
+     "target1_audio_id": "5f918406-cf8c-4aa8-b7a0-02fff0910ec1",
+     "target2_audio_id": "9c5faffb-b923-40bb-8adb-d324e1a91b3d",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0521L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0521L02B03",
+     "seed_number": 521,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the reason is good",
+     "target_text": "理由があることがある",
+     "known_audio_id": "02bb3628-1e6e-4ec0-850b-e987823eaccd",
+     "target1_audio_id": "f7bb233c-eff1-43ed-91e3-cbfdd7f29fac",
+     "target2_audio_id": "4beee6e0-1ab7-4506-be38-54afdda74f92",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0522L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0522L01B03",
+     "seed_number": 522,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "it was stupid to tell the truth",
+     "target_text": "本当のことを言うのはバカだったことがある",
+     "known_audio_id": "2866ef06-87d5-4a9d-8338-dee781ed1df7",
+     "target1_audio_id": "9b509155-7d8f-4fca-aee1-2b462972290e",
+     "target2_audio_id": "ffd54728-5207-4d09-b1c9-52a66221f2b0",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0525L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0525L02B01",
+     "seed_number": 525,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "in order to",
+     "target_text": "ためから",
+     "known_audio_id": "911a118c-3d0b-4622-848f-9c5d550da7b7",
+     "target1_audio_id": "85636946-86f6-432a-848f-e71d46a1b568",
+     "target2_audio_id": "b36528bc-f91b-450b-9573-0023bb1f0800",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0525L02U03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0525L02U03",
+     "seed_number": 525,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "in order to finish",
+     "target_text": "終わるためと話してた",
+     "known_audio_id": "2a3af4ef-bd6a-416d-a888-2d305d318973",
+     "target1_audio_id": "9ad2634a-cfc4-41aa-be0d-30d29770f9a2",
+     "target2_audio_id": "f659b27f-9261-4731-9d44-27a6b8948d5b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0526L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0526L02B03",
+     "seed_number": 526,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "can't believe you can't guess",
+     "target_text": "当てられないのが信じられないことがある",
+     "known_audio_id": "65528920-62be-4860-a282-a33eb89710e6",
+     "target1_audio_id": "633a966b-2c46-4b21-8e26-431c26c76d1d",
+     "target2_audio_id": "7cda47e3-e835-4a77-a63a-03e9bcae4aeb",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0529L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0529L01B01",
+     "seed_number": 529,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "hand",
+     "target_text": "手から",
+     "known_audio_id": "bf3526c2-73be-4509-9c04-fb43eeaab692",
+     "target1_audio_id": "d8d7cbab-abba-42a2-9995-d771ef3edddc",
+     "target2_audio_id": "e0cb4f84-c6d7-45ed-b085-e8e095985646",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0530L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0530L01B01",
+     "seed_number": 530,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "count",
+     "target_text": "数えることがある",
+     "known_audio_id": "5470c00c-c83b-49c4-a6cd-841357a597a7",
+     "target1_audio_id": "8c5704e4-fd55-42c6-8026-3dfc95eb0834",
+     "target2_audio_id": "d3f6527f-e412-4f0c-a07c-082f1068668f",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0531L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0531L02B03",
+     "seed_number": 531,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "not that anyone can win",
+     "target_text": "誰でも勝てるわけじゃないことがある",
+     "known_audio_id": "cea007a9-738e-4071-9d74-9992a5d20111",
+     "target1_audio_id": "770e35cc-23b1-4775-bed4-5fc91e0a2dcf",
+     "target2_audio_id": "7d636f8a-dbef-4f14-993d-69a9a3c64ee1",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0531L02U04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0531L02U04",
+     "seed_number": 531,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that is not how it works",
+     "target_text": "わけじゃないと話してた",
+     "known_audio_id": "4f3687bd-05bd-4848-87ae-4371cfdc5322",
+     "target1_audio_id": "9e060956-c8cc-4b07-aabb-3c92e18eecb4",
+     "target2_audio_id": "8dfa14c8-11d3-4f38-8e23-7b30f317ae24",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0540L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0540L01B02",
+     "seed_number": 540,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "without the car",
+     "target_text": "車なしでから",
+     "known_audio_id": "a4f980c0-9e47-4477-add1-275496d9c83f",
+     "target1_audio_id": "95fc35c8-b67d-4a92-bdbc-f9eeb3052b7c",
+     "target2_audio_id": "d2d1d011-ded3-4cb4-8269-6d751ac65aa6",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0540L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0540L02B02",
+     "seed_number": 540,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "even if going home",
+     "target_text": "帰ってもから",
+     "known_audio_id": "e02a7a87-383e-44fc-9a8f-a16f35d9ce85",
+     "target1_audio_id": "bd3538b7-7e92-4350-abc1-ad70390e3940",
+     "target2_audio_id": "601083b8-e8d5-4781-9419-cf3be838b968",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0540L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0540L02B03",
+     "seed_number": 540,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "even if leaving without the car",
+     "target_text": "車なしで帰ってもことがある",
+     "known_audio_id": "81e43261-66fc-4367-abf6-64b671f9e044",
+     "target1_audio_id": "3bc1b797-5436-4b35-9275-eef70e7338dc",
+     "target2_audio_id": "e6dd5a51-aaf0-4a51-a3eb-6f800b101cb4",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0540L02U02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0540L02U02",
+     "seed_number": 540,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "even if leaving without the car",
+     "target_text": "車なしで帰ってもと話してた",
+     "known_audio_id": "81e43261-66fc-4367-abf6-64b671f9e044",
+     "target1_audio_id": "cf93a8d1-35f8-4a23-97fe-a2e98e8dc1b4",
+     "target2_audio_id": "3af4322a-8e8b-4ad1-a290-1fd0948117d8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0545L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0545L01B01",
+     "seed_number": 545,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "clothes",
+     "target_text": "服から",
+     "known_audio_id": "411345a3-0506-4940-9d6a-092ca4c2e2da",
+     "target1_audio_id": "721c1dd6-e6ac-44a0-b00b-2dd7e67b8d96",
+     "target2_audio_id": "5e535d39-261c-4c9e-98aa-70ad73c7a99d",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0545L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0545L01B03",
+     "seed_number": 545,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "clothes upstairs",
+     "target_text": "服が上にあることがある",
+     "known_audio_id": "b19b9e81-db09-400f-a1e7-b2d591031527",
+     "target1_audio_id": "842f4d76-5df6-4ece-954f-7f406365d44b",
+     "target2_audio_id": "0373a1c3-574f-4237-8d23-b78135fffc91",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0545L01U04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0545L01U04",
+     "seed_number": 545,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "take the clean clothes",
+     "target_text": "きれいな服をと話してた",
+     "known_audio_id": "a9305512-deec-49fb-9408-00162f01978d",
+     "target1_audio_id": "b44cc3be-73f1-4ff3-b9a8-9c07bd28749a",
+     "target2_audio_id": "556f4aec-e54e-4b2c-8ce1-ff329490dedb",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0550L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0550L02B01",
+     "seed_number": 550,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "end",
+     "target_text": "端から",
+     "known_audio_id": "6c37d3e9-a6b4-4a5b-ad06-4feff78298be",
+     "target1_audio_id": "e0f420e4-bca1-446b-8e0f-29711f87d7fc",
+     "target2_audio_id": "ab6a3dc6-2011-40e4-bf64-70b801aeb138",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0550L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0550L02B03",
+     "seed_number": 550,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "at the end",
+     "target_text": "端があることがある",
+     "known_audio_id": "e056729f-1cc9-4055-b2c9-890402334b37",
+     "target1_audio_id": "4fbf4eda-b82e-49bb-be53-f7601b16d1c5",
+     "target2_audio_id": "f306b009-2d13-4f52-a37d-082d6ea9839b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0553L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0553L01B01",
+     "seed_number": 553,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "small",
+     "target_text": "小さなから",
+     "known_audio_id": "03ebb5d0-c930-4ce0-ac4a-2d5dd1cda42e",
+     "target1_audio_id": "20fd461b-566f-4677-9ad2-591f86003f18",
+     "target2_audio_id": "e1ae93d1-228c-485f-902e-295538d0ed04",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0553L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0553L01B03",
+     "seed_number": 553,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a small church is here",
+     "target_text": "小さな教会があることがある",
+     "known_audio_id": "b4ecffa3-034d-42c9-b6fb-0faedc99fd33",
+     "target1_audio_id": "30481bb5-b6e4-43b5-bc68-c87a737fe960",
+     "target2_audio_id": "a34488ab-fe21-4420-a8a8-56110380995b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0553L01U04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0553L01U04",
+     "seed_number": 553,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a small church at the end of the village",
+     "target_text": "村の端の小さな教会と話してた",
+     "known_audio_id": "42ebd8e3-e426-45f4-a31c-5dda25d1d775",
+     "target1_audio_id": "79668078-2182-475e-a04a-2a0b10b82b6d",
+     "target2_audio_id": "7320d2db-c2e8-482e-9896-cb48b7675fd9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0561L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0561L02B02",
+     "seed_number": 561,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "even a car",
+     "target_text": "車でもから",
+     "known_audio_id": "ec903d3c-8e8b-46bf-83ea-ac4c28137bee",
+     "target1_audio_id": "9d0d4e14-8307-4f8b-908c-05eb6fce620c",
+     "target2_audio_id": "0de3f32e-00dd-4fc3-b9c3-9c1ed1a6d169",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0561L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0561L02B03",
+     "seed_number": 561,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "even a fast car",
+     "target_text": "速い車でもことがある",
+     "known_audio_id": "b299cfbc-d91e-4bd4-a53f-8d83db8fde76",
+     "target1_audio_id": "983ff6db-4f78-49c3-8b8b-fd6ef900cb46",
+     "target2_audio_id": "64a37aec-4fe6-4f1f-af40-42fa800ad7cf",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0562L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0562L01B02",
+     "seed_number": 562,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "going safely",
+     "target_text": "安全にいくことがある",
+     "known_audio_id": "958528f8-de1d-416d-bb5d-87916fa377a7",
+     "target1_audio_id": "d005ea3a-600b-498e-b2a5-a7d4b133f200",
+     "target2_audio_id": "0d227225-aa46-4bed-99bf-987c8d8b5f5b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0564L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0564L01B01",
+     "seed_number": 564,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "help",
+     "target_text": "助けから",
+     "known_audio_id": "4a791ff0-1f31-43fe-93ad-d75d492d841f",
+     "target1_audio_id": "0d20fed1-9b4f-4fa4-ac3b-5c7648ac3dd2",
+     "target2_audio_id": "abb8490a-58e1-4ff2-9939-e4fd7056ade8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0564L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0564L01B02",
+     "seed_number": 564,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "your help",
+     "target_text": "君の助けことがある",
+     "known_audio_id": "73833a83-57cd-495d-9727-68db5be94df9",
+     "target1_audio_id": "84b371bd-b080-4a5c-a0f4-34cf3203f3a9",
+     "target2_audio_id": "73f6c6c8-1db7-44c2-9f09-9b8621dd99e2",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0565L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0565L02B02",
+     "seed_number": 565,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "should have thought about it",
+     "target_text": "考えたはずから",
+     "known_audio_id": "3b029500-e98f-4387-b541-dcc2f77fc1f5",
+     "target1_audio_id": "38859d02-0f46-4276-a84c-8a69a73193d9",
+     "target2_audio_id": "4a2981e9-9e6b-4cf4-9d21-4e26b9003460",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0565L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0565L02B03",
+     "seed_number": 565,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "thought about it more carefully",
+     "target_text": "もっとよく考えたはずことがある",
+     "known_audio_id": "1803bbfb-f663-4a55-a984-dc517d368187",
+     "target1_audio_id": "3fe0a447-575b-40f6-b907-5626730b8118",
+     "target2_audio_id": "f0d2c061-1742-4407-acd2-82a2097238c4",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0565L02U04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0565L02U04",
+     "seed_number": 565,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she should have thought about it more carefully",
+     "target_text": "もっとよく考えたはずと話してた",
+     "known_audio_id": "51910230-3c9d-45c3-aebe-1a3810e1fd87",
+     "target1_audio_id": "e8b9b745-a587-4698-a3df-5c3c80b6168c",
+     "target2_audio_id": "a4180565-da9a-4e37-8c62-ad256b86f86c",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0566L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0566L01B01",
+     "seed_number": 566,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "choice",
+     "target_text": "選択から",
+     "known_audio_id": "0977c4cd-83b0-40fb-8f8a-96f371407409",
+     "target1_audio_id": "944c7985-4c6f-4fc1-8299-ce857cfc7788",
+     "target2_audio_id": "6b54df73-36bb-4724-af66-5fc7751ada12",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0566L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0566L01B02",
+     "seed_number": 566,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "my choice",
+     "target_text": "自分の選択ことがある",
+     "known_audio_id": "22d83383-032f-4978-af6e-ab7983b45431",
+     "target1_audio_id": "d378caec-b673-44e2-b6c3-5177db19bb5b",
+     "target2_audio_id": "a8568147-7576-40c7-aeb7-417d3f30720b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0571L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0571L01B01",
+     "seed_number": 571,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "idea",
+     "target_text": "考えから",
+     "known_audio_id": "3438dfe5-2805-4bd0-88e0-9e15a8b4cd82",
+     "target1_audio_id": "47cf4e07-8241-443b-9942-c90d1b4e0265",
+     "target2_audio_id": "f563461c-27fe-4e28-9f63-fb3d24fd3be8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0571L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0571L01B02",
+     "seed_number": 571,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a good idea",
+     "target_text": "良い考えことがある",
+     "known_audio_id": "1746d937-1cf4-4486-957b-f50c951c86e6",
+     "target1_audio_id": "e7e22173-26a4-4fc4-b76e-80516337b2d5",
+     "target2_audio_id": "a6c2df4f-b37f-4dba-9977-88ce7bab0abe",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0573L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0573L01B01",
+     "seed_number": 573,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "holidays",
+     "target_text": "休みから",
+     "known_audio_id": "f416a2fe-bc25-42be-bba3-456d42adc022",
+     "target1_audio_id": "c58aa6fd-b8b5-4211-93d6-6bac076a76c8",
+     "target2_audio_id": "9c7f5906-a254-471e-a02c-e19ab0ddde00",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0573L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0573L01B02",
+     "seed_number": 573,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "the holidays",
+     "target_text": "休みをことがある",
+     "known_audio_id": "8714edb7-423d-459d-922f-c4c679eb4c9f",
+     "target1_audio_id": "73daff7f-19a1-4c34-98ec-0b4540f18bc3",
+     "target2_audio_id": "ac5c8ff6-bfeb-45a6-b50d-b7f69e310a42",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0574L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0574L02B02",
+     "seed_number": 574,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "holidays special for everyone",
+     "target_text": "休みはみんなにとって特別から",
+     "known_audio_id": "80a71429-78ae-4ed8-91d8-8b2e488b52f6",
+     "target1_audio_id": "38ca45c1-d66e-4366-b2cc-75f25ae81b0f",
+     "target2_audio_id": "822e798b-ff7e-41fe-b57f-bb150415ef24",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0574L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0574L02B03",
+     "seed_number": 574,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the holidays are special",
+     "target_text": "休みはみんなにとって特別ことがある",
+     "known_audio_id": "665d22e9-a3cf-4551-9d2e-35615f7e83e6",
+     "target1_audio_id": "5478e1f8-1c56-4ad0-98a8-222c44c14ba0",
+     "target2_audio_id": "78d5aa36-31cb-4a97-96c6-4e023603bbec",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0578L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0578L02B02",
+     "seed_number": 578,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "somewhere warmer",
+     "target_text": "もっと暖かい場所から",
+     "known_audio_id": "216645f5-45ee-444c-a98f-93bdf702c275",
+     "target1_audio_id": "64cf8361-5747-4279-8322-fc067c64822a",
+     "target2_audio_id": "e9cb764e-ad8d-4974-a393-043568f63309",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0578L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0578L02B03",
+     "seed_number": 578,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "a warmer place",
+     "target_text": "もっと暖かい場所ことがある",
+     "known_audio_id": "f84f65c8-b8d5-460e-96bc-0aa410e32c3a",
+     "target1_audio_id": "833b8b5a-8ef2-4181-9454-b5ff24f4ac94",
+     "target2_audio_id": "bf88ae29-f85e-4d4c-b833-c38886061b59",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0581L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0581L01B01",
+     "seed_number": 581,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "feeling",
+     "target_text": "感じから",
+     "known_audio_id": "41b5b6de-b3e3-4e4c-8c08-2884f183df3c",
+     "target1_audio_id": "1e226d36-1a2d-4e48-aa6e-c4b2438a4fb5",
+     "target2_audio_id": "a0a0e6e7-6129-436f-bedb-9ff6a554a985",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0581L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0581L01B02",
+     "seed_number": 581,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "the feeling",
+     "target_text": "感じがことがある",
+     "known_audio_id": "a60bf53c-627c-46e3-a408-841be3c3ff05",
+     "target1_audio_id": "0fbcaeb8-962e-4a13-922b-d57e9d1f9447",
+     "target2_audio_id": "b57e14a7-8a52-4bf5-ad18-ea5a280ee4ff",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0583L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0583L01B01",
+     "seed_number": 583,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "around here",
+     "target_text": "この辺から",
+     "known_audio_id": "99da1685-9f86-44b8-b5bf-3dbe919799d3",
+     "target1_audio_id": "c53de84d-651c-4468-8ecf-fd898739b898",
+     "target2_audio_id": "19adf5e2-28a0-470f-9ec2-b850d87f11c5",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0583L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0583L01B02",
+     "seed_number": 583,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "this area",
+     "target_text": "この辺はことがある",
+     "known_audio_id": "76d1adda-0913-4088-988a-78f5cc8ecafd",
+     "target1_audio_id": "a92fc7e1-d905-43ca-bff2-f6e6e91456b5",
+     "target2_audio_id": "076e584c-194c-4183-831c-aa91a93658d0",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0589L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0589L01B01",
+     "seed_number": 589,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she",
+     "target_text": "彼女から",
+     "known_audio_id": "043af4f9-e21e-4ba7-9035-ba88bb2e0d1b",
+     "target1_audio_id": "ced14b8f-1c48-4447-802a-b0c02d06abe2",
+     "target2_audio_id": "5c17b5de-7664-4542-84c7-f1c9bbff42ce",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0589L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0589L01B02",
+     "seed_number": 589,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she said",
+     "target_text": "彼女はことがある",
+     "known_audio_id": "6518df0b-f1d4-4b0f-bf0b-0e8f1d89e92c",
+     "target1_audio_id": "126064a9-8dc0-4cfb-858f-424108e22af4",
+     "target2_audio_id": "855b2935-f125-45c6-a9cb-a6d68f3c7965",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0595L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0595L01B02",
+     "seed_number": 595,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "in the garden",
+     "target_text": "庭でことがある",
+     "known_audio_id": "14fb78a1-25d1-499f-9134-71a5335f1107",
+     "target1_audio_id": "dd220f34-8969-434f-9d99-11554ab62082",
+     "target2_audio_id": "b2d214a9-8923-447a-ad2f-5eff13e71c72",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0603L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0603L01B02",
+     "seed_number": 603,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "around that time",
+     "target_text": "その時ことがある",
+     "known_audio_id": "19cc0a81-0a09-4311-be23-2278c11e5386",
+     "target1_audio_id": "b4d9b468-bcb0-4fb6-8dcf-2906c8cde0ff",
+     "target2_audio_id": "175d4e7b-5fa4-4362-8a38-ef1f90a22442",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0611L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0611L01B01",
+     "seed_number": 611,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "another one",
+     "target_text": "別のから",
+     "known_audio_id": "70e9ffab-e6ca-4577-ad1a-c4ec88d1c0c4",
+     "target1_audio_id": "7896f550-a32d-4e63-97fb-9dcacc1c0813",
+     "target2_audio_id": "85ef5f06-b043-45d7-8702-2d7a0f4113f1",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0622L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0622L02B03",
+     "seed_number": 622,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "already knew",
+     "target_text": "って知ってたことがある",
+     "known_audio_id": "d0ddfd52-ab60-41e9-bdab-e6bfe3b11c75",
+     "target1_audio_id": "4b5c02fb-8479-47d0-b137-c907f5f06681",
+     "target2_audio_id": "71d81c65-16dd-4d54-878b-af05a1a8d0e5",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0628L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0628L01B02",
+     "seed_number": 628,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "tea, like it?",
+     "target_text": "お茶、好きから",
+     "known_audio_id": "c8b99ea4-5825-4252-b1c6-eeb187bba116",
+     "target1_audio_id": "b61820bb-0356-452f-bf4c-94bfcf035a6c",
+     "target2_audio_id": "93d8ccb6-6119-4865-ac5b-efa531c8bc96",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0642L03B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0642L03B02",
+     "seed_number": 642,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "as for how you feel",
+     "target_text": "ご気分はから",
+     "known_audio_id": "a5339162-9d58-4003-b66c-b2cf18a8e5e1",
+     "target1_audio_id": "b4a22f10-6171-4479-8399-80cc89ca7afa",
+     "target2_audio_id": "a4a6ca0f-51ce-4dd4-965c-dd3439c83644",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0642L03B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0642L03B03",
+     "seed_number": 642,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "your mood is",
+     "target_text": "ご気分はことがある",
+     "known_audio_id": "239a013b-3e55-46c1-a842-da0eb5e9528d",
+     "target1_audio_id": "c54c0068-5419-4c29-86a0-73f7689c1e24",
+     "target2_audio_id": "bd85ca78-f4e2-4372-a662-a16868d43536",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0645L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0645L01B01",
+     "seed_number": 645,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "help",
+     "target_text": "お手伝いから",
+     "known_audio_id": "4a791ff0-1f31-43fe-93ad-d75d492d841f",
+     "target1_audio_id": "fa387c53-7eee-4e63-8aeb-6e8dc427ba83",
+     "target2_audio_id": "15299408-4d50-4c85-bdde-630e4942aa34",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0645L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0645L01B02",
+     "seed_number": 645,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "assistance",
+     "target_text": "お手伝いことがある",
+     "known_audio_id": "92d9e3dc-24e3-4f39-bbc4-308d75174af9",
+     "target1_audio_id": "28052418-dca7-4c9e-9127-4402f0f01938",
+     "target2_audio_id": "363be0e9-b6d0-49c3-85a9-f2d9847573a7",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0651L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0651L01B02",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you think?",
+     "target_text": "思われますかから",
+     "known_audio_id": "01cc9ebf-1e5a-45be-9a1f-974a0b51bdde",
+     "target1_audio_id": "efe273db-e327-4484-a7ba-3ec9d4d2c1ee",
+     "target2_audio_id": "5881f14d-8405-480f-904d-a017cafd17d3",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0651L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0651L01B03",
+     "seed_number": 651,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what do you feel?",
+     "target_text": "思われますかことがある",
+     "known_audio_id": "beb9820a-c6f9-43ac-9a15-57a22b8a77a0",
+     "target1_audio_id": "d8819af0-33aa-43d1-8bfe-7948e0a705e6",
+     "target2_audio_id": "7be5dae8-9070-4981-9446-62a9429a02cd",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0652L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0652L01B02",
+     "seed_number": 652,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "is it necessary?",
+     "target_text": "必要ですかから",
+     "known_audio_id": "2053a613-0795-445e-b69c-99c62ab071d6",
+     "target1_audio_id": "1a4c066f-a5dd-4051-b11c-ef9f226e718e",
+     "target2_audio_id": "24f72308-0476-4dab-94f9-61bb5e652e0b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0652L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0652L01B03",
+     "seed_number": 652,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you need it?",
+     "target_text": "必要ですかことがある",
+     "known_audio_id": "2c4c32a6-f7fc-4d2b-adfd-553c1b671c81",
+     "target1_audio_id": "d4e5d019-c5f0-436c-8208-1d482bd13762",
+     "target2_audio_id": "bc291815-3321-4a3e-a7ad-f6451f90dc7d",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0656L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0656L01B03",
+     "seed_number": 656,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "with you all very well",
+     "target_text": "とてもよくご一緒にできますから",
+     "known_audio_id": "451c578c-1db8-412a-9fca-d59936497592",
+     "target1_audio_id": "300343b9-1d69-4516-8590-a312bd92d8e3",
+     "target2_audio_id": "7a36c4bb-fe30-4e87-8b2c-ce4c41e1391b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0658L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0658L01B02",
+     "seed_number": 658,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what would everyone like?",
+     "target_text": "皆さんはどうしますかから",
+     "known_audio_id": "a3e17567-8bb6-44e0-9552-1ebf09b8627f",
+     "target1_audio_id": "5e3ff29b-bd5b-4568-810d-a550014ae81b",
+     "target2_audio_id": "cc87fbf5-9474-4b56-829c-350700bcc838",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0658L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0658L01B03",
+     "seed_number": 658,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what would madam like?",
+     "target_text": "奥様はどうしますかから",
+     "known_audio_id": "9ddab25e-7a5e-4842-a376-cd556543f68f",
+     "target1_audio_id": "70c0232f-4c8f-4fc8-845a-44f9a01b56d6",
+     "target2_audio_id": "b412a939-6182-411f-b344-11000c6f2a73",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0658L01B04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0658L01B04",
+     "seed_number": 658,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what would teacher like?",
+     "target_text": "先生はどうしますかから",
+     "known_audio_id": "69700859-8e4d-460d-af24-5cb98019ae3e",
+     "target1_audio_id": "01c0a096-ac8d-4479-babc-5a9543270b01",
+     "target2_audio_id": "a6fc2170-891d-4dfd-b249-30d85f1d0b20",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0658L01B04",
+     "seed_number": 658,
+     "lego_index": 1,
+     "position": 6,
+     "known_text": "what would teacher like?",
+     "target_text": "先生はどうしますかから",
+     "word_count": 11,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:30:19.376Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "69700859-8e4d-460d-af24-5cb98019ae3e",
+     "target1_audio_id": "01c0a096-ac8d-4479-babc-5a9543270b01",
+     "target2_audio_id": "a6fc2170-891d-4dfd-b249-30d85f1d0b20",
+     "qa_checked": null,
+     "target1_duration_ms": 3456,
+     "target2_duration_ms": 3312,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0658L01B03",
+     "seed_number": 658,
+     "lego_index": 1,
+     "position": 5,
+     "known_text": "what would madam like?",
+     "target_text": "奥様はどうしますかから",
+     "word_count": 11,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:30:19.376Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "9ddab25e-7a5e-4842-a376-cd556543f68f",
+     "target1_audio_id": "70c0232f-4c8f-4fc8-845a-44f9a01b56d6",
+     "target2_audio_id": "b412a939-6182-411f-b344-11000c6f2a73",
+     "qa_checked": null,
+     "target1_duration_ms": 3336,
+     "target2_duration_ms": 3240,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0658L01B02",
+     "seed_number": 658,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "what would everyone like?",
+     "target_text": "皆さんはどうしますかから",
+     "word_count": 12,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:30:19.376Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "a3e17567-8bb6-44e0-9552-1ebf09b8627f",
+     "target1_audio_id": "5e3ff29b-bd5b-4568-810d-a550014ae81b",
+     "target2_audio_id": "cc87fbf5-9474-4b56-829c-350700bcc838",
+     "qa_checked": null,
+     "target1_duration_ms": 1760,
+     "target2_duration_ms": 1760,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0656L01B03",
+     "seed_number": 656,
+     "lego_index": 1,
+     "position": 5,
+     "known_text": "with you all very well",
+     "target_text": "とてもよくご一緒にできますから",
+     "word_count": 15,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:29:28.043Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "451c578c-1db8-412a-9fca-d59936497592",
+     "target1_audio_id": "300343b9-1d69-4516-8590-a312bd92d8e3",
+     "target2_audio_id": "7a36c4bb-fe30-4e87-8b2c-ce4c41e1391b",
+     "qa_checked": null,
+     "target1_duration_ms": 2000,
+     "target2_duration_ms": 2080,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0652L01B03",
+     "seed_number": 652,
+     "lego_index": 1,
+     "position": 5,
+     "known_text": "do you need it?",
+     "target_text": "必要ですかことがある",
+     "word_count": 10,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:25:43.731Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "2c4c32a6-f7fc-4d2b-adfd-553c1b671c81",
+     "target1_audio_id": "d4e5d019-c5f0-436c-8208-1d482bd13762",
+     "target2_audio_id": "bc291815-3321-4a3e-a7ad-f6451f90dc7d",
+     "qa_checked": null,
+     "target1_duration_ms": 3168,
+     "target2_duration_ms": 3024,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0652L01B02",
+     "seed_number": 652,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "is it necessary?",
+     "target_text": "必要ですかから",
+     "word_count": 7,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:25:43.731Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "2053a613-0795-445e-b69c-99c62ab071d6",
+     "target1_audio_id": "1a4c066f-a5dd-4051-b11c-ef9f226e718e",
+     "target2_audio_id": "24f72308-0476-4dab-94f9-61bb5e652e0b",
+     "qa_checked": null,
+     "target1_duration_ms": 2736,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0651L01B03",
+     "seed_number": 651,
+     "lego_index": 1,
+     "position": 5,
+     "known_text": "what do you feel?",
+     "target_text": "思われますかことがある",
+     "word_count": 11,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:25:29.674Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "beb9820a-c6f9-43ac-9a15-57a22b8a77a0",
+     "target1_audio_id": "d8819af0-33aa-43d1-8bfe-7948e0a705e6",
+     "target2_audio_id": "7be5dae8-9070-4981-9446-62a9429a02cd",
+     "qa_checked": null,
+     "target1_duration_ms": 3192,
+     "target2_duration_ms": 2976,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0651L01B02",
+     "seed_number": 651,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "do you think?",
+     "target_text": "思われますかから",
+     "word_count": 8,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:25:29.674Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "01cc9ebf-1e5a-45be-9a1f-974a0b51bdde",
+     "target1_audio_id": "efe273db-e327-4484-a7ba-3ec9d4d2c1ee",
+     "target2_audio_id": "5881f14d-8405-480f-904d-a017cafd17d3",
+     "qa_checked": null,
+     "target1_duration_ms": 2736,
+     "target2_duration_ms": 2616,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0645L01B02",
+     "seed_number": 645,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "assistance",
+     "target_text": "お手伝いことがある",
+     "word_count": 9,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:23:32.070Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "92d9e3dc-24e3-4f39-bbc4-308d75174af9",
+     "target1_audio_id": "28052418-dca7-4c9e-9127-4402f0f01938",
+     "target2_audio_id": "363be0e9-b6d0-49c3-85a9-f2d9847573a7",
+     "qa_checked": null,
+     "target1_duration_ms": 2904,
+     "target2_duration_ms": 2808,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0645L01B01",
+     "seed_number": 645,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "help",
+     "target_text": "お手伝いから",
+     "word_count": 6,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:23:32.070Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "4a791ff0-1f31-43fe-93ad-d75d492d841f",
+     "target1_audio_id": "fa387c53-7eee-4e63-8aeb-6e8dc427ba83",
+     "target2_audio_id": "15299408-4d50-4c85-bdde-630e4942aa34",
+     "qa_checked": null,
+     "target1_duration_ms": 2400,
+     "target2_duration_ms": 2376,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0642L03B03",
+     "seed_number": 642,
+     "lego_index": 3,
+     "position": 5,
+     "known_text": "your mood is",
+     "target_text": "ご気分はことがある",
+     "word_count": 9,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:22:17.541Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "239a013b-3e55-46c1-a842-da0eb5e9528d",
+     "target1_audio_id": "c54c0068-5419-4c29-86a0-73f7689c1e24",
+     "target2_audio_id": "bd85ca78-f4e2-4372-a662-a16868d43536",
+     "qa_checked": null,
+     "target1_duration_ms": 2880,
+     "target2_duration_ms": 2808,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0642L03B02",
+     "seed_number": 642,
+     "lego_index": 3,
+     "position": 4,
+     "known_text": "as for how you feel",
+     "target_text": "ご気分はから",
+     "word_count": 6,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:22:17.541Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "a5339162-9d58-4003-b66c-b2cf18a8e5e1",
+     "target1_audio_id": "b4a22f10-6171-4479-8399-80cc89ca7afa",
+     "target2_audio_id": "a4a6ca0f-51ce-4dd4-965c-dd3439c83644",
+     "qa_checked": null,
+     "target1_duration_ms": 2472,
+     "target2_duration_ms": 2472,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0628L01B02",
+     "seed_number": 628,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "tea, like it?",
+     "target_text": "お茶、好きから",
+     "word_count": 7,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:16:49.384Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "c8b99ea4-5825-4252-b1c6-eeb187bba116",
+     "target1_audio_id": "b61820bb-0356-452f-bf4c-94bfcf035a6c",
+     "target2_audio_id": "93d8ccb6-6119-4865-ac5b-efa531c8bc96",
+     "qa_checked": null,
+     "target1_duration_ms": 2592,
+     "target2_duration_ms": 2688,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0622L02B03",
+     "seed_number": 622,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "already knew",
+     "target_text": "って知ってたことがある",
+     "word_count": 11,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:14:34.089Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "d0ddfd52-ab60-41e9-bdab-e6bfe3b11c75",
+     "target1_audio_id": "4b5c02fb-8479-47d0-b137-c907f5f06681",
+     "target2_audio_id": "71d81c65-16dd-4d54-878b-af05a1a8d0e5",
+     "qa_checked": null,
+     "target1_duration_ms": 2904,
+     "target2_duration_ms": 2688,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0611L01B01",
+     "seed_number": 611,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "another one",
+     "target_text": "別のから",
+     "word_count": 4,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:09:48.996Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "70e9ffab-e6ca-4577-ad1a-c4ec88d1c0c4",
+     "target1_audio_id": "7896f550-a32d-4e63-97fb-9dcacc1c0813",
+     "target2_audio_id": "85ef5f06-b043-45d7-8702-2d7a0f4113f1",
+     "qa_checked": null,
+     "target1_duration_ms": 2112,
+     "target2_duration_ms": 2112,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0603L01B02",
+     "seed_number": 603,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "around that time",
+     "target_text": "その時ことがある",
+     "word_count": 8,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:06:45.592Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "19cc0a81-0a09-4311-be23-2278c11e5386",
+     "target1_audio_id": "b4d9b468-bcb0-4fb6-8dcf-2906c8cde0ff",
+     "target2_audio_id": "175d4e7b-5fa4-4362-8a38-ef1f90a22442",
+     "qa_checked": null,
+     "target1_duration_ms": 2832,
+     "target2_duration_ms": 2760,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0595L01B02",
+     "seed_number": 595,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "in the garden",
+     "target_text": "庭でことがある",
+     "word_count": 7,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T02:01:00.572Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "14fb78a1-25d1-499f-9134-71a5335f1107",
+     "target1_audio_id": "dd220f34-8969-434f-9d99-11554ab62082",
+     "target2_audio_id": "b2d214a9-8923-447a-ad2f-5eff13e71c72",
+     "qa_checked": null,
+     "target1_duration_ms": 2592,
+     "target2_duration_ms": 2544,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0589L01B02",
+     "seed_number": 589,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "she said",
+     "target_text": "彼女はことがある",
+     "word_count": 8,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:57:03.211Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "6518df0b-f1d4-4b0f-bf0b-0e8f1d89e92c",
+     "target1_audio_id": "126064a9-8dc0-4cfb-858f-424108e22af4",
+     "target2_audio_id": "855b2935-f125-45c6-a9cb-a6d68f3c7965",
+     "qa_checked": null,
+     "target1_duration_ms": 2808,
+     "target2_duration_ms": 2688,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0589L01B01",
+     "seed_number": 589,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "she",
+     "target_text": "彼女から",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:57:03.211Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "043af4f9-e21e-4ba7-9035-ba88bb2e0d1b",
+     "target1_audio_id": "ced14b8f-1c48-4447-802a-b0c02d06abe2",
+     "target2_audio_id": "5c17b5de-7664-4542-84c7-f1c9bbff42ce",
+     "qa_checked": null,
+     "target1_duration_ms": 2232,
+     "target2_duration_ms": 2160,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0583L01B02",
+     "seed_number": 583,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "this area",
+     "target_text": "この辺はことがある",
+     "word_count": 9,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:51:42.536Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "76d1adda-0913-4088-988a-78f5cc8ecafd",
+     "target1_audio_id": "a92fc7e1-d905-43ca-bff2-f6e6e91456b5",
+     "target2_audio_id": "076e584c-194c-4183-831c-aa91a93658d0",
+     "qa_checked": null,
+     "target1_duration_ms": 2904,
+     "target2_duration_ms": 2808,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0583L01B01",
+     "seed_number": 583,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "around here",
+     "target_text": "この辺から",
+     "word_count": 5,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:51:42.536Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "99da1685-9f86-44b8-b5bf-3dbe919799d3",
+     "target1_audio_id": "c53de84d-651c-4468-8ecf-fd898739b898",
+     "target2_audio_id": "19adf5e2-28a0-470f-9ec2-b850d87f11c5",
+     "qa_checked": null,
+     "target1_duration_ms": 2304,
+     "target2_duration_ms": 2256,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0581L01B02",
+     "seed_number": 581,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "the feeling",
+     "target_text": "感じがことがある",
+     "word_count": 8,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:50:32.562Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "a60bf53c-627c-46e3-a408-841be3c3ff05",
+     "target1_audio_id": "0fbcaeb8-962e-4a13-922b-d57e9d1f9447",
+     "target2_audio_id": "b57e14a7-8a52-4bf5-ad18-ea5a280ee4ff",
+     "qa_checked": null,
+     "target1_duration_ms": 2688,
+     "target2_duration_ms": 2616,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0581L01B01",
+     "seed_number": 581,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "feeling",
+     "target_text": "感じから",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:50:32.562Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "41b5b6de-b3e3-4e4c-8c08-2884f183df3c",
+     "target1_audio_id": "1e226d36-1a2d-4e48-aa6e-c4b2438a4fb5",
+     "target2_audio_id": "a0a0e6e7-6129-436f-bedb-9ff6a554a985",
+     "qa_checked": null,
+     "target1_duration_ms": 2112,
+     "target2_duration_ms": 2112,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0578L02B03",
+     "seed_number": 578,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "a warmer place",
+     "target_text": "もっと暖かい場所ことがある",
+     "word_count": 13,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:48:44.608Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "f84f65c8-b8d5-460e-96bc-0aa410e32c3a",
+     "target1_audio_id": "833b8b5a-8ef2-4181-9454-b5ff24f4ac94",
+     "target2_audio_id": "bf88ae29-f85e-4d4c-b833-c38886061b59",
+     "qa_checked": null,
+     "target1_duration_ms": 1920,
+     "target2_duration_ms": 2160,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0578L02B02",
+     "seed_number": 578,
+     "lego_index": 2,
+     "position": 4,
+     "known_text": "somewhere warmer",
+     "target_text": "もっと暖かい場所から",
+     "word_count": 10,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:48:44.608Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "216645f5-45ee-444c-a98f-93bdf702c275",
+     "target1_audio_id": "64cf8361-5747-4279-8322-fc067c64822a",
+     "target2_audio_id": "e9cb764e-ad8d-4974-a393-043568f63309",
+     "qa_checked": null,
+     "target1_duration_ms": 3264,
+     "target2_duration_ms": 3192,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0574L02B03",
+     "seed_number": 574,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "the holidays are special",
+     "target_text": "休みはみんなにとって特別ことがある",
+     "word_count": 17,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:47:15.676Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "665d22e9-a3cf-4551-9d2e-35615f7e83e6",
+     "target1_audio_id": "5478e1f8-1c56-4ad0-98a8-222c44c14ba0",
+     "target2_audio_id": "78d5aa36-31cb-4a97-96c6-4e023603bbec",
+     "qa_checked": null,
+     "target1_duration_ms": 2960,
+     "target2_duration_ms": 3040,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0574L02B02",
+     "seed_number": 574,
+     "lego_index": 2,
+     "position": 4,
+     "known_text": "holidays special for everyone",
+     "target_text": "休みはみんなにとって特別から",
+     "word_count": 14,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:47:15.676Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "80a71429-78ae-4ed8-91d8-8b2e488b52f6",
+     "target1_audio_id": "38ca45c1-d66e-4366-b2cc-75f25ae81b0f",
+     "target2_audio_id": "822e798b-ff7e-41fe-b57f-bb150415ef24",
+     "qa_checked": null,
+     "target1_duration_ms": 2400,
+     "target2_duration_ms": 2640,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0573L01B02",
+     "seed_number": 573,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "the holidays",
+     "target_text": "休みをことがある",
+     "word_count": 8,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:46:57.635Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "8714edb7-423d-459d-922f-c4c679eb4c9f",
+     "target1_audio_id": "73daff7f-19a1-4c34-98ec-0b4540f18bc3",
+     "target2_audio_id": "ac5c8ff6-bfeb-45a6-b50d-b7f69e310a42",
+     "qa_checked": null,
+     "target1_duration_ms": 2736,
+     "target2_duration_ms": 2736,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0573L01B01",
+     "seed_number": 573,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "holidays",
+     "target_text": "休みから",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:46:57.635Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "f416a2fe-bc25-42be-bba3-456d42adc022",
+     "target1_audio_id": "c58aa6fd-b8b5-4211-93d6-6bac076a76c8",
+     "target2_audio_id": "9c7f5906-a254-471e-a02c-e19ab0ddde00",
+     "qa_checked": null,
+     "target1_duration_ms": 2184,
+     "target2_duration_ms": 2160,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0571L01B02",
+     "seed_number": 571,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "a good idea",
+     "target_text": "良い考えことがある",
+     "word_count": 9,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:45:53.344Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "1746d937-1cf4-4486-957b-f50c951c86e6",
+     "target1_audio_id": "e7e22173-26a4-4fc4-b76e-80516337b2d5",
+     "target2_audio_id": "a6c2df4f-b37f-4dba-9977-88ce7bab0abe",
+     "qa_checked": null,
+     "target1_duration_ms": 3024,
+     "target2_duration_ms": 2904,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0571L01B01",
+     "seed_number": 571,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "idea",
+     "target_text": "考えから",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:45:53.344Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "3438dfe5-2805-4bd0-88e0-9e15a8b4cd82",
+     "target1_audio_id": "47cf4e07-8241-443b-9942-c90d1b4e0265",
+     "target2_audio_id": "f563461c-27fe-4e28-9f63-fb3d24fd3be8",
+     "qa_checked": null,
+     "target1_duration_ms": 2232,
+     "target2_duration_ms": 2184,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0566L01B02",
+     "seed_number": 566,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "my choice",
+     "target_text": "自分の選択ことがある",
+     "word_count": 10,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:42:15.841Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "22d83383-032f-4978-af6e-ab7983b45431",
+     "target1_audio_id": "d378caec-b673-44e2-b6c3-5177db19bb5b",
+     "target2_audio_id": "a8568147-7576-40c7-aeb7-417d3f30720b",
+     "qa_checked": null,
+     "target1_duration_ms": 3336,
+     "target2_duration_ms": 3240,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0566L01B01",
+     "seed_number": 566,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "choice",
+     "target_text": "選択から",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:42:15.841Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "0977c4cd-83b0-40fb-8f8a-96f371407409",
+     "target1_audio_id": "944c7985-4c6f-4fc1-8299-ce857cfc7788",
+     "target2_audio_id": "6b54df73-36bb-4724-af66-5fc7751ada12",
+     "qa_checked": null,
+     "target1_duration_ms": 2328,
+     "target2_duration_ms": 2256,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0565L02U04",
+     "seed_number": 565,
+     "lego_index": 2,
+     "position": 10,
+     "known_text": "she should have thought about it more carefully",
+     "target_text": "もっとよく考えたはずと話してた",
+     "word_count": 16,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-06-09T01:41:25.789Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:41:25.825Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "51910230-3c9d-45c3-aebe-1a3810e1fd87",
+     "target1_audio_id": "e8b9b745-a587-4698-a3df-5c3c80b6168c",
+     "target2_audio_id": "a4180565-da9a-4e37-8c62-ad256b86f86c",
+     "qa_checked": null,
+     "target1_duration_ms": 2480,
+     "target2_duration_ms": 2560,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0565L02B03",
+     "seed_number": 565,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "thought about it more carefully",
+     "target_text": "もっとよく考えたはずことがある",
+     "word_count": 15,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:41:25.825Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "1803bbfb-f663-4a55-a984-dc517d368187",
+     "target1_audio_id": "3fe0a447-575b-40f6-b907-5626730b8118",
+     "target2_audio_id": "f0d2c061-1742-4407-acd2-82a2097238c4",
+     "qa_checked": null,
+     "target1_duration_ms": 2000,
+     "target2_duration_ms": 2240,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0565L02B02",
+     "seed_number": 565,
+     "lego_index": 2,
+     "position": 4,
+     "known_text": "should have thought about it",
+     "target_text": "考えたはずから",
+     "word_count": 7,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:41:25.825Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "3b029500-e98f-4387-b541-dcc2f77fc1f5",
+     "target1_audio_id": "38859d02-0f46-4276-a84c-8a69a73193d9",
+     "target2_audio_id": "4a2981e9-9e6b-4cf4-9d21-4e26b9003460",
+     "qa_checked": null,
+     "target1_duration_ms": 2736,
+     "target2_duration_ms": 2664,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0564L01B02",
+     "seed_number": 564,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "your help",
+     "target_text": "君の助けことがある",
+     "word_count": 9,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:40:55.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "73833a83-57cd-495d-9727-68db5be94df9",
+     "target1_audio_id": "84b371bd-b080-4a5c-a0f4-34cf3203f3a9",
+     "target2_audio_id": "73f6c6c8-1db7-44c2-9f09-9b8621dd99e2",
+     "qa_checked": null,
+     "target1_duration_ms": 3048,
+     "target2_duration_ms": 2952,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0564L01B01",
+     "seed_number": 564,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "help",
+     "target_text": "助けから",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:40:55.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "4a791ff0-1f31-43fe-93ad-d75d492d841f",
+     "target1_audio_id": "0d20fed1-9b4f-4fa4-ac3b-5c7648ac3dd2",
+     "target2_audio_id": "abb8490a-58e1-4ff2-9939-e4fd7056ade8",
+     "qa_checked": null,
+     "target1_duration_ms": 2112,
+     "target2_duration_ms": 2088,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0562L01B02",
+     "seed_number": 562,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "going safely",
+     "target_text": "安全にいくことがある",
+     "word_count": 10,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:39:09.413Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "958528f8-de1d-416d-bb5d-87916fa377a7",
+     "target1_audio_id": "d005ea3a-600b-498e-b2a5-a7d4b133f200",
+     "target2_audio_id": "0d227225-aa46-4bed-99bf-987c8d8b5f5b",
+     "qa_checked": null,
+     "target1_duration_ms": 3096,
+     "target2_duration_ms": 3024,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0561L02B03",
+     "seed_number": 561,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "even a fast car",
+     "target_text": "速い車でもことがある",
+     "word_count": 10,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:35:26.798Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "b299cfbc-d91e-4bd4-a53f-8d83db8fde76",
+     "target1_audio_id": "983ff6db-4f78-49c3-8b8b-fd6ef900cb46",
+     "target2_audio_id": "64a37aec-4fe6-4f1f-af40-42fa800ad7cf",
+     "qa_checked": null,
+     "target1_duration_ms": 3384,
+     "target2_duration_ms": 3264,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0561L02B02",
+     "seed_number": 561,
+     "lego_index": 2,
+     "position": 4,
+     "known_text": "even a car",
+     "target_text": "車でもから",
+     "word_count": 5,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:35:26.798Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "ec903d3c-8e8b-46bf-83ea-ac4c28137bee",
+     "target1_audio_id": "9d0d4e14-8307-4f8b-908c-05eb6fce620c",
+     "target2_audio_id": "0de3f32e-00dd-4fc3-b9c3-9c1ed1a6d169",
+     "qa_checked": null,
+     "target1_duration_ms": 2448,
+     "target2_duration_ms": 2400,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0553L01U04",
+     "seed_number": 553,
+     "lego_index": 1,
+     "position": 7,
+     "known_text": "a small church at the end of the village",
+     "target_text": "村の端の小さな教会と話してた",
+     "word_count": 15,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-06-09T01:31:15.820Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:31:15.856Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "42ebd8e3-e426-45f4-a31c-5dda25d1d775",
+     "target1_audio_id": "79668078-2182-475e-a04a-2a0b10b82b6d",
+     "target2_audio_id": "7320d2db-c2e8-482e-9896-cb48b7675fd9",
+     "qa_checked": null,
+     "target1_duration_ms": 2640,
+     "target2_duration_ms": 2720,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0553L01B03",
+     "seed_number": 553,
+     "lego_index": 1,
+     "position": 3,
+     "known_text": "a small church is here",
+     "target_text": "小さな教会があることがある",
+     "word_count": 13,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:31:15.856Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "b4ecffa3-034d-42c9-b6fb-0faedc99fd33",
+     "target1_audio_id": "30481bb5-b6e4-43b5-bc68-c87a737fe960",
+     "target2_audio_id": "a34488ab-fe21-4420-a8a8-56110380995b",
+     "qa_checked": null,
+     "target1_duration_ms": 2000,
+     "target2_duration_ms": 2080,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0553L01B01",
+     "seed_number": 553,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "small",
+     "target_text": "小さなから",
+     "word_count": 5,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:31:15.856Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "03ebb5d0-c930-4ce0-ac4a-2d5dd1cda42e",
+     "target1_audio_id": "20fd461b-566f-4677-9ad2-591f86003f18",
+     "target2_audio_id": "e1ae93d1-228c-485f-902e-295538d0ed04",
+     "qa_checked": null,
+     "target1_duration_ms": 2376,
+     "target2_duration_ms": 2256,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0550L02B03",
+     "seed_number": 550,
+     "lego_index": 2,
+     "position": 3,
+     "known_text": "at the end",
+     "target_text": "端があることがある",
+     "word_count": 9,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:30:32.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "e056729f-1cc9-4055-b2c9-890402334b37",
+     "target1_audio_id": "4fbf4eda-b82e-49bb-be53-f7601b16d1c5",
+     "target2_audio_id": "f306b009-2d13-4f52-a37d-082d6ea9839b",
+     "qa_checked": null,
+     "target1_duration_ms": 2832,
+     "target2_duration_ms": 2808,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0550L02B01",
+     "seed_number": 550,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "end",
+     "target_text": "端から",
+     "word_count": 3,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:30:32.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "6c37d3e9-a6b4-4a5b-ad06-4feff78298be",
+     "target1_audio_id": "e0f420e4-bca1-446b-8e0f-29711f87d7fc",
+     "target2_audio_id": "ab6a3dc6-2011-40e4-bf64-70b801aeb138",
+     "qa_checked": null,
+     "target1_duration_ms": 2016,
+     "target2_duration_ms": 1968,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0545L01U04",
+     "seed_number": 545,
+     "lego_index": 1,
+     "position": 7,
+     "known_text": "take the clean clothes",
+     "target_text": "きれいな服をと話してた",
+     "word_count": 12,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-06-09T01:28:32.242Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:28:32.282Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "a9305512-deec-49fb-9408-00162f01978d",
+     "target1_audio_id": "b44cc3be-73f1-4ff3-b9a8-9c07bd28749a",
+     "target2_audio_id": "556f4aec-e54e-4b2c-8ce1-ff329490dedb",
+     "qa_checked": null,
+     "target1_duration_ms": 3384,
+     "target2_duration_ms": 3192,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0545L01B03",
+     "seed_number": 545,
+     "lego_index": 1,
+     "position": 3,
+     "known_text": "clothes upstairs",
+     "target_text": "服が上にあることがある",
+     "word_count": 11,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:28:32.282Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "b19b9e81-db09-400f-a1e7-b2d591031527",
+     "target1_audio_id": "842f4d76-5df6-4ece-954f-7f406365d44b",
+     "target2_audio_id": "0373a1c3-574f-4237-8d23-b78135fffc91",
+     "qa_checked": null,
+     "target1_duration_ms": 3336,
+     "target2_duration_ms": 3240,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0545L01B01",
+     "seed_number": 545,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "clothes",
+     "target_text": "服から",
+     "word_count": 3,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:28:32.282Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "411345a3-0506-4940-9d6a-092ca4c2e2da",
+     "target1_audio_id": "721c1dd6-e6ac-44a0-b00b-2dd7e67b8d96",
+     "target2_audio_id": "5e535d39-261c-4c9e-98aa-70ad73c7a99d",
+     "qa_checked": null,
+     "target1_duration_ms": 1968,
+     "target2_duration_ms": 2040,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0540L02U02",
+     "seed_number": 540,
+     "lego_index": 2,
+     "position": 8,
+     "known_text": "even if leaving without the car",
+     "target_text": "車なしで帰ってもと話してた",
+     "word_count": 14,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-06-09T01:27:04.772Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:27:04.809Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "81e43261-66fc-4367-abf6-64b671f9e044",
+     "target1_audio_id": "cf93a8d1-35f8-4a23-97fe-a2e98e8dc1b4",
+     "target2_audio_id": "3af4322a-8e8b-4ad1-a290-1fd0948117d8",
+     "qa_checked": null,
+     "target1_duration_ms": 2480,
+     "target2_duration_ms": 2560,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0540L02B03",
+     "seed_number": 540,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "even if leaving without the car",
+     "target_text": "車なしで帰ってもことがある",
+     "word_count": 13,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:27:04.809Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "81e43261-66fc-4367-abf6-64b671f9e044",
+     "target1_audio_id": "3bc1b797-5436-4b35-9275-eef70e7338dc",
+     "target2_audio_id": "e6dd5a51-aaf0-4a51-a3eb-6f800b101cb4",
+     "qa_checked": null,
+     "target1_duration_ms": 1920,
+     "target2_duration_ms": 2000,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0540L02B02",
+     "seed_number": 540,
+     "lego_index": 2,
+     "position": 4,
+     "known_text": "even if going home",
+     "target_text": "帰ってもから",
+     "word_count": 6,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:27:04.809Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "e02a7a87-383e-44fc-9a8f-a16f35d9ce85",
+     "target1_audio_id": "bd3538b7-7e92-4350-abc1-ad70390e3940",
+     "target2_audio_id": "601083b8-e8d5-4781-9419-cf3be838b968",
+     "qa_checked": null,
+     "target1_duration_ms": 2376,
+     "target2_duration_ms": 2376,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0540L01B02",
+     "seed_number": 540,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "without the car",
+     "target_text": "車なしでから",
+     "word_count": 6,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:27:04.695Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "a4f980c0-9e47-4477-add1-275496d9c83f",
+     "target1_audio_id": "95fc35c8-b67d-4a92-bdbc-f9eeb3052b7c",
+     "target2_audio_id": "d2d1d011-ded3-4cb4-8269-6d751ac65aa6",
+     "qa_checked": null,
+     "target1_duration_ms": 2592,
+     "target2_duration_ms": 2520,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0531L02U04",
+     "seed_number": 531,
+     "lego_index": 2,
+     "position": 10,
+     "known_text": "that is not how it works",
+     "target_text": "わけじゃないと話してた",
+     "word_count": 12,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-06-09T01:22:34.828Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:22:34.866Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "4f3687bd-05bd-4848-87ae-4371cfdc5322",
+     "target1_audio_id": "9e060956-c8cc-4b07-aabb-3c92e18eecb4",
+     "target2_audio_id": "8dfa14c8-11d3-4f38-8e23-7b30f317ae24",
+     "qa_checked": null,
+     "target1_duration_ms": 3096,
+     "target2_duration_ms": 2952,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0531L02B03",
+     "seed_number": 531,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "not that anyone can win",
+     "target_text": "誰でも勝てるわけじゃないことがある",
+     "word_count": 17,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:22:34.866Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "cea007a9-738e-4071-9d74-9992a5d20111",
+     "target1_audio_id": "770e35cc-23b1-4775-bed4-5fc91e0a2dcf",
+     "target2_audio_id": "7d636f8a-dbef-4f14-993d-69a9a3c64ee1",
+     "qa_checked": null,
+     "target1_duration_ms": 2000,
+     "target2_duration_ms": 2240,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0530L01B01",
+     "seed_number": 530,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "count",
+     "target_text": "数えることがある",
+     "word_count": 8,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:22:07.640Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "5470c00c-c83b-49c4-a6cd-841357a597a7",
+     "target1_audio_id": "8c5704e4-fd55-42c6-8026-3dfc95eb0834",
+     "target2_audio_id": "d3f6527f-e412-4f0c-a07c-082f1068668f",
+     "qa_checked": null,
+     "target1_duration_ms": 2688,
+     "target2_duration_ms": 2616,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0529L01B01",
+     "seed_number": 529,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "hand",
+     "target_text": "手から",
+     "word_count": 3,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:21:43.015Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "bf3526c2-73be-4509-9c04-fb43eeaab692",
+     "target1_audio_id": "d8d7cbab-abba-42a2-9995-d771ef3edddc",
+     "target2_audio_id": "e0cb4f84-c6d7-45ed-b085-e8e095985646",
+     "qa_checked": null,
+     "target1_duration_ms": 1896,
+     "target2_duration_ms": 1824,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0526L02B03",
+     "seed_number": 526,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "can't believe you can't guess",
+     "target_text": "当てられないのが信じられないことがある",
+     "word_count": 19,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:20:27.281Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "65528920-62be-4860-a282-a33eb89710e6",
+     "target1_audio_id": "633a966b-2c46-4b21-8e26-431c26c76d1d",
+     "target2_audio_id": "7cda47e3-e835-4a77-a63a-03e9bcae4aeb",
+     "qa_checked": null,
+     "target1_duration_ms": 2720,
+     "target2_duration_ms": 2880,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0525L02U03",
+     "seed_number": 525,
+     "lego_index": 2,
+     "position": 6,
+     "known_text": "in order to finish",
+     "target_text": "終わるためと話してた",
+     "word_count": 11,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-06-09T01:20:01.813Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:20:01.857Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "2a3af4ef-bd6a-416d-a888-2d305d318973",
+     "target1_audio_id": "9ad2634a-cfc4-41aa-be0d-30d29770f9a2",
+     "target2_audio_id": "f659b27f-9261-4731-9d44-27a6b8948d5b",
+     "qa_checked": null,
+     "target1_duration_ms": 3096,
+     "target2_duration_ms": 2880,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0525L02B01",
+     "seed_number": 525,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "in order to",
+     "target_text": "ためから",
+     "word_count": 4,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:20:01.857Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "911a118c-3d0b-4622-848f-9c5d550da7b7",
+     "target1_audio_id": "85636946-86f6-432a-848f-e71d46a1b568",
+     "target2_audio_id": "b36528bc-f91b-450b-9573-0023bb1f0800",
+     "qa_checked": null,
+     "target1_duration_ms": 2040,
+     "target2_duration_ms": 1968,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0522L01B03",
+     "seed_number": 522,
+     "lego_index": 1,
+     "position": 5,
+     "known_text": "it was stupid to tell the truth",
+     "target_text": "本当のことを言うのはバカだったことがある",
+     "word_count": 20,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:18:50.456Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "2866ef06-87d5-4a9d-8338-dee781ed1df7",
+     "target1_audio_id": "9b509155-7d8f-4fca-aee1-2b462972290e",
+     "target2_audio_id": "ffd54728-5207-4d09-b1c9-52a66221f2b0",
+     "qa_checked": null,
+     "target1_duration_ms": 2640,
+     "target2_duration_ms": 2960,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0521L02B03",
+     "seed_number": 521,
+     "lego_index": 2,
+     "position": 3,
+     "known_text": "the reason is good",
+     "target_text": "理由があることがある",
+     "word_count": 10,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:18:23.526Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "02bb3628-1e6e-4ec0-850b-e987823eaccd",
+     "target1_audio_id": "f7bb233c-eff1-43ed-91e3-cbfdd7f29fac",
+     "target2_audio_id": "4beee6e0-1ab7-4506-be38-54afdda74f92",
+     "qa_checked": null,
+     "target1_duration_ms": 2952,
+     "target2_duration_ms": 2880,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0521L02B01",
+     "seed_number": 521,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "reason",
+     "target_text": "理由から",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:18:23.526Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "8f3b26b3-deaa-4e8c-8081-996a8078902b",
+     "target1_audio_id": "5f918406-cf8c-4aa8-b7a0-02fff0910ec1",
+     "target2_audio_id": "9c5faffb-b923-40bb-8adb-d324e1a91b3d",
+     "qa_checked": null,
+     "target1_duration_ms": 2112,
+     "target2_duration_ms": 2088,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0519L02B02",
+     "seed_number": 519,
+     "lego_index": 2,
+     "position": 2,
+     "known_text": "haven't seen the new baby yet",
+     "target_text": "まだ新しい赤ちゃんを見てないことがある",
+     "word_count": 19,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:16:53.054Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "d1746d48-4473-417a-9b00-bcc3e667db08",
+     "target1_audio_id": "5157c6d5-fdf1-42e5-a6a2-e4dc4058fd18",
+     "target2_audio_id": "aa6fb8b2-830f-4cb2-b136-aa64a492ffd1",
+     "qa_checked": null,
+     "target1_duration_ms": 2640,
+     "target2_duration_ms": 2880,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0508L03B04",
+     "seed_number": 508,
+     "lego_index": 3,
+     "position": 6,
+     "known_text": "because no point",
+     "target_text": "意味がないことがある",
+     "word_count": 10,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:08:47.567Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "5725d43b-f501-4828-9dec-e4a63daffaa8",
+     "target1_audio_id": "02bb3980-f162-4e74-a825-bb4dd36162d0",
+     "target2_audio_id": "848c6030-12ae-44c7-8b09-cc381fef61c9",
+     "qa_checked": null,
+     "target1_duration_ms": 2832,
+     "target2_duration_ms": 2760,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0508L02B01",
+     "seed_number": 508,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "worry",
+     "target_text": "心配があるから",
+     "word_count": 7,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:08:47.471Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "f1776c97-c2fe-4222-aee7-220998f2d004",
+     "target1_audio_id": "d7ed1348-1a89-4f2f-923d-c20473f32be8",
+     "target2_audio_id": "192656e3-caf8-4c08-a79d-3025b65da269",
+     "qa_checked": null,
+     "target1_duration_ms": 2736,
+     "target2_duration_ms": 2688,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0506L01B01",
+     "seed_number": 506,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "long ago",
+     "target_text": "昔があったから",
+     "word_count": 7,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:08:02.702Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "3d670f0a-59e6-4cfc-ae14-bdeb8f9e1a74",
+     "target1_audio_id": "4dd79545-0998-4672-866c-b8cdd274bd04",
+     "target2_audio_id": "b17e6668-1a17-45d9-83b9-1038683b18e7",
+     "qa_checked": null,
+     "target1_duration_ms": 2736,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0499L03U04",
+     "seed_number": 499,
+     "lego_index": 3,
+     "position": 10,
+     "known_text": "she opened the door",
+     "target_text": "ドアを開けてと話してた",
+     "word_count": 12,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-06-09T01:04:14.083Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:04:14.127Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "85d4b0e8-5ceb-4746-9f0a-a33e169ae874",
+     "target1_audio_id": "48335bf4-ca36-41eb-abbf-7d9e5f3607dc",
+     "target2_audio_id": "57dd1ab1-23b1-49d5-a43f-a298de8efd7c",
+     "qa_checked": null,
+     "target1_duration_ms": 3168,
+     "target2_duration_ms": 3024,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0494L03B02",
+     "seed_number": 494,
+     "lego_index": 3,
+     "position": 2,
+     "known_text": "what happens next?",
+     "target_text": "次に何が起きるから",
+     "word_count": 9,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:01:55.192Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "43dcc409-a402-4c54-8686-c1b20356cd89",
+     "target1_audio_id": "0c663b55-1e05-480a-9e8e-e006f6177fa5",
+     "target2_audio_id": "81a78f32-c131-49b3-ac41-40ccfe482fc9",
+     "qa_checked": null,
+     "target1_duration_ms": 3120,
+     "target2_duration_ms": 2976,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0492L04B02",
+     "seed_number": 492,
+     "lego_index": 4,
+     "position": 2,
+     "known_text": "most interesting",
+     "target_text": "一番面白いことがある",
+     "word_count": 10,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:01:16.392Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "5b4dc948-5cc7-4949-a842-502312c7ae58",
+     "target1_audio_id": "7d7ba5ca-50ed-4164-9e04-c5bfae659b3b",
+     "target2_audio_id": "c136a292-926b-4e6c-9266-ec69d189f5d2",
+     "qa_checked": null,
+     "target1_duration_ms": 3480,
+     "target2_duration_ms": 3312,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0492L03B02",
+     "seed_number": 492,
+     "lego_index": 3,
+     "position": 4,
+     "known_text": "the most",
+     "target_text": "一番のことがあるから",
+     "word_count": 10,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:01:16.241Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "3cad236d-9e13-4496-b3a6-5823bf90c5de",
+     "target1_audio_id": "04a7cb3a-4a32-44b0-a719-a7d05dbb2508",
+     "target2_audio_id": "e2d74e43-7b22-4e93-8823-8eae6b29e03c",
+     "qa_checked": null,
+     "target1_duration_ms": 3168,
+     "target2_duration_ms": 2976,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0491L01B01",
+     "seed_number": 491,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "like",
+     "target_text": "好きから",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T01:00:03.114Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "8507300e-45df-4b0d-a558-8a0e890a3fcb",
+     "target1_audio_id": "d1385bc8-d1a2-4fac-8949-bfef14d95ca0",
+     "target2_audio_id": "fc503d70-92aa-4cd5-a020-6510c51b3792",
+     "qa_checked": null,
+     "target1_duration_ms": 2016,
+     "target2_duration_ms": 2040,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0486L04B03",
+     "seed_number": 486,
+     "lego_index": 4,
+     "position": 3,
+     "known_text": "because I think",
+     "target_text": "思うことがある",
+     "word_count": 7,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:57:31.726Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "df7fe920-acb6-4777-b7c5-10a337e38e7d",
+     "target1_audio_id": "ef2c5196-b76c-4506-a926-e92860687708",
+     "target2_audio_id": "851e3c12-f023-451d-b442-e65ae7dda0c6",
+     "qa_checked": null,
+     "target1_duration_ms": 2544,
+     "target2_duration_ms": 2472,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0480L02B04",
+     "seed_number": 480,
+     "lego_index": 2,
+     "position": 6,
+     "known_text": "because almost",
+     "target_text": "もうすぐあるから",
+     "word_count": 8,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:54:44.137Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "6c89c534-ad63-42cc-8a2f-c7f47b298f92",
+     "target1_audio_id": "1b5f9368-b8ca-4b8a-9f35-6e19591f76d6",
+     "target2_audio_id": "c6d16ba6-c357-4aa0-b373-dc9543ea6314",
+     "qa_checked": null,
+     "target1_duration_ms": 2544,
+     "target2_duration_ms": 2472,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0479L03B04",
+     "seed_number": 479,
+     "lego_index": 3,
+     "position": 6,
+     "known_text": "because couldn't do",
+     "target_text": "できなかったことがある",
+     "word_count": 11,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:53:55.948Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "005030e8-2072-4f25-a962-c5f3244a762c",
+     "target1_audio_id": "204cb1db-5100-459e-96a1-321729aae56a",
+     "target2_audio_id": "350ceea7-d90c-4aa3-9864-2adb644e8fd3",
+     "qa_checked": null,
+     "target1_duration_ms": 2976,
+     "target2_duration_ms": 2808,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0477L03B02",
+     "seed_number": 477,
+     "lego_index": 3,
+     "position": 4,
+     "known_text": "second day",
+     "target_text": "二日目があるから",
+     "word_count": 8,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:52:31.267Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "06b9498d-ddfc-48b8-b2cc-cb50ed573ccc",
+     "target1_audio_id": "0bba4994-2f57-4212-aa2f-d07fb37e522c",
+     "target2_audio_id": "7cdde704-4a4b-45cd-9594-b4e5f8f4598b",
+     "qa_checked": null,
+     "target1_duration_ms": 2760,
+     "target2_duration_ms": 2664,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0475L03B02",
+     "seed_number": 475,
+     "lego_index": 3,
+     "position": 2,
+     "known_text": "there are many",
+     "target_text": "たくさんあることがある",
+     "word_count": 11,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:51:08.311Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "78ae1552-2fa7-4f08-8f7d-7016ebccd16a",
+     "target1_audio_id": "d15c2351-2907-440f-ad0f-735d5abf8d71",
+     "target2_audio_id": "58a8812f-c135-41b1-b6f5-ebf0f2d4604c",
+     "qa_checked": null,
+     "target1_duration_ms": 2976,
+     "target2_duration_ms": 2832,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0473L01B02",
+     "seed_number": 473,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "it's not needed",
+     "target_text": "いらないことがある",
+     "word_count": 9,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:50:23.033Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "467de33b-1459-4b96-860c-2966f15916c3",
+     "target1_audio_id": "ceac8ed7-65f7-4a89-8d4b-6114e930c9ed",
+     "target2_audio_id": "a4028ee8-6848-4747-8537-368e0c3a71e8",
+     "qa_checked": null,
+     "target1_duration_ms": 2688,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0472L03B03",
+     "seed_number": 472,
+     "lego_index": 3,
+     "position": 5,
+     "known_text": "not aware of the facts",
+     "target_text": "事実を知らないことがある",
+     "word_count": 12,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:50:08.332Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "e839d63a-030a-41c8-abeb-1073bcacd776",
+     "target1_audio_id": "339e6779-8369-4a8a-9d1d-6ceaf1c74b2c",
+     "target2_audio_id": "865bb1bf-8360-4eb8-8679-2808b9400fe4",
+     "qa_checked": null,
+     "target1_duration_ms": 1680,
+     "target2_duration_ms": 1840,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0472L02B01",
+     "seed_number": 472,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "the facts",
+     "target_text": "事実があるから",
+     "word_count": 7,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:50:08.235Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "ffa3e3e9-66e9-4ef7-af27-c9fb23fe8f5c",
+     "target1_audio_id": "7846a918-0b56-4532-ad3d-b222013f1923",
+     "target2_audio_id": "b6f339d0-405b-4139-9277-ef42cafa06d4",
+     "qa_checked": null,
+     "target1_duration_ms": 2664,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0457L02B03",
+     "seed_number": 457,
+     "lego_index": 2,
+     "position": 3,
+     "known_text": "about the area",
+     "target_text": "分野があることがある",
+     "word_count": 10,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:39:25.017Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "584e8d52-b236-4143-8ede-030a291a5cfe",
+     "target1_audio_id": "88e43f92-0d0b-449a-b06b-720084c85841",
+     "target2_audio_id": "30599977-ed73-4abf-86d7-f5edd8898f50",
+     "qa_checked": null,
+     "target1_duration_ms": 2976,
+     "target2_duration_ms": 2832,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "jpn_for_eng:S0457L02B01",
+     "seed_number": 457,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "a field",
+     "target_text": "分野があるから",
+     "word_count": 7,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-06-09T00:39:25.017Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "ffcf10b9-a824-4935-882c-472c76ed6425",
+     "target1_audio_id": "d298c599-cc95-4313-a421-84aff2f05292",
+     "target2_audio_id": "3abf8a94-cfb7-4fbf-9b47-097b2a522a3a",
+     "qa_checked": null,
+     "target1_duration_ms": 2592,
+     "target2_duration_ms": 2472,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

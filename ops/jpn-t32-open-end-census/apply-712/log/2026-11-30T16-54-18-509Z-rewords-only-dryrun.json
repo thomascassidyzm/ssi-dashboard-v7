@@ -1,0 +1,299 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01B02",
+    "set": {
+     "known_text": "because it's not very good",
+     "known_audio_id": "4a70c4af-ddf5-4d18-b959-28b5d1b0f3a3"
+    },
+    "expect": {
+     "seed_number": 456,
+     "lego_index": 1,
+     "known_text": "not very likely",
+     "target_text": "あまりよくないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01B03",
+    "set": {
+     "known_text": "because I don't do it much",
+     "known_audio_id": "0ad00b27-27df-461a-b903-8f4d1b3128eb"
+    },
+    "expect": {
+     "seed_number": 456,
+     "lego_index": 1,
+     "known_text": "not too much",
+     "target_text": "あまりしないから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01U05",
+    "set": {
+     "known_text": "she was saying there isn't much",
+     "known_audio_id": "185b15d9-8fa7-4e77-b697-99d227f067e4"
+    },
+    "expect": {
+     "seed_number": 456,
+     "lego_index": 1,
+     "known_text": "there's not much of it",
+     "target_text": "あまりないと話してた"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0458L01B02",
+    "set": {
+     "known_text": "because it was good in the old days",
+     "known_audio_id": "15b00b09-d29b-4021-87f7-228e8f5ef20a"
+    },
+    "expect": {
+     "seed_number": 458,
+     "lego_index": 1,
+     "known_text": "long ago",
+     "target_text": "昔はよかったから"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0460L03B01",
+    "set": {
+     "known_text": "because there's a shop",
+     "known_audio_id": "47ed47f3-87d5-4608-828f-b0a2a9053f42"
+    },
+    "expect": {
+     "seed_number": 460,
+     "lego_index": 3,
+     "known_text": "a shop",
+     "target_text": "店があるから"
+    }
+   }
+  ],
+  "apply": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs712-rewords",
+   "batch": 1
+  }
+ },
+ "status": 200,
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0456L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0456L01B02",
+     "seed_number": 456,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "not very likely",
+     "known_audio_id": "ccdbf417-da6c-40ba-aeef-fb562ee55942",
+     "target_text": "あまりよくないから",
+     "target1_audio_id": "985e8d7e-531c-463c-aba3-e6cbc821bdd8",
+     "target2_audio_id": "0bff50cd-dd8b-4349-8ea4-462b07dacaf0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0456L01B02",
+     "seed_number": 456,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because it's not very good",
+     "known_audio_id": "4a70c4af-ddf5-4d18-b959-28b5d1b0f3a3",
+     "target_text": "あまりよくないから",
+     "target1_audio_id": "985e8d7e-531c-463c-aba3-e6cbc821bdd8",
+     "target2_audio_id": "0bff50cd-dd8b-4349-8ea4-462b07dacaf0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0456L01B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0456L01B03",
+     "seed_number": 456,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "not too much",
+     "known_audio_id": "09dffd6e-75f5-4e84-bfef-fd3e6927c96f",
+     "target_text": "あまりしないから",
+     "target1_audio_id": "da17aadc-07fe-493d-b521-46bc919b8ae4",
+     "target2_audio_id": "0a7d66ee-fdf8-497f-91f4-c24b937bb0ca",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0456L01B03",
+     "seed_number": 456,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because I don't do it much",
+     "known_audio_id": "0ad00b27-27df-461a-b903-8f4d1b3128eb",
+     "target_text": "あまりしないから",
+     "target1_audio_id": "da17aadc-07fe-493d-b521-46bc919b8ae4",
+     "target2_audio_id": "0a7d66ee-fdf8-497f-91f4-c24b937bb0ca",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0456L01U05"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0456L01U05",
+     "seed_number": 456,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "there's not much of it",
+     "known_audio_id": "d94b48a2-9db3-4c32-8467-6bb24071a32d",
+     "target_text": "あまりないと話してた",
+     "target1_audio_id": "8c70ff70-8515-4a0e-a9ba-8fec29316319",
+     "target2_audio_id": "b8bec8c5-bb28-4e4e-be1e-6d60abf35504",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0456L01U05",
+     "seed_number": 456,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she was saying there isn't much",
+     "known_audio_id": "185b15d9-8fa7-4e77-b697-99d227f067e4",
+     "target_text": "あまりないと話してた",
+     "target1_audio_id": "8c70ff70-8515-4a0e-a9ba-8fec29316319",
+     "target2_audio_id": "b8bec8c5-bb28-4e4e-be1e-6d60abf35504",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0458L01B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0458L01B02",
+     "seed_number": 458,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "long ago",
+     "known_audio_id": "3d670f0a-59e6-4cfc-ae14-bdeb8f9e1a74",
+     "target_text": "昔はよかったから",
+     "target1_audio_id": "36e11832-f35c-4249-a201-87ad53272b49",
+     "target2_audio_id": "600503fb-d36d-4f12-9897-857d2070ef0f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0458L01B02",
+     "seed_number": 458,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because it was good in the old days",
+     "known_audio_id": "15b00b09-d29b-4021-87f7-228e8f5ef20a",
+     "target_text": "昔はよかったから",
+     "target1_audio_id": "36e11832-f35c-4249-a201-87ad53272b49",
+     "target2_audio_id": "600503fb-d36d-4f12-9897-857d2070ef0f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0460L03B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0460L03B01",
+     "seed_number": 460,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "a shop",
+     "known_audio_id": "64862ec5-cf73-4bdf-826a-84836ad94f7b",
+     "target_text": "店があるから",
+     "target1_audio_id": "bd018f8a-613a-4672-86ce-1e2ed98c4299",
+     "target2_audio_id": "fbc1d197-d9f8-4e6d-854d-ef80006defe1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0460L03B01",
+     "seed_number": 460,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "because there's a shop",
+     "known_audio_id": "47ed47f3-87d5-4608-828f-b0a2a9053f42",
+     "target_text": "店があるから",
+     "target1_audio_id": "bd018f8a-613a-4672-86ce-1e2ed98c4299",
+     "target2_audio_id": "fbc1d197-d9f8-4e6d-854d-ef80006defe1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0460L03B01",
+    "set": {
+     "known_text": "a shop",
+     "known_audio_id": "64862ec5-cf73-4bdf-826a-84836ad94f7b"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0458L01B02",
+    "set": {
+     "known_text": "long ago",
+     "known_audio_id": "3d670f0a-59e6-4cfc-ae14-bdeb8f9e1a74"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01U05",
+    "set": {
+     "known_text": "there's not much of it",
+     "known_audio_id": "d94b48a2-9db3-4c32-8467-6bb24071a32d"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01B03",
+    "set": {
+     "known_text": "not too much",
+     "known_audio_id": "09dffd6e-75f5-4e84-bfef-fd3e6927c96f"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0456L01B02",
+    "set": {
+     "known_text": "not very likely",
+     "known_audio_id": "ccdbf417-da6c-40ba-aeef-fb562ee55942"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0451L01B01",
+    "set": {
+     "known_text": "because they want to",
+     "known_audio_id": "bffb9680-42d6-4f9e-b802-4779a05b2a3a"
+    },
+    "expect": {
+     "seed_number": 451,
+     "lego_index": 1,
+     "known_text": "they want to do",
+     "target_text": "彼らがしたいから"
+    }
+   }
+  ],
+  "apply": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs712-addend",
+   "batch": 1
+  }
+ },
+ "status": 200,
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0451L01B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0451L01B01",
+     "seed_number": 451,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they want to do",
+     "known_audio_id": "0142668b-f02c-44e6-bd85-85d215be318f",
+     "target_text": "彼らがしたいから",
+     "target1_audio_id": "60cdbbe9-531b-4242-98bd-ad209db5bab2",
+     "target2_audio_id": "ea754ef7-9574-4f13-9fa6-3775984ad2b4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0451L01B01",
+     "seed_number": 451,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because they want to",
+     "known_audio_id": "bffb9680-42d6-4f9e-b802-4779a05b2a3a",
+     "target_text": "彼らがしたいから",
+     "target1_audio_id": "60cdbbe9-531b-4242-98bd-ad209db5bab2",
+     "target2_audio_id": "ea754ef7-9574-4f13-9fa6-3775984ad2b4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0451L01B01",
+    "set": {
+     "known_text": "they want to do",
+     "known_audio_id": "0142668b-f02c-44e6-bd85-85d215be318f"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
