@@ -72,6 +72,7 @@ const {
   fetchIntroSentenceInputs,
   invalidateIntroSentenceInputs,
 } = require('./recordist-queue.cjs')
+const { seedTextGrant, seedTextGrantApplies, applySeedTextGrant } = require('./seed-text-grant.cjs')
 const { enableRewarmAfterInvalidate, onLanguageQueueInvalidated } = require('./recordist-queue-cache.cjs')
 const { invalidateArtistSummaries } = require('./booth-artists-summary-cache.cjs')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
@@ -1097,6 +1098,17 @@ module.exports = function createRecordistRouter({
     }
 
     const text = String((parsed.role === 'known' ? seed.known_text : seed.target_text) || '').trim()
+    // A SEED TEXT GRANT on the clip this slot holds (cs #461): this reader's line says the NEW words,
+    // and his take lands with them (seed-text-grant.cjs). Same rule the queue applied to list it.
+    const slotClip = parsed.role !== 'known' ? seed[`${parsed.role}_audio_id`] : null
+    if (slotClip) {
+      const { data: clip, error: gErr } = await db().from('course_audio').select('id, rerecord_wanted').eq('id', slotClip).maybeSingle()
+      if (gErr) throw new Error(`seed text grant read failed: ${gErr.message}`)
+      const grant = seedTextGrant(clip && clip.rerecord_wanted)
+      if (grant && recordist.spellings.includes(grant.voiceId) && seedTextGrantApplies(grant, seed, parsed.role, slotClip)) {
+        return { seed, course, text: grant.newText, role: parsed.role, textGrant: { ...grant, oldClipId: slotClip } }
+      }
+    }
     return { seed, course, text, role: parsed.role }
   }
 
@@ -1171,7 +1183,17 @@ module.exports = function createRecordistRouter({
     if (isRetryableFilingFailure(filing) || isUnknownLanguageFiling(filing)) return refuseUnfiledTake(res, recordist, filing)
     const audioId = filing && filing.courseAudioId ? filing.courseAudioId : null
     let linked = { linked: [] }
-    if (audioId) {
+    let textGrant = null
+    if (audioId && resolved.textGrant) {
+      // The words and the take change together, in one transaction, or not at all (seed-text-grant.cjs).
+      // Refused = the take is kept unlinked, the seed keeps its old words and its old take.
+      textGrant = await applySeedTextGrant({ db: db(), recordist, seedId: resolved.seed.id, role: parsed.role,
+        grant: resolved.textGrant, oldClipId: resolved.textGrant.oldClipId, audioId, logger })
+      if (textGrant.applied) {
+        linked = { linked: [resolved.seed.id] }
+        await fillSameWordsSlots({ db: db(), recordist, role: parsed.role, text: resolved.text, audioId, logger })
+      }
+    } else if (audioId) {
       try {
         linked = await linkSeedTake({ db: db(), recordist, seedId: resolved.seed.id, role: parsed.role, audioId, logger })
       } catch (linkErr) {
@@ -1192,6 +1214,7 @@ module.exports = function createRecordistRouter({
       kind: 'seed',
       role: parsed.role,
       seedNumber: resolved.seed.seed_number,
+      ...(textGrant ? { textGrant } : {}),
       clipUrl: `/api/recording/voice/${encodeURIComponent(recordist.voiceId)}/line/${encodeURIComponent(parsed.raw)}/clip`,
       // How many other copies of this sentence, in any course of this language,
       // this one take also filled.

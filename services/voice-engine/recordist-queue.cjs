@@ -123,6 +123,7 @@ const podSplitCuts = require('./pod-english-split-cuts.cjs')
 const { linkClips } = require('../shared/link-clip.cjs')
 const { isHumanClip } = require('../shared/human-take-guard.cjs')
 const { recordContentEdit } = require('../shared/content-edit-log.cjs')
+const { seedTextGrant, seedTextGrantApplies } = require('./seed-text-grant.cjs')
 const { serviceIdentity } = require('../shared/editor-identity.cjs')
 const podTextSwaps = require('./pod-text-swaps.cjs')
 const wantedPhrases = require('./booth-wanted-phrases.cjs')
@@ -729,6 +730,9 @@ function requeueGrant(want) {
   const voiceId = typeof want.requeue_for === 'string' ? want.requeue_for.trim() : ''
   const by = typeof want.requeue_by === 'string' ? want.requeue_by.trim() : ''
   if (!voiceId || !by) return null
+  // A grant that also carries NEW WORDS is a different act (seed-text-grant.cjs, cs #461): it is for one
+  // seed row, and a take of the OLD words must never satisfy it. Every plain-grant path ignores it.
+  if (typeof want.new_text === 'string' && want.new_text.trim()) return null
   return { voiceId, by }
 }
 
@@ -2013,7 +2017,12 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
   // (cs #896·AK): a grant on the clip a seed or LEGO slot holds puts that line back on the named
   // reader's list, exactly as it does a pod line (podLineByClip).
   const grantByClip = new Map()
+  // ...and every clip carrying a SEED TEXT GRANT (new words, cs #461): it stands only on the one seed
+  // line it names, never as a stand-alone 're-record' line of the old words.
+  const textGrantByClip = new Map()
   for (const w of wanted) {
+    const tg = seedTextGrant(w.rerecord_wanted)
+    if (tg) { textGrantByClip.set(w.id, tg); continue }
     if (!byCourse.has(w.course_code) && !wantNamedVoiceId(w, register)) continue
     // A NAMED RE-QUEUE GRANT puts this one pod line back on one reader's list
     // (see requeueGrant). Read before every filter below, because it is about
@@ -2127,7 +2136,15 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
   // his new one lands (the take seam swaps it in place, revision kept); the grant is retired by
   // retireRequeueGrants once it has.
   const requeuedClips = new Set()
-  const slotGrant = (clipId, voiceId) => {
+  const slotGrant = (clipId, voiceId, seed = null, role = null) => {
+    // A TEXT GRANT (cs #461) applies to its own seed's slot only, while that seed still says the old words.
+    const tg = clipId ? textGrantByClip.get(clipId) : null
+    if (tg) {
+      const owner = register.aliasOwner.get(tg.voiceId)
+      if ((owner ? owner.voiceId : tg.voiceId) !== voiceId || !seedTextGrantApplies(tg, seed, role, clipId)) return null
+      requeuedClips.add(clipId)
+      return { requeueFor: tg.voiceId, requeueBy: tg.by, newText: tg.newText, currentText: tg.expectText }
+    }
     const g = clipId ? grantByClip.get(clipId) : null
     if (!g) return null
     const owner = register.aliasOwner.get(g.voiceId)
@@ -2223,7 +2240,11 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
           // A recordist is never asked to record a sentence nobody has signed
           // off -- unless the course SERVES it (isRecordableSeed).
           if (!isRecordableSeed(seed, runningOrder)) continue
-          const text = String((role === 'known' ? seed.known_text : seed.target_text) || '').trim()
+          const requeue = slotGrant(seed[`${role}_audio_id`], voiceId, seed, role)
+          // A seed text grant (cs #461) shows the reader the NEW words: his take is filed under them and
+          // lands together with the seed's text (seed-text-grant.cjs). The old take serves till then.
+          const text = requeue && requeue.newText ? requeue.newText
+            : String((role === 'known' ? seed.known_text : seed.target_text) || '').trim()
           if (!text) continue
           // FILL-ONLY: a policy-side cast never asks for a slot that already
           // holds a clip, whoever's (castOnEntries) -- unless the cast says to
@@ -2234,7 +2255,6 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
             isReplaceableStandIn({ courseCode, role, voiceId: clipVoice.get(seed[`${role}_audio_id`]) }))
           const syntheticHeld = standInHeld || !!(cast.fillOnly && cast.synthetic &&
             (syntheticIds.has(seed[`${role}_audio_id`]) || (cast.syntheticSeeds && cast.syntheticSeeds.has(seed.id))))
-          const requeue = slotGrant(seed[`${role}_audio_id`], voiceId)
           if (cast.fillOnly && seed[`${role}_audio_id`] && !syntheticHeld && !requeue) continue
           // A synthetic-held line is queued even where some other human take of
           // the text exists: that take is another speaker's, and the slot is
