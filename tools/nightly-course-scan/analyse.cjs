@@ -75,13 +75,16 @@ function analyse(dumpF) {
   for (const k of ['empty_audio', 'qmark_mismatch', 'same_both', 'tag_phrase', 'zut_lego', 'zut_use', 'dup_rows', 'lego_syll_7_8', 'lego_syll_over8', 'debut_no_practice', 'seed_not_played', 'notnew_untaught', 'lego_not_in_seed_target', 'lego_not_in_seed_known', 'tag_lego']) if (kit.hits[k]) hits[k] = kit.hits[k]
   for (const k of Object.keys(kit.hits)) if (k.startsWith('lex:')) { hits[k] = kit.hits[k]; CATEGORY[k] = '2 English does not say what the target says (lexical pattern)' }
   const out = { course, copy_db: st.db, copy_built: st.built, scanned_at: new Date().toISOString(), coverage: kit.coverage, notes: mine.notes,
-    counts: Object.fromEntries(Object.entries(hits).map(([k, v]) => [k, v.length])), hits }
+    counts: Object.fromEntries(Object.entries(hits).map(([k, v]) => [k, v.length])), hits,
+    // accepted under a ruling (e.g. Breton mutation, Kai 2026-11-30): counted and listed, never a finding
+    info_counts: Object.fromEntries(Object.entries(mine.info || {}).map(([k, v]) => [k, v.length])), info: mine.info || {} }
   fs.writeFileSync(path.join(dir, `${course}.hits.json`), JSON.stringify(out, null, 1))
 
   const seedText = new Map(D.seeds.map((s) => [s.n, `${s.known} | ${s.target}`]))
   const L = [`# Reading sheet — ${course} (CANDIDATES, not findings)`, '',
     `Copy ${st.db} built ${st.built}; scanned ${out.scanned_at}. ${kit.coverage.seeds} seeds, ${kit.coverage.new_legos} new LEGOs, ${kit.coverage.played_rows} played rows.`,
-    ...mine.notes.map((n) => `- ${n}`), '',
+    ...mine.notes.map((n) => `- ${n}`),
+    ...Object.entries(out.info_counts).map(([k, n]) => `- INFO ${k}: ${n} rows accepted under a ruling (not candidates; listed in hits.json "info")`), '',
     'Read every sampled row by hand against the canon before anything reaches Kai. Kai\'s table carries only families you read,',
     'with real examples and your estimate of how many candidates are real (e.g. "about 14 of 20 sampled are real").', '']
   const fams = Object.keys(hits).sort((a, b) => (CATEGORY[a] || 'z').localeCompare(CATEGORY[b] || 'z'))
@@ -97,7 +100,7 @@ function analyse(dumpF) {
     L.push('')
   }
   fs.writeFileSync(path.join(dir, `${course}.sheet.md`), L.join('\n'))
-  console.log(`${course}: ${JSON.stringify(out.counts)} -> ${path.join(dir, course + '.sheet.md')}`)
+  console.log(`${course}: ${JSON.stringify(out.counts)}${Object.keys(out.info_counts).length ? ' info ' + JSON.stringify(out.info_counts) : ''} -> ${path.join(dir, course + '.sheet.md')}`)
   return out
 }
 
