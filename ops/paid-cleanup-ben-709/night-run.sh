@@ -17,7 +17,7 @@ LOG="$HOME/ssi-evidence/ssi-dashboard-v7/ops/paid-cleanup-ben-709/night-$(date -
 mkdir -p "$(dirname "$LOG")"; exec >>"$LOG" 2>&1
 SUMMARY=""; add() { SUMMARY="$SUMMARY | $1"; echo "== $1"; }
 WOKE=0
-wake() { [ "$WOKE" = 1 ] && return; WOKE=1; node "$HOME/command-surface/tools/cs-wake-send.cjs" "$SELF" "WAKE ben709 night run ended $(date -u +%FT%TZ): ${1:-}${SUMMARY} (log $LOG)"; }
+wake() { [ "$WOKE" = 1 ] && return; WOKE=1; touch "$W/$D/.woke"; node "$HOME/command-surface/tools/cs-wake-send.cjs" "$SELF" "WAKE ben709 night run ended $(date -u +%FT%TZ): ${1:-}${SUMMARY} (log $LOG)"; }
 trap 'wake "EXIT/SIGNAL before the end —"' EXIT
 ukh() { TZ=Europe/London date +%-H; }
 late() { local h m; h=$(ukh); m=$(TZ=Europe/London date +%-M); [ "$h" -ge 7 ] && [ "$h" -lt 22 ] || { [ "$h" -eq 6 ] && [ "$m" -ge 30 ]; }; }
