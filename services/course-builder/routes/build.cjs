@@ -67,6 +67,7 @@ module.exports = function (ctx) {
   function decideBuildResume(job, outcome, now = new Date()) {
     if (job.pass !== 'build-team') return null;
     if (outcome.stop_reason === 'weekly_pace') return decidePaceResume(outcome, now);
+    if (MID_COURSE_EXITS.has(outcome.stop_reason)) return decideMidCourseResume(job, outcome, now);
     const meta = job.metadata || {};
     const spent = meta.account || null;
     const madeProgress = (meta.seeds_at_stop ?? 0) > (meta.seeds_at_start ?? -1);
@@ -104,6 +105,23 @@ module.exports = function (ctx) {
     }
     atMs = Math.max(atMs, now.getTime());
     return { state: 'scheduled', at: new Date(atMs + 60e3).toISOString(), switch_account: false, exclude: [], reason: 'weekly_pace', at_source: source, decided_at: now.toISOString() };
+  }
+  /**
+   * MID-COURSE EXIT (cs #558). A builder that meets a HELD_FOR_REVIEW LEGO is told to skip it and
+   * move on; in practice it often ends the run there instead (slk_for_eng 30 Nov: stopped at 7,
+   * then at 8 of 668, booked ended_early with nothing to restart it, and never a WEEKLY_PACE in
+   * the log). Same for the CLI's background reaper and a builder whose process vanished. So:
+   * if THIS run built at least one seed, restart a minute later from where it stopped, same
+   * account rules as any Start. If it built nothing, leave it stopped — a restart would meet
+   * the same wall, and the page says "Press Start". Progress-gated, so it cannot loop fast:
+   * every restart either moves the count or is the last.
+   */
+  const MID_COURSE_EXITS = new Set(['ended_early', 'background_kill', 'process_gone']);
+  function decideMidCourseResume(job, outcome, now) {
+    const meta = job.metadata || {};
+    const madeProgress = (meta.seeds_at_stop ?? 0) > (meta.seeds_at_start ?? Infinity);
+    if (!madeProgress) return null;
+    return { state: 'scheduled', at: new Date(now.getTime() + 60e3).toISOString(), switch_account: false, exclude: [], reason: outcome.stop_reason, decided_at: now.toISOString() };
   }
   ctx.decideBuildResume = decideBuildResume;
 
@@ -904,7 +922,7 @@ module.exports = function (ctx) {
           await ctx.supabase.from('orchestrator_messages').insert({
             course_code: courseCode,
             direction: 'agent_to_human',
-            message: resumedFrom ? `Build team restarted automatically after the usage limit — continuing from seed ${(seedsAtStart || 0) + 1}` : `Build team spawned — building seeds`,
+            message: resumedFrom ? `Build team restarted automatically (${resumedVia || 'auto-resume'}) — continuing from seed ${(seedsAtStart || 0) + 1}` : `Build team spawned — building seeds`,
             status: 'pending',
             metadata: { action: resumedFrom ? 'build_team_auto_resumed' : 'build_team_spawned', resumed_from: resumedFrom }
           });
@@ -941,7 +959,7 @@ module.exports = function (ctx) {
   });
 
   /**
-   * AUTO-RESUME SWEEP (job #482). Once a minute: restart any usage-limit or weekly-pace stop whose
+   * AUTO-RESUME SWEEP (job #482). Once a minute: restart any usage-limit, weekly-pace or mid-course stop whose
    * auto_resume time has come, and settle running rows whose process has vanished.
    * State lives in build_jobs.metadata.auto_resume, so a service restart loses nothing:
    * the next tick picks it up. Off in tests (no timer under vitest) and when
@@ -964,7 +982,7 @@ module.exports = function (ctx) {
       try {
         r = await startBuildTeam(job.course_code, {
           terminal: 'headless', targetSeeds: job.total_seeds, resumedFrom: job.id,
-          resumedVia: ar.switch_account ? 'account_switch' : (ar.reason === 'weekly_pace' ? 'weekly_pace' : 'reset_time'),
+          resumedVia: ar.switch_account ? 'account_switch' : (ar.reason || 'reset_time'),
           excludeAccounts: ar.exclude || [], requestedBy: 'auto-resume',
         });
       } catch (e) {

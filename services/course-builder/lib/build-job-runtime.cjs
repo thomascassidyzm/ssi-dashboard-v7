@@ -89,6 +89,11 @@ function ownsPid(ctx, job) {
  * is still running/stalled, so a human Stop already recorded is never overwritten.
  * `decideResume(job, outcome)` (optional) returns an auto_resume block for usage-limit stops.
  */
+// Stops the service may restart by itself. usage_limit / weekly_pace wait for their reset; the
+// mid-course exits (a builder that ended on held seeds, was reaped, or vanished) restart only
+// when the run itself built seeds — decideBuildResume (routes/build.cjs) holds that rule (cs #558).
+const RESUMABLE_STOPS = new Set(['usage_limit', 'weekly_pace', 'ended_early', 'background_kill', 'process_gone']);
+
 async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reasonIfSilent = null, decideResume = null } = {}) {
   if (!job || !['running', 'stalled'].includes(job.status)) return { ok: true, already: job?.status };
   const meta = job.metadata || {};
@@ -112,7 +117,7 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
     reset_at: outcome.reset_at || null,
     usage_limit: outcome.limit || null,
   };
-  if ((outcome.stop_reason === 'usage_limit' || outcome.stop_reason === 'weekly_pace') && typeof decideResume === 'function') {
+  if (RESUMABLE_STOPS.has(outcome.stop_reason) && typeof decideResume === 'function') {
     newMeta.auto_resume = decideResume({ ...job, metadata: newMeta }, outcome, now);
   }
   const update = {
@@ -128,4 +133,4 @@ async function finalizeJob(ctx, job, { exitCode = null, now = new Date(), reason
   return { ok: true, outcome, job: finished, message: describeStop(finished, { completed, now }) };
 }
 
-module.exports = { isProcessAlive, killProcessTree, readLogSince, finalizeJob, ownsPid, descendants };
+module.exports = { RESUMABLE_STOPS, isProcessAlive, killProcessTree, readLogSince, finalizeJob, ownsPid, descendants };

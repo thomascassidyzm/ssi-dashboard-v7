@@ -28,7 +28,9 @@
  *   crashed         non-zero exit or an API error, with the last error line as detail
  *   human           someone pressed Stop (stopped_by records who, when we know)
  *   process_gone    the orchestrator process vanished without reporting (found by the sweep)
- *   ended_early     the orchestrator exited cleanly but the seeds are not all built
+ *   ended_early     the orchestrator exited cleanly but the seeds are not all built (often: it
+ *                   met held LEGOs and stopped). Restarted a minute later if the run built
+ *                   any seed (cs #558), as are background_kill and process_gone.
  */
 
 const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, sept: 8, oct: 9, nov: 10, dec: 11 };
@@ -198,6 +200,15 @@ function whenUtc(iso, now) {
   return `${t} on ${d.toISOString().slice(0, 10)}`;
 }
 
+/** A mid-course exit the service is restarting by itself (cs #558); null when it is not. */
+function restartLine(ar, at, now) {
+  if (!ar) return null;
+  if (ar.state === 'scheduled' && ar.at) return `The builder stopped${at} — restarting automatically at ${whenUtc(ar.at, now)}.`;
+  if (ar.state === 'starting') return `The builder stopped${at} — restarting now.`;
+  if (ar.state === 'resumed') return `The builder stopped${at}; restarted automatically at ${whenUtc(ar.resumed_at || ar.at, now)}.`;
+  return null;
+}
+
 /**
  * The sentence the Course Manager page shows for a job that is no longer running.
  * `job` is a build_jobs row (status, total_seeds, completed_at, metadata).
@@ -234,15 +245,15 @@ function describeStop(job, { completed = null, now = new Date() } = {}) {
       return `Stopped: every SSi account is ahead of its weekly pace${at}${m.reset_at ? ` until ${whenUtc(m.reset_at, now)}` : ''}. Press Start to continue.`;
     }
     case 'background_kill':
-      return `Stopped: the builder was cut off by the Claude CLI's 10-minute background-task limit${at}. Press Start to continue from where it stopped.`;
+      return restartLine(ar, at, now) || `Stopped: the builder was cut off by the Claude CLI's 10-minute background-task limit${at}. Press Start to continue from where it stopped.`;
     case 'crashed':
       return `Stopped: the builder crashed${at}${m.detail ? ` (${m.detail})` : ''}. Press Start to continue from where it stopped.`;
     case 'human':
       return `Stopped${m.stopped_by ? ` by ${m.stopped_by}` : ' by hand'}${job.completed_at ? ` at ${whenUtc(job.completed_at, now)}` : ''}${at}.`;
     case 'process_gone':
-      return `Stopped: the builder process is no longer running${at}. Press Start to continue from where it stopped.`;
+      return restartLine(ar, at, now) || `Stopped: the builder process is no longer running${at}. Press Start to continue from where it stopped.`;
     case 'ended_early':
-      return `Stopped: the builder exited${at} without finishing. Press Start to continue from where it stopped.`;
+      return restartLine(ar, at, now) || `Stopped: the builder exited${at} without finishing. Press Start to continue from where it stopped.`;
     default:
       if (job.status === 'stopped') return `Stopped${at}.`;
       if (job.status === 'failed') return `Failed${at}${job.error_message ? ` (${job.error_message})` : ''}.`;
