@@ -30,13 +30,31 @@ gate_ok() {
 }
 
 [ "$(date -u +%Y%m%d)" -lt 20261125 ] && { echo "before the first night (Wed 25 Nov): nothing to do"; exit 0; }
-# PAUSED AFTER ITALIAN (cs #387·AL, Kai 25 Nov: "If the italian scans don't turn up enough stuff, don't blindly run through
-# everything else"). From 26 Nov the runner scans nothing unless $D/CONTINUE exists; the Thu 26 Nov 09:00Z judge
-# (cs-long-keep-nightly-scan-judge) touches it if the three Italian tables are BIG. Exit 0, no notice: a paused night is not a
-# failure and nobody is nagged. The gate is only checked here at the top, so the 25 Nov run that is still waiting for the
-# night writers after midnight UTC finishes. Resume: touch $D/CONTINUE. Pause again: rm $D/CONTINUE.
-[ "$(date -u +%Y%m%d)" -ge 20261126 ] && [ ! -e "$D/CONTINUE" ] && { echo "paused after Italian per Kai 25 Nov; touch $D/CONTINUE to resume"; exit 0; }
-COURSES=$(node tools/nightly-course-scan/scan.cjs --next 3) || exit 1
+# KAI'S GATE, KEYED ON THE GATING COURSES (cs #675·AL, replacing #387·AL's date test, which logged "paused after Italian" every
+# night from 26 Nov although Italian never ran). Kai 25 Nov: "If the italian scans don't turn up enough stuff, don't blindly run
+# through everything else". GATE = the first three queue courses (ita_for_eng, ita_for_jpn, ita_for_zho). Until every GATE course
+# is in scanned.txt the runner scans ONLY the gate courses still missing, never past them. Once all are scanned it PAUSES unless
+# $D/CONTINUE exists; only the BIG/NOT BIG judge (dispatch.cjs judge) touches CONTINUE. Default is pause.
+# Fail loud: a pause with a gate course scanned but not in published.tsv tells Kai's room; a pause with no judge ever dispatched
+# dispatches it (catch-up for the timer). Resume: touch $D/CONTINUE. Pause again: rm $D/CONTINUE.
+GATE=$(node -p "require('./ops/nightly-course-scan/queue.json').queue.slice(0,3).map(q=>q.course).join(' ')") || exit 1
+in_file() { [ -f "$2" ] && grep -qE "(^|[[:space:]])$1([[:space:]]|\$)" "$2"; }
+GATE_TODO=""; for c in $GATE; do in_file "$c" "$D/scanned.txt" || GATE_TODO="$GATE_TODO $c"; done; GATE_TODO=${GATE_TODO# }
+if [ -z "$GATE_TODO" ] && [ ! -e "$D/CONTINUE" ]; then
+  UNPUB=""; for c in $GATE; do in_file "$c" "$D/published.tsv" || UNPUB="$UNPUB $c"; done
+  if [ -n "$UNPUB" ]; then
+    echo "GATE BROKEN: gating courses scanned but not published:$UNPUB"
+    notice "[nightly course scan] LOUD: the scan is paused after the gating courses ($GATE), but these are in scanned.txt with NO published table:$UNPUB. The BIG/NOT BIG judge cannot decide without them. Nothing scanned tonight." || exit 1
+    exit 0
+  fi
+  if [ ! -e "$D/judge-dispatched" ]; then
+    echo "gate courses published but no judge dispatched yet: dispatching it now"
+    node ops/nightly-course-scan/dispatch.cjs judge || exit 1
+  fi
+  echo "paused after the gating courses ($GATE): all published, no CONTINUE (Kai's gate). touch $D/CONTINUE to resume"; exit 0
+fi
+if [ -n "$GATE_TODO" ]; then COURSES="$GATE_TODO"
+else COURSES=$(node tools/nightly-course-scan/scan.cjs --next 3) || exit 1; fi
 if [ -z "$COURSES" ]; then
   notice "[nightly course scan] the queue is finished: every course in ops/nightly-course-scan/queue.json has a published table. Timer disabled."
   systemctl --user disable --now cs-long-keep-nightly-course-scan.timer; exit 0
