@@ -8,8 +8,9 @@
  * folded, nothing else: no stemming, no accent stripping).
  *
  * This generalises the Welsh rule PR #80 landed (welsh-mutation.cjs welshUntaughtWords). Welsh
- * still runs through that code unchanged, because only Welsh folds a soft-mutated form into the
- * same word (cael/gael) — no other language gets mutation folding.
+ * still runs through that code unchanged, because Welsh folds a soft-mutated form into the
+ * same word (cael/gael). Breton (Kai, 2026-11-30) folds its soft, hard, spirant and mixed
+ * mutations through breton-mutation.cjs (taughtWordKeys below); no other language folds mutation.
  *
  * Tokenising, per language:
  *   - space-separated scripts: a token is a run between spaces, punctuation stripped; it is taught
@@ -25,6 +26,7 @@
 'use strict';
 
 const { isWelshTarget, welshTaughtKeys, welshUntaughtWords } = require('./welsh-mutation.cjs');
+const { isBretonTarget, bretonLicensedForms } = require('./breton-mutation.cjs');
 const { isChinese, getLanguageName } = require('./language-config.cjs');
 
 // Languages whose apostrophe marks an ELIDED PROCLITIC that belongs to the next word:
@@ -68,6 +70,10 @@ function taughtWordKeys(texts, courseCode) {
   const lang = targetLangOf(courseCode);
   const keys = new Set();
   for (const t of texts) for (const tok of tokensOf(t)) { keys.add(tok); for (const p of piecesOf(tok, lang)) keys.add(p); }
+  // Breton (Kai, 2026-11-30, canon K29): a mutated form of a taught word is the same taught word.
+  // The keys are widened FROM the taught forms (breton-mutation.cjs bretonLicensedForms), so the
+  // phrase-side lookup in untaughtWords stays an exact Set.has — never a de-mutation of the phrase word.
+  if (isBretonTarget(courseCode)) for (const k of [...keys]) for (const f of bretonLicensedForms(k)) keys.add(f);
   return keys;
 }
 
@@ -96,13 +102,16 @@ function untaughtWords(phraseTarget, keys, courseCode) {
 function vocabRulePrompt(courseCode) {
   if (!wordLevelApplies(courseCode)) return '';
   const welsh = isWelshTarget(courseCode);
+  const breton = isBretonTarget(courseCode);
   const lang = welsh ? 'Welsh' : (getLanguageName(courseCode) || 'target-language');
   const example = welsh
     ? '("trio" is available once "dw i\'n trio" has been taught)'
     : '(once "to find out" has been taught, "find" and "out" are available on their own, even in another meaning)';
   const mutation = welsh
     ? ' A soft-mutated form of a taught word is the same word (cael/gael, calon/galon), but no nasal or aspirate mutation the course has not taught (nghath, chath). After a vowel, \'n is the same word as yn: a taught "yn barod" may be said "mae\'n barod" / "di\'n barod", and the reverse.'
-    : '';
+    : breton
+      ? ' A mutated form of a taught Breton word is the same word (Kai, 2026-11-30): soft, hard, spirant or mixed mutation of its first letter (komz/gomz, tad/dad/zad, gwir/wir). c\'h and ch are single letters.'
+      : '';
   return `VOCABULARY RULE (Aran, methodology lead, confirmed by Tom, 2026-10-13): the ${lang} side may use ANY ${lang} word taught earlier in the course running order — including a word the learner met only inside a bigger chunk ${example}.${mutation} Any other form is still NEW until that exact form has been taught: no untaught conjugation, plural, contraction or other inflection ("we hoped" is not licensed by "to hope").`;
 }
 
