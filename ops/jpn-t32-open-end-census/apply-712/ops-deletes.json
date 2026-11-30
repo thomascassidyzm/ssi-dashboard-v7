@@ -1,0 +1,822 @@
+[
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0457L02B01",
+  "expect": {
+   "seed_number": 457,
+   "lego_index": 2,
+   "known_text": "a field",
+   "target_text": "分野があるから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0457L02B03",
+  "expect": {
+   "seed_number": 457,
+   "lego_index": 2,
+   "known_text": "about the area",
+   "target_text": "分野があることがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0472L02B01",
+  "expect": {
+   "seed_number": 472,
+   "lego_index": 2,
+   "known_text": "the facts",
+   "target_text": "事実があるから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0472L03B03",
+  "expect": {
+   "seed_number": 472,
+   "lego_index": 3,
+   "known_text": "not aware of the facts",
+   "target_text": "事実を知らないことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0473L01B02",
+  "expect": {
+   "seed_number": 473,
+   "lego_index": 1,
+   "known_text": "it's not needed",
+   "target_text": "いらないことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0475L03B02",
+  "expect": {
+   "seed_number": 475,
+   "lego_index": 3,
+   "known_text": "there are many",
+   "target_text": "たくさんあることがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0477L03B02",
+  "expect": {
+   "seed_number": 477,
+   "lego_index": 3,
+   "known_text": "second day",
+   "target_text": "二日目があるから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0479L03B04",
+  "expect": {
+   "seed_number": 479,
+   "lego_index": 3,
+   "known_text": "because couldn't do",
+   "target_text": "できなかったことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0480L02B04",
+  "expect": {
+   "seed_number": 480,
+   "lego_index": 2,
+   "known_text": "because almost",
+   "target_text": "もうすぐあるから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0486L04B03",
+  "expect": {
+   "seed_number": 486,
+   "lego_index": 4,
+   "known_text": "because I think",
+   "target_text": "思うことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0491L01B01",
+  "expect": {
+   "seed_number": 491,
+   "lego_index": 1,
+   "known_text": "like",
+   "target_text": "好きから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0492L03B02",
+  "expect": {
+   "seed_number": 492,
+   "lego_index": 3,
+   "known_text": "the most",
+   "target_text": "一番のことがあるから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0492L04B02",
+  "expect": {
+   "seed_number": 492,
+   "lego_index": 4,
+   "known_text": "most interesting",
+   "target_text": "一番面白いことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0494L03B02",
+  "expect": {
+   "seed_number": 494,
+   "lego_index": 3,
+   "known_text": "what happens next?",
+   "target_text": "次に何が起きるから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0499L03U04",
+  "expect": {
+   "seed_number": 499,
+   "lego_index": 3,
+   "known_text": "she opened the door",
+   "target_text": "ドアを開けてと話してた"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0506L01B01",
+  "expect": {
+   "seed_number": 506,
+   "lego_index": 1,
+   "known_text": "long ago",
+   "target_text": "昔があったから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0508L02B01",
+  "expect": {
+   "seed_number": 508,
+   "lego_index": 2,
+   "known_text": "worry",
+   "target_text": "心配があるから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0508L03B04",
+  "expect": {
+   "seed_number": 508,
+   "lego_index": 3,
+   "known_text": "because no point",
+   "target_text": "意味がないことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0519L02B02",
+  "expect": {
+   "seed_number": 519,
+   "lego_index": 2,
+   "known_text": "haven't seen the new baby yet",
+   "target_text": "まだ新しい赤ちゃんを見てないことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0521L02B01",
+  "expect": {
+   "seed_number": 521,
+   "lego_index": 2,
+   "known_text": "reason",
+   "target_text": "理由から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0521L02B03",
+  "expect": {
+   "seed_number": 521,
+   "lego_index": 2,
+   "known_text": "the reason is good",
+   "target_text": "理由があることがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0522L01B03",
+  "expect": {
+   "seed_number": 522,
+   "lego_index": 1,
+   "known_text": "it was stupid to tell the truth",
+   "target_text": "本当のことを言うのはバカだったことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0525L02B01",
+  "expect": {
+   "seed_number": 525,
+   "lego_index": 2,
+   "known_text": "in order to",
+   "target_text": "ためから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0525L02U03",
+  "expect": {
+   "seed_number": 525,
+   "lego_index": 2,
+   "known_text": "in order to finish",
+   "target_text": "終わるためと話してた"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0526L02B03",
+  "expect": {
+   "seed_number": 526,
+   "lego_index": 2,
+   "known_text": "can't believe you can't guess",
+   "target_text": "当てられないのが信じられないことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0529L01B01",
+  "expect": {
+   "seed_number": 529,
+   "lego_index": 1,
+   "known_text": "hand",
+   "target_text": "手から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0530L01B01",
+  "expect": {
+   "seed_number": 530,
+   "lego_index": 1,
+   "known_text": "count",
+   "target_text": "数えることがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0531L02B03",
+  "expect": {
+   "seed_number": 531,
+   "lego_index": 2,
+   "known_text": "not that anyone can win",
+   "target_text": "誰でも勝てるわけじゃないことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0531L02U04",
+  "expect": {
+   "seed_number": 531,
+   "lego_index": 2,
+   "known_text": "that is not how it works",
+   "target_text": "わけじゃないと話してた"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0540L01B02",
+  "expect": {
+   "seed_number": 540,
+   "lego_index": 1,
+   "known_text": "without the car",
+   "target_text": "車なしでから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0540L02B02",
+  "expect": {
+   "seed_number": 540,
+   "lego_index": 2,
+   "known_text": "even if going home",
+   "target_text": "帰ってもから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0540L02B03",
+  "expect": {
+   "seed_number": 540,
+   "lego_index": 2,
+   "known_text": "even if leaving without the car",
+   "target_text": "車なしで帰ってもことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0540L02U02",
+  "expect": {
+   "seed_number": 540,
+   "lego_index": 2,
+   "known_text": "even if leaving without the car",
+   "target_text": "車なしで帰ってもと話してた"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0545L01B01",
+  "expect": {
+   "seed_number": 545,
+   "lego_index": 1,
+   "known_text": "clothes",
+   "target_text": "服から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0545L01B03",
+  "expect": {
+   "seed_number": 545,
+   "lego_index": 1,
+   "known_text": "clothes upstairs",
+   "target_text": "服が上にあることがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0545L01U04",
+  "expect": {
+   "seed_number": 545,
+   "lego_index": 1,
+   "known_text": "take the clean clothes",
+   "target_text": "きれいな服をと話してた"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0550L02B01",
+  "expect": {
+   "seed_number": 550,
+   "lego_index": 2,
+   "known_text": "end",
+   "target_text": "端から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0550L02B03",
+  "expect": {
+   "seed_number": 550,
+   "lego_index": 2,
+   "known_text": "at the end",
+   "target_text": "端があることがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0553L01B01",
+  "expect": {
+   "seed_number": 553,
+   "lego_index": 1,
+   "known_text": "small",
+   "target_text": "小さなから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0553L01B03",
+  "expect": {
+   "seed_number": 553,
+   "lego_index": 1,
+   "known_text": "a small church is here",
+   "target_text": "小さな教会があることがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0553L01U04",
+  "expect": {
+   "seed_number": 553,
+   "lego_index": 1,
+   "known_text": "a small church at the end of the village",
+   "target_text": "村の端の小さな教会と話してた"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0561L02B02",
+  "expect": {
+   "seed_number": 561,
+   "lego_index": 2,
+   "known_text": "even a car",
+   "target_text": "車でもから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0561L02B03",
+  "expect": {
+   "seed_number": 561,
+   "lego_index": 2,
+   "known_text": "even a fast car",
+   "target_text": "速い車でもことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0562L01B02",
+  "expect": {
+   "seed_number": 562,
+   "lego_index": 1,
+   "known_text": "going safely",
+   "target_text": "安全にいくことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0564L01B01",
+  "expect": {
+   "seed_number": 564,
+   "lego_index": 1,
+   "known_text": "help",
+   "target_text": "助けから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0564L01B02",
+  "expect": {
+   "seed_number": 564,
+   "lego_index": 1,
+   "known_text": "your help",
+   "target_text": "君の助けことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0565L02B02",
+  "expect": {
+   "seed_number": 565,
+   "lego_index": 2,
+   "known_text": "should have thought about it",
+   "target_text": "考えたはずから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0565L02B03",
+  "expect": {
+   "seed_number": 565,
+   "lego_index": 2,
+   "known_text": "thought about it more carefully",
+   "target_text": "もっとよく考えたはずことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0565L02U04",
+  "expect": {
+   "seed_number": 565,
+   "lego_index": 2,
+   "known_text": "she should have thought about it more carefully",
+   "target_text": "もっとよく考えたはずと話してた"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0566L01B01",
+  "expect": {
+   "seed_number": 566,
+   "lego_index": 1,
+   "known_text": "choice",
+   "target_text": "選択から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0566L01B02",
+  "expect": {
+   "seed_number": 566,
+   "lego_index": 1,
+   "known_text": "my choice",
+   "target_text": "自分の選択ことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0571L01B01",
+  "expect": {
+   "seed_number": 571,
+   "lego_index": 1,
+   "known_text": "idea",
+   "target_text": "考えから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0571L01B02",
+  "expect": {
+   "seed_number": 571,
+   "lego_index": 1,
+   "known_text": "a good idea",
+   "target_text": "良い考えことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0573L01B01",
+  "expect": {
+   "seed_number": 573,
+   "lego_index": 1,
+   "known_text": "holidays",
+   "target_text": "休みから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0573L01B02",
+  "expect": {
+   "seed_number": 573,
+   "lego_index": 1,
+   "known_text": "the holidays",
+   "target_text": "休みをことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0574L02B02",
+  "expect": {
+   "seed_number": 574,
+   "lego_index": 2,
+   "known_text": "holidays special for everyone",
+   "target_text": "休みはみんなにとって特別から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0574L02B03",
+  "expect": {
+   "seed_number": 574,
+   "lego_index": 2,
+   "known_text": "the holidays are special",
+   "target_text": "休みはみんなにとって特別ことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0578L02B02",
+  "expect": {
+   "seed_number": 578,
+   "lego_index": 2,
+   "known_text": "somewhere warmer",
+   "target_text": "もっと暖かい場所から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0578L02B03",
+  "expect": {
+   "seed_number": 578,
+   "lego_index": 2,
+   "known_text": "a warmer place",
+   "target_text": "もっと暖かい場所ことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0581L01B01",
+  "expect": {
+   "seed_number": 581,
+   "lego_index": 1,
+   "known_text": "feeling",
+   "target_text": "感じから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0581L01B02",
+  "expect": {
+   "seed_number": 581,
+   "lego_index": 1,
+   "known_text": "the feeling",
+   "target_text": "感じがことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0583L01B01",
+  "expect": {
+   "seed_number": 583,
+   "lego_index": 1,
+   "known_text": "around here",
+   "target_text": "この辺から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0583L01B02",
+  "expect": {
+   "seed_number": 583,
+   "lego_index": 1,
+   "known_text": "this area",
+   "target_text": "この辺はことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0589L01B01",
+  "expect": {
+   "seed_number": 589,
+   "lego_index": 1,
+   "known_text": "she",
+   "target_text": "彼女から"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0589L01B02",
+  "expect": {
+   "seed_number": 589,
+   "lego_index": 1,
+   "known_text": "she said",
+   "target_text": "彼女はことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0595L01B02",
+  "expect": {
+   "seed_number": 595,
+   "lego_index": 1,
+   "known_text": "in the garden",
+   "target_text": "庭でことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0603L01B02",
+  "expect": {
+   "seed_number": 603,
+   "lego_index": 1,
+   "known_text": "around that time",
+   "target_text": "その時ことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0611L01B01",
+  "expect": {
+   "seed_number": 611,
+   "lego_index": 1,
+   "known_text": "another one",
+   "target_text": "別のから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0622L02B03",
+  "expect": {
+   "seed_number": 622,
+   "lego_index": 2,
+   "known_text": "already knew",
+   "target_text": "って知ってたことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0628L01B02",
+  "expect": {
+   "seed_number": 628,
+   "lego_index": 1,
+   "known_text": "tea, like it?",
+   "target_text": "お茶、好きから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0642L03B02",
+  "expect": {
+   "seed_number": 642,
+   "lego_index": 3,
+   "known_text": "as for how you feel",
+   "target_text": "ご気分はから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0642L03B03",
+  "expect": {
+   "seed_number": 642,
+   "lego_index": 3,
+   "known_text": "your mood is",
+   "target_text": "ご気分はことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0645L01B01",
+  "expect": {
+   "seed_number": 645,
+   "lego_index": 1,
+   "known_text": "help",
+   "target_text": "お手伝いから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0645L01B02",
+  "expect": {
+   "seed_number": 645,
+   "lego_index": 1,
+   "known_text": "assistance",
+   "target_text": "お手伝いことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0651L01B02",
+  "expect": {
+   "seed_number": 651,
+   "lego_index": 1,
+   "known_text": "do you think?",
+   "target_text": "思われますかから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0651L01B03",
+  "expect": {
+   "seed_number": 651,
+   "lego_index": 1,
+   "known_text": "what do you feel?",
+   "target_text": "思われますかことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0652L01B02",
+  "expect": {
+   "seed_number": 652,
+   "lego_index": 1,
+   "known_text": "is it necessary?",
+   "target_text": "必要ですかから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0652L01B03",
+  "expect": {
+   "seed_number": 652,
+   "lego_index": 1,
+   "known_text": "do you need it?",
+   "target_text": "必要ですかことがある"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0656L01B03",
+  "expect": {
+   "seed_number": 656,
+   "lego_index": 1,
+   "known_text": "with you all very well",
+   "target_text": "とてもよくご一緒にできますから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0658L01B02",
+  "expect": {
+   "seed_number": 658,
+   "lego_index": 1,
+   "known_text": "what would everyone like?",
+   "target_text": "皆さんはどうしますかから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0658L01B03",
+  "expect": {
+   "seed_number": 658,
+   "lego_index": 1,
+   "known_text": "what would madam like?",
+   "target_text": "奥様はどうしますかから"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "jpn_for_eng:S0658L01B04",
+  "expect": {
+   "seed_number": 658,
+   "lego_index": 1,
+   "known_text": "what would teacher like?",
+   "target_text": "先生はどうしますかから"
+  }
+ }
+]

@@ -1,0 +1,483 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0451L01B01",
+  "set": {
+   "known_text": "because they want to"
+  },
+  "expect": {
+   "seed_number": 451,
+   "lego_index": 1,
+   "known_text": "they want to do",
+   "target_text": "彼らがしたいから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0456L01B01",
+  "set": {
+   "known_text": "because there isn't much"
+  },
+  "expect": {
+   "seed_number": 456,
+   "lego_index": 1,
+   "known_text": "not very much",
+   "target_text": "あまりないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0462L04B01",
+  "set": {
+   "known_text": "because he fought during the war"
+  },
+  "expect": {
+   "seed_number": 462,
+   "lego_index": 4,
+   "known_text": "fought during the war",
+   "target_text": "戦争中に戦ったから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0465L01B02",
+  "set": {
+   "known_text": "because the next one is important"
+  },
+  "expect": {
+   "seed_number": 465,
+   "lego_index": 1,
+   "known_text": "next is important",
+   "target_text": "次は大事だから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0472L02B03",
+  "set": {
+   "known_text": "because the facts are important"
+  },
+  "expect": {
+   "seed_number": 472,
+   "lego_index": 2,
+   "known_text": "the facts are important",
+   "target_text": "事実は大事だから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0472L03B02",
+  "set": {
+   "known_text": "because I'm not aware of it"
+  },
+  "expect": {
+   "seed_number": 472,
+   "lego_index": 3,
+   "known_text": "not aware of",
+   "target_text": "知らないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0473L01B01",
+  "set": {
+   "known_text": "because I don't want it"
+  },
+  "expect": {
+   "seed_number": 473,
+   "lego_index": 1,
+   "known_text": "don't want it",
+   "target_text": "いらないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0479L03B02",
+  "set": {
+   "known_text": "because I couldn't do it"
+  },
+  "expect": {
+   "seed_number": 479,
+   "lego_index": 3,
+   "known_text": "couldn't do",
+   "target_text": "できなかったから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0479L03B03",
+  "set": {
+   "known_text": "because I could only do that much"
+  },
+  "expect": {
+   "seed_number": 479,
+   "lego_index": 3,
+   "known_text": "only that much couldn't do",
+   "target_text": "それくらいしかできなかったから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0480L02B03",
+  "set": {
+   "known_text": "because whatever he says, it's almost time"
+  },
+  "expect": {
+   "seed_number": 480,
+   "lego_index": 2,
+   "known_text": "whatever he says it's almost time",
+   "target_text": "彼が何を言っても、もうすぐだから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0482L02B02",
+  "set": {
+   "known_text": "because they're not serious"
+  },
+  "expect": {
+   "seed_number": 482,
+   "lego_index": 2,
+   "known_text": "not serious",
+   "target_text": "本気じゃないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0486L04B01",
+  "set": {
+   "known_text": "because I think"
+  },
+  "expect": {
+   "seed_number": 486,
+   "lego_index": 4,
+   "known_text": "I think",
+   "target_text": "思うから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0492L03B04",
+  "set": {
+   "known_text": "because it's the best"
+  },
+  "expect": {
+   "seed_number": 492,
+   "lego_index": 3,
+   "known_text": "because the most",
+   "target_text": "一番だから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0492L04B01",
+  "set": {
+   "known_text": "because it's interesting"
+  },
+  "expect": {
+   "seed_number": 492,
+   "lego_index": 4,
+   "known_text": "interesting",
+   "target_text": "面白いから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0494L03B01",
+  "set": {
+   "known_text": "because it happens"
+  },
+  "expect": {
+   "seed_number": 494,
+   "lego_index": 3,
+   "known_text": "happens",
+   "target_text": "起きるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0506L01B03",
+  "set": {
+   "known_text": "because the past is important"
+  },
+  "expect": {
+   "seed_number": 506,
+   "lego_index": 1,
+   "known_text": "long ago is important",
+   "target_text": "昔は大事だから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0508L03B02",
+  "set": {
+   "known_text": "because there's no point"
+  },
+  "expect": {
+   "seed_number": 508,
+   "lego_index": 3,
+   "known_text": "no point",
+   "target_text": "意味がないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0508L03B03",
+  "set": {
+   "known_text": "because worrying has no point"
+  },
+  "expect": {
+   "seed_number": 508,
+   "lego_index": 3,
+   "known_text": "worrying has no point",
+   "target_text": "心配をしても意味がないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0510L03B02",
+  "set": {
+   "known_text": "because she's gone to look for it"
+  },
+  "expect": {
+   "seed_number": 510,
+   "lego_index": 3,
+   "known_text": "gone to look for",
+   "target_text": "探しに行ったから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0519L02B01",
+  "set": {
+   "known_text": "because I haven't seen it"
+  },
+  "expect": {
+   "seed_number": 519,
+   "lego_index": 2,
+   "known_text": "haven't seen",
+   "target_text": "見てないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0522L01B02",
+  "set": {
+   "known_text": "because it was stupid"
+  },
+  "expect": {
+   "seed_number": 522,
+   "lego_index": 1,
+   "known_text": "was stupid",
+   "target_text": "バカだったから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0526L02B02",
+  "set": {
+   "known_text": "because I can't believe it"
+  },
+  "expect": {
+   "seed_number": 526,
+   "lego_index": 2,
+   "known_text": "can't believe",
+   "target_text": "信じられないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0528L03B01",
+  "set": {
+   "known_text": "because I'll put it"
+  },
+  "expect": {
+   "seed_number": 528,
+   "lego_index": 3,
+   "known_text": "put",
+   "target_text": "置くから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0530L01U01",
+  "set": {
+   "known_text": "because I'll count them"
+  },
+  "expect": {
+   "seed_number": 530,
+   "lego_index": 1,
+   "known_text": "so I can count them",
+   "target_text": "数えるから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0531L02B02",
+  "set": {
+   "known_text": "because it's not that"
+  },
+  "expect": {
+   "seed_number": 531,
+   "lego_index": 2,
+   "known_text": "it's not that",
+   "target_text": "わけじゃないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0540L03B01",
+  "set": {
+   "known_text": "because I don't mind"
+  },
+  "expect": {
+   "seed_number": 540,
+   "lego_index": 3,
+   "known_text": "don't mind",
+   "target_text": "気にしないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0555L02B02",
+  "set": {
+   "known_text": "because I'll go and fetch it"
+  },
+  "expect": {
+   "seed_number": 555,
+   "lego_index": 2,
+   "known_text": "go to fetch",
+   "target_text": "取りに行くから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0559L02B01",
+  "set": {
+   "known_text": "because I'll pass through"
+  },
+  "expect": {
+   "seed_number": 559,
+   "lego_index": 2,
+   "known_text": "pass through",
+   "target_text": "通るから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0594L03B02",
+  "set": {
+   "known_text": "because I shared toys with my sister"
+  },
+  "expect": {
+   "seed_number": 594,
+   "lego_index": 3,
+   "known_text": "shared toys with sister",
+   "target_text": "妹とおもちゃを分けたから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0618L02B02",
+  "set": {
+   "known_text": "because I don't feel it"
+  },
+  "expect": {
+   "seed_number": 618,
+   "lego_index": 2,
+   "known_text": "doesn't feel",
+   "target_text": "感じないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0622L02B02",
+  "set": {
+   "known_text": "because I knew that"
+  },
+  "expect": {
+   "seed_number": 622,
+   "lego_index": 2,
+   "known_text": "knew that",
+   "target_text": "って知ってたから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0626L01B02",
+  "set": {
+   "known_text": "because I'm not thirsty"
+  },
+  "expect": {
+   "seed_number": 626,
+   "lego_index": 1,
+   "known_text": "not thirsty",
+   "target_text": "喉乾いてないから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0656L01B02",
+  "set": {
+   "known_text": "because I can be with you all today"
+  },
+  "expect": {
+   "seed_number": 656,
+   "lego_index": 1,
+   "known_text": "with you all today",
+   "target_text": "今日ご一緒にできますから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0656L01B04",
+  "set": {
+   "known_text": "because I can be with you all at work"
+  },
+  "expect": {
+   "seed_number": 656,
+   "lego_index": 1,
+   "known_text": "with you all at work",
+   "target_text": "仕事でご一緒にできますから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0657L01B01",
+  "set": {
+   "known_text": "because I can be with everyone today"
+  },
+  "expect": {
+   "seed_number": 657,
+   "lego_index": 1,
+   "known_text": "with everyone today",
+   "target_text": "今日皆さんとご一緒にできますから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0657L01B02",
+  "set": {
+   "known_text": "because everyone is doing very well"
+  },
+  "expect": {
+   "seed_number": 657,
+   "lego_index": 1,
+   "known_text": "everyone is doing well",
+   "target_text": "皆さんとてもよくやっておられますから"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0657L01B03",
+  "set": {
+   "known_text": "because I can be together with everyone"
+  },
+  "expect": {
+   "seed_number": 657,
+   "lego_index": 1,
+   "known_text": "everyone together",
+   "target_text": "皆さんとご一緒にできますから"
+  }
+ }
+]
