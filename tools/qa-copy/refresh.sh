@@ -9,7 +9,8 @@
 # THE SWITCH: each QA unit has EnvironmentFile=-$QA_COPY_HOME/qa-copy.env (tools/qa-copy/install.sh --list). Every QA tool already prefers
 # process.env.DATABASE_URL to .env.psql, so no tool changes. Delete the file and they fall back to live; anything that must be
 # live (the Popty services, learner paths) never reads it. Ad hoc: set -a; . ~/ssi-restore/qa-copy.env; set +a
-# SAFE ORDER (make-before-break): build the new database beside the old one; the env file flips atomically only after the
+# SAFE ORDER (make-before-break): build the new database beside the old one (so ONE extra copy sits on disk for the minutes of
+# a swap: the price of "any failure leaves yesterday's copy serving", cs #344·AM); the env file flips atomically only after the
 # restore, indexes and row-count check pass; the old database is dropped last. Any failure leaves yesterday's copy serving
 # and posts one notice to Watson's room.
 #
@@ -21,7 +22,10 @@ QA_COPY_HOME="${QA_COPY_HOME:-$HOME/ssi-restore}"
 PGBIN="${PGBIN:-$HOME/.local/pg17/bin}"
 SOCK="$QA_COPY_HOME/sock"; PORT=5433; PGUSER_COPY=ssi_copy
 STATUS_IN="${BACKUP_STATUS:-$HOME/ssi-backups/nightly-status.json}"
-MIN_FREE_GB="${MIN_FREE_GB:-50}"           # a copy is ~15 GB, two coexist while we swap, plus the 1.1 GB dump
+# FREE-SPACE NEED, MEASURED (cs #344·AM, Tom 2026-11-30: "set the free-space check from the measured size"). It was a fixed
+# 50 GB, reasoned as "two copies coexist" — but the serving copy is ALREADY on disk, so the swap needs room for ONE more copy,
+# the dump and a little WAL: copy on disk now x 1.15 (growth) + tonight's dump (bytes from the backup status; 2 GB if unknown)
+# + 1 GB WAL/temp + 2 GB margin, computed in step 1. MIN_FREE_GB in the environment still overrides it by hand.
 WAIT_MINUTES="${WAIT_MINUTES:-20}"         # how long to wait for tonight's dump to land
 ENVFILE="$QA_COPY_HOME/qa-copy.env"; STATE="$QA_COPY_HOME/copy-state.json"
 # FRESH: the same switch, present ONLY while the serving copy is tonight's (job #204). Jobs that judge a recent day (the
@@ -41,13 +45,25 @@ fail() {
   exit 1
 }
 
-# 1. disk-check first
+# 1. disk-check first, against the measured need (FREE-SPACE NEED above)
+COPY_MB=$(du -sm "$QA_COPY_HOME/pgdata/base" 2>/dev/null | cut -f1)
+DUMP_BYTES=$(grep -o '"bytes":[0-9]*' "$STATUS_IN" 2>/dev/null | cut -d: -f2)
+DUMP_MB=$(( ${DUMP_BYTES:-0} / 1048576 )); [ "$DUMP_MB" -gt 0 ] || DUMP_MB=2048
+NEED_GB=$(( ( ${COPY_MB:-15360} * 115 / 100 + DUMP_MB + 1024 + 2048 + 1023 ) / 1024 ))
+MIN_FREE_GB="${MIN_FREE_GB:-$NEED_GB}"
 FREE_GB=$(df --output=avail -BG "$QA_COPY_HOME" | tail -1 | tr -dc 0-9)
-[ "${FREE_GB:-0}" -ge "$MIN_FREE_GB" ] || fail "only ${FREE_GB}G free, need ${MIN_FREE_GB}G"
+echo "qa-copy: copy on disk ${COPY_MB:-?} MB, dump ${DUMP_MB} MB -> need ${MIN_FREE_GB}G free, have ${FREE_GB}G"
+[ "${FREE_GB:-0}" -ge "$MIN_FREE_GB" ] || fail "only ${FREE_GB}G free, need ${MIN_FREE_GB}G (copy ${COPY_MB:-?} MB + dump ${DUMP_MB} MB + margin)"
 
 rm -f "$FRESH"   # from here until step 7 passes, the serving copy is not tonight's
 
-# 2. the server (unix socket only)
+# 2. the server (unix socket only). Its WAL settings live in the repo (postgresql.qa.conf, cs #344·AM); the run that first
+# adds the include restarts the server once, so wal_level=minimal takes effect (pg_wal held 2 GB of nothing).
+PGCONF="$QA_COPY_HOME/pgdata/postgresql.conf"
+if [ -f "$PGCONF" ] && ! grep -qF "include_if_exists = '$HERE/postgresql.qa.conf'" "$PGCONF"; then
+  printf "\n# cs #344·AM: WAL settings for a copy rebuilt nightly from a dump, kept in the repo\ninclude_if_exists = '%s'\n" "$HERE/postgresql.qa.conf" >> "$PGCONF"
+  systemctl --user restart ssi-qa-copy-pg.service 2>/dev/null || true
+fi
 systemctl --user start ssi-qa-copy-pg.service 2>/dev/null || true
 for i in $(seq 1 30); do "$PGBIN/pg_isready" -q && break; sleep 2; done
 "$PGBIN/pg_isready" -q || fail "local postgres is not accepting connections on $SOCK"
