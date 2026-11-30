@@ -11,14 +11,12 @@
  *                   including the phrase's own LEGO (Kai 24 Nov, Welsh S117: "a seed's own LEGOs are where its words get
  *                   taught, at that seed"). Words inside a chunk count (K29). The seed SENTENCE teaches nothing by itself.
  *                   Welsh only: a soft-mutated form counts as the same word (K29). Spaceless targets: NOT RUN.
- *                   Breton: a SOFT-mutated form of a taught word is the same taught word — Kai, 2026-11-30
- *                   12:57Z (K29), read through the course-builder's own breton-mutation.cjs (bretonLicensedForms,
- *                   widened FROM the taught forms) so the scan and the builder agree. A row clean only under that
- *                   rule is ACCEPTED, not a hit; it is kept countable as info.untaught_target_mutation_only (as is
- *                   every soft-accepted word in a row that is a hit for another word). Hard, spirant and mixed
- *                   mutations stay NEW (Kai: "new until that mutation type has been introduced"; nothing in the
- *                   data marks that): a row whose only untaught words are harder mutations of taught words is
- *                   its own family, untaught_target_harder_mutation, each word labelled with its type.
+ *                   Breton: a mutated form of a taught word is the same taught word — Kai, 2026-11-30 (K29),
+ *                   soft/hard/spirant/mixed, read through the course-builder's own breton-mutation.cjs
+ *                   (bretonLicensedForms, widened FROM the taught forms) so the scan and the builder agree.
+ *                   A row clean only under that rule is ACCEPTED, not a hit; it is kept countable as
+ *                   info.untaught_target_mutation_only (and so is every mutation-accepted word in a row that
+ *                   is a hit for another word), so what the ruling waves through stays auditable.
  *                   Breton c'h / C'H is one letter: never split at its apostrophe (c'hoant was read as "hoant").
  *                   detect.cjs's own untaught_target counts every LEGO of the phrase's seed (including later ones) and
  *                   the seed sentence; this one is the stricter running-order reading the brief asks for.
@@ -85,7 +83,7 @@ const { normalizeForContainment } = require(R + '/services/course-builder/lib/te
 const { phraseContainsLego } = require(R + '/services/course-builder/lib/separable-verbs.cjs')
 const { isChinese } = require(R + '/services/course-builder/lib/language-config.cjs')
 const { phraseFloor } = require(R + '/services/course-builder/lib/phrase-structure.cjs')
-const { bretonLicensedForms, bretonHarderLinks } = require(R + '/services/course-builder/lib/breton-mutation.cjs')
+const { bretonLicensedForms } = require(R + '/services/course-builder/lib/breton-mutation.cjs')
 
 const SPACELESS_EXTRA = new Set(['tha', 'lao', 'mya', 'khm'])
 const toks = (t) => (String(t || '').toLowerCase().normalize('NFC').replace(/[ً-ْ]/g, '').replace(/[’‘]/g, "'")
@@ -258,8 +256,6 @@ function run(D) {
     const taughtKeys = (w) => (breton ? bretonLicensedForms(w) : keys(w))
     const tt = (t) => breton ? bretonSplit(toks(t)) : splitClitics(toks(t), tlang === 'eng')
     for (const s of seeds) for (const l of s.legos) for (const w of tt(l.target)) for (const k of taughtKeys(w)) { if (!first.has(k)) first.set(k, rk(s.n, l.idx)) }
-    const harder = new Map() // Breton: surface -> { at, from, types } for harder-mutation links (a label, never a licence)
-    if (breton) for (const s of seeds) for (const l of s.legos) for (const w of tt(l.target)) for (const [f, types] of bretonHarderLinks(w)) { if (!harder.has(f)) harder.set(f, { at: rk(s.n, l.idx), from: w, types: [...types].sort().join('/') }) }
     const firstStrict = new Map() // exact forms only: tells a mutation-tolerated word from a really taught one
     for (const s of seeds) for (const l of s.legos) for (const w of tt(l.target)) { if (!firstStrict.has(w)) firstStrict.set(w, rk(s.n, l.idx)) }
     for (const { p, l, s } of rows) {
@@ -270,10 +266,8 @@ function run(D) {
         const mutOk = strict.filter((w) => !bad.includes(w))
         if (mutOk.length) info('untaught_target_mutation_only', { id: short(p.id), seed: s.n, lego: l.id, words: mutOk, also_untaught: bad.length > 0, known: p.known, target: p.target })
         if (!bad.length) continue
-        const hm = (w) => { const h = harder.get(w); return h && h.at <= here ? h : null }
-        if (breton && bad.every(hm)) { add('untaught_target_harder_mutation', { id: short(p.id), seed: s.n, lego: l.id, lego_target: l.target, words: bad.map((w) => `${w}<-${hm(w).from}:${hm(w).types}`), known: p.known, target: p.target }); continue }
         const when = (w) => { const t = Math.min(...[...keys(w)].map((k) => first.get(k) ?? Infinity)); return t === Infinity ? 'never' : 'S' + Math.floor(t / 1000) + 'L' + (t % 1000) }
-        add('untaught_target', { id: short(p.id), seed: s.n, lego: l.id, lego_target: l.target, words: bad.map((w) => (breton && hm(w) ? `${w}<-${hm(w).from}:${hm(w).types}` : w + '@' + when(w))), known: p.known, target: p.target })
+        add('untaught_target', { id: short(p.id), seed: s.n, lego: l.id, lego_target: l.target, words: bad.map((w) => w + '@' + when(w)), known: p.known, target: p.target })
       }
     }
   } else notes.push('untaught_target NOT RUN: spaceless target script')
