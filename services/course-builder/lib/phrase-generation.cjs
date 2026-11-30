@@ -189,8 +189,9 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
   // another frame section in place of v3's, and extra server-side checks whose reasons join the retry
   // and the verdict exactly as a gate failure does. Both default to nothing, so v3 is unchanged.
   const { timeout = DEFAULT_TIMEOUT_MS, proposedLego, gate: runGate = true, debutInSameWrite = false,
-    frameSectionFn = frameSection, extraCheck = null, signal } = opts;
-  const { prompt: basePrompt, inventory, lego, seed } = await buildPrompt(supabase, courseCode, seedNumber, Number(legoIndex), { proposedLego });
+    frameSectionFn = frameSection, extraCheck = null, signal, seedLegos = null } = opts;
+  // seedLegos: the v4 door's unsaved EARLIER LEGOs of this seed (cs #728). Null for every other caller.
+  const { prompt: basePrompt, inventory, lego, seed } = await buildPrompt(supabase, courseCode, seedNumber, Number(legoIndex), { proposedLego, ...(seedLegos ? { seedLegos } : {}) });
 
   // A NOT-NEW LEGO GETS NO PHRASES (Tom, 2026-09-30; canon P25). The player builds
   // a round only for an is_new LEGO, so a basket written under a not-new one is never
@@ -261,7 +262,7 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
   const prompt = basePrompt + frameSectionFn(declaration) + separableSection(courseCode, seedNumber, lego);
 
   const started = Date.now();
-  const gateCtx = runGate ? makeCourseCtx(supabase, courseCode) : null;
+  const gateCtx = runGate ? (seedLegos ? makeCourseCtx(supabase, courseCode, { seedLegos }) : makeCourseCtx(supabase, courseCode)) : null;
   const attempts = [];
   let phrases = null;
   let gate = null;

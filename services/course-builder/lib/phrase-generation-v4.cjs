@@ -74,11 +74,66 @@ function stagedRows({ phrases, lego, seedNumber, legoIndex, framesOfText }) {
 }
 
 /**
+ * SEED_LEGOS — the seed's OTHER LEGOs that are not saved yet (cs #728, the Slovak build at seed 53).
+ *
+ * A builder asks the door per LEGO BEFORE it submits the seed, so S0053L04 "in her bag | do svojej
+ * tašky" could not be practised with L01 "she wanted | chcela" or L02 "to put | dať": neither was a
+ * row yet, and the gates called them untaught. `seed_legos` carries them, and they count as known
+ * exactly as POST /api/seed/complete counts a seed's own LEGOs when it saves the seed: in index
+ * order, EARLIER siblings only (seed-complete.cjs sorts by idx and accumulates "so an L2 phrase
+ * cannot use L3's vocab"; canon P2: "never a later sibling, no forward references"). So:
+ *   - every entry must have a lego_index LOWER than the LEGO asked about — a later or equal one is a 400;
+ *   - every entry's target must lie inside this seed's own target sentence (word containment, the
+ *     tiling test) and must not contradict a saved LEGO at the same index — else a 400;
+ * so the field can never admit a word that is not this seed's, nor one this LEGO is taught before.
+ * Absent or empty = no change to anything (pure; returns null).
+ */
+function parseSeedLegos(raw, { seed, lego }) {
+  if (raw == null) return { seedLegos: null };
+  const bad = (error) => ({ error, code: 'BAD_SEED_LEGOS' });
+  if (!Array.isArray(raw)) return bad('seed_legos must be an array of {lego_index, known, target, type}');
+  if (!raw.length) return { seedLegos: null };
+  if (raw.length > 30) return bad('seed_legos has more than 30 entries');
+  const seen = new Set();
+  const out = [];
+  for (const [i, e] of raw.entries()) {
+    if (!e || typeof e !== 'object') return bad(`seed_legos[${i}] is not an object`);
+    if (e.seed_number != null && Number(e.seed_number) !== seed) return bad(`seed_legos[${i}] names seed ${e.seed_number}, but this request is for seed ${seed}: only the requested seed's own LEGOs may be supplied`);
+    const idx = Number(e.lego_index);
+    if (!Number.isInteger(idx) || idx < 1) return bad(`seed_legos[${i}].lego_index must be a positive integer`);
+    if (idx >= lego) return bad(`seed_legos[${i}] is L${idx}, not earlier than the requested L${lego}: only EARLIER LEGOs of the seed count as known (canon P2, no forward references)`);
+    if (seen.has(idx)) return bad(`seed_legos has L${idx} twice`);
+    seen.add(idx);
+    const known = typeof e.known === 'string' ? e.known.trim() : '';
+    const target = typeof e.target === 'string' ? e.target.trim() : '';
+    if (!known || !target) return bad(`seed_legos[${i}] needs non-empty known and target strings`);
+    out.push({ seed_number: seed, lego_index: idx, known, target, type: String(e.type || 'A').toUpperCase() });
+  }
+  return { seedLegos: out.sort((a, b) => a.lego_index - b.lego_index) };
+}
+
+/** The DB half of the seed_legos check: each lies in the seed's target and agrees with any saved row. Pure over `data`. */
+function seedLegosProblem(seedLegos, data, seedNumber) {
+  const { checkWordContainment } = require('./text-normalization.cjs');
+  const seedRow = data.seeds.find((s) => Number(s.seed_number) === Number(seedNumber));
+  if (!seedRow || !seedRow.target_text) return `seed ${seedNumber} has no target sentence in the course, so seed_legos cannot be checked against it`;
+  const norm = (t) => String(t || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  for (const sl of seedLegos) {
+    if (!checkWordContainment(sl.target, seedRow.target_text)) return `seed_legos L${sl.lego_index} "${sl.target}" is not in seed ${seedNumber}'s target "${seedRow.target_text}": only this seed's own LEGOs may be supplied`;
+    const saved = data.legos.find((l) => Number(l.seed_number) === Number(seedNumber) && Number(l.lego_index) === sl.lego_index);
+    if (saved && (norm(saved.target_text) !== norm(sl.target) || norm(saved.known_text) !== norm(sl.known))) {
+      return `seed_legos L${sl.lego_index} "${sl.known}" | "${sl.target}" contradicts the saved S${seedNumber}L${sl.lego_index} "${saved.known_text}" | "${saved.target_text}"`;
+    }
+  }
+  return null;
+}
+
+/**
  * Build the v4 context for one LEGO: the brief and the checker. Everything the model's output
  * is judged by is assembled here, before the model is called.
  * `deps` is injectable so the unit test needs no database and no model.
  */
-async function prepareV4(supabase, courseCode, seedNumber, legoIndex, { proposedLego, deps = {} } = {}) {
+async function prepareV4(supabase, courseCode, seedNumber, legoIndex, { proposedLego, seedLegos = null, deps = {} } = {}) {
   const door = deps.door || require('../../shared/phrase-v4-door.cjs');
   const gateCheck = deps.gateCheck || require(path.join(ROOT, 'tools/phrase-gate/gate-check.cjs'));
   const checkPhraseZUT = deps.checkPhraseZUT || require('./validation.cjs').checkPhraseZUT;
@@ -89,6 +144,10 @@ async function prepareV4(supabase, courseCode, seedNumber, legoIndex, { proposed
   const data = await door.readCourse(supabase, courseCode, { maxSeed: seedNumber, componentsOnly: true });
   if (!data) throw new Error(`no course ${courseCode}`);
   data.components = data.phrases.filter((p) => p.phrase_role === 'component');
+  if (seedLegos) {
+    const problem = seedLegosProblem(seedLegos, data, seedNumber);
+    if (problem) throw Object.assign(new Error(problem), { code: 'BAD_SEED_LEGOS' });
+  }
   let lego = data.legos.find((l) => l.seed_number === seedNumber && Number(l.lego_index) === Number(legoIndex));
   if (!lego) {
     // A builder asks BEFORE it submits the seed: the LEGO is a proposal, not yet a row.
@@ -117,6 +176,14 @@ async function prepareV4(supabase, courseCode, seedNumber, legoIndex, { proposed
     report.frames = `not run: ${e.message}`; // the opener check below is skipped with it, and says so
   }
 
+  // The unsaved earlier siblings join the course as the gates read it (heard-words fallback, legoOf), AFTER
+  // the frame tagging so they cost no tagger call. A saved row at the same index already matches (checked above).
+  for (const sl of seedLegos || []) {
+    if (!data.legos.some((l) => l.seed_number === seedNumber && Number(l.lego_index) === sl.lego_index)) {
+      data.legos.push({ seed_number: seedNumber, lego_index: sl.lego_index, known_text: sl.known, target_text: sl.target, type: sl.type, is_new: true });
+    }
+  }
+
   const section = tagged ? buildV4Section({ available, carriers, patterns: PATTERNS }) : '';
 
   async function extraCheck({ phrases }) {
@@ -140,7 +207,7 @@ async function prepareV4(supabase, courseCode, seedNumber, legoIndex, { proposed
     // The door's own gates, re-run — the same function the gap-fill door applies on landing.
     const staged = stagedRows({ phrases, lego, seedNumber, legoIndex: Number(legoIndex), framesOfText });
     if (staged.length) {
-      const { refused } = await door.gateStagedRows({ sb: supabase, courseCode, rows: staged, data, deps: { ...gateCheck, checkPhraseZUT } });
+      const { refused } = await door.gateStagedRows({ sb: supabase, courseCode, rows: staged, data, deps: { ...gateCheck, checkPhraseZUT }, ...(seedLegos ? { seedLegos } : {}) });
       for (const r of refused) reasons.push(`${String(r.phrase_role).toUpperCase()} "${r.known_text}" → "${r.target_text}": ${r.reasons.join('; ')}`);
     }
     report.per_phrase = staged.map((r) => ({ role: r.phrase_role, known: r.known_text, frames: r.frames }));
@@ -155,9 +222,10 @@ async function prepareV4(supabase, courseCode, seedNumber, legoIndex, { proposed
 /** Generate one LEGO's BUILD + USE set under v4. Writes nothing. */
 async function generateLegoPhrasesV4(supabase, courseCode, seedNumber, legoIndex, opts = {}) {
   const generate = opts.generateFn || require('./phrase-generation.cjs').generateLegoPhrases;
-  const v4 = await prepareV4(supabase, courseCode, seedNumber, Number(legoIndex), { proposedLego: opts.proposedLego, deps: opts.deps });
+  const seedLegos = opts.seedLegos && opts.seedLegos.length ? opts.seedLegos : null;
+  const v4 = await prepareV4(supabase, courseCode, seedNumber, Number(legoIndex), { proposedLego: opts.proposedLego, seedLegos, deps: opts.deps });
   const result = await generate(supabase, courseCode, seedNumber, legoIndex, {
-    ...opts, frameSectionFn: () => v4.section, extraCheck: v4.extraCheck,
+    ...opts, seedLegos, frameSectionFn: () => v4.section, extraCheck: v4.extraCheck,
   });
   const { staged, ...report } = v4.report;
   return {
@@ -169,4 +237,4 @@ async function generateLegoPhrasesV4(supabase, courseCode, seedNumber, legoIndex
   };
 }
 
-module.exports = { generateLegoPhrasesV4, prepareV4, buildV4Section, stagedRows };
+module.exports = { generateLegoPhrasesV4, prepareV4, buildV4Section, stagedRows, parseSeedLegos, seedLegosProblem };

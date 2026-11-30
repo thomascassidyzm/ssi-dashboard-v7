@@ -137,9 +137,10 @@ async function readTouchedPhrases(sb, courseCode, rows) {
  * door never lands a subset the caller did not preview.
  * `deps` is injected so the test needs no database.
  */
-async function gateStagedRows({ sb, courseCode, rows, data, deps }) {
+// seedLegos: the generate door's unsaved earlier same-seed LEGOs (cs #728); omitted by gap-fill, so unchanged there.
+async function gateStagedRows({ sb, courseCode, rows, data, deps, seedLegos = null }) {
   const { makeCourseCtx, checkPhraseSet, checkPhraseZUT } = deps;
-  const ctx = makeCourseCtx(sb, courseCode);
+  const ctx = seedLegos ? makeCourseCtx(sb, courseCode, { seedLegos }) : makeCourseCtx(sb, courseCode);
   const legoOf = (r) => data.legos.find(l => l.seed_number === +r.seed_number && +l.lego_index === +r.lego_index);
   const noSpace = NO_SPACE_KNOWN.has(courseCode.split('_for_')[1].split('_')[0]);
   // One English, two translations INSIDE this request: each row passes against the stored course on its
