@@ -182,8 +182,16 @@ function determinism(table, known, target) {
  *                              the same seed are already introduced. Omit to
  *                              take the state before the seed opens.
  */
-async function buildInventory(supabase, courseCode, seedNumber, legoIndex = 1) {
+async function buildInventory(supabase, courseCode, seedNumber, legoIndex = 1, { seedLegos = null } = {}) {
   const legos = await fetchAllLegos(supabase, courseCode);
+  // seed_legos (phrase v4 door, cs #728): this seed's EARLIER LEGOs a builder has decided on but not
+  // saved yet. They are introduced here exactly as saved ones would be; a saved row at the same index wins.
+  for (const sl of seedLegos || []) {
+    if (Number(sl.seed_number) !== Number(seedNumber) || !(Number(sl.lego_index) < Number(legoIndex))) continue;
+    if (legos.some((l) => l.seed_number === seedNumber && Number(l.lego_index) === Number(sl.lego_index))) continue;
+    legos.push({ lego_id: `S${String(seedNumber).padStart(4, '0')}L${String(sl.lego_index).padStart(2, '0')}`, seed_number: seedNumber,
+      lego_index: Number(sl.lego_index), type: sl.type || 'A', is_new: true, known_text: sl.known, target_text: sl.target, components: sl.components || [] });
+  }
   // "Introduced" is earlier in the RUNNING ORDER when the course has one (job #949; Aran's
   // Hadau Creiddiol weave): a block seed 1001+ plays after old seed 137, so old 138-316 are
   // NOT yet taught there however low their ids, and dropped seeds are nobody's history.

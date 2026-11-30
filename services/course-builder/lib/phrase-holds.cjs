@@ -31,10 +31,17 @@ function defaultFile() {
 
 const norm = (s) => String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
 
-/** The identity of "the same LEGO" for a hold. */
-function holdKey(courseCode, seed, lego, proposedLego) {
+/**
+ * The identity of "the same LEGO" for a hold. A request carrying seed_legos (the v4 door, cs #728)
+ * is a DIFFERENT request: its gates see the seed's earlier unsaved LEGOs as known, so a hold
+ * recorded when they were invisible does not block it. Without seed_legos the key is unchanged.
+ */
+function holdKey(courseCode, seed, lego, proposedLego, seedLegos) {
   const text = proposedLego ? `${norm(proposedLego.known)}|${norm(proposedLego.target)}` : '';
-  return `${courseCode}:S${Number(seed)}L${Number(lego)}:${text}`;
+  const withSiblings = Array.isArray(seedLegos) && seedLegos.length
+    ? ':with:' + [...seedLegos].sort((a, b) => a.lego_index - b.lego_index).map((l) => `L${Number(l.lego_index)}=${norm(l.known)}|${norm(l.target)}`).join(';')
+    : '';
+  return `${courseCode}:S${Number(seed)}L${Number(lego)}:${text}${withSiblings}`;
 }
 
 /** Was this result refused by the gate after a model call (as opposed to a P25 / structural answer)? */
@@ -70,14 +77,14 @@ function createHoldStore(file = defaultFile()) {
     }
   }
 
-  function find(courseCode, seed, lego, proposedLego) {
-    return load().get(holdKey(courseCode, seed, lego, proposedLego)) || null;
+  function find(courseCode, seed, lego, proposedLego, seedLegos) {
+    return load().get(holdKey(courseCode, seed, lego, proposedLego, seedLegos)) || null;
   }
 
-  function record(courseCode, seed, lego, proposedLego, result, pipeline) {
+  function record(courseCode, seed, lego, proposedLego, result, pipeline, seedLegos) {
     const last = result.attempts[result.attempts.length - 1] || {};
     const rec = {
-      key: holdKey(courseCode, seed, lego, proposedLego),
+      key: holdKey(courseCode, seed, lego, proposedLego, seedLegos),
       course_code: courseCode, seed: Number(seed), lego: Number(lego), pipeline,
       lego_known: result.legoKnown ?? proposedLego?.known ?? null,
       lego_target: result.legoTarget ?? proposedLego?.target ?? null,
@@ -92,8 +99,8 @@ function createHoldStore(file = defaultFile()) {
     return rec;
   }
 
-  function release(courseCode, seed, lego, proposedLego, by) {
-    const key = holdKey(courseCode, seed, lego, proposedLego);
+  function release(courseCode, seed, lego, proposedLego, by, seedLegos) {
+    const key = holdKey(courseCode, seed, lego, proposedLego, seedLegos);
     if (!load().has(key)) return false;
     holds.delete(key);
     append({ key, released: true, released_at: new Date().toISOString(), by: by || null });

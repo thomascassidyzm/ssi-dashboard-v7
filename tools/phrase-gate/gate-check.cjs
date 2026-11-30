@@ -170,7 +170,11 @@ async function seedTargetOf(supabase, courseCode, seedNumber, ctx) {
   return t;
 }
 
-function makeCourseCtx(supabase, courseCode) {
+// seedLegos (phrase v4 door, cs #728): the requested seed's own LEGOs that are NOT saved yet,
+// [{seed_number, lego_index, known, target, components?}], already checked by the door to lie in
+// that seed and to sit BEFORE the LEGO asked about. They count exactly as saved earlier siblings
+// would (canon P2: earlier siblings only, never a later one). Absent = the old behaviour, unchanged.
+function makeCourseCtx(supabase, courseCode, { seedLegos = null } = {}) {
   const knownLang = courseCode.replace(/_v\d+$/, '').split('_for_')[1];
   return {
     supabase,
@@ -178,7 +182,13 @@ function makeCourseCtx(supabase, courseCode) {
     contract: loadPairContract(courseCode),
     vocabCache: new Map(),
     knownCtxCache: new Map(),
+    seedLegos: Array.isArray(seedLegos) && seedLegos.length ? seedLegos : null,
   };
+}
+
+/** The unsaved same-seed LEGOs a caller supplied that are EARLIER than legoIndex. Pure. */
+function suppliedEarlierSiblings(ctx, seedNumber, legoIndex) {
+  return (ctx.seedLegos || []).filter((l) => Number(l.seed_number) === Number(seedNumber) && Number(l.lego_index) < Number(legoIndex));
 }
 
 /**
@@ -275,6 +285,11 @@ async function checkPhraseSet(entry, ctx) {
     for (const [idx, words] of (ctx.foldedBySeed?.get(seedNumber) || new Map())) {
       if (idx < legoIndex) words.forEach(w => v.add(w));
     }
+    // the caller's unsaved earlier siblings (seed_legos on the v4 door), counted as saved ones are
+    for (const sl of suppliedEarlierSiblings(ctx, seedNumber, legoIndex)) {
+      extractVocab(sl.target, chinese).forEach(w => v.add(w));
+      for (const c of sl.components || []) extractVocab(c.target, chinese).forEach(w => v.add(w));
+    }
     ctx.vocabCache.set(vocabKey, v);
     return v;
   })();
@@ -344,6 +359,10 @@ async function checkPhraseSet(entry, ctx) {
           .eq('course_code', courseCode).eq('seed_number', seedNumber);
         const current = [{ known: legoKnown, target: legoTarget, components: entry.components }];
         for (const s of sibs || []) if (s.lego_index !== legoIndex) current.push({ known: s.known_text, target: s.target_text, components: s.components });
+        const savedIdx = new Set((sibs || []).map(s => Number(s.lego_index)));
+        for (const sl of suppliedEarlierSiblings(ctx, seedNumber, legoIndex)) {
+          if (!savedIdx.has(Number(sl.lego_index))) current.push({ known: sl.known, target: sl.target, components: sl.components || [] });
+        }
         const c = await buildKnownSideSeedCtx(supabase, courseCode, seedNumber, current, contract);
         ctx.knownCtxCache.set(seedNumber, c);
         return c;

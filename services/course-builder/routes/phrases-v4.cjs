@@ -1,7 +1,18 @@
 /**
  * PHRASE v4, PER LEGO — the door builders call (job #544; Tom 2026-10-14: "phrase v4 is THE phrase builder").
  *
- *   POST /api/phrases/v4/generate/:courseCode  {seed, lego, lego_known?, lego_target?, lego_type?}
+ *   POST /api/phrases/v4/generate/:courseCode  {seed, lego, lego_known?, lego_target?, lego_type?, seed_legos?}
+ *
+ * seed_legos (OPTIONAL; cs #728, the Slovak build stuck at seed 53): [{lego_index, known, target, type}],
+ * the requested seed's EARLIER LEGOs that are not saved yet. A builder asks per LEGO before it submits the
+ * seed, so without this the gates call "she wanted | chcela" (L01) untaught while writing L04's phrases.
+ * The listed LEGOs count as known — target vocabulary, known-side English and the prompt's AVAILABLE list —
+ * exactly as POST /api/seed/complete counts a seed's own LEGOs on save: EARLIER siblings only (canon P2,
+ * "never a later sibling, no forward references"). It cannot widen that: an entry at or after the requested
+ * index, one naming another seed_number, a duplicate, a target not inside this seed's own target sentence,
+ * or one that contradicts a saved LEGO at that index is answered 400 BAD_SEED_LEGOS, before any model call.
+ * Absent or [] = the door behaves exactly as before. A hold (below) recorded without seed_legos does not
+ * block a request that carries them: it is a different request (lib/phrase-holds.cjs holdKey).
  *
  * The same request and the same response shape as POST /api/phrases/v3/generate (so a builder's
  * switch is one word in a URL): { ok, blocked, model, build[], use[], gate, score, attempts… }, plus
@@ -33,6 +44,7 @@ module.exports = function phrasesV4Routes(ctx) {
   const { bulkPace } = require('../../shared/claude-config.cjs');
   const { phraseSpawnGate, callerGoneSignal } = require('../lib/phrase-spawn-gate.cjs');
   const { phraseHolds, isGateRefusal, heldAnswer } = require('../lib/phrase-holds.cjs');
+  const { parseSeedLegos } = require('../lib/phrase-generation-v4.cjs');
 
   router.get('/phrases/held/:courseCode', (req, res) => {
     const holds = phraseHolds().list(req.params.courseCode);
@@ -48,6 +60,10 @@ module.exports = function phrasesV4Routes(ctx) {
     if (!Number.isInteger(seed) || seed < 1) return res.status(400).json({ ok: false, error: 'seed is required (a positive integer)' });
     if (!Number.isInteger(lego) || lego < 1) return res.status(400).json({ ok: false, error: 'lego must be a positive integer' });
     if (!/^[a-z]{2,4}_for_[a-z]{2,4}$/.test(courseCode)) return res.status(400).json({ ok: false, error: 'courseCode required (e.g. fra_for_eng)' });
+    // Shape-checked before the pace and the hold, so a malformed seed_legos costs nothing at any hour.
+    const sl = parseSeedLegos(body.seed_legos, { seed, lego });
+    if (sl.error) return res.status(400).json({ ok: false, code: sl.code, pipeline: 'v4', course_code: courseCode, seed, lego, error: sl.error });
+    const seedLegos = sl.seedLegos;
     if (body.unpaced !== true) {
       const pace = bulkPace();
       if (pace) {
@@ -57,21 +73,22 @@ module.exports = function phrasesV4Routes(ctx) {
     }
     const proposedLego = (body.lego_known && body.lego_target)
       ? { known: String(body.lego_known), target: String(body.lego_target), type: String(body.lego_type || 'A').toUpperCase() } : null;
-    const held = phraseHolds().find(courseCode, seed, lego, proposedLego);
+    const held = phraseHolds().find(courseCode, seed, lego, proposedLego, seedLegos);
     if (held && body.retry_held !== true) {
       console.log(`[phrases-v4] ${courseCode} S${seed}L${lego} — HELD for review since ${held.held_at}; no model call`);
       return res.json(heldAnswer(held, 'v4'));
     }
-    if (held) phraseHolds().release(courseCode, seed, lego, proposedLego, req.get('x-agent-id') || 'retry_held');
+    if (held) phraseHolds().release(courseCode, seed, lego, proposedLego, req.get('x-agent-id') || 'retry_held', seedLegos);
     try {
-      const result = await generateLegoPhrasesV4(ctx.supabase, courseCode, seed, lego, { proposedLego, signal: callerGoneSignal(res) });
-      const hold = isGateRefusal(result) ? phraseHolds().record(courseCode, seed, lego, proposedLego, result, 'v4') : null;
+      const result = await generateLegoPhrasesV4(ctx.supabase, courseCode, seed, lego, { proposedLego, ...(seedLegos ? { seedLegos } : {}), signal: callerGoneSignal(res) });
+      const hold = isGateRefusal(result) ? phraseHolds().record(courseCode, seed, lego, proposedLego, result, 'v4', seedLegos) : null;
       const dc = result.declarationCheck;
       const declWord = !dc || !dc.checked ? '' : dc.pass ? ' declaration PASS' : ` declaration FAIL (floors: ${dc.floor_failures.join(',')})`;
       console.log(`[phrases-v4] ${courseCode} S${seed}L${lego} — ${result.build.length} BUILD / ${result.use.length} USE on ${result.model} in ${(result.elapsedMs / 1000).toFixed(0)}s — ${result.blocked ? (hold ? 'BLOCKED, HELD for review' : 'BLOCKED') : 'gate PASS'}${declWord} after ${result.attempts.length} attempt(s); v4 frames ${result.v4.frames}`);
       // ok is the gate verdict, not "the HTTP call worked" (same contract as v3).
       res.json({ ok: !result.blocked, blocked: result.blocked, model: PHRASE_MODEL, ...result, ...(hold ? { held: true, code: 'HELD_FOR_REVIEW', hold } : {}) });
     } catch (err) {
+      if (err.code === 'BAD_SEED_LEGOS') return res.status(400).json({ ok: false, code: err.code, pipeline: 'v4', course_code: courseCode, seed, lego, error: err.message });
       if (err.code === 'CLIENT_GONE') { console.log(`[phrases-v4] ${courseCode} S${seed}L${lego} — caller went away while queued; not spawned`); return; }
       console.error(`[phrases-v4] ${courseCode} S${seed}L${lego} FAILED: ${err.message}`);
       res.status(500).json({ ok: false, model: PHRASE_MODEL, pipeline: 'v4', course_code: courseCode, seed, lego, error: err.message });
