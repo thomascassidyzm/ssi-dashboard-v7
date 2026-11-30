@@ -45,6 +45,24 @@ fail() {
   exit 1
 }
 
+# RESTORE VERDICT (2026-11-30): the copy is marked ready only if the restore had zero errors that matter. On 30 Nov 08:41
+# the local server went into crash recovery mid-restore: ~2,700 "no connection to the server" lines and NO "COPY failed"
+# line, so the old grep would have passed a half-loaded copy. Now: pg_restore must have finished (exit 0, or 1 with its own
+# "errors ignored on restore" summary - never a signal or an abort); no connection-loss / FATAL / PANIC / out-of-memory /
+# COPY-data line anywhere; and every remaining error must be a server-side "ERROR:" from a DDL statement (missing extension,
+# role, policy - the documented harmless class). Anything else is unknown and fails closed: yesterday's copy keeps serving
+# and the room is told the first offending line. Prints the reason and returns 1 on a bad restore.
+restore_verdict() {
+  local log="$1" rc="$2" bad
+  [ "$rc" -le 1 ] 2>/dev/null || { echo "pg_restore exited $rc (killed or aborted)"; return 1; }
+  if [ "$rc" = 1 ] && ! grep -q 'errors ignored on restore' "$log"; then echo "pg_restore exited 1 without finishing (no 'errors ignored on restore' summary)"; return 1; fi
+  bad=$(grep -iE 'no connection to the server|server closed the connection|terminating connection|not yet accepting connections|could not connect|connection to server .*failed|out of memory|FATAL:|PANIC:|could not (start|commit) database transaction|PQputCopy|COPY failed|unexpected end of file|could not read input file|Killed' "$log" | grep -v 'COPY failed for table "learner_lego_pairings"' | head -1)
+  [ -z "$bad" ] || { echo "${bad:0:200}"; return 1; }
+  bad=$(grep -E '^pg_restore: error:' "$log" | grep -vE '^pg_restore: error: (could not execute query: ERROR:  |COPY failed for table "learner_lego_pairings")' | head -1)
+  [ -z "$bad" ] || { echo "${bad:0:200}"; return 1; }
+  return 0
+}
+
 # 1. disk-check first, against the measured need (FREE-SPACE NEED above)
 COPY_MB=$(du -sm "$QA_COPY_HOME/pgdata/base" 2>/dev/null | cut -f1)
 DUMP_BYTES=$(grep -o '"bytes":[0-9]*' "$STATUS_IN" 2>/dev/null | cut -d: -f2)
@@ -91,9 +109,10 @@ node "$HERE/fetch-dump.cjs" "$KEY" "$DUMP" || fail "download of $KEY"
 "$PGBIN/psql" -q -d postgres -f "$HERE/roles.sql" || fail "creating roles"
 "$PGBIN/createdb" "$NEWDB" || fail "createdb $NEWDB"
 # pg_restore 18 (the dump's version) into the 17 server. ~150 role/extension/policy errors are expected and harmless
-# (pg_cron, pg_net, uuid-ossp are not in this build); a table that fails to load is caught below, and by the row-count check.
+# (pg_cron, pg_net, uuid-ossp are not in this build); everything else fails the run - see RESTORE VERDICT above.
 /usr/bin/pg_restore --no-owner --no-privileges -j4 -d "$NEWDB" "$DUMP" > "$QA_COPY_HOME/restore.log" 2>&1
-if grep "COPY failed" "$QA_COPY_HOME/restore.log" | grep -qv learner_lego_pairings; then fail "a table failed to load (see $QA_COPY_HOME/restore.log)"; fi
+RESTORE_RC=$?
+WHY=$(restore_verdict "$QA_COPY_HOME/restore.log" "$RESTORE_RC") || fail "restore not clean: $WHY (see $QA_COPY_HOME/restore.log)"
 rm -f "$DUMP"
 
 # 5. indexes the reports need - on the COPY only
@@ -102,12 +121,12 @@ for f in 20261017b_slot_pointer_covering_idx.sql 20261017_cpp_sibling_identity_c
 done
 "$PGBIN/vacuumdb" --analyze-only -j4 -d "$NEWDB" >/dev/null 2>&1 || fail "analyze"
 
-# 6. sanity: row counts present and not collapsed against the previous copy
+# 6. sanity: every core table (groups included) has rows, and none collapsed against the previous copy
 COUNTS=$("$PGBIN/psql" -At -F$'\t' -d "$NEWDB" -f "$HERE/counts.sql") || fail "counting rows"
 echo "$COUNTS"
 cnt() { echo "$COUNTS" | awk -F'\t' -v t="$1" '$1==t{print $2}'; }
 prev() { [ -f "$STATE" ] && grep -o "\"$1\":[0-9]*" "$STATE" | cut -d: -f2; }
-for t in course_seeds course_legos course_practice_phrases course_audio courses; do
+for t in course_seeds course_legos course_practice_phrases course_audio courses groups; do
   n=$(cnt $t); p=$(prev $t)
   [ "${n:-0}" -gt 0 ] || fail "$t restored empty"
   if [ -n "${p:-}" ] && [ "$n" -lt $((p * 95 / 100)) ]; then fail "$t shrank from $p to $n (>5%)"; fi
