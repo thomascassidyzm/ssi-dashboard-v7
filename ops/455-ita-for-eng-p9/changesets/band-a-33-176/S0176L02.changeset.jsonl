@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0176L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0176L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0176L02U07","set":{"known_text":"I'm not sure if she will be able to come","target_text":"non sono sicuro se potrà venire"},"expect":{"known_text":"she will be able to understand that","target_text":"potrà capire quello"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L02U07","slot":"known","audio_id":"d23897eb-bcab-4565-bad0-ecc6977e2ba1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L02U07","slot":"target1","audio_id":"baf796c2-530b-4898-ac46-859c3bb10e55"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L02U07","slot":"target2","audio_id":"dd100b89-f606-4af9-b3c4-766c092d93c6"}

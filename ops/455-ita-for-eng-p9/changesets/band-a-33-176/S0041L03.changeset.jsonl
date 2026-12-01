@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0041L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0041L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0041L03U04","set":{"known_text":"I'm starting to remember how to say something in Italian","target_text":"sto cominciando a ricordare come dire qualcosa in italiano"},"expect":{"known_text":"I'm starting to read more","target_text":"sto cominciando a leggere di più"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0041L03U04","slot":"known","audio_id":"3483e21e-d7aa-4efc-ab57-78745a5f476c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0041L03U04","slot":"target1","audio_id":"7831aaa8-8212-4d77-b8cf-d5bdf43ae84c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0041L03U04","slot":"target2","audio_id":"215c8a32-2598-47c2-93b4-62dc64e09422"}

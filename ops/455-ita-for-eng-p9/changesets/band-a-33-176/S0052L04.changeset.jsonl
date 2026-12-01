@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0052L04","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0052L04 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.650Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0052L04U02","set":{"known_text":"I'm going to explain to his friend what I mean","target_text":"sto per spiegare al suo amico quello che intendo"},"expect":{"known_text":"I want to speak to his friend","target_text":"voglio parlare al suo amico"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L04U02","slot":"known","audio_id":"7e8bc713-e186-45c8-b664-5361be283a09"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L04U02","slot":"target1","audio_id":"3099ae7b-b03f-44dd-b424-4d7e349e453a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L04U02","slot":"target2","audio_id":"2398e623-8ec3-4a00-9f58-441b43ab8730"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0052L04U06","set":{"known_text":"why do you want to write a letter to his friend?","target_text":"perché vuoi scrivere una lettera al suo amico?"},"expect":{"known_text":"I want to write a letter to his friend","target_text":"voglio scrivere una lettera al suo amico"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L04U06","slot":"known","audio_id":"d248c669-961f-42b4-b51d-dd0c01a3bdae"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L04U06","slot":"target1","audio_id":"f2c45e60-c032-4e95-b3ea-6b2080625ee9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L04U06","slot":"target2","audio_id":"6a4337ce-9cb9-4a49-ab47-1f386a09cf4f"}

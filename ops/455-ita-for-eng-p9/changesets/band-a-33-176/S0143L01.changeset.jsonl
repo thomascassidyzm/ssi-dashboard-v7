@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0143L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0143L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0143L01U05","set":{"known_text":"it's not the same thing when you speak slowly","target_text":"non è la stessa cosa quando parli lentamente"},"expect":{"known_text":"I want to learn the same thing","target_text":"voglio imparare la stessa cosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0143L01U05","slot":"known","audio_id":"8f1c0242-392a-4a2f-9872-5121081a7e03"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0143L01U05","slot":"target1","audio_id":"2559a3d1-9449-48be-93a0-663e56679bb4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0143L01U05","slot":"target2","audio_id":"a59e2907-63bc-4921-87ca-76c34d3c264f"}

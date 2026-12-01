@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0106L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0106L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0106L03U01","set":{"known_text":"I think that we just need to work hard","target_text":"penso che dobbiamo solo lavorare sodo"},"expect":{"known_text":"we just need to work hard to learn","target_text":"dobbiamo solo lavorare sodo per imparare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0106L03U01","slot":"known","audio_id":"56b45ed6-ede7-4215-92ea-d4396aa67767"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0106L03U01","slot":"target1","audio_id":"57db77b6-8ddc-47ac-8e43-abdf3c6994dd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0106L03U01","slot":"target2","audio_id":"4fe317be-75c1-4b9d-bc5c-c7e16f776307"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0106L03U08","set":{"known_text":"if we want to speak Italian, we just need to work hard","target_text":"se vogliamo parlare italiano, dobbiamo solo lavorare sodo"},"expect":{"known_text":"we just need to work hard to change","target_text":"dobbiamo solo lavorare sodo per cambiare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0106L03U08","slot":"known","audio_id":"29617da9-9fa0-4f06-9f43-7df1687c07d3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0106L03U08","slot":"target1","audio_id":"d65b800f-82cb-4c04-ae57-447fc8e28993"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0106L03U08","slot":"target2","audio_id":"87dcc6b2-79cc-4f1d-8681-1c39c8ee3db3"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0158L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0158L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.656Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0158L01U03","set":{"known_text":"let's talk in Italian with everyone else","target_text":"parliamo in italiano con tutti gli altri"},"expect":{"known_text":"let's talk about something","target_text":"parliamo di qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0158L01U03","slot":"known","audio_id":"22166441-5667-4908-ae78-940842468fad"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0158L01U03","slot":"target1","audio_id":"676e84ed-69e9-45fa-b4cb-c119bc5a314a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0158L01U03","slot":"target2","audio_id":"8bd1dc6d-4187-4a46-9d4e-e5386689661d"}

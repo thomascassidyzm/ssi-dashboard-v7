@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0074L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0074L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0074L01U07","set":{"known_text":"I need to understand what the answer is","target_text":"ho bisogno di capire qual è la risposta"},"expect":{"known_text":"I'm starting to understand","target_text":"sto cominciando a capire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L01U07","slot":"known","audio_id":"04f9e729-4cb7-4408-85ae-21ca562c2b81"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L01U07","slot":"target1","audio_id":"c89d31a2-35da-4eb3-858a-8435b92c3f53"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L01U07","slot":"target2","audio_id":"cc64eb6c-e783-4e0a-bacf-ba119d3bb440"}
