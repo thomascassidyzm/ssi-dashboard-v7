@@ -1,0 +1,3849 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 151,
+    "set": {
+     "target_text": "それは起きてくれるといいなと思ってたことじゃない",
+     "target_text_roman": "sore wa okite kureru to ii na to omotteta koto ja nai.",
+     "target1_audio_id": "41583117-b98f-4105-96df-71088a8aeec9",
+     "target2_audio_id": "96b633d5-40c3-48b2-81d8-58e447106f30"
+    },
+    "expect": {
+     "known_text": "that wasn't what I was hoping would happen",
+     "target_text": "それは起きてほしかったことじゃない",
+     "target1_audio_id": "7005c57a-1da7-490f-89da-e1575b021e95"
+    }
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0151L02",
+    "set": {
+     "target_text": "といいなと思ってた",
+     "target_text_roman": "to ii na to omotteta",
+     "components": [
+      {
+       "known": "I hope",
+       "target": "といいな"
+      },
+      {
+       "known": "was thinking",
+       "target": "と思ってた"
+      }
+     ],
+     "target1_audio_id": "fca91e73-fe22-4ae4-bec9-d025926d1bcf",
+     "target2_audio_id": "57476b64-a2e5-4e8e-bba4-171146b5dd18"
+    },
+    "expect": {
+     "known_text": "I was hoping",
+     "target_text": "ほしかった",
+     "target1_audio_id": "3a5bd018-2bfb-4807-8ed6-733adf80c72d"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B02",
+    "set": {
+     "target_text": "それをしてくれるといいなと思ってた",
+     "target_text_roman": "sore o shite kureru to ii na to omotteta",
+     "target1_audio_id": "83c2c189-a566-4508-a4f7-d70395cf603d",
+     "target2_audio_id": "3e6e68e3-9a22-4054-817c-310260b29ad1",
+     "known_audio_id": "6bc2bc4d-5542-48f4-b8b1-1e4da65f6a01",
+     "known_text": "I was hoping you would do that"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "that's what I was hoping for",
+     "target_text": "それがほしかった",
+     "target1_audio_id": "8e11b465-7735-43ab-8ed4-da3a025d51ba"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B01",
+    "set": {
+     "target_text": "来てくれるといいなと思ってた",
+     "target_text_roman": "kite kureru to ii na to omotteta.",
+     "target1_audio_id": "143383a2-b904-40f1-b29a-b221124caa42",
+     "target2_audio_id": "baec2259-14d4-44e7-a081-32b1d70765a6"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping you would come",
+     "target_text": "来てほしかった",
+     "target1_audio_id": "9d20c0e8-dcb4-443a-8b35-824fd321c396"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B03",
+    "set": {
+     "target_text": "理解してくれるといいなと思ってた",
+     "target_text_roman": "rikai shite kureru to ii na to omotteta.",
+     "target1_audio_id": "da278ed8-ff00-4936-85da-0fe98aee8063",
+     "target2_audio_id": "775bf17e-16e0-4116-94d4-090c1e599927"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping you would understand",
+     "target_text": "理解してほしかった",
+     "target1_audio_id": "9e9a3778-6f8b-4244-9941-6df1050246e9"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U09",
+    "set": {
+     "target_text": "それを理解するのを手伝ってくれるといいなと思ってた",
+     "target_text_roman": "sore o rikai suru no o tetsudatte kureru to ii na to omotteta.",
+     "target1_audio_id": "ee9b0c21-7781-4b24-b90f-86a5e10ad9ec",
+     "target2_audio_id": "bd3ab248-db4f-4a71-9877-9c475ae92460"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping you could help me understand that",
+     "target_text": "それを理解するのを手伝ってほしかった",
+     "target1_audio_id": "ea7c6fbc-2378-4040-abf1-152e9cc4e5a7"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U08",
+    "set": {
+     "target_text": "働いてる間犬がここにいてくれるといいなと思ってた",
+     "target_text_roman": "hataraiteru aida inu ga koko ni ite kureru to ii na to omotteta.",
+     "target1_audio_id": "bdacbcc2-6efc-497c-825b-b18db9a60a6a",
+     "target2_audio_id": "89dd4382-bcea-4dca-9e54-732eb5b2cacf"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping the dog would stay here while I was working",
+     "target_text": "働いてる間犬がここにいてほしかった",
+     "target1_audio_id": "ff3fba5e-ad1c-4cc5-a0c0-ada9a06d7afb"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U06",
+    "set": {
+     "target_text": "準備する時間がもっとあるといいなと思ってた",
+     "target_text_roman": "junbi suru jikan ga motto aru to ii na to omotteta.",
+     "target1_audio_id": "6f438aa1-17ca-47ef-8fe9-14b121dc2d7c",
+     "target2_audio_id": "d24046f1-b11f-4c79-935e-3591a29fb12b"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping we would have more time to prepare",
+     "target_text": "準備する時間がもっとほしかった",
+     "target1_audio_id": "f3b53b33-7064-403c-8750-5d3620f42926"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U04",
+    "set": {
+     "target_text": "今夜そこにいてくれるといいなと思ってた",
+     "target_text_roman": "kon'ya soko ni ite kureru to ii na to omotteta.",
+     "target1_audio_id": "eb7fdf95-5631-4078-87a1-97692937c8af",
+     "target2_audio_id": "9e755425-2f66-473b-850c-128b710056ad"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping you would be there tonight",
+     "target_text": "今夜そこにいてほしかった",
+     "target1_audio_id": "7fe081c1-dbe3-4936-8280-baddf5fe3510"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U03",
+    "set": {
+     "target_text": "今日終わるといいなと思ってた",
+     "target_text_roman": "kyoo owaru to ii na to omotteta.",
+     "target1_audio_id": "fc31242b-4ddf-44b0-a739-7f099a733112",
+     "target2_audio_id": "0db44473-c548-4ccd-a3eb-bcabac86c3c4",
+     "known_audio_id": "e2321594-27ce-441c-ac9b-e20265b0f670",
+     "known_text": "I was hoping it would finish today"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping to finish today",
+     "target_text": "今日終わってほしかった",
+     "target1_audio_id": "ce9490e3-49eb-493e-9376-82f205ff7dcd"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U05",
+    "set": {
+     "target_text": "その問題に答えてくれるといいなと思ってた",
+     "target_text_roman": "sono mondai ni kotaete kureru to ii na to omotteta",
+     "target1_audio_id": "4fa5da5e-d4b1-42a1-8fc0-17dcbe33654b",
+     "target2_audio_id": "6ed71e60-5684-4156-a856-ca9e1ca06bf6"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping you would answer the question",
+     "target_text": "その問題に答えてほしかった",
+     "target1_audio_id": "20457ba5-feca-4190-971c-19374ae938b1"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U01",
+    "set": {
+     "target_text": "違うものだといいなと思ってた",
+     "target_text_roman": "chigau mono da to ii na to omotteta.",
+     "target1_audio_id": "3e215423-2312-4593-bc76-2ec184241fbb",
+     "target2_audio_id": "6d7c53e9-7b1c-4c08-8c3c-5824366cbc06"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "I was hoping for something different",
+     "target_text": "違うものがほしかった",
+     "target1_audio_id": "67d6f22d-0e50-4c27-ab17-1b098db85b3f"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U10",
+    "set": {
+     "target_text": "それは起きてくれるといいなと思ってたことじゃない",
+     "target_text_roman": "sore wa okite kureru to ii na to omotteta koto ja nai.",
+     "target1_audio_id": "41583117-b98f-4105-96df-71088a8aeec9",
+     "target2_audio_id": "96b633d5-40c3-48b2-81d8-58e447106f30"
+    },
+    "expect": {
+     "seed_number": 151,
+     "lego_index": 2,
+     "known_text": "that wasn't what I was hoping would happen",
+     "target_text": "それは起きてほしかったことじゃない",
+     "target1_audio_id": "7005c57a-1da7-490f-89da-e1575b021e95"
+    }
+   }
+  ],
+  "apply": true,
+  "previewTiles": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs224-ops-part2-151",
+   "batch": 1
+  }
+ },
+ "status": 200,
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "489690a2-6d1e-4587-b293-031ede368f95",
+  "results": [
+   {
+    "index": 0,
+    "op": "seed.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "seed_number": 151
+    },
+    "before": {
+     "id": "477edb39-8a24-43d9-b7cb-33681e32a06d",
+     "seed_number": 151,
+     "target_text": "それは起きてほしかったことじゃない",
+     "target_text_roman": "sore wa okite hoshikatta koto ja nai.",
+     "target1_audio_id": "7005c57a-1da7-490f-89da-e1575b021e95",
+     "target2_audio_id": "1cc7b3f0-c805-48ae-98d3-5a977f0cc832",
+     "known_text": "that wasn't what I was hoping would happen",
+     "known_audio_id": "96c48ed9-d19b-40b2-a14d-d31f24eebe08"
+    },
+    "after": {
+     "id": "477edb39-8a24-43d9-b7cb-33681e32a06d",
+     "seed_number": 151,
+     "target_text": "それは起きてくれるといいなと思ってたことじゃない",
+     "target_text_roman": "sore wa okite kureru to ii na to omotteta koto ja nai.",
+     "target1_audio_id": "41583117-b98f-4105-96df-71088a8aeec9",
+     "target2_audio_id": "96b633d5-40c3-48b2-81d8-58e447106f30",
+     "known_text": "that wasn't what I was hoping would happen",
+     "known_audio_id": "96c48ed9-d19b-40b2-a14d-d31f24eebe08"
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "lego.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "lego_id": "S0151L02"
+    },
+    "before": {
+     "id": "bb37b468-8871-4de0-879c-1dc2c4157315",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": "S0151L02",
+     "target_text": "ほしかった",
+     "target_text_roman": "hoshikatta",
+     "components": [
+      {
+       "known": "I was hoping",
+       "target": "ほしかった"
+      }
+     ],
+     "target1_audio_id": "3a5bd018-2bfb-4807-8ed6-733adf80c72d",
+     "target2_audio_id": "bebcb292-cca4-4cb4-affb-752b68d8caf3",
+     "known_text": "I was hoping",
+     "known_audio_id": "b2ae7641-49c7-4f14-b2b8-d46e6c26ef6b",
+     "presentation_audio_id": "87136a9d-e9e7-4ef4-9205-db93f80d5384"
+    },
+    "after": {
+     "id": "bb37b468-8871-4de0-879c-1dc2c4157315",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": "S0151L02",
+     "target_text": "といいなと思ってた",
+     "target_text_roman": "to ii na to omotteta",
+     "components": [
+      {
+       "known": "I hope",
+       "target": "といいな"
+      },
+      {
+       "known": "was thinking",
+       "target": "と思ってた"
+      }
+     ],
+     "target1_audio_id": "fca91e73-fe22-4ae4-bec9-d025926d1bcf",
+     "target2_audio_id": "57476b64-a2e5-4e8e-bba4-171146b5dd18",
+     "known_text": "I was hoping",
+     "known_audio_id": "b2ae7641-49c7-4f14-b2b8-d46e6c26ef6b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02B02",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "それがほしかった",
+     "target_text_roman": "sore ga hoshikatta",
+     "target1_audio_id": "8e11b465-7735-43ab-8ed4-da3a025d51ba",
+     "target2_audio_id": "bf0dad90-fd30-4b40-bc80-8bdf1d9dfbb9",
+     "known_audio_id": "54fff48d-046b-45b5-8a58-27118cb66bf0",
+     "known_text": "that's what I was hoping for",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02B02",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "それをしてくれるといいなと思ってた",
+     "target_text_roman": "sore o shite kureru to ii na to omotteta",
+     "target1_audio_id": "83c2c189-a566-4508-a4f7-d70395cf603d",
+     "target2_audio_id": "3e6e68e3-9a22-4054-817c-310260b29ad1",
+     "known_audio_id": "6bc2bc4d-5542-48f4-b8b1-1e4da65f6a01",
+     "known_text": "I was hoping you would do that",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02B01",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "来てほしかった",
+     "target_text_roman": "kite hoshikatta.",
+     "target1_audio_id": "9d20c0e8-dcb4-443a-8b35-824fd321c396",
+     "target2_audio_id": "62cbf151-28af-47fa-96b8-e190aac4f8e1",
+     "known_text": "I was hoping you would come",
+     "known_audio_id": "176bd552-c4a8-4479-be3f-fc9de33a4963",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02B01",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "来てくれるといいなと思ってた",
+     "target_text_roman": "kite kureru to ii na to omotteta.",
+     "target1_audio_id": "143383a2-b904-40f1-b29a-b221124caa42",
+     "target2_audio_id": "baec2259-14d4-44e7-a081-32b1d70765a6",
+     "known_text": "I was hoping you would come",
+     "known_audio_id": "176bd552-c4a8-4479-be3f-fc9de33a4963",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02B03",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "理解してほしかった",
+     "target_text_roman": "rikai shite hoshikatta.",
+     "target1_audio_id": "9e9a3778-6f8b-4244-9941-6df1050246e9",
+     "target2_audio_id": "d57910ae-bc33-46f9-8323-b55d0c0e2a18",
+     "known_text": "I was hoping you would understand",
+     "known_audio_id": "50a87e9d-53de-4d5c-9b53-99c90629a99e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02B03",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "理解してくれるといいなと思ってた",
+     "target_text_roman": "rikai shite kureru to ii na to omotteta.",
+     "target1_audio_id": "da278ed8-ff00-4936-85da-0fe98aee8063",
+     "target2_audio_id": "775bf17e-16e0-4116-94d4-090c1e599927",
+     "known_text": "I was hoping you would understand",
+     "known_audio_id": "50a87e9d-53de-4d5c-9b53-99c90629a99e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02U09"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02U09",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "それを理解するのを手伝ってほしかった",
+     "target_text_roman": "sore o rikai suru no o tetsudatte hoshikatta.",
+     "target1_audio_id": "ea7c6fbc-2378-4040-abf1-152e9cc4e5a7",
+     "target2_audio_id": "b5664cc7-996f-4ef9-8dc6-f918303dff01",
+     "known_text": "I was hoping you could help me understand that",
+     "known_audio_id": "df69d60e-6880-4ffb-9e65-ab649111367b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02U09",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "それを理解するのを手伝ってくれるといいなと思ってた",
+     "target_text_roman": "sore o rikai suru no o tetsudatte kureru to ii na to omotteta.",
+     "target1_audio_id": "ee9b0c21-7781-4b24-b90f-86a5e10ad9ec",
+     "target2_audio_id": "bd3ab248-db4f-4a71-9877-9c475ae92460",
+     "known_text": "I was hoping you could help me understand that",
+     "known_audio_id": "df69d60e-6880-4ffb-9e65-ab649111367b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02U08"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02U08",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "働いてる間犬がここにいてほしかった",
+     "target_text_roman": "hataraiteru aida inu ga koko ni ite hoshikatta.",
+     "target1_audio_id": "ff3fba5e-ad1c-4cc5-a0c0-ada9a06d7afb",
+     "target2_audio_id": "dafba6f3-1d6e-4d7d-a89d-feb492ba8631",
+     "known_text": "I was hoping the dog would stay here while I was working",
+     "known_audio_id": "e156f96a-03a8-40a1-8b6f-1898ca2f3f1c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02U08",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "働いてる間犬がここにいてくれるといいなと思ってた",
+     "target_text_roman": "hataraiteru aida inu ga koko ni ite kureru to ii na to omotteta.",
+     "target1_audio_id": "bdacbcc2-6efc-497c-825b-b18db9a60a6a",
+     "target2_audio_id": "89dd4382-bcea-4dca-9e54-732eb5b2cacf",
+     "known_text": "I was hoping the dog would stay here while I was working",
+     "known_audio_id": "e156f96a-03a8-40a1-8b6f-1898ca2f3f1c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02U06"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02U06",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "準備する時間がもっとほしかった",
+     "target_text_roman": "junbi suru jikan ga motto hoshikatta.",
+     "target1_audio_id": "f3b53b33-7064-403c-8750-5d3620f42926",
+     "target2_audio_id": "48c2758a-fc56-4dfe-ac33-1569462ee7df",
+     "known_text": "I was hoping we would have more time to prepare",
+     "known_audio_id": "127d50e6-d9ea-4761-957a-da161f750ce1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02U06",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "準備する時間がもっとあるといいなと思ってた",
+     "target_text_roman": "junbi suru jikan ga motto aru to ii na to omotteta.",
+     "target1_audio_id": "6f438aa1-17ca-47ef-8fe9-14b121dc2d7c",
+     "target2_audio_id": "d24046f1-b11f-4c79-935e-3591a29fb12b",
+     "known_text": "I was hoping we would have more time to prepare",
+     "known_audio_id": "127d50e6-d9ea-4761-957a-da161f750ce1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02U04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02U04",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "今夜そこにいてほしかった",
+     "target_text_roman": "kon'ya soko ni ite hoshikatta.",
+     "target1_audio_id": "7fe081c1-dbe3-4936-8280-baddf5fe3510",
+     "target2_audio_id": "652b3dfb-6398-435a-885c-6907a7692013",
+     "known_text": "I was hoping you would be there tonight",
+     "known_audio_id": "66bb66e1-e5d6-4303-aeed-4e40387ad712",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02U04",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "今夜そこにいてくれるといいなと思ってた",
+     "target_text_roman": "kon'ya soko ni ite kureru to ii na to omotteta.",
+     "target1_audio_id": "eb7fdf95-5631-4078-87a1-97692937c8af",
+     "target2_audio_id": "9e755425-2f66-473b-850c-128b710056ad",
+     "known_text": "I was hoping you would be there tonight",
+     "known_audio_id": "66bb66e1-e5d6-4303-aeed-4e40387ad712",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02U03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02U03",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "今日終わってほしかった",
+     "target_text_roman": "kyoo owatte hoshikatta.",
+     "target1_audio_id": "ce9490e3-49eb-493e-9376-82f205ff7dcd",
+     "target2_audio_id": "fddd1193-9933-4065-a0cd-514e71571c55",
+     "known_audio_id": "b63fcdac-9889-4387-8e3e-2786e4e4dbd8",
+     "known_text": "I was hoping to finish today",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02U03",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "今日終わるといいなと思ってた",
+     "target_text_roman": "kyoo owaru to ii na to omotteta.",
+     "target1_audio_id": "fc31242b-4ddf-44b0-a739-7f099a733112",
+     "target2_audio_id": "0db44473-c548-4ccd-a3eb-bcabac86c3c4",
+     "known_audio_id": "e2321594-27ce-441c-ac9b-e20265b0f670",
+     "known_text": "I was hoping it would finish today",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02U05"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02U05",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "その問題に答えてほしかった",
+     "target_text_roman": "sono mondai ni kotaete hoshikatta",
+     "target1_audio_id": "20457ba5-feca-4190-971c-19374ae938b1",
+     "target2_audio_id": "153311df-bd63-40f5-bb18-162c7878cfd0",
+     "known_text": "I was hoping you would answer the question",
+     "known_audio_id": "75403f5e-ca08-40df-892f-578bc9b527a9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02U05",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "その問題に答えてくれるといいなと思ってた",
+     "target_text_roman": "sono mondai ni kotaete kureru to ii na to omotteta",
+     "target1_audio_id": "4fa5da5e-d4b1-42a1-8fc0-17dcbe33654b",
+     "target2_audio_id": "6ed71e60-5684-4156-a856-ca9e1ca06bf6",
+     "known_text": "I was hoping you would answer the question",
+     "known_audio_id": "75403f5e-ca08-40df-892f-578bc9b527a9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02U01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02U01",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "違うものがほしかった",
+     "target_text_roman": "chigau mono ga hoshikatta.",
+     "target1_audio_id": "67d6f22d-0e50-4c27-ab17-1b098db85b3f",
+     "target2_audio_id": "51355a1e-f50d-4670-a871-cfd92d0fcd7f",
+     "known_text": "I was hoping for something different",
+     "known_audio_id": "620bf738-856d-48c2-adb1-80d3d0ee3556",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02U01",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "違うものだといいなと思ってた",
+     "target_text_roman": "chigau mono da to ii na to omotteta.",
+     "target1_audio_id": "3e215423-2312-4593-bc76-2ec184241fbb",
+     "target2_audio_id": "6d7c53e9-7b1c-4c08-8c3c-5824366cbc06",
+     "known_text": "I was hoping for something different",
+     "known_audio_id": "620bf738-856d-48c2-adb1-80d3d0ee3556",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0151L02U10"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0151L02U10",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": "S0151L02",
+     "target_text": "それは起きてほしかったことじゃない",
+     "target_text_roman": "sore wa okite hoshikatta koto ja nai.",
+     "target1_audio_id": "7005c57a-1da7-490f-89da-e1575b021e95",
+     "target2_audio_id": "1cc7b3f0-c805-48ae-98d3-5a977f0cc832",
+     "known_text": "that wasn't what I was hoping would happen",
+     "known_audio_id": "96c48ed9-d19b-40b2-a14d-d31f24eebe08",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0151L02U10",
+     "seed_number": 151,
+     "lego_index": 2,
+     "lego_id": "S0151L02",
+     "target_text": "それは起きてくれるといいなと思ってたことじゃない",
+     "target_text_roman": "sore wa okite kureru to ii na to omotteta koto ja nai.",
+     "target1_audio_id": "41583117-b98f-4105-96df-71088a8aeec9",
+     "target2_audio_id": "96b633d5-40c3-48b2-81d8-58e447106f30",
+     "known_text": "that wasn't what I was hoping would happen",
+     "known_audio_id": "96c48ed9-d19b-40b2-a14d-d31f24eebe08",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0151L02"
+     ]
+    },
+    "considered": 21,
+    "rewritten": [
+     {
+      "phrase_id": "jpn_for_eng:S0217L01U04",
+      "before": [
+       {
+        "known": "saturday",
+        "legoId": "S0215L01",
+        "target": "土曜",
+        "isGhost": false
+       },
+       {
+        "known": "water",
+        "legoId": "S0217L01",
+        "target": "水",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0215L01",
+        "target": "土曜",
+        "known": "Saturday",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0217L01",
+        "target": "水",
+        "known": "water",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0160L02U03",
+      "before": [
+       {
+        "known": "how do you say",
+        "legoId": "S0160L02",
+        "target": "どう言う",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "か",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "教",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "え",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0160L02",
+        "target": "どう言う",
+        "known": "how do you say",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "教",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "え",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02B02",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "そ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "れ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "そ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "を",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "く",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02B03",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "理",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "解",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "し",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "理",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "解",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "く",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02U09",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "そ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "れ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "を",
+        "isGhost": true
+       },
+       {
+        "known": "to understand",
+        "legoId": "S0074L01",
+        "target": "理解する",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "の",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "を",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "手",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "伝",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "っ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "そ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "を",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0074L01",
+        "target": "理解する",
+        "known": "to understand",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "の",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "を",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0025L01",
+        "target": "手伝ってくれる",
+        "known": "will you help",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02U08",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "働",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "る",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "間",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "犬",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "こ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "こ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "に",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "働",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "間",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "犬",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "こ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "こ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "に",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "く",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02U06",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "準",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "備",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "す",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "る",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "時",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "間",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "more",
+        "legoId": "S0023L02",
+        "target": "もっと",
+        "isGhost": false
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "準",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "備",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "す",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "時",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "間",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0023L02",
+        "target": "もっと",
+        "known": "more",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "あ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02U04",
+      "before": [
+       {
+        "known": "this evening",
+        "legoId": "S0018L03",
+        "target": "今夜",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "そ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "こ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "に",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0018L03",
+        "target": "今夜",
+        "known": "this evening",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "そ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "こ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "に",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "く",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02U03",
+      "before": [
+       {
+        "known": "now",
+        "legoId": "S0001L04",
+        "target": "今",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "日",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "終",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "わ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "っ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0001L04",
+        "target": "今",
+        "known": "now",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "日",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0149L01",
+        "target": "終わる",
+        "known": "to finish",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02U05",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "そ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "の",
+        "isGhost": true
+       },
+       {
+        "known": "problem",
+        "legoId": "S0134L01",
+        "target": "問題",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "に",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "答",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "え",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "そ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "の",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0134L01",
+        "target": "問題",
+        "known": "problem",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "に",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "答",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "え",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "く",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02U01",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "違",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "う",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "も",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "の",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "違",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "う",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "も",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "の",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "だ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0205L01U10",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "何",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "か",
+        "isGhost": true
+       },
+       {
+        "known": "forgotten",
+        "legoId": "S0205L01",
+        "target": "忘れた",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0201L01",
+        "target": "何が",
+        "known": "what",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0205L01",
+        "target": "忘れた",
+        "known": "forgotten",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0153L01B03",
+      "before": [
+       {
+        "known": "exactly",
+        "legoId": "S0153L01",
+        "target": "全く",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0153L01",
+        "target": "全く",
+        "known": "exactly",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0217L01U01",
+      "before": [
+       {
+        "known": "water",
+        "legoId": "S0217L01",
+        "target": "水",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0217L01",
+        "target": "水",
+        "known": "water",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0151L02B01",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "来",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "来",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "く",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0151L02",
+        "target": "といいなと思ってた",
+        "known": "I was hoping",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0217L01U02",
+      "before": [
+       {
+        "known": "water",
+        "legoId": "S0217L01",
+        "target": "水",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0217L01",
+        "target": "水",
+        "known": "water",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0209L02U06",
+      "before": [
+       {
+        "known": "meeting as a group",
+        "legoId": "S0209L02",
+        "target": "集まる",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "the chance",
+        "legoId": "S0206L02",
+        "target": "のが",
+        "isGhost": false
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0209L02",
+        "target": "集まる",
+        "known": "meeting as a group",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0206L02",
+        "target": "のが",
+        "known": "the chance",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0217L01U06",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "そ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "の",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "時",
+        "isGhost": true
+       },
+       {
+        "known": "water",
+        "legoId": "S0217L01",
+        "target": "水",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "そ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "の",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "時",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0217L01",
+        "target": "水",
+        "known": "water",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0217L01U03",
+      "before": [
+       {
+        "known": "yesterday",
+        "legoId": "S0030L02",
+        "target": "昨日",
+        "isGhost": false
+       },
+       {
+        "known": "water",
+        "legoId": "S0217L01",
+        "target": "水",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0030L02",
+        "target": "昨日",
+        "known": "yesterday",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0217L01",
+        "target": "水",
+        "known": "water",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0217L01U05",
+      "before": [
+       {
+        "known": "weekend",
+        "legoId": "S0214L01",
+        "target": "週末",
+        "isGhost": false
+       },
+       {
+        "known": "water",
+        "legoId": "S0217L01",
+        "target": "水",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "I was hoping",
+        "legoId": "S0151L02",
+        "target": "ほしかった",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0214L01",
+        "target": "週末",
+        "known": "weekend",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0217L01",
+        "target": "水",
+        "known": "water",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "ほ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "か",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "っ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [
+     "jpn_for_eng:S0237L02C02"
+    ],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0217L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "weekend",
+       "legoId": "S0214L01",
+       "target": "週末",
+       "isGhost": false
+      },
+      {
+       "known": "water",
+       "legoId": "S0217L01",
+       "target": "水",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0217L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "yesterday",
+       "legoId": "S0030L02",
+       "target": "昨日",
+       "isGhost": false
+      },
+      {
+       "known": "water",
+       "legoId": "S0217L01",
+       "target": "水",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0217L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "そ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "の",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "時",
+       "isGhost": true
+      },
+      {
+       "known": "water",
+       "legoId": "S0217L01",
+       "target": "水",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0209L02U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "meeting as a group",
+       "legoId": "S0209L02",
+       "target": "集まる",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "the chance",
+       "legoId": "S0206L02",
+       "target": "のが",
+       "isGhost": false
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0217L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "water",
+       "legoId": "S0217L01",
+       "target": "水",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "来",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0217L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "water",
+       "legoId": "S0217L01",
+       "target": "水",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0153L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "exactly",
+       "legoId": "S0153L01",
+       "target": "全く",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0205L01U10",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "何",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "か",
+       "isGhost": true
+      },
+      {
+       "known": "forgotten",
+       "legoId": "S0205L01",
+       "target": "忘れた",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "違",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "う",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "も",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "の",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "そ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "の",
+       "isGhost": true
+      },
+      {
+       "known": "problem",
+       "legoId": "S0134L01",
+       "target": "問題",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "に",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "答",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "え",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "now",
+       "legoId": "S0001L04",
+       "target": "今",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "日",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "終",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "わ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "っ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "this evening",
+       "legoId": "S0018L03",
+       "target": "今夜",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "そ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "こ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "に",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "準",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "備",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "す",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "る",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "時",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "間",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "more",
+       "legoId": "S0023L02",
+       "target": "もっと",
+       "isGhost": false
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "働",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "る",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "間",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "犬",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "こ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "こ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "に",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U09",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "そ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "れ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "を",
+       "isGhost": true
+      },
+      {
+       "known": "to understand",
+       "legoId": "S0074L01",
+       "target": "理解する",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "の",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "を",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "手",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "伝",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "っ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "理",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "解",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "し",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "そ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "れ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0160L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "how do you say",
+       "legoId": "S0160L02",
+       "target": "どう言う",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "か",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "教",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "え",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0217L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "saturday",
+       "legoId": "S0215L01",
+       "target": "土曜",
+       "isGhost": false
+      },
+      {
+       "known": "water",
+       "legoId": "S0217L01",
+       "target": "水",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "I was hoping",
+       "legoId": "S0151L02",
+       "target": "ほしかった",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U10",
+    "set": {
+     "target_text": "それは起きてほしかったことじゃない",
+     "target1_audio_id": "7005c57a-1da7-490f-89da-e1575b021e95",
+     "target2_audio_id": "1cc7b3f0-c805-48ae-98d3-5a977f0cc832",
+     "target_text_roman": "sore wa okite hoshikatta koto ja nai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U01",
+    "set": {
+     "target_text": "違うものがほしかった",
+     "target1_audio_id": "67d6f22d-0e50-4c27-ab17-1b098db85b3f",
+     "target2_audio_id": "51355a1e-f50d-4670-a871-cfd92d0fcd7f",
+     "target_text_roman": "chigau mono ga hoshikatta."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U05",
+    "set": {
+     "target_text": "その問題に答えてほしかった",
+     "target1_audio_id": "20457ba5-feca-4190-971c-19374ae938b1",
+     "target2_audio_id": "153311df-bd63-40f5-bb18-162c7878cfd0",
+     "target_text_roman": "sono mondai ni kotaete hoshikatta"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U03",
+    "set": {
+     "known_text": "I was hoping to finish today",
+     "target_text": "今日終わってほしかった",
+     "known_audio_id": "b63fcdac-9889-4387-8e3e-2786e4e4dbd8",
+     "target1_audio_id": "ce9490e3-49eb-493e-9376-82f205ff7dcd",
+     "target2_audio_id": "fddd1193-9933-4065-a0cd-514e71571c55",
+     "target_text_roman": "kyoo owatte hoshikatta."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U04",
+    "set": {
+     "target_text": "今夜そこにいてほしかった",
+     "target1_audio_id": "7fe081c1-dbe3-4936-8280-baddf5fe3510",
+     "target2_audio_id": "652b3dfb-6398-435a-885c-6907a7692013",
+     "target_text_roman": "kon'ya soko ni ite hoshikatta."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U06",
+    "set": {
+     "target_text": "準備する時間がもっとほしかった",
+     "target1_audio_id": "f3b53b33-7064-403c-8750-5d3620f42926",
+     "target2_audio_id": "48c2758a-fc56-4dfe-ac33-1569462ee7df",
+     "target_text_roman": "junbi suru jikan ga motto hoshikatta."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U08",
+    "set": {
+     "target_text": "働いてる間犬がここにいてほしかった",
+     "target1_audio_id": "ff3fba5e-ad1c-4cc5-a0c0-ada9a06d7afb",
+     "target2_audio_id": "dafba6f3-1d6e-4d7d-a89d-feb492ba8631",
+     "target_text_roman": "hataraiteru aida inu ga koko ni ite hoshikatta."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02U09",
+    "set": {
+     "target_text": "それを理解するのを手伝ってほしかった",
+     "target1_audio_id": "ea7c6fbc-2378-4040-abf1-152e9cc4e5a7",
+     "target2_audio_id": "b5664cc7-996f-4ef9-8dc6-f918303dff01",
+     "target_text_roman": "sore o rikai suru no o tetsudatte hoshikatta."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B03",
+    "set": {
+     "target_text": "理解してほしかった",
+     "target1_audio_id": "9e9a3778-6f8b-4244-9941-6df1050246e9",
+     "target2_audio_id": "d57910ae-bc33-46f9-8323-b55d0c0e2a18",
+     "target_text_roman": "rikai shite hoshikatta."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B01",
+    "set": {
+     "target_text": "来てほしかった",
+     "target1_audio_id": "9d20c0e8-dcb4-443a-8b35-824fd321c396",
+     "target2_audio_id": "62cbf151-28af-47fa-96b8-e190aac4f8e1",
+     "target_text_roman": "kite hoshikatta."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0151L02B02",
+    "set": {
+     "known_text": "that's what I was hoping for",
+     "target_text": "それがほしかった",
+     "known_audio_id": "54fff48d-046b-45b5-8a58-27118cb66bf0",
+     "target1_audio_id": "8e11b465-7735-43ab-8ed4-da3a025d51ba",
+     "target2_audio_id": "bf0dad90-fd30-4b40-bc80-8bdf1d9dfbb9",
+     "target_text_roman": "sore ga hoshikatta"
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "bb37b468-8871-4de0-879c-1dc2c4157315",
+    "set": {
+     "target_text": "ほしかった",
+     "components": [
+      {
+       "known": "I was hoping",
+       "target": "ほしかった"
+      }
+     ],
+     "target1_audio_id": "3a5bd018-2bfb-4807-8ed6-733adf80c72d",
+     "target2_audio_id": "bebcb292-cca4-4cb4-affb-752b68d8caf3",
+     "presentation_audio_id": "87136a9d-e9e7-4ef4-9205-db93f80d5384",
+     "target_text_roman": "hoshikatta"
+    }
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 151,
+    "set": {
+     "target_text": "それは起きてほしかったことじゃない",
+     "target1_audio_id": "7005c57a-1da7-490f-89da-e1575b021e95",
+     "target2_audio_id": "1cc7b3f0-c805-48ae-98d3-5a977f0cc832",
+     "target_text_roman": "sore wa okite hoshikatta koto ja nai."
+    }
+   }
+  ],
+  "undo_file": "2026-12-01T14-21-23-985Z-489690a2-6d1e-4587-b293-031ede368f95.json"
+ }
+}
