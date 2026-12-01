@@ -54,7 +54,7 @@ for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
     if (!rs.some((r) => hasQ(r.known_text) || hasQ(r.target_text))) continue
     const c = classify(rs, course)
     twins.push({ lego: g.split('|')[0], counts: counts.get(g.split('|')[0]), ...c,
-      rows: rs.map((r) => ({ id: r.id, role: r.phrase_role, position: r.position, status: r.status, known: r.known_text, target: r.target_text, ka: r.ka, t1: r.t1, t2: r.t2, known_clip: (snap.clips[r.ka] || {}).text || null })) })
+      rows: rs.map((r) => ({ id: r.id, role: r.phrase_role, position: r.position, status: r.status, known: r.known_text, target: r.target_text, roman: r.target_text_roman ?? null, ka: r.ka, t1: r.t1, t2: r.t2, known_clip: (snap.clips[r.ka] || {}).text || null })) })
   }
   // course-wide twins across different LEGOs (reported, not merged: each row belongs to its own LEGO)
   const cw = new Map()

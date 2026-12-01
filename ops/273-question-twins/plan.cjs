@@ -36,9 +36,10 @@ for (const [course, r] of Object.entries(census.courses)) {
         log.deleted.push({ course, id: x.id, survivor: s.id })
       } else {
         if (!(s.t1 && s.t2 && s.ka)) { log.no_audio.push({ course, survivor: s.id, row: x.id }); continue }
-        const set = { known_text: s.known, target_text: s.target, known_audio_id: s.ka, target1_audio_id: s.t1, target2_audio_id: s.t2 }
-        const exp = { ...expect, known_audio_id: x.ka, target1_audio_id: x.t1, target2_audio_id: x.t2 }
-        for (const k of Object.keys(set)) if (set[k] === exp[k]) { delete set[k]; delete exp[k] }
+        // The survivor's romanisation travels with its words (the edit door refuses a stale one: ROMAN_STALE).
+        const set = { known_text: s.known, target_text: s.target, target_text_roman: s.roman ?? null, known_audio_id: s.ka, target1_audio_id: s.t1, target2_audio_id: s.t2 }
+        const exp = { ...expect, target_text_roman: x.roman ?? null, known_audio_id: x.ka, target1_audio_id: x.t1, target2_audio_id: x.t2 }
+        for (const k of Object.keys(set)) if (set[k] === exp[k] && !(k === "target_text_roman" && exp[k] != null && "target_text" in set)) { delete set[k]; delete exp[k] }
         if (!Object.keys(set).length) continue
         ops.push({ op: 'phrase.update', phrase_id: x.id, set, expect: exp })
         log.kept_slots.push({ course, id: x.id, role: x.role, survivor: s.id, lego: t.lego, counts: t.counts, text: s.known })

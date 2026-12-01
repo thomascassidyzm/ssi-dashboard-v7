@@ -13,3 +13,8 @@ that wants a fresh phrase. Unclear groups (declarative questions like "you don't
 
 Does NOT regenerate once applied: `changesets/*.applied.jsonl` (ledgers, undo files). Never edit a changeset after its first night.
 Apply (22:00-07:00 UK): `node tools/changeset/apply-changeset.cjs ops/273-question-twins/changesets/<course>.changeset.jsonl --agent cs-273`.
+
+Verify after the night run: snapshot the same 21 courses from the NEXT nightly copy and re-run census.cjs. Expected residue:
+the 5 unclear groups and the 2 jpn groups whose "?" row has no target clips (7 groups); every other group gone, because a
+kept slot now holds the survivor's exact words, which is no longer a "?"-twin. The 21-course rerun of 1 Dec 15:10Z dry-ran
+all 107 ops through the live edit door (rolled back): all passed (drift, QUESTION_TWIN end state, ROMAN_STALE).
