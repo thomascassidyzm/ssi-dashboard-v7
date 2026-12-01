@@ -281,7 +281,11 @@ async function main() {
   console.log(JSON.stringify(out, null, 1))
 
   if (has('raise')) {
-    const raise = flagged.map((r) => ({
+    // --raise-skip noise: leave out takes whose ONLY reasons are these. Why, on fry (cs #445): one
+    // noisy session (13 Nov, 382 takes) is a session finding, and raised take by take it buried the
+    // take-level suspects at the top of the reader's review page.
+    const skip = new Set(String(arg('raise-skip', '')).split(',').filter(Boolean))
+    const raise = flagged.filter((r) => !r.reasons.every((x) => skip.has(x.code))).map((r) => ({
       audio_id: r.audioId,
       audio_revision: r.revision,
       severity: r.bad ? 'bad' : 'suspect',
