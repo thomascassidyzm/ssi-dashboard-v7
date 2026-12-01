@@ -36,7 +36,8 @@
  * Writes one JSON per course under ~/ssi-evidence and prints one summary line.
  */
 const path = require('path');
-const { buildLinkPlan, parseSource, loadPod, loadLibrary } = require('./link-pod-from-siblings.cjs');
+const { buildLinkPlan, parseSource, loadPod, loadLibrary, clipRefusal } = require('./link-pod-from-siblings.cjs');
+const { clipsInLanguage } = require('../../services/shared/clip-library.cjs');
 const { exchangeEdges } = require('./pod-cast-gate.cjs');
 const { canonicalSpeakerName } = require('../pod-voice-colour-n.cjs');
 const { bareVoiceId } = require('../../services/audio-reuse-planner.cjs');
@@ -143,6 +144,14 @@ function costUnderSceneRule({ link, staged, clips, library = [], named, castBloc
       const kept = !!keptIds.get(r.id)[`${side}_audio_id`];
       const alts = new Map(other.get(`${side}|${r.id}`) || []);
       const text = r[`${side}_text`] || '';
+      // a slot holding a RETIRED (xAI) clip is, for pricing, a hole: any real recording of the same words in the
+      // language, in a voice that is not retired, is a reuse candidate (the library is library-first, so it is free)
+      if (retired.size && (!c || isRetired(c.voice_id)) && !alts.size) {
+        for (const x of clipsInLanguage(library, { language: langs[side], text })) {
+          if (clipRefusal(x, langs[side], text) || isRetired(x.voice_id) || !x.voice_id) continue;
+          alts.set(bareVoiceId(x.voice_id), x.voice_id);
+        }
+      }
       return { i, row: r, name, scene: r.scene_number, chars: String(text).length, text, kept,
         linked: c && c.voice_id ? bareVoiceId(c.voice_id) : null, linkedFull: c ? c.voice_id : null, alts };
     });
@@ -258,6 +267,19 @@ async function main() {
     const input = { staged, sources, langs: { target: tLang, known: kLang }, clips };
     link = buildLinkPlan(input);
     if (link.holes.length) { library = await loadLibrary(pg, link.holes); link = buildLinkPlan({ ...input, library }); }
+    if (retired.size) { // every slot left holding a retired voice's clip (or nothing) is looked up in the library too
+      const provider0 = providerResolver([staged.speakers, sources.target.speakers, sources.known.speakers, link.plan.speakers.after]);
+      const after = new Map(link.plan.rows.map((r) => [r.id, r.after]));
+      const want = [];
+      for (const r of staged.rows) for (const side of SIDES) {
+        const id = (after.get(r.id) || {})[`${side}_audio_id`] || r[`${side}_audio_id`];
+        const c = id ? clips.get(id) : null;
+        if (!c || retired.has(provider0(c.voice_id))) want.push({ text: r[`${side}_text`], language: side === 'target' ? tLang : kLang });
+      }
+      const extra = await loadLibrary(pg, want);
+      const seen = new Set(library.map((c) => c.id));
+      library = library.concat(extra.filter((c) => !seen.has(c.id)));
+    }
   } finally { await pg.end(); }
   const res = costUnderSceneRule({ link, staged, clips, library, named, retired, langs: { target: tLang, known: kLang },
     castBlocks: [staged.speakers, sources.target.speakers, sources.known.speakers, link.plan.speakers.after] });
