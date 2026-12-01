@@ -52,8 +52,27 @@ const { withPendingText } = require('./pod-text-swaps.cjs')
 
 const POD_ENGLISH_PREFIX = 'podeng:'
 
-/** Pods whose English is on the card, in card order: a line shared by both keeps the first pod's place. */
-const POD_ENGLISH_PODS = Object.freeze(['cym_n_for_eng:pod-1', 'cym_s_for_eng:pod-1'])
+/**
+ * Pods whose English is on a card, in card order: a line shared by both Pod 1s keeps the first pod's place. Each pod
+ * SLUG is its own card (booth-home trackKeyOf `podknown.<podSlug>`): 'pod-1' is "Pod 1 English", 'health' is
+ * "Health pod English".
+ */
+const POD_ENGLISH_PODS = Object.freeze(['cym_n_for_eng:pod-1', 'cym_s_for_eng:pod-1', 'cym_n_for_eng:health'])
+
+/**
+ * THE HEALTH POD'S ENGLISH, EVERY LINE IN ONE VOICE (Aran, 2026-12-01, job #330·AN: "all of the pod lines for health
+ * will need English audio, so that they run properly in 'drill' mode - add them to my recording booth"). On these pods
+ * the #562 gender gate does NOT apply: the reader is given every speaker's line — Nurse Siân and the Doctor (cast 'f')
+ * as well as Wil Hughes and the GP Patient — and his take fills each EMPTY known slot of those words. He asked for all
+ * of them and none had English audio, so a take is the only English those lines would have.
+ *
+ * Because that would hand a woman's line to any reader cast on the course, these pods are read ONLY by a voice cast on
+ * the course's known side by `castOn` (Aran's English voice) — never through `podEnglishOn`, which is how Catrin's
+ * English voice reads Pod 1's women's lines alone. And they are FILL-ONLY: planPodEnglishReplacements never moves a
+ * slot of these pods, so a take here never replaces a clip that is already there.
+ */
+const POD_ENGLISH_EVERY_SPEAKER_PODS = Object.freeze(['cym_n_for_eng:health'])
+const isEverySpeakerPod = (podId) => POD_ENGLISH_EVERY_SPEAKER_PODS.includes(String(podId))
 
 const courseOfPod = (podId) => String(podId).split(':')[0]
 
@@ -75,12 +94,14 @@ function parsePodEnglishLineId(lineId) {
 function podEnglishPodsFor(recordist, policyVoices, pods = POD_ENGLISH_PODS) {
   const spellings = new Set(recordist.spellings || [recordist.voiceId])
   const knownCourses = new Set()
+  const castOnCourses = new Set()
   for (const v of policyVoices || []) {
     if (!spellings.has(v.voiceId) && !(v.aliases || []).some((a) => spellings.has(a))) continue
-    for (const c of v.castOn || []) if (c.role === 'known') knownCourses.add(c.courseCode)
+    for (const c of v.castOn || []) if (c.role === 'known') { knownCourses.add(c.courseCode); castOnCourses.add(c.courseCode) }
     for (const c of v.podEnglishOn || []) knownCourses.add(c)
   }
-  return pods.filter((p) => knownCourses.has(courseOfPod(p)))
+  // An every-speaker pod (the health pod) is read only through castOn, never podEnglishOn (job #330·AN).
+  return pods.filter((p) => (isEverySpeakerPod(p) ? castOnCourses : knownCourses).has(courseOfPod(p)))
 }
 
 /** `podEnglishOn` on a policy entry: the course codes whose Pod 1 English this voice reads, and nothing else (job #562). */
@@ -114,8 +135,9 @@ function podEnglishReaderGenders(policyVoices) {
   return out
 }
 
-/** Is this copy this reader's to read? Its speaker's gender is the reader's own. */
+/** Is this copy this reader's to read? Its speaker's gender is the reader's own — or it is an every-speaker pod. */
 function isReadersGender(sentence, recordist, podCastByCourse) {
+  if (sentence && isEverySpeakerPod(sentence.pod_id)) return true
   const g = podSpeakerGender(sentence, podCastByCourse)
   return !!g && g === String((recordist && recordist.gender) || '').toLowerCase()
 }
@@ -144,9 +166,12 @@ function podEnglishLinesFor(recordist, { podIds = [], pods = [], sentences = [],
   const out = []
   for (const s of wanted) {
     const text = String(s.known_text || '').trim()
-    const key = spokenWordsKey(text)
-    if (!key) continue
     const pod = podById.get(s.pod_id)
+    // One take per spoken words WITHIN a card (North and South Pod 1 share one). A health line of the same words as a
+    // Pod 1 line stays on the health card — a take of either fills both (linkPodEnglishSlotsByWords), and the line
+    // already counts as recorded there by its words (knownByText).
+    const key = spokenWordsKey(text) && `${pod.slug || ''}|${spokenWordsKey(text)}`
+    if (!key) continue
     const filler = slotVoiceById.get(s.known_audio_id) || null
     if (seen.has(key)) {
       const rep = seen.get(key)
@@ -160,6 +185,8 @@ function podEnglishLinesFor(recordist, { podIds = [], pods = [], sentences = [],
       podSlug: pod.slug || null,
       podTitle: pod.title || null,
       order: s.global_order,
+      // The pod's scene: the health card is read scene by scene (23 situations), and the booth heads each one.
+      scene: s.scene_number == null ? null : s.scene_number,
       seedOrder: 0,
       text,
       // The crib: what the line says in Welsh (the first pod's words).
@@ -252,9 +279,11 @@ function planPodEnglishReplacements({ podIds = [], sentences = [], currentById =
     if (!cur || String(t.created_at || '') > String(cur.created_at || '')) newest.set(k, t)
   }
   const links = []
-  const skipped = { leftToOtherJob: 0, human: 0, unreadable: 0, noTake: 0, empty: 0, otherGender: 0, syntheticElsewhere: 0 }
+  const skipped = { fillOnly: 0, leftToOtherJob: 0, human: 0, unreadable: 0, noTake: 0, empty: 0, otherGender: 0, syntheticElsewhere: 0 }
   for (const s of sentences) {
     if (!pods.has(s.pod_id)) continue
+    // An every-speaker pod is fill-only (job #330·AN): nothing on it is ever replaced by this sweep.
+    if (isEverySpeakerPod(s.pod_id)) { skipped.fillOnly++; continue }
     if (POD_ENGLISH_REPLACE_LEFT_TO[s.id]) { skipped.leftToOtherJob++; continue }
     const lineGender = genderOf ? genderOf(s) : null
     if (genderOf && (!lineGender || lineGender !== readerGender)) { skipped.otherGender++; continue }
@@ -275,5 +304,5 @@ function planPodEnglishReplacements({ podIds = [], sentences = [], currentById =
 module.exports = {
   POD_ENGLISH_REPLACE_PODS, POD_ENGLISH_REPLACE_LEFT_TO, planPodEnglishReplacements,
   podEnglishOnEntries, podSpeakerGender, isReadersGender, podEnglishReaderGenders,
-  POD_ENGLISH_PREFIX, POD_ENGLISH_PODS, podEnglishLineId, parsePodEnglishLineId, podEnglishPodsFor, podEnglishLinesFor, resolvePodEnglish,
+  POD_ENGLISH_PREFIX, POD_ENGLISH_PODS, POD_ENGLISH_EVERY_SPEAKER_PODS, isEverySpeakerPod, podEnglishLineId, parsePodEnglishLineId, podEnglishPodsFor, podEnglishLinesFor, resolvePodEnglish,
 }

@@ -3271,7 +3271,7 @@ async function fetchPodEnglishInputs(db, recordist) {
     const { data: pods, error } = await db.from('listening_pods').select('id, course_code, slug, title').in('id', podIds)
     if (error) throw new Error(`pod list failed: ${error.message}`)
     const sentences = await pagedRead((from, to) => db.from('listening_pod_sentences')
-      .select('id, pod_id, global_order, speaker, target_text, known_text, known_audio_id')
+      .select('id, pod_id, scene_number, global_order, speaker, target_text, known_text, known_audio_id')
       .in('pod_id', podIds).order('id').range(from, to))
     const slotVoiceById = await fetchClipVoices(db, sentences.map((s) => s.known_audio_id))
     const podCastByCourse = await fetchPodCastByCourse(db, (pods || []).map((p) => p.course_code))
@@ -3426,7 +3426,8 @@ async function replaceSyntheticPodEnglishNow({ db, recordist, logger = console, 
   // Only lines still holding a readable synthetic clip need a take looked up.
   const open = sentences.filter((s) => {
     const c = currentById.get(s.known_audio_id)
-    if (!c || genderOf(s) !== readerGender) return false
+    // An every-speaker pod (health, job #330·AN) is fill-only: never swept for replacement.
+    if (!c || podEnglish.isEverySpeakerPod(s.pod_id) || genderOf(s) !== readerGender) return false
     if (!isHumanClip(c)) return podEnglish.POD_ENGLISH_REPLACE_PODS.includes(s.pod_id)
     const heldBy = wrongVoices.get(c.voice_id)
     return !!heldBy && heldBy !== readerGender
