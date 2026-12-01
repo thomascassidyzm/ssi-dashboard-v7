@@ -1,0 +1,380 @@
+<title>Canolfan Data Handover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  :root {
+    --paper: #FAFBF9;
+    --ink: #1C2420;
+    --muted: #5C6B62;
+    --accent: #1F6E52;
+    --accent-soft: #E4EFE9;
+    --line: #DCE3DE;
+    --card: #FFFFFF;
+    --warn-soft: #F6EEDF;
+    --warn-line: #D9C79E;
+    --warn-ink: #7A5B1E;
+    --code-bg: #EFF3F0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #141917;
+      --ink: #E8EDEA;
+      --muted: #97A69D;
+      --accent: #58B58E;
+      --accent-soft: #1F2E27;
+      --line: #2A342E;
+      --card: #1A211D;
+      --warn-soft: #2A2417;
+      --warn-line: #5C4C22;
+      --warn-ink: #D9B45E;
+      --code-bg: #212925;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #141917;
+    --ink: #E8EDEA;
+    --muted: #97A69D;
+    --accent: #58B58E;
+    --accent-soft: #1F2E27;
+    --line: #2A342E;
+    --card: #1A211D;
+    --warn-soft: #2A2417;
+    --warn-line: #5C4C22;
+    --warn-ink: #D9B45E;
+    --code-bg: #212925;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .wrap {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+  }
+  header.masthead { margin-bottom: 3rem; }
+  .eyebrow {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 0.75rem;
+  }
+  h1 {
+    font-family: "Bricolage Grotesque", "Source Sans 3", sans-serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0 0 1rem;
+    text-wrap: balance;
+  }
+  .standfirst {
+    font-size: 1.125rem;
+    color: var(--muted);
+    max-width: 40rem;
+    margin: 0;
+  }
+  h2 {
+    font-family: "Bricolage Grotesque", "Source Sans 3", sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    margin: 3rem 0 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+    text-wrap: balance;
+  }
+  h3 {
+    font-family: "Bricolage Grotesque", "Source Sans 3", sans-serif;
+    font-weight: 600;
+    font-size: 1.125rem;
+    margin: 1.75rem 0 0.5rem;
+  }
+  p { margin: 0 0 1rem; }
+  ul, ol { margin: 0 0 1rem; padding-left: 1.4rem; }
+  li { margin-bottom: 0.4rem; }
+  code {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.85em;
+    background: var(--code-bg);
+    padding: 0.1em 0.35em;
+    border-radius: 4px;
+  }
+  .tablewrap { overflow-x: auto; margin: 1.25rem 0 1.5rem; }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.9375rem;
+  }
+  th {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: left;
+    color: var(--muted);
+    font-weight: 500;
+    padding: 0.5rem 0.9rem 0.5rem 0;
+    border-bottom: 1px solid var(--ink);
+  }
+  td {
+    padding: 0.55rem 0.9rem 0.55rem 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  td.num { font-variant-numeric: tabular-nums; }
+  .chip {
+    display: inline-block;
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 999px;
+    padding: 0.15em 0.7em;
+    white-space: nowrap;
+  }
+  .callout {
+    background: var(--warn-soft);
+    border: 1px solid var(--warn-line);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin: 1.5rem 0;
+  }
+  .callout .label {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--warn-ink);
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  .flow {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1.5rem 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+  }
+  .flow li {
+    counter-increment: step;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 0.9rem 1.1rem 0.9rem 3.1rem;
+    position: relative;
+    margin: 0;
+  }
+  .flow li::before {
+    content: counter(step);
+    position: absolute;
+    left: 1rem;
+    top: 0.95rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .flow strong { display: block; margin-bottom: 0.15rem; }
+  .formula {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 0.85rem;
+    background: var(--code-bg);
+    border-radius: 8px;
+    padding: 0.85rem 1.1rem;
+    overflow-x: auto;
+    margin: 1rem 0 1.25rem;
+    white-space: pre;
+    line-height: 1.7;
+  }
+  .muted { color: var(--muted); }
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+  a { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">Trosglwyddo · System migration</p>
+    <h1>Canolfan Data Handover</h1>
+    <p class="standfirst">What the monthly SSiW ⟷ Canolfan funder reports are built from today, exactly how each published figure is derived, and what the new system must provide so the reports carry on unchanged.</p>
+  </header>
+
+  <p>Every month we fill in the funder's monitoring spreadsheet (<em>Taenlen Fonitro</em>, sheet "Templed Adrodd") with usage figures for learners who registered through the Canolfan's links. All of those figures come from <strong>one kind of source data</strong>: a per-learner snapshot of cumulative app minutes, taken at the start of each month. If the new system can produce that same snapshot, everything downstream keeps working.</p>
+
+  <h2>1 · What we export today</h2>
+  <p>On the 1st of each month (or as close as possible — a late pull is treated as the 1st), three CSV reports are exported from the current system's group views:</p>
+
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Group exported</th><th>Who it is</th><th>Feeds</th><th>Size (Sep 2026)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>WelshEducation ⟩ Canolfan ⟩ Pawb0</code></td>
+          <td>Main cohort — everyone who registered via the Canolfan's general link</td>
+          <td><span class="chip">pawb</span></td>
+          <td class="num">~5,200 learners</td>
+        </tr>
+        <tr>
+          <td><code>… ⟩ OldCohorts ⟩ 2023_12 Pawb</code></td>
+          <td>Legacy cohort from December 2023 (pre-dates Pawb0)</td>
+          <td><span class="chip">pawb</span></td>
+          <td class="num">~4,270 learners</td>
+        </tr>
+        <tr>
+          <td><code>… ⟩ OldCohorts ⟩ 2024_06 16-24</code></td>
+          <td>Young people aged 16–25, who register via a separate link</td>
+          <td><span class="chip">iau</span></td>
+          <td class="num">~306 learners</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>The two <em>pawb</em> exports are concatenated (with exact-duplicate rows removed) into a single pawb snapshot; the 16–25 export becomes the iau snapshot. Each export has four columns:</p>
+
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Column</th><th>Contents</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>Group</code></td>
+          <td>Group path (header row only; blank on data rows)</td>
+          <td>Not used in calculations</td>
+        </tr>
+        <tr>
+          <td><code>Learner</code></td>
+          <td>Learner's name</td>
+          <td>Not used in calculations; pseudonymised before processing</td>
+        </tr>
+        <tr>
+          <td><code>Email</code></td>
+          <td>Learner's email address</td>
+          <td><strong>The join key.</strong> Must stay stable for the same person month after month</td>
+        </tr>
+        <tr>
+          <td><code>App Mins</code></td>
+          <td>Cumulative minutes of app usage, all-time for that learner</td>
+          <td>Decimal (e.g. <code>144.44942</code>); running total, never resets</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="muted">The exports also include "Group Averages" / "Overall Averages" summary rows at the bottom; these are stripped and can be omitted entirely in the new system.</p>
+
+  <h2>2 · How each reported figure is derived</h2>
+  <p>Nothing is read off a dashboard — every figure is computed by comparing two snapshots. The core operation:</p>
+
+  <div class="formula">monthly_minutes(learner) = App Mins at start of next month
+                        − App Mins at start of this month
+
+(snapshots joined on email; a learner missing
+ from either side counts as 0 on that side)</div>
+
+  <ol class="flow">
+    <li><strong>Registered count</strong> The number of distinct learners across the two snapshots (the outer join's row count). Includes learners with zero usage — so exports must contain <em>every</em> registered learner, not just active ones.</li>
+    <li><strong>Monthly usage bands</strong> From <code>monthly_minutes</code>: how many learners used more than 5, more than 60, and more than 100 minutes that month.</li>
+    <li><strong>Monthly averages</strong> Mean of <code>monthly_minutes</code> across all learners, and separately across learners with more than 3 minutes that month.</li>
+    <li><strong>All-time cumulative</strong> ("ers Tachwedd 2023") The same bands and averages computed on the raw <code>App Mins</code> totals of the latest snapshot.</li>
+    <li><strong>Financial-year-to-date</strong> ("ers dechrau'r flwyddyn ariannol") The same calculation as monthly, but the "old" snapshot is always the FY baseline taken at the start of April (currently 02.04.2026).</li>
+  </ol>
+
+  <p>All five are computed for the <span class="chip">pawb</span> cohort; the <span class="chip">iau</span> cohort gets registered count plus the monthly bands and averages. As of the August 2026 report the published values look like this (August column of the sheet):</p>
+
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Sheet row</th><th>Figure</th><th>August 2026 value</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>2</td><td>Registered (pawb)</td><td class="num">8983</td></tr>
+        <tr><td>7</td><td>Monthly usage (pawb)</td><td class="num">5 munud: 133, 60 munud: 47, 100 munud: 36. Cyfartaledd: 1.2 munud (pawb), 88.2 munud (dros 3 munud)</td></tr>
+        <tr><td>8</td><td>Cumulative since Nov 2023 (pawb)</td><td class="num">5 munud: 3918, 60 munud: 1416, 100 munud: 1063. Cyfartaledd: 150.5 munud (pawb), 297.1 munud (dros 3 munud)</td></tr>
+        <tr><td>9</td><td>Since start of FY, April (pawb)</td><td class="num">5 munud: 395, 60 munud: 172, 100 munud: 126. Cyfartaledd: 9.6 munud (pawb), 257.0 munud (dros 3 munud)</td></tr>
+        <tr><td>10</td><td>Registered + monthly usage (iau 16–25)</td><td class="num">Cofrestru: 306. 5 munud: 2, 60 munud: 1, 100 munud: 1. Cyfartaledd: 0.8 munud (pawb), 126.3 munud (dros 3 munud)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>3 · What the new system must provide</h2>
+  <p>The minimum viable export, once a month, per cohort:</p>
+
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Requirement</th><th>Why it matters</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>A stable per-learner identifier</strong> (email or a persistent ID)</td>
+          <td>Monthly figures are a diff between snapshots joined on this key. If IDs change between months, every monthly figure breaks.</td>
+        </tr>
+        <tr>
+          <td><strong>Cumulative app minutes per learner</strong> (all-time running total, decimals fine)</td>
+          <td>Feeds the monthly diff, the all-time row, and the FY-to-date row. Per-month minutes alone would cover row 7 but not rows 8–9 without extra work.</td>
+        </tr>
+        <tr>
+          <td><strong>Cohort membership</strong>: Canolfan-general vs 16–25</td>
+          <td>The funder reports pawb and iau separately. Today this comes from separate registration links landing learners in separate groups — the new system needs an equivalent split.</td>
+        </tr>
+        <tr>
+          <td><strong>Every registered learner in the export</strong>, including zero-usage ones</td>
+          <td>Registered counts (rows 2 and 10) are the row counts. Filtering to "active" learners would silently shrink them.</td>
+        </tr>
+        <tr>
+          <td><strong>Exportable on the 1st of each month</strong> (CSV or equivalent)</td>
+          <td>Monthly cadence, snapshot taken at the month boundary. A scheduled export or API would be an upgrade over today's manual pull.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout">
+    <span class="label">Migration continuity — the one thing that can't be recreated later</span>
+    <p>Two figures depend on history, not just on future exports:</p>
+    <p><strong>Cumulative totals must carry over.</strong> Row 8 reports usage "since November 2023". If the new system starts every learner's minutes counter at zero, that row (and the FY row until next April) is lost. Either migrate each learner's cumulative <code>App Mins</code> into the new system, or keep exporting so old-total + new-total can be summed per learner.</p>
+    <p><strong>The switchover month needs snapshots on both sides.</strong> A month's figures need a comparable snapshot at its start and end. Take a final export from the old system and a first export from the new system <em>on the same day</em>, and confirm the same learners appear under the same identifiers in both. The most recent snapshot on file is <strong>1 September 2026</strong>.</p>
+  </div>
+
+  <h2>4 · Privacy handling</h2>
+  <p>Names and emails never leave the reporting machine in the clear: before any processing, the <code>Learner</code> and <code>Email</code> columns are pseudonymised (SHA-256 of the lowercased value, truncated to 12 hex characters) — deterministic, so the same email always maps to the same pseudonym and month-to-month joins still work. The new system needs nothing special here, but if it can export a stable opaque learner ID <em>instead of</em> raw emails, the pseudonymisation step becomes unnecessary and the pipeline handles less personal data.</p>
+
+  <h2>5 · What's out of scope</h2>
+  <ul>
+    <li>All other rows of the monitoring sheet (evidence links, meeting minutes, feedback questionnaires, Academi dates) are attached by hand — no system data behind them.</li>
+    <li>The finances tab (<em>Adroddiad Ariannol</em>) is maintained separately and never touched by this pipeline.</li>
+    <li>The processing scripts themselves (<code>anonymize.py</code>, <code>welsh_report_generator.py</code>) are ours and will adapt to whatever the new export looks like — the requirements above are about the <em>data</em>, not the file format.</li>
+  </ul>
+
+  <footer>
+    Prepared September 2026 · SSiW / Canolfan monthly monitoring · Snapshot history on file: April 2025 → 1 September 2026
+  </footer>
+</div>
