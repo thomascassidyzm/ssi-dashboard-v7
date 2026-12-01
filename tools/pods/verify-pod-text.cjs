@@ -57,6 +57,13 @@
  * The approval columns do not reverse: there is no `known_text_approved_at`, so
  * `target_text_draft` / `_approved_at` / `_review` remain the row's single verdict,
  * and the review records which side it was actually about.
+ *
+ * @db-live-write: --apply stamps the verifier's own verdict (target_text_approved_* and
+ *   target_text_review) on live pod lines, guarded per row on the words verified; it never
+ *   writes text or audio. cs #382·AN (Pod 1 231 prep, Kai YES 1 Dec 17:19Z): the drafts must
+ *   clear on LIVE rows for the switchover to see them, and only an independent verifier may
+ *   clear them (A-109). A dry run reads live too: a few hundred rows of one pod.
+ *   Every applied batch is attributed: serviceIdentity + one content_edit_events row.
  */
 'use strict'
 
@@ -67,6 +74,8 @@ const path = require('path')
 const { spawn } = require('child_process')
 const { Client } = require('pg')
 const { claudeEnv, claudeConfigExport } = require('../../services/shared/claude-config.cjs')
+const { serviceIdentity } = require('../../services/shared/editor-identity.cjs')
+const SURFACE = 'tools/pods/verify-pod-text.cjs'
 
 const REPO = path.join(__dirname, '..', '..')
 const APPLY = process.argv.includes('--apply')
@@ -305,6 +314,14 @@ const chunk = (arr, n) => Array.from({ length: Math.ceil(arr.length / n) }, (_, 
               AND sib.target_text_approved_at IS NULL`,
           [w.line.id, w.line.draft_text, w.approve, approvedBy(served), JSON.stringify(w.review), POD])
       }
+      // Name the writer (tools/pods/CLAUDE.md rule 5): the batch's verdicts as one event.
+      const identity = serviceIdentity(SURFACE, { role: 'verifier' })
+      await db.query(
+        `INSERT INTO content_edit_events (course_code, surface, operation, actor_kind, actor_id, actor_label, actor_verified, actor_role, scope, detail)
+         VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
+        [podRows[0].course_code, SURFACE, 'pod-text-verify', identity.kind, String(identity.id), String(identity.label), identity.verified, identity.role,
+          { pod_id: POD, line_ids: writes.map(w => w.line.id) },
+          { served, ok: writes.filter(w => w.approve).length, flagged: writes.filter(w => !w.approve).length, draft_side: DRAFT_SIDE, job: process.env.CS_JOB_LABEL || null }])
       await db.query('COMMIT')
     } catch (e) {
       await db.query('ROLLBACK')
