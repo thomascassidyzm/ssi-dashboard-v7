@@ -16,7 +16,7 @@
  *
  *   node tools/pods/pod-draft-approval-census.cjs nep_for_eng:unrecorded cat_for_spa:pod-1-231 …
  *
- * Prints one JSON object per pod. Writes nothing. No @db-live-write: the guard runs it on the
+ * Prints one JSON object per pod. Writes nothing, and declares no live-write marker, so the guard runs it on the
  * nightly QA copy.
  */
 'use strict'
