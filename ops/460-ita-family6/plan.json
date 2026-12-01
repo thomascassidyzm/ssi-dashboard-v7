@@ -61,15 +61,15 @@
  },
  {
   "id": "S0114L01U06",
-  "action": "move",
-  "to": "S0114L02",
+  "action": "fixed455",
+  "to": null,
   "new": null,
   "from": [
-   "I feel as if I were speaking worse",
-   "mi sento come se stessi parlando peggio"
+   "when I speak with you, I feel as if I were speaking Italian very well",
+   "quando parlo con te, mi sento come se stessi parlando italiano molto bene"
   ],
-  "early": "peggio @S0114L02",
-  "note": "#455 also lists this row; re-read after #455"
+  "early": "—",
+  "note": "already rewritten by #455 to taught words (checked P1 both sides, all 3 slots voiced)"
  },
  {
   "id": "S0117L01B02",
@@ -559,15 +559,15 @@
  },
  {
   "id": "S0486L01U07",
-  "action": "defer",
+  "action": "fixed455",
   "to": null,
   "new": null,
   "from": [
-   "I believe your eyes are beautiful",
-   "credo che i tuoi occhi siano bellissimi"
+   "I can't stop looking at your eyes",
+   "non riesco a smettere di guardare i tuoi occhi"
   ],
-  "early": "bellissimi @S0486L02",
-  "note": "#455 REWRITE row"
+  "early": "—",
+  "note": "already rewritten by #455 to taught words (checked P1 both sides, all 3 slots voiced)"
  },
  {
   "id": "S0527L01U01",
@@ -616,30 +616,27 @@
  },
  {
   "id": "S0564L01U04",
-  "action": "reword",
-  "to": null,
-  "new": [
-   "she couldn't do it without your help",
-   "non poteva farlo senza il tuo aiuto"
-  ],
-  "from": [
-   "she couldn't do it without your help",
-   "non riusciva a farlo senza il tuo aiuto"
-  ],
-  "early": "riusciva: never taught",
-  "note": "K36; #455 REWRITE row: re-read after #455"
- },
- {
-  "id": "S0568L01U05",
-  "action": "none",
+  "action": "fixed455",
   "to": null,
   "new": null,
   "from": [
-   "I want to show an improvement",
-   "voglio mostrare un miglioramento"
+   "thank you very much, without your help I wouldn't have been able to finish",
+   "grazie mille, senza il tuo aiuto non sarei riuscito a finire"
   ],
-  "early": "mostrare: component of S0032L01",
-  "note": "false positive"
+  "early": "—",
+  "note": "already rewritten by #455 to taught words (checked P1 both sides, all 3 slots voiced)"
+ },
+ {
+  "id": "S0568L01U05",
+  "action": "fixed455",
+  "to": null,
+  "new": null,
+  "from": [
+   "I hope to see an improvement next week",
+   "spero di vedere un miglioramento la settimana prossima"
+  ],
+  "early": "—",
+  "note": "already rewritten by #455 to taught words (checked P1 both sides, all 3 slots voiced)"
  },
  {
   "id": "S0588L01U01",

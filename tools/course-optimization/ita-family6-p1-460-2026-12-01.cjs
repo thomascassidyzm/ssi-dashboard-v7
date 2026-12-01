@@ -42,7 +42,7 @@ function plan(api, rows, clips = {}, dz = require('../../services/phrase-decompo
   const ops = [], held = [], notes = [], need = [];
   const nextN = new Map(), nextPos = new Map();
   for (const r of rows) {
-    if (r.action === 'none' || r.action === 'defer') continue;
+    if (['none', 'defer', 'fixed455'].includes(r.action)) continue;
     const p = P.get(r.id);
     if (!p) { held.push({ id: r.id, why: 'row gone from live' }); continue; }
     if (p.known_text !== r.from[0] || p.target_text !== r.from[1]) { held.push({ id: r.id, why: `live text drifted: ${p.known_text} | ${p.target_text}` }); continue; }

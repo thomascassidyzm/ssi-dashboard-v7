@@ -32,7 +32,7 @@ for pid, act, new, frm, early, note in P:
     s, l, p = x
     out = []
     if (p['known_text'], p['target_text']) != frm: out.append(f'DRIFT live="{p["known_text"]} | {p["target_text"]}"')
-    if act in ('none', 'defer'):
+    if act in ('none', 'defer', 'fixed455'):
         print(f'{pid} {act}: {" ; ".join(out) or "ok"}'); continue
     to = new if act == 'move' else l['lego_id']
     kt = frm if act == 'move' else new
