@@ -2,6 +2,20 @@
  "dryRun": true,
  "links": [
   {
+   "podSentenceId": "eng_for_spa:pod-1-231:SC06-S009",
+   "role": "target",
+   "audioId": "c86837a5-c3e0-4421-9c45-8e060b0cbc0f",
+   "replace": true,
+   "expectCurrent": "828b8f1e-fa54-4bdc-87a8-8451ddab3359"
+  },
+  {
+   "podSentenceId": "eng_for_spa:pod-1-231:SC08-S002",
+   "role": "target",
+   "audioId": "d7bb8c81-cdb4-4537-ae10-172c1994259b",
+   "replace": true,
+   "expectCurrent": "f17b22db-4331-4d77-b7b2-a42d3051cfc3"
+  },
+  {
    "podSentenceId": "eng_for_spa:pod-1-231:SC08-S005",
    "role": "target",
    "audioId": "2dd6f5a4-7edd-4704-878f-340c0fe53c79",
@@ -49,6 +63,27 @@
    "audioId": "a20e10d6-81a5-4017-8f9b-7520d5c701fd",
    "replace": true,
    "expectCurrent": "4f9ba840-85f7-4bb2-9e2b-d4fcd7dbca54"
+  },
+  {
+   "podSentenceId": "eng_for_spa:pod-1-231:SC10-S008",
+   "role": "target",
+   "audioId": "045edba3-0d5d-4918-877d-64b0fd4458b4",
+   "replace": true,
+   "expectCurrent": "068654f9-c1c5-4744-8347-ffbda2070a21"
+  },
+  {
+   "podSentenceId": "eng_for_spa:pod-1-231:SC10-S009",
+   "role": "target",
+   "audioId": "75650926-4ebf-4320-994b-df96cc26dbff",
+   "replace": true,
+   "expectCurrent": "e0c00d06-f98d-48d0-8934-db841ed92dd1"
+  },
+  {
+   "podSentenceId": "eng_for_spa:pod-1-231:SC14-S007",
+   "role": "target",
+   "audioId": "63f97c74-5a65-4603-95ed-6376583b5186",
+   "replace": true,
+   "expectCurrent": "3aa97da7-4d92-4537-bc20-e80fc51df824"
   },
   {
    "podSentenceId": "eng_for_spa:pod-1-231:SC16-S009",
@@ -135,11 +170,25 @@
    "expectCurrent": "1504d20f-7479-4b41-a508-50b6e232d19d"
   },
   {
-   "podSentenceId": "eng_for_spa:pod-1-231:SC21-S014",
-   "role": "known",
-   "audioId": "68b2c21a-9965-40ad-9637-e20cfd667fd6",
+   "podSentenceId": "eng_for_spa:pod-1-231:SC22-S001",
+   "role": "target",
+   "audioId": "6d1c9041-1b53-4bdb-a3d8-b20e59d79497",
    "replace": true,
-   "expectCurrent": "0bb98067-60f3-40aa-9495-52430f8019ed"
+   "expectCurrent": "88f21b62-fd76-4bec-a274-10727a299ecf"
+  },
+  {
+   "podSentenceId": "eng_for_spa:pod-1-231:SC22-S006",
+   "role": "target",
+   "audioId": "4a23810b-715c-4644-a38d-d5b6ac4b3653",
+   "replace": true,
+   "expectCurrent": "bf1a605b-beb6-47a8-bdde-83ce3b5a2fed"
+  },
+  {
+   "podSentenceId": "eng_for_spa:pod-1-231:SC22-S009",
+   "role": "target",
+   "audioId": "2b17c1b0-d8a4-4a6c-9d2e-c148abcf722e",
+   "replace": true,
+   "expectCurrent": "a10a7950-4efc-4577-b06d-3695bd4fc4ad"
   }
  ]
 }

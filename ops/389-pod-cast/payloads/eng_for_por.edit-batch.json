@@ -456,22 +456,6 @@
       "provider": "cartesia"
      }
     },
-    "Scene 16 Staff": {
-     "gender": "f",
-     "variants": [
-      "Scene 16 Staff"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
-      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
-     },
-     "known": {
-      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
-      "name": "Matias",
-      "provider": "cartesia"
-     }
-    },
     "Staff": {
      "gender": "f",
      "variants": [
@@ -505,13 +489,7 @@
      }
     }
    },
-   "relabels": [
-    {
-     "line_id": "eng_for_por:pod-1-231:SC16-S009",
-     "from": "Staff",
-     "to": "Scene 16 Staff"
-    }
-   ],
+   "relabels": [],
    "expect_current": {
     "speakers": "44136fa355b3678a",
     "lines": "2367dba3d5df6e82",

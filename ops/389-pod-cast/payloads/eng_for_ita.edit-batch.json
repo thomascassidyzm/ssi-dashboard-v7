@@ -469,7 +469,7 @@
      "known": {
       "locale": "ita",
       "provider": "cartesia",
-      "voice_id": "cartesia_ee16f140-f6dc-490e-a1ed-c1d537ea0086"
+      "voice_id": "cartesia_0e21713a-5e9a-428a-bed4-90d410b87f13"
      }
     },
     "Interlocutor": {
@@ -485,33 +485,11 @@
      "known": {
       "locale": "ita",
       "provider": "cartesia",
-      "voice_id": "cartesia_ee16f140-f6dc-490e-a1ed-c1d537ea0086"
-     }
-    },
-    "Scene 21 Narrator": {
-     "gender": "m",
-     "variants": [
-      "Scene 21 Narrator"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
-      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
-     },
-     "known": {
-      "locale": "ita",
-      "provider": "cartesia",
       "voice_id": "cartesia_0e21713a-5e9a-428a-bed4-90d410b87f13"
      }
     }
    },
-   "relabels": [
-    {
-     "line_id": "eng_for_ita:pod-1-231:SC21-S014",
-     "from": "Narrator",
-     "to": "Scene 21 Narrator"
-    }
-   ],
+   "relabels": [],
    "expect_current": {
     "speakers": "44136fa355b3678a",
     "lines": "5cb06c2fa1013339",

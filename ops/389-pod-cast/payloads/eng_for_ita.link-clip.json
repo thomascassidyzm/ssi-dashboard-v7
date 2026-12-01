@@ -2,6 +2,27 @@
  "dryRun": true,
  "links": [
   {
+   "podSentenceId": "eng_for_ita:pod-1-231:SC06-S009",
+   "role": "target",
+   "audioId": "c86837a5-c3e0-4421-9c45-8e060b0cbc0f",
+   "replace": true,
+   "expectCurrent": "ab733371-443e-4ef6-9583-e2fcee8a00e3"
+  },
+  {
+   "podSentenceId": "eng_for_ita:pod-1-231:SC10-S008",
+   "role": "target",
+   "audioId": "045edba3-0d5d-4918-877d-64b0fd4458b4",
+   "replace": true,
+   "expectCurrent": "c58fe21c-27fc-45ae-9fd1-58e13a702b07"
+  },
+  {
+   "podSentenceId": "eng_for_ita:pod-1-231:SC10-S009",
+   "role": "target",
+   "audioId": "75650926-4ebf-4320-994b-df96cc26dbff",
+   "replace": true,
+   "expectCurrent": "55595979-2ed5-4c80-b473-7c1560b9a345"
+  },
+  {
    "podSentenceId": "eng_for_ita:pod-1-231:SC16-S009",
    "role": "target",
    "audioId": "4085f49d-dbcd-4e3d-86ef-25395d2eaa37",
@@ -79,6 +100,27 @@
    "expectCurrent": "a140d271-09bb-4d38-a2d2-8efc1c32b92f"
   },
   {
+   "podSentenceId": "eng_for_ita:pod-1-231:SC22-S001",
+   "role": "target",
+   "audioId": "6d1c9041-1b53-4bdb-a3d8-b20e59d79497",
+   "replace": true,
+   "expectCurrent": "c65cc238-0ecc-4d0f-97f8-23d2061d112a"
+  },
+  {
+   "podSentenceId": "eng_for_ita:pod-1-231:SC22-S006",
+   "role": "target",
+   "audioId": "4a23810b-715c-4644-a38d-d5b6ac4b3653",
+   "replace": true,
+   "expectCurrent": "fde2c9ff-ce5d-4222-8533-d193da45a9f1"
+  },
+  {
+   "podSentenceId": "eng_for_ita:pod-1-231:SC22-S009",
+   "role": "target",
+   "audioId": "2b17c1b0-d8a4-4a6c-9d2e-c148abcf722e",
+   "replace": true,
+   "expectCurrent": "a10a7950-4efc-4577-b06d-3695bd4fc4ad"
+  },
+  {
    "podSentenceId": "eng_for_ita:pod-1-231:SC02-S005",
    "role": "known",
    "audioId": "ba43d72a-3faa-44eb-88d7-d9be66eff474"
@@ -105,32 +147,39 @@
    "expectCurrent": "e12a7031-980b-4cc1-9f87-ebd747982c00"
   },
   {
-   "podSentenceId": "eng_for_ita:pod-1-231:SC21-S011",
+   "podSentenceId": "eng_for_ita:pod-1-231:SC16-S009",
    "role": "known",
-   "audioId": "adf6a0e1-9693-41b5-a13d-48e4d46d23c9",
+   "audioId": "34c8d99b-378c-4e9c-9473-4b08a0493f09",
    "replace": true,
-   "expectCurrent": "e9f8a365-55d3-4973-85a6-cf81022745da"
+   "expectCurrent": "b1ec2380-2c59-4f8c-9897-22faac9681e8"
   },
   {
-   "podSentenceId": "eng_for_ita:pod-1-231:SC21-S012",
+   "podSentenceId": "eng_for_ita:pod-1-231:SC17-S009",
    "role": "known",
-   "audioId": "b9db605b-6858-48cb-b79a-d1826090543a",
+   "audioId": "326fdae0-3c43-4c0f-ab50-ddd58aa6feb1",
    "replace": true,
-   "expectCurrent": "bf35968c-ea29-4fa6-a5f9-f1ec32692248"
+   "expectCurrent": "9ef52b13-0a89-4a98-beaf-ea0850455159"
   },
   {
-   "podSentenceId": "eng_for_ita:pod-1-231:SC21-S013",
+   "podSentenceId": "eng_for_ita:pod-1-231:SC21-S005",
    "role": "known",
-   "audioId": "45bab7de-6c54-4b5b-81c7-ccb60adca59a",
+   "audioId": "413136c7-abea-440e-8d5b-ca988d103126",
    "replace": true,
-   "expectCurrent": "26e63ab4-7202-41b7-8ed5-ad98e2f4d70c"
+   "expectCurrent": "b4b89d70-d650-483a-a7b3-26ca93aeaf1a"
   },
   {
-   "podSentenceId": "eng_for_ita:pod-1-231:SC21-S014",
+   "podSentenceId": "eng_for_ita:pod-1-231:SC21-S006",
    "role": "known",
-   "audioId": "50e404d6-7d4d-4a99-aea9-f1a5cbd1c807",
+   "audioId": "d16189bd-0d10-47c6-b167-9cd688e483ab",
    "replace": true,
-   "expectCurrent": "83b3a86f-092b-43d3-a7c3-a64471678194"
+   "expectCurrent": "616e45e7-25e6-4d6b-8953-dba14bc82d2f"
+  },
+  {
+   "podSentenceId": "eng_for_ita:pod-1-231:SC21-S008",
+   "role": "known",
+   "audioId": "6383bdaa-d8b1-47d0-b733-2d1f1c356c1e",
+   "replace": true,
+   "expectCurrent": "dc988b0f-f4f1-4997-95d0-f5170d6dd21d"
   },
   {
    "podSentenceId": "eng_for_ita:pod-1-231:SC22-S002",
