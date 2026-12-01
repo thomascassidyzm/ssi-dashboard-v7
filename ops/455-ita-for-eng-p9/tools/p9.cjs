@@ -280,7 +280,46 @@ async function readback(name) {
   console.log(`readback ${tag}: ${out.rows.length} rows (${nNew} new text live, ${nOld} still old), ${out.silent.length} silent, ${out.wrong.length} wrong`, out.silent.slice(0, 10), out.wrong.slice(0, 10))
 }
 
+// ── deliverables: the full table (markdown) and a listening page of ~60 sampled new rows ──
+function table() {
+  const names = fs.readdirSync(path.join(DIR, 'plans')).filter((x) => x.endsWith('.plan.json')).map((x) => x.replace('.plan.json', '')).sort()
+  const rb = fs.existsSync(path.join(DIR, 'readback', 'all.json')) ? load(path.join(DIR, 'readback', 'all.json')) : { rows: [] }
+  const live = new Map(rb.rows.map((r) => [r.id, r]))
+  const L = ['| row | old (English · Italian) | new (English · Italian) | status |', '|---|---|---|---|']
+  let nw = 0, nh = 0
+  const esc = (t) => String(t).replace(/\|/g, '/')
+  for (const nm of names) {
+    const P = load(F(nm).plan)
+    for (const r of P.rows) { const x = live.get(r.id); const st = x ? (x.text_ok ? 'rewritten, live, 3 clips served' : x.untouched ? 'NOT applied (old text live)' : 'live text differs') : 'not read back'; if (x && x.text_ok) nw++
+      L.push(`| ${r.id} | ${esc(r.from.known_text)} · *${esc(r.from.target_text)}* | ${esc(r.to.known_text)} · *${esc(r.to.target_text)}* | ${st} |`) }
+    for (const h of P.held) { nh++; L.push(`| ${h.id} | ${esc(h.old?.known || '')} · *${esc(h.old?.target || '')}* | ${esc(h.new.known)} · *${esc(h.new.target)}* | HELD: ${esc(h.why)} |`) }
+  }
+  const out = path.join(process.env.CS_SCRATCH || os.tmpdir(), 'p9-table.md')
+  fs.writeFileSync(out, `# ita_for_eng P9 one-word-swap rewrites (cs #455, Kai YES 1 Dec 18:43Z)\n\n${nw} rows rewritten and read back live with all three clips served; ${nh} held. Readback ${rb.at || 'not run'}: ${rb.silent?.length ?? '?'} silent slots, ${rb.wrong?.length ?? '?'} wrong. No row deleted. Audio UNHEARD.\n\n${L.join('\n')}\n`)
+  console.log(`table: ${out} (${nw} rewritten, ${nh} held)`)
+}
+async function listen(n = 60) {
+  const names = fs.readdirSync(path.join(DIR, 'plans')).filter((x) => x.endsWith('.plan.json')).map((x) => x.replace('.plan.json', '')).sort()
+  const rows = []
+  for (const nm of names) { const clip = new Map(readJsonl(F(nm).renders).filter((x) => x.ok && x.s3Key).map((x) => [`${x.role}|${x.text}`, x])); for (const r of load(F(nm).plan).rows) rows.push({ r, k: clip.get(`known|${r.to.known_text}`), t: clip.get(`target1|${r.to.target_text}`), t2: clip.get(`target2|${r.to.target_text}`) }) }
+  const step = Math.max(1, rows.length / Math.ceil(n / 2)), pick = []
+  for (let i = 0; i < rows.length && pick.length < Math.ceil(n / 2); i += step) pick.push(rows[Math.floor(i)])
+  const dir = path.join(process.env.CS_SCRATCH || os.tmpdir(), 'p9-clips'); fs.mkdirSync(dir, { recursive: true })
+  const clips = []
+  for (const [i, x] of pick.entries()) for (const [c, lab] of [[x.k, 'known'], [x.t, 'target1']]) {
+    if (!c) continue
+    const f = path.join(dir, `${i}-${lab}.mp3`)
+    if (!fs.existsSync(f)) { const res = await fetch(`https://ssi-audio-stage.s3.eu-west-1.amazonaws.com/${c.s3Key}`); if (!res.ok) { console.log(`listen: ${c.s3Key} HTTP ${res.status}`); continue } fs.writeFileSync(f, Buffer.from(await res.arrayBuffer())) }
+    clips.push({ label: `${x.r.id} (${lab}) — ${x.r.to.known_text} | ${x.r.to.target_text} · clip ${c.audioId} · UNHEARD`, file: f })
+  }
+  const spec = path.join(dir, 'listen.json')
+  fs.writeFileSync(spec, JSON.stringify({ title: `ita_for_eng P9 rewrites (#455) — ${clips.length} sampled new clips, UNHEARD`, review: true,
+    intro: `Kai ruled 1 Dec 18:43Z: rewrite every one-word-swap USE pair, never delete. ${rows.length} rows rewritten; this page samples ${pick.length} of them evenly across the course, the English prompt and the first Italian voice for each. Served clip ids are on each label. Nothing here has been heard.`, clips }, null, 1))
+  const out = execFileSync('node', [path.join(os.homedir(), 'command-surface/tools/clip-page.cjs'), spec], { encoding: 'utf8' })
+  console.log(`listen: ${out.trim()}`)
+}
+
 const [cmd, a1, a2] = process.argv.slice(2)
-const run = { kit: () => kit(a1), check: () => check(a1), plan: () => plan(a1), render: () => render(a1, a2 === '--dry'), changeset: () => changeset(a1), apply: () => apply(a1), readback: () => readback(a1) }[cmd]
+const run = { kit: () => kit(a1), check: () => check(a1), plan: () => plan(a1), render: () => render(a1, a2 === '--dry'), changeset: () => changeset(a1), apply: () => apply(a1), readback: () => readback(a1), table, listen: () => listen(Number(a1) || 60) }[cmd]
 if (!run) { console.error('usage: p9.cjs kit A-B | check <rewrites.json> | plan|render [--dry]|changeset|apply|readback <name>|all'); process.exit(64) }
 Promise.resolve(run()).catch((e) => { console.error(e); process.exit(1) })
