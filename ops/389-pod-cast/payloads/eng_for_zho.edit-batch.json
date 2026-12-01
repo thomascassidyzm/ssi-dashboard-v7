@@ -120,10 +120,10 @@
       "provider": "cartesia"
      }
     },
-    "Scene 6 Narrator": {
+    "Narrator": {
      "gender": "m",
      "variants": [
-      "Scene 6 Narrator"
+      "Narrator"
      ],
      "target": {
       "locale": "eng",
@@ -200,10 +200,10 @@
       "provider": "cartesia"
      }
     },
-    "Narrator": {
+    "Scene 7 Narrator": {
      "gender": "m",
      "variants": [
-      "Narrator"
+      "Scene 7 Narrator"
      ],
      "target": {
       "locale": "eng",
@@ -280,22 +280,6 @@
       "provider": "cartesia"
      }
     },
-    "Scene 8 Narrator": {
-     "gender": "m",
-     "variants": [
-      "Scene 8 Narrator"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
-      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
-     },
-     "known": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
-      "provider": "cartesia"
-     }
-    },
     "Diner 1": {
      "gender": "f",
      "variants": [
@@ -344,22 +328,6 @@
       "provider": "cartesia"
      }
     },
-    "Scene 9 Narrator": {
-     "gender": "m",
-     "variants": [
-      "Scene 9 Narrator"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
-      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
-     },
-     "known": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
-      "provider": "cartesia"
-     }
-    },
     "Customer": {
      "gender": "f",
      "variants": [
@@ -380,6 +348,22 @@
      "gender": "m",
      "variants": [
       "Assistant"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Scene 10 Narrator": {
+     "gender": "m",
+     "variants": [
+      "Scene 10 Narrator"
      ],
      "target": {
       "locale": "eng",
@@ -424,10 +408,10 @@
       "provider": "cartesia"
      }
     },
-    "Scene 11 Narrator": {
+    "Pharmacist": {
      "gender": "m",
      "variants": [
-      "Scene 11 Narrator"
+      "Pharmacist"
      ],
      "target": {
       "locale": "eng",
@@ -435,15 +419,15 @@
       "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
      },
      "known": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
       "provider": "cartesia"
      }
     },
-    "Pharmacist": {
+    "Scene 12 Narrator": {
      "gender": "m",
      "variants": [
-      "Pharmacist"
+      "Scene 12 Narrator"
      ],
      "target": {
       "locale": "eng",
@@ -488,22 +472,6 @@
       "provider": "cartesia"
      }
     },
-    "Scene 13 Narrator": {
-     "gender": "m",
-     "variants": [
-      "Scene 13 Narrator"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
-      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
-     },
-     "known": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
-      "provider": "cartesia"
-     }
-    },
     "Passenger": {
      "gender": "m",
      "variants": [
@@ -536,26 +504,10 @@
       "provider": "cartesia"
      }
     },
-    "Scene 15 Learner": {
-     "gender": "f",
-     "variants": [
-      "Scene 15 Learner"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
-      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
-     },
-     "known": {
-      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
-      "name": "Shuwen",
-      "provider": "cartesia"
-     }
-    },
-    "Scene 15 Narrator": {
+    "Scene 14 Narrator": {
      "gender": "m",
      "variants": [
-      "Scene 15 Narrator"
+      "Scene 14 Narrator"
      ],
      "target": {
       "locale": "eng",
@@ -563,8 +515,8 @@
       "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
      },
      "known": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
       "provider": "cartesia"
      }
     },
@@ -579,19 +531,51 @@
       "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
      },
      "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Scene 16 Learner": {
+     "gender": "f",
+     "variants": [
+      "Scene 16 Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
       "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
       "name": "Hao",
       "provider": "cartesia"
      }
     },
     "Staff": {
-     "gender": "m",
+     "gender": "f",
      "variants": [
       "Staff"
      ],
      "target": {
       "locale": "eng",
       "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Scene 16 Narrator": {
+     "gender": "m",
+     "variants": [
+      "Scene 16 Narrator"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
       "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
      },
      "known": {
@@ -600,30 +584,30 @@
       "provider": "cartesia"
      }
     },
+    "Scene 17 Learner": {
+     "gender": "f",
+     "variants": [
+      "Scene 17 Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
     "Interlocutor": {
-     "gender": "m",
+     "gender": "f",
      "variants": [
       "Interlocutor"
      ],
      "target": {
       "locale": "eng",
       "provider": "cartesia",
-      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
-     },
-     "known": {
-      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
-      "name": "Shuwen",
-      "provider": "cartesia"
-     }
-    },
-    "Scene 20 Learner": {
-     "gender": "f",
-     "variants": [
-      "Scene 20 Learner"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
       "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
      },
      "known": {
@@ -632,10 +616,10 @@
       "provider": "cartesia"
      }
     },
-    "Scene 20 Narrator": {
+    "Scene 17 Narrator": {
      "gender": "m",
      "variants": [
-      "Scene 20 Narrator"
+      "Scene 17 Narrator"
      ],
      "target": {
       "locale": "eng",
@@ -643,15 +627,15 @@
       "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
      },
      "known": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
       "provider": "cartesia"
      }
     },
-    "Scene 21 Narrator": {
+    "Scene 18 Learner": {
      "gender": "f",
      "variants": [
-      "Scene 21 Narrator"
+      "Scene 18 Learner"
      ],
      "target": {
       "locale": "eng",
@@ -664,19 +648,35 @@
       "provider": "cartesia"
      }
     },
-    "Scene 22 Learner": {
-     "gender": "f",
+    "Scene 18 Narrator": {
+     "gender": "m",
      "variants": [
-      "Scene 22 Learner"
+      "Scene 18 Narrator"
      ],
      "target": {
       "locale": "eng",
       "provider": "cartesia",
-      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
      },
      "known": {
       "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
       "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Scene 21 Learner": {
+     "gender": "f",
+     "variants": [
+      "Scene 21 Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
       "provider": "cartesia"
      }
     }
@@ -693,174 +693,199 @@
      "to": "Scene 2 Passenger"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC06-S013",
+     "line_id": "eng_for_zho:pod-1-231:SC07-S015",
      "from": "Narrator",
-     "to": "Scene 6 Narrator"
+     "to": "Scene 7 Narrator"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC08-S016",
+     "line_id": "eng_for_zho:pod-1-231:SC10-S010",
      "from": "Narrator",
-     "to": "Scene 8 Narrator"
+     "to": "Scene 10 Narrator"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC09-S018",
+     "line_id": "eng_for_zho:pod-1-231:SC12-S010",
      "from": "Narrator",
-     "to": "Scene 9 Narrator"
+     "to": "Scene 12 Narrator"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC11-S013",
+     "line_id": "eng_for_zho:pod-1-231:SC14-S010",
      "from": "Narrator",
-     "to": "Scene 11 Narrator"
+     "to": "Scene 14 Narrator"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC13-S011",
+     "line_id": "eng_for_zho:pod-1-231:SC16-S001",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S002",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S003",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S004",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S005",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S006",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S007",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S008",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S010",
+     "from": "Learner",
+     "to": "Scene 16 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC16-S011",
      "from": "Narrator",
-     "to": "Scene 13 Narrator"
+     "to": "Scene 16 Narrator"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S001",
+     "line_id": "eng_for_zho:pod-1-231:SC17-S001",
      "from": "Learner",
-     "to": "Scene 15 Learner"
+     "to": "Scene 17 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S002",
+     "line_id": "eng_for_zho:pod-1-231:SC17-S003",
      "from": "Learner",
-     "to": "Scene 15 Learner"
+     "to": "Scene 17 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S003",
+     "line_id": "eng_for_zho:pod-1-231:SC17-S006",
      "from": "Learner",
-     "to": "Scene 15 Learner"
+     "to": "Scene 17 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S004",
+     "line_id": "eng_for_zho:pod-1-231:SC17-S007",
      "from": "Learner",
-     "to": "Scene 15 Learner"
+     "to": "Scene 17 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S005",
+     "line_id": "eng_for_zho:pod-1-231:SC17-S008",
      "from": "Learner",
-     "to": "Scene 15 Learner"
+     "to": "Scene 17 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S006",
+     "line_id": "eng_for_zho:pod-1-231:SC17-S010",
      "from": "Learner",
-     "to": "Scene 15 Learner"
+     "to": "Scene 17 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S007",
-     "from": "Learner",
-     "to": "Scene 15 Learner"
-    },
-    {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S008",
-     "from": "Learner",
-     "to": "Scene 15 Learner"
-    },
-    {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S009",
-     "from": "Learner",
-     "to": "Scene 15 Learner"
-    },
-    {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S010",
-     "from": "Learner",
-     "to": "Scene 15 Learner"
-    },
-    {
-     "line_id": "eng_for_zho:pod-1-231:SC15-S011",
+     "line_id": "eng_for_zho:pod-1-231:SC17-S011",
      "from": "Narrator",
-     "to": "Scene 15 Narrator"
+     "to": "Scene 17 Narrator"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S001",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S001",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S002",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S002",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S003",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S003",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S004",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S004",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S005",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S005",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S006",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S006",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S007",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S007",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S008",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S008",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S009",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S009",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S010",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S010",
      "from": "Learner",
-     "to": "Scene 20 Learner"
+     "to": "Scene 18 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC20-S011",
+     "line_id": "eng_for_zho:pod-1-231:SC18-S011",
      "from": "Narrator",
-     "to": "Scene 20 Narrator"
+     "to": "Scene 18 Narrator"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC21-S014",
-     "from": "Narrator",
-     "to": "Scene 21 Narrator"
-    },
-    {
-     "line_id": "eng_for_zho:pod-1-231:SC22-S001",
+     "line_id": "eng_for_zho:pod-1-231:SC21-S001",
      "from": "Learner",
-     "to": "Scene 22 Learner"
+     "to": "Scene 21 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC22-S003",
+     "line_id": "eng_for_zho:pod-1-231:SC21-S002",
      "from": "Learner",
-     "to": "Scene 22 Learner"
+     "to": "Scene 21 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC22-S005",
+     "line_id": "eng_for_zho:pod-1-231:SC21-S003",
      "from": "Learner",
-     "to": "Scene 22 Learner"
+     "to": "Scene 21 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC22-S007",
+     "line_id": "eng_for_zho:pod-1-231:SC21-S004",
      "from": "Learner",
-     "to": "Scene 22 Learner"
+     "to": "Scene 21 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC22-S009",
+     "line_id": "eng_for_zho:pod-1-231:SC21-S007",
      "from": "Learner",
-     "to": "Scene 22 Learner"
+     "to": "Scene 21 Learner"
     },
     {
-     "line_id": "eng_for_zho:pod-1-231:SC22-S011",
+     "line_id": "eng_for_zho:pod-1-231:SC21-S009",
      "from": "Learner",
-     "to": "Scene 22 Learner"
+     "to": "Scene 21 Learner"
+    },
+    {
+     "line_id": "eng_for_zho:pod-1-231:SC21-S010",
+     "from": "Learner",
+     "to": "Scene 21 Learner"
     }
    ],
    "expect_current": {

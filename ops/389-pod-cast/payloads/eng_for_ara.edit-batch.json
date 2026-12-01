@@ -485,65 +485,14 @@
      }
     },
     "Staff": {
-     "gender": "m",
+     "gender": "f",
      "variants": [
       "Staff"
      ],
      "target": {
       "locale": "eng",
       "provider": "cartesia",
-      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
-     },
-     "known": {
-      "name": "Shakir",
-      "locale": "ar-EG",
-      "provider": "azure",
-      "voice_id": "ar-EG-ShakirNeural"
-     }
-    },
-    "Scene 17 Interlocutor": {
-     "gender": "m",
-     "variants": [
-      "Scene 17 Interlocutor"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
-      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
-     },
-     "known": {
-      "name": "Shakir",
-      "locale": "ar-EG",
-      "provider": "azure",
-      "voice_id": "ar-EG-ShakirNeural"
-     }
-    },
-    "Scene 21 Learner": {
-     "gender": "f",
-     "variants": [
-      "Scene 21 Learner"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
       "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
-     },
-     "known": {
-      "name": "Shakir",
-      "locale": "ar-EG",
-      "provider": "azure",
-      "voice_id": "ar-EG-ShakirNeural"
-     }
-    },
-    "Interlocutor": {
-     "gender": "m",
-     "variants": [
-      "Interlocutor"
-     ],
-     "target": {
-      "locale": "eng",
-      "provider": "cartesia",
-      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
      },
      "known": {
       "name": "Salma",
@@ -552,10 +501,10 @@
       "voice_id": "ar-EG-SalmaNeural"
      }
     },
-    "Scene 21 Narrator": {
+    "Interlocutor": {
      "gender": "f",
      "variants": [
-      "Scene 21 Narrator"
+      "Interlocutor"
      ],
      "target": {
       "locale": "eng",
@@ -563,60 +512,14 @@
       "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
      },
      "known": {
-      "name": "Shakir",
+      "name": "Salma",
       "locale": "ar-EG",
       "provider": "azure",
-      "voice_id": "ar-EG-ShakirNeural"
+      "voice_id": "ar-EG-SalmaNeural"
      }
     }
    },
-   "relabels": [
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC17-S009",
-     "from": "Interlocutor",
-     "to": "Scene 17 Interlocutor"
-    },
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC21-S001",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC21-S002",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC21-S003",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC21-S004",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC21-S007",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC21-S009",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC21-S010",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eng_for_ara:pod-1-231:SC21-S014",
-     "from": "Narrator",
-     "to": "Scene 21 Narrator"
-    }
-   ],
+   "relabels": [],
    "expect_current": {
     "speakers": "44136fa355b3678a",
     "lines": "252a9cbf4d7b25f6",

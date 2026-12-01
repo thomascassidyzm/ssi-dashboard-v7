@@ -139,9 +139,26 @@
      }
     },
     "Cafe Barista": {
-     "gender": "m",
+     "gender": "f",
      "variants": [
       "Cafe Barista"
+     ],
+     "target": {
+      "name": "Xia",
+      "locale": "zh",
+      "provider": "xai",
+      "voice_id": "33g9t0jl"
+     },
+     "known": {
+      "locale": "jpn",
+      "provider": "cartesia",
+      "voice_id": "cartesia_cb21b4af-0e46-44f7-9128-51be7f898311"
+     }
+    },
+    "Cafe Customer 1": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 1"
      ],
      "target": {
       "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
@@ -151,36 +168,18 @@
      "known": {
       "locale": "jpn",
       "provider": "cartesia",
-      "voice_id": "cartesia_cb21b4af-0e46-44f7-9128-51be7f898311"
-     }
-    },
-    "Cafe Customer 1": {
-     "gender": "f",
-     "variants": [
-      "Cafe Customer 1"
-     ],
-     "target": {
-      "name": "Xia",
-      "locale": "zh",
-      "provider": "xai",
-      "voice_id": "33g9t0jl"
-     },
-     "known": {
-      "locale": "jpn",
-      "provider": "cartesia",
       "voice_id": "cartesia_33658a29-5982-44c5-9114-0b2c31e100b4"
      }
     },
     "Cafe Customer 2": {
-     "gender": "f",
+     "gender": "m",
      "variants": [
       "Cafe Customer 2"
      ],
      "target": {
-      "name": "Xia",
-      "locale": "zh",
-      "provider": "xai",
-      "voice_id": "33g9t0jl"
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
      },
      "known": {
       "locale": "jpn",
@@ -189,32 +188,14 @@
      }
     },
     "Cafe Customer 3": {
-     "gender": "f",
+     "gender": "m",
      "variants": [
       "Cafe Customer 3"
      ],
      "target": {
-      "name": "Xia",
-      "locale": "zh",
-      "provider": "xai",
-      "voice_id": "33g9t0jl"
-     },
-     "known": {
-      "locale": "jpn",
-      "provider": "cartesia",
-      "voice_id": "cartesia_33658a29-5982-44c5-9114-0b2c31e100b4"
-     }
-    },
-    "Scene 7 Narrator": {
-     "gender": "f",
-     "variants": [
-      "Scene 7 Narrator"
-     ],
-     "target": {
-      "name": "Xia",
-      "locale": "zh",
-      "provider": "xai",
-      "voice_id": "33g9t0jl"
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
      },
      "known": {
       "locale": "jpn",
@@ -489,46 +470,15 @@
      }
     },
     "Staff": {
-     "gender": "m",
+     "gender": "f",
      "variants": [
       "Staff"
      ],
      "target": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
-      "provider": "cartesia"
-     },
-     "known": {
-      "locale": "jpn",
-      "provider": "cartesia",
-      "voice_id": "cartesia_33658a29-5982-44c5-9114-0b2c31e100b4"
-     }
-    },
-    "Scene 17 Interlocutor": {
-     "gender": "m",
-     "variants": [
-      "Scene 17 Interlocutor"
-     ],
-     "target": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
-      "provider": "cartesia"
-     },
-     "known": {
-      "locale": "jpn",
-      "provider": "cartesia",
-      "voice_id": "cartesia_33658a29-5982-44c5-9114-0b2c31e100b4"
-     }
-    },
-    "Scene 21 Learner": {
-     "gender": "m",
-     "variants": [
-      "Scene 21 Learner"
-     ],
-     "target": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
-      "provider": "cartesia"
+      "name": "Xia",
+      "locale": "zh",
+      "provider": "xai",
+      "voice_id": "33g9t0jl"
      },
      "known": {
       "locale": "jpn",
@@ -550,78 +500,11 @@
      "known": {
       "locale": "jpn",
       "provider": "cartesia",
-      "voice_id": "cartesia_33658a29-5982-44c5-9114-0b2c31e100b4"
-     }
-    },
-    "Scene 21 Narrator": {
-     "gender": "m",
-     "variants": [
-      "Scene 21 Narrator"
-     ],
-     "target": {
-      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
-      "name": "Hao",
-      "provider": "cartesia"
-     },
-     "known": {
-      "locale": "jpn",
-      "provider": "cartesia",
       "voice_id": "cartesia_cb21b4af-0e46-44f7-9128-51be7f898311"
      }
     }
    },
-   "relabels": [
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC07-S015",
-     "from": "Narrator",
-     "to": "Scene 7 Narrator"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC17-S009",
-     "from": "Interlocutor",
-     "to": "Scene 17 Interlocutor"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC21-S001",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC21-S002",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC21-S003",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC21-S004",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC21-S007",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC21-S009",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC21-S010",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "zho_for_jpn:pod-1-231:SC21-S014",
-     "from": "Narrator",
-     "to": "Scene 21 Narrator"
-    }
-   ],
+   "relabels": [],
    "expect_current": {
     "speakers": "44136fa355b3678a",
     "lines": "eaefe64ee06c6935",

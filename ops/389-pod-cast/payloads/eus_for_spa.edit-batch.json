@@ -260,7 +260,7 @@
      "known": {
       "locale": "spa",
       "provider": "cartesia",
-      "voice_id": "cartesia_b738fa95-b787-4529-9170-34be41e95b95"
+      "voice_id": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3"
      }
     },
     "Bar Customer 3": {
@@ -328,7 +328,7 @@
      "known": {
       "locale": "spa",
       "provider": "cartesia",
-      "voice_id": "cartesia_b738fa95-b787-4529-9170-34be41e95b95"
+      "voice_id": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3"
      }
     },
     "Customer": {
@@ -485,54 +485,20 @@
      }
     },
     "Staff": {
-     "gender": "m",
+     "gender": "f",
      "variants": [
       "Staff"
      ],
      "target": {
-      "name": "Ander",
+      "name": "Ainhoa",
       "locale": "eu-ES",
       "provider": "azure",
-      "voice_id": "eu-ES-AnderNeural"
+      "voice_id": "eu-ES-AinhoaNeural"
      },
      "known": {
       "locale": "spa",
       "provider": "cartesia",
       "voice_id": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3"
-     }
-    },
-    "Scene 17 Interlocutor": {
-     "gender": "m",
-     "variants": [
-      "Scene 17 Interlocutor"
-     ],
-     "target": {
-      "name": "Ander",
-      "locale": "eu-ES",
-      "provider": "azure",
-      "voice_id": "eu-ES-AnderNeural"
-     },
-     "known": {
-      "locale": "spa",
-      "provider": "cartesia",
-      "voice_id": "cartesia_21c2f7ab-dacb-4847-a593-3cd20668c4b3"
-     }
-    },
-    "Scene 21 Learner": {
-     "gender": "m",
-     "variants": [
-      "Scene 21 Learner"
-     ],
-     "target": {
-      "name": "Ander",
-      "locale": "eu-ES",
-      "provider": "azure",
-      "voice_id": "eu-ES-AnderNeural"
-     },
-     "known": {
-      "locale": "spa",
-      "provider": "cartesia",
-      "voice_id": "cartesia_b738fa95-b787-4529-9170-34be41e95b95"
      }
     },
     "Interlocutor": {
@@ -571,46 +537,6 @@
     }
    },
    "relabels": [
-    {
-     "line_id": "eus_for_spa:pod-1-231:SC17-S009",
-     "from": "Interlocutor",
-     "to": "Scene 17 Interlocutor"
-    },
-    {
-     "line_id": "eus_for_spa:pod-1-231:SC21-S001",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eus_for_spa:pod-1-231:SC21-S002",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eus_for_spa:pod-1-231:SC21-S003",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eus_for_spa:pod-1-231:SC21-S004",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eus_for_spa:pod-1-231:SC21-S007",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eus_for_spa:pod-1-231:SC21-S009",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
-    {
-     "line_id": "eus_for_spa:pod-1-231:SC21-S010",
-     "from": "Learner",
-     "to": "Scene 21 Learner"
-    },
     {
      "line_id": "eus_for_spa:pod-1-231:SC21-S014",
      "from": "Narrator",
