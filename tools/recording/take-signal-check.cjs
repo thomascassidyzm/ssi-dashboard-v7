@@ -50,6 +50,7 @@ const T = {
   levelZ: 4.5,        // robust z of speech level
   noiseZ: 4.5,        // robust z of the noise floor
   noiseAbsDb: 12,     // ...and at least this many dB above his median floor
+  gapMs: 900,         // a quiet stretch inside the speech this long: hesitation, restart, two reads
 }
 
 function arg(name, dflt = null) {
@@ -92,10 +93,15 @@ function measure(samples) {
   const sorted = Array.from(fdb).sort((a, b) => a - b)
   const pct = (p) => sorted.length ? sorted[Math.min(sorted.length - 1, Math.floor(p * sorted.length))] : -180
   const loud = pct(0.95)
-  // Speech frames: within 30 dB of the loud end, and above an absolute floor.
-  const thr = Math.max(loud - 30, -60)
+  // Speech frames: within 30 dB of the loud end, clear of THIS take's own floor (its quietest tenth
+  // + 10 dB — without it a noisy take read as speech from end to end, cs #445 first run), and above
+  // an absolute floor.
+  const thr = Math.max(loud - 30, Math.min(pct(0.1) + 10, loud - 6), -60)
   let first = -1, last = -1, speechFrames = 0
   for (let f = 0; f < frames; f++) if (fdb[f] > thr) { if (first < 0) first = f; last = f; speechFrames++ }
+  // The longest stretch of quiet INSIDE the speech: a hesitation, a restart, a gap between two reads.
+  let gap = 0, maxGap = 0
+  for (let f = Math.max(first, 0); f <= last; f++) { if (fdb[f] > thr) gap = 0; else { gap++; if (gap > maxGap) maxGap = gap } }
   const speechDb = (() => {
     const v = []
     for (let f = 0; f < frames; f++) if (fdb[f] > thr) v.push(fdb[f])
@@ -122,6 +128,7 @@ function measure(samples) {
     durMs: Math.round((n / SR) * 1000),
     speechMs: first < 0 ? 0 : (last - first + 1) * 10,
     voicedMs: speechFrames * 10,
+    maxGapMs: maxGap * 10,
     leadMs: first < 0 ? Math.round((n / SR) * 1000) : first * 10,
     trailMs: first < 0 ? 0 : (frames - 1 - last) * 10,
     startDb: +edge(0, edgeN).toFixed(1),
@@ -164,12 +171,13 @@ function judge(rows, t = T) {
       if (m.endDb > m.speechDb + t.edgeDb) { reasons.push({ code: 'cut_end', text: 'stops mid-sound (the last word may be clipped)', value: m.endDb }); score += 4 }
       if (m.leadMs > t.leadMs) { reasons.push({ code: 'lead_silence', text: `${(m.leadMs / 1000).toFixed(1)} s of silence before speaking`, value: m.leadMs }); score += m.leadMs / 500 }
       if (m.trailMs > t.trailMs) { reasons.push({ code: 'trail_silence', text: `${(m.trailMs / 1000).toFixed(1)} s of silence after speaking`, value: m.trailMs }); score += m.trailMs / 500 }
+      if (m.maxGapMs >= t.gapMs) { reasons.push({ code: 'pause', text: `a ${(m.maxGapMs / 1000).toFixed(1)} s pause in the middle — a hesitation, a restart or two reads?`, value: m.maxGapMs }); score += 3 + m.maxGapMs / 500 }
       if (m.clipRun >= t.clipRun) { reasons.push({ code: 'clipping', text: `distorted: ${m.clipped} samples at full scale`, value: m.clipped }); score += 5; bad = true }
       const lz = level.z(m.speechDb)
       if (lz <= -t.levelZ) { reasons.push({ code: 'quiet', text: `much quieter than your other takes (${(m.speechDb - level.med).toFixed(0)} dB)`, value: m.speechDb }); score += Math.abs(lz) }
       if (lz >= t.levelZ) { reasons.push({ code: 'loud', text: `much louder than your other takes (+${(m.speechDb - level.med).toFixed(0)} dB)`, value: m.speechDb }); score += lz }
       const nz = noise.z(m.noiseDb)
-      if (nz >= t.noiseZ && m.noiseDb - noise.med >= t.noiseAbsDb) { reasons.push({ code: 'noise', text: `noisy background (+${(m.noiseDb - noise.med).toFixed(0)} dB over your usual)`, value: m.noiseDb }); score += nz / 2 }
+      if (nz >= t.noiseZ && m.noiseDb - noise.med >= t.noiseAbsDb) { reasons.push({ code: 'noise', text: `noisy background (+${(m.noiseDb - noise.med).toFixed(0)} dB over your usual)`, value: m.noiseDb }); score += 1 }  // ranked last: a whole session's room, not one take's fault
     }
     r.reasons = reasons
     r.score = +score.toFixed(2)
@@ -192,7 +200,7 @@ const FAULTS = {
 }
 function firstSpeech(s) { const m = measure(s); return Math.round((m.leadMs / 1000) * SR) }
 function lastSpeech(s) { const m = measure(s); return s.length - Math.round((m.trailMs / 1000) * SR) }
-const FAULT_CODES = { cut_start: ['cut_start', 'short'], cut_end: ['cut_end', 'short'], half: ['short', 'cut_end'], two_reads: ['long'], hesitation: ['long'], clipping: ['clipping', 'loud'], noise: ['noise'], quiet: ['quiet'], dead_air: ['lead_silence'] }
+const FAULT_CODES = { cut_start: ['cut_start', 'short'], cut_end: ['cut_end', 'short'], half: ['short', 'cut_end'], two_reads: ['long', 'pause'], hesitation: ['long', 'pause'], clipping: ['clipping', 'loud'], noise: ['noise'], quiet: ['quiet'], dead_air: ['lead_silence'] }
 
 async function pool(items, n, fn) {
   let i = 0
