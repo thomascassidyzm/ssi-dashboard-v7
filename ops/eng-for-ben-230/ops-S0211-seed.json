@@ -1,0 +1,22 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 211,
+   "expect": {
+    "known_text": "তারা আমাদের বলেছিল যে তারা ব্যাখ্যা করতে চায় না।"
+   },
+   "set": {
+    "known_text": "তারা আমাদের বলেছিল যে তারা ব্যাখ্যা করতে চায়নি।"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 211,
+   "slot": "known",
+   "audio_id": "44e8de03-0db7-4cba-8e4b-071ee4d0a136"
+  }
+ ],
+ "apply": true
+}

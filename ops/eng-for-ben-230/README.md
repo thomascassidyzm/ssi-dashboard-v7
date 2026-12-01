@@ -32,7 +32,8 @@
 ## Applied 1 Dec
 - S0211: event b9a6022d (14:05Z), 10 rows, readback 0 empty, 783 chars (20 of them the 13:58Z clip, filed from S3 via adoptS3Key as 081000de).
 - S0573: event b6d1a1f8 (14:09Z), 8 rows, readback 0 empty, 671 chars.
-- Listening page (UNHEARD): https://watson-1.tail4968cb.ts.net/d/5c0a94ad
+- Seed S0211 Bengali → চায়নি (Kai Y 13:27Z; reads naturally: Bengali past negative in reported speech), event 5717e459, known clip 44e8de03 (48 chars).
+- Listening page (UNHEARD, 35 clips incl. seed): https://watson-1.tail4968cb.ts.net/d/6687e018 (supersedes d/5c0a94ad)
 
 ## Paid but unsaved — RESOLVED (filed 14:0xZ)
 - 13:58Z known "ব্যাখ্যা করতে চায়নি" → S3 `mastered/FA5CB12F-87BC-4208-97AC-D560D58962B9.mp3`; the course_audio write hit a DB statement
