@@ -66,6 +66,7 @@ const MARK = Symbol.for('popty.dbLoadGate')
 // (the patched-once flag), so every client inherited it and the governor's own probe re-entered acquire() —
 // a deadlock (cold verifier #838).
 const GOVERNED = Symbol.for('popty.dbLoadGate.governedClient')
+const IN_TX = Symbol.for('popty.dbLoadGate.inTransaction')   // set at BEGIN, cleared at COMMIT/ROLLBACK (cs #247·AN)
 const isLiveHost = (h) => /(^|\.)supabase\.(co|com)$/i.test(String(h || '').trim())
 const isLiveRestUrl = (u) => /^https:\/\/[a-z0-9-]+\.supabase\.co\/rest\/v1\//i.test(String(u || ''))
 
@@ -119,6 +120,17 @@ function patchPg(gm, gov, writer) {
   proto.query = function (...args) {
     if (!Object.prototype.hasOwnProperty.call(this, GOVERNED) || this[gm.PROBE]) return origQuery.apply(this, args)
     if (inHumanRequest()) { noteBypass(); return origQuery.apply(this, args) }
+    // ONE GATE PER TRANSACTION (cs #247·AN, 2026-12-01). Gating every statement INSIDE an open transaction made
+    // the governor a lock convoy: a batch held row locks (FOR UPDATE) while its next statement queued for a slot
+    // that another batch held, blocked on those very locks until its 60 s statement_timeout — 41 s one-row
+    // updates, "deadlock detected", and the waits kept the gauge amber, so concurrency stayed 1. The pace is
+    // now taken at BEGIN; once a transaction is open its statements run straight through to COMMIT/ROLLBACK.
+    const sql = typeof args[0] === 'string' ? args[0] : (args[0] && typeof args[0].text === 'string' ? args[0].text : '')
+    if (this[IN_TX]) {
+      if (/^\s*(COMMIT|END|ROLLBACK|ABORT)\b/i.test(sql) && !/^\s*ROLLBACK\s+TO\b/i.test(sql)) this[IN_TX] = false
+      return origQuery.apply(this, args)
+    }
+    if (/^\s*(BEGIN|START\s+TRANSACTION)\b/i.test(sql)) this[IN_TX] = true
     const last = args[args.length - 1]
     if (args[0] && typeof args[0].submit === 'function') {
       const sub = args[0]
