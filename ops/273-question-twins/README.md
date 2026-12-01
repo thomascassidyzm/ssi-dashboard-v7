@@ -34,3 +34,11 @@ trailing "?" (and the space before it) is removed. 88 of the 109 merge ops pass 
 21 are held in plan-log.json `held_not_strict`: 13 leading "¿", 7 capitals only, 1 both. None has different words.
 Tonight: 90 ops in 13 courses (88 merges + 2 jpn known-clip links), all dry-run clean on live. Residue to expect after the
 night run: the 5 unclear groups plus the groups still holding a held_not_strict row.
+
+NIGHT 2 (Kai, 1 Dec: the 21 pairs differing by a leading "¿" or capitals ARE the same phrase). Only after night 1 checks
+clean, on the next nightly copy: snapshot the courses, `census.cjs`, then `plan-night2.cjs <census> <snapdir>
+ops/273-question-twins/night2`. The survivor keeps its question clip and is spelled the course's way: an opening "¿" where
+that side's questions open with one, and the first letter cased as 80% of that side is ("I" never counts, never lowered;
+spa_for_eng is mixed, so its survivors keep their own casing). Live pre-check: dry-run every night2 batch through the edit
+door, then `night-run.sh ops/273-question-twins/night2` at 22:35 behind the same gate. Rehearsed on the 1 Dec copy: 27 ops
+in 10 courses (6 survivors re-spelled, 3 twins deleted, 18 slots given the survivor's words and clips), all dry-run clean.

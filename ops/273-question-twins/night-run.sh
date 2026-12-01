@@ -3,7 +3,7 @@
 # Run from the repo root of a Popty checkout at origin/main. Needs CS_CONV_TOKEN in the environment for the wake.
 set -u
 cd "$(dirname "$0")/../.."
-D=ops/273-question-twins/changesets
+D="${1:-ops/273-question-twins/changesets}"  # night 2: ops/273-question-twins/night2
 JOB="${CS_273_JOB:-3cc3c4c8-a3c3-4de7-aeab-912667421732}"
 apply() { node tools/changeset/apply-changeset.cjs "$1" --agent cs-273; echo "exit $? $1"; }
 # grep -c prints "0" AND exits 1 on no match, so "|| echo 0" used to print "0\n0" (verifier #284). Count, then default.
