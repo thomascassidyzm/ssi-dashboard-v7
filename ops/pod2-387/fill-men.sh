@@ -12,6 +12,13 @@ while IFS= read -r body; do
   if [ -z "$aid" ]; then echo "STOP render $sid $r" >> $LOG; exit 1; fi
   l=$(curl -s -m 120 -X POST http://localhost:3470/api/production/cym_n_for_eng/link-clip -H 'Content-Type: application/json' -H 'x-agent-id: cs-pod2-north' -d "{\"links\":[{\"podSentenceId\":\"$sid\",\"role\":\"known\",\"audioId\":\"$aid\"}]}")
   ok=$(printf '%s' "$l" | node -pe 'JSON.parse(require("fs").readFileSync(0)).ok' 2>/dev/null)
+  # RACE: the store's own autolink filled the slot with this same clip between read and write. Ask once more (a link spends
+  # nothing): a slot already holding this clip answers ok.
+  if [ "$ok" != "true" ] && printf '%s' "$l" | grep -q '"code":"RACE"'; then
+    sleep 3
+    l=$(curl -s -m 120 -X POST http://localhost:3470/api/production/cym_n_for_eng/link-clip -H 'Content-Type: application/json' -H 'x-agent-id: cs-pod2-north' -d "{\"links\":[{\"podSentenceId\":\"$sid\",\"role\":\"known\",\"audioId\":\"$aid\"}]}")
+    ok=$(printf '%s' "$l" | node -pe 'JSON.parse(require("fs").readFileSync(0)).ok' 2>/dev/null)
+  fi
   if [ "$ok" != "true" ]; then echo "STOP link $sid $aid $l" >> $LOG; exit 1; fi
   echo "OK $sid $aid $(printf '%s' "$r" | node -pe 'const j=JSON.parse(require("fs").readFileSync(0));j.source+" "+j.charsSpent')" >> $LOG
 done < men-bodies.jsonl
