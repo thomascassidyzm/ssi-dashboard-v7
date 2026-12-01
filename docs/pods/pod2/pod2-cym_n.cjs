@@ -1,11 +1,11 @@
 // Pod 2 listening models, North Welsh (cym_n) — Aran's English source (pod2-english-source-2026-12-01.md)
-// translated by cs #373 on 2026-12-01. STATUS: DRAFT awaiting Aran's marks (review page "Pod 2 North Welsh — accept = keep").
+// translated by cs #373 on 2026-12-01. STATUS: APPROVED by Aran 2026-12-01 17:30Z ("Apart from awelog, I was happy with all of that"); W3-07 reworded to his words.
 // Stage 3 of #373 applies his marks here and the pod-2 writer reads this file. English is copied verbatim from the source.
 'use strict'
 module.exports = {
  "course": "cym_n_for_eng",
  "target_lang": "cym_n",
- "status": "draft-awaiting-aran",
+ "status": "approved-aran-2026-12-01",
  "scenes": [
   {
    "number": 1,
@@ -319,7 +319,7 @@ module.exports = {
    "line": 7,
    "speaker": "Forecaster",
    "english": "Further east it's a rather different picture. It will be breezy and damp, but nothing out of the ordinary for the time of year.",
-   "welsh": "Ymhellach i'r dwyrain, mae'r darlun braidd yn wahanol. Mi fydd hi'n awelog ac yn llaith, ond dim byd anarferol am yr adeg yma o'r flwyddyn."
+   "welsh": "Ymhellach i'r dwyrain, mae'r darlun braidd yn wahanol. Mi fydd 'na awel ac mi fydd hi'n llaith, ond dim byd anarferol am yr adeg yma o'r flwyddyn."
   },
   {
    "id": "W3-08",
