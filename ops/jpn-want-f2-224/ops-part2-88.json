@@ -1,0 +1,182 @@
+[
+ {
+  "op": "seed.update",
+  "seed_number": 88,
+  "set": {
+   "target_text": "知らない人とは、まだ話す準備できてない",
+   "target_text_roman": "shiranai hito to wa, mada hanasu junbi dekitenai.",
+   "target1_audio_id": "5cedabfa-1941-4c88-9580-54b6e211be2f",
+   "target2_audio_id": "6d049184-4ded-4661-b8d7-b5fea9f946ea"
+  },
+  "expect": {
+   "known_text": "I'm not ready to talk to people I don't know yet",
+   "target_text": "知らない人とは、まだ話したくない",
+   "target1_audio_id": "6c1075b2-b718-4408-be27-78dcbd72d2aa"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0088L01",
+  "set": {
+   "target_text": "まだ話す準備できてない",
+   "target_text_roman": "mada hanasu junbi dekitenai",
+   "components": [
+    {
+     "known": "yet",
+     "target": "まだ"
+    },
+    {
+     "known": "talk",
+     "target": "話す"
+    },
+    {
+     "known": "not ready",
+     "target": "準備できてない"
+    }
+   ],
+   "target1_audio_id": "73877d25-2df0-4b45-ab43-38e99d840168",
+   "target2_audio_id": "fc66d00b-d27d-4aca-903d-4a3a7ff1a883"
+  },
+  "expect": {
+   "known_text": "not ready to talk yet",
+   "target_text": "まだ話したくない",
+   "target1_audio_id": "5685ca80-a42e-49de-bb81-0b0a47248095"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01B01",
+  "set": {
+   "target_text": "まだ話す準備できてない",
+   "target_text_roman": "mada hanasu junbi dekitenai",
+   "target1_audio_id": "73877d25-2df0-4b45-ab43-38e99d840168",
+   "target2_audio_id": "fc66d00b-d27d-4aca-903d-4a3a7ff1a883"
+  },
+  "expect": {
+   "seed_number": 88,
+   "lego_index": 1,
+   "known_text": "not ready to talk yet",
+   "target_text": "まだ話したくない",
+   "target1_audio_id": "5685ca80-a42e-49de-bb81-0b0a47248095"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01B04",
+  "set": {
+   "target_text": "まだ話す準備できてない",
+   "target_text_roman": "mada hanasu junbi dekitenai",
+   "target1_audio_id": "73877d25-2df0-4b45-ab43-38e99d840168",
+   "target2_audio_id": "fc66d00b-d27d-4aca-903d-4a3a7ff1a883"
+  },
+  "expect": {
+   "seed_number": 88,
+   "lego_index": 1,
+   "known_text": "I'm not ready to talk yet",
+   "target_text": "まだ話したくない",
+   "target1_audio_id": "5685ca80-a42e-49de-bb81-0b0a47248095"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01C02",
+  "set": {
+   "target_text": "話す準備できてない",
+   "target_text_roman": "hanasu junbi dekitenai",
+   "target1_audio_id": "d3230c71-2e47-4c50-aea2-e1e5d0f0b9e9",
+   "target2_audio_id": "eb48ec67-96a8-4d23-903e-e4b24c8544fe"
+  },
+  "expect": {
+   "seed_number": 88,
+   "lego_index": 1,
+   "known_text": "not ready to talk",
+   "target_text": "話したくない",
+   "target1_audio_id": "f099dbad-c3f1-4e2c-aa9b-e543d2ed8bd5"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U03",
+  "set": {
+   "target_text": "友だちにはまだ話す準備できてない",
+   "target_text_roman": "tomodachi ni wa mada hanasu junbi dekitenai",
+   "target1_audio_id": "a847ae6b-8653-46e2-b0de-13c56fb876ec",
+   "target2_audio_id": "50132c49-3b35-4aa0-a2ea-6deb3c56468e"
+  },
+  "expect": {
+   "seed_number": 88,
+   "lego_index": 1,
+   "known_text": "I'm not ready to talk to my friend yet",
+   "target_text": "友だちにはまだ話したくない",
+   "target1_audio_id": "a23a5d7d-6310-4e1e-a195-7b661003eec9"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U02",
+  "set": {
+   "target_text": "日本語ではまだ話す準備できてない",
+   "target_text_roman": "nihongo de wa mada hanasu junbi dekitenai",
+   "target1_audio_id": "db9d3f70-8b36-4e03-899c-c863bca6c14c",
+   "target2_audio_id": "f667aa5d-dce9-4daa-8ca8-5d30691910af"
+  },
+  "expect": {
+   "seed_number": 88,
+   "lego_index": 1,
+   "known_text": "I'm not ready to talk in Japanese yet",
+   "target_text": "日本語ではまだ話したくない",
+   "target1_audio_id": "8cda771c-14a3-4bd7-b916-18a321b5a292"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U01",
+  "set": {
+   "target_text": "今はまだ話す準備できてない",
+   "target_text_roman": "ima wa mada hanasu junbi dekitenai",
+   "target1_audio_id": "f7ed192d-b2ef-4ac2-947c-b4114ed86c72",
+   "target2_audio_id": "1fcaba8a-e77e-4831-8731-7f32c8925913"
+  },
+  "expect": {
+   "seed_number": 88,
+   "lego_index": 1,
+   "known_text": "I'm not ready to talk just yet",
+   "target_text": "今はまだ話したくない",
+   "target1_audio_id": "14a9afcb-b572-4b75-8e5f-0a07273081f1"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U04",
+  "set": {
+   "target_text": "まだ話す準備できてない、大丈夫？",
+   "target_text_roman": "mada hanasu junbi dekitenai, daijoobu?",
+   "target1_audio_id": "c02784f0-607f-4eaa-a7aa-feed82de26ff",
+   "target2_audio_id": "21d8a32f-32f6-4d55-a69b-300455ee726c"
+  },
+  "expect": {
+   "seed_number": 88,
+   "lego_index": 1,
+   "known_text": "I'm not ready to talk yet — is that okay?",
+   "target_text": "まだ話したくない、大丈夫？",
+   "target1_audio_id": "54ffac1c-66bb-457f-ba53-4a858ad50d21"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U05",
+  "set": {
+   "target_text": "知らない人とは、まだ話す準備できてない",
+   "target_text_roman": "shiranai hito to wa, mada hanasu junbi dekitenai.",
+   "target1_audio_id": "5cedabfa-1941-4c88-9580-54b6e211be2f",
+   "target2_audio_id": "6d049184-4ded-4661-b8d7-b5fea9f946ea"
+  },
+  "expect": {
+   "seed_number": 88,
+   "lego_index": 1,
+   "known_text": "I'm not ready to talk to people I don't know yet",
+   "target_text": "知らない人とは、まだ話したくない",
+   "target1_audio_id": "6c1075b2-b718-4408-be27-78dcbd72d2aa"
+  }
+ }
+]
