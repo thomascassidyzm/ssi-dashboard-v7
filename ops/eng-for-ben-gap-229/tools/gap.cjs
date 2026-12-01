@@ -71,7 +71,8 @@ async function plan() {
     g.edits.push({ kind: 'lego', id, from: { known_text: fk, target_text: ft }, to: { known_text: tk, target_text: tt } })
     want('known', tk, { lego: id, slot: 'known' }); want('presentation', TEMPLATE(tk), { lego: id, slot: 'presentation' })
     if (targetChanges) { want('target1', tt, { lego: id, slot: 'target1' }); want('target2', tt, { lego: id, slot: 'target2' }) }
-    const rows = [...(l.phrases || []).filter((p) => p.type === 'lego_debut'), (l.phrases || []).find((p) => p.id === `${COURSE}:${id}B01`)]
+    // the script-view 'lego_debut' row IS the course_legos row (its id is the LEGO uuid), covered by lego.update; only B01 is a phrase
+    const rows = [(l.phrases || []).find((p) => p.id === `${COURSE}:${id}B01`)]
     for (const p of rows) {
       if (!p) { held.push({ id, why: 'debut or B01 row missing live' }); continue }
       if (!norm(p.known_text).includes('...')) { held.push({ id: p.id, why: `no "..." live: "${p.known_text}"` }); continue }
@@ -147,10 +148,13 @@ function changeset() {
     for (const r of rs) for (const s of r.slots) mine.push(s.lego
       ? { op: 'audio.link', target: 'lego', lego_id: s.lego, slot: s.slot, audio_id: clip.get(`${r.role}|${r.text}`) }
       : { op: 'audio.link', target: 'phrase', phrase_id: s.phrase, slot: s.slot, audio_id: clip.get(`${r.role}|${r.text}`) })
+    // ONE changeset per LEGO, applied as one batch: a LEGO's text edits and its clip links land in one transaction
+    // (all 87 ops in one hit the 5 s statement cap, 1 Dec 13:43Z)
+    const f = path.join(DIR, 'changesets', `${g.lego}.changeset.jsonl`); fs.mkdirSync(path.dirname(f), { recursive: true })
+    if (!fs.existsSync(f)) cs.write(f, { course: COURSE, id: `eng_for_ben-229-${g.lego}`, job: '#229 (Kai)', why: `L35: delete the "…" from the Bengali prompt of ${g.lego}, new clips linked`, source: 'plan.json (live) + renders.jsonl' }, mine)
     ops.push(...mine)
   }
-  cs.write(F.cs, { course: COURSE, id: 'eng_for_ben-229', job: '#229 (Kai)', why: 'L35: delete the "…" from 9 Bengali LEGO prompts (S0599L02 grown, S0630L01 can), new clips linked', source: 'plan.json (live) + renders.jsonl' }, ops)
-  console.log(`changeset: ${ops.length} ops; held ${JSON.stringify(held)}`)
+  console.log(`changeset: ${ops.length} ops in ${p.edits.length - held.length} files; held ${JSON.stringify(held)}`)
 }
 
 async function readback() {
@@ -161,10 +165,10 @@ async function readback() {
   for (const g of p.edits) {
     const l = legoOfLive(live, g.lego)
     for (const e of g.edits) {
-      const row = e.kind === 'lego' ? l : (l?.phrases || []).find((x) => x.id === e.id)
+      const row = e.kind === 'lego' ? (l?.phrases || []).find((x) => x.type === 'lego_debut') : (l?.phrases || []).find((x) => x.id === e.id)
       const text = row ? { known: row.known_text, target: row.target_text } : null
       const ok = !!row && norm(row.known_text) === norm(e.to.known_text) && norm(row.target_text) === norm(e.to.target_text)
-      const served = row && e.kind !== 'lego' ? { known: row.known_audio_uuid, target1: row.target1_audio_uuid, target2: row.target2_audio_uuid } : null
+      const served = row ? { known: row.known_audio_uuid, target1: row.target1_audio_uuid, target2: row.target2_audio_uuid } : null
       const r = { id: e.id, kind: e.kind, text_ok: ok, text, served }
       if (served) {
         for (const [s, v] of Object.entries(served)) if (!v) silent.push(`${e.id} ${s}`)
@@ -177,7 +181,7 @@ async function readback() {
     }
   }
   const out = { at: new Date().toISOString(), rows_checked: rows.length, silent_slots: silent.length, silent, wrong, rows,
-    note: 'LEGO rows: script-view does not return course_legos audio columns; their links are the changeset ledger + the debut row (same clips).' }
+    note: 'LEGO rows are read from script-view\'s lego_debut row (the course_legos row itself); presentation slot is checked against the ledger, not served here.' }
   fs.writeFileSync(F.rb, JSON.stringify(out, null, 1))
   console.log(`readback: ${rows.length} rows, ${silent.length} silent, ${wrong.length} wrong`, wrong.slice(0, 20))
 }
