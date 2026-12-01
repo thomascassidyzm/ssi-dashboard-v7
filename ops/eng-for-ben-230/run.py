@@ -28,7 +28,7 @@ SLOT_COL = {'known': 'known_audio_id', 'target1': 'target1_audio_id', 'target2':
 def post(path, body):
   req = urllib.request.Request(POPTY + path, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json', 'x-agent-id': AGENT})
   try:
-    return json.load(urllib.request.urlopen(req, timeout=180))
+    return json.load(urllib.request.urlopen(req, timeout=900))
   except urllib.error.HTTPError as e:
     t = e.read().decode()
     try: return json.loads(t)
@@ -93,13 +93,18 @@ def render(groups):
     for key, v in res.items():
       if v['how'] != 'render' or key not in want: continue
       role, text = key.split('|', 1)
+      # library first again: a render whose answer was lost to a client timeout is already in the library
+      d = post('/api/audio/render', {'courseCode': COURSE, 'role': role, 'text': text, 'purpose': 'cs #230 recheck', 'dryRun': True})
+      if d.get('ok') and d.get('source') == 'library':
+        v.update({'how': 'library', 'audioId': d['audioId']}); print('library (already there)', role, text); continue
       r = post('/api/audio/render', {'courseCode': COURSE, 'role': role, 'text': text, 'purpose': 'cs #230 eng_for_ben re-gloss/re-cut'})
       f.write(json.dumps({'at': datetime.datetime.utcnow().isoformat() + 'Z', 'role': role, 'text': text, 'ok': r.get('ok'), 'source': r.get('source'), 'audioId': r.get('audioId'), 'charsSpent': r.get('charsSpent'), 'code': r.get('code'), 'error': r.get('error')}, ensure_ascii=False) + '\n')
       if r.get('ok') and r.get('audioId'):
         v.update({'how': 'rendered', 'audioId': r['audioId'], 'charsSpent': r.get('charsSpent')})
       else:
         v.update({'how': 'HOLD', 'why': r.get('code') or r.get('error')})
-      print(v['how'], role, r.get('charsSpent'), text)
+      print(v['how'], role, r.get('charsSpent'), text, flush=True)
+      json.dump(res, open(os.path.join(HERE, 'resolve.json'), 'w'), ensure_ascii=False, indent=1); f.flush()
   json.dump(res, open(os.path.join(HERE, 'resolve.json'), 'w'), ensure_ascii=False, indent=1)
 
 
