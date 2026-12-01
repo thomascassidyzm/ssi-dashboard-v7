@@ -1,0 +1,598 @@
+{
+ "course": "ita_for_eng",
+ "job": "#474",
+ "at": "2026-12-01T19:20:21.100Z",
+ "source": "Popty GET /seeds + /lego/:id/basket + /presentation/:id",
+ "groups": [
+  {
+   "lego": "S0209L03",
+   "old": "meeting together as a group",
+   "to": "meeting as a group",
+   "target": "incontrandosi come gruppo",
+   "oldIntro": "The Italian for: 'meeting together as a group', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+   "oldIntroAudio": "ddc625af-c0c2-4fc8-b755-103fe1142d33",
+   "edits": [
+    {
+     "op": "lego.update",
+     "lego_id": "S0209L03",
+     "set": {
+      "known_text": "meeting as a group"
+     },
+     "expect": {
+      "known_text": "meeting together as a group"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03B01",
+     "set": {
+      "known_text": "meeting as a group"
+     },
+     "expect": {
+      "known_text": "meeting together as a group"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03U01",
+     "set": {
+      "known_text": "they want to learn Italian by meeting as a group"
+     },
+     "expect": {
+      "known_text": "they want to learn Italian by meeting together as a group"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03U03",
+     "set": {
+      "known_text": "it is important to work by meeting as a group"
+     },
+     "expect": {
+      "known_text": "it is important to work by meeting together as a group"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03U05",
+     "set": {
+      "known_text": "I'd like to continue learning by meeting as a group"
+     },
+     "expect": {
+      "known_text": "I'd like to continue learning by meeting together as a group"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03U06",
+     "set": {
+      "known_text": "they don't want to learn by meeting as a group"
+     },
+     "expect": {
+      "known_text": "they dont want to learn by meeting together as a group"
+     }
+    }
+   ]
+  },
+  {
+   "lego": "S0543L01",
+   "old": "she turned out to be right",
+   "to": "she was right",
+   "target": "aveva ragione",
+   "oldIntro": "The Italian for: 'she turned out to be right', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+   "oldIntroAudio": "c72bcf89-4739-4ee9-bff8-123797e7b86f",
+   "edits": [
+    {
+     "op": "lego.update",
+     "lego_id": "S0543L01",
+     "set": {
+      "known_text": "she was right"
+     },
+     "expect": {
+      "known_text": "she turned out to be right"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01B01",
+     "set": {
+      "known_text": "she was right"
+     },
+     "expect": {
+      "known_text": "she turned out to be right"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01B02",
+     "set": {
+      "known_text": "she was right about that"
+     },
+     "expect": {
+      "known_text": "she turned out to be right about that"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U01",
+     "set": {
+      "known_text": "but she was right"
+     },
+     "expect": {
+      "known_text": "but she turned out to be right"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U02",
+     "set": {
+      "known_text": "she was right about not going outside"
+     },
+     "expect": {
+      "known_text": "she turned out to be right about not going outside"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U03",
+     "set": {
+      "known_text": "I was wrong but she was right"
+     },
+     "expect": {
+      "known_text": "I was wrong but she turned out to be right"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U04",
+     "set": {
+      "known_text": "she was right about the whole story"
+     },
+     "expect": {
+      "known_text": "she turned out to be right about the whole story"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U05",
+     "set": {
+      "known_text": "she was right that it was stupid"
+     },
+     "expect": {
+      "known_text": "she turned out to be right that it was stupid"
+     }
+    },
+    {
+     "op": "phrase.delete",
+     "phrase_id": "ita_for_eng:S0543L01U06",
+     "was": "she was right | aveva ragione"
+    }
+   ]
+  },
+  {
+   "lego": "S0582L01",
+   "old": "how is it",
+   "to": "what's it like",
+   "target": "com'è",
+   "oldIntro": "The Italian for: 'how is it', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+   "oldIntroAudio": "3c52b4d5-1708-4eaf-be42-ba200bab1561",
+   "edits": [
+    {
+     "op": "lego.update",
+     "lego_id": "S0582L01",
+     "set": {
+      "known_text": "what's it like"
+     },
+     "expect": {
+      "known_text": "how is it"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B01",
+     "set": {
+      "known_text": "what's it like?"
+     },
+     "expect": {
+      "known_text": "how is it?"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B02",
+     "set": {
+      "known_text": "what's it like here?"
+     },
+     "expect": {
+      "known_text": "how is it here?"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B03",
+     "set": {
+      "known_text": "what's it like to spend time outdoors?"
+     },
+     "expect": {
+      "known_text": "how is it to spend time outdoors?"
+     }
+    }
+   ]
+  },
+  {
+   "lego": "S0603L04",
+   "old": "in that period",
+   "to": "at the time",
+   "target": "in quel periodo",
+   "oldIntro": "The Italian for: 'in that period', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+   "oldIntroAudio": "93c443d3-1471-4d6e-8d35-e97f07342cea",
+   "edits": [
+    {
+     "op": "lego.update",
+     "lego_id": "S0603L04",
+     "set": {
+      "known_text": "at the time"
+     },
+     "expect": {
+      "known_text": "in that period"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B01",
+     "set": {
+      "known_text": "at the time"
+     },
+     "expect": {
+      "known_text": "in that period"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B02",
+     "set": {
+      "known_text": "we didn't have anything at the time"
+     },
+     "expect": {
+      "known_text": "we didn't have anything in that period"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B03",
+     "set": {
+      "known_text": "she was young at the time"
+     },
+     "expect": {
+      "known_text": "she was young in that period"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U02",
+     "set": {
+      "known_text": "a lot happened at the time"
+     },
+     "expect": {
+      "known_text": "a lot happened in that period"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U03",
+     "set": {
+      "known_text": "she was very young at the time"
+     },
+     "expect": {
+      "known_text": "she was very young in that period"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U04",
+     "set": {
+      "known_text": "he was learning Italian at the time"
+     },
+     "expect": {
+      "known_text": "he was learning Italian in that period"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U05",
+     "set": {
+      "known_text": "they were friends at the time"
+     },
+     "expect": {
+      "known_text": "they were friends in that period"
+     }
+    }
+   ]
+  }
+ ],
+ "held": [],
+ "renders": [
+  {
+   "role": "known",
+   "text": "meeting as a group",
+   "slots": [
+    {
+     "lego": "S0209L03",
+     "slot": "known"
+    },
+    {
+     "phrase": "ita_for_eng:S0209L03B01",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'meeting as a group', is:",
+   "slots": [
+    {
+     "lego": "S0209L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "they want to learn Italian by meeting as a group",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0209L03U01",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it is important to work by meeting as a group",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0209L03U03",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'd like to continue learning by meeting as a group",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0209L03U05",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "they don't want to learn by meeting as a group",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0209L03U06",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she was right",
+   "slots": [
+    {
+     "lego": "S0543L01",
+     "slot": "known"
+    },
+    {
+     "phrase": "ita_for_eng:S0543L01B01",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'she was right', is:",
+   "slots": [
+    {
+     "lego": "S0543L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she was right about that",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0543L01B02",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "but she was right",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0543L01U01",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she was right about not going outside",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0543L01U02",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I was wrong but she was right",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0543L01U03",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she was right about the whole story",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0543L01U04",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she was right that it was stupid",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0543L01U05",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what's it like",
+   "slots": [
+    {
+     "lego": "S0582L01",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'what's it like', is:",
+   "slots": [
+    {
+     "lego": "S0582L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what's it like?",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0582L01B01",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what's it like here?",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0582L01B02",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what's it like to spend time outdoors?",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0582L01B03",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "at the time",
+   "slots": [
+    {
+     "lego": "S0603L04",
+     "slot": "known"
+    },
+    {
+     "phrase": "ita_for_eng:S0603L04B01",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'at the time', is:",
+   "slots": [
+    {
+     "lego": "S0603L04",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "we didn't have anything at the time",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0603L04B02",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she was young at the time",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0603L04B03",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "a lot happened at the time",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0603L04U02",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she was very young at the time",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0603L04U03",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he was learning Italian at the time",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0603L04U04",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "they were friends at the time",
+   "slots": [
+    {
+     "phrase": "ita_for_eng:S0603L04U05",
+     "slot": "known"
+    }
+   ]
+  }
+ ]
+}
