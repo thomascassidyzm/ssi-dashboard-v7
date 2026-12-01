@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0243L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0243L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0243L02U03","set":{"known_text":"it's not easy to find the same thing to eat here","target_text":"non è facile trovare la stessa cosa da mangiare qui"},"expect":{"known_text":"she wants the same thing to eat","target_text":"vuole la stessa cosa da mangiare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0243L02U03","slot":"known","audio_id":"06c31c0c-5d47-41b9-9e6e-8571e09d214a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0243L02U03","slot":"target1","audio_id":"429932f9-542f-4eba-966d-50e446d67d65"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0243L02U03","slot":"target2","audio_id":"7e0dd111-2f4f-4456-ae27-6d69bbb54773"}

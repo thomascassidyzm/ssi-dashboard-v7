@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0059L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0059L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0059L03U05","set":{"known_text":"we want to meet up next week","target_text":"vogliamo incontrarci la settimana prossima"},"expect":{"known_text":"I wanted to do it next week","target_text":"volevo fare questo la settimana prossima"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0059L03U05","slot":"known","audio_id":"b33d328f-97e0-4186-99e5-9a5b05cb74f1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0059L03U05","slot":"target1","audio_id":"cae41592-8015-4c02-80ef-d7c5b2c3e2a0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0059L03U05","slot":"target2","audio_id":"94da1918-4558-41cf-8dc3-fdce0d7853ff"}

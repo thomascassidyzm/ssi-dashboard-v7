@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0038L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0038L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0038L02U05","set":{"known_text":"I've been trying to speak Italian with someone else for a week","target_text":"sto provando a parlare italiano con qualcun altro da una settimana"},"expect":{"known_text":"I've been speaking Italian for a week","target_text":"sto parlando italiano da una settimana"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0038L02U05","slot":"known","audio_id":"d7796e7a-dace-472f-8bf3-6b3d1ac01842"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0038L02U05","slot":"target1","audio_id":"b3e37df2-5c26-42de-bd28-2cbddb409a70"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0038L02U05","slot":"target2","audio_id":"8d54bf73-1d3b-4649-8bbe-8947f6ef5694"}

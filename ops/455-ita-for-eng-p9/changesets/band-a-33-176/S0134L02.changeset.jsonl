@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0134L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0134L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0134L02U08","set":{"known_text":"I don't understand why you work at something so difficult","target_text":"non capisco perché lavori a qualcosa di così difficile"},"expect":{"known_text":"I think you work at something interesting","target_text":"penso che lavori a qualcosa di interessante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0134L02U08","slot":"known","audio_id":"e93cbb3b-fa52-4222-8beb-c001d6921386"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0134L02U08","slot":"target1","audio_id":"f88a3860-e68d-4786-b0f8-300ba3a760e6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0134L02U08","slot":"target2","audio_id":"b13efc43-3fe1-40e2-941f-dd98315a8c45"}

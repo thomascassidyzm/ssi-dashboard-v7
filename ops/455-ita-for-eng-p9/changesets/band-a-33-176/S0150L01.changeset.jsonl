@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0150L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0150L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0150L01U03","set":{"known_text":"can you tell me why you are learning Italian?","target_text":"puoi dirmi perché stai imparando italiano?"},"expect":{"known_text":"can you tell me what to do?","target_text":"puoi dirmi cosa fare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U03","slot":"known","audio_id":"055d2e01-90bf-4eb5-b0bd-435c8c09badd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U03","slot":"target1","audio_id":"61505820-d3ee-4ef9-ab1d-5965a1ca3a25"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U03","slot":"target2","audio_id":"1f7ec18f-50af-45a2-89ab-83be0d2f2d83"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0150L01U05","set":{"known_text":"can you tell me if you're ready to go?","target_text":"puoi dirmi se sei pronto ad andare?"},"expect":{"known_text":"can you tell me what you think?","target_text":"puoi dirmi cosa pensi?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U05","slot":"known","audio_id":"f64063e7-96d9-4025-8a09-38bff913e4df"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U05","slot":"target1","audio_id":"5b77065f-b989-4e3c-98a9-bf57aa6dd221"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U05","slot":"target2","audio_id":"ba18ea2c-165b-4ed5-ba0b-d0d4ab20aa92"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0150L01U09","set":{"known_text":"can you tell me what I need to do next week?","target_text":"puoi dirmi quello che devo fare la settimana prossima?"},"expect":{"known_text":"can you tell me when you'll finish?","target_text":"puoi dirmi quando finirai?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U09","slot":"known","audio_id":"7e679bf0-3d6c-431e-8386-c1eb8c4c14e6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U09","slot":"target1","audio_id":"6827f33a-a369-484e-8adb-e953c57b542f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L01U09","slot":"target2","audio_id":"108dd1fa-16d4-4f28-a911-6570dd2b8762"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0374L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0374L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.401Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0374L01U05","set":{"known_text":"I thought it was too late to call you","target_text":"pensavo che fosse troppo tardi per chiamarti"},"expect":{"known_text":"I thought it was rather silent","target_text":"pensavo che fosse piuttosto silenzioso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0374L01U05","slot":"known","audio_id":"e704d217-5e1e-4869-9976-602cf522721d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0374L01U05","slot":"target1","audio_id":"59de2eac-8bb8-48e8-bf27-8abe6d628a19"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0374L01U05","slot":"target2","audio_id":"9821fd35-e28b-493d-bb51-66eb9dc506b7"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0100L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0100L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0100L01U07","set":{"known_text":"you shouldn't speak so quickly","target_text":"non dovresti parlare così velocemente"},"expect":{"known_text":"you shouldn't play something else","target_text":"non dovresti suonare qualcos'altro"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0100L01U07","slot":"known","audio_id":"e6ccd657-2c03-43bb-b487-041aa6608c32"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0100L01U07","slot":"target1","audio_id":"c4abba32-4406-4fb4-b78e-da039901e973"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0100L01U07","slot":"target2","audio_id":"d65831b0-217d-4b8c-b974-ff11bf4218a9"}

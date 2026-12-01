@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0211L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0211L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.396Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0211L01U03","set":{"known_text":"they told us that we need to finish everything","target_text":"ci hanno detto che dobbiamo finire tutto"},"expect":{"known_text":"they told us it was important","target_text":"ci hanno detto che era importante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0211L01U03","slot":"known","audio_id":"72f816ab-92ad-432e-a114-dfc2bea520b6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0211L01U03","slot":"target1","audio_id":"c1538e79-6a15-4bc3-ba9d-3658b1824835"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0211L01U03","slot":"target2","audio_id":"47a8a964-a82a-4bda-bec2-6e6cf834f308"}

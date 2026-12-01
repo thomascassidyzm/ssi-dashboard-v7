@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0059L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0059L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0059L02U05","set":{"known_text":"I'm not sure what I need to do today","target_text":"non sono sicuro di quello che devo fare oggi"},"expect":{"known_text":"I can say what I need to do","target_text":"posso dire quello che devo fare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0059L02U05","slot":"known","audio_id":"ace55ef5-3ad4-4cb3-ba76-94a9a733f62d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0059L02U05","slot":"target1","audio_id":"aab37cfd-bbf7-40f7-ad26-c2d42d381634"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0059L02U05","slot":"target2","audio_id":"c847fd05-e737-4c0b-8348-729142fd4bf4"}

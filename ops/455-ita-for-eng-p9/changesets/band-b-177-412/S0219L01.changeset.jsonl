@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0219L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0219L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0219L01U07","set":{"known_text":"it was fun to learn Italian with you","target_text":"è stato divertente imparare l'italiano con te"},"expect":{"known_text":"it was nice to meet you","target_text":"è stato bello incontrarti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0219L01U07","slot":"known","audio_id":"c3569c79-46a1-4bfa-90c6-673e7a26fddd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0219L01U07","slot":"target1","audio_id":"3ce8c8a2-959a-40df-86ca-08cd9e9cd117"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0219L01U07","slot":"target2","audio_id":"71e5ae98-3bd5-4cf6-a7a6-d321c93eb893"}

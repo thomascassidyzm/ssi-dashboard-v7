@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0064L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0064L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0064L01U08","set":{"known_text":"it's easy when you speak slowly","target_text":"è facile quando parli lentamente"},"expect":{"known_text":"speaking Italian isn't easy","target_text":"parlare italiano non è facile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0064L01U08","slot":"known","audio_id":"2fc1ec90-552c-49ec-b44b-195df7295b89"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0064L01U08","slot":"target1","audio_id":"41d01378-624a-4110-a172-08015ea85f8d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0064L01U08","slot":"target2","audio_id":"68c89cdd-6e6a-4852-9951-5e81ad8538ab"}

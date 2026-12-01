@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0051L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0051L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0051L02U07","set":{"known_text":"I'm not sure if I can say interesting things in Italian","target_text":"non sono sicuro se posso dire cose interessanti in italiano"},"expect":{"known_text":"I need to say interesting things","target_text":"ho bisogno di dire cose interessanti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0051L02U07","slot":"known","audio_id":"df0bcae0-6a5b-4ce9-8f2d-e9ddd6c2bb35"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0051L02U07","slot":"target1","audio_id":"28a893f2-897d-47a4-8c0f-e45bcfcc8b64"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0051L02U07","slot":"target2","audio_id":"c6ed24fc-668a-41fe-af52-1c210a956b8a"}

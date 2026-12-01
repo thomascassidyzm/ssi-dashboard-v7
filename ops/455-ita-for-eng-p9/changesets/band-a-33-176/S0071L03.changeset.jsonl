@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0071L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0071L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0071L03U02","set":{"known_text":"he doesn't want to tell anyone the truth","target_text":"non vuole dire la verità a nessuno"},"expect":{"known_text":"I don't want to speak to anyone now","target_text":"non voglio parlare a nessuno adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0071L03U02","slot":"known","audio_id":"ef19bf9f-6d5b-4c98-adf9-31918f82693a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0071L03U02","slot":"target1","audio_id":"4b990141-e436-456b-acfc-020b333201d3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0071L03U02","slot":"target2","audio_id":"63cbe72e-bf47-46e5-a7a1-59418b5e5491"}
