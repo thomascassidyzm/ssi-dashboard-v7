@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0253L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0253L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.398Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0253L01U04","set":{"known_text":"it's important to be ready before you leave","target_text":"è importante essere pronto prima che tu vada via"},"expect":{"known_text":"I want to be ready here","target_text":"voglio essere pronto qui"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0253L01U04","slot":"known","audio_id":"504a0a8c-8225-4e08-ae7d-fe3eeadfb8a0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0253L01U04","slot":"target1","audio_id":"fd72e975-8ed0-49ef-bc24-9e7237299dcf"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0253L01U04","slot":"target2","audio_id":"2cf83410-ae45-4f7b-9d00-3e0db3341214"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0253L01U05","set":{"known_text":"I think I should be here at six o'clock","target_text":"penso che dovrei essere qui alle sei"},"expect":{"known_text":"I should be ready soon","target_text":"dovrei essere pronto presto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0253L01U05","slot":"known","audio_id":"eb57b6f8-1342-4379-b318-7b1575316c56"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0253L01U05","slot":"target1","audio_id":"d1180aa8-d526-4db6-b292-348457d8dbf3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0253L01U05","slot":"target2","audio_id":"8b18e6b0-ad1a-4d94-a92e-e2b41229a18c"}

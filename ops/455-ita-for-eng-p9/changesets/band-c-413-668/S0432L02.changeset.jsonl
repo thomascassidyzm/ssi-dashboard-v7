@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0432L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0432L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0432L02U03","set":{"known_text":"they want you to ask how old he is","target_text":"vogliono che tu chieda quanti anni ha"},"expect":{"known_text":"they want you to ask something","target_text":"vogliono che tu chieda qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U03","slot":"known","audio_id":"d21baba9-7043-4007-9973-a15c70e7ac8f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U03","slot":"target1","audio_id":"8669a2ef-f7a5-4a8b-ac50-d6cd2a5e1769"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U03","slot":"target2","audio_id":"4b4f6af6-c9f9-4b5a-b974-245b63f3e715"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0432L02U04","set":{"known_text":"I know they want you to ask, but I don't want to","target_text":"so che vogliono che tu chieda, ma non voglio"},"expect":{"known_text":"they want you to ask why","target_text":"vogliono che tu chieda perché"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U04","slot":"known","audio_id":"9d6f4d52-2157-4aac-a93f-7405aff1794f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U04","slot":"target1","audio_id":"9329a071-7950-41b8-ab86-4575192d0661"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U04","slot":"target2","audio_id":"94ad0d44-e558-48a6-a6b4-39843c018a41"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0432L02U05","set":{"known_text":"why do they want you to ask them?","target_text":"perché vogliono che tu chieda a loro?"},"expect":{"known_text":"they want you to ask them","target_text":"vogliono che tu chieda a loro"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U05","slot":"known","audio_id":"5d97b59e-6bcc-4ff5-964b-818f1c59ddf8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U05","slot":"target1","audio_id":"d6227c12-df4e-4172-a6a2-1539ee8bd8b7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L02U05","slot":"target2","audio_id":"c2d5c906-54ad-4993-b4db-f8bd8d81b5e7"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0581L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0581L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0581L02U02","set":{"known_text":"I'd like you to tell me a little more about what it's like","target_text":"vorrei che mi dicessi qualcosa in più su com'è"},"expect":{"known_text":"I'd like to know a little more about what it's like","target_text":"mi piacerebbe sapere qualcosa in più su com'è"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0581L02U02","slot":"known","audio_id":"45aa54db-9f0b-4ebd-b8bf-4746eadfdb68"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0581L02U02","slot":"target1","audio_id":"8eb92a36-4b33-48b5-9380-2e4870524bf1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0581L02U02","slot":"target2","audio_id":"06446b73-4ff8-4ff5-a5d7-16075beeb756"}

@@ -1,0 +1,17 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0201L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0201L03 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.394Z","ops":16}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0201L03U05","set":{"known_text":"it was difficult to guess what was going to happen","target_text":"era difficile indovinare che cosa sarebbe successo"},"expect":{"known_text":"she wanted to know what was going to happen","target_text":"voleva sapere che cosa sarebbe successo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U05","slot":"known","audio_id":"334a0a60-b865-4af2-9d50-deb10398451c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U05","slot":"target1","audio_id":"c7b500ff-87fa-4240-ab98-c234a7d49837"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U05","slot":"target2","audio_id":"e9ade0fb-a96e-41d1-8cd7-09fe471cd94d"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0201L03U06","set":{"known_text":"we talked about what was going to happen","target_text":"abbiamo parlato di che cosa sarebbe successo"},"expect":{"known_text":"we wanted to understand what was going to happen","target_text":"volevamo capire che cosa sarebbe successo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U06","slot":"known","audio_id":"ef2f210e-fe68-4786-b8fb-b1c9cd0eaa09"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U06","slot":"target1","audio_id":"3ccbbb3a-05c4-4998-b485-d60de275b6af"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U06","slot":"target2","audio_id":"198a2237-d6f8-4f81-bd39-ab6595dd630c"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0201L03U13","set":{"known_text":"I didn't want to think about what was going to happen","target_text":"non volevo pensare a che cosa sarebbe successo"},"expect":{"known_text":"I didn't want to know what was going to happen","target_text":"non volevo sapere che cosa sarebbe successo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U13","slot":"known","audio_id":"931d4b7d-4653-4b6b-b1b5-32305a9d1123"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U13","slot":"target1","audio_id":"b4648f03-e70c-41ec-8086-30258d88cb5f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U13","slot":"target2","audio_id":"f276a842-af2f-4df7-a806-c9ddbfb7d75f"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0201L03U14","set":{"known_text":"we didn't want to wait to find out what was going to happen","target_text":"non volevamo aspettare per scoprire che cosa sarebbe successo"},"expect":{"known_text":"we didn't want to know what was going to happen","target_text":"non volevamo sapere che cosa sarebbe successo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U14","slot":"known","audio_id":"44eb1d02-ea62-4374-a069-50e67953b994"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U14","slot":"target1","audio_id":"e13c8c8f-a33d-48eb-8100-10b55856f83b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0201L03U14","slot":"target2","audio_id":"bc90f956-4e2b-48bb-b112-20600def5804"}

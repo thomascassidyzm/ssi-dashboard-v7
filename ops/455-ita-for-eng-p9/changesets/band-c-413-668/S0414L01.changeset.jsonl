@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0414L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0414L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0414L01U05","set":{"known_text":"we want to buy a bottle of something for the party","target_text":"vogliamo comprare una bottiglia di qualcosa per la festa"},"expect":{"known_text":"could we have a bottle of something?","target_text":"potremmo avere una bottiglia di qualcosa?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0414L01U05","slot":"known","audio_id":"abd43b4a-999f-4587-96e2-2d0adce47eef"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0414L01U05","slot":"target1","audio_id":"496a308d-3ce5-4ad8-928e-3b1a63483e45"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0414L01U05","slot":"target2","audio_id":"7fd90b45-194c-4835-b686-3f3bcc23df26"}

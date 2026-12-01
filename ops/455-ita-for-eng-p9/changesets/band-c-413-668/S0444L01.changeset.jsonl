@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0444L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0444L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0444L01U02","set":{"known_text":"they thought they would win","target_text":"pensavano di vincere"},"expect":{"known_text":"they thought it was perfect","target_text":"pensavano che fosse perfetto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U02","slot":"known","audio_id":"bcfbfd48-681a-47cd-96e5-e70dccb2c9ab"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U02","slot":"target1","audio_id":"48b7aa5c-ac87-4b4f-a017-ca79fb6c7443"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U02","slot":"target2","audio_id":"cb78be1a-bc99-4d0d-a546-bb2b2bc43f04"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0444L01U04","set":{"known_text":"they thought that he was too young","target_text":"pensavano che fosse troppo giovane"},"expect":{"known_text":"they thought it was better","target_text":"pensavano che fosse meglio"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U04","slot":"known","audio_id":"2e6ee6a1-b922-43ca-8cc8-fb9a07c0839f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U04","slot":"target1","audio_id":"c13dfee0-67fd-4fa8-aef3-1305dbeb48f8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U04","slot":"target2","audio_id":"891f0b0c-5cf0-4934-93a4-c1eabee3ad12"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0444L01U05","set":{"known_text":"what did they think about it?","target_text":"che cosa ne pensavano?"},"expect":{"known_text":"they thought it was new","target_text":"pensavano che fosse nuovo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U05","slot":"known","audio_id":"694beb3c-56d1-4f94-9d23-2ea6881a0883"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U05","slot":"target1","audio_id":"6ee612e4-96cb-4863-a4fe-0b470a00d265"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0444L01U05","slot":"target2","audio_id":"f843bd50-f8b4-489d-b209-9e2b7c98a369"}

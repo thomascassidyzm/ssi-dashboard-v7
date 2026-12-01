@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0412L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0412L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.402Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0412L02U02","set":{"known_text":"it's not easy to allow them to make mistakes","target_text":"non è facile permettere loro di fare errori"},"expect":{"known_text":"we couldn't allow them to fight","target_text":"non potevamo permettere loro di litigare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0412L02U02","slot":"known","audio_id":"7206bf59-3c4b-4926-9f31-ce52bd05bab0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0412L02U02","slot":"target1","audio_id":"7ef76bba-1d34-4090-9fb2-2d31c4d664e1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0412L02U02","slot":"target2","audio_id":"9bc8b214-5b24-490c-a136-8cb02e1c7be3"}

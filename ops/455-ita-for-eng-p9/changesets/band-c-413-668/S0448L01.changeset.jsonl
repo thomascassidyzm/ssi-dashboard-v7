@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0448L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0448L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0448L01U03","set":{"known_text":"I think they'll be happy to see you","target_text":"penso che saranno felici di vederti"},"expect":{"known_text":"they'll be happy to decide","target_text":"saranno felici di decidere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0448L01U03","slot":"known","audio_id":"1d15dd22-b16a-4046-b502-383c7cc4c164"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0448L01U03","slot":"target1","audio_id":"94e50a64-28c7-4b2b-8d8c-443fb5d90f4f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0448L01U03","slot":"target2","audio_id":"ed3a2329-2b73-4e8b-b062-92492f36619b"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0448L01U04","set":{"known_text":"they'll be happy to stay with us for a while","target_text":"saranno felici di restare con noi per un po'"},"expect":{"known_text":"they'll be happy to develop","target_text":"saranno felici di sviluppare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0448L01U04","slot":"known","audio_id":"99d40feb-1f1f-4e4f-af31-b0c1615148a0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0448L01U04","slot":"target1","audio_id":"5827cafc-b307-4204-ae97-b62f5c632f8b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0448L01U04","slot":"target2","audio_id":"3aadf16a-6968-4648-8d45-9de05dd40cf8"}

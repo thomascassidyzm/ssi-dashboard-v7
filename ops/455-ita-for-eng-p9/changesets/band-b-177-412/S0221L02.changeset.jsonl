@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0221L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0221L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0221L02U05","set":{"known_text":"do you want to see a film tonight?","target_text":"vuoi vedere un film stasera?"},"expect":{"known_text":"I watched a fantastic film","target_text":"ho guardato un film fantastico"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0221L02U05","slot":"known","audio_id":"f0881bbd-6eec-4e26-84c1-2e02c1b74e78"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0221L02U05","slot":"target1","audio_id":"b5a92f7b-81db-4275-998a-8577d44268d2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0221L02U05","slot":"target2","audio_id":"ca244d48-cdd8-4510-94e3-ad6a8bdf641d"}

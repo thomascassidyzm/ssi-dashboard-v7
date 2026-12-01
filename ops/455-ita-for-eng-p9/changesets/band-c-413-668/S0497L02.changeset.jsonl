@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0497L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0497L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0497L02U07","set":{"known_text":"I don't think that you need to worry","target_text":"non penso che tu abbia bisogno di preoccuparti"},"expect":{"known_text":"they think that you need to sleep now","target_text":"pensano che tu abbia bisogno di dormire adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0497L02U07","slot":"known","audio_id":"e7fc5d19-47c9-466c-8212-5adbdfa282c7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0497L02U07","slot":"target1","audio_id":"738ef512-6f2e-45b6-8090-b5a33e8828ec"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0497L02U07","slot":"target2","audio_id":"a91fb033-e559-4db9-a6f8-a486cd692045"}

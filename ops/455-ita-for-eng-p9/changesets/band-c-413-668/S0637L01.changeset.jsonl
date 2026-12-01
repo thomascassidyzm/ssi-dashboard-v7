@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0637L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0637L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0637L01U06","set":{"known_text":"where is the shop near the hotel?","target_text":"dov'è il negozio vicino all'hotel?"},"expect":{"known_text":"where is the tea?","target_text":"dov'è il tè?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0637L01U06","slot":"known","audio_id":"889ac967-9ac4-4368-a011-cc9b553b3e6f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0637L01U06","slot":"target1","audio_id":"4254fb72-bf14-44f7-8131-042a4100cb8b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0637L01U06","slot":"target2","audio_id":"07a372dc-47f8-479c-b23c-f4eb5903efaa"}

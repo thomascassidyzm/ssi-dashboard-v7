@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0227L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0227L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0227L02U09","set":{"known_text":"I'm not sure if he will tell me the truth","target_text":"non sono sicuro se mi dirà la verità"},"expect":{"known_text":"I think he will tell me something","target_text":"penso che mi dirà qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0227L02U09","slot":"known","audio_id":"700984b7-9135-4c99-ae46-42e235aa8fd9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0227L02U09","slot":"target1","audio_id":"7c7b43b3-00fc-4b3c-bd7d-e0ac108ba39e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0227L02U09","slot":"target2","audio_id":"613e598b-fe3e-4dc2-ad47-2fe8eba7df15"}

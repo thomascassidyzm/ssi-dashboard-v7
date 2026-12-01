@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0620L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0620L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.635Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0620L02U04","set":{"known_text":"I haven't seen anyone since the last time","target_text":"non ho visto nessuno dall'ultima volta"},"expect":{"known_text":"it's better from the last time","target_text":"è meglio dall'ultima volta"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0620L02U04","slot":"known","audio_id":"0514b535-7e1d-4e64-98b1-ecf65e2a7d6e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0620L02U04","slot":"target1","audio_id":"32313edf-8d4e-443a-a791-32d61f13012c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0620L02U04","slot":"target2","audio_id":"519f0631-c5e3-45e1-b66a-f95cd5e34d97"}

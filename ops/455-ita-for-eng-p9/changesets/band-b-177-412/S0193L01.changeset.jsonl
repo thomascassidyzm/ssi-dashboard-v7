@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0193L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0193L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.394Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0193L01U02","set":{"known_text":"I'm sorry but I'm too busy, could you come back later on?","target_text":"mi dispiace, ma sono troppo occupato, potresti tornare più tardi?"},"expect":{"known_text":"I'm sorry but I'm too busy to help you","target_text":"mi dispiace, ma sono troppo occupato per aiutarti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0193L01U02","slot":"known","audio_id":"a3f22679-3084-4682-b74d-a001a82f65fa"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0193L01U02","slot":"target1","audio_id":"fe900508-71e7-4fde-81f0-e6814f008b89"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0193L01U02","slot":"target2","audio_id":"3911ce0d-4b1a-48d8-87dc-ef40ea38a3e4"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0193L01U05","set":{"known_text":"I'm sorry but I'm too busy, I'll be able to help you tomorrow","target_text":"mi dispiace, ma sono troppo occupato, potrò aiutarti domani"},"expect":{"known_text":"I'm sorry but I'm too busy to do it tomorrow","target_text":"mi dispiace, ma sono troppo occupato per farlo domani"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0193L01U05","slot":"known","audio_id":"86a3c583-5bb0-487e-b398-641d43a122c7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0193L01U05","slot":"target1","audio_id":"015bb887-2d32-4309-a9c3-a01123459187"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0193L01U05","slot":"target2","audio_id":"144f6b64-73b9-4410-bfb1-e4da86642735"}

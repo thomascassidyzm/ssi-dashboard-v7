@@ -1,0 +1,17 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0175L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0175L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":16}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0175L01U02","set":{"known_text":"what do you want to say to everyone else?","target_text":"che cosa vuoi dire a tutti gli altri?"},"expect":{"known_text":"what do you want to read?","target_text":"che cosa vuoi leggere?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U02","slot":"known","audio_id":"5d9f66c4-b115-4320-b130-a87efa5c4544"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U02","slot":"target1","audio_id":"4d2b1e72-ad12-4195-8a90-0a7a97d5f715"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U02","slot":"target2","audio_id":"f12a2c83-dc87-4a34-9bf0-5d2780762b68"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0175L01U03","set":{"known_text":"what do you want to find out about this language?","target_text":"che cosa vuoi scoprire su questa lingua?"},"expect":{"known_text":"what do you want to find?","target_text":"che cosa vuoi trovare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U03","slot":"known","audio_id":"37875ab4-b5a0-4544-a1d0-45aacf14ba68"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U03","slot":"target1","audio_id":"5ce689b0-87f7-4b63-b142-c6e9de651a09"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U03","slot":"target2","audio_id":"5eaae103-66b3-4c9d-ada3-e300794480d3"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0175L01U06","set":{"known_text":"what do you want to do after you finish?","target_text":"che cosa vuoi fare dopo che finisci?"},"expect":{"known_text":"what do you want to do now?","target_text":"che cosa vuoi fare adesso?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U06","slot":"known","audio_id":"827378bb-8566-45f8-a583-6ceb751119e3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U06","slot":"target1","audio_id":"f83c326f-baf7-45ca-804d-f5ee92233b45"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U06","slot":"target2","audio_id":"e5883764-0fee-4fa5-a773-6deb1a0ecd4a"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0175L01U07","set":{"known_text":"what do you want, the book or the letter?","target_text":"che cosa vuoi, il libro o la lettera?"},"expect":{"known_text":"what do you want to do tomorrow?","target_text":"che cosa vuoi fare domani?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U07","slot":"known","audio_id":"ff74390b-0daf-422c-ad64-48cd0864a6b4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U07","slot":"target1","audio_id":"56ac9d19-ddfa-427d-8f76-34df5b902557"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L01U07","slot":"target2","audio_id":"c38d5600-b86e-4e95-9aab-ce471285d048"}

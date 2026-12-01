@@ -46,11 +46,17 @@ for (const l of legos) if (/…|\.\.\.|_{2,}|\s[-–—]\s*$|^\s*[-–—]\s/.te
 for (const l of legos) if (/[()\[\]{}\/+]|\bas in\b/i.test(l.known + ' | ' + l.target)) add('tag_lego', { id: l.id, known: l.known, target: l.target })
 for (const p of phrases) if (p.type !== 'lego_debut' && /[()\[\]{}\/+]/.test(p.known + ' | ' + p.target)) add('tag_phrase', { id: short(p.id), known: p.known, target: p.target })
 // 6. notnew_untaught / dup_debut — "a LEGO is a duplicate only if BOTH sides match" (Kai 23 Sep); P25/L31.
-{ const seen = new Map()
+// notnew_untaught ALSO counts an earlier PLAYED phrase with the exact pair as teaching it (canon P25/L17, #472·AN:
+// ita_for_eng S0246L02 / S0609L02 were met as phrases S0204L02B03 / S0608L03B02). Played = under a NEW LEGO and of a
+// type the app plays (lego_debut/build/use); a not-new LEGO's basket is never played (P25), so it never counts.
+// "Earlier" = a LEGO before this one in dump order (earlier seed, or same seed and earlier LEGO index); a phrase under
+// the not-new LEGO's own seed but a LATER LEGO does not count. dup_debut is unchanged: it still reads LEGO pairs only.
+{ const seen = new Map(), heard = new Set()
   for (const l of legos) { const key = zk(l.known) + ' | ' + zt(l.target), first = seen.get(key)
-    if (l.is_new === false && !first) add('notnew_untaught', { id: l.id, known: l.known, target: l.target })
+    if (l.is_new === false && !first && !heard.has(key)) add('notnew_untaught', { id: l.id, known: l.known, target: l.target })
     if (l.is_new === true && first) add('dup_debut', { id: l.id, earlier: first, known: l.known, target: l.target })
-    if (!first) seen.set(key, l.id) } }
+    if (!first) seen.set(key, l.id)
+    if (l.is_new === true) for (const p of l.phrases) if (['lego_debut', 'build', 'use'].includes(p.type)) heard.add(zk(p.known) + ' | ' + zt(p.target)) } }
 // 7. lego_syll — builder's own estimate; >8 breaks L3, 7-8 listed for Kai's "shortest cut" rule (17 Nov).
 for (const l of legos) { const r = checkLegoSyllables(l.target, course); if (r.syllables >= 7) add(r.ok ? 'lego_syll_7_8' : 'lego_syll_over8', { id: l.id, syl: r.syllables, is_new: l.is_new, known: l.known, target: l.target }) }
 // 8. lego_not_in_seed — L26 both sides; token containment, target side excluded for spaceless scripts.

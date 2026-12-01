@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0124L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0124L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0124L01U04","set":{"known_text":"I thought that speaking Italian was easy","target_text":"pensavo che parlare italiano fosse facile"},"expect":{"known_text":"I thought that was interesting","target_text":"pensavo che fosse interessante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0124L01U04","slot":"known","audio_id":"7bc6716f-1e24-471e-9e65-1263cb375f55"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0124L01U04","slot":"target1","audio_id":"978f0c6c-5581-466c-a3db-a3662e0d60ec"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0124L01U04","slot":"target2","audio_id":"b785f726-6963-4968-87f4-74cf4e77802c"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0428L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0428L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0428L01U04","set":{"known_text":"when do they want to come and visit us?","target_text":"quando vogliono venirci a trovare?"},"expect":{"known_text":"they need to come and visit us","target_text":"devono venirci a trovare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0428L01U04","slot":"known","audio_id":"d7738b36-6d7f-4830-8d83-e40d8c088c51"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0428L01U04","slot":"target1","audio_id":"38f76a29-6ba5-4942-af4c-540912ecdcc0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0428L01U04","slot":"target2","audio_id":"b4760fcb-04bf-41b2-afee-eea3a87ee173"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0335L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0335L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.401Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0335L01U02","set":{"known_text":"I think that he can learn Italian if he wants","target_text":"penso che possa imparare l'italiano se vuole"},"expect":{"known_text":"I think that he can learn Italian","target_text":"penso che possa imparare italiano"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0335L01U02","slot":"known","audio_id":"2f81f5ee-cb27-425c-a0e5-ae0c499175c0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0335L01U02","slot":"target1","audio_id":"18b7d2b9-67fe-4584-a5f0-3b3e48dc925c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0335L01U02","slot":"target2","audio_id":"39602ecf-124e-41c7-bb0c-3f495354c162"}

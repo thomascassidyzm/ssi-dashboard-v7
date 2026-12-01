@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0147L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0147L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0147L01U05","set":{"known_text":"I'm not sure if she saw me","target_text":"non sono sicuro se mi ha visto"},"expect":{"known_text":"she saw me learn Italian","target_text":"mi ha visto imparare italiano"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0147L01U05","slot":"known","audio_id":"6f265d46-64e3-4279-862d-eb4db5595925"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0147L01U05","slot":"target1","audio_id":"ba4318f8-4fb9-4b9a-b9eb-980c746c865e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0147L01U05","slot":"target2","audio_id":"b054d413-c79d-446a-900d-d809f74cf4e1"}

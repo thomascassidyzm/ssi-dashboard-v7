@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0300L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0300L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.400Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0300L02U02","set":{"known_text":"I'm sorry, I didn't want to seem unfriendly","target_text":"mi dispiace, non volevo sembrare scortese"},"expect":{"known_text":"I don't want to seem unfriendly","target_text":"non voglio sembrare scortese"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0300L02U02","slot":"known","audio_id":"ccd8a320-1e95-4b1e-a913-dfa0a5236c85"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0300L02U02","slot":"target1","audio_id":"1200bd97-c211-4846-9305-b764d8f4a4ef"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0300L02U02","slot":"target2","audio_id":"2de0d4e1-c1b7-4bea-a417-c29e23a07b43"}

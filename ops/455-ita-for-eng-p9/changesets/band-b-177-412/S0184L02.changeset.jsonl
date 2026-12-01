@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0184L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0184L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0184L02U02","set":{"known_text":"my mother was here a while ago","target_text":"mia madre era qui un po' di tempo fa"},"expect":{"known_text":"I did that a while ago","target_text":"ho fatto quello un po' di tempo fa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0184L02U02","slot":"known","audio_id":"6c7a1d78-c63f-4c1e-8c89-79f59104cf14"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0184L02U02","slot":"target1","audio_id":"d69292be-9779-427e-bd13-1191f4dca048"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0184L02U02","slot":"target2","audio_id":"a99f45ff-76fc-4c9c-ba3d-ed4d93ca827c"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0184L02U05","set":{"known_text":"I started to learn Italian a while ago","target_text":"ho cominciato a imparare l'italiano un po' di tempo fa"},"expect":{"known_text":"I started that a while ago","target_text":"ho cominciato quello un po' di tempo fa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0184L02U05","slot":"known","audio_id":"e2cf0ad5-3c80-49f5-81f6-a2455fdce6fe"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0184L02U05","slot":"target1","audio_id":"1043fcb2-ee5b-4e90-b53d-262a9c8edc6a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0184L02U05","slot":"target2","audio_id":"ec32ac3b-0f13-495e-a8f6-7cddf61334e3"}

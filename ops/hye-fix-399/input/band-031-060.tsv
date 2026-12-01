@@ -1,0 +1,743 @@
+S	S0031	You wanted to speak with me tonight.	Դու ուզիր ինձ հետ խոսել այսոր գիշեր։		CLIP=Դու ուզիր ինդզ հետ խոսել այսոր գիշեր։
+L	S0031L01	you wanted	ուզիր	A
+L	S0031L02	with	հետ	A
+L	S0031L03	today	այսոր	A repeat
+L	S0031L04	tonight	գիշեր։	A
+P	hye_for_eng:S0031L01B03	why you wanted to speak Armenian	ինչու դու ուզիր խոսել հայերեն	tiles=null:ինչու|11L02:դու|31L01:ուզիր|1L03:խոսել|1L04:հայերեն
+P	hye_for_eng:S0031L01B02	but you wanted to speak	բայց դու ուզիր խոսել	tiles=19L01:բայց|11L02:դու|31L01:ուզիր|1L03:խոսել
+P	hye_for_eng:S0031L01B01	you wanted	դու ուզիր	tiles=11L02:դու|31L01:ուզիր
+P	hye_for_eng:S0031L01U01	you wanted to speak Armenian a lot more	դու ուզիր շատ ավելի խոսել հայերեն	use tiles=11L02:դու|31L01:ուզիր|27L02:շատ|23L02:ավելի|1L03:խոսել|1L04:հայերեն
+P	hye_for_eng:S0031L01U07	because you wanted to speak, I want to help you	քանի որ դու ուզիր խոսել, ուզում եմ օգնելու քեզ	use tiles=22L01:քանի վոր|11L02:դու|31L01:ուզիր|1L03:խոսել|null:,|1L02:ուզում եմ|null:ոգնելու|null:քեզ
+P	hye_for_eng:S0031L01U06	you wanted to start well, because it's useful	դու ուզիր սկսել լավ, քանի որ օգտակար է	use tiles=11L02:դու|31L01:ուզիր|28L02:սկսել|29L02:լավ|null:,|22L01:քանի վոր|28L01:օժուտակ|null:ե
+P	hye_for_eng:S0031L01U03	because you wanted to speak well, I'm looking forward to helping you	քանի որ դու ուզիր լավ խոսել, ես սպասելու եմ օգնելու քեզ	use tiles=22L01:քանի վոր|11L02:դու|31L01:ուզիր|29L02:լավ|1L03:խոսել|null:,|2L01:ես|29L01:սպասելու|null:եմ|null:ոգնելու|null:քեզ
+P	hye_for_eng:S0031L01U04	why you wanted to start learning Armenian quickly	ինչու դու ուզիր սկսել սովորում հայերեն արագ	use tiles=null:ինչու|11L02:դու|31L01:ուզիր|28L02:սկսել|null:սովորում|1L04:հայերեն|20L04:արագա
+P	hye_for_eng:S0031L02B01	with me	ինձ հետ	tiles=null:ինձ|31L02:հետ
+P	hye_for_eng:S0031L02B03	why to speak with me	ինչու ինձ հետ խոսել	tiles=null:ինչու|null:ինձ|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0031L02U01	you wanted to speak with me a lot more quickly	դու ուզիր ինձ հետ շատ ավելի խոսել արագ	use tiles=11L02:դու|31L01:ուզիր|null:ինձ|31L02:հետ|27L02:շատ|23L02:ավելի|1L03:խոսել|20L04:արագա
+P	hye_for_eng:S0031L02U04	why yesterday you wanted to speak with me	ինչու երեկ դու ուզիր ինձ հետ խոսել	use tiles=null:ինչու|30L01:երեկ|11L02:դու|31L01:ուզիր|null:ինձ|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0031L02U07	because it's useful to speak with people, start	քանի որ օգտակար է մարդիկի հետ խոսել, սկսել	use tiles=22L01:քանի վոր|28L01:օժուտակ|null:ե|22L02:մարդիկի|31L02:հետ|1L03:խոսել|null:,|28L02:սկսել
+P	hye_for_eng:S0031L02U06	but I want to help you speak with people	բայց ուզում եմ օգնելու քեզ մարդիկի հետ խոսել	use tiles=19L01:բայց|1L02:ուզում եմ|null:ոգնելու|null:քեզ|22L02:մարդիկի|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0031L04B01	tonight	այսօր գիշեր։	tiles=7L02:այսոր|31L04:գիշեր։
+P	hye_for_eng:S0031L04B02	but tonight	բայց այսօր գիշեր։	tiles=19L01:բայց|7L02:այսոր|31L04:գիշեր։
+P	hye_for_eng:S0031L04B03	why tonight	ինչու այսօր գիշեր։	tiles=null:ինչու|7L02:այսոր|31L04:գիշեր։
+P	hye_for_eng:S0031L04U06	but today I'm not able to speak with you tonight	բայց այսօր չեմ կարող դու հետ խոսել գիշեր։	use tiles=19L01:բայց|7L02:այսոր|24L02:չեմ կարող|11L02:դու|31L02:հետ|1L03:խոսել|31L04:գիշեր։
+P	hye_for_eng:S0031L04U01	you wanted to speak with me tonight	դու ուզիր ինձ հետ խոսել այսօր գիշեր։	use tiles=11L02:դու|31L01:ուզիր|15L01:ինձ հետ|1L03:խոսել|7L02:այսոր|31L04:գիշեր։
+P	hye_for_eng:S0031L04U02	because today I want to speak well tonight	քանի որ ուզում եմ լավ խոսել այսօր գիշեր։	use tiles=22L01:քանի վոր|1L02:ուզում եմ|29L02:լավ|1L03:խոսել|7L02:այսոր|31L04:գիշեր։
+P	hye_for_eng:S0031L04U05	I want to help you speak well tonight	ուզում եմ օգնելու քեզ լավ խոսել այսօր գիշեր։	use tiles=1L02:ուզում եմ|null:ոգնելու|null:քեզ|29L02:լավ|1L03:խոսել|7L02:այսոր|31L04:գիշեր։
+P	hye_for_eng:S0031L04U03	but I'm looking forward to speaking with you tonight	բայց ես սպասելու եմ դու հետ խոսել այսօր գիշեր։	use tiles=19L01:բայց|2L01:ես|29L01:սպասելու|null:եմ|11L02:դու|31L02:հետ|1L03:խոսել|7L02:այսոր|31L04:գիշեր։
+P	hye_for_eng:S0031L04U04	why today do I want to start speaking tonight	ինչու այսօր ուզում եմ սկսել խոսել գիշեր։	use tiles=null:ինչու|7L02:այսոր|1L02:ուզում եմ|28L02:սկսել|1L03:խոսել|31L04:գիշեր։
+S	S0032	Did you want to show me something?	Դու ուզիր ինձ մի բան ցույցադրել։		CLIP=Դու ուզիր ինդզ մի բան ցույցադրել։
+L	S0032L01	show me something	ցույցադրել։	A
+P	hye_for_eng:S0032L01B02	but to show me something	բայց ինձ մի բան ցույցադրել։	tiles=19L01:բայց|null:ինձ|4L02:մի բան|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01B03	why to show me something	ինչու ինձ մի բան ցույցադրել։	tiles=null:ինչու|null:ինձ|4L02:մի բան|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01B01	to show me	ինձ ցույցադրել։	tiles=null:ինձ|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01U02	I want to show you something	ուզում եմ քեզ մի բան ցույցադրել։	use tiles=1L02:ուզում եմ|null:քեզ|4L02:մի բան|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01U03	but yesterday I wanted to show you how to speak well	բայց երեկ ես ուզեի քեզ լավ խոսել ցույցադրել։	use tiles=19L01:բայց|30L01:երեկ|2L01:ես|30L02:ուզեի|null:քեզ|29L02:լավ|1L03:խոսել|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01U04	why I'm looking forward to showing you something quickly	ինչու ես սպասելու եմ քեզ մի բան արագ ցույցադրել։	use tiles=null:ինչու|2L01:ես|29L01:սպասելու|null:եմ|null:քեզ|4L02:մի բան|20L04:արագա|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01U07	because I want to help you start speaking, I want to show you something	քանի որ ուզում եմ օգնելու քեզ սկսել խոսել, ուզում եմ քեզ մի բան ցույցադրել։	use tiles=22L01:քանի վոր|1L02:ուզում եմ|null:ոգնելու|null:քեզ|28L02:սկսել|1L03:խոսել|null:,|1L02:ուզում եմ|null:քեզ|4L02:մի բան|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01U05	because it's useful, I want to show people	քանի որ օգտակար է, ուզում եմ մարդիկի ցույցադրել։	use tiles=22L01:քանի վոր|28L01:օժուտակ|null:ե,|1L02:ուզում եմ|22L02:մարդիկի|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01U06	but today I want to show you how to speak Armenian easily	բայց այսօր ուզում եմ քեզ հեշտությամբ խոսել հայերեն ցույցադրել։	use tiles=19L01:բայց|7L02:այսոր|1L02:ուզում եմ|null:քեզ|24L01:հեշտությամբ|1L03:խոսել|1L04:հայերեն|32L01:ցույցադրել։
+P	hye_for_eng:S0032L01U01	did you want to show me something	դու ուզիր ինձ մի բան ցույցադրել։	use tiles=11L02:դու|31L01:ուզիր|null:ինձ|4L02:մի բան|32L01:ցույցադրել։
+S	S0033	How long have you been learning Armenian?	որ կադ ե, վոր Հայերեն ես սովորում։		CLIP=որ կադ է, որ հայերեն ես սովորում։
+L	S0033L01	that / how	որ	A
+L	S0033L02	how long	կադ	A
+L	S0033L03	been learning	սովորում։	A
+P	hye_for_eng:S0033L01B01	how good	որ լավ	tiles=33L01:որ|29L02:լավ
+P	hye_for_eng:S0033L01B02	but how good it is to speak	բայց որ լավ է խոսել	tiles=19L01:բայց|33L01:որ|29L02:լավ|null:ե|1L03:խոսել
+P	hye_for_eng:S0033L01U01	how good it is to speak Armenian	որ լավ է խոսել հայերեն	use tiles=33L01:որ|29L02:լավ|null:ե|1L03:խոսել|1L04:հայերեն
+P	hye_for_eng:S0033L01U05	but how useful it is to speak well	որ օգտակար է լավ խոսել	use tiles=33L01:որ|28L01:օժուտակ|null:ե|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0033L01U04	how good it is to start quickly	որ լավ է սկսել արագ	use tiles=33L01:որ|29L02:լավ|null:ե|28L02:սկսել|20L04:արագա
+P	hye_for_eng:S0033L01U07	how useful to help people speak Armenian	որ օգտակար է օգնելու մարդիկի խոսել հայերեն	use tiles=33L01:որ|28L01:օժուտակ|null:ե|null:ոգնելու|22L02:մարդիկի|1L03:խոսել|1L04:հայերեն
+P	hye_for_eng:S0033L01U02	but how quickly you wanted to speak	բայց որ արագ դու ուզիր խոսել	use tiles=19L01:բայց|33L01:որ|20L04:արագա|11L02:դու|31L01:ուզիր|1L03:խոսել
+P	hye_for_eng:S0033L02B03	why for how long	ինչու որ կադ	tiles=null:ինչու|33L01:որ|33L02:կադ
+P	hye_for_eng:S0033L02B01	for how long	որ կադ	tiles=33L01:որ|33L02:կադ
+P	hye_for_eng:S0033L02B02	but for how long	բայց որ կադ	tiles=19L01:բայց|33L01:որ|33L02:կադ
+P	hye_for_eng:S0033L02U01	but for how long do you want to speak with me	բայց որ կադ դու ուզիր ինձ հետ խոսել	use tiles=19L01:բայց|33L01:որ|33L02:կադ|11L02:դու|31L01:ուզիր|15L01:ինձ հետ|1L03:խոսել
+P	hye_for_eng:S0033L02U07	but how long do I want to help people speak well	բայց որ կադ ուզում եմ օգնելու մարդիկի լավ խոսել	use tiles=19L01:բայց|33L01:որ|33L02:կադ|1L02:ուզում եմ|null:ոգնելու|22L02:մարդիկի|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0033L02U03	why for how long yesterday you wanted to start	ինչու որ կադ երեկ դու ուզիր սկսել	use tiles=null:ինչու|33L01:որ|33L02:կադ|30L01:երեկ|11L02:դու|31L01:ուզիր|28L02:սկսել
+P	hye_for_eng:S0033L02U06	how long since yesterday I wanted to speak well	որ կադ երեկ ես ուզեի լավ խոսել	use tiles=33L01:որ|33L02:կադ|30L01:երեկ|2L01:ես|30L02:ուզեի|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0033L02U04	how long is it useful to help people	որ կադ օգտակար է օգնելու մարդիկի	use tiles=33L01:որ|33L02:կադ|28L01:օժուտակ|null:ե|null:ոգնելու|22L02:մարդիկի
+P	hye_for_eng:S0033L03B02	but learning Armenian	բայց հայերեն սովորում։	tiles=19L01:բայց|1L04:հայերեն|33L03:սովորում։
+P	hye_for_eng:S0033L03B01	learning	սովորում։	tiles=33L03:սովորում։
+P	hye_for_eng:S0033L03U04	I am learning Armenian well	ես լավ հայերեն սովորում եմ	use tiles=2L01:ես|29L02:լավ|1L04:հայերեն|33L03:սովորում|null:եմ
+P	hye_for_eng:S0033L03U03	but today I'm not learning Armenian	բայց այսօր չեմ հայերեն սովորում։	use tiles=19L01:բայց|7L02:այսոր|null:չեմ|1L04:հայերեն|33L03:սովորում։
+P	hye_for_eng:S0033L03U06	but today I'm looking forward to learning	բայց այսօր ես սպասելու եմ սովորում։	use tiles=19L01:բայց|7L02:այսոր|2L01:ես|29L01:սպասելու|null:եմ|33L03:սովորում։
+P	hye_for_eng:S0033L03U02	because I want to speak Armenian, I am learning	քանի որ ուզում եմ խոսել հայերեն, ես սովորում եմ	use tiles=22L01:քանի վոր|1L02:ուզում եմ|1L03:խոսել|1L04:հայերեն|null:,|2L01:ես|33L03:սովորում|null:եմ
+P	hye_for_eng:S0033L03U05	because it's useful, I am learning	քանի որ օգտակար է, ես սովորում եմ	use tiles=22L01:քանի վոր|28L01:օժուտակ|null:ե,|2L01:ես|33L03:սովորում|null:եմ
+P	hye_for_eng:S0033L03U01	how long have you been learning Armenian	որ կադ է, որ հայերեն ես սովորում։	use tiles=33L01:որ|33L02:կադ|null:ե,|null:վոր|1L04:հայերեն|2L01:ես|33L03:սովորում։
+P	hye_for_eng:S0033L03U07	why am I learning Armenian quickly today	ինչու այսօր ես հայերեն արագ սովորում եմ	use tiles=null:ինչու|7L02:այսոր|2L01:ես|1L04:հայերեն|20L04:արագա|33L03:սովորում|null:եմ
+S	S0034	He doesn't want to be quiet when other people are here.	Նա չի ուզում լուր լինել, երպ այլ մարդիկ այստեղ կան։
+L	S0034L01	quiet	լուր	A
+L	S0034L02	when	երբ	A
+L	S0034L03	other people	այլ մարդիկ	M comps=other:այլ;people:մարդիկ
+L	S0034L04	are here	այստեղ կան	M comps=here:այստեղ;they are / there are:կան
+P	hye_for_eng:S0034L01B03	speak quietly	լուր խոսել	tiles=34L01:լուր|1L03:խոսել
+P	hye_for_eng:S0034L01B01	quiet	լուր	tiles=34L01:լուր
+P	hye_for_eng:S0034L01B02	to be quiet	լուր լինել	tiles=34L01:լուր|11L01:լինել
+P	hye_for_eng:S0034L01U04	I want to be able to speak quietly	ուզում եմ կարող լինել լուր խոսել	use tiles=1L02:ուզում եմ|null:կարող|11L01:լինել|34L01:լուր|1L03:խոսել
+P	hye_for_eng:S0034L01U02	I want to speak quietly	ուզում եմ լուր խոսել	use tiles=1L02:ուզում եմ|34L01:լուր|1L03:խոսել
+P	hye_for_eng:S0034L01U05	I'm trying to speak quietly with you	փորձում եմ լուր խոսել քեզ հետ	use tiles=2L03:փորձում եմ|34L01:լուր|1L03:խոսել|1L05:քեզ հետ
+P	hye_for_eng:S0034L01U01	he doesn't want to be quiet	Նա չի ուզում լուր լինել	use tiles=null:Նա|null:չի|null:ուզում|34L01:լուր|11L01:լինել
+P	hye_for_eng:S0034L01U03	I don't want to be quiet now	չեմ ուզում հիմա լուր լինել	use tiles=12L01:չեմ ուզում|1L06:հիմա|34L01:լուր|11L01:լինել
+P	hye_for_eng:S0034L02B03	when you speak	երբ խոսում ես	tiles=null:երպ|13L02:խոսում ես
+P	hye_for_eng:S0034L02B02	when I speak	երբ խոսում եմ	tiles=null:երպ|9L02:խոսում եմ
+P	hye_for_eng:S0034L02B01	when	երբ	tiles=null:երպ
+P	hye_for_eng:S0034L02U02	I don't like speaking when I'm not ready	ինձ դուր չի գալիս խոսել, երբ պատրաստ չեմ	use tiles=27L01:ինձ դուր չի գալիս|1L03:խոսել|null:,|null:երպ|null:պատրաստ|null:չեմ
+P	hye_for_eng:S0034L02U04	he doesn't want to be quiet when I'm speaking	Նա չի ուզում լուր լինել, երբ ես խոսում եմ	use tiles=null:Նա|null:չի|null:ուզում|34L01:լուր|11L01:լինել|null:,|null:երպ|2L01:ես|9L02:խոսում եմ
+P	hye_for_eng:S0034L02U01	I want to speak when I can	ուզում եմ խոսել, երբ կարող եմ	use tiles=1L02:ուզում եմ|1L03:խոսել|null:,|null:երպ|null:կարող|null:եմ
+P	hye_for_eng:S0034L02U03	I want to try to speak when you're with me	ուզում եմ փորձել խոսել, երբ դու ինձ հետ ես	use tiles=1L02:ուզում եմ|7L01:փորձել|1L03:խոսել|null:,|null:երպ|11L02:դու|15L01:ինձ հետ|2L01:ես
+P	hye_for_eng:S0034L02U05	I want to learn Armenian when I can	ուզում եմ Հայերեն սովորել, երբ կարող եմ	use tiles=1L02:ուզում եմ|1L04:Հայերեն|2L02:սովորել|null:,|null:երպ|null:կարող|null:եմ
+P	hye_for_eng:S0034L03B03	I want to speak with other people	ուզում եմ այլ մարդիկ հետ խոսել	tiles=1L02:ուզում եմ|34L03:այլ մարդիկ|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0034L03B01	other people	այլ մարդիկ	tiles=34L03:այլ մարդիկ
+P	hye_for_eng:S0034L03C01	other	այլ	component tiles=null:այլ
+P	hye_for_eng:S0034L03C02	people	մարդիկ	component tiles=null:մարդիկ
+P	hye_for_eng:S0034L03U02	I'm going to try to speak with other people	փորձելու եմ այլ մարդիկ հետ խոսել	use tiles=8L01:փորձելու եմ|34L03:այլ մարդիկ|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0034L03U01	I want to speak Armenian with other people	ուզում եմ Հայերեն այլ մարդիկ հետ խոսել	use tiles=1L02:ուզում եմ|1L04:Հայերեն|34L03:այլ մարդիկ|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0034L03U04	he doesn't want to speak when I'm with other people	Նա չի ուզում խոսել, երբ ես այլ մարդիկ հետ եմ	use tiles=null:Նա|null:չի|null:ուզում|1L03:խոսել|null:,|null:երպ|2L01:ես|34L03:այլ մարդիկ|31L02:հետ|null:եմ
+P	hye_for_eng:S0034L03U05	I want to practise speaking with other people when I can	ուզում եմ այլ մարդիկ հետ խոսելու պարապելու, երբ կարող եմ	use tiles=1L02:ուզում եմ|34L03:այլ մարդիկ|31L02:հետ|null:խոսելու|5L03:պարապելու|null:,|null:երպ|null:կարող|null:եմ
+P	hye_for_eng:S0034L04B03	when other people are here	երբ այլ մարդիկ այստեղ կան	tiles=null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+P	hye_for_eng:S0034L04B02	other people are here	այլ մարդիկ այստեղ կան	tiles=34L03:այլ մարդիկ|34L04:այստեղ կան
+P	hye_for_eng:S0034L04B01	are here	այստեղ կան	tiles=34L04:այստեղ կան
+P	hye_for_eng:S0034L04C02	they are / there are	կան	component tiles=null:կան
+P	hye_for_eng:S0034L04C01	here	այստեղ	component tiles=null:այստեղ
+P	hye_for_eng:S0034L04U04	I want to speak Armenian when other people are here	ուզում եմ Հայերեն խոսել, երբ այլ մարդիկ այստեղ կան	use tiles=1L02:ուզում եմ|1L04:Հայերեն|1L03:խոսել|null:,|null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+P	hye_for_eng:S0034L04U01	he doesn't want to be quiet when other people are here	Նա չի ուզում լուր լինել, երբ այլ մարդիկ այստեղ կան	use tiles=null:Նա|null:չի|null:ուզում|34L01:լուր|11L01:լինել|null:,|null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+P	hye_for_eng:S0034L04U02	I don't want to speak when other people are here	չեմ ուզում խոսել, երբ այլ մարդիկ այստեղ կան	use tiles=12L01:չեմ ուզում|1L03:խոսել|null:,|null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+P	hye_for_eng:S0034L04U05	I'm going to try to speak quietly when other people are here	փորձելու եմ լուր խոսել, երբ այլ մարդիկ այստեղ կան	use tiles=8L01:փորձելու եմ|34L01:լուր|1L03:խոսել|null:,|null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+P	hye_for_eng:S0034L04U03	I want to practise speaking when other people are here	ուզում եմ փորձել խոսել, երբ այլ մարդիկ այստեղ կան	use tiles=1L02:ուզում եմ|7L01:փորձել|1L03:խոսել|null:,|null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+S	S0035	She doesn't want to read anything this afternoon.	Նա չի ուզում այսոր կավիտ ինչվոր բան կարդալ։		CLIP=Նա չի ուզում այսոր կավիտ ինչվոր բան կարալ։
+L	S0035L01	this afternoon	կավիտ	A repeat
+L	S0035L02	any	ինչվոր	A
+L	S0035L03	to read	կարդալ	A
+P	hye_for_eng:S0035L01B02	but this afternoon	բայց այսօր կավիտ	tiles=19L01:բայց|7L02:այսոր|35L01:կավիտ
+P	hye_for_eng:S0035L01B03	why this afternoon	ինչու այսօր կավիտ	tiles=null:ինչու|7L02:այսոր|35L01:կավիտ
+P	hye_for_eng:S0035L01B01	this afternoon	այսօր կավիտ	tiles=7L02:այսոր|35L01:կավիտ
+P	hye_for_eng:S0035L01U06	but this afternoon I want to help other people start	բայց այսօր կավիտ ուզում եմ օգնելու այլ մարդիկ սկսել	use tiles=19L01:բայց|7L02:այսոր|35L01:կավիտ|1L02:ուզում եմ|null:ոգնելու|34L03:այլ մարդիկ|28L02:սկսել
+P	hye_for_eng:S0035L01U04	why this afternoon I don't like speaking Armenian	ինչու այսօր կավիտ ինձ դուր չի գալիս խոսել հայերեն	use tiles=null:ինչու|7L02:այսոր|35L01:կավիտ|27L01:ինձ դուր չի գալիս|1L03:խոսել|1L04:հայերեն
+P	hye_for_eng:S0035L01U01	she doesn't want to speak this afternoon	նա չի ուզում խոսել այսօր կավիտ	use tiles=null:նա|null:չի|null:ուզում|1L03:խոսել|7L02:այսոր|35L01:կավիտ
+P	hye_for_eng:S0035L01U03	because this afternoon it's useful to learn	քանի որ այսօր կավիտ օգտակար է սովորում	use tiles=22L01:քանի վոր|7L02:այսոր|35L01:կավիտ|28L01:օժուտակ|null:ե|null:սովորում
+P	hye_for_eng:S0035L01U07	when other people are here this afternoon, it's useful	երբ այլ մարդիկ այստեղ այսօր կավիտ, օգտակար է	use tiles=null:երպ|34L03:այլ մարդիկ|null:այստեղ|7L02:այսոր|35L01:կավիտ|null:,|28L01:օժուտակ|null:ե
+P	hye_for_eng:S0035L01U02	but today this afternoon I want to start	բայց այսօր կավիտ ուզում եմ սկսել	use tiles=19L01:բայց|7L02:այսոր|35L01:կավիտ|1L02:ուզում եմ|28L02:սկսել
+P	hye_for_eng:S0035L01U05	I'm looking forward to speaking this afternoon	ես սպասելու եմ խոսել այսօր կավիտ	use tiles=2L01:ես|29L01:սպասելու|null:եմ|1L03:խոսել|7L02:այսոր|35L01:կավիտ
+P	hye_for_eng:S0035L02B01	anything at all	ինչ որ բան	tiles=35L02:ինչվոր|null:բան
+P	hye_for_eng:S0035L02B03	why not anything	ինչու ինչ որ բան	tiles=null:ինչու|35L02:ինչվոր|null:բան
+P	hye_for_eng:S0035L02B02	but I don't want anything	բայց չեմ ուզում ինչ որ բան	tiles=19L01:բայց|12L01:չեմ ուզում|35L02:ինչվոր|null:բան
+P	hye_for_eng:S0035L02U06	but I don't like showing anything	բայց ինձ դուր չի գալիս ինչ որ բան ցույցադրել։	use tiles=19L01:բայց|27L01:ինձ դուր չի գալիս|35L02:ինչվոր|null:բան|32L01:ցույցադրել։
+P	hye_for_eng:S0035L02U01	she doesn't want anything this afternoon	նա չի ուզում ինչ որ բան այսօր կավիտ	use tiles=null:նա|null:չի|null:ուզում|35L02:ինչվոր|null:բան|7L02:այսոր|35L01:կավիտ
+P	hye_for_eng:S0035L02U03	because she doesn't want anything, I want to help	քանի որ նա չի ուզում ինչ որ բան, ուզում եմ օգնելու	use tiles=22L01:քանի վոր|null:նա|null:չի|null:ուզում|35L02:ինչվոր|null:բան,|1L02:ուզում եմ|null:ոգնելու
+P	hye_for_eng:S0035L02U02	but I don't want to show anything	բայց չեմ ուզում ինչ որ բան ցույցադրել։	use tiles=19L01:բայց|12L01:չեմ ուզում|35L02:ինչվոր|null:բան|32L01:ցույցադրել։
+P	hye_for_eng:S0035L02U05	but today she doesn't want anything at all	բայց այսօր նա չի ուզում ինչ որ բան	use tiles=19L01:բայց|7L02:այսոր|null:նա|null:չի|null:ուզում|35L02:ինչվոր|null:բան
+P	hye_for_eng:S0035L02U07	when other people are here, she doesn't want anything	երբ այլ մարդիկ այստեղ, նա չի ուզում ինչ որ բան	use tiles=null:երպ|34L03:այլ մարդիկ|null:այստեղ,|null:նա|null:չի|null:ուզում|35L02:ինչվոր|null:բան
+P	hye_for_eng:S0035L03B01	to read	կարդալ։	tiles=35L03:կարդալ|null:։
+P	hye_for_eng:S0035L03B02	but to read	բայց կարդալ։	tiles=19L01:բայց|35L03:կարդալ|null:։
+P	hye_for_eng:S0035L03B03	she doesn't want to read anything	նա չի ուզում ինչ որ բան կարդալ։	tiles=null:նա|null:չի|null:ուզում|35L02:ինչվոր|null:բան|35L03:կարդալ|null:։
+P	hye_for_eng:S0035L03U02	but I want to read something	բայց ուզում եմ մի բան կարդալ։	use tiles=19L01:բայց|1L02:ուզում եմ|4L02:մի բան|35L03:կարդալ|null:։
+P	hye_for_eng:S0035L03U06	but today when other people are here, she doesn't want to read	բայց այսօր երբ այլ մարդիկ այստեղ, նա չի ուզում կարդալ։	use tiles=19L01:բայց|7L02:այսոր|null:երպ|34L03:այլ մարդիկ|null:այստեղ,|null:նա|null:չի|null:ուզում|35L03:կարդալ|null:։
+P	hye_for_eng:S0035L03U04	why she doesn't want to read well	ինչու նա չի ուզում լավ կարդալ։	use tiles=null:ինչու|null:նա|null:չի|null:ուզում|29L02:լավ|35L03:կարդալ|null:։
+P	hye_for_eng:S0035L03U03	because it's useful, I want to read	քանի որ օգտակար է, ուզում եմ կարդալ։	use tiles=22L01:քանի վոր|28L01:օժուտակ|null:ե,|1L02:ուզում եմ|35L03:կարդալ|null:։
+P	hye_for_eng:S0035L03U01	she doesn't want to read anything this afternoon	նա չի ուզում այսօր կավիտ ինչ որ բան կարդալ։	use tiles=null:նա|null:չի|null:ուզում|7L02:այսոր|35L01:կավիտ|35L02:ինչվոր|null:բան|35L03:կարդալ|null:։
+P	hye_for_eng:S0035L03U05	I'm looking forward to reading something this afternoon	ես սպասելու եմ այսօր կավիտ մի բան կարդալ։	use tiles=2L01:ես|29L01:սպասելու|null:եմ|7L02:այսոր|35L01:կավիտ|4L02:մի բան|35L03:կարդալ|null:։
+S	S0036	We don't want to interrupt the story.	Մենք չենք ուզում պատմուտյունը արգելել։
+L	S0036L01	we don't want	չենք ուզում	M comps=we don't:չենք;want:ուզում
+L	S0036L02	the story	պատմուտյունը	A comps=
+L	S0036L03	to interrupt	արգելել	A comps=
+P	hye_for_eng:S0036L01B04	we don't want to be quiet	չենք ուզում լուր լինել	tiles=36L01:չենք ուզում|34L01:լուր|11L01:լինել
+P	hye_for_eng:S0036L01B03	we don't want to learn	չենք ուզում սովորել	tiles=36L01:չենք ուզում|2L02:սովորել
+P	hye_for_eng:S0036L01B01	we don't want	չենք ուզում	tiles=36L01:չենք ուզում
+P	hye_for_eng:S0036L01B02	we don't want to speak	չենք ուզում խոսել	tiles=36L01:չենք ուզում|1L03:խոսել
+P	hye_for_eng:S0036L01C01	we don't	չենք	component tiles=null:չենք
+P	hye_for_eng:S0036L01C02	want	ուզում	component tiles=null:ուզում
+P	hye_for_eng:S0036L01U02	we don't want to be quiet when other people are here	չենք ուզում լուր լինել երբ այլ մարդիկ այստեղ կան	use tiles=36L01:չենք ուզում|34L01:լուր|11L01:լինել|null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+P	hye_for_eng:S0036L01U04	we don't want to explain everything	չենք ուզում ամբողջ բացատրել	use tiles=36L01:չենք ուզում|10L01:ամբողջ|8L02:բացատրել
+P	hye_for_eng:S0036L01U01	we don't want to speak Armenian now	չենք ուզում հիմա Հայերեն խոսել	use tiles=36L01:չենք ուզում|1L06:հիմա|1L04:Հայերեն|1L03:խոսել
+P	hye_for_eng:S0036L01U05	we don't want to try today	չենք ուզում այսօր փորձել	use tiles=36L01:չենք ուզում|7L02:այսոր|7L01:փորձել
+P	hye_for_eng:S0036L02B02	remember the story	պատմուտյունը հիշել	tiles=36L02:պատմուտյունը|6L02:հիշել
+P	hye_for_eng:S0036L02B01	the story	պատմուտյունը	tiles=36L02:պատմուտյունը
+P	hye_for_eng:S0036L02B03	we don't want the story	չենք ուզում պատմուտյունը	tiles=36L01:չենք ուզում|36L02:պատմուտյունը
+P	hye_for_eng:S0036L02U03	I wanted to explain the story	ուզեի պատմուտյունը բացատրել	use tiles=30L02:ուզեի|36L02:պատմուտյունը|8L02:բացատրել
+P	hye_for_eng:S0036L02U04	we don't want to say the story	չենք ուզում պատմուտյունը ասել	use tiles=36L01:չենք ուզում|36L02:պատմուտյունը|4L01:ասել
+P	hye_for_eng:S0036L02U01	I want to remember the story	ուզում եմ պատմուտյունը հիշել	use tiles=1L02:ուզում եմ|36L02:պատմուտյունը|6L02:հիշել
+P	hye_for_eng:S0036L02U05	I don't want to say the whole story	չեմ ուզում ամբողջ պատմուտյունը ասել	use tiles=12L01:չեմ ուզում|10L01:ամբողջ|36L02:պատմուտյունը|4L01:ասել
+P	hye_for_eng:S0036L02U02	I'm trying to remember the story	փորձում եմ պատմուտյունը հիշել	use tiles=2L03:փորձում եմ|36L02:պատմուտյունը|6L02:հիշել
+P	hye_for_eng:S0036L03B01	interrupt the story	պատմուտյունը արգելել	tiles=36L02:պատմուտյունը|36L03:արգելել
+P	hye_for_eng:S0036L03B02	I don't want to interrupt	չեմ ուզում արգելել	tiles=12L01:չեմ ուզում|36L03:արգելել
+P	hye_for_eng:S0036L03B03	trying to interrupt	փորձում եմ արգելել	tiles=2L03:փորձում եմ|36L03:արգելել
+P	hye_for_eng:S0036L03U02	I don't want to interrupt when other people are speaking	չեմ ուզում արգելել երբ այլ մարդիկ խոսում են	use tiles=12L01:չեմ ուզում|36L03:արգելել|null:երպ|34L03:այլ մարդիկ|22L03:խոսում են
+P	hye_for_eng:S0036L03U04	I don't want to interrupt you now	չեմ ուզում հիմա արգելել	use tiles=12L01:չեմ ուզում|1L06:հիմա|36L03:արգելել
+P	hye_for_eng:S0036L03U01	we don't want to interrupt the story	չենք ուզում պատմուտյունը արգելել	use tiles=36L01:չենք ուզում|36L02:պատմուտյունը|36L03:արգելել
+P	hye_for_eng:S0036L03U05	he doesn't want to interrupt the story	նա չի ուզում պատմուտյունը արգելել	use tiles=null:նա|null:չի|null:ուզում|36L02:պատմուտյունը|36L03:արգելել
+S	S0037	I started to think about it carefully last month.	Ես անցալ ամիս զգուշ մտածում եմ սկսել։
+L	S0037L01	last month	անցալ ամիս	M comps=last/past:անցալ;month:ամիս
+L	S0037L02	carefully	զգուշ	A comps=
+L	S0037L03	thinking	մտածում	A comps=
+P	hye_for_eng:S0037L01B03	I wanted last month	անցալ ամիս ուզեի	tiles=37L01:անցալ ամիս|30L02:ուզեի
+P	hye_for_eng:S0037L01B01	last month	անցալ ամիս	tiles=37L01:անցալ ամիս
+P	hye_for_eng:S0037L01B02	to speak last month	անցալ ամիս խոսել	tiles=37L01:անցալ ամիս|1L03:խոսել
+P	hye_for_eng:S0037L01C02	month	ամիս	component tiles=null:ամիս
+P	hye_for_eng:S0037L01C01	last/past	անցալ	component tiles=null:անցալ
+P	hye_for_eng:S0037L01U05	I wanted to explain something last month	ուզեի անցալ ամիս մի բան բացատրել	use tiles=30L02:ուզեի|37L01:անցալ ամիս|4L02:մի բան|8L02:բացատրել
+P	hye_for_eng:S0037L01U03	I wanted to ask you something last month	ուզեի անցալ ամիս քեզ մի բան հարցնել	use tiles=30L02:ուզեի|37L01:անցալ ամիս|null:քեզ|4L02:մի բան|30L03:հարցնել
+P	hye_for_eng:S0037L01U02	I wanted to learn how to speak last month	ուզեի անցալ ամիս սովորել ինչպես խոսել	use tiles=30L02:ուզեի|37L01:անցալ ամիս|2L02:սովորել|3L01:ինչպես|1L03:խոսել
+P	hye_for_eng:S0037L01U01	I wanted to speak Armenian last month	ուզեի անցալ ամիս Հայերեն խոսել	use tiles=30L02:ուզեի|37L01:անցալ ամիս|1L04:Հայերեն|1L03:խոսել
+P	hye_for_eng:S0037L02B02	try carefully	զգուշ փորձել	tiles=37L02:զգուշ|7L01:փորձել
+P	hye_for_eng:S0037L02B03	say it carefully	զգուշ ասել	tiles=37L02:զգուշ|4L01:ասել
+P	hye_for_eng:S0037L02B01	speak carefully	զգուշ խոսել	tiles=37L02:զգուշ|1L03:խոսել
+P	hye_for_eng:S0037L02U04	I want to try carefully	ուզում եմ զգուշ փորձել	use tiles=1L02:ուզում եմ|37L02:զգուշ|7L01:փորձել
+P	hye_for_eng:S0037L02U01	I want to speak carefully	ուզում եմ զգուշ խոսել	use tiles=1L02:ուզում եմ|37L02:զգուշ|1L03:խոսել
+P	hye_for_eng:S0037L02U02	I'm trying to explain carefully	փորձում եմ զգուշ բացատրել	use tiles=2L03:փորձում եմ|37L02:զգուշ|8L02:բացատրել
+P	hye_for_eng:S0037L02U05	I wanted to explain carefully last month	ուզեի անցալ ամիս զգուշ բացատրել	use tiles=30L02:ուզեի|37L01:անցալ ամիս|37L02:զգուշ|8L02:բացատրել
+P	hye_for_eng:S0037L02U03	I want to say it carefully	ուզում եմ զգուշ ասել	use tiles=1L02:ուզում եմ|37L02:զգուշ|4L01:ասել
+P	hye_for_eng:S0037L03B02	carefully thinking	զգուշ մտածում	tiles=37L02:զգուշ|37L03:մտածում
+P	hye_for_eng:S0037L03B03	started thinking	մտածում եմ սկսել	tiles=37L03:մտածում|null:եմ|28L02:սկսել
+P	hye_for_eng:S0037L03B01	I'm thinking	մտածում եմ	tiles=37L03:մտածում|null:եմ
+P	hye_for_eng:S0037L03U01	I'm thinking about how to say it	մտածում եմ ինչպես ասել	use tiles=37L03:մտածում|null:եմ|3L01:ինչպես|4L01:ասել
+P	hye_for_eng:S0037L03U05	I'm thinking about speaking with you today	մտածում եմ այսօր քեզ հետ խոսելու	use tiles=37L03:մտածում|null:եմ|7L02:այսոր|1L05:քեզ հետ|null:խոսելու
+P	hye_for_eng:S0037L03U04	I'm thinking carefully about something	զգուշ մտածում եմ մի բան	use tiles=37L02:զգուշ|37L03:մտածում|null:եմ|4L02:մի բան
+P	hye_for_eng:S0037L03U03	I'm thinking about how to explain it	մտածում եմ ինչպես բացատրել	use tiles=37L03:մտածում|null:եմ|3L01:ինչպես|8L02:բացատրել
+S	S0038	I've been learning for about a week.	Ես մոտավոր մի շաբաթ ե սովորում։
+L	S0038L01	about a week	մոտավոր	A
+L	S0038L02	week	շաբաթ	A
+P	hye_for_eng:S0038L01B03	she's approximately learning	Նա մոտավոր սովորում է	tiles=null:Նա|38L01:մոտավոր|null:սովորում|null:ե
+P	hye_for_eng:S0038L01U01	I'm approximately learning	Ես մոտավոր սովորում եմ	use tiles=2L01:Ես|38L01:մոտավոր|null:սովորում|null:եմ
+P	hye_for_eng:S0038L01U03	I don't want to start approximately	Ես չեմ ուզում մոտավոր սկսել	use tiles=2L01:Ես|12L01:չեմ ուզում|38L01:մոտավոր|28L02:սկսել
+P	hye_for_eng:S0038L02B02	I started learning a week ago	Ես մի շաբաթ սկսել եմ սովորել	tiles=2L01:Ես|null:մի|38L02:շաբաթ|28L02:սկսել|null:եմ|2L02:սովորել
+P	hye_for_eng:S0038L02B01	she's been speaking for about a week	Նա մոտավոր մի շաբաթ խոսում է	tiles=null:Նա|38L01:մոտավոր|null:մի|38L02:շաբաթ|null:խոսում|null:ե
+P	hye_for_eng:S0038L02B03	I've been speaking for about a week	Ես մոտավոր մի շաբաթ խոսում եմ	tiles=2L01:Ես|38L01:մոտավոր|null:մի|38L02:շաբաթ|9L02:խոսում եմ
+P	hye_for_eng:S0038L02U06	I don't want to speak for about a week	Ես չեմ ուզում մի շաբաթ մոտավոր խոսել	use tiles=2L01:Ես|12L01:չեմ ուզում|null:մի|38L02:շաբաթ|38L01:մոտավոր|1L03:խոսել
+P	hye_for_eng:S0038L02U01	you want to learn for a week	դու մի շաբաթ ուզում ես սովորել	use tiles=11L02:դու|null:մի|38L02:շաբաթ|20L01:ուզում ես|2L02:սովորել
+P	hye_for_eng:S0038L02U03	you've been learning for about a week	դու մոտավոր մի շաբաթ սովորում ես	use tiles=11L02:դու|38L01:մոտավոր|null:մի|38L02:շաբաթ|21L01:սովորում ես
+P	hye_for_eng:S0038L02U04	we've been speaking for about a week	մենք մոտավոր մի շաբաթ խոսում ենք	use tiles=null:մենք|38L01:մոտավոր|null:մի|38L02:շաբաթ|null:խոսում|null:ենք
+S	S0039	But I'm a little tired this morning.	բայց Ես այսոր արավոտ մի քիչ հոգնված եմ։
+L	S0039L01	morning	արավոտ	A
+L	S0039L02	tired	հոգնված	A
+P	hye_for_eng:S0039L01B02	she learns in the morning	Նա առավոտ սովորում է	tiles=null:Նա|39L01:արավոտ|null:սովորում|null:ե
+P	hye_for_eng:S0039L01B01	you speak in the morning	դու առավոտ խոսում ես	tiles=11L02:դու|39L01:արավոտ|13L02:խոսում ես
+P	hye_for_eng:S0039L01B03	I learn in the morning	Ես առավոտ սովորում եմ	tiles=2L01:Ես|39L01:արավոտ|null:սովորում|null:եմ
+P	hye_for_eng:S0039L01U04	I don't want to speak in the morning	Ես չեմ ուզում առավոտ խոսել	use tiles=2L01:Ես|12L01:չեմ ուզում|39L01:արավոտ|1L03:խոսել
+P	hye_for_eng:S0039L01U05	you want to learn in the morning	դու առավոտ ուզում ես սովորել	use tiles=11L02:դու|39L01:արավոտ|20L01:ուզում ես|2L02:սովորել
+P	hye_for_eng:S0039L01U01	we speak in the morning	մենք առավոտ խոսում ենք	use tiles=null:մենք|39L01:արավոտ|null:խոսում|null:ենք
+P	hye_for_eng:S0039L02B01	she's a little tired	Նա մի քիչ հոգնված է	tiles=null:Նա|null:մի|9L01:քիչ|39L02:հոգնված|null:ե
+P	hye_for_eng:S0039L02B03	you're a little tired	դու մի քիչ հոգնված ես	tiles=11L02:դու|null:մի|9L01:քիչ|39L02:հոգնված|2L01:ես
+P	hye_for_eng:S0039L02B02	I'm tired this morning	Ես առավոտ հոգնված եմ	tiles=2L01:Ես|39L01:արավոտ|39L02:հոգնված|null:եմ
+P	hye_for_eng:S0039L02U04	I'm a little tired now	Ես մի քիչ հոգնված եմ հիմա	use tiles=2L01:Ես|null:մի|9L01:քիչ|39L02:հոգնված|null:եմ|1L06:հիմա
+P	hye_for_eng:S0039L02U01	you're tired this morning	դու առավոտ հոգնված ես	use tiles=11L02:դու|39L01:արավոտ|39L02:հոգնված|2L01:ես
+P	hye_for_eng:S0039L02U02	we're a little tired	մենք մի քիչ հոգնված ենք	use tiles=null:մենք|null:մի|9L01:քիչ|39L02:հոգնված|null:ենք
+P	hye_for_eng:S0039L02U06	but I'm a little tired this morning	բայց Ես այսօր առավոտ մի քիչ հոգնված եմ	use tiles=19L01:բայց|2L01:Ես|7L02:այսոր|39L01:արավոտ|null:մի|9L01:քիչ|39L02:հոգնված|null:եմ
+S	S0040	How do you feel at the moment?	ինչպես ես զգում հիմա։
+L	S0040L01	you feel	ես զգում	M comps=you are:ես;feeling:զգում
+P	hye_for_eng:S0040L01B01	you feel	ես զգում	tiles=40L01:ես զգում
+P	hye_for_eng:S0040L01B02	how do you feel	ինչպես ես զգում	tiles=3L01:ինչպես|40L01:ես զգում
+P	hye_for_eng:S0040L01B03	you feel now	ես զգում հիմա	tiles=40L01:ես զգում|1L06:հիմա
+P	hye_for_eng:S0040L01C02	feeling	զգում	component tiles=26L03:զգում
+P	hye_for_eng:S0040L01C01	you are	ես	component tiles=2L01:ես
+P	hye_for_eng:S0040L01U01	how do you feel now?	ինչպես ես զգում հիմա	use tiles=3L01:ինչպես|40L01:ես զգում|1L06:հիմա
+P	hye_for_eng:S0040L01U03	how do you feel about speaking Armenian?	ինչպես ես զգում Հայերեն խոսելու	use tiles=3L01:ինչպես|40L01:ես զգում|1L04:Հայերեն|null:խոսելու
+P	hye_for_eng:S0040L01U02	how do you feel today?	ինչպես ես զգում այսօր	use tiles=3L01:ինչպես|40L01:ես զգում|7L02:այսոր
+P	hye_for_eng:S0040L01U05	how do you feel when other people are here?	ինչպես ես զգում երբ այլ մարդիկ այստեղ կան	use tiles=3L01:ինչպես|40L01:ես զգում|null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+S	S0041	I feel okay, but I'm starting to feel tired.	Ես լավ եմ զգում, բայց սկսում եմ հոգնված զգում։
+L	S0041L01	I feel	եմ զգում	M comps=am:եմ;feeling (participle):զգում
+L	S0041L02	okay	լավ	A
+L	S0041L03	but	բայց	A repeat
+L	S0041L04	tired	հոգնված	A repeat
+L	S0041L05	I'm starting to	սկսում եմ	M comps=starting (participle):սկսում;am:եմ
+P	hye_for_eng:S0041L01B04	I feel good	շատ լավ եմ զգում	tiles=13L01:շատ լավ|41L01:եմ զգում
+P	hye_for_eng:S0041L01B02	I feel okay	լավ եմ զգում	tiles=29L02:լավ|41L01:եմ զգում
+P	hye_for_eng:S0041L01B01	I feel / I am feeling	եմ զգում	tiles=41L01:եմ զգում
+P	hye_for_eng:S0041L01B03	how do I feel	ինչպես եմ զգում	tiles=3L01:ինչպես|41L01:եմ զգում
+P	hye_for_eng:S0041L01C02	feeling (participle)	զգում	component tiles=26L03:զգում
+P	hye_for_eng:S0041L01C01	am	եմ	component tiles=null:եմ
+P	hye_for_eng:S0041L01U05	I feel very good today	այսօր շատ լավ եմ զգում	use tiles=7L02:այսոր|13L01:շատ լավ|41L01:եմ զգում
+P	hye_for_eng:S0041L01U03	I feel tired	հոգնված եմ զգում	use tiles=39L02:հոգնված|41L01:եմ զգում
+P	hye_for_eng:S0041L01U04	I feel okay but I'm tired	լավ եմ զգում բայց հոգնված եմ	use tiles=29L02:լավ|41L01:եմ զգում|41L03:բայց|39L02:հոգնված|null:եմ
+P	hye_for_eng:S0041L01U02	I feel okay when I speak Armenian	հայերեն խոսելու ժամանակ լավ եմ զգում	use tiles=1L04:հայերեն|null:խոսելու|27L03:ժամանակ|29L02:լավ|41L01:եմ զգում
+P	hye_for_eng:S0041L01U01	I feel okay today	այսօր լավ եմ զգում	use tiles=7L02:այսոր|29L02:լավ|41L01:եմ զգում
+P	hye_for_eng:S0041L02B01	I feel okay	լավ եմ զգում	tiles=41L02:լավ|41L01:եմ զգում
+P	hye_for_eng:S0041L02B03	learn well	լավ սովորել	tiles=41L02:լավ|2L02:սովորել
+P	hye_for_eng:S0041L02B02	speak well	լավ խոսել	tiles=41L02:լավ|1L03:խոսել
+P	hye_for_eng:S0041L02U03	you want to explain it well	ուզում ես լավ բացատրել	use tiles=20L01:ուզում ես|41L02:լավ|8L02:բացատրել
+P	hye_for_eng:S0041L02U02	I'm trying to learn Armenian well	փորձում եմ հայերեն լավ սովորել	use tiles=2L03:փորձում եմ|1L04:հայերեն|41L02:լավ|2L02:սովորել
+P	hye_for_eng:S0041L02U05	I don't feel okay	լավ չեմ զգում	use tiles=41L02:լավ|null:չեմ|26L03:զգում
+P	hye_for_eng:S0041L02U01	I want to speak Armenian well	ուզում եմ հայերեն լավ խոսել	use tiles=1L02:ուզում եմ|1L04:հայերեն|41L02:լավ|1L03:խոսել
+P	hye_for_eng:S0041L02U04	I have to speak Armenian well	պիտի հայերեն լավ խոսել	use tiles=25L02:պիտի|1L04:հայերեն|41L02:լավ|1L03:խոսել
+P	hye_for_eng:S0041L05B01	I'm starting to	սկսում եմ	tiles=41L05:սկսում եմ
+P	hye_for_eng:S0041L05B04	I'm starting to speak	սկսում եմ խոսել	tiles=41L05:սկսում եմ|1L03:խոսել
+P	hye_for_eng:S0041L05C01	starting (participle)	սկսում	component tiles=null:սկսում
+P	hye_for_eng:S0041L05C02	am	եմ	component tiles=null:եմ
+P	hye_for_eng:S0041L05U03	I'm starting to learn his name	սկսում եմ նրանից անունը սովորել	use tiles=41L05:սկսում եմ|20L03:նրանից անունը|2L02:սովորել
+P	hye_for_eng:S0041L05U02	I'm starting to speak Armenian	սկսում եմ հայերեն խոսել	use tiles=41L05:սկսում եմ|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0041L05U07	I'm starting to meet people who speak Armenian	սկսում եմ հանդիպել մարդիկի, որ հայերեն խոսում են	use tiles=41L05:սկսում եմ|18L04:հանդիպել|22L02:մարդիկի|null:,|null:վոր|1L04:հայերեն|22L03:խոսում են
+P	hye_for_eng:S0041L05U05	I'm starting to remember	սկսում եմ հիշել	use tiles=41L05:սկսում եմ|6L02:հիշել
+S	S0042	I was starting to feel better than last night.	Ես սկսում եի ավելի լավ զգում կան երեկ գիշեր։
+L	S0042L01	more	ավելի	A
+L	S0042L02	than	կան	A
+L	S0042L03	I was starting to	սկսում եի	M comps=starting (participle):սկսում;was (1st sg past):եի	CLIP=սկսում էի
+P	hye_for_eng:S0042L01B03	learn better	ավելի լավ սովորել	tiles=42L01:ավելի|29L02:լավ|2L02:սովորել
+P	hye_for_eng:S0042L01B02	speak better	ավելի լավ խոսել	tiles=42L01:ավելի|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0042L01U03	I feel better today	այսօր ավելի լավ եմ զգում	use tiles=7L02:այսոր|42L01:ավելի|29L02:լավ|41L01:եմ զգում
+P	hye_for_eng:S0042L01U04	I have to speak better	պիտի ավելի լավ խոսել	use tiles=25L02:պիտի|42L01:ավելի|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0042L01U01	I want to speak Armenian better	ուզում եմ հայերեն ավելի լավ խոսել	use tiles=1L02:ուզում եմ|1L04:հայերեն|42L01:ավելի|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0042L01U02	I'm trying to speak better	փորձում եմ ավելի լավ խոսել	use tiles=2L03:փորձում եմ|42L01:ավելի|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0042L02U04	you speak Armenian better than me	դու հայերեն ավելի լավ ես խոսում կան ես	use tiles=11L02:դու|1L04:հայերեն|23L02:ավելի|29L02:լավ|2L01:ես|null:խոսում|42L02:կան|2L01:ես
+P	hye_for_eng:S0042L02U03	I want to learn more quickly than you	ուզում եմ ավելի արագ սովորել կան դու	use tiles=1L02:ուզում եմ|23L02:ավելի|20L04:արագա|2L02:սովորել|42L02:կան|11L02:դու
+P	hye_for_eng:S0042L02U05	I'm trying to speak better than yesterday	փորձում եմ ավելի լավ խոսել կան երեկ	use tiles=2L03:փորձում եմ|23L02:ավելի|29L02:լավ|1L03:խոսել|42L02:կան|30L01:երեկ
+P	hye_for_eng:S0042L03B04	I was starting to speak	սկսում էի խոսել	tiles=42L03:սկսում եի|1L03:խոսել
+P	hye_for_eng:S0042L03B01	I was starting to	սկսում էի	tiles=42L03:սկսում եի
+P	hye_for_eng:S0042L03C02	was (1st sg past)	էի	component tiles=null:եի
+P	hye_for_eng:S0042L03C01	starting (participle)	սկսում	component tiles=null:սկսում
+P	hye_for_eng:S0042L03U04	I was starting to remember his name	սկսում էի նրանից անունը հիշել	use tiles=42L03:սկսում եի|20L03:նրանից անունը|6L02:հիշել
+P	hye_for_eng:S0042L03U03	I was starting to speak Armenian	սկսում էի հայերեն խոսել	use tiles=42L03:սկսում եի|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0042L03U01	I was starting to feel better than last night	սկսում էի ավելի լավ զգում կան երեկ գիշեր	use tiles=42L03:սկսում եի|23L02:ավելի|29L02:լավ|26L03:զգում|42L02:կան|30L01:երեկ|null:գիշեր
+P	hye_for_eng:S0042L03U02	I was starting to feel tired	սկսում էի հոգնված զգում	use tiles=42L03:սկսում եի|39L02:հոգնված|26L03:զգում
+P	hye_for_eng:S0042L03U05	I was starting to feel better than yesterday	սկսում էի ավելի լավ զգում կան երեկ	use tiles=42L03:սկսում եի|23L02:ավելի|29L02:լավ|26L03:զգում|42L02:կան|30L01:երեկ
+S	S0043	I wasn't thinking about how to answer.	Ես չի եի մտածում, տե ինչպես պատասխան տալ։
+L	S0043L01	to give	տալ	A
+L	S0043L02	not	չի	A
+L	S0043L03	I was thinking	եի մտածում	M comps=was (1st sg past):եի;thinking (participle):մտածում	CLIP=էի մտածում
+P	hye_for_eng:S0043L01B02	how to answer	ինչպես պատասխան տալ	tiles=3L01:ինչպես|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0043L01B01	to give an answer	պատասխան տալ	tiles=null:պատասխան|43L01:տալ
+P	hye_for_eng:S0043L01B03	I want to give an answer	ուզում եմ պատասխան տալ	tiles=1L02:ուզում եմ|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0043L01U02	I can't give an answer easily	չեմ կարող հեշտությամբ պատասխան տալ	use tiles=24L02:չեմ կարող|24L01:հեշտությամբ|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0043L01U05	are you going to give me an answer	տալու ես ինձ պատասխան	use tiles=null:տալու|2L01:ես|null:ինձ|null:պատասխան
+P	hye_for_eng:S0043L01U03	I have to give an answer	պիտի պատասխան տալ	use tiles=25L02:պիտի|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0043L01U04	I'm trying to give an answer	փորձում եմ պատասխան տալ	use tiles=2L03:փորձում եմ|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0043L01U01	I have to give an answer before I go	պիտի պատասխան տալ նախեվ որ գնալ	use tiles=25L02:պիտի|null:պատասխան|43L01:տալ|25L03:նախեվ վոր|25L01:գնալ
+P	hye_for_eng:S0043L02U09	I wasn't speaking Armenian well	չէի հայերեն լավ խոսում	use tiles=43L02:չի|null:եի|1L04:հայերեն|29L02:լավ|null:խոսում
+P	hye_for_eng:S0043L02U11	I didn't want to meet people who speak Armenian	չէի ուզում հանդիպել մարդիկի, որ հայերեն խոսում են	use tiles=43L02:չի|null:եի|null:ուզում|18L04:հանդիպել|22L02:մարդիկի|null:,|null:վոր|1L04:հայերեն|22L03:խոսում են
+P	hye_for_eng:S0043L02U05	I wasn't thinking about how to answer	չէի մտածում ինչպես պատասխան տալ	use tiles=43L02:չի|43L03:եի մտածում|3L01:ինչպես|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0043L03B02	I was thinking about how	էի մտածում ինչպես	tiles=43L03:եի մտածում|3L01:ինչպես
+P	hye_for_eng:S0043L03B01	I was thinking	էի մտածում	tiles=43L03:եի մտածում
+P	hye_for_eng:S0043L03B03	I was thinking about how to speak	էի մտածում ինչպես խոսել	tiles=43L03:եի մտածում|3L01:ինչպես|1L03:խոսել
+P	hye_for_eng:S0043L03B04	I was thinking about how to answer	էի մտածում ինչպես պատասխան տալ	tiles=43L03:եի մտածում|3L01:ինչպես|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0043L03C02	thinking (participle)	մտածում	component tiles=37L03:մտածում
+P	hye_for_eng:S0043L03C01	was (1st sg past)	էի	component tiles=null:եի
+P	hye_for_eng:S0043L03U04	I wasn't thinking about how to explain	չէի մտածում ինչպես բացատրել	use tiles=43L02:չի|43L03:եի մտածում|3L01:ինչպես|8L02:բացատրել
+P	hye_for_eng:S0043L03U02	I was thinking about how to speak Armenian	էի մտածում ինչպես հայերեն խոսել	use tiles=43L03:եի մտածում|3L01:ինչպես|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0043L03U05	I was thinking about how to meet people who speak Armenian	էի մտածում ինչպես հանդիպել մարդիկի, որ հայերեն խոսում են	use tiles=43L03:եի մտածում|3L01:ինչպես|18L04:հանդիպել|22L02:մարդիկի|null:,|null:վոր|1L04:հայերեն|22L03:խոսում են
+P	hye_for_eng:S0043L03U03	I was thinking about how to remember his name	էի մտածում ինչպես նրանից անունը հիշել	use tiles=43L03:եի մտածում|3L01:ինչպես|20L03:նրանից անունը|6L02:հիշել
+P	hye_for_eng:S0043L03U01	I wasn't thinking about how to answer	չէի մտածում, թե ինչպես պատասխան տալ	use tiles=43L02:չի|43L03:եի մտածում|null:,|null:տե|3L01:ինչպես|null:պատասխան|43L01:տալ
+S	S0044	Or if I need to improve.	կամ տե Ես պետկ ունեմ լավանալ։
+L	S0044L01	or	կամ	A
+L	S0044L02	I need to	պետկ ունեմ	M comps=need:պետկ;I have:ունեմ	CLIP=պետք ունեմ
+L	S0044L03	to improve	լավանալ	A
+P	hye_for_eng:S0044L01B02	or today	կամ այսօր	tiles=44L01:կամ|7L02:այսոր
+P	hye_for_eng:S0044L01B03	or before I go	կամ նախեվ որ գնալ	tiles=44L01:կամ|25L03:նախեվ վոր|25L01:գնալ
+P	hye_for_eng:S0044L01B01	or if	կամ թե	tiles=44L01:կամ|null:տե
+P	hye_for_eng:S0044L01U02	I want to go or speak	ուզում եմ գնալ կամ խոսել	use tiles=1L02:ուզում եմ|25L01:գնալ|44L01:կամ|1L03:խոսել
+P	hye_for_eng:S0044L01U04	or if I can't remember	կամ թե չեմ կարող հիշել	use tiles=44L01:կամ|null:տե|24L02:չեմ կարող|6L02:հիշել
+P	hye_for_eng:S0044L01U05	I want to explain or give an answer	ուզում եմ բացատրել կամ պատասխան տալ	use tiles=1L02:ուզում եմ|8L02:բացատրել|44L01:կամ|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0044L01U03	I want to speak with you or meet people	ուզում եմ քեզ հետ խոսել կամ հանդիպել մարդիկի	use tiles=1L02:ուզում եմ|1L05:քեզ հետ|1L03:խոսել|44L01:կամ|18L04:հանդիպել|22L02:մարդիկի
+P	hye_for_eng:S0044L01U01	I want to speak Armenian or learn	ուզում եմ հայերեն խոսել կամ սովորել	use tiles=1L02:ուզում եմ|1L04:հայերեն|1L03:խոսել|44L01:կամ|2L02:սովորել
+P	hye_for_eng:S0044L02B03	I need to speak	պետք ունեմ խոսել	tiles=44L02:պետկ ունեմ|1L03:խոսել
+P	hye_for_eng:S0044L02B01	I need to	պետք ունեմ	tiles=44L02:պետկ ունեմ
+P	hye_for_eng:S0044L02B04	I need to remember	պետք ունեմ հիշել	tiles=44L02:պետկ ունեմ|6L02:հիշել
+P	hye_for_eng:S0044L02B02	I need to go	պետք ունեմ գնալ	tiles=44L02:պետկ ունեմ|25L01:գնալ
+P	hye_for_eng:S0044L02C02	I have	ունեմ	component tiles=null:ունեմ
+P	hye_for_eng:S0044L02C01	need	պետք	component tiles=null:պետկ
+P	hye_for_eng:S0044L02U05	or if I need to explain	կամ թե պետք ունեմ բացատրել	use tiles=44L01:կամ|null:տե|44L02:պետկ ունեմ|8L02:բացատրել
+P	hye_for_eng:S0044L02U03	I need to remember his name	պետք ունեմ նրանից անունը հիշել	use tiles=44L02:պետկ ունեմ|20L03:նրանից անունը|6L02:հիշել
+P	hye_for_eng:S0044L02U02	I need to go today	պետք ունեմ այսօր գնալ	use tiles=44L02:պետկ ունեմ|7L02:այսոր|25L01:գնալ
+P	hye_for_eng:S0044L02U01	I need to speak Armenian	պետք ունեմ հայերեն խոսել	use tiles=44L02:պետկ ունեմ|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0044L02U04	I need to give an answer	պետք ունեմ պատասխան տալ	use tiles=44L02:պետկ ունեմ|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0044L03B02	I want to improve	ուզում եմ լավանալ	tiles=1L02:ուզում եմ|44L03:լավանալ
+P	hye_for_eng:S0044L03B03	trying to improve	փորձում եմ լավանալ	tiles=2L03:փորձում եմ|44L03:լավանալ
+P	hye_for_eng:S0044L03B01	I need to improve	պետք ունեմ լավանալ	tiles=44L02:պետկ ունեմ|44L03:լավանալ
+P	hye_for_eng:S0044L03U02	I need to improve my Armenian	պետք ունեմ հայերեն լավանալ	use tiles=44L02:պետկ ունեմ|1L04:հայերեն|44L03:լավանալ
+P	hye_for_eng:S0044L03U01	I want to improve quickly	ուզում եմ արագ լավանալ	use tiles=1L02:ուզում եմ|20L04:արագա|44L03:լավանալ
+P	hye_for_eng:S0044L03U03	I want to improve more quickly	ուզում եմ ավելի արագ լավանալ	use tiles=1L02:ուզում եմ|23L02:ավելի|20L04:արագա|44L03:լավանալ
+P	hye_for_eng:S0044L03U04	I need to improve before I go	պետք ունեմ լավանալ նախեվ որ գնալ	use tiles=44L02:պետկ ունեմ|44L03:լավանալ|25L03:նախեվ վոր|25L01:գնալ
+P	hye_for_eng:S0044L03U05	I'm starting to improve	սկսում եմ լավանալ	use tiles=41L05:սկսում եմ|44L03:լավանալ
+S	S0045	I don't need to know everything.	Ես ամևն բան գիտել պետկ չեմ ունեմ։
+L	S0045L01	everything	ամևն	A
+L	S0045L02	to know	գիտել	A
+L	S0045L03	I need to know	ունեմ։	A
+P	hye_for_eng:S0045L01B02	you can speak about everything well	դու ամեն բան լավ խոսել կարող ես	tiles=11L02:դու|45L01:ամևն|null:բան|29L02:լավ|1L03:խոսել|null:կարող|2L01:ես
+P	hye_for_eng:S0045L01B03	he/she is carefully thinking about everything	նա ամեն բան զգուշ մտածում է	tiles=null:նա|45L01:ամևն|null:բան|37L02:զգուշ|37L03:մտածում|null:ե
+P	hye_for_eng:S0045L01B01	I can say everything	Ես ամեն բան կարող եմ ասել	tiles=2L01:Ես|45L01:ամևն|null:բան|null:կարող|null:եմ|4L01:ասել
+P	hye_for_eng:S0045L01U06	I can't speak about everything in Armenian though	Ես բայց չեմ կարող ամեն բան հայերեն խոսել	use tiles=2L01:Ես|41L03:բայց|24L02:չեմ կարող|45L01:ամևն|null:բան|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0045L01U03	he/she wants to say everything well	նա ուզում է ամեն բան լավ ասել	use tiles=16L01:նա ուզում ե|45L01:ամևն|null:բան|29L02:լավ|4L01:ասել
+P	hye_for_eng:S0045L01U01	when did you start speaking about everything in Armenian	երբ դու ամեն բան հայերեն խոսել սկսեցիր?	use tiles=null:երպ|11L02:դու|45L01:ամևն|null:բան|1L04:հայերեն|1L03:խոսել|null:սկսեցիր?
+P	hye_for_eng:S0045L01U07	how can you say everything well	ինչպես դու ամեն բան լավ ասել կարող ես	use tiles=3L01:ինչպես|11L02:դու|45L01:ամևն|null:բան|29L02:լավ|4L01:ասել|null:կարող|2L01:ես
+P	hye_for_eng:S0045L01U04	we don't want to speak or say everything	մենք չենք ուզում ամեն բան խոսել կամ ասել	use tiles=null:մենք|36L01:չենք ուզում|45L01:ամևն|null:բան|1L03:խոսել|44L01:կամ|4L01:ասել
+P	hye_for_eng:S0045L02B02	you want to know Armenian better	դու ավելի լավ հայերեն գիտել ուզում ես	tiles=11L02:դու|23L02:ավելի|29L02:լավ|1L04:հայերեն|45L02:գիտել|20L01:ուզում ես
+P	hye_for_eng:S0045L02B03	he/she wants to know everything	նա ամեն բան գիտել ուզում է	tiles=null:նա|45L01:ամևն|null:բան|45L02:գիտել|null:ուզում|null:ե
+P	hye_for_eng:S0045L02U05	you should know everything carefully	պիտի դու ամեն բան զգուշ գիտել	use tiles=25L02:պիտի|11L02:դու|45L01:ամևն|null:բան|37L02:զգուշ|45L02:գիտել
+P	hye_for_eng:S0045L02U06	I don't want to know everything though	Ես բայց չեմ ուզում ամեն բան գիտել	use tiles=2L01:Ես|41L03:բայց|12L01:չեմ ուզում|45L01:ամևն|null:բան|45L02:գիտել
+P	hye_for_eng:S0045L02U01	when did you start knowing everything	երբ դու ամեն բան գիտել սկսեցիր?	use tiles=null:երպ|11L02:դու|45L01:ամևն|null:բան|45L02:գիտել|null:սկսեցիր?
+P	hye_for_eng:S0045L02U03	he/she wants to know everything carefully	նա ուզում է ամեն բան զգուշ գիտել	use tiles=16L01:նա ուզում ե|45L01:ամևն|null:բան|37L02:զգուշ|45L02:գիտել
+P	hye_for_eng:S0045L02U07	how can you know everything in Armenian	ինչպես դու ամեն բան հայերեն գիտել կարող ես	use tiles=3L01:ինչպես|11L02:դու|45L01:ամևն|null:բան|1L04:հայերեն|45L02:գիտել|null:կարող|2L01:ես
+P	hye_for_eng:S0045L02U02	I can't know everything in Armenian	Ես չեմ կարող ամեն բան հայերեն գիտել	use tiles=2L01:Ես|24L02:չեմ կարող|45L01:ամևն|null:բան|1L04:հայերեն|45L02:գիտել
+P	hye_for_eng:S0045L03B02	you need to know Armenian better	դու ավելի լավ հայերեն գիտել պետք ունես	tiles=11L02:դու|23L02:ավելի|29L02:լավ|1L04:հայերեն|45L02:գիտել|null:պետկ|null:ունես
+P	hye_for_eng:S0045L03B03	he/she needs to think carefully	նա զգուշ մտածում պետք ունի	tiles=null:նա|37L02:զգուշ|37L03:մտածում|null:պետկ|null:ունի
+P	hye_for_eng:S0045L03B01	I don't need to know everything	Ես ամեն բան գիտել պետք չունեմ	tiles=2L01:Ես|45L01:ամևն|null:բան|45L02:գիտել|null:պետկ|null:չունեմ
+S	S0046	But I don't worry about making mistakes.	բայց Ես չեմ անխնում սխալներ անելու։		CLIP=բայց Ես չեմ անխնում սկհալներ անելու։
+L	S0046L01	mistakes	սխալներ	A
+L	S0046L02	making mistakes	սխալներ անելու	M comps=mistakes:սկհալներ;making/doing (verbal noun):անելու
+L	S0046L03	I don't worry	չեմ անխնում	M comps=am not:չեմ;worrying (participle):անխնում
+P	hye_for_eng:S0046L01B02	I don't want mistakes	չեմ ուզում սխալներ	tiles=12L01:չեմ ուզում|46L01:սխալներ
+P	hye_for_eng:S0046L01B01	I wasn't thinking about mistakes	չէի մտածում սխալներ	tiles=43L02:չի|43L03:եի մտածում|46L01:սխալներ
+P	hye_for_eng:S0046L01B03	or mistakes	կամ սխալներ	tiles=44L01:կամ|46L01:սխալներ
+P	hye_for_eng:S0046L01U04	I want to make fewer mistakes	ուզում եմ ավելի քիչ սխալներ անել	use tiles=1L02:ուզում եմ|23L02:ավելի|9L01:քիչ|46L01:սխալներ|27L04:անել
+P	hye_for_eng:S0046L01U02	I was thinking about mistakes	էի մտածում սխալներ	use tiles=43L03:եի մտածում|46L01:սխալներ
+P	hye_for_eng:S0046L01U03	or if there are mistakes	կամ թե սխալներ կան	use tiles=44L01:կամ|null:տե|46L01:սխալներ|42L02:կան
+P	hye_for_eng:S0046L01U05	I wasn't thinking about mistakes before I went	չէի մտածում սխալներ նախեվ որ գնալ	use tiles=43L02:չի|43L03:եի մտածում|46L01:սխալներ|25L03:նախեվ վոր|25L01:գնալ
+P	hye_for_eng:S0046L02B01	making mistakes	սխալներ անելու	tiles=46L02:սխալներ անելու
+P	hye_for_eng:S0046L02B03	I was thinking about making mistakes	էի մտածում սխալներ անելու	tiles=43L03:եի մտածում|46L02:սխալներ անելու
+P	hye_for_eng:S0046L02B04	but making mistakes	բայց սխալներ անելու	tiles=41L03:բայց|46L02:սխալներ անելու
+P	hye_for_eng:S0046L02B02	I don't want to make mistakes	չեմ ուզում սխալներ անելու	tiles=12L01:չեմ ուզում|46L02:սխալներ անելու
+P	hye_for_eng:S0046L02C02	making/doing (verbal noun)	անելու	component tiles=null:անելու
+P	hye_for_eng:S0046L02C01	mistakes	սխալներ	component tiles=46L01:սխալներ
+P	hye_for_eng:S0046L02U01	I wasn't thinking about making mistakes	չէի մտածում սխալներ անելու	use tiles=43L02:չի|43L03:եի մտածում|46L02:սխալներ անելու
+P	hye_for_eng:S0046L02U05	I'm starting to make mistakes	սկսում եմ սխալներ անելու	use tiles=41L05:սկսում եմ|46L02:սխալներ անելու
+P	hye_for_eng:S0046L02U06	I don't want to make mistakes	չեմ ուզում սխալներ անելու	use tiles=12L01:չեմ ուզում|46L02:սխալներ անելու
+P	hye_for_eng:S0046L02U07	I was starting to make mistakes	սկսում էի սխալներ անելու	use tiles=42L03:սկսում եի|46L02:սխալներ անելու
+P	hye_for_eng:S0046L03B02	I don't worry about mistakes	չեմ անխնում սխալներ	tiles=46L03:չեմ անխնում|46L01:սխալներ
+P	hye_for_eng:S0046L03B01	I don't worry	չեմ անխնում	tiles=46L03:չեմ անխնում
+P	hye_for_eng:S0046L03B03	but I don't worry	բայց չեմ անխնում	tiles=41L03:բայց|46L03:չեմ անխնում
+P	hye_for_eng:S0046L03B04	I don't worry about making mistakes	չեմ անխնում սխալներ անելու	tiles=46L03:չեմ անխնում|46L02:սխալներ անելու
+P	hye_for_eng:S0046L03C01	am not	չեմ	component tiles=null:չեմ
+P	hye_for_eng:S0046L03C02	worrying (participle)	անխնում	component tiles=null:անխնում
+P	hye_for_eng:S0046L03U04	I don't worry about making mistakes today	բայց չեմ անխնում այսօր սխալներ անելու	use tiles=41L03:բայց|46L03:չեմ անխնում|7L02:այսոր|46L02:սխալներ անելու
+P	hye_for_eng:S0046L03U03	I don't worry about making mistakes because I want to improve	չեմ անխնում սխալներ անելու քանի որ ուզում եմ լավանալ	use tiles=46L03:չեմ անխնում|46L02:սխալներ անելու|22L01:քանի վոր|1L02:ուզում եմ|44L03:լավանալ
+P	hye_for_eng:S0046L03U02	I don't worry about speaking Armenian	չեմ անխնում հայերեն խոսելու	use tiles=46L03:չեմ անխնում|1L04:հայերեն|null:խոսելու
+P	hye_for_eng:S0046L03U01	but I don't worry about making mistakes	բայց չեմ անխնում սխալներ անելու	use tiles=41L03:բայց|46L03:չեմ անխնում|46L02:սխալներ անելու
+S	S0047	Because I think that it's a good thing to make mistakes.	քանի վոր Ես կարծում եմ, վոր սխալներ անելը լավ բան ե։		CLIP=քանի վոր Ես կարծում եմ, վոր սկհալներ անելը լավ բան ե։
+L	S0047L01	I think	կարծում եմ	M comps=thinking/believing (participle):կարծում;am:եմ
+L	S0047L02	the doing	անելը	A
+P	hye_for_eng:S0047L01B03	I think that it's good	կարծում եմ որ լավ է	tiles=47L01:կարծում եմ|null:վոր|29L02:լավ|null:ե
+P	hye_for_eng:S0047L01B04	I think that I can speak	կարծում եմ որ կարող եմ խոսել	tiles=47L01:կարծում եմ|10L03:վոր կարող եմ|1L03:խոսել
+P	hye_for_eng:S0047L01B01	I think	կարծում եմ	tiles=47L01:կարծում եմ
+P	hye_for_eng:S0047L01B02	I think that	կարծում եմ որ	tiles=47L01:կարծում եմ|null:վոր
+P	hye_for_eng:S0047L01C01	thinking/believing (participle)	կարծում	component tiles=null:կարծում
+P	hye_for_eng:S0047L01C02	am	եմ	component tiles=null:եմ
+P	hye_for_eng:S0047L01U05	because I think that I can improve	քանի որ կարծում եմ որ կարող եմ լավանալ	use tiles=22L01:քանի վոր|47L01:կարծում եմ|10L03:վոր կարող եմ|44L03:լավանալ
+P	hye_for_eng:S0047L01U01	I think that it's a good thing	կարծում եմ որ լավ բան է	use tiles=47L01:կարծում եմ|null:վոր|29L02:լավ|null:բան|null:ե
+P	hye_for_eng:S0047L01U04	I think that I'm starting to improve	կարծում եմ որ սկսում եմ լավանալ	use tiles=47L01:կարծում եմ|null:վոր|41L05:սկսում եմ|44L03:լավանալ
+P	hye_for_eng:S0047L01U03	I think that I can speak Armenian	կարծում եմ որ կարող եմ հայերեն խոսել	use tiles=47L01:կարծում եմ|10L03:վոր կարող եմ|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0047L01U02	I think that I need to improve	կարծում եմ որ պետք ունեմ լավանալ	use tiles=47L01:կարծում եմ|null:վոր|44L02:պետկ ունեմ|44L03:լավանալ
+P	hye_for_eng:S0047L02B01	making mistakes (as subject)	սխալներ անելը	tiles=46L01:սխալներ|47L02:անելը
+P	hye_for_eng:S0047L02B03	but making mistakes	բայց սխալներ անելը	tiles=41L03:բայց|46L01:սխալներ|47L02:անելը
+P	hye_for_eng:S0047L02B02	making mistakes is good	սխալներ անելը լավ է	tiles=46L01:սխալներ|47L02:անելը|29L02:լավ|null:ե
+P	hye_for_eng:S0047L02U04	because making mistakes is a good thing	քանի որ սխալներ անելը լավ բան է	use tiles=22L01:քանի վոր|46L01:սխալներ|47L02:անելը|29L02:լավ|null:բան|null:ե
+P	hye_for_eng:S0047L02U02	I think that making mistakes is okay	կարծում եմ որ սխալներ անելը լավ է	use tiles=47L01:կարծում եմ|null:վոր|46L01:սխալներ|47L02:անելը|29L02:լավ|null:ե
+P	hye_for_eng:S0047L02U01	making mistakes is a good thing	սխալներ անելը լավ բան է	use tiles=46L01:սխալներ|47L02:անելը|29L02:լավ|null:բան|null:ե
+P	hye_for_eng:S0047L02U03	I don't worry because making mistakes is okay	չեմ անխնում քանի որ սխալներ անելը լավ է	use tiles=46L03:չեմ անխնում|22L01:քանի վոր|46L01:սխալներ|47L02:անելը|29L02:լավ|null:ե
+P	hye_for_eng:S0047L02U05	I think that making mistakes is good because I want to improve	կարծում եմ որ սխալներ անելը լավ է քանի որ ուզում եմ լավանալ	use tiles=47L01:կարծում եմ|null:վոր|46L01:սխալներ|47L02:անելը|29L02:լավ|null:ե|22L01:քանի վոր|1L02:ուզում եմ|44L03:լավանալ
+S	S0048	I don't care about making mistakes.	ինձ կարևր չի ե սխալներ անել։		CLIP=ինդզ կարևր չի ե սկհալներ անել։
+L	S0048L01	doesn't matter	կարևր	A	CLIP=կարևոր
+L	S0048L02	it doesn't matter to me	ինձ կարևր չի ե	M comps=to me:ինդզ;important:կարևր;is not:չի ե	CLIP=ինձ կարևոր չէ
+P	hye_for_eng:S0048L01B02	it's important to speak	կարևոր է խոսել	tiles=48L01:կարևր|null:ե|1L03:խոսել
+P	hye_for_eng:S0048L01B03	it's important to improve	կարևոր է լավանալ	tiles=48L01:կարևր|null:ե|44L03:լավանալ
+P	hye_for_eng:S0048L01B01	it's important	կարևոր է	tiles=48L01:կարևր|null:ե
+P	hye_for_eng:S0048L01U01	it's important to speak Armenian	կարևոր է հայերեն խոսել	use tiles=48L01:կարևր|null:ե|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0048L01U02	it's important to make mistakes	կարևոր է սխալներ անել	use tiles=48L01:կարևր|null:ե|46L01:սխալներ|27L04:անել
+P	hye_for_eng:S0048L01U03	I think it's important to improve	կարծում եմ որ կարևոր է լավանալ	use tiles=47L01:կարծում եմ|null:վոր|48L01:կարևր|null:ե|44L03:լավանալ
+P	hye_for_eng:S0048L01U05	it's important to give an answer	կարևոր է պատասխան տալ	use tiles=48L01:կարևր|null:ե|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0048L01U04	it's important to meet people who speak Armenian	կարևոր է հանդիպել մարդիկի, որ հայերեն խոսում են	use tiles=48L01:կարևր|null:ե|18L04:հանդիպել|22L02:մարդիկի|null:,|null:վոր|1L04:հայերեն|22L03:խոսում են
+P	hye_for_eng:S0048L02B04	it doesn't matter to me going today	ինձ կարևոր չէ այսօր գնալ	tiles=48L02:ինձ կարևր չի ե|7L02:այսոր|25L01:գնալ
+P	hye_for_eng:S0048L02B02	it doesn't matter to me speaking Armenian	ինձ կարևոր չէ հայերեն խոսել	tiles=48L02:ինձ կարևր չի ե|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0048L02B01	it doesn't matter to me	ինձ կարևոր չէ	tiles=48L02:ինձ կարևր չի ե
+P	hye_for_eng:S0048L02C03	is not	չէ	component tiles=43L02:չի|null:ե
+P	hye_for_eng:S0048L02C02	important	կարևոր	component tiles=48L01:կարևր
+P	hye_for_eng:S0048L02C01	to me	ինձ	component tiles=null:ինձ
+P	hye_for_eng:S0048L02U03	I don't care because I want to improve	ինձ կարևոր չէ քանի որ ուզում եմ լավանալ	use tiles=48L02:ինձ կարևր չի ե|22L01:քանի վոր|1L02:ուզում եմ|44L03:լավանալ
+P	hye_for_eng:S0048L02U04	I don't care about giving an answer	ինձ կարևոր չէ պատասխան տալ	use tiles=48L02:ինձ կարևր չի ե|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0048L02U05	I don't care about going quickly	ինձ կարևոր չէ արագ գնալ	use tiles=48L02:ինձ կարևր չի ե|20L04:արագա|25L01:գնալ
+P	hye_for_eng:S0048L02U01	I don't care about making mistakes	ինձ կարևոր չէ սխալներ անել	use tiles=48L02:ինձ կարևր չի ե|46L01:սխալներ|27L04:անել
+S	S0049	It's like this, if you know what I mean.	այսպես ե, եթե Դու գիտես տե ինչ եմ ուզում ասել։
+L	S0049L01	like this	այսպես	A comps=
+L	S0049L02	you know	գիտես	A comps=
+L	S0049L03	if you know	եթե	A comps=
+P	hye_for_eng:S0049L01B03	speak like this	այսպես խոսել	tiles=49L01:այսպես|1L03:խոսել
+P	hye_for_eng:S0049L01B02	it's like this	այսպես է	tiles=49L01:այսպես|null:ե
+P	hye_for_eng:S0049L01B01	like this	այսպես	tiles=49L01:այսպես
+P	hye_for_eng:S0049L01U02	I want to speak like this	ուզում եմ այսպես խոսել	use tiles=1L02:ուզում եմ|49L01:այսպես|1L03:խոսել
+P	hye_for_eng:S0049L01U03	it's like this when other people are here	այսպես է երբ այլ մարդիկ այստեղ կան	use tiles=49L01:այսպես|null:ե|null:երպ|34L03:այլ մարդիկ|34L04:այստեղ կան
+P	hye_for_eng:S0049L01U04	I think it's like this	կարծում եմ որ այսպես է	use tiles=47L01:կարծում եմ|null:վոր|49L01:այսպես|null:ե
+P	hye_for_eng:S0049L02B01	you know	գիտես	tiles=49L02:գիտես
+P	hye_for_eng:S0049L02B03	you know how	գիտես ինչպես	tiles=49L02:գիտես|3L01:ինչպես
+P	hye_for_eng:S0049L02B02	you know it	Դու գիտես	tiles=11L02:Դու|49L02:գիտես
+P	hye_for_eng:S0049L02U02	you know that making mistakes is good	գիտես որ սխալներ անելը լավ է	use tiles=49L02:գիտես|null:վոր|46L01:սխալներ|47L02:անելը|29L02:լավ|null:ե
+P	hye_for_eng:S0049L02U03	you know what I want to say	գիտես թե ինչ ուզում եմ ասել	use tiles=49L02:գիտես|null:տե|null:ինչ|1L02:ուզում եմ|4L01:ասել
+P	hye_for_eng:S0049L02U05	you know it's like this	գիտես որ այսպես է	use tiles=49L02:գիտես|null:վոր|49L01:այսպես|null:ե
+P	hye_for_eng:S0049L02U01	you know how to speak Armenian	գիտես ինչպես Հայերեն խոսել	use tiles=49L02:գիտես|3L01:ինչպես|1L04:Հայերեն|1L03:խոսել
+P	hye_for_eng:S0049L02U04	you know how to answer	գիտես ինչպես պատասխան տալ	use tiles=49L02:գիտես|3L01:ինչպես|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0049L03B02	if I can	եթե կարող եմ	tiles=49L03:եթե|null:կարող|null:եմ
+P	hye_for_eng:S0049L03B03	if it's important	եթե կարևոր է	tiles=49L03:եթե|48L01:կարևր|null:ե
+P	hye_for_eng:S0049L03B01	if you know	եթե գիտես	tiles=49L03:եթե|49L02:գիտես
+P	hye_for_eng:S0049L03U02	if you know how to speak Armenian	եթե գիտես ինչպես Հայերեն խոսել	use tiles=49L03:եթե|49L02:գիտես|3L01:ինչպես|1L04:Հայերեն|1L03:խոսել
+P	hye_for_eng:S0049L03U03	if you know how to answer	եթե գիտես ինչպես պատասխան տալ	use tiles=49L03:եթե|49L02:գիտես|3L01:ինչպես|null:պատասխան|43L01:տալ
+P	hye_for_eng:S0049L03U05	if it's like this, I think it's good	եթե այսպես է, կարծում եմ որ լավ է	use tiles=49L03:եթե|49L01:այսպես|null:ե,|47L01:կարծում եմ|null:վոր|29L02:լավ|null:ե
+P	hye_for_eng:S0049L03U01	it's like this, if you know what I mean	այսպես է, եթե Դու գիտես թե ինչ եմ ուզում ասել	use tiles=49L01:այսպես|null:ե,|49L03:եթե|11L02:Դու|49L02:գիտես|8L03:տե ինչ եմ ուզում ասել
+S	S0050	I'm not trying to finish as quickly as possible.	Ես չեմ փորձում ավարտել որկան արագա կարող ե։
+L	S0050L01	to finish	ավարտել	A
+P	hye_for_eng:S0050L01B01	I'm not trying to finish as quickly as I can	Ես չեմ փորձում ավարտել որքան արագ կարող եմ	tiles=2L01:Ես|null:չեմ|null:փորձում|50L01:ավարտել|null:որկան|20L04:արագա|null:կարող|null:եմ
+P	hye_for_eng:S0050L01U01	when did you start finishing as quickly as you can	երբ դու ավարտել սկսեցիր որքան արագ կարող ես	use tiles=null:երպ|11L02:դու|50L01:ավարտել|null:սկսեցիր|null:որկան|20L04:արագա|null:կարող|2L01:ես
+S	S0051	I enjoy doing interesting things with my friends.	Ես սիրում եմ իմ խնամակների հետ հեչասպաս բաներ անեմ։
+L	S0051L01	interesting	հետաքրքիր	A
+L	S0051L02	things	բաներ	A
+L	S0051L03	I enjoy	սիրում եմ	M comps=love / enjoy (stem):սիրում;am (1sg auxiliary):եմ
+L	S0051L04	my friends	իմ խնամակների	M comps=my (possessive):իմ;friends:խնամակների
+L	S0051L05	I do	անեմ	A
+P	hye_for_eng:S0051L01B03	interesting to learn	հետաքրքիր սովորել	tiles=51L01:հետաքրքիր|2L02:սովորել
+P	hye_for_eng:S0051L01B01	interesting	հետաքրքիր	tiles=51L01:հետաքրքիր
+P	hye_for_eng:S0051L01B02	interesting Armenian	հետաքրքիր հայերեն	tiles=51L01:հետաքրքիր|1L04:հայերեն
+P	hye_for_eng:S0051L01U01	it is interesting to speak Armenian	հետաքրքիր հայերեն խոսել	use tiles=51L01:հետաքրքիր|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0051L01U06	speaking Armenian is interesting	հայերեն խոսել հետաքրքիր է	use tiles=1L04:հայերեն|1L03:խոսել|51L01:հետաքրքիր|null:ե
+P	hye_for_eng:S0051L01U03	it is interesting to learn Armenian	հետաքրքիր հայերեն սովորել	use tiles=51L01:հետաքրքիր|1L04:հայերեն|2L02:սովորել
+P	hye_for_eng:S0051L02B03	different things to learn	այլ բաներ սովորել	tiles=null:այլ|51L02:բաներ|2L02:սովորել
+P	hye_for_eng:S0051L02B01	things	բաներ	tiles=51L02:բաներ
+P	hye_for_eng:S0051L02B02	interesting things	հեչասպաս բաներ	tiles=null:հեչասպաս|51L02:բաներ
+P	hye_for_eng:S0051L02U04	I want to learn interesting things with people	ուզում եմ մարդիկ հետ հեչասպաս բաներ սովորել	use tiles=1L02:ուզում եմ|null:մարդիկ|31L02:հետ|null:հեչասպաս|51L02:բաներ|2L02:սովորել
+P	hye_for_eng:S0051L02U07	I want to do interesting things	ուզում եմ հեչասպաս բաներ անեմ	use tiles=1L02:ուզում եմ|null:հեչասպաս|51L02:բաներ|51L05:անեմ
+P	hye_for_eng:S0051L02U01	I want to learn interesting things	ուզում եմ հեչասպաս բաներ սովորել	use tiles=1L02:ուզում եմ|null:հեչասպաս|51L02:բաներ|2L02:սովորել
+P	hye_for_eng:S0051L03B01	I enjoy / I love	սիրում եմ	tiles=51L03:սիրում եմ
+P	hye_for_eng:S0051L03B02	I enjoy interesting things	սիրում եմ հեչասպաս բաներ	tiles=51L03:սիրում եմ|null:հեչասպաս|51L02:բաներ
+P	hye_for_eng:S0051L03C01	love / enjoy (stem)	սիրում	component tiles=null:սիրում
+P	hye_for_eng:S0051L03C02	am (1sg auxiliary)	եմ	component tiles=null:եմ
+P	hye_for_eng:S0051L03U05	I enjoy speaking with people	սիրում եմ մարդիկ հետ հայերեն խոսել	use tiles=51L03:սիրում եմ|null:մարդիկ|31L02:հետ|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0051L03U01	I enjoy speaking Armenian	սիրում եմ հայերեն խոսել	use tiles=51L03:սիրում եմ|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0051L03U04	I enjoy learning Armenian	սիրում եմ հայերեն սովորել	use tiles=51L03:սիրում եմ|1L04:հայերեն|2L02:սովորել
+P	hye_for_eng:S0051L03U02	I enjoy learning interesting things	սիրում եմ հեչասպաս բաներ սովորել	use tiles=51L03:սիրում եմ|null:հեչասպաս|51L02:բաներ|2L02:սովորել
+P	hye_for_eng:S0051L04B03	I enjoy speaking with my friends	սիրում եմ իմ խնամակների հետ հայերեն խոսել	tiles=51L03:սիրում եմ|51L04:իմ խնամակների|31L02:հետ|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0051L04B01	my friends	իմ խնամակների	tiles=51L04:իմ խնամակների
+P	hye_for_eng:S0051L04B02	with my friends	իմ խնամակների հետ	tiles=51L04:իմ խնամակների|31L02:հետ
+P	hye_for_eng:S0051L04C01	my (possessive)	իմ	component tiles=null:իմ
+P	hye_for_eng:S0051L04C02	friends	խնամակների	component tiles=null:խնամակների
+P	hye_for_eng:S0051L04U01	I want to speak Armenian with my friends	ուզում եմ իմ խնամակների հետ հայերեն խոսել	use tiles=1L02:ուզում եմ|51L04:իմ խնամակների|31L02:հետ|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0051L04U02	I enjoy spending time with my friends	սիրում եմ իմ խնամակների հետ լինել	use tiles=51L03:սիրում եմ|51L04:իմ խնամակների|31L02:հետ|11L01:լինել
+P	hye_for_eng:S0051L04U04	I want to learn interesting things with my friends	ուզում եմ իմ խնամակների հետ հեչասպաս բաներ սովորել	use tiles=1L02:ուզում եմ|51L04:իմ խնամակների|31L02:հետ|null:հեչասպաս|51L02:բաներ|2L02:սովորել
+P	hye_for_eng:S0051L04U05	I think my friends speak Armenian	կարծում եմ որ իմ խնամակների հայերեն խոսում են	use tiles=47L01:կարծում եմ|null:վոր|51L04:իմ խնամակների|1L04:հայերեն|22L03:խոսում են
+P	hye_for_eng:S0051L05B02	let me do interesting things	հեչասպաս բաներ անեմ	tiles=null:հեչասպաս|51L02:բաներ|51L05:անեմ
+P	hye_for_eng:S0051L05B01	let me do	անեմ	tiles=51L05:անեմ
+P	hye_for_eng:S0051L05B03	let me do that with my friends	իմ խնամակների հետ անեմ	tiles=51L04:իմ խնամակների|31L02:հետ|51L05:անեմ
+P	hye_for_eng:S0051L05U07	I want to do interesting things with my friends	ուզում եմ իմ խնամակների հետ հեչասպաս բաներ անեմ	use tiles=1L02:ուզում եմ|51L04:իմ խնամակների|31L02:հետ|null:հեչասպաս|51L02:բաներ|51L05:անեմ
+S	S0052	He wanted to write a letter to his friend last week.	Նա ուզում եր անցած շաբաթ նորա խնամակին նամաս գրել։
+L	S0052L01	he	նա	A
+L	S0052L02	wanted to	եր	A
+L	S0052L03	last	անցած	A
+L	S0052L04	his	նորա	A
+L	S0052L05	his friend	խնամակին	A
+L	S0052L06	letter	նամաս	A	CLIP=նամակ
+L	S0052L07	to write	գրել։	A
+P	hye_for_eng:S0052L01B02	she learns	նա սովորել	tiles=52L01:նա|2L02:սովորել
+P	hye_for_eng:S0052L01B03	he doesn't speak now	նա չի խոսել հիմա	tiles=52L01:նա|43L02:չի|1L03:խոսել|1L06:հիմա
+P	hye_for_eng:S0052L01B01	he speaks	նա խոսել	tiles=52L01:նա|1L03:խոսել
+P	hye_for_eng:S0052L01U02	he doesn't enjoy speaking	նա չի սիրում խոսել	use tiles=52L01:նա|43L02:չի|null:սիրում|1L03:խոսել
+P	hye_for_eng:S0052L01U04	he enjoys learning	նա սիրում է սովորել	use tiles=52L01:նա|null:սիրում|null:ե|2L02:սովորել
+P	hye_for_eng:S0052L01U01	he enjoys speaking	նա սիրում է խոսել	use tiles=52L01:նա|null:սիրում|null:ե|1L03:խոսել
+P	hye_for_eng:S0052L01U05	she enjoys speaking Armenian	նա սիրում է հայերեն խոսել	use tiles=52L01:նա|null:սիրում|null:ե|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0052L02B02	er speak	էր խոսել	tiles=52L02:եր|1L03:խոսել
+P	hye_for_eng:S0052L02B01	er	էր	tiles=52L02:եր
+P	hye_for_eng:S0052L02B03	er learn	էր սովորել	tiles=52L02:եր|2L02:սովորել
+P	hye_for_eng:S0052L02U01	he wanted to speak	նա ուզում էր խոսել	use tiles=52L01:նա|null:ուզում|52L02:եր|1L03:խոսել
+P	hye_for_eng:S0052L02U02	she wanted to know	նա ուզում էր գիտել	use tiles=52L01:նա|null:ուզում|52L02:եր|45L02:գիտել
+P	hye_for_eng:S0052L02U07	he wanted to speak with my friends	նա ուզում էր իմ խնամակների հետ խոսել	use tiles=52L01:նա|null:ուզում|52L02:եր|51L04:իմ խնամակների|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0052L02U06	he wanted to learn a lot	նա ուզում էր սովորել շատ	use tiles=52L01:նա|null:ուզում|52L02:եր|2L02:սովորել|27L02:շատ
+P	hye_for_eng:S0052L02U05	he wanted to speak now	նա ուզում էր խոսել հիմա	use tiles=52L01:նա|null:ուզում|52L02:եր|1L03:խոսել|1L06:հիմա
+P	hye_for_eng:S0052L02U03	he wanted to learn	նա ուզում էր սովորել	use tiles=52L01:նա|null:ուզում|52L02:եր|2L02:սովորել
+P	hye_for_eng:S0052L03B01	last	անցած	tiles=52L03:անցած
+P	hye_for_eng:S0052L03B03	he wanted to speak last week	նա ուզում էր անցած շաբաթ խոսել	tiles=52L01:նա|null:ուզում|52L02:եր|52L03:անցած|38L02:շաբաթ|1L03:խոսել
+P	hye_for_eng:S0052L03B02	last week	անցած շաբաթ	tiles=52L03:անցած|38L02:շաբաթ
+P	hye_for_eng:S0052L03U02	he wanted to know last week	նա ուզում էր անցած շաբաթ գիտել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L03:անցած|38L02:շաբաթ|45L02:գիտել
+P	hye_for_eng:S0052L03U03	I wanted to learn last week	ես ուզում էի անցած շաբաթ սովորել	use tiles=2L01:ես|null:ուզում|null:եի|52L03:անցած|38L02:շաբաթ|2L02:սովորել
+P	hye_for_eng:S0052L03U01	I enjoyed speaking last week	ես սիրում էի անցած շաբաթ խոսել	use tiles=2L01:ես|null:սիրում|null:եի|52L03:անցած|38L02:շաբաթ|1L03:խոսել
+P	hye_for_eng:S0052L03U04	last week I wanted to learn	անցած շաբաթ ես ուզում էի սովորել	use tiles=52L03:անցած|38L02:շաբաթ|2L01:ես|null:ուզում|null:եի|2L02:սովորել
+P	hye_for_eng:S0052L04B02	his friends	նրա խնամակների	tiles=52L04:նորա|null:խնամակների
+P	hye_for_eng:S0052L04B01	his	նրա	tiles=52L04:նորա
+P	hye_for_eng:S0052L04U04	she wanted to learn from his friends	նա ուզում էր նրա խնամակների հետ սովորել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L04:նորա|null:խնամակների|31L02:հետ|2L02:սովորել
+P	hye_for_eng:S0052L04U01	I don't enjoy his things	ես չեմ սիրում նրա բաներ	use tiles=2L01:ես|null:չեմ|null:սիրում|52L04:նորա|51L02:բաներ
+P	hye_for_eng:S0052L04U05	he wanted to speak with his friends last week	նա ուզում էր անցած շաբաթ նրա խնամակների հետ խոսել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L03:անցած|38L02:շաբաթ|52L04:նորա|null:խնամակների|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0052L04U03	he wanted to speak with his friends	նա ուզում էր նրա խնամակների հետ խոսել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L04:նորա|null:խնամակների|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0052L05B01	his friend	նրա խնամակին	tiles=52L04:նորա|52L05:խնամակին
+P	hye_for_eng:S0052L05B03	his friend enjoys learning	նրա խնամակին սիրում է սովորել	tiles=52L04:նորա|52L05:խնամակին|null:սիրում|null:ե|2L02:սովորել
+P	hye_for_eng:S0052L05B02	I want to speak to my friend	ես ուզում եմ իմ խնամակին խոսել	tiles=2L01:ես|1L02:ուզում եմ|null:իմ|52L05:խնամակին|1L03:խոսել
+P	hye_for_eng:S0052L05U02	do you want to speak to his friend	դու ուզում ես նրա խնամակին խոսել	use tiles=11L02:դու|20L01:ուզում ես|52L04:նորա|52L05:խնամակին|1L03:խոսել
+P	hye_for_eng:S0052L05U03	I enjoy speaking to my friend	ես սիրում եմ իմ խնամակին հետ խոսել	use tiles=2L01:ես|51L03:սիրում եմ|null:իմ|52L05:խնամակին|31L02:հետ|1L03:խոսել
+P	hye_for_eng:S0052L05U01	he wanted to speak to his friend	նա ուզում էր նրա խնամակին խոսել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L04:նորա|52L05:խնամակին|1L03:խոսել
+P	hye_for_eng:S0052L05U05	he wanted to learn from his friend last week	նա ուզում էր անցած շաբաթ նրա խնամակին հետ սովորել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L03:անցած|38L02:շաբաթ|52L04:նորա|52L05:խնամակին|31L02:հետ|2L02:սովորել
+P	hye_for_eng:S0052L06B03	I want a letter	ես ուզում եմ նամակ	tiles=2L01:ես|1L02:ուզում եմ|52L06:նամաս
+P	hye_for_eng:S0052L06B02	his letter	նրա նամակ	tiles=52L04:նորա|52L06:նամաս
+P	hye_for_eng:S0052L06B01	letter	նամակ	tiles=52L06:նամաս
+P	hye_for_eng:S0052L06U02	do you want his letter	դու ուզում ես նրա նամակ	use tiles=11L02:դու|20L01:ուզում ես|52L04:նորա|52L06:նամաս
+P	hye_for_eng:S0052L06U01	I don't enjoy letters	ես չեմ սիրում նամակ	use tiles=2L01:ես|null:չեմ|null:սիրում|52L06:նամաս
+P	hye_for_eng:S0052L06U03	his friend wanted a letter	նրա խնամակին ուզում էր նամակ	use tiles=52L04:նորա|52L05:խնամակին|null:ուզում|52L02:եր|52L06:նամաս
+P	hye_for_eng:S0052L07B02	wanted to write	ուզում էր գրել	tiles=null:ուզում|52L02:եր|52L07:գրել
+P	hye_for_eng:S0052L07B01	write	գրել	tiles=52L07:գրել
+P	hye_for_eng:S0052L07B03	I want to write	ես ուզում եմ գրել	tiles=2L01:ես|1L02:ուզում եմ|52L07:գրել
+P	hye_for_eng:S0052L07U01	I enjoy writing	ես սիրում եմ գրել	use tiles=2L01:ես|51L03:սիրում եմ|52L07:գրել
+P	hye_for_eng:S0052L07U05	do you want to write to his friend	դու ուզում ես նրա խնամակին նամակ գրել	use tiles=11L02:դու|20L01:ուզում ես|52L04:նորա|52L05:խնամակին|52L06:նամաս|52L07:գրել
+P	hye_for_eng:S0052L07U04	he wanted to write a letter to his friend	նա ուզում էր նրա խնամակին նամակ գրել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L04:նորա|52L05:խնամակին|52L06:նամաս|52L07:գրել
+P	hye_for_eng:S0052L07U03	he wanted to write last week	նա ուզում էր անցած շաբաթ գրել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L03:անցած|38L02:շաբաթ|52L07:գրել
+P	hye_for_eng:S0052L07U02	he wanted to write a letter	նա ուզում էր նամակ գրել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L06:նամաս|52L07:գրել
+P	hye_for_eng:S0052L07U06	he wanted to write a letter to his friend last week	նա ուզում էր անցած շաբաթ նրա խնամակին նամակ գրել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L03:անցած|38L02:շաբաթ|52L04:նորա|52L05:խնամակին|52L06:նամաս|52L07:գրել
+S	S0053	She wanted to put his letter in her bag.	Նա ուզում եր նորա նամասը նորա պակում դալ։
+L	S0053L01	the letter	նամասը	A	CLIP=նամակը
+L	S0053L02	bag	պակում	A
+L	S0053L03	to put	դալ։	A
+P	hye_for_eng:S0053L01B02	his letter	նրա նամակը	tiles=52L04:նորա|53L01:նամասը
+P	hye_for_eng:S0053L01B01	the letter	նամակը	tiles=53L01:նամասը
+P	hye_for_eng:S0053L01B03	I know his letter	ես գիտել նրա նամակը	tiles=2L01:ես|45L02:գիտել|52L04:նորա|53L01:նամասը
+P	hye_for_eng:S0053L01U02	do you want his letter	դու ուզում ես նրա նամակը	use tiles=11L02:դու|20L01:ուզում ես|52L04:նորա|53L01:նամասը
+P	hye_for_eng:S0053L01U04	she wanted to write his letter	նա ուզում էր նրա նամակը գրել	use tiles=52L01:նա|null:ուզում|52L02:եր|52L04:նորա|53L01:նամասը|null:գրել
+P	hye_for_eng:S0053L01U03	I don't enjoy his letter	ես չեմ սիրում նրա նամակը	use tiles=2L01:ես|null:չեմ|null:սիրում|52L04:նորա|53L01:նամասը
+P	hye_for_eng:S0053L01U01	she wanted to put his letter	նա ուզում էր նրա նամակը	use tiles=52L01:նա|null:ուզում|52L02:եր|52L04:նորա|53L01:նամասը
+P	hye_for_eng:S0053L02B03	I know his bag	ես գիտել նրա պակում	tiles=2L01:ես|45L02:գիտել|52L04:նորա|53L02:պակում
+P	hye_for_eng:S0053L02B02	his bag	նրա պակում	tiles=52L04:նորա|53L02:պակում
+P	hye_for_eng:S0053L02B01	bag	պակում	tiles=53L02:պակում
+P	hye_for_eng:S0053L02U02	do you want his bag	դու ուզում ես նրա պակում	use tiles=11L02:դու|20L01:ուզում ես|52L04:նորա|53L02:պակում
+P	hye_for_eng:S0053L02U03	I don't enjoy his bag	ես չեմ սիրում նրա պակում	use tiles=2L01:ես|null:չեմ|null:սիրում|52L04:նորա|53L02:պակում
+P	hye_for_eng:S0053L02U05	she wanted to put things in his bag last week	նա ուզում էր անցած շաբաթ նրա պակում	use tiles=52L01:նա|null:ուզում|52L02:եր|52L03:անցած|38L02:շաբաթ|52L04:նորա|53L02:պակում
+P	hye_for_eng:S0053L03B02	wanted to put	ուզում էր դալ	tiles=null:ուզում|52L02:եր|53L03:դալ
+P	hye_for_eng:S0053L03B01	put	դալ	tiles=53L03:դալ
+P	hye_for_eng:S0053L03B03	she wanted to put it	նա ուզում էր դալ	tiles=52L01:նա|null:ուզում|52L02:եր|53L03:դալ
+P	hye_for_eng:S0053L03U01	I want to put it	ես ուզում եմ դալ	use tiles=2L01:ես|1L02:ուզում եմ|53L03:դալ
+P	hye_for_eng:S0053L03U02	I don't enjoy putting things	ես չեմ սիրում դալ	use tiles=2L01:ես|null:չեմ|null:սիրում|53L03:դալ
+P	hye_for_eng:S0053L03U03	he wanted to put things in his bag	նա ուզում էր նրա պակում դալ	use tiles=52L01:նա|null:ուզում|52L02:եր|52L04:նորա|53L02:պակում|53L03:դալ
+P	hye_for_eng:S0053L03U05	she wanted to put it in her bag last week	նա ուզում էր անցած շաբաթ նրա պակում դալ	use tiles=52L01:նա|null:ուզում|52L02:եր|52L03:անցած|38L02:շաբաթ|52L04:նորա|53L02:պակում|53L03:դալ
+P	hye_for_eng:S0053L03U04	she wanted to put his letter in her bag	նա ուզում էր նրա նամակը նրա պակում դալ	use tiles=52L01:նա|null:ուզում|52L02:եր|52L04:նորա|53L01:նամասը|52L04:նորա|53L02:պակում|53L03:դալ
+S	S0054	We wanted to give you a little more time.	Մենք ուզում եինք քեզ մի քիչ ավելի ժամանակ տալ։
+L	S0054L01	we wanted	եինք	A
+L	S0054L02	to give	տալ։	A repeat
+P	hye_for_eng:S0054L01B02	we learned	մենք էինք սովորել	tiles=null:մենք|54L01:եինք|2L02:սովորել
+P	hye_for_eng:S0054L01B03	we wanted to speak	մենք ուզում էինք խոսել	tiles=null:մենք|null:ուզում|54L01:եինք|1L03:խոսել
+P	hye_for_eng:S0054L01B01	we spoke	մենք էինք խոսել	tiles=null:մենք|54L01:եինք|1L03:խոսել
+P	hye_for_eng:S0054L01U04	we wanted to speak a lot	մենք ուզում էինք խոսել շատ	use tiles=null:մենք|null:ուզում|54L01:եինք|1L03:խոսել|27L02:շատ
+P	hye_for_eng:S0054L01U06	we wanted to speak with you	մենք ուզում էինք քեզ հետ խոսել	use tiles=null:մենք|null:ուզում|54L01:եինք|1L05:քեզ հետ|1L03:խոսել
+P	hye_for_eng:S0054L01U01	we wanted to know	մենք ուզում էինք գիտել	use tiles=null:մենք|null:ուզում|54L01:եինք|45L02:գիտել
+P	hye_for_eng:S0054L01U02	we wanted to learn	մենք ուզում էինք սովորել	use tiles=null:մենք|null:ուզում|54L01:եինք|2L02:սովորել
+S	S0055	I don't enjoy waking up when I didn't sleep very well.	Ես չեմ սիրում արկնանալ, երբ շատ լավ չեի քնել։
+L	S0055L01	to wake up	արկնանալ	A
+L	S0055L02	when	երբ	A
+L	S0055L03	to sleep	քնել	A
+L	S0055L04	I wasn't	չեի	A
+L	S0055L05	I don't enjoy	չեմ սիրում	M comps=am not (1sg neg):չեմ;loving/enjoying (participle):սիրում
+P	hye_for_eng:S0055L01B01	to wake up	արկնանալ	tiles=55L01:արկնանալ
+P	hye_for_eng:S0055L01B03	I enjoy waking up	սիրում եմ արկնանալ	tiles=51L03:սիրում եմ|55L01:արկնանալ
+P	hye_for_eng:S0055L01B02	I want to wake up	ուզում եմ արկնանալ	tiles=1L02:ուզում եմ|55L01:արկնանալ
+P	hye_for_eng:S0055L01U04	I want to wake up and speak Armenian	ուզում եմ արկնանալ հայերեն խոսել	use tiles=1L02:ուզում եմ|55L01:արկնանալ|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0055L01U03	I have to wake up	պիտի արկնանալ	use tiles=25L02:պիտի|55L01:արկնանալ
+P	hye_for_eng:S0055L01U02	I don't want to wake up	չեմ ուզում արկնանալ	use tiles=12L01:չեմ ուզում|55L01:արկնանալ
+P	hye_for_eng:S0055L02B03	when I am starting to improve	երբ սկսում եմ լավանալ	tiles=55L02:երբ|41L05:սկսում եմ|44L03:լավանալ
+P	hye_for_eng:S0055L02B01	when I want to	երբ ուզում եմ	tiles=55L02:երբ|1L02:ուզում եմ
+P	hye_for_eng:S0055L02B02	when I speak Armenian	երբ հայերեն խոսում եմ	tiles=55L02:երբ|1L04:հայերեն|9L02:խոսում եմ
+P	hye_for_eng:S0055L02U03	when I speak Armenian I enjoy it	երբ հայերեն խոսում եմ սիրում եմ	use tiles=55L02:երբ|1L04:հայերեն|9L02:խոսում եմ|51L03:սիրում եմ
+P	hye_for_eng:S0055L02U02	I feel better when I speak Armenian	ավելի լավ եմ զգում երբ հայերեն խոսում եմ	use tiles=23L02:ավելի|29L02:լավ|41L01:եմ զգում|55L02:երբ|1L04:հայերեն|9L02:խոսում եմ
+P	hye_for_eng:S0055L03B01	to sleep	քնել	tiles=55L03:քնել
+P	hye_for_eng:S0055L03B02	I want to sleep	ուզում եմ քնել	tiles=1L02:ուզում եմ|55L03:քնել
+P	hye_for_eng:S0055L03B03	I enjoy sleeping	սիրում եմ քնել	tiles=51L03:սիրում եմ|55L03:քնել
+P	hye_for_eng:S0055L03U02	I enjoy sleeping when I am tired	սիրում եմ քնել երբ հոգնված եմ	use tiles=51L03:սիրում եմ|55L03:քնել|55L02:երբ|39L02:հոգնված|null:եմ
+P	hye_for_eng:S0055L03U03	I can't sleep	չեմ կարող քնել	use tiles=24L02:չեմ կարող|55L03:քնել
+P	hye_for_eng:S0055L03U01	I want to sleep well	ուզում եմ լավ քնել	use tiles=1L02:ուզում եմ|29L02:լավ|55L03:քնել
+P	hye_for_eng:S0055L03U04	when I don't sleep I feel tired	երբ չեմ կարող քնել հոգնված եմ զգում	use tiles=55L02:երբ|24L02:չեմ կարող|55L03:քնել|39L02:հոգնված|41L01:եմ զգում
+P	hye_for_eng:S0055L04B03	when I didn't sleep	երբ չեի քնել	tiles=55L02:երբ|55L04:չեի|55L03:քնել
+P	hye_for_eng:S0055L04B01	I didn't sleep	չեի քնել	tiles=55L04:չեի|55L03:քնել
+P	hye_for_eng:S0055L04B02	I didn't wake up	չեի արկնանալ	tiles=55L04:չեի|55L01:արկնանալ
+P	hye_for_eng:S0055L04U04	I didn't enjoy speaking	չեի սիրում խոսել	use tiles=55L04:չեի|null:սիրում|1L03:խոսել
+P	hye_for_eng:S0055L04U02	I didn't sleep when I wanted to	չեի քնել երբ ուզեի	use tiles=55L04:չեի|55L03:քնել|55L02:երբ|30L02:ուզեի
+P	hye_for_eng:S0055L04U01	when I didn't sleep well I feel tired	երբ չեի լավ քնել հոգնված եմ զգում	use tiles=55L02:երբ|55L04:չեի|29L02:լավ|55L03:քնել|39L02:հոգնված|41L01:եմ զգում
+P	hye_for_eng:S0055L04U03	I didn't wake up early	չեի արագ արկնանալ	use tiles=55L04:չեի|20L04:արագա|55L01:արկնանալ
+P	hye_for_eng:S0055L05B02	I don't enjoy waking up	չեմ սիրում արկնանալ	tiles=55L05:չեմ սիրում|55L01:արկնանալ
+P	hye_for_eng:S0055L05B03	I don't enjoy speaking when I am tired	չեմ սիրում խոսել երբ հոգնված եմ	tiles=55L05:չեմ սիրում|1L03:խոսել|55L02:երբ|39L02:հոգնված|null:եմ
+P	hye_for_eng:S0055L05B01	I don't enjoy	չեմ սիրում	tiles=55L05:չեմ սիրում
+P	hye_for_eng:S0055L05C02	loving/enjoying (participle)	սիրում	component tiles=null:սիրում
+P	hye_for_eng:S0055L05C01	am not (1sg neg)	չեմ	component tiles=null:չեմ
+P	hye_for_eng:S0055L05U02	I don't enjoy speaking Armenian when I am tired	չեմ սիրում հայերեն խոսել երբ հոգնված եմ	use tiles=55L05:չեմ սիրում|1L04:հայերեն|1L03:խոսել|55L02:երբ|39L02:հոգնված|null:եմ
+P	hye_for_eng:S0055L05U04	I don't enjoy waking up early	չեմ սիրում արագ արկնանալ	use tiles=55L05:չեմ սիրում|20L04:արագա|55L01:արկնանալ
+P	hye_for_eng:S0055L05U06	I don't enjoy learning when I am tired	չեմ սիրում սովորել երբ հոգնված եմ	use tiles=55L05:չեմ սիրում|2L02:սովորել|55L02:երբ|39L02:հոգնված|null:եմ
+P	hye_for_eng:S0055L05U01	I don't enjoy waking up when I didn't sleep well	չեմ սիրում արկնանալ երբ շատ լավ չեի քնել	use tiles=55L05:չեմ սիրում|55L01:արկնանալ|55L02:երբ|13L01:շատ լավ|55L04:չեի|55L03:քնել
+S	S0056	So I can remember how to say a few words.	Այնպես ես կարող եմ հիշել ինչպես մի քանի բառեր ասեմ։
+L	S0056L01	so I can	Այնպես	A
+L	S0056L02	a few words	բառեր	A
+L	S0056L03	say	ասեմ։	A
+P	hye_for_eng:S0056L01B03	so I can remember	Այնպես ես կարող եմ հիշել	tiles=56L01:Այնպես|2L01:ես|null:կարող|null:եմ|6L02:հիշել
+P	hye_for_eng:S0056L01B01	so / that way	Այնպես	tiles=56L01:Այնպես
+P	hye_for_eng:S0056L01B02	so I can speak	Այնպես ես կարող եմ խոսել	tiles=56L01:Այնպես|2L01:ես|null:կարող|null:եմ|1L03:խոսել
+P	hye_for_eng:S0056L01U03	so we can speak together	Այնպես մենք կարող ենք խոսել	use tiles=56L01:Այնպես|null:մենք|null:կարող|null:ենք|1L03:խոսել
+P	hye_for_eng:S0056L01U01	so you can remember	Այնպես դու կարող ես հիշել	use tiles=56L01:Այնպես|11L02:դու|null:կարող|2L01:ես|6L02:հիշել
+P	hye_for_eng:S0056L01U05	so I can know how to speak	Այնպես ես կարող եմ գիտել ինչպես խոսել	use tiles=56L01:Այնպես|2L01:ես|null:կարող|null:եմ|45L02:գիտել|3L01:ինչպես|1L03:խոսել
+P	hye_for_eng:S0056L01U02	so I can learn	Այնպես ես կարող եմ սովորել	use tiles=56L01:Այնպես|2L01:ես|null:կարող|null:եմ|2L02:սովորել
+P	hye_for_eng:S0056L02B02	a few words	մի քանի բառեր	tiles=null:մի|null:քանի|56L02:բառեր
+P	hye_for_eng:S0056L02B01	words	բառեր	tiles=56L02:բառեր
+P	hye_for_eng:S0056L02B03	do you know many words	դու գիտել մի քանի բառեր	tiles=11L02:դու|45L02:գիտել|null:մի|null:քանի|56L02:բառեր
+P	hye_for_eng:S0056L02U01	I enjoy learning words	ես սիրում եմ սովորել բառեր	use tiles=2L01:ես|51L03:սիրում եմ|2L02:սովորել|56L02:բառեր
+P	hye_for_eng:S0056L02U02	I can say a few words	ես կարող եմ մի քանի բառեր ասել	use tiles=2L01:ես|null:կարող|null:եմ|null:մի|null:քանի|56L02:բառեր|4L01:ասել
+P	hye_for_eng:S0056L02U03	I can remember a few words	ես կարող եմ հիշել մի քանի բառեր	use tiles=2L01:ես|null:կարող|null:եմ|6L02:հիշել|null:մի|null:քանի|56L02:բառեր
+P	hye_for_eng:S0056L02U05	so I can remember a few words	Այնպես ես կարող եմ հիշել մի քանի բառեր	use tiles=56L01:Այնպես|2L01:ես|null:կարող|null:եմ|6L02:հիշել|null:մի|null:քանի|56L02:բառեր
+P	hye_for_eng:S0056L03B03	how to say words	ինչպես բառեր ասեմ	tiles=3L01:ինչպես|56L02:բառեր|56L03:ասեմ
+P	hye_for_eng:S0056L03B01	I say	ասեմ	tiles=56L03:ասեմ
+P	hye_for_eng:S0056L03B02	how to say	ինչպես ասեմ	tiles=3L01:ինչպես|56L03:ասեմ
+P	hye_for_eng:S0056L03U01	do you know how to say that	դու գիտել ինչպես ասեմ	use tiles=11L02:դու|45L02:գիտել|3L01:ինչպես|56L03:ասեմ
+P	hye_for_eng:S0056L03U02	how to say what you want to say	ինչպես ուզում ես ասեմ	use tiles=3L01:ինչպես|20L01:ուզում ես|56L03:ասեմ
+P	hye_for_eng:S0056L03U05	I can remember how to say words	ես կարող եմ հիշել ինչպես բառեր ասեմ	use tiles=2L01:ես|null:կարող|null:եմ|6L02:հիշել|3L01:ինչպես|56L02:բառեր|56L03:ասեմ
+P	hye_for_eng:S0056L03U04	I can say a few words	ես կարող եմ մի քանի բառեր ասեմ	use tiles=2L01:ես|null:կարող|null:եմ|null:մի|null:քանի|56L02:բառեր|56L03:ասեմ
+P	hye_for_eng:S0056L03U06	so I can remember how to say a few words	Այնպես ես կարող եմ հիշել ինչպես մի քանի բառեր ասեմ	use tiles=56L01:Այնպես|2L01:ես|null:կարող|null:եմ|6L02:հիշել|3L01:ինչպես|null:մի|null:քանի|56L02:բառեր|56L03:ասեմ
+S	S0057	I can't remember how to say what I wanted to say.	Ես չի կարող եմ հիշել ինչպես ասեմ ինչ ուզում եի ասել։
+L	S0057L01	to say	ասել։	A repeat
+S	S0058	It's interesting when you understand enough words.	Հեչասպաս է երբ դու բավար բառեր ես հասկանում։
+L	S0058L01	enough	բավար	A
+L	S0058L02	you understand	հասկանում ես	M comps=understanding:հասկանում;you are:ես
+L	S0058L03	it's interesting	Հեչասպաս է	M comps=interesting:Հեչասպաս;it is:է
+P	hye_for_eng:S0058L01B02	enough time	բավար ժամանակ	tiles=58L01:բավար|27L03:ժամանակ
+P	hye_for_eng:S0058L01B03	speak enough	բավար խոսել	tiles=58L01:բավար|1L03:խոսել
+P	hye_for_eng:S0058L01B01	enough words	բավար բառեր	tiles=58L01:բավար|56L02:բառեր
+P	hye_for_eng:S0058L01U05	I'm trying to speak Armenian enough	փորձում եմ բավար հայերեն խոսել	use tiles=2L03:փորձում եմ|58L01:բավար|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0058L01U03	I haven't slept enough	բավար չեմ քնել	use tiles=58L01:բավար|null:չեմ|55L03:քնել
+P	hye_for_eng:S0058L01U01	I want to speak Armenian enough	ուզում եմ բավար հայերեն խոսել	use tiles=1L02:ուզում եմ|58L01:բավար|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0058L01U04	I want to try to explain it well enough	ուզում եմ փորձել բավար բացատրել	use tiles=1L02:ուզում եմ|7L01:փորձել|58L01:բավար|8L02:բացատրել
+P	hye_for_eng:S0058L02B03	you understand what I want to say	հասկանում ես թե ինչ եմ ուզում ասել	tiles=58L02:հասկանում ես|8L03:տե ինչ եմ ուզում ասել
+P	hye_for_eng:S0058L02B01	you understand	հասկանում ես	tiles=58L02:հասկանում ես
+P	hye_for_eng:S0058L02B02	you understand enough	բավար հասկանում ես	tiles=58L01:բավար|58L02:հասկանում ես
+P	hye_for_eng:S0058L02C01	understanding	հասկանում	component tiles=null:հասկանում
+P	hye_for_eng:S0058L02C02	you are	ես	component tiles=2L01:ես
+P	hye_for_eng:S0058L02U02	you understand Armenian very well	հայերեն շատ լավ հասկանում ես	use tiles=1L04:հայերեն|13L01:շատ լավ|58L02:հասկանում ես
+P	hye_for_eng:S0058L02U03	do you understand enough to speak with me	բավար հասկանում ես ինձ հետ խոսել	use tiles=58L01:բավար|58L02:հասկանում ես|15L01:ինձ հետ|1L03:խոսել
+P	hye_for_eng:S0058L02U05	you understand how to speak Armenian with someone else	հասկանում ես ինչպես հայերեն խոսել ուրիշ մեկի հետ	use tiles=58L02:հասկանում ես|3L01:ինչպես|1L04:հայերեն|1L03:խոսել|5L02:ուրիշ մեկի հետ
+P	hye_for_eng:S0058L02U04	you understand how to say it in Armenian	հասկանում ես ինչպես հայերեն ասել	use tiles=58L02:հասկանում ես|3L01:ինչպես|1L04:հայերեն|4L01:ասել
+P	hye_for_eng:S0058L02U01	you understand enough words	բավար բառեր հասկանում ես	use tiles=58L01:բավար|56L02:բառեր|58L02:հասկանում ես
+P	hye_for_eng:S0058L03B02	it's interesting to speak Armenian	Հեչասպաս է հայերեն խոսել	tiles=58L03:Հեչասպաս է|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0058L03B03	it's interesting to learn	Հեչասպաս է սովորել	tiles=58L03:Հեչասպաս է|2L02:սովորել
+P	hye_for_eng:S0058L03B01	it's interesting	Հեչասպաս է	tiles=58L03:Հեչասպաս է
+P	hye_for_eng:S0058L03C02	it is	է	component tiles=null:է
+P	hye_for_eng:S0058L03C01	interesting	Հեչասպաս	component tiles=null:Հեչասպաս
+P	hye_for_eng:S0058L03U01	it's interesting to try to speak Armenian	Հեչասպաս է փորձել հայերեն խոսել	use tiles=58L03:Հեչասպաս է|7L01:փորձել|1L04:հայերեն|1L03:խոսել
+P	hye_for_eng:S0058L03U03	it's interesting to speak Armenian with someone else	Հեչասպաս է հայերեն խոսել ուրիշ մեկի հետ	use tiles=58L03:Հեչասպաս է|1L04:հայերեն|1L03:խոսել|5L02:ուրիշ մեկի հետ
+P	hye_for_eng:S0058L03U05	it's interesting to try to speak Armenian now	Հեչասպաս է փորձել հայերեն խոսել հիմա	use tiles=58L03:Հեչասպաս է|7L01:փորձել|1L04:հայերեն|1L03:խոսել|1L06:հիմա
+P	hye_for_eng:S0058L03U02	it's interesting to learn how to say something in Armenian	Հեչասպաս է սովորել ինչպես հայերեն մի բան ասել	use tiles=58L03:Հեչասպաս է|2L02:սովորել|3L01:ինչպես|1L04:հայերեն|4L02:մի բան|4L01:ասել
+S	S0059	I know how to do what I need to do next week.	Ես գիտեմ ինչպես անեմ ինչ պետք է անեմ հաջորդ շաբաթ։
+L	S0059L01	I know	գիտեմ	A
+L	S0059L02	need to	պետք	A
+L	S0059L03	next	հաջորդ	A
+P	hye_for_eng:S0059L01B01	I know	գիտեմ	tiles=59L01:գիտեմ
+P	hye_for_eng:S0059L01B03	I know how to speak	գիտեմ ինչպես խոսել	tiles=59L01:գիտեմ|3L01:ինչպես|1L03:խոսել
+P	hye_for_eng:S0059L01B02	I know how to do	գիտեմ ինչպես անեմ	tiles=59L01:գիտեմ|3L01:ինչպես|51L05:անեմ
+P	hye_for_eng:S0059L01U04	I know how to remember words	գիտեմ ինչպես հիշել բառեր	use tiles=59L01:գիտեմ|3L01:ինչպես|6L02:հիշել|56L02:բառեր
+P	hye_for_eng:S0059L01U05	I know how to learn words	գիտեմ ինչպես սովորել բառեր	use tiles=59L01:գիտեմ|3L01:ինչպես|2L02:սովորել|56L02:բառեր
+P	hye_for_eng:S0059L01U01	I know how to learn	գիտեմ ինչպես սովորել	use tiles=59L01:գիտեմ|3L01:ինչպես|2L02:սովորել
+P	hye_for_eng:S0059L02B01	need	պետք	tiles=59L02:պետք
+P	hye_for_eng:S0059L02B03	I need to speak	պետք է խոսել	tiles=59L02:պետք|null:է|1L03:խոսել
+P	hye_for_eng:S0059L02B02	need to do	պետք է անեմ	tiles=59L02:պետք|null:է|51L05:անեմ
+P	hye_for_eng:S0059L02U03	I know what I need to do	գիտեմ ինչ պետք է անեմ	use tiles=59L01:գիտեմ|null:ինչ|59L02:պետք|null:է|51L05:անեմ
+P	hye_for_eng:S0059L02U01	I need to learn	պետք է սովորել	use tiles=59L02:պետք|null:է|2L02:սովորել
+P	hye_for_eng:S0059L02U02	what I need to do	ինչ պետք է անեմ	use tiles=null:ինչ|59L02:պետք|null:է|51L05:անեմ
+P	hye_for_eng:S0059L03B03	it is good to know next week	լավ է գիտեմ հաջորդ շաբաթ	tiles=29L02:լավ|null:է|59L01:գիտեմ|59L03:հաջորդ|38L02:շաբաթ
+P	hye_for_eng:S0059L03B02	next week	հաջորդ շաբաթ	tiles=59L03:հաջորդ|38L02:շաբաթ
+P	hye_for_eng:S0059L03B01	next	հաջորդ	tiles=59L03:հաջորդ
+P	hye_for_eng:S0059L03U03	I want to speak next week	ես ուզում եմ խոսել հաջորդ շաբաթ	use tiles=2L01:ես|1L02:ուզում եմ|1L03:խոսել|59L03:հաջորդ|38L02:շաբաթ
+P	hye_for_eng:S0059L03U01	I need to speak next week	պետք է խոսել հաջորդ շաբաթ	use tiles=59L02:պետք|null:է|1L03:խոսել|59L03:հաջորդ|38L02:շաբաթ
+P	hye_for_eng:S0059L03U02	I need to learn next week	պետք է սովորել հաջորդ շաբաթ	use tiles=59L02:պետք|null:է|2L02:սովորել|59L03:հաջորդ|38L02:շաբաթ
+P	hye_for_eng:S0059L03U05	I know how to do what I need to do next week	գիտեմ ինչպես անեմ ինչ պետք է անեմ հաջորդ շաբաթ	use tiles=59L01:գիտեմ|3L01:ինչպես|51L05:անեմ|null:ինչ|59L02:պետք|null:է|51L05:անեմ|59L03:հաջորդ|38L02:շաբաթ
+S	S0060	I don't know how to say enough different words yet.	Ես դջեր չի գիտեմ ինչպես բավար տարբեր բառեր ասեմ։
+L	S0060L01	yet	դջեր	A
+L	S0060L02	different	տարբեր	A
+P	hye_for_eng:S0060L01B02	I can't speak well yet	դջեր չեմ կարող լավ խոսել	tiles=60L01:դջեր|24L02:չեմ կարող|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0060L01U04	I'm not ready to meet people yet	դջեր պատրաստ չեմ հանդիպել մարդիկի	use tiles=60L01:դջեր|null:պատրաստ|null:չեմ|18L04:հանդիպել|22L02:մարդիկի
+P	hye_for_eng:S0060L01U05	I don't enjoy waking up yet	դջեր չեմ սիրում արկնանալ	use tiles=60L01:դջեր|55L05:չեմ սիրում|55L01:արկնանալ
+P	hye_for_eng:S0060L01U02	I can't speak Armenian well yet	դջեր չեմ կարող հայերեն լավ խոսել	use tiles=60L01:դջեր|24L02:չեմ կարող|1L04:հայերեն|29L02:լավ|1L03:խոսել
+P	hye_for_eng:S0060L01U07	I can't remember yet	դջեր չեմ կարող հիշել	use tiles=60L01:դջեր|24L02:չեմ կարող|6L02:հիշել
+P	hye_for_eng:S0060L02B01	different words	տարբեր բառեր	tiles=60L02:տարբեր|56L02:բառեր
+P	hye_for_eng:S0060L02B03	different people	տարբեր մարդիկ	tiles=60L02:տարբեր|null:մարդիկ
+P	hye_for_eng:S0060L02B02	different things	տարբեր բաներ	tiles=60L02:տարբեր|51L02:բաներ
+P	hye_for_eng:S0060L02U05	I'm trying to learn different Armenian words	փորձում եմ տարբեր հայերեն բառեր սովորել	use tiles=2L03:փորձում եմ|60L02:տարբեր|1L04:հայերեն|56L02:բառեր|2L02:սովորել
+P	hye_for_eng:S0060L02U01	I want to say different things in Armenian	ուզում եմ հայերեն տարբեր բաներ ասել	use tiles=1L02:ուզում եմ|1L04:հայերեն|60L02:տարբեր|51L02:բաներ|4L01:ասել
+P	hye_for_eng:S0060L02U04	I want to meet different people who speak Armenian	ուզում եմ հանդիպել տարբեր մարդիկի որ հայերեն խոսում են	use tiles=1L02:ուզում եմ|18L04:հանդիպել|60L02:տարբեր|22L02:մարդիկի|null:վոր|1L04:հայերեն|22L03:խոսում են
+P	hye_for_eng:S0060L02U07	I want to learn different things	ուզում եմ տարբեր բաներ սովորել	use tiles=1L02:ուզում եմ|60L02:տարբեր|51L02:բաներ|2L02:սովորել

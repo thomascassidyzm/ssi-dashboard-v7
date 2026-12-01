@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0077L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0077L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0077L03U04","set":{"known_text":"I'm starting to understand why you are learning Italian","target_text":"sto cominciando a capire perché stai imparando italiano"},"expect":{"known_text":"I'm starting to understand Italian","target_text":"sto cominciando a capire italiano"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0077L03U04","slot":"known","audio_id":"899812ac-9f8d-4304-934d-b80a363f0fa7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0077L03U04","slot":"target1","audio_id":"72f3c896-963e-4587-837d-9ecacfc7e199"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0077L03U04","slot":"target2","audio_id":"df5e52a4-a895-44a9-869e-f8a9a16cf983"}

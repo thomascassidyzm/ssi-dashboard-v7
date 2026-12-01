@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0073L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0073L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0073L02U05","set":{"known_text":"I speak a little Italian, but I've got more to learn","target_text":"parlo un po' di italiano, ma ho ancora di più da imparare"},"expect":{"known_text":"I've got more to learn now","target_text":"ho ancora di più da imparare adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0073L02U05","slot":"known","audio_id":"3201b72a-fdcb-4ade-a97e-134a01e771b5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0073L02U05","slot":"target1","audio_id":"7ac262ce-1660-40bb-b518-ddb8f9ac5a5c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0073L02U05","slot":"target2","audio_id":"d3a9c267-9662-4e82-a379-c13151bdd08d"}

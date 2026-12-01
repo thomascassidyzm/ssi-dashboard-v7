@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0502L04","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0502L04 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0502L04U05","set":{"known_text":"she almost got lost because she didn't know the road","target_text":"si è quasi persa perché non conosceva la strada"},"expect":{"known_text":"she almost got lost near the hotel","target_text":"si è quasi persa vicino all'hotel"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L04U05","slot":"known","audio_id":"ebabfbb6-bb26-4186-80e6-e658f89e32e0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L04U05","slot":"target1","audio_id":"d4b6aa04-2d38-4ae7-a858-7380bee9fc27"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L04U05","slot":"target2","audio_id":"ac771546-a3d5-43a8-983a-033f4177492a"}

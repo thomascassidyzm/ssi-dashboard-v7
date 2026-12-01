@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0248L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0248L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.398Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0248L01U02","set":{"known_text":"why do you think the film is complete rubbish?","target_text":"perché pensi che il film sia una schifezza totale?"},"expect":{"known_text":"the film was complete rubbish","target_text":"il film era una schifezza totale"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L01U02","slot":"known","audio_id":"9596151a-645f-46d5-9f40-6bb1ae2d8d32"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L01U02","slot":"target1","audio_id":"d99344f6-c72c-4386-b2eb-6cca5f41b42c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L01U02","slot":"target2","audio_id":"d99c37b6-408f-4e89-8499-37cdad68c4bc"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0248L01U08","set":{"known_text":"I don't want to go to that restaurant, it's complete rubbish","target_text":"non voglio andare a quel ristorante, è una schifezza totale"},"expect":{"known_text":"the restaurant was complete rubbish","target_text":"il ristorante era una schifezza totale"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L01U08","slot":"known","audio_id":"d1529338-4267-43cb-a7d9-83a6179ff392"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L01U08","slot":"target1","audio_id":"bc53db1c-dd3f-4cc7-a8e2-90f21c938263"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L01U08","slot":"target2","audio_id":"f737df35-6649-4195-9854-2164d3b2da35"}

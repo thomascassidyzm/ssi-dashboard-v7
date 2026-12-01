@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0172L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0172L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0172L01U03","set":{"known_text":"if you can come, that would be great","target_text":"se puoi venire, sarebbe fantastico"},"expect":{"known_text":"that would be fantastic","target_text":"sarebbe fantastico"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0172L01U03","slot":"known","audio_id":"d091f383-cc62-458c-9272-6d98548829eb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0172L01U03","slot":"target1","audio_id":"8d55a6e0-6253-41f4-9e44-ea084c5c3a05"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0172L01U03","slot":"target2","audio_id":"dd00d6bc-39c3-40e4-b205-735660b781d4"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0172L01U04","set":{"known_text":"that would be interesting for my friends","target_text":"sarebbe interessante per i miei amici"},"expect":{"known_text":"that would be interesting","target_text":"sarebbe interessante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0172L01U04","slot":"known","audio_id":"41522a7f-cab0-479d-83c8-aa5f2074fcef"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0172L01U04","slot":"target1","audio_id":"08c28148-db22-4068-a4e2-e61bfd3ff1ef"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0172L01U04","slot":"target2","audio_id":"34a8f01f-7c0f-4a0c-b6d6-ae58f34c0ba1"}

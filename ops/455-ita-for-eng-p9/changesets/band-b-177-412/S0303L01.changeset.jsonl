@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0303L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0303L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.400Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0303L01U05","set":{"known_text":"I think that he wants to go home because he's tired","target_text":"penso che voglia tornare a casa perché è stanco"},"expect":{"known_text":"I think that he wants to help you","target_text":"penso che voglia aiutarti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0303L01U05","slot":"known","audio_id":"f901d145-7558-4297-97c8-e2fc4818c962"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0303L01U05","slot":"target1","audio_id":"91c599d7-d2fe-49a8-8a9d-ae76bf37d02f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0303L01U05","slot":"target2","audio_id":"4f41fab1-2726-4789-8d99-5e66f5d4393c"}
