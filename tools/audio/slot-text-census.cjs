@@ -99,7 +99,7 @@ async function read (pg, course) {
       left join course_audio a2 on a2.id = x.target2_audio_id
       where (x.target1_audio_id is not null or x.target2_audio_id is not null)
         and ($1::text is null or x.course_code = $1)`, [course])
-    rows.push(...got)
+    for (const r of got) rows.push(r)
   }
   return rows
 }
