@@ -24,7 +24,9 @@ const outDir = args.includes('--out') ? args[args.indexOf('--out') + 1] : path.j
 const cs = require(path.join(HERE, '../../services/shared/changeset.cjs'))
 
 const norm = (s) => String(s ?? '').normalize('NFC').toLowerCase().replace(/[։՞՜՛՝,.!?«»"“”:;()]/g, ' ').replace(/\s+/g, ' ').trim()
-const contains = (hay, needle) => { const n = norm(needle); return !n || (' ' + norm(hay) + ' ').includes(' ' + n + ' ') }
+// Substring, not whole-word: Armenian suffixes the article and case onto the LEGO (ընկեր inside ընկերոջը, չէ inside չէի),
+// which is how the course's own LEGOs already tile; the validator's tiling check is a containment check too.
+const contains = (hay, needle) => { const n = norm(needle); return !n || norm(hay).includes(n) }
 
 // --- current state from the API snapshot
 const seeds = JSON.parse(fs.readFileSync(seedsFile, 'utf8')).seeds.filter((s) => s.target_text)

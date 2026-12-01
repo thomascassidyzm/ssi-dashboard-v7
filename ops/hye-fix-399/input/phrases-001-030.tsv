@@ -1,0 +1,675 @@
+#SEED	S0001	I want to speak Armenian with you now.	NEW=Ես հիմա ուզում եմ Հայերեն խոսել քեզ հետ։
+hye_for_eng:S0001L01B01	I	Ես	NEED=Ես
+hye_for_eng:S0001L02B01	I want	ուզում եմ	NEED=ուզում եմ
+hye_for_eng:S0001L02U01	I want	Ես ուզում եմ	NEED=Ես|ուզում եմ
+hye_for_eng:S0001L03B01	to speak	խոսել	NEED=խոսել
+hye_for_eng:S0001L03U01	I want to speak	ուզում եմ խոսել	NEED=ուզում եմ|խոսել
+hye_for_eng:S0001L04B01	to speak Armenian	Հայերեն խոսել	NEED=Հայերեն խոսել|խոսել	CAND=Հայերեն խոսել խոսել
+hye_for_eng:S0001L04U01	I want to speak Armenian	ուզում եմ Հայերեն խոսել	NEED=ուզում եմ|Հայերեն խոսել|խոսել	CAND=ուզում եմ Հայերեն խոսել խոսել
+hye_for_eng:S0001L05B02	speak with you	քեզ հետ խոսել	NEED=քեզ հետ|խոսել
+hye_for_eng:S0001L05B01	with you	քեզ հետ	NEED=քեզ հետ
+hye_for_eng:S0001L05U02	I want to speak Armenian with you	ուզում եմ Հայերեն քեզ հետ խոսել	NEED=ուզում եմ|Հայերեն խոսել|քեզ հետ|խոսել	CAND=ուզում եմ Հայերեն խոսել քեզ հետ խոսել
+hye_for_eng:S0001L05U01	I want to speak with you	ուզում եմ քեզ հետ խոսել	NEED=ուզում եմ|քեզ հետ|խոսել
+hye_for_eng:S0001L06B02	with you now	հիմա քեզ հետ	NEED=հիմա|քեզ հետ
+hye_for_eng:S0001L06B01	to speak now	հիմա խոսել	NEED=հիմա|խոսել
+hye_for_eng:S0001L06U03	I want to speak Armenian with you now	ուզում եմ հիմա Հայերեն քեզ հետ խոսել	NEED=ուզում եմ|հիմա|Հայերեն խոսել|քեզ հետ|խոսել	CAND=ուզում եմ հիմա Հայերեն խոսել քեզ հետ խոսել
+hye_for_eng:S0001L06U02	I want to speak Armenian now	ուզում եմ հիմա Հայերեն խոսել	NEED=ուզում եմ|հիմա|Հայերեն խոսել|խոսել	CAND=ուզում եմ հիմա Հայերեն խոսել խոսել
+hye_for_eng:S0001L06U01	I want to speak with you now	ուզում եմ հիմա քեզ հետ խոսել	NEED=ուզում եմ|հիմա|քեզ հետ|խոսել
+#SEED	S0002	I'm trying to learn.	NEW=Ես փորձում եմ սովորել։
+hye_for_eng:S0002L02B02	to learn Armenian	Հայերեն սովորել	NEED=Հայերեն խոսել|սովորել	CAND=Հայերեն խոսել սովորել
+hye_for_eng:S0002L02B01	I want to learn	ուզում եմ սովորել	NEED=ուզում եմ|սովորել
+hye_for_eng:S0002L02U01	I want to learn Armenian	ուզում եմ Հայերեն սովորել	NEED=ուզում եմ|Հայերեն խոսել|սովորել	CAND=ուզում եմ Հայերեն խոսել սովորել
+hye_for_eng:S0002L02U02	I want to learn Armenian now	ուզում եմ հիմա Հայերեն սովորել	NEED=ուզում եմ|հիմա|Հայերեն խոսել|սովորել	CAND=ուզում եմ հիմա Հայերեն խոսել սովորել
+hye_for_eng:S0002L02U03	I want to learn Armenian with you	ուզում եմ Հայերեն սովորել քեզ հետ	NEED=ուզում եմ|Հայերեն խոսել|սովորել|քեզ հետ	CAND=ուզում եմ Հայերեն խոսել սովորել քեզ հետ
+hye_for_eng:S0002L03B01	I'm trying to	փորձում եմ	NEED=փորձում եմ
+hye_for_eng:S0002L03B02	I'm trying to learn	փորձում եմ սովորել	NEED=փորձում եմ|սովորել
+hye_for_eng:S0002L03B03	I'm trying to speak	փորձում եմ խոսել	NEED=փորձում եմ|խոսել
+hye_for_eng:S0002L03U05	I'm trying to speak Armenian now	փորձում եմ հիմա Հայերեն խոսել	NEED=փորձում եմ|հիմա|Հայերեն խոսել|խոսել	CAND=փորձում եմ հիմա Հայերեն խոսել խոսել
+hye_for_eng:S0002L03U02	I'm trying to speak Armenian	փորձում եմ Հայերեն խոսել	NEED=փորձում եմ|Հայերեն խոսել|խոսել	CAND=փորձում եմ Հայերեն խոսել խոսել
+hye_for_eng:S0002L03U01	I'm trying to learn Armenian	փորձում եմ Հայերեն սովորել	NEED=փորձում եմ|Հայերեն խոսել|սովորել	CAND=փորձում եմ Հայերեն խոսել սովորել
+hye_for_eng:S0002L03U04	I'm trying to learn Armenian with you	փորձում եմ Հայերեն սովորել քեզ հետ	NEED=փորձում եմ|Հայերեն խոսել|սովորել|քեզ հետ	CAND=փորձում եմ Հայերեն խոսել սովորել քեզ հետ
+hye_for_eng:S0002L03U03	I'm trying to speak with you	փորձում եմ քեզ հետ խոսել	NEED=փորձում եմ|քեզ հետ|խոսել
+#SEED	S0003	how to speak as often as possible.	NEW=ինչպես հնարավորինս հաճախ խոսել
+hye_for_eng:S0003L01B01	how to speak	ինչպես խոսել	NEED=ինչպես|խոսել
+hye_for_eng:S0003L01B02	how to learn	ինչպես սովորել	NEED=ինչպես|սովորել
+hye_for_eng:S0003L01U02	I'm trying to learn how to speak	փորձում եմ սովորել ինչպես խոսել	NEED=փորձում եմ|սովորել|ինչպես|խոսել
+hye_for_eng:S0003L01U03	I want to learn how to speak Armenian with you	ուզում եմ սովորել ինչպես Հայերեն քեզ հետ խոսել	NEED=ուզում եմ|սովորել|ինչպես|Հայերեն խոսել|քեզ հետ|խոսել	CAND=ուզում եմ սովորել ինչպես Հայերեն խոսել քեզ հետ խոսել
+hye_for_eng:S0003L01U01	I want to learn how to speak Armenian	ուզում եմ սովորել ինչպես Հայերեն խոսել	NEED=ուզում եմ|սովորել|ինչպես|Հայերեն խոսել|խոսել	CAND=ուզում եմ սովորել ինչպես Հայերեն խոսել խոսել
+hye_for_eng:S0003L02B02	I want to speak often	ուզում եմ հաճախ խոսել	NEED=ուզում եմ|հաճախ|խոսել
+hye_for_eng:S0003L02B01	speak often	հաճախ խոսել	NEED=հաճախ|խոսել
+hye_for_eng:S0003L02U01	I want to speak Armenian often	ուզում եմ հաճախ Հայերեն խոսել	NEED=ուզում եմ|հաճախ|Հայերեն խոսել|խոսել	CAND=ուզում եմ հաճախ Հայերեն խոսել խոսել
+hye_for_eng:S0003L02U03	I want to speak with you often	ուզում եմ հաճախ քեզ հետ խոսել	NEED=ուզում եմ|հաճախ|քեզ հետ|խոսել
+hye_for_eng:S0003L02U02	I'm trying to speak Armenian often	փորձում եմ հաճախ Հայերեն խոսել	NEED=փորձում եմ|հաճախ|Հայերեն խոսել|խոսել	CAND=փորձում եմ հաճախ Հայերեն խոսել խոսել
+hye_for_eng:S0003L03B01	as often as possible	հնարավորինս հաճախ	NEED=հնարավորինս հաճախ
+hye_for_eng:S0003L03B02	speak as often as possible	հնարավորինս հաճախ խոսել	NEED=հնարավորինս հաճախ|խոսել
+hye_for_eng:S0003L03U03	I want to learn Armenian as often as possible	ուզում եմ հնարավորինս հաճախ Հայերեն սովորել	NEED=ուզում եմ|հնարավորինս հաճախ|Հայերեն խոսել|սովորել	CAND=ուզում եմ հնարավորինս հաճախ Հայերեն խոսել սովորել
+hye_for_eng:S0003L03U01	I want to speak Armenian as often as possible	ուզում եմ հնարավորինս հաճախ Հայերեն խոսել	NEED=ուզում եմ|հնարավորինս հաճախ|Հայերեն խոսել|խոսել	CAND=ուզում եմ հնարավորինս հաճախ Հայերեն խոսել խոսել
+hye_for_eng:S0003L03U05	I want to speak Armenian with you as often as possible	ուզում եմ հնարավորինս հաճախ Հայերեն քեզ հետ խոսել	NEED=ուզում եմ|հնարավորինս հաճախ|Հայերեն խոսել|քեզ հետ|խոսել	CAND=ուզում եմ հնարավորինս հաճախ Հայերեն խոսել քեզ հետ խոսել
+hye_for_eng:S0003L03U02	I'm trying to speak Armenian as often as possible	փորձում եմ հնարավորինս հաճախ Հայերեն խոսել	NEED=փորձում եմ|հնարավորինս հաճախ|Հայերեն խոսել|խոսել	CAND=փորձում եմ հնարավորինս հաճախ Հայերեն խոսել խոսել
+hye_for_eng:S0003L03U04	I'm trying to speak with you as often as possible	փորձում եմ հնարավորինս հաճախ քեզ հետ խոսել	NEED=փորձում եմ|հնարավորինս հաճախ|քեզ հետ|խոսել
+#SEED	S0004	how to say something in Armenian	NEW=ինչպես Հայերեն մի բան ասել։
+hye_for_eng:S0004L01B02	I want to say	ուզում եմ ասել	NEED=ուզում եմ|ասել
+hye_for_eng:S0004L01B01	how to say	ինչպես ասել	NEED=ինչպես|ասել
+hye_for_eng:S0004L01B03	trying to say	փորձում եմ ասել	NEED=փորձում եմ|ասել
+hye_for_eng:S0004L01U02	I want to learn how to say it in Armenian	ուզում եմ սովորել ինչպես Հայերեն ասել	NEED=ուզում եմ|սովորել|ինչպես|Հայերեն խոսել|ասել	CAND=ուզում եմ սովորել ինչպես Հայերեն խոսել ասել
+hye_for_eng:S0004L01U01	I want to say it to you	ուզում եմ քեզ ասել	NEED=ուզում եմ|ասել
+hye_for_eng:S0004L01U05	I want to learn how to say it	ուզում եմ սովորել ինչպես ասել	NEED=ուզում եմ|սովորել|ինչպես|ասել
+hye_for_eng:S0004L01U04	I want to say it to you often	ուզում եմ հաճախ քեզ ասել	NEED=ուզում եմ|հաճախ|ասել
+hye_for_eng:S0004L02B04	I want to say something	ուզում եմ մի բան ասել	NEED=ուզում եմ|մի բան|ասել
+hye_for_eng:S0004L02B02	say something	մի բան ասել	NEED=մի բան|ասել
+hye_for_eng:S0004L02B03	how to say something	ինչպես մի բան ասել	NEED=ինչպես|մի բան|ասել
+hye_for_eng:S0004L02B01	something	մի բան	NEED=մի բան
+hye_for_eng:S0004L02U01	I want to say something in Armenian	ուզում եմ Հայերեն մի բան ասել	NEED=ուզում եմ|Հայերեն խոսել|մի բան|ասել	CAND=ուզում եմ Հայերեն խոսել մի բան ասել
+hye_for_eng:S0004L02U03	I want to learn how to say something in Armenian	ուզում եմ սովորել ինչպես Հայերեն մի բան ասել	NEED=ուզում եմ|սովորել|ինչպես|Հայերեն խոսել|մի բան|ասել	CAND=ուզում եմ սովորել ինչպես Հայերեն խոսել մի բան ասել
+hye_for_eng:S0004L02U05	I'm trying to say something to you	փորձում եմ քեզ մի բան ասել	NEED=փորձում եմ|մի բան|ասել
+hye_for_eng:S0004L02U04	I want to say something to you now	ուզում եմ հիմա քեզ մի բան ասել	NEED=ուզում եմ|հիմա|մի բան|ասել
+hye_for_eng:S0004L02U02	I'm trying to say something	փորձում եմ մի բան ասել	NEED=փորձում եմ|մի բան|ասել
+#SEED	S0005	I'm going to practise speaking with someone else.	NEW=Ես ուրիշ մեկի հետ խոսելու եմ պարապելու համար
+hye_for_eng:S0005L01B01	I'm going to speak	խոսելու եմ	NEED=խոսելու եմ
+hye_for_eng:S0005L01B03	I'm going to speak with you	քեզ հետ խոսելու եմ	NEED=քեզ հետ|խոսելու եմ
+hye_for_eng:S0005L01B02	I'm going to speak Armenian	Հայերեն խոսելու եմ	NEED=Հայերեն խոսել|խոսելու եմ	CAND=Հայերեն խոսել խոսելու եմ
+hye_for_eng:S0005L01U03	I'm going to speak Armenian as often as possible	հնարավորինս հաճախ Հայերեն խոսելու եմ	NEED=հնարավորինս հաճախ|Հայերեն խոսել|խոսելու եմ	CAND=հնարավորինս հաճախ Հայերեն խոսել խոսելու եմ
+hye_for_eng:S0005L01U01	I'm going to speak Armenian with you	Հայերեն քեզ հետ խոսելու եմ	NEED=Հայերեն խոսել|քեզ հետ|խոսելու եմ	CAND=Հայերեն խոսել քեզ հետ խոսելու եմ
+hye_for_eng:S0005L01U05	I'm going to speak Armenian with you now	հիմա Հայերեն քեզ հետ խոսելու եմ	NEED=հիմա|Հայերեն խոսել|քեզ հետ|խոսելու եմ	CAND=հիմա Հայերեն խոսել քեզ հետ խոսելու եմ
+hye_for_eng:S0005L01U04	I'm going to speak with you often	հաճախ քեզ հետ խոսելու եմ	NEED=հաճախ|քեզ հետ|խոսելու եմ
+hye_for_eng:S0005L01U02	I'm going to speak Armenian now	հիմա Հայերեն խոսելու եմ	NEED=հիմա|Հայերեն խոսել|խոսելու եմ	CAND=հիմա Հայերեն խոսել խոսելու եմ
+hye_for_eng:S0005L02B03	I'm going to speak with someone else	ուրիշ մեկի հետ խոսելու եմ	NEED=ուրիշ մեկի հետ|խոսելու եմ
+hye_for_eng:S0005L02B02	speak with someone else	ուրիշ մեկի հետ խոսել	NEED=ուրիշ մեկի հետ|խոսել
+hye_for_eng:S0005L02B01	with someone else	ուրիշ մեկի հետ	NEED=ուրիշ մեկի հետ
+hye_for_eng:S0005L02U04	I want to say something to someone else	ուզում եմ ուրիշ մեկի հետ մի բան ասել	NEED=ուզում եմ|ուրիշ մեկի հետ|մի բան|ասել
+hye_for_eng:S0005L02U03	I'm trying to speak Armenian with someone else	փորձում եմ Հայերեն ուրիշ մեկի հետ խոսել	NEED=փորձում եմ|Հայերեն խոսել|ուրիշ մեկի հետ|խոսել	CAND=փորձում եմ Հայերեն խոսել ուրիշ մեկի հետ խոսել
+hye_for_eng:S0005L02U05	I'm going to speak Armenian with someone else as often as possible	հնարավորինս հաճախ Հայերեն ուրիշ մեկի հետ խոսելու եմ	NEED=հնարավորինս հաճախ|Հայերեն խոսել|ուրիշ մեկի հետ|խոսելու եմ	CAND=հնարավորինս հաճախ Հայերեն խոսել ուրիշ մեկի հետ խոսելու եմ
+hye_for_eng:S0005L02U02	I'm going to speak with someone else now	հիմա ուրիշ մեկի հետ խոսելու եմ	NEED=հիմա|ուրիշ մեկի հետ|խոսելու եմ
+hye_for_eng:S0005L02U01	I want to speak Armenian with someone else	ուզում եմ Հայերեն ուրիշ մեկի հետ խոսել	NEED=ուզում եմ|Հայերեն խոսել|ուրիշ մեկի հետ|խոսել	CAND=ուզում եմ Հայերեն խոսել ուրիշ մեկի հետ խոսել
+hye_for_eng:S0005L03B01	I'm going to practise	պարապելու եմ	NEED=պարապելու
+hye_for_eng:S0005L03U01	I'm going to practise speaking Armenian	պարապելու եմ Հայերեն խոսել	NEED=պարապելու|Հայերեն խոսել|խոսել	CAND=պարապելու եմ Հայերեն խոսել խոսել
+hye_for_eng:S0005L03U05	I'm going to practise speaking with someone else	պարապելու եմ ուրիշ մեկի հետ խոսել	NEED=պարապելու|ուրիշ մեկի հետ|խոսել
+hye_for_eng:S0005L03U03	I'm going to practise speaking Armenian with you	պարապելու եմ Հայերեն քեզ հետ խոսել	NEED=պարապելու|Հայերեն խոսել|քեզ հետ|խոսել	CAND=պարապելու եմ Հայերեն խոսել քեզ հետ խոսել
+hye_for_eng:S0005L03U02	I'm going to practise speaking with you	պարապելու եմ քեզ հետ խոսել	NEED=պարապելու|քեզ հետ|խոսել
+hye_for_eng:S0005L03U04	I'm going to practise speaking Armenian as often as possible	պարապելու եմ հնարավորինս հաճախ Հայերեն խոսել	NEED=պարապելու|հնարավորինս հաճախ|Հայերեն խոսել|խոսել	CAND=պարապելու եմ հնարավորինս հաճախ Հայերեն խոսել խոսել
+#SEED	S0006	I'm trying to remember a word.	NEW=Ես փորձում եմ մի բառ հիշել։
+hye_for_eng:S0006L01B01	a word	մի բառ	NEED=բառ
+hye_for_eng:S0006L01B03	I want to say a word	ուզում եմ մի բառ ասել	NEED=ուզում եմ|բառ|ասել
+hye_for_eng:S0006L01B02	say a word	մի բառ ասել	NEED=բառ|ասել
+hye_for_eng:S0006L01U01	I want to say a word in Armenian	ուզում եմ Հայերեն մի բառ ասել	NEED=ուզում եմ|Հայերեն խոսել|բառ|ասել	CAND=ուզում եմ Հայերեն խոսել մի բառ ասել
+hye_for_eng:S0006L01U03	how to say a word in Armenian	ինչպես Հայերեն մի բառ ասել	NEED=ինչպես|Հայերեն խոսել|բառ|ասել	CAND=ինչպես Հայերեն խոսել մի բառ ասել
+hye_for_eng:S0006L01U04	I want to say a word to you now	ուզում եմ հիմա քեզ մի բառ ասել	NEED=ուզում եմ|հիմա|բառ|ասել
+hye_for_eng:S0006L01U02	I'm trying to say a word in Armenian	փորձում եմ Հայերեն մի բառ ասել	NEED=փորձում եմ|Հայերեն խոսել|բառ|ասել	CAND=փորձում եմ Հայերեն խոսել մի բառ ասել
+hye_for_eng:S0006L01U05	I want to say a word now	ուզում եմ հիմա մի բառ ասել	NEED=ուզում եմ|հիմա|բառ|ասել
+hye_for_eng:S0006L02B01	remember a word	մի բառ հիշել	NEED=բառ|հիշել
+hye_for_eng:S0006L02B02	I'm trying to remember	փորձում եմ հիշել	NEED=փորձում եմ|հիշել
+hye_for_eng:S0006L02B03	I want to remember	ուզում եմ հիշել	NEED=ուզում եմ|հիշել
+hye_for_eng:S0006L02U05	I want to remember to speak Armenian often	ուզում եմ հիշել հաճախ Հայերեն խոսել	NEED=ուզում եմ|հիշել|հաճախ|Հայերեն խոսել|խոսել	CAND=ուզում եմ հիշել հաճախ Հայերեն խոսել խոսել
+hye_for_eng:S0006L02U01	I'm trying to remember a word	փորձում եմ մի բառ հիշել	NEED=փորձում եմ|բառ|հիշել
+hye_for_eng:S0006L02U03	I want to remember a word in Armenian	ուզում եմ Հայերեն մի բառ հիշել	NEED=ուզում եմ|Հայերեն խոսել|բառ|հիշել	CAND=ուզում եմ Հայերեն խոսել մի բառ հիշել
+hye_for_eng:S0006L02U02	I want to remember how to say it	ուզում եմ հիշել ինչպես ասել	NEED=ուզում եմ|հիշել|ինչպես|ասել
+hye_for_eng:S0006L02U06	I want to remember how to say a word in Armenian	ուզում եմ հիշել ինչպես Հայերեն մի բառ ասել	NEED=ուզում եմ|հիշել|ինչպես|Հայերեն խոսել|բառ|ասել	CAND=ուզում եմ հիշել ինչպես Հայերեն խոսել մի բառ ասել
+hye_for_eng:S0006L02U04	I'm trying to remember how to say something	փորձում եմ հիշել ինչպես մի բան ասել	NEED=փորձում եմ|հիշել|ինչպես|մի բան|ասել
+#SEED	S0007	I want to try as hard as I can today.	NEW=Ես այսօր ուզում եմ փորձել, որքան կարող եմ։
+hye_for_eng:S0007L01B02	I want to try to speak	ուզում եմ փորձել խոսել	NEED=ուզում եմ|փորձել|խոսել
+hye_for_eng:S0007L01B01	I want to try	ուզում եմ փորձել	NEED=ուզում եմ|փորձել
+hye_for_eng:S0007L01B03	I want to try to learn	ուզում եմ փորձել սովորել	NEED=ուզում եմ|փորձել|սովորել
+hye_for_eng:S0007L01U05	I want to try to learn Armenian with you	ուզում եմ փորձել հայերեն սովորել քեզ հետ	NEED=ուզում եմ|փորձել|Հայերեն խոսել|սովորել|քեզ հետ
+hye_for_eng:S0007L01U02	I want to try to say something in Armenian	ուզում եմ փորձել հայերեն մի բան ասել	NEED=ուզում եմ|փորձել|Հայերեն խոսել|մի բան|ասել
+hye_for_eng:S0007L01U01	I want to try to speak Armenian	ուզում եմ փորձել հայերեն խոսել	NEED=ուզում եմ|փորձել|Հայերեն խոսել|խոսել
+hye_for_eng:S0007L01U03	I want to try to speak with you	ուզում եմ փորձել քեզ հետ խոսել	NEED=ուզում եմ|փորձել|քեզ հետ|խոսել
+hye_for_eng:S0007L02B02	speak today	այսօր խոսել	NEED=այսօր|խոսել
+hye_for_eng:S0007L02B03	learn today	այսօր սովորել	NEED=այսօր|սովորել
+hye_for_eng:S0007L02B01	I want to try today	ուզում եմ այսօր փորձել	NEED=ուզում եմ|այսօր|փորձել
+hye_for_eng:S0007L02U04	I want to say something in Armenian today	ուզում եմ այսօր հայերեն մի բան ասել	NEED=ուզում եմ|այսօր|Հայերեն խոսել|մի բան|ասել
+hye_for_eng:S0007L02U03	I'm trying to learn Armenian today	փորձում եմ այսօր հայերեն սովորել	NEED=փորձում եմ|այսօր|Հայերեն խոսել|սովորել
+hye_for_eng:S0007L02U02	I want to try to speak Armenian today	ուզում եմ այսօր փորձել հայերեն խոսել	NEED=ուզում եմ|այսօր|փորձել|Հայերեն խոսել|խոսել
+hye_for_eng:S0007L02U01	I want to speak Armenian today	ուզում եմ այսօր հայերեն խոսել	NEED=ուզում եմ|այսօր|Հայերեն խոսել|խոսել
+hye_for_eng:S0007L03B03	speak as much as I can	խոսել որքան կարող եմ	NEED=խոսել|որքան կարող եմ
+hye_for_eng:S0007L03B01	as hard as I can	որքան կարող եմ	NEED=որքան կարող եմ
+hye_for_eng:S0007L03B02	I want to try as hard as I can	ուզում եմ փորձել որքան կարող եմ	NEED=ուզում եմ|փորձել|որքան կարող եմ
+hye_for_eng:S0007L03U03	I'm trying to learn as much as I can	փորձում եմ սովորել որքան կարող եմ	NEED=փորձում եմ|սովորել|որքան կարող եմ
+hye_for_eng:S0007L03U02	I want to speak Armenian as much as I can	ուզում եմ հայերեն խոսել որքան կարող եմ	NEED=ուզում եմ|Հայերեն խոսել|խոսել|որքան կարող եմ
+hye_for_eng:S0007L03U05	I want to try to speak with you as much as I can	ուզում եմ փորձել քեզ հետ խոսել որքան կարող եմ	NEED=ուզում եմ|փորձել|քեզ հետ|խոսել|որքան կարող եմ
+hye_for_eng:S0007L03U01	I want to try as hard as I can today	ուզում եմ այսօր փորձել որքան կարող եմ	NEED=ուզում եմ|այսօր|փորձել|որքան կարող եմ
+#SEED	S0008	I'm going to try to explain what I mean.	NEW=Ես փորձելու եմ բացատրել, թե ինչ եմ ուզում ասել։
+hye_for_eng:S0008L01B02	I'm going to try to speak	փորձելու եմ խոսել	NEED=փորձելու եմ|խոսել
+hye_for_eng:S0008L01B04	I'm going to try to say something	փորձելու եմ մի բան ասել	NEED=փորձելու եմ|մի բան|ասել
+hye_for_eng:S0008L01B01	I'm going to try	փորձելու եմ	NEED=փորձելու եմ
+hye_for_eng:S0008L01B03	I'm going to try to learn	փորձելու եմ սովորել	NEED=փորձելու եմ|սովորել
+hye_for_eng:S0008L01U03	I'm going to try as hard as I can	փորձելու եմ որքան կարող եմ	NEED=փորձելու եմ|որքան կարող եմ
+hye_for_eng:S0008L01U01	I'm going to try to speak Armenian	փորձելու եմ Հայերեն խոսել	NEED=փորձելու եմ|Հայերեն խոսել|խոսել	CAND=փորձելու եմ Հայերեն խոսել խոսել
+hye_for_eng:S0008L01U04	I'm going to try to say something in Armenian	փորձելու եմ Հայերեն մի բան ասել	NEED=փորձելու եմ|Հայերեն խոսել|մի բան|ասել	CAND=փորձելու եմ Հայերեն խոսել մի բան ասել
+hye_for_eng:S0008L01U02	I'm going to try to learn Armenian with you	փորձելու եմ Հայերեն սովորել քեզ հետ	NEED=փորձելու եմ|Հայերեն խոսել|սովորել|քեզ հետ	CAND=փորձելու եմ Հայերեն խոսել սովորել քեզ հետ
+hye_for_eng:S0008L01U05	I'm going to try to speak with you today	փորձելու եմ այսօր քեզ հետ խոսել	NEED=փորձելու եմ|այսօր|քեզ հետ|խոսել
+hye_for_eng:S0008L02B03	trying to explain	փորձում եմ բացատրել	NEED=փորձում եմ|բացատրել
+hye_for_eng:S0008L02B01	I want to explain	ուզում եմ բացատրել	NEED=ուզում եմ|բացատրել
+hye_for_eng:S0008L02B02	I'm going to try to explain	փորձելու եմ բացատրել	NEED=փորձելու եմ|բացատրել
+hye_for_eng:S0008L02U05	I'm going to try to explain how to say something	փորձելու եմ բացատրել ինչպես մի բան ասել	NEED=փորձելու եմ|բացատրել|ինչպես|մի բան|ասել
+hye_for_eng:S0008L02U04	I'm trying to remember how to explain it	փորձում եմ հիշել ինչպես բացատրել	NEED=փորձում եմ|հիշել|ինչպես|բացատրել
+hye_for_eng:S0008L02U03	I want to explain how to say something in Armenian	ուզում եմ բացատրել ինչպես Հայերեն մի բան ասել	NEED=ուզում եմ|բացատրել|ինչպես|Հայերեն խոսել|մի բան|ասել	CAND=ուզում եմ բացատրել ինչպես Հայերեն խոսել մի բան ասել
+hye_for_eng:S0008L02U01	I want to explain something in Armenian	ուզում եմ Հայերեն մի բան բացատրել	NEED=ուզում եմ|Հայերեն խոսել|մի բան|բացատրել	CAND=ուզում եմ Հայերեն խոսել մի բան բացատրել
+hye_for_eng:S0008L02U02	I'm trying to explain a word in Armenian	փորձում եմ Հայերեն մի բառ բացատրել	NEED=փորձում եմ|Հայերեն խոսել|բառ|բացատրել	CAND=փորձում եմ Հայերեն խոսել մի բառ բացատրել
+hye_for_eng:S0008L03B03	I'm going to try to explain what I mean	փորձելու եմ բացատրել թե ինչ եմ ուզում ասել	NEED=փորձելու եմ|բացատրել|թե ինչ եմ ուզում ասել
+hye_for_eng:S0008L03B02	I want to explain what I mean	ուզում եմ բացատրել թե ինչ եմ ուզում ասել	NEED=ուզում եմ|բացատրել|թե ինչ եմ ուզում ասել
+hye_for_eng:S0008L03B01	what I mean	թե ինչ եմ ուզում ասել	NEED=թե ինչ եմ ուզում ասել
+hye_for_eng:S0008L03U01	I want to explain what I mean in Armenian	ուզում եմ Հայերեն բացատրել թե ինչ եմ ուզում ասել	NEED=ուզում եմ|Հայերեն խոսել|բացատրել|թե ինչ եմ ուզում ասել	CAND=ուզում եմ Հայերեն խոսել բացատրել թե ինչ եմ ուզում ասել
+hye_for_eng:S0008L03U04	I want to try to explain what I mean	ուզում եմ փորձել բացատրել թե ինչ եմ ուզում ասել	NEED=ուզում եմ|փորձել|բացատրել|թե ինչ եմ ուզում ասել
+hye_for_eng:S0008L03U02	I'm trying to remember what I want to say	փորձում եմ հիշել թե ինչ եմ ուզում ասել	NEED=փորձում եմ|հիշել|թե ինչ եմ ուզում ասել
+hye_for_eng:S0008L03U03	I want to say what I mean in Armenian today	ուզում եմ այսօր Հայերեն ասել թե ինչ եմ ուզում ասել	NEED=ուզում եմ|այսօր|Հայերեն խոսել|ասել|թե ինչ եմ ուզում ասել	CAND=ուզում եմ այսօր Հայերեն խոսել ասել թե ինչ եմ ուզում ասել
+#SEED	S0009	I speak a little Armenian now.	NEW=Ես հիմա մի քիչ Հայերեն խոսում եմ։
+hye_for_eng:S0009L01B03	a little today	մի քիչ այսօր	NEED=քիչ|այսօր
+hye_for_eng:S0009L01B01	a little Armenian	մի քիչ Հայերեն	NEED=քիչ|Հայերեն խոսել	CAND=մի քիչ Հայերեն խոսել
+hye_for_eng:S0009L01B02	speak a little	քիչ խոսել	NEED=քիչ|խոսել
+hye_for_eng:S0009L01U03	I want to explain a little	ուզում եմ մի քիչ բացատրել	NEED=ուզում եմ|քիչ|բացատրել
+hye_for_eng:S0009L01U05	I want to learn a little Armenian with you	ուզում եմ մի քիչ Հայերեն սովորել քեզ հետ	NEED=ուզում եմ|քիչ|Հայերեն խոսել|սովորել|քեզ հետ	CAND=ուզում եմ մի քիչ Հայերեն խոսել սովորել քեզ հետ
+hye_for_eng:S0009L01U01	I want to speak a little Armenian	ուզում եմ մի քիչ Հայերեն խոսել	NEED=ուզում եմ|քիչ|Հայերեն խոսել|խոսել	CAND=ուզում եմ մի քիչ Հայերեն խոսել խոսել
+hye_for_eng:S0009L01U02	I'm trying to say a little in Armenian	փորձում եմ Հայերեն մի քիչ ասել	NEED=փորձում եմ|Հայերեն խոսել|քիչ|ասել	CAND=փորձում եմ Հայերեն խոսել մի քիչ ասել
+hye_for_eng:S0009L01U04	I want to try to say a little in Armenian today	ուզում եմ այսօր փորձել Հայերեն մի քիչ ասել	NEED=ուզում եմ|այսօր|փորձել|Հայերեն խոսել|քիչ|ասել	CAND=ուզում եմ այսօր փորձել Հայերեն խոսել մի քիչ ասել
+hye_for_eng:S0009L02B04	I speak Armenian now	հիմա Հայերեն խոսում եմ	NEED=հիմա|Հայերեն խոսել|խոսում եմ	CAND=հիմա Հայերեն խոսել խոսում եմ
+hye_for_eng:S0009L02B01	I speak	խոսում եմ	NEED=խոսում եմ
+hye_for_eng:S0009L02B02	I speak Armenian	Հայերեն խոսում եմ	NEED=Հայերեն խոսել|խոսում եմ	CAND=Հայերեն խոսել խոսում եմ
+hye_for_eng:S0009L02B03	I speak a little Armenian	մի քիչ Հայերեն խոսում եմ	NEED=քիչ|Հայերեն խոսել|խոսում եմ	CAND=մի քիչ Հայերեն խոսել խոսում եմ
+hye_for_eng:S0009L02U05	I speak Armenian as much as I can	Հայերեն խոսում եմ որքան կարող եմ	NEED=Հայերեն խոսել|խոսում եմ|որքան կարող եմ	CAND=Հայերեն խոսել խոսում եմ որքան կարող եմ
+hye_for_eng:S0009L02U04	I speak Armenian a little today	այսօր մի քիչ Հայերեն խոսում եմ	NEED=այսօր|քիչ|Հայերեն խոսել|խոսում եմ	CAND=այսօր մի քիչ Հայերեն խոսել խոսում եմ
+hye_for_eng:S0009L02U02	I speak Armenian with you	Հայերեն խոսում եմ քեզ հետ	NEED=Հայերեն խոսել|խոսում եմ|քեզ հետ	CAND=Հայերեն խոսել խոսում եմ քեզ հետ
+hye_for_eng:S0009L02U03	I speak Armenian often	հաճախ Հայերեն խոսում եմ	NEED=հաճախ|Հայերեն խոսել|խոսում եմ	CAND=հաճախ Հայերեն խոսել խոսում եմ
+hye_for_eng:S0009L02U01	I speak a little Armenian now	հիմա մի քիչ Հայերեն խոսում եմ	NEED=հիմա|քիչ|Հայերեն խոսել|խոսում եմ	CAND=հիմա մի քիչ Հայերեն խոսել խոսում եմ
+#SEED	S0010	I'm not sure if I can remember the whole sentence.	NEW=Ես վստահ չեմ, որ կարող եմ հիշել ամբողջ նախադասությունը։
+hye_for_eng:S0010L01U05	I want to speak a little Armenian and learn everything	ուզում եմ մի քիչ Հայերեն խոսել ամբողջ սովորել	NEED=ուզում եմ|քիչ|Հայերեն խոսել|խոսել|ամբողջ|սովորել	CAND=ուզում եմ մի քիչ Հայերեն խոսել խոսել ամբողջ սովորել
+hye_for_eng:S0010L02B01	I'm not sure	վստահ չեմ	NEED=վստահ չեմ
+hye_for_eng:S0010L02B02	I'm not sure how to say it	վստահ չեմ ինչպես ասել	NEED=վստահ չեմ|ինչպես|ասել
+hye_for_eng:S0010L02B03	I'm not sure how to explain	վստահ չեմ ինչպես բացատրել	NEED=վստահ չեմ|ինչպես|բացատրել
+hye_for_eng:S0010L02U01	I'm not sure how to say it in Armenian	վստահ չեմ ինչպես Հայերեն ասել	NEED=վստահ չեմ|ինչպես|Հայերեն խոսել|ասել	CAND=վստահ չեմ ինչպես Հայերեն խոսել ասել
+hye_for_eng:S0010L02U04	I'm not sure how I speak Armenian	վստահ չեմ ինչպես Հայերեն խոսում եմ	NEED=վստահ չեմ|ինչպես|Հայերեն խոսել|խոսում եմ	CAND=վստահ չեմ ինչպես Հայերեն խոսել խոսում եմ
+hye_for_eng:S0010L02U05	I'm not sure how to remember everything	վստահ չեմ ինչպես ամբողջ հիշել	NEED=վստահ չեմ|ինչպես|ամբողջ|հիշել
+hye_for_eng:S0010L02U03	I'm not sure what I want to say	վստահ չեմ թե ինչ եմ ուզում ասել	NEED=վստահ չեմ|թե ինչ եմ ուզում ասել
+hye_for_eng:S0010L02U02	I'm not sure how to explain everything	վստահ չեմ ինչպես ամբողջ բացատրել	NEED=վստահ չեմ|ինչպես|ամբողջ|բացատրել
+hye_for_eng:S0010L03B02	if I can speak	որ կարող եմ խոսել	NEED=որ կարող եմ|խոսել
+hye_for_eng:S0010L03B01	if I can	որ կարող եմ	NEED=որ կարող եմ
+hye_for_eng:S0010L03B03	if I can remember	որ կարող եմ հիշել	NEED=որ կարող եմ|հիշել
+hye_for_eng:S0010L03U03	I'm not sure if I can remember everything	վստահ չեմ որ կարող եմ ամբողջ հիշել	NEED=վստահ չեմ|որ կարող եմ|ամբողջ|հիշել
+hye_for_eng:S0010L03U05	I'm not sure if I can say a word in Armenian	վստահ չեմ որ կարող եմ Հայերեն մի բառ ասել	NEED=վստահ չեմ|որ կարող եմ|Հայերեն խոսել|բառ|ասել	CAND=վստահ չեմ որ կարող եմ Հայերեն խոսել մի բառ ասել
+hye_for_eng:S0010L03U02	I want to try if I can explain it	ուզում եմ փորձել որ կարող եմ բացատրել	NEED=ուզում եմ|փորձել|որ կարող եմ|բացատրել
+hye_for_eng:S0010L03U04	I'm not sure if I can learn it today	վստահ չեմ որ կարող եմ սովորել այսօր	NEED=վստահ չեմ|որ կարող եմ|սովորել|այսօր
+hye_for_eng:S0010L03U01	I'm not sure if I can speak Armenian	վստահ չեմ որ կարող եմ Հայերեն խոսել	NEED=վստահ չեմ|որ կարող եմ|Հայերեն խոսել|խոսել	CAND=վստահ չեմ որ կարող եմ Հայերեն խոսել խոսել
+hye_for_eng:S0010L04B02	remember the sentence	նախադասությունը հիշել	NEED=նախադասությունը|հիշել
+hye_for_eng:S0010L04B01	the whole sentence	ամբողջ նախադասությունը	NEED=ամբողջ|նախադասությունը
+hye_for_eng:S0010L04B03	say the whole sentence	ամբողջ նախադասությունը ասել	NEED=ամբողջ|նախադասությունը|ասել
+hye_for_eng:S0010L04U02	I want to say the whole sentence in Armenian	ուզում եմ Հայերեն ամբողջ նախադասությունը ասել	NEED=ուզում եմ|Հայերեն խոսել|ամբողջ|նախադասությունը|ասել	CAND=ուզում եմ Հայերեն խոսել ամբողջ նախադասությունը ասել
+hye_for_eng:S0010L04U01	I'm not sure if I can remember the whole sentence	վստահ չեմ որ կարող եմ հիշել ամբողջ նախադասությունը	NEED=վստահ չեմ|որ կարող եմ|հիշել|ամբողջ|նախադասությունը
+hye_for_eng:S0010L04U04	I want to explain the whole sentence	ուզում եմ ամբողջ նախադասությունը բացատրել	NEED=ուզում եմ|ամբողջ|նախադասությունը|բացատրել
+hye_for_eng:S0010L04U05	I'm going to try to say the whole sentence in Armenian today	փորձելու եմ այսօր Հայերեն ամբողջ նախադասությունը ասել	NEED=փորձելու եմ|այսօր|Հայերեն խոսել|ամբողջ|նախադասությունը|ասել	CAND=փորձելու եմ այսօր Հայերեն խոսել ամբողջ նախադասությունը ասել
+hye_for_eng:S0010L04U03	I'm trying to remember the sentence	փորձում եմ նախադասությունը հիշել	NEED=փորձում եմ|նախադասությունը|հիշել
+#SEED	S0011	I'd like to be able to speak after you finish.	NEW=Ես կուզեի կարող լինել խոսել, երբ Դու ավարտես։
+hye_for_eng:S0011L01B02	I want to be able	ուզում եմ կարող լինել	NEED=ուզում եմ|լինել
+hye_for_eng:S0011L01B03	to be able to learn	կարող լինել սովորել	NEED=լինել|սովորել
+hye_for_eng:S0011L01B01	to be able to speak	կարող լինել խոսել	NEED=լինել|խոսել
+hye_for_eng:S0011L01U04	I want to be able to say something in Armenian	ուզում եմ կարող լինել Հայերեն մի բան ասել	NEED=ուզում եմ|լինել|Հայերեն խոսել|մի բան|ասել	CAND=ուզում եմ կարող լինել Հայերեն խոսել մի բան ասել
+hye_for_eng:S0011L01U02	I want to be able to explain everything	ուզում եմ կարող լինել ամբողջ բացատրել	NEED=ուզում եմ|լինել|ամբողջ|բացատրել
+hye_for_eng:S0011L01U01	I want to be able to speak Armenian	ուզում եմ կարող լինել Հայերեն խոսել	NEED=ուզում եմ|լինել|Հայերեն խոսել|խոսել	CAND=ուզում եմ կարող լինել Հայերեն խոսել խոսել
+hye_for_eng:S0011L01U05	I want to be able to speak Armenian with you	ուզում եմ կարող լինել Հայերեն խոսել քեզ հետ	NEED=ուզում եմ|լինել|Հայերեն խոսել|խոսել|քեզ հետ	CAND=ուզում եմ կարող լինել Հայերեն խոսել խոսել քեզ հետ
+hye_for_eng:S0011L01U03	I'm trying to be able to speak Armenian	փորձում եմ կարող լինել Հայերեն խոսել	NEED=փորձում եմ|լինել|Հայերեն խոսել|խոսել	CAND=փորձում եմ կարող լինել Հայերեն խոսել խոսել
+hye_for_eng:S0011L02U05	I want to try to speak with you today	ուզում եմ փորձել Դու հետ խոսել այսօր	NEED=ուզում եմ|փորձել|Դու|խոսել|այսօր
+hye_for_eng:S0011L03B03	I'm going to try after you finish	փորձելու եմ որ Դու ավարտելու ես	NEED=փորձելու եմ|երբ Դու ավարտես
+hye_for_eng:S0011L03B01	after you finish	որ Դու ավարտելու ես	NEED=երբ Դու ավարտես
+hye_for_eng:S0011L03B02	I want to speak after you finish	ուզում եմ խոսել որ Դու ավարտելու ես	NEED=ուզում եմ|խոսել|երբ Դու ավարտես
+hye_for_eng:S0011L03U03	I want to say something to you after you finish	ուզում եմ քեզ մի բան ասել որ Դու ավարտելու ես	NEED=ուզում եմ|մի բան|ասել|երբ Դու ավարտես
+hye_for_eng:S0011L03U02	I'm going to try to explain after you finish	փորձելու եմ բացատրել որ Դու ավարտելու ես	NEED=փորձելու եմ|բացատրել|երբ Դու ավարտես
+hye_for_eng:S0011L03U01	I want to speak Armenian after you finish	ուզում եմ Հայերեն խոսել որ Դու ավարտելու ես	NEED=ուզում եմ|Հայերեն խոսել|խոսել|երբ Դու ավարտես	CAND=ուզում եմ Հայերեն խոսել խոսել որ Դու ավարտելու ես
+hye_for_eng:S0011L03U05	I want to be able to speak Armenian after you finish	ուզում եմ կարող լինել Հայերեն խոսել որ Դու ավարտելու ես	NEED=ուզում եմ|լինել|Հայերեն խոսել|խոսել|երբ Դու ավարտես	CAND=ուզում եմ կարող լինել Հայերեն խոսել խոսել որ Դու ավարտելու ես
+hye_for_eng:S0011L03U04	I'm not sure if I can speak after you finish	վստահ չեմ որ կարող եմ խոսել որ Դու ավարտելու ես	NEED=վստահ չեմ|որ կարող եմ|խոսել|երբ Դու ավարտես
+#SEED	S0012	I wouldn't like to guess what's going to happen tomorrow.	NEW=Ես չեմ ուզում կռահել, թե ինչ վաղը կլինի։
+hye_for_eng:S0012L01B02	I don't want to learn	չեմ ուզում սովորել	NEED=չեմ ուզում|սովորել
+hye_for_eng:S0012L01B03	I don't want to speak Armenian	չեմ ուզում հայերեն խոսել	NEED=չեմ ուզում|Հայերեն խոսել|խոսել
+hye_for_eng:S0012L01B01	I don't want	չեմ ուզում	NEED=չեմ ուզում
+hye_for_eng:S0012L01U03	I don't want to speak Armenian now	ես չեմ ուզում հայերեն խոսել հիմա	NEED=Ես|չեմ ուզում|Հայերեն խոսել|խոսել|հիմա
+hye_for_eng:S0012L01U02	I don't want to learn Armenian	ես չեմ ուզում հայերեն սովորել	NEED=Ես|չեմ ուզում|Հայերեն խոսել|սովորել
+hye_for_eng:S0012L01U01	I don't want to try to explain	ես չեմ ուզում փորձել բացատրել	NEED=Ես|չեմ ուզում|փորձել|բացատրել
+hye_for_eng:S0012L01U04	I don't want to speak with you now	ես չեմ ուզում քեզ հետ խոսել հիմա	NEED=Ես|չեմ ուզում|քեզ հետ|խոսել|հիմա
+hye_for_eng:S0012L01U05	I don't want to speak with someone else	ես չեմ ուզում ուրիշ մեկի հետ խոսել	NEED=Ես|չեմ ուզում|ուրիշ մեկի հետ|խոսել
+hye_for_eng:S0012L02B03	I don't want to guess now	ես չեմ ուզում կռահել հիմա	NEED=Ես|չեմ ուզում|կռահել|հիմա
+hye_for_eng:S0012L02B01	to guess	կռահել	NEED=կռահել
+hye_for_eng:S0012L02B02	I don't want to guess	չեմ ուզում կռահել	NEED=չեմ ուզում|կռահել
+hye_for_eng:S0012L02U01	I want to try to guess	ես ուզում եմ փորձել կռահել	NEED=Ես|ուզում եմ|փորձել|կռահել
+hye_for_eng:S0012L02U05	I want to speak a little — I don't want to guess	ես ուզում եմ քիչ խոսել, ես չեմ ուզում կռահել	NEED=Ես|ուզում եմ|քիչ|խոսել|չեմ ուզում|կռահել
+hye_for_eng:S0012L02U04	I don't want to guess what I mean	ես չեմ ուզում կռահել թե ինչ եմ ուզում ասել	NEED=Ես|չեմ ուզում|կռահել|թե ինչ եմ ուզում ասել
+hye_for_eng:S0012L02U03	I don't want to guess — I want to try	ես չեմ ուզում կռահել, ես ուզում եմ փորձել	NEED=Ես|չեմ ուզում|կռահել|ուզում եմ|փորձել
+hye_for_eng:S0012L03B02	I don't want to guess tomorrow	չեմ ուզում կռահել վաղը	NEED=չեմ ուզում|կռահել|վաղը
+hye_for_eng:S0012L03B01	tomorrow	վաղը	NEED=վաղը
+hye_for_eng:S0012L03B03	I don't want to guess tomorrow	ես չեմ ուզում կռահել վաղը	NEED=Ես|չեմ ուզում|կռահել|վաղը
+hye_for_eng:S0012L03U01	I want to speak Armenian tomorrow	ուզում եմ հայերեն խոսել վաղը	NEED=ուզում եմ|Հայերեն խոսել|խոսել|վաղը
+hye_for_eng:S0012L03U02	I want to learn a little tomorrow	ես ուզում եմ քիչ սովորել վաղը	NEED=Ես|ուզում եմ|քիչ|սովորել|վաղը
+hye_for_eng:S0012L03U04	I want to try to speak Armenian tomorrow	ես ուզում եմ փորձել հայերեն խոսել վաղը	NEED=Ես|ուզում եմ|փորձել|Հայերեն խոսել|խոսել|վաղը
+hye_for_eng:S0012L03U03	I don't want to speak with you tomorrow	ես չեմ ուզում քեզ հետ խոսել վաղը	NEED=Ես|չեմ ուզում|քեզ հետ|խոսել|վաղը
+hye_for_eng:S0012L04B01	what's going to happen	թե ինչ վաղը կլինի	NEED=թե ինչ վաղը կլինի
+hye_for_eng:S0012L04B02	I'm not sure what's going to happen tomorrow	ես վստահ չեմ թե ինչ վաղը կլինի	NEED=Ես|վստահ չեմ|թե ինչ վաղը կլինի
+hye_for_eng:S0012L04B03	I don't want to guess what's going to happen	չեմ ուզում կռահել թե ինչ վաղը կլինի	NEED=չեմ ուզում|կռահել|թե ինչ վաղը կլինի
+hye_for_eng:S0012L04U04	I don't want to speak — I want to guess what's going to happen	ես չեմ ուզում խոսել, ես ուզում եմ կռահել թե ինչ վաղը կլինի	NEED=Ես|չեմ ուզում|խոսել|ուզում եմ|կռահել|թե ինչ վաղը կլինի
+hye_for_eng:S0012L04U01	I'm trying to remember what's going to happen	ես փորձում եմ հիշել թե ինչ վաղը կլինի	NEED=Ես|փորձում եմ|հիշել|թե ինչ վաղը կլինի
+hye_for_eng:S0012L04U03	I want to try to explain what's going to happen	ես ուզում եմ փորձել բացատրել թե ինչ վաղը կլինի	NEED=Ես|ուզում եմ|փորձել|բացատրել|թե ինչ վաղը կլինի
+hye_for_eng:S0012L04U05	I don't want to guess what's going to happen — I want to try	ես չեմ ուզում կռահել թե ինչ վաղը կլինի, ես ուզում եմ փորձել	NEED=Ես|չեմ ուզում|կռահել|թե ինչ վաղը կլինի|ուզում եմ|փորձել
+hye_for_eng:S0012L04U02	I wouldn't like to guess what's going to happen tomorrow	Ես չեմ ուզում կռահել, թե ինչ վաղը կլինի	NEED=Ես|չեմ ուզում|կռահել|թե ինչ վաղը կլինի
+#SEED	S0013	You speak Armenian very well.	NEW=Դու Հայերեն շատ լավ խոսում ես։
+hye_for_eng:S0013L01B01	very well	շատ լավ	NEED=շատ լավ
+hye_for_eng:S0013L01U03	I speak Armenian very well	ես Հայերեն շատ լավ խոսում եմ	NEED=Ես|Հայերեն խոսել|շատ լավ|խոսում եմ	CAND=ես Հայերեն խոսել շատ լավ խոսում եմ
+hye_for_eng:S0013L01U05	I want to learn very well	ուզում եմ շատ լավ սովորել	NEED=ուզում եմ|շատ լավ|սովորել
+hye_for_eng:S0013L01U02	I want to speak very well	ուզում եմ շատ լավ խոսել	NEED=ուզում եմ|շատ լավ|խոսել
+hye_for_eng:S0013L01U01	you speak very well	դու շատ լավ խոսում ես	NEED=Դու|շատ լավ|խոսում ես
+hye_for_eng:S0013L02U03	you speak Armenian as often as possible	դու հայերեն հնարավորինս հաճախ խոսում ես	NEED=Դու|Հայերեն խոսել|հնարավորինս հաճախ|խոսում ես
+hye_for_eng:S0013L02U01	you speak Armenian now	դու հիմա հայերեն խոսում ես	NEED=Դու|հիմա|Հայերեն խոսել|խոսում ես
+hye_for_eng:S0013L02U04	you speak with someone else	դու ուրիշ մեկի հետ խոսում ես	NEED=Դու|ուրիշ մեկի հետ|խոսում ես
+hye_for_eng:S0013L02U02	you speak a little Armenian	դու մի քիչ հայերեն խոսում ես	NEED=Դու|քիչ|Հայերեն խոսել|խոսում ես
+#SEED	S0014	Do you speak Armenian all day?	NEW=Դու ամբողջ օրը Հայերեն խոսում ես։
+hye_for_eng:S0014L01B03	speak Armenian all day	ամբողջ որը Հայերեն խոսել	NEED=ամբողջ օրը|Հայերեն խոսել|խոսել	CAND=ամբողջ օրը Հայերեն խոսել խոսել
+hye_for_eng:S0014L01B02	speak all day	ամբողջ որը խոսել	NEED=ամբողջ օրը|խոսել	CAND=ամբողջ օրը խոսել
+hye_for_eng:S0014L01B01	all day	ամբողջ որը	NEED=ամբողջ օրը	CAND=ամբողջ օրը
+hye_for_eng:S0014L01U01	do you speak Armenian all day?	դու ամբողջ որը Հայերեն խոսում ես	NEED=Դու|ամբողջ օրը|Հայերեն խոսել|խոսում ես	CAND=դու ամբողջ օրը Հայերեն խոսել խոսում ես
+hye_for_eng:S0014L01U02	I want to speak Armenian all day	ուզում եմ ամբողջ որը Հայերեն խոսել	NEED=ուզում եմ|ամբողջ օրը|Հայերեն խոսել|խոսել	CAND=ուզում եմ ամբողջ օրը Հայերեն խոսել խոսել
+hye_for_eng:S0014L01U03	I want to speak Armenian with you all day	ուզում եմ ամբողջ որը քեզ հետ Հայերեն խոսել	NEED=ուզում եմ|ամբողջ օրը|քեզ հետ|Հայերեն խոսել|խոսել	CAND=ուզում եմ ամբողջ օրը քեզ հետ Հայերեն խոսել խոսել
+hye_for_eng:S0014L01U04	I'm trying to speak Armenian all day	փորձում եմ ամբողջ որը Հայերեն խոսել	NEED=փորձում եմ|ամբողջ օրը|Հայերեն խոսել|խոսել	CAND=փորձում եմ ամբողջ օրը Հայերեն խոսել խոսել
+hye_for_eng:S0014L01U05	I can speak Armenian all day	կարող եմ ամբողջ որը Հայերեն խոսել	NEED=ամբողջ օրը|Հայերեն խոսել|խոսել	CAND=կարող եմ ամբողջ օրը Հայերեն խոսել խոսել
+hye_for_eng:S0014L01U06	I want to try to speak Armenian all day	ուզում եմ փորձել ամբողջ որը Հայերեն խոսել	NEED=ուզում եմ|փորձել|ամբողջ օրը|Հայերեն խոսել|խոսել	CAND=ուզում եմ փորձել ամբողջ օրը Հայերեն խոսել խոսել
+#SEED	S0015	And I want you to speak Armenian with me tomorrow.	NEW=և Ես ուզում եմ, որ Դու վաղը ինձ հետ Հայերեն խոսես։
+hye_for_eng:S0015L01B03	and I want to speak	և ուզում եմ խոսել	NEED=ուզում եմ|խոսել
+hye_for_eng:S0015L01B01	and I want	և ուզում եմ	NEED=ուզում եմ
+hye_for_eng:S0015L01B02	and I am trying	և փորձում եմ	NEED=փորձում եմ
+hye_for_eng:S0015L01U04	and I want to try	և ուզում եմ փորձել	NEED=ուզում եմ|փորձել
+hye_for_eng:S0015L01U03	and I want to speak with you	և ուզում եմ քեզ հետ խոսել	NEED=ուզում եմ|քեզ հետ|խոսել
+hye_for_eng:S0015L01U05	and I want to speak Armenian now	և ուզում եմ հիմա հայերեն խոսել	NEED=ուզում եմ|հիմա|Հայերեն խոսել|խոսել
+hye_for_eng:S0015L01U02	and I am trying to learn	և փորձում եմ սովորել	NEED=փորձում եմ|սովորել
+hye_for_eng:S0015L01U01	and I want to speak Armenian	և ուզում եմ հայերեն խոսել	NEED=ուզում եմ|Հայերեն խոսել|խոսել
+#SEED	S0016	He wants to come back with everyone else later on.	NEW=Նա ուզում է բոլորի հետ ավելի ուշ վերադառնալ։
+hye_for_eng:S0016L01B01	he/she wants	Նա ուզում է	NEED=Նա ուզում է
+hye_for_eng:S0016L01B03	he/she wants to speak Armenian	Նա ուզում է հայերեն խոսել	NEED=Նա ուզում է|Հայերեն խոսել|խոսել
+hye_for_eng:S0016L01B02	he/she wants to learn	Նա ուզում է սովորել	NEED=Նա ուզում է|սովորել
+hye_for_eng:S0016L01U04	he/she wants to learn Armenian very well	Նա ուզում է հայերեն սովորել շատ լավ	NEED=Նա ուզում է|Հայերեն խոսել|սովորել|շատ լավ
+hye_for_eng:S0016L01U01	he/she wants to speak Armenian now	Նա ուզում է հիմա հայերեն խոսել	NEED=Նա ուզում է|հիմա|Հայերեն խոսել|խոսել
+hye_for_eng:S0016L01U03	he/she wants to speak with me today	Նա ուզում է ինձ հետ խոսել այսօր	NEED=Նա ուզում է|ինձ հետ|խոսել|այսօր
+hye_for_eng:S0016L01U05	he/she wants to speak Armenian — I want to try	Նա ուզում է հայերեն խոսել, Ես ուզում եմ փորձել	NEED=Նա ուզում է|Հայերեն խոսել|խոսել|Ես|ուզում եմ|փորձել
+hye_for_eng:S0016L02B02	with everyone	բոլորին հետ	NEED=բոլորի	CAND=բոլորի հետ
+hye_for_eng:S0016L02B03	I want to speak with everyone	Ես ուզում եմ բոլորին հետ խոսել	NEED=Ես|ուզում եմ|բոլորի|խոսել	CAND=Ես ուզում եմ բոլորի հետ խոսել
+hye_for_eng:S0016L02U01	he/she wants to learn with everyone	Նա ուզում է բոլորին հետ սովորել	NEED=Նա ուզում է|բոլորի|սովորել	CAND=Նա ուզում է բոլորի հետ սովորել
+hye_for_eng:S0016L02U04	he/she wants to learn with everyone today	Նա ուզում է բոլորին հետ սովորել այսօր	NEED=Նա ուզում է|բոլորի|սովորել|այսօր	CAND=Նա ուզում է բոլորի հետ սովորել այսօր
+hye_for_eng:S0016L02U02	he/she wants to speak with everyone tomorrow	Նա ուզում է բոլորին հետ խոսել վաղը	NEED=Նա ուզում է|բոլորի|խոսել|վաղը	CAND=Նա ուզում է բոլորի հետ խոսել վաղը
+hye_for_eng:S0016L02U03	he/she wants to speak Armenian with everyone	Նա ուզում է բոլորին հետ հայերեն խոսել	NEED=Նա ուզում է|բոլորի|Հայերեն խոսել|խոսել	CAND=Նա ուզում է բոլորի հետ հայերեն խոսել
+hye_for_eng:S0016L03B03	he/she wants to learn Armenian later on	Նա ուզում է ավելի ուշ հայերեն սովորել	NEED=Նա ուզում է|ավելի ուշ|Հայերեն խոսել|սովորել
+hye_for_eng:S0016L03B02	he/she wants to speak Armenian later on	Նա ուզում է ավելի ուշ հայերեն խոսել	NEED=Նա ուզում է|ավելի ուշ|Հայերեն խոսել|խոսել
+hye_for_eng:S0016L03B01	later on	ավելի ուշ	NEED=ավելի ուշ
+hye_for_eng:S0016L03U03	I want to speak with everyone later on	Ես ուզում եմ բոլորին հետ ավելի ուշ խոսել	NEED=Ես|ուզում եմ|բոլորի|ավելի ուշ|խոսել	CAND=Ես ուզում եմ բոլորի հետ ավելի ուշ խոսել
+hye_for_eng:S0016L03U05	he/she wants to speak with everyone later on tomorrow	Նա ուզում է ավելի ուշ բոլորին հետ խոսել վաղը	NEED=Նա ուզում է|ավելի ուշ|բոլորի|խոսել|վաղը	CAND=Նա ուզում է ավելի ուշ բոլորի հետ խոսել վաղը
+hye_for_eng:S0016L03U01	he/she wants to try to explain later on	Նա ուզում է ավելի ուշ փորձել բացատրել	NEED=Նա ուզում է|ավելի ուշ|փորձել|բացատրել
+hye_for_eng:S0016L03U02	he/she wants to speak with everyone later on	Նա ուզում է ավելի ուշ բոլորին հետ խոսել	NEED=Նա ուզում է|ավելի ուշ|բոլորի|խոսել	CAND=Նա ուզում է ավելի ուշ բոլորի հետ խոսել
+hye_for_eng:S0016L03U04	he/she wants to speak Armenian very well later on	Նա ուզում է ավելի ուշ հայերեն շատ լավ խոսել	NEED=Նա ուզում է|ավելի ուշ|Հայերեն խոսել|շատ լավ|խոսել
+hye_for_eng:S0016L04B03	I want to come back later on	Ես ուզում եմ ավելի ուշ վերադառնալ	NEED=Ես|ուզում եմ|ավելի ուշ|վերադառնալ
+hye_for_eng:S0016L04B02	he/she wants to come back	Նա ուզում է վերադառնալ	NEED=Նա ուզում է|վերադառնալ
+hye_for_eng:S0016L04B01	to come back	վերադառնալ	NEED=վերադառնալ
+hye_for_eng:S0016L04U01	he/she wants to come back with me	Նա ուզում է ինձ հետ վերադառնալ	NEED=Նա ուզում է|ինձ հետ|վերադառնալ
+hye_for_eng:S0016L04U02	I want to come back with everyone	Ես ուզում եմ բոլորին հետ վերադառնալ	NEED=Ես|ուզում եմ|բոլորի|վերադառնալ	CAND=Ես ուզում եմ բոլորի հետ վերադառնալ
+hye_for_eng:S0016L04U05	he/she wants to come back with everyone later on	Նա ուզում է բոլորին հետ ավելի ուշ վերադառնալ	NEED=Նա ուզում է|բոլորի|ավելի ուշ|վերադառնալ	CAND=Նա ուզում է բոլորի հետ ավելի ուշ վերադառնալ
+hye_for_eng:S0016L04U04	he/she wants to come back with everyone tomorrow	Նա ուզում է բոլորին հետ վերադառնալ վաղը	NEED=Նա ուզում է|բոլորի|վերադառնալ|վաղը	CAND=Նա ուզում է բոլորի հետ վերադառնալ վաղը
+#SEED	S0017	She wants to find out what the answer is.	NEW=Նա ուզում է իմանալ, թե ինչ է պատասխանը։
+hye_for_eng:S0017L01B01	to find out	իմանալ	NEED=իմանալ
+hye_for_eng:S0017L01B03	he/she wants to find out what it is	Նա ուզում է իմանալ թե ինչ է	NEED=Նա ուզում է|իմանալ
+hye_for_eng:S0017L01B02	I want to find out	Ես ուզում եմ իմանալ	NEED=Ես|ուզում եմ|իմանալ
+hye_for_eng:S0017L01U01	I want to find out what it is	Ես ուզում եմ իմանալ թե ինչ է	NEED=Ես|ուզում եմ|իմանալ
+hye_for_eng:S0017L01U04	he/she wants to find out what to say in Armenian	Նա ուզում է իմանալ թե ինչ հայերեն ասել	NEED=Նա ուզում է|իմանալ|Հայերեն խոսել|ասել
+hye_for_eng:S0017L01U02	you want to find out what it is	Դու ուզում ես իմանալ թե ինչ է	NEED=Դու|Ես|իմանալ
+hye_for_eng:S0017L01U05	I want to find out — he/she wants to find out	Ես ուզում եմ իմանալ, Նա ուզում է իմանալ	NEED=Ես|ուզում եմ|իմանալ|Նա ուզում է
+hye_for_eng:S0017L02B01	the answer	պատասխանը	NEED=պատասխանը
+hye_for_eng:S0017L02B02	he/she wants to find out what the answer is	Նա ուզում է իմանալ թե ինչ է պատասխանը	NEED=Նա ուզում է|իմանալ|պատասխանը
+hye_for_eng:S0017L02B03	I want to find out what the answer is	Ես ուզում եմ իմանալ թե ինչ է պատասխանը	NEED=Ես|ուզում եմ|իմանալ|պատասխանը
+hye_for_eng:S0017L02U01	you want to find out what the answer is	Դու ուզում ես իմանալ թե ինչ է պատասխանը	NEED=Դու|Ես|իմանալ|պատասխանը
+hye_for_eng:S0017L02U04	he/she wants to find out what the answer is today	Նա ուզում է իմանալ թե ինչ է պատասխանը այսօր	NEED=Նա ուզում է|իմանալ|պատասխանը|այսօր
+hye_for_eng:S0017L02U02	he/she wants to find out what the answer is tomorrow	Նա ուզում է իմանալ թե ինչ է պատասխանը վաղը	NEED=Նա ուզում է|իմանալ|պատասխանը|վաղը
+hye_for_eng:S0017L02U03	I want to find out what the answer is now	Ես ուզում եմ հիմա իմանալ թե ինչ է պատասխանը	NEED=Ես|ուզում եմ|հիմա|իմանալ|պատասխանը
+#SEED	S0018	We want to meet at six o'clock this evening.	NEW=Մենք ուզում ենք ժամը վեցին այս երեկո հանդիպել։
+hye_for_eng:S0018L01B03	we want to speak Armenian	Մենք ուզում ենք հայերեն խոսել	NEED=Մենք ուզում ենք|Հայերեն խոսել|խոսել
+hye_for_eng:S0018L01B01	we want	Մենք ուզում ենք	NEED=Մենք ուզում ենք
+hye_for_eng:S0018L01B02	we want to learn	Մենք ուզում ենք սովորել	NEED=Մենք ուզում ենք|սովորել
+hye_for_eng:S0018L01U01	we want to find out what the answer is	Մենք ուզում ենք իմանալ պատասխանը	NEED=Մենք ուզում ենք|իմանալ|պատասխանը
+hye_for_eng:S0018L01U03	we want to speak with everyone	Մենք ուզում ենք բոլորին հետ խոսել	NEED=Մենք ուզում ենք|բոլորի|խոսել	CAND=Մենք ուզում ենք բոլորի հետ խոսել
+hye_for_eng:S0018L01U06	we want to come back with everyone tomorrow	Մենք ուզում ենք բոլորին հետ վերադառնալ վաղը	NEED=Մենք ուզում ենք|բոլորի|վերադառնալ|վաղը	CAND=Մենք ուզում ենք բոլորի հետ վերադառնալ վաղը
+hye_for_eng:S0018L01U04	we want to learn Armenian very well	Մենք ուզում ենք հայերեն սովորել շատ լավ	NEED=Մենք ուզում ենք|Հայերեն խոսել|սովորել|շատ լավ
+hye_for_eng:S0018L01U02	we want to come back later on	Մենք ուզում ենք ավելի ուշ վերադառնալ	NEED=Մենք ուզում ենք|ավելի ուշ|վերադառնալ
+hye_for_eng:S0018L01U05	we want to speak Armenian very well today	Մենք ուզում ենք հայերեն շատ լավ խոսել այսօր	NEED=Մենք ուզում ենք|Հայերեն խոսել|շատ լավ|խոսել|այսօր
+hye_for_eng:S0018L02B01	at six o'clock	ժամը վեցին	NEED=ժամը վեցին
+hye_for_eng:S0018L02B03	you want to come back at six o'clock	Դու ուզում ես ժամը վեցին վերադառնալ	NEED=Դու|Ես|ժամը վեցին|վերադառնալ
+hye_for_eng:S0018L02B02	he/she wants to come back at six o'clock	Նա ուզում է ժամը վեցին վերադառնալ	NEED=Նա ուզում է|ժամը վեցին|վերադառնալ
+hye_for_eng:S0018L02U03	we want to speak Armenian at six o'clock	Մենք ուզում ենք ժամը վեցին հայերեն խոսել	NEED=Մենք ուզում ենք|ժամը վեցին|Հայերեն խոսել|խոսել
+hye_for_eng:S0018L02U01	we want to come back at six o'clock	Մենք ուզում ենք ժամը վեցին վերադառնալ	NEED=Մենք ուզում ենք|ժամը վեցին|վերադառնալ
+hye_for_eng:S0018L02U02	I want to speak with you at six o'clock	Ես ուզում եմ ժամը վեցին քեզ հետ խոսել	NEED=Ես|ուզում եմ|ժամը վեցին|քեզ հետ|խոսել
+hye_for_eng:S0018L02U04	we want to come back at six o'clock tomorrow	Մենք ուզում ենք ժամը վեցին վերադառնալ վաղը	NEED=Մենք ուզում ենք|ժամը վեցին|վերադառնալ|վաղը
+hye_for_eng:S0018L02U05	he/she wants to come back at six o'clock with everyone	Նա ուզում է ժամը վեցին վերադառնալ բոլորին հետ	NEED=Նա ուզում է|ժամը վեցին|վերադառնալ|բոլորի	CAND=Նա ուզում է ժամը վեցին վերադառնալ բոլորի հետ
+hye_for_eng:S0018L03B01	this evening at six o'clock	այս երեկո ժամը վեցին	NEED=
+hye_for_eng:S0018L03B02	later on this evening	այս երեկո ավելի ուշ	NEED=
+hye_for_eng:S0018L03B03	to come back this evening	այս երեկո վերադառնալ	NEED=
+hye_for_eng:S0018L03B04	with me this evening	ինձ հետ այս երեկո	NEED=
+hye_for_eng:S0018L03U01	we want to come back this evening	Մենք ուզում ենք այս երեկո վերադառնալ	NEED=
+hye_for_eng:S0018L03U02	this evening I'm going to try to explain what I mean	այս երեկո փորձելու եմ բացատրել տե ինչ եմ ուզում ասել	NEED=
+hye_for_eng:S0018L03U03	I'm not sure if I can come back this evening	վստարովեր չեմ վոր կարող եմ այս երեկո վերադառնալ	NEED=
+hye_for_eng:S0018L03U04	after you finish this evening I'm going to speak with someone else	վոր Դու ավարտելու ես այս երեկո ուրիշ մեկի հետ խոսելու եմ	NEED=
+hye_for_eng:S0018L03U05	this evening I'm trying to learn something	այս երեկո փորձում եմ մի բան սովորել	NEED=
+hye_for_eng:S0018L03U06	this evening I'm going to try as hard as I can	այս երեկո փորձելու եմ որկան կարող եմ	NEED=
+hye_for_eng:S0018L04B03	I want to meet at six o'clock	Ես ուզում եմ ժամը վեցին հանդիպել	NEED=Ես|ուզում եմ|ժամը վեցին|հանդիպել
+hye_for_eng:S0018L04B02	we want to meet tomorrow	Մենք ուզում ենք հանդիպել վաղը	NEED=Մենք ուզում ենք|հանդիպել|վաղը
+hye_for_eng:S0018L04B01	to meet	հանդիպել	NEED=հանդիպել
+hye_for_eng:S0018L04U02	he/she wants to meet with everyone	Նա ուզում է բոլորին հետ հանդիպել	NEED=Նա ուզում է|բոլորի|հանդիպել	CAND=Նա ուզում է բոլորի հետ հանդիպել
+hye_for_eng:S0018L04U01	you want to meet with me	Դու ուզում ես ինձ հետ հանդիպել	NEED=Դու|Ես|ինձ հետ|հանդիպել
+#SEED	S0019	But I don't want to stop talking.	NEW=բայց Ես չեմ ուզում դադարել խոսել։
+hye_for_eng:S0019L01B03	but I speak Armenian now	բայց Ես հիմա հայերեն խոսում եմ	NEED=բայց|Ես|հիմա|Հայերեն խոսել|խոսում եմ
+hye_for_eng:S0019L01B01	but	բայց	NEED=բայց
+hye_for_eng:S0019L01B02	but I don't want to come back	բայց Ես չեմ ուզում վերադառնալ	NEED=բայց|Ես|չեմ ուզում|վերադառնալ
+hye_for_eng:S0019L01U01	but I want to speak Armenian	բայց Ես ուզում եմ հայերեն խոսել	NEED=բայց|Ես|ուզում եմ|Հայերեն խոսել|խոսել
+hye_for_eng:S0019L01U02	but you want to learn Armenian	բայց Դու ուզում ես հայերեն սովորել	NEED=բայց|Դու|Ես|Հայերեն խոսել|սովորել
+hye_for_eng:S0019L01U03	but I want to meet with you	բայց Ես ուզում եմ քեզ հետ հանդիպել	NEED=բայց|Ես|ուզում եմ|քեզ հետ|հանդիպել
+hye_for_eng:S0019L01U05	but he/she wants to find out what the answer is	բայց Նա ուզում է իմանալ թե ինչ է պատասխանը	NEED=բայց|Նա ուզում է|իմանալ|պատասխանը
+hye_for_eng:S0019L01U04	but we want to meet tomorrow	բայց Մենք ուզում ենք հանդիպել վաղը	NEED=բայց|Մենք ուզում ենք|հանդիպել|վաղը
+hye_for_eng:S0019L02B01	to stop	կանգ առնել	NEED=դադարել	CAND=դադարել
+hye_for_eng:S0019L02B03	but I don't want to stop	բայց Ես չեմ ուզում կանգ առնել	NEED=բայց|Ես|չեմ ուզում|դադարել	CAND=բայց Ես չեմ ուզում դադարել
+hye_for_eng:S0019L02B02	I don't want to stop now	Ես չեմ ուզում կանգ առնել հիմա	NEED=Ես|չեմ ուզում|դադարել|հիմա	CAND=Ես չեմ ուզում դադարել հիմա
+hye_for_eng:S0019L02U01	I want to stop later on	Ես ուզում եմ կանգ առնել ավելի ուշ	NEED=Ես|ուզում եմ|դադարել|ավելի ուշ	CAND=Ես ուզում եմ դադարել ավելի ուշ
+hye_for_eng:S0019L02U03	we want to stop tomorrow	Մենք ուզում ենք կանգ առնել վաղը	NEED=Մենք ուզում ենք|դադարել|վաղը	CAND=Մենք ուզում ենք դադարել վաղը
+hye_for_eng:S0019L02U02	I don't want to stop talking	Ես չեմ ուզում խոսում կանգ առնել	NEED=Ես|չեմ ուզում|դադարել	CAND=Ես չեմ ուզում խոսում դադարել
+hye_for_eng:S0019L02U04	but I don't want to stop talking	բայց Ես չեմ ուզում խոսում կանգ առնել	NEED=բայց|Ես|չեմ ուզում|դադարել	CAND=բայց Ես չեմ ուզում խոսում դադարել
+#SEED	S0020	You want to learn his name quickly.	NEW=Դու ուզում ես նրա անունը արագ սովորել։
+hye_for_eng:S0020L01B01	you want	ուզում ես	NEED=ուզում ես
+hye_for_eng:S0020L01B04	you want to explain	ուզում ես բացատրել	NEED=ուզում ես|բացատրել
+hye_for_eng:S0020L01B03	you want to speak	ուզում ես խոսել	NEED=ուզում ես|խոսել
+hye_for_eng:S0020L01B02	you want to learn	ուզում ես սովորել	NEED=ուզում ես|սովորել
+hye_for_eng:S0020L01U01	you want to learn Armenian	ուզում ես հայերեն սովորել	NEED=ուզում ես|Հայերեն խոսել|սովորել
+hye_for_eng:S0020L01U02	you want to speak Armenian with me	ուզում ես ինձ հետ հայերեն խոսել	NEED=ուզում ես|ինձ հետ|Հայերեն խոսել|խոսել
+hye_for_eng:S0020L01U04	you want to try to speak Armenian today	ուզում ես այսօր փորձել հայերեն խոսել	NEED=ուզում ես|այսօր|փորձել|Հայերեն խոսել|խոսել
+hye_for_eng:S0020L01U03	you want to speak Armenian as often as possible	ուզում ես հնարավորինս հաճախ հայերեն խոսել	NEED=ուզում ես|հնարավորինս հաճախ|Հայերեն խոսել|խոսել
+hye_for_eng:S0020L01U05	you want to explain what you mean	ուզում ես բացատրել թե ինչ ես ուզում ասել	NEED=ուզում ես|բացատրել|Ես|ասել
+hye_for_eng:S0020L02B02	you want to learn the name	ուզում ես անունը սովորել	NEED=ուզում ես|անունը|սովորել
+hye_for_eng:S0020L02B01	learn the name	անունը սովորել	NEED=անունը|սովորել
+hye_for_eng:S0020L02B03	remember the name	անունը հիշել	NEED=անունը|հիշել
+hye_for_eng:S0020L02U04	you want to remember the name	ուզում ես անունը հիշել	NEED=ուզում ես|անունը|հիշել
+hye_for_eng:S0020L02U01	I want to learn the name	ուզում եմ անունը սովորել	NEED=ուզում եմ|անունը|սովորել
+hye_for_eng:S0020L02U03	I want to say the name in Armenian	ուզում եմ հայերեն անունը ասել	NEED=ուզում եմ|Հայերեն խոսել|անունը|ասել
+hye_for_eng:S0020L02U02	I'm trying to remember the name	փորձում եմ անունը հիշել	NEED=փորձում եմ|անունը|հիշել
+hye_for_eng:S0020L02U05	I'm not sure if I can remember the name	վստահ չեմ որ կարող եմ անունը հիշել	NEED=վստահ չեմ|որ կարող եմ|անունը|հիշել
+hye_for_eng:S0020L03B02	learn his name	նրանից անունը սովորել	NEED=նրա անունը|սովորել	CAND=նրա անունը սովորել
+hye_for_eng:S0020L03B04	remember his name	նրանից անունը հիշել	NEED=նրա անունը|հիշել	CAND=նրա անունը հիշել
+hye_for_eng:S0020L03B01	his name	նրանից անունը	NEED=նրա անունը	CAND=նրա անունը
+hye_for_eng:S0020L03B03	you want to learn his name	ուզում ես նրանից անունը սովորել	NEED=ուզում ես|նրա անունը|սովորել	CAND=ուզում ես նրա անունը սովորել
+hye_for_eng:S0020L03U03	I want to say his name in Armenian	ուզում եմ հայերեն նրանից անունը ասել	NEED=ուզում եմ|Հայերեն խոսել|նրա անունը|ասել	CAND=ուզում եմ հայերեն նրա անունը ասել
+hye_for_eng:S0020L03U02	I'm trying to remember his name	փորձում եմ նրանից անունը հիշել	NEED=փորձում եմ|նրա անունը|հիշել	CAND=փորձում եմ նրա անունը հիշել
+hye_for_eng:S0020L03U05	I'm not sure if I can remember his name	վստահ չեմ որ կարող եմ նրա անունը հիշել	NEED=վստահ չեմ|որ կարող եմ|նրա անունը|հիշել
+hye_for_eng:S0020L03U01	I want to learn his name	ուզում եմ նրանից անունը սովորել	NEED=ուզում եմ|նրա անունը|սովորել	CAND=ուզում եմ նրա անունը սովորել
+hye_for_eng:S0020L03U04	you want to learn his name today	ուզում ես այսօր նրանից անունը սովորել	NEED=ուզում ես|այսօր|նրա անունը|սովորել	CAND=ուզում ես այսօր նրա անունը սովորել
+hye_for_eng:S0020L04B03	speak quickly	արագ խոսել	NEED=արագ|խոսել
+hye_for_eng:S0020L04B01	learn quickly	արագ սովորել	NEED=արագ|սովորել
+hye_for_eng:S0020L04B02	you want to learn quickly	ուզում ես արագ սովորել	NEED=ուզում ես|արագ|սովորել
+hye_for_eng:S0020L04U02	I'm trying to speak Armenian quickly	փորձում եմ արագ հայերեն խոսել	NEED=փորձում եմ|արագ|Հայերեն խոսել|խոսել
+hye_for_eng:S0020L04U03	you want to learn his name quickly	ուզում ես արագ նրանից անունը սովորել	NEED=ուզում ես|արագ|նրա անունը|սովորել	CAND=ուզում ես արագ նրա անունը սովորել
+hye_for_eng:S0020L04U04	I want to try to learn quickly	ուզում եմ փորձել արագ սովորել	NEED=ուզում եմ|փորձել|արագ|սովորել
+hye_for_eng:S0020L04U01	I want to learn Armenian quickly	ուզում եմ արագ հայերեն սովորել	NEED=ուզում եմ|արագ|Հայերեն խոսել|սովորել
+hye_for_eng:S0020L04U05	I want to speak with you quickly	ուզում եմ արագ քեզ հետ խոսել	NEED=ուզում եմ|արագ|քեզ հետ|խոսել
+#SEED	S0021	Why are you learning her name?	NEW=ինչու սովորում ես նրա անունը։
+hye_for_eng:S0021L01B03	why do I want to learn	ինչու ուզում եմ սովորել	NEED=ուզում եմ|սովորել
+hye_for_eng:S0021L01B02	why do you want to speak	ինչու ուզում ես խոսել	NEED=ուզում ես|խոսել
+hye_for_eng:S0021L01B01	why do you want	ինչու ուզում ես	NEED=ուզում ես		CLIP=ինչու ուզում ես?
+hye_for_eng:S0021L01U04	why do I want to try?	ինչու ուզում եմ փորձել	NEED=ուզում եմ|փորձել
+hye_for_eng:S0021L01U03	why do you want to speak with me?	ինչու ուզում ես ինձ հետ խոսել	NEED=ուզում ես|ինձ հետ|խոսել
+hye_for_eng:S0021L01U05	why do you want to speak with me now?	ինչու ուզում ես հիմա ինձ հետ խոսել	NEED=ուզում ես|հիմա|ինձ հետ|խոսել
+hye_for_eng:S0021L01U01	why do you want to speak Armenian?	ինչու ուզում ես հայերեն խոսել	NEED=ուզում ես|Հայերեն խոսել|խոսել		CLIP=ինչու ուզում ես հայերեն խոսել?
+hye_for_eng:S0021L01U02	why do you want to learn?	ինչու ուզում ես սովորել	NEED=ուզում ես|սովորել		CLIP=ինչու ուզում ես սովորել?
+#SEED	S0022	Because I want to meet people who speak Armenian.	NEW=քանի որ Ես ուզում եմ հանդիպել մարդկանց, ովքեր Հայերեն խոսում են։
+hye_for_eng:S0022L01B02	because I want to	քանի որ ուզում եմ	NEED=քանի որ|ուզում եմ
+hye_for_eng:S0022L01B01	because	քանի որ	NEED=քանի որ
+hye_for_eng:S0022L01B03	because I want to speak	քանի որ ուզում եմ խոսել	NEED=քանի որ|ուզում եմ|խոսել
+hye_for_eng:S0022L01B04	because I want to learn	քանի որ ուզում եմ սովորել	NEED=քանի որ|ուզում եմ|սովորել
+hye_for_eng:S0022L01U03	because I want to explain what I mean	քանի որ ուզում եմ բացատրել թե ինչ եմ ուզում ասել	NEED=քանի որ|ուզում եմ|բացատրել|թե ինչ եմ ուզում ասել
+hye_for_eng:S0022L01U04	because I want to try to speak Armenian as often as possible	քանի որ ուզում եմ փորձել հնարավորինս հաճախ հայերեն խոսել	NEED=քանի որ|ուզում եմ|փորձել|հնարավորինս հաճախ|Հայերեն խոսել|խոսել
+hye_for_eng:S0022L01U01	because I want to speak Armenian	քանի որ ուզում եմ հայերեն խոսել	NEED=քանի որ|ուզում եմ|Հայերեն խոսել|խոսել
+hye_for_eng:S0022L01U02	because I want to learn Armenian quickly	քանի որ ուզում եմ արագ հայերեն սովորել	NEED=քանի որ|ուզում եմ|արագ|Հայերեն խոսել|սովորել
+hye_for_eng:S0022L02U03	you want to meet people	ուզում ես հանդիպել մարդիկի	NEED=ուզում ես|հանդիպել|մարդկանց	CAND=ուզում ես հանդիպել մարդկանց
+hye_for_eng:S0022L02U02	I want to speak with people	ուզում եմ մարդիկի հետ սովորել	NEED=ուզում եմ|մարդկանց|սովորել	CAND=ուզում եմ մարդկանց հետ սովորել
+hye_for_eng:S0022L02U01	people want to learn Armenian	մարդիկի ուզում են հայերեն սովորել	NEED=մարդկանց|Հայերեն խոսել|սովորել	CAND=մարդկանց ուզում են հայերեն սովորել
+hye_for_eng:S0022L02U04	people speak Armenian very well	մարդիկի հայերեն շատ լավ խոսում են	NEED=մարդկանց|Հայերեն խոսել|շատ լավ|խոսում են	CAND=մարդկանց հայերեն շատ լավ խոսում են
+hye_for_eng:S0022L03B04	because they speak Armenian	քանի որ հայերեն խոսում են	NEED=քանի որ|Հայերեն խոսել|խոսում են
+hye_for_eng:S0022L03B01	they speak	խոսում են	NEED=խոսում են
+hye_for_eng:S0022L03B03	people who speak Armenian	մարդիկի, որ հայերեն խոսում են	NEED=մարդկանց|Հայերեն խոսել|խոսում են	CAND=մարդկանց, որ հայերեն խոսում են
+hye_for_eng:S0022L03U04	they speak Armenian very well	շատ լավ հայերեն խոսում են	NEED=շատ լավ|Հայերեն խոսել|խոսում են
+hye_for_eng:S0022L03U01	I want to meet people who speak Armenian	ուզում եմ հանդիպել մարդիկի, որ հայերեն խոսում են	NEED=ուզում եմ|հանդիպել|մարդկանց|Հայերեն խոսել|խոսում են	CAND=ուզում եմ հանդիպել մարդկանց, որ հայերեն խոսում են
+hye_for_eng:S0022L03U05	you want to meet people who speak Armenian	ուզում ես հանդիպել մարդիկի, որ հայերեն խոսում են	NEED=ուզում ես|հանդիպել|մարդկանց|Հայերեն խոսել|խոսում են	CAND=ուզում ես հանդիպել մարդկանց, որ հայերեն խոսում են
+hye_for_eng:S0022L03U02	because I want to meet people who speak Armenian	քանի որ ուզում եմ հանդիպել մարդիկի, որ հայերեն խոսում են	NEED=քանի որ|ուզում եմ|հանդիպել|մարդկանց|Հայերեն խոսել|խոսում են	CAND=քանի որ ուզում եմ հանդիպել մարդկանց, որ հայերեն խոսում են
+#SEED	S0023	I'm going to start talking more soon.	NEW=Ես պատրաստվում եմ շուտով սկսել ավելի շատ խոսել։
+hye_for_eng:S0023L01B03	I want to start speaking	ուզում եմ սկսել խոսել	NEED=ուզում եմ|սկսել|խոսել
+hye_for_eng:S0023L01B01	to start	սկսել	NEED=սկսել
+hye_for_eng:S0023L01B02	I'm going to start speaking	սկսելու եմ խոսել	NEED=խոսել
+hye_for_eng:S0023L01U02	I want to start speaking Armenian	ուզում եմ սկսել հայերեն խոսել	NEED=ուզում եմ|սկսել|Հայերեն խոսել|խոսել
+hye_for_eng:S0023L01U03	I want to start speaking with you	ուզում եմ սկսել քեզ հետ խոսել	NEED=ուզում եմ|սկսել|քեզ հետ|խոսել
+hye_for_eng:S0023L01U05	I want to start speaking with you	ուզում եմ սկսել քեզ հետ խոսել	NEED=ուզում եմ|սկսել|քեզ հետ|խոսել
+hye_for_eng:S0023L01U04	I'm trying to start speaking Armenian	փորձում եմ սկսել հայերեն խոսել	NEED=փորձում եմ|սկսել|Հայերեն խոսել|խոսել
+hye_for_eng:S0023L01U01	I'm going to start speaking Armenian	սկսելու եմ հայերեն խոսել	NEED=Հայերեն խոսել|խոսել
+hye_for_eng:S0023L02B03	more Armenian	ավելի հայերեն	NEED=ավելի|Հայերեն խոսել
+hye_for_eng:S0023L02B01	more	ավելի	NEED=ավելի
+hye_for_eng:S0023L02B02	speak more	ավելի խոսել	NEED=ավելի|խոսել
+hye_for_eng:S0023L02U01	I want to speak more Armenian	ուզում եմ ավելի հայերեն խոսել	NEED=ուզում եմ|ավելի|Հայերեն խոսել|խոսել
+hye_for_eng:S0023L02U05	I want to speak more with you	ուզում եմ ավելի քեզ հետ խոսել	NEED=ուզում եմ|ավելի|քեզ հետ|խոսել
+hye_for_eng:S0023L02U04	I'm going to start speaking more	սկսելու եմ ավելի խոսել	NEED=ավելի|խոսել
+hye_for_eng:S0023L02U02	I'm trying to speak more	փորձում եմ ավելի խոսել	NEED=փորձում եմ|ավելի|խոսել
+hye_for_eng:S0023L02U03	I want to learn more	ուզում եմ ավելի սովորել	NEED=ուզում եմ|ավելի|սովորել
+#SEED	S0024	I'm not going to be able to remember easily.	NEW=Ես չեմ կարող հեշտությամբ հիշել։
+hye_for_eng:S0024L01B01	remember easily	հեշտությամբ հիշել	NEED=հեշտությամբ|հիշել
+hye_for_eng:S0024L01B03	learn easily	հեշտությամբ սովորել	NEED=հեշտությամբ|սովորել
+hye_for_eng:S0024L01B02	speak easily	հեշտությամբ խոսել	NEED=հեշտությամբ|խոսել
+hye_for_eng:S0024L01U02	I'm trying to remember easily	փորձում եմ հեշտությամբ հիշել	NEED=փորձում եմ|հեշտությամբ|հիշել
+hye_for_eng:S0024L01U01	I want to speak Armenian easily	ուզում եմ հայերեն հեշտությամբ խոսել	NEED=ուզում եմ|Հայերեն խոսել|հեշտությամբ|խոսել
+hye_for_eng:S0024L01U05	I want to try to explain it easily	ուզում եմ փորձել հեշտությամբ բացատրել	NEED=ուզում եմ|փորձել|հեշտությամբ|բացատրել
+hye_for_eng:S0024L01U04	you want to learn Armenian easily	ուզում ես հայերեն հեշտությամբ սովորել	NEED=ուզում ես|Հայերեն խոսել|հեշտությամբ|սովորել
+hye_for_eng:S0024L02B04	I can't explain	չեմ կարող բացատրել	NEED=չեմ կարող|բացատրել
+hye_for_eng:S0024L02B01	I can't	չեմ կարող	NEED=չեմ կարող
+hye_for_eng:S0024L02B02	I can't remember	չեմ կարող հիշել	NEED=չեմ կարող|հիշել
+hye_for_eng:S0024L02B03	I can't speak	չեմ կարող խոսել	NEED=չեմ կարող|խոսել
+hye_for_eng:S0024L02U02	I can't remember easily	չեմ կարող հեշտությամբ հիշել	NEED=չեմ կարող|հեշտությամբ|հիշել
+hye_for_eng:S0024L02U03	I can't speak Armenian easily	չեմ կարող հայերեն հեշտությամբ խոսել	NEED=չեմ կարող|Հայերեն խոսել|հեշտությամբ|խոսել
+hye_for_eng:S0024L02U05	I can't meet people who speak Armenian	չեմ կարող հանդիպել մարդիկի, որ հայերեն խոսում են	NEED=չեմ կարող|հանդիպել|մարդկանց|Հայերեն խոսել|խոսում են	CAND=չեմ կարող հանդիպել մարդկանց, որ հայերեն խոսում են
+hye_for_eng:S0024L02U04	I can't explain what I mean	չեմ կարող բացատրել թե ինչ եմ ուզում ասել	NEED=չեմ կարող|բացատրել|թե ինչ եմ ուզում ասել
+#SEED	S0025	Are you going to help me before I have to go?	NEW=Դու օգնելու ես ինձ, նախքան որ ինձ պետք լինի գնալ։
+hye_for_eng:S0025L01B03	I'm trying to go	փորձում եմ գնալ	NEED=փորձում եմ|գնալ
+hye_for_eng:S0025L01B01	I want to go	ուզում եմ գնալ	NEED=ուզում եմ|գնալ
+hye_for_eng:S0025L01B02	you want to go	ուզում ես գնալ	NEED=ուզում ես|գնալ
+hye_for_eng:S0025L01U03	I'm not sure if I can go	վստահ չեմ որ կարող եմ գնալ	NEED=վստահ չեմ|որ կարող եմ|գնալ
+hye_for_eng:S0025L01U04	I'm trying to go and speak with people	փորձում եմ գնալ մարդիկի հետ խոսել	NEED=փորձում եմ|գնալ|մարդկանց|խոսել	CAND=փորձում եմ գնալ մարդկանց հետ խոսել
+hye_for_eng:S0025L01U05	because I want to go	քանի որ ուզում եմ գնալ	NEED=քանի որ|ուզում եմ|գնալ
+hye_for_eng:S0025L01U02	you want to go quickly	ուզում ես արագ գնալ	NEED=ուզում ես|արագ|գնալ
+hye_for_eng:S0025L01U01	I can't go today	չեմ կարող այսօր գնալ	NEED=չեմ կարող|այսօր|գնալ
+hye_for_eng:S0025L02B01	I have to go	պիտի գնալ	NEED=ինձ պետք լինի գնալ|գնալ	CAND=ինձ պետք լինի գնալ գնալ
+hye_for_eng:S0025L02B03	I have to remember	պիտի հիշել	NEED=ինձ պետք լինի գնալ|հիշել	CAND=ինձ պետք լինի գնալ հիշել
+hye_for_eng:S0025L02B02	I have to speak	պիտի խոսել	NEED=ինձ պետք լինի գնալ|խոսել	CAND=ինձ պետք լինի գնալ խոսել
+hye_for_eng:S0025L02U02	I have to speak Armenian	պիտի հայերեն խոսել	NEED=ինձ պետք լինի գնալ|Հայերեն խոսել|խոսել	CAND=ինձ պետք լինի գնալ հայերեն խոսել
+hye_for_eng:S0025L02U01	I have to go today	պիտի այսօր գնալ	NEED=ինձ պետք լինի գնալ|այսօր|գնալ	CAND=ինձ պետք լինի գնալ այսօր գնալ
+hye_for_eng:S0025L02U05	I have to explain what I mean	պիտի բացատրել թե ինչ եմ ուզում ասել	NEED=ինձ պետք լինի գնալ|բացատրել|թե ինչ եմ ուզում ասել	CAND=ինձ պետք լինի գնալ բացատրել թե ինչ եմ ուզում ասել
+hye_for_eng:S0025L02U03	I have to remember his name	պիտի նրանից անունը հիշել	NEED=ինձ պետք լինի գնալ|նրա անունը|հիշել	CAND=ինձ պետք լինի գնալ նրա անունը հիշել
+hye_for_eng:S0025L02U04	I have to meet people who speak Armenian	պիտի հանդիպել մարդիկի, որ հայերեն խոսում են	NEED=ինձ պետք լինի գնալ|հանդիպել|մարդկանց|Հայերեն խոսել|խոսում են	CAND=ինձ պետք լինի գնալ հանդիպել մարդկանց, որ հայերեն խոսում են
+hye_for_eng:S0025L03B01	before	նախեվ որ	NEED=նախքան որ
+hye_for_eng:S0025L03B03	before I go	նախեվ որ գնալ	NEED=նախքան որ|գնալ
+hye_for_eng:S0025L03B02	before I have to go	նախեվ որ պիտի գնալ	NEED=նախքան որ|ինձ պետք լինի գնալ|գնալ	CAND=նախեվ որ ինձ պետք լինի գնալ գնալ
+hye_for_eng:S0025L03B04	before I want to go	նախեվ որ ուզում եմ գնալ	NEED=նախքան որ|ուզում եմ|գնալ
+hye_for_eng:S0025L03U01	I want to speak Armenian before I have to go	ուզում եմ հայերեն խոսել նախեվ որ պիտի գնալ	NEED=ուզում եմ|Հայերեն խոսել|խոսել|նախքան որ|ինձ պետք լինի գնալ|գնալ	CAND=ուզում եմ հայերեն խոսել նախեվ որ ինձ պետք լինի գնալ գնալ
+hye_for_eng:S0025L03U02	I have to speak Armenian before I go	պիտի հայերեն խոսել նախեվ որ գնալ	NEED=ինձ պետք լինի գնալ|Հայերեն խոսել|խոսել|նախքան որ|գնալ	CAND=ինձ պետք լինի գնալ հայերեն խոսել նախեվ որ գնալ
+hye_for_eng:S0025L03U04	I can't remember his name before I go	չեմ կարող հիշել նրա անունը նախեվ որ գնալ	NEED=չեմ կարող|հիշել|նրա անունը|նախքան որ|գնալ
+hye_for_eng:S0025L03U03	I want to meet people before I go	ուզում եմ հանդիպել մարդիկի նախեվ որ գնալ	NEED=ուզում եմ|հանդիպել|մարդկանց|նախքան որ|գնալ	CAND=ուզում եմ հանդիպել մարդկանց նախեվ որ գնալ
+hye_for_eng:S0025L03U05	I want to explain everything before I have to go	ուզում եմ ամբողջ բացատրել նախեվ որ պիտի գնալ	NEED=ուզում եմ|ամբողջ|բացատրել|նախքան որ|ինձ պետք լինի գնալ|գնալ	CAND=ուզում եմ ամբողջ բացատրել նախեվ որ ինձ պետք լինի գնալ գնալ
+hye_for_eng:S0025L04B04	you are going to help me learn	օգնելու ես ինձ սովորել	NEED=օգնելու ես|սովորել
+hye_for_eng:S0025L04B03	you are going to help me remember	օգնելու ես ինձ հիշել	NEED=օգնելու ես|հիշել
+hye_for_eng:S0025L04B02	you are going to help me	օգնելու ես ինձ	NEED=օգնելու ես
+hye_for_eng:S0025L04B01	you are going to help	օգնելու ես	NEED=օգնելու ես
+hye_for_eng:S0025L04U01	are you going to help me speak Armenian	օգնելու ես ինձ հայերեն խոսել	NEED=օգնելու ես|Հայերեն խոսել|խոսել
+hye_for_eng:S0025L04U03	are you going to help me remember his name	օգնելու ես ինձ նրանից անունը հիշել	NEED=օգնելու ես|նրա անունը|հիշել	CAND=օգնելու ես ինձ նրա անունը հիշել
+hye_for_eng:S0025L04U04	are you going to help me meet people who speak Armenian	օգնելու ես ինձ հանդիպել մարդիկի, որ հայերեն խոսում են	NEED=օգնելու ես|հանդիպել|մարդկանց|Հայերեն խոսել|խոսում են	CAND=օգնելու ես ինձ հանդիպել մարդկանց, որ հայերեն խոսում են
+hye_for_eng:S0025L04U05	are you going to help me explain what I mean	օգնելու ես ինձ բացատրել թե ինչ եմ ուզում ասել	NEED=օգնելու ես|բացատրել|թե ինչ եմ ուզում ասել
+hye_for_eng:S0025L04U02	are you going to help me before I have to go	օգնելու ես ինձ նախեվ որ պիտի գնալ	NEED=օգնելու ես|նախքան որ|ինձ պետք լինի գնալ|գնալ	CAND=օգնելու ես ինձ նախեվ որ ինձ պետք լինի գնալ գնալ
+#SEED	S0026	I like feeling as if I'm nearly ready to go.	NEW=ինձ դուր է գալիս, երբ զգում եմ, կարծես գրեթե գնալու պատրաստ եմ։
+hye_for_eng:S0026L01B02	but I like learning Armenian	բայց ինձ դուր է սովորում հայերեն	NEED=բայց|դուր|Հայերեն խոսել
+hye_for_eng:S0026L01B01	it's pleasant to me	ինձ դուր է	NEED=դուր
+hye_for_eng:S0026L01B03	it's pleasant to me	ինչու ինձ դուր է	NEED=դուր
+hye_for_eng:S0026L01U07	but I like speaking Armenian, because I am quickly learning a lot more	բայց ինձ դուր է խոսելու հայերեն, քանի որ արագ եմ սովորում ավելի շատ	NEED=բայց|դուր|Հայերեն խոսել|քանի որ|արագ|ավելի
+hye_for_eng:S0026L01U06	why but I like stopping learning Armenian	ինչու բայց ինձ դուր է կանգ առնել սովորում հայերեն	NEED=բայց|դուր|դադարել|Հայերեն խոսել	CAND=ինչու բայց ինձ դուր է դադարել սովորում հայերեն
+hye_for_eng:S0026L01U05	I like learning Armenian a lot more, because I want to learn quickly	ինձ դուր է սովորում հայերեն ավելի շատ, քանի որ ուզում եմ սովորում արագ	NEED=դուր|Հայերեն խոսել|ավելի|քանի որ|ուզում եմ|արագ
+hye_for_eng:S0026L01U04	but I like speaking Armenian a lot more, I want to meet people	բայց ինձ դուր է խոսելու հայերեն ավելի շատ, ուզում եմ հանդիպել մարդիկի	NEED=բայց|դուր|Հայերեն խոսել|ավելի|ուզում եմ|հանդիպել|մարդկանց	CAND=բայց ինձ դուր է խոսելու հայերեն ավելի շատ, ուզում եմ հանդիպել մարդկանց
+hye_for_eng:S0026L01U01	I like learning Armenian, because I want to meet people	ինձ դուր է սովորում հայերեն, քանի որ ուզում եմ հանդիպել մարդիկի	NEED=դուր|Հայերեն խոսել|քանի որ|ուզում եմ|հանդիպել|մարդկանց	CAND=ինձ դուր է սովորում հայերեն, քանի որ ուզում եմ հանդիպել մարդկանց
+hye_for_eng:S0026L01U02	why I like learning Armenian, but I quickly want to speak	ինչու ինձ դուր է սովորում հայերեն, բայց արագ ուզում եմ խոսելու	NEED=դուր|Հայերեն խոսել|բայց|արագ|ուզում եմ
+hye_for_eng:S0026L01U03	because I like learning Armenian, I am learning quickly	քանի որ ինձ դուր է սովորում հայերեն, արագ եմ սովորում	NEED=քանի որ|դուր|Հայերեն խոսել|արագ
+hye_for_eng:S0026L02B01	I like learning Armenian	ինձ դուր է գալիս սովորում հայերեն	NEED=դուր|գալիս|Հայերեն խոսել
+hye_for_eng:S0026L02B02	why is learning Armenian coming	ինչու գալիս սովորում հայերեն	NEED=գալիս|Հայերեն խոսել
+hye_for_eng:S0026L02B03	but I like the coming of speaking Armenian	բայց դուր է գալիս խոսելու հայերեն	NEED=բայց|դուր|գալիս|Հայերեն խոսել
+hye_for_eng:S0026L02U01	I like learning Armenian, because I want to meet people	ինձ դուր է գալիս սովորում հայերեն, քանի որ ուզում եմ հանդիպել մարդիկի	NEED=դուր|գալիս|Հայերեն խոսել|քանի որ|ուզում եմ|հանդիպել|մարդկանց	CAND=ինձ դուր է գալիս սովորում հայերեն, քանի որ ուզում եմ հանդիպել մարդկանց
+hye_for_eng:S0026L02U04	but I like speaking Armenian a lot more	բայց ինձ դուր է գալիս խոսելու հայերեն ավելի շատ	NEED=բայց|դուր|գալիս|Հայերեն խոսել|ավելի
+hye_for_eng:S0026L02U07	but why I can't learn Armenian easily, I like it	բայց ինչու չեմ կարող հեշտությամբ սովորում հայերեն, ինձ դուր է գալիս	NEED=բայց|չեմ կարող|հեշտությամբ|Հայերեն խոսել|դուր|գալիս
+hye_for_eng:S0026L02U02	why I like speaking Armenian, but I can't	ինչու ինձ դուր է գալիս խոսելու հայերեն, բայց չեմ կարող	NEED=դուր|գալիս|Հայերեն խոսել|բայց|չեմ կարող
+hye_for_eng:S0026L02U06	why but I like learning Armenian a lot more	ինչու բայց ինձ դուր է գալիս սովորում հայերեն ավելի շատ	NEED=բայց|դուր|գալիս|Հայերեն խոսել|ավելի
+hye_for_eng:S0026L02U03	because I like learning Armenian, I am learning quickly	քանի որ ինձ դուր է գալիս սովորում հայերեն, արագ եմ սովորում	NEED=քանի որ|դուր|գալիս|Հայերեն խոսել|արագ
+hye_for_eng:S0026L03B02	why feeling learning Armenian	ինչու զգում սովորում հայերեն	NEED=զգում|Հայերեն խոսել
+hye_for_eng:S0026L03B03	but I like the feeling of speaking Armenian	բայց դուր է գալիս զգում խոսելու հայերեն	NEED=բայց|դուր|գալիս|զգում|Հայերեն խոսել
+hye_for_eng:S0026L03B01	I like the feeling	ինձ դուր է գալիս զգում	NEED=դուր|գալիս|զգում
+hye_for_eng:S0026L03U06	why but I can't feel learning Armenian easily	ինչու բայց չեմ կարող զգում սովորում հայերեն հեշտությամբ	NEED=բայց|չեմ կարող|զգում|Հայերեն խոսել|հեշտությամբ
+hye_for_eng:S0026L03U04	but I like the feeling of learning Armenian a lot more	բայց ինձ դուր է գալիս զգում սովորում հայերեն ավելի շատ	NEED=բայց|դուր|գալիս|զգում|Հայերեն խոսել|ավելի
+hye_for_eng:S0026L03U07	but I like the feeling of speaking Armenian a lot more	բայց ինձ դուր է գալիս զգում խոսելու ավելի շատ հայերեն	NEED=բայց|դուր|գալիս|զգում|ավելի|Հայերեն խոսել
+hye_for_eng:S0026L03U05	I like the feeling of learning Armenian, because I am quickly learning	ինձ դուր է գալիս զգում սովորում հայերեն, քանի որ արագ եմ սովորում	NEED=դուր|գալիս|զգում|Հայերեն խոսել|քանի որ|արագ
+hye_for_eng:S0026L03U01	I like the feeling of learning Armenian, because I want to meet people	ինձ դուր է գալիս զգում սովորում հայերեն, քանի որ ուզում եմ հանդիպել մարդիկի	NEED=դուր|գալիս|զգում|Հայերեն խոսել|քանի որ|ուզում եմ|հանդիպել|մարդկանց	CAND=ինձ դուր է գալիս զգում սովորում հայերեն, քանի որ ուզում եմ հանդիպել մարդկանց
+hye_for_eng:S0026L03U02	why I like the feeling of speaking Armenian, but I quickly want to learn	ինչու ինձ դուր է գալիս զգում խոսելու հայերեն, բայց արագ ուզում եմ սովորում	NEED=դուր|գալիս|զգում|Հայերեն խոսել|բայց|արագ|ուզում եմ
+hye_for_eng:S0026L03U03	because I like the feeling, I am quickly learning Armenian	քանի որ ինձ դուր է գալիս զգում, արագ եմ սովորում հայերեն	NEED=քանի որ|դուր|գալիս|զգում|արագ|Հայերեն խոսել
+hye_for_eng:S0026L04B02	why as if I can speak Armenian	ինչու որպես կարող եմ խոսելու հայերեն	NEED=կարծես|Հայերեն խոսել
+hye_for_eng:S0026L04B01	as if I am learning Armenian	որպես սովորում եմ հայերեն	NEED=կարծես|Հայերեն խոսել
+hye_for_eng:S0026L04B03	but as if I can't learn Armenian	բայց որպես չեմ կարող սովորում հայերեն	NEED=բայց|կարծես|չեմ կարող|Հայերեն խոսել
+hye_for_eng:S0026L04U06	why but as if I can learn Armenian quickly	ինչու բայց որպես կարող եմ սովորում հայերեն արագ	NEED=բայց|կարծես|Հայերեն խոսել|արագ
+hye_for_eng:S0026L04U01	I like the feeling as if I am learning Armenian	ինձ դուր է գալիս զգում որպես սովորում եմ հայերեն	NEED=դուր|գալիս|զգում|կարծես|Հայերեն խոսել
+hye_for_eng:S0026L04U05	I like the feeling as if I am speaking Armenian a lot more	ինձ դուր է գալիս զգում որպես խոսում եմ հայերեն ավելի շատ	NEED=դուր|գալիս|զգում|կարծես|խոսում եմ|Հայերեն խոսել|ավելի
+hye_for_eng:S0026L04U07	but I like the feeling as if I am quickly learning Armenian	բայց ինձ դուր է գալիս զգում որպես արագ սովորում եմ հայերեն	NEED=բայց|դուր|գալիս|զգում|կարծես|արագ|Հայերեն խոսել
+hye_for_eng:S0026L04U03	because I like the feeling as if I am quickly learning Armenian	քանի որ ինձ դուր է գալիս զգում որպես արագ եմ սովորում հայերեն	NEED=քանի որ|դուր|գալիս|զգում|կարծես|արագ|Հայերեն խոսել
+hye_for_eng:S0026L04U02	why I like the feeling as if I can speak Armenian	ինչու ինձ դուր է գալիս զգում որպես կարող եմ խոսելու հայերեն	NEED=դուր|գալիս|զգում|կարծես|Հայերեն խոսել
+hye_for_eng:S0026L04U04	but as if I can't learn Armenian easily, I want to learn a lot more	բայց որպես չեմ կարող սովորում հայերեն հեշտությամբ, ուզում եմ սովորում ավելի շատ	NEED=բայց|կարծես|չեմ կարող|Հայերեն խոսել|հեշտությամբ|ուզում եմ|ավելի
+hye_for_eng:S0026L05B02	but I am ready to go	բայց գնալը պատրաստ եմ։	NEED=բայց|գնալու պատրաստ եմ	CAND=բայց գնալու պատրաստ եմ։
+hye_for_eng:S0026L05B01	I am ready to go	գնալը պատրաստ եմ։	NEED=գնալու պատրաստ եմ	CAND=գնալու պատրաստ եմ։
+hye_for_eng:S0026L05B03	why am I ready to go	ինչու գնալը պատրաստ եմ։	NEED=գնալու պատրաստ եմ	CAND=ինչու գնալու պատրաստ եմ։
+hye_for_eng:S0026L05U01	I am quickly ready to go	արագ գնալը պատրաստ եմ։	NEED=արագ|գնալու պատրաստ եմ	CAND=արագ գնալու պատրաստ եմ։
+hye_for_eng:S0026L05U04	why but I can't learn Armenian, I am ready to go	ինչու բայց չեմ կարող սովորում հայերեն, գնալը պատրաստ եմ։	NEED=բայց|չեմ կարող|Հայերեն խոսել|գնալու պատրաստ եմ	CAND=ինչու բայց չեմ կարող սովորում հայերեն, գնալու պատրաստ եմ։
+hye_for_eng:S0026L05U02	because I am learning Armenian, I am ready to go	քանի որ սովորում եմ հայերեն, գնալը պատրաստ եմ։	NEED=քանի որ|Հայերեն խոսել|գնալու պատրաստ եմ	CAND=քանի որ սովորում եմ հայերեն, գնալու պատրաստ եմ։
+hye_for_eng:S0026L05U03	I want to speak Armenian, because I am ready to go	ուզում եմ խոսելու հայերեն, քանի որ գնալը պատրաստ եմ։	NEED=ուզում եմ|Հայերեն խոսել|քանի որ|գնալու պատրաստ եմ	CAND=ուզում եմ խոսելու հայերեն, քանի որ գնալու պատրաստ եմ։
+hye_for_eng:S0026L05U05	but because I can't learn Armenian easily, I am ready to go	բայց քանի որ չեմ կարող սովորում հայերեն հեշտությամբ, գնալը պատրաստ եմ։	NEED=բայց|քանի որ|չեմ կարող|Հայերեն խոսել|հեշտությամբ|գնալու պատրաստ եմ	CAND=բայց քանի որ չեմ կարող սովորում հայերեն հեշտությամբ, գնալու պատրաստ եմ։
+hye_for_eng:S0026L05U06	you are helping me, before I am ready to go	դու օգնում ես ինձ, նախեվ որ գնալը պատրաստ եմ։	NEED=Դու|Ես|նախքան որ|գնալու պատրաստ եմ	CAND=դու օգնում ես ինձ, նախեվ որ գնալու պատրաստ եմ։
+hye_for_eng:S0026L05U07	but I quickly want to speak Armenian a lot more, I am ready to go	բայց արագ ուզում եմ խոսելու հայերեն ավելի շատ, գնալը պատրաստ եմ։	NEED=բայց|արագ|ուզում եմ|Հայերեն խոսել|ավելի|գնալու պատրաստ եմ	CAND=բայց արագ ուզում եմ խոսելու հայերեն ավելի շատ, գնալու պատրաստ եմ։
+#SEED	S0027	I don't like taking too much time to answer.	NEW=ինձ դուր չի գալիս շատ ժամանակ ծախսել պատասխան տալու համար։
+hye_for_eng:S0027L01B03	I don't like trying	ինձ դուր չի գալիս փորձել	NEED=ինձ դուր չի գալիս|փորձել
+hye_for_eng:S0027L01B02	I don't like speaking	ինձ դուր չի գալիս խոսել	NEED=ինձ դուր չի գալիս|խոսել
+hye_for_eng:S0027L01B01	I don't like	ինձ դուր չի գալիս	NEED=ինձ դուր չի գալիս
+hye_for_eng:S0027L01U04	I don't like trying to speak	ինձ դուր չի գալիս փորձել խոսել։	NEED=ինձ դուր չի գալիս|փորձել|խոսել
+hye_for_eng:S0027L01U01	I don't like speaking Armenian	ինձ դուր չի գալիս հայերեն խոսել։	NEED=ինձ դուր չի գալիս|Հայերեն խոսել|խոսել
+hye_for_eng:S0027L01U02	I don't like trying to learn	ինձ դուր չի գալիս փորձել սովորել։	NEED=ինձ դուր չի գալիս|փորձել|սովորել
+hye_for_eng:S0027L01U05	I don't like trying to remember	ինձ դուր չի գալիս փորձել հիշել։	NEED=ինձ դուր չի գալիս|փորձել|հիշել
+hye_for_eng:S0027L02B03	I don't like too much	ինձ դուր չի գալիս շատ	NEED=ինձ դուր չի գալիս|շատ
+hye_for_eng:S0027L02B01	much	շատ	NEED=շատ
+hye_for_eng:S0027L02B02	very well	շատ լավ	NEED=շատ
+hye_for_eng:S0027L02U04	I want to learn Armenian very well	Ես ուզում եմ հայերեն շատ լավ սովորել։	NEED=Ես|ուզում եմ|Հայերեն խոսել|շատ|սովորել
+hye_for_eng:S0027L02U05	I want to learn very well	Ես ուզում եմ շատ լավ սովորել։	NEED=Ես|ուզում եմ|շատ|սովորել
+hye_for_eng:S0027L02U03	she wants to speak Armenian very well	Նա ուզում է հայերեն շատ լավ խոսել։	NEED=Նա ուզում է|Հայերեն խոսել|շատ|խոսել
+hye_for_eng:S0027L03B01	time	ժամանակ	NEED=ժամանակ
+hye_for_eng:S0027L03B03	I don't like time	ինձ դուր չի գալիս ժամանակ	NEED=ինձ դուր չի գալիս|ժամանակ
+hye_for_eng:S0027L03B02	too much time	շատ ժամանակ	NEED=շատ|ժամանակ
+hye_for_eng:S0027L03U03	I don't like spending too much time	ինձ դուր չի գալիս շատ ժամանակ։	NEED=ինձ դուր չի գալիս|շատ|ժամանակ
+hye_for_eng:S0027L03U05	I don't like spending much time learning	ինձ դուր չի գալիս շատ ժամանակ սովորել։	NEED=ինձ դուր չի գալիս|շատ|ժամանակ|սովորել
+hye_for_eng:S0027L04B03	taking too much time	շատ ժամանակ անել	NEED=շատ|ժամանակ|ծախսել	CAND=շատ ժամանակ ծախսել
+hye_for_eng:S0027L04B01	to do	անել	NEED=ծախսել	CAND=ծախսել
+hye_for_eng:S0027L04B02	taking time	ժամանակ անել	NEED=ժամանակ|ծախսել	CAND=ժամանակ ծախսել
+hye_for_eng:S0027L04U02	I want to try to do something	Ես ուզում եմ փորձել անել։	NEED=Ես|ուզում եմ|փորձել|ծախսել	CAND=Ես ուզում եմ փորձել ծախսել։
+hye_for_eng:S0027L04U03	I don't like taking too much time	ինձ դուր չի գալիս շատ ժամանակ անել։	NEED=ինձ դուր չի գալիս|շատ|ժամանակ|ծախսել	CAND=ինձ դուր չի գալիս շատ ժամանակ ծախսել։
+hye_for_eng:S0027L04U05	do you want to do this now?	դու ուզում ես հիմա անել։	NEED=Դու|ուզում ես|հիմա|ծախսել	CAND=դու ուզում ես հիմա ծախսել։
+hye_for_eng:S0027L04U01	she wants to do this quickly	Նա ուզում է արագ անել։	NEED=Նա ուզում է|արագ|ծախսել	CAND=Նա ուզում է արագ ծախսել։
+hye_for_eng:S0027L04U04	we want to do this quickly	Մենք ուզում ենք արագ անել։	NEED=Մենք ուզում ենք|արագ|ծախսել	CAND=Մենք ուզում ենք արագ ծախսել։
+hye_for_eng:S0027L05B03	time to answer	ժամանակ անել պատասխան տալու	NEED=ժամանակ|ծախսել|պատասխան տալու	CAND=ժամանակ ծախսել պատասխան տալու
+hye_for_eng:S0027L05B02	to answer quickly	արագ պատասխան տալու	NEED=արագ|պատասխան տալու
+hye_for_eng:S0027L05B01	to answer	պատասխան տալու	NEED=պատասխան տալու
+hye_for_eng:S0027L05U04	we want to answer now	Մենք ուզում ենք հիմա պատասխան տալու։	NEED=Մենք ուզում ենք|հիմա|պատասխան տալու
+hye_for_eng:S0027L05U03	I want to try to answer	Ես ուզում եմ փորձել պատասխան տալու։	NEED=Ես|ուզում եմ|փորձել|պատասխան տալու
+hye_for_eng:S0027L05U05	do you want to answer quickly?	դու ուզում ես արագ պատասխան տալու։	NEED=Դու|ուզում ես|արագ|պատասխան տալու
+hye_for_eng:S0027L05U01	I don't like taking too much time to answer	ինձ դուր չի գալիս շատ ժամանակ անել պատասխան տալու։	NEED=ինձ դուր չի գալիս|շատ|ժամանակ|ծախսել|պատասխան տալու	CAND=ինձ դուր չի գալիս շատ ժամանակ ծախսել պատասխան տալու։
+hye_for_eng:S0027L05U02	she wants to answer quickly	Նա ուզում է արագ պատասխան տալու։	NEED=Նա ուզում է|արագ|պատասխան տալու
+#SEED	S0028	It's useful to start talking as soon as you can.	NEW=օգտակար է սկսել խոսել, որքան շուտ կարող ես։
+hye_for_eng:S0028L01B03	why is it useful to speak Armenian	ինչու օգտակար է խոսելու հայերեն	NEED=օգտակար|Հայերեն խոսել
+hye_for_eng:S0028L01B02	but it's useful to learn	բայց օգտակար է սովորում	NEED=բայց|օգտակար
+hye_for_eng:S0028L01B01	it's useful	օգտակար է	NEED=օգտակար
+hye_for_eng:S0028L01U04	because it's useful, I want to speak a lot more	քանի որ օգտակար է, ուզում եմ շատ ավելի խոսելու	NEED=քանի որ|օգտակար|ուզում եմ|շատ|ավելի
+hye_for_eng:S0028L01U01	it's useful to speak Armenian a lot more	օգտակար է շատ ավելի խոսելու հայերեն	NEED=օգտակար|շատ|ավելի|Հայերեն խոսել
+hye_for_eng:S0028L01U02	because it's useful to learn quickly	քանի որ օգտակար է սովորում արագ	NEED=քանի որ|օգտակար|արագ
+hye_for_eng:S0028L01U06	I don't like it but it's useful to help people	ինձ դուր չի գալիս, բայց օգտակար է օգնելու մարդիկի	NEED=ինձ դուր չի գալիս|բայց|օգտակար|մարդկանց	CAND=ինձ դուր չի գալիս, բայց օգտակար է օգնելու մարդկանց
+hye_for_eng:S0028L01U05	but it's useful to help people speak easily	բայց օգտակար է օգնելու մարդիկի հեշտությամբ խոսելու	NEED=բայց|օգտակար|մարդկանց|հեշտությամբ	CAND=բայց օգտակար է օգնելու մարդկանց հեշտությամբ խոսելու
+hye_for_eng:S0028L01U03	I like it because it's very useful to learn Armenian quickly	ինձ դուր գալիս, քանի որ օգտակար է սովորում հայերեն արագ	NEED=դուր|գալիս|քանի որ|օգտակար|Հայերեն խոսել|արագ
+hye_for_eng:S0028L01U07	because it's useful, you have to speak Armenian a lot	քանի որ օգտակար է, դու պիտի շատ խոսելու հայերեն	NEED=քանի որ|օգտակար|Դու|ինձ պետք լինի գնալ|շատ|Հայերեն խոսել	CAND=քանի որ օգտակար է, դու ինձ պետք լինի գնալ շատ խոսելու հայերեն
+hye_for_eng:S0028L02B01	to start speaking	սկսել խոսելու	NEED=սկսել
+hye_for_eng:S0028L02B03	why start speaking Armenian	ինչու սկսել խոսելու հայերեն	NEED=սկսել|Հայերեն խոսել
+hye_for_eng:S0028L02B02	but it's useful to start learning	բայց օգտակար է սկսել սովորում	NEED=բայց|օգտակար|սկսել
+hye_for_eng:S0028L02U04	it's useful to help people start learning	օգտակար է օգնելու մարդիկի սկսել սովորում	NEED=օգտակար|մարդկանց|սկսել	CAND=օգտակար է օգնելու մարդկանց սկսել սովորում
+hye_for_eng:S0028L02U02	because I want to start learning quickly	քանի որ ուզում եմ սկսել սովորում արագ	NEED=քանի որ|ուզում եմ|սկսել|արագ
+hye_for_eng:S0028L02U05	why don't I like starting to learn Armenian	ինչու ինձ դուր չի գալիս սկսել սովորում հայերեն	NEED=ինձ դուր չի գալիս|սկսել|Հայերեն խոսել
+hye_for_eng:S0028L02U03	but I don't like starting, because I'm not able to speak easily	բայց ինձ դուր չի գալիս սկսել, քանի որ չեմ կարող հեշտությամբ խոսելու	NEED=բայց|ինձ դուր չի գալիս|սկսել|քանի որ|չեմ կարող|հեշտությամբ
+hye_for_eng:S0028L02U07	but you have to start speaking Armenian quickly	բայց դու պիտի սկսել խոսելու հայերեն արագ	NEED=բայց|Դու|ինձ պետք լինի գնալ|սկսել|Հայերեն խոսել|արագ	CAND=բայց դու ինձ պետք լինի գնալ սկսել խոսելու հայերեն արագ
+hye_for_eng:S0028L02U06	because it's useful, I want to start speaking a lot more	քանի որ օգտակար է, ուզում եմ սկսել խոսելու շատ ավելի	NEED=քանի որ|օգտակար|ուզում եմ|սկսել|շատ|ավելի
+hye_for_eng:S0028L02U01	it's useful to start speaking Armenian a lot more	օգտակար է սկսել խոսելու հայերեն շատ ավելի	NEED=օգտակար|սկսել|Հայերեն խոսել|շատ|ավելի
+hye_for_eng:S0028L03B01	it's useful to speak	օգտակար է խոսել	NEED=օգտակար|խոսել
+hye_for_eng:S0028L03B03	why to speak Armenian	ինչու խոսել հայերեն	NEED=խոսել|Հայերեն խոսել
+hye_for_eng:S0028L03B02	but to start to speak Armenian	բայց սկսել խոսել հայերեն	NEED=բայց|սկսել|խոսել|Հայերեն խոսել
+hye_for_eng:S0028L03U04	you have to start to speak Armenian quickly	դու պիտի սկսել խոսել հայերեն արագ	NEED=Դու|ինձ պետք լինի գնալ|սկսել|խոսել|Հայերեն խոսել|արագ	CAND=դու ինձ պետք լինի գնալ սկսել խոսել հայերեն արագ
+hye_for_eng:S0028L03U01	it's useful to start to speak Armenian	օգտակար է սկսել խոսել հայերեն	NEED=օգտակար|սկսել|խոսել|Հայերեն խոսել
+hye_for_eng:S0028L03U05	I want to help people start to speak Armenian	ուզում եմ օգնելու մարդիկի սկսել խոսել հայերեն	NEED=ուզում եմ|մարդկանց|սկսել|խոսել|Հայերեն խոսել	CAND=ուզում եմ օգնելու մարդկանց սկսել խոսել հայերեն
+hye_for_eng:S0028L03U03	but I don't like starting to speak, because I'm not able to do it easily	բայց ինձ դուր չի գալիս սկսել խոսել, քանի որ չեմ կարող հեշտությամբ	NEED=բայց|ինձ դուր չի գալիս|սկսել|խոսել|քանի որ|չեմ կարող|հեշտությամբ
+hye_for_eng:S0028L03U06	it's useful to speak a lot more, because I want to learn quickly	օգտակար է շատ ավելի խոսել, քանի որ ուզում եմ սովորում արագ	NEED=օգտակար|շատ|ավելի|խոսել|քանի որ|ուզում եմ|արագ
+hye_for_eng:S0028L03U07	why don't I like to speak, because I'm not able to do it easily	ինչու ինձ դուր չի գալիս խոսել, քանի որ չեմ կարող հեշտությամբ	NEED=ինձ դուր չի գալիս|խոսել|քանի որ|չեմ կարող|հեշտությամբ
+hye_for_eng:S0028L03U02	because I want to speak more quickly	քանի որ ուզում եմ շատ ավելի խոսել արագ	NEED=քանի որ|ուզում եմ|շատ|ավելի|խոսել|արագ
+hye_for_eng:S0028L04B03	it's useful to start as quickly as possible	օգտակար է սկսել ինչպես արագ	NEED=օգտակար|սկսել|որքան|արագ	CAND=օգտակար է սկսել որքան արագ
+hye_for_eng:S0028L04B02	but as quickly as I can	բայց ինչպես արագ կարող եմ	NEED=բայց|որքան|արագ	CAND=բայց որքան արագ կարող եմ
+hye_for_eng:S0028L04U04	I want to help people learn as quickly as possible	ուզում եմ օգնելու մարդիկի սովորում ինչպես արագ կարող	NEED=ուզում եմ|մարդկանց|որքան|արագ	CAND=ուզում եմ օգնելու մարդկանց սովորում որքան արագ կարող
+hye_for_eng:S0028L04U01	it's useful to start speaking as quickly as I can	օգտակար է սկսել խոսել, ինչպես արագ կարող եմ	NEED=օգտակար|սկսել|խոսել|որքան|արագ	CAND=օգտակար է սկսել խոսել, որքան արագ կարող եմ
+hye_for_eng:S0028L04U07	because I want to speak more, as quickly as possible	քանի որ ուզում եմ շատ ավելի խոսել, ինչպես արագ կարող եմ	NEED=քանի որ|ուզում եմ|շատ|ավելի|խոսել|որքան|արագ	CAND=քանի որ ուզում եմ շատ ավելի խոսել, որքան արագ կարող եմ
+hye_for_eng:S0028L04U05	it's useful to speak Armenian as quickly as I can	օգտակար է խոսել հայերեն, ինչպես արագ կարող եմ	NEED=օգտակար|խոսել|Հայերեն խոսել|որքան|արագ	CAND=օգտակար է խոսել հայերեն, որքան արագ կարող եմ
+hye_for_eng:S0028L04U02	because I'm learning as quickly as I can	քանի որ սովորում հայերեն, ինչպես արագ կարող եմ	NEED=քանի որ|Հայերեն խոսել|որքան|արագ	CAND=քանի որ սովորում հայերեն, որքան արագ կարող եմ
+hye_for_eng:S0028L04U03	but I don't like starting to speak as quickly as possible	բայց ինձ դուր չի գալիս սկսել խոսել ինչպես արագ կարող	NEED=բայց|ինձ դուր չի գալիս|սկսել|խոսել|որքան|արագ	CAND=բայց ինձ դուր չի գալիս սկսել խոսել որքան արագ կարող
+hye_for_eng:S0028L04U06	why don't I like starting to learn as quickly	ինչու ինձ դուր չի գալիս սկսել սովորում ինչպես արագ	NEED=ինձ դուր չի գալիս|սկսել|որքան|արագ	CAND=ինչու ինձ դուր չի գալիս սկսել սովորում որքան արագ
+hye_for_eng:S0028L05B03	why as quickly as you can	ինչու ինչպես արագ կարող ես։	NEED=ինչպես|արագ|ես
+hye_for_eng:S0028L05B02	but as quickly as you can	բայց ինչպես արագ կարող ես։	NEED=բայց|ինչպես|արագ|ես
+hye_for_eng:S0028L05B01	as quickly as you can	ինչպես արագ կարող ես։	NEED=ինչպես|արագ|ես
+hye_for_eng:S0028L05U06	because I want to learn quickly, as quickly as you can	քանի որ ուզում եմ սովորում արագ, ինչպես արագ կարող ես։	NEED=քանի որ|ուզում եմ|արագ|ինչպես|ես
+hye_for_eng:S0028L05U05	why don't you start learning as quickly as you can	ինչու դու սկսել սովորում ինչպես արագ կարող ես։	NEED=Դու|սկսել|ինչպես|արագ|ես
+hye_for_eng:S0028L05U07	because you want to help people, start speaking as quickly as you can	քանի որ ուզում ես օգնելու մարդիկի, սկսել խոսել ինչպես արագ կարող ես	NEED=քանի որ|ես|մարդկանց|սկսել|խոսել|ինչպես|արագ|Ես	CAND=քանի որ ուզում ես օգնելու մարդկանց, սկսել խոսել ինչպես արագ կարող ես
+hye_for_eng:S0028L05U02	because it's useful, start speaking as quickly as you can	քանի որ օգտակար է, սկսել խոսել ինչպես արագ կարող ես։	NEED=քանի որ|օգտակար|սկսել|խոսել|ինչպես|արագ|ես
+hye_for_eng:S0028L05U01	it's useful to start speaking as quickly as you can	օգտակար է սկսել խոսել, ինչպես արագ կարող ես։	NEED=օգտակար|սկսել|խոսել|ինչպես|արագ|ես
+hye_for_eng:S0028L05U03	but I don't like it, start as quickly as you can	բայց ինձ դուր չի գալիս, սկսել ինչպես արագ կարող ես։	NEED=բայց|ինձ դուր չի գալիս|սկսել|ինչպես|արագ|ես
+#SEED	S0029	I'm looking forward to speaking better as soon as I can.	NEW=Ես անհամբեր սպասում եմ, որ ավելի լավ խոսեմ, որքան շուտ կարող եմ։
+hye_for_eng:S0029L01B01	I'm looking forward	ես սպասելու եմ	NEED=Ես|անհամբեր սպասում եմ	CAND=ես անհամբեր սպասում եմ եմ
+hye_for_eng:S0029L01B02	but I'm looking forward to speaking Armenian	բայց ես սպասելու եմ խոսել հայերեն	NEED=բայց|Ես|անհամբեր սպասում եմ|խոսել|Հայերեն խոսել	CAND=բայց ես անհամբեր սպասում եմ եմ խոսել հայերեն
+hye_for_eng:S0029L01B03	because I'm looking forward to speaking more	քանի որ ես սպասելու եմ շատ ավելի խոսել	NEED=քանի որ|Ես|անհամբեր սպասում եմ|շատ|ավելի|խոսել	CAND=քանի որ ես անհամբեր սպասում եմ եմ շատ ավելի խոսել
+hye_for_eng:S0029L01U05	why I'm looking forward to speaking Armenian easily	ինչու ես սպասելու եմ հեշտությամբ խոսել հայերեն	NEED=Ես|անհամբեր սպասում եմ|հեշտությամբ|խոսել|Հայերեն խոսել	CAND=ինչու ես անհամբեր սպասում եմ եմ հեշտությամբ խոսել հայերեն
+hye_for_eng:S0029L01U02	but I'm looking forward to learning quickly	բայց ես սպասելու եմ սովորում արագ	NEED=բայց|Ես|անհամբեր սպասում եմ|արագ	CAND=բայց ես անհամբեր սպասում եմ եմ սովորում արագ
+hye_for_eng:S0029L01U04	I'm looking forward to helping people start speaking	ես սպասելու եմ օգնելու մարդիկի սկսել խոսել	NEED=Ես|անհամբեր սպասում եմ|մարդկանց|սկսել|խոսել	CAND=ես անհամբեր սպասում եմ եմ օգնելու մարդկանց սկսել խոսել
+hye_for_eng:S0029L01U01	I'm looking forward to speaking Armenian a lot more	ես սպասելու եմ շատ ավելի խոսել հայերեն	NEED=Ես|անհամբեր սպասում եմ|շատ|ավելի|խոսել|Հայերեն խոսել	CAND=ես անհամբեր սպասում եմ եմ շատ ավելի խոսել հայերեն
+hye_for_eng:S0029L01U07	because I'm looking forward to it, I want to start speaking as quickly as I can	քանի որ ես սպասելու եմ, ուզում եմ սկսել խոսել ինչպես արագ կարող եմ	NEED=քանի որ|Ես|անհամբեր սպասում եմ|ուզում եմ|սկսել|խոսել|ինչպես|արագ	CAND=քանի որ ես անհամբեր սպասում եմ եմ, ուզում եմ սկսել խոսել ինչպես արագ կարող եմ
+hye_for_eng:S0029L01U03	because I'm looking forward to it, I want to start	քանի որ ես սպասելու եմ, ուզում եմ սկսել	NEED=քանի որ|Ես|անհամբեր սպասում եմ|ուզում եմ|սկսել	CAND=քանի որ ես անհամբեր սպասում եմ եմ, ուզում եմ սկսել
+hye_for_eng:S0029L01U06	but I'm looking forward to speaking a lot more, because I want to learn quickly	բայց ես սպասելու եմ շատ ավելի խոսել, քանի որ ուզում եմ սովորում արագ	NEED=բայց|Ես|անհամբեր սպասում եմ|շատ|ավելի|խոսել|քանի որ|ուզում եմ|արագ	CAND=բայց ես անհամբեր սպասում եմ եմ շատ ավելի խոսել, քանի որ ուզում եմ սովորում արագ
+hye_for_eng:S0029L02B02	but it's good to speak well	բայց լավ է խոսել	NEED=բայց|լավ|խոսել
+hye_for_eng:S0029L02B03	it's useful to speak well	օգտակար է խոսել լավ	NEED=օգտակար|խոսել|լավ
+hye_for_eng:S0029L02B01	well	լավ է	NEED=լավ
+hye_for_eng:S0029L02U07	but I'm not able to speak well easily	բայց ես չեմ կարող լավ խոսել հեշտությամբ	NEED=բայց|Ես|չեմ կարող|լավ|խոսել|հեշտությամբ
+hye_for_eng:S0029L02U03	but I'm looking forward to speaking a lot better, because it's useful	բայց ես սպասելու եմ շատ ավելի լավ խոսել, քանի որ օգտակար է	NEED=բայց|Ես|անհամբեր սպասում եմ|շատ|ավելի|լավ|խոսել|քանի որ|օգտակար	CAND=բայց ես անհամբեր սպասում եմ եմ շատ ավելի լավ խոսել, քանի որ օգտակար է
+hye_for_eng:S0029L02U02	because it's good to speak well, I want to start quickly	քանի որ լավ է խոսել, ուզում եմ սկսել արագ	NEED=քանի որ|լավ|խոսել|ուզում եմ|սկսել|արագ
+hye_for_eng:S0029L02U06	it's useful to speak well, as quickly as I can	օգտակար է լավ խոսել, ինչպես արագ կարող եմ	NEED=օգտակար|լավ|խոսել|ինչպես|արագ
+hye_for_eng:S0029L02U01	I'm looking forward to speaking better as soon as I can	ես սպասելու եմ ավելի լավ խոսել, ինչպես արագ կարող եմ։	NEED=Ես|անհամբեր սպասում եմ|ավելի|լավ|խոսել|ինչպես|արագ	CAND=ես անհամբեր սպասում եմ եմ ավելի լավ խոսել, ինչպես արագ կարող եմ։
+hye_for_eng:S0029L02U05	why don't I like speaking well, because I'm not able to do it easily	ինչու ինձ դուր չի գալիս լավ խոսել, քանի որ չեմ կարող հեշտությամբ	NEED=ինձ դուր չի գալիս|լավ|խոսել|քանի որ|չեմ կարող|հեշտությամբ
+hye_for_eng:S0029L02U04	I want to help people speak well	ուզում եմ օգնելու մարդիկի խոսել լավ	NEED=ուզում եմ|մարդկանց|խոսել|լավ	CAND=ուզում եմ օգնելու մարդկանց խոսել լավ
+#SEED	S0030	I wanted to ask you something yesterday.	NEW=Ես երեկ ուզում էի քեզ մի բան հարցնել։
+hye_for_eng:S0030L01B01	yesterday	երեկ	NEED=երեկ
+hye_for_eng:S0030L01B02	speak Armenian yesterday	հայերեն խոսել երեկ	NEED=Հայերեն խոսել|խոսել|երեկ
+hye_for_eng:S0030L02B03	I wanted to learn	ուզեի սովորել	NEED=ուզում էի|սովորել	CAND=ուզում էի սովորել
+hye_for_eng:S0030L02B01	I wanted	ուզեի	NEED=ուզում էի	CAND=ուզում էի
+hye_for_eng:S0030L02B04	I wanted to meet yesterday	ուզեի հանդիպել երեկ	NEED=ուզում էի|հանդիպել|երեկ	CAND=ուզում էի հանդիպել երեկ
+hye_for_eng:S0030L02B02	I wanted to speak	ուզեի խոսել	NEED=ուզում էի|խոսել	CAND=ուզում էի խոսել
+hye_for_eng:S0030L02U02	I wanted to learn something	Ես ուզեի մի բան սովորել։	NEED=Ես|ուզում էի|մի բան|սովորել	CAND=Ես ուզում էի մի բան սովորել։
+hye_for_eng:S0030L02U01	I wanted to speak Armenian with you	Ես ուզեի հայերեն խոսել քեզ հետ։	NEED=Ես|ուզում էի|Հայերեն խոսել|խոսել|քեզ հետ	CAND=Ես ուզում էի հայերեն խոսել քեզ հետ։
+hye_for_eng:S0030L02U04	I wanted to try to speak	Ես ուզեի փորձել խոսել։	NEED=Ես|ուզում էի|փորձել|խոսել	CAND=Ես ուզում էի փորձել խոսել։
+hye_for_eng:S0030L02U03	I wanted to meet you yesterday	Ես ուզեի քեզ հետ հանդիպել երեկ։	NEED=Ես|ուզում էի|քեզ հետ|հանդիպել|երեկ	CAND=Ես ուզում էի քեզ հետ հանդիպել երեկ։
+hye_for_eng:S0030L02U05	I wanted to say something to you	Ես ուզեի մի բան ասել քեզ։	NEED=Ես|ուզում էի|մի բան|ասել	CAND=Ես ուզում էի մի բան ասել քեզ։
+hye_for_eng:S0030L03B03	I wanted to ask you	ուզեի քեզ հարցնել	NEED=ուզում էի|հարցնել	CAND=ուզում էի քեզ հարցնել
+hye_for_eng:S0030L03B02	I wanted to ask	ուզեի հարցնել	NEED=ուզում էի|հարցնել	CAND=ուզում էի հարցնել
+hye_for_eng:S0030L03B01	to ask	հարցնել	NEED=հարցնել
+hye_for_eng:S0030L03U04	do you want to ask me something?	Դու ուզում ես ինձ մի բան հարցնել։	NEED=Դու|ուզում ես|մի բան|հարցնել
+hye_for_eng:S0030L03U05	I'm trying to ask you something	Ես փորձում եմ քեզ մի բան հարցնել։	NEED=Ես|փորձում եմ|մի բան|հարցնել
+hye_for_eng:S0030L03U01	I wanted to ask you something	Ես ուզեի քեզ մի բան հարցնել։	NEED=Ես|ուզում էի|մի բան|հարցնել	CAND=Ես ուզում էի քեզ մի բան հարցնել։
+hye_for_eng:S0030L03U02	I wanted to ask you something yesterday	Ես երեկ ուզեի քեզ մի բան հարցնել։	NEED=Ես|երեկ|ուզում էի|մի բան|հարցնել	CAND=Ես երեկ ուզում էի քեզ մի բան հարցնել։

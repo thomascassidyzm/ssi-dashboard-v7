@@ -1,0 +1,411 @@
+#SEED	S0241	I don't want to give it to him.	NEW=Ես չեմ ուզում նրան այն տալ։
+hye_for_eng:S0241L01B01	don't want	չուզում	NEED=չեմ ուզում	CAND=չեմ ուզում
+hye_for_eng:S0241L01B03	yes don't want	այո չուզում	NEED=Այո|չեմ ուզում	CAND=այո չեմ ուզում
+hye_for_eng:S0241L01B02	not don't want	չի չուզում	NEED=չէ|չեմ ուզում	CAND=չէ չեմ ուզում
+hye_for_eng:S0241L01U01	why don't want	ինչու չուզում	NEED=ինչու|չեմ ուզում	CAND=ինչու չեմ ուզում
+hye_for_eng:S0241L01U03	she doesn't want to give	Նա չուզում տալ	NEED=նա|չեմ ուզում|տալ	CAND=Նա չեմ ուզում տալ
+hye_for_eng:S0241L01U04	I don't want to give	Ես չուզում եմ տալ	NEED=Ես|չեմ ուզում|եմ|տալ	CAND=Ես չեմ ուզում եմ տալ
+hye_for_eng:S0241L01U02	I don't want	Ես չուզում եմ	NEED=Ես|չեմ ուզում|եմ	CAND=Ես չեմ ուզում եմ
+hye_for_eng:S0241L01U05	I don't want to give it to him	Ես չուզում եմ նրան այն տալ	NEED=Ես|չեմ ուզում|եմ|դա|տալ	CAND=Ես չեմ ուզում եմ նրան դա տալ
+#SEED	S0242	I want to give her more time.	NEW=Ես ուզում եմ նրան ավելի շատ ժամանակ տալ։
+#SEED	S0243	I'm going to ask for the same thing to eat.	NEW=Ես պիտի խնդրեմ նույն բանը ուտելու համար։
+hye_for_eng:S0243L01B03	I will ask for it	Ես խայնարկեմ	NEED=Ես|խնդրեմ	CAND=Ես խնդրեմ
+hye_for_eng:S0243L01B01	I will ask	խայնարկեմ	NEED=խնդրեմ	CAND=խնդրեմ
+hye_for_eng:S0243L01B02	not ask	չի խայնարկեմ	NEED=չէ|խնդրեմ	CAND=չէ խնդրեմ
+hye_for_eng:S0243L01U03	why ask	ինչու խայնարկեմ	NEED=ինչու|խնդրեմ	CAND=ինչու խնդրեմ
+hye_for_eng:S0243L01U01	yes ask	այո խայնարկեմ	NEED=Այո|խնդրեմ	CAND=այո խնդրեմ
+hye_for_eng:S0243L01U04	I'm going to ask	Ես պիտի խայնարկեմ	NEED=Ես|պիտի|խնդրեմ	CAND=Ես պիտի խնդրեմ
+hye_for_eng:S0243L01U05	I'm going to ask for the same thing	Ես պիտի խայնարկեմ նույնի բան	NEED=Ես|պիտի|խնդրեմ|նույն|բան	CAND=Ես պիտի խնդրեմ նույն բան
+hye_for_eng:S0243L01U02	going to ask	պիտի խայնարկեմ	NEED=պիտի|խնդրեմ	CAND=պիտի խնդրեմ
+hye_for_eng:S0243L02B03	something to eat	բան ուծել	NEED=բան|ուտել	CAND=բան ուտել
+hye_for_eng:S0243L02B02	not eat	չի ուծել	NEED=չէ|ուտել	CAND=չէ ուտել
+hye_for_eng:S0243L02B01	to eat	ուծել	NEED=ուտել	CAND=ուտել
+hye_for_eng:S0243L02U03	want to eat	ուզում եմ ուծել	NEED=ուզում եմ|ուտել	CAND=ուզում եմ ուտել
+hye_for_eng:S0243L02U02	why eat	ինչու ուծել	NEED=ինչու|ուտել	CAND=ինչու ուտել
+hye_for_eng:S0243L02U04	ask for something to eat	խայնարկեմ բան ուծել	NEED=խնդրեմ|բան|ուտել	CAND=խնդրեմ բան ուտել
+hye_for_eng:S0243L02U05	going to ask to eat	պիտի խայնարկեմ բան ուծել	NEED=պիտի|խնդրեմ|բան|ուտել	CAND=պիտի խնդրեմ բան ուտել
+hye_for_eng:S0243L02U01	yes eat	այո ուծել	NEED=Այո|ուտել	CAND=այո ուտել
+#SEED	S0244	I've learnt a lot already	NEW=Ես արդեն շատ եմ սովորել։
+hye_for_eng:S0244L01B01	already	արդյուն	NEED=արդեն շատ	CAND=արդեն շատ
+hye_for_eng:S0244L01B02	not already	չի արդյուն	NEED=չէ|արդեն շատ	CAND=չէ արդեն շատ
+hye_for_eng:S0244L01B03	already a lot	արդյուն շատ	NEED=արդեն շատ	CAND=արդեն շատ շատ
+hye_for_eng:S0244L01U01	yes already	այո արդյուն	NEED=Այո|արդեն շատ	CAND=այո արդեն շատ
+hye_for_eng:S0244L01U04	already learnt	արդյուն սովորել եմ	NEED=արդեն շատ|սովորել|եմ	CAND=արդեն շատ սովորել եմ
+hye_for_eng:S0244L01U02	why already	ինչու արդյուն	NEED=ինչու|արդեն շատ	CAND=ինչու արդեն շատ
+hye_for_eng:S0244L01U05	I've already learnt a lot	Ես արդյուն շատ սովորել եմ	NEED=Ես|արդեն շատ|սովորել|եմ	CAND=Ես արդեն շատ շատ սովորել եմ
+#SEED	S0245	I'm happy with how much I've done in a short time	NEW=Ես գոհ եմ թե որքան շատ բան եմ արել կարճ ժամանակում։
+hye_for_eng:S0245L01B03	yes happy	այո ուրախ	NEED=Այո|գոհ	CAND=այո գոհ
+hye_for_eng:S0245L01B02	not happy	չի ուրախ	NEED=չէ|գոհ	CAND=չէ գոհ
+hye_for_eng:S0245L01B01	happy	ուրախ	NEED=գոհ	CAND=գոհ
+hye_for_eng:S0245L01U02	why happy	ինչու ուրախ	NEED=ինչու|գոհ	CAND=ինչու գոհ
+hye_for_eng:S0245L01U01	she is happy	Նա ուրախ է	NEED=նա|գոհ|է	CAND=Նա գոհ է
+hye_for_eng:S0245L01U04	I'm happy to speak Armenian	ես ուրախ եմ հայերեն խոսել	NEED=Ես|գոհ|եմ|Հայերեն խոսել|խոսել	CAND=ես գոհ եմ հայերեն խոսել
+hye_for_eng:S0245L01U03	I am happy	Ես ուրախ եմ	NEED=Ես|գոհ|եմ	CAND=Ես գոհ եմ
+hye_for_eng:S0245L02B02	not short	չի կծարր	NEED=չէ|կարճ ժամանակ	CAND=չէ կարճ ժամանակ
+hye_for_eng:S0245L02B01	short	կծարր	NEED=կարճ ժամանակ	CAND=կարճ ժամանակ
+hye_for_eng:S0245L02B03	yes short	այո կծարր	NEED=Այո|կարճ ժամանակ	CAND=այո կարճ ժամանակ
+hye_for_eng:S0245L02U02	short time	կծարր ժամանակ	NEED=կարճ ժամանակ|ժամանակ	CAND=կարճ ժամանակ ժամանակ
+hye_for_eng:S0245L02U01	why short	ինչու կծարր	NEED=ինչու|կարճ ժամանակ	CAND=ինչու կարճ ժամանակ
+hye_for_eng:S0245L02U05	I did a lot in short time	շատ եմ արել կծարր ժամանակ	NEED=եմ|արել|կարճ ժամանակ|ժամանակ	CAND=շատ եմ արել կարճ ժամանակ ժամանակ
+hye_for_eng:S0245L03B03	yes in a time	այո ժամանակումյ	NEED=Այո|ժամանակում	CAND=այո ժամանակում
+hye_for_eng:S0245L03B02	not in a time	չի ժամանակումյ	NEED=չէ|ժամանակում	CAND=չէ ժամանակում
+hye_for_eng:S0245L03B01	in a time	ժամանակումյ	NEED=ժամանակում	CAND=ժամանակում
+hye_for_eng:S0245L03U01	why in a time	ինչու ժամանակումյ	NEED=ինչու|ժամանակում	CAND=ինչու ժամանակում
+hye_for_eng:S0245L03U03	done in a short time	արել կծարր ժամանակումյ	NEED=արել|կարճ ժամանակ|ժամանակում	CAND=արել կարճ ժամանակ ժամանակում
+hye_for_eng:S0245L03U04	I've done in a short time	շատ եմ արել կծարր ժամանակումյ	NEED=եմ|արել|կարճ ժամանակ|ժամանակում	CAND=շատ եմ արել կարճ ժամանակ ժամանակում
+hye_for_eng:S0245L03U02	in a short time	կծարր ժամանակումյ	NEED=կարճ ժամանակ|ժամանակում	CAND=կարճ ժամանակ ժամանակում
+hye_for_eng:S0245L03U05	I'm happy with how much I've done in a short time	Ես ուրախ եմ ինչպես շատ եմ արել կծարր ժամանակումյ	NEED=Ես|գոհ|եմ|ինչպես|արել|կարճ ժամանակ|ժամանակում	CAND=Ես գոհ եմ ինչպես շատ եմ արել կարճ ժամանակ ժամանակում
+#SEED	S0246	I wanted her to help you but she was too busy.	NEW=Ես ուզում էի որ նա քեզ օգնի, բայց շատ զբաղված էր։
+hye_for_eng:S0246L01B03	yes I was	այո էի	NEED=Այո|էի
+hye_for_eng:S0246L01B02	not I was	չէի	NEED=չէ|էի
+hye_for_eng:S0246L01B01	I was	էի	NEED=էի
+hye_for_eng:S0246L01U04	I wanted that	Ես ուզում էի որ	NEED=Ես|ուզում|էի|որտեղ
+hye_for_eng:S0246L01U02	I wanted	ուզում էի	NEED=ուզում|էի
+hye_for_eng:S0246L01U01	why I was	ինչու էի	NEED=ինչու|էի
+hye_for_eng:S0246L01U03	I was wanting	Ես ուզում էի	NEED=Ես|ուզում|էի
+hye_for_eng:S0246L02B01	let help	ոգնա	NEED=օգնի	CAND=օգնի
+hye_for_eng:S0246L02B03	she helps	Նա ոգնա	NEED=նա|օգնի	CAND=Նա օգնի
+hye_for_eng:S0246L02B02	not help	չի ոգնա	NEED=չէ|օգնի	CAND=չէ օգնի
+hye_for_eng:S0246L02U01	yes help	այո ոգնա	NEED=Այո|օգնի	CAND=այո օգնի
+hye_for_eng:S0246L02U02	why help	ինչու ոգնա	NEED=ինչու|օգնի	CAND=ինչու օգնի
+hye_for_eng:S0246L02U05	I wanted her to help you	ուզում էի որ նա քեզ ոգնա	NEED=ուզում|էի|որտեղ|նա|օգնի	CAND=ուզում էի որ նա քեզ օգնի
+hye_for_eng:S0246L02U03	let her help you	նա քեզ ոգնա	NEED=նա|օգնի	CAND=նա քեզ օգնի
+hye_for_eng:S0246L03B01	but	բայց	NEED=
+hye_for_eng:S0246L03B02	not but	չի բայց	NEED=չէ	CAND=չէ բայց
+hye_for_eng:S0246L03B03	but she	բայց նա	NEED=նա
+hye_for_eng:S0246L03U01	yes but	այո բայց	NEED=Այո
+hye_for_eng:S0246L03U03	why but	ինչու բայց	NEED=ինչու
+hye_for_eng:S0246L03U02	help but	ոգնա բայց	NEED=օգնի	CAND=օգնի բայց
+hye_for_eng:S0246L03U04	but she was	բայց նա էր	NEED=նա|պետք էր
+hye_for_eng:S0246L04B02	not busy	չի զասկված	NEED=չէ|շատ զբաղված	CAND=չէ շատ զբաղված
+hye_for_eng:S0246L04B03	too busy	շատ զասկված	NEED=շատ զբաղված	CAND=շատ շատ զբաղված
+hye_for_eng:S0246L04B01	busy	զասկված	NEED=շատ զբաղված	CAND=շատ զբաղված
+hye_for_eng:S0246L04U02	why busy	ինչու զասկված	NEED=ինչու|շատ զբաղված	CAND=ինչու շատ զբաղված
+hye_for_eng:S0246L04U05	but she was too busy	բայց նա շատ զասկված էր	NEED=նա|շատ զբաղված|պետք էր	CAND=բայց նա շատ շատ զբաղված էր
+hye_for_eng:S0246L04U01	yes busy	այո զասկված	NEED=Այո|շատ զբաղված	CAND=այո շատ զբաղված
+hye_for_eng:S0246L04U03	I was too busy	Ես շատ զասկված էի	NEED=Ես|շատ զբաղված|էի	CAND=Ես շատ շատ զբաղված էի
+hye_for_eng:S0246L04U04	she was too busy	նա շատ զասկված էր	NEED=նա|շատ զբաղված|պետք էր	CAND=նա շատ շատ զբաղված էր
+#SEED	S0247	I thought that book was fairly good.	NEW=Ես կարծում էի որ այն գիրքը բավականին լավ էր։
+hye_for_eng:S0247L01B02	not book	չի գիրքը	NEED=չէ|գիրքը	CAND=չէ գիրքը
+hye_for_eng:S0247L01B03	that book	այն գիրքը	NEED=դա|գիրքը	CAND=դա գիրքը
+hye_for_eng:S0247L01B01	book	գիրքը	NEED=գիրքը
+hye_for_eng:S0247L01U01	yes book	այո գիրքը	NEED=Այո|գիրքը
+hye_for_eng:S0247L01U02	why book	ինչու գիրքը	NEED=ինչու|գիրքը
+hye_for_eng:S0247L01U05	I thought that book was good	մտածում էի որ այն գիրքը լավ էր	NEED=կարծում են|էի|որտեղ|դա|գիրքը|լավ|պետք էր	CAND=մտածում էի որ դա գիրքը լավ էր
+hye_for_eng:S0247L01U03	she likes the book	Նա սիրում գիրքը	NEED=նա|սիրում|գիրքը
+hye_for_eng:S0247L01U04	that book was good	այն գիրքը լավ էր	NEED=դա|գիրքը|լավ|պետք էր	CAND=դա գիրքը լավ էր
+hye_for_eng:S0247L02B03	fairly good	համարկեծով լավ	NEED=բավականին|լավ	CAND=բավականին լավ
+hye_for_eng:S0247L02B02	not fairly	չի համարկեծով	NEED=չէ|բավականին	CAND=չէ բավականին
+hye_for_eng:S0247L02B01	fairly	համարկեծով	NEED=բավականին	CAND=բավականին
+hye_for_eng:S0247L02U03	that book fairly good	այն գիրքը համարկեծով լավ	NEED=դա|գիրքը|բավականին|լավ	CAND=դա գիրքը բավականին լավ
+hye_for_eng:S0247L02U02	why fairly	ինչու համարկեծով	NEED=ինչու|բավականին	CAND=ինչու բավականին
+hye_for_eng:S0247L02U01	yes fairly	այո համարկեծով	NEED=Այո|բավականին	CAND=այո բավականին
+hye_for_eng:S0247L02U05	I thought fairly good	մտածում էի որ համարկեծով լավ	NEED=կարծում են|էի|որտեղ|բավականին|լավ	CAND=մտածում էի որ բավականին լավ
+hye_for_eng:S0247L02U04	that book was fairly good	այն գիրքը համարկեծով լավ էր	NEED=դա|գիրքը|բավականին|լավ|պետք էր	CAND=դա գիրքը բավականին լավ էր
+#SEED	S0248	I thought the film was complete rubbish and I want my money back.	NEW=Ես կարծում էի որ ֆիլմը լրիվ աղբ էր և ուզում եմ իմ դրամը հետ ստանալ։
+hye_for_eng:S0248L01B03	that film	այն ֆիլմը	NEED=դա|ֆիլմը	CAND=դա ֆիլմը
+hye_for_eng:S0248L01B01	film	ֆիլմը	NEED=ֆիլմը
+hye_for_eng:S0248L01B02	not film	չի ֆիլմը	NEED=չէ|ֆիլմը	CAND=չէ ֆիլմը
+hye_for_eng:S0248L01U03	she likes the film	Նա սիրում ֆիլմը	NEED=նա|սիրում|ֆիլմը
+hye_for_eng:S0248L01U01	yes film	այո ֆիլմը	NEED=Այո|ֆիլմը
+hye_for_eng:S0248L01U04	I like the film	Ես սիրում եմ ֆիլմը	NEED=Ես|սիրում եմ|ֆիլմը
+hye_for_eng:S0248L01U02	why film	ինչու ֆիլմը	NEED=ինչու|ֆիլմը
+hye_for_eng:S0248L02B01	complete	ամբողջ	NEED=լրիվ	CAND=լրիվ
+hye_for_eng:S0248L02B02	not complete	չի ամբողջ	NEED=չէ|լրիվ	CAND=չէ լրիվ
+hye_for_eng:S0248L02B03	yes complete	այո ամբողջ	NEED=Այո|լրիվ	CAND=այո լրիվ
+hye_for_eng:S0248L02U01	why complete	ինչու ամբողջ	NEED=ինչու|լրիվ	CAND=ինչու լրիվ
+hye_for_eng:S0248L02U03	that film complete	այն ֆիլմը ամբողջ	NEED=դա|ֆիլմը|լրիվ	CAND=դա ֆիլմը լրիվ
+hye_for_eng:S0248L02U04	I want the complete film	ուզում եմ ամբողջ ֆիլմը	NEED=ուզում եմ|լրիվ|ֆիլմը	CAND=ուզում եմ լրիվ ֆիլմը
+hye_for_eng:S0248L02U02	complete film	ամբողջ ֆիլմը	NEED=լրիվ|ֆիլմը	CAND=լրիվ ֆիլմը
+hye_for_eng:S0248L02U05	I thought that was complete	մտածում էի որ այն ամբողջ էր	NEED=կարծում են|էի|որտեղ|դա|լրիվ|պետք էր	CAND=մտածում էի որ դա լրիվ էր
+hye_for_eng:S0248L03B02	not rubbish	չի անպետք	NEED=չէ|աղբ	CAND=չէ աղբ
+hye_for_eng:S0248L03B03	yes rubbish	այո անպետք	NEED=Այո|աղբ	CAND=այո աղբ
+hye_for_eng:S0248L03B01	rubbish	անպետք	NEED=աղբ	CAND=աղբ
+hye_for_eng:S0248L03U03	not complete rubbish	չի ամբողջ անպետք	NEED=չէ|ամբողջ|աղբ	CAND=չէ ամբողջ աղբ
+hye_for_eng:S0248L03U01	why rubbish	ինչու անպետք	NEED=ինչու|աղբ	CAND=ինչու աղբ
+hye_for_eng:S0248L03U04	the film was rubbish	ֆիլմը ամբողջ անպետք էր	NEED=ֆիլմը|ամբողջ|աղբ|պետք էր	CAND=ֆիլմը ամբողջ աղբ էր
+hye_for_eng:S0248L03U02	complete rubbish	ամբողջ անպետք	NEED=ամբողջ|աղբ	CAND=ամբողջ աղբ
+hye_for_eng:S0248L03U05	I thought that was complete rubbish	մտածում էի որ ամբողջ անպետք էր	NEED=կարծում են|էի|որտեղ|ամբողջ|աղբ|պետք էր	CAND=մտածում էի որ ամբողջ աղբ էր
+hye_for_eng:S0248L04B03	my money	իմ դրամը	NEED=իմ|իմ դրամը
+hye_for_eng:S0248L04B02	not money	չի դրամը	NEED=չէ|իմ դրամը	CAND=չէ դրամը
+hye_for_eng:S0248L04B01	money	դրամը	NEED=իմ դրամը
+hye_for_eng:S0248L04U01	yes money	այո դրամը	NEED=Այո|իմ դրամը
+hye_for_eng:S0248L04U04	I want my money	ուզում եմ իմ դրամը	NEED=ուզում եմ|իմ|իմ դրամը
+hye_for_eng:S0248L04U02	why money	ինչու դրամը	NEED=ինչու|իմ դրամը
+hye_for_eng:S0248L05B03	yes back	այո հեզ	NEED=Այո|հետ	CAND=այո հետ
+hye_for_eng:S0248L05B02	not back	չի հեզ	NEED=չէ|հետ	CAND=չէ հետ
+hye_for_eng:S0248L05B01	back	հեզ	NEED=հետ	CAND=հետ
+hye_for_eng:S0248L05U05	I want my money back and the film was rubbish	ուզում եմ իմ դրամը հեզ և ֆիլմը ամբողջ անպետք էր	NEED=ուզում եմ|իմ|իմ դրամը|հետ|ֆիլմը|ամբողջ|աղբ|պետք էր	CAND=ուզում եմ իմ դրամը հետ և ֆիլմը ամբողջ աղբ էր
+hye_for_eng:S0248L05U01	why back	ինչու հեզ	NEED=ինչու|հետ	CAND=ինչու հետ
+hye_for_eng:S0248L05U02	money back	դրամը հեզ	NEED=իմ դրամը|հետ	CAND=դրամը հետ
+hye_for_eng:S0248L05U03	my money back	իմ դրամը հեզ	NEED=իմ|իմ դրամը|հետ	CAND=իմ դրամը հետ
+hye_for_eng:S0248L05U04	I want my money back	ուզում եմ իմ դրամը հեզ	NEED=ուզում եմ|իմ|իմ դրամը|հետ	CAND=ուզում եմ իմ դրամը հետ
+#SEED	S0249	I want you to help me before you go.	NEW=Ես ուզում եմ որ դու ինձ օգնես մինչև գնաս։
+hye_for_eng:S0249L01B03	yes I want	այո ուզեմ	NEED=Այո|ուզում եմ	CAND=այո ուզում եմ
+hye_for_eng:S0249L01B02	not I want	չի ուզեմ	NEED=չէ|ուզում եմ	CAND=չէ ուզում եմ
+hye_for_eng:S0249L01B01	I want	ուզեմ	NEED=ուզում եմ	CAND=ուզում եմ
+hye_for_eng:S0249L01U03	I want you	Ես ուզեմ որ դու	NEED=Ես|ուզում եմ|որտեղ|դու	CAND=Ես ուզում եմ որ դու
+hye_for_eng:S0249L01U01	why I want	ինչու ուզեմ	NEED=ինչու|ուզում եմ	CAND=ինչու ուզում եմ
+hye_for_eng:S0249L01U02	I want that	Ես ուզեմ որ	NEED=Ես|ուզում եմ|որտեղ	CAND=Ես ուզում եմ որ
+hye_for_eng:S0249L02B03	you help me	օգնես ինձ	NEED=օգնես|ինձ
+hye_for_eng:S0249L02B02	not you help	չի օգնես	NEED=չէ|օգնես	CAND=չէ օգնես
+hye_for_eng:S0249L02B01	you help	օգնես	NEED=օգնես
+hye_for_eng:S0249L02U01	yes you help	այո օգնես	NEED=Այո|օգնես
+hye_for_eng:S0249L02U03	before you help	մինչև օգնես	NEED=մինչև|օգնես
+hye_for_eng:S0249L02U05	I want you to help me before	Ես ուզեմ որ դու օգնես ինձ մինչև	NEED=Ես|ուզում եմ|որտեղ|դու|օգնես|ինձ|մինչև	CAND=Ես ուզում եմ որ դու օգնես ինձ մինչև
+hye_for_eng:S0249L02U02	why you help	ինչու օգնես	NEED=ինչու|օգնես
+hye_for_eng:S0249L02U04	I want you to help me	ուզեմ որ դու օգնես ինձ	NEED=ուզում եմ|որտեղ|դու|օգնես|ինձ	CAND=ուզում եմ որ դու օգնես ինձ
+hye_for_eng:S0249L03B01	you go	գնաս	NEED=գնաս
+hye_for_eng:S0249L03B02	not go	չի գնաս	NEED=չէ|գնաս	CAND=չէ գնաս
+hye_for_eng:S0249L03B03	yes go	այո գնաս	NEED=Այո|գնաս
+hye_for_eng:S0249L03U01	why go	ինչու գնաս	NEED=ինչու|գնաս
+hye_for_eng:S0249L03U02	before you go	մինչև գնաս	NEED=մինչև|գնաս
+hye_for_eng:S0249L03U04	I want you to help before you go	ուզեմ որ դու օգնես ինձ մինչև գնաս	NEED=ուզում եմ|որտեղ|դու|օգնես|ինձ|մինչև|գնաս	CAND=ուզում եմ որ դու օգնես ինձ մինչև գնաս
+hye_for_eng:S0249L03U03	help before you go	օգնես ինձ մինչև գնաս	NEED=օգնես|ինձ|մինչև|գնաս
+hye_for_eng:S0249L03U05	I want you to help me before you go	Ես ուզեմ որ դու օգնես ինձ մինչև գնաս	NEED=Ես|ուզում եմ|որտեղ|դու|օգնես|ինձ|մինչև|գնաս	CAND=Ես ուզում եմ որ դու օգնես ինձ մինչև գնաս
+#SEED	S0250	Can you tell me something else before I answer?	NEW=Կարող ես ինձ այլ բան ասել մինչև ես պատասխանեմ?
+hye_for_eng:S0250L01B02	not I answer	չի պատասխանեմ	NEED=չէ|պատասխանեմ	CAND=չէ պատասխանեմ
+hye_for_eng:S0250L01B01	I answer	պատասխանեմ	NEED=պատասխանեմ
+hye_for_eng:S0250L01B03	yes I answer	այո պատասխանեմ	NEED=Այո|պատասխանեմ
+hye_for_eng:S0250L01U02	before I answer	մինչև ես պատասխանեմ	NEED=մինչև|Ես|պատասխանեմ
+hye_for_eng:S0250L01U04	tell me before I answer	ասել ինձ մինչև ես պատասխանեմ	NEED=ասել|ինձ|մինչև|Ես|պատասխանեմ
+hye_for_eng:S0250L01U01	why I answer	ինչու պատասխանեմ	NEED=ինչու|պատասխանեմ
+hye_for_eng:S0250L01U03	I want to answer	ուզում եմ պատասխանեմ	NEED=ուզում եմ|պատասխանեմ
+hye_for_eng:S0250L01U05	can you tell me before I answer	կարող ես ասել ինձ մինչև ես պատասխանեմ	NEED=կարող|Ես|ասել|ինձ|մինչև|պատասխանեմ
+#SEED	S0251	I don't want to find out until after we finish.	NEW=Ես չեմ ուզում իմանալ մինչև մենք ավարտենք։
+hye_for_eng:S0251L01B01	I don't want to know	Ես չուզում եմ իմանալ	NEED=Ես չեմ ուզում իմանալ	CAND=Ես չեմ ուզում իմանալ
+hye_for_eng:S0251L01B03	they said I don't want to find out	են Ես չուզում եմ իմանալ	NEED=Ես չեմ ուզում իմանալ	CAND=են Ես չեմ ուզում իմանալ
+hye_for_eng:S0251L01B02	he said I don't want to find out	Նա Ես չուզում եմ իմանալ	NEED=նա|Ես չեմ ուզում իմանալ	CAND=Նա Ես չեմ ուզում իմանալ
+hye_for_eng:S0251L01U04	I know, I don't want to find out	գիտեմ Ես չուզում եմ իմանալ	NEED=գիտեմ|Ես չեմ ուզում իմանալ	CAND=գիտեմ Ես չեմ ուզում իմանալ
+hye_for_eng:S0251L01U01	I don't want to find out, I know	Ես չուզում եմ իմանալ գիտեմ	NEED=Ես չեմ ուզում իմանալ|գիտեմ	CAND=Ես չեմ ուզում իմանալ գիտեմ
+hye_for_eng:S0251L02B01	until we finish	մինչև մենք ավարտենք	NEED=մինչև մենք ավարտենք
+hye_for_eng:S0251L02B02	until we finish - he	մինչև մենք ավարտենք Նա	NEED=մինչև մենք ավարտենք|նա
+hye_for_eng:S0251L02B03	I don't want to know until we finish - he	Ես չուզում եմ իմանալ մինչև մենք ավարտենք Նա	NEED=Ես չեմ ուզում իմանալ|մինչև մենք ավարտենք|նա	CAND=Ես չեմ ուզում իմանալ մինչև մենք ավարտենք Նա
+hye_for_eng:S0251L02U01	I don't want to find out until we finish	Ես չուզում եմ իմանալ մինչև մենք ավարտենք	NEED=Ես չեմ ուզում իմանալ|մինչև մենք ավարտենք	CAND=Ես չեմ ուզում իմանալ մինչև մենք ավարտենք
+#SEED	S0252	When will you be ready to start?	NEW=Երբ պատրաստ կլինես սկսելու?
+hye_for_eng:S0252L01B03	they said when will you be ready	են Երբ պատրաստ կես	NEED=Երբ պատրաստ կլինես
+hye_for_eng:S0252L01B02	he said when will you be ready	Նա Երբ պատրաստ կես	NEED=նա|Երբ պատրաստ կլինես
+hye_for_eng:S0252L01B01	when will you be ready	Երբ պատրաստ կես	NEED=Երբ պատրաստ կլինես
+hye_for_eng:S0252L01U01	when will you be ready to start?	Երբ պատրաստ կես սկսել?	NEED=Երբ պատրաստ կլինես|սկսել
+#SEED	S0253	I should be ready in a few minutes.	NEW=Ինձ պետք է պատրաստ լինել մի քանի րոպեից։
+hye_for_eng:S0253L01B03	yes to be	այո լինենայ	NEED=Այո|լինել	CAND=այո լինել
+hye_for_eng:S0253L01B02	not to be	չի լինենայ	NEED=չէ|լինել	CAND=չէ լինել
+hye_for_eng:S0253L01U01	why to be	ինչու լինենայ	NEED=ինչու|լինել	CAND=ինչու լինել
+hye_for_eng:S0253L01U05	she should be ready	Նա պետք է պատրաստ լինենայ	NEED=նա|պետք|է|լինել	CAND=Նա պէտք է պատրաստ լինէնայ
+hye_for_eng:S0253L01U04	want to be ready	ուզում եմ պատրաստ լինենայ	NEED=ուզում եմ|լինել	CAND=ուզում եմ պատրաստ լինել
+hye_for_eng:S0253L01U03	I should be ready	Ես պետք է պատրաստ լինենայ	NEED=Ես|պետք|է|լինել	CAND=Ես պէտք է պատրաստ լինէնայ
+hye_for_eng:S0253L02B03	yes minutes	այո րոպեի	NEED=Այո|րոպե	CAND=այո րոպե
+hye_for_eng:S0253L02B02	not minutes	չի րոպեի	NEED=չէ|րոպե	CAND=չէ րոպե
+hye_for_eng:S0253L02B01	minutes	րոպեի	NEED=րոպե	CAND=րոպե
+hye_for_eng:S0253L02U02	a few minutes	մի քանի րոպեի	NEED=քանի|րոպե	CAND=մի քանի րոպե
+hye_for_eng:S0253L02U01	why minutes	ինչու րոպեի	NEED=ինչու|րոպե	CAND=ինչու րոպե
+hye_for_eng:S0253L02U04	ready in a few minutes	պատրաստ լինենայ մի քանի րոպեի մեջ	NEED=լինել|քանի|րոպե|կեսին	CAND=պատրաստ լինել մի քանի րոպե կեսին
+hye_for_eng:S0253L02U03	in a few minutes	մի քանի րոպեի մեջ	NEED=քանի|րոպե|կեսին	CAND=մի քանի րոպե կեսին
+hye_for_eng:S0253L02U05	I should be ready in a few minutes	Ես պետք է պատրաստ լինենայ մի քանի րոպեի մեջ	NEED=Ես|պետք|է|լինել|քանի|րոպե|կեսին	CAND=Ես պէտք է պատրաստ լինէնայ մի քանի րոպէի մէջ
+#SEED	S0254	I've been ready since this morning.	NEW=Ես պատրաստ եմ այս առավոտից։
+hye_for_eng:S0254L01B01	this	այս	NEED=այս
+hye_for_eng:S0254L01B03	yes this	այո այս	NEED=Այո|այս
+hye_for_eng:S0254L01B02	not this	չի այս	NEED=չէ|այս	CAND=չէ այս
+hye_for_eng:S0254L01U01	why this	ինչու այս	NEED=ինչու|այս
+hye_for_eng:S0254L01U06	I like this	սիրում եմ այս	NEED=սիրում եմ|այս
+hye_for_eng:S0254L01U03	I want this	ուզում եմ այս	NEED=ուզում եմ|այս
+hye_for_eng:S0254L02B01	since morning	առավոտից	NEED=առավոտից
+hye_for_eng:S0254L02B02	not since morning	չի առավոտից	NEED=չէ|առավոտից	CAND=չէ առավոտից
+hye_for_eng:S0254L02B03	this morning	այս առավոտից	NEED=Այս|առավոտից
+hye_for_eng:S0254L02U02	why since morning	ինչու առավոտից	NEED=ինչու|առավոտից
+hye_for_eng:S0254L02U01	yes since morning	այո առավոտից	NEED=Այո|առավոտից
+hye_for_eng:S0254L02U03	ready since morning	պատրաստ եմ առավոտից	NEED=եմ|առավոտից
+hye_for_eng:S0254L02U04	ready since this morning	պատրաստ եմ այս առավոտից	NEED=եմ|Այս|առավոտից
+hye_for_eng:S0254L02U05	I've been ready since this morning	Ես պատրաստ եմ այս առավոտից	NEED=Ես|եմ|Այս|առավոտից
+#SEED	S0255	When do you think you'll be ready to leave?	NEW=Երբ ես կարծում որ պատրաստ կլինես գնալու?
+#SEED	S0256	I think I'll be ready in less than an hour.	NEW=Ես կարծում եմ որ պատրաստ եմ լինելու մեկ ժամից պակաս ժամանակում։
+hye_for_eng:S0256L02B01	an hour	ժամից	NEED=ժամից
+hye_for_eng:S0256L02B02	to be ready in one hour	պատրաստ եմ լինել մեկ ժամից	NEED=պատրաստ|եմ|լինել|մեկ|ժամից
+hye_for_eng:S0256L02B03	be ready in one hour	Ես պատրաստ եմ լինել մեկ ժամից	NEED=Ես|պատրաստ|եմ|լինել|մեկ|ժամից
+hye_for_eng:S0256L02U04	I think I'll be ready in an hour	Ես մտածում եմ պատրաստ եմ լինել մեկ ժամից	NEED=Ես|կարծում են|եմ|պատրաստ|լինել|մեկ|ժամից
+hye_for_eng:S0256L02U02	I want to be ready in an hour	Ես ուզում եմ պատրաստ եմ լինել մեկ ժամից	NEED=Ես|ուզում եմ|պատրաստ|եմ|լինել|մեկ|ժամից
+hye_for_eng:S0256L02U05	I want one hour to be ready	Ես ուզում եմ մեկ ժամից պատրաստ լինել	NEED=Ես|ուզում եմ|մեկ|ժամից|պատրաստ|լինել
+hye_for_eng:S0256L03B01	fewer than	պակե	NEED=պակաս	CAND=պակաս
+hye_for_eng:S0256L03B02	fewer than an hour	մեկ ժամից պակե	NEED=մեկ|ժամից|պակաս	CAND=մեկ ժամից պակաս
+hye_for_eng:S0256L03B03	ready in fewer than an hour	պատրաստ եմ լինել մեկ ժամից պակե	NEED=պատրաստ|եմ|լինել|մեկ|ժամից|պակաս	CAND=պատրաստ եմ լինել մեկ ժամից պակաս
+hye_for_eng:S0256L03U01	I think I'll be ready in less than an hour	Ես մտածում եմ պատրաստ եմ լինել մեկ ժամից պակե	NEED=Ես|կարծում են|եմ|պատրաստ|լինել|մեկ|ժամից|պակաս	CAND=Ես մտածում եմ պատրաստ եմ լինել մեկ ժամից պակաս
+#SEED	S0257	I like that blue thing.	NEW=Ես սիրում եմ այն կապույտ բանը։
+hye_for_eng:S0257L01B01	thing	բանը	NEED=բան
+hye_for_eng:S0257L01B03	want that thing	ուզում եմ այն բանը	NEED=ուզում եմ|դա|բան	CAND=ուզում եմ դա բանը
+hye_for_eng:S0257L01B02	that thing	այն բանը	NEED=դա|բան	CAND=դա բանը
+hye_for_eng:S0257L01U03	I think that thing is good	Ես մտածում եմ այն բանը	NEED=Ես|կարծում են|եմ|դա|բան	CAND=Ես մտածում եմ դա բանը
+hye_for_eng:S0257L01U01	I like that thing	Ես սիրում եմ այն բանը	NEED=Ես|սիրում եմ|դա|բան	CAND=Ես սիրում եմ դա բանը
+hye_for_eng:S0257L01U04	I want that thing	Ես ուզում եմ այն բանը	NEED=Ես|ուզում եմ|դա|բան	CAND=Ես ուզում եմ դա բանը
+hye_for_eng:S0257L02B03	want that blue	ուզում եմ այն կարույտ	NEED=ուզում եմ|դա|կապույտ	CAND=ուզում եմ դա կապույտ
+hye_for_eng:S0257L02B02	that blue	այն կարույտ	NEED=դա|կապույտ	CAND=դա կապույտ
+hye_for_eng:S0257L02B01	blue	կարույտ	NEED=կապույտ	CAND=կապույտ
+hye_for_eng:S0257L02U03	I think the blue thing is good	Ես մտածում եմ կարույտ բանը	NEED=Ես|կարծում են|եմ|կապույտ|բան	CAND=Ես մտածում եմ կապույտ բանը
+hye_for_eng:S0257L02U05	I like blue	Ես սիրում եմ կարույտ	NEED=Ես|սիրում եմ|կապույտ	CAND=Ես սիրում եմ կապույտ
+hye_for_eng:S0257L02U04	I want the blue thing	Ես ուզում եմ այն կարույտ բանը	NEED=Ես|ուզում եմ|դա|կապույտ|բան	CAND=Ես ուզում եմ դա կապույտ բանը
+hye_for_eng:S0257L02U01	I like that blue thing	Ես սիրում եմ այն կարույտ բանը	NEED=Ես|սիրում եմ|դա|կապույտ|բան	CAND=Ես սիրում եմ դա կապույտ բանը
+hye_for_eng:S0257L03B03	I like blue	Ես սիրում եմ կարույտ	NEED=Ես|սիրում եմ|կապույտ	CAND=Ես սիրում եմ կապույտ
+hye_for_eng:S0257L03B02	I like that	Ես սիրում եմ այն	NEED=Ես|սիրում եմ|դա	CAND=Ես սիրում եմ դա
+hye_for_eng:S0257L03B01	I like	սիրում եմ	NEED=սիրում եմ
+hye_for_eng:S0257L03U03	I think I like that blue thing	Ես մտածում եմ սիրում եմ այն կարույտ բանը	NEED=Ես|կարծում են|եմ|սիրում եմ|դա|կապույտ|բան	CAND=Ես մտածում եմ սիրում եմ դա կապույտ բանը
+hye_for_eng:S0257L03U01	I like that blue thing	Ես սիրում եմ այն կարույտ բանը	NEED=Ես|սիրում եմ|դա|կապույտ|բան	CAND=Ես սիրում եմ դա կապույտ բանը
+#SEED	S0258	What's that blue thing over there?	NEW=Ինչ է այն կապույտ բանը այնտեղ?
+hye_for_eng:S0258L01B01	over there	այնտեղ	NEED=այնտեղ
+hye_for_eng:S0258L01B02	not over there	չի այնտեղ	NEED=չէ|այնտեղ	CAND=չէ այնտեղ
+hye_for_eng:S0258L01B03	that over there	այն այնտեղ	NEED=դա|այնտեղ	CAND=դա դատեղ
+hye_for_eng:S0258L01U02	why over there	ինչու այնտեղ	NEED=ինչու|այնտեղ
+hye_for_eng:S0258L01U01	yes over there	այո այնտեղ	NEED=Այո|այնտեղ
+hye_for_eng:S0258L01U06	I want to go over there	ուզում եմ գնալ այնտեղ	NEED=ուզում եմ|գնալ|այնտեղ
+hye_for_eng:S0258L01U05	that blue thing over there	այն կարույտ բանը այնտեղ	NEED=դա|կապույտ|բան|այնտեղ	CAND=դա կապույտ բանը դատեղ
+#SEED	S0259	An idea.	NEW=Մի գաղափար։
+hye_for_eng:S0259L01B03	a good idea	Մի լավ գաղասարկ	NEED=լավ|գաղափար	CAND=Մի լավ գաղափար
+hye_for_eng:S0259L01B01	idea	գաղասարկ	NEED=գաղափար	CAND=գաղափար
+hye_for_eng:S0259L01B02	good idea	լավ գաղասարկ	NEED=լավ|գաղափար	CAND=լավ գաղափար
+hye_for_eng:S0259L01U03	I want a good idea	Ես ուզում եմ Մի լավ գաղասարկ	NEED=Ես|ուզում եմ|լավ|գաղափար	CAND=Ես ուզում եմ Մի լավ գաղափար
+hye_for_eng:S0259L01U01	I think it's a good idea	Ես մտածում եմ Մի լավ գաղասարկ	NEED=Ես|կարծում են|եմ|լավ|գաղափար	CAND=Ես մտածում եմ Մի լավ գաղափար
+#SEED	S0260	I don't have the faintest idea.	NEW=Ես նույնիսկ գաղափար չունեմ։
+hye_for_eng:S0260L01B02	I don't have an idea	չունեմ գաղասարկ	NEED=չունեմ|գաղափար	CAND=չունեմ գաղափար
+hye_for_eng:S0260L01B03	I don't have any good idea	Ես չունեմ լավ գաղասարկ	NEED=Ես|չունեմ|լավ|գաղափար	CAND=Ես չունեմ լավ գաղափար
+hye_for_eng:S0260L01B01	I don't have	չունեմ	NEED=չունեմ
+hye_for_eng:S0260L01U01	I don't have a good idea	չունեմ լավ գաղասարկ	NEED=չունեմ|լավ|գաղափար	CAND=չունեմ լավ գաղափար
+hye_for_eng:S0260L01U05	I don't have a single idea	Ես չունեմ Մի լավ գաղասարկ	NEED=Ես|չունեմ|լավ|գաղափար	CAND=Ես չունեմ Մի լավ գաղափար
+hye_for_eng:S0260L01U03	I think I don't have an idea	Ես մտածում եմ գաղասարկ չունեմ	NEED=Ես|կարծում են|եմ|գաղափար|չունեմ	CAND=Ես մտածում եմ գաղափար չունեմ
+hye_for_eng:S0260L02B03	not even a good idea	նույնիսկ լավ գաղասարկ	NEED=նույնիսկ|լավ|գաղափար	CAND=նույնիսկ լավ գաղափար
+hye_for_eng:S0260L02B02	not even an idea	նույնիսկ գաղասարկ	NEED=նույնիսկ|գաղափար	CAND=նույնիսկ գաղափար
+hye_for_eng:S0260L02B01	not even	նույնիսկ	NEED=նույնիսկ
+hye_for_eng:S0260L02U02	not even one idea	նույնիսկ Մի գաղասարկ	NEED=նույնիսկ|գաղափար	CAND=նույնիսկ Մի գաղափար
+hye_for_eng:S0260L02U04	I don't have even one idea	Ես նույնիսկ Մի գաղասարկ չունեմ	NEED=Ես|նույնիսկ|գաղափար|չունեմ	CAND=Ես նույնիսկ Մի գաղափար չունեմ
+hye_for_eng:S0260L02U01	I don't have the faintest idea	Ես նույնիսկ գաղասարկ չունեմ	NEED=Ես|նույնիսկ|գաղափար|չունեմ	CAND=Ես նույնիսկ գաղափար չունեմ
+#SEED	S0261	I think it might be something important.	NEW=Ես կարծում եմ որ գուցե դա կարևոր բան է։
+hye_for_eng:S0261L01B03	a significant thing	մի կարևոր բան	NEED=կարևոր|բան
+hye_for_eng:S0261L01B02	something significant	կարևոր բան	NEED=կարևոր|բան
+hye_for_eng:S0261L01B01	significant	կարևոր	NEED=կարևոր
+hye_for_eng:S0261L01U01	I think that is significant	Ես մտածում եմ որ կարևոր է	NEED=Ես|կարծում են|եմ|որտեղ|կարևոր|է	CAND=Ես մտածում էմ որ կարևոր է
+hye_for_eng:S0261L01U05	something significant is good	կարևոր բան լավ է	NEED=կարևոր|բան|լավ|է
+hye_for_eng:S0261L01U03	I want something significant	Ես ուզում եմ մի կարևոր բան	NEED=Ես|ուզում եմ|կարևոր|բան
+hye_for_eng:S0261L02B02	might be significant	գուցե կարևոր	NEED=գուցե|կարևոր
+hye_for_eng:S0261L02B01	might be	գուցե	NEED=գուցե
+hye_for_eng:S0261L02B03	might be something significant	գուցե մի կարևոր բան	NEED=գուցե|կարևոր|բան
+hye_for_eng:S0261L02U03	I think it might be good	Ես մտածում եմ որ գուցե լավ է	NEED=Ես|կարծում են|եմ|որտեղ|գուցե|լավ|է	CAND=Ես մտածում էմ որ գուցէ լավ է
+hye_for_eng:S0261L02U04	it might be a good thing	գուցե մի լավ բան է	NEED=գուցե|լավ|բան|է	CAND=գուցէ մի լավ բան է
+hye_for_eng:S0261L02U05	I think that might be something good	Ես մտածում եմ որ գուցե մի լավ բան է	NEED=Ես|կարծում են|եմ|որտեղ|գուցե|լավ|բան|է	CAND=Ես մտածում էմ որ գուցէ մի լավ բան է
+hye_for_eng:S0261L02U01	I think it might be something important	Ես մտածում եմ որ գուցե մի կարևոր բան է	NEED=Ես|կարծում են|եմ|որտեղ|գուցե|կարևոր|բան|է	CAND=Ես մտածում էմ որ գուցէ մի կարևոր բան է
+#SEED	S0262	Who was that man you were talking to yesterday?	NEW=Ով էր այն մարդը որի հետ խոսում էիր երեկ?
+hye_for_eng:S0262L01B03	who was speaking	Ով խոսում էր	NEED=Ով|խոսում|պետք էր
+hye_for_eng:S0262L01B01	who	Ով	NEED=Ով
+hye_for_eng:S0262L01B02	who was that?	Ով էր այն?	NEED=Ով|պետք էր|դա	CAND=Ով էր դա?
+hye_for_eng:S0262L01U05	who was speaking Armenian?	Ով Հայերեն խոսում էր?	NEED=Ով|Հայերեն խոսել|խոսում|պետք էր	CAND=Ով Հայերեն խոսել խոսում էր?
+hye_for_eng:S0262L01U01	who was speaking a lot?	Ով շատ խոսում էր?	NEED=Ով|շատ|խոսում|պետք էր
+hye_for_eng:S0262L01U03	who was speaking yesterday?	Ով խոսում էր երեկ?	NEED=Ով|խոսում|պետք էր|երեկ
+hye_for_eng:S0262L01U04	who was speaking Armenian	Ով խոսում էր Հայերեն	NEED=Ով|խոսում|պետք էր|Հայերեն խոսել	CAND=Ով խոսում էր Հայերեն խոսել
+hye_for_eng:S0262L02U08	why were you talking about him?	ինչու նրանից խոսում էր?	NEED=ինչու|որի հետ խոսում էիր
+hye_for_eng:S0262L02U06	were you talking about him yesterday?	նրանից խոսում էր երեկ?	NEED=որի հետ խոսում էիր|երեկ
+hye_for_eng:S0262L03B02	that man yesterday	այն մարդը երեկ	NEED=այն մարդը|երեկ
+hye_for_eng:S0262L03B01	that man	այն մարդը	NEED=այն մարդը
+hye_for_eng:S0262L03B03	who was that man?	Ով էր այն մարդը?	NEED=Ով|պետք էր|այն մարդը
+hye_for_eng:S0262L03U03	that man was speaking yesterday	այն մարդը խոսում էր երեկ	NEED=այն մարդը|խոսում|պետք էր|երեկ
+hye_for_eng:S0262L03U02	that man was speaking a lot	այն մարդը շատ խոսում էր	NEED=այն մարդը|շատ|խոսում|պետք էր
+hye_for_eng:S0262L03U05	who was that man you were talking to?	Ով էր այն մարդը որ նրանից խոսում էր?	NEED=Ով|պետք էր|այն մարդը|որտեղ|որի հետ խոսում էիր
+#SEED	S0263	I don't know who you mean.	NEW=Ես չգիտեմ ում նկատի ունես։
+hye_for_eng:S0263L01B02	I don't know well	չգիտեմ լավ	NEED=չգիտեմ|լավ
+hye_for_eng:S0263L01B01	I don't know	չգիտեմ	NEED=չգիտեմ
+hye_for_eng:S0263L01U04	but I don't know	բայց Ես չգիտեմ	NEED=բայց|Ես|չգիտեմ
+hye_for_eng:S0263L01U03	I don't know that well	Ես չգիտեմ լավ	NEED=Ես|չգիտեմ|լավ
+hye_for_eng:S0263L01U02	I don't know that	Ես չգիտեմ այն	NEED=Ես|չգիտեմ|դա	CAND=Ես չգիտեմ դա
+hye_for_eng:S0263L01U01	I don't know who	Ես չգիտեմ Ով	NEED=Ես|չգիտեմ|Ով
+hye_for_eng:S0263L02B02	who you mean well	ովես նսանում լավ	NEED=ում նկատի ունես|լավ	CAND=ում նկատի ունես լավ
+hye_for_eng:S0263L02B01	who you mean	ովես նսանում	NEED=ում նկատի ունես	CAND=ում նկատի ունես
+hye_for_eng:S0263L02B03	who you mean now	ովես նսանում հիմա	NEED=ում նկատի ունես|հիմա	CAND=ում նկատի ունես հիմա
+hye_for_eng:S0263L02U03	but I don't know who you mean	բայց Ես չգիտեմ ովես նսանում	NEED=բայց|Ես|չգիտեմ|ում նկատի ունես	CAND=բայց Ես չգիտեմ ում նկատի ունես
+hye_for_eng:S0263L02U05	I don't know who you mean in Armenian	Ես չգիտեմ ովես նսանում Հայերեն	NEED=Ես|չգիտեմ|ում նկատի ունես|Հայերեն խոսել	CAND=Ես չգիտեմ ում նկատի ունես Հայերեն խոսել
+hye_for_eng:S0263L02U01	I don't know who you mean	Ես չգիտեմ ովես նսանում	NEED=Ես|չգիտեմ|ում նկատի ունես	CAND=Ես չգիտեմ ում նկատի ունես
+#SEED	S0264	An old man.	NEW=Մի ծեր մարդ։
+#SEED	S0265	A friend.	NEW=Մի ընկեր։
+hye_for_eng:S0265L01B02	not friend	չի ընկեր	NEED=չէ|ընկեր	CAND=չէ ընկեր
+hye_for_eng:S0265L01B03	a friend	մի ընկեր	NEED=ընկեր
+hye_for_eng:S0265L01B01	friend	ընկեր	NEED=ընկեր
+hye_for_eng:S0265L01U01	yes friend	այո ընկեր	NEED=Այո|ընկեր
+hye_for_eng:S0265L01U05	I like a friend	Ես սիրում եմ մի ընկեր	NEED=Ես|սիրում եմ|ընկեր
+hye_for_eng:S0265L01U03	she is a friend	Նա մի ընկեր է	NEED=նա|ընկեր|է	CAND=Նա մի ընկէր է
+hye_for_eng:S0265L01U02	why friend	ինչու ընկեր	NEED=ինչու|ընկեր
+hye_for_eng:S0265L01U04	I know a friend	գիտեմ մի ընկեր	NEED=գիտեմ|ընկեր
+#SEED	S0266	He was an old friend of my father.	NEW=Նա իմ հոր հին ընկերն էր։
+hye_for_eng:S0266L01B01	father's	հայրի	NEED=հոր	CAND=հոր
+hye_for_eng:S0266L01B02	not father's	չի հայրի	NEED=չէ|հոր	CAND=չէ հոր
+hye_for_eng:S0266L01B03	my father's	իմ հայրի	NEED=իմ|հոր	CAND=իմ հոր
+hye_for_eng:S0266L01U03	my father's friend	իմ հայրի ընկեր	NEED=իմ|հոր|ընկեր	CAND=իմ հոր ընկեր
+hye_for_eng:S0266L01U02	why father's	ինչու հայրի	NEED=ինչու|հոր	CAND=ինչու հոր
+hye_for_eng:S0266L01U05	my father's old friend	իմ հայրի ծերի ընկեր	NEED=իմ|հոր|ծեր|ընկեր	CAND=իմ հոր ծեր ընկեր
+hye_for_eng:S0266L01U04	old father's friend	ծերի հայրի ընկեր	NEED=ծեր|հոր|ընկեր	CAND=ծեր հոր ընկեր
+hye_for_eng:S0266L01U01	yes father's	այո հայրի	NEED=Այո|հոր	CAND=այո հոր
+hye_for_eng:S0266L02B03	the friend was	ընկերըն էր	NEED=ընկերն|պետք էր
+hye_for_eng:S0266L02B01	the friend	ընկերըն	NEED=ընկերն
+hye_for_eng:S0266L02B02	not the friend	չի ընկերըն	NEED=չէ|ընկերն	CAND=չէ ընկերըն
+hye_for_eng:S0266L02U01	yes the friend	այո ընկերըն	NEED=Այո|ընկերն
+hye_for_eng:S0266L02U03	he was the friend	Նա ընկերըն էր	NEED=նա|ընկերն|պետք էր
+hye_for_eng:S0266L02U02	why the friend	ինչու ընկերըն	NEED=ինչու|ընկերն
+hye_for_eng:S0266L02U05	he was an old friend of my father	Նա իմ հայրի ծերի ընկերըն էր	NEED=նա|իմ|հոր|ծեր|ընկերն|պետք էր	CAND=Նա իմ հոր ծեր ընկերըն էր
+hye_for_eng:S0266L02U04	old friend of my father	իմ հայրի ծերի ընկերըն	NEED=իմ|հոր|ծեր|ընկերն	CAND=իմ հոր ծեր ընկերըն
+#SEED	S0267	Have you heard from your friend?	NEW=Լսել ես քո ընկերից?
+hye_for_eng:S0267L01U06	do you want to listen?	ուզում ես Լուսել?	NEED=ուզում ես|Լսել	CAND=ուզում ես Լսել?
+hye_for_eng:S0267L01U07	I enjoy listening	սիրում եմ Լուսել	NEED=սիրում եմ|Լսել	CAND=սիրում եմ Լսել
+hye_for_eng:S0267L01U08	I want to listen to Armenian	ես ուզում եմ Լուսել հայերեն	NEED=Ես|ուզում եմ|Լսել|Հայերեն խոսել	CAND=ես ուզում եմ Լսել հայերեն
+hye_for_eng:S0267L01U05	I want to listen	ես ուզում եմ Լուսել	NEED=Ես|ուզում եմ|Լսել	CAND=ես ուզում եմ Լսել
+hye_for_eng:S0267L02B01	from your friend	քո ընկերից	NEED=քո ընկերից
+hye_for_eng:S0267L02B03	from your friend yesterday	քո ընկերից երեկ	NEED=քո ընկերից|երեկ
+hye_for_eng:S0267L02B02	from your friend now	քո ընկերից հիմա	NEED=քո ընկերից|հիմա
+hye_for_eng:S0267L02U06	I want to learn from your friend	ես ուզում եմ սովորել քո ընկերից	NEED=Ես|ուզում եմ|սովորել|քո ընկերից
+hye_for_eng:S0267L02U03	I want to hear from your friend	Ես ուզում եմ Լուսել քո ընկերից	NEED=Ես|ուզում եմ|Լսել|քո ընկերից	CAND=Ես ուզում եմ Լսել քո ընկերից
+#SEED	S0268	Yes she sent me two emails last week.	NEW=Այո, նա ինձ երկու էլեկտրոնային նամակ ուղարկեց անցած շաբաթ։
+hye_for_eng:S0268L01B02	not emails	չի նամեր	NEED=չէ|էլեկտրոնային նամակ	CAND=չէ էլեկտրոնային նամակ
+hye_for_eng:S0268L01B01	emails	նամեր	NEED=էլեկտրոնային նամակ	CAND=էլեկտրոնային նամակ
+hye_for_eng:S0268L01U02	why emails	ինչու նամեր	NEED=ինչու|էլեկտրոնային նամակ	CAND=ինչու էլեկտրոնային նամակ
+hye_for_eng:S0268L01U01	yes emails	այո նամեր	NEED=Այո|էլեկտրոնային նամակ	CAND=այո էլեկտրոնային նամակ
+hye_for_eng:S0268L01U04	I know about emails	գիտեմ նամեր	NEED=գիտեմ|էլեկտրոնային նամակ	CAND=գիտեմ էլեկտրոնային նամակ
+hye_for_eng:S0268L01U03	two emails	երկու նամեր	NEED=երկու|էլեկտրոնային նամակ	CAND=երկու էլեկտրոնային նամակ
+hye_for_eng:S0268L02B02	not sent	չի ույարկեց	NEED=չէ|ուղարկեց	CAND=չէ ուղարկեց
+hye_for_eng:S0268L02B01	sent	ույարկեց	NEED=ուղարկեց	CAND=ուղարկեց
+hye_for_eng:S0268L02B03	she sent	նա ույարկեց	NEED=նա|ուղարկեց	CAND=նա ուղարկեց
+hye_for_eng:S0268L02U02	why sent	ինչու ույարկեց	NEED=ինչու|ուղարկեց	CAND=ինչու ուղարկեց
+hye_for_eng:S0268L02U03	she sent emails	նա ույարկեց նամեր	NEED=նա|ուղարկեց|էլեկտրոնային նամակ	CAND=նա ուղարկեց էլեկտրոնային նամակ
+hye_for_eng:S0268L02U01	yes sent	այո ույարկեց	NEED=Այո|ուղարկեց	CAND=այո ուղարկեց
+hye_for_eng:S0268L02U04	she sent me two	նա ինձ երկու ույարկեց	NEED=նա|ինձ|երկու|ուղարկեց	CAND=նա ինձ երկու ուղարկեց
+hye_for_eng:S0268L02U05	she sent me two emails	նա ինձ երկու նամեր ույարկեց	NEED=նա|ինձ|երկու|էլեկտրոնային նամակ|ուղարկեց	CAND=նա ինձ երկու էլեկտրոնային նամակ ուղարկեց
+hye_for_eng:S0268L03B02	not last	չի անծած	NEED=չէ	CAND=չէ անծած
+hye_for_eng:S0268L03B01	last	անծած	NEED=
+hye_for_eng:S0268L03U03	she sent last	նա ույարկեց անծած	NEED=նա|ուղարկեց	CAND=նա ուղարկեց անծած
+hye_for_eng:S0268L03U05	sent me emails last	նա ինձ նամեր ույարկեց անծած	NEED=նա|ինձ|էլեկտրոնային նամակ|ուղարկեց	CAND=նա ինձ էլեկտրոնային նամակ ուղարկեց անծած
+hye_for_eng:S0268L03U02	why last	ինչու անծած	NEED=ինչու
+hye_for_eng:S0268L03U01	yes last	այո անծած	NEED=Այո
+hye_for_eng:S0268L03U04	she sent emails last	նա ույարկեց նամեր անծած	NEED=նա|ուղարկեց|էլեկտրոնային նամակ	CAND=նա ուղարկեց էլեկտրոնային նամակ անծած
+hye_for_eng:S0268L04B01	week	շապատ	NEED=
+hye_for_eng:S0268L04B02	not week	չի շապատ	NEED=չէ	CAND=չէ շապատ
+hye_for_eng:S0268L04B03	yes week	այո շապատ	NEED=Այո
+hye_for_eng:S0268L04U01	why week	ինչու շապատ	NEED=ինչու
+hye_for_eng:S0268L04U02	last week	անծած շապատ	NEED=
+hye_for_eng:S0268L04U03	she sent last week	նա ույարկեց անծած շապատ	NEED=նա|ուղարկեց	CAND=նա ուղարկեց անծած շապատ
+hye_for_eng:S0268L04U04	she sent me emails last week	նա ինձ նամեր ույարկեց անծած շապատ	NEED=նա|ինձ|էլեկտրոնային նամակ|ուղարկեց	CAND=նա ինձ էլեկտրոնային նամակ ուղարկեց անծած շապատ
+hye_for_eng:S0268L04U05	sent two emails last week	նա ինձ երկու նամեր ույարկեց անծած շապատ	NEED=նա|ինձ|երկու|էլեկտրոնային նամակ|ուղարկեց	CAND=նա ինձ երկու էլեկտրոնային նամակ ուղարկեց անծած շապատ
+#SEED	S0269	Why don't you want to wait for your father?	NEW=Ինչու չես ուզում սպասել քո հորը?
+hye_for_eng:S0269L01B02	not your father	չի հայրյ	NEED=չէ|քո հորը	CAND=չէ քո հորը
+hye_for_eng:S0269L01B01	your father	հայրյ	NEED=քո հորը	CAND=քո հորը
+hye_for_eng:S0269L01B03	yes your father	այո հայրյ	NEED=Այո|քո հորը	CAND=այո քո հորը
+hye_for_eng:S0269L01U01	why your father	ինչու հայրյ	NEED=ինչու|քո հորը	CAND=ինչու քո հորը
+hye_for_eng:S0269L01U05	why don't you want to wait for your father	ինչու չուզում ես սպասել քո հայրյ	NEED=ինչու|չեմ ուզում|Ես|սպասել|քո|քո հորը	CAND=ինչու չեմ ուզում ես սպասել քո քո հորը
+hye_for_eng:S0269L01U03	wait for your father	սպասել քո հայրյ	NEED=սպասել|քո|քո հորը	CAND=սպասել քո քո հորը
+hye_for_eng:S0269L01U02	I know your father	գիտեմ քո հայրյ	NEED=գիտեմ|քո|քո հորը	CAND=գիտեմ քո քո հորը
+#SEED	S0270	Because I'm worried that I'm going to be late.	NEW=Որովհետև ես անհանգստանում եմ որ ուշանալու եմ։
+hye_for_eng:S0270L01B02	very worried	շատ անհանգստում	NEED=շատ|անհանգստանում	CAND=շատ անհանգստանում
+hye_for_eng:S0270L01B01	worried	անհանգստում	NEED=անհանգստանում	CAND=անհանգստանում
+hye_for_eng:S0270L01B03	worried now	անհանգստում հիմա	NEED=անհանգստանում|հիմա	CAND=անհանգստանում հիմա
+hye_for_eng:S0270L01U03	but I'm worried	բայց Ես անհանգստում եմ	NEED=բայց|Ես|անհանգստանում|եմ	CAND=բայց Ես անհանգստանում եմ
+hye_for_eng:S0270L01U02	I'm very worried	Ես շատ անհանգստում եմ	NEED=Ես|շատ|անհանգստանում|եմ	CAND=Ես շատ անհանգստանում եմ
+hye_for_eng:S0270L01U01	I'm worried	Ես անհանգստում եմ	NEED=Ես|անհանգստանում|եմ	CAND=Ես անհանգստանում եմ
+hye_for_eng:S0270L01U04	because I'm worried	որովհետև Ես անհանգստում եմ	NEED=որովհետև|Ես|անհանգստանում|եմ	CAND=որովհետև Ես անհանգստանում եմ
+hye_for_eng:S0270L01U05	I'm worried that I want to speak	Ես անհանգստում եմ որ ուզում եմ խոսել	NEED=Ես|անհանգստանում|եմ|որտեղ|ուզում եմ|խոսել	CAND=Ես անհանգստանում եմ որ ուզում եմ խոսել
+hye_for_eng:S0270L02B01	to be late	ուշածնեմ	NEED=ուշանալ	CAND=ուշանալ
+hye_for_eng:S0270L02B03	to be late now	ուշածնեմ հիմա	NEED=ուշանալ|հիմա	CAND=ուշանալ հիմա
+hye_for_eng:S0270L02B02	to be very late	շատ ուշածնեմ	NEED=շատ|ուշանալ	CAND=շատ ուշանալ
+hye_for_eng:S0270L02U03	because I'm going to be late	որովհետև Ես պիտի ուշածնեմ	NEED=որովհետև|Ես|պիտի|ուշանալ	CAND=որովհետև Ես պիտի ուշանալ
+hye_for_eng:S0270L02U05	I'm very worried I'll be late	Ես շատ անհանգստում եմ որ պիտի ուշածնեմ	NEED=Ես|շատ|անհանգստանում|եմ|որտեղ|պիտի|ուշանալ	CAND=Ես շատ անհանգստանում եմ որ պիտի ուշանալ
+hye_for_eng:S0270L02U01	I'm going to be late	Ես պիտի ուշածնեմ	NEED=Ես|պիտի|ուշանալ	CAND=Ես պիտի ուշանալ
+hye_for_eng:S0270L02U04	I'm worried that I'm going to be late	Ես անհանգստում եմ որ պիտի ուշածնեմ	NEED=Ես|անհանգստանում|եմ|որտեղ|պիտի|ուշանալ	CAND=Ես անհանգստանում եմ որ պիտի ուշանալ

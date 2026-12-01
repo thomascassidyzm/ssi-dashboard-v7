@@ -11,7 +11,7 @@ const fs = require('fs'); const path = require('path')
 const HERE = __dirname
 const seeds = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')).seeds.filter((s) => s.target_text)
 const plan = new Map()
-for (const f of fs.readdirSync(path.join(HERE, 'plan')).filter((f) => /^seeds-legos-.*\.tsv$/.test(f))) {
+for (const f of fs.readdirSync(path.join(HERE, 'plan')).filter((f) => /^(seeds-legos-|zz-).*\.tsv$/.test(f)).sort()) {
   for (const line of fs.readFileSync(path.join(HERE, 'plan', f), 'utf8').split('\n')) {
     const [id, text] = line.split('\t'); if (id && text && !id.endsWith('#comps') && !/^id$/.test(id)) plan.set(id.trim(), text.trim())
   }
