@@ -14,9 +14,11 @@
  *      TAKEN OUT again, Kai 2026-10-21 relaying Aran: artists must not see it for now.
  *      BACK IN, Aran 2026-12-01 (health plan v2.1, decision d15: "We'll be recording south soon,
  *      the necessary content needs to be in the recording booth for Eleri and Dan"), job #348·AN:
- *      a 'Health pod' step straight after Pod 1, the men's lines (Wil Hughes, GP Patient) on Dan,
+ *      a 'Health pod' step, the men's lines (Wil Hughes, GP Patient) on Dan,
  *      the women's (Nurse Siân, the Doctor) on Eleri. It is cast by the pod's own speaker list
  *      (pod-declared-cast.cjs), because no cast was ever saved for it.
+ *      MOVED, Aran 2026-12-01 16:46Z (job #360·AN): health now sits AFTER the New Welsh
+ *      (cym_sv2_for_eng) steps and before the 206 cym_s_for_eng seeds, on both booths.
  *
  * Eleri (cym_s_for_eng, human_eleri_cym_s), Kai 2026-10-21 (Aran's change of plan, job #467):
  * Pod 1 (finished), then the NEW content, cym_sv2_for_eng, in its natural order — seed
@@ -49,24 +51,26 @@ const POD_KINDS = new Set(['pod', 'takeg', 'podswap'])
 const ACTOR_QUEUES = {
   human_dan_cym_s: [
     { key: 'pod-1', title: 'Pod 1', courseCode: 'cym_s_for_eng', pod: 'pod-1' },
-    // Aran, 2026-12-01 (d15, job #348·AN): the South health pod, his men's lines, after Pod 1.
-    { key: 'health', title: 'Health pod', courseCode: 'cym_s_for_eng', pod: 'health' },
     // Kai, 2026-11-23 (cs #907): one live Southern practice phrase whose male slot is empty, named in
     // booth-wanted-phrases.cjs. A one-line step; it disappears from his queue once his take fills the slot.
     { key: 'wanted', title: 'One phrase for the live course', courseCode: 'cym_s_for_eng', kind: 'wantedphrase' },
     { key: 'sv2-seeds', title: 'New course: seed sentences', courseCode: 'cym_sv2_for_eng', kind: 'seed' },
     { key: 'sv2-legos', title: 'New course: LEGOs', courseCode: 'cym_sv2_for_eng', kind: 'lego' },
     { key: 'sv2-phrases', title: 'New course: practice phrases', courseCode: 'cym_sv2_for_eng', kind: 'phrase' },
+    // The South health pod, his men's lines (d15, job #348·AN), AFTER the New Welsh (cym_sv2) steps and
+    // before the 206 old seeds (Aran, 2026-12-01 16:46Z, job #360·AN).
+    { key: 'health', title: 'Health pod', courseCode: 'cym_s_for_eng', pod: 'health' },
     { key: 'seeds', title: 'Seed sentences', courseCode: 'cym_s_for_eng', kind: 'seed', role: 'target1' },
   ],
   // Pod 1, then cym_sv2 in its natural order, then the 206 cym_s seeds (job #467).
   human_eleri_cym_s: [
     { key: 'pod-1', title: 'Pod 1', courseCode: 'cym_s_for_eng', pod: 'pod-1' },
-    // Aran, 2026-12-01 (d15, job #348·AN): the South health pod, her women's lines, after Pod 1.
-    { key: 'health', title: 'Health pod', courseCode: 'cym_s_for_eng', pod: 'health' },
     { key: 'sv2-seeds', title: 'New course: seed sentences', courseCode: 'cym_sv2_for_eng', kind: 'seed' },
     { key: 'sv2-legos', title: 'New course: LEGOs', courseCode: 'cym_sv2_for_eng', kind: 'lego' },
     { key: 'sv2-phrases', title: 'New course: practice phrases', courseCode: 'cym_sv2_for_eng', kind: 'phrase' },
+    // The South health pod, her women's lines (d15, job #348·AN), AFTER the New Welsh (cym_sv2) steps and
+    // before the 206 old seeds (Aran, 2026-12-01 16:46Z, job #360·AN).
+    { key: 'health', title: 'Health pod', courseCode: 'cym_s_for_eng', pod: 'health' },
     { key: 'seeds', title: 'Seed sentences', courseCode: 'cym_s_for_eng', kind: 'seed', role: 'target2' },
   ],
 }
