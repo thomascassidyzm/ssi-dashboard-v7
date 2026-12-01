@@ -1219,6 +1219,44 @@ function isKnownVocabBreach(problem) {
 const FILLER_TAG_RE = /,\s*¿?[^,]{1,18}$/;
 
 /**
+ * A REQUIRED COMMA IS NOT A TAG (Kai, 1 Dec 2026 00:01Z, "Yes on the Slovak issues"; cs #937 found it).
+ * Slovak punctuation REQUIRES a comma before a subordinate clause and before adversative "ale"
+ * (Pravidlá slovenského pravopisu, JÚĽŠ SAV, Interpunkcia), so "nerozumiem, prečo" (I don't understand
+ * why) and "nemyslím si, že chcela" carry the stamp's shape without being one: 26 of 28 Slovak
+ * comma-tag rejects in the hold store were such clauses. When the text after the LAST comma OPENS
+ * with one of these words, it is a clause, not a filler tag, and the anti-template gate (canon P3)
+ * leaves it alone. Everything else after a comma is still a tag: "ďakujem, je to zábava" stays refused.
+ *
+ *   standalone: a clause word that may end the phrase on its own ("…, prečo" = "…why"), or open a longer one.
+ *   needsMore:  a conjunction that only opens a clause when something follows it ("…, ale" dangling is still a tag).
+ *   pairs:      "a" takes a comma only as "a preto / a tak / a to / a teda" (gradation); plain "…, a x" is still a tag.
+ *
+ * PER TARGET LANGUAGE, and only where a language's rule is known. A course whose target language is
+ * not listed here keeps the old behaviour exactly, so a Spanish "…, ¿no?" or "…, por favor" is refused as before.
+ */
+const REQUIRED_COMMA_CLAUSE_OPENERS = {
+  slk: {
+    standalone: ['prečo', 'čo', 'kde', 'kto', 'kedy', 'ako', 'koľko', 'kam', 'odkiaľ', 'ktorý', 'ktorá', 'ktoré', 'ktorí', 'akú', 'aký', 'aká', 'aké'],
+    needsMore: ['že', 'lebo', 'pretože', 'ale', 'keď', 'či', 'aby', 'hoci', 'ak', 'kým', 'ktorého', 'ktorú', 'ktorom', 'akoby', 'pokiaľ', 'keďže', 'než'],
+    pairs: { a: ['preto', 'tak', 'to', 'teda'] },
+  },
+};
+
+/** Is the text after the final comma a clause this target language requires a comma before? Pure. */
+function isRequiredCommaClause(target, courseCode) {
+  const lang = String(courseCode || '').split('_for_')[0];
+  const rule = REQUIRED_COMMA_CLAUSE_OPENERS[lang];
+  if (!rule) return false;
+  const tail = String(target || '').trim().replace(/^.*,/, '').trim().toLowerCase().replace(/[.!?¿¡…]+$/u, '');
+  const words = tail.split(/\s+/).filter(Boolean);
+  if (!words.length) return false;
+  const [first, second] = words;
+  if (words.length === 1) return rule.standalone.includes(first);
+  if (rule.needsMore.includes(first) || rule.standalone.includes(first)) return true;
+  return !!(rule.pairs[first] && rule.pairs[first].includes(second));
+}
+
+/**
  * Classify a single BUILD phrase against its lego + the lego's own USE stems
  * + previously-introduced chunks. Mirrors the audit classifier's classes.
  *
@@ -1226,16 +1264,17 @@ const FILLER_TAG_RE = /,\s*¿?[^,]{1,18}$/;
  * @param {string} legoTarget - the lego's target text
  * @param {Set<string>} useStemNorms - normalized targets of this lego's USE phrases
  * @param {boolean} isFirstRow - first build row may be the bare LEGO (debut convention)
+ * @param {string} [courseCode] - lets a target language's REQUIRED comma pass (isRequiredCommaClause); absent = old behaviour
  * @returns {{cls: string, detail?: string}} cls ∈ debut-row|bare-repeat|comma-tag|use-stem+tag|ok
  */
-function classifyBuildPhrase(target, legoTarget, useStemNorms, isFirstRow) {
+function classifyBuildPhrase(target, legoTarget, useStemNorms, isFirstRow, courseCode) {
   const nT = normalizeForContainment(target);
   const nL = normalizeForContainment(legoTarget);
   // A first-row bare LEGO is not hard-rejected here (agents lead with it), but it
   // is never counted toward the phrase floor and never written as a row — see
   // isBareLegoPhrase in phrase-structure.cjs. 'debut-row' means tolerated, not kept.
   if (nT === nL) return { cls: isFirstRow ? 'debut-row' : 'bare-repeat' };
-  if (FILLER_TAG_RE.test((target || '').trim())) {
+  if (FILLER_TAG_RE.test((target || '').trim()) && !isRequiredCommaClause(target, courseCode)) {
     const stem = normalizeForContainment((target || '').trim().replace(/,[^,]*$/, ''));
     if (stem === nL) return { cls: 'comma-tag', detail: (target || '').replace(/^.*,/, ',') };
     if (useStemNorms && useStemNorms.has(stem)) return { cls: 'use-stem+tag', detail: (target || '').replace(/^.*,/, ',') };
@@ -1294,7 +1333,7 @@ function checkBuildRecombination(lego, courseCode, seedNumber, priorVocab) {
       baseline: (lt, pt) => (chinese ? normalizeForContainment(pt).includes(normalizeForContainment(lt)) : checkWordContainment(lt, pt)),
     });
     if (!contains) return;
-    const { cls, detail } = classifyBuildPhrase(target, legoTarget, useStemNorms, i === 0);
+    const { cls, detail } = classifyBuildPhrase(target, legoTarget, useStemNorms, i === 0, courseCode);
     if (cls === 'bare-repeat' || cls === 'comma-tag' || cls === 'use-stem+tag') {
       rejects.push({ target, known: p.known, class: cls, detail });
       return;
@@ -1349,6 +1388,7 @@ module.exports = {
   classifySeedPattern,
   formatDecompositionPatterns,
   classifyBuildPhrase,
+  isRequiredCommaClause,
   checkBuildRecombination,
   checkBuildTeachesWord,
   checkBuildBasketTeachesWord,
