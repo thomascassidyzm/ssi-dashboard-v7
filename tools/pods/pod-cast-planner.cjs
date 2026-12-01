@@ -50,6 +50,7 @@ const SIDES = ['target', 'known'];
 const W = { share: 1e6, collision: 1e5, char: 1e3, relabel: 10, gender: 1 };
 const NODE_BUDGET = 4e5;
 const CANDIDATES = 6;
+const CANONICAL_ROWS = 231;
 
 const vkey = (v) => String(v || '').replace(/^(xai_|azure_)/, '').replace(/^(xai_|azure_|cartesia_|elevenlabs_|google_)/, '');
 
@@ -195,7 +196,11 @@ async function loadSharedSet(pg, db) {
   const clips = await db.clipMap(pg, ids, { cols: 'id::text AS id, voice_id' });
   const rowsByPod = new Map();
   for (const r of rows) { if (!rowsByPod.has(r.pod_id)) rowsByPod.set(r.pod_id, []); rowsByPod.get(r.pod_id).push(r); }
-  return census({ pods, rowsByPod, clips, voiceSex: () => null, scenes: [] }).majority;
+  // Only the canonical 231-line pods define the shared set: the older 142-line pods are mostly ONE voice (Tom-006 on
+  // every English line), so letting them vote made every unnamed English role a man and the cast infeasible (first
+  // 2-voice run, 1 Dec: Bartender and Bar Customer 1 both "m" in scene 8).
+  for (const [id, rs] of rowsByPod) if (rs.length !== CANONICAL_ROWS) rowsByPod.delete(id);
+  return census({ pods: pods.filter((p) => rowsByPod.has(p.id)), rowsByPod, clips, voiceSex: () => null, scenes: [] }).majority;
 }
 
 async function loadInputs(pg, db, podId) {
