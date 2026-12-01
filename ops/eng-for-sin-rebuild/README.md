@@ -35,6 +35,19 @@ The English target side is NOT touched; where an English row is itself wrong it 
 | a lot / very / at all / rather | ගොඩක් / හරිම / කොහෙත්ම / තරමක් | replaces bare ගොඩ. |
 | old (thing / person) | පරණ / වයසයි | Madura "old": පරණ, වයසක; පරාණ is not listed. |
 | to V | V-න්න | the -න්නයි / -න්නේ forms were calques of "to". |
+| X wanted Y to V | Y V-න්න X-ට ඕනේ වුණා | dative desire over a clause (pilot S0346); replaces ලවා … ඕනේ කළේ. (cs #207) |
+| he said that he… | තමන් / තමන්ට … කියලා ඔහු කිව්වා | co-referent subject of a reported clause (Gair & Paolillo, reflexive තමන්). |
+| who said / what X said | කියපු / X කියපු දේ | relative participle; bare finite කිව්ව is never a relative. |
+| can / can't / couldn't / could (maybe) | පුළුවන් / බෑ / බැරි වුණා / පුළුවන් වෙයි | replaces ලැබෙනවා/ලැබෙන්නේ නෑ for ability; "can't have it" keeps ඔහුට ඒක ලැබෙන්නේ නෑ (pilot S0352). |
+| put / bring / use / call | තියන්න / ගේන්න / පාවිච්චි කරන්න / කෝල් කරන්න | spoken verbs; කතා කරන්න stays "speak/talk". |
+| with X (company) / talk with X | X එක්ක / Xත් එක්ක කතා කරන්න | ලවා is the causative; "talk to X" (S0355) = X එක්ක, so "talk with" takes -ත් (ZUT). |
+| more / most important / same | වැඩිපුර / වැදගත්ම / එකම | ගොඩ is not "more"; ඒකම is "that very one". |
+| I'm sure | මට විශ්වාසයි | dative experiencer; "මම විශ්වාස" has no predicate. |
+| nobody / anyone (positive) | කවුරුවත් (+neg verb; dative කාටවත්) / ඕනෑම කෙනෙක් | කිසිම needs a negative verb. |
+| woman / old person / child / hair | ගෑනු කෙනා / වයසක / ළමයා / කොණ්ඩේ | spoken forms; ගැහැණිය, ස්ත්‍රිය, මහලු, ළමා, කෙස් are written register. |
+| wearing X (clothes) / having X | X ඇඳපු / X තියෙන | ඇති is written register. |
+| enjoy / I'd like to V | ආසයි / මට V-න්න ආසයි | |
+| tonight / this evening | අද රෑ / අද හවස | |
 
 ## Learner progress
 Seed/LEGO/phrase ids, English targets and teaching order are unchanged; only the prompt the learner hears is re-said.

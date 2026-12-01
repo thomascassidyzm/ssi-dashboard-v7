@@ -1,6 +1,6 @@
 {
  "band": "0201-0300.txt",
- "built_at": "2026-12-01T12:56:02.209Z",
+ "built_at": "2026-12-01T13:14:53.651Z",
  "ops": [
   {
    "op": "seed.update",
@@ -3447,6 +3447,17 @@
   },
   {
    "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0235L01C01",
+   "set": {
+    "known_text": "කියපු"
+   },
+   "expect": {
+    "known_text": "කිව්ව"
+   },
+   "_id": "S0235L01C01"
+  },
+  {
+   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0235L01C02",
    "set": {
     "known_text": "ඔයාට කියන්න තමන්ට ඕනේ"
@@ -6436,6 +6447,17 @@
     "known_text": "මම පැයකටත් අඩු වෙලාවකින් එන්නයි යනවා"
    },
    "_id": "S0256L01U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 257,
+   "set": {
+    "known_text": "මම ඒ නිල් දේට කැමතියි."
+   },
+   "expect": {
+    "known_text": "ඒ නිල් දේ මම ලෙයිකයි."
+   },
+   "_id": "S0257"
   },
   {
    "op": "phrase.update",
@@ -13717,6 +13739,16 @@
    ]
   },
   {
+   "text": "කියපු",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0235L01C01"
+    }
+   ]
+  },
+  {
    "text": "ඔයාට කියන්න තමන්ට ඕනේ",
    "role": "known",
    "slots": [
@@ -16267,6 +16299,16 @@
     {
      "target": "phrase",
      "phrase_id": "eng_for_sin:S0256L01U05"
+    }
+   ]
+  },
+  {
+   "text": "මම ඒ නිල් දේට කැමතියි.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 257
     }
    ]
   },
