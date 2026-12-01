@@ -18,3 +18,8 @@ Verify after the night run: snapshot the same 21 courses from the NEXT nightly c
 the 5 unclear groups and the 2 jpn groups whose "?" row has no target clips (7 groups); every other group gone, because a
 kept slot now holds the survivor's exact words, which is no longer a "?"-twin. The 21-course rerun of 1 Dec 15:10Z dry-ran
 all 107 ops through the live edit door (rolled back): all passed (drift, QUESTION_TWIN end state, ROMAN_STALE).
+
+Kai's 67 question slots (cs #472, list https://watson.saysomethingin.app/k/4lwI7XYSzrwnm7M4pvBGqH/d/0c36538e), cross-checked 1 Dec
+before the night run: none of the 107 ops deletes or re-points any of those slots (known, target1 or target2), and no op points
+any slot at a statement clip Kai moved a question off. Only kor_for_eng is in both lists. eng_for_spa (S0278L01B02, held and
+silent) is not in this job at all. Nothing held, so the changesets are unchanged.
