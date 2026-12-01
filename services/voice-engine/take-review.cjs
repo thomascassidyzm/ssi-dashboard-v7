@@ -54,7 +54,7 @@ function voiceTakes(db, recordist, courseCode) {
     .eq('language', recordist.language)
     .in('voice_id', recordist.spellings)
     .eq('course_code', courseCode)
-    .order('id'), 'voice takes')
+    .order('created_at', { ascending: false }).order('id'), 'voice takes')
 }
 
 /** Which seed / LEGO / phrase slots of the course each clip serves: clipId -> [{kind, id, seed}]. */
@@ -64,11 +64,27 @@ async function slotsByClip(db, courseCode) {
   const seeds = await pageAll(() => db.from('course_seeds').select('id, seed_number, target1_audio_id, target2_audio_id')
     .eq('course_code', courseCode).order('id'), 'seed slots')
   for (const s of seeds) for (const r of ['target1', 'target2']) add(s[`${r}_audio_id`], { kind: 'seed', id: `S${String(s.seed_number).padStart(4, '0')}`, seed: s.seed_number, role: r })
-  const legos = await pageAll(() => db.from('course_legos').select('id, lego_id, seed_number, target1_audio_id, target2_audio_id')
-    .eq('course_code', courseCode).order('id'), 'LEGO slots')
+  // LEGOs and phrases in SEED BANDS, as the booth's phrase plan reads them (recordist-queue
+  // readCoursePhrases): one course-wide read paged by id passed the statement timeout on
+  // fry_for_eng (cs #445, 1 Dec).
+  const maxSeed = Math.max(0, ...seeds.map((s) => Number(s.seed_number) || 0))
+  const bands = []
+  for (let lo = 1; lo <= maxSeed; lo += 50) bands.push(lo)
+  const banded = async (table, cols, order, what) => {
+    const out = []
+    for (let i = 0; i < bands.length; i += 4) {
+      const got = await Promise.all(bands.slice(i, i + 4).map((lo) => pageAll(() => {
+        let q = db.from(table).select(cols).eq('course_code', courseCode).gte('seed_number', lo).lt('seed_number', lo + 50)
+        for (const o of order) q = q.order(o)
+        return q
+      }, what)))
+      for (const rows of got) out.push(...rows)
+    }
+    return out
+  }
+  const legos = await banded('course_legos', 'id, lego_id, seed_number, target1_audio_id, target2_audio_id', ['seed_number', 'lego_index'], 'LEGO slots')
   for (const l of legos) for (const r of ['target1', 'target2']) add(l[`${r}_audio_id`], { kind: 'lego', id: l.lego_id, seed: l.seed_number, role: r })
-  const phrases = await pageAll(() => db.from('course_practice_phrases').select('id, seed_number, target1_audio_id, target2_audio_id')
-    .eq('course_code', courseCode).order('id'), 'phrase slots')
+  const phrases = await banded('course_practice_phrases', 'id, seed_number, target1_audio_id, target2_audio_id', ['seed_number', 'lego_index', 'position'], 'phrase slots')
   for (const p of phrases) for (const r of ['target1', 'target2']) add(p[`${r}_audio_id`], { kind: 'phrase', id: String(p.id).replace(`${courseCode}:`, ''), seed: p.seed_number, role: r })
   return out
 }
