@@ -1,0 +1,851 @@
+{"format":"ssi-changeset/1","id":"eng_for_sin-2026-12-01T13-00-38-294Z","course":"eng_for_sin","job":"#198 (kai)","why":"Sinhala known side re-said (0345-0364.txt); Kai YES 1 Dec 12:20Z","computed_from":"script-view snapshot via Popty","created_at":"2026-12-01T13:00:38.294Z","ops":850}
+{"op":"seed.update","seed_number":345,"set":{"known_text":"ඔහු තාම යන්න සූදානම් නෑ කියලා කිව්වේ කවුද?"},"expect":{"known_text":"ඔහු තාම යන්නයි සූදානම් නෑ කියලා කිව්ව."}}
+{"op":"audio.link","target":"seed","seed_number":345,"slot":"known","audio_id":"db0d7f45-135a-4843-a9cc-afe2b9231bee"}
+{"op":"lego.update","lego_id":"S0345L01","set":{"known_text":"යන්න"},"expect":{"known_text":"යන්නයි"}}
+{"op":"audio.link","target":"lego","lego_id":"S0345L01","slot":"known","audio_id":"4a3f7dca-e1d0-43c2-b4c3-b7307e7ea5bd"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L01B01","set":{"known_text":"යන්න ඕනේ"},"expect":{"known_text":"යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L01B01","slot":"known","audio_id":"7065c2e6-c05f-4037-ae94-32f527707ae6"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L01U01","set":{"known_text":"මට යන්න ඕනේ"},"expect":{"known_text":"මම යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L01U01","slot":"known","audio_id":"842b16b0-4363-4666-b7ea-0f2e5c24d48b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L01U02","set":{"known_text":"ඔහුට යන්න ඕනේ"},"expect":{"known_text":"ඔහු යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L01U02","slot":"known","audio_id":"75062cbd-ed75-4198-9e25-8354c65f8670"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L01U03","set":{"known_text":"ඇයට යන්න ඕනේ"},"expect":{"known_text":"ඇය යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L01U03","slot":"known","audio_id":"3d2a560f-4d87-4a13-aef8-7bfa8603f41f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L01U04","set":{"known_text":"ඔහුට යන්න ඕනේ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L01U04","slot":"known","audio_id":"fd5858c8-4422-407c-a708-9fd9aed7170c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L01U05","set":{"known_text":"අපිට යන්න ඕනේ"},"expect":{"known_text":"අපි යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L01U05","slot":"known","audio_id":"a8007a62-7d73-4ed8-bea4-0d5c2d695a76"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L01U06","set":{"known_text":"මට දොස්තර ළඟට යන්න ඕනේ"},"expect":{"known_text":"මම දොස්තර ළඟට යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L01U06","slot":"known","audio_id":"9dab27a4-4ac9-4037-9c6c-9753554b30b8"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L01U07","set":{"known_text":"මට බස් රථයෙන් යන්න ඕනේ"},"expect":{"known_text":"මම බස් රථයෙන් යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L01U07","slot":"known","audio_id":"20706144-8970-4040-b7f8-b68e9516af07"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L02B02","set":{"known_text":"ඔහු කොහෙත්ම සූදානම් නෑ"},"expect":{"known_text":"ඔහු ගොඩ සූදානම් නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L02B02","slot":"known","audio_id":"0a5fe2c9-88ec-41fa-83fc-da08c7eb6659"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L02B04","set":{"known_text":"ඔහු සූදානම් නෑ කියලා අපි හිතනවා"},"expect":{"known_text":"අපි හිතනවා ඔහු සූදානම් නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L02B04","slot":"known","audio_id":"4c9d9fec-9222-4a02-82b8-b972baf0c043"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L02U01","set":{"known_text":"ඔහු සූදානම් නෑ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු සූදානම් නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L02U01","slot":"known","audio_id":"84a05e0d-5a10-4174-ac9e-3be429d1c9b2"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L02U03","set":{"known_text":"ඔහු සූදානම් නෑ කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඔහු සූදානම් නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L02U03","slot":"known","audio_id":"1ef12b1d-0783-4e7b-b366-f8030948bd1b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0345L02U04","set":{"known_text":"ඔහු දැන් සූදානම් නෑ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු දැන් සූදානම් නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0345L02U04","slot":"known","audio_id":"0316fb00-6b1d-4de9-9d8e-0a638ebe5988"}
+{"op":"seed.update","seed_number":346,"set":{"known_text":"මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න මට ඕනේ වුණා."},"expect":{"known_text":"ඇගේ පොත මම ලෙයිකයි කියලා ඇය දන්නයි මම ඕනේ කළා."}}
+{"op":"audio.link","target":"seed","seed_number":346,"slot":"known","audio_id":"b0e02429-218f-4c88-9c1a-117f90d02d5f"}
+{"op":"lego.update","lego_id":"S0346L01","set":{"known_text":"මම ... කැමති වුණා"},"expect":{"known_text":"මම ලෙයිකයි"}}
+{"op":"audio.link","target":"lego","lego_id":"S0346L01","slot":"known","audio_id":"cd603e27-9d4a-4cd1-a0ae-decb5ee3a64c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L01C02","set":{"known_text":"කැමති වුණා"},"expect":{"known_text":"ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L01C02","slot":"known","audio_id":"13ff3dd5-3295-4e4a-a2fa-b0a1250601fa"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L01B01","set":{"known_text":"මම කැමති වුණා"},"expect":{"known_text":"මම ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L01B01","slot":"known","audio_id":"3e15a87a-33f2-4d73-a864-75916ec196c0"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L01U02","set":{"known_text":"මම ඒකට කැමති වුණා කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා මම ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L01U02","slot":"known","audio_id":"7f676ce5-812e-4ce1-a960-d0c52e532df4"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L01U03","set":{"known_text":"මම ඔහුට කැමති වුණා"},"expect":{"known_text":"මම ඔහුව ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L01U03","slot":"known","audio_id":"0c0e031e-4e27-49bc-8068-c52440157e8d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L01U04","set":{"known_text":"මම ඇයට කැමති වුණා"},"expect":{"known_text":"මම ඇයව ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L01U04","slot":"known","audio_id":"288c5e80-7691-4e53-a6ea-35aa4c501317"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L02B02","set":{"known_text":"මම ඇගේ පොතට කැමති වුණා"},"expect":{"known_text":"මම ලෙයිකයි ඇගේ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L02B02","slot":"known","audio_id":"4274070e-96e2-440e-9a11-71a48ff3659f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L02B03","set":{"known_text":"ඇගේ පොත ගොඩක්"},"expect":{"known_text":"ඇගේ පොත ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L02B03","slot":"known","audio_id":"b7cb0a9e-4d29-4f27-b627-92ee310473eb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L02U01","set":{"known_text":"ඔහු ඇගේ පොතට කැමති වුණා"},"expect":{"known_text":"ඔහු ලෙයිකයි ඇගේ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L02U01","slot":"known","audio_id":"fae00a87-969f-46e2-a054-a809bacb9da7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L02U04","set":{"known_text":"මට ඇගේ පොත ඕනේ"},"expect":{"known_text":"මම ඕනේ ඇගේ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L02U04","slot":"known","audio_id":"d507bd58-d842-4448-a590-953322a30f7c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L02U05","set":{"known_text":"ඔහුට ඇගේ පොත ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ ඇගේ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L02U05","slot":"known","audio_id":"c874f169-7616-4267-bbc9-2b39186064d1"}
+{"op":"lego.update","lego_id":"S0346L03","set":{"known_text":"ඇය දැනගන්න"},"expect":{"known_text":"ඇය දන්නයි"}}
+{"op":"audio.link","target":"lego","lego_id":"S0346L03","slot":"known","audio_id":"2e98dc0d-98c8-4247-a49d-543c4ce4f208"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L03C02","set":{"known_text":"දැනගන්න"},"expect":{"known_text":"දන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L03C02","slot":"known","audio_id":"29b25d1f-6619-4277-9627-f8863fc2072c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L03B02","set":{"known_text":"ඇය දැනගන්න ඕනේ"},"expect":{"known_text":"ඇය දන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L03B02","slot":"known","audio_id":"fed151b1-d073-4cd6-9b1e-2e2ec7aac7e7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L03B03","set":{"known_text":"මම කැමති වුණා කියලා ඇය දැනගන්න"},"expect":{"known_text":"මම ලෙයිකයි ඇය දන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L03B03","slot":"known","audio_id":"bf815132-bc30-4a86-9686-53917cce9f50"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L03U01","set":{"known_text":"ඇය දැනගන්න මට ඕනේ"},"expect":{"known_text":"මම ඕනේ ඇය දන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L03U01","slot":"known","audio_id":"453e25de-035f-408d-b784-ba6dc172c85e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L03U02","set":{"known_text":"මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න"},"expect":{"known_text":"ඇය දන්නයි මම ලෙයිකයි ඇගේ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L03U02","slot":"known","audio_id":"ef4852d5-477a-4d1a-b546-9b235b08e315"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L03U03","set":{"known_text":"ඇය දැනගන්න ඔහුට ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ ඇය දන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L03U03","slot":"known","audio_id":"9fe9786f-c7ff-4f56-ac23-8f4dc3cf71c1"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L03U04","set":{"known_text":"ඇය දැනගන්න මට ඕනේ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඕනේ ඇය දන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L03U04","slot":"known","audio_id":"bafaebc7-a864-403c-a03f-64e29c911c4b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L03U05","set":{"known_text":"මම ඒකට කැමති වුණා කියලා ඇය දැනගන්න"},"expect":{"known_text":"ඇය දන්නයි මම ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L03U05","slot":"known","audio_id":"d2edcfe0-6e6f-4eea-922b-7a206632a69b"}
+{"op":"lego.update","lego_id":"S0346L04","set":{"known_text":"මට ඕනේ වුණා"},"expect":{"known_text":"මම ඕනේ කළා"}}
+{"op":"audio.link","target":"lego","lego_id":"S0346L04","slot":"known","audio_id":"c4c6c239-af6a-4826-9489-c327d4944929"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04C01","set":{"known_text":"මට"},"expect":{"known_text":"මම"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04C01","slot":"known","audio_id":"9874ae89-c47d-4590-970f-d45f519fe486"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04C02","set":{"known_text":"ඕනේ වුණා"},"expect":{"known_text":"ඕනේ කළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04C02","slot":"known","audio_id":"765b06b6-4793-44fe-8042-89887ef81d2b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04B02","set":{"known_text":"මට යන්න ඕනේ වුණා"},"expect":{"known_text":"මම ඕනේ කළා යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04B02","slot":"known","audio_id":"fb9d865d-720c-4ddb-9b4f-39d9d5de4c7d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04B03","set":{"known_text":"මට ඇගේ පොත ඕනේ වුණා"},"expect":{"known_text":"මම ඕනේ කළා ඇගේ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04B03","slot":"known","audio_id":"60d8f719-5722-4303-93a0-f65356d326ee"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04U01","set":{"known_text":"ඇය දැනගන්න මට ඕනේ වුණා"},"expect":{"known_text":"මම ඕනේ කළා ඇය දන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04U01","slot":"known","audio_id":"fb2c6eab-a86a-4252-8d85-715c18fcbac0"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04U02","set":{"known_text":"මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න මට ඕනේ වුණා"},"expect":{"known_text":"ඇගේ පොත මම ලෙයිකයි කියලා ඇය දන්නයි මම ඕනේ කළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04U02","slot":"known","audio_id":"b0e02429-218f-4c88-9c1a-117f90d02d5f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04U03","set":{"known_text":"මට ඇගේ පොත ගොඩක් ඕනේ වුණා"},"expect":{"known_text":"මම ඕනේ කළා ඇගේ පොත ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04U03","slot":"known","audio_id":"59e7b876-e6f9-4670-ae4d-f755ba8f4993"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04U04","set":{"known_text":"මට ඒක ගොඩක් ඕනේ වුණා"},"expect":{"known_text":"මම ඕනේ කළා ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04U04","slot":"known","audio_id":"6f112a7e-1a25-4519-8bec-62aba8af4cb7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0346L04U05","set":{"known_text":"ඔහු දැනගන්න මට ඕනේ වුණා"},"expect":{"known_text":"මම ඕනේ කළා ඔහු දන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0346L04U05","slot":"known","audio_id":"5ff160ef-2b81-4700-9694-d516e31727e7"}
+{"op":"seed.update","seed_number":347,"set":{"known_text":"සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා."},"expect":{"known_text":"සතියකට කලිං මොකක් සිද්ධ වෙනවාද කියලා ඔහු දන්නයි ඕනේ."}}
+{"op":"audio.link","target":"seed","seed_number":347,"slot":"known","audio_id":"2611f450-5a73-45b1-aed2-32ffc58e7146"}
+{"op":"lego.update","lego_id":"S0347L01","set":{"known_text":"ඔහුට දැනගන්න ඕනේ වුණා"},"expect":{"known_text":"ඔහු දන්නයි ඕනේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0347L01","slot":"known","audio_id":"8b977b95-507f-4f29-8194-8f374987f28b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L01C01","set":{"known_text":"ඔහුට"},"expect":{"known_text":"ඔහු"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L01C01","slot":"known","audio_id":"3b3f254e-fa07-4fcb-804b-fdc44a97df75"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L01C02","set":{"known_text":"දැනගන්න ඕනේ වුණා"},"expect":{"known_text":"දන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L01C02","slot":"known","audio_id":"0185ccc5-be6f-431d-942f-b1b0c183f722"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L01B02","set":{"known_text":"ඔහුට අද දැනගන්න ඕනේ වුණා"},"expect":{"known_text":"ඔහු දන්නයි ඕනේ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L01B02","slot":"known","audio_id":"5ce2e03e-fc11-412d-ad28-90ce8f3678e1"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L01B03","set":{"known_text":"ඔහුට ගොඩක් දැනගන්න ඕනේ වුණා"},"expect":{"known_text":"ඔහු දන්නයි ඕනේ ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L01B03","slot":"known","audio_id":"63e8d2b7-aabb-40a8-b660-92458cba1ace"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L01U01","set":{"known_text":"ඔහුට දැනගන්න ඕනේ වුණා කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඔහු දන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L01U01","slot":"known","audio_id":"49abb5a4-b1c8-4a14-ada3-ba4f7e07bd92"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L01U02","set":{"known_text":"ඔහුට දැනගන්න ඕනේ වුණා කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු දන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L01U02","slot":"known","audio_id":"a90b362d-2284-44e5-9804-63c6b3c46fcc"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L01U03","set":{"known_text":"ඔහුට ඇගේ පොත ගැන දැනගන්න ඕනේ වුණා"},"expect":{"known_text":"ඔහු දන්නයි ඕනේ ඇගේ පොත ගැන"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L01U03","slot":"known","audio_id":"9a1a47ee-fbdf-450c-9712-98b778208db7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L01U04","set":{"known_text":"ඔහුට අදත් දැනගන්න ඕනේ වුණා"},"expect":{"known_text":"ඔහු දන්නයි ඕනේ අදත්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L01U04","slot":"known","audio_id":"c2395956-df33-4537-9899-83cdaba3428d"}
+{"op":"lego.update","lego_id":"S0347L02","set":{"known_text":"මොකක්ද වෙමින් තිබුණේ"},"expect":{"known_text":"මොකක් සිද්ධ වෙනවාද"}}
+{"op":"audio.link","target":"lego","lego_id":"S0347L02","slot":"known","audio_id":"b2422420-b33e-48b2-9891-26dfd5dcb88d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L02C01","set":{"known_text":"මොකක්ද"},"expect":{"known_text":"මොකක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L02C01","slot":"known","audio_id":"5440f0f4-4779-4cfb-a0a3-b7ed2df04c46"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L02C02","set":{"known_text":"වෙමින් තිබුණේ"},"expect":{"known_text":"සිද්ධ වෙනවාද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L02C02","slot":"known","audio_id":"0806d476-5ee0-4d53-80e0-fa1fca1cedc0"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L02B01","set":{"known_text":"මොකක්ද වෙමින් තිබුණේ?"},"expect":{"known_text":"මොකක් සිද්ධ වෙනවාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L02B01","slot":"known","audio_id":"13d296db-aa43-41eb-9cc5-4b6cbdbda568"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L02B02","set":{"known_text":"අද මොකක්ද වෙමින් තිබුණේ?"},"expect":{"known_text":"මොකක් සිද්ධ වෙනවාද අද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L02B02","slot":"known","audio_id":"eabd9bd6-2819-4334-8864-0bed8c755fb1"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L02U01","set":{"known_text":"මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා"},"expect":{"known_text":"ඔහු දන්නයි ඕනේ මොකක් සිද්ධ වෙනවාද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L02U01","slot":"known","audio_id":"a5b72467-9ac4-4272-874e-184db40784e2"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L02U02","set":{"known_text":"මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඇයට ඕනේ වුණා"},"expect":{"known_text":"ඇය දන්නයි ඕනේ මොකක් සිද්ධ වෙනවාද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L02U02","slot":"known","audio_id":"53eb0d07-9622-4c56-b6fb-db84a0b34432"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L02U03","set":{"known_text":"මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න මට ඕනේ වුණා"},"expect":{"known_text":"මම දන්නයි ඕනේ මොකක් සිද්ධ වෙනවාද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L02U03","slot":"known","audio_id":"0bee2c76-902e-49df-a913-4e34e206f531"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L02U04","set":{"known_text":"මොකක්ද වෙමින් තිබුණේ කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව මොකක් සිද්ධ වෙනවාද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L02U04","slot":"known","audio_id":"8376ba7a-8387-4fc7-bbba-0e1a08aca904"}
+{"op":"lego.update","lego_id":"S0347L03","set":{"known_text":"සතියකට කලින්"},"expect":{"known_text":"සතියකට කලිං"}}
+{"op":"audio.link","target":"lego","lego_id":"S0347L03","slot":"known","audio_id":"3f95d995-f202-41b6-b1d9-6e466ea376d8"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L03C02","set":{"known_text":"කලින්"},"expect":{"known_text":"කලිං"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L03C02","slot":"known","audio_id":"f4847ed4-ef3b-45c5-b01d-868a295d3615"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L03B02","set":{"known_text":"සතියකට කලින් මොකක්ද වෙමින් තිබුණේ?"},"expect":{"known_text":"මොකක් සිද්ධ වෙනවාද සතියකට කලිං?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L03B02","slot":"known","audio_id":"6c4a6dae-e19d-418b-8f69-5f5c4625c229"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L03B03","set":{"known_text":"සතියකට කලින් ඔහුට දැනගන්න ඕනේ වුණා"},"expect":{"known_text":"ඔහු දන්නයි ඕනේ සතියකට කලිං"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L03B03","slot":"known","audio_id":"6f4b3a8a-cb4f-44e8-b329-96fba9f9f91d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L03U01","set":{"known_text":"සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා"},"expect":{"known_text":"සතියකට කලිං මොකක් සිද්ධ වෙනවාද කියලා ඔහු දන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L03U01","slot":"known","audio_id":"2611f450-5a73-45b1-aed2-32ffc58e7146"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L03U02","set":{"known_text":"සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඇයට ඕනේ වුණා"},"expect":{"known_text":"ඇය දන්නයි ඕනේ මොකක් සිද්ධ වෙනවාද සතියකට කලිං"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L03U02","slot":"known","audio_id":"7738621f-3cb6-433b-a695-ac1019c3cba7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L03U04","set":{"known_text":"සතියකට කලින් ඔහු ඒකට කැමති වුණා"},"expect":{"known_text":"ඔහු ලෙයිකයි සතියකට කලිං"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L03U04","slot":"known","audio_id":"f61f8343-8b7f-47f9-a591-9ce5753fcbaf"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0347L03U05","set":{"known_text":"සතියකට කලින් මට ඒක ඕනේ වුණා"},"expect":{"known_text":"මම ඕනේ කළා සතියකට කලිං"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0347L03U05","slot":"known","audio_id":"242c0e76-71e1-482c-b17d-a03f0817bffe"}
+{"op":"seed.update","seed_number":348,"set":{"known_text":"මොකක්ද වෙන්න යන්නේ කියලා දැනගන්න ඇයට ඕනේ වුණේ නෑ."},"expect":{"known_text":"මොකක් සිද්ධ වෙනවාද කියලා දැනගන්නේ ඇය ඕනෑකමින් ඕනේ නොකළා."}}
+{"op":"audio.link","target":"seed","seed_number":348,"slot":"known","audio_id":"1d543a43-e47d-41e6-a56e-aacacc18ca31"}
+{"op":"lego.update","lego_id":"S0348L01","set":{"known_text":"දැනගන්න"},"expect":{"known_text":"දැනගන්නේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0348L01","slot":"known","audio_id":"29b25d1f-6619-4277-9627-f8863fc2072c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L01B01","set":{"known_text":"දැනගන්න ඕනේ"},"expect":{"known_text":"දැනගන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L01B01","slot":"known","audio_id":"3e33443b-3e24-456e-9e85-b25104bf169d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L01B03","set":{"known_text":"ඔහුට දැනගන්න ඕනේ"},"expect":{"known_text":"ඔහුට දැනගන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L01B03","slot":"known","audio_id":"bf2e435d-28fe-4e67-be65-46ca185c18ed"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L01U01","set":{"known_text":"මට දැනගන්න ඕනේ"},"expect":{"known_text":"මම දැනගන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L01U01","slot":"known","audio_id":"77670bd7-29e0-4714-8724-cce1f30d6d67"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L01U02","set":{"known_text":"ඇයට දැනගන්න ඕනේ"},"expect":{"known_text":"ඇය දැනගන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L01U02","slot":"known","audio_id":"802f891e-adac-4dab-937d-5fd418a83d97"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L01U03","set":{"known_text":"ඔහුට දැනගන්න ඕනේ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහුට දැනගන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L01U03","slot":"known","audio_id":"b68bcf66-3057-4c01-9afd-e487edde3538"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L01U04","set":{"known_text":"අපිට දැනගන්න ඕනේ"},"expect":{"known_text":"අපි දැනගන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L01U04","slot":"known","audio_id":"510c1406-91f5-4a63-bc57-0bf28255b231"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L01U05","set":{"known_text":"මට ඇගේ පොත ගැන දැනගන්න ඕනේ"},"expect":{"known_text":"මම ඇගේ පොත ගැන දැනගන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L01U05","slot":"known","audio_id":"35a41e33-07ad-4698-8d48-4931904ae684"}
+{"op":"lego.update","lego_id":"S0348L02","set":{"known_text":"ඇයට ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඇය ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"lego","lego_id":"S0348L02","slot":"known","audio_id":"0a4e0ee4-58f0-4794-a5ba-214bf163446e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02C01","set":{"known_text":"ඇයට"},"expect":{"known_text":"ඇය"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02C01","slot":"known","audio_id":"50fab145-8c35-4a52-8dcb-f8c32944da3e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02C02","set":{"known_text":"ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02C02","slot":"known","audio_id":"f2433b6e-5e84-4a74-95a5-dc94a18e83a1"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02B02","set":{"known_text":"ඇයට අද ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඇය ඕනෑකමින් ඕනේ නොකළා අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02B02","slot":"known","audio_id":"2a0b857f-217a-452f-b791-69d18784c5a9"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02B03","set":{"known_text":"ඇයට කොහෙත්ම ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඇය ඕනෑකමින් ඕනේ නොකළා ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02B03","slot":"known","audio_id":"c9d5ace5-552e-4f16-9dde-87c97d3dae18"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02U01","set":{"known_text":"ඇයට ඕනේ වුණේ නෑ කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව ඇය ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02U01","slot":"known","audio_id":"5932ba91-df63-4f98-8a32-c79dc31fca27"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02U02","set":{"known_text":"ඇයට ඕනේ වුණේ නෑ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඇය ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02U02","slot":"known","audio_id":"2b0a76f9-874c-4619-8425-7821271281aa"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02U03","set":{"known_text":"දැනගන්න ඇයට ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඇය දැනගන්නේ ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02U03","slot":"known","audio_id":"d2b97339-dd96-427c-9212-64249cf82ec5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02U04","set":{"known_text":"තමන්ට ඕනේ වුණේ නෑ කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඇය ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02U04","slot":"known","audio_id":"009affb2-0ded-4d68-9e91-ac63a36a7c47"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0348L02U05","set":{"known_text":"ඇයට දැන් ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඇය දැන් ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0348L02U05","slot":"known","audio_id":"13a8cc06-8b2f-40e8-ad17-f12059d72a9b"}
+{"op":"seed.update","seed_number":349,"set":{"known_text":"සිකුරාදා රෑ වෙරළට යන්න ඔහුට ඕනේ වුණාද?"},"expect":{"known_text":"සිකුරාදා රෑ ඔහු වෙරළට යන්නයි ඕනේ කළාද?"}}
+{"op":"audio.link","target":"seed","seed_number":349,"slot":"known","audio_id":"eb846812-ea3d-4f69-b5d3-c22112d3d8e6"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L01U01","set":{"known_text":"මට සිකුරාදා යන්න ඕනේ"},"expect":{"known_text":"මම සිකුරාදා යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L01U01","slot":"known","audio_id":"3b218d8e-56c8-48cd-81a4-195f529dff84"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L01U02","set":{"known_text":"ඔහු සිකුරාදාට කැමති වුණා"},"expect":{"known_text":"ඔහු සිකුරාදා ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L01U02","slot":"known","audio_id":"7cacec6d-4908-4926-b55d-ab4235123142"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L01U03","set":{"known_text":"ඇයට සිකුරාදා ගැන දැනගන්න ඕනේ"},"expect":{"known_text":"ඇය සිකුරාදා දන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L01U03","slot":"known","audio_id":"4af9bdf2-b11f-4df5-bdd7-4356769c40e4"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L01U04","set":{"known_text":"මම සිකුරාදා ගැන හිතනවා"},"expect":{"known_text":"මම හිතනවා සිකුරාදා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L01U04","slot":"known","audio_id":"f3b04c53-44eb-4ce7-a00e-78369ad71121"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L01U05","set":{"known_text":"ඔහුට සිකුරාදා ඕනේ වුණා"},"expect":{"known_text":"ඔහුට ඕනේ කළා සිකුරාදා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L01U05","slot":"known","audio_id":"81ca93ba-dcec-49a3-ba68-e591b011acb2"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L02B01","set":{"known_text":"වෙරළට යන්න ඕනේ"},"expect":{"known_text":"වෙරළට යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L02B01","slot":"known","audio_id":"71c43769-efe3-40fb-b53b-2fba338c3980"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L02B02","set":{"known_text":"වෙරළට යන්න"},"expect":{"known_text":"වෙරළට යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L02B02","slot":"known","audio_id":"dd4a8086-7291-4f4c-986f-3b8140526db6"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L02U01","set":{"known_text":"මට වෙරළට යන්න ඕනේ"},"expect":{"known_text":"මම වෙරළට යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L02U01","slot":"known","audio_id":"035c0942-96b5-4c3c-8e50-579a8228ab11"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L02U02","set":{"known_text":"අපිට වෙරළට යන්න ඕනේ"},"expect":{"known_text":"අපි වෙරළට යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L02U02","slot":"known","audio_id":"cc8d4005-2fe8-4cb7-bb93-8a5bd0c7489e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L02U03","set":{"known_text":"ඔහුට වෙරළට යන්න ඕනේ වුණා"},"expect":{"known_text":"ඔහුට ඕනේ කළා වෙරළට යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L02U03","slot":"known","audio_id":"467d4a0a-ea29-4b80-b049-894bda6825ca"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L02U04","set":{"known_text":"ඇය වෙරළට යන්න කැමති වුණා"},"expect":{"known_text":"ඇය වෙරළට යන්නයි ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L02U04","slot":"known","audio_id":"4841e7bd-1b92-4d8a-bf34-ab5d3b33084d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L02U05","set":{"known_text":"මම වෙරළට යන එක ගැන හිතනවා"},"expect":{"known_text":"මම හිතනවා වෙරළට යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L02U05","slot":"known","audio_id":"5f27d776-731f-4c2f-9c91-4a82760b5200"}
+{"op":"lego.update","lego_id":"S0349L03","set":{"known_text":"යන්න ඔහුට ඕනේ වුණාද"},"expect":{"known_text":"ඔහු යන්නයි ඕනේ කළාද"}}
+{"op":"audio.link","target":"lego","lego_id":"S0349L03","slot":"known","audio_id":"f02f1e44-21c0-4d24-a6ef-7a2c3038eca5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L03C01","set":{"known_text":"ඔහුට"},"expect":{"known_text":"ඔහු"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L03C01","slot":"known","audio_id":"3b3f254e-fa07-4fcb-804b-fdc44a97df75"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L03C02","set":{"known_text":"යන්න ... ඕනේ වුණාද"},"expect":{"known_text":"යන්නයි ඕනේ කළාද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L03C02","slot":"known","audio_id":"529fa0d4-bff1-49af-8e65-c4ad9b6030ff"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L03B01","set":{"known_text":"යන්න ඔහුට ඕනේ වුණාද?"},"expect":{"known_text":"ඔහු යන්නයි ඕනේ කළාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L03B01","slot":"known","audio_id":"46a9bd72-038c-4dfe-ad06-9d59b81c8103"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L03B02","set":{"known_text":"අද යන්න ඔහුට ඕනේ වුණාද?"},"expect":{"known_text":"ඔහු අද යන්නයි ඕනේ කළාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L03B02","slot":"known","audio_id":"e5bd6314-ed2d-44c0-814b-5ea5aa742518"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L03U01","set":{"known_text":"සිකුරාදා රෑ වෙරළට යන්න ඔහුට ඕනේ වුණාද?"},"expect":{"known_text":"සිකුරාදා රෑ ඔහු වෙරළට යන්නයි ඕනේ කළාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L03U01","slot":"known","audio_id":"eb846812-ea3d-4f69-b5d3-c22112d3d8e6"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L03U02","set":{"known_text":"වෙරළට යන්න ඔහුට ඕනේ වුණාද?"},"expect":{"known_text":"ඔහු වෙරළට යන්නයි ඕනේ කළාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L03U02","slot":"known","audio_id":"aa50adcc-1fab-468d-b5d0-f31a72b25879"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L03U03","set":{"known_text":"සිකුරාදා යන්න ඔහුට ඕනේ වුණාද?"},"expect":{"known_text":"ඔහු සිකුරාදා යන්නයි ඕනේ කළාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L03U03","slot":"known","audio_id":"5eeb1ecc-dc16-4ceb-b1b3-4dcfed78f0eb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0349L03U04","set":{"known_text":"අද රෑ යන්න ඔහුට ඕනේ වුණාද?"},"expect":{"known_text":"ඔහු අද රෑ යන්නයි ඕනේ කළාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0349L03U04","slot":"known","audio_id":"5594eb6b-cf93-4a85-9b27-7f48900843c6"}
+{"op":"seed.update","seed_number":350,"set":{"known_text":"ඔව්, පරණ යාළුවෝ කිහිප දෙනෙක් දකින්න ඔහුට ඕනේ වුණා."},"expect":{"known_text":"ඔව් ඔහු පරාණ යාළුවන් ටිකක් දකින්නයි ඕනේ."}}
+{"op":"audio.link","target":"seed","seed_number":350,"slot":"known","audio_id":"69d75378-7277-4de0-929e-96392bf5425a"}
+{"op":"lego.update","lego_id":"S0350L01","set":{"known_text":"පරණ"},"expect":{"known_text":"පරාණ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0350L01","slot":"known","audio_id":"cb8bb38f-d387-462a-9ebd-c008122aca58"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L01B01","set":{"known_text":"පරණ පොත"},"expect":{"known_text":"පරාණ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L01B01","slot":"known","audio_id":"d4e54423-69d2-4766-839b-b978198e7e53"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L01B02","set":{"known_text":"පරණ යාළුවෝ"},"expect":{"known_text":"පරාණ යාළුවන්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L01B02","slot":"known","audio_id":"fddec4bb-fe6a-499e-a3c6-ce054242ef54"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L01B03","set":{"known_text":"හරිම පරණ"},"expect":{"known_text":"ගොඩ පරාණ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L01B03","slot":"known","audio_id":"cafd9e70-3114-43f2-ace5-74a5dbdab945"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L01U01","set":{"known_text":"මම පරණ පොතට කැමති වුණා"},"expect":{"known_text":"මම ලෙයිකයි පරාණ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L01U01","slot":"known","audio_id":"a04657e4-6eff-4d19-8835-da36e698a161"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L01U02","set":{"known_text":"ඔහුට පරණ පොත ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ පරාණ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L01U02","slot":"known","audio_id":"9cb36bb8-3bbe-47cc-a269-cfd4690c35bf"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L01U03","set":{"known_text":"ඇය හරිම වයසයි"},"expect":{"known_text":"ඇය ගොඩ පරාණ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L01U03","slot":"known","audio_id":"c25471a6-24bd-4983-90e8-1d5235022173"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L01U04","set":{"known_text":"ඒක හරිම පරණයි කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ගොඩ පරාණ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L01U04","slot":"known","audio_id":"5574a46b-b94d-457e-b6d7-42591935f755"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L01U05","set":{"known_text":"ඔහු පරණ යාළුවන්ට කැමති වුණා"},"expect":{"known_text":"ඔහු පරාණ යාළුවන් ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L01U05","slot":"known","audio_id":"9273e74d-24ba-44dd-8d0d-cb801c773ae3"}
+{"op":"lego.update","lego_id":"S0350L03","set":{"known_text":"ඔහුට දකින්න ඕනේ"},"expect":{"known_text":"ඔහු දකින්නයි ඕනේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0350L03","slot":"known","audio_id":"b9d42cf5-7430-4749-ad15-6b60d95291f7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03C01","set":{"known_text":"ඔහුට"},"expect":{"known_text":"ඔහු"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03C01","slot":"known","audio_id":"3b3f254e-fa07-4fcb-804b-fdc44a97df75"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03C02","set":{"known_text":"දකින්න ඕනේ"},"expect":{"known_text":"දකින්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03C02","slot":"known","audio_id":"8a4d4c4c-588a-4084-b269-3e6b41a0630e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03B02","set":{"known_text":"ඔහුට අද දකින්න ඕනේ"},"expect":{"known_text":"ඔහු දකින්නයි ඕනේ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03B02","slot":"known","audio_id":"752fc176-3cd2-481b-91d0-30edb14f1f0f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03B03","set":{"known_text":"ඔහුට ගොඩක් දකින්න ඕනේ"},"expect":{"known_text":"ඔහු දකින්නයි ඕනේ ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03B03","slot":"known","audio_id":"20246a79-de8d-411b-8d9c-7b71a89d46de"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03U01","set":{"known_text":"ඔහුට යාළුවෝ කිහිප දෙනෙක් දකින්න ඕනේ"},"expect":{"known_text":"ඔහු දකින්නයි ඕනේ යාළුවන් ටිකක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03U01","slot":"known","audio_id":"06e1f556-2992-4377-83fc-ab64b585e677"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03U02","set":{"known_text":"ඔහුට පරණ යාළුවෝ කිහිප දෙනෙක් දකින්න ඕනේ"},"expect":{"known_text":"ඔහු දකින්නයි ඕනේ පරාණ යාළුවන් ටිකක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03U02","slot":"known","audio_id":"2dd7f39f-94ff-42bc-80ea-aa429d23a227"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03U03","set":{"known_text":"ඔහුට දකින්න ඕනේ කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඔහු දකින්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03U03","slot":"known","audio_id":"54ffa8ef-5d91-411e-8a4e-a6a269dfaf8b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03U04","set":{"known_text":"ඔහුට දකින්න ඕනේ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු දකින්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03U04","slot":"known","audio_id":"22709456-c5b3-4c00-8bef-ddb6deabc814"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0350L03U05","set":{"known_text":"ඔහුට ඇගේ පොත දකින්න ඕනේ"},"expect":{"known_text":"ඔහු දකින්නයි ඕනේ ඇගේ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0350L03U05","slot":"known","audio_id":"4f3a0f22-f8b3-44c9-ab0e-2b20674765d0"}
+{"op":"seed.update","seed_number":351,"set":{"known_text":"නෑ, මාව තනියම දාලා යන්න ඔහුට ඕනේ වුණේ නෑ."},"expect":{"known_text":"නෑ මාව තනියම දාන්නේ ඔහු ඕනෑකමින් ඕනේ නොකළා."}}
+{"op":"audio.link","target":"seed","seed_number":351,"slot":"known","audio_id":"8c13b911-9ec0-40a5-87ba-ab83afb24dc9"}
+{"op":"lego.update","lego_id":"S0351L02","set":{"known_text":"මාව තනියම දාලා යන්න"},"expect":{"known_text":"මාව තනියම දාන්නේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0351L02","slot":"known","audio_id":"5ce2107c-562a-495b-aeeb-9189a0d42567"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L02C02","set":{"known_text":"තනියම දාලා යන්න"},"expect":{"known_text":"තනියම දාන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L02C02","slot":"known","audio_id":"ed498c1b-ab78-46ae-ace7-0cd8fe1f54e0"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L02B02","set":{"known_text":"මාව තනියම දාලා යන්න ඕනේ"},"expect":{"known_text":"මාව තනියම දාන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L02B02","slot":"known","audio_id":"c857e90b-9363-4ffc-a84e-6f12fcfcee8f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L02B03","set":{"known_text":"අද මාව තනියම දාලා යන්න"},"expect":{"known_text":"අද මාව තනියම දාන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L02B03","slot":"known","audio_id":"bde66169-df6a-4d06-b166-51017b22850c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L02U01","set":{"known_text":"ඔහුට මාව තනියම දාලා යන්න ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ මාව තනියම දාන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L02U01","slot":"known","audio_id":"cc7e753f-4f61-4c18-a758-b71f9bb73fc7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L02U02","set":{"known_text":"ඇයට මාව තනියම දාලා යන්න ඕනේ"},"expect":{"known_text":"ඇයට ඕනේ මාව තනියම දාන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L02U02","slot":"known","audio_id":"83565fce-2eb9-4036-af48-53b49c008c31"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L02U03","set":{"known_text":"මාව තනියම දාලා යන්න කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව මාව තනියම දාන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L02U03","slot":"known","audio_id":"46dfbe0a-e81e-45d2-8f25-0116f0323b67"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L02U05","set":{"known_text":"ඔයා මාව තනියම දාලා යනවා මට ඕනේ"},"expect":{"known_text":"මට ඕනේ ඔයා මාව තනියම දාන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L02U05","slot":"known","audio_id":"dc0497c8-d5b1-4f83-aeeb-e40affe1a563"}
+{"op":"lego.update","lego_id":"S0351L03","set":{"known_text":"ඔහුට ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඔහු ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"lego","lego_id":"S0351L03","slot":"known","audio_id":"cd25944d-4b28-4ecd-a8cd-9c4c34de522d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03C01","set":{"known_text":"ඔහුට"},"expect":{"known_text":"ඔහු"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03C01","slot":"known","audio_id":"3b3f254e-fa07-4fcb-804b-fdc44a97df75"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03C02","set":{"known_text":"ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03C02","slot":"known","audio_id":"f2433b6e-5e84-4a74-95a5-dc94a18e83a1"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03B02","set":{"known_text":"ඔහුට අද ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඔහු අද ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03B02","slot":"known","audio_id":"0d14d032-8ba4-4624-8697-ede88687d875"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03B03","set":{"known_text":"ඔහුට කොහෙත්ම ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඔහු ගොඩ ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03B03","slot":"known","audio_id":"c08ba809-c7a8-425a-a70e-3d09cdb5b2ea"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03B04","set":{"known_text":"ඔහුට ඕනේ වුණේ නෑ කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඔහු ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03B04","slot":"known","audio_id":"95e04eed-a5dc-4ac0-882b-98bae74e29fa"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03U01","set":{"known_text":"නෑ, මාව තනියම දාලා යන්න ඔහුට ඕනේ වුණේ නෑ"},"expect":{"known_text":"නෑ මාව තනියම දාන්නේ ඔහු ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03U01","slot":"known","audio_id":"8c13b911-9ec0-40a5-87ba-ab83afb24dc9"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03U02","set":{"known_text":"ඔහුට ඕනේ වුණේ නෑ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03U02","slot":"known","audio_id":"9a1a80cf-ca36-4dba-9d29-998050c6c457"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03U03","set":{"known_text":"දකින්න ඔහුට ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඔහු දකින්නයි ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03U03","slot":"known","audio_id":"25142c1a-1675-45cb-a6b8-0660fb01d464"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0351L03U04","set":{"known_text":"පරණ යාළුවෝ දකින්න ඔහුට ඕනේ වුණේ නෑ"},"expect":{"known_text":"ඔහු පරාණ යාළුවන් දකින්නයි ඕනෑකමින් ඕනේ නොකළා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0351L03U04","slot":"known","audio_id":"713ec606-04ed-41cb-a75c-ee829fc67d30"}
+{"op":"seed.update","seed_number":352,"set":{"known_text":"ඔහුට ඕනේ වුණත් ඔහුට ඒක කරන්න බැරි වෙයි."},"expect":{"known_text":"ඔහු ඕනේ නම් ඔහුට ලැබෙන්නේ නෑ."}}
+{"op":"audio.link","target":"seed","seed_number":352,"slot":"known","audio_id":"ea63cb54-45a2-4c59-adf0-82b88063df65"}
+{"op":"lego.update","lego_id":"S0352L01","set":{"known_text":"ඔහුට ඕනේ වුණත්"},"expect":{"known_text":"ඔහු ඕනේ නම්"}}
+{"op":"audio.link","target":"lego","lego_id":"S0352L01","slot":"known","audio_id":"aedd170b-e27a-4d88-b19f-febc3545d07c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L01C01","set":{"known_text":"ඔහුට"},"expect":{"known_text":"ඔහු"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L01C01","slot":"known","audio_id":"3b3f254e-fa07-4fcb-804b-fdc44a97df75"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L01C02","set":{"known_text":"ඕනේ වුණත්"},"expect":{"known_text":"ඕනේ නම්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L01C02","slot":"known","audio_id":"dbd5c583-7c0c-42c4-a63c-551c2fbf674b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L01B02","set":{"known_text":"අද ඔහුට ඕනේ වුණත්"},"expect":{"known_text":"ඔහු ඕනේ නම් අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L01B02","slot":"known","audio_id":"69be628c-b1e7-4034-9688-2b863cc9e312"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L01B03","set":{"known_text":"ඔහුට ගොඩක් ඕනේ වුණත්"},"expect":{"known_text":"ඔහු ඕනේ නම් ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L01B03","slot":"known","audio_id":"c2737a08-0d61-40b3-8dcc-eb555ed30cb4"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L01U01","set":{"known_text":"ඔහුට ඕනේ වුණත්, මම ඒක කරන්නේ නෑ"},"expect":{"known_text":"ඔහු ඕනේ නම් මම කරන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L01U01","slot":"known","audio_id":"e5b4f6f4-b6bc-4c8b-b225-32c177098545"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L01U02","set":{"known_text":"ඔහුට ඕනේ වුණත්, ඇය දන්නවා"},"expect":{"known_text":"ඔහු ඕනේ නම් ඇය දන්නවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L01U02","slot":"known","audio_id":"be3d92ba-14e5-49ba-8d39-c5936d6ca79f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L01U03","set":{"known_text":"ඔහුට ඕනේ වුණත්, අපි යනවා"},"expect":{"known_text":"ඔහු ඕනේ නම් අපි යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L01U03","slot":"known","audio_id":"5c7324c8-5782-4c91-9133-49624721c201"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L01U04","set":{"known_text":"ඔහුට ඕනේ වුණත්, ඇය සූදානම් නෑ"},"expect":{"known_text":"ඔහු ඕනේ නම් ඇය සූදානම් නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L01U04","slot":"known","audio_id":"cf179fa8-5725-480c-920b-f9a73f27faa0"}
+{"op":"lego.update","lego_id":"S0352L02","set":{"known_text":"ඔහුට ඒක ලැබෙන්නේ නෑ"},"expect":{"known_text":"ඔහුට ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0352L02","slot":"known","audio_id":"61e85437-740f-4fb9-a766-65a55f90499f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L02C02","set":{"known_text":"ඒක ලැබෙන්නේ නෑ"},"expect":{"known_text":"ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L02C02","slot":"known","audio_id":"d041cda2-38f1-4972-876d-4c99ff68d34d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L02B01","set":{"known_text":"ඔහුට ඒක ලැබෙන්නේ නෑ"},"expect":{"known_text":"ඔහුට ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L02B01","slot":"known","audio_id":"61e85437-740f-4fb9-a766-65a55f90499f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L02B02","set":{"known_text":"ඔහුට අද ඒක ලැබෙන්නේ නෑ"},"expect":{"known_text":"ඔහුට ලැබෙන්නේ නෑ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L02B02","slot":"known","audio_id":"e4a0a202-1734-48e9-97e5-8ff689140f12"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L02U01","set":{"known_text":"ඔහුට ඕනේ වුණත්, ඔහුට ඒක ලැබෙන්නේ නෑ"},"expect":{"known_text":"ඔහු ඕනේ නම් ඔහුට ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L02U01","slot":"known","audio_id":"20709572-fb11-4702-bcc6-0738d154f3b7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L02U02","set":{"known_text":"ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඔහුට ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L02U02","slot":"known","audio_id":"8796f3e2-c6fd-4917-b012-5e119173f54f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L02U03","set":{"known_text":"ඔහුට ඒක ලැබෙන්නේ නෑ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහුට ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L02U03","slot":"known","audio_id":"c3669cb9-70e8-481f-bcaa-10c24c45a5ba"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0352L02U04","set":{"known_text":"දැන් ඔහුට ඒක ලැබෙන්නේ නෑ"},"expect":{"known_text":"ඔහුට ලැබෙන්නේ නෑ දැන්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0352L02U04","slot":"known","audio_id":"0d744d4d-1f46-4ed4-b170-f866ec7b7629"}
+{"op":"seed.update","seed_number":353,"set":{"known_text":"ඇයට පිට්ටනිය වටේ දුවන්න අවශ්‍ය වුණා."},"expect":{"known_text":"ඇයට ක්‍රීඩාංගනේ වටේ දිව යන්නයි ඕනේ."}}
+{"op":"audio.link","target":"seed","seed_number":353,"slot":"known","audio_id":"e7a828c1-484c-4086-a5dd-14573dd80c2d"}
+{"op":"lego.update","lego_id":"S0353L01","set":{"known_text":"පිට්ටනිය"},"expect":{"known_text":"ක්‍රීඩාංගනේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0353L01","slot":"known","audio_id":"ba77b148-d18b-4a55-b0a4-0a9a90c983ce"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L01B01","set":{"known_text":"පිට්ටනිය වටේ"},"expect":{"known_text":"ක්‍රීඩාංගනේ වටේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L01B01","slot":"known","audio_id":"97d3a9f2-b940-429f-9400-8ea321dd2091"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L01B03","set":{"known_text":"පිට්ටනිය දකින්න"},"expect":{"known_text":"ක්‍රීඩාංගනේ දකින්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L01B03","slot":"known","audio_id":"53c5b582-8d01-4477-b77c-04ddec1b9781"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L01U01","set":{"known_text":"මම පිට්ටනියට කැමති වුණා"},"expect":{"known_text":"මම ලෙයිකයි ක්‍රීඩාංගනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L01U01","slot":"known","audio_id":"988dd496-eafc-40d9-8bff-cacd83f02d7d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L01U02","set":{"known_text":"ඔහුට පිට්ටනිය දකින්න ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ ක්‍රීඩාංගනේ දකින්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L01U02","slot":"known","audio_id":"9247a590-9f64-43f5-9a69-f17c3da0cdcb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L01U03","set":{"known_text":"ඇය පිට්ටනිය ගැන කතා කළා"},"expect":{"known_text":"ඇය කිව්ව ක්‍රීඩාංගනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L01U03","slot":"known","audio_id":"58274b8d-c3db-4687-9e0e-58cd6e3d7b3e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L01U04","set":{"known_text":"මම පිට්ටනිය ගැන හිතනවා"},"expect":{"known_text":"මම හිතනවා ක්‍රීඩාංගනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L01U04","slot":"known","audio_id":"be06dccb-5847-49fc-b844-bd9068cc4081"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L01U05","set":{"known_text":"අපි පිට්ටනියට කැමති වුණා"},"expect":{"known_text":"අපි ලෙයිකයි ක්‍රීඩාංගනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L01U05","slot":"known","audio_id":"a831bb98-7c4f-4e5d-b7a4-9ec7dc5f79f4"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L01B04","set":{"known_text":"පිට්ටනිය හොයන්න"},"expect":{"known_text":"ක්‍රීඩාංගනේ හොයන්න"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L01B04","slot":"known","audio_id":"58ed84cb-91ef-4319-9314-57aa66c6e610"}
+{"op":"lego.update","lego_id":"S0353L02","set":{"known_text":"වටේ දුවන්න"},"expect":{"known_text":"වටේ දිව යන්නයි"}}
+{"op":"audio.link","target":"lego","lego_id":"S0353L02","slot":"known","audio_id":"a4fa6d63-fbb7-4c6f-98ed-f037e0cb5cd7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L02C02","set":{"known_text":"දුවන්න"},"expect":{"known_text":"දිව යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L02C02","slot":"known","audio_id":"fa2a79cd-1583-47c2-8bb6-f1dc72ccacec"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L02B02","set":{"known_text":"වටේ දුවන්න ඕනේ"},"expect":{"known_text":"වටේ දිව යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L02B02","slot":"known","audio_id":"b294741a-815a-4c51-ac13-7ce20bcd4faa"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L02B03","set":{"known_text":"පිට්ටනිය වටේ දුවන්න"},"expect":{"known_text":"ක්‍රීඩාංගනේ වටේ දිව යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L02B03","slot":"known","audio_id":"76d9666b-7490-4dba-a48e-de8e2f4ed5de"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L02U01","set":{"known_text":"මට වටේ දුවන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ වටේ දිව යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L02U01","slot":"known","audio_id":"de79a96d-e822-402b-a2cd-e1d2a520b0ff"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L02U02","set":{"known_text":"ඔහුට වටේ දුවන්න ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ වටේ දිව යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L02U02","slot":"known","audio_id":"4baa8b0d-58ae-4639-9800-808185c7d324"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L02U03","set":{"known_text":"අපි වටේ දුවන්න කැමති වුණා"},"expect":{"known_text":"අපි ලෙයිකයි වටේ දිව යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L02U03","slot":"known","audio_id":"2a17d288-ebdd-43de-9699-f51aba2369ea"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L02U05","set":{"known_text":"වටේ දුවන්න කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව වටේ දිව යන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L02U05","slot":"known","audio_id":"957b7bd1-7972-4e53-a413-ec35d2c1a53a"}
+{"op":"lego.update","lego_id":"S0353L03","set":{"known_text":"ඇයට ... අවශ්‍ය වුණා"},"expect":{"known_text":"ඇයට ... ඕනේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0353L03","slot":"known","audio_id":"a8f5bc5e-a27f-4228-89e9-e75dacb738f6"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03C02","set":{"known_text":"අවශ්‍ය වුණා"},"expect":{"known_text":"ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03C02","slot":"known","audio_id":"5c6cd5c3-637f-431b-aa96-8d4491dd3deb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03B01","set":{"known_text":"ඇයට අවශ්‍ය වුණා"},"expect":{"known_text":"ඇයට ... ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03B01","slot":"known","audio_id":"b775e103-0cee-45e4-9166-34c4657ada38"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03B02","set":{"known_text":"ඇයට අද අවශ්‍ය වුණා"},"expect":{"known_text":"ඇයට ඕනේ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03B02","slot":"known","audio_id":"ece2dbcd-57b2-4432-8ce5-0f78908fb17a"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03B03","set":{"known_text":"ඇයට ගොඩක් අවශ්‍ය වුණා"},"expect":{"known_text":"ඇයට ඕනේ ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03B03","slot":"known","audio_id":"1ae9a8ad-10b8-49f1-b96e-50d62694ad70"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03B04","set":{"known_text":"ඇයට දැන් අවශ්‍ය වුණා"},"expect":{"known_text":"ඇයට ඕනේ දැන්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03B04","slot":"known","audio_id":"9f117a8c-6f30-45dc-bfee-3184f7f50876"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03U01","set":{"known_text":"ඇයට පිට්ටනිය වටේ දුවන්න අවශ්‍ය වුණා"},"expect":{"known_text":"ඇයට ක්‍රීඩාංගනේ වටේ දිව යන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03U01","slot":"known","audio_id":"e7a828c1-484c-4086-a5dd-14573dd80c2d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03U02","set":{"known_text":"ඇයට පිට්ටනිය දකින්න අවශ්‍ය වුණා"},"expect":{"known_text":"ඇයට ඕනේ ක්‍රීඩාංගනේ දකින්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03U02","slot":"known","audio_id":"83c2f7fb-62dd-4155-b51b-0601c7b29253"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03U03","set":{"known_text":"ඇයට අවශ්‍ය වුණා කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව ඇයට ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03U03","slot":"known","audio_id":"a6210e90-f3ae-4e37-ac98-746189b131fa"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03U04","set":{"known_text":"ඇයට අවශ්‍ය වුණා කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඇයට ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03U04","slot":"known","audio_id":"ed468215-da15-4dfe-9a0b-6939194c6b0f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0353L03U05","set":{"known_text":"ඇයට පරණ පොත අවශ්‍ය වුණා"},"expect":{"known_text":"ඇයට ඕනේ පරාණ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0353L03U05","slot":"known","audio_id":"092ebebd-a839-46b0-943c-b1330829386f"}
+{"op":"seed.update","seed_number":354,"set":{"known_text":"තරහෙන් වගේ ඉන්න ඔහුට අවශ්‍ය වුණේ නෑ."},"expect":{"known_text":"ඔහු කෝපිටු වෙලා ඉන්නේ ඕනෑ නොවුණා."}}
+{"op":"audio.link","target":"seed","seed_number":354,"slot":"known","audio_id":"2e6da871-ca5d-46db-a6c0-ff84ef6e608e"}
+{"op":"lego.update","lego_id":"S0354L01","set":{"known_text":"තරහෙන් වගේ ඉන්න"},"expect":{"known_text":"කෝපිටු වෙලා ඉන්නේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0354L01","slot":"known","audio_id":"15745460-4f34-4832-84ab-75ed89052cdc"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L01C01","set":{"known_text":"තරහෙන්"},"expect":{"known_text":"කෝපිටු වෙලා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L01C01","slot":"known","audio_id":"36c8fd2a-3c3d-4d2e-b4a2-8c32b0ae1cbc"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L01C02","set":{"known_text":"ඉන්න"},"expect":{"known_text":"ඉන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L01C02","slot":"known","audio_id":"2b4bdf33-25c8-4659-b24b-1130dab394f3"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L01B02","set":{"known_text":"තරහෙන් වගේ ඉන්න ඕනේ"},"expect":{"known_text":"කෝපිටු වෙලා ඉන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L01B02","slot":"known","audio_id":"15dd09b5-9676-4569-a309-02dc57534a2f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L01B03","set":{"known_text":"මම තරහෙන් වගේ ඉන්න කැමති වුණා"},"expect":{"known_text":"මම ලෙයිකයි කෝපිටු වෙලා ඉන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L01B03","slot":"known","audio_id":"5e0d2849-71c8-474f-be12-75fe7b4ae041"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L01U01","set":{"known_text":"මට තරහෙන් වගේ ඉන්න ඕනේ නෑ"},"expect":{"known_text":"මට ඕනේ නෑ කෝපිටු වෙලා ඉන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L01U01","slot":"known","audio_id":"50a73118-5065-4eda-8bf4-d7d2b5fd436f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L01U02","set":{"known_text":"ඔහුට තරහෙන් වගේ ඉන්න ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ කෝපිටු වෙලා ඉන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L01U02","slot":"known","audio_id":"bb55267d-605d-414d-b6e0-51543b6a8e52"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L01U03","set":{"known_text":"තරහෙන් වගේ ඉන්න කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව කෝපිටු වෙලා ඉන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L01U03","slot":"known","audio_id":"a63b613c-d8be-4c63-a6bd-af57dad877bf"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L01U05","set":{"known_text":"අපි තරහෙන් වගේ ඉන්න කැමති වුණා"},"expect":{"known_text":"අපි ලෙයිකයි කෝපිටු වෙලා ඉන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L01U05","slot":"known","audio_id":"b6b7bc74-2160-4883-a63e-bef4b63d7159"}
+{"op":"lego.update","lego_id":"S0354L02","set":{"known_text":"ඔහුට ... අවශ්‍ය වුණේ නෑ"},"expect":{"known_text":"ඔහු ... ඕනෑ නොවුණා"}}
+{"op":"audio.link","target":"lego","lego_id":"S0354L02","slot":"known","audio_id":"49f833d0-d15e-43a9-a7ff-c58d57e963e7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02C01","set":{"known_text":"ඔහුට"},"expect":{"known_text":"ඔහු"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02C01","slot":"known","audio_id":"3b3f254e-fa07-4fcb-804b-fdc44a97df75"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02C02","set":{"known_text":"අවශ්‍ය වුණේ නෑ"},"expect":{"known_text":"ඕනෑ නොවුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02C02","slot":"known","audio_id":"37dff12b-1ed1-4c84-a006-ebdb6e9c54d3"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02B01","set":{"known_text":"ඔහුට අවශ්‍ය වුණේ නෑ"},"expect":{"known_text":"ඔහු ... ඕනෑ නොවුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02B01","slot":"known","audio_id":"bad43bf4-451c-49cb-85d0-6aff7566872e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02B02","set":{"known_text":"ඔහුට අද අවශ්‍ය වුණේ නෑ"},"expect":{"known_text":"ඔහු ඕනෑ නොවුණා අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02B02","slot":"known","audio_id":"67dfe427-6353-4457-9268-e0abdc383635"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02B03","set":{"known_text":"ඔහුට කොහෙත්ම අවශ්‍ය වුණේ නෑ"},"expect":{"known_text":"ඔහු ඕනෑ නොවුණා ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02B03","slot":"known","audio_id":"4b43951c-1399-41be-a34c-10628b2171e7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02U01","set":{"known_text":"තරහෙන් වගේ ඉන්න ඔහුට අවශ්‍ය වුණේ නෑ"},"expect":{"known_text":"ඔහු කෝපිටු වෙලා ඉන්නේ ඕනෑ නොවුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02U01","slot":"known","audio_id":"2e6da871-ca5d-46db-a6c0-ff84ef6e608e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02U02","set":{"known_text":"ඔහුට අවශ්‍ය වුණේ නෑ කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඔහු ඕනෑ නොවුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02U02","slot":"known","audio_id":"044969c0-d5f6-4d5e-8520-9a05e05fd67d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02U03","set":{"known_text":"ඔහුට අවශ්‍ය වුණේ නෑ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු ඕනෑ නොවුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02U03","slot":"known","audio_id":"fe2c5418-99ce-4a09-9b25-89f144f0ccea"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02U04","set":{"known_text":"දකින්න ඔහුට අවශ්‍ය වුණේ නෑ"},"expect":{"known_text":"ඔහු දකින්නයි ඕනෑ නොවුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02U04","slot":"known","audio_id":"ce386125-c8c3-40a0-af6e-a2241a0604eb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0354L02U05","set":{"known_text":"වටේ දුවන්න ඔහුට අවශ්‍ය වුණේ නෑ"},"expect":{"known_text":"ඔහු වටේ දිව යන්නයි ඕනෑ නොවුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0354L02U05","slot":"known","audio_id":"4ca66071-72da-45eb-bb27-4ae526982ba6"}
+{"op":"seed.update","seed_number":355,"set":{"known_text":"ඔයා දන්න ඒ ගෑනු කෙනා එක්ක කතා කරන්න ඇයට අවශ්‍ය වුණාද?"},"expect":{"known_text":"ඔයා දන්නා ඒ ස්ත්‍රිය ලවා ඇයට කතා කරන්නේ ඕනේ ද?"}}
+{"op":"audio.link","target":"seed","seed_number":355,"slot":"known","audio_id":"3fd7c882-0523-4423-aae2-196a0897d6e4"}
+{"op":"lego.update","lego_id":"S0355L01","set":{"known_text":"ඔයා දන්න ඒ ගෑනු කෙනා"},"expect":{"known_text":"ඔයා දන්නා ඒ ස්ත්‍රිය"}}
+{"op":"audio.link","target":"lego","lego_id":"S0355L01","slot":"known","audio_id":"29cd8bfb-a6e9-435b-af13-e9957b62f285"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L01C01","set":{"known_text":"ඔයා දන්න"},"expect":{"known_text":"ඔයා දන්නා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L01C01","slot":"known","audio_id":"e07df4c0-81ce-4907-9273-5eb8f2a85a78"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L01C02","set":{"known_text":"ඒ ගෑනු කෙනා"},"expect":{"known_text":"ඒ ස්ත්‍රිය"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L01C02","slot":"known","audio_id":"582ca804-4279-4608-8aae-c1450f72cea8"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L01U01","set":{"known_text":"ඔහු ඔයා දන්න ඒ ගෑනු කෙනාට කැමති වුණා"},"expect":{"known_text":"ඔහු ලෙයිකයි ඔයා දන්නා ඒ ස්ත්‍රිය"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L01U01","slot":"known","audio_id":"c040d1ab-3cbb-4bda-be7c-521c306b02b8"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L01U03","set":{"known_text":"ඔහුට ඔයා දන්න ඒ ගෑනු කෙනා ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ ඔයා දන්නා ඒ ස්ත්‍රිය"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L01U03","slot":"known","audio_id":"7edba72e-bf51-41cd-9088-1dfa67053ccc"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L01U04","set":{"known_text":"මම ඔයා දන්න ඒ ගෑනු කෙනා ගැන හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔයා දන්නා ඒ ස්ත්‍රිය"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L01U04","slot":"known","audio_id":"a94226c6-8a4d-460d-bac2-b32af7d75245"}
+{"op":"lego.update","lego_id":"S0355L02","set":{"known_text":"ඇය එක්ක කතා කරන්න"},"expect":{"known_text":"ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0355L02","slot":"known","audio_id":"80e47ee5-3ffd-4f27-9472-88d12b9c68f2"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02C01","set":{"known_text":"ඇය එක්ක"},"expect":{"known_text":"ඇයට"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02C01","slot":"known","audio_id":"adb93712-caa0-4e7e-8ccf-bc36db6579e0"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02C02","set":{"known_text":"කතා කරන්න"},"expect":{"known_text":"කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02C02","slot":"known","audio_id":"08ff3f97-356c-407e-8bed-17142eea6591"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02B02","set":{"known_text":"ඇය එක්ක කතා කරන්න ඕනේ"},"expect":{"known_text":"ඇයට කතා කරන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02B02","slot":"known","audio_id":"749aa6c7-f407-4ea5-b558-65ac1901bb7d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02B03","set":{"known_text":"ඔහුට ඇය එක්ක කතා කරන්න ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02B03","slot":"known","audio_id":"9d2334f3-ac75-4cdb-b274-6f1cf3c5d06c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02U01","set":{"known_text":"මට ඇය එක්ක කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02U01","slot":"known","audio_id":"7f9074c6-c374-433b-8ed9-591f7ddb9304"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02U03","set":{"known_text":"ඇය එක්ක කතා කරන්න කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02U03","slot":"known","audio_id":"0c3c1f69-de01-4f8e-93dc-568c8209ba8b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02U05","set":{"known_text":"අපිට ඇය එක්ක කතා කරන්න ඕනේ"},"expect":{"known_text":"අපිට ඕනේ ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02U05","slot":"known","audio_id":"e2ddf295-916e-4282-a3e3-a70692882cfb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02U06","set":{"known_text":"මට පැයකටත් අඩු වෙලාවකින් ඇය එක්ක කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ පැයකටත් අඩු වෙලාවකින් ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02U06","slot":"known","audio_id":"df5795f1-913a-484f-a5a2-0e0fd46ff660"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02U07","set":{"known_text":"මට හයට ඇය එක්ක කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ හයට ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02U07","slot":"known","audio_id":"3d85fa10-0409-49ad-b479-87c7f16d7928"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02U08","set":{"known_text":"මට ඒ මිනිහා ගැන ඇය එක්ක කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ ඒ මිනිහා ගැන ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02U08","slot":"known","audio_id":"3d14db3b-b057-4a3a-8d36-5b36782e010e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L02U09","set":{"known_text":"අපි ඉවර කරන්න කලින් මට ඇය එක්ක කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ ඉවර කරන්නට කලිං ඇයට කතා කරන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L02U09","slot":"known","audio_id":"052699be-96bb-40bd-b30a-23503d4683d3"}
+{"op":"lego.update","lego_id":"S0355L03","set":{"known_text":"ඕනේද"},"expect":{"known_text":"ඕනේ ද"}}
+{"op":"audio.link","target":"lego","lego_id":"S0355L03","slot":"known","audio_id":"b5e670e6-5f77-45bf-b140-7e54ee574769"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03B01","set":{"known_text":"ඔයාට ඒක ඕනේද?"},"expect":{"known_text":"ඕනේ ද ඔයාට?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03B01","slot":"known","audio_id":"2d1492ff-d169-4b84-847d-74bbf9bc4f95"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03B02","set":{"known_text":"ඕනේද?"},"expect":{"known_text":"ඔයාට ඕනේ ද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03B02","slot":"known","audio_id":"992be214-3a86-4907-b47e-a7fdc38a14be"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03B03","set":{"known_text":"ඔයාට අද ඕනේද?"},"expect":{"known_text":"ඕනේ ද අද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03B03","slot":"known","audio_id":"382c8fab-c064-46d0-8213-d613a3358a5b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U01","set":{"known_text":"ඔයාට ඇය එක්ක කතා කරන්න ඕනේද?"},"expect":{"known_text":"ඔයාට ඕනේ ද ඇයට කතා කරන්නේ?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U01","slot":"known","audio_id":"537e787b-6300-4cd4-915d-e924d5f2d7f6"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U02","set":{"known_text":"ඔයා දන්න ඒ ගෑනු කෙනා ඇය එක්ක කතා කරනවා ඔයාට ඕනේද?"},"expect":{"known_text":"ඔයා දන්නා ඒ ස්ත්‍රිය ලවා ඇයට කතා කරන්නේ ඕනේ ද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U02","slot":"known","audio_id":"dae73eab-c873-4d98-bf99-35332fd46745"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U03","set":{"known_text":"ඔයාට ඒ ගෑනු කෙනා ඕනේද?"},"expect":{"known_text":"ඔයාට ඕනේ ද ඒ ස්ත්‍රිය?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U03","slot":"known","audio_id":"bda7d1b8-be9f-4926-96a1-c651aacf073d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U04","set":{"known_text":"ඔයාට පරණ පොත ඕනේද?"},"expect":{"known_text":"ඔයාට ඕනේ ද පරාණ පොත?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U04","slot":"known","audio_id":"46d61b8d-651d-4c1e-8cb2-0abd54566168"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U05","set":{"known_text":"ඔයාට වටේ දුවන්න ඕනේද?"},"expect":{"known_text":"ඔයාට ඕනේ ද වටේ දිව යන්නයි?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U05","slot":"known","audio_id":"379a8d10-83ec-4ce7-bd78-08802e56cafd"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U06","set":{"known_text":"ඔයාට රසවත් පොතක් ඕනේද?"},"expect":{"known_text":"ඔයාට ඕනේ ද රසවත් පොතක්?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U06","slot":"known","audio_id":"ab60c306-3fac-4e7a-94f8-2da331eff5d9"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U07","set":{"known_text":"ඔයාට ඒ පොතම ඕනේද?"},"expect":{"known_text":"ඔයාට ඕනේ ද ඒකම පොත?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U07","slot":"known","audio_id":"d51bd0de-0137-4e9d-9a60-c43a1ea84e1b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U08","set":{"known_text":"ඔයාට තවත් ක්‍රමයක් ඕනේද?"},"expect":{"known_text":"තවත් ක්‍රමයක් ඕනේද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U08","slot":"known","audio_id":"063b98e6-c87d-47fc-9ac1-53dc464b15cd"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0355L03U09","set":{"known_text":"ඔයාට තවත් ටීවී එකක් ඕනේද?"},"expect":{"known_text":"තවත් ටිවියක් ඕනේද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0355L03U09","slot":"known","audio_id":"3c493ea3-8bf3-4745-8f15-adc630223522"}
+{"op":"seed.update","seed_number":356,"set":{"known_text":"ඔව්, ඒ අයට සාකච්ඡා කරන්න වැදගත් දෙයක් තිබුණා."},"expect":{"known_text":"ඔව් ඒ අයට සාකච්ඡා කරන්නයි වැදගත් දෙයක් තිබිල."}}
+{"op":"audio.link","target":"seed","seed_number":356,"slot":"known","audio_id":"352aa168-edd6-4690-af0c-8618e8fec4a7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L01B02","set":{"known_text":"වැදගත් දෙයක් තිබුණා"},"expect":{"known_text":"වැදගත් දෙයක් තිබිල"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L01B02","slot":"known","audio_id":"604fc00a-a04f-4c42-a78d-94e59c71964f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L01B03","set":{"known_text":"ඒ අයට වැදගත් දෙයක් තියෙනවා"},"expect":{"known_text":"ඒ අයට වැදගත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L01B03","slot":"known","audio_id":"54043f00-77c6-4c57-94fa-3a2a6e1dfed4"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L01U01","set":{"known_text":"ඔහුට වැදගත් දෙයක් තිබුණා"},"expect":{"known_text":"ඔහුට තිබිල වැදගත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L01U01","slot":"known","audio_id":"8e86a11d-0092-4e58-940a-d1ed45e840e5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L01U02","set":{"known_text":"ඇයට වැදගත් දෙයක් තිබුණේ නෑ"},"expect":{"known_text":"ඇයට තිබිල නෑ වැදගත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L01U02","slot":"known","audio_id":"786feb84-6dd2-4942-a123-70eba4bd89c9"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L01U03","set":{"known_text":"මට වැදගත් දෙයක් තිබුණාද?"},"expect":{"known_text":"මට තිබිල වැදගත් දෙයක්ද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L01U03","slot":"known","audio_id":"677c2dbd-f29b-448c-90a9-dc466937e7b3"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L01U04","set":{"known_text":"ඔහුට වැදගත් දෙයක් තිබුණා කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහුට තිබිල වැදගත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L01U04","slot":"known","audio_id":"e3d0a2f0-13a3-4348-93a3-5ddf5588927b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L01U05","set":{"known_text":"ඒක වැදගත් දෙයක් කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා වැදගත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L01U05","slot":"known","audio_id":"b74c0023-52f7-4bba-ade2-20e70be5ee98"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L01U09","set":{"known_text":"ඒක වැදගත් දෙයක් වගේ ඇහෙනවා"},"expect":{"known_text":"ඒ වැදගත් දෙයක් වගේ ඇහෙනවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L01U09","slot":"known","audio_id":"a44cddd2-7301-42ac-bb4a-2b11e62b9bfe"}
+{"op":"lego.update","lego_id":"S0356L02","set":{"known_text":"සාකච්ඡා කරන්න"},"expect":{"known_text":"සාකච්ඡා කරන්නයි"}}
+{"op":"audio.link","target":"lego","lego_id":"S0356L02","slot":"known","audio_id":"93f6d67d-879e-496a-bdf4-882fa69124ee"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L02C02","set":{"known_text":"කරන්න"},"expect":{"known_text":"කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L02C02","slot":"known","audio_id":"faa161c2-1d9d-4485-acf7-64534f851210"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L02B02","set":{"known_text":"සාකච්ඡා කරන්න ඕනේ"},"expect":{"known_text":"සාකච්ඡා කරන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L02B02","slot":"known","audio_id":"768dc6c8-6357-40c4-83cf-8f7659215b9c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L02B04","set":{"known_text":"අද සාකච්ඡා කරන්න"},"expect":{"known_text":"සාකච්ඡා කරන්නයි අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L02B04","slot":"known","audio_id":"639093e3-72d0-4bee-80bc-113b23d07640"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L02U01","set":{"known_text":"මට ඒක සාකච්ඡා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ සාකච්ඡා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L02U01","slot":"known","audio_id":"e4de95af-a116-419f-b661-42429f9ffa98"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L02U02","set":{"known_text":"ඔහුට ඒක සාකච්ඡා කරන්න ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ සාකච්ඡා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L02U02","slot":"known","audio_id":"dec3415f-0b4a-4df2-930a-a985665e5a6d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L02U03","set":{"known_text":"ඒ අයට ඒක සාකච්ඡා කරන්න ඕනේ"},"expect":{"known_text":"ඒ අයට ඕනේ සාකච්ඡා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L02U03","slot":"known","audio_id":"ffbad10d-0919-4a49-bf0f-d2238ca42b8a"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L02U04","set":{"known_text":"මට ඒක සාකච්ඡා කරන්න ඕනේ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඕනේ සාකච්ඡා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L02U04","slot":"known","audio_id":"a9eba4f6-00e6-4072-9621-e13637510231"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L02U05","set":{"known_text":"ඒක සාකච්ඡා කරන්න කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව සාකච්ඡා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L02U05","slot":"known","audio_id":"a6712e32-3825-4202-9a8a-4ba028a69d88"}
+{"op":"lego.update","lego_id":"S0356L03","set":{"known_text":"ඔව්, ඒ අයට ... තියෙනවා"},"expect":{"known_text":"ඔව් ඒ අයට"}}
+{"op":"audio.link","target":"lego","lego_id":"S0356L03","slot":"known","audio_id":"f9b7f80f-add7-43cb-b81f-b870249d53fe"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L03C02","set":{"known_text":"ඒ අයට ... තියෙනවා"},"expect":{"known_text":"ඒ අයට"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L03C02","slot":"known","audio_id":"885de679-95ca-4572-bd3c-7eac6858ffe5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L03B01","set":{"known_text":"ඔව්, ඒ අයට තියෙනවා"},"expect":{"known_text":"ඔව් ඒ අයට"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L03B01","slot":"known","audio_id":"1dd292d6-ed18-4ba4-9dd6-edcf3c9887ea"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L03B02","set":{"known_text":"ඔව්, ඒ අයට ගොඩක් තියෙනවා"},"expect":{"known_text":"ඔව් ඒ අයට ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L03B02","slot":"known","audio_id":"e2d0e034-b73e-46c3-baab-35260e7a1efe"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L03B03","set":{"known_text":"ඔව්, ඒ අයට අද තියෙනවා"},"expect":{"known_text":"ඔව් ඒ අයට අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L03B03","slot":"known","audio_id":"d6e9579d-7e49-4e49-b0f5-d1ef6dcd8edb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L03U01","set":{"known_text":"ඔව්, ඒ අයට සාකච්ඡා කරන්න වැදගත් දෙයක් තියෙනවා"},"expect":{"known_text":"ඔව් ඒ අයට සාකච්ඡා කරන්නයි වැදගත් දෙයක් තිබිල"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L03U01","slot":"known","audio_id":"b3bca09b-f479-4215-8548-f6e586c4f66a"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L03U02","set":{"known_text":"ඔව්, ඒ අයට වැදගත් දෙයක් තියෙනවා"},"expect":{"known_text":"ඔව් ඒ අයට වැදගත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L03U02","slot":"known","audio_id":"2f9c3a81-f07e-4f1c-a1b2-6620c1ac2bec"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L03U03","set":{"known_text":"ඔව්, ඒ අයට පරණ පොත තියෙනවා"},"expect":{"known_text":"ඔව් ඒ අයට පරාණ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L03U03","slot":"known","audio_id":"207d4904-5be6-48a7-bf15-dbd49f9042de"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0356L03U04","set":{"known_text":"ඔව්, ඒ අයට පිට්ටනිය තියෙනවා"},"expect":{"known_text":"ඔව් ඒ අයට ක්‍රීඩාංගනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0356L03U04","slot":"known","audio_id":"91194656-9e1d-4e7e-b818-3e3795b6de5d"}
+{"op":"seed.update","seed_number":357,"set":{"known_text":"නෑ, ඇයට ඕනේ වුණේ ඇයට පණිවිඩයක් යවන්න විතරයි."},"expect":{"known_text":"නෑ ඇය ඇයට දැනුම් දෙන්නයි ඕනේ කළේ."}}
+{"op":"audio.link","target":"seed","seed_number":357,"slot":"known","audio_id":"39dd9c21-0545-4cf1-8ef8-626baf8283c6"}
+{"op":"lego.update","lego_id":"S0357L01","set":{"known_text":"ඇයට පණිවිඩයක් යවන්න"},"expect":{"known_text":"ඇයට දැනුම් දෙන්නයි"}}
+{"op":"audio.link","target":"lego","lego_id":"S0357L01","slot":"known","audio_id":"7b8d9cfb-cf56-430f-a875-358de9aa2970"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L01C02","set":{"known_text":"පණිවිඩයක් යවන්න"},"expect":{"known_text":"දැනුම් දෙන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L01C02","slot":"known","audio_id":"c2b92a50-c3e1-4a97-adb4-c98434291f15"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L01B02","set":{"known_text":"ඇයට පණිවිඩයක් යවන්න ඕනේ"},"expect":{"known_text":"ඇයට දැනුම් දෙන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L01B02","slot":"known","audio_id":"943aa78f-107b-4f1f-a61b-fb0af77da4ba"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L01B03","set":{"known_text":"අද ඇයට පණිවිඩයක් යවන්න"},"expect":{"known_text":"ඇයට දැනුම් දෙන්නයි අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L01B03","slot":"known","audio_id":"7d44e9e5-38c4-4526-a04f-9c5e0dadb6ce"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L01U01","set":{"known_text":"මට ඇයට පණිවිඩයක් යවන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ ඇයට දැනුම් දෙන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L01U01","slot":"known","audio_id":"c9b2492c-181d-45e8-aaa2-40c9c53a3b96"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L01U02","set":{"known_text":"මට ඇයට පණිවිඩයක් යවන්න ඕනේ නෑ"},"expect":{"known_text":"මට ඕනේ නෑ ඇයට දැනුම් දෙන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L01U02","slot":"known","audio_id":"5c49a2bf-b86a-47e0-83b6-adcf10770fbf"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L01U03","set":{"known_text":"ඒ අයට ඇයට පණිවිඩයක් යවන්න ඕනේ"},"expect":{"known_text":"ඒ අයට ඕනේ ඇයට දැනුම් දෙන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L01U03","slot":"known","audio_id":"7c612ed4-6e5d-475b-af09-fd4e351caa74"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L01U04","set":{"known_text":"ඇයට පණිවිඩයක් යවන්න කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව ඇයට දැනුම් දෙන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L01U04","slot":"known","audio_id":"df6322aa-fe02-45b0-95cb-101a22801e81"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L01U05","set":{"known_text":"අපිට ඇයට පණිවිඩයක් යවන්න ඕනේ"},"expect":{"known_text":"අපිට ඕනේ ඇයට දැනුම් දෙන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L01U05","slot":"known","audio_id":"5271a38f-adaf-4195-bf19-ccaa8407f666"}
+{"op":"lego.update","lego_id":"S0357L02","set":{"known_text":"ඇයට ඕනේ වුණේ"},"expect":{"known_text":"ඇය ... ඕනේ කළේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0357L02","slot":"known","audio_id":"66d786a6-c9f3-4371-aa8d-790e251cac0b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02C01","set":{"known_text":"ඇයට"},"expect":{"known_text":"ඇය"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02C01","slot":"known","audio_id":"50fab145-8c35-4a52-8dcb-f8c32944da3e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02C02","set":{"known_text":"ඕනේ වුණේ"},"expect":{"known_text":"ඕනේ කළේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02C02","slot":"known","audio_id":"8599f4c1-c6c1-4a08-b57c-0246e6231851"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02B01","set":{"known_text":"ඇයට ඕනේ වුණේ"},"expect":{"known_text":"ඇය ... ඕනේ කළේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02B01","slot":"known","audio_id":"66d786a6-c9f3-4371-aa8d-790e251cac0b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02B02","set":{"known_text":"ඇයට අද ඕනේ වුණා"},"expect":{"known_text":"ඇය ඕනේ කළේ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02B02","slot":"known","audio_id":"554a3d86-4c05-4eaf-afbc-46d5c9f1ee31"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02B03","set":{"known_text":"ඇයට ගොඩක් ඕනේ වුණා"},"expect":{"known_text":"ඇය ඕනේ කළේ ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02B03","slot":"known","audio_id":"a5d1970a-4771-4602-a2cd-fc04a0b60b5a"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02U01","set":{"known_text":"ඇයට ඕනේ වුණේ ඇයට පණිවිඩයක් යවන්න"},"expect":{"known_text":"ඇය ඇයට දැනුම් දෙන්නයි ඕනේ කළේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02U01","slot":"known","audio_id":"2f991141-c383-474f-86bf-e23367c78645"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02U02","set":{"known_text":"ඇයට ඕනේ වුණා කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව ඇය ඕනේ කළේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02U02","slot":"known","audio_id":"1db5a401-ef47-4109-a7aa-9822f2cf0931"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02U03","set":{"known_text":"ඇයට ඕනේ වුණා කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඇය ඕනේ කළේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02U03","slot":"known","audio_id":"6c679623-f4b4-457b-bd09-39932046fc7b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02U04","set":{"known_text":"ඇයට ඕනේ වුණේ ඒක සාකච්ඡා කරන්න"},"expect":{"known_text":"ඇය සාකච්ඡා කරන්නයි ඕනේ කළේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02U04","slot":"known","audio_id":"07747b3c-923c-49a4-b6ac-30e2f652f7aa"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0357L02U05","set":{"known_text":"ඇයට ඕනේ වුණේ වටේ දුවන්න"},"expect":{"known_text":"ඇය වටේ දිව යන්නයි ඕනේ කළේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0357L02U05","slot":"known","audio_id":"410c1563-5f46-4de1-94c3-16c15981617e"}
+{"op":"seed.update","seed_number":358,"set":{"known_text":"ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා කියලා ඔයාගේ යාළුවා කිව්වා."},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වා ඇයට ඉහළ ළඟ යන්නේ ලැබෙන්නේ නෑ කියලා."}}
+{"op":"audio.link","target":"seed","seed_number":358,"slot":"known","audio_id":"ea350c04-6581-41d9-a0a3-a5228d616542"}
+{"op":"lego.update","lego_id":"S0358L01","set":{"known_text":"මුදුන"},"expect":{"known_text":"ඉහළ ළඟ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0358L01","slot":"known","audio_id":"4f2edb45-5020-4b3a-b1c4-26aa6e530d24"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L01B01","set":{"known_text":"මුදුනට"},"expect":{"known_text":"ඉහළ ළඟ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L01B01","slot":"known","audio_id":"05b1ee3c-29d3-4bd2-8577-cb7b08ae9757"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L01B02","set":{"known_text":"මුදුන දකින්න"},"expect":{"known_text":"ඉහළ ළඟ දකින්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L01B02","slot":"known","audio_id":"cc87cc5b-21be-48c8-b150-0a7e3f2fb855"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L01U01","set":{"known_text":"මට මුදුන දකින්න ඕනේ"},"expect":{"known_text":"මට ඕනේ ඉහළ ළඟ දකින්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L01U01","slot":"known","audio_id":"bbe690cd-473a-4b60-a507-7283991e128b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L01U02","set":{"known_text":"ඔහුට මුදුන ලැබෙන්නේ නෑ"},"expect":{"known_text":"ඔහුට ලැබෙන්නේ නෑ ඉහළ ළඟ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L01U02","slot":"known","audio_id":"22017b1c-6731-4cc6-8c57-333aebb1b8d6"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L01U03","set":{"known_text":"ඇය මුදුන ගැන කතා කළා"},"expect":{"known_text":"ඇය කිව්ව ඉහළ ළඟ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L01U03","slot":"known","audio_id":"88c6311b-f524-4e5f-961e-547d6da506ff"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L01U04","set":{"known_text":"මම මුදුන ගැන හිතනවා"},"expect":{"known_text":"මම හිතනවා ඉහළ ළඟ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L01U04","slot":"known","audio_id":"d9084ad7-e546-4c27-aa7d-4832061f6875"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L01U05","set":{"known_text":"ඒ අයට මුදුනට යන්න ඕනේ"},"expect":{"known_text":"ඒ අයට ඕනේ ඉහළ ළඟ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L01U05","slot":"known","audio_id":"f0c0f64a-f073-4854-bf46-2b58a1a0c9fc"}
+{"op":"lego.update","lego_id":"S0358L02","set":{"known_text":"ඇයට ... ළඟා වෙන්න බැරි වුණා"},"expect":{"known_text":"ඇයට ... යන්නේ ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0358L02","slot":"known","audio_id":"cbdb1deb-611e-4dee-a91a-5d7e3a3aa770"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02C02","set":{"known_text":"ළඟා වෙන්න බැරි වුණා"},"expect":{"known_text":"යන්නේ ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02C02","slot":"known","audio_id":"810cd4f8-acf0-4a12-b290-85b40861fba9"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02B01","set":{"known_text":"ඇයට ළඟා වෙන්න බැරි වුණා"},"expect":{"known_text":"ඇයට ... යන්නේ ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02B01","slot":"known","audio_id":"4688fb06-cb86-4df2-8e7f-d827a6bf211d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02B02","set":{"known_text":"අද ඇයට ළඟා වෙන්න බැරි වුණා"},"expect":{"known_text":"ඇයට යන්නේ ලැබෙන්නේ නෑ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02B02","slot":"known","audio_id":"ae201803-ebfb-487a-8bf7-8494d5c19007"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02B03","set":{"known_text":"ඇයට කොහෙත්ම ළඟා වෙන්න බැරි වුණා"},"expect":{"known_text":"ඇයට යන්නේ ලැබෙන්නේ නෑ ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02B03","slot":"known","audio_id":"13998a31-8d16-4dfa-bd10-849adb253946"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02U01","set":{"known_text":"ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා"},"expect":{"known_text":"ඇයට ඉහළ ළඟ යන්නේ ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02U01","slot":"known","audio_id":"3e4d8091-6cf5-421a-8f3b-79af5fc5f9c1"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02U02","set":{"known_text":"ඇයට ළඟා වෙන්න බැරි වුණා කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව ඇයට යන්නේ ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02U02","slot":"known","audio_id":"a67e0d52-9f9d-475e-9f93-d651512b5fe7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02U03","set":{"known_text":"ඇයට ළඟා වෙන්න බැරි වුණා කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඇයට යන්නේ ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02U03","slot":"known","audio_id":"ed5fc280-c9eb-4480-a20d-66975cb3916f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02U04","set":{"known_text":"ඇයට පිට්ටනියට ළඟා වෙන්න බැරි වුණා"},"expect":{"known_text":"ඇයට ක්‍රීඩාංගනේ යන්නේ ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02U04","slot":"known","audio_id":"44fde874-f2be-4eb4-845f-235c6251dfbe"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L02U05","set":{"known_text":"ඇයට කොහෙත්ම මුදුනට ළඟා වෙන්න බැරි වුණා"},"expect":{"known_text":"ඇයට ඉහළ ළඟ යන්නේ ලැබෙන්නේ නෑ ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L02U05","slot":"known","audio_id":"64c9aa41-afea-49c0-b060-6ea215d61e0d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L03B02","set":{"known_text":"ඔයාගේ යාළුවා අද කිව්වා"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වා අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L03B02","slot":"known","audio_id":"fe52812f-9e2f-4ff9-a8d2-4232001d5ad8"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L03B03","set":{"known_text":"ඔයාගේ යාළුවා ගොඩක් දේවල් කිව්වා"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වා ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L03B03","slot":"known","audio_id":"a951cb82-84eb-4ecf-ab0e-006ffdb2db25"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L03U01","set":{"known_text":"ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා කියලා ඔයාගේ යාළුවා කිව්වා"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වා ඇයට ඉහළ ළඟ යන්නේ ලැබෙන්නේ නෑ කියලා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L03U01","slot":"known","audio_id":"ea350c04-6581-41d9-a0a3-a5228d616542"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L03U03","set":{"known_text":"ඔයාගේ යාළුවා ඇගේ පොත ගැන කිව්වා"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වා ඇගේ පොත"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L03U03","slot":"known","audio_id":"e58ea91d-fa70-47c6-a951-70493ef845e5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L03U04","set":{"known_text":"ඇය සූදානම් නෑ කියලා ඔයාගේ යාළුවා කිව්වා"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වා ඇය සූදානම් නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L03U04","slot":"known","audio_id":"eb82a691-3529-4cc0-812e-08eb3a7c8167"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0358L03U05","set":{"known_text":"ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඔයාගේ යාළුවා කිව්වා"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වා ඔහුට ලැබෙන්නේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0358L03U05","slot":"known","audio_id":"0f936284-ff13-4de0-bd6d-9da0b1d659b8"}
+{"op":"seed.update","seed_number":359,"set":{"known_text":"ඔහුට වමට හැරෙන්න පුළුවන් කියලා ඔයාගේ යාළුවා කිව්වා."},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වා ඔහුට වමට හැරෙන්නේ ලැබෙනවා කියලා."}}
+{"op":"audio.link","target":"seed","seed_number":359,"slot":"known","audio_id":"5df032da-7f88-4d57-a171-44438453f991"}
+{"op":"lego.update","lego_id":"S0359L01","set":{"known_text":"වමට හැරෙන්න"},"expect":{"known_text":"වමට හැරෙන්නේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0359L01","slot":"known","audio_id":"971a7dcc-4fc4-475c-8de4-2a6ea08328bb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0359L01C02","set":{"known_text":"හැරෙන්න"},"expect":{"known_text":"හැරෙන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0359L01C02","slot":"known","audio_id":"f5fb3c0c-9c59-4a68-bcbc-994a828036ce"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0359L01B02","set":{"known_text":"වමට හැරෙන්න ඕනේ"},"expect":{"known_text":"වමට හැරෙන්නේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0359L01B02","slot":"known","audio_id":"b82f6f42-83e1-4a02-af4e-7075f2c7ceb0"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0359L01B03","set":{"known_text":"අද වමට හැරෙන්න"},"expect":{"known_text":"වමට හැරෙන්නේ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0359L01B03","slot":"known","audio_id":"a547fd04-323c-4074-9cc1-7500e1ddf917"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0359L01U01","set":{"known_text":"මට වමට හැරෙන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ වමට හැරෙන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0359L01U01","slot":"known","audio_id":"09fd944d-e64a-46ee-b7cf-5e0089812451"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0359L01U02","set":{"known_text":"වමට හැරෙන්න කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව වමට හැරෙන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0359L01U02","slot":"known","audio_id":"3daeb84f-9c13-4af7-81e3-dc6c107dd962"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0359L01U03","set":{"known_text":"වමට හැරෙන්න කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව වමට හැරෙන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0359L01U03","slot":"known","audio_id":"07a08dcb-c184-4789-ace5-a3094f8c23a5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0359L01U04","set":{"known_text":"ඒ අයට වමට හැරෙන්න ඕනේ"},"expect":{"known_text":"ඒ අයට ඕනේ වමට හැරෙන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0359L01U04","slot":"known","audio_id":"c608fe99-3a79-4c2a-9c7c-547efec53cf9"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0359L01U05","set":{"known_text":"මට වමට හැරෙන්න ඕනේ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඕනේ වමට හැරෙන්නේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0359L01U05","slot":"known","audio_id":"fa7e7e7a-c8ba-4f67-94e2-b651afd1a0af"}
+{"op":"seed.update","seed_number":360,"set":{"known_text":"ඔයාගේ යාළුවා වෙන මොනවා හරි කිව්වාද?"},"expect":{"known_text":"ඔයාගේ යාළුවා තවත් දෙයක් කිව්වාද?"}}
+{"op":"audio.link","target":"seed","seed_number":360,"slot":"known","audio_id":"e05dd547-8972-4170-a057-cb3d0df47b3d"}
+{"op":"lego.update","lego_id":"S0360L01","set":{"known_text":"වෙන මොනවා හරි"},"expect":{"known_text":"තවත් දෙයක්"}}
+{"op":"audio.link","target":"lego","lego_id":"S0360L01","slot":"known","audio_id":"2c98de29-fe4f-4a9e-b8c4-6523e53b3e9e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L01B01","set":{"known_text":"වෙන මොනවා හරි"},"expect":{"known_text":"තවත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L01B01","slot":"known","audio_id":"2c98de29-fe4f-4a9e-b8c4-6523e53b3e9e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L01B03","set":{"known_text":"වෙන මොනවා හරි ඕනේ"},"expect":{"known_text":"තවත් දෙයක් ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L01B03","slot":"known","audio_id":"47b1c035-7624-41ff-871c-69c93f7023af"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L01U01","set":{"known_text":"ඔහු වෙන මොනවා හරි කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව තවත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L01U01","slot":"known","audio_id":"5a51acff-48fe-426a-8645-2cf2f8e4adc8"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L01U02","set":{"known_text":"ඇය වෙන මොනවා හරි කිව්වා"},"expect":{"known_text":"ඇය කිව්ව තවත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L01U02","slot":"known","audio_id":"30d48293-4d56-4787-b1d4-0314ed68ea69"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L01U03","set":{"known_text":"මට වෙන මොනවා හරි ඕනේ"},"expect":{"known_text":"මට ඕනේ තවත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L01U03","slot":"known","audio_id":"fd349d8c-9089-497d-82db-70c551b084bb"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L01U04","set":{"known_text":"ඒ අයට වෙන මොනවා හරි ඕනේ"},"expect":{"known_text":"ඒ අයට ඕනේ තවත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L01U04","slot":"known","audio_id":"120f492f-ee12-4349-ab18-73e6eba39577"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L01U05","set":{"known_text":"ඒක වෙන මොනවා හරි කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා තවත් දෙයක්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L01U05","slot":"known","audio_id":"121663d2-6ead-4832-8e57-0c02ecc069d0"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L01U06","set":{"known_text":"ඔයාගේ යාළුවා මට වෙන මොනවා හරි කියන්න හදනවා"},"expect":{"known_text":"ඔයාගේ යාළුවා මට තවත් දෙයක් කියන්න හදනවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L01U06","slot":"known","audio_id":"281d7277-8594-44ea-8dec-e9deb0ee8ba9"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L02B01","set":{"known_text":"ඔයාගේ යාළුවා කිව්වාද?"},"expect":{"known_text":"ඔයාගේ යාළුවා ... කිව්වාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L02B01","slot":"known","audio_id":"3ec2f916-bbe0-4e89-982a-8a69eb784381"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L02B02","set":{"known_text":"ඔයාගේ යාළුවා අද කිව්වාද?"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වාද අද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L02B02","slot":"known","audio_id":"d57805fc-f975-4138-8611-381d57ec1c63"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L02B03","set":{"known_text":"ඔයාගේ යාළුවා ගොඩක් දේවල් කිව්වාද?"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වාද ගොඩ?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L02B03","slot":"known","audio_id":"8e7573f3-3517-4dfa-939c-e2a6b63e92d8"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L02U01","set":{"known_text":"ඔයාගේ යාළුවා වෙන මොනවා හරි කිව්වාද?"},"expect":{"known_text":"ඔයාගේ යාළුවා තවත් දෙයක් කිව්වාද?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L02U01","slot":"known","audio_id":"e05dd547-8972-4170-a057-cb3d0df47b3d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L02U03","set":{"known_text":"වමට හැරෙන්න කියලා ඔයාගේ යාළුවා කිව්වාද?"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වාද වමට හැරෙන්නේ?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L02U03","slot":"known","audio_id":"26d44f72-beae-4793-962e-486ffec3aa93"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L02U04","set":{"known_text":"ඇය සූදානම් නෑ කියලා ඔයාගේ යාළුවා කිව්වාද?"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වාද ඇය සූදානම් නෑ?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L02U04","slot":"known","audio_id":"32afed71-aa15-42da-8fdb-42be0c34f5c2"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0360L02U05","set":{"known_text":"ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඔයාගේ යාළුවා කිව්වාද?"},"expect":{"known_text":"ඔයාගේ යාළුවා කිව්වාද ඔහුට ලැබෙන්නේ නෑ?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0360L02U05","slot":"known","audio_id":"1b966e67-9a59-4bf4-902f-b25211c543a5"}
+{"op":"seed.update","seed_number":361,"set":{"known_text":"ඔහු නිශ්ශබ්දව හිටියා."},"expect":{"known_text":"ඔහු නිශ්ශබ්ද."}}
+{"op":"audio.link","target":"seed","seed_number":361,"slot":"known","audio_id":"45a77c7a-7117-4dc9-8aca-9d51659b3977"}
+{"op":"lego.update","lego_id":"S0361L01","set":{"known_text":"නිශ්ශබ්දව"},"expect":{"known_text":"නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"lego","lego_id":"S0361L01","slot":"known","audio_id":"60711c1b-eff2-441f-b255-3108b4fda74e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0361L01B02","set":{"known_text":"අද නිශ්ශබ්දව"},"expect":{"known_text":"අද නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0361L01B02","slot":"known","audio_id":"da9bdc46-728a-4631-9556-f39e4c2ce575"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0361L01U01","set":{"known_text":"ඔහු හරිම නිශ්ශබ්දව ඉන්නවා"},"expect":{"known_text":"ඔහු ගොඩ නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0361L01U01","slot":"known","audio_id":"8d0c1c91-b621-411a-90a2-fdc20966e3d6"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0361L01U03","set":{"known_text":"ඔහු නිශ්ශබ්දව ඉන්නවා කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0361L01U03","slot":"known","audio_id":"e55d48d3-6b2e-417b-89a8-5f354ca6fd93"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0361L01U04","set":{"known_text":"ඇය අද නිශ්ශබ්දව ඉන්නවා"},"expect":{"known_text":"ඇය අද නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0361L01U04","slot":"known","audio_id":"83d27e06-0d4b-4be3-8803-4f0748a79522"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0361L01U05","set":{"known_text":"ඇය නිශ්ශබ්දව ඉන්නවා කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව ඇය නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0361L01U05","slot":"known","audio_id":"c02c2769-7cb2-497d-ae63-9d6fe9ab068f"}
+{"op":"seed.update","seed_number":362,"set":{"known_text":"නෑ, ඔයා ගියාට පස්සේ ඔහු තරමක් නිශ්ශබ්දව හිටියා."},"expect":{"known_text":"නෑ ඔයා ගිය ඊට පස්සේ ඔහු ගොඩ නිශ්ශබ්ද."}}
+{"op":"audio.link","target":"seed","seed_number":362,"slot":"known","audio_id":"f0e551c4-44b9-4536-a07a-28acdb87563a"}
+{"op":"lego.update","lego_id":"S0362L01","set":{"known_text":"ඔයා ගියාට පස්සේ"},"expect":{"known_text":"ඔයා ගිය ඊට පස්සේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0362L01","slot":"known","audio_id":"1bf1c5d4-2db2-4be6-99fa-3cc79a2fd64d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L01C01","set":{"known_text":"ඔයා ගියාට"},"expect":{"known_text":"ඔයා ගිය"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L01C01","slot":"known","audio_id":"e86009e3-07ee-42c1-b8ff-73aa8ef647c7"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L01C02","set":{"known_text":"පස්සේ"},"expect":{"known_text":"ඊට පස්සේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L01C02","slot":"known","audio_id":"9bcbd1fa-36ee-4cea-92aa-20c50f54445f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L01B02","set":{"known_text":"අද ඔයා ගියාට පස්සේ"},"expect":{"known_text":"ඔයා ගිය ඊට පස්සේ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L01B02","slot":"known","audio_id":"758f8e4f-7d8c-48b0-87f5-58364c73aede"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L01U01","set":{"known_text":"ඔයා ගියාට පස්සේ ඔහු නිශ්ශබ්දව හිටියා"},"expect":{"known_text":"ඔයා ගිය ඊට පස්සේ ඔහු නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L01U01","slot":"known","audio_id":"9b3ec1e0-0469-4a91-aab6-61f4c5958336"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L01U03","set":{"known_text":"ඔයා ගියාට පස්සේ අපි ඒකට කැමති වුණා"},"expect":{"known_text":"ඔයා ගිය ඊට පස්සේ අපි ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L01U03","slot":"known","audio_id":"db0b3dbb-b9d6-49ee-bc5e-e6680371c5c0"}
+{"op":"lego.update","lego_id":"S0362L02","set":{"known_text":"තරමක් නිශ්ශබ්දව"},"expect":{"known_text":"ගොඩ නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"lego","lego_id":"S0362L02","slot":"known","audio_id":"d662ce0e-c5de-42c4-a343-69fed221f9af"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L02B01","set":{"known_text":"ඔහු දැන් තරමක් නිශ්ශබ්දව හිටියා"},"expect":{"known_text":"ඔහු ගොඩ නිශ්ශබ්ද දැන්"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L02B01","slot":"known","audio_id":"772fc8fc-dbe5-49cd-a1e4-5eabaf078d94"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L02B02","set":{"known_text":"ඇය තරමක් නිශ්ශබ්දව හිටියා"},"expect":{"known_text":"ඇය ගොඩ නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L02B02","slot":"known","audio_id":"8bb473bd-722f-437a-ba8d-8352ae9be2d1"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L02B03","set":{"known_text":"අද තරමක් නිශ්ශබ්දව"},"expect":{"known_text":"ගොඩ නිශ්ශබ්ද අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L02B03","slot":"known","audio_id":"8d7b3e39-2116-4804-9f29-8be5f8d98b3d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L02U01","set":{"known_text":"ඔහු අද තරමක් නිශ්ශබ්දව හිටියා"},"expect":{"known_text":"ඔහු ගොඩ නිශ්ශබ්ද අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L02U01","slot":"known","audio_id":"2b1bf027-fe15-4979-b35f-21519b3386f9"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L02U02","set":{"known_text":"ඇය අද තරමක් නිශ්ශබ්දව හිටියා"},"expect":{"known_text":"ඇය ගොඩ නිශ්ශබ්ද අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L02U02","slot":"known","audio_id":"ded14859-6c65-445a-9d8e-96bbd4ca5910"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L02U03","set":{"known_text":"ඔහු තරමක් නිශ්ශබ්දව හිටියා කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු ගොඩ නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L02U03","slot":"known","audio_id":"c5812bdf-f8d2-48d6-9f15-1391c720b75f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L02U04","set":{"known_text":"ඇය තරමක් නිශ්ශබ්දව හිටියා කියලා ඔහු කිව්වා"},"expect":{"known_text":"ඔහු කිව්ව ඇය ගොඩ නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L02U04","slot":"known","audio_id":"d9963358-72ef-4917-a36b-e21b35ce3dc8"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0362L02U05","set":{"known_text":"ඒ අය තරමක් නිශ්ශබ්දව හිටියා"},"expect":{"known_text":"ඒ අයට ගොඩ නිශ්ශබ්ද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0362L02U05","slot":"known","audio_id":"7505eb97-4570-4504-8c7b-56afdd20a93c"}
+{"op":"seed.update","seed_number":363,"set":{"known_text":"ඔව්, ඔහුට ගොඩක් කතා කරන්න හිතුණා."},"expect":{"known_text":"ඔව් ඔහු ගොඩ කතා කරන්නයි හිතුණා."}}
+{"op":"audio.link","target":"seed","seed_number":363,"slot":"known","audio_id":"d6e3801c-e0bb-4c57-8622-87379d2afa6d"}
+{"op":"lego.update","lego_id":"S0363L01","set":{"known_text":"ගොඩක් කතා කරන්න"},"expect":{"known_text":"ගොඩ කතා කරන්නයි"}}
+{"op":"audio.link","target":"lego","lego_id":"S0363L01","slot":"known","audio_id":"c0a28cf9-cebf-47dd-9f0b-c60d8426dc2e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01C01","set":{"known_text":"ගොඩක්"},"expect":{"known_text":"ගොඩ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01C01","slot":"known","audio_id":"4429ec3b-3567-45bb-bda2-3c63fd069358"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01C02","set":{"known_text":"කතා කරන්න"},"expect":{"known_text":"කතා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01C02","slot":"known","audio_id":"08ff3f97-356c-407e-8bed-17142eea6591"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01B02","set":{"known_text":"ගොඩක් කතා කරන්න ඕනේ"},"expect":{"known_text":"ගොඩ කතා කරන්නයි ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01B02","slot":"known","audio_id":"573016dd-13eb-4941-851c-8da333ae7291"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01U01","set":{"known_text":"මට ගොඩක් කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ ගොඩ කතා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01U01","slot":"known","audio_id":"ce0c09db-2982-4f12-a1e2-ec4638289ae1"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01U02","set":{"known_text":"ඔහුට ගොඩක් කතා කරන්න ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ ගොඩ කතා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01U02","slot":"known","audio_id":"7b02eec9-7f2b-4753-bbfd-e5f1f6c2003a"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01U03","set":{"known_text":"ගොඩක් කතා කරන්න කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ගොඩ කතා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01U03","slot":"known","audio_id":"5b7b1ed8-768e-42b7-9643-4f7521f9808b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01U05","set":{"known_text":"ඒ අයට ගොඩක් කතා කරන්න ඕනේ"},"expect":{"known_text":"ඒ අයට ඕනේ ගොඩ කතා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01U05","slot":"known","audio_id":"acb1ae57-adbb-4248-a647-54aef72ac6d4"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01U06","set":{"known_text":"මට පැයකටත් අඩු වෙලාවකින් ගොඩක් කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ පැයකටත් අඩු වෙලාවකින් ගොඩ කතා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01U06","slot":"known","audio_id":"61f20722-1ba1-43f3-acbc-1f668b8cfb1c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01U07","set":{"known_text":"මට කණ්ඩායම එක්ක ගොඩක් කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ කණ්ඩායම එක්ක ගොඩ කතා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01U07","slot":"known","audio_id":"dba7408d-74be-47b5-9583-60ff439e0ba2"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L01U08","set":{"known_text":"මට ආර්ථිකය ගැන ගොඩක් කතා කරන්න ඕනේ"},"expect":{"known_text":"මට ඕනේ ආර්ථිකය ගැන ගොඩ කතා කරන්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L01U08","slot":"known","audio_id":"4df24e14-7333-423c-a3bb-c3a1be4c6b9d"}
+{"op":"lego.update","lego_id":"S0363L02","set":{"known_text":"ඔහු ... වගේ පෙනුණා"},"expect":{"known_text":"ඔහු ... හිතුණා"}}
+{"op":"audio.link","target":"lego","lego_id":"S0363L02","slot":"known","audio_id":"3c73a6f1-4cb2-4936-8396-318a866e68e5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L02C02","set":{"known_text":"වගේ පෙනුණා"},"expect":{"known_text":"හිතුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L02C02","slot":"known","audio_id":"68ca3ee6-5612-40d0-8249-f002d6d51a23"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L02B01","set":{"known_text":"ඔහු ... වගේ පෙනුණා"},"expect":{"known_text":"ඔහු ... හිතුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L02B01","slot":"known","audio_id":"3c73a6f1-4cb2-4936-8396-318a866e68e5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L02U01","set":{"known_text":"ඔහු ගොඩක් කතා කරනවා වගේ පෙනුණා"},"expect":{"known_text":"ඔහු ගොඩ කතා කරන්නයි හිතුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L02U01","slot":"known","audio_id":"d3678703-315a-475d-8491-571445121392"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L02U04","set":{"known_text":"ඔහු නිශ්ශබ්ද වගේ පෙනුණා"},"expect":{"known_text":"ඔහු නිශ්ශබ්ද හිතුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L02U04","slot":"known","audio_id":"07524514-5480-47e4-b890-72dee08a2736"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0363L02U05","set":{"known_text":"ඔහු කතා කරන්න කැමති වගේ පෙනුණා"},"expect":{"known_text":"ඔහු ලෙයිකයි කතා කරන්නයි හිතුණා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0363L02U05","slot":"known","audio_id":"d48c6036-2fbe-4a5f-8ac1-9891f31323b3"}
+{"op":"seed.update","seed_number":364,"set":{"known_text":"ඔහු ඒ තැනට කැමති වුණේ නෑ කියලා මට ඇහුණා."},"expect":{"known_text":"ඔහු ඒ තැනේ ලෙයිකළේ නෑ කියලා මම ඇහුවා."}}
+{"op":"audio.link","target":"seed","seed_number":364,"slot":"known","audio_id":"d5cebea1-c209-48c6-a598-283f193b1821"}
+{"op":"lego.update","lego_id":"S0364L01","set":{"known_text":"ඒ තැන"},"expect":{"known_text":"ඒ තැනේ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0364L01","slot":"known","audio_id":"9a9f814e-cc92-49c3-aca5-25d1ad882932"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L01B01","set":{"known_text":"ඒ තැනට කැමති වුණා"},"expect":{"known_text":"ඒ තැනේ ලෙයිකයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L01B01","slot":"known","audio_id":"4bd99e25-2fd4-45c4-b3aa-e79ca37f3e57"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L01B02","set":{"known_text":"ඒ තැන ඕනේ"},"expect":{"known_text":"ඒ තැනේ ඕනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L01B02","slot":"known","audio_id":"1496ed14-6c2d-4d2c-bc94-05ca3a3667db"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L01B03","set":{"known_text":"ඒ තැන දකින්න"},"expect":{"known_text":"ඒ තැනේ දකින්නයි"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L01B03","slot":"known","audio_id":"4bb80ea2-8aec-4b07-b27c-3f406c08391c"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L01U01","set":{"known_text":"මම ඒ තැනට කැමති වුණා"},"expect":{"known_text":"මම ලෙයිකයි ඒ තැනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L01U01","slot":"known","audio_id":"a0469e41-0136-4a0f-8c24-78bf5d7d108e"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L01U02","set":{"known_text":"ඔහුට ඒ තැන ඕනේ"},"expect":{"known_text":"ඔහුට ඕනේ ඒ තැනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L01U02","slot":"known","audio_id":"566099e7-cf68-42e4-82f0-5a48a452f255"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L01U03","set":{"known_text":"ඇය ඒ තැන ගැන කතා කළා"},"expect":{"known_text":"ඇය කිව්ව ඒ තැනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L01U03","slot":"known","audio_id":"44e3ccc6-31d5-4343-978a-e76596e7fd73"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L01U04","set":{"known_text":"මම ඒ තැන ගැන හිතනවා"},"expect":{"known_text":"මම හිතනවා ඒ තැනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L01U04","slot":"known","audio_id":"5703eb28-3d08-412f-94bd-b16115d74e22"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L01U05","set":{"known_text":"ඒ අයට ඒ තැන ඕනේ"},"expect":{"known_text":"ඒ අයට ඕනේ ඒ තැනේ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L01U05","slot":"known","audio_id":"3b843741-8f76-4f4c-a0b0-df9399b7b5ab"}
+{"op":"lego.update","lego_id":"S0364L02","set":{"known_text":"ඔහු ... කැමති වුණේ නෑ"},"expect":{"known_text":"ඔහු ... ලෙයිකළේ නෑ"}}
+{"op":"audio.link","target":"lego","lego_id":"S0364L02","slot":"known","audio_id":"ffa050f8-c078-440f-a903-2bf77ade4a84"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L02C02","set":{"known_text":"කැමති වුණේ නෑ"},"expect":{"known_text":"ලෙයිකළේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L02C02","slot":"known","audio_id":"b0660b09-e40d-4a4f-ad34-5b61326e54d5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L02B01","set":{"known_text":"ඔහු කැමති වුණේ නෑ"},"expect":{"known_text":"ඔහු ... ලෙයිකළේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L02B01","slot":"known","audio_id":"fb014f05-cc50-4c3e-9da0-9ae1f3b4e003"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L02B02","set":{"known_text":"ඔහු අද කැමති වුණේ නෑ"},"expect":{"known_text":"ඔහු ලෙයිකළේ නෑ අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L02B02","slot":"known","audio_id":"388a18d9-f26f-4f84-a5be-2091e2c7adda"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L02U01","set":{"known_text":"ඔහු ඒ තැනට කැමති වුණේ නෑ"},"expect":{"known_text":"ඔහු ඒ තැනේ ලෙයිකළේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L02U01","slot":"known","audio_id":"85299709-28cc-4dba-8080-c81426a2a080"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L02U02","set":{"known_text":"ඔහු කැමති වුණේ නෑ කියලා ඇය කිව්වා"},"expect":{"known_text":"ඇය කිව්ව ඔහු ලෙයිකළේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L02U02","slot":"known","audio_id":"776d5a51-2ec7-4bd9-900d-2e8f5e76e1ae"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L02U03","set":{"known_text":"ඔහු කැමති වුණේ නෑ කියලා මම හිතනවා"},"expect":{"known_text":"මම හිතනවා ඔහු ලෙයිකළේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L02U03","slot":"known","audio_id":"97dc43a6-3ec7-4a5e-bfe3-f20763a655ea"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L02U04","set":{"known_text":"ඔහු පිට්ටනියට කැමති වුණේ නෑ"},"expect":{"known_text":"ඔහු ක්‍රීඩාංගනේ ලෙයිකළේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L02U04","slot":"known","audio_id":"c5a6813b-17b4-4382-b799-e2d404befc54"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L02U05","set":{"known_text":"ඔහු මුදුනට කැමති වුණේ නෑ"},"expect":{"known_text":"ඔහු ඉහළ ළඟ ලෙයිකළේ නෑ"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L02U05","slot":"known","audio_id":"5a2bc9f3-ec52-4f78-9567-22ecd1d3915f"}
+{"op":"lego.update","lego_id":"S0364L03","set":{"known_text":"කියලා මට ඇහුණා"},"expect":{"known_text":"කියලා මම ඇහුවා"}}
+{"op":"audio.link","target":"lego","lego_id":"S0364L03","slot":"known","audio_id":"2673932c-cd36-4e36-8a36-9eaf6e6c629d"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L03C02","set":{"known_text":"මට ඇහුණා"},"expect":{"known_text":"මම ඇහුවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L03C02","slot":"known","audio_id":"0488755a-9a34-45d7-895e-ef805fc797b5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L03B02","set":{"known_text":"ඔහු කැමති වුණේ නෑ කියලා මට ඇහුණා"},"expect":{"known_text":"ඔහු ලෙයිකළේ නෑ කියලා මම ඇහුවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L03B02","slot":"known","audio_id":"da928467-4ed4-4f4c-9cea-de2c1a5ae56f"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L03B03","set":{"known_text":"අද ඒක මට ඇහුණා"},"expect":{"known_text":"මම ඇහුවා කියලා අද"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L03B03","slot":"known","audio_id":"30b0480e-a8e3-4171-b4bc-ed057ed605b5"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L03U01","set":{"known_text":"ඔහු ඒ තැනට කැමති වුණේ නෑ කියලා මට ඇහුණා"},"expect":{"known_text":"ඔහු ඒ තැනේ ලෙයිකළේ නෑ කියලා මම ඇහුවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L03U01","slot":"known","audio_id":"d5cebea1-c209-48c6-a598-283f193b1821"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L03U03","set":{"known_text":"ඇය තරමක් නිශ්ශබ්දව හිටියා කියලා මට ඇහුණා"},"expect":{"known_text":"ඇය ගොඩ නිශ්ශබ්ද කියලා මම ඇහුවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L03U03","slot":"known","audio_id":"911d7bf6-b04a-453b-8b44-d27922ccc95b"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L03U04","set":{"known_text":"ඔහුට ඒක ලැබෙන්නේ නෑ කියලා මට ඇහුණා"},"expect":{"known_text":"ඔහුට ලැබෙන්නේ නෑ කියලා මම ඇහුවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L03U04","slot":"known","audio_id":"b882fe06-8263-4e91-8ab6-f5f664d41c38"}
+{"op":"phrase.update","phrase_id":"eng_for_sin:S0364L03U05","set":{"known_text":"ඒ අයට වැදගත් දෙයක් තිබුණා කියලා මට ඇහුණා"},"expect":{"known_text":"ඒ අයට වැදගත් දෙයක් තිබිල කියලා මම ඇහුවා"}}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_sin:S0364L03U05","slot":"known","audio_id":"86397ba0-b92a-4678-a95b-56842c39ff12"}
+{"op":"phrase.delete","phrase_id":"eng_for_sin:S0345L01B02","expect":{"known_text":"යන්නයි කිව්ව"}}
+{"op":"phrase.delete","phrase_id":"eng_for_sin:S0345L01B03","expect":{"known_text":"ඇය යන්නයි කිව්ව"}}
+{"op":"phrase.delete","phrase_id":"eng_for_sin:S0346L01B02","expect":{"known_text":"මම ලෙයිකයි කිව්ව"}}
+{"op":"phrase.delete","phrase_id":"eng_for_sin:S0348L01B02","expect":{"known_text":"දැනගන්නේ කිව්ව"}}
+{"op":"phrase.delete","phrase_id":"eng_for_sin:S0349L02B03","expect":{"known_text":"ඔහු වෙරළට යන්නයි කිව්ව"}}
+{"op":"phrase.delete","phrase_id":"eng_for_sin:S0356L02B03","expect":{"known_text":"සාකච්ඡා කරන්නයි කිව්ව"}}
+{"op":"phrase.delete","phrase_id":"eng_for_sin:S0360L01B02","expect":{"known_text":"තවත් දෙයක් කිව්ව"}}
+{"op":"phrase.delete","phrase_id":"eng_for_sin:S0363L01B03","expect":{"known_text":"ගොඩ කතා කරන්නයි කිව්ව"}}

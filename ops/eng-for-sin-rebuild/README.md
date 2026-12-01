@@ -19,7 +19,7 @@ The English target side is NOT touched; where an English row is itself wrong it 
 4. `node tools/render-band.cjs bands/A-B.plan.json --only known` → every new known text via `POST /api/audio/render` (library first, Sameera).
 5. `node tools/assemble-band.cjs bands/A-B.plan.json --post dry` then `--post apply` (≤100 ops/request, pairs kept together).
 6. `node tools/render-band.cjs bands/A-B.plan.json --only presentation` → re-said intros, the door binds each to its LEGO.
-7. `node tools/verify-band.cjs A B` → re-reads live: no old text left, no null known link on a changed row.
+7. `node tools/verify-band.cjs bands/A-B.plan.json` → re-reads live: no old text left, no null known link on a changed row.
 8. `node tools/course-optimization/queue-audio-pass.cjs eng_for_sin --reason "<band>"`.
 
 ## Controlled known language (course-wide; every band follows it)

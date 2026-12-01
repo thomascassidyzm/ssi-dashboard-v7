@@ -57,8 +57,11 @@ function build(bandFile) {
   const ops = [], clipTexts = new Map() // text → {role, slots:[...]}
   const want = (text, role, slot) => { const k = `${role}\u0000${text}`; if (!clipTexts.has(k)) clipTexts.set(k, { text, role, slots: [] }); clipTexts.get(k).slots.push(slot) }
   for (const [id, r] of rows) {
-    const inBand = r.kind === 'debut' ? mine.has(r.lego.lego_id) : mine.has(id)
-    if (!inBand) continue
+    // A 'lego_debut' row in script-view IS the course_legos row (production-api script-view inserts it from course_legos,
+    // id = the LEGO's uuid), so its text and link travel with the lego.update + lego audio.link; an op on it would be a
+    // phrase.update on a non-phrase id, which the edit door refuses (BAD_OP). It stays in rows for the ZUT map only.
+    if (r.kind === 'debut') continue
+    if (!mine.has(id)) continue
     const nv = finalOf(id, r), old = r.row.known_text
     if (nv === null) {
       if (r.kind !== 'phrase') { errors.push(`${id}: only phrases can be deleted`); continue }
