@@ -35,6 +35,10 @@ The English target side is NOT touched; where an English row is itself wrong it 
 | a lot / very / at all / rather | ගොඩක් / හරිම / කොහෙත්ම / තරමක් | replaces bare ගොඩ. |
 | old (thing / person) | පරණ / වයසයි | Madura "old": පරණ, වයසක; පරාණ is not listed. |
 | to V | V-න්න | the -න්නයි / -න්නේ forms were calques of "to". |
+| have to | dative + V-න්න වෙනවා (past වුණා) | obligation from circumstance (Gair & Paolillo 1997); kept apart from should (nominative + ඕනේ) and need (අවශ්‍යයි). |
+| shouldn't / shouldn't we? | V-න්න හොඳ නෑ / V-න්න ඕනේ නැද්ද? | spoken advice-negative; V-න්න ඕනේ නෑ reads "don't have to / don't want". (band 0401-0500) |
+| can / could / will be able / can't | V-න්න පුළුවන් / පුළුවන් වෙයි / බෑ, බැරි වුණා, බැරි වෙයි | replaces ලැබෙනවා ("is received") used for ability. V-න්න ලැබෙනවා stays only for "get to V" (permission/opportunity). |
+| I'm sure | මට විශ්වාසයි | dative experiencer (Madura "sure"). |
 
 ## Learner progress
 Seed/LEGO/phrase ids, English targets and teaching order are unchanged; only the prompt the learner hears is re-said.
