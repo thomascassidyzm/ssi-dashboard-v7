@@ -93,6 +93,9 @@ function trackKeyOf(line) {
   // An Introductions card PER COURSE, North and South separately, each in its running order (Aran, 2026-11-02;
   // was one shared card, job #587). An intro both courses share is on both cards and recorded once.
   if (kind === 'introsentence') return `introsentence.${line.courseCode || 'all'}`
+  // A voiceover script that names its own card (job #412·AN, Fred's game) is that card, whatever course it files under,
+  // so it never merges into another script filed under the same course (the Richard Parks pod's Welsh card).
+  if (kind === 'voiceover' && line.voiceover && line.voiceover.card) return `voiceover.${line.voiceover.card}`
   return `${kind}.${line.courseCode || 'all'}`
 }
 
