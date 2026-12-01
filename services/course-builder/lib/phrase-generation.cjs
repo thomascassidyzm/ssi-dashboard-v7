@@ -181,6 +181,67 @@ function retryPrompt(basePrompt, phrases, reasons) {
   ].join('\n');
 }
 
+/**
+ * DROP THE BAD PHRASE, NOT THE BASKET (Kai, 1 Dec 2026 00:01Z, "Yes on the Slovak issues": "dropping
+ * single weak phrases instead of failing the whole set, same floors"; cs #957). Before this, one
+ * stapled opener in an otherwise passing basket held the whole LEGO: 17 slk_for_eng LEGOs were held
+ * that way (cs #937, d/dd498306).
+ *
+ * perPhraseOffenders names the phrases that a gate refused ONE BY ONE: anti-template rejects
+ * (comma-tag, use-stem+tag, bare-repeat), bare LEGO copies, phrases that lose the LEGO, untaught
+ * target words, ZUT collisions, untaught known-side English, and whatever the caller's extraCheck
+ * names (v4: stapled opener, a USE that is not a sentence, a door refusal). Basket-level failures
+ * (counts, BUILD/USE floors, recombination count, the declaration's variety floors) name no phrase
+ * and are never "cured" by dropping: the remainder is judged again by EVERY gate at the SAME floors
+ * and counts, and only a remainder that passes all of them is returned. Otherwise the door does what
+ * it did before: retry with the reasons, then hold (canon L21/P10: if dropping leaves the LEGO short,
+ * the answer is more phrases, not a short basket). Pure.
+ */
+function perPhraseOffenders(gate, extraOffenders, phrases, legoTarget) {
+  const { partitionBareLegoPhrases } = require('./phrase-structure.cjs');
+  const nt = (t) => String(t || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  const nk = (t) => String(t || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  const out = new Map(); // "role|target|known" -> offender
+  const add = (role, p, reason) => {
+    const key = `${role}|${nt(p.target)}|${nk(p.known)}`;
+    if (!out.has(key)) out.set(key, { role, known: p.known, target: p.target, reasons: [] });
+    if (!out.get(key).reasons.includes(reason)) out.get(key).reasons.push(reason);
+  };
+  const byTarget = (t, reason) => {
+    for (const role of ['build', 'use']) for (const p of phrases[role] || []) if (nt(p.target) === nt(t)) add(role, p, reason);
+  };
+  const byKnown = (k, t, reason) => {
+    for (const role of ['build', 'use']) for (const p of phrases[role] || []) {
+      if (nk(p.known) === nk(k) && (t == null || nt(p.target) === nt(t))) add(role, p, reason);
+    }
+  };
+  const g = (gate && gate.gates) || {};
+  for (const r of (g.buildRecombination && g.buildRecombination.rejects) || []) {
+    for (const p of phrases.build || []) if (nt(p.target) === nt(r.target)) add('build', p, r.class + (r.detail ? ` (${r.detail})` : ''));
+  }
+  if (g.bareLego && g.bareLego.pass === false) {
+    for (const role of ['build', 'use']) for (const p of partitionBareLegoPhrases(phrases[role] || [], legoTarget).bare) add(role, p, 'bare LEGO copy');
+  }
+  if (g.containment && g.containment.pass === false) for (const t of g.containment.examples || []) byTarget(t, 'does not contain the LEGO');
+  if (g.vocab && g.vocab.pass === false) for (const v of g.vocab.violations || []) byTarget(v.phrase, `untaught target word(s): ${v.unknown}`);
+  if (g.zut && g.zut.pass === false) for (const c of g.zut.collisions || []) byKnown(c.known, c.new_target, `ZUT: "${c.known}" is already "${c.existing_target}"`);
+  if (g.knownSide && g.knownSide.pass === false) for (const b of g.knownSide.breaches || []) byKnown(b.known, b.target, `known side: ${b.problem}`);
+  for (const o of extraOffenders || []) {
+    for (const p of phrases[o.role] || []) {
+      if (nk(p.known) === nk(o.known) && (o.target == null || nt(p.target) === nt(o.target))) add(o.role, p, o.reason);
+    }
+  }
+  return [...out.values()];
+}
+
+/** The basket with the named offenders taken out (order kept). Pure. */
+function withoutOffenders(phrases, offenders) {
+  const nt = (t) => String(t || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  const gone = new Set(offenders.map((o) => `${o.role}|${nt(o.target)}|${nt(o.known)}`));
+  const keep = (role) => (phrases[role] || []).filter((p) => !gone.has(`${role}|${nt(p.target)}|${nt(p.known)}`));
+  return { build: keep('build'), use: keep('use') };
+}
+
 async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, opts = {}) {
   // debutInSameWrite: the caller flips this not-new LEGO back to NEW in the same transaction
   // that writes the basket (the debut_keeps_practice trigger refuses either half alone), so
@@ -189,7 +250,9 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
   // another frame section in place of v3's, and extra server-side checks whose reasons join the retry
   // and the verdict exactly as a gate failure does. Both default to nothing, so v3 is unchanged.
   const { timeout = DEFAULT_TIMEOUT_MS, proposedLego, gate: runGate = true, debutInSameWrite = false,
-    frameSectionFn = frameSection, extraCheck = null, signal, seedLegos = null } = opts;
+    frameSectionFn = frameSection, extraCheck = null, signal, seedLegos = null, candidate = null } = opts;
+  // candidate (cs #957): a {build, use} set to JUDGE instead of asking the model — no model call, no retry.
+  // The v4 revalidate door uses it to re-score a held basket against today's gates for free.
   // seedLegos: the v4 door's unsaved EARLIER LEGOs of this seed (cs #728). Null for every other caller.
   const { prompt: basePrompt, inventory, lego, seed } = await buildPrompt(supabase, courseCode, seedNumber, Number(legoIndex), { proposedLego, ...(seedLegos ? { seedLegos } : {}) });
 
@@ -271,14 +334,10 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
   let extraReasons = [];
   let currentPrompt = prompt;
 
-  for (let attempt = 0; attempt <= (runGate ? MAX_GATE_RETRIES : 0); attempt += 1) {
-    const raw = await phraseSpawnGate.run(
-      () => claudeChat(currentPrompt, { model: PHRASE_MODEL, timeout, thinkingTokens: THINKING_TOKENS }),
-      { signal, label: `${courseCode} S${seedNumber}L${legoIndex} attempt ${attempt + 1}` });
-    phrases = normalise(parseModelJson(raw));
-    if (!runGate) break;
-
-    gate = await checkPhraseSet({
+  // Every gate, the scorer, the declaration check and the caller's extraCheck, on one candidate set.
+  // The same judge rules a model's set and a set with a bad phrase dropped (perPhraseOffenders above).
+  async function judgeSet(ph) {
+    const gate = await checkPhraseSet({
       courseCode,
       seedNumber,
       legoIndex: Number(legoIndex),
@@ -286,8 +345,8 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
       legoKnown: lego.known_text,
       legoTarget: lego.target_text,
       components: lego.components,
-      build: phrases.build,
-      use: phrases.use,
+      build: ph.build,
+      use: ph.use,
     }, gateCtx);
 
     // The scorer is the second half of "the gate conditions ... as well as the
@@ -295,10 +354,11 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
     // travel with the set — but its gate axis (a phrase the learner cannot
     // produce from their own prompt) is fed into the retry alongside the real
     // gates' failures, because that is the same defect seen from the other side.
+    let score;
     try {
       score = scoreSet(inventory, [
-        ...phrases.build.map((p) => ({ ...p, role: 'build' })),
-        ...phrases.use.map((p) => ({ ...p, role: 'use' })),
+        ...ph.build.map((p) => ({ ...p, role: 'build' })),
+        ...ph.use.map((p) => ({ ...p, role: 'use' })),
       ]);
     } catch (e) {
       score = { error: e.message };
@@ -315,9 +375,10 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
     // no-regex ruling), so the new phrases are tagged first. If tagging fails
     // the check is reported as not run, never a reason to refuse phrases.
     const declRows = [
-      ...phrases.build.map((p) => ({ phrase_role: 'build', known_text: p.known, target_text: p.target, frame: p.frame })),
-      ...phrases.use.map((p) => ({ phrase_role: 'use', known_text: p.known, target_text: p.target, frame: p.frame })),
+      ...ph.build.map((p) => ({ phrase_role: 'build', known_text: p.known, target_text: p.target, frame: p.frame })),
+      ...ph.use.map((p) => ({ phrase_role: 'use', known_text: p.known, target_text: p.target, frame: p.frame })),
     ];
+    let declarationCheck;
     try {
       if (tagForCheck) await tagForCheck(declaration, declRows);
       declarationCheck = checkDeclaration(declaration, declRows);
@@ -335,7 +396,10 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
     // Claim guidance rides along ONLY when a retry is already happening for a
     // real floor or gate failure: it costs nothing and may improve the next
     // attempt, but it never causes one.
-    extraReasons = extraCheck ? await extraCheck({ phrases, lego, seedNumber, legoIndex: Number(legoIndex) }) : [];
+    const extraOut = extraCheck ? await extraCheck({ phrases: ph, lego, seedNumber, legoIndex: Number(legoIndex) }) : [];
+    // An extraCheck may name its offending phrases on `.offenders` ({role, known, target?, reason}); v4 does.
+    const extraReasons = [...extraOut];
+    const extraOffenders = extraOut.offenders || [];
     const floorReasons = [
       ...failureFeedback(gate),
       ...extraReasons,
@@ -343,6 +407,23 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
       // (tur_for_eng S0010L04, job #906) instead of retrying on the gate's own reasons.
       ...(declPass ? [] : (declarationCheck.rewrite_instructions || [])),
     ];
+    return { gate, score, declarationCheck, declPass, extraReasons, extraOffenders, floorReasons,
+             pass: gate.overallPass && declPass && !extraReasons.length };
+  }
+  let dropped = [];
+
+  for (let attempt = 0; attempt <= (runGate && !candidate ? MAX_GATE_RETRIES : 0); attempt += 1) {
+    const raw = candidate ? null : await phraseSpawnGate.run(
+      () => claudeChat(currentPrompt, { model: PHRASE_MODEL, timeout, thinkingTokens: THINKING_TOKENS }),
+      { signal, label: `${courseCode} S${seedNumber}L${legoIndex} attempt ${attempt + 1}` });
+    phrases = candidate ? normalise(candidate) : normalise(parseModelJson(raw));
+    if (!runGate) break;
+
+    const judged = await judgeSet(phrases);
+    ({ gate, score, declarationCheck } = judged);
+    extraReasons = judged.extraReasons;
+    const declPass = judged.declPass;
+    const floorReasons = judged.floorReasons;
     const reasons = floorReasons.length
       ? [...floorReasons, ...(declarationCheck.claim_instructions || [])]
       : [];
@@ -352,6 +433,29 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
                     claimHonesty: declarationCheck.checked ? declarationCheck.claim_honesty : null,
                     reasons });
     if (gate.overallPass && declPass && !extraReasons.length) break;
+    // DROP THE BAD PHRASE, NOT THE BASKET (cs #957): before paying for a retry, see whether the set
+    // passes everything without the phrases a gate named one by one. Same gates, same floors, same counts.
+    const offenders = perPhraseOffenders(gate, judged.extraOffenders, phrases, lego.target_text);
+    if (offenders.length) {
+      const remainder = withoutOffenders(phrases, offenders);
+      const n = (x) => x.build.length + x.use.length;
+      if (n(remainder) > 0 && n(remainder) < n(phrases)) {
+        const after = await judgeSet(remainder);
+        const last = attempts[attempts.length - 1];
+        if (after.pass) {
+          dropped = offenders.map((o) => ({ ...o, attempt: attempt + 1 }));
+          last.dropped = offenders;
+          last.passAfterDrop = true;
+          phrases = remainder;
+          ({ gate, score, declarationCheck } = after);
+          extraReasons = after.extraReasons;
+          console.log(`[phrase-generation] ${courseCode} S${seedNumber}L${legoIndex} attempt ${attempt + 1}: DROPPED ${offenders.length} phrase(s), remainder passes every gate at the same floors — ` +
+            offenders.map((o) => `${o.role.toUpperCase()} "${o.known}" (${o.reasons.join('; ')})`).join(' | '));
+          break;
+        }
+        last.dropTried = { offenders, stillFailing: [...after.floorReasons] };
+      }
+    }
     if (attempt === MAX_GATE_RETRIES) break;
     currentPrompt = retryPrompt(prompt, phrases, reasons);
   }
@@ -371,8 +475,9 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
     legoTarget: lego.target_text,
     seedKnown: seed?.known_text || null,
     seedTarget: seed?.target_text || null,
-    model: PHRASE_MODEL,
+    model: candidate ? null : PHRASE_MODEL,
     promptChars: prompt.length,
+    ...(candidate ? { revalidated: true } : {}),
     elapsedMs: Date.now() - started,
     build: phrases.build,
     use: phrases.use,
@@ -390,6 +495,8 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
     blocked,
     attempts,
     ...(extraCheck ? { extraReasons } : {}),
+    // Phrases taken out of the set so the rest could pass (cs #957): never silent.
+    dropped,
   };
 }
 
@@ -473,6 +580,8 @@ async function generatePairingPhrases(supabase, courseCode, seedNumber, legoInde
 
 module.exports = {
   PHRASE_MODEL,
+  perPhraseOffenders,
+  withoutOffenders,
   generatePairingPhrases,
   THINKING_TOKENS,
   MAX_GATE_RETRIES,

@@ -84,7 +84,8 @@ module.exports = function phrasesV4Routes(ctx) {
       const hold = isGateRefusal(result) ? phraseHolds().record(courseCode, seed, lego, proposedLego, result, 'v4', seedLegos) : null;
       const dc = result.declarationCheck;
       const declWord = !dc || !dc.checked ? '' : dc.pass ? ' declaration PASS' : ` declaration FAIL (floors: ${dc.floor_failures.join(',')})`;
-      console.log(`[phrases-v4] ${courseCode} S${seed}L${lego} — ${result.build.length} BUILD / ${result.use.length} USE on ${result.model} in ${(result.elapsedMs / 1000).toFixed(0)}s — ${result.blocked ? (hold ? 'BLOCKED, HELD for review' : 'BLOCKED') : 'gate PASS'}${declWord} after ${result.attempts.length} attempt(s); v4 frames ${result.v4.frames}`);
+      const dropWord = result.dropped && result.dropped.length ? ` (DROPPED ${result.dropped.length}: ${result.dropped.map((d) => `${d.role} "${d.known}" — ${d.reasons.join('; ')}`).join(' | ')})` : '';
+      console.log(`[phrases-v4] ${courseCode} S${seed}L${lego} — ${result.build.length} BUILD / ${result.use.length} USE on ${result.model} in ${(result.elapsedMs / 1000).toFixed(0)}s — ${result.blocked ? (hold ? 'BLOCKED, HELD for review' : 'BLOCKED') : 'gate PASS'}${dropWord}${declWord} after ${result.attempts.length} attempt(s); v4 frames ${result.v4.frames}`);
       // ok is the gate verdict, not "the HTTP call worked" (same contract as v3).
       res.json({ ok: !result.blocked, blocked: result.blocked, model: PHRASE_MODEL, ...result, ...(hold ? { held: true, code: 'HELD_FOR_REVIEW', hold } : {}) });
     } catch (err) {
@@ -92,6 +93,38 @@ module.exports = function phrasesV4Routes(ctx) {
       if (err.code === 'CLIENT_GONE') { console.log(`[phrases-v4] ${courseCode} S${seed}L${lego} — caller went away while queued; not spawned`); return; }
       console.error(`[phrases-v4] ${courseCode} S${seed}L${lego} FAILED: ${err.message}`);
       res.status(500).json({ ok: false, model: PHRASE_MODEL, pipeline: 'v4', course_code: courseCode, seed, lego, error: err.message });
+    }
+  });
+
+  /**
+   * POST /api/phrases/v4/revalidate/:courseCode  {seed, lego, lego_known?, lego_target?, lego_type?, seed_legos?, build[], use[]}
+   * (cs #957) JUDGES a set you already have — a held basket, typically — with today's gates, floors and the
+   * drop-one-phrase step, and NO model call: no pace, no spawn slot, no hold recorded or released.
+   * Same answer shape as generate (ok, blocked, dropped[], staged_rows…). WRITES NOTHING to the course.
+   * The frame tagger may still classify a never-seen known text (one cached Haiku call), as generate does.
+   */
+  router.post('/phrases/v4/revalidate/:courseCode', async (req, res) => {
+    const courseCode = req.params.courseCode;
+    const body = req.body || {};
+    if (/^cym/.test(courseCode)) return res.status(409).json({ ok: false, code: 'WELSH_EXCLUDED', error: 'Welsh is excluded from phrase v4 (r-2026-09-27)' });
+    const seed = Number(body.seed);
+    const lego = Number(body.lego ?? body.lego_index ?? 1);
+    if (!Number.isInteger(seed) || seed < 1 || !Number.isInteger(lego) || lego < 1) return res.status(400).json({ ok: false, error: 'seed and lego must be positive integers' });
+    if (!/^[a-z]{2,4}_for_[a-z]{2,4}$/.test(courseCode)) return res.status(400).json({ ok: false, error: 'courseCode required (e.g. fra_for_eng)' });
+    if (!Array.isArray(body.build) || !Array.isArray(body.use)) return res.status(400).json({ ok: false, error: 'build[] and use[] ({known, target}) are required: this route judges a set, it never writes one' });
+    const sl = parseSeedLegos(body.seed_legos, { seed, lego });
+    if (sl.error) return res.status(400).json({ ok: false, code: sl.code, pipeline: 'v4', course_code: courseCode, seed, lego, error: sl.error });
+    const proposedLego = (body.lego_known && body.lego_target)
+      ? { known: String(body.lego_known), target: String(body.lego_target), type: String(body.lego_type || 'A').toUpperCase() } : null;
+    try {
+      const result = await generateLegoPhrasesV4(ctx.supabase, courseCode, seed, lego, {
+        proposedLego, ...(sl.seedLegos ? { seedLegos: sl.seedLegos } : {}), candidate: { build: body.build, use: body.use },
+      });
+      console.log(`[phrases-v4] REVALIDATE ${courseCode} S${seed}L${lego} — ${result.blocked ? 'still BLOCKED' : 'PASS'}${result.dropped && result.dropped.length ? ` after dropping ${result.dropped.length}` : ''}; no model call`);
+      res.json({ ok: !result.blocked, ...result });
+    } catch (err) {
+      if (err.code === 'BAD_SEED_LEGOS') return res.status(400).json({ ok: false, code: err.code, pipeline: 'v4', course_code: courseCode, seed, lego, error: err.message });
+      res.status(500).json({ ok: false, pipeline: 'v4', course_code: courseCode, seed, lego, error: err.message });
     }
   });
 

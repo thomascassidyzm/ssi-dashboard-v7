@@ -188,6 +188,8 @@ async function prepareV4(supabase, courseCode, seedNumber, legoIndex, { proposed
 
   async function extraCheck({ phrases }) {
     const reasons = [];
+    // Each refusal also names its phrase, so the generator can drop that phrase instead of holding the basket (cs #957).
+    const offenders = [];
     const all = [...phrases.build.map((p) => ({ ...p, role: 'build' })), ...phrases.use.map((p) => ({ ...p, role: 'use' }))];
     let framesOfText = null;
     if (tagged) {
@@ -195,25 +197,34 @@ async function prepareV4(supabase, courseCode, seedNumber, legoIndex, { proposed
         await tagger.ensureTagged(all.map((p) => p.known), { knownLanguage });
         framesOfText = (k) => tagger.framesOf(k).filter((f) => available.includes(f));
         for (const p of all) {
-          if (tagger.hasOpener(p.known)) reasons.push(`${p.role.toUpperCase()} "${p.known}": stapled opener (a detachable interjection at the front earns no frame and is refused) — rewrite it without`);
+          if (tagger.hasOpener(p.known)) {
+            reasons.push(`${p.role.toUpperCase()} "${p.known}": stapled opener (a detachable interjection at the front earns no frame and is refused) — rewrite it without`);
+            offenders.push({ role: p.role, known: p.known, target: p.target, reason: 'stapled opener' });
+          }
         }
       } catch (e) {
         report.frames = `not run: ${e.message}`;
       }
     }
     for (const p of all) {
-      if (p.role === 'use' && unitsOf(p.known, noSpace).length < (noSpace ? 6 : 4)) reasons.push(`USE "${p.known}": too short to be a complete sentence`);
+      if (p.role === 'use' && unitsOf(p.known, noSpace).length < (noSpace ? 6 : 4)) {
+        reasons.push(`USE "${p.known}": too short to be a complete sentence`);
+        offenders.push({ role: 'use', known: p.known, target: p.target, reason: 'USE too short to be a sentence' });
+      }
     }
     // The door's own gates, re-run — the same function the gap-fill door applies on landing.
     const staged = stagedRows({ phrases, lego, seedNumber, legoIndex: Number(legoIndex), framesOfText });
     if (staged.length) {
       const { refused } = await door.gateStagedRows({ sb: supabase, courseCode, rows: staged, data, deps: { ...gateCheck, checkPhraseZUT }, ...(seedLegos ? { seedLegos } : {}) });
-      for (const r of refused) reasons.push(`${String(r.phrase_role).toUpperCase()} "${r.known_text}" → "${r.target_text}": ${r.reasons.join('; ')}`);
+      for (const r of refused) {
+        reasons.push(`${String(r.phrase_role).toUpperCase()} "${r.known_text}" → "${r.target_text}": ${r.reasons.join('; ')}`);
+        offenders.push({ role: String(r.phrase_role), known: r.known_text, target: r.target_text, reason: `door: ${r.reasons.join('; ')}` });
+      }
     }
     report.per_phrase = staged.map((r) => ({ role: r.phrase_role, known: r.known_text, frames: r.frames }));
     report.distinct_frames = framesOfText ? new Set(staged.flatMap((r) => r.frames)).size : null;
     report.staged = staged;
-    return reasons;
+    return Object.assign(reasons, { offenders });
   }
 
   return { section, extraCheck, report, lego };
