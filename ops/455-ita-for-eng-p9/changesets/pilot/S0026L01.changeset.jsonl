@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0026L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0026L01 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.186Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0026L01U06","set":{"known_text":"I like to meet people who speak Italian","target_text":"mi piace incontrare persone che parlano italiano"},"expect":{"known_text":"I like to learn Italian","target_text":"mi piace imparare italiano"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0026L01U06","slot":"known","audio_id":"857c3c27-cbb4-446a-a757-aba5b89f5f2c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0026L01U06","slot":"target1","audio_id":"867a50d5-8dd7-4c26-bc56-af07a9f2f675"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0026L01U06","slot":"target2","audio_id":"bb266197-b7c3-4869-896d-dbb225319d5f"}
