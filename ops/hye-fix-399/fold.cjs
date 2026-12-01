@@ -59,6 +59,9 @@ for (const f of fs.existsSync(planDir) ? fs.readdirSync(planDir).filter((f) => f
     plan.set(id, { text, cls, conf, source, note, at, file: f })
   }
 }
+// S0024's seed row is #301·AN's to voice tonight (Kai's room amendment, 1 Dec): never touched here.
+const DO_NOT_TOUCH = new Set(['S0024'])
+for (const id of DO_NOT_TOUCH) if (plan.has(id)) { bad.push({ at: plan.get(id).at, id, why: 'DO_NOT_TOUCH (#301·AN voices it tonight): dropped' }); plan.delete(id) }
 const nextTarget = (level, id) => (plan.get(id) || {}).text ?? cur[level].get(id)?.target
 
 // component phrase rows follow their LEGO's #comps line (matched by known text, else by order)
