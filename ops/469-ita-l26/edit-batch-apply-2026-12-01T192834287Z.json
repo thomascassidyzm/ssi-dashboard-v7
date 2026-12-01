@@ -1,0 +1,6204 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "lego.update",
+    "lego_id": "S0209L03",
+    "set": {
+     "known_text": "meeting as a group"
+    },
+    "expect": {
+     "known_text": "meeting together as a group"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03B01",
+    "set": {
+     "known_text": "meeting as a group"
+    },
+    "expect": {
+     "known_text": "meeting together as a group"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03U01",
+    "set": {
+     "known_text": "they want to learn Italian by meeting as a group"
+    },
+    "expect": {
+     "known_text": "they want to learn Italian by meeting together as a group"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03U03",
+    "set": {
+     "known_text": "it is important to work by meeting as a group"
+    },
+    "expect": {
+     "known_text": "it is important to work by meeting together as a group"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03U05",
+    "set": {
+     "known_text": "I'd like to continue learning by meeting as a group"
+    },
+    "expect": {
+     "known_text": "I'd like to continue learning by meeting together as a group"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0209L03U06",
+    "set": {
+     "known_text": "they don't want to learn by meeting as a group"
+    },
+    "expect": {
+     "known_text": "they dont want to learn by meeting together as a group"
+    }
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0543L01",
+    "set": {
+     "known_text": "she was right"
+    },
+    "expect": {
+     "known_text": "she turned out to be right"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0543L01B01",
+    "set": {
+     "known_text": "she was right"
+    },
+    "expect": {
+     "known_text": "she turned out to be right"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0543L01B02",
+    "set": {
+     "known_text": "she was right about that"
+    },
+    "expect": {
+     "known_text": "she turned out to be right about that"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0543L01U01",
+    "set": {
+     "known_text": "but she was right"
+    },
+    "expect": {
+     "known_text": "but she turned out to be right"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0543L01U02",
+    "set": {
+     "known_text": "she was right about not going outside"
+    },
+    "expect": {
+     "known_text": "she turned out to be right about not going outside"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0543L01U03",
+    "set": {
+     "known_text": "I was wrong but she was right"
+    },
+    "expect": {
+     "known_text": "I was wrong but she turned out to be right"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0543L01U04",
+    "set": {
+     "known_text": "she was right about the whole story"
+    },
+    "expect": {
+     "known_text": "she turned out to be right about the whole story"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0543L01U05",
+    "set": {
+     "known_text": "she was right that it was stupid"
+    },
+    "expect": {
+     "known_text": "she turned out to be right that it was stupid"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0543L01U06"
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0582L01",
+    "set": {
+     "known_text": "what's it like"
+    },
+    "expect": {
+     "known_text": "how is it"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0582L01B01",
+    "set": {
+     "known_text": "what's it like?"
+    },
+    "expect": {
+     "known_text": "how is it?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0582L01B02",
+    "set": {
+     "known_text": "what's it like here?"
+    },
+    "expect": {
+     "known_text": "how is it here?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0582L01B03",
+    "set": {
+     "known_text": "what's it like to spend time outdoors?"
+    },
+    "expect": {
+     "known_text": "how is it to spend time outdoors?"
+    }
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0603L04",
+    "set": {
+     "known_text": "at the time"
+    },
+    "expect": {
+     "known_text": "in that period"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0603L04B01",
+    "set": {
+     "known_text": "at the time"
+    },
+    "expect": {
+     "known_text": "in that period"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0603L04B02",
+    "set": {
+     "known_text": "we didn't have anything at the time"
+    },
+    "expect": {
+     "known_text": "we didn't have anything in that period"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0603L04B03",
+    "set": {
+     "known_text": "she was young at the time"
+    },
+    "expect": {
+     "known_text": "she was young in that period"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0603L04U02",
+    "set": {
+     "known_text": "a lot happened at the time"
+    },
+    "expect": {
+     "known_text": "a lot happened in that period"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0603L04U03",
+    "set": {
+     "known_text": "she was very young at the time"
+    },
+    "expect": {
+     "known_text": "she was very young in that period"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0603L04U04",
+    "set": {
+     "known_text": "he was learning Italian at the time"
+    },
+    "expect": {
+     "known_text": "he was learning Italian in that period"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0603L04U05",
+    "set": {
+     "known_text": "they were friends at the time"
+    },
+    "expect": {
+     "known_text": "they were friends in that period"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0209L03",
+    "slot": "known",
+    "audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0209L03B01",
+    "slot": "known",
+    "audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0209L03",
+    "slot": "presentation",
+    "audio_id": "b2424afb-1ffd-4cab-8279-03cab8abc44a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0209L03U01",
+    "slot": "known",
+    "audio_id": "842d6be5-09e6-4694-b157-1d570b95f16f"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0209L03U03",
+    "slot": "known",
+    "audio_id": "14a47fd4-a757-44de-b5a5-9a7a2f0d0b92"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0209L03U05",
+    "slot": "known",
+    "audio_id": "adc3d095-f09a-475a-9640-06551ef6bfa7"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0209L03U06",
+    "slot": "known",
+    "audio_id": "e7248b5a-94ce-4dca-99cf-dd9b2afd4f89"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0543L01",
+    "slot": "known",
+    "audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0543L01B01",
+    "slot": "known",
+    "audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0543L01",
+    "slot": "presentation",
+    "audio_id": "385b453e-a541-4676-930e-995fadaf66e7"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0543L01B02",
+    "slot": "known",
+    "audio_id": "e7087714-cf87-4c25-beb6-e43263842884"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0543L01U01",
+    "slot": "known",
+    "audio_id": "f7a7d753-465b-4da2-9b37-1a96ce825ed6"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0543L01U02",
+    "slot": "known",
+    "audio_id": "19c8f104-74ed-414e-af8e-860248229ca0"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0543L01U03",
+    "slot": "known",
+    "audio_id": "0c71da7c-23d8-4441-b091-6a6723e9720d"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0543L01U04",
+    "slot": "known",
+    "audio_id": "b2f9fa32-44d9-4963-b901-8bbc4b207480"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0543L01U05",
+    "slot": "known",
+    "audio_id": "92f350a7-8fab-434a-9fa6-3cf46df90471"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0582L01",
+    "slot": "known",
+    "audio_id": "d27d5760-111a-433a-ae3c-b24677f24568"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0582L01",
+    "slot": "presentation",
+    "audio_id": "9b6f1a23-0a02-4612-bdbd-f795cd302c44"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0582L01B01",
+    "slot": "known",
+    "audio_id": "d2c71bfc-215d-47aa-994e-375a70bffeca"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0582L01B02",
+    "slot": "known",
+    "audio_id": "b79bd1bf-142c-472b-8f67-87b0f93fdd00"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0582L01B03",
+    "slot": "known",
+    "audio_id": "8655fdc0-306d-4cad-9a78-29bccf6c6c41"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0603L04",
+    "slot": "known",
+    "audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0603L04B01",
+    "slot": "known",
+    "audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0603L04",
+    "slot": "presentation",
+    "audio_id": "5327ea14-dbb8-4e04-8919-006a200e1c0a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0603L04B02",
+    "slot": "known",
+    "audio_id": "8c06ded1-2690-4f08-b484-e1b77d3b003f"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0603L04B03",
+    "slot": "known",
+    "audio_id": "9e30e175-f363-458d-84a3-a6f729565d1e"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0603L04U02",
+    "slot": "known",
+    "audio_id": "53f9cb66-0c4f-44da-a74f-f226a61d7c96"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0603L04U03",
+    "slot": "known",
+    "audio_id": "6b59abad-6536-466b-a03a-f0cbb632050d"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0603L04U04",
+    "slot": "known",
+    "audio_id": "67b4a57e-afa9-4dda-aafa-b501e58571d4"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0603L04U05",
+    "slot": "known",
+    "audio_id": "9ff78bb6-580a-4d81-8c7b-fa0668a3658b"
+   }
+  ],
+  "apply": true
+ },
+ "response": {
+  "status": 200,
+  "body": {
+   "ok": true,
+   "dryRun": false,
+   "applied": true,
+   "event_id": "44718945-474a-4541-8e9b-024f60e81380",
+   "results": [
+    {
+     "index": 0,
+     "op": "lego.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0209L03"
+     },
+     "before": {
+      "id": "d3759f53-df82-42c2-89e9-7ccf99977d03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": "S0209L03",
+      "known_text": "meeting together as a group",
+      "target_text": "incontrandosi come gruppo",
+      "known_audio_id": "9f391faf-c97e-42a9-98d4-b3fd4d85ab49",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+      "presentation_audio_id": "ddc625af-c0c2-4fc8-b755-103fe1142d33"
+     },
+     "after": {
+      "id": "d3759f53-df82-42c2-89e9-7ccf99977d03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": "S0209L03",
+      "known_text": "meeting as a group",
+      "target_text": "incontrandosi come gruppo",
+      "known_audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 1,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03B01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03B01",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "meeting together as a group",
+      "target_text": "incontrandosi come gruppo",
+      "known_audio_id": "9f391faf-c97e-42a9-98d4-b3fd4d85ab49",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03B01",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "meeting as a group",
+      "target_text": "incontrandosi come gruppo",
+      "known_audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 2,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03U01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03U01",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "they want to learn Italian by meeting together as a group",
+      "target_text": "vogliono imparare italiano incontrandosi come gruppo",
+      "known_audio_id": "3caa1c43-08de-4fb2-925b-2ec6cc2cf5ad",
+      "target1_audio_id": "d0819fca-2e37-429c-9501-b167095a508f",
+      "target2_audio_id": "ae7040cb-f134-45f8-8363-d9d93c053c6c",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03U01",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "they want to learn Italian by meeting as a group",
+      "target_text": "vogliono imparare italiano incontrandosi come gruppo",
+      "known_audio_id": "842d6be5-09e6-4694-b157-1d570b95f16f",
+      "target1_audio_id": "d0819fca-2e37-429c-9501-b167095a508f",
+      "target2_audio_id": "ae7040cb-f134-45f8-8363-d9d93c053c6c",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 3,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03U03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03U03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "it is important to work by meeting together as a group",
+      "target_text": "è importante lavorare incontrandosi come gruppo",
+      "known_audio_id": "8647304c-ab0a-4dbc-b0d9-2ad8cec731be",
+      "target1_audio_id": "5abc9dd4-2bfa-4ca1-81d2-a13be4a37690",
+      "target2_audio_id": "639f3438-39f8-41d6-b553-28934655c029",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03U03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "it is important to work by meeting as a group",
+      "target_text": "è importante lavorare incontrandosi come gruppo",
+      "known_audio_id": "14a47fd4-a757-44de-b5a5-9a7a2f0d0b92",
+      "target1_audio_id": "5abc9dd4-2bfa-4ca1-81d2-a13be4a37690",
+      "target2_audio_id": "639f3438-39f8-41d6-b553-28934655c029",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 4,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03U05"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03U05",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "I'd like to continue learning by meeting together as a group",
+      "target_text": "mi piacerebbe continuare a imparare incontrandosi come gruppo",
+      "known_audio_id": "08a26f28-ab04-4744-8757-b8fce0ab7e0d",
+      "target1_audio_id": "dccf78fe-bc00-4d0b-b031-077209348804",
+      "target2_audio_id": "b38cd79e-b261-44cc-9b98-fd34348af835",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03U05",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "I'd like to continue learning by meeting as a group",
+      "target_text": "mi piacerebbe continuare a imparare incontrandosi come gruppo",
+      "known_audio_id": "adc3d095-f09a-475a-9640-06551ef6bfa7",
+      "target1_audio_id": "dccf78fe-bc00-4d0b-b031-077209348804",
+      "target2_audio_id": "b38cd79e-b261-44cc-9b98-fd34348af835",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 5,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03U06"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03U06",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "they dont want to learn by meeting together as a group",
+      "target_text": "non vogliono imparare incontrandosi come gruppo",
+      "known_audio_id": "ae32584e-6627-4eea-b1d6-6b283df5d160",
+      "target1_audio_id": "2a9a1903-5f8c-4aba-93de-c4ebc285a0d0",
+      "target2_audio_id": "5e9acaa1-3458-4446-919c-41976c700037",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03U06",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_text": "they don't want to learn by meeting as a group",
+      "target_text": "non vogliono imparare incontrandosi come gruppo",
+      "known_audio_id": "e7248b5a-94ce-4dca-99cf-dd9b2afd4f89",
+      "target1_audio_id": "2a9a1903-5f8c-4aba-93de-c4ebc285a0d0",
+      "target2_audio_id": "5e9acaa1-3458-4446-919c-41976c700037",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 6,
+     "op": "lego.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0543L01"
+     },
+     "before": {
+      "id": "dd14da93-e958-43f4-ac1a-e50a24415a1f",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": "S0543L01",
+      "known_text": "she turned out to be right",
+      "target_text": "aveva ragione",
+      "known_audio_id": "6a6674b8-bdec-45e3-abdb-dc7ad7a88419",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": "c72bcf89-4739-4ee9-bff8-123797e7b86f"
+     },
+     "after": {
+      "id": "dd14da93-e958-43f4-ac1a-e50a24415a1f",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": "S0543L01",
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "known_audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 7,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01B01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01B01",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she turned out to be right",
+      "target_text": "aveva ragione",
+      "known_audio_id": "6a6674b8-bdec-45e3-abdb-dc7ad7a88419",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01B01",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "known_audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 8,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01B02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01B02",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she turned out to be right about that",
+      "target_text": "aveva ragione su quello",
+      "known_audio_id": "3b73b94d-4192-4574-b7d1-839ef3d6c8ef",
+      "target1_audio_id": "82c040a1-1e66-4844-943a-027b79f26bbd",
+      "target2_audio_id": "ddd5930e-c455-4fbc-8a9e-33d5af629dbf",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01B02",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she was right about that",
+      "target_text": "aveva ragione su quello",
+      "known_audio_id": "e7087714-cf87-4c25-beb6-e43263842884",
+      "target1_audio_id": "82c040a1-1e66-4844-943a-027b79f26bbd",
+      "target2_audio_id": "ddd5930e-c455-4fbc-8a9e-33d5af629dbf",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 9,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U01",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "but she turned out to be right",
+      "target_text": "ma aveva ragione",
+      "known_audio_id": "1e7026b8-1181-428c-915f-04c6bb53c161",
+      "target1_audio_id": "7d25c439-effc-40a3-830e-164beb303998",
+      "target2_audio_id": "420e9f78-41d4-46ab-a3ba-81e1c3327b52",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U01",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "but she was right",
+      "target_text": "ma aveva ragione",
+      "known_audio_id": "f7a7d753-465b-4da2-9b37-1a96ce825ed6",
+      "target1_audio_id": "7d25c439-effc-40a3-830e-164beb303998",
+      "target2_audio_id": "420e9f78-41d4-46ab-a3ba-81e1c3327b52",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 10,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U02",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she turned out to be right about not going outside",
+      "target_text": "aveva ragione a non uscire",
+      "known_audio_id": "52fd4ca0-d39b-42a5-9513-2ce3ba323288",
+      "target1_audio_id": "b891f6f1-b484-45c0-ab4f-931053ac72ca",
+      "target2_audio_id": "97711816-9047-4a5e-82ab-f5259b9b0a10",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U02",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she was right about not going outside",
+      "target_text": "aveva ragione a non uscire",
+      "known_audio_id": "19c8f104-74ed-414e-af8e-860248229ca0",
+      "target1_audio_id": "b891f6f1-b484-45c0-ab4f-931053ac72ca",
+      "target2_audio_id": "97711816-9047-4a5e-82ab-f5259b9b0a10",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 11,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U03",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I was wrong but she turned out to be right",
+      "target_text": "mi sbagliavo ma lei aveva ragione",
+      "known_audio_id": "cb9e9ce4-5b41-42dd-8897-048b289cee24",
+      "target1_audio_id": "97bccdfe-ff69-4ed1-8867-c9ede5859b2d",
+      "target2_audio_id": "8be44d5a-a9cc-4caa-b585-0416ac92a0ed",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U03",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "I was wrong but she was right",
+      "target_text": "mi sbagliavo ma lei aveva ragione",
+      "known_audio_id": "0c71da7c-23d8-4441-b091-6a6723e9720d",
+      "target1_audio_id": "97bccdfe-ff69-4ed1-8867-c9ede5859b2d",
+      "target2_audio_id": "8be44d5a-a9cc-4caa-b585-0416ac92a0ed",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 12,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U04"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U04",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she turned out to be right about the whole story",
+      "target_text": "aveva ragione su tutta la storia",
+      "known_audio_id": "b3229a43-e285-4f07-9a9c-067a79309b65",
+      "target1_audio_id": "d08eac2a-19ad-476b-82e6-39ee26acba71",
+      "target2_audio_id": "ba0e7903-e02c-4166-9da9-3e7769891764",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U04",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she was right about the whole story",
+      "target_text": "aveva ragione su tutta la storia",
+      "known_audio_id": "b2f9fa32-44d9-4963-b901-8bbc4b207480",
+      "target1_audio_id": "d08eac2a-19ad-476b-82e6-39ee26acba71",
+      "target2_audio_id": "ba0e7903-e02c-4166-9da9-3e7769891764",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 13,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U05"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U05",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she turned out to be right that it was stupid",
+      "target_text": "aveva ragione che è stato stupido",
+      "known_audio_id": "06830db9-35fb-428d-b851-28daa0de90f6",
+      "target1_audio_id": "c2fdb1f3-2796-45c4-9e6b-4f89ad7e5f33",
+      "target2_audio_id": "f511d70c-d6fe-4469-8ef7-b5e978f27b3f",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U05",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she was right that it was stupid",
+      "target_text": "aveva ragione che è stato stupido",
+      "known_audio_id": "92f350a7-8fab-434a-9fa6-3cf46df90471",
+      "target1_audio_id": "c2fdb1f3-2796-45c4-9e6b-4f89ad7e5f33",
+      "target2_audio_id": "f511d70c-d6fe-4469-8ef7-b5e978f27b3f",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 14,
+     "op": "phrase.delete",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U06"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U06",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "known_audio_id": "7d77a05a-6c33-4d51-a5a8-10da580a0c01",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": null
+     },
+     "after": null,
+     "changed": true
+    },
+    {
+     "index": 15,
+     "op": "lego.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0582L01"
+     },
+     "before": {
+      "id": "4d39fee8-dca5-4aa7-a29c-99eb5a228c51",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": "S0582L01",
+      "known_text": "how is it",
+      "target_text": "com'è",
+      "known_audio_id": "dbd17933-4702-4309-b822-4cdb9362a408",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360",
+      "presentation_audio_id": "3c52b4d5-1708-4eaf-be42-ba200bab1561"
+     },
+     "after": {
+      "id": "4d39fee8-dca5-4aa7-a29c-99eb5a228c51",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": "S0582L01",
+      "known_text": "what's it like",
+      "target_text": "com'è",
+      "known_audio_id": "d27d5760-111a-433a-ae3c-b24677f24568",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 16,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0582L01B01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0582L01B01",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "how is it?",
+      "target_text": "com'è?",
+      "known_audio_id": "dbd17933-4702-4309-b822-4cdb9362a408",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0582L01B01",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "what's it like?",
+      "target_text": "com'è?",
+      "known_audio_id": "d2c71bfc-215d-47aa-994e-375a70bffeca",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 17,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0582L01B02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0582L01B02",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "how is it here?",
+      "target_text": "com'è qui?",
+      "known_audio_id": "26951f1d-aefe-45fb-b123-83fd4d0d4246",
+      "target1_audio_id": "5dd9b23f-e0ce-404b-8f88-907d178266c9",
+      "target2_audio_id": "09ef5f70-da9c-4333-9a73-077deeb4f90b",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0582L01B02",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "what's it like here?",
+      "target_text": "com'è qui?",
+      "known_audio_id": "b79bd1bf-142c-472b-8f67-87b0f93fdd00",
+      "target1_audio_id": "5dd9b23f-e0ce-404b-8f88-907d178266c9",
+      "target2_audio_id": "09ef5f70-da9c-4333-9a73-077deeb4f90b",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 18,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0582L01B03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0582L01B03",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "how is it to spend time outdoors?",
+      "target_text": "com'è passare del tempo all'aperto?",
+      "known_audio_id": "7eb8fd9c-0b41-4c88-8f45-d3dd1507de9f",
+      "target1_audio_id": "cbd373bc-6e3f-413d-af6a-872597fe3cd1",
+      "target2_audio_id": "72ff98e6-2176-44bd-97a3-8db63111d699",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0582L01B03",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_text": "what's it like to spend time outdoors?",
+      "target_text": "com'è passare del tempo all'aperto?",
+      "known_audio_id": "8655fdc0-306d-4cad-9a78-29bccf6c6c41",
+      "target1_audio_id": "cbd373bc-6e3f-413d-af6a-872597fe3cd1",
+      "target2_audio_id": "72ff98e6-2176-44bd-97a3-8db63111d699",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 19,
+     "op": "lego.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0603L04"
+     },
+     "before": {
+      "id": "df4369a6-4282-4a93-b5ec-ca7e69d1bfd2",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": "S0603L04",
+      "known_text": "in that period",
+      "target_text": "in quel periodo",
+      "known_audio_id": "ed1ead27-9bed-42b1-9163-138565d09bc6",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4",
+      "presentation_audio_id": "93c443d3-1471-4d6e-8d35-e97f07342cea"
+     },
+     "after": {
+      "id": "df4369a6-4282-4a93-b5ec-ca7e69d1bfd2",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": "S0603L04",
+      "known_text": "at the time",
+      "target_text": "in quel periodo",
+      "known_audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 20,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04B01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04B01",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "in that period",
+      "target_text": "in quel periodo",
+      "known_audio_id": "ed1ead27-9bed-42b1-9163-138565d09bc6",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04B01",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "at the time",
+      "target_text": "in quel periodo",
+      "known_audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 21,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04B02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04B02",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "we didn't have anything in that period",
+      "target_text": "non avevamo niente in quel periodo",
+      "known_audio_id": "4d761f53-9f14-4d07-95d7-5af002bb2d25",
+      "target1_audio_id": "f9f58899-f801-4ce5-b3cb-13c41b3c86c2",
+      "target2_audio_id": "757f9775-6e21-4a11-9796-faedf9fc477a",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04B02",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "we didn't have anything at the time",
+      "target_text": "non avevamo niente in quel periodo",
+      "known_audio_id": "8c06ded1-2690-4f08-b484-e1b77d3b003f",
+      "target1_audio_id": "f9f58899-f801-4ce5-b3cb-13c41b3c86c2",
+      "target2_audio_id": "757f9775-6e21-4a11-9796-faedf9fc477a",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 22,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04B03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04B03",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "she was young in that period",
+      "target_text": "era giovane in quel periodo",
+      "known_audio_id": "b4b6f0a1-a7ac-4488-9c87-a365433ae477",
+      "target1_audio_id": "0a10acb3-75dd-4af6-8719-ed1c1605fc59",
+      "target2_audio_id": "e058cfc0-9fef-43e0-94f4-958c69f29f90",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04B03",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "she was young at the time",
+      "target_text": "era giovane in quel periodo",
+      "known_audio_id": "9e30e175-f363-458d-84a3-a6f729565d1e",
+      "target1_audio_id": "0a10acb3-75dd-4af6-8719-ed1c1605fc59",
+      "target2_audio_id": "e058cfc0-9fef-43e0-94f4-958c69f29f90",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 23,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04U02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04U02",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "a lot happened in that period",
+      "target_text": "è successo molto in quel periodo",
+      "known_audio_id": "e9dfdc0f-2d9f-4265-89d6-98c3487d5dee",
+      "target1_audio_id": "c276012f-0f46-4f92-81ac-1c275cbdc231",
+      "target2_audio_id": "27db2b30-3c3d-40a5-af9a-75ae3522c2b9",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04U02",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "a lot happened at the time",
+      "target_text": "è successo molto in quel periodo",
+      "known_audio_id": "53f9cb66-0c4f-44da-a74f-f226a61d7c96",
+      "target1_audio_id": "c276012f-0f46-4f92-81ac-1c275cbdc231",
+      "target2_audio_id": "27db2b30-3c3d-40a5-af9a-75ae3522c2b9",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 24,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04U03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04U03",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "she was very young in that period",
+      "target_text": "era molto giovane in quel periodo",
+      "known_audio_id": "d0794077-b175-4544-bcd3-1c66f1e8836a",
+      "target1_audio_id": "78553854-65aa-4eda-a3bd-af977bf25023",
+      "target2_audio_id": "4c311d13-3dad-4680-8bf6-7030c0b2f74d",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04U03",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "she was very young at the time",
+      "target_text": "era molto giovane in quel periodo",
+      "known_audio_id": "6b59abad-6536-466b-a03a-f0cbb632050d",
+      "target1_audio_id": "78553854-65aa-4eda-a3bd-af977bf25023",
+      "target2_audio_id": "4c311d13-3dad-4680-8bf6-7030c0b2f74d",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 25,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04U04"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04U04",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "he was learning Italian in that period",
+      "target_text": "stava imparando italiano in quel periodo",
+      "known_audio_id": "4e075b2c-08ca-43ab-9e43-9429553b4d44",
+      "target1_audio_id": "58d1bf72-2d10-4d99-b52f-32ebc0620190",
+      "target2_audio_id": "4163b22c-8151-486d-a445-fd2e4fe2490d",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04U04",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "he was learning Italian at the time",
+      "target_text": "stava imparando italiano in quel periodo",
+      "known_audio_id": "67b4a57e-afa9-4dda-aafa-b501e58571d4",
+      "target1_audio_id": "58d1bf72-2d10-4d99-b52f-32ebc0620190",
+      "target2_audio_id": "4163b22c-8151-486d-a445-fd2e4fe2490d",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 26,
+     "op": "phrase.update",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04U05"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04U05",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "they were friends in that period",
+      "target_text": "erano amici in quel periodo",
+      "known_audio_id": "e0f3a45d-e32d-48a6-bd82-e37559d7d953",
+      "target1_audio_id": "fe9b8372-545b-4fe3-956f-77a9aed2bd43",
+      "target2_audio_id": "7cbfa622-80a8-4563-b0d8-6948a394cb56",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04U05",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_text": "they were friends at the time",
+      "target_text": "erano amici in quel periodo",
+      "known_audio_id": "9ff78bb6-580a-4d81-8c7b-fa0668a3658b",
+      "target1_audio_id": "fe9b8372-545b-4fe3-956f-77a9aed2bd43",
+      "target2_audio_id": "7cbfa622-80a8-4563-b0d8-6948a394cb56",
+      "presentation_audio_id": null
+     },
+     "changed": true
+    },
+    {
+     "index": 27,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0209L03"
+     },
+     "before": {
+      "id": "d3759f53-df82-42c2-89e9-7ccf99977d03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": "S0209L03",
+      "known_audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7",
+      "known_text": "meeting as a group",
+      "target_text": "incontrandosi come gruppo",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "d3759f53-df82-42c2-89e9-7ccf99977d03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": "S0209L03",
+      "known_audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7",
+      "known_text": "meeting as a group",
+      "target_text": "incontrandosi come gruppo",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 28,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03B01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03B01",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7",
+      "known_text": "meeting as a group",
+      "target_text": "incontrandosi come gruppo",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03B01",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7",
+      "known_text": "meeting as a group",
+      "target_text": "incontrandosi come gruppo",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 29,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0209L03"
+     },
+     "before": {
+      "id": "d3759f53-df82-42c2-89e9-7ccf99977d03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": "S0209L03",
+      "presentation_audio_id": null,
+      "known_text": "meeting as a group",
+      "target_text": "incontrandosi come gruppo",
+      "known_audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f"
+     },
+     "after": {
+      "id": "d3759f53-df82-42c2-89e9-7ccf99977d03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": "S0209L03",
+      "presentation_audio_id": "b2424afb-1ffd-4cab-8279-03cab8abc44a",
+      "known_text": "meeting as a group",
+      "target_text": "incontrandosi come gruppo",
+      "known_audio_id": "e7027d29-5244-47c6-90dc-4185934fa4c7",
+      "target1_audio_id": "0ee931fb-7668-4147-8fb5-d4caaad65019",
+      "target2_audio_id": "f15df69a-faee-4b1f-bdd7-618cd0ba401f"
+     },
+     "changed": true
+    },
+    {
+     "index": 30,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03U01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03U01",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "842d6be5-09e6-4694-b157-1d570b95f16f",
+      "known_text": "they want to learn Italian by meeting as a group",
+      "target_text": "vogliono imparare italiano incontrandosi come gruppo",
+      "target1_audio_id": "d0819fca-2e37-429c-9501-b167095a508f",
+      "target2_audio_id": "ae7040cb-f134-45f8-8363-d9d93c053c6c",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03U01",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "842d6be5-09e6-4694-b157-1d570b95f16f",
+      "known_text": "they want to learn Italian by meeting as a group",
+      "target_text": "vogliono imparare italiano incontrandosi come gruppo",
+      "target1_audio_id": "d0819fca-2e37-429c-9501-b167095a508f",
+      "target2_audio_id": "ae7040cb-f134-45f8-8363-d9d93c053c6c",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 31,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03U03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03U03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "14a47fd4-a757-44de-b5a5-9a7a2f0d0b92",
+      "known_text": "it is important to work by meeting as a group",
+      "target_text": "è importante lavorare incontrandosi come gruppo",
+      "target1_audio_id": "5abc9dd4-2bfa-4ca1-81d2-a13be4a37690",
+      "target2_audio_id": "639f3438-39f8-41d6-b553-28934655c029",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03U03",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "14a47fd4-a757-44de-b5a5-9a7a2f0d0b92",
+      "known_text": "it is important to work by meeting as a group",
+      "target_text": "è importante lavorare incontrandosi come gruppo",
+      "target1_audio_id": "5abc9dd4-2bfa-4ca1-81d2-a13be4a37690",
+      "target2_audio_id": "639f3438-39f8-41d6-b553-28934655c029",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 32,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03U05"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03U05",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "adc3d095-f09a-475a-9640-06551ef6bfa7",
+      "known_text": "I'd like to continue learning by meeting as a group",
+      "target_text": "mi piacerebbe continuare a imparare incontrandosi come gruppo",
+      "target1_audio_id": "dccf78fe-bc00-4d0b-b031-077209348804",
+      "target2_audio_id": "b38cd79e-b261-44cc-9b98-fd34348af835",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03U05",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "adc3d095-f09a-475a-9640-06551ef6bfa7",
+      "known_text": "I'd like to continue learning by meeting as a group",
+      "target_text": "mi piacerebbe continuare a imparare incontrandosi come gruppo",
+      "target1_audio_id": "dccf78fe-bc00-4d0b-b031-077209348804",
+      "target2_audio_id": "b38cd79e-b261-44cc-9b98-fd34348af835",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 33,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0209L03U06"
+     },
+     "before": {
+      "id": "ita_for_eng:S0209L03U06",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "e7248b5a-94ce-4dca-99cf-dd9b2afd4f89",
+      "known_text": "they don't want to learn by meeting as a group",
+      "target_text": "non vogliono imparare incontrandosi come gruppo",
+      "target1_audio_id": "2a9a1903-5f8c-4aba-93de-c4ebc285a0d0",
+      "target2_audio_id": "5e9acaa1-3458-4446-919c-41976c700037",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0209L03U06",
+      "seed_number": 209,
+      "lego_index": 3,
+      "lego_id": null,
+      "known_audio_id": "e7248b5a-94ce-4dca-99cf-dd9b2afd4f89",
+      "known_text": "they don't want to learn by meeting as a group",
+      "target_text": "non vogliono imparare incontrandosi come gruppo",
+      "target1_audio_id": "2a9a1903-5f8c-4aba-93de-c4ebc285a0d0",
+      "target2_audio_id": "5e9acaa1-3458-4446-919c-41976c700037",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 34,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0543L01"
+     },
+     "before": {
+      "id": "dd14da93-e958-43f4-ac1a-e50a24415a1f",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": "S0543L01",
+      "known_audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3",
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "dd14da93-e958-43f4-ac1a-e50a24415a1f",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": "S0543L01",
+      "known_audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3",
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 35,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01B01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01B01",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3",
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01B01",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3",
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 36,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0543L01"
+     },
+     "before": {
+      "id": "dd14da93-e958-43f4-ac1a-e50a24415a1f",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": "S0543L01",
+      "presentation_audio_id": null,
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "known_audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038"
+     },
+     "after": {
+      "id": "dd14da93-e958-43f4-ac1a-e50a24415a1f",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": "S0543L01",
+      "presentation_audio_id": "385b453e-a541-4676-930e-995fadaf66e7",
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "known_audio_id": "d9ad309e-0531-43b6-8f63-de78d55a8fd3",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038"
+     },
+     "changed": true
+    },
+    {
+     "index": 37,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01B02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01B02",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "e7087714-cf87-4c25-beb6-e43263842884",
+      "known_text": "she was right about that",
+      "target_text": "aveva ragione su quello",
+      "target1_audio_id": "82c040a1-1e66-4844-943a-027b79f26bbd",
+      "target2_audio_id": "ddd5930e-c455-4fbc-8a9e-33d5af629dbf",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01B02",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "e7087714-cf87-4c25-beb6-e43263842884",
+      "known_text": "she was right about that",
+      "target_text": "aveva ragione su quello",
+      "target1_audio_id": "82c040a1-1e66-4844-943a-027b79f26bbd",
+      "target2_audio_id": "ddd5930e-c455-4fbc-8a9e-33d5af629dbf",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 38,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U01",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "f7a7d753-465b-4da2-9b37-1a96ce825ed6",
+      "known_text": "but she was right",
+      "target_text": "ma aveva ragione",
+      "target1_audio_id": "7d25c439-effc-40a3-830e-164beb303998",
+      "target2_audio_id": "420e9f78-41d4-46ab-a3ba-81e1c3327b52",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U01",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "f7a7d753-465b-4da2-9b37-1a96ce825ed6",
+      "known_text": "but she was right",
+      "target_text": "ma aveva ragione",
+      "target1_audio_id": "7d25c439-effc-40a3-830e-164beb303998",
+      "target2_audio_id": "420e9f78-41d4-46ab-a3ba-81e1c3327b52",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 39,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U02",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "19c8f104-74ed-414e-af8e-860248229ca0",
+      "known_text": "she was right about not going outside",
+      "target_text": "aveva ragione a non uscire",
+      "target1_audio_id": "b891f6f1-b484-45c0-ab4f-931053ac72ca",
+      "target2_audio_id": "97711816-9047-4a5e-82ab-f5259b9b0a10",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U02",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "19c8f104-74ed-414e-af8e-860248229ca0",
+      "known_text": "she was right about not going outside",
+      "target_text": "aveva ragione a non uscire",
+      "target1_audio_id": "b891f6f1-b484-45c0-ab4f-931053ac72ca",
+      "target2_audio_id": "97711816-9047-4a5e-82ab-f5259b9b0a10",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 40,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U03",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "0c71da7c-23d8-4441-b091-6a6723e9720d",
+      "known_text": "I was wrong but she was right",
+      "target_text": "mi sbagliavo ma lei aveva ragione",
+      "target1_audio_id": "97bccdfe-ff69-4ed1-8867-c9ede5859b2d",
+      "target2_audio_id": "8be44d5a-a9cc-4caa-b585-0416ac92a0ed",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U03",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "0c71da7c-23d8-4441-b091-6a6723e9720d",
+      "known_text": "I was wrong but she was right",
+      "target_text": "mi sbagliavo ma lei aveva ragione",
+      "target1_audio_id": "97bccdfe-ff69-4ed1-8867-c9ede5859b2d",
+      "target2_audio_id": "8be44d5a-a9cc-4caa-b585-0416ac92a0ed",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 41,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U04"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U04",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "b2f9fa32-44d9-4963-b901-8bbc4b207480",
+      "known_text": "she was right about the whole story",
+      "target_text": "aveva ragione su tutta la storia",
+      "target1_audio_id": "d08eac2a-19ad-476b-82e6-39ee26acba71",
+      "target2_audio_id": "ba0e7903-e02c-4166-9da9-3e7769891764",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U04",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "b2f9fa32-44d9-4963-b901-8bbc4b207480",
+      "known_text": "she was right about the whole story",
+      "target_text": "aveva ragione su tutta la storia",
+      "target1_audio_id": "d08eac2a-19ad-476b-82e6-39ee26acba71",
+      "target2_audio_id": "ba0e7903-e02c-4166-9da9-3e7769891764",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 42,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0543L01U05"
+     },
+     "before": {
+      "id": "ita_for_eng:S0543L01U05",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "92f350a7-8fab-434a-9fa6-3cf46df90471",
+      "known_text": "she was right that it was stupid",
+      "target_text": "aveva ragione che è stato stupido",
+      "target1_audio_id": "c2fdb1f3-2796-45c4-9e6b-4f89ad7e5f33",
+      "target2_audio_id": "f511d70c-d6fe-4469-8ef7-b5e978f27b3f",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0543L01U05",
+      "seed_number": 543,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "92f350a7-8fab-434a-9fa6-3cf46df90471",
+      "known_text": "she was right that it was stupid",
+      "target_text": "aveva ragione che è stato stupido",
+      "target1_audio_id": "c2fdb1f3-2796-45c4-9e6b-4f89ad7e5f33",
+      "target2_audio_id": "f511d70c-d6fe-4469-8ef7-b5e978f27b3f",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 43,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0582L01"
+     },
+     "before": {
+      "id": "4d39fee8-dca5-4aa7-a29c-99eb5a228c51",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": "S0582L01",
+      "known_audio_id": "d27d5760-111a-433a-ae3c-b24677f24568",
+      "known_text": "what's it like",
+      "target_text": "com'è",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "4d39fee8-dca5-4aa7-a29c-99eb5a228c51",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": "S0582L01",
+      "known_audio_id": "d27d5760-111a-433a-ae3c-b24677f24568",
+      "known_text": "what's it like",
+      "target_text": "com'è",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 44,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0582L01"
+     },
+     "before": {
+      "id": "4d39fee8-dca5-4aa7-a29c-99eb5a228c51",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": "S0582L01",
+      "presentation_audio_id": null,
+      "known_text": "what's it like",
+      "target_text": "com'è",
+      "known_audio_id": "d27d5760-111a-433a-ae3c-b24677f24568",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360"
+     },
+     "after": {
+      "id": "4d39fee8-dca5-4aa7-a29c-99eb5a228c51",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": "S0582L01",
+      "presentation_audio_id": "9b6f1a23-0a02-4612-bdbd-f795cd302c44",
+      "known_text": "what's it like",
+      "target_text": "com'è",
+      "known_audio_id": "d27d5760-111a-433a-ae3c-b24677f24568",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360"
+     },
+     "changed": true
+    },
+    {
+     "index": 45,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0582L01B01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0582L01B01",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "d2c71bfc-215d-47aa-994e-375a70bffeca",
+      "known_text": "what's it like?",
+      "target_text": "com'è?",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0582L01B01",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "d2c71bfc-215d-47aa-994e-375a70bffeca",
+      "known_text": "what's it like?",
+      "target_text": "com'è?",
+      "target1_audio_id": "405a817e-82d0-41ec-b487-c8c3f3e3e5d7",
+      "target2_audio_id": "d80ac476-5cbe-413c-81bb-33efe2116360",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 46,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0582L01B02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0582L01B02",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "b79bd1bf-142c-472b-8f67-87b0f93fdd00",
+      "known_text": "what's it like here?",
+      "target_text": "com'è qui?",
+      "target1_audio_id": "5dd9b23f-e0ce-404b-8f88-907d178266c9",
+      "target2_audio_id": "09ef5f70-da9c-4333-9a73-077deeb4f90b",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0582L01B02",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "b79bd1bf-142c-472b-8f67-87b0f93fdd00",
+      "known_text": "what's it like here?",
+      "target_text": "com'è qui?",
+      "target1_audio_id": "5dd9b23f-e0ce-404b-8f88-907d178266c9",
+      "target2_audio_id": "09ef5f70-da9c-4333-9a73-077deeb4f90b",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 47,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0582L01B03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0582L01B03",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "8655fdc0-306d-4cad-9a78-29bccf6c6c41",
+      "known_text": "what's it like to spend time outdoors?",
+      "target_text": "com'è passare del tempo all'aperto?",
+      "target1_audio_id": "cbd373bc-6e3f-413d-af6a-872597fe3cd1",
+      "target2_audio_id": "72ff98e6-2176-44bd-97a3-8db63111d699",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0582L01B03",
+      "seed_number": 582,
+      "lego_index": 1,
+      "lego_id": null,
+      "known_audio_id": "8655fdc0-306d-4cad-9a78-29bccf6c6c41",
+      "known_text": "what's it like to spend time outdoors?",
+      "target_text": "com'è passare del tempo all'aperto?",
+      "target1_audio_id": "cbd373bc-6e3f-413d-af6a-872597fe3cd1",
+      "target2_audio_id": "72ff98e6-2176-44bd-97a3-8db63111d699",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 48,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0603L04"
+     },
+     "before": {
+      "id": "df4369a6-4282-4a93-b5ec-ca7e69d1bfd2",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": "S0603L04",
+      "known_audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7",
+      "known_text": "at the time",
+      "target_text": "in quel periodo",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "df4369a6-4282-4a93-b5ec-ca7e69d1bfd2",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": "S0603L04",
+      "known_audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7",
+      "known_text": "at the time",
+      "target_text": "in quel periodo",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 49,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04B01"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04B01",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7",
+      "known_text": "at the time",
+      "target_text": "in quel periodo",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04B01",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7",
+      "known_text": "at the time",
+      "target_text": "in quel periodo",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 50,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "lego_id": "S0603L04"
+     },
+     "before": {
+      "id": "df4369a6-4282-4a93-b5ec-ca7e69d1bfd2",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": "S0603L04",
+      "presentation_audio_id": null,
+      "known_text": "at the time",
+      "target_text": "in quel periodo",
+      "known_audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4"
+     },
+     "after": {
+      "id": "df4369a6-4282-4a93-b5ec-ca7e69d1bfd2",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": "S0603L04",
+      "presentation_audio_id": "5327ea14-dbb8-4e04-8919-006a200e1c0a",
+      "known_text": "at the time",
+      "target_text": "in quel periodo",
+      "known_audio_id": "77c482c6-06cc-4f30-9a93-11b47a6e85a7",
+      "target1_audio_id": "e58df6b4-8677-4124-af21-335ab9049ac5",
+      "target2_audio_id": "c8d04be8-cae8-47db-8501-698b0ad4a8f4"
+     },
+     "changed": true
+    },
+    {
+     "index": 51,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04B02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04B02",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "8c06ded1-2690-4f08-b484-e1b77d3b003f",
+      "known_text": "we didn't have anything at the time",
+      "target_text": "non avevamo niente in quel periodo",
+      "target1_audio_id": "f9f58899-f801-4ce5-b3cb-13c41b3c86c2",
+      "target2_audio_id": "757f9775-6e21-4a11-9796-faedf9fc477a",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04B02",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "8c06ded1-2690-4f08-b484-e1b77d3b003f",
+      "known_text": "we didn't have anything at the time",
+      "target_text": "non avevamo niente in quel periodo",
+      "target1_audio_id": "f9f58899-f801-4ce5-b3cb-13c41b3c86c2",
+      "target2_audio_id": "757f9775-6e21-4a11-9796-faedf9fc477a",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 52,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04B03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04B03",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "9e30e175-f363-458d-84a3-a6f729565d1e",
+      "known_text": "she was young at the time",
+      "target_text": "era giovane in quel periodo",
+      "target1_audio_id": "0a10acb3-75dd-4af6-8719-ed1c1605fc59",
+      "target2_audio_id": "e058cfc0-9fef-43e0-94f4-958c69f29f90",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04B03",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "9e30e175-f363-458d-84a3-a6f729565d1e",
+      "known_text": "she was young at the time",
+      "target_text": "era giovane in quel periodo",
+      "target1_audio_id": "0a10acb3-75dd-4af6-8719-ed1c1605fc59",
+      "target2_audio_id": "e058cfc0-9fef-43e0-94f4-958c69f29f90",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 53,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04U02"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04U02",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "53f9cb66-0c4f-44da-a74f-f226a61d7c96",
+      "known_text": "a lot happened at the time",
+      "target_text": "è successo molto in quel periodo",
+      "target1_audio_id": "c276012f-0f46-4f92-81ac-1c275cbdc231",
+      "target2_audio_id": "27db2b30-3c3d-40a5-af9a-75ae3522c2b9",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04U02",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "53f9cb66-0c4f-44da-a74f-f226a61d7c96",
+      "known_text": "a lot happened at the time",
+      "target_text": "è successo molto in quel periodo",
+      "target1_audio_id": "c276012f-0f46-4f92-81ac-1c275cbdc231",
+      "target2_audio_id": "27db2b30-3c3d-40a5-af9a-75ae3522c2b9",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 54,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04U03"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04U03",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "6b59abad-6536-466b-a03a-f0cbb632050d",
+      "known_text": "she was very young at the time",
+      "target_text": "era molto giovane in quel periodo",
+      "target1_audio_id": "78553854-65aa-4eda-a3bd-af977bf25023",
+      "target2_audio_id": "4c311d13-3dad-4680-8bf6-7030c0b2f74d",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04U03",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "6b59abad-6536-466b-a03a-f0cbb632050d",
+      "known_text": "she was very young at the time",
+      "target_text": "era molto giovane in quel periodo",
+      "target1_audio_id": "78553854-65aa-4eda-a3bd-af977bf25023",
+      "target2_audio_id": "4c311d13-3dad-4680-8bf6-7030c0b2f74d",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 55,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04U04"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04U04",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "67b4a57e-afa9-4dda-aafa-b501e58571d4",
+      "known_text": "he was learning Italian at the time",
+      "target_text": "stava imparando italiano in quel periodo",
+      "target1_audio_id": "58d1bf72-2d10-4d99-b52f-32ebc0620190",
+      "target2_audio_id": "4163b22c-8151-486d-a445-fd2e4fe2490d",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04U04",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "67b4a57e-afa9-4dda-aafa-b501e58571d4",
+      "known_text": "he was learning Italian at the time",
+      "target_text": "stava imparando italiano in quel periodo",
+      "target1_audio_id": "58d1bf72-2d10-4d99-b52f-32ebc0620190",
+      "target2_audio_id": "4163b22c-8151-486d-a445-fd2e4fe2490d",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": 56,
+     "op": "audio.link",
+     "key": {
+      "course_code": "ita_for_eng",
+      "id": "ita_for_eng:S0603L04U05"
+     },
+     "before": {
+      "id": "ita_for_eng:S0603L04U05",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "9ff78bb6-580a-4d81-8c7b-fa0668a3658b",
+      "known_text": "they were friends at the time",
+      "target_text": "erano amici in quel periodo",
+      "target1_audio_id": "fe9b8372-545b-4fe3-956f-77a9aed2bd43",
+      "target2_audio_id": "7cbfa622-80a8-4563-b0d8-6948a394cb56",
+      "presentation_audio_id": null
+     },
+     "after": {
+      "id": "ita_for_eng:S0603L04U05",
+      "seed_number": 603,
+      "lego_index": 4,
+      "lego_id": null,
+      "known_audio_id": "9ff78bb6-580a-4d81-8c7b-fa0668a3658b",
+      "known_text": "they were friends at the time",
+      "target_text": "erano amici in quel periodo",
+      "target1_audio_id": "fe9b8372-545b-4fe3-956f-77a9aed2bd43",
+      "target2_audio_id": "7cbfa622-80a8-4563-b0d8-6948a394cb56",
+      "presentation_audio_id": null
+     },
+     "changed": false
+    },
+    {
+     "index": null,
+     "op": "tiles.refresh",
+     "key": {
+      "lego_ids": [
+       "S0209L03",
+       "S0543L01",
+       "S0582L01",
+       "S0603L04"
+      ]
+     },
+     "considered": 40,
+     "rewritten": [
+      {
+       "phrase_id": "ita_for_eng:S0585L02U05",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false
+        },
+        {
+         "known": "to see",
+         "legoId": "S0350L01",
+         "target": " vedere",
+         "isGhost": false
+        },
+        {
+         "known": "the mountains",
+         "legoId": "S0584L01",
+         "target": " le montagne",
+         "isGhost": false
+        },
+        {
+         "known": "from the window",
+         "legoId": "S0585L01",
+         "target": " dalla finestra",
+         "isGhost": false
+        },
+        {
+         "known": "of my bedroom",
+         "legoId": "S0585L02",
+         "target": " della mia camera",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0350L01",
+         "target": " vedere",
+         "known": "to see",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0584L01",
+         "target": " le montagne",
+         "known": "the mountains",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0585L01",
+         "target": " dalla finestra",
+         "known": "from the window",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0585L02",
+         "target": " della mia camera",
+         "known": "of my bedroom",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L02U01",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false
+        },
+        {
+         "known": "to grow up",
+         "legoId": "S0582L02",
+         "target": " crescere",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " qui?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0582L02",
+         "target": " crescere",
+         "known": "to grow up",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0138L01",
+         "target": " qui",
+         "known": "here",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0583L01U01",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " in",
+         "isGhost": true
+        },
+        {
+         "known": "this part of the world",
+         "legoId": "S0583L01",
+         "target": " questa parte del mondo",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": " in",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0583L01",
+         "target": " questa parte del mondo",
+         "known": "this part of the world",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0209L03B04",
+       "before": [
+        {
+         "known": "meeting together as a group",
+         "legoId": "S0209L03",
+         "target": "incontrandosi come gruppo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0209L03",
+         "target": "incontrandosi come gruppo",
+         "known": "meeting as a group",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L01U02",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "to wait",
+         "legoId": "S0576L01",
+         "target": " aspettare",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " notizie?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0155L02",
+         "target": " aspettare",
+         "known": "waiting",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": " notizie?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L01U05",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " passare",
+         "isGhost": true
+        },
+        {
+         "known": "some time",
+         "legoId": "S0567L01",
+         "target": " del tempo",
+         "isGhost": false
+        },
+        {
+         "known": "watching the children",
+         "legoId": "S0567L03",
+         "target": " guardando i bambini",
+         "isGhost": false
+        },
+        {
+         "known": "to play",
+         "legoId": "S0337L01",
+         "target": " giocare",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " passare",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0567L01",
+         "target": " del tempo",
+         "known": "some time",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0567L03",
+         "target": " guardando i bambini",
+         "known": "watching the children",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0337L01",
+         "target": " giocare",
+         "known": "to play",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0543L01B02",
+       "before": [
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " su",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " quello",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "known": "she was right",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " su",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " quello",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0543L01U01",
+       "before": [
+        {
+         "known": "but",
+         "legoId": "S0537L01",
+         "target": "ma",
+         "isGhost": false
+        },
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0019L01",
+         "target": "ma",
+         "known": "but",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "known": "she was right",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0543L01U02",
+       "before": [
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " a",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " non",
+         "isGhost": true
+        },
+        {
+         "known": "to go out",
+         "legoId": "S0349L01",
+         "target": " uscire",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "known": "she was right",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " a",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " non",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0349L01",
+         "target": " uscire",
+         "known": "to go out",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0543L01U03",
+       "before": [
+        {
+         "known": "I was wrong",
+         "legoId": "S0537L02",
+         "target": "mi sbagliavo",
+         "isGhost": false
+        },
+        {
+         "known": "but",
+         "legoId": "S0019L01",
+         "target": " ma",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " lei",
+         "isGhost": true
+        },
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0537L02",
+         "target": "mi sbagliavo",
+         "known": "I was wrong",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0019L01",
+         "target": " ma",
+         "known": "but",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": " lei",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "known": "she was right",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0543L01U04",
+       "before": [
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " su",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " tutta",
+         "isGhost": true
+        },
+        {
+         "known": "the story",
+         "legoId": "S0036L03",
+         "target": " la storia",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "known": "she was right",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " su",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " tutta",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0036L03",
+         "target": " la storia",
+         "known": "the story",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0543L01U05",
+       "before": [
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " che",
+         "isGhost": true
+        },
+        {
+         "known": "it was",
+         "legoId": "S0219L01",
+         "target": " è stato",
+         "isGhost": false
+        },
+        {
+         "known": "stupid",
+         "legoId": "S0522L02",
+         "target": " stupido",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "known": "she was right",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " che",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0219L01",
+         "target": " è stato",
+         "known": "it was",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0522L02",
+         "target": " stupido",
+         "known": "stupid",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L01B01",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L01B02",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " qui?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0138L01",
+         "target": " qui",
+         "known": "here",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L01B03",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " passare",
+         "isGhost": true
+        },
+        {
+         "known": "some time",
+         "legoId": "S0567L01",
+         "target": " del tempo",
+         "isGhost": false
+        },
+        {
+         "known": "outdoors",
+         "legoId": "S0567L02",
+         "target": " all'aperto",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " passare",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0567L01",
+         "target": " del tempo",
+         "known": "some time",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0567L02",
+         "target": " all'aperto",
+         "known": "outdoors",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0603L04B01",
+       "before": [
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": "in quel periodo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0603L04",
+         "target": "in quel periodo",
+         "known": "at the time",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0603L04B02",
+       "before": [
+        {
+         "known": "we didn't have",
+         "legoId": "S0603L02",
+         "target": "non avevamo",
+         "isGhost": false
+        },
+        {
+         "known": "anything",
+         "legoId": "S0035L02",
+         "target": " niente",
+         "isGhost": false
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0603L02",
+         "target": "non avevamo",
+         "known": "we didn't have",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0035L02",
+         "target": " niente",
+         "known": "anything",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0603L04B03",
+       "before": [
+        {
+         "known": "it was",
+         "legoId": "S0112L01",
+         "target": "era",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " giovane",
+         "isGhost": true
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0112L01",
+         "target": "era",
+         "known": "it was",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": " giovane",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0603L04U02",
+       "before": [
+        {
+         "known": "",
+         "legoId": null,
+         "target": "è",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " successo",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " molto",
+         "isGhost": true
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": null,
+         "target": "è",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " successo",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " molto",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0603L04U03",
+       "before": [
+        {
+         "known": "it was",
+         "legoId": "S0112L01",
+         "target": "era",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " molto",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " giovane",
+         "isGhost": true
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0112L01",
+         "target": "era",
+         "known": "it was",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": " molto",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " giovane",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0603L04U04",
+       "before": [
+        {
+         "known": "",
+         "legoId": null,
+         "target": "stava",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " imparando",
+         "isGhost": true
+        },
+        {
+         "known": "Italian",
+         "legoId": "S0001L03",
+         "target": " italiano",
+         "isGhost": false
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": null,
+         "target": "stava",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " imparando",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0001L03",
+         "target": " italiano",
+         "known": "Italian",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0603L04U05",
+       "before": [
+        {
+         "known": "",
+         "legoId": null,
+         "target": "erano",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " amici",
+         "isGhost": true
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": null,
+         "target": "erano",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " amici",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0209L03B03",
+       "before": [
+        {
+         "known": "meeting together as a group",
+         "legoId": "S0209L03",
+         "target": "incontrandosi come gruppo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0209L03",
+         "target": "incontrandosi come gruppo",
+         "known": "meeting as a group",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0209L03B01",
+       "before": [
+        {
+         "known": "meeting together as a group",
+         "legoId": "S0209L03",
+         "target": "incontrandosi come gruppo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0209L03",
+         "target": "incontrandosi come gruppo",
+         "known": "meeting as a group",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L01U03",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "to go",
+         "legoId": "S0025L03",
+         "target": " andare",
+         "isGhost": false
+        },
+        {
+         "known": "anywhere",
+         "legoId": "S0182L02",
+         "target": " da qualche parte",
+         "isGhost": false
+        },
+        {
+         "known": "any more",
+         "legoId": "S0145L01",
+         "target": " più",
+         "isGhost": false
+        },
+        {
+         "known": "warm",
+         "legoId": "S0578L01",
+         "target": " calda",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0025L03",
+         "target": " andare",
+         "known": "to go",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0182L02",
+         "target": " da qualche parte",
+         "known": "anywhere",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0145L01",
+         "target": " più",
+         "known": "any more",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0578L01",
+         "target": " calda",
+         "known": "warm",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0615L01U03",
+       "before": [
+        {
+         "known": "it was",
+         "legoId": "S0112L01",
+         "target": "era",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " molto",
+         "isGhost": true
+        },
+        {
+         "known": "brave",
+         "legoId": "S0615L01",
+         "target": " coraggioso",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0112L01",
+         "target": "era",
+         "known": "it was",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": " molto",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0615L01",
+         "target": " coraggioso",
+         "known": "brave",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0544L01U02",
+       "before": [
+        {
+         "known": "whoever said",
+         "legoId": "S0544L01",
+         "target": "chiunque abbia detto",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " che",
+         "isGhost": true
+        },
+        {
+         "known": "it was",
+         "legoId": "S0112L01",
+         "target": " era",
+         "isGhost": false
+        },
+        {
+         "known": "a bad thing",
+         "legoId": "S0536L02",
+         "target": " una cosa negativa",
+         "isGhost": false
+        },
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0544L01",
+         "target": "chiunque abbia detto",
+         "known": "whoever said",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " che",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0112L01",
+         "target": " era",
+         "known": "it was",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0536L02",
+         "target": " una cosa negativa",
+         "known": "a bad thing",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "known": "she was right",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L01U04",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "to take the children",
+         "legoId": "S0580L02",
+         "target": " portare i bambini",
+         "isGhost": false
+        },
+        {
+         "known": "anywhere",
+         "legoId": "S0182L02",
+         "target": " da qualche parte",
+         "isGhost": false
+        },
+        {
+         "known": "any more",
+         "legoId": "S0145L01",
+         "target": " più",
+         "isGhost": false
+        },
+        {
+         "known": "warm",
+         "legoId": "S0578L01",
+         "target": " calda",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0580L02",
+         "target": " portare i bambini",
+         "known": "to take the children",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0182L02",
+         "target": " da qualche parte",
+         "known": "anywhere",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0145L01",
+         "target": " più",
+         "known": "any more",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0578L01",
+         "target": " calda",
+         "known": "warm",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0543L01B03",
+       "before": [
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " su",
+         "isGhost": true
+        },
+        {
+         "known": "that story",
+         "legoId": "S0527L04",
+         "target": " quella storia",
+         "isGhost": false
+        },
+        {
+         "known": "funny",
+         "legoId": "S0527L03",
+         "target": " divertente",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "known": "she was right",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " su",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0527L04",
+         "target": " quella storia",
+         "known": "that story",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0064L02",
+         "target": " divertente",
+         "known": "fun",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0543L01B01",
+       "before": [
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0543L01",
+         "target": "aveva ragione",
+         "known": "she was right",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0584L02U01",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false
+        },
+        {
+         "known": "to wake up every morning",
+         "legoId": "S0584L02",
+         "target": " svegliarsi ogni mattina",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "and",
+         "legoId": "S0015L01",
+         "target": " e",
+         "isGhost": false
+        },
+        {
+         "known": "to see",
+         "legoId": "S0350L01",
+         "target": " vedere",
+         "isGhost": false
+        },
+        {
+         "known": "the mountains",
+         "legoId": "S0584L01",
+         "target": " le montagne",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0584L02",
+         "target": " svegliarsi ogni mattina",
+         "known": "to wake up every morning",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0015L01",
+         "target": " e",
+         "known": "and",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0350L01",
+         "target": " vedere",
+         "known": "to see",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0584L01",
+         "target": " le montagne",
+         "known": "the mountains",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L01U01",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " in",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " questa",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " parte",
+         "isGhost": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " del",
+         "isGhost": true
+        },
+        {
+         "known": "world",
+         "legoId": "S0468L01",
+         "target": " mondo",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " in",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " questa",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " parte",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": null,
+         "target": " del",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0468L01",
+         "target": " mondo",
+         "known": "world",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0583L01U04",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false
+        },
+        {
+         "known": "to grow up",
+         "legoId": "S0582L02",
+         "target": " crescere",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " in",
+         "isGhost": true
+        },
+        {
+         "known": "this part of the world",
+         "legoId": "S0583L01",
+         "target": " questa parte del mondo",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0582L02",
+         "target": " crescere",
+         "known": "to grow up",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": " in",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0583L01",
+         "target": " questa parte del mondo",
+         "known": "this part of the world",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0603L04U01",
+       "before": [
+        {
+         "known": "we didn't have",
+         "legoId": "S0603L02",
+         "target": "non avevamo",
+         "isGhost": false
+        },
+        {
+         "known": "a place",
+         "legoId": "S0603L03",
+         "target": " un posto",
+         "isGhost": false
+        },
+        {
+         "known": "where",
+         "legoId": "S0382L02",
+         "target": " dove",
+         "isGhost": false
+        },
+        {
+         "known": "to live",
+         "legoId": "S0302L01",
+         "target": " vivere",
+         "isGhost": false
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0603L02",
+         "target": "non avevamo",
+         "known": "we didn't have",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0603L03",
+         "target": " un posto",
+         "known": "a place",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0070L02",
+         "target": " dove",
+         "known": "where",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0302L01",
+         "target": " vivere",
+         "known": "to live",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false,
+         "isSalient": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0544L01U05",
+       "before": [
+        {
+         "known": "whoever said",
+         "legoId": "S0544L01",
+         "target": "chiunque abbia detto",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " che",
+         "isGhost": true
+        },
+        {
+         "known": "it was",
+         "legoId": "S0112L01",
+         "target": " era",
+         "isGhost": false
+        },
+        {
+         "known": "true",
+         "legoId": "S0165L01",
+         "target": " vero",
+         "isGhost": false
+        },
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0544L01",
+         "target": "chiunque abbia detto",
+         "known": "whoever said",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " che",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0112L01",
+         "target": " era",
+         "known": "it was",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0165L01",
+         "target": " vero",
+         "known": "true",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "known": "she was right",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0544L01U03",
+       "before": [
+        {
+         "known": "whoever said",
+         "legoId": "S0544L01",
+         "target": "chiunque abbia detto",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " che",
+         "isGhost": true
+        },
+        {
+         "known": "it was",
+         "legoId": "S0112L01",
+         "target": " era",
+         "isGhost": false
+        },
+        {
+         "known": "a story",
+         "legoId": "S0310L01",
+         "target": " una storia",
+         "isGhost": false
+        },
+        {
+         "known": "fun",
+         "legoId": "S0064L02",
+         "target": " divertente",
+         "isGhost": false
+        },
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0544L01",
+         "target": "chiunque abbia detto",
+         "known": "whoever said",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " che",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0112L01",
+         "target": " era",
+         "known": "it was",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0310L01",
+         "target": " una storia",
+         "known": "a story",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0064L02",
+         "target": " divertente",
+         "known": "fun",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "known": "she was right",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0544L01U01",
+       "before": [
+        {
+         "known": "whoever said",
+         "legoId": "S0544L01",
+         "target": "chiunque abbia detto",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": " che",
+         "isGhost": true
+        },
+        {
+         "known": "it was",
+         "legoId": "S0112L01",
+         "target": " era",
+         "isGhost": false
+        },
+        {
+         "known": "dreadful",
+         "legoId": "S0534L02",
+         "target": " terribile",
+         "isGhost": false
+        },
+        {
+         "known": "she turned out to be right",
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0544L01",
+         "target": "chiunque abbia detto",
+         "known": "whoever said",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": null,
+         "target": " che",
+         "known": "",
+         "isGhost": true
+        },
+        {
+         "legoId": "S0112L01",
+         "target": " era",
+         "known": "it was",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0534L02",
+         "target": " terribile",
+         "known": "dreadful",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0543L01",
+         "target": " aveva ragione",
+         "known": "she was right",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0582L02U03",
+       "before": [
+        {
+         "known": "how is it",
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "isGhost": false
+        },
+        {
+         "known": "to grow up",
+         "legoId": "S0582L02",
+         "target": " crescere",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "anywhere",
+         "legoId": "S0182L02",
+         "target": " da qualche parte",
+         "isGhost": false
+        },
+        {
+         "known": "any more",
+         "legoId": "S0145L01",
+         "target": " più",
+         "isGhost": false
+        },
+        {
+         "known": "warm",
+         "legoId": "S0578L01",
+         "target": " calda",
+         "isGhost": false
+        },
+        {
+         "known": "",
+         "legoId": null,
+         "target": "?",
+         "isGhost": true
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0582L01",
+         "target": "com'è",
+         "known": "what's it like",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0582L02",
+         "target": " crescere",
+         "known": "to grow up",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0182L02",
+         "target": " da qualche parte",
+         "known": "anywhere",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0145L01",
+         "target": " più",
+         "known": "any more",
+         "isGhost": false
+        },
+        {
+         "legoId": "S0578L01",
+         "target": " calda",
+         "known": "warm",
+         "isGhost": false
+        },
+        {
+         "legoId": null,
+         "target": "?",
+         "known": "",
+         "isGhost": true
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0619L01U03",
+       "before": [
+        {
+         "known": "we saw each other",
+         "legoId": "S0619L01",
+         "target": "ci siamo visti",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0619L01",
+         "target": "ci siamo visti",
+         "known": "we saw each other",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false
+        }
+       ]
+      },
+      {
+       "phrase_id": "ita_for_eng:S0605L01U01",
+       "before": [
+        {
+         "known": "we needed help",
+         "legoId": "S0605L01",
+         "target": "avevamo bisogno di aiuto",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "known": "in that period",
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "isGhost": false
+        }
+       ],
+       "after": [
+        {
+         "legoId": "S0605L01",
+         "target": "avevamo bisogno di aiuto",
+         "known": "we needed help",
+         "isGhost": false,
+         "isSalient": true
+        },
+        {
+         "legoId": "S0603L04",
+         "target": " in quel periodo",
+         "known": "at the time",
+         "isGhost": false
+        }
+       ]
+      }
+     ],
+     "needs_a_person": [],
+     "changed": true
+    }
+   ],
+   "undo_ops": [
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0605L01U01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "we needed help",
+        "legoId": "S0605L01",
+        "target": "avevamo bisogno di aiuto",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0619L01U03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "we saw each other",
+        "legoId": "S0619L01",
+        "target": "ci siamo visti",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L02U03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false
+       },
+       {
+        "known": "to grow up",
+        "legoId": "S0582L02",
+        "target": " crescere",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "anywhere",
+        "legoId": "S0182L02",
+        "target": " da qualche parte",
+        "isGhost": false
+       },
+       {
+        "known": "any more",
+        "legoId": "S0145L01",
+        "target": " più",
+        "isGhost": false
+       },
+       {
+        "known": "warm",
+        "legoId": "S0578L01",
+        "target": " calda",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0544L01U01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "whoever said",
+        "legoId": "S0544L01",
+        "target": "chiunque abbia detto",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": " era",
+        "isGhost": false
+       },
+       {
+        "known": "dreadful",
+        "legoId": "S0534L02",
+        "target": " terribile",
+        "isGhost": false
+       },
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": " aveva ragione",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0544L01U03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "whoever said",
+        "legoId": "S0544L01",
+        "target": "chiunque abbia detto",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": " era",
+        "isGhost": false
+       },
+       {
+        "known": "a story",
+        "legoId": "S0310L01",
+        "target": " una storia",
+        "isGhost": false
+       },
+       {
+        "known": "fun",
+        "legoId": "S0064L02",
+        "target": " divertente",
+        "isGhost": false
+       },
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": " aveva ragione",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0544L01U05",
+     "set": {
+      "decomposition": [
+       {
+        "known": "whoever said",
+        "legoId": "S0544L01",
+        "target": "chiunque abbia detto",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": " era",
+        "isGhost": false
+       },
+       {
+        "known": "true",
+        "legoId": "S0165L01",
+        "target": " vero",
+        "isGhost": false
+       },
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": " aveva ragione",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "we didn't have",
+        "legoId": "S0603L02",
+        "target": "non avevamo",
+        "isGhost": false
+       },
+       {
+        "known": "a place",
+        "legoId": "S0603L03",
+        "target": " un posto",
+        "isGhost": false
+       },
+       {
+        "known": "where",
+        "legoId": "S0382L02",
+        "target": " dove",
+        "isGhost": false
+       },
+       {
+        "known": "to live",
+        "legoId": "S0302L01",
+        "target": " vivere",
+        "isGhost": false
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0583L01U04",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false
+       },
+       {
+        "known": "to grow up",
+        "legoId": "S0582L02",
+        "target": " crescere",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " in",
+        "isGhost": true
+       },
+       {
+        "known": "this part of the world",
+        "legoId": "S0583L01",
+        "target": " questa parte del mondo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01U01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " in",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " questa",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " parte",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " del",
+        "isGhost": true
+       },
+       {
+        "known": "world",
+        "legoId": "S0468L01",
+        "target": " mondo",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0584L02U01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false
+       },
+       {
+        "known": "to wake up every morning",
+        "legoId": "S0584L02",
+        "target": " svegliarsi ogni mattina",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "and",
+        "legoId": "S0015L01",
+        "target": " e",
+        "isGhost": false
+       },
+       {
+        "known": "to see",
+        "legoId": "S0350L01",
+        "target": " vedere",
+        "isGhost": false
+       },
+       {
+        "known": "the mountains",
+        "legoId": "S0584L01",
+        "target": " le montagne",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01B01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": "aveva ragione",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01B03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": "aveva ragione",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " su",
+        "isGhost": true
+       },
+       {
+        "known": "that story",
+        "legoId": "S0527L04",
+        "target": " quella storia",
+        "isGhost": false
+       },
+       {
+        "known": "funny",
+        "legoId": "S0527L03",
+        "target": " divertente",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01U04",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to take the children",
+        "legoId": "S0580L02",
+        "target": " portare i bambini",
+        "isGhost": false
+       },
+       {
+        "known": "anywhere",
+        "legoId": "S0182L02",
+        "target": " da qualche parte",
+        "isGhost": false
+       },
+       {
+        "known": "any more",
+        "legoId": "S0145L01",
+        "target": " più",
+        "isGhost": false
+       },
+       {
+        "known": "warm",
+        "legoId": "S0578L01",
+        "target": " calda",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0544L01U02",
+     "set": {
+      "decomposition": [
+       {
+        "known": "whoever said",
+        "legoId": "S0544L01",
+        "target": "chiunque abbia detto",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": " era",
+        "isGhost": false
+       },
+       {
+        "known": "a bad thing",
+        "legoId": "S0536L02",
+        "target": " una cosa negativa",
+        "isGhost": false
+       },
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": " aveva ragione",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0615L01U03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": "era",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " molto",
+        "isGhost": true
+       },
+       {
+        "known": "brave",
+        "legoId": "S0615L01",
+        "target": " coraggioso",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01U03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to go",
+        "legoId": "S0025L03",
+        "target": " andare",
+        "isGhost": false
+       },
+       {
+        "known": "anywhere",
+        "legoId": "S0182L02",
+        "target": " da qualche parte",
+        "isGhost": false
+       },
+       {
+        "known": "any more",
+        "legoId": "S0145L01",
+        "target": " più",
+        "isGhost": false
+       },
+       {
+        "known": "warm",
+        "legoId": "S0578L01",
+        "target": " calda",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03B01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "meeting together as a group",
+        "legoId": "S0209L03",
+        "target": "incontrandosi come gruppo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03B03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "meeting together as a group",
+        "legoId": "S0209L03",
+        "target": "incontrandosi come gruppo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U05",
+     "set": {
+      "decomposition": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "erano",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " amici",
+        "isGhost": true
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U04",
+     "set": {
+      "decomposition": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "stava",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " imparando",
+        "isGhost": true
+       },
+       {
+        "known": "Italian",
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "isGhost": false
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": "era",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " molto",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " giovane",
+        "isGhost": true
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U02",
+     "set": {
+      "decomposition": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "è",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " successo",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " molto",
+        "isGhost": true
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": "era",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " giovane",
+        "isGhost": true
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B02",
+     "set": {
+      "decomposition": [
+       {
+        "known": "we didn't have",
+        "legoId": "S0603L02",
+        "target": "non avevamo",
+        "isGhost": false
+       },
+       {
+        "known": "anything",
+        "legoId": "S0035L02",
+        "target": " niente",
+        "isGhost": false
+       },
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": " in quel periodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "in that period",
+        "legoId": "S0603L04",
+        "target": "in quel periodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " passare",
+        "isGhost": true
+       },
+       {
+        "known": "some time",
+        "legoId": "S0567L01",
+        "target": " del tempo",
+        "isGhost": false
+       },
+       {
+        "known": "outdoors",
+        "legoId": "S0567L02",
+        "target": " all'aperto",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B02",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " qui?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U05",
+     "set": {
+      "decomposition": [
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": "aveva ragione",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "it was",
+        "legoId": "S0219L01",
+        "target": " è stato",
+        "isGhost": false
+       },
+       {
+        "known": "stupid",
+        "legoId": "S0522L02",
+        "target": " stupido",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U04",
+     "set": {
+      "decomposition": [
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": "aveva ragione",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " su",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " tutta",
+        "isGhost": true
+       },
+       {
+        "known": "the story",
+        "legoId": "S0036L03",
+        "target": " la storia",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U03",
+     "set": {
+      "decomposition": [
+       {
+        "known": "I was wrong",
+        "legoId": "S0537L02",
+        "target": "mi sbagliavo",
+        "isGhost": false
+       },
+       {
+        "known": "but",
+        "legoId": "S0019L01",
+        "target": " ma",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " lei",
+        "isGhost": true
+       },
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": " aveva ragione",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U02",
+     "set": {
+      "decomposition": [
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": "aveva ragione",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " a",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " non",
+        "isGhost": true
+       },
+       {
+        "known": "to go out",
+        "legoId": "S0349L01",
+        "target": " uscire",
+        "isGhost": false
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "but",
+        "legoId": "S0537L01",
+        "target": "ma",
+        "isGhost": false
+       },
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": " aveva ragione",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01B02",
+     "set": {
+      "decomposition": [
+       {
+        "known": "she turned out to be right",
+        "legoId": "S0543L01",
+        "target": "aveva ragione",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " su",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " quello",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01U05",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " passare",
+        "isGhost": true
+       },
+       {
+        "known": "some time",
+        "legoId": "S0567L01",
+        "target": " del tempo",
+        "isGhost": false
+       },
+       {
+        "known": "watching the children",
+        "legoId": "S0567L03",
+        "target": " guardando i bambini",
+        "isGhost": false
+       },
+       {
+        "known": "to play",
+        "legoId": "S0337L01",
+        "target": " giocare",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": 2305
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01U02",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to wait",
+        "legoId": "S0576L01",
+        "target": " aspettare",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " notizie?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03B04",
+     "set": {
+      "decomposition": [
+       {
+        "known": "meeting together as a group",
+        "legoId": "S0209L03",
+        "target": "incontrandosi come gruppo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0583L01U01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " in",
+        "isGhost": true
+       },
+       {
+        "known": "this part of the world",
+        "legoId": "S0583L01",
+        "target": " questa parte del mondo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L02U01",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false
+       },
+       {
+        "known": "to grow up",
+        "legoId": "S0582L02",
+        "target": " crescere",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " qui?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0585L02U05",
+     "set": {
+      "decomposition": [
+       {
+        "known": "how is it",
+        "legoId": "S0582L01",
+        "target": "com'è",
+        "isGhost": false
+       },
+       {
+        "known": "to see",
+        "legoId": "S0350L01",
+        "target": " vedere",
+        "isGhost": false
+       },
+       {
+        "known": "the mountains",
+        "legoId": "S0584L01",
+        "target": " le montagne",
+        "isGhost": false
+       },
+       {
+        "known": "from the window",
+        "legoId": "S0585L01",
+        "target": " dalla finestra",
+        "isGhost": false
+       },
+       {
+        "known": "of my bedroom",
+        "legoId": "S0585L02",
+        "target": " della mia camera",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "decomposition_course_version": null
+     }
+    },
+    {
+     "op": "lego.update",
+     "id": "df4369a6-4282-4a93-b5ec-ca7e69d1bfd2",
+     "set": {
+      "presentation_audio_id": null
+     }
+    },
+    {
+     "op": "lego.update",
+     "id": "4d39fee8-dca5-4aa7-a29c-99eb5a228c51",
+     "set": {
+      "presentation_audio_id": null
+     }
+    },
+    {
+     "op": "lego.update",
+     "id": "dd14da93-e958-43f4-ac1a-e50a24415a1f",
+     "set": {
+      "presentation_audio_id": null
+     }
+    },
+    {
+     "op": "lego.update",
+     "id": "d3759f53-df82-42c2-89e9-7ccf99977d03",
+     "set": {
+      "presentation_audio_id": null
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U05",
+     "set": {
+      "known_text": "they were friends in that period",
+      "known_audio_id": "e0f3a45d-e32d-48a6-bd82-e37559d7d953"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U04",
+     "set": {
+      "known_text": "he was learning Italian in that period",
+      "known_audio_id": "4e075b2c-08ca-43ab-9e43-9429553b4d44"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U03",
+     "set": {
+      "known_text": "she was very young in that period",
+      "known_audio_id": "d0794077-b175-4544-bcd3-1c66f1e8836a"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04U02",
+     "set": {
+      "known_text": "a lot happened in that period",
+      "known_audio_id": "e9dfdc0f-2d9f-4265-89d6-98c3487d5dee"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B03",
+     "set": {
+      "known_text": "she was young in that period",
+      "known_audio_id": "b4b6f0a1-a7ac-4488-9c87-a365433ae477"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B02",
+     "set": {
+      "known_text": "we didn't have anything in that period",
+      "known_audio_id": "4d761f53-9f14-4d07-95d7-5af002bb2d25"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0603L04B01",
+     "set": {
+      "known_text": "in that period",
+      "known_audio_id": "ed1ead27-9bed-42b1-9163-138565d09bc6"
+     },
+     "restore": true
+    },
+    {
+     "op": "lego.update",
+     "id": "df4369a6-4282-4a93-b5ec-ca7e69d1bfd2",
+     "set": {
+      "known_text": "in that period",
+      "known_audio_id": "ed1ead27-9bed-42b1-9163-138565d09bc6",
+      "presentation_audio_id": "93c443d3-1471-4d6e-8d35-e97f07342cea"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B03",
+     "set": {
+      "known_text": "how is it to spend time outdoors?",
+      "known_audio_id": "7eb8fd9c-0b41-4c88-8f45-d3dd1507de9f"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B02",
+     "set": {
+      "known_text": "how is it here?",
+      "known_audio_id": "26951f1d-aefe-45fb-b123-83fd4d0d4246"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0582L01B01",
+     "set": {
+      "known_text": "how is it?",
+      "known_audio_id": "dbd17933-4702-4309-b822-4cdb9362a408"
+     },
+     "restore": true
+    },
+    {
+     "op": "lego.update",
+     "id": "4d39fee8-dca5-4aa7-a29c-99eb5a228c51",
+     "set": {
+      "known_text": "how is it",
+      "known_audio_id": "dbd17933-4702-4309-b822-4cdb9362a408",
+      "presentation_audio_id": "3c52b4d5-1708-4eaf-be42-ba200bab1561"
+     }
+    },
+    {
+     "op": "phrase.insert",
+     "row": {
+      "id": "ita_for_eng:S0543L01U06",
+      "seed_number": 543,
+      "lego_index": 1,
+      "position": 11,
+      "known_text": "she was right",
+      "target_text": "aveva ragione",
+      "word_count": 13,
+      "lego_count": 2,
+      "difficulty": null,
+      "register": null,
+      "metadata": {
+       "job": "#260·T",
+       "why": "P26 seed sentence under the seed's last new LEGO it contains",
+       "format": "build_use",
+       "source": "ita-census-followup-260",
+       "seed_sentence_of": 543
+      },
+      "status": "draft",
+      "release_batch": null,
+      "created_at": "2026-10-19T15:43:41.968Z",
+      "target_syllable_count": null,
+      "phrase_role": "use",
+      "connected_lego_ids": [],
+      "lego_position": "start",
+      "known_audio_id": "7d77a05a-6c33-4d51-a5a8-10da580a0c01",
+      "target1_audio_id": "f1f34cd5-6678-46de-b612-9f0fd5a256b1",
+      "target2_audio_id": "3dd46246-75c7-40f4-bfdd-522096b51038",
+      "qa_checked": null,
+      "target1_duration_ms": 1416,
+      "target2_duration_ms": 1152,
+      "lego_id": null,
+      "target_text_roman": null,
+      "target_phrase_id": null,
+      "presentation_audio_id": null,
+      "introduce": true,
+      "decomposition": null,
+      "decomposition_course_version": null,
+      "display_tiling": null,
+      "display_tiling_version": null,
+      "known_gloss_segments": null,
+      "frame_mask": null,
+      "hand_edited_by": null,
+      "hand_edited_at": null,
+      "hand_order": null,
+      "hand_edit_held": null,
+      "hand_lock_overrides": null
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U05",
+     "set": {
+      "known_text": "she turned out to be right that it was stupid",
+      "known_audio_id": "06830db9-35fb-428d-b851-28daa0de90f6"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U04",
+     "set": {
+      "known_text": "she turned out to be right about the whole story",
+      "known_audio_id": "b3229a43-e285-4f07-9a9c-067a79309b65"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U03",
+     "set": {
+      "known_text": "I was wrong but she turned out to be right",
+      "known_audio_id": "cb9e9ce4-5b41-42dd-8897-048b289cee24"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U02",
+     "set": {
+      "known_text": "she turned out to be right about not going outside",
+      "known_audio_id": "52fd4ca0-d39b-42a5-9513-2ce3ba323288"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01U01",
+     "set": {
+      "known_text": "but she turned out to be right",
+      "known_audio_id": "1e7026b8-1181-428c-915f-04c6bb53c161"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01B02",
+     "set": {
+      "known_text": "she turned out to be right about that",
+      "known_audio_id": "3b73b94d-4192-4574-b7d1-839ef3d6c8ef"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0543L01B01",
+     "set": {
+      "known_text": "she turned out to be right",
+      "known_audio_id": "6a6674b8-bdec-45e3-abdb-dc7ad7a88419"
+     },
+     "restore": true
+    },
+    {
+     "op": "lego.update",
+     "id": "dd14da93-e958-43f4-ac1a-e50a24415a1f",
+     "set": {
+      "known_text": "she turned out to be right",
+      "known_audio_id": "6a6674b8-bdec-45e3-abdb-dc7ad7a88419",
+      "presentation_audio_id": "c72bcf89-4739-4ee9-bff8-123797e7b86f"
+     }
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03U06",
+     "set": {
+      "known_text": "they dont want to learn by meeting together as a group",
+      "known_audio_id": "ae32584e-6627-4eea-b1d6-6b283df5d160"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03U05",
+     "set": {
+      "known_text": "I'd like to continue learning by meeting together as a group",
+      "known_audio_id": "08a26f28-ab04-4744-8757-b8fce0ab7e0d"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03U03",
+     "set": {
+      "known_text": "it is important to work by meeting together as a group",
+      "known_audio_id": "8647304c-ab0a-4dbc-b0d9-2ad8cec731be"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03U01",
+     "set": {
+      "known_text": "they want to learn Italian by meeting together as a group",
+      "known_audio_id": "3caa1c43-08de-4fb2-925b-2ec6cc2cf5ad"
+     },
+     "restore": true
+    },
+    {
+     "op": "phrase.update",
+     "phrase_id": "ita_for_eng:S0209L03B01",
+     "set": {
+      "known_text": "meeting together as a group",
+      "known_audio_id": "9f391faf-c97e-42a9-98d4-b3fd4d85ab49"
+     },
+     "restore": true
+    },
+    {
+     "op": "lego.update",
+     "id": "d3759f53-df82-42c2-89e9-7ccf99977d03",
+     "set": {
+      "known_text": "meeting together as a group",
+      "known_audio_id": "9f391faf-c97e-42a9-98d4-b3fd4d85ab49",
+      "presentation_audio_id": "ddc625af-c0c2-4fc8-b755-103fe1142d33"
+     }
+    }
+   ],
+   "undo_file": "2026-12-01T19-28-34-271Z-44718945-474a-4541-8e9b-024f60e81380.json"
+  }
+ }
+}
