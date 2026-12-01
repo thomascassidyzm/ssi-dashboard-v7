@@ -25,6 +25,7 @@ const fs = require('fs');
 const path = require('path');
 const { canonicalSpeakerName } = require('../pod-voice-colour-n.cjs');
 const { normalizeForAudio } = require('../../services/shared/text-normalize.cjs');
+const { NON_EXCHANGE } = require('./pod-exchange-graph.cjs');
 
 const SIDES = ['target', 'known'];
 const langOf = (course, side) => { const [t, k] = String(course).split('_for_'); return (side === 'target' ? t : k || '').split('_')[0]; };
@@ -96,7 +97,22 @@ function census({ pods, rowsByPod, clips, voiceSex, scenes }) {
     for (const o of Object.values(roles)) for (const s of SIDES) {
       o[`${s}Sex`] = Object.keys(o[s]).filter((v) => v !== 'silent').map((v) => voiceSex(v) || '?');
     }
-    perPod.push({ pod: p.id, course: p.course_code, slug: p.slug, rows: rows.length, sides, roles: Object.values(roles) });
+    // what the pod SHIPS: same-voice exchanges by served clip voice, per side, under the gate's own exchange rule
+    const shipped = {};
+    for (const s of SIDES) {
+      const list = [];
+      for (let i = 1; i < rows.length; i++) {
+        const a = rows[i - 1], b = rows[i];
+        if (a.scene_number !== b.scene_number) continue;
+        const la = canonicalSpeakerName(a.speaker), lb = canonicalSpeakerName(b.speaker);
+        if (!la || !lb || la === lb) continue;
+        if (NON_EXCHANGE.has(`${a.scene_number}:${a.sentence_number}->${b.scene_number}:${b.sentence_number}`)) continue;
+        const va = voiceOf(a[`${s}_audio_id`]), vb = voiceOf(b[`${s}_audio_id`]);
+        if (va && va === vb) list.push({ scene: a.scene_number, at: `${a.sentence_number}->${b.sentence_number}`, a: la, b: lb, voice: va });
+      }
+      shipped[s] = list;
+    }
+    perPod.push({ pod: p.id, course: p.course_code, slug: p.slug, rows: rows.length, sides, roles: Object.values(roles), shippedSameVoice: shipped });
   }
 
   // per language: how many distinct clips the live pods use per line (1 = one shared set)
@@ -113,7 +129,7 @@ function census({ pods, rowsByPod, clips, voiceSex, scenes }) {
 
 async function main() {
   const arg = (n) => { const a = process.argv.find((x) => x.startsWith(`--${n}=`)); return a ? a.slice(n.length + 3) : null; };
-  const scenes = (arg('scenes') || '8,9').split(',').map(Number);
+  const scenes = (arg('scenes') || '8,9,17,21').split(',').map(Number);
   const slugs = (arg('slugs') || 'pod-1,pod-1-231').split(',');
   const db = require('../../services/shared/agent-db.cjs');
   const { evidencePath } = require('../lib/evidence-path.cjs');
