@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0013L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0013L01 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.185Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0013L01U05","set":{"known_text":"I'm not sure if you speak Italian","target_text":"non sono sicuro se parli italiano"},"expect":{"known_text":"you speak Italian today","target_text":"parli italiano oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0013L01U05","slot":"known","audio_id":"b622c8df-b941-4644-8972-1ee19f32f0ba"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0013L01U05","slot":"target1","audio_id":"9e5e89a5-8c59-49ad-9b29-ecef1e63a242"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0013L01U05","slot":"target2","audio_id":"8f7704a3-6068-46a9-974a-74656a9c8e61"}
