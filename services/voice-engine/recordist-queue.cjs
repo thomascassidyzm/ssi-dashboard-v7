@@ -114,7 +114,7 @@ const { spokenWordsKey, sameSpokenWords } = require('../shared/spoken-words.cjs'
 const { soloReaders, isSoloReaderPod } = require('../shared/pod-solo-readers.cjs')
 const { buildLegoQuarry, DEFAULT_MAX_SEED } = require('./lego-quarry.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
-const { isReplaceableStandIn, isCloneStandInCourse } = require('../shared/aran-clone-standin.cjs')
+const { isReplaceableStandIn, isCloneStandInCourse, isReplaceablePodStandIn } = require('../shared/aran-clone-standin.cjs')
 const introPieces = require('./intro-piece-lines.cjs')
 const englishLegos = require('./english-lego-lines.cjs')
 const videoVoiceovers = require('./video-voiceover-lines.cjs')
@@ -3426,9 +3426,9 @@ async function replaceSyntheticPodEnglishNow({ db, recordist, logger = console, 
   // Only lines still holding a readable synthetic clip need a take looked up.
   const open = sentences.filter((s) => {
     const c = currentById.get(s.known_audio_id)
-    // An every-speaker pod (health, job #330·AN) is fill-only: never swept for replacement.
-    if (!c || podEnglish.isEverySpeakerPod(s.pod_id) || genderOf(s) !== readerGender) return false
-    if (!isHumanClip(c)) return podEnglish.POD_ENGLISH_REPLACE_PODS.includes(s.pod_id)
+    if (!c || genderOf(s) !== readerGender) return false
+    // A synthetic clip on a replace pod, or a clone STAND-IN on the health pod (job #334·AN; its sex is checked against the take's in the plan).
+    if (!isHumanClip(c)) return podEnglish.POD_ENGLISH_REPLACE_PODS.includes(s.pod_id) || isReplaceablePodStandIn({ podId: s.pod_id, voiceId: c.voice_id })
     const heldBy = wrongVoices.get(c.voice_id)
     return !!heldBy && heldBy !== readerGender
   })

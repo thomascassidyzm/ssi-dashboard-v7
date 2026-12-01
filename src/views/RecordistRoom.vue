@@ -1231,7 +1231,7 @@ const rosterSections = computed(() => {
     if (row.kind === 'podknown' && row.podSlug && row.podSlug !== 'pod-1') {
       const key = `${row.podSlug}:${row.scene == null ? '' : row.scene}`
       const heading = `${podKnownTitle(row.podSlug, row.podTitle).toUpperCase()}${row.scene == null ? '' : ` · SCENE ${row.scene}`}`
-      if (!byPodKnownScene.has(key)) byPodKnownScene.set(key, { key: `podknown:${key}`, heading, blurb: 'The English of every line of this pod, every speaker, read once each at your natural pace. The speaker is named on each line.', rows: [] })
+      if (!byPodKnownScene.has(key)) byPodKnownScene.set(key, { key: `podknown:${key}`, heading, blurb: 'The English of your lines of this pod, scene by scene, read once each at your natural pace. The speaker is named on each line.', rows: [] })
       byPodKnownScene.get(key).rows.push(row)
     } else if (row.kind === 'pod') {
       const key = row.podSlug || ''
@@ -3295,11 +3295,13 @@ function describeTrack(t) {
   }
   // Read by the speaker's gender (Aran, 2026-10-29, job #562): the women's lines are Catrin's card.
   if (t.kind === 'podknown' && t.podSlug && t.podSlug !== 'pod-1') {
+    // Read by the speaker's gender like Pod 1 (job #330·AN / #334·AN): Aran's card is the men's lines.
     const name = podKnownTitle(t.podSlug, t.podTitle)
+    const who = t.speakerGender === 'f' ? 'women' : t.speakerGender === 'm' ? 'men' : null
     return {
       short: name, cls: 'k-sent',
       title: name,
-      what: 'The English of every line of this pod, every speaker, scene by scene, read once each at your natural pace. The speaker is named on each line.',
+      what: `The English of the lines of this pod${who ? ` spoken by ${who}` : ''}, scene by scene, read once each at your natural pace. The speaker is named on each line. Your take replaces the computer voice on that line.`,
     }
   }
   if (t.kind === 'podknown') {

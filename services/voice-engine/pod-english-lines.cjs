@@ -49,6 +49,8 @@ const { canonicalSpeakerName } = require('./pods-registration.cjs')
 // A row whose English is waiting on a make-before-break swap (job #551) is offered with its NEW words: North's
 // "Good morning, Sarah!" reads as "Good morning, Siân!" here, and so collapses with South's line of those words.
 const { withPendingText } = require('./pod-text-swaps.cjs')
+const { isReplaceablePodStandIn } = require('../shared/aran-clone-standin.cjs')
+const { sexOfHumanVoice } = require('../shared/pod-character-voice.cjs')
 
 const POD_ENGLISH_PREFIX = 'podeng:'
 
@@ -60,19 +62,20 @@ const POD_ENGLISH_PREFIX = 'podeng:'
 const POD_ENGLISH_PODS = Object.freeze(['cym_n_for_eng:pod-1', 'cym_s_for_eng:pod-1', 'cym_n_for_eng:health'])
 
 /**
- * THE HEALTH POD'S ENGLISH, EVERY LINE IN ONE VOICE (Aran, 2026-12-01, job #330·AN: "all of the pod lines for health
- * will need English audio, so that they run properly in 'drill' mode - add them to my recording booth"). On these pods
- * the #562 gender gate does NOT apply: the reader is given every speaker's line — Nurse Siân and the Doctor (cast 'f')
- * as well as Wil Hughes and the GP Patient — and his take fills each EMPTY known slot of those words. He asked for all
- * of them and none had English audio, so a take is the only English those lines would have.
+ * THE HEALTH POD'S ENGLISH (Aran, 2026-12-01, job #330·AN: "all of the pod lines for health will need English audio, so
+ * that they run properly in 'drill' mode - add them to my recording booth"). Read like Pod 1, BY GENDER (#562): Aran gets
+ * the men's lines (Wil Hughes, GP Patient). The women's lines (Nurse Siân, Doctor) carry Catrin's clone (job #334·AN), and
+ * a man's take never lands on them.
  *
- * Because that would hand a woman's line to any reader cast on the course, these pods are read ONLY by a voice cast on
- * the course's known side by `castOn` (Aran's English voice) — never through `podEnglishOn`, which is how Catrin's
- * English voice reads Pod 1's women's lines alone. And they are FILL-ONLY: planPodEnglishReplacements never moves a
- * slot of these pods, so a take here never replaces a clip that is already there.
+ * These pods are read ONLY by a voice cast on the course's known side by `castOn` (Aran's English voice), never through
+ * `podEnglishOn` (how Catrin's English voice reads Pod 1's women's lines), so no health card appears on her booth unasked.
+ *
+ * STAND-INS GIVE WAY (job #334·AN): every empty health English slot was filled with a clone stand-in by the character's sex.
+ * planPodEnglishReplacements moves such a slot to his take when shared/aran-clone-standin isReplaceablePodStandIn says the
+ * clip is a stand-in of the take's own sex — Aran's take over Aran's clone on a man's line, never over Catrin's clone.
  */
-const POD_ENGLISH_EVERY_SPEAKER_PODS = Object.freeze(['cym_n_for_eng:health'])
-const isEverySpeakerPod = (podId) => POD_ENGLISH_EVERY_SPEAKER_PODS.includes(String(podId))
+const POD_ENGLISH_CASTON_ONLY_PODS = Object.freeze(['cym_n_for_eng:health'])
+const isCastOnOnlyPod = (podId) => POD_ENGLISH_CASTON_ONLY_PODS.includes(String(podId))
 
 const courseOfPod = (podId) => String(podId).split(':')[0]
 
@@ -100,8 +103,8 @@ function podEnglishPodsFor(recordist, policyVoices, pods = POD_ENGLISH_PODS) {
     for (const c of v.castOn || []) if (c.role === 'known') { knownCourses.add(c.courseCode); castOnCourses.add(c.courseCode) }
     for (const c of v.podEnglishOn || []) knownCourses.add(c)
   }
-  // An every-speaker pod (the health pod) is read only through castOn, never podEnglishOn (job #330·AN).
-  return pods.filter((p) => (isEverySpeakerPod(p) ? castOnCourses : knownCourses).has(courseOfPod(p)))
+  // The health pod is read only through castOn, never podEnglishOn (job #330·AN).
+  return pods.filter((p) => (isCastOnOnlyPod(p) ? castOnCourses : knownCourses).has(courseOfPod(p)))
 }
 
 /** `podEnglishOn` on a policy entry: the course codes whose Pod 1 English this voice reads, and nothing else (job #562). */
@@ -135,9 +138,8 @@ function podEnglishReaderGenders(policyVoices) {
   return out
 }
 
-/** Is this copy this reader's to read? Its speaker's gender is the reader's own — or it is an every-speaker pod. */
+/** Is this copy this reader's to read? Its speaker's gender is the reader's own. */
 function isReadersGender(sentence, recordist, podCastByCourse) {
-  if (sentence && isEverySpeakerPod(sentence.pod_id)) return true
   const g = podSpeakerGender(sentence, podCastByCourse)
   return !!g && g === String((recordist && recordist.gender) || '').toLowerCase()
 }
@@ -279,11 +281,9 @@ function planPodEnglishReplacements({ podIds = [], sentences = [], currentById =
     if (!cur || String(t.created_at || '') > String(cur.created_at || '')) newest.set(k, t)
   }
   const links = []
-  const skipped = { fillOnly: 0, leftToOtherJob: 0, human: 0, unreadable: 0, noTake: 0, empty: 0, otherGender: 0, syntheticElsewhere: 0 }
+  const skipped = { standInOtherSex: 0, leftToOtherJob: 0, human: 0, unreadable: 0, noTake: 0, empty: 0, otherGender: 0, syntheticElsewhere: 0 }
   for (const s of sentences) {
     if (!pods.has(s.pod_id)) continue
-    // An every-speaker pod is fill-only (job #330·AN): nothing on it is ever replaced by this sweep.
-    if (isEverySpeakerPod(s.pod_id)) { skipped.fillOnly++; continue }
     if (POD_ENGLISH_REPLACE_LEFT_TO[s.id]) { skipped.leftToOtherJob++; continue }
     const lineGender = genderOf ? genderOf(s) : null
     if (genderOf && (!lineGender || lineGender !== readerGender)) { skipped.otherGender++; continue }
@@ -293,9 +293,12 @@ function planPodEnglishReplacements({ podIds = [], sentences = [], currentById =
     if (isHumanClip(current)) {
       const heldBy = wrongVoices.get(current.voice_id)
       if (!(lineGender && heldBy && heldBy !== lineGender)) { skipped.human++; continue }
-    } else if (!synthPods.has(s.pod_id)) { skipped.syntheticElsewhere++; continue }
+    } else if (!synthPods.has(s.pod_id) && !isReplaceablePodStandIn({ podId: s.pod_id, voiceId: current.voice_id })) { skipped.syntheticElsewhere++; continue }
     const take = newest.get(normalizeForDb(String(s.known_text || '')))
     if (!take) { skipped.noTake++; continue }
+    // A STAND-IN gives way only to a take of its own sex (job #334·AN): never a man's take over Catrin's clone.
+    if (!isHumanClip(current) && !synthPods.has(s.pod_id)
+      && !isReplaceablePodStandIn({ podId: s.pod_id, voiceId: current.voice_id, takeSex: sexOfHumanVoice(take.voice_id) })) { skipped.standInOtherSex++; continue }
     links.push({ podSentenceId: s.id, courseCode: courseOfPod(s.pod_id), role: 'known', audioId: take.id, replace: true, expectCurrent: s.known_audio_id, was: current.voice_id })
   }
   return { links, skipped }
@@ -304,5 +307,5 @@ function planPodEnglishReplacements({ podIds = [], sentences = [], currentById =
 module.exports = {
   POD_ENGLISH_REPLACE_PODS, POD_ENGLISH_REPLACE_LEFT_TO, planPodEnglishReplacements,
   podEnglishOnEntries, podSpeakerGender, isReadersGender, podEnglishReaderGenders,
-  POD_ENGLISH_PREFIX, POD_ENGLISH_PODS, POD_ENGLISH_EVERY_SPEAKER_PODS, isEverySpeakerPod, podEnglishLineId, parsePodEnglishLineId, podEnglishPodsFor, podEnglishLinesFor, resolvePodEnglish,
+  POD_ENGLISH_PREFIX, POD_ENGLISH_PODS, POD_ENGLISH_CASTON_ONLY_PODS, isCastOnOnlyPod, podEnglishLineId, parsePodEnglishLineId, podEnglishPodsFor, podEnglishLinesFor, resolvePodEnglish,
 }
