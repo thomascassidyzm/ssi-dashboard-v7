@@ -1,0 +1,280 @@
+[
+ {
+  "op": "seed.update",
+  "seed_number": 102,
+  "set": {
+   "target_text": "そうじゃないって言おうとしてる",
+   "target_text_roman": "soo ja nai tte ioo to shiteru.",
+   "target1_audio_id": "ee001fd7-6c73-496f-99cf-7642373e45bf",
+   "target2_audio_id": "9384345b-445c-402d-9265-ba8b6294b3cd"
+  },
+  "expect": {
+   "known_text": "we're trying to say that it's not like that",
+   "target_text": "そうじゃないって言いたい",
+   "target1_audio_id": "46fcae5c-d651-449b-a0dc-175e9db4fab6"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0102L02",
+  "set": {
+   "target_text": "って言おうとしてる",
+   "target_text_roman": "tte ioo to shiteru",
+   "components": [
+    {
+     "known": "trying to",
+     "target": "おうとしてる"
+    },
+    {
+     "known": "say that",
+     "target": "って言"
+    }
+   ],
+   "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+   "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3"
+  },
+  "expect": {
+   "known_text": "trying to say",
+   "target_text": "って言いたい",
+   "target1_audio_id": "a4319622-397f-42c2-bf7a-6ecdc525f177"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02B01",
+  "set": {
+   "target_text": "って言おうとしてる",
+   "target_text_roman": "tte ioo to shiteru",
+   "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+   "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "trying to say",
+   "target_text": "って言いたい",
+   "target1_audio_id": "a4319622-397f-42c2-bf7a-6ecdc525f177"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02B03",
+  "set": {
+   "target_text": "これって言おうとしてる",
+   "target_text_roman": "kore tte ioo to shiteru.",
+   "target1_audio_id": "142a6a61-36e5-40d0-86ff-2a291215eb4a",
+   "target2_audio_id": "38a64c06-2c57-4706-b9b5-dd241a8d261d"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say this",
+   "target_text": "これって言いたい",
+   "target1_audio_id": "c233a628-1b3a-4d57-9b44-83f6edf6cb0f"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02B04",
+  "set": {
+   "target_text": "って言おうとしてる",
+   "target_text_roman": "tte ioo to shiteru.",
+   "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+   "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "we're trying to say it",
+   "target_text": "って言いたい",
+   "target1_audio_id": "83e6876c-74a9-4990-b97e-95ee84052272"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02B02",
+  "set": {
+   "target_text": "って言おうとしてる",
+   "target_text_roman": "tte ioo to shiteru.",
+   "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+   "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say it",
+   "target_text": "って言いたい",
+   "target1_audio_id": "83e6876c-74a9-4990-b97e-95ee84052272"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02C01",
+  "set": {
+   "target_text": "おうとしてる",
+   "target_text_roman": "oo to shiteru",
+   "target1_audio_id": "27f29c36-4c7f-4fa7-b18e-fd2f21fd54c1",
+   "target2_audio_id": "6fd51509-f7ff-483b-9543-4f47c2122243"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "trying to",
+   "target_text": "たい",
+   "target1_audio_id": "72d789e9-da66-4303-b411-7f43d73fcfee"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U04",
+  "set": {
+   "target_text": "知らないって言おうとしてる",
+   "target_text_roman": "shiranai tte ioo to shiteru.",
+   "target1_audio_id": "a8208bba-e58a-4162-8316-8e74c4f1120d",
+   "target2_audio_id": "eb1b8e19-f87e-408a-9b83-550a8c05c5c5"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say I don't know",
+   "target_text": "知らないって言いたい",
+   "target1_audio_id": "631e7fcc-cba6-4868-9a1d-372bfb20bb47"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U02",
+  "set": {
+   "target_text": "理解しているって言おうとしてる",
+   "target_text_roman": "rikai shiteiru tte ioo to shiteru.",
+   "target1_audio_id": "5b1171cd-1cca-48c4-90fe-7f1a45a3002a",
+   "target2_audio_id": "b6b89f0c-937d-4900-b04c-9319926bef61"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say I understand",
+   "target_text": "理解しているって言いたい",
+   "target1_audio_id": "3c5a536f-0cef-48f0-903d-857ab781dbad"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U08",
+  "set": {
+   "target_text": "良いと感じたって言おうとしてる",
+   "target_text_roman": "yoi to kanjita tte ioo to shiteru.",
+   "target1_audio_id": "881dd3b3-71ef-4f2d-82d6-36120f40c296",
+   "target2_audio_id": "b0127d1a-733a-45aa-9400-4cff23e25c57"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say I felt it was good",
+   "target_text": "良いと感じたって言いたい",
+   "target1_audio_id": "b70cfd93-2008-4152-bfdf-4a3f156dcfc9"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U01",
+  "set": {
+   "target_text": "これはいいって言おうとしてる",
+   "target_text_roman": "kore wa ii tte ioo to shiteru.",
+   "target1_audio_id": "756f7b21-79d2-42ad-9a96-b50cfbad68df",
+   "target2_audio_id": "8417bc42-bacf-47fe-8da2-d0f31807795f"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say this is good",
+   "target_text": "これはいいって言いたい",
+   "target1_audio_id": "6773cf3f-4ab3-44b2-90b4-e42ac3b56d36"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U03",
+  "set": {
+   "target_text": "手助けが必要だって言おうとしてる",
+   "target_text_roman": "tedasuke ga hitsuyoo da tte ioo to shiteru",
+   "target1_audio_id": "28db627a-1346-498b-8bad-867f38aeea44",
+   "target2_audio_id": "939e1f88-6162-44c0-9fab-7561e5a136d3"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say I need help",
+   "target_text": "手助けが必要だって言いたい",
+   "target1_audio_id": "e171de5c-74d5-41ee-abce-9942bdbd4cd2"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U06",
+  "set": {
+   "target_text": "楽しいって言おうとしてる",
+   "target_text_roman": "tanoshii tte ioo to shiteru.",
+   "target1_audio_id": "da3311a6-dd4d-4688-ae5b-4f5195f0918c",
+   "target2_audio_id": "3051e313-b818-460d-8cdc-2ba3de651cb1"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say I'm happy",
+   "target_text": "楽しいって言いたい",
+   "target1_audio_id": "5f21d947-6c4b-4bbc-84b2-f0d0d28ba9e9"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U05",
+  "set": {
+   "target_text": "難しいって言おうとしてる",
+   "target_text_roman": "muzukashii tte ioo to shiteru.",
+   "target1_audio_id": "99f08904-d182-491b-b37e-1ab3a4d26dc5",
+   "target2_audio_id": "1460b373-a75d-4413-8abd-ff4fd0f51a45"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say it's difficult",
+   "target_text": "難しいって言いたい",
+   "target1_audio_id": "eba01d62-3217-42fa-9ab4-246b0f4d3cc9"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U07",
+  "set": {
+   "target_text": "この言語は面白いって言おうとしてる",
+   "target_text_roman": "kono gengo wa omoshiroi tte ioo to shiteru",
+   "target1_audio_id": "9d6d345e-8b0f-434d-a8d3-2d9e2d57ed68",
+   "target2_audio_id": "7ae09e9a-9a6d-4c76-9b49-0f272f10afc8"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "I'm trying to say this language is interesting",
+   "target_text": "この言語は面白いって言いたい",
+   "target1_audio_id": "a1f0a667-5e93-4441-a5e6-6c427d7cbb3e"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0102L02U09",
+  "set": {
+   "target_text": "そうじゃないって言おうとしてる",
+   "target_text_roman": "soo ja nai tte ioo to shiteru.",
+   "target1_audio_id": "ee001fd7-6c73-496f-99cf-7642373e45bf",
+   "target2_audio_id": "9384345b-445c-402d-9265-ba8b6294b3cd"
+  },
+  "expect": {
+   "seed_number": 102,
+   "lego_index": 2,
+   "known_text": "we're trying to say that it's not like that",
+   "target_text": "そうじゃないって言いたい",
+   "target1_audio_id": "46fcae5c-d651-449b-a0dc-175e9db4fab6"
+  }
+ }
+]
