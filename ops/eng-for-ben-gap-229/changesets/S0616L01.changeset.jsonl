@@ -1,0 +1,6 @@
+{"format":"ssi-changeset/1","id":"eng_for_ben-229-S0616L01","course":"eng_for_ben","job":"#229 (Kai)","why":"L35: delete the \"…\" from the Bengali prompt of S0616L01, new clips linked","computed_from":"plan.json (live) + renders.jsonl","created_at":"2026-12-01T13:43:40.569Z","ops":5}
+{"op":"lego.update","lego_id":"S0616L01","set":{"known_text":"তুমি মনে করেছিলে","target_text":"you thought"},"expect":{"known_text":"তুমি ... মনে করেছিলে","target_text":"you thought"}}
+{"op":"phrase.update","phrase_id":"eng_for_ben:S0616L01B01","set":{"known_text":"তুমি মনে করেছিলে","target_text":"you thought"},"expect":{"known_text":"তুমি ... মনে করেছিলে","target_text":"you thought"}}
+{"op":"audio.link","target":"lego","lego_id":"S0616L01","slot":"known","audio_id":"84d98711-1bec-4643-8d9c-190d4e570e35"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0616L01B01","slot":"known","audio_id":"84d98711-1bec-4643-8d9c-190d4e570e35"}
+{"op":"audio.link","target":"lego","lego_id":"S0616L01","slot":"presentation","audio_id":"af2e1348-f23f-41aa-aef4-806b6a1eaad1"}

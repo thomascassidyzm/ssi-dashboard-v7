@@ -129,7 +129,7 @@ function planOp(op, index, courseCode) {
   if (!op || typeof op !== 'object') throw new EditOpError(index, 'not an object');
   const name = op.op;
   const expect = op.expect && typeof op.expect === 'object' ? op.expect : null;
-  const base = { index, name, expect };
+  const base = { index, name, expect, restore: op.restore === true };
 
   const needSet = (table) => {
     // A generated column is the database's to move: an undo stored before cs #121·AK may still carry one, so drop it.
@@ -390,6 +390,23 @@ function same(a, b) {
 }
 
 /** The undo op that turns `after` back into `before` for one row. */
+// QUESTION TWINS (cs #273, Tom testing Easy mode 2026-12-01): "how do you feel at the moment" and "how do you feel at the
+// moment?" in one LEGO are ONE phrase, not two. A practice row whose texts differ from a BUILD/USE sibling in the same
+// LEGO only by a leading "¿" or a trailing "?" (and the space before it) is refused, insert or text edit alike; give the
+// row the sibling's exact words instead, or delete it. An undo carries restore:true and may put back what it removed.
+const questionTwinKey = (t) => String(t || '').toLowerCase().replace(/\s+/g, ' ').trim().replace(/^¿\s*/, '').replace(/\s*[?？]+$/, '').trim();
+async function assertNoQuestionTwin(client, courseCode, row, index) {
+  if (!['build', 'use'].includes(row.phrase_role) || row.seed_number == null || row.lego_index == null) return;
+  const { rows } = await client.query(
+    `SELECT id, known_text, target_text FROM course_practice_phrases
+      WHERE course_code = $1 AND seed_number = $2 AND lego_index = $3 AND phrase_role IN ('build', 'use') AND id <> $4`,
+    [courseCode, row.seed_number, row.lego_index, String(row.id || '')]);
+  const kk = questionTwinKey(row.known_text), tk = questionTwinKey(row.target_text);
+  const twin = rows.find((r) => questionTwinKey(r.known_text) === kk && questionTwinKey(r.target_text) === tk
+    && !(r.known_text === row.known_text && r.target_text === row.target_text));
+  if (twin) throw new EditOpError(index, `"${row.target_text}" differs from ${twin.id} "${twin.target_text}" only by a question mark: one phrase, so use its exact words or delete this row`, 'QUESTION_TWIN');
+}
+
 function undoFor(plan, before, after, opName) {
   const keyOf = (row) => plan.table === 'course_practice_phrases' ? { phrase_id: row.id }
     : plan.table === 'course_seeds' ? { seed_number: row.seed_number }
@@ -435,6 +452,7 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
   // Tiles follow the LEGO (cs #937): slots whose LEGO this batch changed (text edit, delete, insert),
   // and phrases whose decomposition the batch set itself or deleted (never second-guessed).
   const changedSlots = new Set();
+  const twinChecks = []; // cs #273: phrases to judge for question twins once every op of the batch has run
   const decompositionDecided = new Set();
   let committed = false;
   try {
@@ -533,6 +551,7 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
           const differ = COPY_CHECKED[plan.table].filter(c => !same(src[c] ?? null, row[c] ?? null));
           if (differ.length) throw new EditOpError(plan.index, `${plan.name} copy_of: not a verbatim copy of ${plan.copyOf.course} ${src.lego_id || src.id} (${differ.join(', ')} differ)`, 'COPY_MISMATCH');
         }
+        if (plan.table === 'course_practice_phrases' && !plan.restore) twinChecks.push({ id: row.id, index: plan.index });
         // Text first, audio links after (see header): an insert has no OLD, but the
         // phrase trigger refusing component presentation binds still reads NEW.
         const params = cols.map(c => paramValue(t, c, row[c]));
@@ -592,6 +611,9 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
           if (flags.length) cascadeUndo = [{ op: 'phrase.insert', row: stripNeverSet(before, 'course_practice_phrases') },
             ...flags.map(f => ({ op: 'qaflag.restore', row: stripNeverSet(f, 'course_qa_flags') }))];
         } else {
+          if (plan.table === 'course_practice_phrases' && !plan.restore && ('known_text' in plan.set || 'target_text' in plan.set)) {
+            twinChecks.push({ id: before.id, index: plan.index });
+          }
           if (romanGoesStale(before, plan.set)) throw new EditOpError(plan.index, `${plan.name}: ${ROMAN_STALE_MESSAGE}`, 'ROMAN_STALE');
           if (plan.link && plan.link.audioId) await checkLink(client, plan, before, courseCode);
           const textSet = {}, audioSet = {};
@@ -617,10 +639,19 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
       const audioMoved = AUDIO_COLS.some(c => before && after && c in before && !same(before[c], after[c]));
       if (audioMoved || plan.link) touched.audio_slots = true;
 
+      const asRestore = (o) => (o && /^phrase\./.test(o.op) ? { ...o, restore: true } : o); // cs #273: an undo may put a question twin back
       const u = cascadeUndo ? cascadeUndo[0] : undoFor(plan, before, after, plan.name);
-      if (cascadeUndo) undo.unshift(...cascadeUndo);
-      else if (u) undo.unshift(u);
+      if (cascadeUndo) undo.unshift(...cascadeUndo.map(asRestore));
+      else if (u) undo.unshift(asRestore(u));
       results.push({ index: plan.index, op: plan.name, key: plan.where || plan.key, before: summarise(before, plan), after: summarise(after, plan), changed: !!u });
+    }
+
+    // QUESTION TWINS are judged on the batch's END state (cs #273, verifier #284): a merge that rewrites two
+    // unpunctuated rows onto their "?" sibling (jpn S0061L01 B01+B02) passes through a moment where one is
+    // rewritten and the other not yet. Each phrase this batch inserted or re-worded is re-read now, with its siblings.
+    for (const c of twinChecks) {
+      const now = (await selectRow(client, 'course_practice_phrases', { id: c.id }))[0];
+      if (now) await assertNoQuestionTwin(client, courseCode, now, c.index);
     }
 
     // TILES FOLLOW THE LEGO (cs #937, Kai's Watson finding #930): a tile names a slot, so when this

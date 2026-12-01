@@ -45,6 +45,21 @@ const UNIT_ENTRY = {
   'popty-phase8-audio': 'services/phases/phase8-audio-v13.cjs',
 };
 const SYNTAX_GATE = 'tools/check-service-syntax.cjs';
+// THE DRAIN GATE (cs #285, 2026-12-01: three restarts in 33 min cut Kai's cs #198
+// Sinhala render). Before this tick fast-forwards or restarts a RUNNING unit it
+// asks work-stamp.drainState(): any render/apply call in flight or within the
+// last 5 min, or a hold from tools/deploy/restart-hold.cjs, and it HOLDS —
+// no fast-forward, no restart, marker untouched — and tries again next tick.
+// When Popty is quiet, every commit merged meanwhile and every queued restart
+// request (restart-hold.cjs request) go out as ONE restart. A request with
+// --now skips the wait. Down units are always retried: restarting a dead unit
+// cuts nothing.
+const workStamp = require('../../services/shared/work-stamp.cjs');
+const STAMP_DIR = process.env.POPTY_WORK_STAMP_DIR || workStamp.STAMP_DIR;
+const REQ_DIR = path.join(STAMP_DIR, 'requests');
+// {sha, since, longNoticed} of the current hold, for one notice per hold, not one per tick.
+const HELD_MARK = process.env.AUTO_DEPLOY_HELD_MARK || '/home/tomcassidy/.local/log/ssi-auto-deploy.held.json';
+const LONG_HOLD_MS = 3 * 3600e3;
 const { graphOf, unitsFor } = require('./unit-restart-set.cjs');
 const SURFACE = process.env.CS_SURFACE || 'http://localhost:4317';
 const CHANNEL_CWD = '/home/tomcassidy/SSi/ssi-dashboard-v7-clean';
@@ -135,6 +150,27 @@ function unitGraphs (root) {
   return Object.fromEntries(Object.entries(UNIT_ENTRY).map(([u, entry]) => [u, graphOf({ readFile, listDir, entries: [entry, SYNTAX_GATE] })]));
 }
 
+/**
+ * The gate, pure. `wouldRestart` is the units this tick would restart (a cheap
+ * over-estimate is fine: holding a deploy that might have spared a unit only
+ * delays it; cutting a render loses work). Hold when one of them is RUNNING
+ * and Popty is busy, unless a request said --now.
+ */
+function gateDecision (wouldRestart, activeBefore, drain, requests = []) {
+  const cutting = wouldRestart.filter((u) => activeBefore[u]);
+  if (!cutting.length) return { hold: false, cutting };
+  if (requests.some((r) => r.now)) return { hold: false, cutting, forced: true };
+  return { hold: !!(drain && drain.busy), cutting };
+}
+
+function readRequests () {
+  try {
+    return fs.readdirSync(REQ_DIR).filter((n) => n.endsWith('.json')).map((n) => {
+      try { return { file: path.join(REQ_DIR, n), ...JSON.parse(fs.readFileSync(path.join(REQ_DIR, n), 'utf8')) }; } catch { return null; }
+    }).filter(Boolean);
+  } catch { return []; }
+}
+
 /** True once every named unit answered `systemctl is-active` truthy. */
 function allActive (activeByUnit) {
   return Object.values(activeByUnit).every(Boolean);
@@ -180,7 +216,7 @@ function log(s) {
 }
 
 function git(args) {
-  return execFileSync('git', args, { cwd: PROD_DIR, encoding: 'utf8' }).trim();
+  return execFileSync('git', args, { cwd: PROD_DIR, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 }).trim();
 }
 
 async function api(method, route, body) {
@@ -284,7 +320,52 @@ async function main() {
       await notify(`Auto-deploy: ${PROD_DIR} has diverged from origin/main (${before.slice(0, 7)} vs ${remote.slice(0, 7)}) and cannot be fast-forwarded. This needs a human — never force-resetting a served checkout automatically.`);
       process.exit(0);
     }
+  }
 
+  const deployedSha = readMark(DEPLOYED_MARK);
+  const activeBefore = Object.fromEntries(UNITS.map((u) => [u, isActive(u)]));
+  const requests = readRequests();
+  const requested = [...new Set(requests.flatMap((r) => (Array.isArray(r.units) && r.units.length ? r.units : UNITS)))].filter((u) => UNITS.includes(u));
+
+  // THE DRAIN GATE, before the served checkout is touched. While Popty is busy
+  // the cheap question is enough: would this tick restart a running unit at
+  // all? (STATIC_ONLY on the diff; the per-unit graph walk needs the new tree
+  // on disk, and holding is the safe side of any doubt.) If so: no
+  // fast-forward, no restart, marker untouched — next tick asks again, and
+  // whatever piles up meanwhile goes out as one restart.
+  const drain = workStamp.drainState({ dir: STAMP_DIR, unitActive: isActive });
+  if (drain.busy) {
+    let deployRestart = true;
+    if (deployedSha === remote) deployRestart = false;
+    else if (deployedSha) {
+      try { deployRestart = restartDecision(git(['diff', '--name-only', `${deployedSha}..${remote}`]).split('\n').filter(Boolean)).restart; } catch { deployRestart = true; }
+    }
+    const wouldRestart = UNITS.filter((u) => deployRestart || requested.includes(u));
+    const gate = gateDecision(wouldRestart, activeBefore, drain, requests);
+    if (gate.hold) {
+      const held = (() => { try { return JSON.parse(fs.readFileSync(HELD_MARK, 'utf8')); } catch { return null; } })();
+      const since = held && held.since ? held.since : new Date().toISOString();
+      const heldMin = Math.round((Date.now() - Date.parse(since)) / 60000);
+      const long = Date.now() - Date.parse(since) > LONG_HOLD_MS && !(held && held.longNoticed);
+      writeMark(HELD_MARK, JSON.stringify({ sha: remote, since, longNoticed: !!(held && held.longNoticed) || long }));
+      log(`HELD ${remote.slice(0, 7)} for drain (${heldMin} min so far; served ${before.slice(0, 7)}; ${requests.length} request(s)): would restart ${gate.cutting.join(', ')} — ${drain.reasons.join('; ')}`);
+      // A DOWN unit cuts nothing: retry it now, on the code already on disk.
+      for (const u of UNITS.filter((x) => !activeBefore[x])) log(`down-unit retry during hold: ${u} → ${restartUnit(u) ? 'active' : 'STILL DOWN'}`);
+      if (!held || long) {
+        await notify([
+          long ? `Auto-deploy: still holding a Popty restart after ${heldMin} min — the work holding it is still running.` : 'Auto-deploy: holding a Popty restart until running work finishes (drain gate, cs #285).',
+          `  would restart: ${gate.cutting.join(', ')}${before !== remote ? ` (main at ${remote.slice(0, 7)}, served ${before.slice(0, 7)})` : ''}`,
+          ...drain.reasons.map((r) => `  busy: ${r}`),
+          'It goes out as ONE restart once Popty has been quiet 5 min. To cut in anyway: node tools/deploy/restart-hold.cjs request --now --why "<why>".',
+        ].join('\n'));
+      }
+      process.exit(0);
+    }
+  }
+  const heldMark = (() => { try { return JSON.parse(fs.readFileSync(HELD_MARK, 'utf8')); } catch { return null; } })();
+  const forced = drain.busy && requests.some((r) => r.now);
+
+  if (before !== remote) {
     log(`fast-forwarding ${before.slice(0, 7)} → ${remote.slice(0, 7)}`);
     git(['merge', '--ff-only', 'origin/main']);
     after = git(['rev-parse', 'HEAD']);
@@ -300,8 +381,6 @@ async function main() {
   // commit — a restart that failed on a HEAD we've already seen went
   // unnoticed forever. Compare instead to the last HEAD we know every unit
   // came up healthy for, and re-derive what's active right now regardless.
-  const deployedSha = readMark(DEPLOYED_MARK);
-  const activeBefore = Object.fromEntries(UNITS.map((u) => [u, isActive(u)]));
   // What changed since the last HEAD every unit was healthy for (not just this
   // tick's fast-forward: an earlier failed restart must not be forgotten).
   // Unknown marker / unreachable commit / diff failure => restart.
@@ -315,13 +394,21 @@ async function main() {
       decision = deployedSha === after ? { restart: false, units: [], reason: 'already deployed' } : restartDecision(changed, unitGraphs(PROD_DIR));
     } catch (e) { decision = { restart: true, units: UNITS.slice(), reason: `diff failed (${e.message.split('\n')[0]}) — restarting to be safe` }; }
   }
-  const toRestart = unitsToRestart(after, deployedSha, activeBefore, decision.restart ? decision.units : false);
-  const downRetry = toRestart.length && !decision.restart;
-  const spared = decision.restart ? UNITS.filter((u) => !toRestart.includes(u)) : [];
-  log(`DEPLOY-DECISION ${after.slice(0, 7)}: ${decision.restart ? `RESTARTING ${toRestart.join(', ')}${spared.length ? ` (spared ${spared.join(', ')})` : ''}` : (downRetry ? 'RESTARTING down unit(s) only' : 'SKIPPED restart')} — ${decision.reason}`);
+  const fromDeploy = unitsToRestart(after, deployedSha, activeBefore, decision.restart ? decision.units : false);
+  const toRestart = UNITS.filter((u) => fromDeploy.includes(u) || requested.includes(u));
+  if (requests.length) decision.reason += `; ${requests.length} restart request(s): ${requests.map((r) => `${r.by || '?'} — ${r.why || 'no reason'}`).join(' | ').slice(0, 300)}`;
+  const downRetry = toRestart.length && !decision.restart && !requests.length;
+  const spared = decision.restart || requests.length ? UNITS.filter((u) => !toRestart.includes(u)) : [];
+  log(`DEPLOY-DECISION ${after.slice(0, 7)}: ${toRestart.length && !downRetry ? `RESTARTING ${toRestart.join(', ')}${spared.length ? ` (spared ${spared.join(', ')})` : ''}${forced ? ' — FORCED by a --now request, drain skipped' : ''}` : (downRetry ? 'RESTARTING down unit(s) only' : 'SKIPPED restart')} — ${decision.reason}${heldMark ? ` — after a ${Math.round((Date.now() - Date.parse(heldMark.since)) / 60000)} min drain hold` : ''}`);
 
   const activeAfter = { ...activeBefore };
   for (const unit of toRestart) activeAfter[unit] = restartUnit(unit);
+  if (heldMark) clearMark(HELD_MARK);
+  // Requests are served once every unit they named is back up; a failed one stays queued for the retry.
+  for (const r of requests) {
+    const named = Array.isArray(r.units) && r.units.length ? r.units : UNITS;
+    if (named.every((u) => activeAfter[u])) { try { fs.unlinkSync(r.file); } catch { /* already gone */ } }
+  }
   const failed = UNITS.filter((u) => !activeAfter[u]);
 
   const newDeployedSha = nextDeployedSha(after, deployedSha, activeAfter);
@@ -409,4 +496,4 @@ if (require.main === module) {
   if (i > 0) replay(process.argv[i + 1] || 'midnight'); else main();
 }
 
-module.exports = { allActive, unitsToRestart, nextDeployedSha, restartDecision, unitGraphs, STATIC_ONLY, UNITS, UNIT_ENTRY, SYNTAX_GATE };
+module.exports = { allActive, unitsToRestart, nextDeployedSha, restartDecision, unitGraphs, gateDecision, STATIC_ONLY, UNITS, UNIT_ENTRY, SYNTAX_GATE };

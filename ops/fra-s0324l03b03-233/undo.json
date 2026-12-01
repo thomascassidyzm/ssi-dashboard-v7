@@ -1,0 +1,79 @@
+{
+  "undo_file": "2026-12-01T14-08-11-051Z-d284402b-0e91-4865-9093-dbc2b709e9ba.json",
+  "event_id": "d284402b-0e91-4865-9093-dbc2b709e9ba",
+  "ops": [
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0324L03B03",
+        "seed_number": 324,
+        "lego_index": 3,
+        "position": 3,
+        "known_text": "she could move two things",
+        "target_text": "elle pourrait déménager deux choses",
+        "word_count": 35,
+        "lego_count": 5,
+        "difficulty": null,
+        "register": null,
+        "metadata": {
+          "format": "build_use"
+        },
+        "status": "draft",
+        "release_batch": null,
+        "created_at": "2026-05-22T23:49:38.503Z",
+        "target_syllable_count": null,
+        "phrase_role": "build",
+        "connected_lego_ids": [],
+        "lego_position": "end",
+        "known_audio_id": "4268ff68-28ef-4b62-a634-3a79ec2e5012",
+        "target1_audio_id": "8821814d-3270-4d3b-874c-14b0a75f82e5",
+        "target2_audio_id": "63e557a5-bf58-4846-97af-8269feb1e85e",
+        "qa_checked": null,
+        "target1_duration_ms": 1968,
+        "target2_duration_ms": 1992,
+        "lego_id": null,
+        "target_text_roman": null,
+        "target_phrase_id": null,
+        "presentation_audio_id": null,
+        "introduce": true,
+        "decomposition": [
+          {
+            "known": "she could",
+            "legoId": "S0310L01",
+            "target": "elle pourrait",
+            "isGhost": false
+          },
+          {
+            "known": "to move house",
+            "legoId": "S0319L02",
+            "target": " déménager",
+            "isGhost": false
+          },
+          {
+            "known": "two",
+            "legoId": "S0324L03",
+            "target": " deux",
+            "isGhost": false,
+            "isSalient": true
+          },
+          {
+            "known": "things",
+            "legoId": "S0051L01",
+            "target": " choses",
+            "isGhost": false
+          }
+        ],
+        "decomposition_course_version": 2404,
+        "display_tiling": null,
+        "display_tiling_version": null,
+        "known_gloss_segments": null,
+        "frame_mask": 8,
+        "hand_edited_by": null,
+        "hand_edited_at": null,
+        "hand_order": null,
+        "hand_edit_held": null,
+        "hand_lock_overrides": null
+      }
+    }
+  ]
+}

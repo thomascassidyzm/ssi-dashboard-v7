@@ -1,0 +1,1383 @@
+{
+ "kept_slots": [
+  {
+   "course": "ben_for_eng",
+   "id": "ben_for_eng:S0068L01B01",
+   "role": "build",
+   "survivor": "ben_for_eng:S0068L01U05",
+   "lego": "68:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "What are you looking for?"
+  },
+  {
+   "course": "cat_for_spa",
+   "id": "cat_for_spa:S0063L05B02",
+   "role": "build",
+   "survivor": "cat_for_spa:S0063L05B04",
+   "lego": "63:5",
+   "counts": {
+    "build": 5,
+    "use": 6
+   },
+   "text": "¿te importa?"
+  },
+  {
+   "course": "cat_for_spa",
+   "id": "cat_for_spa:S0074L03B01",
+   "role": "build",
+   "survivor": "cat_for_spa:S0074L03B03",
+   "lego": "74:3",
+   "counts": {
+    "build": 4,
+    "use": 6
+   },
+   "text": "¿tienes?"
+  },
+  {
+   "course": "cat_for_spa",
+   "id": "cat_for_spa:S0078L03B01",
+   "role": "build",
+   "survivor": "cat_for_spa:S0078L03B02",
+   "lego": "78:3",
+   "counts": {
+    "build": 3,
+    "use": 3
+   },
+   "text": "¿cuándo?"
+  },
+  {
+   "course": "deu_at_for_eng",
+   "id": "deu_at_for_eng:S0631L01B01",
+   "role": "build",
+   "survivor": "deu_at_for_eng:S0631L01U01",
+   "lego": "631:1",
+   "counts": {
+    "build": 4,
+    "use": 6
+   },
+   "text": "what would you like?"
+  },
+  {
+   "course": "fin_for_eng",
+   "id": "fin_for_eng:S0113L01B02",
+   "role": "build",
+   "survivor": "fin_for_eng:S0113L01U02",
+   "lego": "113:1",
+   "counts": {
+    "build": 3,
+    "use": 6
+   },
+   "text": "why can't I remember it?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0021L02B04",
+   "role": "build",
+   "survivor": "fra_for_eng:S0021L02U02",
+   "lego": "21:2",
+   "counts": {
+    "build": 4,
+    "use": 7
+   },
+   "text": "are you learning his name?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0025L01B02",
+   "role": "build",
+   "survivor": "fra_for_eng:S0025L01U01",
+   "lego": "25:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "are you going to speak French?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0025L02B02",
+   "role": "build",
+   "survivor": "fra_for_eng:S0025L02U01",
+   "lego": "25:2",
+   "counts": {
+    "build": 4,
+    "use": 9
+   },
+   "text": "are you going to help me?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0025L03B03",
+   "role": "build",
+   "survivor": "fra_for_eng:S0025L03U01",
+   "lego": "25:3",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "are you going to help me before I have to go?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0033L02B03",
+   "role": "build",
+   "survivor": "fra_for_eng:S0033L02U01",
+   "lego": "33:2",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "how long have you been learning French?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0033L02B04",
+   "role": "build",
+   "survivor": "fra_for_eng:S0033L02U03",
+   "lego": "33:2",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "how long have you been speaking French?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0040L01B02",
+   "role": "build",
+   "survivor": "fra_for_eng:S0040L01U01",
+   "lego": "40:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "how do you feel?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0040L01B03",
+   "role": "build",
+   "survivor": "fra_for_eng:S0040L01U02",
+   "lego": "40:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "do you feel tired?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0040L01B04",
+   "role": "build",
+   "survivor": "fra_for_eng:S0040L01U03",
+   "lego": "40:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "do you feel better?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0040L02B02",
+   "role": "build",
+   "survivor": "fra_for_eng:S0040L02U01",
+   "lego": "40:2",
+   "counts": {
+    "build": 2,
+    "use": 8
+   },
+   "text": "how do you feel at the moment?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0067L02B04",
+   "role": "build",
+   "survivor": "fra_for_eng:S0067L02U01",
+   "lego": "67:2",
+   "counts": {
+    "build": 1,
+    "use": 4
+   },
+   "text": "Why do you want to stop?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0068L02B04",
+   "role": "build",
+   "survivor": "fra_for_eng:S0068L02U01",
+   "lego": "68:2",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "what are you looking for?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0070L01B02",
+   "role": "build",
+   "survivor": "fra_for_eng:S0070L01U08",
+   "lego": "70:1",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "where is it?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0075L02B03",
+   "role": "build",
+   "survivor": "fra_for_eng:S0075L02U08",
+   "lego": "75:2",
+   "counts": {
+    "build": 4,
+    "use": 4
+   },
+   "text": "have you got more to learn?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0079L01B02",
+   "role": "build",
+   "survivor": "fra_for_eng:S0079L01U01",
+   "lego": "79:1",
+   "counts": {
+    "build": 4,
+    "use": 6
+   },
+   "text": "when did you start?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0079L01B03",
+   "role": "build",
+   "survivor": "fra_for_eng:S0079L01U02",
+   "lego": "79:1",
+   "counts": {
+    "build": 4,
+    "use": 6
+   },
+   "text": "when did you say that?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0079L02B03",
+   "role": "build",
+   "survivor": "fra_for_eng:S0079L02U08",
+   "lego": "79:2",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "when did you start to learn?"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0160L01U03",
+   "role": "use",
+   "survivor": "fra_for_eng:S0160L01U02",
+   "lego": "160:1",
+   "counts": {
+    "build": 2,
+    "use": 5
+   },
+   "text": "how do you say this word?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0081L01B03",
+   "role": "build",
+   "survivor": "gle_for_eng:S0081L01U01",
+   "lego": "81:1",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "when do you want to start?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0095L01B04",
+   "role": "build",
+   "survivor": "gle_for_eng:S0095L01U01",
+   "lego": "95:1",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "are you ready to go home?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0095L02B04",
+   "role": "build",
+   "survivor": "gle_for_eng:S0095L02U01",
+   "lego": "95:2",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "are you ready to go home on the next bus?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0174L01B04",
+   "role": "build",
+   "survivor": "gle_for_eng:S0174L01U02",
+   "lego": "174:1",
+   "counts": {
+    "build": 2,
+    "use": 8
+   },
+   "text": "do you understand me?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0182L01B03",
+   "role": "build",
+   "survivor": "gle_for_eng:S0182L01U01",
+   "lego": "182:1",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "have you seen me?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0182L01B04",
+   "role": "build",
+   "survivor": "gle_for_eng:S0182L01U03",
+   "lego": "182:1",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "have you seen it?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0182L02B02",
+   "role": "build",
+   "survivor": "gle_for_eng:S0182L02U01",
+   "lego": "182:2",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "have you seen my keys?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0182L03B04",
+   "role": "build",
+   "survivor": "gle_for_eng:S0182L03U01",
+   "lego": "182:3",
+   "counts": {
+    "build": 3,
+    "use": 7
+   },
+   "text": "have you seen my keys anywhere?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0186L01B04",
+   "role": "build",
+   "survivor": "gle_for_eng:S0186L01U01",
+   "lego": "186:1",
+   "counts": {
+    "build": 3,
+    "use": 6
+   },
+   "text": "do you want to talk about something different?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0221L02B04",
+   "role": "build",
+   "survivor": "gle_for_eng:S0221L02U02",
+   "lego": "221:2",
+   "counts": {
+    "build": 3,
+    "use": 7
+   },
+   "text": "Did you watch the football?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0221L03B03",
+   "role": "build",
+   "survivor": "gle_for_eng:S0221L03U03",
+   "lego": "221:3",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "Did you watch a film?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0262L01B01",
+   "role": "build",
+   "survivor": "gle_for_eng:S0262L01U02",
+   "lego": "262:1",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "who was that man you were talking to?"
+  },
+  {
+   "course": "gle_for_eng",
+   "id": "gle_for_eng:S0262L01B03",
+   "role": "build",
+   "survivor": "gle_for_eng:S0262L01U01",
+   "lego": "262:1",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "who was that man you were talking to yesterday?"
+  },
+  {
+   "course": "hrv_for_eng",
+   "id": "hrv_for_eng:S0150L02B02",
+   "role": "build",
+   "survivor": "hrv_for_eng:S0150L02U01",
+   "lego": "150:2",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "can you tell me what your name is?"
+  },
+  {
+   "course": "hun_for_eng",
+   "id": "hun_for_eng:S0150L02B02",
+   "role": "build",
+   "survivor": "hun_for_eng:S0150L02U01",
+   "lego": "150:2",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "what is your name?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0025L01B02",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0025L01U01",
+   "lego": "25:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "will you help now?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0025L01B03",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0025L01U02",
+   "lego": "25:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "will you help later?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0025L01B04",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0025L01U03",
+   "lego": "25:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "will you help a little?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0033L02B01",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0033L02U05",
+   "lego": "33:2",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "how long have you been doing it?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0033L02B02",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0033L02U02",
+   "lego": "33:2",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "how long have you been speaking?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0059L02B03",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0059L02U02",
+   "lego": "59:2",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "do you know?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0061L01B01",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0061L01U01",
+   "lego": "61:1",
+   "counts": {
+    "build": 4,
+    "use": 3
+   },
+   "text": "could you say that again?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0061L01B02",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0061L01U01",
+   "lego": "61:1",
+   "counts": {
+    "build": 4,
+    "use": 3
+   },
+   "text": "could you say that again?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0063L02B04",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0063L02U03",
+   "lego": "63:2",
+   "counts": {
+    "build": 3,
+    "use": 4
+   },
+   "text": "is it okay if you help me?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0067L02B04",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0067L02U02",
+   "lego": "67:2",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "do you want to stop?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0075L01B01",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0075L01U01",
+   "lego": "75:1",
+   "counts": {
+    "build": 4,
+    "use": 7
+   },
+   "text": "have you got more to learn"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0075L01B02",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0075L01U01",
+   "lego": "75:1",
+   "counts": {
+    "build": 4,
+    "use": 7
+   },
+   "text": "have you got more to learn"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0075L01B03",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0075L01U05",
+   "lego": "75:1",
+   "counts": {
+    "build": 4,
+    "use": 7
+   },
+   "text": "do you have more to learn"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0079L01B02",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0079L01U01",
+   "lego": "79:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "when did you go"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0079L01B03",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0079L01U02",
+   "lego": "79:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "when did you start"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0082L02B01",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0082L02U01",
+   "lego": "82:2",
+   "counts": {
+    "build": 4,
+    "use": 9
+   },
+   "text": "why not?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0082L02B03",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0082L02U01",
+   "lego": "82:2",
+   "counts": {
+    "build": 4,
+    "use": 9
+   },
+   "text": "why not?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0090L01B03",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0090L01U01",
+   "lego": "90:1",
+   "counts": {
+    "build": 3,
+    "use": 4
+   },
+   "text": "can you speak more slowly?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0194L01B01",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0194L01U01",
+   "lego": "194:1",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "what are you looking for?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0033L01B01",
+   "role": "build",
+   "survivor": "kor_for_eng:S0033L01U01",
+   "lego": "33:1",
+   "counts": {
+    "build": 2,
+    "use": 5
+   },
+   "text": "how long has it been?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0033L01B02",
+   "role": "build",
+   "survivor": "kor_for_eng:S0033L01U01",
+   "lego": "33:1",
+   "counts": {
+    "build": 2,
+    "use": 5
+   },
+   "text": "how long has it been?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0040L02B04",
+   "role": "build",
+   "survivor": "kor_for_eng:S0040L02U03",
+   "lego": "40:2",
+   "counts": {
+    "build": 3,
+    "use": 8
+   },
+   "text": "how does she feel now?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0068L01B01",
+   "role": "build",
+   "survivor": "kor_for_eng:S0068L01U01",
+   "lego": "68:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "what are you looking for?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0068L01B02",
+   "role": "build",
+   "survivor": "kor_for_eng:S0068L01U01",
+   "lego": "68:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "what are you looking for?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0068L01B03",
+   "role": "build",
+   "survivor": "kor_for_eng:S0068L01U02",
+   "lego": "68:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "what is he looking for?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0068L01B04",
+   "role": "build",
+   "survivor": "kor_for_eng:S0068L01U03",
+   "lego": "68:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "what is she looking for?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0079L01B02",
+   "role": "build",
+   "survivor": "kor_for_eng:S0079L01U01",
+   "lego": "79:1",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "when did you start?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0079L01B03",
+   "role": "build",
+   "survivor": "kor_for_eng:S0079L01U02",
+   "lego": "79:1",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "when is it?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0079L02B03",
+   "role": "build",
+   "survivor": "kor_for_eng:S0079L02U01",
+   "lego": "79:2",
+   "counts": {
+    "build": 2,
+    "use": 8
+   },
+   "text": "when did you start to learn?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0082L02B01",
+   "role": "build",
+   "survivor": "kor_for_eng:S0082L02U01",
+   "lego": "82:2",
+   "counts": {
+    "build": 1,
+    "use": 3
+   },
+   "text": "why not?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0113L01B01",
+   "role": "build",
+   "survivor": "kor_for_eng:S0113L01U01",
+   "lego": "113:1",
+   "counts": {
+    "build": 4,
+    "use": 4
+   },
+   "text": "why can't I remember what you said?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0113L01B02",
+   "role": "build",
+   "survivor": "kor_for_eng:S0113L01U01",
+   "lego": "113:1",
+   "counts": {
+    "build": 4,
+    "use": 4
+   },
+   "text": "why can't I remember what you said?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0113L01B03",
+   "role": "build",
+   "survivor": "kor_for_eng:S0113L01U02",
+   "lego": "113:1",
+   "counts": {
+    "build": 4,
+    "use": 4
+   },
+   "text": "but why can't I remember what you said?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0113L01B04",
+   "role": "build",
+   "survivor": "kor_for_eng:S0113L01U03",
+   "lego": "113:1",
+   "counts": {
+    "build": 4,
+    "use": 4
+   },
+   "text": "so why can't I remember what you said?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0119L01B01",
+   "role": "build",
+   "survivor": "kor_for_eng:S0119L01U01",
+   "lego": "119:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "can I ask you something?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0119L01B02",
+   "role": "build",
+   "survivor": "kor_for_eng:S0119L01U01",
+   "lego": "119:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "can I ask you something?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0119L01B03",
+   "role": "build",
+   "survivor": "kor_for_eng:S0119L01U02",
+   "lego": "119:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "but can I ask you something?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0119L01B04",
+   "role": "build",
+   "survivor": "kor_for_eng:S0119L01U07",
+   "lego": "119:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "so can I ask you something?"
+  },
+  {
+   "course": "kor_for_eng",
+   "id": "kor_for_eng:S0119L02B03",
+   "role": "build",
+   "survivor": "kor_for_eng:S0119L02U01",
+   "lego": "119:2",
+   "counts": {
+    "build": 2,
+    "use": 8
+   },
+   "text": "can I ask you something before you leave?"
+  },
+  {
+   "course": "lit_for_eng",
+   "id": "lit_for_eng:S0203L03B03",
+   "role": "build",
+   "survivor": "lit_for_eng:S0203L03U07",
+   "lego": "203:3",
+   "counts": {
+    "build": 4,
+    "use": 4
+   },
+   "text": "what would you do to help me?"
+  },
+  {
+   "course": "nld_for_eng",
+   "id": "nld_for_eng:S0262L02B03",
+   "role": "build",
+   "survivor": "nld_for_eng:S0262L02U02",
+   "lego": "262:2",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "who was that man?"
+  },
+  {
+   "course": "nld_for_eng",
+   "id": "nld_for_eng:S0283L01B03",
+   "role": "build",
+   "survivor": "nld_for_eng:S0283L01U03",
+   "lego": "283:1",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "which of your friends?"
+  },
+  {
+   "course": "pol_for_eng",
+   "id": "pol_for_eng:S0068L01B01",
+   "role": "build",
+   "survivor": "pol_for_eng:S0068L01U06",
+   "lego": "68:1",
+   "counts": {
+    "build": 3,
+    "use": 6
+   },
+   "text": "What are you looking for?"
+  },
+  {
+   "course": "por_for_eng",
+   "id": "por_for_eng:S0082L02B02",
+   "role": "build",
+   "survivor": "por_for_eng:S0082L02U01",
+   "lego": "82:2",
+   "counts": {
+    "build": 3,
+    "use": 9
+   },
+   "text": "why not?"
+  },
+  {
+   "course": "spa_for_eng",
+   "id": "spa_for_eng:S0079L01B01",
+   "role": "build",
+   "survivor": "spa_for_eng:S0079L01B02",
+   "lego": "79:1",
+   "counts": {
+    "build": 4,
+    "use": 8
+   },
+   "text": "When?"
+  },
+  {
+   "course": "spa_for_eng",
+   "id": "spa_for_eng:S0258L01B01",
+   "role": "build",
+   "survivor": "spa_for_eng:S0258L01U01",
+   "lego": "258:1",
+   "counts": {
+    "build": 1,
+    "use": 11
+   },
+   "text": "What's that blue thing over there?"
+  },
+  {
+   "course": "spa_for_eng",
+   "id": "spa_for_eng:S0494L01B01",
+   "role": "build",
+   "survivor": "spa_for_eng:S0494L01B02",
+   "lego": "494:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "what happens?"
+  },
+  {
+   "course": "spa_for_eng",
+   "id": "spa_for_eng:S0569L01B01",
+   "role": "build",
+   "survivor": "spa_for_eng:S0569L01B02",
+   "lego": "569:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "have you decided"
+  },
+  {
+   "course": "spa_for_eng",
+   "id": "spa_for_eng:S0572L01B01",
+   "role": "build",
+   "survivor": "spa_for_eng:S0572L01B02",
+   "lego": "572:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "have you forgotten"
+  },
+  {
+   "course": "spa_for_eng",
+   "id": "spa_for_eng:S0637L01B01",
+   "role": "build",
+   "survivor": "spa_for_eng:S0637L01U01",
+   "lego": "637:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "where is her bag?"
+  },
+  {
+   "course": "spa_for_eng",
+   "id": "spa_for_eng:S0637L01B02",
+   "role": "build",
+   "survivor": "spa_for_eng:S0637L01U01",
+   "lego": "637:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "where is her bag?"
+  },
+  {
+   "course": "spa_for_zho",
+   "id": "spa_for_zho:S0200L01B01",
+   "role": "build",
+   "survivor": "spa_for_zho:S0200L01B02",
+   "lego": "200:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "当时会发生什么？"
+  },
+  {
+   "course": "spa_mx_for_eng",
+   "id": "spa_mx_for_eng:S0385L01B01",
+   "role": "build",
+   "survivor": "spa_mx_for_eng:S0385L01B02",
+   "lego": "385:1",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "did you agree?"
+  },
+  {
+   "course": "srp_for_eng",
+   "id": "srp_for_eng:S0095L02B03",
+   "role": "build",
+   "survivor": "srp_for_eng:S0095L02U03",
+   "lego": "95:2",
+   "counts": {
+    "build": 3,
+    "use": 4
+   },
+   "text": "where are you going?"
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "zho_for_eng:S0040L01B02",
+   "role": "build",
+   "survivor": "zho_for_eng:S0040L01U01",
+   "lego": "40:1",
+   "counts": {
+    "build": 4,
+    "use": 7
+   },
+   "text": "how is your Chinese?"
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "zho_for_eng:S0040L01B04",
+   "role": "build",
+   "survivor": "zho_for_eng:S0040L01U03",
+   "lego": "40:1",
+   "counts": {
+    "build": 4,
+    "use": 7
+   },
+   "text": "how was yesterday?"
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "zho_for_eng:S0079L01B01",
+   "role": "build",
+   "survivor": "zho_for_eng:S0079L01B02",
+   "lego": "79:1",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "when did you start to learn?"
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "zho_for_eng:S0203L01B01",
+   "role": "build",
+   "survivor": "zho_for_eng:S0203L01U01",
+   "lego": "203:1",
+   "counts": {
+    "build": 3,
+    "use": 5
+   },
+   "text": "what would you do if I asked you to help me?"
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "zho_for_eng:S0284L01B02",
+   "role": "build",
+   "survivor": "zho_for_eng:S0284L01U01",
+   "lego": "284:1",
+   "counts": {
+    "build": 4,
+    "use": 7
+   },
+   "text": "do you know my sister's friend?"
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "zho_for_eng:S0290L01B04",
+   "role": "build",
+   "survivor": "zho_for_eng:S0290L01U04",
+   "lego": "290:1",
+   "counts": {
+    "build": 2,
+    "use": 6
+   },
+   "text": "do you know if he knows the answer?"
+  },
+  {
+   "course": "zho_for_gle",
+   "id": "zho_for_gle:S0005L02B03",
+   "role": "build",
+   "survivor": "zho_for_gle:S0005L02U06",
+   "lego": "5:2",
+   "counts": {
+    "build": 4,
+    "use": 7
+   },
+   "text": "conas cleachtadh a dhéanamh?"
+  }
+ ],
+ "unclear": [
+  {
+   "course": "fra_for_eng",
+   "lego": "63:2",
+   "signs": [
+    "known does not open like a question"
+   ],
+   "rows": [
+    [
+     "fra_for_eng:S0063L02B02",
+     "build",
+     "you don't mind",
+     "ça ne te dérange pas"
+    ],
+    [
+     "fra_for_eng:S0063L02U05",
+     "use",
+     "you don't mind?",
+     "ça ne te dérange pas ?"
+    ]
+   ]
+  },
+  {
+   "course": "fra_for_eng",
+   "lego": "121:3",
+   "signs": [
+    "known does not open like a question"
+   ],
+   "rows": [
+    [
+     "fra_for_eng:S0121L03B03",
+     "build",
+     "you don't like that",
+     "tu n'aimes pas ça"
+    ],
+    [
+     "fra_for_eng:S0121L03U02",
+     "use",
+     "you don't like that?",
+     "tu n'aimes pas ça ?"
+    ]
+   ]
+  },
+  {
+   "course": "por_for_eng",
+   "lego": "63:2",
+   "signs": [
+    "known does not open like a question"
+   ],
+   "rows": [
+    [
+     "por_for_eng:S0063L02B03",
+     "build",
+     "you don't mind doing that",
+     "não te importas de fazer isso"
+    ],
+    [
+     "por_for_eng:S0063L02U03",
+     "use",
+     "you don't mind doing that?",
+     "não te importas de fazer isso?"
+    ]
+   ]
+  },
+  {
+   "course": "por_for_eng",
+   "lego": "99:2",
+   "signs": [
+    "known opens with an embedded clause"
+   ],
+   "rows": [
+    [
+     "por_for_eng:S0099L02B01",
+     "build",
+     "why it's not working",
+     "porque é que não está a funcionar"
+    ],
+    [
+     "por_for_eng:S0099L02B02",
+     "build",
+     "why it's not working?",
+     "porque é que não está a funcionar?"
+    ]
+   ]
+  },
+  {
+   "course": "zho_for_eng",
+   "lego": "652:1",
+   "signs": [
+    "known does not open like a question"
+   ],
+   "rows": [
+    [
+     "zho_for_eng:S0652L01B01",
+     "build",
+     "need what",
+     "需要什么"
+    ],
+    [
+     "zho_for_eng:S0652L01B02",
+     "build",
+     "need what?",
+     "需要什么？"
+    ]
+   ]
+  }
+ ],
+ "no_audio": [
+  {
+   "course": "jpn_for_eng",
+   "survivor": "jpn_for_eng:S0067L01U01",
+   "row": "jpn_for_eng:S0067L01B02"
+  },
+  {
+   "course": "jpn_for_eng",
+   "survivor": "jpn_for_eng:S0281L02U03",
+   "row": "jpn_for_eng:S0281L02B04"
+  }
+ ],
+ "deleted": [
+  {
+   "course": "cat_for_eng",
+   "id": "cat_for_eng:S0038L03U04",
+   "survivor": "cat_for_eng:S0038L03U07"
+  },
+  {
+   "course": "cat_for_spa",
+   "id": "cat_for_spa:S0040L03B04",
+   "survivor": "cat_for_spa:S0040L03U01"
+  },
+  {
+   "course": "cat_for_spa",
+   "id": "cat_for_spa:S0063L05B01",
+   "survivor": "cat_for_spa:S0063L05B04"
+  },
+  {
+   "course": "fra_for_eng",
+   "id": "fra_for_eng:S0150L02U07",
+   "survivor": "fra_for_eng:S0150L02U08"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0063L01B02",
+   "survivor": "jpn_for_eng:S0063L01U01"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0063L01B04",
+   "survivor": "jpn_for_eng:S0063L01U04"
+  },
+  {
+   "course": "zho_for_eng",
+   "id": "zho_for_eng:S0657L01B01",
+   "survivor": "zho_for_eng:S0657L01B02"
+  }
+ ],
+ "courses": {
+  "ben_for_eng": 1,
+  "cat_for_eng": 1,
+  "cat_for_spa": 5,
+  "deu_at_for_eng": 1,
+  "fin_for_eng": 1,
+  "fra_for_eng": 19,
+  "gle_for_eng": 13,
+  "hrv_for_eng": 1,
+  "hun_for_eng": 1,
+  "jpn_for_eng": 21,
+  "kor_for_eng": 20,
+  "lit_for_eng": 1,
+  "nld_for_eng": 2,
+  "pol_for_eng": 1,
+  "por_for_eng": 1,
+  "spa_for_eng": 7,
+  "spa_for_zho": 1,
+  "spa_mx_for_eng": 1,
+  "srp_for_eng": 1,
+  "zho_for_eng": 7,
+  "zho_for_gle": 1
+ }
+}
