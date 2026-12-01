@@ -1,0 +1,324 @@
+{
+ "about": "cs #230 eng_for_ben: S0211 re-gloss (Kai Y 1 Dec 13:22Z) + seed-level fixes S0228, S0573, S0398. Each entry: id, new texts (k=known Bengali, t=English) and/or components. A slot whose text changes gets a clip via ops/eng-for-ben-230/run.py (library first, then an existing clip in a course voice, then one render). 'same_as' links the clips of another row that speaks the same words.",
+ "groups": {
+  "S0211": [
+   {
+    "lego": "S0211L02",
+    "k": "ব্যাখ্যা করতে চায়নি",
+    "t": "didn't want to explain",
+    "components": [
+     {
+      "known": "ব্যাখ্যা করা",
+      "target": "explain"
+     },
+     {
+      "known": "চায়নি",
+      "target": "didn't want to"
+     }
+    ],
+    "intro": "ইংরেজিে — 'ব্যাখ্যা করতে চায়নি' — যেমন — 'তারা আমাদের বলেছিল তারা কিছু ব্যাখ্যা করতে চায়নি' — হয়:"
+   },
+   {
+    "phrase": "S0211L02C02",
+    "k": "চায়নি",
+    "t": "didn't want to"
+   },
+   {
+    "phrase": "S0211L02B01",
+    "k": "ব্যাখ্যা করতে চায়নি",
+    "t": "didn't want to explain",
+    "same_as": "lego:S0211L02"
+   },
+   {
+    "phrase": "S0211L02B02",
+    "k": "তারা ব্যাখ্যা করতে চায়নি",
+    "t": "they didn't want to explain"
+   },
+   {
+    "phrase": "S0211L02B03",
+    "k": "কিছু ব্যাখ্যা করতে চায়নি",
+    "t": "didn't want to explain anything"
+   },
+   {
+    "phrase": "S0211L02U01",
+    "k": "সে বলেছিল সে ব্যাখ্যা করতে চায়নি",
+    "t": "she said she didn't want to explain"
+   },
+   {
+    "phrase": "S0211L02U02",
+    "k": "সে আমাদের বলেছিল সে ব্যাখ্যা করতে চায়নি",
+    "t": "she told us she didn't want to explain"
+   },
+   {
+    "phrase": "S0211L02U03",
+    "k": "তারা আমাদের বলেছিল যে তারা ব্যাখ্যা করতে চায়নি",
+    "t": "they told us that they didn't want to explain"
+   },
+   {
+    "phrase": "S0211L02U04",
+    "k": "তারা আমাদের বলেছিল তারা এটা ব্যাখ্যা করতে চায়নি",
+    "t": "they told us they didn't want to explain this"
+   },
+   {
+    "phrase": "S0211L02U05",
+    "k": "তারা আমাদের বলেছিল তারা কিছু ব্যাখ্যা করতে চায়নি",
+    "t": "they told us they didn't want to explain anything"
+   }
+  ],
+  "S0228": [
+   {
+    "lego": "S0228L01",
+    "k": "সেই লোকটা",
+    "t": "that man",
+    "intro": "ইংরেজিে — 'সেই লোকটা' — যেমন — 'সেই লোকটা সবে কথা বলার অনুশীলন শুরু করেছে।' — হয়:"
+   },
+   {
+    "phrase": "S0228L01B01",
+    "k": "সেই লোকটা",
+    "t": "that man",
+    "same_as": "lego:S0228L01"
+   },
+   {
+    "phrase": "S0228L01B02",
+    "k": "সেই লোকটা এখানে",
+    "t": "that man is here"
+   },
+   {
+    "phrase": "S0228L01B03",
+    "k": "সেই লোকটা কথা বলতে চায়",
+    "t": "that man wants to speak"
+   },
+   {
+    "phrase": "S0228L01U01",
+    "k": "সেই লোকটা আমাকে সাহায্য করতে চায়",
+    "t": "that man wants to help me"
+   },
+   {
+    "phrase": "S0228L01U02",
+    "k": "সেই লোকটা আমাকে কিছু বলবে",
+    "t": "that man is going to tell me something"
+   },
+   {
+    "phrase": "S0228L01U03",
+    "k": "সেই লোকটা ইংরেজি শিখছে",
+    "t": "that man is learning English"
+   },
+   {
+    "delete": "S0228L01U04",
+    "why": "'that man has just started' uses L02's 'has just started' before L02 teaches it; the seed row S0228L02U04 carries it"
+   },
+   {
+    "lego": "S0228L02",
+    "k": "সবে কথা বলার অনুশীলন শুরু করেছে",
+    "t": "has just started to practise speaking",
+    "components": [
+     {
+      "known": "সবে",
+      "target": "just"
+     },
+     {
+      "known": "শুরু করেছে",
+      "target": "started"
+     },
+     {
+      "known": "কথা বলার অনুশীলন",
+      "target": "to practise speaking"
+     }
+    ],
+    "intro": "ইংরেজিে — 'সবে কথা বলার অনুশীলন শুরু করেছে' — হয়:"
+   },
+   {
+    "phrase": "S0228L02B02",
+    "k": "সবে কথা বলার অনুশীলন শুরু করেছে",
+    "t": "has just started to practise speaking",
+    "same_as": "lego:S0228L02"
+   },
+   {
+    "phrase": "S0228L02B03",
+    "k": "লোকটা সবে কথা বলার অনুশীলন শুরু করেছে",
+    "t": "the man has just started to practise speaking"
+   },
+   {
+    "phrase": "S0228L02U01",
+    "k": "আমি জানি সে সবে কথা বলার অনুশীলন শুরু করেছে",
+    "t": "I know he has just started to practise speaking"
+   },
+   {
+    "phrase": "S0228L02U03",
+    "k": "সে বলছে সে সবে কথা বলার অনুশীলন শুরু করেছে",
+    "t": "he says he has just started to practise speaking"
+   },
+   {
+    "phrase": "S0228L02U05",
+    "k": "আমরা জানি সেই লোকটা সবে কথা বলার অনুশীলন শুরু করেছে",
+    "t": "we know that man has just started to practise speaking"
+   }
+  ],
+  "S0573": [
+   {
+    "lego": "S0573L02",
+    "k": "ছুটিকে খুব বিশেষ করে তোলে",
+    "t": "makes the holidays very special",
+    "components": [
+     {
+      "known": "করে তোলে",
+      "target": "makes"
+     },
+     {
+      "known": "ছুটিকে",
+      "target": "the holidays"
+     },
+     {
+      "known": "খুব",
+      "target": "very"
+     },
+     {
+      "known": "বিশেষ",
+      "target": "special"
+     }
+    ],
+    "intro": "ইংরেজিে — 'ছুটিকে খুব বিশেষ করে তোলে' — যেমন — 'এটাই সেই জিনিস যা ছুটিকে খুব বিশেষ করে তোলে।' — হয়:"
+   },
+   {
+    "phrase": "S0573L02B01",
+    "k": "ছুটিকে খুব বিশেষ করে তোলে",
+    "t": "makes the holidays very special",
+    "same_as": "lego:S0573L02"
+   },
+   {
+    "phrase": "S0573L02B03",
+    "k": "এটা ছুটিকে খুব বিশেষ করে তোলে",
+    "t": "it makes the holidays very special"
+   },
+   {
+    "phrase": "S0573L02U01",
+    "t": "It's the kind of thing that makes the holidays very special.",
+    "same_as": "seed:573",
+    "why": "its Bengali is the seed's word for word, so ZUT gives it the seed's English"
+   },
+   {
+    "phrase": "S0573L02U02",
+    "k": "আমরা জানি এটা ছুটিকে খুব বিশেষ করে তোলে।",
+    "t": "we know it makes the holidays very special"
+   },
+   {
+    "phrase": "S0573L02U03",
+    "k": "সে জানে এটা ছুটিকে খুব বিশেষ করে তোলে।",
+    "t": "she knows it makes the holidays very special",
+    "why": "'she said it makes…' is already recorded in English only in other voices (EXISTS_IN_LANGUAGE); 'she knows' keeps the row's shape"
+   },
+   {
+    "phrase": "S0573L02U04",
+    "k": "আমার বাবা জানেন এটা ছুটিকে খুব বিশেষ করে তোলে।",
+    "t": "my father knows it makes the holidays very special"
+   },
+   {
+    "phrase": "S0573L02U05",
+    "k": "আমি জানি এটা ছুটিকে খুব বিশেষ করে তোলে।",
+    "t": "I know it makes the holidays very special"
+   }
+  ],
+  "S0398": [
+   {
+    "insert_lego": "S0398L03",
+    "k": "আরও ধৈর্যশীল হতে",
+    "t": "become more patient",
+    "type": "M",
+    "components": [
+     {
+      "known": "হতে",
+      "target": "become"
+     },
+     {
+      "known": "আরও",
+      "target": "more"
+     },
+     {
+      "known": "ধৈর্যশীল",
+      "target": "patient"
+     }
+    ],
+    "intro": "ইংরেজিে — 'আরও ধৈর্যশীল হতে' — যেমন — 'আমরা আমাদের সন্তানদের সাথে আরও ধৈর্যশীল হতে চাই।' — হয়:"
+   },
+   {
+    "insert_phrase": "S0398L03C01",
+    "role": "component",
+    "k": "হতে",
+    "t": "become",
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    }
+   },
+   {
+    "insert_phrase": "S0398L03C02",
+    "role": "component",
+    "k": "আরও",
+    "t": "more",
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    }
+   },
+   {
+    "insert_phrase": "S0398L03C03",
+    "role": "component",
+    "k": "ধৈর্যশীল",
+    "t": "patient",
+    "metadata": {
+     "buildup": "component",
+     "component_index": 2
+    }
+   },
+   {
+    "insert_phrase": "S0398L03B01",
+    "role": "build",
+    "k": "আরও ধৈর্যশীল হতে",
+    "t": "become more patient",
+    "same_as": "lego:S0398L03"
+   },
+   {
+    "insert_phrase": "S0398L03B02",
+    "role": "build",
+    "k": "আরও ধৈর্যশীল হতে চাই",
+    "t": "want to become more patient"
+   },
+   {
+    "insert_phrase": "S0398L03B03",
+    "role": "build",
+    "k": "আমি আরও ধৈর্যশীল হতে চাই",
+    "t": "I want to become more patient"
+   },
+   {
+    "insert_phrase": "S0398L03U01",
+    "role": "use",
+    "k": "আমরা আমাদের সন্তানদের সাথে আরও ধৈর্যশীল হতে চাই",
+    "t": "we want to become more patient with our children",
+    "same_as": "phrase:S0398L02U01",
+    "why": "moved from S0398L02U01, which used 'become more patient' before any LEGO taught it (L27, P26)"
+   },
+   {
+    "insert_phrase": "S0398L03U02",
+    "role": "use",
+    "k": "সে আরও ধৈর্যশীল হতে চায়",
+    "t": "she wants to become more patient"
+   },
+   {
+    "insert_phrase": "S0398L03U03",
+    "role": "use",
+    "k": "আমি তোমার সাথে আরও ধৈর্যশীল হতে চাই",
+    "t": "I want to become more patient with you"
+   },
+   {
+    "insert_phrase": "S0398L03U04",
+    "role": "use",
+    "k": "তারা আরও ধৈর্যশীল হতে চায়",
+    "t": "they want to become more patient"
+   },
+   {
+    "delete": "S0398L02U01",
+    "why": "moved to S0398L03U01 (its clips relinked there first)"
+   }
+  ]
+ }
+}
