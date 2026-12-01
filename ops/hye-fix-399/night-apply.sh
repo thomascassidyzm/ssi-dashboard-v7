@@ -4,7 +4,7 @@
 set -u
 cd "$(dirname "$0")/../.."
 LOG=~/ssi-evidence/ssi-dashboard-v7/ops/hye-fix-399/night-apply.log
-CS=ops/hye-fix-399/changesets/hye-399-text.changeset.jsonl
+CS=ops/hye-fix-399/changesets/hye-399-tonight.changeset.jsonl  # seeds, LEGOs, phrases whose audio fits the cap
 node tools/changeset/apply-changeset.cjs "$CS" --key kai --agent kai-399 >> "$LOG" 2>&1; rc=$?
 SUM=$(python3 -I -c "
 import json,collections,sys
