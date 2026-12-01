@@ -999,6 +999,8 @@ const rosterRows = computed(() => lines.value.map(l => ({
   // groups by its kind exactly as it always did.
   podSlug: l.podSlug || null,
   podTitle: l.podTitle || null,
+  // The pod scene: a pod English card other than Pod 1 is headed scene by scene (job #330·AN).
+  scene: l.scene == null ? null : l.scene,
   courseCode: l.courseCode || null,
   // HOW IT IS READ. The roster draws it so the two speeds of the minimal set
   // are told apart at a glance, and onNext acts on it below.
@@ -1222,8 +1224,16 @@ const rosterSections = computed(() => {
   // the wire (an older server, mid-deploy) keys on '' and gets one group, which
   // is exactly the single "POD-1" section that existed before.
   const byPod = new Map()
+  // A POD ENGLISH CARD OTHER THAN POD 1 (the health pod, Aran 2026-12-01, job #330·AN) is read scene by scene, so
+  // each of its scenes is a section of its own: "HEALTH POD ENGLISH · SCENE 3". Pod 1 English stays one section.
+  const byPodKnownScene = new Map()
   for (const row of rosterRows.value) {
-    if (row.kind === 'pod') {
+    if (row.kind === 'podknown' && row.podSlug && row.podSlug !== 'pod-1') {
+      const key = `${row.podSlug}:${row.scene == null ? '' : row.scene}`
+      const heading = `${podKnownTitle(row.podSlug, row.podTitle).toUpperCase()}${row.scene == null ? '' : ` · SCENE ${row.scene}`}`
+      if (!byPodKnownScene.has(key)) byPodKnownScene.set(key, { key: `podknown:${key}`, heading, blurb: 'The English of every line of this pod, every speaker, read once each at your natural pace. The speaker is named on each line.', rows: [] })
+      byPodKnownScene.get(key).rows.push(row)
+    } else if (row.kind === 'pod') {
       const key = row.podSlug || ''
       if (!byPod.has(key)) byPod.set(key, { key: `pod:${key}`, ...podSectionFor(row), rows: [] })
       byPod.get(key).rows.push(row)
@@ -1235,6 +1245,7 @@ const rosterSections = computed(() => {
     // The 'pod' slot in the order is where the pod groups go, in queue order.
     if (s.key === 'pod') { for (const g of byPod.values()) out.push(g); continue }
     const rows = byKind.get(s.key)
+    if (s.key === 'podknown') { if (rows.length) out.push({ ...s, rows }); for (const g of byPodKnownScene.values()) out.push(g); continue }
     if (rows.length && s.key === 'phrase' && phrasePlaceWords()) out.push({ ...s, heading: `PRACTICE PHRASES · ${phrasePlaceWords()}`, rows })
     else if (rows.length) out.push({ ...s, rows })
   }
@@ -1283,10 +1294,18 @@ const handedOnNotes = computed(() => handedOn.value
 
 // WHICH BODY OF WORK A LINE BELONGS TO, as the roster names it. One function,
 // so the map's headings and the stage's own words cannot drift apart.
+// THE NAME OF A POD ENGLISH CARD that is not Pod 1 (job #330·AN): the health pod is "Health pod English" (Aran's
+// words); any later pod is named by its own title.
+const PODKNOWN_TITLES = { health: 'Health pod English' }
+function podKnownTitle(podSlug, podTitle) {
+  return PODKNOWN_TITLES[podSlug] || `${podTitle || 'Pod'} English`
+}
+
 function sectionHeadingOf(line) {
   if (!line) return null
   const kind = sectionKeyOf(line)
   if (kind === 'pod') return podSectionFor(line).heading
+  if (kind === 'podknown' && line.podSlug && line.podSlug !== 'pod-1') return `${podKnownTitle(line.podSlug, line.podTitle).toUpperCase()}${line.scene == null ? '' : ` · SCENE ${line.scene}`}`
   const named = SECTION_ORDER.find(s => s.key === kind)
   return named ? named.heading : 'Everything else'
 }
@@ -1378,6 +1397,7 @@ function kindWordsFor(l) {
     const head = [e.set, e.n ? String(e.n) : null, e.why].filter(Boolean).join(' · ')
     return `${head}${e.was ? ` - replaces "${e.was}"` : ''}`
   }
+  if (l.kind === 'podknown' && l.podSlug && l.podSlug !== 'pod-1') return `${podKnownTitle(l.podSlug, l.podTitle)}${l.scene != null ? ` · scene ${l.scene}` : ''}${l.speaker ? ` · ${l.speaker}` : ''}`
   if (l.kind === 'podknown') return `Pod 1 English${l.speaker ? ` · ${l.speaker}` : ''} - North and South`
   if (l.kind === 'podswap') return `Pod 1 new words${l.speaker ? ` · ${l.speaker}` : ''}${l.replacesText ? ` - replaces "${l.replacesText}"` : ''}`
   if (l.kind === 'introsentence') {
@@ -3274,6 +3294,14 @@ function describeTrack(t) {
     }
   }
   // Read by the speaker's gender (Aran, 2026-10-29, job #562): the women's lines are Catrin's card.
+  if (t.kind === 'podknown' && t.podSlug && t.podSlug !== 'pod-1') {
+    const name = podKnownTitle(t.podSlug, t.podTitle)
+    return {
+      short: name, cls: 'k-sent',
+      title: name,
+      what: 'The English of every line of this pod, every speaker, scene by scene, read once each at your natural pace. The speaker is named on each line.',
+    }
+  }
   if (t.kind === 'podknown') {
     const which = t.speakerGender === 'f' ? 'female' : t.speakerGender === 'm' ? 'male' : null
     return {
