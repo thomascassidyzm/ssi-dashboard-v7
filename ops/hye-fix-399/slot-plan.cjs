@@ -15,6 +15,8 @@
 // Usage: node slot-plan.cjs <after.json> <change-rows.jsonl> <slots-census.json> <outDir>
 const fs = require('fs'); const path = require('path')
 const [afterFile, rowsFile, censusFile, outDir] = process.argv.slice(2)
+const { normalizeForDb } = require(path.join(__dirname, '../../services/shared/text-normalize.cjs'))
+const doorSame = (a, b) => normalizeForDb(String(a || '')) === normalizeForDb(String(b || ''))
 const norm = (s) => String(s ?? '').normalize('NFC').toLowerCase().replace(/[։՞՜՛՝,.!?«»"“”:;()]/g, ' ').replace(/\s+/g, ' ').trim()
 const after = JSON.parse(fs.readFileSync(afterFile, 'utf8')).seeds
 const live = new Map()
@@ -42,7 +44,8 @@ for (const r of rows) {
     const c = census.get(r.id)
     const oldSays = c ? (role === 'target1' ? c.t1_text : c.t2_text) ?? r.old : r.old
     const ref = r.level === 'seed' ? { seedNumber: L.seed } : r.level === 'lego' ? { legoId: r.id } : { phraseId: r.id }
-    if (oldId && norm(oldSays) === norm(row.target_text)) { links.push({ ...ref, role, audioId: oldId }); continue }
+    // the door's own comparison (link-clip.cjs): punctuation counts, so a clip lacking the new comma is NOT free
+    if (oldId && doorSame(oldSays, row.target_text)) { links.push({ ...ref, role, audioId: oldId }); continue }
     cost[r.level] += String(row.target_text).length
     if (r.level === 'seed') seeds.push([L.seed, role, row.target_text].join('\t'))
     else slots.push({ course: 'hye_for_eng', phraseId: r.level === 'lego' ? row.id : r.id, row: r.id, lego: r.level === 'lego' ? r.id : row.lego_id, seed: L.seed,
