@@ -33,6 +33,8 @@ export const BOOTH_POD_TITLES = {
   // the same words as the North English card's 'Health pod English' (#330·AN). The North health pod keeps
   // 'Health (scripts)' below.
   'cym_s_for_eng/health': { title: 'Health pod', dialect: 'South' },
+  // Pod 2 North on Aran's and Catrin's Welsh booths (job #387·AN).
+  'cym_n_for_eng/pod-2': { title: 'Pod 2', dialect: 'North' },
 }
 
 // Pods named by slug alone, whichever course holds them (no dialect to add).
