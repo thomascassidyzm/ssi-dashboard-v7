@@ -1,0 +1,1458 @@
+{
+ "event_id": "7bbc479f-a3e3-4219-a457-f70065e60491",
+ "undo_file": "2026-12-01T14-14-44-918Z-7bbc479f-a3e3-4219-a457-f70065e60491.json",
+ "ops": [
+  {
+   "op": "gender.update",
+   "id": "757aa266-1f7a-4d94-91b7-0a91187fb9cf",
+   "set": {
+    "original_text": "nous espérions nous sentir heureux de ça",
+    "expanded_f": "nous espérions nous sentir heureuses de ça",
+    "expanded_m": "nous espérions nous sentir heureux de ça"
+   }
+  },
+  {
+   "op": "gender.delete",
+   "id": "35f58f7b-ff3c-47ef-ab36-ee90754325c0"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0489L04U05",
+    "seed_number": 489,
+    "lego_index": 4,
+    "position": 12,
+    "known_text": "if you don't make me happy",
+    "target_text": "si tu ne me fais pas heureux",
+    "word_count": 28,
+    "lego_count": 6,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-23T02:16:39.899Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T02:16:39.949Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "577e147f-cd14-4502-a200-e399d058e583",
+    "target1_audio_id": "5996b215-1443-497f-ac9d-a868501f920a",
+    "target2_audio_id": "4cc4f8b8-93c1-4161-91fc-9f3eda1e58f8",
+    "qa_checked": null,
+    "target1_duration_ms": 1520,
+    "target2_duration_ms": 1416,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "if",
+      "legoId": "S0044L02",
+      "target": "si",
+      "isGhost": false
+     },
+     {
+      "known": "you don't make me",
+      "legoId": "S0489L04",
+      "target": " tu ne me fais pas",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " heureux",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 4202496,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0489L04U04",
+    "seed_number": 489,
+    "lego_index": 4,
+    "position": 11,
+    "known_text": "you don't make me very happy",
+    "target_text": "tu ne me fais pas très heureux",
+    "word_count": 30,
+    "lego_count": 6,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-23T02:16:39.899Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T02:16:39.949Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "590122ec-b26c-47e0-a239-949b96a2265c",
+    "target1_audio_id": "90ee70f1-0aa4-44a7-91d6-23be3d1b2655",
+    "target2_audio_id": "bec3c824-377c-4a9c-95b6-ce868119aa56",
+    "qa_checked": null,
+    "target1_duration_ms": 1520,
+    "target2_duration_ms": 1392,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "you don't make me",
+      "legoId": "S0489L04",
+      "target": "tu ne me fais pas",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "very",
+      "legoId": "S0330L02",
+      "target": " très",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " heureux",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 4194304,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0485L01U03",
+    "seed_number": 485,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "not happy at all",
+    "target_text": "pas heureux du tout",
+    "word_count": 19,
+    "lego_count": 4,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-23T02:09:02.119Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T02:09:02.156Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "e2706e6e-9bcb-4256-948c-cf82ea58b54e",
+    "target1_audio_id": "44e8eb21-0462-4514-bca5-99545fc017b5",
+    "target2_audio_id": "53ce3d58-2d60-4db0-ac3f-1edb4e7887dd",
+    "qa_checked": null,
+    "target1_duration_ms": 1040,
+    "target2_duration_ms": 984,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "pas",
+      "isGhost": true
+     },
+     {
+      "known": "happier",
+      "legoId": "S0485L01",
+      "target": " heureux",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " du",
+      "isGhost": true
+     },
+     {
+      "known": "all",
+      "legoId": "S0458L02",
+      "target": " tout",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2321,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 4194304,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0145L01U04",
+    "seed_number": 145,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "why are you not happy any more about this?",
+    "target_text": "pourquoi n'es-tu plus heureux à propos de cela ?",
+    "word_count": 48,
+    "lego_count": 9,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "pipeline": "backfill",
+     "scored_at": "2026-05-23T15:55:01.269Z",
+     "target_score": 7
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T15:55:01.312Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "df3d006f-ffa5-4f48-aba9-251b7d95a8c7",
+    "target1_audio_id": "f4427ec0-03b5-4398-bee4-23ba9f8cffb3",
+    "target2_audio_id": "53903420-713c-4a12-8a14-48ba1c6a881e",
+    "qa_checked": null,
+    "target1_duration_ms": 2328,
+    "target2_duration_ms": 2472,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "why are you not happy any more",
+      "legoId": "S0145L01",
+      "target": "pourquoi n'es-tu plus heureux",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " à",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " propos",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " de",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " cela",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 139984896,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0145L01U01",
+    "seed_number": 145,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "why are you not happy any more with me?",
+    "target_text": "pourquoi n'es-tu plus heureux avec moi ?",
+    "word_count": 40,
+    "lego_count": 9,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "pipeline": "backfill",
+     "scored_at": "2026-05-22T17:26:21.077Z",
+     "target_score": 9
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-22T17:26:21.117Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "6e50fc27-07c0-40b3-a18d-53e1a068d686",
+    "target1_audio_id": "41dfb0d3-c3fc-4a88-b683-9c7602a6ee6e",
+    "target2_audio_id": "9d855229-1098-42d7-8f69-d2fcd7430f43",
+    "qa_checked": null,
+    "target1_duration_ms": 1920,
+    "target2_duration_ms": 1992,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "why are you not happy any more",
+      "legoId": "S0145L01",
+      "target": "pourquoi n'es-tu plus heureux",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "with me",
+      "legoId": "S0015L02",
+      "target": " avec moi",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 139984896,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0106L02U07",
+    "seed_number": 106,
+    "lego_index": 2,
+    "position": 13,
+    "known_text": "we don't need to feel happy about the answer",
+    "target_text": "nous n'avons pas besoin de nous sentir heureux de la réponse",
+    "word_count": 61,
+    "lego_count": 9,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T01:26:30.426Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-11T01:26:34.648Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "bbf501b3-a287-4e50-a3ff-a5bafca3d078",
+    "target1_audio_id": "54014dbc-21f4-4866-bf98-cbd1cd0a52f4",
+    "target2_audio_id": "5f29c8ac-8e6f-41b2-b434-a02fe2701ad5",
+    "qa_checked": "2026-02-11T01:48:24.002Z",
+    "target1_duration_ms": 3280,
+    "target2_duration_ms": 3216,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "we don't need to",
+      "legoId": "S0106L01",
+      "target": "nous n'avons pas besoin de",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " nous",
+      "isGhost": true
+     },
+     {
+      "known": "feel happy",
+      "legoId": "S0106L02",
+      "target": " sentir heureux",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " de",
+      "isGhost": true
+     },
+     {
+      "known": "the answer",
+      "legoId": "S0105L03",
+      "target": " la réponse",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 4194336,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0599L04U04",
+    "seed_number": 599,
+    "lego_index": 4,
+    "position": 9,
+    "known_text": "if you'd told me I would have been happy",
+    "target_text": "si tu me l'avais dit j'aurais été content",
+    "word_count": 41,
+    "lego_count": 9,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-23T03:48:50.936Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T03:48:50.975Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "7a42b625-33bc-47f4-8714-3204592eb427",
+    "target1_audio_id": "f4f7c3e3-a187-4b46-98e1-08128590cd31",
+    "target2_audio_id": "0277452c-8058-4633-9de5-d0995f50c456",
+    "qa_checked": null,
+    "target1_duration_ms": 2080,
+    "target2_duration_ms": 2184,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "if you'd told me",
+      "legoId": "S0599L04",
+      "target": "si tu me l'avais dit",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "I would have been happy to",
+      "legoId": "S0599L03",
+      "target": " j'aurais été content",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 73728,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0599L04B03",
+    "seed_number": 599,
+    "lego_index": 4,
+    "position": 5,
+    "known_text": "I'd have been happy if you'd told me sooner",
+    "target_text": "j'aurais été content si tu me l'avais dit avant",
+    "word_count": 47,
+    "lego_count": 9,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T03:48:50.975Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "6024ccfc-4c53-42b7-bbb7-90d3e59e2986",
+    "target1_audio_id": "c958be0f-bd5a-485b-af64-f10cd598c6d4",
+    "target2_audio_id": "1ec7fae8-3151-45ad-b42d-ed09e47a08dc",
+    "qa_checked": null,
+    "target1_duration_ms": 2240,
+    "target2_duration_ms": 2256,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "I would have been happy to",
+      "legoId": "S0599L03",
+      "target": "j'aurais été content",
+      "isGhost": false
+     },
+     {
+      "known": "if you'd told me",
+      "legoId": "S0599L04",
+      "target": " si tu me l'avais dit",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "before",
+      "legoId": "S0404L04",
+      "target": " avant",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 134291456,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0599L02U03",
+    "seed_number": 599,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "are you happy?",
+    "target_text": "tu es content ?",
+    "word_count": 15,
+    "lego_count": 3,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-23T03:48:50.716Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T03:48:50.759Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "7f272b51-0511-4f83-8769-5fa299427ee6",
+    "target1_audio_id": "8b1710e5-f194-4d77-ba90-212a84271e43",
+    "target2_audio_id": "ce05a612-369a-48ee-a8f6-b65aed81379e",
+    "qa_checked": null,
+    "target1_duration_ms": 816,
+    "target2_duration_ms": 792,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "are you",
+      "legoId": "S0063L01",
+      "target": "tu es",
+      "isGhost": false
+     },
+     {
+      "known": "happy to",
+      "legoId": "S0599L02",
+      "target": " content",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 524288,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0599L02U02",
+    "seed_number": 599,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "he is happy today",
+    "target_text": "il est content aujourd'hui",
+    "word_count": 26,
+    "lego_count": 4,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-23T03:48:50.716Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T03:48:50.759Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "c3ccbfb2-8cad-4282-949b-8cb96be8bda8",
+    "target1_audio_id": "4ffc8d21-fd98-4f70-908e-03cd50e3dacd",
+    "target2_audio_id": "257feeae-1fc2-4cf2-acc5-1a256c450f5b",
+    "qa_checked": null,
+    "target1_duration_ms": 1368,
+    "target2_duration_ms": 1320,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "il",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " est",
+      "isGhost": true
+     },
+     {
+      "known": "happy to",
+      "legoId": "S0599L02",
+      "target": " content",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "today",
+      "legoId": "S0007L04",
+      "target": " aujourd'hui",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 134217728,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0456L01U03",
+    "seed_number": 456,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "he might be happy",
+    "target_text": "il pourrait être content",
+    "word_count": 24,
+    "lego_count": 4,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-23T01:41:31.360Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-23T01:41:31.401Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "80693b30-2474-4b77-8a21-3dd1312919f1",
+    "target1_audio_id": "310a6ce8-9ac8-49d4-8aa4-97351df85b6e",
+    "target2_audio_id": "82bbbdc9-3643-45b3-a57c-37eb3c5641ef",
+    "qa_checked": null,
+    "target1_duration_ms": 1248,
+    "target2_duration_ms": 1368,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "he might be",
+      "legoId": "S0456L01",
+      "target": "il pourrait être",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "happy to",
+      "legoId": "S0344L01",
+      "target": " content",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 128,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0244L01U06",
+    "seed_number": 244,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "I'm happy because I've already learnt a lot",
+    "target_text": "je suis content parce que j'ai déjà beaucoup appris",
+    "word_count": 52,
+    "lego_count": 8,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use",
+     "scored_at": "2026-02-11T01:27:08.174Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-11T01:27:12.398Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "known_audio_id": "48f77e5b-6f74-48fc-8b17-1703c39b8d51",
+    "target1_audio_id": "97816c79-5f85-4990-8e1d-a05f28be938d",
+    "target2_audio_id": "1e7642c7-f511-42d4-987f-50a283723f60",
+    "qa_checked": "2026-02-11T01:46:35.702Z",
+    "target1_duration_ms": 2664,
+    "target2_duration_ms": 2592,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "Je",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " suis",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " content",
+      "isGhost": true
+     },
+     {
+      "known": "because",
+      "legoId": "S0022L01",
+      "target": " parce que",
+      "isGhost": false
+     },
+     {
+      "known": "I've already learnt a lot",
+      "legoId": "S0244L01",
+      "target": " j'ai déjà beaucoup appris",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 402669568,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0218L01U07",
+    "seed_number": 218,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "I didn't do much but I'm happy",
+    "target_text": "je n'ai pas fait grand-chose mais je suis content",
+    "word_count": 50,
+    "lego_count": 7,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T01:27:02.729Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-11T01:27:06.953Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "5657b7ed-b37d-4741-a5ef-24148ae014b3",
+    "target1_audio_id": "f716a9d9-f938-4c6c-bd4a-1a38a0b6f5c0",
+    "target2_audio_id": "863ec4f4-944b-48d8-83d0-b23fcea66915",
+    "qa_checked": "2026-02-11T01:47:35.540Z",
+    "target1_duration_ms": 2304,
+    "target2_duration_ms": 2208,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "Je",
+      "isGhost": true
+     },
+     {
+      "known": "didn't do much",
+      "legoId": "S0218L01",
+      "target": " n'ai pas fait grand-chose",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "but",
+      "legoId": "S0019L01",
+      "target": " mais",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " je",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " suis",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " content",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 4210688,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0188L01U03",
+    "seed_number": 188,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "so I'm happy",
+    "target_text": "donc je suis content",
+    "word_count": 21,
+    "lego_count": 3,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use",
+     "scored_at": "2026-02-11T01:26:53.369Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-11T01:26:57.597Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": null,
+    "known_audio_id": "7dbf341b-5e1f-4c97-b2e9-3111cdd6b992",
+    "target1_audio_id": "845f4db9-71b3-4d81-8f4f-4eec3fef5227",
+    "target2_audio_id": "2a0d483c-00a4-4e86-ac8b-c23745d2a35a",
+    "qa_checked": "2026-02-11T01:47:25.795Z",
+    "target1_duration_ms": 1280,
+    "target2_duration_ms": 1176,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "so I",
+      "legoId": "S0188L01",
+      "target": "donc je",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " suis",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " content",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 0,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0168L01U03",
+    "seed_number": 168,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "and then I'll be happy",
+    "target_text": "et puis je serai content",
+    "word_count": 25,
+    "lego_count": 5,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 5,
+     "format": "build_use",
+     "scored_at": "2026-02-11T01:26:48.685Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-11T01:26:52.913Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": null,
+    "known_audio_id": "f51cef74-00f7-4e20-b770-30869ac9c704",
+    "target1_audio_id": "7b21b31b-a2c6-4189-8edc-c2fe7869912f",
+    "target2_audio_id": "40a77e7f-6a16-46ce-ac1d-d6ee2a920bbe",
+    "qa_checked": "2026-02-11T01:46:18.377Z",
+    "target1_duration_ms": 1360,
+    "target2_duration_ms": 1416,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "and then",
+      "legoId": "S0168L01",
+      "target": "et puis",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " je",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " serai",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " content",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 134217728,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0165L01U08",
+    "seed_number": 165,
+    "lego_index": 1,
+    "position": 11,
+    "known_text": "if that's true, I'm very happy",
+    "target_text": "si c'est vrai, je suis très content",
+    "word_count": 36,
+    "lego_count": 6,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 6,
+     "format": "build_use",
+     "scored_at": "2026-02-11T01:26:48.211Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-11T01:26:52.434Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "1da59c3a-153a-4d22-95d6-e9470058bbd0",
+    "target1_audio_id": "6be54319-37a3-44b9-9d75-40480b5f7b9e",
+    "target2_audio_id": "be59223b-79ac-47f3-9212-22c20d89604d",
+    "qa_checked": "2026-02-11T01:46:18.377Z",
+    "target1_duration_ms": 2240,
+    "target2_duration_ms": 2064,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "if",
+      "legoId": "S0044L02",
+      "target": "si",
+      "isGhost": false
+     },
+     {
+      "known": "it is",
+      "legoId": "S0049L01",
+      "target": " c'est",
+      "isGhost": false
+     },
+     {
+      "known": "true",
+      "legoId": "S0165L01",
+      "target": " vrai",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "I'm very happy with",
+      "legoId": "S0076L01",
+      "target": " je suis très content",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 8192,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0076L01U06",
+    "seed_number": 76,
+    "lego_index": 1,
+    "position": 13,
+    "known_text": "I think that I'm very happy",
+    "target_text": "je pense que je suis très content",
+    "word_count": 34,
+    "lego_count": 6,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T01:26:21.260Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-11T01:26:25.479Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "known_audio_id": "7da79fd4-313a-415c-9487-7b687d5f7272",
+    "target1_audio_id": "00eb7cbf-360f-4b01-b61e-279d9396c70a",
+    "target2_audio_id": "f811b998-e112-4f0e-9529-e966b55a9972",
+    "qa_checked": "2026-02-11T01:45:38.512Z",
+    "target1_duration_ms": 1680,
+    "target2_duration_ms": 1800,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "I think that",
+      "legoId": "S0047L01",
+      "target": "je pense que",
+      "isGhost": false
+     },
+     {
+      "known": "I'm very happy with",
+      "legoId": "S0076L01",
+      "target": " je suis très content",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 256,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "fra_for_eng:S0076L01U03",
+    "seed_number": 76,
+    "lego_index": 1,
+    "position": 10,
+    "known_text": "I'm very happy now",
+    "target_text": "je suis très content maintenant",
+    "word_count": 32,
+    "lego_count": 4,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T01:26:21.260Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-11T01:26:25.479Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": null,
+    "known_audio_id": "3f6bb1c9-22fb-4aa4-b664-c5c3128f82c0",
+    "target1_audio_id": "dfbe9dc6-6a24-45c9-bf1e-709a9af3862b",
+    "target2_audio_id": "96ebd8c2-d59b-41b1-b38e-008f9770ddfc",
+    "qa_checked": "2026-02-11T01:45:38.512Z",
+    "target1_duration_ms": 1584,
+    "target2_duration_ms": 1632,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "I'm very happy with",
+      "legoId": "S0076L01",
+      "target": "je suis très content",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "now",
+      "legoId": "S0001L05",
+      "target": " maintenant",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2410,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": 134217728,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0485L01U02",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0485L01U02",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0485L01U02",
+   "set": {
+    "known_text": "he's not happy",
+    "target_text": "il n'est pas heureux",
+    "known_audio_id": "02a3221c-ca19-4710-9a1e-801e919dcb4c",
+    "target1_audio_id": "956880df-7b45-4806-8798-fcf63da7b579",
+    "target2_audio_id": "276655b3-2ba7-4cf1-ad64-84ee89d87ee4",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "il",
+      "isGhost": true
+     },
+     {
+      "known": "isn't",
+      "legoId": "S0149L01",
+      "target": " n'est pas",
+      "isGhost": false
+     },
+     {
+      "known": "happier",
+      "legoId": "S0485L01",
+      "target": " heureux",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0485L01U01",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0485L01U01",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0485L01U01",
+   "set": {
+    "known_text": "he's very happy",
+    "target_text": "il est très heureux",
+    "known_audio_id": "0f166842-579a-470b-a136-46f9026a0f0f",
+    "target1_audio_id": "2cccf37b-24a6-4fb3-97b9-0c73b425dbf4",
+    "target2_audio_id": "9cf5c6f7-ad79-499e-9876-9a86d4ab523b",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "il",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " est",
+      "isGhost": true
+     },
+     {
+      "known": "very",
+      "legoId": "S0330L02",
+      "target": " très",
+      "isGhost": false
+     },
+     {
+      "known": "happier",
+      "legoId": "S0485L01",
+      "target": " heureux",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0485L01B03",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0485L01B03",
+   "set": {
+    "known_text": "not happy",
+    "target_text": "pas heureux",
+    "known_audio_id": "c5c5a0d6-c4ba-4d0f-ac8f-0c730f23913a",
+    "target1_audio_id": "3ad89ff8-6da3-44f7-bc0a-0d296490b5f1",
+    "target2_audio_id": "ecbb902d-a5be-4e47-9bc0-63a1de1d8be3",
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "pas",
+      "isGhost": true
+     },
+     {
+      "known": "happier",
+      "legoId": "S0485L01",
+      "target": " heureux",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -305,15 +305,6 @@
    "why": "seed 656 phrase S0656L01U16 had no female form"
   },
   {
-   "update": "3182a10a-a47b-4ddf-b2a9-88fc517b0ba4",
-   "set": {
-    "original_text": "ça commence à sembler plus facile et je suis content de ça",
-    "expanded_m": "ça commence à sembler plus facile et je suis content de ça",
-    "expanded_f": "ça commence à sembler plus facile et je suis contente de ça"
-   },
-   "why": "seed 122: expansion keyed 'Ça' (capital) never matched the row 'ça'"
-  },
-  {
    "update": "757aa266-1f7a-4d94-91b7-0a91187fb9cf",
    "set": {
     "original_text": "nous espérions nous sentir contents de ça",
@@ -329,5 +320,5 @@
    "why": "'I'm happy so far' = 'Je suis content jusqu'ici': bare happy on content in the SEED; the English cannot carry with/to/that without inventing words and the alternative is changing the seed French (heureux) — held per brief"
   }
  ],
- "gender_note": "S0110L03U03's new text already has its expansion (19c0e16f); the old heureux row 248c34c8 is left as it was"
+ "gender_note": "S0110L03U03's new text already has its expansion (19c0e16f); the old heureux row 248c34c8 is left as it was; seed 122's lowercase expansion 87ac12b7 was written by another process at 14:10:56Z (not this job), so the Ç row 3182a10a is left as it was"
 }
