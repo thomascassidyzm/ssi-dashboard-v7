@@ -1,0 +1,739 @@
+{
+ "fix": 1,
+ "event_id": "e2a28899-e52a-474d-9131-4dd4fc3dd2e9",
+ "undo_file_on_popty": "2026-12-01T18-46-29-431Z-e2a28899-e52a-474d-9131-4dd4fc3dd2e9.json",
+ "how_to_undo": "POST /api/production/fry_for_eng/edit-batch {\"ops\": <undo_ops>, \"apply\": true}",
+ "rows": [
+  {
+   "key": "S0018L01U01",
+   "fix": 1,
+   "old": [
+    "we want to speak Frisian with everyone else all day",
+    "wy wolle de hiele dei mei eltsenien oars Frysk prate"
+   ],
+   "new": [
+    "we want to speak Frisian with everyone all day",
+    "wy wolle de hiele dei mei eltsenien Frysk prate"
+   ],
+   "target1_before": "2087eaeb-0736-42f7-b400-fdc3b4aaf3f8",
+   "target1_after": "84f872fd-2676-4d33-806b-7251c3d06b28",
+   "known_before": "15e0c451-19f3-47a2-99e5-c8ec52a121e9",
+   "presentation_before": null
+  },
+  {
+   "key": "S0018L02B01",
+   "fix": 1,
+   "old": [
+    "to meet everyone else",
+    "eltsenien oars moetsje"
+   ],
+   "new": [
+    "to meet everyone",
+    "eltsenien moetsje"
+   ],
+   "target1_before": "e52937c4-d1bc-4fed-8e61-889e0da95d42",
+   "target1_after": "6e71d1ab-4543-4f7d-9378-cf494dc71515",
+   "known_before": "df2d703b-cdc1-42f1-a766-95881111310c",
+   "presentation_before": null
+  },
+  {
+   "key": "S0018L02U02",
+   "fix": 1,
+   "old": [
+    "I'm going to meet everyone else tomorrow",
+    "ik sil moarn eltsenien oars moetsje"
+   ],
+   "new": [
+    "I'm going to meet everyone tomorrow",
+    "ik sil moarn eltsenien moetsje"
+   ],
+   "target1_before": "7ef4c0f3-9012-4374-bc98-2fca2540b414",
+   "target1_after": "55985748-2098-4c22-adb4-08f7e0a9b233",
+   "known_before": "75998df1-5bd4-44a9-9d6b-45debf1dab6d",
+   "presentation_before": null
+  },
+  {
+   "key": "S0018L02U04",
+   "fix": 1,
+   "old": [
+    "I want to meet everyone else after you finish talking",
+    "ik wol eltsenien oars moetsje nei'tstû útpraat bist"
+   ],
+   "new": [
+    "I want to meet everyone after you finish talking",
+    "ik wol eltsenien moetsje nei'tstû útpraat bist"
+   ],
+   "target1_before": "55d5d072-95d9-48c0-a108-a0f6d280f3ca",
+   "target1_after": null,
+   "known_before": "9ea9fbc1-0cca-49c2-844c-5c878e565427",
+   "presentation_before": null
+  },
+  {
+   "key": "S0018L05U01",
+   "fix": 1,
+   "old": [
+    "he wants to speak with everyone else at six o'clock",
+    "hy wol om seis oere mei eltsenien oars prate"
+   ],
+   "new": [
+    "he wants to speak with everyone at six o'clock",
+    "hy wol om seis oere mei eltsenien prate"
+   ],
+   "target1_before": "a7b718da-84c6-4115-b918-338d51772788",
+   "target1_after": "c002c77c-b762-4bec-a85d-4f30584d38c2",
+   "known_before": "5c5dae85-5198-4181-b34b-3562020af348",
+   "presentation_before": null
+  },
+  {
+   "key": "S0019L01U02",
+   "fix": 1,
+   "old": [
+    "he wants to come back later on but not with everyone else",
+    "hy wol letter weromkomme mar net mei eltsenien oars"
+   ],
+   "new": [
+    "he wants to come back later on but not with everyone",
+    "hy wol letter weromkomme mar net mei eltsenien"
+   ],
+   "target1_before": "162832b8-c1aa-42e3-83fc-f9abdc7b10c2",
+   "target1_after": "b2d3c98e-1186-4ac0-bc11-adecb6effa23",
+   "known_before": "bf358c3b-a95a-4045-920d-20810dae8dda",
+   "presentation_before": null
+  },
+  {
+   "key": "S0020L01U06",
+   "fix": 1,
+   "old": [
+    "you want to speak Frisian with everyone else",
+    "dû wolst mei eltsenien oars Frysk prate"
+   ],
+   "new": [
+    "you want to speak Frisian with everyone",
+    "dû wolst mei eltsenien Frysk prate"
+   ],
+   "target1_before": "2cc4668a-6c4b-4a6c-ba52-950cb411eb1f",
+   "target1_after": "153e7ec9-f1bb-4422-9598-015f171bdda7",
+   "known_before": "7f13a2bb-b02e-4803-9b79-cdc391f1a662",
+   "presentation_before": null
+  },
+  {
+   "key": "S0021L02U03",
+   "fix": 1,
+   "old": [
+    "are you learning Frisian with everyone else tomorrow?",
+    "learstû moarn Frysk mei eltsenien oars?"
+   ],
+   "new": [
+    "are you learning Frisian with everyone tomorrow?",
+    "learstû moarn Frysk mei eltsenien?"
+   ],
+   "target1_before": "3cdf0afa-3fc4-4c0e-bb3e-8816cca451f9",
+   "target1_after": "26c1e147-d074-4e6a-939a-759debb380dd",
+   "known_before": "33a9a2ac-e394-4ad2-a796-ee3ed1c3e631",
+   "presentation_before": null
+  },
+  {
+   "key": "S0023L01U01",
+   "fix": 1,
+   "old": [
+    "he wants to come back soon with everyone else",
+    "hy wol aanst mei eltsenien oars weromkomme"
+   ],
+   "new": [
+    "he wants to come back soon with everyone",
+    "hy wol aanst mei eltsenien weromkomme"
+   ],
+   "target1_before": "bc49f871-f979-4bb2-b7b1-de43bf1e7b32",
+   "target1_after": "cad971eb-8198-4fbb-83f5-f730a7f5d74b",
+   "known_before": "c4e9362c-8553-44cb-b450-43c5da81945d",
+   "presentation_before": null
+  },
+  {
+   "key": "S0023L02U05",
+   "fix": 1,
+   "old": [
+    "I'm going to start tomorrow with everyone else",
+    "ik begjin moarn mei eltsenien oars"
+   ],
+   "new": [
+    "I'm going to start tomorrow with everyone",
+    "ik begjin moarn mei eltsenien"
+   ],
+   "target1_before": "773e3491-0b83-4251-93b5-ddf8fb3b1319",
+   "target1_after": "52d5dfcf-f02d-446c-b307-0fb04d3131b8",
+   "known_before": "f3153429-1d78-4a26-94bf-706408ab55cc",
+   "presentation_before": null
+  },
+  {
+   "key": "S0025L03U03",
+   "fix": 1,
+   "old": [
+    "she wants to go with everyone else this evening",
+    "sy wol fan 'e jûn mei eltsenien oars gean"
+   ],
+   "new": [
+    "she wants to go with everyone this evening",
+    "sy wol fan 'e jûn mei eltsenien gean"
+   ],
+   "target1_before": "4f674a2e-b54d-4b73-b436-7ce9bf014477",
+   "target1_after": "ff83f420-bddc-4451-87c1-48d62882bdaa",
+   "known_before": "4e739303-c1f6-441a-90e6-591ef3ba3983",
+   "presentation_before": null
+  },
+  {
+   "key": "S0028L01U03",
+   "fix": 1,
+   "old": [
+    "he wants to come back later on and it's useful to talk with everyone else",
+    "hy wol letter weromkomme en it is nuttich om mei eltsenien oars te praten"
+   ],
+   "new": [
+    "he wants to come back later on and it's useful to talk with everyone",
+    "hy wol letter weromkomme en it is nuttich om mei eltsenien te praten"
+   ],
+   "target1_before": "154afede-2fea-482f-9304-ab9f86cde88b",
+   "target1_after": "480e1ff0-da25-4fc4-9b93-328fd1f5f2d1",
+   "known_before": "3904330d-fe7f-49ab-88e0-515c119a65ce",
+   "presentation_before": null
+  },
+  {
+   "key": "S0029L02U02",
+   "fix": 1,
+   "old": [
+    "we want to meet each other this evening and I'm looking forward to talking with everyone else",
+    "wy wolle inoar fan 'e jûn moetsje en ik sjoch dernei út om mei eltsenien oars te praten"
+   ],
+   "new": [
+    "we want to meet each other this evening and I'm looking forward to talking with everyone",
+    "wy wolle inoar fan 'e jûn moetsje en ik sjoch dernei út om mei eltsenien te praten"
+   ],
+   "target1_before": "06128274-9b4d-4068-b564-f7f88bbd0fdb",
+   "target1_after": "9e3330dd-2430-475e-a7cd-6a33b16d5950",
+   "known_before": "4f49be13-13a0-4ab9-8ee6-4d7df7c1884a",
+   "presentation_before": null
+  },
+  {
+   "key": "S0033L02U06",
+   "fix": 1,
+   "old": [
+    "how long have you been learning Frisian with everyone else?",
+    "hoe lang learstû al Frysk mei eltsenien oars?"
+   ],
+   "new": [
+    "how long have you been learning Frisian with everyone?",
+    "hoe lang learstû al Frysk mei eltsenien?"
+   ],
+   "target1_before": "f16afda3-9e3c-44ca-bc06-24365baa695a",
+   "target1_after": "3edbf03e-a3c0-4e4b-ac62-8fc2e6ad9f53",
+   "known_before": "7decb7bd-d9a3-42de-bb28-0fb42c2d1797",
+   "presentation_before": null
+  },
+  {
+   "key": "S0035L02U08",
+   "fix": 1,
+   "old": [
+    "we want to read with everyone else tomorrow",
+    "wy wolle moarn mei eltsenien oars lêze"
+   ],
+   "new": [
+    "we want to read with everyone tomorrow",
+    "wy wolle moarn mei eltsenien lêze"
+   ],
+   "target1_before": "41a21de4-0c93-4170-9141-13834a5361d2",
+   "target1_after": "991d218b-dd9c-49ea-8c97-61afc25d7b63",
+   "known_before": "e3959144-e7df-43a5-89d8-cdebb68fb374",
+   "presentation_before": null
+  },
+  {
+   "key": "S0051L01U03",
+   "fix": 1,
+   "old": [
+    "it's like this, I enjoy talking with everyone else",
+    "it sit sa, ik hâld derfan om mei eltsenien oars te praten"
+   ],
+   "new": [
+    "it's like this, I enjoy talking with everyone",
+    "it sit sa, ik hâld derfan om mei eltsenien te praten"
+   ],
+   "target1_before": "556c404d-cbef-4a26-a64e-7b48ea22b249",
+   "target1_after": "6deac714-ec0a-4467-8cfe-2e5f64f28af5",
+   "known_before": "61a3883f-c329-48cc-ba40-eb92fbd5ceb6",
+   "presentation_before": null
+  },
+  {
+   "key": "S0082L01U04",
+   "fix": 1,
+   "old": [
+    "she wanted to wait for you with everyone else",
+    "sy woe mei eltsenien oars op dy wachtsje"
+   ],
+   "new": [
+    "she wanted to wait for you with everyone",
+    "sy woe mei eltsenien op dy wachtsje"
+   ],
+   "target1_before": "7a8b6619-9a69-4655-a554-880b1d9ccdbb",
+   "target1_after": "a3dee01a-2b8d-47e5-8c87-59e530af32a9",
+   "known_before": "62da4894-7e5f-4b12-b17f-31b622ca5d67",
+   "presentation_before": null
+  },
+  {
+   "key": "S0088L02B04",
+   "fix": 1,
+   "old": [
+    "she is nearly ready to talk with everyone else",
+    "sy is hast klear om te praten mei eltsenien oars"
+   ],
+   "new": [
+    "she is nearly ready to talk with everyone",
+    "sy is hast klear om te praten mei eltsenien"
+   ],
+   "target1_before": "d648b269-d27a-4f0f-9817-d44f7fcd6192",
+   "target1_after": "5f68b176-8561-4db6-aaef-cff6d6f0bf27",
+   "known_before": "123ad27a-0f36-460f-95ec-b49f7603a5c6",
+   "presentation_before": null
+  },
+  {
+   "key": "S0110L01B01",
+   "fix": 1,
+   "old": [
+    "we're friends with everyone else",
+    "wy binne freonen mei eltsenien oars"
+   ],
+   "new": [
+    "we're friends with everyone",
+    "wy binne freonen mei eltsenien"
+   ],
+   "target1_before": "7ef888ab-bf31-417b-815f-7ad1d24fa551",
+   "target1_after": "9149233b-b67f-417b-a412-8628f9703fb4",
+   "known_before": "e2d08bec-84a7-4910-a345-02867b2e4938",
+   "presentation_before": null
+  },
+  {
+   "key": "S0110L01U02",
+   "fix": 1,
+   "old": [
+    "I don't know those people but we're friends with everyone else",
+    "ik ken dy minsken net mar wy binne freonen mei eltsenien oars"
+   ],
+   "new": [
+    "I don't know those people but we're friends with everyone",
+    "ik ken dy minsken net mar wy binne freonen mei eltsenien"
+   ],
+   "target1_before": "a2e577b7-a81e-4d6e-bb20-f6313c1da638",
+   "target1_after": "3e088190-a093-4067-a0c4-10dc84081857",
+   "known_before": "91535730-27bb-40bd-a1df-5666fae05aa3",
+   "presentation_before": null
+  },
+  {
+   "key": "S0156L01U07",
+   "fix": 1,
+   "old": [
+    "he wants to go to a restaurant with everyone else",
+    "hy wol mei eltsenien oars nei in restaurant gean"
+   ],
+   "new": [
+    "he wants to go to a restaurant with everyone",
+    "hy wol mei eltsenien nei in restaurant gean"
+   ],
+   "target1_before": "ee473edf-3bb4-4aed-8ee8-9c97e850929e",
+   "target1_after": "00676148-c1be-4c3f-a851-4f0f26db277f",
+   "known_before": "fd593136-7c78-4c6b-bc51-59de960b75be",
+   "presentation_before": null
+  },
+  {
+   "key": "S0156L02U05",
+   "fix": 1,
+   "old": [
+    "she wants to go to a restaurant with everyone else",
+    "sy wol mei eltsenien oars nei in restaurant gean"
+   ],
+   "new": [
+    "she wants to go to a restaurant with everyone",
+    "sy wol mei eltsenien nei in restaurant gean"
+   ],
+   "target1_before": "5c26728c-2ab4-48da-8922-7f7aa873d220",
+   "target1_after": "0b3ca5d2-2418-447c-88c6-d9f807bdfd0c",
+   "known_before": "d4018a19-360f-43cc-bfae-3a6eb7a66231",
+   "presentation_before": null
+  },
+  {
+   "key": "S0167L01U06",
+   "fix": 1,
+   "old": [
+    "he wants to come back tomorrow afternoon with everyone else",
+    "hy wol moarntemiddei mei eltsenien oars weromkomme"
+   ],
+   "new": [
+    "he wants to come back tomorrow afternoon with everyone",
+    "hy wol moarntemiddei mei eltsenien weromkomme"
+   ],
+   "target1_before": "9ca11378-9ba3-44dc-b938-bfb393dd8f63",
+   "target1_after": "e809ef54-4ebe-4249-9387-81655d97c05b",
+   "known_before": "c3165844-1455-4fa7-9763-1ed6ae9e209a",
+   "presentation_before": null
+  },
+  {
+   "key": "S0168L02B03",
+   "fix": 1,
+   "old": [
+    "to be able to come and help with everyone else",
+    "mei eltsenien oars komme en helpe kinne"
+   ],
+   "new": [
+    "to be able to come and help with everyone",
+    "mei eltsenien komme en helpe kinne"
+   ],
+   "target1_before": "a52da93c-1dac-470d-949f-839a3a501e57",
+   "target1_after": "eccfff48-51c9-4c7c-a237-13f7972a883c",
+   "known_before": "471c3483-b7eb-47d0-9b0c-536a0429078f",
+   "presentation_before": null
+  },
+  {
+   "key": "S0168L03U01",
+   "fix": 1,
+   "old": [
+    "and then I'll come back later on with everyone else",
+    "en dan sil ik letter mei eltsenien oars weromkomme"
+   ],
+   "new": [
+    "and then I'll come back later on with everyone",
+    "en dan sil ik letter mei eltsenien weromkomme"
+   ],
+   "target1_before": "d31c780f-d487-4498-bd5d-4da30bbed801",
+   "target1_after": "67a38bb0-a39c-4e50-90dc-af6d295866c3",
+   "known_before": "412a06ce-7544-46c4-9130-c5b7341fa394",
+   "presentation_before": null
+  },
+  {
+   "key": "S0237L01B03",
+   "fix": 1,
+   "old": [
+    "to come back before the weekend with everyone else",
+    "foar it wykein mei eltsenien oars weromkomme"
+   ],
+   "new": [
+    "to come back before the weekend with everyone",
+    "foar it wykein mei eltsenien weromkomme"
+   ],
+   "target1_before": "6abc944a-4399-4015-8b86-593b8b8ba964",
+   "target1_after": "941a4677-0006-4999-973e-3cc489dea409",
+   "known_before": "4cce6104-b886-4f14-ad27-72258c5ca5ec",
+   "presentation_before": null
+  },
+  {
+   "key": "S0237L01U02",
+   "fix": 1,
+   "old": [
+    "do you want to come back before the weekend with everyone else?",
+    "wolstû foar it wykein mei eltsenien oars weromkomme?"
+   ],
+   "new": [
+    "do you want to come back before the weekend with everyone?",
+    "wolstû foar it wykein mei eltsenien weromkomme?"
+   ],
+   "target1_before": "e5ffa95e-081d-4ab0-9b86-ae125ed61483",
+   "target1_after": "4b7784c6-2050-4a86-bbc8-2642c09302f1",
+   "known_before": "0e7494b4-b8d8-4b48-90d8-8bf5435d4bb0",
+   "presentation_before": null
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0237L01U02",
+   "set": {
+    "known_text": "do you want to come back before the weekend with everyone else?",
+    "target_text": "wolstû foar it wykein mei eltsenien oars weromkomme?",
+    "known_audio_id": "0e7494b4-b8d8-4b48-90d8-8bf5435d4bb0",
+    "target1_audio_id": "e5ffa95e-081d-4ab0-9b86-ae125ed61483"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0237L01B03",
+   "set": {
+    "known_text": "to come back before the weekend with everyone else",
+    "target_text": "foar it wykein mei eltsenien oars weromkomme",
+    "known_audio_id": "4cce6104-b886-4f14-ad27-72258c5ca5ec",
+    "target1_audio_id": "6abc944a-4399-4015-8b86-593b8b8ba964"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0168L03U01",
+   "set": {
+    "known_text": "and then I'll come back later on with everyone else",
+    "target_text": "en dan sil ik letter mei eltsenien oars weromkomme",
+    "known_audio_id": "412a06ce-7544-46c4-9130-c5b7341fa394",
+    "target1_audio_id": "d31c780f-d487-4498-bd5d-4da30bbed801"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0168L02B03",
+   "set": {
+    "known_text": "to be able to come and help with everyone else",
+    "target_text": "mei eltsenien oars komme en helpe kinne",
+    "known_audio_id": "471c3483-b7eb-47d0-9b0c-536a0429078f",
+    "target1_audio_id": "a52da93c-1dac-470d-949f-839a3a501e57"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0167L01U06",
+   "set": {
+    "known_text": "he wants to come back tomorrow afternoon with everyone else",
+    "target_text": "hy wol moarntemiddei mei eltsenien oars weromkomme",
+    "known_audio_id": "c3165844-1455-4fa7-9763-1ed6ae9e209a",
+    "target1_audio_id": "9ca11378-9ba3-44dc-b938-bfb393dd8f63"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0156L02U05",
+   "set": {
+    "known_text": "she wants to go to a restaurant with everyone else",
+    "target_text": "sy wol mei eltsenien oars nei in restaurant gean",
+    "known_audio_id": "d4018a19-360f-43cc-bfae-3a6eb7a66231",
+    "target1_audio_id": "5c26728c-2ab4-48da-8922-7f7aa873d220"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0156L01U07",
+   "set": {
+    "known_text": "he wants to go to a restaurant with everyone else",
+    "target_text": "hy wol mei eltsenien oars nei in restaurant gean",
+    "known_audio_id": "fd593136-7c78-4c6b-bc51-59de960b75be",
+    "target1_audio_id": "ee473edf-3bb4-4aed-8ee8-9c97e850929e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0110L01U02",
+   "set": {
+    "known_text": "I don't know those people but we're friends with everyone else",
+    "target_text": "ik ken dy minsken net mar wy binne freonen mei eltsenien oars",
+    "known_audio_id": "91535730-27bb-40bd-a1df-5666fae05aa3",
+    "target1_audio_id": "a2e577b7-a81e-4d6e-bb20-f6313c1da638"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0110L01B01",
+   "set": {
+    "known_text": "we're friends with everyone else",
+    "target_text": "wy binne freonen mei eltsenien oars",
+    "known_audio_id": "e2d08bec-84a7-4910-a345-02867b2e4938",
+    "target1_audio_id": "7ef888ab-bf31-417b-815f-7ad1d24fa551"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0088L02B04",
+   "set": {
+    "known_text": "she is nearly ready to talk with everyone else",
+    "target_text": "sy is hast klear om te praten mei eltsenien oars",
+    "known_audio_id": "123ad27a-0f36-460f-95ec-b49f7603a5c6",
+    "target1_audio_id": "d648b269-d27a-4f0f-9817-d44f7fcd6192"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0082L01U04",
+   "set": {
+    "known_text": "she wanted to wait for you with everyone else",
+    "target_text": "sy woe mei eltsenien oars op dy wachtsje",
+    "known_audio_id": "62da4894-7e5f-4b12-b17f-31b622ca5d67",
+    "target1_audio_id": "7a8b6619-9a69-4655-a554-880b1d9ccdbb"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0051L01U03",
+   "set": {
+    "known_text": "it's like this, I enjoy talking with everyone else",
+    "target_text": "it sit sa, ik hâld derfan om mei eltsenien oars te praten",
+    "known_audio_id": "61a3883f-c329-48cc-ba40-eb92fbd5ceb6",
+    "target1_audio_id": "556c404d-cbef-4a26-a64e-7b48ea22b249"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0035L02U08",
+   "set": {
+    "known_text": "we want to read with everyone else tomorrow",
+    "target_text": "wy wolle moarn mei eltsenien oars lêze",
+    "known_audio_id": "e3959144-e7df-43a5-89d8-cdebb68fb374",
+    "target1_audio_id": "41a21de4-0c93-4170-9141-13834a5361d2"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0033L02U06",
+   "set": {
+    "known_text": "how long have you been learning Frisian with everyone else?",
+    "target_text": "hoe lang learstû al Frysk mei eltsenien oars?",
+    "known_audio_id": "7decb7bd-d9a3-42de-bb28-0fb42c2d1797",
+    "target1_audio_id": "f16afda3-9e3c-44ca-bc06-24365baa695a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0029L02U02",
+   "set": {
+    "known_text": "we want to meet each other this evening and I'm looking forward to talking with everyone else",
+    "target_text": "wy wolle inoar fan 'e jûn moetsje en ik sjoch dernei út om mei eltsenien oars te praten",
+    "known_audio_id": "4f49be13-13a0-4ab9-8ee6-4d7df7c1884a",
+    "target1_audio_id": "06128274-9b4d-4068-b564-f7f88bbd0fdb"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0028L01U03",
+   "set": {
+    "known_text": "he wants to come back later on and it's useful to talk with everyone else",
+    "target_text": "hy wol letter weromkomme en it is nuttich om mei eltsenien oars te praten",
+    "known_audio_id": "3904330d-fe7f-49ab-88e0-515c119a65ce",
+    "target1_audio_id": "154afede-2fea-482f-9304-ab9f86cde88b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0025L03U03",
+   "set": {
+    "known_text": "she wants to go with everyone else this evening",
+    "target_text": "sy wol fan 'e jûn mei eltsenien oars gean",
+    "known_audio_id": "4e739303-c1f6-441a-90e6-591ef3ba3983",
+    "target1_audio_id": "4f674a2e-b54d-4b73-b436-7ce9bf014477"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0023L02U05",
+   "set": {
+    "known_text": "I'm going to start tomorrow with everyone else",
+    "target_text": "ik begjin moarn mei eltsenien oars",
+    "known_audio_id": "f3153429-1d78-4a26-94bf-706408ab55cc",
+    "target1_audio_id": "773e3491-0b83-4251-93b5-ddf8fb3b1319"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0023L01U01",
+   "set": {
+    "known_text": "he wants to come back soon with everyone else",
+    "target_text": "hy wol aanst mei eltsenien oars weromkomme",
+    "known_audio_id": "c4e9362c-8553-44cb-b450-43c5da81945d",
+    "target1_audio_id": "bc49f871-f979-4bb2-b7b1-de43bf1e7b32"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0021L02U03",
+   "set": {
+    "known_text": "are you learning Frisian with everyone else tomorrow?",
+    "target_text": "learstû moarn Frysk mei eltsenien oars?",
+    "known_audio_id": "33a9a2ac-e394-4ad2-a796-ee3ed1c3e631",
+    "target1_audio_id": "3cdf0afa-3fc4-4c0e-bb3e-8816cca451f9"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0020L01U06",
+   "set": {
+    "known_text": "you want to speak Frisian with everyone else",
+    "target_text": "dû wolst mei eltsenien oars Frysk prate",
+    "known_audio_id": "7f13a2bb-b02e-4803-9b79-cdc391f1a662",
+    "target1_audio_id": "2cc4668a-6c4b-4a6c-ba52-950cb411eb1f"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0019L01U02",
+   "set": {
+    "known_text": "he wants to come back later on but not with everyone else",
+    "target_text": "hy wol letter weromkomme mar net mei eltsenien oars",
+    "known_audio_id": "bf358c3b-a95a-4045-920d-20810dae8dda",
+    "target1_audio_id": "162832b8-c1aa-42e3-83fc-f9abdc7b10c2"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L05U01",
+   "set": {
+    "known_text": "he wants to speak with everyone else at six o'clock",
+    "target_text": "hy wol om seis oere mei eltsenien oars prate",
+    "known_audio_id": "5c5dae85-5198-4181-b34b-3562020af348",
+    "target1_audio_id": "a7b718da-84c6-4115-b918-338d51772788"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L02U04",
+   "set": {
+    "known_text": "I want to meet everyone else after you finish talking",
+    "target_text": "ik wol eltsenien oars moetsje nei'tstû útpraat bist",
+    "known_audio_id": "9ea9fbc1-0cca-49c2-844c-5c878e565427",
+    "target1_audio_id": "55d5d072-95d9-48c0-a108-a0f6d280f3ca"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L02U02",
+   "set": {
+    "known_text": "I'm going to meet everyone else tomorrow",
+    "target_text": "ik sil moarn eltsenien oars moetsje",
+    "known_audio_id": "75998df1-5bd4-44a9-9d6b-45debf1dab6d",
+    "target1_audio_id": "7ef4c0f3-9012-4374-bc98-2fca2540b414"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L02B01",
+   "set": {
+    "known_text": "to meet everyone else",
+    "target_text": "eltsenien oars moetsje",
+    "known_audio_id": "df2d703b-cdc1-42f1-a766-95881111310c",
+    "target1_audio_id": "e52937c4-d1bc-4fed-8e61-889e0da95d42"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0018L01U01",
+   "set": {
+    "known_text": "we want to speak Frisian with everyone else all day",
+    "target_text": "wy wolle de hiele dei mei eltsenien oars Frysk prate",
+    "known_audio_id": "15e0c451-19f3-47a2-99e5-c8ec52a121e9",
+    "target1_audio_id": "2087eaeb-0736-42f7-b400-fdc3b4aaf3f8"
+   },
+   "restore": true
+  }
+ ]
+}

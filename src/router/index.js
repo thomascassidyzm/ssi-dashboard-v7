@@ -492,6 +492,15 @@ const routes = [
     // boothNav: Popty's own top bar, cut to this viewer's role, gone while the mic is live (job #411).
     meta: { title: 'Recording', public: true, boothNav: true }
   },
+  // TAKE REVIEW (cs #445): the same link-is-identity as the booth (its private key in ?k= or held
+  // from the booth), so an artist plays back their own takes, suspects first, and flags redos.
+  {
+    path: '/r/:voiceId/review',
+    name: 'TakeReview',
+    component: () => import('../views/recordist/TakeReview.vue'),
+    props: true,
+    meta: { title: 'Review your takes', public: true, boothNav: true }
+  },
 
   // ============================================
   // THE LOGIN DOOR ONTO THE BOOTH (Tom's ruling, 2026-09-02)

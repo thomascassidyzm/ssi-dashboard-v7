@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0522L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0522L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0522L02U04","set":{"known_text":"I know it was stupid, but I wanted to try","target_text":"so che è stato stupido, ma volevo provare"},"expect":{"known_text":"it was stupid to say it","target_text":"è stato stupido dirlo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0522L02U04","slot":"known","audio_id":"db28d220-2b16-456e-95ac-17e8e40abd3a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0522L02U04","slot":"target1","audio_id":"ee321dfe-26d5-4133-be61-a5ba1dd2ddc1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0522L02U04","slot":"target2","audio_id":"ef70a41d-a75a-49b6-996f-f730b4d19998"}

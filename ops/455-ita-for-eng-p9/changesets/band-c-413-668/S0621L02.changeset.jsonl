@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0621L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0621L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.635Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0621L02U03","set":{"known_text":"I'm afraid to tell her the truth","target_text":"temo di dirle la verità"},"expect":{"known_text":"he told me to tell her","target_text":"mi ha detto di dirle"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0621L02U03","slot":"known","audio_id":"98514353-2a75-4367-be08-d23ed08372e3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0621L02U03","slot":"target1","audio_id":"fea8c0f5-bd45-42d9-9dd8-16c783549977"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0621L02U03","slot":"target2","audio_id":"334b1469-87ba-4428-b957-b935c4e9aaaf"}

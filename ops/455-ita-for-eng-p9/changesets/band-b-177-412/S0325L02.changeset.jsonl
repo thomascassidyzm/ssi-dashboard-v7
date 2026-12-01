@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0325L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0325L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.401Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0325L02U03","set":{"known_text":"we need to discuss the possible problems","target_text":"dobbiamo discutere i possibili problemi"},"expect":{"known_text":"there are possible problems here","target_text":"ci sono possibili problemi qui"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L02U03","slot":"known","audio_id":"129a8585-818e-4c7a-bd09-f62eb7e8bcd7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L02U03","slot":"target1","audio_id":"f1c692f7-74ae-494f-bf2b-e35d21a16e8a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L02U03","slot":"target2","audio_id":"40f9092e-85bf-407f-8e1f-7dc14d46c300"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0325L02U04","set":{"known_text":"can you tell me if there are possible problems with the car?","target_text":"puoi dirmi se ci sono possibili problemi con la macchina?"},"expect":{"known_text":"there are possible problems now","target_text":"ci sono possibili problemi adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L02U04","slot":"known","audio_id":"fd8612a9-0589-42ad-a3d0-c92116b4c21d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L02U04","slot":"target1","audio_id":"6abdc26f-256d-4828-aebb-0b780ae4f7e3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L02U04","slot":"target2","audio_id":"8cbd812d-8dcc-4f7c-bba6-24c8255d7f0c"}

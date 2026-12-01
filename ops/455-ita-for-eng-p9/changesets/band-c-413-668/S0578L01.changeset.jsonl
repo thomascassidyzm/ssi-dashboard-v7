@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0578L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0578L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0578L01U05","set":{"known_text":"the water is warmer today","target_text":"l'acqua è più calda oggi"},"expect":{"known_text":"it's warmer outdoors","target_text":"è più calda all'aperto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0578L01U05","slot":"known","audio_id":"f14c818e-be8f-4989-904e-37dc77c1a804"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0578L01U05","slot":"target1","audio_id":"2635b477-987c-48ff-a8ac-772cd214ded3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0578L01U05","slot":"target2","audio_id":"84a87f71-febb-468c-abd5-7e5168c0b360"}

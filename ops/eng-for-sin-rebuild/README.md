@@ -35,6 +35,34 @@ The English target side is NOT touched; where an English row is itself wrong it 
 | a lot / very / at all / rather | ගොඩක් / හරිම / කොහෙත්ම / තරමක් | replaces bare ගොඩ. |
 | old (thing / person) | පරණ / වයසයි | Madura "old": පරණ, වයසක; පරාණ is not listed. |
 | to V | V-න්න | the -න්නයි / -න්නේ forms were calques of "to". |
+| have to | dative + V-න්න වෙනවා (past වුණා) | obligation from circumstance (Gair & Paolillo 1997); kept apart from should (nominative + ඕනේ) and need (අවශ්‍යයි). |
+| shouldn't / shouldn't we? | V-න්න හොඳ නෑ / V-න්න ඕනේ නැද්ද? | spoken advice-negative; V-න්න ඕනේ නෑ reads "don't have to / don't want". (band 0401-0500) |
+| can / could / will be able / can't | V-න්න පුළුවන් / පුළුවන් වෙයි / බෑ, බැරි වුණා, බැරි වෙයි | replaces ලැබෙනවා ("is received") used for ability. V-න්න ලැබෙනවා stays only for "get to V" (permission/opportunity). |
+| X wanted Y to V | Y V-න්න X-ට ඕනේ වුණා | dative desire over a clause (pilot S0346); replaces ලවා … ඕනේ කළේ. (cs #207) |
+| he said that he… | තමන් / තමන්ට … කියලා ඔහු කිව්වා | co-referent subject of a reported clause (Gair & Paolillo, reflexive තමන්). |
+| who said / what X said | කියපු / X කියපු දේ | relative participle; bare finite කිව්ව is never a relative. |
+| can / can't / couldn't / could (maybe) | පුළුවන් / බෑ / බැරි වුණා / පුළුවන් වෙයි | replaces ලැබෙනවා/ලැබෙන්නේ නෑ for ability; "can't have it" keeps ඔහුට ඒක ලැබෙන්නේ නෑ (pilot S0352). |
+| put / bring / use / call | තියන්න / ගේන්න / පාවිච්චි කරන්න / කෝල් කරන්න | spoken verbs; කතා කරන්න stays "speak/talk". |
+| with X (company) / talk with X | X එක්ක / Xත් එක්ක කතා කරන්න | ලවා is the causative; "talk to X" (S0355) = X එක්ක, so "talk with" takes -ත් (ZUT). |
+| more / most important / same | වැඩිපුර / වැදගත්ම / එකම | ගොඩ is not "more"; ඒකම is "that very one". |
+| I'm sure | මට විශ්වාසයි | dative experiencer; "මම විශ්වාස" has no predicate. |
+| nobody / anyone (positive) | කවුරුවත් (+neg verb; dative කාටවත්) / ඕනෑම කෙනෙක් | කිසිම needs a negative verb. |
+| woman / old person / child / hair | ගෑනු කෙනා / වයසක / ළමයා / කොණ්ඩේ | spoken forms; ගැහැණිය, ස්ත්‍රිය, මහලු, ළමා, කෙස් are written register. |
+| wearing X (clothes) / having X | X ඇඳපු / X තියෙන | ඇති is written register. |
+| enjoy / I'd like to V | ආසයි / මට V-න්න ආසයි | |
+| tonight / this evening | අද රෑ / අද හවස | |
+| wanted | dative + ඕනේ වුණා / වුණේ නෑ (never ඕනේ හිතුනා) | band 0001-0100. |
+| must / have to | අනිවාර්යයෙන්ම + V-න්න ඕනේ / dative + V-න්න වෙනවා | kept apart from should (nominative + ඕනේ). shouldn't = V-න්න හොඳ නෑ. |
+| I'd like / enjoy / fun | මට ආසයි / රස විඳිනවා / විනෝදයි | like stays කැමතියි. |
+| I'm not sure / I don't know | මට විශ්වාස නෑ / මම දන්නේ නෑ | two prompts, two targets. |
+| I think X / I think that X | මම හිතන්නේ X / X කියලා මම හිතනවා | S0163 teaches the first. |
+| tell / say; ask (S0099) / ask (S0030); truth / true | පවසන්න / කියන්න; විමසන්න / අහන්න; ඇත්ත කතාව / ඇත්ත | bare pairs collided under ZUT. |
+| will / I'll / would be | -යි (වැඩ කරයි, වෙයි) / -න්නම් / වෙයි | Gair & Paolillo 1997, potential -යි. |
+| was V-ing / used to | V-මින් හිටියා / ඉස්සර + past | කලින් is "early" (S0139); earlier = මීට කලින්. |
+| sorry / I'm afraid / excuse me | කණගාටුයි / සමාවෙන්න | the old කනගාටුයි for "afraid" differed from "sorry" only in spelling. |
+| don't mind / don't care; no problem | අකමැත්තක් නෑ / කමක් නෑ; ප්‍රශ්නයක් නෑ | |
+| too much / too many; so far; in time | ඕනෑවට වඩා; මේ වෙනකම්; වෙලාවට | ඉක්මනින් is "quickly". |
+| friend; car; pub; head; brain; busy | යාළුවා; කාර් එක; පබ් එක; ඔළුව; මොළය; බිසී | spoken words (Madura gives the written ones: මිතුරා, කාර්යබහුල). |
 
 ## Learner progress
 Seed/LEGO/phrase ids, English targets and teaching order are unchanged; only the prompt the learner hears is re-said.

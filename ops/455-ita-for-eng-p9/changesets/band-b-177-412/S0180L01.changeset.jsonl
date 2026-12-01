@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0180L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0180L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0180L01U04","set":{"known_text":"my book is very interesting","target_text":"il mio libro è molto interessante"},"expect":{"known_text":"I want to read my book","target_text":"voglio leggere il mio libro"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L01U04","slot":"known","audio_id":"68c46d35-b053-4201-b56c-c858eeae468d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L01U04","slot":"target1","audio_id":"1b0db39d-39d3-4a6d-94cd-5ef0bb036aad"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L01U04","slot":"target2","audio_id":"73c8211b-c36d-42de-ad92-990c69489cc4"}

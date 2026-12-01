@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0061L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0061L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0061L02U04","set":{"known_text":"I know what I mean, but I can't say it","target_text":"so quello che intendo, ma non riesco a dirlo"},"expect":{"known_text":"you can say it now","target_text":"puoi dirlo adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0061L02U04","slot":"known","audio_id":"f10ad2d2-81ea-4be5-9c42-1092c09a16c0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0061L02U04","slot":"target1","audio_id":"a060dc82-f417-4249-a5ac-3f1b7887ee4e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0061L02U04","slot":"target2","audio_id":"8e707005-ec46-42bb-9093-d3d02fccba72"}

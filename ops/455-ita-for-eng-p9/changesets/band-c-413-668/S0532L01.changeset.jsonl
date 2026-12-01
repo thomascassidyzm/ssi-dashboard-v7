@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0532L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0532L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.632Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0532L01U03","set":{"known_text":"we can't go unless they're ready","target_text":"non possiamo andare a meno che siano pronti"},"expect":{"known_text":"unless they're all there","target_text":"a meno che siano tutti lì"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0532L01U03","slot":"known","audio_id":"0757dbb8-5fe9-47ab-8e7d-d1e4a8a68c22"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0532L01U03","slot":"target1","audio_id":"50724f08-f54c-44f0-98e2-02125589f6d9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0532L01U03","slot":"target2","audio_id":"fc7648c3-6bd1-4474-92ae-ccefcb33ea2e"}

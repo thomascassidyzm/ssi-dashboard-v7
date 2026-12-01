@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0561L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0561L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0561L03U03","set":{"known_text":"I don't care if they're not ready","target_text":"non mi importa se non sono pronti"},"expect":{"known_text":"I don't care if it's ugly","target_text":"non mi importa se è brutta"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L03U03","slot":"known","audio_id":"109047b1-3dc0-4565-a08f-e6d0c802c028"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L03U03","slot":"target1","audio_id":"3f103627-4c70-4cf0-a0b2-29bef6b3d728"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L03U03","slot":"target2","audio_id":"bf47792c-4266-4877-b15d-703ee4a1b691"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0561L03U04","set":{"known_text":"I don't care if he's angry with me","target_text":"non mi importa se è arrabbiato con me"},"expect":{"known_text":"I don't care if it's here","target_text":"non mi importa se è qui"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L03U04","slot":"known","audio_id":"80b1e77d-968a-4d23-85f5-ac19373f30f7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L03U04","slot":"target1","audio_id":"d5b4190c-ebd6-439d-b81e-e961c0cadab3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L03U04","slot":"target2","audio_id":"bc0ed938-b63d-44b8-84de-e5f297b309e5"}

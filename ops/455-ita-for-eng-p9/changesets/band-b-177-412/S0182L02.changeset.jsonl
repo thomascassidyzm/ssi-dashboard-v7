@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0182L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0182L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0182L02U03","set":{"known_text":"I'm looking for my book, did you see it anywhere?","target_text":"sto cercando il mio libro, l'hai visto da qualche parte?"},"expect":{"known_text":"did you see this anywhere?","target_text":"hai visto questo da qualche parte?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0182L02U03","slot":"known","audio_id":"282729b8-0469-49f4-bac4-ecc68b4944a6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0182L02U03","slot":"target1","audio_id":"065297c5-0935-468d-9c3e-5dc9b19535a1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0182L02U03","slot":"target2","audio_id":"5501349c-37b4-4a54-8195-050fc9d2934b"}

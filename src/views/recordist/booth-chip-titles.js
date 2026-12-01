@@ -29,6 +29,12 @@ export const BOOTH_POD_TITLES = {
   // 'Pod 1' — its display name (Kai and Aran, 2026-10-16, job #247; was 'Welsh Pod1').
   'cym_n_for_eng/pod-1': { title: 'Pod 1', dialect: 'North' },
   'cym_s_for_eng/pod-1': { title: 'Pod 1', dialect: 'South' },
+  // The South health pod on Dan's and Eleri's booths (Aran, 2026-12-01, d15, job #348·AN): 'Health pod',
+  // the same words as the North English card's 'Health pod English' (#330·AN). The North health pod keeps
+  // 'Health (scripts)' below.
+  'cym_s_for_eng/health': { title: 'Health pod', dialect: 'South' },
+  // Pod 2 North on Aran's and Catrin's Welsh booths (job #387·AN).
+  'cym_n_for_eng/pod-2': { title: 'Pod 2', dialect: 'North' },
 }
 
 // Pods named by slug alone, whichever course holds them (no dialect to add).
@@ -65,9 +71,10 @@ export function boothPodChip({ courseCode, podSlug, podTitle } = {}, allKeys = [
 // keeps the heading it always had. A heading is keyed by pod slug alone (the
 // queue's pod groups span courses), so it never adds the dialect.
 export function boothPodHeading({ courseCode, podSlug } = {}) {
-  if (BOOTH_POD_SLUG_TITLES[podSlug]) return BOOTH_POD_SLUG_TITLES[podSlug]
+  // A course's own name for its pod wins over the slug-wide one (cym_s_for_eng/health, job #348·AN).
   const entry = BOOTH_POD_TITLES[`${courseCode}/${podSlug}`]
-  return entry ? entry.title : null
+  if (entry) return entry.title
+  return BOOTH_POD_SLUG_TITLES[podSlug] || null
 }
 
 // Where a course's own name is wanted in a sentence ("Pass 1 of 2 · New Welsh —

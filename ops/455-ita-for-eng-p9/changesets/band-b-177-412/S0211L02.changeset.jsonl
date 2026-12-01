@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0211L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0211L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.396Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0211L02U02","set":{"known_text":"they wanted to help me because I felt tired","target_text":"volevano aiutarmi perché mi sentivo stanco"},"expect":{"known_text":"they wanted to help me","target_text":"volevano aiutarmi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0211L02U02","slot":"known","audio_id":"dcf8c6d6-8d96-4686-8786-186cfe10c9d9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0211L02U02","slot":"target1","audio_id":"fdad8ccf-b992-461f-9a21-93560a9e6ea4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0211L02U02","slot":"target2","audio_id":"75b4ec95-d062-4f01-b0ec-a64d79773f3a"}

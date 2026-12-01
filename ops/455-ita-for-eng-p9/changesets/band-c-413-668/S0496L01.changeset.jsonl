@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0496L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0496L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0496L01U05","set":{"known_text":"do you really want to go home now?","target_text":"vuoi davvero tornare a casa adesso?"},"expect":{"known_text":"he really wants to go","target_text":"vuole davvero andare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U05","slot":"known","audio_id":"59c2226e-8791-424c-8129-100909d0f4a5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U05","slot":"target1","audio_id":"20270535-1a12-4ff6-bfe4-0facc6a30e9c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U05","slot":"target2","audio_id":"cc596e2c-63e8-4cd0-adc5-233154d15d8b"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0496L01U09","set":{"known_text":"what you said is really interesting","target_text":"quello che hai detto è davvero interessante"},"expect":{"known_text":"that's really interesting","target_text":"è davvero interessante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U09","slot":"known","audio_id":"7c36cf46-1eda-43ad-88a4-62bbe702c839"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U09","slot":"target1","audio_id":"9dc04bec-db12-4e42-bbc7-d0f87f05a690"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U09","slot":"target2","audio_id":"1196fa42-2a60-4ff8-96e2-7eb5de9223a1"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0496L01U10","set":{"known_text":"I really need to go home","target_text":"ho davvero bisogno di tornare a casa"},"expect":{"known_text":"it's really important","target_text":"è davvero importante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U10","slot":"known","audio_id":"f54d59ea-be5f-4a84-9016-4887f0a5e1f7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U10","slot":"target1","audio_id":"6e3f2fa8-67e4-4c6e-b78b-5faae6603fd5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L01U10","slot":"target2","audio_id":"af6a578c-25b7-4c2b-b301-36879060f3b9"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0183L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0183L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0183L02U03","set":{"known_text":"I'm afraid I haven't seen them, but I can help you","target_text":"temo di non averle viste, ma posso aiutarti"},"expect":{"known_text":"I'm afraid I haven't seen them before","target_text":"temo di non averle viste prima"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0183L02U03","slot":"known","audio_id":"6097ae72-abee-41c0-b9e7-439a239cd959"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0183L02U03","slot":"target1","audio_id":"a2aa59da-2f64-4e30-bed7-0142f5643cee"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0183L02U03","slot":"target2","audio_id":"f9bc7abe-1a33-457e-86f8-810130faf712"}

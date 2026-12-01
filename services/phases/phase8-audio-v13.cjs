@@ -152,6 +152,7 @@ const knownVoiceEntryForClip = knownVoiceGender.knownVoiceEntryForClip
 const knownVoiceIdForClip = knownVoiceGender.knownVoiceIdForClip
 const { knownGenderVoiceId } = require('../shared/render-known-gender-voice.cjs')
 const { podLineVoice, clipColumnFor, castFor, englishPodKnownVoice } = require('../shared/pod-line-voice.cjs')
+const aranCloneStandIn = require('../shared/aran-clone-standin.cjs') // pod stand-in voices (job #334·AN)
 const { EXPECTED_ENGLISH_TARGET } = require('../shared/resolve-voice.cjs')
 const { characterSex } = require('../shared/pod-character-voice.cjs')
 const { isWelshCourse } = require('../shared/welsh-no-tom-clone.cjs')
@@ -5761,7 +5762,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
       // route's existing re-record authority that may let a second performance past it.
       clipsInLanguage: (want) => require('../shared/clip-library.cjs').existingClipsInLanguage(want),
       rerecordGranted: (want) => require('../shared/rerecord-gate.cjs').rerecordGranted(want),
-      resolve: async ({ courseCode, role, language, voiceId, trial, text, legoId, podSentenceId, podRecast, podSide }) => {
+      resolve: async ({ courseCode, role, language, voiceId, trial, text, legoId, podSentenceId, podRecast, podCast, podSide }) => {
         // A human-voice course is refused whole, except its English known slot: Tom 2026-11-08 (r-2026-11-08-welsh-courses-
         // the-welsh-stays-human) for every cym_* course, and before it Aran 2026-10-29 (job #557) for nv2/sv2 in his own clone.
         // The slot's language is the one stated, else the role's own side, which needs the course row — so Breton and pdc are
@@ -5788,7 +5789,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
           const col = clipColumnFor(role)
           const { data: nowClip, error: clipErr } = podLine && col && podLine[col] ? await supabase.from('course_audio').select('voice_id').eq('id', podLine[col]).maybeSingle() : { data: null, error: null }
           if (clipErr) throw new Error(`course_audio unreadable: ${clipErr.message}`)
-          podVoice = podLineVoice({ pod: podRow, sentence: podLine || null, role, courseCode, currentClipVoice: (nowClip && nowClip.voice_id) || null })
+          podVoice = podLineVoice({ pod: podRow, sentence: podLine || null, role, courseCode, currentClipVoice: (nowClip && nowClip.voice_id) || null, preferCast: podCast === true && !podRecast /* cs #383·AN */ })
           // RECAST (job #799, Watson for Tom under r-2026-10-29 / r-2026-11-02 "re-voicing a course with its new cast … just do it"):
           // a scene whose clips are in retired or uncast voices is re-voiced WHOLE in the course's CURRENT cast, at the speaker's
           // gender — target side: resolveVoice for target1 (f) / target2 (m), the very answer the door enforces for slots; known
@@ -5814,13 +5815,24 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
           // ENGLISH POD VOICES (job #905, r-2026-11-08): a pod line's English is Charlotte (f) / Tom-006 (m) or a human take. A line
           // whose current clip is any other synthetic voice (Gemma, Olivia, an old Tom clone) is re-voiced in the pair voice of its
           // speaker's gender, not kept in that voice — "the voice the line already speaks in" must not carry a wrong voice forward.
+          // THE STAND-IN PODS (job #334·AN, aran-clone-standin.cjs POD_STANDIN_PODS): a line with NO English clip yet takes the
+          // pod cast's voice, and that cast names a HUMAN reader (Aran / Catrin) whose take does not exist — TTS cannot speak it.
+          // On these pods only, that empty line is spoken by the stand-in clone of its character's sex (Aran PRO / Catrin's clone)
+          // until the reader's own take replaces it. A line that already has a clip keeps that clip's voice, as everywhere.
+          if (role === 'known' && toIso3(course.known_lang) === 'eng' && podVoice.source === 'pod-cast' && /^human_/i.test(String(podVoice.voiceId))
+            && aranCloneStandIn.isPodStandInPod(podRow && podRow.id)) {
+            const ch = await loadPodCharacter(supabase, podSentenceId)
+            const v = aranCloneStandIn.podStandInVoice({ podId: podRow.id, gender: ch && ch.sex })
+            if (!v) throw new RenderRequestError(`${podSentenceId}: speaker "${podLine.speaker}" has no known sex — cannot choose its English stand-in`, 409, 'POD_UNCAST')
+            podVoice = { ...podVoice, voiceId: v, source: 'pod-standin' }
+          }
           if (role === 'known' && toIso3(course.known_lang) === 'eng' && !/^human_/i.test(String(podVoice.voiceId))) {
             // The speaker's sex is the CHARACTER's (job #932): its human Welsh voices first, the cast map only when none is known.
             const ch = await loadPodCharacter(supabase, podSentenceId)
             const castG = ch && ch.sex ? ch.sex : (castFor(podRow && podRow.speakers, podLine && podLine.speaker) || {}).gender
             const g = castG === 'f' || castG === 'm' ? castG : null
-            if (englishPodKnownVoice({ courseCode, voiceId: podVoice.voiceId, gender: g }).refuse && g) {
-              const pair = englishPodKnownVoice({ courseCode, voiceId: null, gender: g })
+            if (englishPodKnownVoice({ courseCode, voiceId: podVoice.voiceId, gender: g, podId: podRow && podRow.id }).refuse && g) {
+              const pair = englishPodKnownVoice({ courseCode, voiceId: null, gender: g, podId: podRow && podRow.id })
               if (pair.voiceId) podVoice = { ...podVoice, voiceId: pair.voiceId, source: 'english-pod-pair' }
             }
           }
@@ -5839,7 +5851,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
           if (!podCharacter || podCharacter.courseCode !== courseCode) throw new RenderRequestError(`${podSentenceId} is not a pod line of ${courseCode}`, 404, 'NO_POD_SENTENCE')
           if (!podCharacter.sex) throw new RenderRequestError(`${podSentenceId}: speaker "${podCharacter.speaker}" has no known sex (no human Welsh voice on record, no cast gender) — cannot cast its English`, 409, 'POD_UNCAST')
           if (trial && !voiceId) {
-            const pick = englishPodKnownVoice({ courseCode, voiceId: null, gender: podCharacter.sex })
+            const pick = englishPodKnownVoice({ courseCode, voiceId: null, gender: podCharacter.sex, podId: podCharacter.podId })
             if (pick.refuse) throw new RenderRequestError(pick.message, 403, pick.code)
             voiceId = pick.voiceId
           }
@@ -5902,7 +5914,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
         // #891 named Gemma and got her; the pod gate is not exempt for trials. A refusal is the answer: never retry in another voice.
         const podEnglish = toIso3(lang) === 'eng' && toIso3(course.known_lang) === 'eng' && (podSide === 'known' || (podVoice && role === 'known'))
         if (podEnglish) {
-          const gate = englishPodKnownVoice({ courseCode, voiceId: canonicalClipVoiceId(held, provider), gender: podCharacter ? podCharacter.sex : null })
+          const gate = englishPodKnownVoice({ courseCode, voiceId: canonicalClipVoiceId(held, provider), gender: podCharacter ? podCharacter.sex : null, podId: podCharacter ? podCharacter.podId : null })
           if (gate.refuse) throw new RenderRequestError(gate.message, 403, gate.code)
         }
         return { language: canonicalLanguage(lang), voiceId: canonicalClipVoiceId(held, provider), provider, providerConfig }

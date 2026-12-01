@@ -289,9 +289,33 @@ function planInflightFold ({ course, liveSlug, retiredSlug, promoteTo, plannedKe
  *
  * Pure, so it is testable without a database.
  */
+/**
+ * A DRAFT THE VERIFIER APPROVED IS SETTLED (cs #382·AN, 2026-12-01). Tom's A-109 ruling
+ * (2026-08-16): "ask a verifier agent to check all translations … and then we mark text as
+ * approved". verify-pod-text.cjs marks it by stamping target_text_approved_at/_by/_review and
+ * leaves target_text_draft set; the render gate (services/pod-text-approval.cjs) has always
+ * read draft+approved as renderable. This gate used to count every draft flag, approved or
+ * not, so 17 staged Pod 1 pods whose ~1,900 drafts a verifier had already approved were still
+ * refused "still marked draft", with nothing left for the verifier to read and only the
+ * 22 Aug waiver tool to clear the flag. Now a draft blocks unless it is approved AND the
+ * approval's own snapshot of the words (target_text_review.target_text_at_check) is the
+ * row's current text — an approval given to other words is no approval.
+ */
+function isUnapprovedDraft (row) {
+  if (!row || !row.target_text_draft) return false
+  if (!row.target_text_approved_at) return true
+  const review = row.target_text_review
+  const at = review && typeof review === 'object' ? review.target_text_at_check : null
+  return at == null || String(at).trim() !== String(row.target_text == null ? '' : row.target_text).trim()
+}
+// The same rule as SQL, for the count below. Keep the two in step.
+const UNAPPROVED_DRAFT_SQL = `target_text_draft and (target_text_approved_at is null
+  or btrim(coalesce(target_text_review->>'target_text_at_check', '')) = ''
+  or btrim(target_text_review->>'target_text_at_check') is distinct from btrim(coalesce(target_text, '')))`
+
 function isUnreviewedMachineText (row) {
   if (!row) return false
-  if (row.target_text_draft) return true
+  if (row.target_text_draft) return isUnapprovedDraft(row)
   const review = row.target_text_review
   // draft_side is NOT a column: build-canonical-231-pod.cjs records it inside target_text_review.
   const draftSide = row.draft_side || (review && typeof review === 'object' ? review.draft_side : null)
@@ -312,7 +336,7 @@ function readinessBlockers (counts, { rehearsal = false } = {}) {
   if (num(counts.n) === 0) blockers.push('staged pod has no sentences')
   if (rehearsal) return blockers
   if (num(counts.no_text) > 0) blockers.push(`${counts.no_text} staged sentences have no target text`)
-  if (num(counts.draft) > 0) blockers.push(`${counts.draft} staged sentences are still marked draft`)
+  if (num(counts.draft) > 0) blockers.push(`${counts.draft} staged sentences are still marked draft with no current verifier approval`)
   if (num(counts.unreviewed) > 0) blockers.push(`${counts.unreviewed} staged sentences carry machine-written text no verifier has approved`)
   if (num(counts.no_target_audio) > 0) blockers.push(`${counts.no_target_audio} staged sentences have no target audio`)
   if (num(counts.no_known_text) > 0) blockers.push(`${counts.no_known_text} staged sentences have no known text`)
@@ -420,7 +444,8 @@ async function main () {
     `select count(*) n,
             count(*) filter (where coalesce(btrim(target_text),'') = '') no_text,
             count(*) filter (where coalesce(btrim(known_text),'') = '') no_known_text,
-            count(*) filter (where target_text_draft) draft,
+            count(*) filter (where ${UNAPPROVED_DRAFT_SQL}) draft,
+            count(*) filter (where target_text_draft and not (${UNAPPROVED_DRAFT_SQL})) draft_approved,
             count(*) filter (where not coalesce(target_text_draft, false)
                                and target_text_review->>'draft_side' is not null
                                and target_text_approved_at is null) unreviewed,
@@ -455,7 +480,7 @@ async function main () {
   const liveN = await countOf(LIVE)
 
   log(`${COURSE}: live ${LIVE}=${liveN} sentences, staged ${STAGED}=${s.n} sentences`)
-  log(`  staged readiness: ${s.no_text} untranslated, ${s.draft} draft, ${s.no_target_audio} without target audio, ` +
+  log(`  staged readiness: ${s.no_text} untranslated, ${s.draft} unapproved draft (${s.draft_approved} draft approved by a verifier), ${s.no_target_audio} without target audio, ` +
       `${s.no_known_text} without known text, ${s.no_known_audio} without known audio`)
 
   const blockers = readinessBlockers(s, { rehearsal: REHEARSAL })
@@ -497,8 +522,8 @@ async function main () {
       for (const f of castCheck.failures) log(`    - ${f}`)
     } else {
       for (const f of castCheck.failures) blockers.push(`cast: ${f}`)
-      blockers.push('run tools/pods/pod1-percall-recast.cjs --pod=' + `${COURSE}:${STAGED}` +
-        ' --apply first (or pass --accept-uncast-pod to promote an uncast pod deliberately)')
+      blockers.push('plan a cast with tools/pods/pod-cast-planner.cjs --pod=' + `${COURSE}:${STAGED}` +
+        ' and post its pod.cast.set payload to /api/production/' + COURSE + '/edit-batch first (cs #389·AN; or pass --accept-uncast-pod to promote an uncast pod deliberately)')
     }
   }
 
@@ -519,7 +544,8 @@ async function main () {
   //
   // Measured, not repaired, here: nulling a split array changes a learner's
   // progress key (`<row.id>:s<k>` → `<row.id>`), so the repair belongs to
-  // tools/pods/repair-split-array-inheritance.cjs, which gates on exactly that.
+  // tools/pods/repair-residual-inherited-split-slots.cjs --pod=<staged>, which gates on exactly
+  // that and uses this same finder (cs #443).
   // NOT applied on --rollback, for the same reason the cast gate is not.
   const splitAudioRows = async (slug) => (await db.query(
     `select id, scene_number, sentence_number, target_text, known_text, ${SPLIT_AUDIO_FIELDS.join(', ')}
@@ -537,7 +563,11 @@ async function main () {
         `are byte-identical to ${LIVE}'s same (scene, sentence) slot while the text there has ` +
         `changed ${JSON.stringify(byField)} — the learner would hear and READ the retired pod's ` +
         'conversation')
-      blockers.push(`run tools/pods/repair-split-array-inheritance.cjs ${COURSE}:${STAGED} --apply ` +
+      // The repair tool named here MUST judge by findInheritedSplitAudio(), the same test as
+      // this gate. cs #443 (1 Dec): this line named repair-split-array-inheritance.cjs, whose
+      // text test passes exactly these slots, so it reported 0 to repair on all 17 staged
+      // *_for_eng Pod 1 231 pods while this gate refused 37 slots.
+      blockers.push(`run tools/pods/repair-residual-inherited-split-slots.cjs --pod=${COURSE}:${STAGED} --apply ` +
         'first (or pass --accept-inherited-split-audio to promote them deliberately)')
       for (const f of inherited.slice(0, 5)) {
         log(`    e.g. SC${f.scene_number}-S${f.sentence_number} ${f.field} (${f.changed} changed)`)
@@ -718,7 +748,7 @@ async function main () {
   await db.end()
 }
 
-module.exports = { planInflightFold, readinessBlockers, isUnreviewedMachineText }
+module.exports = { planInflightFold, readinessBlockers, isUnreviewedMachineText, isUnapprovedDraft }
 
 if (require.main === module) {
   main().catch(e => { console.error('FAILED:', e.message); process.exit(1) })

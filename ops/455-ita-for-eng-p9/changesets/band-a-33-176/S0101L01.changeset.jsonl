@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0101L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0101L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0101L01U08","set":{"known_text":"I'm enjoying finding out how to say things in Italian","target_text":"mi piace scoprire come dire cose in italiano"},"expect":{"known_text":"I'm enjoying finding out what I think","target_text":"mi piace scoprire cosa penso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0101L01U08","slot":"known","audio_id":"1f2e944a-757c-41d2-8c82-ee2c2807ca7d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0101L01U08","slot":"target1","audio_id":"e6680390-be62-4272-8203-5246ecf29b3d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0101L01U08","slot":"target2","audio_id":"3267e540-a579-47cd-82b8-5beaed44e709"}

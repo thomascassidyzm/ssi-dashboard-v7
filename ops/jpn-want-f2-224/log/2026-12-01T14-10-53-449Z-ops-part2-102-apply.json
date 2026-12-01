@@ -1,0 +1,2321 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 102,
+    "set": {
+     "target_text": "そうじゃないって言おうとしてる",
+     "target_text_roman": "soo ja nai tte ioo to shiteru.",
+     "target1_audio_id": "ee001fd7-6c73-496f-99cf-7642373e45bf",
+     "target2_audio_id": "9384345b-445c-402d-9265-ba8b6294b3cd"
+    },
+    "expect": {
+     "known_text": "we're trying to say that it's not like that",
+     "target_text": "そうじゃないって言いたい",
+     "target1_audio_id": "46fcae5c-d651-449b-a0dc-175e9db4fab6"
+    }
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0102L02",
+    "set": {
+     "target_text": "って言おうとしてる",
+     "target_text_roman": "tte ioo to shiteru",
+     "components": [
+      {
+       "known": "trying to",
+       "target": "おうとしてる"
+      },
+      {
+       "known": "say that",
+       "target": "って言"
+      }
+     ],
+     "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+     "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3"
+    },
+    "expect": {
+     "known_text": "trying to say",
+     "target_text": "って言いたい",
+     "target1_audio_id": "a4319622-397f-42c2-bf7a-6ecdc525f177"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B01",
+    "set": {
+     "target_text": "って言おうとしてる",
+     "target_text_roman": "tte ioo to shiteru",
+     "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+     "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "trying to say",
+     "target_text": "って言いたい",
+     "target1_audio_id": "a4319622-397f-42c2-bf7a-6ecdc525f177"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B03",
+    "set": {
+     "target_text": "これって言おうとしてる",
+     "target_text_roman": "kore tte ioo to shiteru.",
+     "target1_audio_id": "142a6a61-36e5-40d0-86ff-2a291215eb4a",
+     "target2_audio_id": "38a64c06-2c57-4706-b9b5-dd241a8d261d"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say this",
+     "target_text": "これって言いたい",
+     "target1_audio_id": "c233a628-1b3a-4d57-9b44-83f6edf6cb0f"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B04",
+    "set": {
+     "target_text": "って言おうとしてる",
+     "target_text_roman": "tte ioo to shiteru.",
+     "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+     "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "we're trying to say it",
+     "target_text": "って言いたい",
+     "target1_audio_id": "83e6876c-74a9-4990-b97e-95ee84052272"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B02",
+    "set": {
+     "target_text": "って言おうとしてる",
+     "target_text_roman": "tte ioo to shiteru.",
+     "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+     "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say it",
+     "target_text": "って言いたい",
+     "target1_audio_id": "83e6876c-74a9-4990-b97e-95ee84052272"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02C01",
+    "set": {
+     "target_text": "おうとしてる",
+     "target_text_roman": "oo to shiteru",
+     "target1_audio_id": "27f29c36-4c7f-4fa7-b18e-fd2f21fd54c1",
+     "target2_audio_id": "6fd51509-f7ff-483b-9543-4f47c2122243"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "trying to",
+     "target_text": "たい",
+     "target1_audio_id": "72d789e9-da66-4303-b411-7f43d73fcfee"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U04",
+    "set": {
+     "target_text": "知らないって言おうとしてる",
+     "target_text_roman": "shiranai tte ioo to shiteru.",
+     "target1_audio_id": "a8208bba-e58a-4162-8316-8e74c4f1120d",
+     "target2_audio_id": "eb1b8e19-f87e-408a-9b83-550a8c05c5c5"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say I don't know",
+     "target_text": "知らないって言いたい",
+     "target1_audio_id": "631e7fcc-cba6-4868-9a1d-372bfb20bb47"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U02",
+    "set": {
+     "target_text": "理解しているって言おうとしてる",
+     "target_text_roman": "rikai shiteiru tte ioo to shiteru.",
+     "target1_audio_id": "5b1171cd-1cca-48c4-90fe-7f1a45a3002a",
+     "target2_audio_id": "b6b89f0c-937d-4900-b04c-9319926bef61"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say I understand",
+     "target_text": "理解しているって言いたい",
+     "target1_audio_id": "3c5a536f-0cef-48f0-903d-857ab781dbad"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U08",
+    "set": {
+     "target_text": "良いと感じたって言おうとしてる",
+     "target_text_roman": "yoi to kanjita tte ioo to shiteru.",
+     "target1_audio_id": "881dd3b3-71ef-4f2d-82d6-36120f40c296",
+     "target2_audio_id": "b0127d1a-733a-45aa-9400-4cff23e25c57"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say I felt it was good",
+     "target_text": "良いと感じたって言いたい",
+     "target1_audio_id": "b70cfd93-2008-4152-bfdf-4a3f156dcfc9"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U01",
+    "set": {
+     "target_text": "これはいいって言おうとしてる",
+     "target_text_roman": "kore wa ii tte ioo to shiteru.",
+     "target1_audio_id": "756f7b21-79d2-42ad-9a96-b50cfbad68df",
+     "target2_audio_id": "8417bc42-bacf-47fe-8da2-d0f31807795f"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say this is good",
+     "target_text": "これはいいって言いたい",
+     "target1_audio_id": "6773cf3f-4ab3-44b2-90b4-e42ac3b56d36"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U03",
+    "set": {
+     "target_text": "手助けが必要だって言おうとしてる",
+     "target_text_roman": "tedasuke ga hitsuyoo da tte ioo to shiteru",
+     "target1_audio_id": "28db627a-1346-498b-8bad-867f38aeea44",
+     "target2_audio_id": "939e1f88-6162-44c0-9fab-7561e5a136d3"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say I need help",
+     "target_text": "手助けが必要だって言いたい",
+     "target1_audio_id": "e171de5c-74d5-41ee-abce-9942bdbd4cd2"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U06",
+    "set": {
+     "target_text": "楽しいって言おうとしてる",
+     "target_text_roman": "tanoshii tte ioo to shiteru.",
+     "target1_audio_id": "da3311a6-dd4d-4688-ae5b-4f5195f0918c",
+     "target2_audio_id": "3051e313-b818-460d-8cdc-2ba3de651cb1"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say I'm happy",
+     "target_text": "楽しいって言いたい",
+     "target1_audio_id": "5f21d947-6c4b-4bbc-84b2-f0d0d28ba9e9"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U05",
+    "set": {
+     "target_text": "難しいって言おうとしてる",
+     "target_text_roman": "muzukashii tte ioo to shiteru.",
+     "target1_audio_id": "99f08904-d182-491b-b37e-1ab3a4d26dc5",
+     "target2_audio_id": "1460b373-a75d-4413-8abd-ff4fd0f51a45"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say it's difficult",
+     "target_text": "難しいって言いたい",
+     "target1_audio_id": "eba01d62-3217-42fa-9ab4-246b0f4d3cc9"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U07",
+    "set": {
+     "target_text": "この言語は面白いって言おうとしてる",
+     "target_text_roman": "kono gengo wa omoshiroi tte ioo to shiteru",
+     "target1_audio_id": "9d6d345e-8b0f-434d-a8d3-2d9e2d57ed68",
+     "target2_audio_id": "7ae09e9a-9a6d-4c76-9b49-0f272f10afc8"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "I'm trying to say this language is interesting",
+     "target_text": "この言語は面白いって言いたい",
+     "target1_audio_id": "a1f0a667-5e93-4441-a5e6-6c427d7cbb3e"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U09",
+    "set": {
+     "target_text": "そうじゃないって言おうとしてる",
+     "target_text_roman": "soo ja nai tte ioo to shiteru.",
+     "target1_audio_id": "ee001fd7-6c73-496f-99cf-7642373e45bf",
+     "target2_audio_id": "9384345b-445c-402d-9265-ba8b6294b3cd"
+    },
+    "expect": {
+     "seed_number": 102,
+     "lego_index": 2,
+     "known_text": "we're trying to say that it's not like that",
+     "target_text": "そうじゃないって言いたい",
+     "target1_audio_id": "46fcae5c-d651-449b-a0dc-175e9db4fab6"
+    }
+   }
+  ],
+  "apply": true,
+  "previewTiles": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs224-ops-part2-102",
+   "batch": 1
+  }
+ },
+ "status": 200,
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "62bfd8e8-5301-4623-a1b2-f4883ffb3108",
+  "results": [
+   {
+    "index": 0,
+    "op": "seed.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "seed_number": 102
+    },
+    "before": {
+     "id": "984337da-bec5-4ede-9176-947c72c5fa09",
+     "seed_number": 102,
+     "target_text": "そうじゃないって言いたい",
+     "target_text_roman": "soo ja nai to wa shiranakatta",
+     "target1_audio_id": "46fcae5c-d651-449b-a0dc-175e9db4fab6",
+     "target2_audio_id": "2be9e005-2a14-43e9-89f8-dead39a96e29",
+     "known_text": "we're trying to say that it's not like that",
+     "known_audio_id": "863069e5-1612-4587-8a21-ee3f7de576e3"
+    },
+    "after": {
+     "id": "984337da-bec5-4ede-9176-947c72c5fa09",
+     "seed_number": 102,
+     "target_text": "そうじゃないって言おうとしてる",
+     "target_text_roman": "soo ja nai tte ioo to shiteru.",
+     "target1_audio_id": "ee001fd7-6c73-496f-99cf-7642373e45bf",
+     "target2_audio_id": "9384345b-445c-402d-9265-ba8b6294b3cd",
+     "known_text": "we're trying to say that it's not like that",
+     "known_audio_id": "863069e5-1612-4587-8a21-ee3f7de576e3"
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "lego.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "lego_id": "S0102L02"
+    },
+    "before": {
+     "id": "5eb3dc0a-1433-464e-8a6b-b5d64f8e9a22",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": "S0102L02",
+     "target_text": "って言いたい",
+     "target_text_roman": "tte iitai",
+     "components": [
+      {
+       "known": "trying to",
+       "target": "たい"
+      },
+      {
+       "known": "say that",
+       "target": "って言"
+      }
+     ],
+     "target1_audio_id": "a4319622-397f-42c2-bf7a-6ecdc525f177",
+     "target2_audio_id": "2e393f4f-f208-4779-9b9e-ab381f3e038d",
+     "known_text": "trying to say",
+     "known_audio_id": "5850cf13-3bef-487e-9627-c04ec6d051bf",
+     "presentation_audio_id": "51271254-f4d3-479d-a415-49b24bc94ece"
+    },
+    "after": {
+     "id": "5eb3dc0a-1433-464e-8a6b-b5d64f8e9a22",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": "S0102L02",
+     "target_text": "って言おうとしてる",
+     "target_text_roman": "tte ioo to shiteru",
+     "components": [
+      {
+       "known": "trying to",
+       "target": "おうとしてる"
+      },
+      {
+       "known": "say that",
+       "target": "って言"
+      }
+     ],
+     "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+     "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3",
+     "known_text": "trying to say",
+     "known_audio_id": "5850cf13-3bef-487e-9627-c04ec6d051bf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02B01",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "って言いたい",
+     "target_text_roman": "tte iitai",
+     "target1_audio_id": "a4319622-397f-42c2-bf7a-6ecdc525f177",
+     "target2_audio_id": "2e393f4f-f208-4779-9b9e-ab381f3e038d",
+     "known_text": "trying to say",
+     "known_audio_id": "5850cf13-3bef-487e-9627-c04ec6d051bf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02B01",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "って言おうとしてる",
+     "target_text_roman": "tte ioo to shiteru",
+     "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+     "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3",
+     "known_text": "trying to say",
+     "known_audio_id": "5850cf13-3bef-487e-9627-c04ec6d051bf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02B03",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "これって言いたい",
+     "target_text_roman": "kore tte iitai.",
+     "target1_audio_id": "c233a628-1b3a-4d57-9b44-83f6edf6cb0f",
+     "target2_audio_id": "7770fbaa-babf-4b3e-abaa-36f7ea0c6657",
+     "known_text": "I'm trying to say this",
+     "known_audio_id": "add7cb16-dd3c-4731-9dba-0812a4a5ffd7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02B03",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "これって言おうとしてる",
+     "target_text_roman": "kore tte ioo to shiteru.",
+     "target1_audio_id": "142a6a61-36e5-40d0-86ff-2a291215eb4a",
+     "target2_audio_id": "38a64c06-2c57-4706-b9b5-dd241a8d261d",
+     "known_text": "I'm trying to say this",
+     "known_audio_id": "add7cb16-dd3c-4731-9dba-0812a4a5ffd7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02B04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02B04",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "って言いたい",
+     "target_text_roman": "tte iitai.",
+     "target1_audio_id": "83e6876c-74a9-4990-b97e-95ee84052272",
+     "target2_audio_id": "4109df77-a6e2-4a90-a903-51a0f32a3c4c",
+     "known_text": "we're trying to say it",
+     "known_audio_id": "3dfafad0-a34d-4481-9f3e-a0b17c509cc2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02B04",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "って言おうとしてる",
+     "target_text_roman": "tte ioo to shiteru.",
+     "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+     "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3",
+     "known_text": "we're trying to say it",
+     "known_audio_id": "3dfafad0-a34d-4481-9f3e-a0b17c509cc2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02B02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02B02",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "って言いたい",
+     "target_text_roman": "tte iitai.",
+     "target1_audio_id": "83e6876c-74a9-4990-b97e-95ee84052272",
+     "target2_audio_id": "4109df77-a6e2-4a90-a903-51a0f32a3c4c",
+     "known_text": "I'm trying to say it",
+     "known_audio_id": "d4bcce9f-9045-4bce-a56b-cd470efc8773",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02B02",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "って言おうとしてる",
+     "target_text_roman": "tte ioo to shiteru.",
+     "target1_audio_id": "a2f8695d-4b9c-41ae-b293-fcdd42f6131a",
+     "target2_audio_id": "010ae82c-22af-43ae-b572-e1f36f7223d3",
+     "known_text": "I'm trying to say it",
+     "known_audio_id": "d4bcce9f-9045-4bce-a56b-cd470efc8773",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02C01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02C01",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "たい",
+     "target_text_roman": "tai",
+     "target1_audio_id": "72d789e9-da66-4303-b411-7f43d73fcfee",
+     "target2_audio_id": "4b393a33-192f-495d-b17b-c838c413bede",
+     "known_text": "trying to",
+     "known_audio_id": "6a540763-3727-4528-9cb4-50eed4c63633",
+     "presentation_audio_id": "7348defa-4b07-44d6-a6bf-a6a0b129bb29"
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02C01",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "おうとしてる",
+     "target_text_roman": "oo to shiteru",
+     "target1_audio_id": "27f29c36-4c7f-4fa7-b18e-fd2f21fd54c1",
+     "target2_audio_id": "6fd51509-f7ff-483b-9543-4f47c2122243",
+     "known_text": "trying to",
+     "known_audio_id": "6a540763-3727-4528-9cb4-50eed4c63633",
+     "presentation_audio_id": "7348defa-4b07-44d6-a6bf-a6a0b129bb29"
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U04",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "知らないって言いたい",
+     "target_text_roman": "shiranai tte iitai.",
+     "target1_audio_id": "631e7fcc-cba6-4868-9a1d-372bfb20bb47",
+     "target2_audio_id": "8ef30950-f386-4a86-b651-20da033512c7",
+     "known_text": "I'm trying to say I don't know",
+     "known_audio_id": "46f1f848-9408-49a9-aee2-65f4659b2dcd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U04",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "知らないって言おうとしてる",
+     "target_text_roman": "shiranai tte ioo to shiteru.",
+     "target1_audio_id": "a8208bba-e58a-4162-8316-8e74c4f1120d",
+     "target2_audio_id": "eb1b8e19-f87e-408a-9b83-550a8c05c5c5",
+     "known_text": "I'm trying to say I don't know",
+     "known_audio_id": "46f1f848-9408-49a9-aee2-65f4659b2dcd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U02",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "理解しているって言いたい",
+     "target_text_roman": "rikai shiteiru tte iitai.",
+     "target1_audio_id": "3c5a536f-0cef-48f0-903d-857ab781dbad",
+     "target2_audio_id": "023b3edb-f1e9-4c8e-a514-46db54780f02",
+     "known_text": "I'm trying to say I understand",
+     "known_audio_id": "957bdbb5-51ff-4706-b091-655b1e98d10d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U02",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "理解しているって言おうとしてる",
+     "target_text_roman": "rikai shiteiru tte ioo to shiteru.",
+     "target1_audio_id": "5b1171cd-1cca-48c4-90fe-7f1a45a3002a",
+     "target2_audio_id": "b6b89f0c-937d-4900-b04c-9319926bef61",
+     "known_text": "I'm trying to say I understand",
+     "known_audio_id": "957bdbb5-51ff-4706-b091-655b1e98d10d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U08"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U08",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "良いと感じたって言いたい",
+     "target_text_roman": "yoi to kanjita tte iitai.",
+     "target1_audio_id": "b70cfd93-2008-4152-bfdf-4a3f156dcfc9",
+     "target2_audio_id": "3b1f76e8-ac70-49c4-8122-233b105ac58e",
+     "known_text": "I'm trying to say I felt it was good",
+     "known_audio_id": "d20ef790-857f-4327-992e-c58db5674684",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U08",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "良いと感じたって言おうとしてる",
+     "target_text_roman": "yoi to kanjita tte ioo to shiteru.",
+     "target1_audio_id": "881dd3b3-71ef-4f2d-82d6-36120f40c296",
+     "target2_audio_id": "b0127d1a-733a-45aa-9400-4cff23e25c57",
+     "known_text": "I'm trying to say I felt it was good",
+     "known_audio_id": "d20ef790-857f-4327-992e-c58db5674684",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U01",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "これはいいって言いたい",
+     "target_text_roman": "kore wa ii tte ii tai.",
+     "target1_audio_id": "6773cf3f-4ab3-44b2-90b4-e42ac3b56d36",
+     "target2_audio_id": "8919359f-d5bb-4361-a4d2-2f4a05564497",
+     "known_text": "I'm trying to say this is good",
+     "known_audio_id": "3846758d-8599-4809-905a-df04ade4e530",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U01",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "これはいいって言おうとしてる",
+     "target_text_roman": "kore wa ii tte ioo to shiteru.",
+     "target1_audio_id": "756f7b21-79d2-42ad-9a96-b50cfbad68df",
+     "target2_audio_id": "8417bc42-bacf-47fe-8da2-d0f31807795f",
+     "known_text": "I'm trying to say this is good",
+     "known_audio_id": "3846758d-8599-4809-905a-df04ade4e530",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U03",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "手助けが必要だって言いたい",
+     "target_text_roman": "tedasuke ga hitsuyoo da tte iitai",
+     "target1_audio_id": "e171de5c-74d5-41ee-abce-9942bdbd4cd2",
+     "target2_audio_id": "49d59e5a-8b83-4a1c-a039-bec448de5be0",
+     "known_text": "I'm trying to say I need help",
+     "known_audio_id": "af53028f-3dd7-48ee-b7e7-56f6054dcad7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U03",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "手助けが必要だって言おうとしてる",
+     "target_text_roman": "tedasuke ga hitsuyoo da tte ioo to shiteru",
+     "target1_audio_id": "28db627a-1346-498b-8bad-867f38aeea44",
+     "target2_audio_id": "939e1f88-6162-44c0-9fab-7561e5a136d3",
+     "known_text": "I'm trying to say I need help",
+     "known_audio_id": "af53028f-3dd7-48ee-b7e7-56f6054dcad7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U06"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U06",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "楽しいって言いたい",
+     "target_text_roman": "tanoshii tte iitai.",
+     "target1_audio_id": "5f21d947-6c4b-4bbc-84b2-f0d0d28ba9e9",
+     "target2_audio_id": "c2eb3b7c-3085-4e36-a04e-619abc948a92",
+     "known_text": "I'm trying to say I'm happy",
+     "known_audio_id": "9b7271ac-5bc9-44e0-82cf-24484a6fad72",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U06",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "楽しいって言おうとしてる",
+     "target_text_roman": "tanoshii tte ioo to shiteru.",
+     "target1_audio_id": "da3311a6-dd4d-4688-ae5b-4f5195f0918c",
+     "target2_audio_id": "3051e313-b818-460d-8cdc-2ba3de651cb1",
+     "known_text": "I'm trying to say I'm happy",
+     "known_audio_id": "9b7271ac-5bc9-44e0-82cf-24484a6fad72",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U05"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U05",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "難しいって言いたい",
+     "target_text_roman": "muzukashii tte iitai.",
+     "target1_audio_id": "eba01d62-3217-42fa-9ab4-246b0f4d3cc9",
+     "target2_audio_id": "b3cb0c1b-a918-4eb9-8e18-432e57b84c7e",
+     "known_text": "I'm trying to say it's difficult",
+     "known_audio_id": "058375de-287b-4e07-a8cc-a374b66d461b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U05",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "難しいって言おうとしてる",
+     "target_text_roman": "muzukashii tte ioo to shiteru.",
+     "target1_audio_id": "99f08904-d182-491b-b37e-1ab3a4d26dc5",
+     "target2_audio_id": "1460b373-a75d-4413-8abd-ff4fd0f51a45",
+     "known_text": "I'm trying to say it's difficult",
+     "known_audio_id": "058375de-287b-4e07-a8cc-a374b66d461b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U07"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U07",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "この言語は面白いって言いたい",
+     "target_text_roman": "kono gengo wa omoshiroi tte iitai",
+     "target1_audio_id": "a1f0a667-5e93-4441-a5e6-6c427d7cbb3e",
+     "target2_audio_id": "7aa18d2a-1b35-4e6b-b364-6eb3a880ed10",
+     "known_text": "I'm trying to say this language is interesting",
+     "known_audio_id": "a4707250-900a-4113-9e3e-70ca331b9aee",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U07",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "この言語は面白いって言おうとしてる",
+     "target_text_roman": "kono gengo wa omoshiroi tte ioo to shiteru",
+     "target1_audio_id": "9d6d345e-8b0f-434d-a8d3-2d9e2d57ed68",
+     "target2_audio_id": "7ae09e9a-9a6d-4c76-9b49-0f272f10afc8",
+     "known_text": "I'm trying to say this language is interesting",
+     "known_audio_id": "a4707250-900a-4113-9e3e-70ca331b9aee",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0102L02U09"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0102L02U09",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": "S0102L02",
+     "target_text": "そうじゃないって言いたい",
+     "target_text_roman": "soo ja nai to wa shiranakatta",
+     "target1_audio_id": "46fcae5c-d651-449b-a0dc-175e9db4fab6",
+     "target2_audio_id": "2be9e005-2a14-43e9-89f8-dead39a96e29",
+     "known_text": "we're trying to say that it's not like that",
+     "known_audio_id": "863069e5-1612-4587-8a21-ee3f7de576e3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0102L02U09",
+     "seed_number": 102,
+     "lego_index": 2,
+     "lego_id": "S0102L02",
+     "target_text": "そうじゃないって言おうとしてる",
+     "target_text_roman": "soo ja nai tte ioo to shiteru.",
+     "target1_audio_id": "ee001fd7-6c73-496f-99cf-7642373e45bf",
+     "target2_audio_id": "9384345b-445c-402d-9265-ba8b6294b3cd",
+     "known_text": "we're trying to say that it's not like that",
+     "known_audio_id": "863069e5-1612-4587-8a21-ee3f7de576e3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0102L02"
+     ]
+    },
+    "considered": 12,
+    "rewritten": [
+     {
+      "phrase_id": "jpn_for_eng:S0102L02B03",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "こ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "れ",
+        "isGhost": true
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "こ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02B04",
+      "before": [
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02B02",
+      "before": [
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02U04",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "知",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ら",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "な",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "知",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "ら",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "な",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02U02",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "理",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "解",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "し",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "て",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "る",
+        "isGhost": true
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "理",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "解",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "て",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "る",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02U08",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "良",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "と",
+        "isGhost": true
+       },
+       {
+        "known": "feeling",
+        "legoId": "S0049L01",
+        "target": "感じ",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "た",
+        "isGhost": true
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "良",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "と",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0049L01",
+        "target": "感じ",
+        "known": "feeling",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "た",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02U03",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "手",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "助",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "け",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "が",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "必",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "要",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "だ",
+        "isGhost": true
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "手",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "助",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "け",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "が",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "必",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "要",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "だ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02U06",
+      "before": [
+       {
+        "known": "enjoying",
+        "legoId": "S0101L03",
+        "target": "楽しい",
+        "isGhost": false
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0101L03",
+        "target": "楽しい",
+        "known": "enjoying",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02B01",
+      "before": [
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02U01",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "こ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "れ",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "は",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "こ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "れ",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "は",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02U05",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "難",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "し",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "難",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "し",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0102L02U07",
+      "before": [
+       {
+        "known": "this language",
+        "legoId": "S0101L01",
+        "target": "この言語",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "は",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "面",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "白",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "い",
+        "isGhost": true
+       },
+       {
+        "known": "trying to say",
+        "legoId": "S0102L02",
+        "target": "って言いたい",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "。",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0101L01",
+        "target": "この言語",
+        "known": "this language",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "は",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "面",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "白",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "い",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0102L02",
+        "target": "って言おうとしてる",
+        "known": "trying to say",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "this language",
+       "legoId": "S0101L01",
+       "target": "この言語",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "は",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "面",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "白",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "難",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "し",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "こ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "れ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "は",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "enjoying",
+       "legoId": "S0101L03",
+       "target": "楽しい",
+       "isGhost": false
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "手",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "助",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "け",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "が",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "必",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "要",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "だ",
+       "isGhost": true
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "良",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "と",
+       "isGhost": true
+      },
+      {
+       "known": "feeling",
+       "legoId": "S0049L01",
+       "target": "感じ",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "た",
+       "isGhost": true
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "理",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "解",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "し",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "て",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "る",
+       "isGhost": true
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "知",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ら",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "な",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "い",
+       "isGhost": true
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "こ",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "れ",
+       "isGhost": true
+      },
+      {
+       "known": "trying to say",
+       "legoId": "S0102L02",
+       "target": "って言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "。",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U09",
+    "set": {
+     "target_text": "そうじゃないって言いたい",
+     "target1_audio_id": "46fcae5c-d651-449b-a0dc-175e9db4fab6",
+     "target2_audio_id": "2be9e005-2a14-43e9-89f8-dead39a96e29",
+     "target_text_roman": "soo ja nai to wa shiranakatta"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U07",
+    "set": {
+     "target_text": "この言語は面白いって言いたい",
+     "target1_audio_id": "a1f0a667-5e93-4441-a5e6-6c427d7cbb3e",
+     "target2_audio_id": "7aa18d2a-1b35-4e6b-b364-6eb3a880ed10",
+     "target_text_roman": "kono gengo wa omoshiroi tte iitai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U05",
+    "set": {
+     "target_text": "難しいって言いたい",
+     "target1_audio_id": "eba01d62-3217-42fa-9ab4-246b0f4d3cc9",
+     "target2_audio_id": "b3cb0c1b-a918-4eb9-8e18-432e57b84c7e",
+     "target_text_roman": "muzukashii tte iitai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U06",
+    "set": {
+     "target_text": "楽しいって言いたい",
+     "target1_audio_id": "5f21d947-6c4b-4bbc-84b2-f0d0d28ba9e9",
+     "target2_audio_id": "c2eb3b7c-3085-4e36-a04e-619abc948a92",
+     "target_text_roman": "tanoshii tte iitai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U03",
+    "set": {
+     "target_text": "手助けが必要だって言いたい",
+     "target1_audio_id": "e171de5c-74d5-41ee-abce-9942bdbd4cd2",
+     "target2_audio_id": "49d59e5a-8b83-4a1c-a039-bec448de5be0",
+     "target_text_roman": "tedasuke ga hitsuyoo da tte iitai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U01",
+    "set": {
+     "target_text": "これはいいって言いたい",
+     "target1_audio_id": "6773cf3f-4ab3-44b2-90b4-e42ac3b56d36",
+     "target2_audio_id": "8919359f-d5bb-4361-a4d2-2f4a05564497",
+     "target_text_roman": "kore wa ii tte ii tai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U08",
+    "set": {
+     "target_text": "良いと感じたって言いたい",
+     "target1_audio_id": "b70cfd93-2008-4152-bfdf-4a3f156dcfc9",
+     "target2_audio_id": "3b1f76e8-ac70-49c4-8122-233b105ac58e",
+     "target_text_roman": "yoi to kanjita tte iitai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U02",
+    "set": {
+     "target_text": "理解しているって言いたい",
+     "target1_audio_id": "3c5a536f-0cef-48f0-903d-857ab781dbad",
+     "target2_audio_id": "023b3edb-f1e9-4c8e-a514-46db54780f02",
+     "target_text_roman": "rikai shiteiru tte iitai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02U04",
+    "set": {
+     "target_text": "知らないって言いたい",
+     "target1_audio_id": "631e7fcc-cba6-4868-9a1d-372bfb20bb47",
+     "target2_audio_id": "8ef30950-f386-4a86-b651-20da033512c7",
+     "target_text_roman": "shiranai tte iitai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02C01",
+    "set": {
+     "target_text": "たい",
+     "target1_audio_id": "72d789e9-da66-4303-b411-7f43d73fcfee",
+     "target2_audio_id": "4b393a33-192f-495d-b17b-c838c413bede",
+     "target_text_roman": "tai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B02",
+    "set": {
+     "target_text": "って言いたい",
+     "target1_audio_id": "83e6876c-74a9-4990-b97e-95ee84052272",
+     "target2_audio_id": "4109df77-a6e2-4a90-a903-51a0f32a3c4c",
+     "target_text_roman": "tte iitai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B04",
+    "set": {
+     "target_text": "って言いたい",
+     "target1_audio_id": "83e6876c-74a9-4990-b97e-95ee84052272",
+     "target2_audio_id": "4109df77-a6e2-4a90-a903-51a0f32a3c4c",
+     "target_text_roman": "tte iitai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B03",
+    "set": {
+     "target_text": "これって言いたい",
+     "target1_audio_id": "c233a628-1b3a-4d57-9b44-83f6edf6cb0f",
+     "target2_audio_id": "7770fbaa-babf-4b3e-abaa-36f7ea0c6657",
+     "target_text_roman": "kore tte iitai."
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0102L02B01",
+    "set": {
+     "target_text": "って言いたい",
+     "target1_audio_id": "a4319622-397f-42c2-bf7a-6ecdc525f177",
+     "target2_audio_id": "2e393f4f-f208-4779-9b9e-ab381f3e038d",
+     "target_text_roman": "tte iitai"
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "5eb3dc0a-1433-464e-8a6b-b5d64f8e9a22",
+    "set": {
+     "target_text": "って言いたい",
+     "components": [
+      {
+       "known": "trying to",
+       "target": "たい"
+      },
+      {
+       "known": "say that",
+       "target": "って言"
+      }
+     ],
+     "target1_audio_id": "a4319622-397f-42c2-bf7a-6ecdc525f177",
+     "target2_audio_id": "2e393f4f-f208-4779-9b9e-ab381f3e038d",
+     "presentation_audio_id": "51271254-f4d3-479d-a415-49b24bc94ece",
+     "target_text_roman": "tte iitai"
+    }
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 102,
+    "set": {
+     "target_text": "そうじゃないって言いたい",
+     "target1_audio_id": "46fcae5c-d651-449b-a0dc-175e9db4fab6",
+     "target2_audio_id": "2be9e005-2a14-43e9-89f8-dead39a96e29",
+     "target_text_roman": "soo ja nai to wa shiranakatta"
+    }
+   }
+  ],
+  "undo_file": "2026-12-01T14-10-53-433Z-62bfd8e8-5301-4623-a1b2-f4883ffb3108.json"
+ }
+}

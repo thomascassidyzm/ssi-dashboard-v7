@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0440L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0440L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0440L02U03","set":{"known_text":"they're young and they don't have much time","target_text":"sono giovani e non hanno molto tempo"},"expect":{"known_text":"they want to decide while they're still young","target_text":"vogliono decidere finché sono ancora giovani"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0440L02U03","slot":"known","audio_id":"07e18108-0fbc-42a0-939c-026a3175eb76"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0440L02U03","slot":"target1","audio_id":"2f6844c4-46fe-4cfe-82ad-9d36709d2fae"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0440L02U03","slot":"target2","audio_id":"e24caac7-5a68-4a2e-8365-938d85493ae3"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0440L02U05","set":{"known_text":"they're too young to decide","target_text":"sono troppo giovani per decidere"},"expect":{"known_text":"they need to travel while they're still young","target_text":"devono viaggiare finché sono ancora giovani"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0440L02U05","slot":"known","audio_id":"73171abb-a8ef-4c52-9b80-36089c8e177f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0440L02U05","slot":"target1","audio_id":"1e86c6ce-b610-4905-983a-5470738431df"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0440L02U05","slot":"target2","audio_id":"31a77f1c-2bbe-42c7-86c1-57d3cb6bb31b"}

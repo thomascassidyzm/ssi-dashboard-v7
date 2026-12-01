@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0207L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0207L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.395Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0207L01U02","set":{"known_text":"you've done a lot in a short time","target_text":"hai fatto molto in poco tempo"},"expect":{"known_text":"you've done well","target_text":"hai fatto bene"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L01U02","slot":"known","audio_id":"e6e221dd-a6ee-44f7-b0bb-8556dc9c5e7d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L01U02","slot":"target1","audio_id":"4af96c7f-f346-41f5-85be-b79ebfc03c24"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L01U02","slot":"target2","audio_id":"a993ef97-7136-4e5f-83ed-10fb2c284d37"}

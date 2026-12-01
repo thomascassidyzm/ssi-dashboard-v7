@@ -1,0 +1,233 @@
+{
+ "at": "2026-12-01T13:31:59.822Z",
+ "tally": {
+  "refused_BULK_DRY_RUN_ON_LIVE": 28
+ },
+ "render_chars": 0,
+ "recs": [
+  {
+   "key": "S151",
+   "role": "target1",
+   "text": "それは起きてくれるといいなと思ってたことじゃない",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S151",
+   "role": "target2",
+   "text": "それは起きてくれるといいなと思ってたことじゃない",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02",
+   "role": "target1",
+   "text": "といいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02",
+   "role": "target2",
+   "text": "といいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02B02",
+   "role": "target1",
+   "text": "それをしてくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02B02",
+   "role": "target2",
+   "text": "それをしてくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02B02",
+   "role": "known",
+   "text": "I was hoping you would do that",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02B01",
+   "role": "target1",
+   "text": "来てくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02B01",
+   "role": "target2",
+   "text": "来てくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02B03",
+   "role": "target1",
+   "text": "理解してくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02B03",
+   "role": "target2",
+   "text": "理解してくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U09",
+   "role": "target1",
+   "text": "それを理解するのを手伝ってくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U09",
+   "role": "target2",
+   "text": "それを理解するのを手伝ってくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U08",
+   "role": "target1",
+   "text": "働いてる間犬がここにいてくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U08",
+   "role": "target2",
+   "text": "働いてる間犬がここにいてくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U06",
+   "role": "target1",
+   "text": "準備する時間がもっとあるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U06",
+   "role": "target2",
+   "text": "準備する時間がもっとあるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U04",
+   "role": "target1",
+   "text": "今夜そこにいてくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U04",
+   "role": "target2",
+   "text": "今夜そこにいてくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U03",
+   "role": "target1",
+   "text": "今日終わるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U03",
+   "role": "target2",
+   "text": "今日終わるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U03",
+   "role": "known",
+   "text": "I was hoping it would finish today",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U05",
+   "role": "target1",
+   "text": "その問題に答えてくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U05",
+   "role": "target2",
+   "text": "その問題に答えてくれるといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U01",
+   "role": "target1",
+   "text": "違うものだといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U01",
+   "role": "target2",
+   "text": "違うものだといいなと思ってた",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U10",
+   "role": "target1",
+   "text": "それは起きてくれるといいなと思ってたことじゃない",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0151L02U10",
+   "role": "target2",
+   "text": "それは起きてくれるといいなと思ってたことじゃない",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  }
+ ]
+}

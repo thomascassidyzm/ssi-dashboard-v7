@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0599L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0599L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0599L01U05","set":{"known_text":"I would have been happy to drive, but I was too tired","target_text":"sarei stato felice di guidare, ma ero troppo stanco"},"expect":{"known_text":"of course I would have been happy to drive","target_text":"certo che sarei stato felice di guidare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0599L01U05","slot":"known","audio_id":"71c68ae3-c830-423a-9834-c7f170de4a72"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0599L01U05","slot":"target1","audio_id":"b7149c2e-ae85-44c2-b538-82b5f4ce044f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0599L01U05","slot":"target2","audio_id":"d462948b-0624-439e-a941-90278bf4dfdf"}

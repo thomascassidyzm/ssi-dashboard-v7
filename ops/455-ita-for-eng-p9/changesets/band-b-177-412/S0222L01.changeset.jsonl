@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0222L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0222L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0222L01U09","set":{"known_text":"it's not easy to understand what he wants","target_text":"non è facile capire che cosa vuole"},"expect":{"known_text":"he's trying to understand what he wants","target_text":"sta provando a capire che cosa vuole"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0222L01U09","slot":"known","audio_id":"a17b8b7a-bb1a-4233-a15e-fdd55493b620"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0222L01U09","slot":"target1","audio_id":"78cccae2-1fb0-4fb8-95ac-083702e6acf4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0222L01U09","slot":"target2","audio_id":"7efee236-340b-4794-ae6d-e1dfd7e5f843"}

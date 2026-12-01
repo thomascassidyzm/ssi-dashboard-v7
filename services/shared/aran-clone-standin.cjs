@@ -181,6 +181,65 @@ function isAranProKnownSlot({ courseCode, course, role, language } = {}) {
  */
 const ARAN_PRO_KNOWN_PACE = 1.1
 
+/**
+ * THE HEALTH POD'S ENGLISH, IN TWO CLONES, UNTIL THE BOOTH TAKES REPLACE THEM (job #334·AN).
+ *
+ * RULING, Aran (Welsh methodology lead) 2026-12-01 ~16:10Z, "Y" to: "Fill the health English with the clones now (Catrin's for
+ * Siân, yours for the rest), with your takes replacing them as you record?" — under Tom's standing ruling (human-voice-courses.cjs)
+ * "the ENGLISH side of the Welsh pods may be TTS/clones, one consistent pair (Tom-006+Charlotte or Aran PRO+Catrin clone, his ear
+ * decides)". Aran PRO + Catrin's clone is that pair. Tom (via his Watson, 2026-12-01): "Catrin's clone can also voice the English
+ * lines in the Health pod; he thinks it is good enough".
+ *
+ * WHO SPEAKS WHAT: the CHARACTER's sex decides (pod-character-voice.cjs; one character, one voice, job #932). A man's line →
+ * Aran's PRO clone (STANDIN_VOICE); a woman's line → Catrin's clone. "Catrin's for Siân" was said on the belief that Siân was
+ * the only woman; the live cast also makes the Doctor a woman (Catrin's Welsh), so the Doctor is Catrin's clone too — job #334
+ * DEFAULT, Aran may overturn it (re-voicing the Doctor is a follow-up, never a cross-sex switch inside this rule).
+ *
+ * PACE: rendered at the clone's own pace. Aran PRO's 1.2x comes from the learner app's per-voice playback rate (voicePace.ts
+ * VOICE_RATES, #193·AL: a pod clip of this voice gets the whole 1.2) — so STANDIN_POD_PACE stays 1.0 and no render-time tempo is
+ * added, or the player would stack a second 1.2. Catrin's clone has no VOICE_RATES entry and plays at 1.0.
+ *
+ * REPLACEABLE: a clip in one of these two voices on one of these pods is a STAND-IN, and a real booth take of the SAME SEX
+ * replaces it, make-before-break (isReplaceablePodStandIn). A take of the other sex never does — that would be a man's voice on a
+ * woman's character, the failure this rule exists to prevent.
+ *
+ * NARROW BY CONSTRUCTION: these pods only (listed), the known (English) side only, these two voices only. Every other Welsh pod
+ * keeps englishPodKnownVoice's Charlotte-for-women answer.
+ */
+const CATRIN_ENGLISH_CLONE = 'cartesia_130629d3-320c-441b-85a7-cecbd8ad8987' // Catrin's 6 Oct Cartesia clone; Tom 2026-10-12: "Catrins is pretty good actually"
+// Pod 2 North (job #387·AN, Aran 2026-12-01 brief): the same pair, the same rule — character sex decides, a same-sex take replaces.
+const POD_STANDIN_PODS = Object.freeze(['cym_n_for_eng:health', 'cym_n_for_eng:pod-2'])
+const POD_STANDIN_RULING = 'Aran 2026-12-01 Y ("Fill the health English with the clones now (Catrin\'s for Siân, yours for the rest)"), job #334·AN; pair = Aran PRO + Catrin clone (Tom, human-voice-courses.cjs)'
+const POD_STANDIN_VOICE = Object.freeze({ m: STANDIN_VOICE, f: CATRIN_ENGLISH_CLONE })
+
+/** Is this pod one whose English known side the two clones stand in on? */
+function isPodStandInPod(podId) { return POD_STANDIN_PODS.includes(String(podId || '')) }
+
+/** The stand-in voice for a line of this pod, by the character's sex ('f' | 'm'); null off these pods or with no sex. */
+function podStandInVoice({ podId, gender } = {}) {
+  if (!isPodStandInPod(podId)) return null
+  return POD_STANDIN_VOICE[gender] || null
+}
+
+/** Which sex a stand-in voice of these pods speaks for: 'm' (Aran PRO), 'f' (Catrin's clone), else null. */
+function podStandInSexOf(voiceId) {
+  if (!voiceId) return null
+  for (const [sex, v] of Object.entries(POD_STANDIN_VOICE)) if (bare(v) === bare(voiceId)) return sex
+  return null
+}
+
+/**
+ * May a real take REPLACE the clip on this pod line's known side? Only when the current clip is one of the two stand-in voices
+ * on a stand-in pod, and the take's sex (when given, as the take's human voice sex) is the stand-in's sex. A take whose sex is
+ * not on record is refused (never guessed). Without takeSex the answer is only "is this clip a stand-in".
+ */
+function isReplaceablePodStandIn({ podId, voiceId, takeSex } = {}) {
+  if (!isPodStandInPod(podId)) return false
+  const sex = podStandInSexOf(voiceId)
+  if (!sex) return false
+  return takeSex === undefined ? true : takeSex === sex
+}
+
 /** The seed position of a slot: { seedNumber } or { phraseId: 'course:S0014L01B08' } or { legoId: 'S0014L01' }. */
 function seedPositionOfSlot(slot = {}) {
   if (Number.isInteger(slot.seedNumber) && slot.seedNumber > 0) return slot.seedNumber
@@ -213,4 +272,12 @@ module.exports = {
   isStandInVoice,
   STANDIN_VOICE,
   isReplaceableStandIn,
+  CATRIN_ENGLISH_CLONE,
+  POD_STANDIN_PODS,
+  POD_STANDIN_RULING,
+  POD_STANDIN_VOICE,
+  isPodStandInPod,
+  podStandInVoice,
+  podStandInSexOf,
+  isReplaceablePodStandIn,
 }

@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0218L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0218L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.396Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0218L01U02","set":{"known_text":"I didn't do much today because I felt tired","target_text":"oggi non ho fatto molto perché mi sentivo stanco"},"expect":{"known_text":"I didn't do much today","target_text":"non ho fatto molto oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U02","slot":"known","audio_id":"89693bc3-8f6a-4cf1-8e00-a7d6dfba19a0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U02","slot":"target1","audio_id":"8c192dd2-f42b-439f-a1d2-9ad013b81c42"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U02","slot":"target2","audio_id":"cb08d2e0-935d-41b8-a361-2cc89a628709"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0218L01U03","set":{"known_text":"I didn't do much yesterday, but today I want to finish everything","target_text":"ieri non ho fatto molto, ma oggi voglio finire tutto"},"expect":{"known_text":"I didn't do much yesterday","target_text":"non ho fatto molto ieri"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U03","slot":"known","audio_id":"9bd8ca0a-7b99-44e9-8270-974374e0fb5f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U03","slot":"target1","audio_id":"cbe6da35-d8e5-467d-a3b3-1e6f28c4c525"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U03","slot":"target2","audio_id":"4cc3dd7e-6943-46d7-ad1b-a82ce5de88c9"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0218L01U06","set":{"known_text":"I'm sorry, I didn't do much this morning","target_text":"mi dispiace, non ho fatto molto stamattina"},"expect":{"known_text":"I didn't do much this morning","target_text":"non ho fatto molto stamattina"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U06","slot":"known","audio_id":"0dfeb8a5-2809-475d-8738-09330dae9298"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U06","slot":"target1","audio_id":"e7269d44-c302-40af-9f9c-52998517bb0a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0218L01U06","slot":"target2","audio_id":"61a2b29c-51fd-4c8b-88d6-c8d41fa4f0b5"}

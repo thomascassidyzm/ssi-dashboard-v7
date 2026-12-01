@@ -1,0 +1,478 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0153L02U07",
+  "set": {
+   "known_text": "I want you to say it the same way when we meet",
+   "known_audio_id": "042892b0-9559-4146-9b1e-422bae587556"
+  },
+  "expect": {
+   "seed_number": 153,
+   "lego_index": 2,
+   "known_text": "I hope you will say it the same way when we meet",
+   "target_text": "会う時同じ言い方で言ってほしい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0154L01U06",
+  "set": {
+   "known_text": "I want you to come here Saturday night",
+   "known_audio_id": "f86de58e-41ee-4bd2-a488-161281a4bb09"
+  },
+  "expect": {
+   "seed_number": 154,
+   "lego_index": 1,
+   "known_text": "I hope you can come here Saturday night",
+   "target_text": "土曜の夜にここに来てほしい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0156L01U06",
+  "set": {
+   "known_text": "I want you to meet me at the restaurant Saturday night",
+   "known_audio_id": "751dac1f-4dd0-46f3-8be7-5778ccd8e17b"
+  },
+  "expect": {
+   "seed_number": 156,
+   "lego_index": 1,
+   "known_text": "I hope you can meet me at the restaurant Saturday night",
+   "target_text": "土曜の夜にレストランで会ってほしい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0160L02U03",
+  "set": {
+   "known_text": "I wanted you to tell me how to say it",
+   "known_audio_id": "36a4865e-75a6-43e0-9111-5e7ded8af1e2"
+  },
+  "expect": {
+   "seed_number": 160,
+   "lego_index": 2,
+   "known_text": "I was hoping you could tell me how to say it",
+   "target_text": "どう言うか教えてほしかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0466L01B03",
+  "set": {
+   "known_text": "I wanted you to let me throw",
+   "known_audio_id": "b0919435-f770-4fb7-a483-a4154a2207df"
+  },
+  "expect": {
+   "seed_number": 466,
+   "lego_index": 1,
+   "known_text": "I was hoping you'd let me throw",
+   "target_text": "投げさせてほしかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0466L01U05",
+  "set": {
+   "known_text": "I wanted you to let me throw while I was still young",
+   "known_audio_id": "b546aeae-0a31-4ade-819c-99990cf08b92"
+  },
+  "expect": {
+   "seed_number": 466,
+   "lego_index": 1,
+   "known_text": "I was hoping you'd let me throw while I was still young",
+   "target_text": "若いうちに投げさせてほしかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0489L03U09",
+  "set": {
+   "known_text": "I wanted you to make a meal later",
+   "known_audio_id": "e5f537a5-795e-4d72-b3ba-0414df3d7799"
+  },
+  "expect": {
+   "seed_number": 489,
+   "lego_index": 3,
+   "known_text": "I was hoping you'd make a meal later",
+   "target_text": "あとで食事作ってほしかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0489L03U11",
+  "set": {
+   "known_text": "more than anything I wanted you to make a strong coffee",
+   "known_audio_id": "f35d6091-d6e2-4245-8697-df687f92cdf5"
+  },
+  "expect": {
+   "seed_number": 489,
+   "lego_index": 3,
+   "known_text": "more than anything I was hoping you'd make a strong coffee",
+   "target_text": "何より濃いコーヒー作ってほしかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0501L02U06",
+  "set": {
+   "known_text": "I wanted you to play without arguing",
+   "known_audio_id": "f36852cd-e677-4d75-9095-e26082d86eb1"
+  },
+  "expect": {
+   "seed_number": 501,
+   "lego_index": 2,
+   "known_text": "I was hoping you'd play without arguing",
+   "target_text": "ケンカせずに遊んでほしかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0501L02U10",
+  "set": {
+   "known_text": "I wanted you to play longer",
+   "known_audio_id": "d3e13cc2-0d0a-49e7-9f17-ca2f14215a3b"
+  },
+  "expect": {
+   "seed_number": 501,
+   "lego_index": 2,
+   "known_text": "I was hoping you'd play longer",
+   "target_text": "もっと長く遊んでほしかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0502L02U06",
+  "set": {
+   "known_text": "I wanted you to turn towards the entrance",
+   "known_audio_id": "e03252d0-f400-4d5c-8e1f-51d97dde7bee"
+  },
+  "expect": {
+   "seed_number": 502,
+   "lego_index": 2,
+   "known_text": "I was hoping you'd turn towards the entrance",
+   "target_text": "入り口のほうに曲がってほしかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0175L01U06",
+  "set": {
+   "known_text": "I wanted to see it on Sunday",
+   "known_audio_id": "d6a7a8b5-5e34-4fe3-9d4a-a435a2a63ee1"
+  },
+  "expect": {
+   "seed_number": 175,
+   "lego_index": 1,
+   "known_text": "I hoped to see it on Sunday",
+   "target_text": "日曜に見たかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0178L02U10",
+  "set": {
+   "known_text": "I wanted to see it but I didn't have time",
+   "known_audio_id": "a26de492-b09d-411a-9d1a-658715966e0e"
+  },
+  "expect": {
+   "seed_number": 178,
+   "lego_index": 2,
+   "known_text": "I hoped to see it but I didn't have time",
+   "target_text": "見たかったけど、時間なかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0214L01U10",
+  "set": {
+   "known_text": "I wanted to see it at the weekend",
+   "known_audio_id": "d1692976-322a-465b-8054-b3de66c5cc0f"
+  },
+  "expect": {
+   "seed_number": 214,
+   "lego_index": 1,
+   "known_text": "I hoped to see it at the weekend",
+   "target_text": "週末に見たかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0215L02U10",
+  "set": {
+   "known_text": "I wanted to see it on Saturday night",
+   "known_audio_id": "2543044d-0484-40ea-9e50-bfc002a440d0"
+  },
+  "expect": {
+   "seed_number": 215,
+   "lego_index": 2,
+   "known_text": "I hoped to see it on Saturday night",
+   "target_text": "土曜の夜に見たかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0246L01U09",
+  "set": {
+   "known_text": "I wanted to see that film, but I was busy",
+   "known_audio_id": "2cd500c0-1227-485b-a36a-5e2b31db5c36"
+  },
+  "expect": {
+   "seed_number": 246,
+   "lego_index": 1,
+   "known_text": "I hoped to see that film, but I was busy",
+   "target_text": "その映画を見たかったけど、忙しかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0309L03U09",
+  "set": {
+   "known_text": "I wanted to see a film I have never seen",
+   "known_audio_id": "af9e0c22-8e79-4ecb-9e74-21c63f4bdf7a"
+  },
+  "expect": {
+   "seed_number": 309,
+   "lego_index": 3,
+   "known_text": "I hoped to see a film I have never seen",
+   "target_text": "見たことない映画見たかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0476L02U08",
+  "set": {
+   "known_text": "I wanted to see the second half of the game",
+   "known_audio_id": "41e0a896-e011-410c-955f-f680e329fa9f"
+  },
+  "expect": {
+   "seed_number": 476,
+   "lego_index": 2,
+   "known_text": "I hoped to see the second half of the game",
+   "target_text": "試合後半見たかった"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0191L01U01",
+  "set": {
+   "known_text": "I don't understand at all what you want to say",
+   "known_audio_id": "0ede5720-74e6-4fa5-a4d6-2d0ab605e4e4"
+  },
+  "expect": {
+   "seed_number": 191,
+   "lego_index": 1,
+   "known_text": "I don't understand at all what you're trying to say",
+   "target_text": "何を言いたいのか全然分からない"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0309L01B04",
+  "set": {
+   "known_text": "want to say nope",
+   "known_audio_id": "735b1492-fccf-4391-898b-a9b269c88d7f"
+  },
+  "expect": {
+   "seed_number": 309,
+   "lego_index": 1,
+   "known_text": "trying to say nope",
+   "target_text": "いやって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0309L01B05",
+  "set": {
+   "known_text": "want to say nope in japanese",
+   "known_audio_id": "8b543f73-f2be-4164-af1b-26b3d2ff68d8"
+  },
+  "expect": {
+   "seed_number": 309,
+   "lego_index": 1,
+   "known_text": "trying to say nope in japanese",
+   "target_text": "日本語でいやって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0309L01B06",
+  "set": {
+   "known_text": "want to say nope to people",
+   "known_audio_id": "0b8cb4da-789e-49dc-a997-3f82d91a5b0a"
+  },
+  "expect": {
+   "seed_number": 309,
+   "lego_index": 1,
+   "known_text": "trying to say nope to people",
+   "target_text": "人にいやって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0309L01U06",
+  "set": {
+   "known_text": "I wonder if he wants to say nope",
+   "known_audio_id": "6ec90bb9-3299-4fec-ab5b-d363eb882f2c"
+  },
+  "expect": {
+   "seed_number": 309,
+   "lego_index": 1,
+   "known_text": "I wonder if he's trying to say nope",
+   "target_text": "いやって言いたいか気になる"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0309L01U07",
+  "set": {
+   "known_text": "she might want to say nope",
+   "known_audio_id": "e1340984-7be1-4e4a-ad09-8e4716962a84"
+  },
+  "expect": {
+   "seed_number": 309,
+   "lego_index": 1,
+   "known_text": "she might be trying to say nope",
+   "target_text": "いやって言いたいかもしれない"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0309L01U08",
+  "set": {
+   "known_text": "I'm not sure if he wants to say nope",
+   "known_audio_id": "ed8ebfe1-4499-44cf-bdc3-ed96e8472354"
+  },
+  "expect": {
+   "seed_number": 309,
+   "lego_index": 1,
+   "known_text": "I'm not sure if he's trying to say nope",
+   "target_text": "いやって言いたいかどうか分からない"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0309L01U09",
+  "set": {
+   "known_text": "because I'm too busy I want to say nope to people",
+   "known_audio_id": "e24ffc37-50c4-475e-be14-9eec05ee2165"
+  },
+  "expect": {
+   "seed_number": 309,
+   "lego_index": 1,
+   "known_text": "because I'm too busy I'm trying to say nope to people",
+   "target_text": "忙しすぎるから人にいやって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0318L02U06",
+  "set": {
+   "known_text": "I want to say it's impossible this time",
+   "known_audio_id": "3a6f609e-a609-4019-9301-c0ce180e700f"
+  },
+  "expect": {
+   "seed_number": 318,
+   "lego_index": 2,
+   "known_text": "I'm trying to say it's impossible this time",
+   "target_text": "今回無理だって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0320L04U06",
+  "set": {
+   "known_text": "I want to say there's no need to move house",
+   "known_audio_id": "01519d61-8247-40df-9a4e-1ead134de849"
+  },
+  "expect": {
+   "seed_number": 320,
+   "lego_index": 4,
+   "known_text": "I'm trying to say there's no need to move house",
+   "target_text": "引っ越す必要ないって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0326L03U09",
+  "set": {
+   "known_text": "I want to say there's no need to sell the table",
+   "known_audio_id": "93458788-f85f-4fb7-a0f4-893720022a18"
+  },
+  "expect": {
+   "seed_number": 326,
+   "lego_index": 3,
+   "known_text": "I'm trying to say there's no need to sell the table",
+   "target_text": "テーブル売る必要はないって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0403L02B06",
+  "set": {
+   "known_text": "I want to say let's stay quiet",
+   "known_audio_id": "a324c088-ec53-4c77-aaf6-418d75ee5016"
+  },
+  "expect": {
+   "seed_number": 403,
+   "lego_index": 2,
+   "known_text": "I'm trying to say let's stay quiet",
+   "target_text": "静かにしていようって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0403L02U09",
+  "set": {
+   "known_text": "I want to say let's stay quiet a little more",
+   "known_audio_id": "5683cb4b-d817-486c-af5e-929f5b922625"
+  },
+  "expect": {
+   "seed_number": 403,
+   "lego_index": 2,
+   "known_text": "I'm trying to say let's stay quiet a little more",
+   "target_text": "もう少し静かにしていようって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0406L01B06",
+  "set": {
+   "known_text": "I want to say I think it's okay",
+   "known_audio_id": "6348396d-a4e1-45d4-88e2-d401a5bfba3d"
+  },
+  "expect": {
+   "seed_number": 406,
+   "lego_index": 1,
+   "known_text": "I'm trying to say I think it's okay",
+   "target_text": "大丈夫だと思うって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0406L01U09",
+  "set": {
+   "known_text": "I want to say I think the children are okay",
+   "known_audio_id": "e936e823-0839-41cf-b7f3-f0c4bbc2e6ff"
+  },
+  "expect": {
+   "seed_number": 406,
+   "lego_index": 1,
+   "known_text": "I'm trying to say I think the children are okay",
+   "target_text": "子ども大丈夫だと思うって言いたい"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0351L02U11",
+  "set": {
+   "known_text": "I want to say I truly didn't want to leave you alone",
+   "known_audio_id": "bdbf5c5f-9353-422a-86dd-880a887e5e1a"
+  },
+  "expect": {
+   "seed_number": 351,
+   "lego_index": 2,
+   "known_text": "I'm trying to say I truly didn't want to leave you alone",
+   "target_text": "本当に一人にしたくなかったって言いたい"
+  }
+ }
+]

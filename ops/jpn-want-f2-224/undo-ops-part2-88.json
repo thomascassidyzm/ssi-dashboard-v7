@@ -1,0 +1,251 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U04",
+  "set": {
+   "decomposition": [
+    {
+     "known": "not ready to talk yet",
+     "legoId": "S0088L01",
+     "target": "まだ話したくない",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "、大丈夫？",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01B01",
+  "set": {
+   "decomposition": [
+    {
+     "known": "not ready to talk yet",
+     "legoId": "S0088L01",
+     "target": "まだ話したくない",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U01",
+  "set": {
+   "decomposition": [
+    {
+     "known": "now",
+     "legoId": "S0001L04",
+     "target": "今",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "は",
+     "isGhost": true
+    },
+    {
+     "known": "not ready to talk yet",
+     "legoId": "S0088L01",
+     "target": "まだ話したくない",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U02",
+  "set": {
+   "decomposition": [
+    {
+     "known": "in Japanese",
+     "legoId": "S0004L03",
+     "target": "日本語で",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "は",
+     "isGhost": true
+    },
+    {
+     "known": "not ready to talk yet",
+     "legoId": "S0088L01",
+     "target": "まだ話したくない",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U03",
+  "set": {
+   "decomposition": [
+    {
+     "known": "to his friend",
+     "legoId": "S0052L03",
+     "target": "友だちに",
+     "isGhost": false
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": "は",
+     "isGhost": true
+    },
+    {
+     "known": "not ready to talk yet",
+     "legoId": "S0088L01",
+     "target": "まだ話したくない",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01B04",
+  "set": {
+   "decomposition": [
+    {
+     "known": "not ready to talk yet",
+     "legoId": "S0088L01",
+     "target": "まだ話したくない",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U05",
+  "set": {
+   "target_text": "知らない人とは、まだ話したくない",
+   "target1_audio_id": "6c1075b2-b718-4408-be27-78dcbd72d2aa",
+   "target2_audio_id": "91b59105-1dac-44fb-bf7a-d5f9093d8bbc",
+   "target_text_roman": "shiranai hito to wa, mada hanashitakunai."
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U04",
+  "set": {
+   "target_text": "まだ話したくない、大丈夫？",
+   "target1_audio_id": "54ffac1c-66bb-457f-ba53-4a858ad50d21",
+   "target2_audio_id": "a10747b7-8f6c-4e40-8fe2-59f74469c9ec",
+   "target_text_roman": "mada hanashitakunai, daijoobu?"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U01",
+  "set": {
+   "target_text": "今はまだ話したくない",
+   "target1_audio_id": "14a9afcb-b572-4b75-8e5f-0a07273081f1",
+   "target2_audio_id": "13f4b2d9-6d38-4c72-9131-ffab1516081e",
+   "target_text_roman": "ima wa mada hanashitakunai"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U02",
+  "set": {
+   "target_text": "日本語ではまだ話したくない",
+   "target1_audio_id": "8cda771c-14a3-4bd7-b916-18a321b5a292",
+   "target2_audio_id": "c1eee16e-1b5c-4927-9c72-0324e9439649",
+   "target_text_roman": "nihongo de wa mada hanashitakunai"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01U03",
+  "set": {
+   "target_text": "友だちにはまだ話したくない",
+   "target1_audio_id": "a23a5d7d-6310-4e1e-a195-7b661003eec9",
+   "target2_audio_id": "cfde602a-b61d-4df4-ab3c-07e008286c92",
+   "target_text_roman": "tomodachi ni wa mada hanashitakunai"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01C02",
+  "set": {
+   "target_text": "話したくない",
+   "target1_audio_id": "f099dbad-c3f1-4e2c-aa9b-e543d2ed8bd5",
+   "target2_audio_id": "66bfeca8-4515-451d-8ac8-75f4dd120fd8",
+   "target_text_roman": "hanashitakunai"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01B04",
+  "set": {
+   "target_text": "まだ話したくない",
+   "target1_audio_id": "5685ca80-a42e-49de-bb81-0b0a47248095",
+   "target2_audio_id": "601637b7-0b7b-41f4-b197-4dac58899785",
+   "target_text_roman": "mada hanashitakunai"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "jpn_for_eng:S0088L01B01",
+  "set": {
+   "target_text": "まだ話したくない",
+   "target1_audio_id": "5685ca80-a42e-49de-bb81-0b0a47248095",
+   "target2_audio_id": "601637b7-0b7b-41f4-b197-4dac58899785",
+   "target_text_roman": "mada hanashitakunai"
+  }
+ },
+ {
+  "op": "lego.update",
+  "id": "fc53205f-f437-4ab9-92e2-043b4eae83f1",
+  "set": {
+   "target_text": "まだ話したくない",
+   "components": [
+    {
+     "known": "yet",
+     "target": "まだ"
+    },
+    {
+     "known": "not ready to talk",
+     "target": "話したくない"
+    }
+   ],
+   "target1_audio_id": "5685ca80-a42e-49de-bb81-0b0a47248095",
+   "target2_audio_id": "601637b7-0b7b-41f4-b197-4dac58899785",
+   "presentation_audio_id": "f2692f70-9b8d-4af5-b60e-8b84916b1b79",
+   "target_text_roman": "mada hanashitakunai"
+  }
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 88,
+  "set": {
+   "target_text": "知らない人とは、まだ話したくない",
+   "target1_audio_id": "6c1075b2-b718-4408-be27-78dcbd72d2aa",
+   "target2_audio_id": "91b59105-1dac-44fb-bf7a-d5f9093d8bbc",
+   "target_text_roman": "shiranai hito to wa, mada hanashitakunai."
+  }
+ }
+]

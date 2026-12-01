@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0611L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0611L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0611L02U03","set":{"known_text":"I'd like to live somewhere else","target_text":"mi piacerebbe vivere altrove"},"expect":{"known_text":"he decided to live somewhere else","target_text":"ha deciso di vivere altrove"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0611L02U03","slot":"known","audio_id":"c20f07f5-d655-4d23-b388-fe8ddfb4c83c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0611L02U03","slot":"target1","audio_id":"734773a6-28a3-4800-b776-9e5bd94b1f5a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0611L02U03","slot":"target2","audio_id":"8da9efc9-efce-4a7b-aebb-4b012b96d3d8"}

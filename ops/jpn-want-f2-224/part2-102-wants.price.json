@@ -1,0 +1,241 @@
+{
+ "at": "2026-12-01T13:31:55.221Z",
+ "tally": {
+  "ok_would-render": 25,
+  "refused_BULK_DRY_RUN_ON_LIVE": 7
+ },
+ "render_chars": 294,
+ "recs": [
+  {
+   "key": "S102",
+   "role": "target1",
+   "text": "そうじゃないって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S102",
+   "role": "target2",
+   "text": "そうじゃないって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02",
+   "role": "target1",
+   "text": "って言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02",
+   "role": "target2",
+   "text": "って言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02B01",
+   "role": "target1",
+   "text": "って言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02B01",
+   "role": "target2",
+   "text": "って言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02B03",
+   "role": "target1",
+   "text": "これって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02B03",
+   "role": "target2",
+   "text": "これって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02B04",
+   "role": "target1",
+   "text": "って言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02B04",
+   "role": "target2",
+   "text": "って言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02B02",
+   "role": "target1",
+   "text": "って言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02B02",
+   "role": "target2",
+   "text": "って言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02C01",
+   "role": "target1",
+   "text": "おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02C01",
+   "role": "target2",
+   "text": "おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U04",
+   "role": "target1",
+   "text": "知らないって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U04",
+   "role": "target2",
+   "text": "知らないって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U02",
+   "role": "target1",
+   "text": "理解しているって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U02",
+   "role": "target2",
+   "text": "理解しているって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U08",
+   "role": "target1",
+   "text": "良いと感じたって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U08",
+   "role": "target2",
+   "text": "良いと感じたって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U01",
+   "role": "target1",
+   "text": "これはいいって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U01",
+   "role": "target2",
+   "text": "これはいいって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U03",
+   "role": "target1",
+   "text": "手助けが必要だって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U03",
+   "role": "target2",
+   "text": "手助けが必要だって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U06",
+   "role": "target1",
+   "text": "楽しいって言おうとしてる",
+   "ok": true,
+   "source": "would-render"
+  },
+  {
+   "key": "S0102L02U06",
+   "role": "target2",
+   "text": "楽しいって言おうとしてる",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0102L02U05",
+   "role": "target1",
+   "text": "難しいって言おうとしてる",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0102L02U05",
+   "role": "target2",
+   "text": "難しいって言おうとしてる",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0102L02U07",
+   "role": "target1",
+   "text": "この言語は面白いって言おうとしてる",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0102L02U07",
+   "role": "target2",
+   "text": "この言語は面白いって言おうとしてる",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0102L02U09",
+   "role": "target1",
+   "text": "そうじゃないって言おうとしてる",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  },
+  {
+   "key": "S0102L02U09",
+   "role": "target2",
+   "text": "そうじゃないって言おうとしてる",
+   "ok": false,
+   "code": "BULK_DRY_RUN_ON_LIVE",
+   "error": "kai-224-jpn-want: 100 dry-run calls in the last hour. Bulk dry runs do not run against the live shared DB (Tom, 2026-11-05): plan from the nightly QA copy with a committed tool (e.g. set -a; . ~/ssi-r"
+  }
+ ]
+}

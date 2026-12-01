@@ -1,0 +1,17 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0180L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0180L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":16}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0180L02U04","set":{"known_text":"I need to think about it for a while","target_text":"ho bisogno di pensarci per un po'"},"expect":{"known_text":"I want to think for a while","target_text":"voglio pensare per un po'"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U04","slot":"known","audio_id":"2fda11dc-705e-48db-b031-77d21f19f645"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U04","slot":"target1","audio_id":"5e4c9ec7-1ccb-4daa-a32d-366b5c676b7f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U04","slot":"target2","audio_id":"c756a5c7-d21e-41e2-ac12-e9192e917b1f"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0180L02U05","set":{"known_text":"I don't mind waiting for a while","target_text":"non mi dispiace aspettare per un po'"},"expect":{"known_text":"can you wait for a while?","target_text":"puoi aspettare per un po'?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U05","slot":"known","audio_id":"62dfc90a-6ff8-4d75-96cc-815e3824eca9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U05","slot":"target1","audio_id":"187a03ab-6b1c-4c9a-a034-5e17360620d9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U05","slot":"target2","audio_id":"71cf85c4-421e-4cb5-8579-4dbc922dd586"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0180L02U06","set":{"known_text":"I'd like to relax for a while","target_text":"mi piacerebbe rilassarmi per un po'"},"expect":{"known_text":"I want to work for a while","target_text":"voglio lavorare per un po'"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U06","slot":"known","audio_id":"92baf2a2-f3a7-47d8-b1bd-a3f3f67a2608"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U06","slot":"target1","audio_id":"daf271a6-b4fc-4e01-bcd6-71041f4dd14c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U06","slot":"target2","audio_id":"fd058334-bb39-4356-84a9-97dfeac28804"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0180L02U07","set":{"known_text":"we wanted to speak with you for a while","target_text":"volevamo parlare con te per un po'"},"expect":{"known_text":"I want to wait for a while","target_text":"voglio aspettare per un po'"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U07","slot":"known","audio_id":"5d3aca6e-66d8-476f-82d0-132b9f8ba31f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U07","slot":"target1","audio_id":"fd1d8619-41b5-4577-9982-29d7f3c00117"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0180L02U07","slot":"target2","audio_id":"b192a79b-c867-43b2-a02b-43b61f9e14a6"}

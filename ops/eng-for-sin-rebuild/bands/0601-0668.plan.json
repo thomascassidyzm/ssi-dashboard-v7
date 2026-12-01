@@ -1,6 +1,6 @@
 {
  "band": "0601-0668.txt",
- "built_at": "2026-12-01T12:46:17.417Z",
+ "built_at": "2026-12-01T13:09:43.634Z",
  "ops": [
   {
    "op": "seed.update",
@@ -23,17 +23,6 @@
     "known_text": "කියලා කතා කළා"
    },
    "_id": "S0601L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "bebb6ea3-607c-4a8f-9889-83430beb70d6",
-   "set": {
-    "known_text": "අපි කතා කළා"
-   },
-   "expect": {
-    "known_text": "කියලා කතා කළා"
-   },
-   "_id": "S0601L01:debut"
   },
   {
    "op": "phrase.update",
@@ -119,17 +108,6 @@
     "known_text": "ඒ හැම දේකම පටන්ගත්තේ කොහොමද"
    },
    "_id": "S0601L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "f795f90d-0592-455d-8fb2-eddafecd29e6",
-   "set": {
-    "known_text": "ඒ හැම දේම පටන් ගත්තේ කොහොමද"
-   },
-   "expect": {
-    "known_text": "ඒ හැම දේකම පටන්ගත්තේ කොහොමද"
-   },
-   "_id": "S0601L02:debut"
   },
   {
    "op": "phrase.update",
@@ -259,17 +237,6 @@
     "known_text": "ඒ පටන්ගත්තේ කොහොමද"
    },
    "_id": "S0602L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "f619d725-2a8c-47e7-8c2c-33f64c8ce607",
-   "set": {
-    "known_text": "ඒක පටන් ගත්තේ කොහොමද"
-   },
-   "expect": {
-    "known_text": "ඒ පටන්ගත්තේ කොහොමද"
-   },
-   "_id": "S0602L01:debut"
   },
   {
    "op": "phrase.update",
@@ -519,17 +486,6 @@
    "_id": "S0603L01"
   },
   {
-   "op": "phrase.update",
-   "phrase_id": "f79eead9-278c-4f3c-b652-a12059338d5c",
-   "set": {
-    "known_text": "ඒ කාලේ"
-   },
-   "expect": {
-    "known_text": "ඒ වෙලාවේ"
-   },
-   "_id": "S0603L01:debut"
-  },
-  {
    "op": "phrase.delete",
    "phrase_id": "eng_for_sin:S0603L01B03",
    "expect": {
@@ -591,17 +547,6 @@
     "known_text": "ජීවත් වෙන්ට තැනක් තිබ්බේ නෑ"
    },
    "_id": "S0603L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "029f00c0-2e63-4829-826a-7992a0792fe6",
-   "set": {
-    "known_text": "ඉන්න තැනක් තිබුණේ නෑ"
-   },
-   "expect": {
-    "known_text": "ජීවත් වෙන්ට තැනක් තිබ්බේ නෑ"
-   },
-   "_id": "S0603L02:debut"
   },
   {
    "op": "phrase.update",
@@ -698,17 +643,6 @@
     "known_text": "ඇය අපි ... ඉන්නට ඉඩ දුන්නා"
    },
    "_id": "S0604L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "d7057a03-7e69-4c7f-be0e-ae3461d1c3b8",
-   "set": {
-    "known_text": "අපිට ඉන්න දෙන්න ඇය කැමති වුණා"
-   },
-   "expect": {
-    "known_text": "ඇය අපි ... ඉන්නට ඉඩ දුන්නා"
-   },
-   "_id": "S0604L01:debut"
   },
   {
    "op": "phrase.update",
@@ -860,17 +794,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "a94df3fa-dabf-44db-91fb-cc9cc3e6defd",
-   "set": {
-    "known_text": "අපිට උදව් අවශ්‍ය වුණ නිසා"
-   },
-   "expect": {
-    "known_text": "අපිට උදව් ඕනේ වුණා නිසා"
-   },
-   "_id": "S0605L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0605L01B01",
    "set": {
     "known_text": "අපිට උදව් අවශ්‍ය වුණ නිසා"
@@ -1011,17 +934,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "9b52c07c-4980-43b2-8b5c-b8bcae9fa614",
-   "set": {
-    "known_text": "මම එදා දැනගෙන හිටියා නම්"
-   },
-   "expect": {
-    "known_text": "කලින් දැනගත්තා නම්"
-   },
-   "_id": "S0606L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0606L01B01",
    "set": {
     "known_text": "මම එදා දැනගෙන හිටියා නම්"
@@ -1104,17 +1016,6 @@
     "known_text": "දැන් දන්නා දේ ... බලා ඉන්නවා"
    },
    "_id": "S0606L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "f39f1730-2570-42df-8dc2-9d8a049573e6",
-   "set": {
-    "known_text": "මම දැන් දන්න දේ ... මම බලාගෙන ඉන්නවා"
-   },
-   "expect": {
-    "known_text": "දැන් දන්නා දේ ... බලා ඉන්නවා"
-   },
-   "_id": "S0606L02:debut"
   },
   {
    "op": "phrase.update",
@@ -1225,17 +1126,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "8abc646b-4ad9-4a8f-ac5b-03dec4d0b676",
-   "set": {
-    "known_text": "මම දේවල් කරනවා"
-   },
-   "expect": {
-    "known_text": "දේවල් වෙනස් විදිහකට කරනවා"
-   },
-   "_id": "S0607L02:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0607L02B01",
    "set": {
     "known_text": "මම දේවල් කරනවා"
@@ -1320,17 +1210,6 @@
    "_id": "S0607L03"
   },
   {
-   "op": "phrase.update",
-   "phrase_id": "0a40452d-ce44-4879-bdd1-d4c378b1b90e",
-   "set": {
-    "known_text": "වෙනස් විදිහකට"
-   },
-   "expect": {
-    "known_text": "විදිහකට"
-   },
-   "_id": "S0607L03:debut"
-  },
-  {
    "op": "phrase.delete",
    "phrase_id": "eng_for_sin:S0607L03B03",
    "expect": {
@@ -1403,17 +1282,6 @@
     "known_text": "ඒක කරන්නට බුද්ධිසම්පන්න දෙය ඒකයි"
    },
    "_id": "S0608L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "fdd6a2d7-2c74-4b78-bb83-5d26508eca5d",
-   "set": {
-    "known_text": "ඒක තමයි කරන්න තියෙන බුද්ධිමත් දේ"
-   },
-   "expect": {
-    "known_text": "ඒක කරන්නට බුද්ධිසම්පන්න දෙය ඒකයි"
-   },
-   "_id": "S0608L01:debut"
   },
   {
    "op": "phrase.update",
@@ -1513,17 +1381,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "3a0dc4b0-c390-426f-b758-def624f5d449",
-   "set": {
-    "known_text": "කරන්න තියෙන බුද්ධිමත් දේ"
-   },
-   "expect": {
-    "known_text": "කරන්නට බුද්ධිසම්පන්න දෙය"
-   },
-   "_id": "S0609L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0609L01B01",
    "set": {
     "known_text": "කරන්න තියෙන බුද්ධිමත් දේ"
@@ -1598,17 +1455,6 @@
     "known_text": "ඇහීම"
    },
    "_id": "S0609L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "399570e0-db50-46b1-93c8-b55125dbe2af",
-   "set": {
-    "known_text": "අහන එක"
-   },
-   "expect": {
-    "known_text": "ඇහීම"
-   },
-   "_id": "S0609L02:debut"
   },
   {
    "op": "phrase.update",
@@ -1708,17 +1554,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "36360937-670a-4fec-bbc3-f2ff8933c790",
-   "set": {
-    "known_text": "ඔහුට රස්සාවක් හොයාගන්න අවශ්‍යයි"
-   },
-   "expect": {
-    "known_text": "ඔහුට රස්සාවක් හොයාගන්න ඕනේ"
-   },
-   "_id": "S0610L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0610L01B01",
    "set": {
     "known_text": "ඔහුට රස්සාවක් හොයාගන්න අවශ්‍යයි"
@@ -1815,17 +1650,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "62497e19-4992-4570-8a14-b313fcbbf698",
-   "set": {
-    "known_text": "ඔහු හොයන්න ලෑස්ති වෙනවා"
-   },
-   "expect": {
-    "known_text": "හොයන්නට සූදානම් වෙනවා"
-   },
-   "_id": "S0611L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0611L01B01",
    "set": {
     "known_text": "ඔහු හොයන්න ලෑස්ති වෙනවා"
@@ -1908,17 +1732,6 @@
     "known_text": "වෙන තැනකින්"
    },
    "_id": "S0611L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "f61c87c7-2067-417e-a64e-daae2905bf01",
-   "set": {
-    "known_text": "වෙන තැනක"
-   },
-   "expect": {
-    "known_text": "වෙන තැනකින්"
-   },
-   "_id": "S0611L02:debut"
   },
   {
    "op": "phrase.delete",
@@ -2018,17 +1831,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "c2871c53-43be-4063-8cd5-4deb612ddc34",
-   "set": {
-    "known_text": "අපි මොනවා හරි ගන්නවා"
-   },
-   "expect": {
-    "known_text": "ඒකක් ගන්නවා"
-   },
-   "_id": "S0612L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0612L01B01",
    "set": {
     "known_text": "අපි මොනවා හරි ගන්නවා"
@@ -2122,17 +1924,6 @@
     "known_text": "ඒ ඒ ගේ ගෙදරක් ගන්නවා"
    },
    "_id": "S0613L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "efcfcf3f-283a-4e41-a557-3052ae8f02b1",
-   "set": {
-    "known_text": "ඇය තමන්ගේම ගෙයක් ගන්නවා"
-   },
-   "expect": {
-    "known_text": "ඒ ඒ ගේ ගෙදරක් ගන්නවා"
-   },
-   "_id": "S0613L01:debut"
   },
   {
    "op": "phrase.update",
@@ -2287,17 +2078,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "11c9f257-42b4-4d31-92d0-ff54dbaafce6",
-   "set": {
-    "known_text": "මම හිතුවා"
-   },
-   "expect": {
-    "known_text": "කියලා හිතුවා"
-   },
-   "_id": "S0615L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0615L01B01",
    "set": {
     "known_text": "මම හිතුවා"
@@ -2336,17 +2116,6 @@
     "known_text": "ගොඩක් නිර්භයව"
    },
    "_id": "S0615L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "3e5e2886-bf34-4b04-a155-6b5545fdb340",
-   "set": {
-    "known_text": "ඔයා හරිම නිර්භීතයි"
-   },
-   "expect": {
-    "known_text": "ගොඩක් නිර්භයව"
-   },
-   "_id": "S0615L02:debut"
   },
   {
    "op": "phrase.update",
@@ -2432,17 +2201,6 @@
     "known_text": "ඔයා ඒ කිව්වේ"
    },
    "_id": "S0615L03"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "3115dd9d-b345-4e74-8499-a8697e7308a4",
-   "set": {
-    "known_text": "ඒක කියන්න"
-   },
-   "expect": {
-    "known_text": "ඔයා ඒ කිව්වේ"
-   },
-   "_id": "S0615L03:debut"
   },
   {
    "op": "phrase.update",
@@ -2542,17 +2300,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "33a6ec55-4907-4aca-b5f4-7e81ecb098c6",
-   "set": {
-    "known_text": "ඒක කියපු එක ගැන ඔහු හරිම නිර්භීතයි"
-   },
-   "expect": {
-    "known_text": "ගොඩක් නිර්භයව කියලා කිව්වේ"
-   },
-   "_id": "S0616L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0616L01C01",
    "set": {
     "known_text": "ඔහු හරිම නිර්භීතයි"
@@ -2646,17 +2393,6 @@
     "known_text": "ඒ වැරැද්දක් කියලා හිතෙනවා"
    },
    "_id": "S0616L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ba851620-2c20-400c-b5ef-a0ea4af39899",
-   "set": {
-    "known_text": "ඒක වැරැද්දක් කියලා ඔහු හිතුවා"
-   },
-   "expect": {
-    "known_text": "ඒ වැරැද්දක් කියලා හිතෙනවා"
-   },
-   "_id": "S0616L02:debut"
   },
   {
    "op": "phrase.update",
@@ -2852,17 +2588,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "c81bc417-2b04-475b-b14b-d5a226bd06ee",
-   "set": {
-    "known_text": "දැනෙන්නේ නෑ"
-   },
-   "expect": {
-    "known_text": "හැඟීමක් නෑ"
-   },
-   "_id": "S0618L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0618L01B01",
    "set": {
     "known_text": "දැනෙන්නේ නෑ"
@@ -2945,17 +2670,6 @@
     "known_text": "දිග කාලයක් ගිය"
    },
    "_id": "S0618L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "102afcf5-f87e-42c9-878e-544239878d7c",
-   "set": {
-    "known_text": "ගොඩක් කාලයක් ගිහින්"
-   },
-   "expect": {
-    "known_text": "දිග කාලයක් ගිය"
-   },
-   "_id": "S0618L02:debut"
   },
   {
    "op": "phrase.update",
@@ -3117,17 +2831,6 @@
    "_id": "S0619L02"
   },
   {
-   "op": "phrase.update",
-   "phrase_id": "7903ea35-49b9-406e-98c1-c020dbda1699",
-   "set": {
-    "known_text": "අපි හම්බ වුණාට පස්සේ"
-   },
-   "expect": {
-    "known_text": "අපි හම්බ වෙලා"
-   },
-   "_id": "S0619L02:debut"
-  },
-  {
    "op": "phrase.delete",
    "phrase_id": "eng_for_sin:S0619L02B03",
    "expect": {
@@ -3189,17 +2892,6 @@
     "known_text": "ගොඩක් දිග කාලයක් ගියා"
    },
    "_id": "S0620L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "7bbcf57a-43f6-4ffa-873f-acbcbc7a2057",
-   "set": {
-    "known_text": "හරිම දිග කාලයක් ගියා"
-   },
-   "expect": {
-    "known_text": "ගොඩක් දිග කාලයක් ගියා"
-   },
-   "_id": "S0620L01:debut"
   },
   {
    "op": "phrase.update",
@@ -3287,17 +2979,6 @@
    "_id": "S0620L02"
   },
   {
-   "op": "phrase.update",
-   "phrase_id": "8d5d0300-7d51-4e91-aadf-900131baf547",
-   "set": {
-    "known_text": "අපි අන්තිමට හම්බ වුණාට පස්සේ"
-   },
-   "expect": {
-    "known_text": "අපි අන්තිම පාරි හම්බ වෙලා"
-   },
-   "_id": "S0620L02:debut"
-  },
-  {
    "op": "phrase.delete",
    "phrase_id": "eng_for_sin:S0620L02B03",
    "expect": {
@@ -3370,17 +3051,6 @@
     "known_text": "ඇයට කියන්න හිතවත් නෑ"
    },
    "_id": "S0621L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "48dd69cb-58f3-4464-bfbf-e058344eabdf",
-   "set": {
-    "known_text": "ඇයට කියන්න මම හිත හදාගන්නේ නෑ"
-   },
-   "expect": {
-    "known_text": "ඇයට කියන්න හිතවත් නෑ"
-   },
-   "_id": "S0621L01:debut"
   },
   {
    "op": "phrase.update",
@@ -3466,17 +3136,6 @@
     "known_text": "ඒ කැඩිලා ගිය"
    },
    "_id": "S0621L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "f016250f-c510-4390-97b5-51c981ef2a0f",
-   "set": {
-    "known_text": "ඒක කැඩිලා කියලා"
-   },
-   "expect": {
-    "known_text": "ඒ කැඩිලා ගිය"
-   },
-   "_id": "S0621L02:debut"
   },
   {
    "op": "phrase.update",
@@ -3576,17 +3235,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "9b0de88f-bdcb-4c00-9048-83d78ef57336",
-   "set": {
-    "known_text": "ඒක මම දැනගෙන හිටියා"
-   },
-   "expect": {
-    "known_text": "කියලා දැනගෙන හිටියා"
-   },
-   "_id": "S0622L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0622L01B01",
    "set": {
     "known_text": "ඒක මම දැනගෙන හිටියා"
@@ -3669,17 +3317,6 @@
     "known_text": "ළමයි ඒ කැඩුවා"
    },
    "_id": "S0622L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "6327429b-73a6-44e4-9aab-ee6c87865f49",
-   "set": {
-    "known_text": "ළමයි ඒක කඩලා"
-   },
-   "expect": {
-    "known_text": "ළමයි ඒ කැඩුවා"
-   },
-   "_id": "S0622L02:debut"
   },
   {
    "op": "phrase.update",
@@ -3856,17 +3493,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "bbe19676-6071-4c5a-be87-b285107d0caa",
-   "set": {
-    "known_text": "කෝප්පයක් කෝපි හරි තේ හරි"
-   },
-   "expect": {
-    "known_text": "කෝපි කෝ‍ ප්‍රේක්"
-   },
-   "_id": "S0623L02:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0623L02U01",
    "set": {
     "known_text": "මට කෝප්පයක් කෝපි හරි තේ හරි ඕනේ"
@@ -3919,17 +3545,6 @@
     "known_text": "ඔව්, ඒ ගොඩක් හොඳයි"
    },
    "_id": "S0624L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "9984f025-649a-4eb5-b115-46ffc0a29997",
-   "set": {
-    "known_text": "ඔව්, ඒක හරිම හොඳයි"
-   },
-   "expect": {
-    "known_text": "ඔව්, ඒ ගොඩක් හොඳයි"
-   },
-   "_id": "S0624L01:debut"
   },
   {
    "op": "phrase.update",
@@ -4059,17 +3674,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "8d0eb0b2-c170-4a0d-805a-469f013ec195",
-   "set": {
-    "known_text": "ඔයාට බොන්න මොනවා හරි ඕනේද"
-   },
-   "expect": {
-    "known_text": "බොන්නනම් ඕනේද"
-   },
-   "_id": "S0625L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0625L01B01",
    "set": {
     "known_text": "ඔයාට බොන්න මොනවා හරි ඕනේද"
@@ -4169,17 +3773,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "f258ed5a-3e40-4444-909a-1a0bd42a68d0",
-   "set": {
-    "known_text": "නෑ, මට පිපාසයක් නෑ, ස්තූතියි"
-   },
-   "expect": {
-    "known_text": "නෑ, පිපාසු නෑ, ස්තූතියි"
-   },
-   "_id": "S0626L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0626L01B01",
    "set": {
     "known_text": "නෑ, මට පිපාසයක් නෑ, ස්තූතියි"
@@ -4240,17 +3833,6 @@
     "known_text": "ඔයාගේ කෝපි සූදානම්"
    },
    "_id": "S0627L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "153b27cf-2114-46a5-a562-bde837f05d2b",
-   "set": {
-    "known_text": "ඔයාගේ කෝපි ලෑස්තියි"
-   },
-   "expect": {
-    "known_text": "ඔයාගේ කෝපි සූදානම්"
-   },
-   "_id": "S0627L01:debut"
   },
   {
    "op": "phrase.update",
@@ -4347,17 +3929,6 @@
     "known_text": "තේ කැමතිද"
    },
    "_id": "S0628L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "db71ba66-46f2-4f7a-aa52-1815e59fc7f7",
-   "set": {
-    "known_text": "ඔයා තේ ටිකක් බොන්න කැමතිද"
-   },
-   "expect": {
-    "known_text": "තේ කැමතිද"
-   },
-   "_id": "S0628L01:debut"
   },
   {
    "op": "phrase.update",
@@ -4460,17 +4031,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "69453621-6dd0-43f4-bd56-c9a23e231aa1",
-   "set": {
-    "known_text": "මම ඒක ගන්නම්"
-   },
-   "expect": {
-    "known_text": "ගන්නවා"
-   },
-   "_id": "S0629L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0629L01B01",
    "set": {
     "known_text": "මම ඒක ගන්නම්"
@@ -4553,17 +4113,6 @@
     "known_text": "කිරි දාලා"
    },
    "_id": "S0629L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "178c9fda-329c-4a5a-a90a-5ab24cb17cfe",
-   "set": {
-    "known_text": "කිරි එක්ක"
-   },
-   "expect": {
-    "known_text": "කිරි දාලා"
-   },
-   "_id": "S0629L02:debut"
   },
   {
    "op": "phrase.update",
@@ -4652,17 +4201,6 @@
     "known_text": "සීනි නැතිව"
    },
    "_id": "S0629L03"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "c1f066fc-cbfc-400c-9ad7-14967cf92225",
-   "set": {
-    "known_text": "සීනි නැතුව"
-   },
-   "expect": {
-    "known_text": "සීනි නැතිව"
-   },
-   "_id": "S0629L03:debut"
   },
   {
    "op": "phrase.update",
@@ -4765,17 +4303,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "7f432ec6-d181-4b36-bca7-78670ebb2e14",
-   "set": {
-    "known_text": "ඔයා ටිකක් බොන්න කැමතිද"
-   },
-   "expect": {
-    "known_text": "බොන්නෙ ටිකක් ගන්නද"
-   },
-   "_id": "S0630L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0630L01B01",
    "set": {
     "known_text": "ඔයා ටිකක් බොන්න කැමතිද"
@@ -4872,17 +4399,6 @@
     "known_text": "මොකද ඕනේ"
    },
    "_id": "S0631L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "9bc82a3c-2308-4b35-8730-32340f623378",
-   "set": {
-    "known_text": "ඔයාට මොනවද ඕනේ"
-   },
-   "expect": {
-    "known_text": "මොකද ඕනේ"
-   },
-   "_id": "S0631L01:debut"
   },
   {
    "op": "phrase.update",
@@ -5095,17 +4611,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "954c4c94-2db4-4580-bbb9-61321f6ab4ad",
-   "set": {
-    "known_text": "හොඳටම ඇති"
-   },
-   "expect": {
-    "known_text": "හරිනේ"
-   },
-   "_id": "S0633L02:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0633L02B01",
    "set": {
     "known_text": "හොඳටම ඇති"
@@ -5205,17 +4710,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "07f59365-0212-4ec0-93ac-d2e292f467b2",
-   "set": {
-    "known_text": "මට ඒවායින් එකක් ඕනේ"
-   },
-   "expect": {
-    "known_text": "ඒ ඒකෙන් එකක් ඕනේ"
-   },
-   "_id": "S0634L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0634L01B01",
    "set": {
     "known_text": "මට ඒවායින් එකක් ඕනේ"
@@ -5309,17 +4803,6 @@
     "known_text": "ඒ ජේන්ගේ බෑගය"
    },
    "_id": "S0635L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "4e92bb0d-f745-4704-bf85-232875a0dce8",
-   "set": {
-    "known_text": "ඒ ජේන්ගේ බෑග් එක"
-   },
-   "expect": {
-    "known_text": "ඒ ජේන්ගේ බෑගය"
-   },
-   "_id": "S0635L01:debut"
   },
   {
    "op": "phrase.update",
@@ -5430,17 +4913,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "e4e06f46-4c7f-4855-9a60-16eacbc7cf9d",
-   "set": {
-    "known_text": "ඇගේ බෑග් එක කොහෙද"
-   },
-   "expect": {
-    "known_text": "ඇගේ බෑගය කොහේද"
-   },
-   "_id": "S0637L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0637L01B01",
    "set": {
     "known_text": "ඇගේ බෑග් එක කොහෙද"
@@ -5537,17 +5009,6 @@
     "known_text": "හිතන්නට උත්සාහ කරනවා"
    },
    "_id": "S0638L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "c804fe4f-9068-442a-9259-abae3f404bd9",
-   "set": {
-    "known_text": "මම හිතන්න උත්සාහ කරනවා"
-   },
-   "expect": {
-    "known_text": "හිතන්නට උත්සාහ කරනවා"
-   },
-   "_id": "S0638L01:debut"
   },
   {
    "op": "phrase.update",
@@ -5735,17 +5196,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "1e12ef73-1452-4d33-b49b-a8dcddb68376",
-   "set": {
-    "known_text": "රතු එක"
-   },
-   "expect": {
-    "known_text": "රතු ඒකයි"
-   },
-   "_id": "S0640L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0640L01U01",
    "set": {
     "known_text": "මට රතු එක ඕනේ"
@@ -5809,17 +5259,6 @@
     "known_text": "ඒ පුටුවේ රතු ඒකයි"
    },
    "_id": "S0641L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "2f8bcc05-d41d-41ee-99b7-07def88d3b03",
-   "set": {
-    "known_text": "ඒ පුටුව තමයි රතු එක"
-   },
-   "expect": {
-    "known_text": "ඒ පුටුවේ රතු ඒකයි"
-   },
-   "_id": "S0641L02:debut"
   },
   {
    "op": "phrase.update",
@@ -5916,17 +5355,6 @@
     "known_text": "කොහොමද හිතෙන්නේ නෝනා"
    },
    "_id": "S0642L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "bf2fc3c7-d7c9-49c2-8cd7-dbec872ace25",
-   "set": {
-    "known_text": "ඔයාට කොහොමද දැනෙන්නේ, නෝනා"
-   },
-   "expect": {
-    "known_text": "කොහොමද හිතෙන්නේ නෝනා"
-   },
-   "_id": "S0642L01:debut"
   },
   {
    "op": "phrase.update",
@@ -6029,17 +5457,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "6734329d-316f-4176-bae8-5093810942e1",
-   "set": {
-    "known_text": "ඔයා ටිකක් ගන්න කැමතිද, මහත්තයා"
-   },
-   "expect": {
-    "known_text": "ඕනේද මහත්තයා"
-   },
-   "_id": "S0643L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0643L01B01",
    "set": {
     "known_text": "ඔයා ටිකක් ගන්න කැමතිද, මහත්තයා"
@@ -6139,17 +5556,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "97041bf3-539e-4fa9-891f-daabc51f87fe",
-   "set": {
-    "known_text": "මම ඒක කිව්වොත්"
-   },
-   "expect": {
-    "known_text": "ඒ කිව්වොත්"
-   },
-   "_id": "S0644L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0644L01B01",
    "set": {
     "known_text": "මම ඒක කිව්වොත්"
@@ -6191,17 +5597,6 @@
     "known_text": "කොහොමද මහත්තයා"
    },
    "_id": "S0644L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ce8e8a51-2ac4-446e-95fd-094674dd3ac0",
-   "set": {
-    "known_text": "කොහොමද වෙන්නේ, මහත්තයා"
-   },
-   "expect": {
-    "known_text": "කොහොමද මහත්තයා"
-   },
-   "_id": "S0644L02:debut"
   },
   {
    "op": "phrase.update",
@@ -6304,17 +5699,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "ef0c0837-ef92-430e-89e6-9a7637878711",
-   "set": {
-    "known_text": "මටත් උදව් කරන්න පුළුවන්, නෝනා"
-   },
-   "expect": {
-    "known_text": "උදව් කරන්නත් පුළුවන් නෝනා"
-   },
-   "_id": "S0645L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0645L01B01",
    "set": {
     "known_text": "මටත් උදව් කරන්න පුළුවන්, නෝනා"
@@ -6408,17 +5792,6 @@
     "known_text": "ඔයා දෙයක් කරනවා මහත්තයා"
    },
    "_id": "S0646L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "7248b3c2-3efe-4646-8699-44978079bf14",
-   "set": {
-    "known_text": "ඔයා මොනවා හරි කරනවා, මහත්තයා"
-   },
-   "expect": {
-    "known_text": "ඔයා දෙයක් කරනවා මහත්තයා"
-   },
-   "_id": "S0646L01:debut"
   },
   {
    "op": "phrase.update",
@@ -6518,17 +5891,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "0b6c65d0-6e35-4d55-8757-ab5526bd9a2f",
-   "set": {
-    "known_text": "ඔයා කතා කරනවා, නෝනා"
-   },
-   "expect": {
-    "known_text": "ඔයා කතා කරනවා නෝනා"
-   },
-   "_id": "S0647L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0647L01B01",
    "set": {
     "known_text": "ඔයා කතා කරනවා, නෝනා"
@@ -6625,17 +5987,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "198a7ae5-5329-483b-badb-7d7658106f04",
-   "set": {
-    "known_text": "ඔයා කිව්ව දේ, නෝනා"
-   },
-   "expect": {
-    "known_text": "ඔයා කිව්ව දේ නෝනා"
-   },
-   "_id": "S0648L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0648L01B01",
    "set": {
     "known_text": "ඔයා කිව්ව දේ, නෝනා"
@@ -6721,17 +6072,6 @@
     "known_text": "සූදානම්ද මහත්තයා"
    },
    "_id": "S0649L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "64cbc1d1-0e2b-4eb4-bd61-ddfc099cacf0",
-   "set": {
-    "known_text": "ඔයා ලෑස්තිද, මහත්තයා"
-   },
-   "expect": {
-    "known_text": "සූදානම්ද මහත්තයා"
-   },
-   "_id": "S0649L01:debut"
   },
   {
    "op": "phrase.update",
@@ -6834,17 +6174,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "8a163dae-6fbf-4324-876d-78d207583851",
-   "set": {
-    "known_text": "ඔයාට යන්න ඕනේද, නෝනා"
-   },
-   "expect": {
-    "known_text": "යන්නනම් ඕනේද නෝනා"
-   },
-   "_id": "S0650L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0650L01B01",
    "set": {
     "known_text": "ඔයාට යන්න ඕනේද, නෝනා?"
@@ -6944,17 +6273,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "5392083d-a2d6-435d-a3b1-08d226857618",
-   "set": {
-    "known_text": "ඔයා මොකද හිතන්නේ, නෝනා"
-   },
-   "expect": {
-    "known_text": "මොකද හිතෙන්නේ නෝනා"
-   },
-   "_id": "S0651L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0651L01B01",
    "set": {
     "known_text": "ඔයා මොකද හිතන්නේ, නෝනා?"
@@ -7051,17 +6369,6 @@
     "known_text": "මොකද ඕනේ මහත්තයා"
    },
    "_id": "S0652L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "1dd12878-64ec-463e-961c-1190c5a69ce7",
-   "set": {
-    "known_text": "ඔයාට මොනවද ඕනේ, මහත්තයා"
-   },
-   "expect": {
-    "known_text": "මොකද ඕනේ මහත්තයා"
-   },
-   "_id": "S0652L01:debut"
   },
   {
    "op": "phrase.update",
@@ -7175,17 +6482,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "ceae6547-d3a4-4d22-9385-d1b499dc36dd",
-   "set": {
-    "known_text": "ඒක හරිද, නෝනා"
-   },
-   "expect": {
-    "known_text": "කමක් නෑද නෝනා"
-   },
-   "_id": "S0653L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0653L01B01",
    "set": {
     "known_text": "ඒක හරිද, නෝනා"
@@ -7194,14 +6490,6 @@
     "known_text": "කමක් නෑද නෝනා"
    },
    "_id": "S0653L01B01"
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "eng_for_sin:S0653L01B03",
-   "expect": {
-    "known_text": "කමක් නෑද නෝනා කිව්ව"
-   },
-   "_id": "S0653L01B03"
   },
   {
    "op": "seed.update",
@@ -7224,17 +6512,6 @@
     "known_text": "කියලා විශ්වාස නෑ, මහත්තයා"
    },
    "_id": "S0654L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "736890f5-7edf-477a-97dc-7725efd866e5",
-   "set": {
-    "known_text": "මට විශ්වාස නෑ, මහත්තයා"
-   },
-   "expect": {
-    "known_text": "කියලා විශ්වාස නෑ, මහත්තයා"
-   },
-   "_id": "S0654L01:debut"
   },
   {
    "op": "phrase.update",
@@ -7309,17 +6586,6 @@
     "known_text": "උදව් කරන්නේ හරිද"
    },
    "_id": "S0654L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "a6647171-fc69-472e-81ff-5b09678c0003",
-   "set": {
-    "known_text": "උදව් කරන එක හරිද කියලා"
-   },
-   "expect": {
-    "known_text": "උදව් කරන්නේ හරිද"
-   },
-   "_id": "S0654L02:debut"
   },
   {
    "op": "phrase.update",
@@ -7419,17 +6685,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "c5eadbb9-bebd-4950-8e51-7a36873d2061",
-   "set": {
-    "known_text": "මම හිතන්නේ, නෝනා"
-   },
-   "expect": {
-    "known_text": "කියලා හිතෙනවා, නෝනා"
-   },
-   "_id": "S0655L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0655L01B01",
    "set": {
     "known_text": "මම හිතන්නේ, නෝනා"
@@ -7512,17 +6767,6 @@
     "known_text": "ඔයා ගොඩාක් හොඳට කරනවා"
    },
    "_id": "S0655L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "73f401a7-fab1-4858-9bc6-a285960e88c9",
-   "set": {
-    "known_text": "ඔයා හොඳට කරනවා"
-   },
-   "expect": {
-    "known_text": "ඔයා ගොඩාක් හොඳට කරනවා"
-   },
-   "_id": "S0655L02:debut"
   },
   {
    "op": "phrase.update",
@@ -7641,17 +6885,6 @@
     "known_text": "ඔයාලා හැමෝ එක්ක"
    },
    "_id": "S0656L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "040a87c5-b43b-4d06-8b43-5ef4ac2f2e77",
-   "set": {
-    "known_text": "ඔයාලා හැමෝම එක්ක"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝ එක්ක"
-   },
-   "_id": "S0656L01:debut"
   },
   {
    "op": "phrase.update",
@@ -7836,17 +7069,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "11fa3491-7293-4b5c-8f1f-3fe0625ac1f2",
-   "set": {
-    "known_text": "ඔයාලාට කොහොමද දැනෙන්නේ"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝටම කොහොමද හිතෙන්නේ"
-   },
-   "_id": "S0657L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0657L01B01",
    "set": {
     "known_text": "ඔයාලාට කොහොමද දැනෙන්නේ?"
@@ -7946,17 +7168,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "52f15a39-21e6-4459-b8b1-e0401cd65813",
-   "set": {
-    "known_text": "ඔයාලාට ටිකක් ඕනේද"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝටම ඕනේද"
-   },
-   "_id": "S0658L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0658L01B01",
    "set": {
     "known_text": "ඔයාලාට ටිකක් ඕනේද?"
@@ -8042,17 +7253,6 @@
     "known_text": "ඒ කිව්වොත් කොහොමද"
    },
    "_id": "S0659L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "27795b47-aed7-42ad-a6dd-35a75148f58f",
-   "set": {
-    "known_text": "මම ඒක කිව්වොත් කොහොමද"
-   },
-   "expect": {
-    "known_text": "ඒ කිව්වොත් කොහොමද"
-   },
-   "_id": "S0659L01:debut"
   },
   {
    "op": "phrase.update",
@@ -8248,17 +7448,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "bd742cc5-695f-4931-b65d-75be1de5c3e0",
-   "set": {
-    "known_text": "මට ඔයාලා හැමෝටම උදව් කරන්නත් පුළුවන්"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝටම උදව් කරන්නත් පුළුවන්"
-   },
-   "_id": "S0660L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0660L01B01",
    "set": {
     "known_text": "මට ඔයාලා හැමෝටම උදව් කරන්නත් පුළුවන්"
@@ -8352,17 +7541,6 @@
     "known_text": "ඔයාලා හැමෝම දෙයක් කරනවා"
    },
    "_id": "S0661L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "78088f34-4526-4c8e-8f0d-884e8caab6c4",
-   "set": {
-    "known_text": "ඔයාලා මොනවා හරි කරනවා"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝම දෙයක් කරනවා"
-   },
-   "_id": "S0661L01:debut"
   },
   {
    "op": "phrase.update",
@@ -8462,17 +7640,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "4e93bcaf-1534-490d-87ef-52329a658d8f",
-   "set": {
-    "known_text": "ඔයාලා කතා කරනවා"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝම කතා කරනවා"
-   },
-   "_id": "S0662L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0662L01B01",
    "set": {
     "known_text": "ඔයාලා කතා කරනවා"
@@ -8569,17 +7736,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "6d41ef7c-e262-4640-81e8-958ed44c0077",
-   "set": {
-    "known_text": "ඔයාලා හැමෝම කිව්ව දේ"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝ කිව්ව දේ"
-   },
-   "_id": "S0663L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0663L01B01",
    "set": {
     "known_text": "ඔයාලා හැමෝම කිව්ව දේ"
@@ -8662,17 +7818,6 @@
     "known_text": "ඔයාලා හැමෝ සූදානම්ද"
    },
    "_id": "S0664L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "e15094d1-e017-4f8a-bcf3-1958802a19ab",
-   "set": {
-    "known_text": "ඔයාලා ලෑස්තිද"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝ සූදානම්ද"
-   },
-   "_id": "S0664L01:debut"
   },
   {
    "op": "phrase.update",
@@ -8761,17 +7906,6 @@
     "known_text": "ඔයාලා හැමෝටම යන්නනම් ඕනේද"
    },
    "_id": "S0665L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "7968c225-f142-4f49-b6d9-44eb10f22b3f",
-   "set": {
-    "known_text": "ඔයාලාට යන්න ඕනේද"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝටම යන්නනම් ඕනේද"
-   },
-   "_id": "S0665L01:debut"
   },
   {
    "op": "phrase.update",
@@ -8874,17 +8008,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "c7e4c076-b592-4bb6-9005-3fe44696fca9",
-   "set": {
-    "known_text": "ඔයාලා මොකද හිතන්නේ"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝ මොකද හිතෙන්නේ"
-   },
-   "_id": "S0666L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0666L01B01",
    "set": {
     "known_text": "ඔයාලා මොකද හිතන්නේ?"
@@ -8970,17 +8093,6 @@
     "known_text": "ඔයාලා හැමෝටම කමක් නෑද"
    },
    "_id": "S0667L01"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "40d2e942-53bb-445e-a8af-2ad477fd29f8",
-   "set": {
-    "known_text": "ඔයාලාට කමක් නැද්ද"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝටම කමක් නෑද"
-   },
-   "_id": "S0667L01:debut"
   },
   {
    "op": "phrase.update",
@@ -9072,17 +8184,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "0197da9f-2e32-40f4-9049-f4c3e297d8b8",
-   "set": {
-    "known_text": "ඔයාලා හැමෝම කියලා මම බලාපොරොත්තු වෙනවා"
-   },
-   "expect": {
-    "known_text": "ඔයාලා හැමෝටම ... කියලා බලාපොරොත්තු වෙනවා"
-   },
-   "_id": "S0668L01:debut"
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "eng_for_sin:S0668L01C01",
    "set": {
     "known_text": "මම බලාපොරොත්තු වෙනවා"
@@ -9115,14 +8216,6 @@
    "_id": "S0668L01B01"
   },
   {
-   "op": "phrase.delete",
-   "phrase_id": "eng_for_sin:S0668L01B04",
-   "expect": {
-    "known_text": "ඔයාලා හැමෝටම කියලා බලාපොරොත්තු වෙනවා කිව්ව"
-   },
-   "_id": "S0668L01B04"
-  },
-  {
    "op": "lego.update",
    "lego_id": "S0668L02",
    "set": {
@@ -9132,17 +8225,6 @@
     "known_text": "යන්නට පුළුවන් වේවි"
    },
    "_id": "S0668L02"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "8423576a-64f7-4c74-8e64-a7a228ffaa14",
-   "set": {
-    "known_text": "යන්න පුළුවන් වෙයි"
-   },
-   "expect": {
-    "known_text": "යන්නට පුළුවන් වේවි"
-   },
-   "_id": "S0668L02:debut"
   },
   {
    "op": "phrase.update",
@@ -9204,10 +8286,6 @@
     {
      "target": "lego",
      "lego_id": "S0601L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "bebb6ea3-607c-4a8f-9889-83430beb70d6"
     },
     {
      "target": "phrase",
@@ -9287,10 +8365,6 @@
     {
      "target": "lego",
      "lego_id": "S0601L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "f795f90d-0592-455d-8fb2-eddafecd29e6"
     },
     {
      "target": "phrase",
@@ -9400,10 +8474,6 @@
     {
      "target": "lego",
      "lego_id": "S0602L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "f619d725-2a8c-47e7-8c2c-33f64c8ce607"
     },
     {
      "target": "phrase",
@@ -9609,10 +8679,6 @@
     {
      "target": "lego",
      "lego_id": "S0603L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "f79eead9-278c-4f3c-b652-a12059338d5c"
     }
    ]
   },
@@ -9674,10 +8740,6 @@
     {
      "target": "lego",
      "lego_id": "S0603L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "029f00c0-2e63-4829-826a-7992a0792fe6"
     },
     {
      "target": "phrase",
@@ -9767,10 +8829,6 @@
     {
      "target": "lego",
      "lego_id": "S0604L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "d7057a03-7e69-4c7f-be0e-ae3461d1c3b8"
     },
     {
      "target": "phrase",
@@ -9880,10 +8938,6 @@
     {
      "target": "lego",
      "lego_id": "S0605L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "a94df3fa-dabf-44db-91fb-cc9cc3e6defd"
     },
     {
      "target": "phrase",
@@ -10010,10 +9064,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "9b52c07c-4980-43b2-8b5c-b8bcae9fa614"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0606L01B01"
     }
    ]
@@ -10086,10 +9136,6 @@
     {
      "target": "lego",
      "lego_id": "S0606L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "f39f1730-2570-42df-8dc2-9d8a049573e6"
     },
     {
      "target": "phrase",
@@ -10178,10 +9224,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "8abc646b-4ad9-4a8f-ac5b-03dec4d0b676"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0607L02B01"
     }
    ]
@@ -10254,10 +9296,6 @@
     {
      "target": "lego",
      "lego_id": "S0607L03"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "0a40452d-ce44-4879-bdd1-d4c378b1b90e"
     }
    ]
   },
@@ -10329,10 +9367,6 @@
     {
      "target": "lego",
      "lego_id": "S0608L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "fdd6a2d7-2c74-4b78-bb83-5d26508eca5d"
     },
     {
      "target": "phrase",
@@ -10425,10 +9459,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "3a0dc4b0-c390-426f-b758-def624f5d449"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0609L01B01"
     }
    ]
@@ -10491,10 +9521,6 @@
     {
      "target": "lego",
      "lego_id": "S0609L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "399570e0-db50-46b1-93c8-b55125dbe2af"
     }
    ]
   },
@@ -10589,10 +9615,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "36360937-670a-4fec-bbc3-f2ff8933c790"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0610L01B01"
     }
    ]
@@ -10678,10 +9700,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "62497e19-4992-4570-8a14-b313fcbbf698"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0611L01B01"
     }
    ]
@@ -10754,10 +9772,6 @@
     {
      "target": "lego",
      "lego_id": "S0611L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "f61c87c7-2067-417e-a64e-daae2905bf01"
     }
    ]
   },
@@ -10846,10 +9860,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "c2871c53-43be-4063-8cd5-4deb612ddc34"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0612L01B01"
     }
    ]
@@ -10932,10 +9942,6 @@
     {
      "target": "lego",
      "lego_id": "S0613L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "efcfcf3f-283a-4e41-a557-3052ae8f02b1"
     },
     {
      "target": "phrase",
@@ -11078,10 +10084,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "11c9f257-42b4-4d31-92d0-ff54dbaafce6"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0615L01B01"
     }
    ]
@@ -11114,10 +10116,6 @@
     {
      "target": "lego",
      "lego_id": "S0615L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "3e5e2886-bf34-4b04-a155-6b5545fdb340"
     },
     {
      "target": "phrase",
@@ -11196,10 +10194,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "3115dd9d-b345-4e74-8499-a8697e7308a4"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0615L03B01"
     }
    ]
@@ -11272,10 +10266,6 @@
     {
      "target": "lego",
      "lego_id": "S0616L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "33a6ec55-4907-4aca-b5f4-7e81ecb098c6"
     },
     {
      "target": "phrase",
@@ -11361,10 +10351,6 @@
     {
      "target": "lego",
      "lego_id": "S0616L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "ba851620-2c20-400c-b5ef-a0ea4af39899"
     },
     {
      "target": "phrase",
@@ -11533,10 +10519,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "c81bc417-2b04-475b-b14b-d5a226bd06ee"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0618L01B01"
     }
    ]
@@ -11613,10 +10595,6 @@
     {
      "target": "lego",
      "lego_id": "S0618L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "102afcf5-f87e-42c9-878e-544239878d7c"
     },
     {
      "target": "phrase",
@@ -11742,10 +10720,6 @@
     {
      "target": "lego",
      "lego_id": "S0619L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "7903ea35-49b9-406e-98c1-c020dbda1699"
     }
    ]
   },
@@ -11807,10 +10781,6 @@
     {
      "target": "lego",
      "lego_id": "S0620L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "7bbcf57a-43f6-4ffa-873f-acbcbc7a2057"
     },
     {
      "target": "phrase",
@@ -11886,10 +10856,6 @@
     {
      "target": "lego",
      "lego_id": "S0620L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "8d5d0300-7d51-4e91-aadf-900131baf547"
     }
    ]
   },
@@ -11968,10 +10934,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "48dd69cb-58f3-4464-bfbf-e058344eabdf"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0621L01B01"
     }
    ]
@@ -12044,10 +11006,6 @@
     {
      "target": "lego",
      "lego_id": "S0621L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "f016250f-c510-4390-97b5-51c981ef2a0f"
     },
     {
      "target": "phrase",
@@ -12130,10 +11088,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "9b0de88f-bdcb-4c00-9048-83d78ef57336"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0622L01B01"
     }
    ]
@@ -12206,10 +11160,6 @@
     {
      "target": "lego",
      "lego_id": "S0622L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "6327429b-73a6-44e4-9aab-ee6c87865f49"
     },
     {
      "target": "phrase",
@@ -12359,10 +11309,6 @@
     {
      "target": "lego",
      "lego_id": "S0623L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "bbe19676-6071-4c5a-be87-b285107d0caa"
     }
    ]
   },
@@ -12414,10 +11360,6 @@
     {
      "target": "lego",
      "lego_id": "S0624L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "9984f025-649a-4eb5-b115-46ffc0a29997"
     },
     {
      "target": "phrase",
@@ -12526,10 +11468,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "8d0eb0b2-c170-4a0d-805a-469f013ec195"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0625L01B01"
     }
    ]
@@ -12619,10 +11557,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "f258ed5a-3e40-4444-909a-1a0bd42a68d0"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0626L01B01"
     }
    ]
@@ -12669,10 +11603,6 @@
     {
      "target": "lego",
      "lego_id": "S0627L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "153b27cf-2114-46a5-a562-bde837f05d2b"
     },
     {
      "target": "phrase",
@@ -12758,10 +11688,6 @@
     {
      "target": "lego",
      "lego_id": "S0628L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "db71ba66-46f2-4f7a-aa52-1815e59fc7f7"
     },
     {
      "target": "phrase",
@@ -12860,10 +11786,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "69453621-6dd0-43f4-bd56-c9a23e231aa1"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0629L01B01"
     }
    ]
@@ -12936,10 +11858,6 @@
     {
      "target": "lego",
      "lego_id": "S0629L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "178c9fda-329c-4a5a-a90a-5ab24cb17cfe"
     },
     {
      "target": "phrase",
@@ -13025,10 +11943,6 @@
     {
      "target": "lego",
      "lego_id": "S0629L03"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "c1f066fc-cbfc-400c-9ad7-14967cf92225"
     },
     {
      "target": "phrase",
@@ -13127,10 +12041,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "7f432ec6-d181-4b36-bca7-78670ebb2e14"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0630L01B01"
     }
    ]
@@ -13223,10 +12133,6 @@
     {
      "target": "lego",
      "lego_id": "S0631L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "9bc82a3c-2308-4b35-8730-32340f623378"
     },
     {
      "target": "phrase",
@@ -13429,10 +12335,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "954c4c94-2db4-4580-bbb9-61321f6ab4ad"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0633L02B01"
     }
    ]
@@ -13518,10 +12420,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "07f59365-0212-4ec0-93ac-d2e292f467b2"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0634L01B01"
     }
    ]
@@ -13604,10 +12502,6 @@
     {
      "target": "lego",
      "lego_id": "S0635L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "4e92bb0d-f745-4704-bf85-232875a0dce8"
     },
     {
      "target": "phrase",
@@ -13706,10 +12600,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "e4e06f46-4c7f-4855-9a60-16eacbc7cf9d"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0637L01B01"
     }
    ]
@@ -13796,10 +12686,6 @@
     {
      "target": "lego",
      "lego_id": "S0638L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "c804fe4f-9068-442a-9259-abae3f404bd9"
     },
     {
      "target": "phrase",
@@ -13965,10 +12851,6 @@
     {
      "target": "lego",
      "lego_id": "S0640L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "1e12ef73-1452-4d33-b49b-a8dcddb68376"
     }
    ]
   },
@@ -14040,10 +12922,6 @@
     {
      "target": "lego",
      "lego_id": "S0641L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "2f8bcc05-d41d-41ee-99b7-07def88d3b03"
     },
     {
      "target": "phrase",
@@ -14129,10 +13007,6 @@
     {
      "target": "lego",
      "lego_id": "S0642L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "bf2fc3c7-d7c9-49c2-8cd7-dbec872ace25"
     },
     {
      "target": "phrase",
@@ -14231,10 +13105,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "6734329d-316f-4176-bae8-5093810942e1"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0643L01B01"
     }
    ]
@@ -14330,10 +13200,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "97041bf3-539e-4fa9-891f-daabc51f87fe"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0644L01B01"
     }
    ]
@@ -14380,10 +13246,6 @@
     {
      "target": "lego",
      "lego_id": "S0644L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "ce8e8a51-2ac4-446e-95fd-094674dd3ac0"
     },
     {
      "target": "phrase",
@@ -14472,10 +13334,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "ef0c0837-ef92-430e-89e6-9a7637878711"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0645L01B01"
     }
    ]
@@ -14558,10 +13416,6 @@
     {
      "target": "lego",
      "lego_id": "S0646L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "7248b3c2-3efe-4646-8699-44978079bf14"
     },
     {
      "target": "phrase",
@@ -14650,10 +13504,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "0b6c65d0-6e35-4d55-8757-ab5526bd9a2f"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0647L01B01"
     }
    ]
@@ -14739,10 +13589,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "198a7ae5-5329-483b-badb-7d7658106f04"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0648L01B01"
     }
    ]
@@ -14825,10 +13671,6 @@
     {
      "target": "lego",
      "lego_id": "S0649L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "64cbc1d1-0e2b-4eb4-bd61-ddfc099cacf0"
     }
    ]
   },
@@ -14930,10 +13772,6 @@
     {
      "target": "lego",
      "lego_id": "S0650L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "8a163dae-6fbf-4324-876d-78d207583851"
     }
    ]
   },
@@ -15035,10 +13873,6 @@
     {
      "target": "lego",
      "lego_id": "S0651L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "5392083d-a2d6-435d-a3b1-08d226857618"
     }
    ]
   },
@@ -15140,10 +13974,6 @@
     {
      "target": "lego",
      "lego_id": "S0652L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "1dd12878-64ec-463e-961c-1190c5a69ce7"
     }
    ]
   },
@@ -15258,10 +14088,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "ceae6547-d3a4-4d22-9385-d1b499dc36dd"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0653L01B01"
     }
    ]
@@ -15294,10 +14120,6 @@
     {
      "target": "lego",
      "lego_id": "S0654L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "736890f5-7edf-477a-97dc-7725efd866e5"
     },
     {
      "target": "phrase",
@@ -15363,10 +14185,6 @@
     {
      "target": "lego",
      "lego_id": "S0654L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "a6647171-fc69-472e-81ff-5b09678c0003"
     },
     {
      "target": "phrase",
@@ -15455,10 +14273,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "c5eadbb9-bebd-4950-8e51-7a36873d2061"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0655L01B01"
     }
    ]
@@ -15531,10 +14345,6 @@
     {
      "target": "lego",
      "lego_id": "S0655L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "73f401a7-fab1-4858-9bc6-a285960e88c9"
     },
     {
      "target": "phrase",
@@ -15640,10 +14450,6 @@
     {
      "target": "lego",
      "lego_id": "S0656L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "040a87c5-b43b-4d06-8b43-5ef4ac2f2e77"
     },
     {
      "target": "phrase",
@@ -15803,10 +14609,6 @@
     {
      "target": "lego",
      "lego_id": "S0657L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "11fa3491-7293-4b5c-8f1f-3fe0625ac1f2"
     }
    ]
   },
@@ -15898,10 +14700,6 @@
     {
      "target": "lego",
      "lego_id": "S0658L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "52f15a39-21e6-4459-b8b1-e0401cd65813"
     }
    ]
   },
@@ -15993,10 +14791,6 @@
     {
      "target": "lego",
      "lego_id": "S0659L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "27795b47-aed7-42ad-a6dd-35a75148f58f"
     }
    ]
   },
@@ -16171,10 +14965,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "bd742cc5-695f-4931-b65d-75be1de5c3e0"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0660L01B01"
     }
    ]
@@ -16251,10 +15041,6 @@
     {
      "target": "lego",
      "lego_id": "S0661L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "78088f34-4526-4c8e-8f0d-884e8caab6c4"
     },
     {
      "target": "phrase",
@@ -16343,10 +15129,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "4e93bcaf-1534-490d-87ef-52329a658d8f"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0662L01B01"
     }
    ]
@@ -16432,10 +15214,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "6d41ef7c-e262-4640-81e8-958ed44c0077"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0663L01B01"
     }
    ]
@@ -16512,10 +15290,6 @@
     {
      "target": "lego",
      "lego_id": "S0664L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "e15094d1-e017-4f8a-bcf3-1958802a19ab"
     }
    ]
   },
@@ -16601,10 +15375,6 @@
     {
      "target": "lego",
      "lego_id": "S0665L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "7968c225-f142-4f49-b6d9-44eb10f22b3f"
     }
    ]
   },
@@ -16700,10 +15470,6 @@
     {
      "target": "lego",
      "lego_id": "S0666L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "c7e4c076-b592-4bb6-9005-3fe44696fca9"
     }
    ]
   },
@@ -16789,10 +15555,6 @@
     {
      "target": "lego",
      "lego_id": "S0667L01"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "40d2e942-53bb-445e-a8af-2ad477fd29f8"
     }
    ]
   },
@@ -16877,10 +15639,6 @@
     },
     {
      "target": "phrase",
-     "phrase_id": "0197da9f-2e32-40f4-9049-f4c3e297d8b8"
-    },
-    {
-     "target": "phrase",
      "phrase_id": "eng_for_sin:S0668L01B01"
     }
    ]
@@ -16923,10 +15681,6 @@
     {
      "target": "lego",
      "lego_id": "S0668L02"
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "8423576a-64f7-4c74-8e64-a7a228ffaa14"
     },
     {
      "target": "phrase",
@@ -16999,7 +15753,15 @@
   "L26 S0659L01 \"how would it be if I said that\" = මම ඒක කිව්වොත් කොහොමද  not in seed: ඔයාලාට ඒක කියන්න පුළුවන්ද  (seed EN: Could you all say that)",
   "L26 S0660L01 \"I can help all of you too\" = මට ඔයාලා හැමෝටම උදව් කරන්නත් පුළුවන්  not in seed: මට ඔයාලාට උදව් කරන්න පුළුවන්  (seed EN: I can help you all)",
   "L26 S0663L01 \"what all of you said\" = ඔයාලා හැමෝම කිව්ව දේ  not in seed: ඔයාලා කිව්ව දේ  (seed EN: what you all said)",
-  "L26 S0668L01 \"I hope all of you\" = ඔයාලා හැමෝම කියලා මම බලාපොරොත්තු වෙනවා  not in seed: ඔයාලාට යන්න පුළුවන් වෙයි කියලා මම බලාපොරොත්තු වෙනවා  (seed EN: I hope you'll all be able to go)"
+  "L26 S0668L01 \"I hope all of you\" = ඔයාලා හැමෝම කියලා මම බලාපොරොත්තු වෙනවා  not in seed: ඔයාලාට යන්න පුළුවන් වෙයි කියලා මම බලාපොරොත්තු වෙනවා  (seed EN: I hope you'll all be able to go)",
+  {
+   "id": "S0653L01B03",
+   "held": "delete held: it is S0653L01's only practice phrase beyond the bare LEGO; Popty refuses DEBUT_WITHOUT_PRACTICE (409, night 1 Dec). Needs a real replacement practice phrase (new English target audio) before the template row can go."
+  },
+  {
+   "id": "S0668L01B04",
+   "held": "delete held: S0668L01's only BUILD/USE beyond the bare LEGO (components do not count); Popty DEBUT_WITHOUT_PRACTICE 409, night 1 Dec. Needs a real practice phrase (new English target audio) before the template row can go."
+  }
  ],
  "warns": [
   "S0614L01U03: authored text equals the live text (no-op)",

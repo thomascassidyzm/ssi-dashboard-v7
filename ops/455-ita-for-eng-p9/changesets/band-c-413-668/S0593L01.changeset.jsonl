@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0593L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0593L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0593L01U04","set":{"known_text":"it's difficult, but I still want to try","target_text":"è difficile, ma voglio comunque provare"},"expect":{"known_text":"I still had to try","target_text":"dovevo comunque provare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L01U04","slot":"known","audio_id":"02024792-c89a-4df4-953e-d3937c567d72"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L01U04","slot":"target1","audio_id":"9c862f69-3f95-4b8b-bf8e-1fcce1cfdb81"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L01U04","slot":"target2","audio_id":"4e6eb0b7-3cf7-45cd-bc28-ff0f667d62a7"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0593L01U05","set":{"known_text":"she didn't want to, but she still had to go","target_text":"non voleva, ma doveva comunque andare"},"expect":{"known_text":"you have to do it anyway","target_text":"devi comunque farlo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L01U05","slot":"known","audio_id":"01d20207-86b9-47b8-929b-e030333fe295"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L01U05","slot":"target1","audio_id":"671ffc9a-d600-4be4-9339-8b14176ddf97"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L01U05","slot":"target2","audio_id":"71437442-ea81-4178-aabb-53715634ff10"}

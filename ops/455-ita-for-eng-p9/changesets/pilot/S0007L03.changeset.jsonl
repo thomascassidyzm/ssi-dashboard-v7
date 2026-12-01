@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0007L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0007L03 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.183Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0007L03U04","set":{"known_text":"I'm going to speak with someone else today","target_text":"sto per parlare con qualcun altro oggi"},"expect":{"known_text":"I want to try something today","target_text":"voglio provare qualcosa oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0007L03U04","slot":"known","audio_id":"6aee852e-c6db-4d33-bfc0-8eb41c96bf3a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0007L03U04","slot":"target1","audio_id":"1dec3a33-73ed-4df5-a6af-dcf8d8872950"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0007L03U04","slot":"target2","audio_id":"62b76b7f-c269-41ca-a578-dc39121a4d14"}

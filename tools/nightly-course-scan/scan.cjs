@@ -5,7 +5,7 @@
  *
  *   node tools/nightly-course-scan/scan.cjs <course> [...]   dump each course from the nightly QA copy, then analyse it
  *   node tools/nightly-course-scan/scan.cjs --calibrate      dump every calibration course, then analyse.cjs --calibrate
- *   node tools/nightly-course-scan/scan.cjs --next 3         the next 3 queue courses not yet in scanned.txt (no DB)
+ *   node tools/nightly-course-scan/scan.cjs --next 3         the next 3 queue courses not yet in scanned.txt, skipping not_before > today UTC (no DB)
  *
  * The read is ops/paid-cleanup-scan-447/copy-read.cjs `dump`, unchanged: it REFUSES any DATABASE_URL that is not the local
  * ssi_copy_* database, so this never reads live. One dump per course per copy build (a dump already present is reused).
@@ -36,7 +36,9 @@ try {
     const Q = JSON.parse(fs.readFileSync(path.join(R, 'ops/nightly-course-scan/queue.json'), 'utf8'))
     const doneF = process.env.SCAN_DONE_FILE || path.join(os.homedir(), '.cs-long/nightly-course-scan/scanned.txt')
     const done = new Set(fs.existsSync(doneF) ? fs.readFileSync(doneF, 'utf8').split(/\s+/).filter(Boolean) : [])
-    console.log(Q.queue.map((q) => q.course).filter((c) => !done.has(c)).slice(0, Number(a[1] || 3)).join(' '))
+    // cs #450: an entry with not_before (YYYY-MM-DD, UTC) is skipped until that date — jpn/kor are re-recorded 1-4 Dec
+    const today = new Date().toISOString().slice(0, 10)
+    console.log(Q.queue.filter((q) => !q.not_before || q.not_before <= today).map((q) => q.course).filter((c) => !done.has(c)).slice(0, Number(a[1] || 3)).join(' '))
   } else if (a[0] === '--calibrate') {
     const C = JSON.parse(fs.readFileSync(path.join(__dirname, 'calibration.json'), 'utf8'))
     for (const c of new Set(C.positives.map((p) => p.course))) dumpFile(c)

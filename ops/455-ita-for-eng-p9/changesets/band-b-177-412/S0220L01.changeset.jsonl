@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0220L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0220L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0220L01U02","set":{"known_text":"what did you watch last night?","target_text":"che cosa hai guardato ieri sera?"},"expect":{"known_text":"did you watch it here?","target_text":"hai guardato questo qui?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0220L01U02","slot":"known","audio_id":"e0aef8a6-ee32-4242-ae2e-2fe898d64d3f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0220L01U02","slot":"target1","audio_id":"dc4c908d-0b71-4a81-a0cf-3737f4a78e2a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0220L01U02","slot":"target2","audio_id":"62e8573e-2ac5-4a9c-a816-a94873dd9ec7"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0220L01U04","set":{"known_text":"why did you watch it so early?","target_text":"perché hai guardato questo così presto?"},"expect":{"known_text":"did you watch it today?","target_text":"hai guardato questo oggi?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0220L01U04","slot":"known","audio_id":"e4484c01-2b93-4367-bf05-e96ed29b7159"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0220L01U04","slot":"target1","audio_id":"1ef0dff5-b441-43b8-bc1b-ebf6a91d06c9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0220L01U04","slot":"target2","audio_id":"a792933a-e63e-4fa1-b5d0-8e2e65f1c0b9"}

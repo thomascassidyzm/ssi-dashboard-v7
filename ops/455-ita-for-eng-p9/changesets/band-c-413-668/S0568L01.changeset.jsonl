@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0568L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0568L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0568L01U03","set":{"known_text":"it isn't a big improvement","target_text":"non è un grande miglioramento"},"expect":{"known_text":"it's an improvement","target_text":"è un miglioramento"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L01U03","slot":"known","audio_id":"800ddaf0-0cb0-4643-ac1c-13420259a19b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L01U03","slot":"target1","audio_id":"a9ebd996-719a-4f38-bfa0-51567ce1141e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L01U03","slot":"target2","audio_id":"5677dd85-4db7-4c90-9005-5de8ac481127"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0568L01U05","set":{"known_text":"I hope to see an improvement next week","target_text":"spero di vedere un miglioramento la settimana prossima"},"expect":{"known_text":"I want to show an improvement","target_text":"voglio mostrare un miglioramento"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L01U05","slot":"known","audio_id":"f83879b2-5b93-4f6b-b838-b4c54be1a9b3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L01U05","slot":"target1","audio_id":"98832c74-dab3-4043-8568-26297560977f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L01U05","slot":"target2","audio_id":"66617e06-3592-4995-a6c9-8f1056a77ed7"}
