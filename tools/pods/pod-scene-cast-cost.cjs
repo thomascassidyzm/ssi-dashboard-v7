@@ -36,6 +36,20 @@ const { bareVoiceId } = require('../../services/audio-reuse-planner.cjs');
 const SIDES = ['target', 'known'];
 const DEFAULT_NAMED = ['Anna', 'James', 'Sarah'];
 
+/** xAI's voice list (tools/pod-voices-xai.json) names each voice's provider and gender; walked whole, shape-agnostic. */
+function xaiVoices() {
+  const out = new Map();
+  const walk = (o) => {
+    if (Array.isArray(o)) return o.forEach(walk);
+    if (!o || typeof o !== 'object') return;
+    if (o.voice_id) out.set(bareVoiceId(o.voice_id), o.gender || null);
+    Object.values(o).forEach(walk);
+  };
+  try { walk(require('../pod-voices-xai.json')); } catch { /* list absent: fall back to the cast entries */ }
+  return out;
+}
+const XAI = xaiVoices();
+
 /** bare voice → provider, read off every cast entry we were handed; then the id's own shape. */
 function providerResolver(castBlocks) {
   const byVoice = new Map();
@@ -45,6 +59,8 @@ function providerResolver(castBlocks) {
   }
   return (v) => {
     if (!v) return 'unknown';
+    if (/Neural$/.test(v)) return 'azure'; // an Azure neural id is Azure whatever a cast entry's provider field says
+    if (XAI.has(bareVoiceId(v))) return 'xai';
     const hit = byVoice.get(bareVoiceId(v));
     if (hit) return hit;
     const m = String(v).match(/^(xai|azure|cartesia|elevenlabs|google)_/);
@@ -67,6 +83,7 @@ function genderResolver(castBlocks) {
       byVoice.get(k).add(e.gender);
     }
   }
+  for (const [k, g] of XAI) if (g && !byVoice.has(k)) byVoice.set(k, new Set([g]));
   return (v) => byVoice.get(bareVoiceId(v)) || null;
 }
 
