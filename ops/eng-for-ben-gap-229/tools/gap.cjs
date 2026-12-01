@@ -147,7 +147,9 @@ function changeset() {
       : { op: 'phrase.update', phrase_id: e.id, set: e.to, expect: e.from })
     for (const r of rs) for (const s of r.slots) mine.push(s.lego
       ? { op: 'audio.link', target: 'lego', lego_id: s.lego, slot: s.slot, audio_id: clip.get(`${r.role}|${r.text}`) }
-      : { op: 'audio.link', target: 'phrase', phrase_id: s.phrase, slot: s.slot, audio_id: clip.get(`${r.role}|${r.text}`) })
+      : { op: 'audio.link', target: 'phrase', phrase_id: s.phrase, slot: s.slot, audio_id: clip.get(`${r.role}|${r.text}`),
+          // B01 shares the LEGO's clip; S0630L01B01 adds only a "?" to the same words (the door asks for this flag)
+          ...(g.edits.find((e) => e.id === s.phrase)?.audio && g.edits.find((e) => e.id === s.phrase).to.target_text !== r.text && s.slot !== 'known' || (s.slot === 'known' && g.edits.find((e) => e.id === s.phrase)?.audio && g.edits.find((e) => e.id === s.phrase).to.known_text !== r.text) ? { allow_text_mismatch: true } : {}) })
     // ONE changeset per LEGO, applied as one batch: a LEGO's text edits and its clip links land in one transaction
     // (all 87 ops in one hit the 5 s statement cap, 1 Dec 13:43Z)
     const f = path.join(DIR, 'changesets', `${g.lego}.changeset.jsonl`); fs.mkdirSync(path.dirname(f), { recursive: true })

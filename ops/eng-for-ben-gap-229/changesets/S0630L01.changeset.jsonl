@@ -5,12 +5,12 @@
 {"op":"phrase.update","phrase_id":"eng_for_ben:S0630L01B02","set":{"known_text":"এখন আমি কি পারি?","target_text":"can I have now?"},"expect":{"known_text":"এখন আমি কি পারি?","target_text":"could I have now?"}}
 {"op":"phrase.update","phrase_id":"eng_for_ben:S0630L01B03","set":{"known_text":"আজ আমি কি পারি?","target_text":"can I have today?"},"expect":{"known_text":"আজ আমি কি পারি?","target_text":"could I have today?"}}
 {"op":"audio.link","target":"lego","lego_id":"S0630L01","slot":"known","audio_id":"05f58f60-a206-4abf-b6ba-bff67f3491f0"}
-{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01B01","slot":"known","audio_id":"05f58f60-a206-4abf-b6ba-bff67f3491f0"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01B01","slot":"known","audio_id":"05f58f60-a206-4abf-b6ba-bff67f3491f0","allow_text_mismatch":true}
 {"op":"audio.link","target":"lego","lego_id":"S0630L01","slot":"presentation","audio_id":"51dd21c3-dbb9-492c-b051-08f641af555a"}
 {"op":"audio.link","target":"lego","lego_id":"S0630L01","slot":"target1","audio_id":"450cc335-4444-4e61-971b-c7e326835e1c"}
-{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01B01","slot":"target1","audio_id":"450cc335-4444-4e61-971b-c7e326835e1c"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01B01","slot":"target1","audio_id":"450cc335-4444-4e61-971b-c7e326835e1c","allow_text_mismatch":true}
 {"op":"audio.link","target":"lego","lego_id":"S0630L01","slot":"target2","audio_id":"486685ef-c08d-467a-8a3e-bf15d926fda9"}
-{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01B01","slot":"target2","audio_id":"486685ef-c08d-467a-8a3e-bf15d926fda9"}
+{"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01B01","slot":"target2","audio_id":"486685ef-c08d-467a-8a3e-bf15d926fda9","allow_text_mismatch":true}
 {"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01C03","slot":"known","audio_id":"dc33c97d-a69f-40e9-8ced-b4e68b3dee93"}
 {"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01C03","slot":"target1","audio_id":"4eab1788-d1be-41e6-b70f-2c1c22357857"}
 {"op":"audio.link","target":"phrase","phrase_id":"eng_for_ben:S0630L01C03","slot":"target2","audio_id":"7a060dca-d52e-4856-896a-49868a58df53"}
