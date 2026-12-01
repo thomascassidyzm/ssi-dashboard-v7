@@ -108,6 +108,7 @@ const { writeOrSwapClip } = require('../shared/audio-revision-swap.cjs')
 const { voiceSpellings } = require('../shared/clip-identity-lookup.cjs')
 const { normalizeForDb, normalizeForAudio, audioKeyCandidates } = require('../shared/text-normalize.cjs')
 const { canonicalSpeakerName } = require('./pods-registration.cjs')
+const { declaredCastEntry } = require('./pod-declared-cast.cjs')
 const { canonicalDialect, courseDialect, bucketKey } = require('../shared/dialect.cjs')
 const { isLineRecorded, wordKeys } = require('./take-selection.cjs')
 const { spokenWordsKey, sameSpokenWords } = require('../shared/spoken-words.cjs')
@@ -698,9 +699,11 @@ function wantNamedVoiceId(clip, register) {
   return entry ? entry.voiceId : null
 }
 
-function castEntryFor(podCast, speaker) {
-  if (!podCast) return null
-  return podCast[canonicalSpeakerName(speaker)] || podCast[speaker] || null
+// `podId` (optional): a pod listed in pod-declared-cast.cjs is cast by its own speaker list
+// wherever the course cast names nobody for the speaker (the South health pod, job #348·AN).
+function castEntryFor(podCast, speaker, podId) {
+  const cast = podCast ? (podCast[canonicalSpeakerName(speaker)] || podCast[speaker] || null) : null
+  return cast || declaredCastEntry(podId, speaker)
 }
 
 /**
@@ -1762,7 +1765,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
     const text = (s.target_text || '').trim()
     const pod = podById.get(s.pod_id)
     const course = byCourse.get(pod.course_code)
-    const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker)
+    const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker, s.pod_id)
     const gender = entry && entry.gender ? String(entry.gender).toLowerCase() : null
     if (!text) {
       // A LINE WITH NO TARGET TEXT IS NOT A LINE THAT DOES NOT EXIST.
@@ -4322,7 +4325,7 @@ async function propagateTakeToDuplicates({ db, recordist, sentenceId, text, s3Ke
     if (s.id === sentenceId) return false
     if (normalizeForDb((s.target_text || '').trim()) !== textNormalized) return false
     const course = byCourse.get(podById.get(s.pod_id).course_code)
-    const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker)
+    const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker, s.pod_id)
     const owner = lineVoiceId(entry, register, courseDialect(course))
     return !!owner && recordist.spellings.includes(owner)
   })
@@ -4779,7 +4782,7 @@ async function clearRerecordWants({ db, recordist, text, sentenceId = null, keep
       if (s.id !== sentenceId && !audioKeyCandidates((s.target_text || '').trim()).some((k) => normalized.has(k))) return false
       const course = byCourse.get((podById.get(s.pod_id) || {}).course_code)
       if (!course) return false
-      const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker)
+      const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker, s.pod_id)
       const owner = lineVoiceId(entry, register, courseDialect(course))
       return !!owner && recordist.spellings.includes(owner)
     })

@@ -2592,7 +2592,7 @@ module.exports = function createRecordistRouter({
         const { data: course, error: courseErr } = await db()
           .from('courses').select('course_code, voice_config, dialect').eq('course_code', pod.course_code).maybeSingle()
         if (courseErr) throw new Error(`course lookup failed: ${courseErr.message}`)
-        const castEntry = castEntryFor(course && course.voice_config && course.voice_config.podCast, sentence.speaker)
+        const castEntry = castEntryFor(course && course.voice_config && course.voice_config.podCast, sentence.speaker, sentence.pod_id)
         const register = await voiceRegister(db(), recordist.language)
         const owner = castEntry ? lineVoiceId(castEntry, register, courseDialect(course)) : null
         if (!owner || !recordist.spellings.includes(owner)) {

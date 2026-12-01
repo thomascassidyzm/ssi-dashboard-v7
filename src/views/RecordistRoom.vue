@@ -1158,6 +1158,8 @@ const POD_SECTIONS = {
   // is one line, so overruling it is one line.
   'senedd-s4c-steve': { heading: 'SENEDD', blurb: 'The S4C committee session at the Senedd, 11 January 2024 — read in session order.' },
 }
+// Pods whose Welsh card is headed scene by scene and names scene + speaker on each line (job #348·AN).
+const SCENE_SECTION_PODS = new Set(['cym_s_for_eng/health'])
 function podSectionFor(row) {
   // The booth's own pod names (Aran, 2026-10-13) win over every other heading,
   // so the section reads the same as its nav chip. Display only.
@@ -1227,6 +1229,9 @@ const rosterSections = computed(() => {
   // A POD ENGLISH CARD OTHER THAN POD 1 (the health pod, Aran 2026-12-01, job #330·AN) is read scene by scene, so
   // each of its scenes is a section of its own: "HEALTH POD ENGLISH · SCENE 3". Pod 1 English stays one section.
   const byPodKnownScene = new Map()
+  // THE SOUTH HEALTH POD'S WELSH CARD (Aran 2026-12-01, d15, job #348·AN) is headed scene by scene the same way:
+  // "HEALTH POD · SCENE 3". Its scene groups sit in the pod slot, in queue order; every other pod stays one section.
+  const podSceneKey = (row) => (row.kind === 'pod' && SCENE_SECTION_PODS.has(`${row.courseCode}/${row.podSlug}`) ? `${row.podSlug}:${row.scene == null ? '' : row.scene}` : null)
   for (const row of rosterRows.value) {
     if (row.kind === 'podknown' && row.podSlug && row.podSlug !== 'pod-1') {
       const key = `${row.podSlug}:${row.scene == null ? '' : row.scene}`
@@ -1234,8 +1239,12 @@ const rosterSections = computed(() => {
       if (!byPodKnownScene.has(key)) byPodKnownScene.set(key, { key: `podknown:${key}`, heading, blurb: 'The English of your lines of this pod, scene by scene, read once each at your natural pace. The speaker is named on each line.', rows: [] })
       byPodKnownScene.get(key).rows.push(row)
     } else if (row.kind === 'pod') {
-      const key = row.podSlug || ''
-      if (!byPod.has(key)) byPod.set(key, { key: `pod:${key}`, ...podSectionFor(row), rows: [] })
+      const sceneKey = podSceneKey(row)
+      const key = sceneKey || row.podSlug || ''
+      if (!byPod.has(key)) {
+        const sec = podSectionFor(row)
+        byPod.set(key, { key: `pod:${key}`, ...sec, ...(sceneKey && row.scene != null ? { heading: `${sec.heading.toUpperCase()} · SCENE ${row.scene}` } : {}), rows: [] })
+      }
       byPod.get(key).rows.push(row)
     } else if (byKind.has(row.section)) byKind.get(row.section).push(row)
     else other.push(row)
@@ -1358,6 +1367,10 @@ function kindWordsFor(l) {
   // the screen went back to saying nothing about which of two unrelated jobs
   // this line came from (Tom, 2026-09-04). Same words as the heading above it,
   // so the two cannot drift apart.
+  // The South health pod's line says where it is and who speaks it: "Health pod · scene 1 · Nurse Siân" (job #348·AN).
+  if ((l.kind || 'pod') === 'pod' && SCENE_SECTION_PODS.has(`${l.courseCode}/${l.podSlug}`)) {
+    return `${podSectionFor(l).heading}${l.scene != null ? ` · scene ${l.scene}` : ''}${l.speaker ? ` · ${l.speaker}` : ''}`
+  }
   if ((l.kind || 'pod') === 'pod') return podSectionFor(l).heading
   // A minimal-set piece is a CHUNK, not a sentence, and it is read differently
   // from everything else on this screen. Saying which of the two speeds this
@@ -2171,6 +2184,10 @@ const KIND_WORDS = { pod: 'POD-1', seed: 'NEW SEEDS', seedexisting: 'Whole sente
 function kindWords(l) {
   // A pod line is named by ITS OWN pod, not by the word "pod": this list is
   // searchable, and "senedd" has to find the Senedd lines in it.
+  // The South health pod's line says where it is and who speaks it: "Health pod · scene 1 · Nurse Siân" (job #348·AN).
+  if ((l.kind || 'pod') === 'pod' && SCENE_SECTION_PODS.has(`${l.courseCode}/${l.podSlug}`)) {
+    return `${podSectionFor(l).heading}${l.scene != null ? ` · scene ${l.scene}` : ''}${l.speaker ? ` · ${l.speaker}` : ''}`
+  }
   if ((l.kind || 'pod') === 'pod') return podSectionFor(l).heading
   return KIND_WORDS[sectionKeyOf(l)] || 'Everything else'
 }
