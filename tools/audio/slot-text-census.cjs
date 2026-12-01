@@ -13,6 +13,7 @@
  * READ-ONLY. Run it against the nightly QA copy, never live:
  *   set -a; . ~/ssi-restore/qa-copy.env; set +a
  *   node tools/audio/slot-text-census.cjs [--course C] [--json out.json]
+ *   node tools/audio/slot-text-census.cjs --course C --key <row id>   one row, both clips, even when clean
  *
  * WHAT IT READS. For every course_seeds / course_legos / course_practice_phrases
  * row, target_text against the course_audio.text of target1_audio_id and
@@ -118,13 +119,15 @@ function summarise (rows) {
 
 async function main (argv) {
   const arg = (k) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null }
-  const course = arg('--course'); const out = arg('--json')
+  const course = arg('--course'); const out = arg('--json'); const key = arg('--key')
   if (!process.env.DATABASE_URL) { console.error('DATABASE_URL not set (source ~/ssi-restore/qa-copy.env)'); process.exit(2) }
   const { Client } = require('pg')
   const pg = new Client({ connectionString: process.env.DATABASE_URL }); await pg.connect()
   try {
     await pg.query('set default_transaction_read_only = on')
-    const { byCourse, items } = summarise(await read(pg, course))
+    const rows = await read(pg, course)
+    if (key) { for (const r of rows.filter((x) => x.key === key)) console.log(JSON.stringify({ ...r, judge: judgeRow(r) }, null, 1)); return }
+    const { byCourse, items } = summarise(rows)
     console.log('course\trows\tsame\tpunct\tgender\tword\tother')
     for (const [k, v] of Object.entries(byCourse).sort()) console.log([k, v.rows, v.same, v.punct, v.gender, v.word, v.other].join('\t'))
     if (out) require('fs').writeFileSync(out, JSON.stringify({ byCourse, items }, null, 1))
