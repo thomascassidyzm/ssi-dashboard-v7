@@ -29,6 +29,11 @@
 - S0501: live does not match the brief (S0501L01 *together* exists, not new); and all four LEGOs are mis-paired
   (*only could | পারতে*, *believe | বিশ্বাস করতে*) with a Bengali seed lacking "I" and "trust" — a whole-seed rework, beyond this job's price.
 
-## Paid but unsaved (file it, never re-render)
+## Applied 1 Dec
+- S0211: event b9a6022d (14:05Z), 10 rows, readback 0 empty, 783 chars (20 of them the 13:58Z clip, filed from S3 via adoptS3Key as 081000de).
+- S0573: event b6d1a1f8 (14:09Z), 8 rows, readback 0 empty, 671 chars.
+- Listening page (UNHEARD): https://watson-1.tail4968cb.ts.net/d/5c0a94ad
+
+## Paid but unsaved — RESOLVED (filed 14:0xZ)
 - 13:58Z known "ব্যাখ্যা করতে চায়নি" → S3 `mastered/FA5CB12F-87BC-4208-97AC-D560D58962B9.mp3`; the course_audio write hit a DB statement
   timeout. File with POST /api/audio/render {"adoptS3Key": that key, role known, same text}.
