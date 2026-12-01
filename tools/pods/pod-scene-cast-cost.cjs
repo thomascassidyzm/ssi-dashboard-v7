@@ -23,6 +23,14 @@
  *     renders.
  * Characters = the row text's length, the same measure the linker reports. Providers come from the cast entries.
  *
+ * XAI IS RETIRED (Kai, 1 Dec 2026, verbatim: "xAI is retired - if you'd need to use it to fill in existing casts, just
+ * recast it to cartesia or azure"; cs #260). With --retire=xai (the default; --retire= turns it off) no xAI voice is
+ * ever a candidate, not even one already linked. A group (a named character pod-wide, an unnamed one per scene) left
+ * with no non-xAI candidate is RECAST: every line in it is a render in a new voice of the character's sex, priced on
+ * Cartesia where Cartesia publishes the language (tts-provider-policy's cartesiaCoversLanguage) and on Azure otherwise
+ * — the standing Cartesia-over-Azure PREFERENCE, used here only to price; the voice itself is picked at render time.
+ * So a named character cast in xAI moves ALL of its lines, never just the missing ones.
+ *
  *   node tools/pods/pod-scene-cast-cost.cjs --course=eng_for_zho --target-from=eng_for_fra:pod-1:target \
  *        --known-from=zho_for_eng:pod-1:target [--staged=pod-1-231] [--named=Anna,James,Sarah]
  * Writes one JSON per course under ~/ssi-evidence and prints one summary line.
@@ -32,6 +40,7 @@ const { buildLinkPlan, parseSource, loadPod, loadLibrary } = require('./link-pod
 const { exchangeEdges } = require('./pod-cast-gate.cjs');
 const { canonicalSpeakerName } = require('../pod-voice-colour-n.cjs');
 const { bareVoiceId } = require('../../services/audio-reuse-planner.cjs');
+const { cartesiaCoversLanguage } = require('../../services/shared/tts-provider-policy.cjs');
 
 const SIDES = ['target', 'known'];
 const DEFAULT_NAMED = ['Anna', 'James', 'Sarah'];
@@ -95,8 +104,12 @@ function genderResolver(castBlocks) {
  * @param named    Set of canonical speaker names that are NAMED
  * @param castBlocks cast maps (staged, sources, plan after) used for providers and voice genders
  */
-function costUnderSceneRule({ link, staged, clips, library = [], named, castBlocks }) {
-  const provider = providerResolver(castBlocks);
+function costUnderSceneRule({ link, staged, clips, library = [], named, castBlocks, retired = new Set(), langs = {} }) {
+  const provider0 = providerResolver(castBlocks);
+  const RECAST = 'recast:';
+  const recastProvider = (side) => (cartesiaCoversLanguage(langs[side]) ? 'cartesia' : 'azure');
+  const provider = (v) => (String(v || '').startsWith(RECAST) ? recastProvider(String(v).split(':')[1]) : provider0(v));
+  const isRetired = (v) => !!v && retired.has(provider0(v));
   const voiceGenders = genderResolver(castBlocks);
   const libById = new Map(library.map((c) => [c.id, c]));
   const clipOf = (id) => (id ? clips.get(id) || libById.get(id) || null : null);
@@ -118,7 +131,8 @@ function costUnderSceneRule({ link, staged, clips, library = [], named, castBloc
   const genderOf = (name) => (castAfter[name] && castAfter[name].gender) || (stored[name] && stored[name].gender) || null;
 
   const out = { voicedOk: 0, reusable: 0, reusableOtherVoice: 0, render: 0, renderChars: 0, byReason: {}, byProvider: {},
-    blockedByGender: 0, namedVoiceDiffersFromCast: [], renders: [], otherVoiceReuse: [], groups: 0 };
+    blockedByGender: 0, namedVoiceDiffersFromCast: [], renders: [], otherVoiceReuse: [], groups: 0,
+    recast: [], recastChars: 0, voices: [] };
   const keptIds = new Map(staged.rows.map((r) => [r.id, r]));
 
   for (const side of SIDES) {
@@ -147,14 +161,16 @@ function costUnderSceneRule({ link, staged, clips, library = [], named, castBloc
     const ordered = [...groups.values()].sort((a, b) => (named.has(b.name) - named.has(a.name)) || (a.slots[0].i - b.slots[0].i));
     for (const g of ordered) {
       out.groups++;
-      const cv = castVoice(g.name, side) ? bareVoiceId(castVoice(g.name, side)) : null;
+      const cv0 = castVoice(g.name, side) ? bareVoiceId(castVoice(g.name, side)) : null;
+      const cv = cv0 && !isRetired(castVoice(g.name, side)) ? cv0 : null;
       const full = new Map();
       if (cv) full.set(cv, castVoice(g.name, side));
       const gender = genderOf(g.name);
       const genderOk = (v) => { const gs = voiceGenders(v); return !gender || (gs && gs.size === 1 && gs.has(gender)); };
       for (const s of g.slots) {
-        if (s.linked) full.set(s.linked, s.linkedFull);
+        if (s.linked && !isRetired(s.linkedFull)) full.set(s.linked, s.linkedFull);
         for (const [b, f] of s.alts) {
+          if (isRetired(f)) continue;
           if (named.has(g.name) || genderOk(b)) full.set(b, f);
           else out.blockedByGender++;
         }
@@ -168,7 +184,9 @@ function costUnderSceneRule({ link, staged, clips, library = [], named, castBloc
       }
       let cands = [...full.keys()].filter((v) => named.has(g.name) || !partnerVoices.has(v));
       if (!cands.length) cands = cv ? [cv] : [...full.keys()].slice(0, 1);
-      const has = (s, v) => s.linked === v || (s.alts.has(v) && (named.has(g.name) || genderOk(v)));
+      // nothing left once xAI is out: recast — a new voice, unique to this group, every line a render
+      if (!cands.length && retired.size) cands = [`${RECAST}${side}:${g.key}`];
+      const has = (s, v) => s.linked === v || (s.alts.has(v) && !isRetired(s.alts.get(v)) && (named.has(g.name) || genderOk(v)));
       const cost = (v) => g.slots.reduce((n, s) => n + (has(s, v) ? 0 : s.chars), 0);
       let best = null;
       for (const v of cands) {
@@ -178,6 +196,16 @@ function costUnderSceneRule({ link, staged, clips, library = [], named, castBloc
       }
       const V = best ? best.v : cv;
       decided.set(g.key, V);
+      const recastHere = String(V || '').startsWith(RECAST);
+      out.voices.push({ side, name: g.name, scene: g.scene, voice: recastHere ? null : (full.get(V) || V),
+        provider: provider(full.get(V) || V), recast: recastHere, gender, castVoice: castVoice(g.name, side) || null,
+        lines: g.slots.length });
+      if (recastHere) {
+        const chars = g.slots.reduce((n, s) => n + s.chars, 0);
+        out.recast.push({ side, name: g.name, scene: g.scene, from: castVoice(g.name, side) || g.slots.map((s) => s.linkedFull).find(Boolean) || null,
+          gender, provider: recastProvider(side), lines: g.slots.length, chars });
+        out.recastChars += chars;
+      }
       if (named.has(g.name) && cv && V !== cv) out.namedVoiceDiffersFromCast.push({ side, name: g.name, cast: cv, chosen: V });
       for (const s of g.slots) {
         if (s.kept && s.linked === V) { out.voicedOk++; continue; }
@@ -186,8 +214,9 @@ function costUnderSceneRule({ link, staged, clips, library = [], named, castBloc
           else { out.reusableOtherVoice++; out.otherVoiceReuse.push({ side, id: s.row.id, speaker: s.name, scene: s.scene, voice: full.get(V) || V, cast: cv }); }
           continue;
         }
-        const reason = s.linked || s.alts.size ? (named.has(g.name) ? 'named: exists only in another voice' : 'unnamed: exists only in a voice the scene cannot use') : 'no recording in the language';
-        const vFull = full.get(V) || V;
+        const reason = recastHere ? 'xai retired: character recast'
+          : s.linked || s.alts.size ? (named.has(g.name) ? 'named: exists only in another voice' : 'unnamed: exists only in a voice the scene cannot use') : 'no recording in the language';
+        const vFull = recastHere ? V : (full.get(V) || V);
         const prov = provider(vFull);
         out.render++; out.renderChars += s.chars;
         out.byReason[reason] = (out.byReason[reason] || 0) + s.chars;
@@ -208,6 +237,8 @@ async function main() {
   const tSpec = arg('target-from'), kSpec = arg('known-from');
   if (!tSpec || !kSpec) throw new Error('name --target-from and --known-from (the same sources link-pod-from-siblings would use)');
   const named = new Set((arg('named') || DEFAULT_NAMED.join(',')).split(',').map((s) => s.trim()).filter(Boolean));
+  const retireArg = process.argv.find((x) => x.startsWith('--retire='));
+  const retired = new Set((retireArg ? retireArg.slice(9) : 'xai').split(',').map((s) => s.trim()).filter(Boolean));
   const [tLang, kLang] = course.split('_for_');
   const fs = require('fs');
   const db = require('../../services/shared/agent-db.cjs');
@@ -228,15 +259,15 @@ async function main() {
     link = buildLinkPlan(input);
     if (link.holes.length) { library = await loadLibrary(pg, link.holes); link = buildLinkPlan({ ...input, library }); }
   } finally { await pg.end(); }
-  const res = costUnderSceneRule({ link, staged, clips, library, named,
+  const res = costUnderSceneRule({ link, staged, clips, library, named, retired, langs: { target: tLang, known: kLang },
     castBlocks: [staged.speakers, sources.target.speakers, sources.known.speakers, link.plan.speakers.after] });
   const oldRule = { renderLines: link.holes.length, renderChars: link.holes.reduce((n, h) => n + h.chars, 0), otherVoice: link.inLanguage.length };
-  const dir = evidencePath(`docs/pods/pod1-scene-cast-cost-${new Date().toISOString().slice(0, 10)}`);
+  const dir = evidencePath(`docs/pods/pod1-scene-cast-cost${retired.size ? `-retire-${[...retired].join('-')}` : ''}-${new Date().toISOString().slice(0, 10)}`);
   fs.mkdirSync(dir, { recursive: true });
   const file = path.join(dir, `${course}.json`);
-  fs.writeFileSync(file, JSON.stringify({ course, pod: staged.podId, named: [...named], sources: { target: tSpec, known: kSpec }, oldRule, ...res }, null, 1));
+  fs.writeFileSync(file, JSON.stringify({ course, pod: staged.podId, named: [...named], retired: [...retired], sources: { target: tSpec, known: kSpec }, oldRule, ...res }, null, 1));
   const prov = Object.entries(res.byProvider).map(([p, n]) => `${p} ${n}`).join(' · ') || '—';
-  console.log(`${course}: ok ${res.voicedOk} · reusable ${res.reusable} (+${res.reusableOtherVoice} other-voice, unnamed) · render ${res.render} lines ${res.renderChars} chars [${prov}] · old rule ${oldRule.renderLines} lines ${oldRule.renderChars} chars + ${oldRule.otherVoice} other-voice · ${file}`);
+  console.log(`${course}: ok ${res.voicedOk} · reusable ${res.reusable} (+${res.reusableOtherVoice} other-voice, unnamed) · render ${res.render} lines ${res.renderChars} chars [${prov}] · recast ${res.recast.length} groups ${res.recastChars} chars · old rule ${oldRule.renderLines} lines ${oldRule.renderChars} chars + ${oldRule.otherVoice} other-voice · ${file}`);
 }
 
 module.exports = { costUnderSceneRule, DEFAULT_NAMED };
