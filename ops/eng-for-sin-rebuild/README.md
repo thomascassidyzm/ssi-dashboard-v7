@@ -35,6 +35,18 @@ The English target side is NOT touched; where an English row is itself wrong it 
 | a lot / very / at all / rather | ගොඩක් / හරිම / කොහෙත්ම / තරමක් | replaces bare ගොඩ. |
 | old (thing / person) | පරණ / වයසයි | Madura "old": පරණ, වයසක; පරාණ is not listed. |
 | to V | V-න්න | the -න්නයි / -න්නේ forms were calques of "to". |
+| wanted | dative + ඕනේ වුණා / වුණේ නෑ (never ඕනේ හිතුනා) | band 0001-0100. |
+| must / have to | අනිවාර්යයෙන්ම + V-න්න ඕනේ / dative + V-න්න වෙනවා | kept apart from should (nominative + ඕනේ). shouldn't = V-න්න හොඳ නෑ. |
+| I'd like / enjoy / fun | මට ආසයි / රස විඳිනවා / විනෝදයි | like stays කැමතියි. |
+| I'm not sure / I don't know | මට විශ්වාස නෑ / මම දන්නේ නෑ | two prompts, two targets. |
+| I think X / I think that X | මම හිතන්නේ X / X කියලා මම හිතනවා | S0163 teaches the first. |
+| tell / say; ask (S0099) / ask (S0030); truth / true | පවසන්න / කියන්න; විමසන්න / අහන්න; ඇත්ත කතාව / ඇත්ත | bare pairs collided under ZUT. |
+| will / I'll / would be | -යි (වැඩ කරයි, වෙයි) / -න්නම් / වෙයි | Gair & Paolillo 1997, potential -යි. |
+| was V-ing / used to | V-මින් හිටියා / ඉස්සර + past | කලින් is "early" (S0139); earlier = මීට කලින්. |
+| sorry / I'm afraid / excuse me | කණගාටුයි / සමාවෙන්න | the old කනගාටුයි for "afraid" differed from "sorry" only in spelling. |
+| don't mind / don't care; no problem | අකමැත්තක් නෑ / කමක් නෑ; ප්‍රශ්නයක් නෑ | |
+| too much / too many; so far; in time | ඕනෑවට වඩා; මේ වෙනකම්; වෙලාවට | ඉක්මනින් is "quickly". |
+| friend; car; pub; head; brain; busy | යාළුවා; කාර් එක; පබ් එක; ඔළුව; මොළය; බිසී | spoken words (Madura gives the written ones: මිතුරා, කාර්යබහුල). |
 
 ## Learner progress
 Seed/LEGO/phrase ids, English targets and teaching order are unchanged; only the prompt the learner hears is re-said.
