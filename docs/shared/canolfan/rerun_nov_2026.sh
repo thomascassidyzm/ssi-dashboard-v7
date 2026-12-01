@@ -1,13 +1,14 @@
 #!/usr/bin/env bash
-# November 2026 Canolfan return — ONE STEP, once the SOUTHERN OldCohorts file is in (cs #539).
+# November 2026 Canolfan return — ONE STEP (cs #539). All five old files are in (report_(32) = OldCohorts SOUTH).
 #
-#   docs/shared/canolfan/rerun_nov_2026.sh "/path/to/report (32).csv"
+#   docs/shared/canolfan/rerun_nov_2026.sh                         # rebuild the final workbook
+#   docs/shared/canolfan/rerun_nov_2026.sh "/path/to/report (N).csv"  # swap in a different OldCohorts SOUTH download
 #
-# The argument is the raw (or anonymised) "OldCohorts 2023_12 Pawb" download for the SOUTHERN course, 1 Dec.
+# An argument is a raw (or anonymised) "OldCohorts 2023_12 Pawb" download for the SOUTHERN course, 1 Dec.
 # It is hashed in memory and saved as report_(N)_anon.csv; no email is written anywhere.
 # New-app rows: uses newapp_rows_2026-11_anon.csv if present, else runs ssi-learning-app's
 # tools/cohort-usage/hashed-rows.mjs on the QA copy (watson-1 only; that tool must be landed first).
-# No argument = rebuild the PROVISIONAL workbook. Needs python3 with pandas + openpyxl (PYTHON=... to choose).
+# Missing new-app rows or south file = a PROVISIONAL workbook, marked as such. Needs python3 with pandas + openpyxl (PYTHON=... to choose).
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 PY=${PYTHON:-python3}
