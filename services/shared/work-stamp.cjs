@@ -35,6 +35,10 @@
  * the new code; a tick that stops holding for any reason stops touching it and
  * the gate reopens by itself. Holds (a recordist) never close the gate: they can
  * last hours. Dry runs never count as work and are never refused.
+ *
+ * ONLY CALLS THAT RUN COUNT (2026-12-01, after 525e008): a dry run is read by each route's OWN default (some
+ * routes are dry unless dryRun:false or apply:true), and the quiet window opens only on a call that answered
+ * < 400 — a refused call (POPTY_RESTARTING, a cap, no identity) rendered and spent nothing.
  */
 const fs = require('fs');
 const path = require('path');
@@ -53,9 +57,24 @@ const WORK_ROUTE = [
   /^\/api\/admin\/course-edit\/[^/]+\/edit-batch$/,
 ];
 
+// Routes that are a DRY RUN unless the caller opts in (their own defaults, production-api.cjs): the stamp must read
+// a call exactly as the route will, or a default dry run holds a restart (cs #433 follow-up, 2026-12-01).
+const DRY_UNLESS_FALSE = [/^\/api\/audio\/(regenerate-role|regenerate-presentations|reuse-apply)(\/|$)/];   // dryRun defaults true
+const DRY_UNLESS_APPLY = [/\/edit-batch$/];                                                                    // runs only with apply: true
+const DRY_ONLY_IF_TRUE = [/^\/api\/production\/[^/]+\/edit$/];                                                // apply: dryRun !== true
+
+/** True when the route itself will treat this call as a dry run (renders, writes and spends nothing). */
+function isDryRun (urlPath, body) {
+  const b = body || {};
+  if (DRY_UNLESS_FALSE.some((re) => re.test(urlPath))) return b.dryRun !== false;
+  if (DRY_UNLESS_APPLY.some((re) => re.test(urlPath))) return b.apply !== true;
+  if (DRY_ONLY_IF_TRUE.some((re) => re.test(urlPath))) return b.dryRun === true;
+  return !!b.dryRun;   // /api/audio/render and the rest read !!req.body.dryRun
+}
+
 function isWorkRequest (method, urlPath, body) {
-  if (body && body.dryRun === true) return false;   // a dry run renders and spends nothing: cutting it loses nothing
-  return method === 'POST' && WORK_ROUTE.some((re) => re.test(urlPath));
+  if (method !== 'POST' || !WORK_ROUTE.some((re) => re.test(urlPath))) return false;
+  return !isDryRun(urlPath, body);   // a dry run renders and spends nothing: cutting it loses nothing
 }
 
 /** {since, sha} while the deploy tick is holding a restart and keeping the file fresh; else null. */
@@ -84,7 +103,9 @@ function writeJson (file, obj) {
 /** Express middleware for unit `unit`. */
 function middleware (unit, { dir = STAMP_DIR } = {}) {
   const file = path.join(dir, `${unit}.json`);
-  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastRoute: null, lastWho: null };
+  // lastWorkEnd: the end of the last call that RAN (answered < 400). Only it opens the quiet window: a call the
+  // route refused (rate cap, spend cap, no identity, bad body) did nothing, so it must not hold a restart.
+  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastWorkEnd: null, lastRoute: null, lastWho: null };
   const save = () => { try { writeJson(file, state); } catch { /* never break a request over a stamp */ } };
   return (req, res, next) => {
     const p = (req.originalUrl || req.url || '').split('?')[0];
@@ -97,7 +118,12 @@ function middleware (unit, { dir = STAMP_DIR } = {}) {
     const who = req.headers && (req.headers['x-agent-id'] || req.headers['x-service-name']);
     state.inFlight++; state.lastStart = new Date().toISOString(); state.lastRoute = p; state.lastWho = who ? String(who).slice(0, 80) : null; save();
     let done = false;
-    const end = () => { if (done) return; done = true; state.inFlight = Math.max(0, state.inFlight - 1); state.lastEnd = new Date().toISOString(); save(); };
+    const end = () => {
+      if (done) return; done = true;
+      state.inFlight = Math.max(0, state.inFlight - 1); state.lastEnd = new Date().toISOString();
+      if (res.statusCode < 400) state.lastWorkEnd = state.lastEnd;
+      save();
+    };
     res.on('finish', end); res.on('close', end);
     next();
   };
@@ -122,7 +148,8 @@ function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = p
     if (live && s.inFlight > 0) { reasons.push(`${s.unit}: ${s.inFlight} render/apply request(s) in flight (${s.lastRoute}${by})`); continue; }
     if (gateShut) continue;
     const ts = (v) => (v ? Date.parse(v) || 0 : 0);
-    const last = Math.max(ts(s.lastEnd), ts(s.lastStart));
+    // A stamp written by this code carries lastWorkEnd (null until a call has run); an older process's stamp does not.
+    const last = 'lastWorkEnd' in s ? ts(s.lastWorkEnd) : Math.max(ts(s.lastEnd), ts(s.lastStart));
     if (last && now - last < quietMs) reasons.push(`${s.unit}: render/apply call ${Math.round((now - last) / 1000)} s ago (${s.lastRoute}${by}); quiet after ${Math.round(quietMs / 60000)} min`);
   }
   for (const h of holds) {
@@ -150,4 +177,4 @@ function drainState ({ dir = STAMP_DIR, now = Date.now(), quietMs = QUIET_MS, un
   return judge({ stamps, holds, now, quietMs, unitActive, draining: readDraining({ dir, now }) });
 }
 
-module.exports = { middleware, drainState, judge, isWorkRequest, writeJson, readDraining, markDraining, clearDraining, STAMP_DIR, QUIET_MS, WORK_ROUTE, RETRY_AFTER_S };
+module.exports = { middleware, drainState, judge, isWorkRequest, isDryRun, writeJson, readDraining, markDraining, clearDraining, STAMP_DIR, QUIET_MS, WORK_ROUTE, RETRY_AFTER_S };

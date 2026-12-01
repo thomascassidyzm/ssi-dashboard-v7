@@ -44,7 +44,7 @@ Then: "Kai: Y/N per row" — he rules, you never act.
 
 Publish each table (your own token is in your preamble; conv_id routes Kai's replies to his room):
 curl -s -X POST http://localhost:4317/api/publish-doc -H 'Content-Type: application/json' -H 'x-cs-conv: <your token>' \
-  -d '{"path":"<your $CS_SCRATCH>/<course>.md","title":"<course>: nightly scan (<date>)","conv_id":"9ee96cbd-470d-4215-97d1-7f60b527a03f"}'
+  -d '{"path":"<your $CS_SCRATCH>/<course>.md","title":"<course>: nightly scan (<date>)","conv_id":"{{ROOM}}"}'
 
 ## 16 NOV ITEMS AND COURSE NOTES FOR TONIGHT
 {{FOLD}}

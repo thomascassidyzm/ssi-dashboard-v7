@@ -544,7 +544,8 @@ async function main () {
   //
   // Measured, not repaired, here: nulling a split array changes a learner's
   // progress key (`<row.id>:s<k>` → `<row.id>`), so the repair belongs to
-  // tools/pods/repair-split-array-inheritance.cjs, which gates on exactly that.
+  // tools/pods/repair-residual-inherited-split-slots.cjs --pod=<staged>, which gates on exactly
+  // that and uses this same finder (cs #443).
   // NOT applied on --rollback, for the same reason the cast gate is not.
   const splitAudioRows = async (slug) => (await db.query(
     `select id, scene_number, sentence_number, target_text, known_text, ${SPLIT_AUDIO_FIELDS.join(', ')}
@@ -562,7 +563,11 @@ async function main () {
         `are byte-identical to ${LIVE}'s same (scene, sentence) slot while the text there has ` +
         `changed ${JSON.stringify(byField)} — the learner would hear and READ the retired pod's ` +
         'conversation')
-      blockers.push(`run tools/pods/repair-split-array-inheritance.cjs ${COURSE}:${STAGED} --apply ` +
+      // The repair tool named here MUST judge by findInheritedSplitAudio(), the same test as
+      // this gate. cs #443 (1 Dec): this line named repair-split-array-inheritance.cjs, whose
+      // text test passes exactly these slots, so it reported 0 to repair on all 17 staged
+      // *_for_eng Pod 1 231 pods while this gate refused 37 slots.
+      blockers.push(`run tools/pods/repair-residual-inherited-split-slots.cjs --pod=${COURSE}:${STAGED} --apply ` +
         'first (or pass --accept-inherited-split-audio to promote them deliberately)')
       for (const f of inherited.slice(0, 5)) {
         log(`    e.g. SC${f.scene_number}-S${f.sentence_number} ${f.field} (${f.changed} changed)`)

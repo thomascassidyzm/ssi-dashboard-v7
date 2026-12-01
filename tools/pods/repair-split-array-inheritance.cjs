@@ -49,6 +49,12 @@
  *   inherited positionally from pod-1, which the switchover refuses; the fix has to land live.
  *   DATABASE_URL is taken from the environment first, so a copy-pointed run reads the copy.
  *
+ * NOT THE SWITCHOVER'S REPAIR (cs #443, 2026-12-01). This tool's test is TEXT (does the array's
+ * own text tile the row), so a slot byte-identical to pod-1's same slot under changed text can
+ * pass it. pod-switchover.cjs refuses on that exact signature (findInheritedSplitAudio), and its
+ * repair is tools/pods/repair-residual-inherited-split-slots.cjs --pod=<pod_id>, which uses the
+ * same finder. "0 rows needing repair" here does not mean the switchover will pass.
+ *
  * Usage:
  *   node tools/pods/repair-split-array-inheritance.cjs <pod_id>          # DRY RUN
  *   node tools/pods/repair-split-array-inheritance.cjs <pod_id> --apply  # writes
