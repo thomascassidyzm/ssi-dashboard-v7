@@ -123,8 +123,13 @@ async function prepareScoring(phrases, { course = 'spa_for_eng', ...opts } = {})
 }
 
 /** Where does the LEGO sit, and what are its immediate neighbours? */
-function walk(known, lego) {
-  const w = WORD(known), l = WORD(lego);
+// Target-side words for locate()'s 'target' step: WORD keeps a-z only, which shreds "hľadáš" and drops
+// Japanese/Korean entirely. Intl.Segmenter splits any script (dictionary-based for CJK). Plumbing, not classification.
+const SEGMENTER = new Intl.Segmenter('und', { granularity: 'word' });
+const TARGET_WORD = (s) => [...SEGMENTER.segment(String(s || '').toLowerCase())].filter(x => x.isWordLike).map(x => x.segment);
+
+function walk(known, lego, tokens = WORD) {
+  const w = tokens(known), l = tokens(lego);
   let at = -1;
   for (let i = 0; i + l.length <= w.length; i++) if (l.every((x, j) => w[i + j] === x)) { at = i; break; }
   if (at === -1) return { pos: 'absent', left: null, right: null };
@@ -132,6 +137,39 @@ function walk(known, lego) {
   const right = at + l.length >= w.length ? '$' : w[at + l.length];
   const pos = at === 0 ? 'initial' : (at + l.length >= w.length ? 'final' : 'medial');
   return { pos, left, right };
+}
+
+/**
+ * FIND THE LEGO EVEN WHEN THE ENGLISH BENDS (cs #937 → #957, 1 Dec 2026; scope confirmed by Tom's Watson
+ * 00:02Z). walk() finds the LEGO only by its literal English, but one target form covers several English
+ * surfaces: Slovak "čo hľadáš" is "what are you looking for" AND "what you're looking for"; Japanese and
+ * Korean move and drop English words wholesale. Those phrases scored "LEGO absent" and dragged POS/NEIGH/JUNCT
+ * down (held-phrase share where the English LEGO was not found: slk 14%, jpn 37%, kor 45%). The floors are
+ * unchanged; only the finding is. In order:
+ *   1. 'known'  — the LEGO's English, literally, as before;
+ *   2. 'tile'   — the phrase's own tile for THIS LEGO id (the generator's record of which English words
+ *                 realise the LEGO in this phrase), found literally in the English;
+ *   3. 'target' — the LEGO's target chunk in the target text; position and neighbours are then read on the
+ *                 target side and the neighbours are kept apart ('t:' prefix) so they never merge with English ones.
+ * A phrase none of these finds is still 'absent'.
+ */
+function locate(p, { lego, legoTarget = null, legoId = null }) {
+  const w = walk(p.known_text, lego);
+  if (w.pos !== 'absent') return { ...w, located_by: 'known' };
+  const id = legoId ? String(legoId).split(':').pop() : null;
+  for (const t of (id && Array.isArray(p.tiles) ? p.tiles : [])) {
+    if (!t || !t.known || String(t.legoId || '') !== id) continue;
+    const tw = walk(p.known_text, t.known);
+    if (tw.pos !== 'absent') return { ...tw, located_by: 'tile' };
+  }
+  if (legoTarget && p.target_text) {
+    const tw = walk(p.target_text, legoTarget, TARGET_WORD);
+    if (tw.pos !== 'absent') {
+      const tag = (x) => (x === '^' || x === '$' ? x : `t:${x}`);
+      return { pos: tw.pos, left: tag(tw.left), right: tag(tw.right), located_by: 'target' };
+    }
+  }
+  return { ...w, located_by: null };
 }
 
 const FLOORS = { frame: 0.34, pos: 0.34, neigh: 0.30, junct: 0.50, split: 1.0 };
@@ -190,14 +228,14 @@ const isPractice = (p) => p.phrase_role !== 'component';
  * numbers looking nice. Late baskets are untouched: `min(phrase count, pool)`
  * already caps at the phrase count long before the pool runs out.
  */
-function score(all, { lego, expensiveClass = 'SPLIT', splits = [], instantiableFrames = null, matchers = MERGED } = {}) {
+function score(all, { lego, legoTarget = null, legoId = null, expensiveClass = 'SPLIT', splits = [], instantiableFrames = null, matchers = MERGED } = {}) {
   const phrases = (all || []).filter(isPractice);
   const n = phrases.length;
   if (!n) return null;
   const sigs = new Set(), poss = new Set(), lefts = new Set(), rights = new Set(), juncts = new Set();
   const detail = phrases.map(p => {
     const s = frameSig(matrixClause(p.known_text), matchers);
-    const w = walk(p.known_text, lego);
+    const w = locate(p, { lego, legoTarget, legoId });
     sigs.add(s);
     // "absent" is not a position — it is a containment failure, counted separately.
     if (w.pos !== 'absent') { poss.add(w.pos); juncts.add(`${w.left}→${w.right}`); }
@@ -227,6 +265,7 @@ function score(all, { lego, expensiveClass = 'SPLIT', splits = [], instantiableF
     phrase_count: n, components_excluded: (all || []).length - n,
     frame_ceiling: frameCeiling, instantiable_frames: instantiableFrames,
     lego_absent: detail.filter(d => d.pos === 'absent').length,
+    located_by: detail.reduce((a, d) => { const k = d.located_by || 'absent'; a[k] = (a[k] || 0) + 1; return a; }, {}),
     distinct_frames: sigs.size, positions: [...poss], axes, weights: W,
     composite: +composite.toFixed(3), floors: FLOORS, floor_failures: floorFails, splits: splitReport,
     pass: floorFails.length === 0, detail,
@@ -264,7 +303,7 @@ function scoreBaskets(phrases, { legos = [], job = null, expensiveClass = 'SPLIT
     const mine = withIds(byIndex.get(idx) || [], idx);
     const splits = job ? splitsForBasket(job, idx) : [];
     return { lego_index: idx, lego: l, splits, phrases: mine,
-             score: score(mine, { lego: l.known_text, splits, expensiveClass, instantiableFrames, matchers }) };
+             score: score(mine, { lego: l.known_text, legoTarget: l.target_text || null, legoId: l.lego_id || l.id || null, splits, expensiveClass, instantiableFrames, matchers }) };
   });
   const strays = [...byIndex.entries()].filter(([k]) => k === null || !known.has(k)).flatMap(([, v]) => v);
   const unattributed = strays.length
@@ -300,7 +339,8 @@ const ID_ROLE = { component: 0, build: 1, use: 2 };
 const sortForId = (a, b) => (ID_ROLE[a.phrase_role] ?? 9) - (ID_ROLE[b.phrase_role] ?? 9)
   || ((a.position ?? 0) - (b.position ?? 0));
 
-module.exports = { score, scoreBaskets, prepareScoring, withIds, frameSig, walk, matrixClause, skeleton, crossesSplit, FLOORS, MERGED };
+module.exports = {
+  locate, score, scoreBaskets, prepareScoring, withIds, frameSig, walk, matrixClause, skeleton, crossesSplit, FLOORS, MERGED };
 
 if (require.main === module) {
   require('dotenv').config({ quiet: true });

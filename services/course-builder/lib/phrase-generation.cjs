@@ -375,8 +375,8 @@ async function generateLegoPhrases(supabase, courseCode, seedNumber, legoIndex, 
     // no-regex ruling), so the new phrases are tagged first. If tagging fails
     // the check is reported as not run, never a reason to refuse phrases.
     const declRows = [
-      ...ph.build.map((p) => ({ phrase_role: 'build', known_text: p.known, target_text: p.target, frame: p.frame })),
-      ...ph.use.map((p) => ({ phrase_role: 'use', known_text: p.known, target_text: p.target, frame: p.frame })),
+      ...ph.build.map((p) => ({ phrase_role: 'build', known_text: p.known, target_text: p.target, frame: p.frame, tiles: p.tiles })),
+      ...ph.use.map((p) => ({ phrase_role: 'use', known_text: p.known, target_text: p.target, frame: p.frame, tiles: p.tiles })),
     ];
     let declarationCheck;
     try {

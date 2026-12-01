@@ -196,6 +196,9 @@ function checkDeclaration(decl, phrases) {
   const practice = (phrases || []).filter(p => p.phrase_role !== 'component');
   const s = score(practice, {
     lego: decl.lego.known_text,
+    // cs #957: find the LEGO by its tile id or target chunk when its English bends (pattern-diversity locate()).
+    legoTarget: decl.lego.target_text || null,
+    legoId: decl.lego_id || null,
     splits: decl.splits || [],
     expensiveClass: decl.expensive_class || 'SPLIT',
     instantiableFrames: decl.frame_pool.total,
