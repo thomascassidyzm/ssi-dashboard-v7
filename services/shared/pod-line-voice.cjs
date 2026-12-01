@@ -35,12 +35,15 @@ function castFor(speakers, label) {
 /** The audio column a role's side reads on a pod row. */
 const clipColumnFor = (role) => (SIDE[role] === 'known' ? 'known_audio_id' : SIDE[role] === 'target' ? 'target_audio_id' : null)
 
-function podLineVoice({ pod, sentence, role, courseCode, currentClipVoice = null }) {
+// preferCast (cs #383·AN, 2026-12-01): the caller asks for the POD CAST's voice for this speaker even though the line already has
+// a clip — the one way a pod line moves to a voice its cast map was deliberately changed to (pod.speaker.voice, pod-edit-ops.cjs),
+// e.g. eng_for_spa's second man. Still never hand-picked: the voice is the cast map's, read from the database.
+function podLineVoice({ pod, sentence, role, courseCode, currentClipVoice = null, preferCast = false }) {
   const side = SIDE[role]
   if (!side) return { error: `a pod line is voiced on the known or target side only — role ${role} does not apply`, code: 'POD_ROLE' }
   if (!sentence) return { error: 'no such pod sentence', code: 'NO_POD_SENTENCE' }
   if (!pod || pod.course_code !== courseCode) return { error: `${sentence.id} is not a pod line of ${courseCode}`, code: 'NO_POD_SENTENCE' }
-  if (currentClipVoice) {
+  if (currentClipVoice && !preferCast) {
     const m = PREFIX.exec(currentClipVoice)
     const provider = m ? m[1] : 'cartesia'
     const bare = String(currentClipVoice).replace(PREFIX, '')
@@ -81,6 +84,19 @@ function podLineVoice({ pod, sentence, role, courseCode, currentClipVoice = null
 const CHARLOTTE = 'cartesia_71a7ad14-091c-4e8e-a314-022ece01c121'
 const TOM_006 = 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9'
 const ENGLISH_POD_VOICE = Object.freeze({ f: CHARLOTTE, m: TOM_006 })
+/**
+ * THE SECOND MAN (cs #383·AN; Kai, 2026-12-01 ~17:28Z: "add a second male English voice to the pod cast? Y").
+ * Tom's rulings r-2026-10-26-every-pod-1-english-line-charlotte and r-2026-10-29 ("English as TARGET = Tom-006 + Charlotte (for
+ * now)") give English pods one man. The cast gate (pod-cast-gate.cjs, Tom 2026-09-12) says two characters in an exchange never
+ * share a voice — so a scene where two men talk to each other cannot pass on a one-man roster (eng_for_spa Pod 1: Bar Customer 2
+ * and the Bartender, scene 8; Diner 2 and the Waiter, scene 9). Voice config is the course builder's call (Tom 2026-08-28), here
+ * Kai's. So the roster widens as narrowly as it can: ONE extra man's voice, Cartesia "Archie" (stock en-GB, not a clone of anyone),
+ * for the SECOND man of a scene where a Tom-006 man exchanges lines with another man — never a replacement for Tom-006, never a
+ * woman's line, never in a Welsh course (Aran's take or clone there). The narrowness is enforced where the cast is set:
+ * secondManAllowed() below, which pod.speaker.voice (pod-edit-ops.cjs) asks before it casts a speaker in this voice.
+ */
+const ENGLISH_POD_SECOND_MAN = 'cartesia_ef191366-f52f-447a-a398-ed8c0f2943a1'
+const SECOND_MAN_RULING = 'cs #383·AN, Kai YES 2026-12-01 17:28Z ("add a second male English voice to the pod cast? Y")'
 const ENGLISH_POD_RULING = 'r-2026-11-08-the-female-english-pod-voice-is (Tom: "Charlotte is the female English pod, not Gemma")'
 const bareOf = (v) => String(v || '').trim().toLowerCase().replace(PREFIX, '')
 
@@ -125,6 +141,11 @@ function englishPodKnownVoice({ courseCode = null, voiceId = null, gender = null
     if (welsh && isTomCloneVoice(voiceId)) return refuse('Tom-006 is a Tom clone, never used in a Welsh course (r-2026-10-13)')
     return gender === 'f' ? refuse(`Tom-006 is a man's voice and this is a woman's line — Charlotte speaks it`) : { voiceId }
   }
+  // The second man (cs #383·AN, see ENGLISH_POD_SECOND_MAN): a man's line outside Welsh courses only.
+  if (bare === bareOf(ENGLISH_POD_SECOND_MAN)) {
+    if (welsh) return refuse(`the second English pod man (${ENGLISH_POD_SECOND_MAN}) is not used in Welsh courses; a man's line there is Aran's take or his clone`)
+    return gender === 'f' ? refuse(`${ENGLISH_POD_SECOND_MAN} is the second man's voice and this is a woman's line — Charlotte speaks it`) : { voiceId }
+  }
   // Aran's PRO clone: WELSH courses only, men's lines only (Tom 2026-11-08, job #913: "we have Aran's pro clone for any English
   // needed"). Outside Welsh it is refused like any other non-pair voice — his clone is for Welsh courses, not a third English voice.
   if (STANDIN_VOICE && bare === bareOf(STANDIN_VOICE)) {
@@ -136,4 +157,39 @@ function englishPodKnownVoice({ courseCode = null, voiceId = null, gender = null
     : `${voiceId} is not an English pod voice; a woman's line is Charlotte (${CHARLOTTE}), a man's Tom-006 (${TOM_006}), or a human take`)
 }
 
-module.exports = { podLineVoice, castFor, clipColumnFor, englishPodKnownVoice, ENGLISH_POD_VOICE }
+/**
+ * May SPEAKER of this pod be cast in the second man's voice on SIDE? (cs #383·AN) Only when the speaker is a man in the cast map
+ * and, in at least one scene, exchanges lines (adjacent turns, different speakers) with another MAN whose voice on that side is
+ * Tom-006 — i.e. without a second voice the cast gate's same-voice rule cannot pass. Pure: rows in global order, the pod's
+ * speakers map. Uses canonical speaker names the way the gate does ("Neighbour (8 am)" is Neighbour).
+ * → { ok: true, partners: [{scene, with}] } | { ok: false, reason }
+ */
+function secondManAllowed({ rows, speakers, speaker, side = 'target' }) {
+  const canon = (l) => String(l || '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim()
+  const me = castFor(speakers, speaker)
+  if (!me) return { ok: false, reason: `"${speaker}" is not in the pod cast` }
+  if (me.gender !== 'm') return { ok: false, reason: `"${speaker}" is not a man in the pod cast (gender ${me.gender || 'unset'})` }
+  const name = canon(speaker)
+  const partners = []
+  const list = rows || []
+  // The gate's own exchange edges (pod1-percall-recast buildExchangeWeights): two customers ordering in turn at a shared hub
+  // are not talking to each other (NON_EXCHANGE), so they never earn a second voice.
+  const { buildExchangeWeights } = require('../../tools/pods/pod1-percall-recast.cjs')
+  const { weights } = buildExchangeWeights(list, (r) => canon(r.speaker))
+  for (let i = 1; i < list.length; i++) {
+    const a = list[i - 1], b = list[i]
+    if (a.scene_number !== b.scene_number) continue
+    const an = canon(a.speaker), bn = canon(b.speaker)
+    if (an === bn || (an !== name && bn !== name)) continue
+    if (!weights.has(an < bn ? `${an}|${bn}` : `${bn}|${an}`)) continue
+    const other = an === name ? b.speaker : a.speaker
+    const oc = castFor(speakers, other) || castFor(speakers, canon(other))
+    const ov = oc && oc[side] && oc[side].voice_id
+    if (oc && oc.gender === 'm' && bareOf(ov) === bareOf(TOM_006)) partners.push({ scene: b.scene_number, with: canon(other) })
+  }
+  if (!partners.length) return { ok: false, reason: `"${speaker}" never exchanges lines with a Tom-006 man — the second man's voice is only for the second man of a two-men exchange (${SECOND_MAN_RULING})` }
+  const seen = new Set()
+  return { ok: true, partners: partners.filter((p) => { const k = `${p.scene}|${p.with}`; if (seen.has(k)) return false; seen.add(k); return true }) }
+}
+
+module.exports = { podLineVoice, castFor, clipColumnFor, englishPodKnownVoice, secondManAllowed, ENGLISH_POD_VOICE, ENGLISH_POD_SECOND_MAN, SECOND_MAN_RULING }
