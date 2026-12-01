@@ -1138,7 +1138,7 @@ function policyVoiceList(policy) {
       // without this, every gender-only male pod cast on an eng_for_* course
       // would route to him through policyByBucket (lineVoiceId rule 3).
       onlyCastOn: entry.onlyCastOn === true,
-      // The Pod 1 English card ALONE (job #562, pod-english-lines.cjs): Catrin's English voice reads the women's lines
+      // The Pod 1 English card ALONE (job #562, pod-english-lines.cjs), and since job #365·AN the Health pod English card: Catrin's English voice reads the women's lines
       // of Pod 1 English and no seed, phrase or LEGO of those courses, so it is not a castOn.
       podEnglishOn: podEnglish.podEnglishOnEntries(entry.podEnglishOn),
     })

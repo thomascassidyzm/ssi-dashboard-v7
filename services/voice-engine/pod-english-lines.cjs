@@ -67,14 +67,17 @@ const POD_ENGLISH_PODS = Object.freeze(['cym_n_for_eng:pod-1', 'cym_s_for_eng:po
  * the men's lines (Wil Hughes, GP Patient). The women's lines (Nurse Siân, Doctor) carry Catrin's clone (job #334·AN), and
  * a man's take never lands on them.
  *
- * These pods are read ONLY by a voice cast on the course's known side by `castOn` (Aran's English voice), never through
- * `podEnglishOn` (how Catrin's English voice reads Pod 1's women's lines), so no health card appears on her booth unasked.
+ * CATRIN READS THE WOMEN'S LINES (Aran, 2026-12-01 17:01Z, job #365·AN, asked "Put Siân's and the Doctor's English lines
+ * on Catrin's English booth card, like Pod 1? Y/N": "Y"). Until then the health pod was read only through `castOn` (#330·AN);
+ * now `podEnglishOn` (Catrin's English voice, cym_n_for_eng) reads it too, so her booth gets a "Health pod English" card of
+ * Nurse Siân's and the Doctor's lines, by gender exactly as Pod 1 (#562). No pod is castOn-only any more; the list stays
+ * so a future pod can be held back from podEnglishOn readers by adding it here.
  *
  * STAND-INS GIVE WAY (job #334·AN): every empty health English slot was filled with a clone stand-in by the character's sex.
  * planPodEnglishReplacements moves such a slot to his take when shared/aran-clone-standin isReplaceablePodStandIn says the
  * clip is a stand-in of the take's own sex — Aran's take over Aran's clone on a man's line, never over Catrin's clone.
  */
-const POD_ENGLISH_CASTON_ONLY_PODS = Object.freeze(['cym_n_for_eng:health'])
+const POD_ENGLISH_CASTON_ONLY_PODS = Object.freeze([])
 const isCastOnOnlyPod = (podId) => POD_ENGLISH_CASTON_ONLY_PODS.includes(String(podId))
 
 const courseOfPod = (podId) => String(podId).split(':')[0]
@@ -103,7 +106,7 @@ function podEnglishPodsFor(recordist, policyVoices, pods = POD_ENGLISH_PODS) {
     for (const c of v.castOn || []) if (c.role === 'known') { knownCourses.add(c.courseCode); castOnCourses.add(c.courseCode) }
     for (const c of v.podEnglishOn || []) knownCourses.add(c)
   }
-  // The health pod is read only through castOn, never podEnglishOn (job #330·AN).
+  // A castOn-only pod is read only through castOn, never podEnglishOn (none today: health opened to Catrin, job #365·AN).
   return pods.filter((p) => (isCastOnOnlyPod(p) ? castOnCourses : knownCourses).has(courseOfPod(p)))
 }
 
