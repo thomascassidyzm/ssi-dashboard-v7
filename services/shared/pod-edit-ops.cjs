@@ -36,8 +36,27 @@
 //     punctuation are set aside. For each side changed, the linked clip's course_audio.text is
 //     relabelled first (when the clip is this course's and says the same words), then the row,
 //     then every clip link on the row is compared before/after (CLIP_LINKS_MOVED).
+//
+//   pod.speaker.voice {pod_slug, speaker, side, voice_id}                       (cs #383·AN, 2026-12-01)
+//     Casts ONE speaker of a HELD pod on one side: listening_pods.speakers[speaker][side].voice_id (+ provider) and nothing
+//     else — no line, no clip link, no other speaker moves. Refused when the pod serves learners (serving-slug.cjs: a live
+//     pod is never re-cast in place, it is switched over), when the speaker is not in the cast (NOT_IN_CAST), and when an
+//     ENGLISH side's voice is not an English pod voice for the speaker's sex (englishPodKnownVoice, pod-line-voice.cjs —
+//     Pod 1 English stays TWO voices, Charlotte + Tom-006: Tom 2026-12-01 17:39Z, which reverted cs #383·AN's second man,
+//     so human-voiced courses are not disadvantaged). Clips are moved by rendering
+//     each line again with {podSentenceId, podCast:true} and linking, make-before-break; this op only says who speaks it.
+//
+//   pod.line.words {line_id, set: {target_text?, known_text?}, clips: {target_audio_id?, known_audio_id?}}  (cs #383·AN)
+//     A WORD change on a HELD pod line, carried with the clip that already says the new words — so the line is never left
+//     silent or speaking its old words (make before break). Each side changed must name an EXISTING clip whose text is the
+//     new text (same words, setting aside case/accents/punctuation) in the same voice as the side's current clip, or in the
+//     pod cast voice of the line's speaker (CLIP_TEXT_MISMATCH / CLIP_VOICE_MISMATCH). The side's split arrays are nulled
+//     with it (split audio belongs to a row's text; the player falls back to the whole-turn clip). Refused on a serving pod.
+//     Built for eng_for_spa Pod 1 lines 21-22 (Scene 4's coffee invitation, the English canon since job #799) and line 12's
+//     Spanish known text (it duplicated line 157's, which makes the switchover's progress migration a guess).
 
 const crypto = require('crypto');
+const { servesLearners } = require('../../tools/pods/serving-slug.cjs');
 const approvals = require('../pod-voice-approvals.cjs');
 
 const APPROVALS_KEY = 'pod_voice_approvals';
@@ -85,6 +104,30 @@ function planPodOp(op, index, courseCode, EditOpError) {
     if (!sides.length || sides.some(c => !['target_text', 'known_text'].includes(c))) throw new EditOpError(index, 'pod.line.text set may hold target_text and/or known_text only');
     for (const c of sides) if (typeof set[c] !== 'string' || !set[c].trim()) throw new EditOpError(index, `pod.line.text ${c} must be non-empty text`);
     return { index, name: op.op, kind: 'pod', podOp: 'text', lineId, set, expect: null };
+  }
+  if (op.op === 'pod.speaker.voice') {
+    const slug = String(op.pod_slug || '');
+    if (!SLUG_RE.test(slug)) throw new EditOpError(index, 'pod.speaker.voice needs pod_slug (e.g. "pod-1-231")');
+    const speaker = typeof op.speaker === 'string' ? op.speaker.trim() : '';
+    if (!speaker) throw new EditOpError(index, 'pod.speaker.voice needs "speaker" (a key of the pod cast)');
+    if (!['target', 'known'].includes(op.side)) throw new EditOpError(index, 'pod.speaker.voice side is "target" or "known"');
+    const m = /^(cartesia|azure|elevenlabs|human)_(.+)$/.exec(String(op.voice_id || '').trim());
+    if (!m) throw new EditOpError(index, 'pod.speaker.voice voice_id must be provider-prefixed (cartesia_<id>, azure_<id>, human_<id>); xAI is retired');
+    return { index, name: op.op, kind: 'pod', podOp: 'voice', podId: `${courseCode}:${slug}`, slug, speaker, side: op.side, voiceId: m[0], provider: m[1], bare: m[2], expect: null };
+  }
+  if (op.op === 'pod.line.words') {
+    const lineId = String(op.line_id || '');
+    if (!lineId.startsWith(`${courseCode}:`)) throw new EditOpError(index, `pod.line.words needs line_id starting "${courseCode}:"`);
+    const set = op.set && typeof op.set === 'object' ? op.set : {};
+    const clips = op.clips && typeof op.clips === 'object' ? op.clips : {};
+    const sides = Object.keys(set);
+    if (!sides.length || sides.some(c => !['target_text', 'known_text'].includes(c))) throw new EditOpError(index, 'pod.line.words set may hold target_text and/or known_text only');
+    for (const c of sides) {
+      if (typeof set[c] !== 'string' || !set[c].trim()) throw new EditOpError(index, `pod.line.words ${c} must be non-empty text`);
+      const col = c === 'target_text' ? 'target_audio_id' : 'known_audio_id';
+      if (typeof clips[col] !== 'string' || !/^[0-9a-f-]{36}$/i.test(clips[col])) throw new EditOpError(index, `pod.line.words: ${c} changes, so clips.${col} must name the existing clip that says the new words`);
+    }
+    return { index, name: op.op, kind: 'pod', podOp: 'words', lineId, set, clips, expect: null };
   }
   return null;
 }
@@ -237,8 +280,100 @@ async function runLineText(client, plan, courseCode, { fail }) {
   };
 }
 
+const bareVoice = (v) => String(v || '').trim().toLowerCase().replace(/^(xai|azure|cartesia|elevenlabs|google)_/, '');
+
+async function refuseServing(client, podId, plan, fail) {
+  const p = (await client.query(`SELECT id, slug, pod_type FROM listening_pods WHERE id = $1`, [podId])).rows[0];
+  if (!p) fail(plan.index, `no pod ${podId}`, 'NOT_FOUND');
+  if (servesLearners({ slug: p.slug, podType: p.pod_type })) {
+    fail(plan.index, `${podId} serves learners (slug ${p.slug}) — a live pod is never edited in place; edit the held pod and switch it over (tools/pods/pod-switchover.cjs)`, 'SERVING_POD');
+  }
+  return p;
+}
+
+async function runSpeakerVoice(client, plan, courseCode, { fail }) {
+  const { englishPodKnownVoice } = require('./pod-line-voice.cjs');
+  await refuseServing(client, plan.podId, plan, fail);
+  const pod = (await client.query(`SELECT id, speakers FROM listening_pods WHERE id = $1 AND course_code = $2 FOR UPDATE`, [plan.podId, courseCode])).rows[0];
+  const speakers = pod && pod.speakers && typeof pod.speakers === 'object' ? pod.speakers : {};
+  const entry = speakers[plan.speaker];
+  if (!entry || typeof entry !== 'object') fail(plan.index, `"${plan.speaker}" is not a key of the ${plan.podId} cast`, 'NOT_IN_CAST');
+  const before = await linesOf(client, plan.podId);
+  // An English side is held to the English pod voices for the speaker's sex.
+  const course = (await client.query(`SELECT known_lang, target_lang FROM courses WHERE course_code = $1`, [courseCode])).rows[0] || {};
+  const iso2 = (l) => String(l || '').toLowerCase().slice(0, 2);
+  const english = iso2(plan.side === 'known' ? course.known_lang : course.target_lang) === 'en';
+  if (english && plan.provider !== 'human') {
+    const g = englishPodKnownVoice({ courseCode, voiceId: plan.voiceId, gender: entry.gender === 'f' || entry.gender === 'm' ? entry.gender : null, podId: plan.podId });
+    if (g.refuse) fail(plan.index, g.message, g.code);
+  }
+  const prev = entry[plan.side] && typeof entry[plan.side] === 'object' ? entry[plan.side] : null;
+  const unchanged = !!prev && bareVoice(prev.voice_id) === bareVoice(plan.voiceId) && (prev.provider || 'cartesia') === plan.provider;
+  if (!unchanged) {
+    const nextSide = { ...(prev || {}), voice_id: plan.voiceId, provider: plan.provider };
+    delete nextSide.name; // a name belonged to the old voice
+    const next = { ...speakers, [plan.speaker]: { ...entry, [plan.side]: nextSide } };
+    await client.query(`UPDATE listening_pods SET speakers = $2 WHERE id = $1`, [plan.podId, JSON.stringify(next)]);
+  }
+  const clips = assertClipsUnchanged(before, await linesOf(client, plan.podId), plan, fail);
+  const prevId = prev && prev.voice_id ? (/^(cartesia|azure|elevenlabs|human)_/.test(prev.voice_id) ? prev.voice_id : `${prev.provider || 'cartesia'}_${prev.voice_id}`) : null;
+  return {
+    result: { pod_id: plan.podId, speaker: plan.speaker, side: plan.side, before: prev, after: { voice_id: plan.voiceId, provider: plan.provider },
+      clip_links: `clip links unchanged: ${clips.unchanged} of ${clips.checked}`,
+      next: unchanged ? 'nothing to do' : "render each of this speaker's lines with {podSentenceId, podCast:true}, then link-clip (replace + expectCurrent)" },
+    undo_ops: unchanged || !prevId ? [] : [{ op: 'pod.speaker.voice', pod_slug: plan.slug, speaker: plan.speaker, side: plan.side, voice_id: prevId }],
+    changed: !unchanged,
+  };
+}
+
+async function runLineWords(client, plan, courseCode, { fail }) {
+  const { castFor } = require('./pod-line-voice.cjs');
+  const line = (await client.query(
+    `SELECT s.id, s.pod_id, s.speaker, s.target_text, s.known_text, ${LINE_CLIP_COLS.map(c => 's.' + c).join(', ')}, p.speakers
+       FROM listening_pod_sentences s JOIN listening_pods p ON p.id = s.pod_id
+      WHERE s.id = $1 AND p.course_code = $2 FOR UPDATE OF s`, [plan.lineId, courseCode])).rows[0];
+  if (!line) fail(plan.index, `no pod line ${plan.lineId} in ${courseCode}`, 'NOT_FOUND');
+  await refuseServing(client, line.pod_id, plan, fail);
+  const SIDES = { target_text: { clip: 'target_audio_id', split: ['sentence_audio_ids', 'takeg_audio_ids'], cast: 'target' },
+    known_text: { clip: 'known_audio_id', split: ['sentence_known_audio_ids'], cast: 'known' } };
+  const patch = {}; const undoSet = {}; const undoClips = {}; const sides = [];
+  for (const [col, next] of Object.entries(plan.set)) {
+    const sd = SIDES[col];
+    const newClipId = plan.clips[sd.clip];
+    const prev = line[col];
+    if (prev === next && line[sd.clip] === newClipId) { sides.push({ side: col, changed: false }); continue; }
+    const c = (await client.query(`SELECT id, text, voice_id FROM course_audio WHERE id = $1`, [newClipId])).rows[0];
+    if (!c) fail(plan.index, `${sd.clip} ${newClipId} has no course_audio row`, 'NOT_FOUND');
+    if (!sameWords(c.text, next)) fail(plan.index, `${col}: clip ${newClipId} says "${c.text}", not "${next}"`, 'CLIP_TEXT_MISMATCH');
+    const cur = line[sd.clip] ? (await client.query(`SELECT voice_id FROM course_audio WHERE id = $1`, [line[sd.clip]])).rows[0] : null;
+    const cast = castFor(line.speakers, line.speaker);
+    const castVoice = cast && cast[sd.cast] && cast[sd.cast].voice_id;
+    const okVoices = [cur && cur.voice_id, castVoice].filter(Boolean).map(bareVoice);
+    if (!okVoices.includes(bareVoice(c.voice_id))) fail(plan.index, `${col}: clip ${newClipId} is voiced ${c.voice_id}; this line's ${sd.cast} side speaks ${okVoices.join(' / ') || '(nothing)'}`, 'CLIP_VOICE_MISMATCH');
+    patch[col] = next; patch[sd.clip] = newClipId;
+    for (const sc of sd.split) patch[sc] = null;
+    undoSet[col] = prev; undoClips[sd.clip] = line[sd.clip];
+    sides.push({ side: col, changed: true, before: prev, after: next, clip_before: line[sd.clip], clip_after: newClipId, clip_voice: c.voice_id,
+      split_nulled: sd.split.filter(sc => Array.isArray(line[sc]) && line[sc].some(Boolean)) });
+  }
+  const cols = Object.keys(patch);
+  if (cols.length) {
+    await client.query(`UPDATE listening_pod_sentences SET ${cols.map((c, i) => `${c} = $${i + 2}`).join(', ')} WHERE id = $1`, [plan.lineId, ...cols.map(c => patch[c])]);
+  }
+  const changed = sides.some(x => x.changed);
+  return {
+    result: { line_id: plan.lineId, speaker: line.speaker, sides },
+    // Undo puts the old words and the old whole-turn clip back; nulled split arrays are not restored (they spoke the old words).
+    undo_ops: changed && Object.values(undoClips).every(Boolean) ? [{ op: 'pod.line.words', line_id: plan.lineId, set: undoSet, clips: undoClips }] : [],
+    changed,
+  };
+}
+
 async function runPodOp(client, plan, courseCode, ctx) {
-  return plan.podOp === 'rename' ? runRename(client, plan, courseCode, ctx) : runLineText(client, plan, courseCode, ctx);
+  if (plan.podOp === 'rename') return runRename(client, plan, courseCode, ctx);
+  if (plan.podOp === 'voice') return runSpeakerVoice(client, plan, courseCode, ctx);
+  if (plan.podOp === 'words') return runLineWords(client, plan, courseCode, ctx);
+  return runLineText(client, plan, courseCode, ctx);
 }
 
 const POD_OP_HELP = {
@@ -248,6 +383,10 @@ const POD_OP_HELP = {
     approval: 'a current pod voice approval is carried to the new fingerprint in the same transaction (recorded under approval.carried); a stale one stays stale',
     note: 'canonical_pod_scenarios.speaker is never touched' },
   'pod.line.text': { key: 'line_id', set: 'target_text and/or known_text', note: 'diacritics/case/punctuation only (WORDS_CHANGED otherwise); relabels the linked clip\'s text first when it is this course\'s clip, then the row; clip links never move (CLIP_LINKS_MOVED)' },
+  'pod.speaker.voice': { key: 'pod_slug', speaker: 'a key of the pod cast', side: 'target | known', voice_id: 'provider-prefixed voice id',
+    note: "held pods only (SERVING_POD); an English side takes only English pod voices for the speaker's sex; no line or clip moves (CLIP_LINKS_MOVED)" },
+  'pod.line.words': { key: 'line_id', set: 'target_text and/or known_text (new words)', clips: '{target_audio_id?, known_audio_id?}: the EXISTING clip saying the new words, per side changed',
+    note: "held pods only (SERVING_POD); the clip must say the new words (CLIP_TEXT_MISMATCH) in the side's current or cast voice (CLIP_VOICE_MISMATCH); the side's split arrays are nulled" },
 };
 
 module.exports = { planPodOp, runPodOp, POD_OP_HELP, renamedLabel, sameWords, LINE_CLIP_COLS };

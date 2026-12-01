@@ -303,6 +303,8 @@ function planOp(op, index, courseCode) {
     }
     case 'pod.speaker.rename':
     case 'pod.line.text':
+    case 'pod.speaker.voice':
+    case 'pod.line.words':
       return { ...base, ...podEditOps.planPodOp(op, index, courseCode, EditOpError) };
     default:
       throw new EditOpError(index, `unknown op "${name}" (known: ${Object.keys(OP_HELP).filter(k => k !== 'common').join(', ')})`);
