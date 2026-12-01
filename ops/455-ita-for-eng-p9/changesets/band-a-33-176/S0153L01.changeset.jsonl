@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0153L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0153L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0153L01U05","set":{"known_text":"I wouldn't have said it, but it's the truth","target_text":"non l'avrei detto, ma è la verità"},"expect":{"known_text":"I wouldn't have said it to them","target_text":"non l'avrei detto a loro"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0153L01U05","slot":"known","audio_id":"3c848ac9-a057-4dfb-8a5f-505d6428d1d6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0153L01U05","slot":"target1","audio_id":"98dd97f0-956f-4dcc-b5c4-725389787cff"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0153L01U05","slot":"target2","audio_id":"5b815dde-c8f4-4c1c-b57c-0ce4895cd25f"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0597L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0597L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0597L02U04","set":{"known_text":"I don't believe those stories","target_text":"non credo a quelle storie"},"expect":{"known_text":"he told me some stories","target_text":"mi ha raccontato alcune storie"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0597L02U04","slot":"known","audio_id":"f0c82ef5-526e-47bd-98f4-716b569a795e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0597L02U04","slot":"target1","audio_id":"6105fd18-85be-4cf5-8abe-02e4fce4fc4c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0597L02U04","slot":"target2","audio_id":"43ce09a1-ef59-413a-9c0b-f1d525e3bbc5"}

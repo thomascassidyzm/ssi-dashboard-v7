@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0056L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0056L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.650Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0056L01U04","set":{"known_text":"I'm learning Italian so I can speak with you","target_text":"sto imparando italiano così posso parlare con te"},"expect":{"known_text":"so I can finish it","target_text":"così posso finire questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L01U04","slot":"known","audio_id":"5f0d34f4-e5b9-46f8-ad6a-abac4be8d77b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L01U04","slot":"target1","audio_id":"6357c165-d2e6-4579-96b2-50423326bdf1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L01U04","slot":"target2","audio_id":"9dbb79c2-9d85-421a-baaf-5f8b608578e1"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0056L01U05","set":{"known_text":"I want to improve so I can explain what I mean","target_text":"voglio migliorare così posso spiegare quello che intendo"},"expect":{"known_text":"so I can read it","target_text":"così posso leggere questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L01U05","slot":"known","audio_id":"6462be10-fd3f-44df-8473-3298073efb2c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L01U05","slot":"target1","audio_id":"eab1fca2-6134-4c01-a588-0483ec8f2e28"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L01U05","slot":"target2","audio_id":"2955a5e0-8bbf-473b-8b3b-f22253a6d33e"}

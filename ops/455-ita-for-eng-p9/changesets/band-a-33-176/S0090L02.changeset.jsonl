@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0090L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0090L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0090L02U05","set":{"known_text":"that would be great, but I won't be able to go","target_text":"sarebbe fantastico, ma non potrò andare"},"expect":{"known_text":"I know that would be great","target_text":"so che sarebbe fantastico"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0090L02U05","slot":"known","audio_id":"2c1c3d53-9e86-476f-b3cf-b3e037b91091"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0090L02U05","slot":"target1","audio_id":"49225246-f3a9-4636-989b-0850a391acf8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0090L02U05","slot":"target2","audio_id":"7bafc735-71c1-4429-bd93-16af835e9a35"}

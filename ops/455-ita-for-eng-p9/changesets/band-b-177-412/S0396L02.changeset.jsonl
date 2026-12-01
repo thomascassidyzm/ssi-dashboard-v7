@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0396L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0396L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.402Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0396L02U03","set":{"known_text":"why do we need to stand?","target_text":"perché dobbiamo stare in piedi?"},"expect":{"known_text":"I don't want to stand here","target_text":"non voglio stare in piedi qui"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0396L02U03","slot":"known","audio_id":"73def2f5-bdb1-47d2-bbde-ad5230426526"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0396L02U03","slot":"target1","audio_id":"8b99890d-f7a0-42f4-858d-619f07876a01"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0396L02U03","slot":"target2","audio_id":"cb006d43-7114-402d-89b2-a7d576451f97"}

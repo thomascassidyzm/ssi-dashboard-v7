@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0144L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0144L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0144L02U03","set":{"known_text":"I'm speaking more slowly than I wanted to","target_text":"sto parlando più lentamente di quanto volevo"},"expect":{"known_text":"I said more than I wanted to","target_text":"ho detto più di quanto volevo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U03","slot":"known","audio_id":"fd00cf16-dfc5-4d77-a4ec-e9cb1de84294"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U03","slot":"target1","audio_id":"e2d826a8-a72d-41ac-841a-0f956b09e1b3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U03","slot":"target2","audio_id":"25b5adbc-837e-40c3-a7dd-fc63f8c2a324"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0144L02U05","set":{"known_text":"I slept less than I wanted to last night","target_text":"ho dormito meno di quanto volevo ieri sera"},"expect":{"known_text":"that's less than I wanted to know","target_text":"è meno di quanto volevo sapere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U05","slot":"known","audio_id":"7c7938a7-5562-40ea-91dc-3ed6721f1db4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U05","slot":"target1","audio_id":"959d47b3-1896-4b29-84c8-a5be5004e7b4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U05","slot":"target2","audio_id":"337ef49c-31bb-4b38-8cc6-2c2dda9de4d6"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0144L02U06","set":{"known_text":"I said less than I wanted to, unfortunately","target_text":"ho detto meno di quanto volevo, purtroppo"},"expect":{"known_text":"I talked more than I wanted to","target_text":"ho parlato più di quanto volevo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U06","slot":"known","audio_id":"2dfff7f9-f1de-49a9-b450-738237100ca0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U06","slot":"target1","audio_id":"dd036187-d162-4ce0-ad23-da65e6505208"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0144L02U06","slot":"target2","audio_id":"a0e88ab3-5ef4-43a2-b59f-6dbbe7699c3a"}

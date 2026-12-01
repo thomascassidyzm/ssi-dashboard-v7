@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0099L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0099L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0099L02U07","set":{"known_text":"you should ask yourself why you are learning Italian","target_text":"dovresti chiederti perché stai imparando italiano"},"expect":{"known_text":"you should ask yourself now","target_text":"dovresti chiederti adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0099L02U07","slot":"known","audio_id":"667aa6b5-2652-48b6-b350-8f2cc1d8cfba"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0099L02U07","slot":"target1","audio_id":"22f39077-c34b-4273-a34b-dc0e38944e23"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0099L02U07","slot":"target2","audio_id":"7c9360f7-4df1-4b4f-a1ef-8af55704ac07"}

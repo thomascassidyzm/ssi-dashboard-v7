@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0639L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0639L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0639L02U01","set":{"known_text":"thank you very much, it was nice to speak with you sir","target_text":"grazie mille, è stato bello parlare con lei, signore"},"expect":{"known_text":"I'd like to speak with you sir","target_text":"vorrei parlare con lei, signore"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0639L02U01","slot":"known","audio_id":"d13b16e1-f64d-4909-bd92-8fc9616676d0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0639L02U01","slot":"target1","audio_id":"f882c56d-b649-401b-b3ed-17bd753d385b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0639L02U01","slot":"target2","audio_id":"584bfaf5-07c0-4545-99de-e082390229e8"}

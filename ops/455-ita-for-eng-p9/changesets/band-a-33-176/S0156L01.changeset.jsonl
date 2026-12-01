@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0156L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0156L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0156L01U03","set":{"known_text":"I wanted to go to a restaurant with my friends","target_text":"volevo andare a un ristorante con i miei amici"},"expect":{"known_text":"do you want to go to a restaurant tomorrow?","target_text":"vuoi andare a un ristorante domani?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0156L01U03","slot":"known","audio_id":"676c9b72-c563-46f1-b86d-1d1f3c1ef146"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0156L01U03","slot":"target1","audio_id":"c7522c16-346b-4f1a-9b5e-75aafea36c26"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0156L01U03","slot":"target2","audio_id":"f30f67f2-ffbe-4f79-9c07-bcada4029a20"}

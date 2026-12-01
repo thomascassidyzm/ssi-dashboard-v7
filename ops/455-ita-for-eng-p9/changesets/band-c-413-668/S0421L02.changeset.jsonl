@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0421L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0421L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0421L02U03","set":{"known_text":"they already know where we are","target_text":"sanno già dove siamo"},"expect":{"known_text":"they already know what they want","target_text":"sanno già quello che vogliono"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0421L02U03","slot":"known","audio_id":"1c74dfc0-385b-4c8f-8225-ae4bd5e679de"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0421L02U03","slot":"target1","audio_id":"687ca157-ad71-46a9-a99d-29cf107864a8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0421L02U03","slot":"target2","audio_id":"c87c9415-864a-4550-bb7c-5665efc2038c"}

@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0186L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0186L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0186L01U03","set":{"known_text":"why do you want something different now?","target_text":"perché vuoi qualcosa di diverso adesso?"},"expect":{"known_text":"I want to say something different","target_text":"voglio dire qualcosa di diverso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0186L01U03","slot":"known","audio_id":"56901874-0091-494f-ac0c-230d91e7d916"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0186L01U03","slot":"target1","audio_id":"b67115bc-27ff-4829-9a3d-8212c0f39516"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0186L01U03","slot":"target2","audio_id":"f8ec0fdb-93ff-4814-9b52-907f4cae305c"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0186L01U05","set":{"known_text":"today I'd like to try something different","target_text":"oggi mi piacerebbe provare qualcosa di diverso"},"expect":{"known_text":"I want to try something different","target_text":"voglio provare qualcosa di diverso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0186L01U05","slot":"known","audio_id":"e0e02f8b-04c9-47dd-ab05-f11aad07c9c0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0186L01U05","slot":"target1","audio_id":"9dbc789a-9e2e-4040-b3c8-4095df3896f9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0186L01U05","slot":"target2","audio_id":"061b63f3-ebaa-43e5-af7c-8113dabeb379"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0080L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0080L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0080L01U02","set":{"known_text":"I'm not sure when he wants to come back","target_text":"non sono sicuro di quando vuole tornare"},"expect":{"known_text":"I'm not sure when I can answer","target_text":"non sono sicuro di quando posso rispondere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0080L01U02","slot":"known","audio_id":"b662f563-4fa6-40f3-9552-a66d5d4ab48c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0080L01U02","slot":"target1","audio_id":"03d555bb-9e2f-4588-b6d9-54e66e2460d3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0080L01U02","slot":"target2","audio_id":"8736417b-b24a-4fbb-8fac-b5ffea280476"}

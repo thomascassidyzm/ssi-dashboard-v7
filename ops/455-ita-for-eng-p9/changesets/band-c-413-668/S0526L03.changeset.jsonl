@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0526L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0526L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0526L03U04","set":{"known_text":"I'm sorry that you can't manage to come","target_text":"mi dispiace che tu non riesca a venire"},"expect":{"known_text":"I'm finding it hard to believe that you can't manage to check","target_text":"trovo difficile credere che tu non riesca a controllare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0526L03U04","slot":"known","audio_id":"48818ea8-107a-439a-a715-a8d284e06c5a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0526L03U04","slot":"target1","audio_id":"e9d82eff-4443-4d72-87a5-0fee2a263640"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0526L03U04","slot":"target2","audio_id":"88e9502e-9010-4013-a867-80383a532dbc"}

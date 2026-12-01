@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0229L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0229L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0229L02U07","set":{"known_text":"why do you think she would help you?","target_text":"perché pensi che ti aiuterebbe?"},"expect":{"known_text":"I think she would help you if she could","target_text":"penso che ti aiuterebbe se potesse"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0229L02U07","slot":"known","audio_id":"e212c5f4-081a-46a8-b335-42abdee81e60"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0229L02U07","slot":"target1","audio_id":"2f0e4191-8204-4ba7-ab15-a5900e8859a5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0229L02U07","slot":"target2","audio_id":"b73da81a-91d5-44d4-8dc1-ad0ad84e5669"}

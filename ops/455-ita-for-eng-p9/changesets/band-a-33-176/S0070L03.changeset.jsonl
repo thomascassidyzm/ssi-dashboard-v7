@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0070L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0070L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0070L03U02","set":{"known_text":"I'm not sure if he wants to tell me where it was","target_text":"non sono sicuro se vuole dirmi dove fosse"},"expect":{"known_text":"you didn't want to tell me where it was","target_text":"non volevi dirmi dove fosse"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0070L03U02","slot":"known","audio_id":"8fbcfe12-6460-4ce6-b4a2-814b338a2b19"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0070L03U02","slot":"target1","audio_id":"3f1569d1-6373-413a-82e9-b89b2d5b15d4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0070L03U02","slot":"target2","audio_id":"ddf5b287-3e52-4c9e-8353-943f57174235"}

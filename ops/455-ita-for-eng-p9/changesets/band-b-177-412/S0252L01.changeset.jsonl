@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0252L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0252L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.398Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0252L01U05","set":{"known_text":"I'm not sure when you will be ready","target_text":"non sono sicuro di quando sarai pronto"},"expect":{"known_text":"when will you be ready?","target_text":"quando sarai pronto?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0252L01U05","slot":"known","audio_id":"f20cc9ab-0875-4456-8748-56bbf1d029b4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0252L01U05","slot":"target1","audio_id":"e65ef2be-eb2a-483b-b4d2-021858e2f823"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0252L01U05","slot":"target2","audio_id":"4d012f56-3a97-4f23-8a08-0f2b4736220b"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0252L01U06","set":{"known_text":"do you think you will be ready before the weekend?","target_text":"pensi che sarai pronto prima del fine settimana?"},"expect":{"known_text":"will you be ready tomorrow?","target_text":"sarai pronto domani?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0252L01U06","slot":"known","audio_id":"400859ca-eb06-4fa8-86be-f3f856a2588e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0252L01U06","slot":"target1","audio_id":"e68947f5-fb34-420f-b653-46574bacaa72"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0252L01U06","slot":"target2","audio_id":"a587f41c-1a6d-4d6a-9d44-391c2f393855"}

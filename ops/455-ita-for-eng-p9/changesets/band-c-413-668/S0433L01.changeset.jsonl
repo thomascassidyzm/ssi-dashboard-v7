@@ -1,0 +1,17 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0433L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0433L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":16}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0433L01U02","set":{"known_text":"they couldn't find out how it works","target_text":"non sono riusciti a scoprire come funziona"},"expect":{"known_text":"they couldn't find out how","target_text":"non sono riusciti a scoprire come"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U02","slot":"known","audio_id":"898ad625-58d9-4614-802c-0e50fea5cadc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U02","slot":"target1","audio_id":"eff95364-20fb-4dc6-ba8f-1a495bb729e6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U02","slot":"target2","audio_id":"edd524ec-cee4-457d-8dc1-e861483a001b"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0433L01U03","set":{"known_text":"they couldn't understand what he wanted","target_text":"non sono riusciti a capire che cosa voleva"},"expect":{"known_text":"they couldn't find out when","target_text":"non sono riusciti a scoprire quando"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U03","slot":"known","audio_id":"c2585133-1b8d-4271-8c71-401edbd78fe5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U03","slot":"target1","audio_id":"a189ed72-e5b7-4e4e-81ba-9576a71f5f07"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U03","slot":"target2","audio_id":"79c3f584-ffd1-4814-9bf8-4c48e52e846b"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0433L01U04","set":{"known_text":"they couldn't find a table for four","target_text":"non sono riusciti a trovare un tavolo per quattro"},"expect":{"known_text":"they couldn't find out where","target_text":"non sono riusciti a scoprire dove"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U04","slot":"known","audio_id":"091e013d-4863-4f32-9db6-1735ebe497a6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U04","slot":"target1","audio_id":"492615d4-02ee-4deb-aac9-691655ddfd36"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U04","slot":"target2","audio_id":"c11da3b1-9605-4cc3-9ce6-68845f127f52"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0433L01U05","set":{"known_text":"they couldn't tell me why","target_text":"non sono riusciti a dirmi perché"},"expect":{"known_text":"they couldn't find out if","target_text":"non sono riusciti a scoprire se"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U05","slot":"known","audio_id":"cacec2f0-23bf-40f8-bc36-c3791b993086"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U05","slot":"target1","audio_id":"1c5e07f0-d568-4c5d-a227-ca6e07d1ba1e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0433L01U05","slot":"target2","audio_id":"79cc63de-5cde-41cf-b995-fee9f5d16b04"}

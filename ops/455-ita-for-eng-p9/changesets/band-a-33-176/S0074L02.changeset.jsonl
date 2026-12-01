@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0074L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0074L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0074L02U03","set":{"known_text":"thank you very much for helping me to find out what the answer is","target_text":"grazie mille per avermi aiutato a scoprire qual è la risposta"},"expect":{"known_text":"thank you very much for helping me to speak","target_text":"grazie mille per avermi aiutato a parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L02U03","slot":"known","audio_id":"5b6966ef-5dc8-4665-b0c6-72f5b75556d3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L02U03","slot":"target1","audio_id":"9e2f6dfe-4149-4925-bc82-fc396409fe96"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L02U03","slot":"target2","audio_id":"ba027781-429a-4cc5-83ad-03fee1493d8f"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0074L02U07","set":{"known_text":"thank you very much for helping me to practise speaking with someone else","target_text":"grazie mille per avermi aiutato a fare pratica parlando con qualcun altro"},"expect":{"known_text":"thank you very much for helping me to speak Italian","target_text":"grazie mille per avermi aiutato a parlare italiano"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L02U07","slot":"known","audio_id":"5e009d99-3192-47cd-bdb3-efc596778615"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L02U07","slot":"target1","audio_id":"68cb5357-8270-4657-90af-91bfbb2dd954"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0074L02U07","slot":"target2","audio_id":"180fbcdc-baf5-4f57-aedd-fe397190ded6"}
