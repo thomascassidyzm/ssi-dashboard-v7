@@ -36,6 +36,31 @@
 //     punctuation are set aside. For each side changed, the linked clip's course_audio.text is
 //     relabelled first (when the clip is this course's and says the same words), then the row,
 //     then every clip link on the row is compared before/after (CLIP_LINKS_MOVED).
+//
+//   pod.cast.set {pod_slug, speakers, relabels?, pod_cast?, expect_current, serving_ok?}   (cs #389·AN, 2026-12-01)
+//     WRITES A WHOLE POD CAST — of any number of voices — in one transaction: exactly the three stores
+//     tools/pods/pod1-percall-recast.cjs used to write straight over pg (its --apply is retired):
+//       1. listening_pod_sentences.speaker — scene-unique relabels {line_id, from, to}, each asserted against
+//          the line's current label;
+//       2. listening_pods.speakers — replaced whole by `speakers`, which must cast EVERY label the pod's lines
+//          carry after the relabels, and nothing else;
+//       3. courses.voice_config.podCast — replaced by `pod_cast` when the op carries one (null removes it);
+//          omitted = left exactly as it is.
+//     The plan is computed elsewhere (tools/pods/pod-cast-planner.cjs, on the nightly copy) against a state;
+//     `expect_current` is that state's fingerprint (castStateFingerprint below: the pod's speakers, every line's
+//     id+speaker, the course podCast). Any drift refuses CAST_DRIFTED and writes nothing. It refuses too on:
+//     CLIP_LINKS_MOVED (every line's target_text, known_text and clip columns compared before/after),
+//     VOICES_CHANGED (voice_config.voices must come out byte-identical), CAST_KEYS_MISMATCH (a line left uncast
+//     or a cast key no line uses), GLUE_SPLIT (a relabel would split a glued chain — the player chains glue by
+//     raw speaker string), CAST_GATE (the new cast would fail tools/pods/pod-cast-gate.cjs's cast rule: an
+//     uncast character or a same-voice exchange pair; clip-voice findings are REPORTED, not refused, because
+//     re-voicing clips is the step after this one) and SERVING_POD (the slug serves learners — a staged pod is
+//     cast before the switchover; casting the serving pod needs serving_ok:true said out loud).
+//     THE VOICE APPROVAL is handled as pod.speaker.rename handles it: when the casting after is the casting
+//     before with only labels changed (same voices on the same characters), a current approval is carried to
+//     the new fingerprint; otherwise it is LEFT to go stale (not rewritten) and the result says so.
+//     The undo is the reverse pod.cast.set (old labels, old speakers, old podCast) with the after-state as its
+//     expect_current, so it refuses if anything moved in between.
 
 const crypto = require('crypto');
 const approvals = require('../pod-voice-approvals.cjs');
@@ -86,7 +111,55 @@ function planPodOp(op, index, courseCode, EditOpError) {
     for (const c of sides) if (typeof set[c] !== 'string' || !set[c].trim()) throw new EditOpError(index, `pod.line.text ${c} must be non-empty text`);
     return { index, name: op.op, kind: 'pod', podOp: 'text', lineId, set, expect: null };
   }
+  if (op.op === 'pod.cast.set') {
+    const slug = String(op.pod_slug || '');
+    if (!SLUG_RE.test(slug)) throw new EditOpError(index, 'pod.cast.set needs pod_slug (e.g. "pod-1-231")');
+    const speakers = op.speakers;
+    if (!speakers || typeof speakers !== 'object' || Array.isArray(speakers) || !Object.keys(speakers).length) throw new EditOpError(index, 'pod.cast.set needs speakers: {label: cast entry}');
+    for (const [k, e] of Object.entries(speakers)) {
+      if (canonicalSpeaker(k) !== k) throw new EditOpError(index, `pod.cast.set speakers key "${k}" must be a bare label, without a "(…)" suffix`);
+      if (!e || typeof e !== 'object' || !e.target || !e.target.voice_id) throw new EditOpError(index, `pod.cast.set speakers["${k}"] needs target.voice_id`);
+    }
+    const relabels = Array.isArray(op.relabels) ? op.relabels : [];
+    const seen = new Set();
+    for (const r of relabels) {
+      if (!r || typeof r.line_id !== 'string' || !r.line_id.startsWith(`${courseCode}:`)) throw new EditOpError(index, `pod.cast.set relabels[].line_id must start "${courseCode}:"`);
+      if (typeof r.from !== 'string' || typeof r.to !== 'string' || !r.to.trim() || r.from === r.to) throw new EditOpError(index, `pod.cast.set relabel ${r.line_id} needs different "from" and "to" labels`);
+      if (seen.has(r.line_id)) throw new EditOpError(index, `pod.cast.set relabels ${r.line_id} twice`);
+      seen.add(r.line_id);
+    }
+    if (op.pod_cast !== undefined && op.pod_cast !== null && (typeof op.pod_cast !== 'object' || Array.isArray(op.pod_cast))) throw new EditOpError(index, 'pod.cast.set pod_cast is an object, null (remove), or omitted (leave)');
+    const ex = op.expect_current;
+    if (!ex || typeof ex !== 'object' || !['speakers', 'lines', 'pod_cast'].every(k => typeof ex[k] === 'string')) {
+      throw new EditOpError(index, 'pod.cast.set needs expect_current {speakers, lines, pod_cast}: the fingerprint the plan was computed against (castStateFingerprint)');
+    }
+    return { index, name: op.op, kind: 'pod', podOp: 'cast', podId: `${courseCode}:${slug}`, slug, speakers, relabels,
+      podCast: op.pod_cast, setPodCast: op.pod_cast !== undefined, expectCurrent: ex, servingOk: op.serving_ok === true, expect: null };
+  }
   return null;
+}
+
+/** JSON with object keys sorted at every depth: Postgres jsonb reorders keys, so a fingerprint must not see order. */
+function stableJson(v) {
+  if (Array.isArray(v)) return `[${v.map(stableJson).join(',')}]`;
+  if (v && typeof v === 'object') return `{${Object.keys(v).sort().map(k => `${JSON.stringify(k)}:${stableJson(v[k])}`).join(',')}}`;
+  return JSON.stringify(v === undefined ? null : v);
+}
+const sha16 = (s) => crypto.createHash('sha256').update(s).digest('hex').slice(0, 16);
+
+/**
+ * The state a cast plan is computed against, as three short digests. PURE, shared by the planner (which stamps
+ * it into the payload as expect_current) and pod.cast.set (which recomputes it under lock before writing).
+ *   speakers  — listening_pods.speakers of the pod
+ *   lines     — every line's id=speaker (the labels a relabel moves)
+ *   pod_cast  — courses.voice_config.podCast (null when absent)
+ */
+function castStateFingerprint({ speakers, lines, podCast }) {
+  return {
+    speakers: sha16(stableJson(speakers || {})),
+    lines: sha16((lines || []).map(l => `${l.id}=${l.speaker == null ? '' : l.speaker}`).sort().join('\n')),
+    pod_cast: sha16(stableJson(podCast === undefined ? null : podCast)),
+  };
 }
 
 async function linesOf(client, podId) {
@@ -237,7 +310,130 @@ async function runLineText(client, plan, courseCode, { fail }) {
   };
 }
 
+async function runCastSet(client, plan, courseCode, { evId, fail }) {
+  // Lazy: pure tools/ modules (the cast gate, the one exchange definition, the serving-slug rule), loaded only when this op runs.
+  const { checkPodCast } = require('../../tools/pods/pod-cast-gate.cjs');
+  const { servesLearners } = require('../../tools/pods/serving-slug.cjs');
+  const pod = (await client.query(`SELECT id, slug, pod_type, speakers FROM listening_pods WHERE id = $1 AND course_code = $2 FOR UPDATE`, [plan.podId, courseCode])).rows[0];
+  if (!pod) fail(plan.index, `no pod ${plan.podId}`, 'NOT_FOUND');
+  const serving = !!servesLearners({ slug: pod.slug, podType: pod.pod_type });
+  if (serving && !plan.servingOk) fail(plan.index, `${plan.podId} is a serving pod (slug ${pod.slug}): cast the staged pod before the switchover, or say serving_ok:true`, 'SERVING_POD');
+
+  const COLS = `id, scene_number, sentence_number, global_order, speaker, glue_to_next, target_text, known_text, ${LINE_CLIP_COLS.join(', ')}`;
+  const readLines = async () => (await client.query(`SELECT ${COLS} FROM listening_pod_sentences WHERE pod_id = $1 ORDER BY global_order, scene_number, sentence_number FOR UPDATE`, [plan.podId])).rows;
+  const before = await readLines();
+  const courseRow = (await client.query(`SELECT voice_config FROM courses WHERE course_code = $1 FOR UPDATE`, [courseCode])).rows[0];
+  if (!courseRow) fail(plan.index, `no course ${courseCode}`, 'NOT_FOUND');
+  const vc = courseRow.voice_config && typeof courseRow.voice_config === 'object' ? courseRow.voice_config : {};
+  const oldPodCast = vc.podCast === undefined ? null : vc.podCast;
+  const oldSpeakers = pod.speakers && typeof pod.speakers === 'object' ? pod.speakers : {};
+
+  // 0. the live pre-check: is this the state the plan was computed against?
+  const fpNow = castStateFingerprint({ speakers: oldSpeakers, lines: before, podCast: oldPodCast });
+  const drift = ['speakers', 'lines', 'pod_cast'].filter(k => fpNow[k] !== plan.expectCurrent[k]);
+  if (drift.length) fail(plan.index, `live ${drift.join(', ')} drifted from the plan (expected ${drift.map(k => `${k}=${plan.expectCurrent[k]}`).join(', ')}; found ${drift.map(k => `${k}=${fpNow[k]}`).join(', ')}) — re-plan on a fresh copy`, 'CAST_DRIFTED');
+
+  // 1. the relabels, each against its line's current label.
+  const byId = new Map(before.map(r => [r.id, r]));
+  const nextLabel = new Map(before.map(r => [r.id, r.speaker]));
+  for (const rl of plan.relabels) {
+    const r = byId.get(rl.line_id);
+    if (!r) fail(plan.index, `relabel ${rl.line_id}: not a line of ${plan.podId}`, 'NOT_FOUND');
+    if (r.speaker !== rl.from) fail(plan.index, `relabel ${rl.line_id}: line says "${r.speaker}", plan says "${rl.from}"`, 'CAST_DRIFTED');
+    nextLabel.set(r.id, rl.to);
+  }
+  for (let i = 0; i + 1 < before.length; i++) {
+    const a = before[i], b = before[i + 1];
+    if (a.glue_to_next && a.speaker === b.speaker && nextLabel.get(a.id) !== nextLabel.get(b.id)) {
+      fail(plan.index, `relabel splits the glued chain ${a.id} → ${b.id} (the player chains glue by raw speaker string)`, 'GLUE_SPLIT');
+    }
+  }
+  const labelsAfter = new Set(before.map(r => canonicalSpeaker(nextLabel.get(r.id))).filter(Boolean));
+  const keys = new Set(Object.keys(plan.speakers));
+  const uncastLabels = [...labelsAfter].filter(l => !keys.has(l));
+  const unusedKeys = [...keys].filter(k => !labelsAfter.has(k));
+  if (uncastLabels.length || unusedKeys.length) {
+    fail(plan.index, `the cast must name exactly the pod's labels: uncast ${uncastLabels.join(', ') || 'none'}; unused keys ${unusedKeys.join(', ') || 'none'}`, 'CAST_KEYS_MISMATCH');
+  }
+
+  // 2. the cast rule, judged by the very gate the switchover runs (cast part, target track).
+  const gateRows = before.map(r => ({ ...r, speaker: nextLabel.get(r.id) }));
+  const gate = checkPodCast({ rows: gateRows, speakers: plan.speakers, track: 'target', course: courseCode });
+  if (gate.uncast.length || gate.sameVoicePairs.length) fail(plan.index, `the cast gate would refuse this cast: ${gate.failures.join(' | ')}`, 'CAST_GATE');
+
+  // The casting before, for the approval decision.
+  const podsBefore = (await client.query(`SELECT id, speakers FROM listening_pods WHERE course_code = $1 FOR UPDATE`, [courseCode])).rows;
+  const fpBefore = approvals.castFingerprint(podsBefore);
+  const linesBefore = approvals.castLines(podsBefore);
+
+  // 3. write: lines, pod cast, course podCast.
+  for (const rl of plan.relabels) {
+    const u = await client.query(`UPDATE listening_pod_sentences SET speaker = $2 WHERE id = $1 AND pod_id = $3 AND speaker = $4`, [rl.line_id, rl.to, plan.podId, rl.from]);
+    if (u.rowCount !== 1) fail(plan.index, `relabel ${rl.line_id} touched ${u.rowCount} rows`, 'CAST_DRIFTED');
+  }
+  await client.query(`UPDATE listening_pods SET speakers = $2 WHERE id = $1`, [plan.podId, JSON.stringify(plan.speakers)]);
+  if (plan.setPodCast) {
+    const next = { ...vc };
+    if (plan.podCast === null) delete next.podCast; else next.podCast = plan.podCast;
+    await client.query(`UPDATE courses SET voice_config = $2 WHERE course_code = $1`, [courseCode, JSON.stringify(next)]);
+  }
+
+  // The proofs: texts + clip links on every line, and voice_config.voices, before and after.
+  const after = await readLines();
+  const textKey = (r) => JSON.stringify([r.target_text ?? null, r.known_text ?? null]);
+  const a = new Map(after.map(r => [r.id, r]));
+  const moved = before.filter(r => !a.has(r.id) || clipKey(a.get(r.id)) !== clipKey(r) || textKey(a.get(r.id)) !== textKey(r)).map(r => r.id);
+  if (moved.length || before.length !== after.length) fail(plan.index, `texts or clip links would move on ${moved.length || 'some'} line(s): ${moved.slice(0, 10).join(', ')} — nothing written`, 'CLIP_LINKS_MOVED');
+  const vcAfter = (await client.query(`SELECT voice_config FROM courses WHERE course_code = $1`, [courseCode])).rows[0].voice_config || {};
+  if (stableJson(vcAfter.voices ?? null) !== stableJson(vc.voices ?? null)) fail(plan.index, 'voice_config.voices changed — nothing written', 'VOICES_CHANGED');
+
+  // 4. the voice approval: carried only when the casting is the same casting with labels moved.
+  const podsAfter = (await client.query(`SELECT id, speakers FROM listening_pods WHERE course_code = $1`, [courseCode])).rows;
+  const fpAfter = approvals.castFingerprint(podsAfter);
+  const renameOf = new Map(); // old canonical label → set of new canonical labels, this pod only
+  for (const r of before) {
+    const o = canonicalSpeaker(r.speaker), n = canonicalSpeaker(nextLabel.get(r.id));
+    if (!renameOf.has(o)) renameOf.set(o, new Set());
+    renameOf.get(o).add(n);
+  }
+  const relabelledBefore = [...new Set(linesBefore.flatMap(l => {
+    const p = l.split('|');
+    if (p[0] !== plan.podId || !renameOf.has(p[1])) return [l];
+    return [...renameOf.get(p[1])].map(n => [p[0], n, ...p.slice(2)].join('|'));
+  }))].sort();
+  const pureRelabel = JSON.stringify(relabelledBefore) === JSON.stringify(approvals.castLines(podsAfter));
+  const appRow = (await client.query(`SELECT value FROM app_config WHERE key = $1 FOR UPDATE`, [APPROVALS_KEY])).rows[0];
+  const approval = appRow && appRow.value ? appRow.value[courseCode] : null;
+  let approvalState;
+  if (!approval) approvalState = { state: 'no_approval', note: 'no voice approval on record for this course; nothing to carry' };
+  else if (approval.cast_fingerprint !== fpBefore) approvalState = { state: 'already_stale', note: `approval was for ${approval.cast_fingerprint}, casting before was ${fpBefore}; left as it was` };
+  else if (fpBefore === fpAfter) approvalState = { state: 'current', note: 'fingerprint unchanged' };
+  else if (!pureRelabel) approvalState = { state: 'goes_stale', from_fingerprint: fpBefore, to_fingerprint: fpAfter, note: 'voices changed, not just labels: the approval is left as it was and is now stale — Kai re-approves the new casting' };
+  else {
+    const carried = { ...approval, cast_fingerprint: fpAfter,
+      carried: [...(Array.isArray(approval.carried) ? approval.carried : []),
+        { from_fingerprint: fpBefore, to_fingerprint: fpAfter, by: 'pod.cast.set', relabels: plan.relabels.length, event_id: evId || null, at: new Date().toISOString() }] };
+    await client.query(`UPDATE app_config SET value = $2, updated_at = now() WHERE key = $1`, [APPROVALS_KEY, JSON.stringify({ ...appRow.value, [courseCode]: carried })]);
+    approvalState = { state: 'carried', from_fingerprint: fpBefore, to_fingerprint: fpAfter };
+  }
+
+  const fpAfterState = castStateFingerprint({ speakers: plan.speakers, lines: after, podCast: plan.setPodCast ? plan.podCast : oldPodCast });
+  const voicesAfter = [...new Set(Object.values(plan.speakers).map(e => e.target.voice_id))].sort();
+  return {
+    result: { pod_id: plan.podId, slug: pod.slug, serving, lines_relabelled: plan.relabels.length, cast_keys: Object.keys(plan.speakers).length,
+      target_voices: voicesAfter, pod_cast: plan.setPodCast ? (plan.podCast === null ? 'removed' : 'replaced') : 'left as it was',
+      gate: { cast_ok: true, voices_in_use: gate.voicesInUse, exchange_pairs: gate.exchangePairs, clip_findings: gate.clipFailures },
+      clip_links: `texts and clip links unchanged on ${before.length} of ${before.length} lines`,
+      state_fingerprint: { before: fpNow, after: fpAfterState }, cast_fingerprint: { before: fpBefore, after: fpAfter }, approval: approvalState },
+    undo_ops: [{ op: 'pod.cast.set', pod_slug: plan.slug, speakers: oldSpeakers,
+      relabels: plan.relabels.map(r => ({ line_id: r.line_id, from: r.to, to: r.from })),
+      ...(plan.setPodCast ? { pod_cast: oldPodCast } : {}), expect_current: fpAfterState, ...(serving ? { serving_ok: true } : {}) }],
+    changed: plan.relabels.length > 0 || stableJson(oldSpeakers) !== stableJson(plan.speakers) || (plan.setPodCast && stableJson(oldPodCast) !== stableJson(plan.podCast)),
+  };
+}
+
 async function runPodOp(client, plan, courseCode, ctx) {
+  if (plan.podOp === 'cast') return runCastSet(client, plan, courseCode, ctx);
   return plan.podOp === 'rename' ? runRename(client, plan, courseCode, ctx) : runLineText(client, plan, courseCode, ctx);
 }
 
@@ -247,7 +443,13 @@ const POD_OP_HELP = {
     refusals: 'FROM_NOT_PRESENT, TO_EXISTS, CLIP_LINKS_MOVED (every line\'s clip ids compared before/after), CASTING_CHANGED',
     approval: 'a current pod voice approval is carried to the new fingerprint in the same transaction (recorded under approval.carried); a stale one stays stale',
     note: 'canonical_pod_scenarios.speaker is never touched' },
+  'pod.cast.set': { key: 'pod_slug', speakers: 'the WHOLE new listening_pods.speakers {label: {gender, variants?, target:{voice_id,…}, known?}}', relabels: '[{line_id, from, to}] scene-unique relabels (optional)',
+    pod_cast: 'courses.voice_config.podCast replacement (object), null to remove, omitted to leave', expect_current: '{speakers, lines, pod_cast}: castStateFingerprint of the state the plan was computed on',
+    serving_ok: 'true to cast a pod on a serving slug (refused otherwise: SERVING_POD)',
+    refusals: 'CAST_DRIFTED, CAST_KEYS_MISMATCH, GLUE_SPLIT, CAST_GATE (uncast or same-voice exchange under tools/pods/pod-cast-gate.cjs), CLIP_LINKS_MOVED, VOICES_CHANGED, SERVING_POD, NOT_FOUND',
+    approval: 'carried when only labels moved (same voices on the same characters); otherwise left to go stale and reported (goes_stale)',
+    planner: 'tools/pods/pod-cast-planner.cjs emits this op for a pod (k voices, Kai\'s pod voice rule)' },
   'pod.line.text': { key: 'line_id', set: 'target_text and/or known_text', note: 'diacritics/case/punctuation only (WORDS_CHANGED otherwise); relabels the linked clip\'s text first when it is this course\'s clip, then the row; clip links never move (CLIP_LINKS_MOVED)' },
 };
 
-module.exports = { planPodOp, runPodOp, POD_OP_HELP, renamedLabel, sameWords, LINE_CLIP_COLS };
+module.exports = { planPodOp, runPodOp, POD_OP_HELP, renamedLabel, sameWords, LINE_CLIP_COLS, castStateFingerprint, stableJson };

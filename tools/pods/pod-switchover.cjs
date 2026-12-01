@@ -497,8 +497,8 @@ async function main () {
       for (const f of castCheck.failures) log(`    - ${f}`)
     } else {
       for (const f of castCheck.failures) blockers.push(`cast: ${f}`)
-      blockers.push('run tools/pods/pod1-percall-recast.cjs --pod=' + `${COURSE}:${STAGED}` +
-        ' --apply first (or pass --accept-uncast-pod to promote an uncast pod deliberately)')
+      blockers.push('plan a cast with tools/pods/pod-cast-planner.cjs --pod=' + `${COURSE}:${STAGED}` +
+        ' and post its pod.cast.set payload to /api/production/' + COURSE + '/edit-batch first (cs #389·AN; or pass --accept-uncast-pod to promote an uncast pod deliberately)')
     }
   }
 

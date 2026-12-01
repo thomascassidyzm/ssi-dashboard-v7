@@ -46,7 +46,7 @@
  *
  * Usage:
  *   node tools/pods/pod1-percall-recast.cjs --pod=<podId>            # dry run
- *   node tools/pods/pod1-percall-recast.cjs --pod=<podId> --apply    # write
+ *   (--apply is retired since cs #389·AN — the cast is written by pod.cast.set through the course-edit door)
  *   node tools/pods/pod1-percall-recast.cjs --all                    # dry-run sweep
  */
 
@@ -81,20 +81,9 @@ const RELABEL = {
   9: { 'Customer 1': 'Diner 1', 'Customer 2': 'Diner 2' },
 }
 
-// ---------------------------------------------------------------------------
-// Non-exchange consecutive pairs — the adjudication of Aran's dispute, keyed
-// scene:sentence -> scene:sentence. Two DIFFERENT characters take consecutive
-// turns but are not talking to each other; both address the scene's staff hub.
-// ---------------------------------------------------------------------------
-const NON_EXCHANGE = new Set([
-  // Scene 7 (cafe) — C1 finishes their order ("takeaway please"), C2 opens one.
-  '7:6->7:7',
-  // Scene 8 (bar) — customers ordering in turn from the bartender.
-  '8:4->8:5', '8:5->8:6', '8:8->8:9', '8:9->8:10', '8:14->8:15',
-  // Scene 9 (restaurant) — 9:4 answers the waiter's water question, 9:5
-  // re-hails him ("Excuse me"); the rest are consecutive orders to the waiter.
-  '9:4->9:5', '9:9->9:10', '9:12->9:13', '9:16->9:17',
-])
+// NON_EXCHANGE (Aran's adjudication) and buildExchangeWeights live in pod-exchange-graph.cjs since cs #389·AN,
+// so the cast gate and the pod.cast.set edit op can read them without loading this CLI.
+const { NON_EXCHANGE, buildExchangeWeights, norm } = require('./pod-exchange-graph.cjs')
 
 // Names whose gender the script itself fixes. Used ONLY to orient a 2-colouring
 // (both orientations are equally collision-free); never to override the graph.
@@ -103,7 +92,6 @@ const NAME_GENDER = {
   Receptionist: null, Waiter: null, Bartender: null, Barista: null,
 }
 
-const norm = (v) => String(v || '').replace(/^(xai_|azure_)/, '')
 
 /**
  * The ORIGINAL (pre-recast) cast voice per slot, recovered from the first
@@ -227,23 +215,6 @@ function sceneLists(rows, nameOf) {
     m.get(r.scene_number).push(nameOf(r))
   }
   return [...m.values()]
-}
-
-/** Turn weights restricted to genuine exchanges (drops the NON_EXCHANGE pairs). */
-function buildExchangeWeights(rows, nameOf) {
-  const w = new Map()
-  const dropped = []
-  for (let i = 1; i < rows.length; i++) {
-    const prev = rows[i - 1], cur = rows[i]
-    if (prev.scene_number !== cur.scene_number) continue
-    const a = nameOf(prev), b = nameOf(cur)
-    if (!a || !b || a === b) continue
-    const tag = `${prev.scene_number}:${prev.sentence_number}->${cur.scene_number}:${cur.sentence_number}`
-    if (NON_EXCHANGE.has(tag)) { dropped.push({ tag, a, b, aText: prev.known_text, bText: cur.known_text }); continue }
-    const key = a < b ? `${a}|${b}` : `${b}|${a}`
-    w.set(key, (w.get(key) || 0) + 1)
-  }
-  return { weights: w, dropped }
 }
 
 /**
@@ -642,7 +613,7 @@ async function recastPod(db, podId) {
     blockers.push(`target track has no resolvable ${!tgtPair.f ? 'female' : 'male'} voice ` +
       `(voices seen: ${JSON.stringify(tgtPair.counts)}; ungendered: ${tgtPair.ungendered.map(u => u[0]).join(',') || 'none'})`)
   }
-  if (oddCycle) blockers.push(`exchange graph is NOT bipartite: ${oddCycle.a} — ${oddCycle.b}; two voices cannot reach zero without a script rewrite`)
+  if (oddCycle) blockers.push(`exchange graph is NOT bipartite: ${oddCycle.a} — ${oddCycle.b}; two voices cannot reach zero — plan 3+ voices with tools/pods/pod-cast-planner.cjs (cs #389·AN)`)
   if (gluedInRelabel.length) blockers.push(`${gluedInRelabel.length} glued rows fall inside the relabel set — the player chains glue by raw speaker string`)
   // The hard rule, asserted rather than assumed. Cost-aware orientation cannot
   // reach it (both orientations are collision-free) but nothing here trusts that.
@@ -759,6 +730,13 @@ async function recastPod(db, podId) {
 }
 
 async function main() {
+  // THE DIRECT-WRITE PATH IS SHUT (cs #389·AN, 2026-12-01). This tool used to write listening_pod_sentences.speaker,
+  // listening_pods.speakers and courses.voice_config.podCast straight over pg — around Popty's course-edit door, with no
+  // editor identity and no undo (and the agent login is refused the voice_config write since job #388). A cast is now
+  // written ONLY by the pod.cast.set op (services/shared/pod-edit-ops.cjs) through POST /api/production/:course/edit-batch;
+  // tools/pods/pod-cast-planner.cjs plans it for any number of voices and emits the payload to post. The dry run here
+  // still reports the old two-voice view.
+  if (APPLY) throw new Error('--apply is retired (cs #389·AN): plan with tools/pods/pod-cast-planner.cjs and post its pod.cast.set payload to /api/production/<course>/edit-batch')
   require('dotenv').config({ path: path.join(__dirname, '../../.env.psql') })
   const db = new Client({ connectionString: process.env.DATABASE_URL })
   await db.connect()

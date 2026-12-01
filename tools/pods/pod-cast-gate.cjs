@@ -98,7 +98,7 @@
 'use strict'
 
 const { canonicalSpeakerName } = require('../pod-voice-colour-n.cjs')
-const { buildExchangeWeights, norm } = require('./pod1-percall-recast.cjs')
+const { buildExchangeWeights, norm } = require('./pod-exchange-graph.cjs') // the same definition pod1-percall-recast.cjs re-exports
 
 /**
  * A voice id appears both bare and provider-prefixed, in the SAME course and
