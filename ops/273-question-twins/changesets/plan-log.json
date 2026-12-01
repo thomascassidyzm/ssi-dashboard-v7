@@ -578,6 +578,18 @@
   },
   {
    "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0067L01B02",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0067L01U01",
+   "lego": "67:1",
+   "counts": {
+    "build": 2,
+    "use": 8
+   },
+   "text": "why?"
+  },
+  {
+   "course": "jpn_for_eng",
    "id": "jpn_for_eng:S0067L02B04",
    "role": "build",
    "survivor": "jpn_for_eng:S0067L02U02",
@@ -695,6 +707,18 @@
     "use": 5
    },
    "text": "what are you looking for?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0281L02B04",
+   "role": "build",
+   "survivor": "jpn_for_eng:S0281L02U03",
+   "lego": "281:2",
+   "counts": {
+    "build": 4,
+    "use": 5
+   },
+   "text": "is it okay to wait until next week?"
   },
   {
    "course": "kor_for_eng",
@@ -1308,18 +1332,7 @@
    ]
   }
  ],
- "no_audio": [
-  {
-   "course": "jpn_for_eng",
-   "survivor": "jpn_for_eng:S0067L01U01",
-   "row": "jpn_for_eng:S0067L01B02"
-  },
-  {
-   "course": "jpn_for_eng",
-   "survivor": "jpn_for_eng:S0281L02U03",
-   "row": "jpn_for_eng:S0281L02B04"
-  }
- ],
+ "no_audio": [],
  "deleted": [
   {
    "course": "cat_for_eng",
@@ -1357,6 +1370,20 @@
    "survivor": "zho_for_eng:S0657L01B02"
   }
  ],
+ "linked_known": [
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0067L01U01",
+   "clip": "26c86487-8b51-4d5e-a92f-9f66b1518e86",
+   "text": "why?"
+  },
+  {
+   "course": "jpn_for_eng",
+   "id": "jpn_for_eng:S0281L02U03",
+   "clip": "55853967-b488-43ca-8594-f7bd471bd922",
+   "text": "is it okay to wait until next week?"
+  }
+ ],
  "courses": {
   "ben_for_eng": 1,
   "cat_for_eng": 1,
@@ -1367,7 +1394,7 @@
   "gle_for_eng": 13,
   "hrv_for_eng": 1,
   "hun_for_eng": 1,
-  "jpn_for_eng": 21,
+  "jpn_for_eng": 25,
   "kor_for_eng": 20,
   "lit_for_eng": 1,
   "nld_for_eng": 2,

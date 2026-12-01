@@ -12,7 +12,9 @@ const [censusFile, outdir, ...only] = process.argv.slice(2)
 const census = JSON.parse(fs.readFileSync(censusFile, 'utf8'))
 const hasQ = (t) => /[?？]\s*$/.test(String(t || '').trim())
 const spacedQ = (t) => /\s[?？]\s*$/.test(String(t || ''))
-const log = { kept_slots: [], unclear: [], no_audio: [], deleted: [], courses: {} }
+const log = { kept_slots: [], unclear: [], no_audio: [], deleted: [], linked_known: [], courses: {} }
+const kcFile = path.join(__dirname, 'known-clips.json')
+const KNOWN_CLIPS = fs.existsSync(kcFile) ? JSON.parse(fs.readFileSync(kcFile, 'utf8')) : {}
 fs.mkdirSync(outdir, { recursive: true })
 for (const [course, r] of Object.entries(census.courses)) {
   if (only.length && !only.includes(course)) continue
@@ -24,7 +26,14 @@ for (const [course, r] of Object.entries(census.courses)) {
     if (t.verdict !== 'question') { log.unclear.push({ course, lego: t.lego, signs: t.signs, rows: t.rows.map((x) => [x.id, x.role, x.known, x.target]) }); continue }
     const score = (x) => (hasQ(x.known) ? 8 : 0) + (hasQ(x.target) ? 8 : 0) + (spacedQ(x.target) === preferSpace ? 4 : 0) + (x.role === 'use' ? 2 : 0) + (x.t1 && x.t2 ? 1 : 0)
     const rows = [...t.rows].sort((a, b) => score(b) - score(a) || a.position - b.position)
-    const s = rows[0]
+    let s = rows[0]
+    // A survivor with no known clip gets the library's clip for its exact known words (known-clips.json, from Popty's
+    // POST /api/audio/render dryRun, source "library", 0 characters) BEFORE its twin is moved onto it (cs #273, Astra).
+    if (!s.ka && KNOWN_CLIPS[s.id]) {
+      ops.push({ op: 'phrase.update', phrase_id: s.id, set: { known_audio_id: KNOWN_CLIPS[s.id] }, expect: { known_audio_id: null } })
+      log.linked_known.push({ course, id: s.id, clip: KNOWN_CLIPS[s.id], text: s.known })
+      s = { ...s, ka: KNOWN_CLIPS[s.id] }
+    }
     const seed = Number(t.lego.split(':')[0])
     const floor = seed <= 3 ? { build: 1, use: 1 } : { build: 4, use: 5 }
     const counts = { ...t.counts }
