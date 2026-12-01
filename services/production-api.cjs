@@ -183,6 +183,7 @@ app.use('/api/basket-lab', basketLabGate.gate, require('../labs/basket-lab/serve
 
 app.use(express.json({ limit: '50mb' }))  // Large limit for manifests with 20k+ audio entries
 app.use(require('./shared/chain-context.cjs').middleware)   // every Popty request is inside the one audio chain (job #702)
+app.use(require('./shared/work-stamp.cjs').middleware('popty-production-api'))   // render/apply in flight → the deploy tick holds its restart (cs #285)
 
 // AGENT FRONT DOOR (Tom 2026-10-14, r-2026-10-14-kai-is-team-his-agents-get): a
 // signed same-host agent holding scope admin:all may call EVERY route under these

@@ -1,3 +1,19 @@
+## 2026-12-01 — Popty restarts drain first: one gate in the auto-deploy tick (cs #285)
+
+On 1 Dec the auto-deploy tick restarted all three watson-1 units at 14:15, 14:17 and 14:48 UTC, one per ordinary merge
+to main, and each cut Kai's cs #198 Sinhala render mid-band. The fix is at the one place restarts come from, not in each
+worker: `services/production-api.cjs` stamps `~/.local/state/popty-work/<unit>.json` on every render/apply route
+(`services/shared/work-stamp.cjs`: the audio door, regenerations, the edit/edit-batch doors), and
+`tools/deploy/auto-deploy-prod.cjs` asks `drainState()` before it touches anything. Busy (a call in flight, one in the
+last 5 min, or a hold from `tools/deploy/restart-hold.cjs`) and the tick would restart a running unit: no fast-forward,
+no restart, marker untouched, one notice; when quiet, every commit and every queued `restart-hold.cjs request` go out as
+one restart. Static-only deploys still fast-forward while busy; down units are still retried; `request --now` cuts in.
+While busy the "would it restart?" question uses the static-path test alone (the per-unit graph walk needs the new tree
+on disk; walking it from git took 24 s a tick), so a deploy that might have spared a unit waits too: delay, never a cut.
+Course builds (course-builder-api, days-long, resume after a restart) do not hold the gate, or nothing would ever ship.
+Better: no render is cut by a merge again and N merges cost one restart. Simpler: one gate, one request tool, no per-job
+discipline. Cheaper: a 100-byte file write per render call and a directory read per tick.
+
 ## 2026-12-01 — A phrase and its "?" twin are one phrase: merged at source, refused at the edit door (job #273)
 
 Tom heard French "how do you feel at the moment" and "how do you feel at the moment?" play as two phrases in Easy mode.
