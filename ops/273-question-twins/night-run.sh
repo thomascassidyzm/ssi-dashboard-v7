@@ -6,7 +6,8 @@ cd "$(dirname "$0")/../.."
 D=ops/273-question-twins/changesets
 JOB="${CS_273_JOB:-3cc3c4c8-a3c3-4de7-aeab-912667421732}"
 apply() { node tools/changeset/apply-changeset.cjs "$1" --agent cs-273; echo "exit $? $1"; }
-refused() { grep -c '"status":"refused"' "$1.applied.jsonl" 2>/dev/null || echo 0; }
+# grep -c prints "0" AND exits 1 on no match, so "|| echo 0" used to print "0\n0" (verifier #284). Count, then default.
+refused() { local n; n=$(grep -c '"status":"refused"' "$1.applied.jsonl" 2>/dev/null) || true; echo "${n:-0}"; }
 summary() { for f in "$D"/*.applied.jsonl; do [ -f "$f" ] || continue; echo "$(basename "$f" .changeset.jsonl.applied.jsonl): $(grep -o '"status":"[a-z]*"' "$f" | sort | uniq -c | tr -s ' ' | tr '\n' ' ')"; done; }
 
 # Pre-flight (Kai's Watson, 1 Dec): Kai's cs #198 Sinhala night band writes the same DB from 22:05 UTC. Wait, up to 90 min,
