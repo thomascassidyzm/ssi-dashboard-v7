@@ -166,7 +166,7 @@ onMounted(load)
 </script>
 
 <style scoped>
-.tr { max-width: 640px; margin: 0 auto; padding: 12px 14px 80px; font-family: system-ui, sans-serif; color: #1d1d1f; }
+.tr { max-width: 640px; margin: 0 auto; padding: 12px 14px 80px; font-family: system-ui, sans-serif; color: #1d1d1f; background: #fff; min-height: 100vh; }
 .tr-head h1 { font-size: 1.4rem; margin: 4px 0; }
 .tr-sub { margin: 2px 0 8px; color: #555; }
 .tr-help { font-size: 0.92rem; color: #444; background: #f4f4f6; padding: 8px 10px; border-radius: 8px; }
@@ -174,13 +174,13 @@ onMounted(load)
 .tr-tabs button { border: 1px solid #ccc; background: #fff; border-radius: 16px; padding: 6px 12px; font-size: 0.9rem; }
 .tr-tabs button.on { background: #1d1d1f; color: #fff; border-color: #1d1d1f; }
 .tr-auto { font-size: 0.9rem; color: #444; }
-.tr-card { margin-top: 12px; border: 2px solid #ddd; border-radius: 12px; padding: 14px; }
+.tr-card { margin-top: 12px; border: 2px solid #ddd; border-radius: 12px; padding: 14px; background: #fff; }
 .tr-card.flagged { border-color: #c0392b; background: #fdf3f2; }
 .tr-pos { font-size: 0.85rem; color: #666; }
 .tr-text { font-size: 1.5rem; line-height: 1.3; margin: 8px 0; }
 .tr-why { font-size: 0.9rem; color: #8a5a00; margin-bottom: 6px; }
 .tr-buttons { display: flex; gap: 8px; margin: 10px 0; }
-.tr-btn { flex: 1; font-size: 1.05rem; padding: 14px 8px; border-radius: 10px; border: 1px solid #bbb; background: #fff; }
+.tr-btn { flex: 1; font-size: 1.05rem; padding: 14px 8px; border-radius: 10px; border: 1px solid #bbb; background: #fff; color: #1d1d1f; }
 .tr-btn:disabled { opacity: 0.4; }
 .tr-play { flex: 1.4; background: #1d6fd6; color: #fff; border-color: #1d6fd6; }
 .tr-flag { width: 100%; margin-top: 4px; border-color: #c0392b; color: #c0392b; }
