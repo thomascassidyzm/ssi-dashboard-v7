@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0561L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0561L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0561L01U02","set":{"known_text":"the train is faster than the bus","target_text":"il treno è più veloce dell'autobus"},"expect":{"known_text":"it's very fast","target_text":"è molto veloce"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L01U02","slot":"known","audio_id":"67ab1c8f-7313-4bed-901c-42aa2d10f120"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L01U02","slot":"target1","audio_id":"3a38986e-765f-4c43-bdf0-3fba8c660795"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0561L01U02","slot":"target2","audio_id":"d4f1dd89-bd18-45c2-9699-932ef85e46ea"}

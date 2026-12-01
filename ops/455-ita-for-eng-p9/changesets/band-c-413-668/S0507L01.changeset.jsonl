@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0507L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0507L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0507L01U03","set":{"known_text":"I don't know anyone in the city","target_text":"non conosco nessuno in città"},"expect":{"known_text":"she wants to live in the city","target_text":"vuole vivere in città"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0507L01U03","slot":"known","audio_id":"124bc92b-b5a2-45dd-86be-02517e67091c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0507L01U03","slot":"target1","audio_id":"4c97ce17-bac6-4f6a-aa34-117e9b860656"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0507L01U03","slot":"target2","audio_id":"a67f340f-2487-4463-b994-09972bbfd417"}

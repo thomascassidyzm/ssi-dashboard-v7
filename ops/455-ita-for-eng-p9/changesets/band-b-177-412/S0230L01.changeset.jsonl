@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0230L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0230L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0230L01U03","set":{"known_text":"if you need help, I know a young man who wants to work","target_text":"se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare"},"expect":{"known_text":"I know a young man who wants to work today","target_text":"conosco un giovane uomo che vuole lavorare oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U03","slot":"known","audio_id":"712c96a4-eaab-4693-ae78-0f1e163e9839"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U03","slot":"target1","audio_id":"17197f3c-66e0-4f0b-8382-ac3eb829d6e7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U03","slot":"target2","audio_id":"b49d00c3-8874-41aa-b2f6-87f6273592ae"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0230L01U05","set":{"known_text":"it's not easy to find a young man who wants to work","target_text":"non è facile trovare un giovane uomo che vuole lavorare"},"expect":{"known_text":"I know a young man who wants to work with me","target_text":"conosco un giovane uomo che vuole lavorare con me"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U05","slot":"known","audio_id":"27918c98-8d34-464d-90cb-463e4f894b4b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U05","slot":"target1","audio_id":"7c3c9272-b40a-4808-8839-3021aaeedca5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U05","slot":"target2","audio_id":"9c33f75c-3b79-4c1f-a0f2-359a4420fe82"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0230L01U06","set":{"known_text":"I'm looking for a young man who wants to work on Sunday","target_text":"sto cercando un giovane uomo che vuole lavorare domenica"},"expect":{"known_text":"I know a young man who wants to work tomorrow","target_text":"conosco un giovane uomo che vuole lavorare domani"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U06","slot":"known","audio_id":"458c40b2-c056-454e-9a9b-38534b798b1d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U06","slot":"target1","audio_id":"17058d9f-e7d9-4915-a684-339a64c0b31c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0230L01U06","slot":"target2","audio_id":"0db96ed5-c141-419e-9445-d06596796977"}

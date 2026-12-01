@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0413L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0413L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.627Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0413L01U05","set":{"known_text":"do you think we could win?","target_text":"pensi che potremmo vincere?"},"expect":{"known_text":"we could win","target_text":"potremmo vincere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0413L01U05","slot":"known","audio_id":"33db7147-6bcc-4a10-9528-1711c26c6c24"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0413L01U05","slot":"target1","audio_id":"43894277-5a0d-4822-805a-c31e9ff0d153"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0413L01U05","slot":"target2","audio_id":"16471273-39e5-4c6b-b12a-ce28994847de"}

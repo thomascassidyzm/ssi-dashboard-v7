@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0410L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0410L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.402Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0410L01U02","set":{"known_text":"why do they continue to ask the same thing?","target_text":"perché continuano a chiedere la stessa cosa?"},"expect":{"known_text":"they continue to travel","target_text":"continuano a viaggiare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0410L01U02","slot":"known","audio_id":"66b3cffe-f7c0-4d0e-bddf-3184c7f17509"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0410L01U02","slot":"target1","audio_id":"c475c79a-1d99-4eb4-b9b0-25c3238278d7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0410L01U02","slot":"target2","audio_id":"9436e007-2ce7-4ec7-b204-3375a605c34d"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0410L01U04","set":{"known_text":"they continue to try even if it's difficult","target_text":"continuano a provare anche se è difficile"},"expect":{"known_text":"they continue to try","target_text":"continuano a provare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0410L01U04","slot":"known","audio_id":"0a3e6d7b-6e37-45fb-932c-0a8f324ae870"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0410L01U04","slot":"target1","audio_id":"5a28239e-9b83-4eeb-bc21-ec92342440a1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0410L01U04","slot":"target2","audio_id":"b0854d39-b42c-4633-b203-d81bbb7a46d2"}

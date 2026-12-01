@@ -35,12 +35,15 @@ function castFor(speakers, label) {
 /** The audio column a role's side reads on a pod row. */
 const clipColumnFor = (role) => (SIDE[role] === 'known' ? 'known_audio_id' : SIDE[role] === 'target' ? 'target_audio_id' : null)
 
-function podLineVoice({ pod, sentence, role, courseCode, currentClipVoice = null }) {
+// preferCast (cs #383·AN, 2026-12-01): the caller asks for the POD CAST's voice for this speaker even though the line already has
+// a clip — the one way a pod line moves to a voice its cast map was deliberately changed to (pod.speaker.voice, pod-edit-ops.cjs),
+// Still never hand-picked: the voice is the cast map's, read from the database.
+function podLineVoice({ pod, sentence, role, courseCode, currentClipVoice = null, preferCast = false }) {
   const side = SIDE[role]
   if (!side) return { error: `a pod line is voiced on the known or target side only — role ${role} does not apply`, code: 'POD_ROLE' }
   if (!sentence) return { error: 'no such pod sentence', code: 'NO_POD_SENTENCE' }
   if (!pod || pod.course_code !== courseCode) return { error: `${sentence.id} is not a pod line of ${courseCode}`, code: 'NO_POD_SENTENCE' }
-  if (currentClipVoice) {
+  if (currentClipVoice && !preferCast) {
     const m = PREFIX.exec(currentClipVoice)
     const provider = m ? m[1] : 'cartesia'
     const bare = String(currentClipVoice).replace(PREFIX, '')
@@ -84,11 +87,24 @@ const ENGLISH_POD_VOICE = Object.freeze({ f: CHARLOTTE, m: TOM_006 })
 const ENGLISH_POD_RULING = 'r-2026-11-08-the-female-english-pod-voice-is (Tom: "Charlotte is the female English pod, not Gemma")'
 const bareOf = (v) => String(v || '').trim().toLowerCase().replace(PREFIX, '')
 
-function englishPodKnownVoice({ courseCode = null, voiceId = null, gender = null } = {}) {
+function englishPodKnownVoice({ courseCode = null, voiceId = null, gender = null, podId = null } = {}) {
   const { isTomCloneVoice, isWelshCourse } = require('./welsh-no-tom-clone.cjs')
-  const { STANDIN_VOICE } = require('./aran-clone-standin.cjs')
+  const { STANDIN_VOICE, isPodStandInPod, podStandInVoice, podStandInSexOf, POD_STANDIN_RULING } = require('./aran-clone-standin.cjs')
   const refuse = (message) => ({ refuse: true, code: 'POD_ENGLISH_VOICE', message: `${courseCode || 'pod'} English known side: ${message} — ${ENGLISH_POD_RULING}` })
   const welsh = isWelshCourse(courseCode)
+  // THE STAND-IN PODS (job #334·AN, aran-clone-standin.cjs POD_STANDIN_PODS — today only cym_n_for_eng:health): Aran's YES of
+  // 2026-12-01 casts the pair Aran PRO (a man's line) + Catrin's clone (a woman's line), by the character's sex. On these pods
+  // a woman's synthetic English is Catrin's clone, NOT Charlotte; the clone of the other sex is refused. Every other pod: as below.
+  if (welsh && isPodStandInPod(podId)) {
+    if (!voiceId) {
+      const v = podStandInVoice({ podId, gender })
+      return v ? { voiceId: v } : refuse(`${podId}: no speaker sex to choose Aran's PRO clone or Catrin's clone by — ${POD_STANDIN_RULING}`)
+    }
+    const sex = podStandInSexOf(voiceId)
+    if (sex) return gender && gender !== sex ? refuse(`${voiceId} is the ${sex === 'm' ? "man's" : "woman's"} stand-in of ${podId} and this character is a ${gender === 'm' ? 'man' : 'woman'} — ${POD_STANDIN_RULING}`) : { voiceId }
+    if (!/^human_/i.test(String(voiceId))) return refuse(`${voiceId} is not a stand-in of ${podId}; a man's line is Aran's take or his PRO clone, a woman's line a woman's take or Catrin's clone — ${POD_STANDIN_RULING}`)
+    // a human take falls through to the human check below (sex-checked)
+  }
   if (!voiceId) {
     if (gender === 'f') return { voiceId: CHARLOTTE }
     if (gender === 'm') {

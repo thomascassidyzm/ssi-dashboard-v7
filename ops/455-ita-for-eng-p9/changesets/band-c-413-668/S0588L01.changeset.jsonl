@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0588L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0588L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0588L01U04","set":{"known_text":"I wanted to call you but I didn't have time","target_text":"volevo chiamarti ma non avevo tempo"},"expect":{"known_text":"I wanted to explain","target_text":"volevo spiegare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0588L01U04","slot":"known","audio_id":"65cf4ecd-6a96-4b85-82dd-156b376488aa"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0588L01U04","slot":"target1","audio_id":"54f3c499-c937-40e9-81d9-5e468227599a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0588L01U04","slot":"target2","audio_id":"32c13598-6855-4991-ae1a-5fe510891555"}

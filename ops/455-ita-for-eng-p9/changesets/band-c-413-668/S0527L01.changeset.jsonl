@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0527L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0527L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0527L01U05","set":{"known_text":"guess who wants to speak with you","target_text":"indovina chi vuole parlare con te"},"expect":{"known_text":"guess what I found","target_text":"indovina cosa ho trovato"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0527L01U05","slot":"known","audio_id":"d5be4be0-f10b-4e74-af62-296ac036ff1e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0527L01U05","slot":"target1","audio_id":"5b03323f-e526-472c-9c46-d746f4e0b213"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0527L01U05","slot":"target2","audio_id":"0248b8dc-b9f6-4b32-982a-e6415d49e661"}

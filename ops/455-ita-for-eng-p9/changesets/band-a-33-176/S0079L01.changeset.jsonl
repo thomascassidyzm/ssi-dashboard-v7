@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0079L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0079L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0079L01U04","set":{"known_text":"when did you start to practise speaking with someone else?","target_text":"quando hai cominciato a fare pratica parlando con qualcun altro?"},"expect":{"known_text":"when did you start to understand?","target_text":"quando hai cominciato a capire?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0079L01U04","slot":"known","audio_id":"afbb9814-32fb-45e3-a054-ba446b682156"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0079L01U04","slot":"target1","audio_id":"3d5d2c0e-3fe9-476a-95e2-d0594eaf62e8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0079L01U04","slot":"target2","audio_id":"3f03bab3-d784-4c2d-98e4-19bfb79da4a1"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0079L01U07","set":{"known_text":"I'd like to know when you started to look after the dog","target_text":"mi piacerebbe sapere quando hai cominciato a badare al cane"},"expect":{"known_text":"when did you start to speak?","target_text":"quando hai cominciato a parlare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0079L01U07","slot":"known","audio_id":"63386057-4c53-4986-b2a0-2c6d9d5953bb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0079L01U07","slot":"target1","audio_id":"9122aa89-281c-4ae0-ad6f-2d393bd82f50"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0079L01U07","slot":"target2","audio_id":"5fa36131-a179-403e-9035-b93fddc9379f"}

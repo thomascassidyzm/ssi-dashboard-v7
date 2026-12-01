@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0200L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0200L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.394Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0200L01U03","set":{"known_text":"they say it's not easy to learn Italian","target_text":"dicono che non è facile imparare l'italiano"},"expect":{"known_text":"they say it's easy","target_text":"dicono che è facile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0200L01U03","slot":"known","audio_id":"ceda6d10-6f83-4f93-a541-42eab850f6a0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0200L01U03","slot":"target1","audio_id":"ce785c6f-b971-42f2-9737-1bfcbc7bcb31"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0200L01U03","slot":"target2","audio_id":"907ce3e7-ce9a-46f7-a9c8-61a1ae6b7382"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0535L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0535L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.632Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0535L02U05","set":{"known_text":"I was sure he wouldn't choose to leave","target_text":"ero sicuro che non avrebbe scelto di andare via"},"expect":{"known_text":"I thought he wouldn't choose to finish","target_text":"pensavo che non avrebbe scelto di finire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0535L02U05","slot":"known","audio_id":"7e54cea8-7f7b-430e-8392-8536ef4c0a2a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0535L02U05","slot":"target1","audio_id":"1e76dfea-2420-4250-8c5e-aeda941764be"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0535L02U05","slot":"target2","audio_id":"a306263f-00af-4bc0-b5e1-1c95cc271a53"}

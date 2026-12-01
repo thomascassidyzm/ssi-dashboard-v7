@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0056L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0056L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.650Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0056L02U05","set":{"known_text":"I'm not sure how to say this in Italian","target_text":"non sono sicuro di come dire questo in italiano"},"expect":{"known_text":"I wanted to know how to say this","target_text":"volevo sapere come dire questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L02U05","slot":"known","audio_id":"dd4688be-7c09-43ba-9cc1-d126c53d6ea0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L02U05","slot":"target1","audio_id":"e0945903-2984-46f6-bb42-59a9e3a34e73"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L02U05","slot":"target2","audio_id":"816486a5-eac4-47b1-9d6f-d23a6d9619ba"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0056L02U07","set":{"known_text":"he wants to find out how to say a word in Italian","target_text":"vuole scoprire come dire una parola in italiano"},"expect":{"known_text":"I need to remember how to say this","target_text":"ho bisogno di ricordare come dire questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L02U07","slot":"known","audio_id":"9d82df1f-5792-4389-ae41-079d0171c4b1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L02U07","slot":"target1","audio_id":"e39f6d07-22d5-4d67-9f9c-bfc492012fa0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0056L02U07","slot":"target2","audio_id":"1e2817b1-93c6-4542-84a6-a96d8aa0bbec"}

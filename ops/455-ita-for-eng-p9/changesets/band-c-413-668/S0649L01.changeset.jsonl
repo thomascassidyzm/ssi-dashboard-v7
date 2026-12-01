@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0649L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0649L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0649L01U04","set":{"known_text":"if you are ready sir, we can go","target_text":"se è pronto, signore, possiamo andare"},"expect":{"known_text":"are you ready to speak sir?","target_text":"è pronto per parlare, signore?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0649L01U04","slot":"known","audio_id":"eb50ac63-2cda-4ba5-af30-ccf1c274f01e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0649L01U04","slot":"target1","audio_id":"7d7e4e41-1071-475d-a859-bfa8edc37de2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0649L01U04","slot":"target2","audio_id":"635503d3-cfa1-47b2-a201-edbcc197b578"}

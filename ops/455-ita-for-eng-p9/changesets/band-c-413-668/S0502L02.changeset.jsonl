@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0502L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0502L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0502L02U02","set":{"known_text":"why did she turn left?","target_text":"perché ha girato a sinistra?"},"expect":{"known_text":"she turned left near the entrance","target_text":"ha girato a sinistra vicino all'ingresso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L02U02","slot":"known","audio_id":"de92cf6b-44d1-48b6-9d2e-ec61430c7712"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L02U02","slot":"target1","audio_id":"cdd625db-1383-4568-a867-d693d4bc90eb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L02U02","slot":"target2","audio_id":"a7fe4107-192d-4cc1-931c-ae190e4cd9de"}

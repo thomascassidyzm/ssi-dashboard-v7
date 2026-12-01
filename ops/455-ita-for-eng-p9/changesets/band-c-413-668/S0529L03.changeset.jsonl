@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0529L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0529L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.632Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0529L03U05","set":{"known_text":"you can all speak Italian now","target_text":"potete parlare tutti italiano adesso"},"expect":{"known_text":"can you all finish?","target_text":"potete finire tutti?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0529L03U05","slot":"known","audio_id":"5ed3e246-ce54-4d82-a206-ff286a5044bd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0529L03U05","slot":"target1","audio_id":"3ab42874-673e-4db9-9524-f4fd25a1d29d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0529L03U05","slot":"target2","audio_id":"7cfcda40-84ec-43ce-84f2-e5299e1f0a18"}

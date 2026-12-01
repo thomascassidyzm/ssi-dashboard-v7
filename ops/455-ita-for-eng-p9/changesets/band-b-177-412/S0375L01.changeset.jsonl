@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0375L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0375L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.401Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0375L01U05","set":{"known_text":"I knew that he wanted to come with us","target_text":"sapevo che voleva venire con noi"},"expect":{"known_text":"I didn't know what you wanted","target_text":"non sapevo che cosa volevi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0375L01U05","slot":"known","audio_id":"a33e3f35-0760-4234-b6cc-8a0f03842df6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0375L01U05","slot":"target1","audio_id":"c57d5109-c37d-4dec-8062-d4048826fb7d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0375L01U05","slot":"target2","audio_id":"bd2fecd2-d182-48cf-bd23-45228c3ba0d7"}

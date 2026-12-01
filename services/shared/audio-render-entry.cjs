@@ -86,6 +86,9 @@ function validate(input) {
     podSentenceId: input.podSentenceId ? String(input.podSentenceId) : null,
     // …and podRecast:true takes the course's CURRENT cast for that side at the speaker's gender instead of the line's old clip voice.
     podRecast: input.podSentenceId ? input.podRecast === true : false,
+    // …or podCast:true takes the POD'S OWN cast map voice for the speaker (cs #383·AN): the way a line follows a deliberate
+    // pod.speaker.voice cast change (pod-edit-ops.cjs) instead of keeping its old clip's voice. Still read from the DB, never named.
+    podCast: input.podSentenceId ? input.podCast === true : false,
     dryRun: !!input.dryRun,
     // TRIAL (job #748, services/shared/audio-trial-mode.cjs): skip the voice gates, store apart from every course, link nothing.
     trial: input.trial === true,

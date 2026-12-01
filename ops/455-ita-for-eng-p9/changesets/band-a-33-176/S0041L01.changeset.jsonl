@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0041L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0041L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0041L01U06","set":{"known_text":"I feel better when I speak with you","target_text":"mi sento meglio quando parlo con te"},"expect":{"known_text":"I feel better now","target_text":"mi sento meglio adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0041L01U06","slot":"known","audio_id":"3a935be7-6d39-46e9-adf6-1e3e34fa22e8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0041L01U06","slot":"target1","audio_id":"83a679cf-1c8d-4a07-8b28-75aa3ab8e136"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0041L01U06","slot":"target2","audio_id":"e3e0e8e8-1a2f-4614-8257-6abfd8c60af2"}

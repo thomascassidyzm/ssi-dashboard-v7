@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0257L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0257L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.398Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0257L01U02","set":{"known_text":"where is that blue thing I left on the table?","target_text":"dove è quella cosa blu che ho lasciato sul tavolo?"},"expect":{"known_text":"I wanted that blue thing","target_text":"volevo quella cosa blu"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0257L01U02","slot":"known","audio_id":"05878f8b-47c6-44fb-9cde-5bd1a0279c09"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0257L01U02","slot":"target1","audio_id":"202f34d2-c20b-40da-93b4-3b7ad51b3145"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0257L01U02","slot":"target2","audio_id":"be31ca7b-6cfe-44c3-ac9c-6133f7f356af"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0257L01U05","set":{"known_text":"that blue thing is very interesting","target_text":"quella cosa blu è molto interessante"},"expect":{"known_text":"she likes that blue thing","target_text":"le piace quella cosa blu"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0257L01U05","slot":"known","audio_id":"417e3b37-9394-47c1-b92b-074703794faf"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0257L01U05","slot":"target1","audio_id":"d5f7ae30-981c-4337-b790-0afc4a01886d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0257L01U05","slot":"target2","audio_id":"076a6fe3-9e52-46e0-b484-b1c57abb87ef"}

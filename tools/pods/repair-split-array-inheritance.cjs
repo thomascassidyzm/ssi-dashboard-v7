@@ -38,6 +38,23 @@
  * EVERY ROW IS SNAPSHOTTED to the log before it is touched, so the write is
  * reversible from the log alone.
  *
+ * PROGRESS GATE IS PER POD (cs #382·AN, 2026-12-01). It used to count split-keyed progress
+ * for the whole COURSE, so a staged pod nobody plays was refused because of learners on the
+ * live pod-1 — and --migrate-split-progress would then have deleted THOSE learners' rows.
+ * Only progress keyed on this pod's own rows (`<row.id>:s<k>`) is counted or dropped now.
+ *
+ * @db-live-write: --apply nulls wrong-conversation split arrays on one named pod's rows, per row
+ *   drift-checked, snapshotted to the evidence log (reversible from it); it never moves a clip
+ *   pointer or deletes a clip. cs #382·AN: the 17 staged Pod 1 231 pods carry 39-127 slots
+ *   inherited positionally from pod-1, which the switchover refuses; the fix has to land live.
+ *   DATABASE_URL is taken from the environment first, so a copy-pointed run reads the copy.
+ *
+ * NOT THE SWITCHOVER'S REPAIR (cs #443, 2026-12-01). This tool's test is TEXT (does the array's
+ * own text tile the row), so a slot byte-identical to pod-1's same slot under changed text can
+ * pass it. pod-switchover.cjs refuses on that exact signature (findInheritedSplitAudio), and its
+ * repair is tools/pods/repair-residual-inherited-split-slots.cjs --pod=<pod_id>, which uses the
+ * same finder. "0 rows needing repair" here does not mean the switchover will pass.
+ *
  * Usage:
  *   node tools/pods/repair-split-array-inheritance.cjs <pod_id>          # DRY RUN
  *   node tools/pods/repair-split-array-inheritance.cjs <pod_id> --apply  # writes
@@ -67,9 +84,12 @@ if (!POD) {
 }
 
 const REPO = path.resolve(__dirname, '../..')
-const envText = fs.readFileSync(path.join(REPO, '.env.psql'), 'utf8')
-const DATABASE_URL = (envText.match(/DATABASE_URL\s*=\s*"?([^"\n]+)"?/) || [])[1]
-if (!DATABASE_URL) throw new Error('no DATABASE_URL in .env.psql')
+require('dotenv').config({ path: path.join(REPO, '.env.psql') })   // never overrides a set DATABASE_URL
+const DATABASE_URL = process.env.DATABASE_URL
+if (!DATABASE_URL) throw new Error('no DATABASE_URL in the environment or .env.psql')
+const { evidencePath } = require('../lib/evidence-path.cjs')
+const { serviceIdentity } = require('../../services/shared/editor-identity.cjs')
+const SURFACE = 'tools/pods/repair-split-array-inheritance.cjs'
 
 const norm = (s) => (s || '')
   .toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
@@ -110,10 +130,19 @@ async function main () {
   }
   if (!cast.target.size || !cast.known.size) throw new Error('pod has no usable cast map')
 
-  // GATE 1 — progress safety.
+  const rows = (await db.query(
+    `select id, scene_number, sentence_number, speaker, target_text, known_text,
+            target_audio_id, known_audio_id,
+            sentence_audio_ids, sentence_known_audio_ids, takeg_audio_ids
+       from listening_pod_sentences where pod_id=$1
+      order by scene_number, sentence_number`, [POD])).rows
+  // Split-unit progress keys of THIS pod's rows only: `<row.id>:s<k>`.
+  const splitKeyPatterns = rows.map((r) => `${r.id}:s%`)
+
+  // GATE 1 — progress safety, scoped to this pod (see header).
   const prog = (await db.query(
-    "select count(*) filter (where sentence_id like '%:s%') split_keyed from learner_pod_state where course_code=$1",
-    [courseCode])).rows[0]
+    'select count(*) split_keyed from learner_pod_state where course_code=$1 and sentence_id like any($2::text[])',
+    [courseCode, splitKeyPatterns])).rows[0]
   const splitKeyed = Number(prog.split_keyed)
   if (splitKeyed > 0 && !MIGRATE) {
     throw new Error(`${splitKeyed} split-keyed learner_pod_state rows exist for ${courseCode} — ` +
@@ -121,13 +150,6 @@ async function main () {
       'under pod-migration-protocol.md rules 5/6/8 (snapshotted to the log, reversible), or run ' +
       'the migration in that document first.')
   }
-
-  const rows = (await db.query(
-    `select id, scene_number, sentence_number, speaker, target_text, known_text,
-            target_audio_id, known_audio_id,
-            sentence_audio_ids, sentence_known_audio_ids, takeg_audio_ids
-       from listening_pod_sentences where pod_id=$1
-      order by scene_number, sentence_number`, [POD])).rows
 
   const ids = new Set()
   for (const r of rows) {
@@ -221,7 +243,7 @@ async function main () {
   console.log(`rows ${rows.length}, rows needing repair ${plan.length}`)
   console.log(`whole-turn clips verified correct on ${rows.length - badRows.size}/${rows.length} rows — ` +
     'fallback is safe on those; the rest are skipped below')
-  console.log(`split-keyed progress rows: 0 — nulling orphans nothing`)
+  console.log(`split-keyed progress rows on this pod: ${splitKeyed}${splitKeyed ? ' (dropped in the same transaction, --migrate-split-progress)' : ' — nulling orphans nothing'}`)
   console.log('rows to repair by scene:', JSON.stringify(byScene))
   if (badRows.size) {
     console.log(`\nSKIPPED ${badRows.size} row(s) whose OWN whole-turn clip is wrong — not repairable by`)
@@ -230,8 +252,8 @@ async function main () {
   }
 
   const stamp = new Date().toISOString().slice(0, 10)
-  const logPath = path.join(REPO, 'docs/pods',
-    `${courseCode}-split-array-repair-${stamp}-${APPLY ? 'applied' : 'dryrun'}-log.json`)
+  const logPath = evidencePath(
+    `docs/pods/${POD.replace(/[^a-z0-9]+/gi, '-')}-split-array-repair-${stamp}-${APPLY ? 'applied' : 'dryrun'}-log.json`)
 
   let written = 0
   let progressDropped = []
@@ -241,11 +263,11 @@ async function main () {
       // Snapshot BEFORE deleting, so the log alone can restore them.
       progressDropped = (await db.query(
         `select learner_id, course_code, sentence_id, exposures, updated_at
-           from learner_pod_state where course_code=$1 and sentence_id like '%:s%'`,
-        [courseCode])).rows
+           from learner_pod_state where course_code=$1 and sentence_id like any($2::text[])`,
+        [courseCode, splitKeyPatterns])).rows
       await db.query(
-        "delete from learner_pod_state where course_code=$1 and sentence_id like '%:s%'",
-        [courseCode])
+        'delete from learner_pod_state where course_code=$1 and sentence_id like any($2::text[])',
+        [courseCode, splitKeyPatterns])
     }
     for (const p of plan) {
       // Per-row before-state assertion: abort on drift rather than write over
@@ -265,6 +287,13 @@ async function main () {
         [p.id, ...p.clear.map(() => null)])
       written++
     }
+    const identity = serviceIdentity(SURFACE, { role: 'content-editor' })
+    await db.query(
+      `INSERT INTO content_edit_events (course_code, surface, operation, actor_kind, actor_id, actor_label, actor_verified, actor_role, scope, detail)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
+      [courseCode, SURFACE, 'pod-split-array-null', identity.kind, String(identity.id), String(identity.label), identity.verified, identity.role,
+        { pod_id: POD, line_ids: plan.map((p) => p.id) },
+        { rows: written, progress_dropped: progressDropped.length, job: process.env.CS_JOB_LABEL || null }])
     await db.query('COMMIT')
   }
 

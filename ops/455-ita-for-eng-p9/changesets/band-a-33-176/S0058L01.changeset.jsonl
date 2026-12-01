@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0058L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0058L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0058L01U03","set":{"known_text":"it's interesting to meet people who speak Italian","target_text":"è interessante incontrare persone che parlano italiano"},"expect":{"known_text":"it's interesting when I can do it","target_text":"è interessante quando posso fare questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0058L01U03","slot":"known","audio_id":"54258ae3-dba8-47db-9a4c-e009fcbfdf02"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0058L01U03","slot":"target1","audio_id":"17b3b169-df11-4f2b-8955-2daf68852653"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0058L01U03","slot":"target2","audio_id":"2707435b-f74e-4ddf-a133-cab64f288902"}

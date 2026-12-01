@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0502L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0502L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0502L03U02","set":{"known_text":"it's easier to go left instead of right","target_text":"è più facile andare a sinistra invece che a destra"},"expect":{"known_text":"I turned left instead of right","target_text":"ho girato a sinistra invece che a destra"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L03U02","slot":"known","audio_id":"faf99fc0-0017-4513-82a5-4c7a1e662edc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L03U02","slot":"target1","audio_id":"82c144da-ca49-41ba-aad4-ecb3b0801a84"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0502L03U02","slot":"target2","audio_id":"bcce2281-f8b5-4274-91ab-2679bcf6e69e"}

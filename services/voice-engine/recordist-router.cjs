@@ -90,6 +90,7 @@ const boothHome = require('./booth-home.cjs')
 const boothNextPod = require('./booth-next-pod.cjs')
 const boothActorQueue = require('./booth-actor-queue.cjs')
 const boothRerecord = require('./booth-rerecord.cjs')
+const takeReview = require('./take-review.cjs')
 const { isRetryableFilingFailure, isUnknownLanguageFiling } = require('../script-take-filing.cjs')
 const { createLastGoodCache, rowOrThrow } = require('../shared/last-good-cache.cjs')
 
@@ -2592,7 +2593,7 @@ module.exports = function createRecordistRouter({
         const { data: course, error: courseErr } = await db()
           .from('courses').select('course_code, voice_config, dialect').eq('course_code', pod.course_code).maybeSingle()
         if (courseErr) throw new Error(`course lookup failed: ${courseErr.message}`)
-        const castEntry = castEntryFor(course && course.voice_config && course.voice_config.podCast, sentence.speaker)
+        const castEntry = castEntryFor(course && course.voice_config && course.voice_config.podCast, sentence.speaker, sentence.pod_id)
         const register = await voiceRegister(db(), recordist.language)
         const owner = castEntry ? lineVoiceId(castEntry, register, courseDialect(course)) : null
         if (!owner || !recordist.spellings.includes(owner)) {
@@ -2855,6 +2856,97 @@ module.exports = function createRecordistRouter({
   // (voicesForEmail, the same resolution /mine uses) or is a God admin.
   // Read-only: takes a voice stored per UTC day, newest day first. Same auth as latest-takes
   // (latest-takes caps at 50, so "which days did they record" needs this).
+  // ── TAKE REVIEW (cs #445, take-review.cjs): the reader plays their own takes, suspects first, and
+  // flags bad ones back onto their own booth. Under /voice/:voiceId, so the booth key gate answers
+  // who may: the private link, the signed-in artist, or a God admin.
+  const reviewCourse = (req) => (typeof req.query.course === 'string' && /^[a-z0-9_]+$/.test(req.query.course) ? req.query.course : null)
+  router.get('/voice/:voiceId/review', async (req, res) => {
+    try {
+      const courseCode = reviewCourse(req)
+      if (!courseCode) return res.status(400).json({ error: 'Say which course: ?course=<course_code>' })
+      const recordist = await recordistOr404(req, res)
+      if (!recordist) return
+      const list = await takeReview.reviewList({ db: db(), recordist, courseCode })
+      for (const it of list.items) delete it.s3Key // the page plays through review/clip, never by key
+      res.json(list)
+    } catch (err) {
+      logger.error(`[TakeReview] list: ${err.message}`)
+      res.status(err.status || 500).json({ error: err.message })
+    }
+  })
+  router.get('/voice/:voiceId/review/clip/:audioId', async (req, res) => {
+    try {
+      const recordist = await recordistOr404(req, res)
+      if (!recordist) return
+      const clip = await takeReview.ownClip(db(), recordist, req.params.audioId)
+      if (!clip || !clip.s3_key) return res.status(404).json({ error: 'Not one of your takes' })
+      res.redirect(302, await s3.getAudioSignedUrl(clip.id, 3600, { s3Key: clip.s3_key }))
+    } catch (err) {
+      logger.error(`[TakeReview] clip: ${err.message}`)
+      res.status(err.status || 500).json({ error: err.message })
+    }
+  })
+  router.post('/voice/:voiceId/review/flag', async (req, res) => {
+    try {
+      const recordist = await recordistOr404(req, res)
+      if (!recordist) return
+      const body = req.body || {}
+      if (typeof body.audioId !== 'string' || typeof body.flag !== 'boolean') return res.status(400).json({ error: 'audioId (string) and flag (true|false) are required' })
+      const out = await takeReview.setFlag({ db: db(), recordist, audioId: body.audioId, flag: body.flag, note: typeof body.note === 'string' ? body.note : null, logger })
+      res.status(out.ok ? 200 : (out.status || 409)).json(out)
+    } catch (err) {
+      logger.error(`[TakeReview] flag: ${err.message}`)
+      res.status(err.status || 500).json({ error: err.message })
+    }
+  })
+  // The same list for a signed agent (takes:read), with each take's served mp3 address, so the
+  // signal check (tools/recording/take-signal-check.cjs) measures exactly what learners hear.
+  router.get('/take-review/:voiceId', async (req, res) => {
+    try {
+      const agent = await requireAdminOrAgent(req, res, 'takes:read')
+      if (!agent) return
+      const courseCode = reviewCourse(req)
+      if (!courseCode) return res.status(400).json({ error: 'Say which course: ?course=<course_code>' })
+      const recordist = await recordistOr404(req, res)
+      if (!recordist) return
+      const list = await takeReview.reviewList({ db: db(), recordist, courseCode })
+      if (req.query.urls === '1') {
+        for (const it of list.items) it.url = it.s3Key ? await s3.getAudioSignedUrl(it.audioId, 7200, { s3Key: it.s3Key }).catch(() => null) : null
+      }
+      res.json(list)
+    } catch (err) {
+      logger.error(`[TakeReview] agent list: ${err.message}`)
+      res.status(err.status || 500).json({ error: err.message })
+    }
+  })
+  // The signal check's findings, made durable as detector flags (audio_clip_flags, source
+  // 'detector', detector take-signal-v1): annotations only, never a change to audio. Kai's agents.
+  router.post('/take-review/:voiceId/suspects', async (req, res) => {
+    try {
+      const agent = await requireAdminOrAgent(req, res, 'admin:all')
+      if (!agent) return
+      const { courseCode, rows } = req.body || {}
+      if (typeof courseCode !== 'string' || !Array.isArray(rows)) return res.status(400).json({ error: 'courseCode and rows[] are required' })
+      const recordist = await recordistOr404(req, res)
+      if (!recordist) return
+      const flags = require('../audio-clip-flags.cjs').createClipFlags({ getDb, logger })
+      const clean = rows.map((r) => ({
+        audio_id: r.audio_id,
+        audio_revision: Number(r.audio_revision) || 1,
+        detector: takeReview.TAKE_SIGNAL_DETECTOR,
+        severity: r.severity === 'bad' ? 'bad' : 'suspect',
+        reason: String(r.reason || 'signal outlier').slice(0, 300),
+        metrics: r.metrics || null,
+        detector_precision: typeof r.detector_precision === 'number' ? r.detector_precision : null,
+      }))
+      const actor = (agent && (agent.email || agent.agentId || agent.id)) || 'agent'
+      res.json(await flags.raiseDetectorFlags({ courseCode, rows: clean, actor: String(actor) }))
+    } catch (err) {
+      logger.error(`[TakeReview] suspects: ${err.message}`)
+      res.status(err.status || 500).json({ error: err.message })
+    }
+  })
+
   router.get('/voice/:voiceId/take-days', async (req, res) => {
     try {
       if (typeof requireDashboardUser !== 'function') {

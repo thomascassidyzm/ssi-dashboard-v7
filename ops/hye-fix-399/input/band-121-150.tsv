@@ -1,0 +1,678 @@
+S	S0121	It's unusual that you don't like to use your car.	Հետկարկ ե վոր չի սիրում ես կո մաշկենան ոգտակործվել։
+L	S0121L01	unusual	հետկարկ	A
+L	S0121L02	your car	մաշկենան	A
+L	S0121L03	to use	ոգտակործվել	A
+P	hye_for_eng:S0121L01B02	it is unusual	հետկարկ է	tiles=121L01:հետկարկ|null:ե
+P	hye_for_eng:S0121L01B03	it is not unusual	չի հետկարկ է	tiles=43L02:չի|121L01:հետկարկ|null:ե
+P	hye_for_eng:S0121L01B01	unusual	հետկարկ	tiles=121L01:հետկարկ
+P	hye_for_eng:S0121L01U03	why is it unusual	ինչու հետկարկ է	use tiles=82L02:ինչու|121L01:հետկարկ|null:ե
+P	hye_for_eng:S0121L01U02	it is unusual that	հետկարկ է որ	use tiles=121L01:հետկարկ|null:ե|null:վոր
+P	hye_for_eng:S0121L01U01	that is unusual	դա հետկարկ է	use tiles=116L01:դա|121L01:հետկարկ|null:ե
+P	hye_for_eng:S0121L02B02	go by your car	մաշկենան գնալ	tiles=121L02:մաշկենան|25L01:գնալ
+P	hye_for_eng:S0121L02B01	your car	մաշկենան	tiles=121L02:մաշկենան
+P	hye_for_eng:S0121L02B03	your car is good	մաշկենան լավ է	tiles=121L02:մաշկենան|29L02:լավ|null:ե
+P	hye_for_eng:S0121L02U05	it is unusual you don't like your car	հետկարկ է որ չես սիրում մաշկենան	use tiles=121L01:հետկարկ|null:ե|null:վոր|null:չես|null:սիրում|121L02:մաշկենան
+P	hye_for_eng:S0121L02U01	your car today	քո մաշկենան այսօր	use tiles=119L04:կո|121L02:մաշկենան|114L02:այսոր
+P	hye_for_eng:S0121L02U03	you don't like your car	չես սիրում մաշկենան	use tiles=null:չես|null:սիրում|121L02:մաշկենան
+P	hye_for_eng:S0121L02U04	why don't you like your car	ինչու չես սիրում մաշկենան	use tiles=82L02:ինչու|null:չես|null:սիրում|121L02:մաշկենան
+P	hye_for_eng:S0121L02U02	I like your car	սիրում եմ մաշկենան	use tiles=51L03:սիրում եմ|121L02:մաշկենան
+P	hye_for_eng:S0121L03B03	why not use it	ինչու չի ոգտակործվել	tiles=82L02:ինչու|43L02:չի|121L03:ոգտակործվել
+P	hye_for_eng:S0121L03B02	use your car	մաշկենան ոգտակործվել	tiles=121L02:մաշկենան|121L03:ոգտակործվել
+P	hye_for_eng:S0121L03B01	to use	ոգտակործվել	tiles=121L03:ոգտակործվել
+P	hye_for_eng:S0121L03U02	I can use it	կարող եմ սա ոգտակործվել	use tiles=113L01:կարում|null:եմ|102L02:սա|121L03:ոգտակործվել
+P	hye_for_eng:S0121L03U05	unusual not to use your car	հետկարկ է չի ոգտակործվել մաշկենան	use tiles=121L01:հետկարկ|null:ե|43L02:չի|121L03:ոգտակործվել|121L02:մաշկենան
+P	hye_for_eng:S0121L03U03	I want to use your car	ուզում եմ մաշկենան ոգտակործվել	use tiles=1L02:ուզում եմ|121L02:մաշկենան|121L03:ոգտակործվել
+P	hye_for_eng:S0121L03U01	you like to use	սիրում ես ոգտակործվել	use tiles=null:սիրում|2L01:ես|121L03:ոգտակործվել
+S	S0122	It's starting to feel easier and I'm excited about how it's going.	Սկսում ե զգտալու ավելի հալտ, և Ես հավուտակ եմ ինչպես ե անկնում։
+L	S0122L01	starting	Սկսում	A
+L	S0122L02	to feel	զգտալու	A	CLIP=զգալու
+L	S0122L03	feeling easier	հալտ	A
+L	S0122L04	excited	հավուտակ	A
+L	S0122L05	how	ինչպես	A
+L	S0122L06	going	անկնում	A
+P	hye_for_eng:S0122L01B02	it is starting	Սկսում է	tiles=122L01:Սկսում|null:ե
+P	hye_for_eng:S0122L01B01	starting	Սկսում	tiles=122L01:Սկսում
+P	hye_for_eng:S0122L01B03	it was starting	Սկսում էր	tiles=122L01:Սկսում|52L02:եր
+P	hye_for_eng:S0122L01U02	it is not starting	չի Սկսում է	use tiles=43L02:չի|122L01:Սկսում|null:ե
+P	hye_for_eng:S0122L01U05	why is it starting	ինչու Սկսում է	use tiles=82L02:ինչու|122L01:Սկսում|null:ե
+P	hye_for_eng:S0122L01U03	it is starting now	հիմա Սկսում է	use tiles=1L06:հիմա|122L01:Սկսում|null:ե
+P	hye_for_eng:S0122L02B02	why to feel	ինչու զգալու	tiles=82L02:ինչու|122L02:զգտալու
+P	hye_for_eng:S0122L02B01	to feel	զգալու	tiles=122L02:զգտալու
+P	hye_for_eng:S0122L02B03	starting to feel	Սկսում է զգալու	tiles=122L01:Սկսում|null:ե|122L02:զգտալու
+P	hye_for_eng:S0122L02U02	to feel better	զգալու ավելի լավ	use tiles=122L02:զգտալու|23L02:ավելի|29L02:լավ
+P	hye_for_eng:S0122L02U01	I want to feel it	ուզում եմ սա զգալու	use tiles=1L02:ուզում եմ|102L02:սա|122L02:զգտալու
+P	hye_for_eng:S0122L02U04	it is starting to feel	հիմա Սկսում է զգալու	use tiles=1L06:հիմա|122L01:Սկսում|null:ե|122L02:զգտալու
+P	hye_for_eng:S0122L02U03	I want to feel good	ուզում եմ զգալու լավ	use tiles=1L02:ուզում եմ|122L02:զգտալու|29L02:լավ
+P	hye_for_eng:S0122L03B03	easier	ավելի հալտ	tiles=23L02:ավելի|122L03:հալտ
+P	hye_for_eng:S0122L03B01	easy	հալտ	tiles=122L03:հալտ
+P	hye_for_eng:S0122L03B02	it is not easy	չի հալտ է	tiles=43L02:չի|122L03:հալտ|null:ե
+P	hye_for_eng:S0122L03U02	easier today	այսօր ավելի հալտ	use tiles=114L02:այսոր|23L02:ավելի|122L03:հալտ
+P	hye_for_eng:S0122L03U03	it feels easier	զգալու ավելի հալտ	use tiles=122L02:զգտալու|23L02:ավելի|122L03:հալտ
+P	hye_for_eng:S0122L03U05	starting to feel easier	Սկսում է զգալու ավելի հալտ	use tiles=122L01:Սկսում|null:ե|122L02:զգտալու|23L02:ավելի|122L03:հալտ
+P	hye_for_eng:S0122L03U01	it is easier	ավելի հալտ է	use tiles=23L02:ավելի|122L03:հալտ|null:ե
+P	hye_for_eng:S0122L03U04	why is it easier	ինչու ավելի հալտ է	use tiles=82L02:ինչու|23L02:ավելի|122L03:հալտ|null:ե
+P	hye_for_eng:S0122L04B03	I am excited	հավուտակ եմ	tiles=122L04:հավուտակ|null:եմ
+P	hye_for_eng:S0122L04B01	excited	հավուտակ	tiles=122L04:հավուտակ
+P	hye_for_eng:S0122L04B02	it is exciting	հավուտակ է	tiles=122L04:հավուտակ|null:ե
+P	hye_for_eng:S0122L04U04	why am I excited	ինչու հավուտակ եմ	use tiles=82L02:ինչու|122L04:հավուտակ|null:եմ
+P	hye_for_eng:S0122L04U03	I am excited now	հիմա հավուտակ եմ	use tiles=1L06:հիմա|122L04:հավուտակ|null:եմ
+P	hye_for_eng:S0122L04U01	I am excited about it	սա հավուտակ եմ	use tiles=102L02:սա|122L04:հավուտակ|null:եմ
+P	hye_for_eng:S0122L04U02	I am not excited	չեմ հավուտակ	use tiles=null:չեմ|122L04:հավուտակ
+P	hye_for_eng:S0122L04U05	I am excited about how	հավուտակ եմ ինչպես	use tiles=122L04:հավուտակ|null:եմ|3L01:ինչպես
+P	hye_for_eng:S0122L05B01	how	ինչպես	tiles=122L05:ինչպես
+P	hye_for_eng:S0122L05B02	I know how	գիտեմ ինչպես	tiles=59L01:գիտեմ|122L05:ինչպես
+P	hye_for_eng:S0122L05U02	excited about how	հավուտակ եմ ինչպես	use tiles=122L04:հավուտակ|null:եմ|122L05:ինչպես
+P	hye_for_eng:S0122L05U04	how to feel easier	ինչպես զգալու ավելի հալտ	use tiles=122L05:ինչպես|122L02:զգտալու|23L02:ավելի|122L03:հալտ
+P	hye_for_eng:S0122L05U01	how it is starting	ինչպես Սկսում է	use tiles=122L05:ինչպես|122L01:Սկսում|null:ե
+P	hye_for_eng:S0122L05U03	how to feel better	ինչպես զգալու ավելի լավ	use tiles=122L05:ինչպես|122L02:զգտալու|23L02:ավելի|29L02:լավ
+P	hye_for_eng:S0122L06B02	it is going well	լավ է անկնում	tiles=29L02:լավ|null:ե|122L06:անկնում
+P	hye_for_eng:S0122L06B01	going	անկնում	tiles=122L06:անկնում
+P	hye_for_eng:S0122L06B03	it was going well	լավ էր անկնում	tiles=29L02:լավ|52L02:եր|122L06:անկնում
+P	hye_for_eng:S0122L06U03	it is not going well	չի լավ է անկնում	use tiles=43L02:չի|29L02:լավ|null:ե|122L06:անկնում
+P	hye_for_eng:S0122L06U04	how it is going today	ինչպես այսօր է անկնում	use tiles=3L01:ինչպես|114L02:այսոր|null:ե|122L06:անկնում
+P	hye_for_eng:S0122L06U02	it is starting to go	Սկսում է անկնում	use tiles=122L01:Սկսում|null:ե|122L06:անկնում
+P	hye_for_eng:S0122L06U05	I am excited about how it is going	հավուտակ եմ ինչպես է անկնում	use tiles=122L04:հավուտակ|null:եմ|3L01:ինչպես|null:ե|122L06:անկնում
+P	hye_for_eng:S0122L06U01	how it is going	ինչպես է անկնում	use tiles=3L01:ինչպես|null:ե|122L06:անկնում
+S	S0123	I think that's a good idea.	Ես կարկրում եմ վոր սաս լավ գաղապար ե։
+L	S0123L01	considering	կարկրում	A
+L	S0123L02	that	սաս	A
+L	S0123L03	idea	գաղապար	A	CLIP=գաղափար
+P	hye_for_eng:S0123L01B02	I think	կարծում եմ	tiles=123L01:կարկրում|null:եմ
+P	hye_for_eng:S0123L01B03	I don't think	չի կարծում եմ	tiles=43L02:չի|123L01:կարկրում|null:եմ
+P	hye_for_eng:S0123L01B01	thinking	կարծում	tiles=123L01:կարկրում
+P	hye_for_eng:S0123L01U02	I think that	կարծում եմ որ	use tiles=123L01:կարկրում|null:եմ|null:վոր
+P	hye_for_eng:S0123L01U05	I think that was interesting	կարծում եմ որ հետաքրքիր էր	use tiles=123L01:կարկրում|null:եմ|null:վոր|null:հետակրուրի|52L02:եր
+P	hye_for_eng:S0123L01U04	I think it is good	կարծում եմ որ լավ է։	use tiles=123L01:կարկրում|null:եմ|null:վոր|29L02:լավ|null:ե։
+P	hye_for_eng:S0123L01U03	I think now	հիմա կարծում եմ	use tiles=1L06:հիմա|123L01:կարկրում|null:եմ
+P	hye_for_eng:S0123L02B01	this	սա	tiles=123L02:սաս
+P	hye_for_eng:S0123L02B03	this is good	սա լավ է։	tiles=123L02:սաս|29L02:լավ|null:ե։
+P	hye_for_eng:S0123L02B02	why this	ինչու սա	tiles=82L02:ինչու|123L02:սաս
+P	hye_for_eng:S0123L02U01	this is not good	սա չի լավ է։	use tiles=123L02:սաս|43L02:չի|29L02:լավ|null:ե։
+P	hye_for_eng:S0123L02U03	I think this	կարծում եմ որ սա	use tiles=123L01:կարկրում|null:եմ|null:վոր|123L02:սաս
+P	hye_for_eng:S0123L02U04	this is interesting today	սա հետաքրքիր հիմա է։	use tiles=123L02:սաս|null:հետակրուրի|1L06:հիմա|null:ե։
+P	hye_for_eng:S0123L02U02	this is interesting	սա հետաքրքիր է։	use tiles=123L02:սաս|null:հետակրուրի|null:ե։
+P	hye_for_eng:S0123L02U05	I think this is good	կարծում եմ որ սա լավ է։	use tiles=123L01:կարկրում|null:եմ|null:վոր|123L02:սաս|29L02:լավ|null:ե։
+P	hye_for_eng:S0123L03B01	idea	գաղափար	tiles=123L03:գաղապար
+P	hye_for_eng:S0123L03B03	a new idea	նոր գաղափար	tiles=109L02:նոր|123L03:գաղապար
+P	hye_for_eng:S0123L03B02	a good idea	լավ գաղափար	tiles=29L02:լավ|123L03:գաղապար
+P	hye_for_eng:S0123L03U01	why this idea	ինչու սա գաղափար	use tiles=82L02:ինչու|123L02:սաս|123L03:գաղապար
+P	hye_for_eng:S0123L03U02	this is a good idea	սա լավ գաղափար է։	use tiles=123L02:սաս|29L02:լավ|123L03:գաղապար|null:ե։
+P	hye_for_eng:S0123L03U03	an interesting idea	հետաքրքիր գաղափար	use tiles=null:հետակրուրի|123L03:գաղապար
+P	hye_for_eng:S0123L03U04	I want a good idea	ուզում լավ գաղափար	use tiles=null:ուզում|29L02:լավ|123L03:գաղապար
+P	hye_for_eng:S0123L03U05	I think that's a good idea	կարծում եմ որ սա լավ գաղափար է։	use tiles=123L01:կարկրում|null:եմ|null:վոր|123L02:սաս|29L02:լավ|123L03:գաղապար|null:ե։
+S	S0124	I thought that was a good idea.	Ես կարկրում եիմ վոր սաս լավ գաղապար եր։
+L	S0124L01	thought	կարկրում	A
+P	hye_for_eng:S0124L01B03	I thought that was good	կարծում էի որ լավ էր	tiles=124L01:կարկրում|118L01:եիմ|null:վոր|29L02:լավ|52L02:եր
+P	hye_for_eng:S0124L01B01	I thought	կարծում էի	tiles=124L01:կարկրում|118L01:եիմ
+P	hye_for_eng:S0124L01U03	I thought that was interesting	կարծում էի որ հետաքրքիր էր	use tiles=124L01:կարկրում|118L01:եիմ|null:վոր|null:հետակրուրի|52L02:եր
+P	hye_for_eng:S0124L01U05	that was a good idea I thought	սա լավ գաղափար էր որ կարծում էի	use tiles=123L02:սաս|29L02:լավ|123L03:գաղապար|52L02:եր|null:վոր|124L01:կարկրում|118L01:եիմ
+P	hye_for_eng:S0124L01U02	why did I think that	ինչու կարծում էի որ սա	use tiles=82L02:ինչու|124L01:կարկրում|118L01:եիմ|null:վոր|123L02:սաս
+P	hye_for_eng:S0124L01U01	I didn't think that was good	չի կարծում էի որ լավ էր	use tiles=43L02:չի|124L01:կարկրում|118L01:եիմ|null:վոր|29L02:լավ|52L02:եր
+P	hye_for_eng:S0124L01U04	I thought that was a good idea	կարծում էի որ սա լավ գաղափար էր	use tiles=124L01:կարկրում|118L01:եիմ|null:վոր|123L02:սաս|29L02:լավ|123L03:գաղապար|52L02:եր
+S	S0125	I believe that your idea was very good.	Ես հավատում եմ վոր կո գաղապարը շատ լավ եր։		CLIP=Ես հավատում եմ վոր կո գաղապարը սհատ լավ եր։
+L	S0125L01	believing	հավատում	A
+L	S0125L02	idea	գաղապարը	A repeat	CLIP=գաղափարը
+P	hye_for_eng:S0125L01B02	I believe	հավատում եմ	tiles=125L01:հավատում|null:եմ
+P	hye_for_eng:S0125L01B01	believing	հավատում	tiles=125L01:հավատում
+P	hye_for_eng:S0125L01B03	I don't believe	չեմ հավատում	tiles=null:չեմ|125L01:հավատում
+P	hye_for_eng:S0125L01U02	I believe that	հավատում եմ որ	use tiles=125L01:հավատում|null:եմ|null:վոր
+P	hye_for_eng:S0125L01U01	why do you believe	ինչու հավատում ես	use tiles=82L02:ինչու|125L01:հավատում|2L01:ես
+P	hye_for_eng:S0125L01U05	I believe that was interesting	հավատում եմ որ հետաքրքիր էր	use tiles=125L01:հավատում|null:եմ|null:վոր|null:հետակրուրի|52L02:եր
+P	hye_for_eng:S0125L01U04	I believe it was good	հավատում եմ որ լավ էր	use tiles=125L01:հավատում|null:եմ|null:վոր|29L02:լավ|52L02:եր
+P	hye_for_eng:S0125L02B02	your idea	քո գաղափարը	tiles=119L04:կո|125L02:գաղապարը
+P	hye_for_eng:S0125L02B03	why the idea	ինչու գաղափարը	tiles=82L02:ինչու|125L02:գաղապարը
+P	hye_for_eng:S0125L02B01	the idea	գաղափարը	tiles=125L02:գաղապարը
+P	hye_for_eng:S0125L02U02	your idea was good	քո գաղափարը լավ էր	use tiles=119L04:կո|125L02:գաղապարը|29L02:լավ|52L02:եր
+P	hye_for_eng:S0125L02U03	the idea is interesting	գաղափարը հետաքրքիր է։	use tiles=125L02:գաղապարը|null:հետակրուրի|null:ե։
+P	hye_for_eng:S0125L02U04	your idea was very good	քո գաղափարը շատ լավ էր	use tiles=119L04:կո|125L02:գաղապարը|13L01:շատ լավ|52L02:եր
+P	hye_for_eng:S0125L02U05	I believe your idea was good	հավատում եմ որ քո գաղափարը լավ էր	use tiles=125L01:հավատում|null:եմ|null:վոր|119L04:կո|125L02:գաղապարը|29L02:լավ|52L02:եր
+P	hye_for_eng:S0125L02U01	the idea is good	գաղափարը լավ է։	use tiles=125L02:գաղապարը|29L02:լավ|null:ե։
+S	S0126	This work is changing the shape of my brain.	Այս աշխատը փոխում ե իմ գլխի կերպը։
+L	S0126L01	this	Այս	A repeat
+L	S0126L02	work	աշխատը	A
+L	S0126L03	my	իմ	A
+P	hye_for_eng:S0126L01B01	this	Այս	tiles=126L01:Այս
+P	hye_for_eng:S0126L01B03	this is good	Այս լավ է։	tiles=126L01:Այս|29L02:լավ|null:ե։
+P	hye_for_eng:S0126L01B02	why this	ինչու Այս	tiles=82L02:ինչու|126L01:Այս
+P	hye_for_eng:S0126L01U03	this is changing a lot	Այս շատ փոխում է	use tiles=126L01:Այս|109L01:շատ|111L06:փոխում|null:ե
+P	hye_for_eng:S0126L01U01	this is changing	Այս փոխում է	use tiles=126L01:Այս|111L06:փոխում|null:ե
+P	hye_for_eng:S0126L01U02	this is not changing	Այս չի փոխում է	use tiles=126L01:Այս|43L02:չի|111L06:փոխում|null:ե
+P	hye_for_eng:S0126L01U04	why is this changing	ինչու Այս փոխում է	use tiles=82L02:ինչու|126L01:Այս|111L06:փոխում|null:ե
+P	hye_for_eng:S0126L01U05	why is this not changing	ինչու Այս չի փոխում է	use tiles=82L02:ինչու|126L01:Այս|43L02:չի|111L06:փոխում|null:ե
+P	hye_for_eng:S0126L02B02	this work	Այս աշխատը	tiles=126L01:Այս|126L02:աշխատը
+P	hye_for_eng:S0126L02B01	work	աշխատը	tiles=126L02:աշխատը
+P	hye_for_eng:S0126L02B03	why the work	ինչու աշխատը	tiles=82L02:ինչու|126L02:աշխատը
+P	hye_for_eng:S0126L02U05	the work is changing a lot	աշխատը շատ փոխում է	use tiles=126L02:աշխատը|109L01:շատ|111L06:փոխում|null:ե
+P	hye_for_eng:S0126L02U04	the work is interesting	աշխատը հետաքրքիր է։	use tiles=126L02:աշխատը|null:հետակրուրի|null:ե։
+P	hye_for_eng:S0126L02U03	this work is not good	Այս աշխատը չի լավ է	use tiles=126L01:Այս|126L02:աշխատը|43L02:չի|29L02:լավ|null:ե
+P	hye_for_eng:S0126L02U02	this work is changing	Այս աշխատը փոխում է	use tiles=126L01:Այս|126L02:աշխատը|111L06:փոխում|null:ե
+P	hye_for_eng:S0126L02U01	this work is good	Այս աշխատը լավ է։	use tiles=126L01:Այս|126L02:աշխատը|29L02:լավ|null:ե։
+P	hye_for_eng:S0126L03B03	my brain's shape	իմ գլխի կերպը	tiles=126L03:իմ|111L04:գլխի|111L05:կերպը
+P	hye_for_eng:S0126L03B02	my brain	իմ գլխի	tiles=126L03:իմ|111L04:գլխի
+P	hye_for_eng:S0126L03B01	my	իմ	tiles=126L03:իմ
+P	hye_for_eng:S0126L03U04	my brain is changing a lot	իմ գլխի կերպը շատ փոխում է	use tiles=126L03:իմ|111L04:գլխի|111L05:կերպը|109L01:շատ|111L06:փոխում|null:ե
+P	hye_for_eng:S0126L03U01	why my brain	ինչու իմ գլխի	use tiles=82L02:ինչու|126L03:իմ|111L04:գլխի
+P	hye_for_eng:S0126L03U03	my brain is changing	իմ գլխի կերպը փոխում է	use tiles=126L03:իմ|111L04:գլխի|111L05:կերպը|111L06:փոխում|null:ե
+S	S0127	That isn't why I wanted to see you.	Դա չի եր այն փարինածը վոր ուզում եիմ տեսնել կեզ։
+L	S0127L01	wanting	ուզում	A
+P	hye_for_eng:S0127L01B01	wanting	ուզում	tiles=127L01:ուզում
+P	hye_for_eng:S0127L01B02	I wanted that	ուզում էի այն	tiles=127L01:ուզում|118L01:եիմ|61L02:այն
+P	hye_for_eng:S0127L01U02	I wanted to see that	ուզում էի տեսնել այն	use tiles=127L01:ուզում|118L01:եիմ|107L01:տեսնել|61L02:այն
+P	hye_for_eng:S0127L01U04	why did I want to see you	ինչու ուզում էի տեսնել քեզ	use tiles=82L02:ինչու|127L01:ուզում|118L01:եիմ|107L01:տեսնել|119L01:կեզ
+P	hye_for_eng:S0127L01U01	I wanted to see you	ուզում էի տեսնել քեզ	use tiles=127L01:ուզում|118L01:եիմ|107L01:տեսնել|119L01:կեզ
+P	hye_for_eng:S0127L01U03	I didn't want to see you	չի ուզում էի տեսնել քեզ	use tiles=43L02:չի|127L01:ուզում|118L01:եիմ|107L01:տեսնել|119L01:կեզ
+S	S0128	You're like someone I used to know.	Նման ես մի մարդի վոր գիտեմ եր։
+L	S0128L01	similar	նման	A
+L	S0128L02	person	մարդի	A
+P	hye_for_eng:S0128L01B01	similar	նման	tiles=128L01:նման
+P	hye_for_eng:S0128L01B02	you are similar	նման ես	tiles=128L01:նման|2L01:ես
+P	hye_for_eng:S0128L01B03	similar to that	նման այն	tiles=128L01:նման|61L02:այն
+P	hye_for_eng:S0128L01U05	similar to what I know	նման որ գիտեմ	use tiles=128L01:նման|null:վոր|59L01:գիտեմ
+P	hye_for_eng:S0128L01U02	that is not similar	դա չի նման	use tiles=116L01:դա|43L02:չի|128L01:նման
+P	hye_for_eng:S0128L01U03	you are like that	նման ես այն	use tiles=128L01:նման|2L01:ես|61L02:այն
+P	hye_for_eng:S0128L01U01	why similar	ինչու նման	use tiles=82L02:ինչու|128L01:նման
+P	hye_for_eng:S0128L02B03	that person	այն մարդի	tiles=61L02:այն|128L02:մարդի
+P	hye_for_eng:S0128L02B01	person	մարդի	tiles=128L02:մարդի
+P	hye_for_eng:S0128L02B02	a person	մի մարդի	tiles=null:մի|128L02:մարդի
+P	hye_for_eng:S0128L02U02	a person similar to that	մի մարդի նման այն	use tiles=null:մի|128L02:մարդի|100L02:նման|61L02:այն
+P	hye_for_eng:S0128L02U03	a person I know	մի մարդի որ գիտեմ	use tiles=null:մի|128L02:մարդի|null:վոր|59L01:գիտեմ
+P	hye_for_eng:S0128L02U01	why that person	ինչու այն մարդի	use tiles=82L02:ինչու|61L02:այն|128L02:մարդի
+P	hye_for_eng:S0128L02U05	you are like a person I knew	նման ես մի մարդի որ գիտեմ էր	use tiles=100L02:նման|2L01:ես|null:մի|128L02:մարդի|null:վոր|59L01:գիտեմ|52L02:եր
+S	S0129	I'm so happy that you're doing so well.	Ես շատ ուշատ եմ վոր շատ լավ ես անում։		CLIP=Ես սհատ ուշատ եմ վոր սհատ լավ ես անում։
+L	S0129L01	I am	եմ	A
+P	hye_for_eng:S0129L01B02	I am good	լավ եմ	tiles=29L02:լավ|129L01:եմ
+P	hye_for_eng:S0129L01B01	I am	եմ	tiles=129L01:եմ
+P	hye_for_eng:S0129L01B03	I am happy	ուշատ եմ	tiles=106L01:ուշատ|129L01:եմ
+P	hye_for_eng:S0129L01U01	I am not good	չեմ լավ	use tiles=null:չեմ|29L02:լավ
+P	hye_for_eng:S0129L01U04	why am I happy	ինչու ուշատ եմ	use tiles=82L02:ինչու|106L01:ուշատ|129L01:եմ
+P	hye_for_eng:S0129L01U02	I am doing well	լավ անում եմ	use tiles=29L02:լավ|114L04:անում|129L01:եմ
+P	hye_for_eng:S0129L01U03	I am so happy	շատ ուշատ եմ	use tiles=109L01:շատ|106L01:ուշատ|129L01:եմ
+P	hye_for_eng:S0129L01U05	I am so happy that you are doing well	շատ ուշատ եմ որ շատ լավ ես անում	use tiles=109L01:շատ|106L01:ուշատ|129L01:եմ|null:վոր|13L01:շատ լավ|2L01:ես|114L04:անում
+S	S0130	That was a surprise, because he's my friend.	Դա զլայց եր, վորովհետեվ նա իմ խնամակն ե։
+L	S0130L01	surprise	զլայց	A
+L	S0130L02	because he's my friend	վորովհետեվ	A	CLIP=որովհետև
+L	S0130L03	friend	խնամակն	A repeat
+P	hye_for_eng:S0130L01B03	a good surprise	լավ զլայց	tiles=29L02:լավ|130L01:զլայց
+P	hye_for_eng:S0130L01B01	surprise	զլայց	tiles=130L01:զլայց
+P	hye_for_eng:S0130L01U02	that was a surprise	դա զլայց էր	use tiles=116L01:դա|130L01:զլայց|52L02:եր
+P	hye_for_eng:S0130L01U03	why a surprise	ինչու զլայց	use tiles=82L02:ինչու|130L01:զլայց
+P	hye_for_eng:S0130L01U04	that is not a surprise	դա չի զլայց	use tiles=116L01:դա|43L02:չի|130L01:զլայց
+P	hye_for_eng:S0130L01U01	that is a surprise	դա զլայց է։	use tiles=116L01:դա|130L01:զլայց|null:ե։
+P	hye_for_eng:S0130L01U05	why was that a surprise	ինչու դա զլայց էր	use tiles=82L02:ինչու|116L01:դա|130L01:զլայց|52L02:եր
+P	hye_for_eng:S0130L02B02	because that	որովհետև դա	tiles=130L02:վորովհետեվ|116L01:դա
+P	hye_for_eng:S0130L02B03	not because	չի որովհետև	tiles=43L02:չի|130L02:վորովհետեվ
+P	hye_for_eng:S0130L02B01	because	որովհետև	tiles=130L02:վորովհետեվ
+P	hye_for_eng:S0130L02U05	that was a surprise because	դա զլայց էր որովհետև	use tiles=116L01:դա|130L01:զլայց|52L02:եր|130L02:վորովհետեվ
+P	hye_for_eng:S0130L02U01	because of that	որովհետև այն	use tiles=130L02:վորովհետեվ|61L02:այն
+P	hye_for_eng:S0130L02U02	why because	ինչու որովհետև	use tiles=82L02:ինչու|130L02:վորովհետեվ
+P	hye_for_eng:S0130L02U03	because it is good	որովհետև լավ է։	use tiles=130L02:վորովհետեվ|29L02:լավ|null:ե։
+P	hye_for_eng:S0130L02U04	because it is not good	որովհետև չի լավ է։	use tiles=130L02:վորովհետեվ|43L02:չի|29L02:լավ|null:ե։
+P	hye_for_eng:S0130L03B03	he is my friend	նա իմ խնամակն է։	tiles=52L01:նա|126L03:իմ|130L03:խնամակն|null:ե։
+P	hye_for_eng:S0130L03B02	my friend	իմ խնամակն	tiles=126L03:իմ|130L03:խնամակն
+P	hye_for_eng:S0130L03B01	friend	խնամակն	tiles=130L03:խնամակն
+P	hye_for_eng:S0130L03U01	why my friend	ինչու իմ խնամակն	use tiles=82L02:ինչու|126L03:իմ|130L03:խնամակն
+P	hye_for_eng:S0130L03U04	because he's my friend	որովհետև նա իմ խնամակն է։	use tiles=130L02:վորովհետեվ|52L01:նա|126L03:իմ|130L03:խնամակն|null:ե։
+P	hye_for_eng:S0130L03U02	that is my friend	դա իմ խնամակն է։	use tiles=116L01:դա|126L03:իմ|130L03:խնամակն|null:ե։
+P	hye_for_eng:S0130L03U05	that was because he's my friend	դա որովհետև նա իմ խնամակն է։	use tiles=116L01:դա|130L02:վորովհետեվ|52L01:նա|126L03:իմ|130L03:խնամակն|null:ե։
+S	S0131	There are too many ideas going around in my head.	Սհատ ավելի գաղապարներ կան իմ գլխի մեջ։
+L	S0131L01	ideas	գաղապարներ	A	CLIP=գաղափարներ
+L	S0131L02	in	մեջ	A
+P	hye_for_eng:S0131L01B03	many ideas	շատ գաղափարներ	tiles=109L01:շատ|131L01:գաղապարներ
+P	hye_for_eng:S0131L01B01	ideas	գաղափարներ	tiles=131L01:գաղապարներ
+P	hye_for_eng:S0131L01B02	there are ideas	գաղափարներ կան	tiles=131L01:գաղապարներ|42L02:կան
+P	hye_for_eng:S0131L01U05	there are many ideas	շատ ավելի գաղափարներ կան	use tiles=109L01:շատ|23L02:ավելի|131L01:գաղապարներ|42L02:կան
+P	hye_for_eng:S0131L01U02	too many ideas	շատ ավելի գաղափարներ	use tiles=109L01:շատ|23L02:ավելի|131L01:գաղապարներ
+P	hye_for_eng:S0131L01U01	these are good ideas	գաղափարներ լավ կան	use tiles=131L01:գաղապարներ|29L02:լավ|42L02:կան
+P	hye_for_eng:S0131L01U03	why so many ideas	ինչու շատ գաղափարներ	use tiles=82L02:ինչու|109L01:շատ|131L01:գաղապարներ
+P	hye_for_eng:S0131L01U04	many ideas in that	շատ գաղափարներ այն կան	use tiles=109L01:շատ|131L01:գաղապարներ|61L02:այն|42L02:կան
+P	hye_for_eng:S0131L02B03	not in my head	չի իմ գլխի մեջ	tiles=43L02:չի|126L03:իմ|111L04:գլխի|131L02:մեջ
+P	hye_for_eng:S0131L02B01	in	մեջ	tiles=131L02:մեջ
+P	hye_for_eng:S0131L02B02	in my head	իմ գլխի մեջ	tiles=126L03:իմ|111L04:գլխի|131L02:մեջ
+P	hye_for_eng:S0131L02U05	in my head there are many ideas	իմ գլխի մեջ շատ ավելի գաղափարներ կան	use tiles=126L03:իմ|111L04:գլխի|131L02:մեջ|109L01:շատ|23L02:ավելի|131L01:գաղապարներ|42L02:կան
+P	hye_for_eng:S0131L02U04	too many ideas in my head	շատ ավելի գաղափարներ կան իմ գլխի մեջ	use tiles=109L01:շատ|23L02:ավելի|131L01:գաղապարներ|42L02:կան|126L03:իմ|111L04:գլխի|131L02:մեջ
+P	hye_for_eng:S0131L02U02	that is in my head	դա իմ գլխի մեջ է։	use tiles=116L01:դա|126L03:իմ|111L04:գլխի|131L02:մեջ|null:ե։
+P	hye_for_eng:S0131L02U03	ideas in my head	գաղափարներ իմ գլխի մեջ	use tiles=131L01:գաղապարներ|126L03:իմ|111L04:գլխի|131L02:մեջ
+P	hye_for_eng:S0131L02U01	why in my head	ինչու իմ գլխի մեջ	use tiles=82L02:ինչու|126L03:իմ|111L04:գլխի|131L02:մեջ
+S	S0132	That's less exciting than what she was saying.	Դա ավելի կիչ հետակրուրի ե կան ինչ վոր նա ասում եր։
+L	S0132L01	less	կիչ	A
+L	S0132L02	what	ինչ	A
+L	S0132L03	saying	ասում	A
+P	hye_for_eng:S0132L01B03	less good	քիչ լավ	tiles=132L01:կիչ|29L02:լավ
+P	hye_for_eng:S0132L01B01	less	քիչ	tiles=132L01:կիչ
+P	hye_for_eng:S0132L01B02	not less	չի քիչ	tiles=43L02:չի|132L01:կիչ
+P	hye_for_eng:S0132L01U04	less interesting	քիչ հետաքրքիր	use tiles=132L01:կիչ|null:հետակրուրի
+P	hye_for_eng:S0132L01U05	that is less interesting	դա ավելի քիչ հետաքրքիր է։	use tiles=116L01:դա|23L02:ավելի|132L01:կիչ|null:հետակրուրի|null:ե։
+P	hye_for_eng:S0132L01U01	why less	ինչու քիչ	use tiles=82L02:ինչու|132L01:կիչ
+P	hye_for_eng:S0132L02B01	what	ինչ	tiles=132L02:ինչ
+P	hye_for_eng:S0132L02B03	what that is	ինչ դա է։	tiles=132L02:ինչ|116L01:դա|null:ե։
+P	hye_for_eng:S0132L02U04	less than what I know	քիչ կան ինչ որ գիտեմ	use tiles=132L01:կիչ|42L02:կան|132L02:ինչ|null:վոր|59L01:գիտեմ
+P	hye_for_eng:S0132L02U02	what I want	ինչ որ ուզում	use tiles=132L02:ինչ|null:վոր|127L01:ուզում
+P	hye_for_eng:S0132L02U05	that is less than what I know	դա ավելի քիչ կան ինչ որ գիտեմ	use tiles=116L01:դա|23L02:ավելի|132L01:կիչ|42L02:կան|132L02:ինչ|null:վոր|59L01:գիտեմ
+P	hye_for_eng:S0132L02U01	what I know	ինչ որ գիտեմ	use tiles=132L02:ինչ|null:վոր|59L01:գիտեմ
+P	hye_for_eng:S0132L02U03	what I know about that	ինչ որ գիտեմ այն	use tiles=132L02:ինչ|null:վոր|59L01:գիտեմ|61L02:այն
+P	hye_for_eng:S0132L03B01	saying	ասում	tiles=132L03:ասում
+P	hye_for_eng:S0132L03B03	she was not saying	նա չի ասում էր	tiles=52L01:նա|43L02:չի|132L03:ասում|52L02:եր
+P	hye_for_eng:S0132L03B02	she was saying	նա ասում էր	tiles=52L01:նա|132L03:ասում|52L02:եր
+P	hye_for_eng:S0132L03U04	less than what she was saying	ավելի քիչ կան ինչ որ նա ասում էր	use tiles=23L02:ավելի|132L01:կիչ|42L02:կան|132L02:ինչ|null:վոր|52L01:նա|132L03:ասում|52L02:եր
+P	hye_for_eng:S0132L03U03	what she was saying was good	ինչ որ նա ասում էր լավ է։	use tiles=132L02:ինչ|null:վոր|52L01:նա|132L03:ասում|52L02:եր|29L02:լավ|null:ե։
+P	hye_for_eng:S0132L03U05	that is less interesting than what she was saying	դա ավելի քիչ հետաքրքիր է կան ինչ որ նա ասում էր	use tiles=116L01:դա|23L02:ավելի|132L01:կիչ|null:հետակրուրի|null:ե|42L02:կան|132L02:ինչ|null:վոր|52L01:նա|132L03:ասում|52L02:եր
+P	hye_for_eng:S0132L03U02	why was she saying that	ինչու նա ասում էր այն	use tiles=82L02:ինչու|52L01:նա|132L03:ասում|52L02:եր|61L02:այն
+P	hye_for_eng:S0132L03U01	what she was saying	ինչ որ նա ասում էր	use tiles=132L02:ինչ|null:վոր|52L01:նա|132L03:ասում|52L02:եր
+S	S0133	You get to know someone very well when you work together.	Սհատ լավ եկ չանաչնում մի մարդի երբ իրարու հետ աշխատում եկ։
+L	S0133L01	you are	եկ	A
+L	S0133L02	getting to know	չանաչնում	A	CLIP=ճանաչնում
+L	S0133L03	working	աշխատում	A
+P	hye_for_eng:S0133L01B02	you are good	լավ եկ	tiles=29L02:լավ|133L01:եկ
+P	hye_for_eng:S0133L01B01	you	եկ	tiles=133L01:եկ
+P	hye_for_eng:S0133L01B03	why are you	ինչու եկ	tiles=82L02:ինչու|133L01:եկ
+P	hye_for_eng:S0133L01U05	when you are together	երբ իրարու հետ եկ	use tiles=55L02:երբ|117L04:իրարու|31L02:հետ|133L01:եկ
+P	hye_for_eng:S0133L01U02	you are very good	շատ լավ եկ	use tiles=13L01:շատ լավ|133L01:եկ
+P	hye_for_eng:S0133L01U01	you are not good	չի լավ եկ	use tiles=43L02:չի|29L02:լավ|133L01:եկ
+P	hye_for_eng:S0133L01U04	you are together	իրարու հետ եկ	use tiles=117L04:իրարու|31L02:հետ|133L01:եկ
+P	hye_for_eng:S0133L01U03	why are you good	ինչու լավ եկ	use tiles=82L02:ինչու|29L02:լավ|133L01:եկ
+P	hye_for_eng:S0133L02B01	getting to know	ճանաչնում	tiles=133L02:չանաչնում
+P	hye_for_eng:S0133L02B02	you get to know	ճանաչնում եկ	tiles=133L02:չանաչնում|133L01:եկ
+P	hye_for_eng:S0133L02B03	not getting to know	չի ճանաչնում	tiles=43L02:չի|133L02:չանաչնում
+P	hye_for_eng:S0133L02U04	when you get to know someone	երբ ճանաչնում մի մարդի եկ	use tiles=55L02:երբ|133L02:չանաչնում|null:մի|128L02:մարդի|133L01:եկ
+P	hye_for_eng:S0133L02U03	you get to know that person well	լավ ճանաչնում մի մարդի եկ	use tiles=29L02:լավ|133L02:չանաչնում|null:մի|128L02:մարդի|133L01:եկ
+P	hye_for_eng:S0133L02U02	you get to know someone	ճանաչնում մի մարդի եկ	use tiles=133L02:չանաչնում|null:մի|128L02:մարդի|133L01:եկ
+P	hye_for_eng:S0133L02U05	you get to know someone well	շատ լավ եկ ճանաչնում մի մարդի	use tiles=13L01:շատ լավ|133L01:եկ|133L02:չանաչնում|null:մի|128L02:մարդի
+P	hye_for_eng:S0133L02U01	why getting to know	ինչու ճանաչնում	use tiles=82L02:ինչու|133L02:չանաչնում
+P	hye_for_eng:S0133L03B02	you are working	աշխատում եկ	tiles=133L03:աշխատում|133L01:եկ
+P	hye_for_eng:S0133L03B03	why working	ինչու աշխատում	tiles=82L02:ինչու|133L03:աշխատում
+P	hye_for_eng:S0133L03B01	working	աշխատում	tiles=133L03:աշխատում
+P	hye_for_eng:S0133L03U01	working together	իրարու հետ աշխատում	use tiles=117L04:իրարու|31L02:հետ|133L03:աշխատում
+P	hye_for_eng:S0133L03U04	working well together	շատ լավ իրարու հետ աշխատում	use tiles=13L01:շատ լավ|117L04:իրարու|31L02:հետ|133L03:աշխատում
+P	hye_for_eng:S0133L03U02	not working together	չի իրարու հետ աշխատում	use tiles=43L02:չի|117L04:իրարու|31L02:հետ|133L03:աշխատում
+P	hye_for_eng:S0133L03U03	when you work together	երբ իրարու հետ աշխատում եկ	use tiles=55L02:երբ|117L04:իրարու|31L02:հետ|133L03:աշխատում|133L01:եկ
+P	hye_for_eng:S0133L03U05	you get to know someone well when you work together	շատ լավ եկ ճանաչնում մի մարդի երբ իրարու հետ աշխատում եկ	use tiles=13L01:շատ լավ|133L01:եկ|133L02:չանաչնում|null:մի|128L02:մարդի|55L02:երբ|117L04:իրարու|31L02:հետ|133L03:աշխատում|133L01:եկ
+S	S0134	It's not a problem when you work at something difficult with them.	Խնդիր չի ե երբ կալին բան եկ աշխատում իրենց հետ։
+L	S0134L01	problem	խնդիր	A
+L	S0134L02	with them	իրենց	A
+P	hye_for_eng:S0134L01B02	it's not a problem	չի խնդիր է	tiles=43L02:չի|134L01:խնդիր|null:ե
+P	hye_for_eng:S0134L01B03	not a problem	խնդիր չէ։	tiles=134L01:խնդիր|43L02:չի|null:ե։
+P	hye_for_eng:S0134L01B01	problem	խնդիր	tiles=134L01:խնդիր
+P	hye_for_eng:S0134L01U02	a difficult problem	կալին խնդիր	use tiles=106L04:կալին|134L01:խնդիր
+P	hye_for_eng:S0134L01U05	not a difficult problem	չի կալին խնդիր	use tiles=43L02:չի|106L04:կալին|134L01:խնդիր
+P	hye_for_eng:S0134L01U04	that is not a problem	դա չի խնդիր է։	use tiles=116L01:դա|43L02:չի|134L01:խնդիր|null:ե։
+P	hye_for_eng:S0134L01U01	why a problem	ինչու խնդիր	use tiles=82L02:ինչու|134L01:խնդիր
+P	hye_for_eng:S0134L01U03	when there is a problem	երբ խնդիր է	use tiles=55L02:երբ|134L01:խնդիր|null:ե
+P	hye_for_eng:S0134L02B02	with them	իրենց հետ	tiles=134L02:իրենց|31L02:հետ
+P	hye_for_eng:S0134L02B01	them	իրենց	tiles=134L02:իրենց
+P	hye_for_eng:S0134L02B03	not with them	չի իրենց հետ	tiles=43L02:չի|134L02:իրենց|31L02:հետ
+P	hye_for_eng:S0134L02U04	you are working with them	աշխատում եկ իրենց հետ	use tiles=133L03:աշխատում|133L01:եկ|134L02:իրենց|31L02:հետ
+P	hye_for_eng:S0134L02U01	why with them	ինչու իրենց հետ	use tiles=82L02:ինչու|134L02:իրենց|31L02:հետ
+P	hye_for_eng:S0134L02U02	working with them	աշխատում իրենց հետ	use tiles=133L03:աշխատում|134L02:իրենց|31L02:հետ
+P	hye_for_eng:S0134L02U05	when you work with them	երբ եկ աշխատում իրենց հետ	use tiles=55L02:երբ|133L01:եկ|133L03:աշխատում|134L02:իրենց|31L02:հետ
+P	hye_for_eng:S0134L02U03	it is not a problem with them	խնդիր չէ իրենց հետ	use tiles=134L01:խնդիր|43L02:չի|null:ե|134L02:իրենց|31L02:հետ
+S	S0135	I don't know why you think that it's so good.	Ես չի գիտեմ ինչու կարկրում ես վոր սաս այնկան լավ ե։
+L	S0135L01	why	ինչու	A
+L	S0135L02	so	այնկան	A	CLIP=այնքան
+P	hye_for_eng:S0135L01B03	why good	ինչու լավ	tiles=135L01:ինչու|29L02:լավ
+P	hye_for_eng:S0135L01B01	why	ինչու	tiles=135L01:ինչու
+P	hye_for_eng:S0135L01B02	why not	ինչու չի	tiles=135L01:ինչու|43L02:չի
+P	hye_for_eng:S0135L01U04	why do you think	ինչու կարծում ես	use tiles=135L01:ինչու|123L01:կարկրում|2L01:ես
+P	hye_for_eng:S0135L01U01	why that	ինչու այն	use tiles=135L01:ինչու|61L02:այն
+P	hye_for_eng:S0135L01U05	why do you think that	ինչու կարծում ես որ սա	use tiles=135L01:ինչու|123L01:կարկրում|2L01:ես|null:վոր|123L02:սաս
+P	hye_for_eng:S0135L01U03	I don't know why	չեմ գիտեմ ինչու	use tiles=null:չեմ|59L01:գիտեմ|135L01:ինչու
+P	hye_for_eng:S0135L01U02	why is it good	ինչու լավ է։	use tiles=135L01:ինչու|29L02:լավ|null:ե։
+P	hye_for_eng:S0135L02B02	so good	այնքան լավ	tiles=135L02:այնկան|29L02:լավ
+P	hye_for_eng:S0135L02B01	that much	այնքան	tiles=135L02:այնկան
+P	hye_for_eng:S0135L02B03	not so good	չի այնքան լավ	tiles=43L02:չի|135L02:այնկան|29L02:լավ
+P	hye_for_eng:S0135L02U02	that is so good	սա այնքան լավ է։	use tiles=123L02:սաս|135L02:այնկան|29L02:լավ|null:ե։
+P	hye_for_eng:S0135L02U01	why so good	ինչու այնքան լավ	use tiles=82L02:ինչու|135L02:այնկան|29L02:լավ
+P	hye_for_eng:S0135L02U05	why do you think it's so good	ինչու կարծում ես որ այնքան լավ է։	use tiles=82L02:ինչու|123L01:կարկրում|2L01:ես|null:վոր|135L02:այնկան|29L02:լավ|null:ե։
+P	hye_for_eng:S0135L02U03	that it's so good	որ սա այնքան լավ է։	use tiles=null:վոր|123L02:սաս|135L02:այնկան|29L02:լավ|null:ե։
+P	hye_for_eng:S0135L02U04	I don't know why it's so good	չեմ գիտեմ ինչու սա այնքան լավ է։	use tiles=null:չեմ|59L01:գիտեմ|82L02:ինչու|123L02:սաս|135L02:այնկան|29L02:լավ|null:ե։
+S	S0136	Of course you can ask her because she's my friend.	Իհարկե կարում ես նրա հարչնել վորովհետեվ նա իմ խնամակն ե։
+L	S0136L01	of course	իհարկե	A
+L	S0136L02	her	նրա	A
+P	hye_for_eng:S0136L01B01	of course	իհարկե	tiles=136L01:իհարկե
+P	hye_for_eng:S0136L01B02	of course not	իհարկե չի	tiles=136L01:իհարկե|43L02:չի
+P	hye_for_eng:S0136L01B03	why of course	ինչու իհարկե	tiles=82L02:ինչու|136L01:իհարկե
+P	hye_for_eng:S0136L01U02	of course that's good	իհարկե այն լավ է։	use tiles=136L01:իհարկե|61L02:այն|29L02:լավ|null:ե։
+P	hye_for_eng:S0136L01U05	of course because she's my friend	իհարկե որովհետև նա իմ խնամակն է։	use tiles=136L01:իհարկե|130L02:վորովհետեվ|52L01:նա|126L03:իմ|130L03:խնամակն|null:ե։
+P	hye_for_eng:S0136L01U01	of course you can	իհարկե կարող ես	use tiles=136L01:իհարկե|113L01:կարում|2L01:ես
+P	hye_for_eng:S0136L01U04	of course you can ask	իհարկե կարող ես հարցնել	use tiles=136L01:իհարկե|113L01:կարում|2L01:ես|119L02:հարչնել
+P	hye_for_eng:S0136L01U03	of course she's my friend	իհարկե նա իմ խնամակն է։	use tiles=136L01:իհարկե|52L01:նա|126L03:իմ|130L03:խնամակն|null:ե։
+P	hye_for_eng:S0136L02B01	her	նրա	tiles=136L02:նրա
+P	hye_for_eng:S0136L02B03	why her	ինչու նրա	tiles=82L02:ինչու|136L02:նրա
+P	hye_for_eng:S0136L02B02	not her	չի նրա	tiles=43L02:չի|136L02:նրա
+P	hye_for_eng:S0136L02U05	you can ask her because she's my friend	կարող ես նրա հարցնել որովհետև նա իմ խնամակն է։	use tiles=113L01:կարում|2L01:ես|136L02:նրա|119L02:հարչնել|130L02:վորովհետեվ|52L01:նա|126L03:իմ|130L03:խնամակն|null:ե։
+P	hye_for_eng:S0136L02U06	I want to ask her	ուզում եմ նրա հարցնել	use tiles=1L02:ուզում եմ|136L02:նրա|119L02:հարչնել
+P	hye_for_eng:S0136L02U04	of course you can ask her	իհարկե կարող ես նրա հարցնել	use tiles=136L01:իհարկե|113L01:կարում|2L01:ես|136L02:նրա|119L02:հարչնել
+P	hye_for_eng:S0136L02U02	you can ask her	կարող ես նրա հարցնել	use tiles=113L01:կարում|2L01:ես|136L02:նրա|119L02:հարչնել
+S	S0137	It's more important to talk often than to be perfect.	Ավելի կազմակարապ ե հաշիվ խոսել կան կատակ լինել։
+L	S0137L01	crucial	կազմակարապ	A comps=
+L	S0137L02	frequently	հաշիվ	A comps=
+L	S0137L03	perfect	կատակ	A comps=
+P	hye_for_eng:S0137L01B03	it's more important	ավելի կազմակարապ է	tiles=23L02:ավելի|137L01:կազմակարապ|null:ե
+P	hye_for_eng:S0137L01B02	more important	ավելի կազմակարապ	tiles=23L02:ավելի|137L01:կազմակարապ
+P	hye_for_eng:S0137L01B01	crucial	կազմակարապ	tiles=137L01:կազմակարապ
+P	hye_for_eng:S0137L01U02	I think it's important	ես կարծում եմ որ կազմակարապ է	use tiles=2L01:ես|null:կածում|129L01:եմ|null:վոր|137L01:կազմակարապ|null:ե
+P	hye_for_eng:S0137L01U05	do you think that's important?	դու կարծում ես որ կազմակարապ է?	use tiles=11L02:դու|null:կածում|2L01:ես|null:վոր|137L01:կազմակարապ|null:ե?
+P	hye_for_eng:S0137L01U01	it's more important to speak	ավելի կազմակարապ է խոսել	use tiles=23L02:ավելի|137L01:կազմակարապ|null:ե|1L03:խոսել
+P	hye_for_eng:S0137L01U06	I think speaking is more important	ես կարծում եմ որ խոսել ավելի կազմակարապ է	use tiles=2L01:ես|null:կածում|129L01:եմ|null:վոր|1L03:խոսել|23L02:ավելի|137L01:կազմակարապ|null:ե
+P	hye_for_eng:S0137L01U03	I think it's more important to speak	ես կարծում եմ որ ավելի կազմակարապ է խոսել	use tiles=2L01:ես|null:կածում|129L01:եմ|null:վոր|23L02:ավելի|137L01:կազմակարապ|null:ե|1L03:խոսել
+P	hye_for_eng:S0137L02B03	more important to speak frequently	ավելի կազմակարապ է հաշիվ խոսել հիմա	tiles=23L02:ավելի|137L01:կազմակարապ|null:ե|137L02:հաշիվ|1L03:խոսել|1L06:հիմա
+P	hye_for_eng:S0137L02B02	talk often	հաշիվ խոսել	tiles=137L02:հաշիվ|1L03:խոսել
+P	hye_for_eng:S0137L02B01	frequently	հաշիվ	tiles=137L02:հաշիվ
+P	hye_for_eng:S0137L02U03	I want to speak often	ես ուզում եմ հաշիվ խոսել	use tiles=2L01:ես|1L02:ուզում եմ|137L02:հաշիվ|1L03:խոսել
+P	hye_for_eng:S0137L02U05	I need to speak more often	պետք է ավելի հաշիվ խոսել	use tiles=null:պետկ|null:ե|23L02:ավելի|137L02:հաշիվ|1L03:խոսել
+P	hye_for_eng:S0137L02U01	it's more important to speak often	ավելի կազմակարապ է հաշիվ խոսել	use tiles=23L02:ավելի|137L01:կազմակարապ|null:ե|137L02:հաշիվ|1L03:խոսել
+P	hye_for_eng:S0137L02U04	do you think it's important to speak often?	դու կարծում ես որ կազմակարապ է հաշիվ խոսել?	use tiles=11L02:դու|null:կածում|2L01:ես|null:վոր|137L01:կազմակարապ|null:ե|137L02:հաշիվ|1L03:խոսել|null:?
+P	hye_for_eng:S0137L02U06	I think it's good to speak often	ես կարծում եմ որ լավ է հաշիվ խոսել	use tiles=2L01:ես|null:կածում|129L01:եմ|null:վոր|29L02:լավ|null:ե|137L02:հաշիվ|1L03:խոսել
+P	hye_for_eng:S0137L02U02	I think speaking often is important	ես կարծում եմ որ հաշիվ խոսել կազմակարապ է	use tiles=2L01:ես|null:կածում|129L01:եմ|null:վոր|137L02:հաշիվ|1L03:խոսել|137L01:կազմակարապ|null:ե
+P	hye_for_eng:S0137L03B01	perfect	կատակ	tiles=137L03:կատակ
+P	hye_for_eng:S0137L03B02	to be perfect	կատակ լինել	tiles=137L03:կատակ|11L01:լինել
+P	hye_for_eng:S0137L03B03	than to be perfect	կան կատակ լինել	tiles=42L02:կան|137L03:կատակ|11L01:լինել
+P	hye_for_eng:S0137L03U03	I want to be perfect	ես ուզում եմ կատակ լինել	use tiles=2L01:ես|1L02:ուզում եմ|137L03:կատակ|11L01:լինել
+P	hye_for_eng:S0137L03U01	it's more important to speak often than to be perfect	ավելի կազմակարապ է հաշիվ խոսել կան կատակ լինել	use tiles=23L02:ավելի|137L01:կազմակարապ|null:ե|137L02:հաշիվ|1L03:խոսել|42L02:կան|137L03:կատակ|11L01:լինել
+P	hye_for_eng:S0137L03U02	I think speaking is more important than being perfect	ես կարծում եմ որ խոսել ավելի կազմակարապ է կան կատակ լինել	use tiles=2L01:ես|null:կածում|129L01:եմ|null:վոր|1L03:խոսել|23L02:ավելի|137L01:կազմակարապ|null:ե|42L02:կան|137L03:կատակ|11L01:լինել
+P	hye_for_eng:S0137L03U05	I don't think you need to be perfect	ես կարծում եմ որ չի պետք է կատակ լինել	use tiles=2L01:ես|null:կածում|129L01:եմ|null:վոր|43L02:չի|null:պետկ|null:ե|137L03:կատակ|11L01:լինել
+P	hye_for_eng:S0137L03U06	I think it's more important to speak often than to be perfect	ես կարծում եմ որ ավելի կազմակարապ է հաշիվ խոսել կան կատակ լինել	use tiles=2L01:ես|null:կածում|129L01:եմ|null:վոր|23L02:ավելի|137L01:կազմակարապ|null:ե|137L02:հաշիվ|1L03:խոսել|42L02:կան|137L03:կատակ|11L01:լինել
+P	hye_for_eng:S0137L03U04	do you think it's important to be perfect?	դու կարծում ես որ կազմակարապ է կատակ լինել?	use tiles=11L02:դու|null:կածում|2L01:ես|null:վոր|137L01:կազմակարապ|null:ե|137L03:կատակ|11L01:լինել|null:?
+S	S0138	This was where my friend wanted to meet us.	Սաս տեղը եր վոր իմ խնամակը ուզում եր մենք հետ հանդիպենալ։
+L	S0138L01	which	վոր	A	CLIP=որ
+L	S0138L02	place	տեղը	A
+L	S0138L03	friend	խնամակը	A repeat
+L	S0138L04	to meet	հանդիպենալ	A repeat
+P	hye_for_eng:S0138L01B03	I know which one I wanted	Գիտեմ որ ուզեի	tiles=59L01:Գիտեմ|138L01:վոր|30L02:ուզեի
+P	hye_for_eng:S0138L01B01	which	որ	tiles=138L01:վոր
+P	hye_for_eng:S0138L01B02	I know which	Գիտեմ որ	tiles=59L01:Գիտեմ|138L01:վոր
+P	hye_for_eng:S0138L01U04	I know which one he wanted	Գիտեմ որ նա ուզում էր	use tiles=59L01:Գիտեմ|138L01:վոր|52L01:նա|127L01:ուզում|52L02:եր
+P	hye_for_eng:S0138L01U03	he said which one he wanted	նա ասել որ ուզում էր	use tiles=52L01:նա|4L01:ասել|138L01:վոր|127L01:ուզում|52L02:եր
+P	hye_for_eng:S0138L01U02	I know which one I wanted to find	Գիտեմ որ ուզեի գտել	use tiles=59L01:Գիտեմ|138L01:վոր|30L02:ուզեի|null:գտել
+P	hye_for_eng:S0138L01U05	he knew which one we wanted	նա գիտեր որ մենք ուզում էինք	use tiles=52L01:նա|105L03:գիտեր|138L01:վոր|111L01:մենք|127L01:ուզում|118L03:եինք
+P	hye_for_eng:S0138L02B03	I wanted to go to that place	ուզեի գնալ Սա տեղը	tiles=30L02:ուզեի|25L01:գնալ|123L02:Սաս|138L02:տեղը
+P	hye_for_eng:S0138L02B02	this was the place	Սա տեղը էր	tiles=123L02:Սաս|138L02:տեղը|52L02:եր
+P	hye_for_eng:S0138L02B01	place	տեղը	tiles=138L02:տեղը
+P	hye_for_eng:S0138L02U01	I know this was the place	Գիտեմ որ Սա տեղը էր	use tiles=59L01:Գիտեմ|138L01:վոր|123L02:Սաս|138L02:տեղը|52L02:եր
+P	hye_for_eng:S0138L02U05	this was the place which he wanted	Սա տեղը էր որ նա ուզում էր	use tiles=123L02:Սաս|138L02:տեղը|52L02:եր|138L01:վոր|52L01:նա|127L01:ուզում|52L02:եր
+P	hye_for_eng:S0138L02U02	he said this was the place	նա ասել որ Սա տեղը էր	use tiles=52L01:նա|4L01:ասել|138L01:վոր|123L02:Սաս|138L02:տեղը|52L02:եր
+P	hye_for_eng:S0138L02U03	he knew which place it was	նա գիտեր որ Սա տեղը էր	use tiles=52L01:նա|105L03:գիտեր|138L01:վոր|123L02:Սաս|138L02:տեղը|52L02:եր
+P	hye_for_eng:S0138L02U04	he wanted to find this place	նա ուզում էր գտել Սա տեղը	use tiles=52L01:նա|127L01:ուզում|52L02:եր|null:գտել|123L02:Սաս|138L02:տեղը
+P	hye_for_eng:S0138L03B02	my friend wanted	իմ խնամակը ուզում էր	tiles=126L03:իմ|138L03:խնամակը|127L01:ուզում|52L02:եր
+P	hye_for_eng:S0138L03U02	my friend knew which place it was	իմ խնամակը գիտեր որ Սա տեղը էր	use tiles=126L03:իմ|138L03:խնամակը|105L03:գիտեր|138L01:վոր|123L02:Սաս|138L02:տեղը|52L02:եր
+P	hye_for_eng:S0138L03U01	he wanted to help my friend	նա ուզում էր օգնել իմ խնամակը	use tiles=52L01:նա|127L01:ուզում|52L02:եր|62L01:ոգնել|126L03:իմ|138L03:խնամակը
+P	hye_for_eng:S0138L03U03	my friend wanted to find that place	իմ խնամակը ուզում էր գտել Սա տեղը	use tiles=126L03:իմ|138L03:խնամակը|127L01:ուզում|52L02:եր|null:գտել|123L02:Սաս|138L02:տեղը
+P	hye_for_eng:S0138L03U04	I know my friend wanted that	Գիտեմ որ իմ խնամակը ուզում էր Սա	use tiles=59L01:Գիտեմ|138L01:վոր|126L03:իմ|138L03:խնամակը|127L01:ուզում|52L02:եր|123L02:Սաս
+P	hye_for_eng:S0138L03U05	this was where my friend wanted	Սա տեղը էր որ իմ խնամակը ուզում էր	use tiles=123L02:Սաս|138L02:տեղը|52L02:եր|138L01:վոր|126L03:իմ|138L03:խնամակը|127L01:ուզում|52L02:եր
+P	hye_for_eng:S0138L04B02	I wanted to meet my friend	ուզեի հանդիպել իմ խնամակը	tiles=30L02:ուզեի|138L04:հանդիպենալ|126L03:իմ|138L03:խնամակը
+P	hye_for_eng:S0138L04U04	this was where we wanted to meet	Սա տեղը էր որ մենք ուզում էինք հանդիպել	use tiles=123L02:Սաս|138L02:տեղը|52L02:եր|138L01:վոր|111L01:մենք|127L01:ուզում|118L03:եինք|138L04:հանդիպենալ
+P	hye_for_eng:S0138L04U03	I know she wanted to meet us	Գիտեմ որ ուզում էր մենք հետ հանդիպել	use tiles=59L01:Գիտեմ|138L01:վոր|127L01:ուզում|52L02:եր|111L01:մենք|31L02:հետ|138L04:հանդիպենալ
+P	hye_for_eng:S0138L04U02	my friend wanted to meet him	իմ խնամակը ուզում էր նա հետ հանդիպել	use tiles=126L03:իմ|138L03:խնամակը|127L01:ուզում|52L02:եր|52L01:նա|31L02:հետ|138L04:հանդիպենալ
+P	hye_for_eng:S0138L04U05	this was where my friend wanted to meet us	Սա տեղը էր որ իմ խնամակը ուզում էր մենք հետ հանդիպել	use tiles=123L02:Սաս|138L02:տեղը|52L02:եր|138L01:վոր|126L03:իմ|138L03:խնամակը|127L01:ուզում|52L02:եր|111L01:մենք|31L02:հետ|138L04:հանդիպենալ
+S	S0139	I'm sorry that I need to leave so early.	Ափսոս եմ վոր պետք ե այնկան արկունակ գնալ։		CLIP=Աֆսոս եմ վոր պետք ե այնկան արկունակ գնալ։
+L	S0139L01	sorry	ափսոս	A
+L	S0139L02	early	արկունակ	A
+P	hye_for_eng:S0139L01B02	I'm sorry	ափսոս եմ	tiles=139L01:ափսոս|129L01:եմ
+P	hye_for_eng:S0139L01B03	not sorry	չի ափսոս	tiles=43L02:չի|139L01:ափսոս
+P	hye_for_eng:S0139L01B01	sorry	ափսոս	tiles=139L01:ափսոս
+P	hye_for_eng:S0139L01U03	I'm so sorry	այնքան ափսոս եմ	use tiles=135L02:այնկան|139L01:ափսոս|129L01:եմ
+P	hye_for_eng:S0139L01U01	why sorry	ինչու ափսոս	use tiles=82L02:ինչու|139L01:ափսոս
+P	hye_for_eng:S0139L01U04	I'm sorry that I need to go	ափսոս եմ որ պետք է գնալ	use tiles=139L01:ափսոս|129L01:եմ|138L01:վոր|59L02:պետք|null:ե|25L01:գնալ
+P	hye_for_eng:S0139L01U02	I'm sorry that	ափսոս եմ որ	use tiles=139L01:ափսոս|129L01:եմ|138L01:վոր
+P	hye_for_eng:S0139L02B02	not early	չի արկունակ	tiles=43L02:չի|139L02:արկունակ
+P	hye_for_eng:S0139L02B01	early	արկունակ	tiles=139L02:արկունակ
+P	hye_for_eng:S0139L02B03	so early	այնքան արկունակ	tiles=135L02:այնկան|139L02:արկունակ
+P	hye_for_eng:S0139L02U03	I need to leave so early	պետք է այնքան արկունակ գնալ	use tiles=59L02:պետք|null:ե|135L02:այնկան|139L02:արկունակ|25L01:գնալ
+P	hye_for_eng:S0139L02U05	I'm sorry I need to leave so early	ափսոս եմ որ պետք է այնքան արկունակ գնալ	use tiles=139L01:ափսոս|129L01:եմ|138L01:վոր|59L02:պետք|null:ե|135L02:այնկան|139L02:արկունակ|25L01:գնալ
+P	hye_for_eng:S0139L02U04	I'm sorry that's so early	ափսոս եմ որ այնքան արկունակ է։	use tiles=139L01:ափսոս|129L01:եմ|138L01:վոր|135L02:այնկան|139L02:արկունակ|null:ե։
+P	hye_for_eng:S0139L02U02	why so early	ինչու այնքան արկունակ	use tiles=82L02:ինչու|135L02:այնկան|139L02:արկունակ
+P	hye_for_eng:S0139L02U01	leave so early	այնքան արկունակ գնալ	use tiles=135L02:այնկան|139L02:արկունակ|25L01:գնալ
+S	S0140	I'm sorry that I can't see what you're trying to show me.	Ափսոս եմ վոր չի եմ կարում տեսնել ինչ վոր փորձում ես ինձ ցույցնել։		CLIP=Աֆսոս եմ վոր չի եմ կարում տեսնել ինչ վոր փորժում ես ինդս ցույցնել։
+L	S0140L01	trying	փորձում	A
+L	S0140L02	me	ինձ	A
+L	S0140L03	trying to show me	ցույցնել	A
+P	hye_for_eng:S0140L01B01	trying	փորձում	tiles=140L01:փորձում
+P	hye_for_eng:S0140L01B02	I am trying	փորձում եմ	tiles=140L01:փորձում|129L01:եմ
+P	hye_for_eng:S0140L01B03	you are trying	փորձում ես	tiles=140L01:փորձում|2L01:ես
+P	hye_for_eng:S0140L01U01	not trying	չի փորձում	use tiles=43L02:չի|140L01:փորձում
+P	hye_for_eng:S0140L01U03	I'm trying to see	փորձում եմ տեսնել	use tiles=140L01:փորձում|129L01:եմ|107L01:տեսնել
+P	hye_for_eng:S0140L01U02	why trying	ինչու փորձում	use tiles=82L02:ինչու|140L01:փորձում
+P	hye_for_eng:S0140L01U04	you are trying to see	փորձում ես տեսնել	use tiles=140L01:փորձում|2L01:ես|107L01:տեսնել
+P	hye_for_eng:S0140L02B02	not me	չի ինձ	tiles=43L02:չի|140L02:ինձ
+P	hye_for_eng:S0140L02B03	that was for me	այն ինձ	tiles=61L02:այն|140L02:ինձ
+P	hye_for_eng:S0140L02B01	me	ինձ	tiles=140L02:ինձ
+P	hye_for_eng:S0140L02U02	I'm sorry for me	ափսոս եմ ինձ	use tiles=139L01:ափսոս|129L01:եմ|140L02:ինձ
+P	hye_for_eng:S0140L02U03	you're trying that with me	փորձում ես ինձ այն	use tiles=140L01:փորձում|2L01:ես|140L02:ինձ|61L02:այն
+P	hye_for_eng:S0140L02U04	you're trying to see me	փորձում ես տեսնել ինձ	use tiles=140L01:փորձում|2L01:ես|107L01:տեսնել|140L02:ինձ
+P	hye_for_eng:S0140L02U05	I can't see what you're doing with me	չեմ կարող տեսնել ինչ որ փորձում ես ինձ	use tiles=null:չեմ|113L01:կարում|107L01:տեսնել|132L02:ինչ|138L01:վոր|140L01:փորձում|2L01:ես|140L02:ինձ
+P	hye_for_eng:S0140L03B02	to show me	ինձ ցույցնել	tiles=140L02:ինձ|140L03:ցույցնել
+P	hye_for_eng:S0140L03B03	why show	ինչու ցույցնել	tiles=82L02:ինչու|140L03:ցույցնել
+P	hye_for_eng:S0140L03B01	to show	ցույցնել	tiles=140L03:ցույցնել
+P	hye_for_eng:S0140L03U03	you're trying to show me	փորձում ես ինձ ցույցնել	use tiles=140L01:փորձում|2L01:ես|140L02:ինձ|140L03:ցույցնել
+P	hye_for_eng:S0140L03U05	I'm sorry I can't see what you're trying to show me	ափսոս եմ որ չեմ կարող տեսնել ինչ որ փորձում ես ինձ ցույցնել	use tiles=139L01:ափսոս|129L01:եմ|138L01:վոր|null:չեմ|113L01:կարում|107L01:տեսնել|132L02:ինչ|138L01:վոր|140L01:փորձում|2L01:ես|140L02:ինձ|140L03:ցույցնել
+P	hye_for_eng:S0140L03U04	I can't see what you're trying to show me	չեմ կարող տեսնել ինչ որ փորձում ես ինձ ցույցնել	use tiles=null:չեմ|113L01:կարում|107L01:տեսնել|132L02:ինչ|138L01:վոր|140L01:փորձում|2L01:ես|140L02:ինձ|140L03:ցույցնել
+P	hye_for_eng:S0140L03U01	you're trying to show	փորձում ես ցույցնել	use tiles=140L01:փորձում|2L01:ես|140L03:ցույցնել
+S	S0141	No problem. Everything is okay.	Խնդիր չի կա։ Ամեն ինչ լավ ե։
+L	S0141L01	there is	կա	A
+L	S0141L02	every	ամեն	A
+P	hye_for_eng:S0141L01B01	is	կա	tiles=141L01:կա
+P	hye_for_eng:S0141L01B02	that's there	դա կա	tiles=116L01:դա|141L01:կա
+P	hye_for_eng:S0141L01U01	there is that	այն կա	use tiles=61L02:այն|141L01:կա
+P	hye_for_eng:S0141L01U02	why is there	ինչու կա	use tiles=82L02:ինչու|141L01:կա
+P	hye_for_eng:S0141L01U04	no problem that's good	խնդիր չի կա լավ	use tiles=134L01:խնդիր|43L02:չի|141L01:կա|29L02:լավ
+P	hye_for_eng:S0141L01U05	why is there no problem	ինչու խնդիր չի կա	use tiles=82L02:ինչու|134L01:խնդիր|43L02:չի|141L01:կա
+P	hye_for_eng:S0141L01U03	no problem	խնդիր չի կա	use tiles=134L01:խնդիր|43L02:չի|141L01:կա
+P	hye_for_eng:S0141L02B01	every	ամեն	tiles=141L02:ամեն
+P	hye_for_eng:S0141L02B02	everything	ամեն ինչ	tiles=141L02:ամեն|132L02:ինչ
+P	hye_for_eng:S0141L02B03	not everything	չի ամեն ինչ	tiles=43L02:չի|141L02:ամեն|132L02:ինչ
+P	hye_for_eng:S0141L02U02	why everything	ինչու ամեն ինչ	use tiles=82L02:ինչու|141L02:ամեն|132L02:ինչ
+P	hye_for_eng:S0141L02U01	everything is there	ամեն ինչ կա	use tiles=141L02:ամեն|132L02:ինչ|141L01:կա
+P	hye_for_eng:S0141L02U04	why is everything good	ինչու ամեն ինչ լավ է։	use tiles=82L02:ինչու|141L02:ամեն|132L02:ինչ|29L02:լավ|null:ե։
+P	hye_for_eng:S0141L02U03	everything is good	ամեն ինչ լավ է։	use tiles=141L02:ամեն|132L02:ինչ|29L02:լավ|null:ե։
+S	S0142	That's very kind of you and I'm grateful to you for helping.	Սաս շատ բարի ե կո կողմից և Ես շնորհակալեմ եմ կեզ ոգնելու համար։		CLIP=Սաս սհատ բարի ե կո կողմից և Ես շնորհակալեմ եմ կեզ ոկնելու համար։
+L	S0142L01	e	ե	A	CLIP=է
+L	S0142L02	kind	բարի	A
+L	S0142L03	from you	կողմից	A
+L	S0142L04	I am grateful	շնորհակալեմ	A
+L	S0142L05	helping	ոգնելու	A	CLIP=օգնելու
+P	hye_for_eng:S0142L01B03	that is very good	Սա շատ լավ է	tiles=123L02:Սաս|13L01:շատ լավ|142L01:ե
+P	hye_for_eng:S0142L01B02	that e	Սա է	tiles=123L02:Սաս|142L01:ե
+P	hye_for_eng:S0142L01B01	e	է	tiles=142L01:ե
+P	hye_for_eng:S0142L01U06	it's interesting	հեչասպաս է	use tiles=null:հեչասպաս|142L01:ե
+P	hye_for_eng:S0142L01U04	you know that is very good	գիտես որ Սա շատ լավ է	use tiles=49L02:գիտես|138L01:վոր|123L02:Սաս|13L01:շատ լավ|142L01:ե
+P	hye_for_eng:S0142L01U01	I know that is good	Գիտեմ որ Սա լավ է	use tiles=59L01:Գիտեմ|138L01:վոր|123L02:Սաս|29L02:լավ|142L01:ե
+P	hye_for_eng:S0142L01U02	he said that is good	նա ասել որ Սա լավ է	use tiles=52L01:նա|4L01:ասել|138L01:վոր|123L02:Սաս|29L02:լավ|142L01:ե
+P	hye_for_eng:S0142L02B02	very kind	շատ բարի	tiles=109L01:շատ|142L02:բարի
+P	hye_for_eng:S0142L02B01	kind	բարի	tiles=142L02:բարի
+P	hye_for_eng:S0142L02B03	that is very kind	Սա շատ բարի է	tiles=123L02:Սաս|109L01:շատ|142L02:բարի|142L01:ե
+P	hye_for_eng:S0142L02U07	she is very kind	նա շատ բարի է	use tiles=52L01:նա|109L01:շատ|142L02:բարի|142L01:ե
+P	hye_for_eng:S0142L02U03	I know that is very kind	Գիտեմ որ Սա շատ բարի է	use tiles=59L01:Գիտեմ|138L01:վոր|123L02:Սաս|109L01:շատ|142L02:բարի|142L01:ե
+P	hye_for_eng:S0142L02U05	I think you are very kind	Ես մտածում եմ որ դու շատ բարի է	use tiles=2L01:Ես|37L03:մտածում|129L01:եմ|138L01:վոր|11L02:դու|109L01:շատ|142L02:բարի|142L01:ե
+P	hye_for_eng:S0142L02U04	I want to be very kind	Ես ուզում եմ շատ բարի լինել	use tiles=2L01:Ես|1L02:ուզում եմ|109L01:շատ|142L02:բարի|11L01:լինել
+P	hye_for_eng:S0142L03B02	your side	քո կողմից	tiles=119L04:կո|142L03:կողմից
+P	hye_for_eng:S0142L03B03	kind of you	բարի է քո կողմից	tiles=142L02:բարի|142L01:ե|119L04:կո|142L03:կողմից
+P	hye_for_eng:S0142L03B01	from you	կողմից	tiles=142L03:կողմից
+P	hye_for_eng:S0142L03U01	that is good of you	Սա լավ է քո կողմից	use tiles=123L02:Սաս|29L02:լավ|142L01:ե|119L04:կո|142L03:կողմից
+P	hye_for_eng:S0142L03U03	I know that is kind of you	Գիտեմ որ Սա բարի է քո կողմից	use tiles=59L01:Գիտեմ|138L01:վոր|123L02:Սաս|142L02:բարի|142L01:ե|119L04:կո|142L03:կողմից
+P	hye_for_eng:S0142L03U02	that is very kind of you	Սա շատ բարի է քո կողմից	use tiles=123L02:Սաս|109L01:շատ|142L02:բարի|142L01:ե|119L04:կո|142L03:կողմից
+P	hye_for_eng:S0142L03U04	you know that is kind of you	գիտես որ Սա բարի է քո կողմից	use tiles=49L02:գիտես|138L01:վոր|123L02:Սաս|142L02:բարի|142L01:ե|119L04:կո|142L03:կողմից
+P	hye_for_eng:S0142L03U05	I think that is very kind of you	Ես մտածում եմ որ Սա շատ բարի է քո կողմից	use tiles=2L01:Ես|37L03:մտածում|129L01:եմ|138L01:վոր|123L02:Սաս|109L01:շատ|142L02:բարի|142L01:ե|119L04:կո|142L03:կողմից
+P	hye_for_eng:S0142L04B02	I am grateful (em)	շնորհակալեմ եմ	tiles=142L04:շնորհակալեմ|129L01:եմ
+P	hye_for_eng:S0142L04B01	I am grateful	շնորհակալեմ	tiles=142L04:շնորհակալեմ
+P	hye_for_eng:S0142L04B03	I am grateful to you	շնորհակալեմ եմ քեզ	tiles=142L04:շնորհակալեմ|129L01:եմ|119L01:կեզ
+P	hye_for_eng:S0142L04U01	I am so grateful	Ես շատ շնորհակալեմ եմ	use tiles=2L01:Ես|109L01:շատ|142L04:շնորհակալեմ|129L01:եմ
+P	hye_for_eng:S0142L04U05	I am grateful and that is very kind of you	շնորհակալեմ եմ և Սա շատ բարի է քո կողմից	use tiles=142L04:շնորհակալեմ|129L01:եմ|110L02:և|123L02:Սաս|109L01:շատ|142L02:բարի|142L01:ե|119L04:կո|142L03:կողմից
+P	hye_for_eng:S0142L04U02	you know I am grateful	գիտես որ շնորհակալեմ եմ	use tiles=49L02:գիտես|138L01:վոր|142L04:շնորհակալեմ|129L01:եմ
+P	hye_for_eng:S0142L04U03	he said he was grateful	նա ասել որ շնորհակալեմ է	use tiles=52L01:նա|4L01:ասել|138L01:վոր|142L04:շնորհակալեմ|142L01:ե
+P	hye_for_eng:S0142L05B03	grateful for helping	շնորհակալեմ եմ օգնելու համար	tiles=142L04:շնորհակալեմ|129L01:եմ|142L05:ոգնելու|109L04:համար
+P	hye_for_eng:S0142L05B02	for helping	օգնելու համար	tiles=142L05:ոգնելու|109L04:համար
+P	hye_for_eng:S0142L05B01	helping	օգնելու	tiles=142L05:ոգնելու
+P	hye_for_eng:S0142L05U01	grateful to you for helping	շնորհակալեմ եմ քեզ օգնելու համար	use tiles=142L04:շնորհակալեմ|129L01:եմ|119L01:կեզ|142L05:ոգնելու|109L04:համար
+P	hye_for_eng:S0142L05U05	I know you are grateful for helping	Գիտեմ որ դու շնորհակալեմ է օգնելու համար	use tiles=59L01:Գիտեմ|138L01:վոր|11L02:դու|142L04:շնորհակալեմ|142L01:ե|142L05:ոգնելու|109L04:համար
+P	hye_for_eng:S0142L05U03	he said he was grateful for helping	նա ասել որ շնորհակալեմ է օգնելու համար	use tiles=52L01:նա|4L01:ասել|138L01:վոր|142L04:շնորհակալեմ|142L01:ե|142L05:ոգնելու|109L04:համար
+P	hye_for_eng:S0142L05U02	you know I am grateful for helping	գիտես որ շնորհակալեմ եմ օգնելու համար	use tiles=49L02:գիտես|138L01:վոր|142L04:շնորհակալեմ|129L01:եմ|142L05:ոգնելու|109L04:համար
+P	hye_for_eng:S0142L05U07	that is very kind of you and I am grateful to you for helping	Սա շատ բարի է քո կողմից և Ես շնորհակալեմ եմ քեզ օգնելու համար	use tiles=123L02:Սաս|109L01:շատ|142L02:բարի|142L01:ե|119L04:կո|142L03:կողմից|110L02:և|2L01:Ես|142L04:շնորհակալեմ|129L01:եմ|119L01:կեզ|142L05:ոգնելու|109L04:համար
+P	hye_for_eng:S0142L05U06	that is very kind and I am grateful for helping	Սա շատ բարի է և շնորհակալեմ եմ օգնելու համար	use tiles=123L02:Սաս|109L01:շատ|142L02:բարի|142L01:ե|110L02:և|142L04:շնորհակալեմ|129L01:եմ|142L05:ոգնելու|109L04:համար
+P	hye_for_eng:S0142L05U04	I am very grateful to you for helping	Ես շատ շնորհակալեմ եմ քեզ օգնելու համար	use tiles=2L01:Ես|109L01:շատ|142L04:շնորհակալեմ|129L01:եմ|119L01:կեզ|142L05:ոգնելու|109L04:համար
+S	S0143	It's the same thing as we were talking about earlier.	Սաս նույնի բանը ե վոր մենք ավելի արկունակ խոսում եինք։
+L	S0143L01	same	նույնի	A
+L	S0143L02	the thing	բանը	A
+P	hye_for_eng:S0143L01B03	the same as this	նույնի սա	tiles=143L01:նույնի|123L02:սաս
+P	hye_for_eng:S0143L01B02	not the same	չի նույնի	tiles=43L02:չի|143L01:նույնի
+P	hye_for_eng:S0143L01B01	same	նույնի	tiles=143L01:նույնի
+P	hye_for_eng:S0143L01U05	the same as earlier	նույնի ավելի արկունակ	use tiles=143L01:նույնի|23L02:ավելի|139L02:արկունակ
+P	hye_for_eng:S0143L01U01	why the same	ինչու նույնի	use tiles=82L02:ինչու|143L01:նույնի
+P	hye_for_eng:S0143L01U02	that's the same	դա նույնի է։	use tiles=116L01:դա|143L01:նույնի|142L01:ե|null:։
+P	hye_for_eng:S0143L01U03	it's the same	սա նույնի է։	use tiles=123L02:սաս|143L01:նույնի|142L01:ե|null:։
+P	hye_for_eng:S0143L02B02	not the thing	չի բանը	tiles=43L02:չի|143L02:բանը
+P	hye_for_eng:S0143L02B03	why the thing	ինչու բանը	tiles=82L02:ինչու|143L02:բանը
+P	hye_for_eng:S0143L02B01	the thing	բանը	tiles=143L02:բանը
+P	hye_for_eng:S0143L02U03	the same thing as earlier	նույնի բանը ավելի արկունակ	use tiles=143L01:նույնի|143L02:բանը|23L02:ավելի|139L02:արկունակ
+P	hye_for_eng:S0143L02U04	the thing we said earlier	բանը որ մենք ավելի արկունակ խոսում էինք	use tiles=143L02:բանը|138L01:վոր|111L01:մենք|23L02:ավելի|139L02:արկունակ|117L03:խոսում|118L03:եինք
+P	hye_for_eng:S0143L02U05	that's the same thing we were talking about	սա նույնի բանը է որ մենք ավելի արկունակ խոսում էինք	use tiles=123L02:սաս|143L01:նույնի|143L02:բանը|142L01:ե|138L01:վոր|111L01:մենք|23L02:ավելի|139L02:արկունակ|117L03:խոսում|118L03:եինք
+P	hye_for_eng:S0143L02U02	it's the same thing	սա նույնի բանը է։	use tiles=123L02:սաս|143L01:նույնի|143L02:բանը|142L01:ե|null:։
+P	hye_for_eng:S0143L02U01	the same thing	նույնի բանը	use tiles=143L01:նույնի|143L02:բանը
+S	S0144	I woke earlier than I wanted to this morning.	Ես արկնածի ավելի արկունակ կան ուզում եիմ այս արևագունը։
+L	S0144L01	woke	արկնածի	A
+L	S0144L02	than	կան	A
+L	S0144L03	I was	եիմ	A
+L	S0144L04	the morning	արևագունը	A
+P	hye_for_eng:S0144L01B01	woke	արկնածի	tiles=144L01:արկնածի
+P	hye_for_eng:S0144L01B03	I did not wake	Ես չի արկնածի	tiles=2L01:Ես|43L02:չի|144L01:արկնածի
+P	hye_for_eng:S0144L01B02	I woke	Ես արկնածի	tiles=2L01:Ես|144L01:արկնածի
+P	hye_for_eng:S0144L01U02	I woke wanting	Ես արկնածի ուզում	use tiles=2L01:Ես|144L01:արկնածի|127L01:ուզում
+P	hye_for_eng:S0144L01U03	I woke early	Ես արկնածի արկունակ	use tiles=2L01:Ես|144L01:արկնածի|139L02:արկունակ
+P	hye_for_eng:S0144L01U05	I woke earlier	Ես արկնածի ավելի արկունակ	use tiles=2L01:Ես|144L01:արկնածի|23L02:ավելի|139L02:արկունակ
+P	hye_for_eng:S0144L01U01	I woke this morning	Ես արկնածի այս	use tiles=2L01:Ես|144L01:արկնածի|126L01:այս
+P	hye_for_eng:S0144L02B01	than	կան	tiles=144L02:կան
+P	hye_for_eng:S0144L02B02	more than	ավելի կան	tiles=23L02:ավելի|144L02:կան
+P	hye_for_eng:S0144L02B03	earlier than	ավելի արկունակ կան	tiles=23L02:ավելի|139L02:արկունակ|144L02:կան
+P	hye_for_eng:S0144L02U02	earlier than this	ավելի արկունակ կան այս	use tiles=23L02:ավելի|139L02:արկունակ|144L02:կան|126L01:այս
+P	hye_for_eng:S0144L02U05	why woke earlier than	ինչու արկնածի ավելի արկունակ կան	use tiles=82L02:ինչու|144L01:արկնածի|23L02:ավելի|139L02:արկունակ|144L02:կան
+P	hye_for_eng:S0144L02U01	I woke more than	Ես արկնածի ավելի կան	use tiles=2L01:Ես|144L01:արկնածի|23L02:ավելի|144L02:կան
+P	hye_for_eng:S0144L02U04	I woke earlier than	Ես արկնածի ավելի արկունակ կան	use tiles=2L01:Ես|144L01:արկնածի|23L02:ավելի|139L02:արկունակ|144L02:կան
+P	hye_for_eng:S0144L02U03	earlier than I wanted	ավելի արկունակ կան ուզում	use tiles=23L02:ավելի|139L02:արկունակ|144L02:կան|127L01:ուզում
+P	hye_for_eng:S0144L03B03	I was wanting	Ես ուզում էի	tiles=2L01:Ես|127L01:ուզում|144L03:եիմ
+P	hye_for_eng:S0144L03B02	I wanted	ուզում էի	tiles=127L01:ուզում|144L03:եիմ
+P	hye_for_eng:S0144L03U05	I wanted to wake earlier	ուզում էի արկնածի ավելի արկունակ	use tiles=127L01:ուզում|144L03:եիմ|144L01:արկնածի|23L02:ավելի|139L02:արկունակ
+P	hye_for_eng:S0144L03U03	I was wanting more	Ես ուզում էի ավելի	use tiles=2L01:Ես|127L01:ուզում|144L03:եիմ|23L02:ավելի
+P	hye_for_eng:S0144L03U02	I was not wanting	Ես չի ուզում էի	use tiles=2L01:Ես|43L02:չի|127L01:ուզում|144L03:եիմ
+P	hye_for_eng:S0144L03U01	than I wanted	կան ուզում էի	use tiles=144L02:կան|127L01:ուզում|144L03:եիմ
+P	hye_for_eng:S0144L03U04	I wanted to wake early	ուզում էի արկնածի արկունակ	use tiles=127L01:ուզում|144L03:եիմ|144L01:արկնածի|139L02:արկունակ
+P	hye_for_eng:S0144L04B03	I woke this morning	Ես արկնածի այս արևագունը	tiles=2L01:Ես|144L01:արկնածի|126L01:այս|144L04:արևագունը
+P	hye_for_eng:S0144L04B01	the morning	արևագունը	tiles=144L04:արևագունը
+P	hye_for_eng:S0144L04B02	this morning	այս արևագունը	tiles=126L01:այս|144L04:արևագունը
+P	hye_for_eng:S0144L04U03	we woke early this morning	մենք արկնածի արկունակ այս արևագունը	use tiles=111L01:մենք|144L01:արկնածի|139L02:արկունակ|126L01:այս|144L04:արևագունը
+P	hye_for_eng:S0144L04U01	this morning I woke	այս արևագունը Ես արկնածի	use tiles=126L01:այս|144L04:արևագունը|2L01:Ես|144L01:արկնածի
+P	hye_for_eng:S0144L04U04	I woke earlier this morning	Ես արկնածի ավելի արկունակ այս արևագունը	use tiles=2L01:Ես|144L01:արկնածի|23L02:ավելի|139L02:արկունակ|126L01:այս|144L04:արևագունը
+P	hye_for_eng:S0144L04U05	I woke earlier than I wanted this morning	Ես արկնածի ավելի արկունակ կան ուզում էի այս արևագունը	use tiles=2L01:Ես|144L01:արկնածի|23L02:ավելի|139L02:արկունակ|144L02:կան|127L01:ուզում|118L01:եիմ|126L01:այս|144L04:արևագունը
+P	hye_for_eng:S0144L04U02	wanting to wake this morning	ուզում էի արկնածի այս արևագունը	use tiles=127L01:ուզում|118L01:եիմ|144L01:արկնածի|126L01:այս|144L04:արևագունը
+S	S0145	Why are you not happy any more?	Ինչու չի ես ավելի ուշատ։
+L	S0145L01	why	ինչու	A repeat
+L	S0145L02	pleased	ուշատ	A repeat
+S	S0146	Nothing seems to be working since we tried to fix it.	Վոչ ինչ չի աշխատում երբ մենք փորձեծինկ ներողել։		CLIP=Վոչ ինչ չի աշխատում երբ մենք փորժեծինկ ներողել։
+L	S0146L01	we tried	փորձեծինկ	A	CLIP=փորձեցինք
+L	S0146L02	to fix	ներողել	A
+P	hye_for_eng:S0146L01B03	since we tried	երբ մենք փորձեցինք	tiles=55L02:երբ|111L01:մենք|146L01:փորձեծինկ
+P	hye_for_eng:S0146L01B01	we tried	փորձեցինք	tiles=146L01:փորձեծինկ
+P	hye_for_eng:S0146L01B02	when we tried	երբ փորձեցինք	tiles=55L02:երբ|146L01:փորձեծինկ
+P	hye_for_eng:S0146L01U02	we tried and it's not working	փորձեցինք և չի աշխատում	use tiles=146L01:փորձեծինկ|110L02:և|43L02:չի|133L03:աշխատում
+P	hye_for_eng:S0146L01U05	we tried but it's not working	մենք փորձեցինք բայց չի աշխատում	use tiles=111L01:մենք|146L01:փորձեծինկ|41L03:բայց|43L02:չի|133L03:աշխատում
+P	hye_for_eng:S0146L01U01	we tried to speak	մենք փորձեցինք խոսել	use tiles=111L01:մենք|146L01:փորձեծինկ|null:խոսալ
+P	hye_for_eng:S0146L01U04	when we tried to learn	երբ մենք փորձեցինք սովորել	use tiles=55L02:երբ|111L01:մենք|146L01:փորձեծինկ|2L02:սովորել
+P	hye_for_eng:S0146L02B03	we tried to fix it	մենք փորձեցինք ներողել	tiles=111L01:մենք|146L01:փորձեծինկ|146L02:ներողել
+P	hye_for_eng:S0146L02B02	tried to fix	փորձեցինք ներողել	tiles=146L01:փորձեծինկ|146L02:ներողել
+P	hye_for_eng:S0146L02B01	to fix	ներողել	tiles=146L02:ներողել
+P	hye_for_eng:S0146L02U01	when we tried to fix it	երբ մենք փորձեցինք ներողել	use tiles=55L02:երբ|111L01:մենք|146L01:փորձեծինկ|146L02:ներողել
+P	hye_for_eng:S0146L02U02	I want to try to fix it	Ես ուզում եմ ներողել փորձել	use tiles=2L01:Ես|1L02:ուզում եմ|146L02:ներողել|7L01:փորձել
+P	hye_for_eng:S0146L02U05	we tried to fix it but it's not working	մենք փորձեցինք ներողել բայց չի աշխատում	use tiles=111L01:մենք|146L01:փորձեծինկ|146L02:ներողել|41L03:բայց|43L02:չի|133L03:աշխատում
+P	hye_for_eng:S0146L02U06	nothing seems to be working since we tried to fix it	Ոչ ինչ չի աշխատում երբ մենք փորձեցինք ներողել	use tiles=96L01:Վոչ|132L02:ինչ|43L02:չի|133L03:աշխատում|55L02:երբ|111L01:մենք|146L01:փորձեծինկ|146L02:ներողել
+S	S0147	She was very kind when she saw me feeling nervous.	Նա շատ բարի եր երբ տեսավ վոր կորվում եմ։		CLIP=Նա սհատ բարի եր երբ տեսավ վոր կորվում եմ։
+L	S0147L01	she saw	տեսավ	A
+L	S0147L02	feeling nervous	կորվում	A
+P	hye_for_eng:S0147L01B03	she saw me	նա տեսավ ինձ	tiles=52L01:նա|147L01:տեսավ|140L02:ինձ
+P	hye_for_eng:S0147L01B01	she saw	տեսավ	tiles=147L01:տեսավ
+P	hye_for_eng:S0147L01B02	when she saw	երբ տեսավ	tiles=55L02:երբ|147L01:տեսավ
+P	hye_for_eng:S0147L01U02	I know she saw me	Գիտեմ որ նա տեսավ ինձ	use tiles=59L01:Գիտեմ|138L01:վոր|52L01:նա|147L01:տեսավ|140L02:ինձ
+P	hye_for_eng:S0147L01U03	she saw that I wanted to speak	նա տեսավ որ ուզում եմ խոսել	use tiles=52L01:նա|147L01:տեսավ|138L01:վոր|1L02:ուզում եմ|1L03:խոսել
+P	hye_for_eng:S0147L01U04	when she saw me she was very kind	երբ նա տեսավ ինձ շատ բարի էր	use tiles=55L02:երբ|52L01:նա|147L01:տեսավ|140L02:ինձ|109L01:շատ|142L02:բարի|52L02:եր
+P	hye_for_eng:S0147L01U05	when she saw me she was kind	երբ տեսավ ինձ նա շատ բարի էր	use tiles=55L02:երբ|147L01:տեսավ|140L02:ինձ|52L01:նա|109L01:շատ|142L02:բարի|52L02:եր
+P	hye_for_eng:S0147L02B02	feeling nervous (em)	կորվում եմ	tiles=147L02:կորվում|129L01:եմ
+P	hye_for_eng:S0147L02B01	feeling nervous	կորվում	tiles=147L02:կորվում
+P	hye_for_eng:S0147L02B03	I'm feeling nervous	Ես կորվում եմ	tiles=2L01:Ես|147L02:կորվում|129L01:եմ
+P	hye_for_eng:S0147L02U04	when I'm feeling nervous I want to speak	երբ կորվում եմ ուզում եմ խոսել	use tiles=55L02:երբ|147L02:կորվում|129L01:եմ|1L02:ուզում եմ|1L03:խոսել
+P	hye_for_eng:S0147L02U01	saw me feeling nervous	տեսավ որ կորվում եմ	use tiles=147L01:տեսավ|138L01:վոր|147L02:կորվում|129L01:եմ
+P	hye_for_eng:S0147L02U02	she saw that I was feeling nervous	նա տեսավ որ կորվում եմ	use tiles=52L01:նա|147L01:տեսավ|138L01:վոր|147L02:կորվում|129L01:եմ
+P	hye_for_eng:S0147L02U05	I know she saw me feeling nervous	Գիտեմ որ նա տեսավ որ կորվում եմ	use tiles=59L01:Գիտեմ|138L01:վոր|52L01:նա|147L01:տեսավ|138L01:վոր|147L02:կորվում|129L01:եմ
+P	hye_for_eng:S0147L02U06	she was very kind when she saw me feeling nervous	Նա շատ բարի էր երբ տեսավ որ կորվում եմ	use tiles=52L01:Նա|109L01:շատ|142L02:բարի|52L02:եր|55L02:երբ|147L01:տեսավ|138L01:վոր|147L02:կորվում|129L01:եմ
+S	S0148	He wasn't very patient when I couldn't answer.	Նա շատ ամբերդագան չի եր երբ չի կարում եիմ պատասխանել։		CLIP=Նա սհատ ամբերդագան չի եր երբ չի կարում եիմ պատասխանել։
+L	S0148L01	patient	ամբերդագան	A comps=
+L	S0148L02	I was unable	չի կարում եիմ	M comps=	CLIP=չի կարող էի
+L	S0148L03	to reply	պատասխանել	A comps=
+P	hye_for_eng:S0148L01B03	very patient	շատ ամբերդագան	tiles=109L01:շատ|148L01:ամբերդագան
+P	hye_for_eng:S0148L01B01	patient	ամբերդագան	tiles=148L01:ամբերդագան
+P	hye_for_eng:S0148L01B02	not patient	չի ամբերդագան	tiles=43L02:չի|148L01:ամբերդագան
+P	hye_for_eng:S0148L01U03	do you think he is patient?	կարծում ես որ Նա ամբերդագան է?	use tiles=null:կարծում|2L01:ես|138L01:վոր|52L01:Նա|148L01:ամբերդագան|142L01:ե|null:?
+P	hye_for_eng:S0148L01U04	he wasn't very patient	Նա շատ ամբերդագան չէր	use tiles=52L01:Նա|109L01:շատ|148L01:ամբերդագան|43L02:չի|52L02:եր
+P	hye_for_eng:S0148L01U01	I think he is patient	կարծում եմ որ Նա ամբերդագան է	use tiles=47L01:կարծում եմ|138L01:վոր|52L01:Նա|148L01:ամբերդագան|142L01:ե
+P	hye_for_eng:S0148L01U05	I think being patient is very good	կարծում եմ որ շատ լավ է ամբերդագան	use tiles=47L01:կարծում եմ|138L01:վոր|13L01:շատ լավ|142L01:ե|148L01:ամբերդագան
+P	hye_for_eng:S0148L02B03	patient when I was unable	ամբերդագան չէր երբ չի կարող էի	tiles=148L01:ամբերդագան|43L02:չի|52L02:եր|55L02:երբ|148L02:չի կարում եիմ
+P	hye_for_eng:S0148L02B01	I was unable	չի կարող էի	tiles=148L02:չի կարում եիմ
+P	hye_for_eng:S0148L02B02	when I was unable	երբ չի կարող էի	tiles=55L02:երբ|148L02:չի կարում եիմ
+P	hye_for_eng:S0148L02U03	do you think I was unable?	կարծում ես որ չի կարող էի?	use tiles=null:կարծում|2L01:ես|138L01:վոր|148L02:չի կարում եիմ|null:?
+P	hye_for_eng:S0148L02U06	I think I was unable to do it well	կարծում եմ որ չի կարող էի լավ	use tiles=47L01:կարծում եմ|138L01:վոր|148L02:չի կարում եիմ|29L02:լավ
+P	hye_for_eng:S0148L02U01	I was unable to do it	չի կարող էի մի բան	use tiles=148L02:չի կարում եիմ|4L02:մի բան
+P	hye_for_eng:S0148L02U04	I think I was unable to do something good	կարծում եմ որ չի կարող էի մի բան լավ	use tiles=47L01:կարծում եմ|138L01:վոր|148L02:չի կարում եիմ|4L02:մի բան|29L02:լավ
+P	hye_for_eng:S0148L02U05	he wasn't patient when I was unable	Նա շատ ամբերդագան չէր երբ չի կարող էի	use tiles=52L01:Նա|109L01:շատ|148L01:ամբերդագան|43L02:չի|52L02:եր|55L02:երբ|148L02:չի կարում եիմ
+P	hye_for_eng:S0148L02U02	when I was unable it was not good	երբ չի կարող էի չի լավ էր	use tiles=55L02:երբ|148L02:չի կարում եիմ|43L02:չի|29L02:լավ|52L02:եր
+P	hye_for_eng:S0148L03B02	unable to reply	չի կարող էի պատասխանել	tiles=148L02:չի կարում եիմ|148L03:պատասխանել
+P	hye_for_eng:S0148L03B03	when I was unable to reply	երբ չի կարող էի պատասխանել	tiles=55L02:երբ|148L02:չի կարում եիմ|148L03:պատասխանել
+P	hye_for_eng:S0148L03B01	to reply	պատասխանել	tiles=148L03:պատասխանել
+P	hye_for_eng:S0148L03U02	I want to reply	ուզում եմ պատասխանել	use tiles=1L02:ուզում եմ|148L03:պատասխանել
+P	hye_for_eng:S0148L03U06	I can reply now	կարող եմ պատասխանել հիմա	use tiles=null:կարող|129L01:եմ|148L03:պատասխանել|1L06:հիմա
+P	hye_for_eng:S0148L03U04	do you want to reply?	ուզում ես պատասխանել?	use tiles=20L01:ուզում ես|148L03:պատասխանել|null:?
+P	hye_for_eng:S0148L03U03	I think I can reply	կարծում եմ որ կարող եմ պատասխանել	use tiles=47L01:կարծում եմ|10L03:վոր կարող եմ|148L03:պատասխանել
+P	hye_for_eng:S0148L03U05	I think replying is very good	կարծում եմ որ շատ լավ է պատասխանել	use tiles=47L01:կարծում եմ|138L01:վոր|13L01:շատ լավ|142L01:ե|148L03:պատասխանել
+P	hye_for_eng:S0148L03U01	he wasn't very patient when I couldn't answer	Նա շատ ամբերդագան չէր երբ չի կարող էի պատասխանել	use tiles=52L01:Նա|109L01:շատ|148L01:ամբերդագան|43L02:չի|52L02:եր|55L02:երբ|148L02:չի կարում եիմ|148L03:պատասխանել
+S	S0149	This isn't very difficult, so I hope you'll finish soon.	Սաս շատ դժվար չի ե, հույս եմ ունեմ վոր շտով ավարտես։		CLIP=Սաս սհատ դժվար չի ե, հույս եմ ունեմ վոր շտով ավարտես։
+L	S0149L01	dzhvar	դժվար	A comps=
+L	S0149L02	I hope	հույս եմ ունեմ	M comps=
+L	S0149L03	soon	շտով	A comps=	CLIP=շուտով
+L	S0149L04	you'll finish	ավարտես	A comps=
+P	hye_for_eng:S0149L01B03	this isn't very dzhvar	Սա շատ դժվար չէ	tiles=123L02:Սաս|109L01:շատ|149L01:դժվար|43L02:չի|142L01:ե
+P	hye_for_eng:S0149L01B01	dzhvar	դժվար	tiles=149L01:դժվար
+P	hye_for_eng:S0149L01B02	not dzhvar	չի դժվար	tiles=43L02:չի|149L01:դժվար
+P	hye_for_eng:S0149L01U05	I can do something not dzhvar now	կարող եմ մի բան չի դժվար հիմա	use tiles=null:կարող|129L01:եմ|4L02:մի բան|43L02:չի|149L01:դժվար|1L06:հիմա
+P	hye_for_eng:S0149L01U06	I think this is not dzhvar	կարծում եմ որ Սա չի դժվար է	use tiles=47L01:կարծում եմ|138L01:վոր|123L02:Սաս|43L02:չի|149L01:դժվար|142L01:ե
+P	hye_for_eng:S0149L01U04	I think it's very dzhvar	կարծում եմ որ շատ դժվար է	use tiles=47L01:կարծում եմ|138L01:վոր|109L01:շատ|149L01:դժվար|142L01:ե
+P	hye_for_eng:S0149L01U01	I think this is dzhvar	կարծում եմ որ Սա դժվար է	use tiles=47L01:կարծում եմ|138L01:վոր|123L02:Սաս|149L01:դժվար|142L01:ե
+P	hye_for_eng:S0149L01U02	I want to do something not dzhvar	ուզում եմ մի բան չի դժվար	use tiles=1L02:ուզում եմ|4L02:մի բան|43L02:չի|149L01:դժվար
+P	hye_for_eng:S0149L01U03	do you think it's dzhvar?	կարծում ես որ դժվար է?	use tiles=null:կարծում|2L01:ես|138L01:վոր|149L01:դժվար|142L01:ե|null:?
+P	hye_for_eng:S0149L02B01	I hope	հույս եմ ունեմ	tiles=149L02:հույս եմ ունեմ
+P	hye_for_eng:S0149L02B03	I hope it's good	հույս եմ ունեմ որ լավ է	tiles=149L02:հույս եմ ունեմ|138L01:վոր|29L02:լավ|142L01:ե
+P	hye_for_eng:S0149L02B02	I hope that	հույս եմ ունեմ որ	tiles=149L02:հույս եմ ունեմ|138L01:վոր
+P	hye_for_eng:S0149L02U03	I think I hope it's good	կարծում եմ որ հույս եմ ունեմ որ լավ է	use tiles=47L01:կարծում եմ|138L01:վոր|149L02:հույս եմ ունեմ|138L01:վոր|29L02:լավ|142L01:ե
+P	hye_for_eng:S0149L02U04	I hope it isn't very dzhvar	հույս եմ ունեմ որ շատ դժվար չէ	use tiles=149L02:հույս եմ ունեմ|138L01:վոր|109L01:շատ|149L01:դժվար|43L02:չի|142L01:ե
+P	hye_for_eng:S0149L02U05	I hope I can do something good	հույս եմ ունեմ որ կարող եմ մի բան լավ	use tiles=149L02:հույս եմ ունեմ|10L03:վոր կարող եմ|4L02:մի բան|29L02:լավ
+P	hye_for_eng:S0149L02U02	I hope it's not dzhvar	հույս եմ ունեմ որ չի դժվար է	use tiles=149L02:հույս եմ ունեմ|138L01:վոր|43L02:չի|149L01:դժվար|142L01:ե
+P	hye_for_eng:S0149L03B03	hope that soon	հույս եմ ունեմ որ շուտով	tiles=149L02:հույս եմ ունեմ|138L01:վոր|149L03:շտով
+P	hye_for_eng:S0149L03B01	soon	շուտով	tiles=149L03:շտով
+P	hye_for_eng:S0149L03B02	hope soon	հույս եմ ունեմ շուտով	tiles=149L02:հույս եմ ունեմ|149L03:շտով
+P	hye_for_eng:S0149L03U02	I think I can do it soon	կարծում եմ որ կարող եմ շուտով	use tiles=47L01:կարծում եմ|10L03:վոր կարող եմ|149L03:շտով
+P	hye_for_eng:S0149L03U04	I hope it's not dzhvar soon	հույս եմ ունեմ որ չի դժվար է շուտով	use tiles=149L02:հույս եմ ունեմ|138L01:վոր|43L02:չի|149L01:դժվար|142L01:ե|149L03:շտով
+P	hye_for_eng:S0149L03U03	I hope I can do something good soon	հույս եմ ունեմ որ կարող եմ մի բան լավ շուտով	use tiles=149L02:հույս եմ ունեմ|10L03:վոր կարող եմ|4L02:մի բան|29L02:լավ|149L03:շտով
+P	hye_for_eng:S0149L03U01	I want to do it soon	ուզում եմ շուտով մի բան	use tiles=1L02:ուզում եմ|149L03:շտով|4L02:մի բան
+P	hye_for_eng:S0149L04B03	hope you'll finish soon	հույս եմ ունեմ որ շուտով ավարտես	tiles=149L02:հույս եմ ունեմ|138L01:վոր|149L03:շտով|149L04:ավարտես
+P	hye_for_eng:S0149L04B02	finish soon	շուտով ավարտես	tiles=149L03:շտով|149L04:ավարտես
+P	hye_for_eng:S0149L04B01	you'll finish	ավարտես	tiles=149L04:ավարտես
+P	hye_for_eng:S0149L04U04	I think you'll finish soon	կարծում եմ որ շուտով ավարտես	use tiles=47L01:կարծում եմ|138L01:վոր|149L03:շտով|149L04:ավարտես
+P	hye_for_eng:S0149L04U02	I hope you'll finish	հույս եմ ունեմ որ ավարտես	use tiles=149L02:հույս եմ ունեմ|138L01:վոր|149L04:ավարտես
+P	hye_for_eng:S0149L04U03	do you want to finish soon?	ուզում ես շուտով ավարտես?	use tiles=20L01:ուզում ես|149L03:շտով|149L04:ավարտես|null:?
+P	hye_for_eng:S0149L04U06	I think it's good that you'll finish	կարծում եմ որ լավ է որ ավարտես	use tiles=47L01:կարծում եմ|138L01:վոր|29L02:լավ|142L01:ե|138L01:վոր|149L04:ավարտես
+P	hye_for_eng:S0149L04U01	this isn't very difficult, so I hope you'll finish soon	Սա շատ դժվար չէ, հույս եմ ունեմ որ շուտով ավարտես	use tiles=123L02:Սաս|109L01:շատ|149L01:դժվար|43L02:չի|142L01:ե|null:,|149L02:հույս եմ ունեմ|138L01:վոր|149L03:շտով|149L04:ավարտես
+S	S0150	Can you tell me what your name is?	Կարում ես ինձ ասել վոր կո անունը ինչ ե։		CLIP=Կարում ես ինդս ասել վոր կո անունը ինչ ե։
+L	S0150L01	me	ինձ	A repeat comps=
+L	S0150L02	to say	ասել	A repeat comps=
+L	S0150L03	the name	անունը	A comps=
+L	S0150L04	what	ինչ	A repeat comps=
+P	hye_for_eng:S0150L03B02	your name	քո անունը	tiles=119L04:կո|150L03:անունը
+P	hye_for_eng:S0150L03B03	saying what your name is	ասել ինձ քո անունը ինչ է	tiles=150L02:ասել|140L02:ինձ|119L04:կո|150L03:անունը|132L02:ինչ|142L01:ե
+P	hye_for_eng:S0150L03B01	the name	անունը	tiles=150L03:անունը
+P	hye_for_eng:S0150L03U03	what's your name?	քո անունը ինչ է?	use tiles=119L04:կո|150L03:անունը|132L02:ինչ|142L01:ե|null:?
+P	hye_for_eng:S0150L03U02	I think your name is good	կարծում եմ որ քո անունը լավ է	use tiles=47L01:կարծում եմ|138L01:վոր|119L04:կո|150L03:անունը|29L02:լավ|142L01:ե
+P	hye_for_eng:S0150L03U05	can you tell me your name?	Կարող ես ինձ ասել քո անունը?	use tiles=113L01:Կարում|2L01:ես|140L02:ինձ|150L02:ասել|119L04:կո|150L03:անունը|null:?
+P	hye_for_eng:S0150L03U06	I think your name is very good	կարծում եմ որ քո անունը շատ լավ է	use tiles=47L01:կարծում եմ|138L01:վոր|119L04:կո|150L03:անունը|13L01:շատ լավ|142L01:ե

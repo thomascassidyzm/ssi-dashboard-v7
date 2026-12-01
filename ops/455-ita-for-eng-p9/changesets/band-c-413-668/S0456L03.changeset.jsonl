@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0456L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0456L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0456L03U04","set":{"known_text":"I know it's not very likely, but I want to try","target_text":"so che non è molto probabile, ma voglio provare"},"expect":{"known_text":"it's not very likely it'll be easy","target_text":"non è molto probabile che sia facile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0456L03U04","slot":"known","audio_id":"5bba3485-3965-4f57-bdc1-0e132a5ad47a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0456L03U04","slot":"target1","audio_id":"706be193-d763-443e-bc2c-f93ee911138c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0456L03U04","slot":"target2","audio_id":"b886c919-6cd6-4931-9b12-5bf5ac3cdd91"}

@@ -1,0 +1,17 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0380L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0380L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.401Z","ops":16}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0380L02U02","set":{"known_text":"she didn't tell me what she wanted to learn","target_text":"non mi ha detto cosa voleva imparare"},"expect":{"known_text":"I asked what she wanted to learn","target_text":"ho chiesto cosa voleva imparare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U02","slot":"known","audio_id":"fe4737b4-004b-4ca2-9751-3656c380f0ce"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U02","slot":"target1","audio_id":"2e1ce147-5131-41fa-84a6-f0f6fa768bec"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U02","slot":"target2","audio_id":"06caef97-9fbb-47e8-95cb-45512ed8b3f9"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0380L02U03","set":{"known_text":"I wonder what she wanted to say","target_text":"mi chiedo cosa voleva dire"},"expect":{"known_text":"I asked what she wanted to explain","target_text":"ho chiesto cosa voleva spiegare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U03","slot":"known","audio_id":"10432f76-69f5-48f3-9654-99c0a72acc57"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U03","slot":"target1","audio_id":"37178be0-89c0-4e6e-a16a-c361fd4fbc7d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U03","slot":"target2","audio_id":"801db267-5b65-4c33-8e00-16c4206a6279"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0380L02U04","set":{"known_text":"can you tell me what she wanted to do last night?","target_text":"puoi dirmi cosa voleva fare ieri sera?"},"expect":{"known_text":"I asked what she wanted to say","target_text":"ho chiesto cosa voleva dire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U04","slot":"known","audio_id":"efc7c5d8-2ad0-4d0a-a8b3-7af5cd218365"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U04","slot":"target1","audio_id":"11adb22d-ced7-4692-b707-14b69c9e463c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U04","slot":"target2","audio_id":"08d5a28e-20dd-4477-906a-7e568118b9b6"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0380L02U05","set":{"known_text":"I was trying to understand what she wanted to tell me","target_text":"stavo provando a capire cosa voleva dirmi"},"expect":{"known_text":"I asked what she wanted to travel","target_text":"ho chiesto cosa voleva viaggiare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U05","slot":"known","audio_id":"53316d00-d0ce-46dc-9672-95461d489934"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U05","slot":"target1","audio_id":"00cf9f21-c304-4608-901d-1919b2fef7d2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0380L02U05","slot":"target2","audio_id":"97a3f8a3-6e92-45a1-86d5-b1f07192d73d"}

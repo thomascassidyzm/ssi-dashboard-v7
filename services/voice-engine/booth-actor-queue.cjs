@@ -11,8 +11,14 @@
  *      Welsh target1 slot, Dan cast fill-only; job #180) — NOT the one-line guess-game pod
  *      (job #867), and not behind every later pod. Pods not in the queue are not offered.
  *   4. The health pod (cym_s_for_eng, job #457) was added to Dan's and Eleri's queues and then
- *      TAKEN OUT again, Kai 2026-10-21 relaying Aran: artists must not see it for now. It was
- *      never cast, so it has no lines in any booth. Do not add it back until Aran says.
+ *      TAKEN OUT again, Kai 2026-10-21 relaying Aran: artists must not see it for now.
+ *      BACK IN, Aran 2026-12-01 (health plan v2.1, decision d15: "We'll be recording south soon,
+ *      the necessary content needs to be in the recording booth for Eleri and Dan"), job #348·AN:
+ *      a 'Health pod' step, the men's lines (Wil Hughes, GP Patient) on Dan,
+ *      the women's (Nurse Siân, the Doctor) on Eleri. It is cast by the pod's own speaker list
+ *      (pod-declared-cast.cjs), because no cast was ever saved for it.
+ *      MOVED, Aran 2026-12-01 16:46Z (job #360·AN): health now sits AFTER the New Welsh
+ *      (cym_sv2_for_eng) steps and before the 206 cym_s_for_eng seeds, on both booths.
  *
  * Eleri (cym_s_for_eng, human_eleri_cym_s), Kai 2026-10-21 (Aran's change of plan, job #467):
  * Pod 1 (finished), then the NEW content, cym_sv2_for_eng, in its natural order — seed
@@ -22,7 +28,7 @@
  *
  * Dan, Kai 2026-10-21 (job #754): the same order as Eleri — Pod 1, cym_sv2_for_eng (he is cast
  * target1 there) seeds, LEGOs, practice-phrase batches, then his 206 cym_s_for_eng seeds last.
- * Health stays out; no casting, voice slot or take was touched.
+ * Health stayed out then (see 4 for its return); no casting, voice slot or take was touched.
  *
  * A voice listed here has an EXPLICIT, ORDERED queue. Every read of its booth (home summary,
  * whole list, pod link, step link) is cut to the lines of these steps and nothing else, and the
@@ -51,6 +57,9 @@ const ACTOR_QUEUES = {
     { key: 'sv2-seeds', title: 'New course: seed sentences', courseCode: 'cym_sv2_for_eng', kind: 'seed' },
     { key: 'sv2-legos', title: 'New course: LEGOs', courseCode: 'cym_sv2_for_eng', kind: 'lego' },
     { key: 'sv2-phrases', title: 'New course: practice phrases', courseCode: 'cym_sv2_for_eng', kind: 'phrase' },
+    // The South health pod, his men's lines (d15, job #348·AN), AFTER the New Welsh (cym_sv2) steps and
+    // before the 206 old seeds (Aran, 2026-12-01 16:46Z, job #360·AN).
+    { key: 'health', title: 'Health pod', courseCode: 'cym_s_for_eng', pod: 'health' },
     { key: 'seeds', title: 'Seed sentences', courseCode: 'cym_s_for_eng', kind: 'seed', role: 'target1' },
   ],
   // Pod 1, then cym_sv2 in its natural order, then the 206 cym_s seeds (job #467).
@@ -59,6 +68,9 @@ const ACTOR_QUEUES = {
     { key: 'sv2-seeds', title: 'New course: seed sentences', courseCode: 'cym_sv2_for_eng', kind: 'seed' },
     { key: 'sv2-legos', title: 'New course: LEGOs', courseCode: 'cym_sv2_for_eng', kind: 'lego' },
     { key: 'sv2-phrases', title: 'New course: practice phrases', courseCode: 'cym_sv2_for_eng', kind: 'phrase' },
+    // The South health pod, her women's lines (d15, job #348·AN), AFTER the New Welsh (cym_sv2) steps and
+    // before the 206 old seeds (Aran, 2026-12-01 16:46Z, job #360·AN).
+    { key: 'health', title: 'Health pod', courseCode: 'cym_s_for_eng', pod: 'health' },
     { key: 'seeds', title: 'Seed sentences', courseCode: 'cym_s_for_eng', kind: 'seed', role: 'target2' },
   ],
 }

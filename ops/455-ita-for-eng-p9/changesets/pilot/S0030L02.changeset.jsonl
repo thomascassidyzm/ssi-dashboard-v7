@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0030L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0030L02 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.186Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0030L02U02","set":{"known_text":"I wanted to ask you why you are learning Italian","target_text":"volevo chiederti perché stai imparando italiano"},"expect":{"known_text":"I wanted to ask you something","target_text":"volevo chiederti qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0030L02U02","slot":"known","audio_id":"47f36d55-a293-4b19-a5ef-27f8f731ef9b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0030L02U02","slot":"target1","audio_id":"8cc93a7a-e67f-44da-aa9f-555bb05c4300"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0030L02U02","slot":"target2","audio_id":"da02ee93-3c71-41ae-9871-6e9ec1509c81"}

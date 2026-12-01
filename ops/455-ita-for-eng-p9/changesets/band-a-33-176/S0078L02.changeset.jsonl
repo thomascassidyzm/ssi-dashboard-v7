@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0078L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0078L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0078L02U07","set":{"known_text":"I wanted to write what you said","target_text":"volevo scrivere quello che hai detto"},"expect":{"known_text":"what you said is very interesting","target_text":"quello che hai detto è molto interessante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0078L02U07","slot":"known","audio_id":"2a12b676-5028-4f97-92b4-22a39c202c87"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0078L02U07","slot":"target1","audio_id":"15e04260-75ad-45a1-8b27-27822eb75f5f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0078L02U07","slot":"target2","audio_id":"6cac2ef8-b28c-409f-8680-dad916528c2e"}

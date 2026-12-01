@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0142L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0142L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0142L03U04","set":{"known_text":"I'm grateful to you, you're very kind","target_text":"ti sono grato, sei molto gentile"},"expect":{"known_text":"I'm grateful to you for everything","target_text":"ti sono grato per tutto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L03U04","slot":"known","audio_id":"77f9a047-7d1b-42dc-ac4d-e492ac67fafc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L03U04","slot":"target1","audio_id":"a21ad09d-05e3-4b74-a11f-9911f0de229a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L03U04","slot":"target2","audio_id":"0eb7250f-5a80-4b79-afb0-01ecf82c966d"}

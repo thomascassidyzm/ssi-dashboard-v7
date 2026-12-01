@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0122L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0122L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0122L02U02","set":{"known_text":"speaking Italian is starting to feel fun","target_text":"parlare italiano sta cominciando a sembrare divertente"},"expect":{"known_text":"it's starting to feel better","target_text":"sta cominciando a sembrare meglio"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0122L02U02","slot":"known","audio_id":"ead81fa6-df99-4a4e-8117-7d16ad39001e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0122L02U02","slot":"target1","audio_id":"2bea9002-ea33-4f11-9114-8a0543cc378b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0122L02U02","slot":"target2","audio_id":"f9fe8fa4-076f-446a-9a6c-28691862c7de"}

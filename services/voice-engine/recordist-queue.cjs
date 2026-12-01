@@ -108,13 +108,14 @@ const { writeOrSwapClip } = require('../shared/audio-revision-swap.cjs')
 const { voiceSpellings } = require('../shared/clip-identity-lookup.cjs')
 const { normalizeForDb, normalizeForAudio, audioKeyCandidates } = require('../shared/text-normalize.cjs')
 const { canonicalSpeakerName } = require('./pods-registration.cjs')
+const { declaredCastEntry } = require('./pod-declared-cast.cjs')
 const { canonicalDialect, courseDialect, bucketKey } = require('../shared/dialect.cjs')
 const { isLineRecorded, wordKeys } = require('./take-selection.cjs')
 const { spokenWordsKey, sameSpokenWords } = require('../shared/spoken-words.cjs')
 const { soloReaders, isSoloReaderPod } = require('../shared/pod-solo-readers.cjs')
 const { buildLegoQuarry, DEFAULT_MAX_SEED } = require('./lego-quarry.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
-const { isReplaceableStandIn, isCloneStandInCourse } = require('../shared/aran-clone-standin.cjs')
+const { isReplaceableStandIn, isCloneStandInCourse, isReplaceablePodStandIn } = require('../shared/aran-clone-standin.cjs')
 const introPieces = require('./intro-piece-lines.cjs')
 const englishLegos = require('./english-lego-lines.cjs')
 const videoVoiceovers = require('./video-voiceover-lines.cjs')
@@ -698,9 +699,11 @@ function wantNamedVoiceId(clip, register) {
   return entry ? entry.voiceId : null
 }
 
-function castEntryFor(podCast, speaker) {
-  if (!podCast) return null
-  return podCast[canonicalSpeakerName(speaker)] || podCast[speaker] || null
+// `podId` (optional): a pod listed in pod-declared-cast.cjs is cast by its own speaker list
+// wherever the course cast names nobody for the speaker (the South health pod, job #348·AN).
+function castEntryFor(podCast, speaker, podId) {
+  const cast = podCast ? (podCast[canonicalSpeakerName(speaker)] || podCast[speaker] || null) : null
+  return cast || declaredCastEntry(podId, speaker)
 }
 
 /**
@@ -1135,7 +1138,7 @@ function policyVoiceList(policy) {
       // without this, every gender-only male pod cast on an eng_for_* course
       // would route to him through policyByBucket (lineVoiceId rule 3).
       onlyCastOn: entry.onlyCastOn === true,
-      // The Pod 1 English card ALONE (job #562, pod-english-lines.cjs): Catrin's English voice reads the women's lines
+      // The Pod 1 English card ALONE (job #562, pod-english-lines.cjs), and since job #365·AN the Health pod English card: Catrin's English voice reads the women's lines
       // of Pod 1 English and no seed, phrase or LEGO of those courses, so it is not a castOn.
       podEnglishOn: podEnglish.podEnglishOnEntries(entry.podEnglishOn),
     })
@@ -1762,7 +1765,7 @@ async function buildLanguageLines(db, language, { quarryMaxSeed = DEFAULT_MAX_SE
     const text = (s.target_text || '').trim()
     const pod = podById.get(s.pod_id)
     const course = byCourse.get(pod.course_code)
-    const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker)
+    const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker, s.pod_id)
     const gender = entry && entry.gender ? String(entry.gender).toLowerCase() : null
     if (!text) {
       // A LINE WITH NO TARGET TEXT IS NOT A LINE THAT DOES NOT EXIST.
@@ -2914,7 +2917,12 @@ async function withPhraseBatch(db, recordist, queue, { includeRecorded = false, 
     const mine = recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])
     if (!mine.length) return queue
     const keys = recordedKeys || await recordedTextKeys(db, recordist)
-    const isRec = (l) => phraseLineRecorded(l, keys, recordist.spellings)
+    // A NAMED RE-QUEUE GRANT on the clip a copy's slot holds, for THIS reader, re-opens the phrase
+    // line exactly as it re-opens a seed or LEGO line (cs #896·AK). Written by the reader's own take
+    // review (take-review.cjs, cs #445): the old take keeps serving until the new one swaps into the
+    // same row (script-take-filing.cjs), and retireRequeueGrants then clears the grant.
+    const granted = await phraseGrantedClips(db, recordist)
+    const isRec = (l) => phraseLineRecorded(l, keys, recordist.spellings) && !l.copies.some((c) => c.clipId && granted.has(c.clipId))
     const primary = primaryPhraseCourse(mine)
     const { lines, summary } = phraseQueue.servePhraseBatch(mine, isRec, plan.batchCounts)
     // Every batch, counted, for the booth's home screen (job #347). Serves nothing.
@@ -3271,7 +3279,7 @@ async function fetchPodEnglishInputs(db, recordist) {
     const { data: pods, error } = await db.from('listening_pods').select('id, course_code, slug, title').in('id', podIds)
     if (error) throw new Error(`pod list failed: ${error.message}`)
     const sentences = await pagedRead((from, to) => db.from('listening_pod_sentences')
-      .select('id, pod_id, global_order, speaker, target_text, known_text, known_audio_id')
+      .select('id, pod_id, scene_number, global_order, speaker, target_text, known_text, known_audio_id')
       .in('pod_id', podIds).order('id').range(from, to))
     const slotVoiceById = await fetchClipVoices(db, sentences.map((s) => s.known_audio_id))
     const podCastByCourse = await fetchPodCastByCourse(db, (pods || []).map((p) => p.course_code))
@@ -3427,7 +3435,8 @@ async function replaceSyntheticPodEnglishNow({ db, recordist, logger = console, 
   const open = sentences.filter((s) => {
     const c = currentById.get(s.known_audio_id)
     if (!c || genderOf(s) !== readerGender) return false
-    if (!isHumanClip(c)) return podEnglish.POD_ENGLISH_REPLACE_PODS.includes(s.pod_id)
+    // A synthetic clip on a replace pod, or a clone STAND-IN on the health pod (job #334·AN; its sex is checked against the take's in the plan).
+    if (!isHumanClip(c)) return podEnglish.POD_ENGLISH_REPLACE_PODS.includes(s.pod_id) || isReplaceablePodStandIn({ podId: s.pod_id, voiceId: c.voice_id })
     const heldBy = wrongVoices.get(c.voice_id)
     return !!heldBy && heldBy !== readerGender
   })
@@ -4321,7 +4330,7 @@ async function propagateTakeToDuplicates({ db, recordist, sentenceId, text, s3Ke
     if (s.id === sentenceId) return false
     if (normalizeForDb((s.target_text || '').trim()) !== textNormalized) return false
     const course = byCourse.get(podById.get(s.pod_id).course_code)
-    const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker)
+    const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker, s.pod_id)
     const owner = lineVoiceId(entry, register, courseDialect(course))
     return !!owner && recordist.spellings.includes(owner)
   })
@@ -4611,6 +4620,21 @@ async function linkLegoSlotsByWords({ db, recordist, role, text, audioId, inCour
   return out
 }
 
+/**
+ * Every clip of this reader's own voice whose want carries a re-queue grant for them (cs #445). Small:
+ * a grant is a deliberate act, so the read is language + voice + want-present, never the whole library.
+ */
+async function phraseGrantedClips(db, recordist) {
+  const { data, error } = await db.from('course_audio').select('id, rerecord_wanted')
+    .eq('language', recordist.language).in('voice_id', recordist.spellings)
+    .not('rerecord_wanted', 'is', null).limit(10000)
+  if (error) throw new Error(`re-queue grant read failed: ${error.message}`)
+  return new Set((data || []).filter((r) => {
+    const g = requeueGrant(r.rerecord_wanted)
+    return !!g && recordist.spellings.includes(g.voiceId)
+  }).map((r) => r.id))
+}
+
 /** The clip ids among `ids` whose want carries a re-queue grant (requeueGrant) for this reader. */
 async function clipsGrantedTo(db, ids, recordist) {
   const want = [...new Set((ids || []).filter(Boolean).map(String))]
@@ -4778,7 +4802,7 @@ async function clearRerecordWants({ db, recordist, text, sentenceId = null, keep
       if (s.id !== sentenceId && !audioKeyCandidates((s.target_text || '').trim()).some((k) => normalized.has(k))) return false
       const course = byCourse.get((podById.get(s.pod_id) || {}).course_code)
       if (!course) return false
-      const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker)
+      const entry = castEntryFor(course.voice_config && course.voice_config.podCast, s.speaker, s.pod_id)
       const owner = lineVoiceId(entry, register, courseDialect(course))
       return !!owner && recordist.spellings.includes(owner)
     })
@@ -4803,6 +4827,7 @@ async function clearRerecordWants({ db, recordist, text, sentenceId = null, keep
 }
 
 module.exports = {
+  requeueGrant,
   // Exported for the wire-shape test (recordist-queue-scene-wire.test.cjs).
   finishQueue,
   peekPhrasePlan,

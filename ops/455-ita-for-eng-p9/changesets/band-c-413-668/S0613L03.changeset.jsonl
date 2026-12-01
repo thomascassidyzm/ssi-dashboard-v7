@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0613L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0613L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.635Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0613L03U02","set":{"known_text":"we probably would have bought a house in the city","target_text":"probabilmente avremmo comprato una casa in città"},"expect":{"known_text":"we probably would have bought a house here","target_text":"probabilmente avremmo comprato una casa qui"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0613L03U02","slot":"known","audio_id":"bee16ee7-e287-4ff4-b84d-76de59a1bc02"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0613L03U02","slot":"target1","audio_id":"5b5602ae-70d3-4f53-9e04-dd9f54519b3f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0613L03U02","slot":"target2","audio_id":"82afbb05-fd32-4108-b793-e1936982e215"}

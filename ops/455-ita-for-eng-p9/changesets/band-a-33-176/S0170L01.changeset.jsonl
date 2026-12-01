@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0170L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0170L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0170L01U03","set":{"known_text":"I'd like you to tell me why you are learning Italian","target_text":"vorrei che mi dicessi perché stai imparando italiano"},"expect":{"known_text":"I'd like you to tell me what you want","target_text":"vorrei che mi dicessi cosa vuoi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L01U03","slot":"known","audio_id":"229ab194-7984-4d0d-8700-4cad5b21e919"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L01U03","slot":"target1","audio_id":"e22620b4-4d32-4c71-90f9-d26922fec283"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L01U03","slot":"target2","audio_id":"fe7339d0-5471-4145-ab4c-9c2965d2a019"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0170L01U04","set":{"known_text":"I'd like you to tell me what your name is","target_text":"vorrei che mi dicessi come ti chiami"},"expect":{"known_text":"I'd like you to tell me what you think","target_text":"vorrei che mi dicessi cosa pensi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L01U04","slot":"known","audio_id":"3ecff720-0380-4235-9d47-a8023172748c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L01U04","slot":"target1","audio_id":"a83ce25d-e334-4933-98bd-e50df3a6ebdd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L01U04","slot":"target2","audio_id":"5e29917f-63aa-4f4b-be18-54b5205a20de"}

@@ -30,6 +30,7 @@ const HUMAN_VOICE_SEX = Object.freeze({
   human_eleri_cym_s: 'f',
   human_dan_cym_s: 'm',
   human_aran_eng: 'm', // Aran's own English takes: a man's voice, never on a woman's line
+  human_catrinlliar_eng: 'f', // Catrin's own English takes (job #562 card): a woman's voice; replaces Catrin's clone on a woman's line (job #334·AN)
 })
 
 const sexOfHumanVoice = (v) => HUMAN_VOICE_SEX[String(v || '').trim().toLowerCase()] || null

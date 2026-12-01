@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0643L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0643L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0643L01U06","set":{"known_text":"do you want to do something today sir?","target_text":"vuole fare qualcosa oggi, signore?"},"expect":{"known_text":"do you want something to eat sir?","target_text":"vuole qualcosa da mangiare, signore?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0643L01U06","slot":"known","audio_id":"6a7c2f59-cd53-497d-9891-4b7c5593461a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0643L01U06","slot":"target1","audio_id":"09a58075-b0bb-4bd9-9366-42ce300bf579"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0643L01U06","slot":"target2","audio_id":"8fc1c30f-0f58-4540-ae81-5784b70c96c0"}

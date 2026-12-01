@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0559L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0559L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.632Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0559L02U03","set":{"known_text":"I can't find the path through the wood","target_text":"non riesco a trovare il sentiero nel bosco"},"expect":{"known_text":"I want to find the path through the wood","target_text":"voglio trovare il sentiero nel bosco"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0559L02U03","slot":"known","audio_id":"162494db-a9ee-4e90-a685-191c96f436aa"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0559L02U03","slot":"target1","audio_id":"a160fe57-9913-45ec-bad7-882a6825a692"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0559L02U03","slot":"target2","audio_id":"7aec9fbb-35a9-4138-b0c9-08a967e1bef5"}

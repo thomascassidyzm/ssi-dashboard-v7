@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0170L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0170L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0170L02U03","set":{"known_text":"I want to help you, but I'm not sure what you need","target_text":"voglio aiutarti, ma non sono sicuro di cosa hai bisogno"},"expect":{"known_text":"I don't understand what you need","target_text":"non capisco di cosa hai bisogno"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L02U03","slot":"known","audio_id":"4a0bd2ba-39e5-4d3f-8be2-ba865dda132f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L02U03","slot":"target1","audio_id":"596595da-ff1f-4138-997e-6d0cec17eec6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0170L02U03","slot":"target2","audio_id":"9ff9904b-dd77-40d8-ab96-f3716cb8698b"}
