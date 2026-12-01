@@ -12,7 +12,8 @@ const [censusFile, outdir, ...only] = process.argv.slice(2)
 const census = JSON.parse(fs.readFileSync(censusFile, 'utf8'))
 const hasQ = (t) => /[?？]\s*$/.test(String(t || '').trim())
 const spacedQ = (t) => /\s[?？]\s*$/.test(String(t || ''))
-const log = { kept_slots: [], unclear: [], no_audio: [], deleted: [], linked_known: [], courses: {} }
+const log = { kept_slots: [], unclear: [], no_audio: [], deleted: [], linked_known: [], held_not_strict: [], courses: {} }
+const strip = (t) => String(t || '').trim().replace(/\s*[?？]$/, '')
 const kcFile = path.join(__dirname, 'known-clips.json')
 const KNOWN_CLIPS = fs.existsSync(kcFile) ? JSON.parse(fs.readFileSync(kcFile, 'utf8')) : {}
 fs.mkdirSync(outdir, { recursive: true })
@@ -38,6 +39,12 @@ for (const [course, r] of Object.entries(census.courses)) {
     const floor = seed <= 3 ? { build: 1, use: 1 } : { build: 4, use: 5 }
     const counts = { ...t.counts }
     for (const x of rows.slice(1)) {
+      // STRICT (Tom's room, 1 Dec, before the first night): merge only when BOTH sides are exactly the survivor's words
+      // once a trailing "?" (and the space before it) is removed. A difference of case, a leading "¿" or anything else
+      // is left untouched and logged.
+      if (strip(x.known) !== strip(s.known) || strip(x.target) !== strip(s.target)) {
+        log.held_not_strict.push({ course, id: x.id, survivor: s.id, known: [x.known, s.known], target: [x.target, s.target] }); continue
+      }
       const expect = { known_text: x.known, target_text: x.target }
       if (counts[x.role] - 1 >= floor[x.role]) {
         counts[x.role]--
@@ -59,4 +66,4 @@ for (const [course, r] of Object.entries(census.courses)) {
   if (ops.length) cs.write(path.join(outdir, `${course}.changeset.jsonl`), { course, job: '#273', why: 'Merge practice phrases that differ only by a trailing "?" into the question form (Tom, Easy-mode testing 2026-12-01)', source: `nightly copy, census ${census.at}` }, ops)
 }
 fs.writeFileSync(path.join(outdir, 'plan-log.json'), JSON.stringify(log, null, 1))
-console.log(JSON.stringify({ courses: log.courses, deleted: log.deleted.length, kept_slots: log.kept_slots.length, unclear: log.unclear.length, no_audio: log.no_audio.length }))
+console.log(JSON.stringify({ courses: log.courses, deleted: log.deleted.length, kept_slots: log.kept_slots.length, linked_known: log.linked_known.length, held_not_strict: log.held_not_strict.length, unclear: log.unclear.length, no_audio: log.no_audio.length }))

@@ -51,6 +51,7 @@ const { canonicalSpeakerName } = require('./pods-registration.cjs')
 const { withPendingText } = require('./pod-text-swaps.cjs')
 const { isReplaceablePodStandIn } = require('../shared/aran-clone-standin.cjs')
 const { sexOfHumanVoice } = require('../shared/pod-character-voice.cjs')
+const { declaredCastEntry } = require('./pod-declared-cast.cjs')
 
 const POD_ENGLISH_PREFIX = 'podeng:'
 
@@ -59,7 +60,8 @@ const POD_ENGLISH_PREFIX = 'podeng:'
  * SLUG is its own card (booth-home trackKeyOf `podknown.<podSlug>`): 'pod-1' is "Pod 1 English", 'health' is
  * "Health pod English".
  */
-const POD_ENGLISH_PODS = Object.freeze(['cym_n_for_eng:pod-1', 'cym_s_for_eng:pod-1', 'cym_n_for_eng:health'])
+// Pod 2 North (job #387·AN): men's lines on Aran's English card, women's on Catrin's, by gender exactly as health (#562).
+const POD_ENGLISH_PODS = Object.freeze(['cym_n_for_eng:pod-1', 'cym_s_for_eng:pod-1', 'cym_n_for_eng:health', 'cym_n_for_eng:pod-2'])
 
 /**
  * THE HEALTH POD'S ENGLISH (Aran, 2026-12-01, job #330·AN: "all of the pod lines for health will need English audio, so
@@ -126,7 +128,8 @@ function podSpeakerGender(sentence, podCastByCourse = {}) {
   if (!sentence) return null
   const cast = podCastByCourse[courseOfPod(sentence.pod_id)] || {}
   const speaker = String(sentence.speaker || '')
-  const entry = cast[canonicalSpeakerName(speaker)] || cast[speaker] || null
+  // A pod cast by its own speaker list (pod-declared-cast.cjs: Pod 2 North, job #387·AN) where the course cast is silent.
+  const entry = cast[canonicalSpeakerName(speaker)] || cast[speaker] || declaredCastEntry(sentence.pod_id, speaker) || null
   const g = entry && entry.gender ? String(entry.gender).trim().toLowerCase() : ''
   return g === 'm' || g === 'f' ? g : null
 }
