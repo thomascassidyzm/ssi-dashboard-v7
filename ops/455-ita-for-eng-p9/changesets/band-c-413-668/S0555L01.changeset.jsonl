@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0555L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0555L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.632Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0555L01U03","set":{"known_text":"I was too tired to speak","target_text":"ero troppo stanco per parlare"},"expect":{"known_text":"I'm too tired to speak","target_text":"sono troppo stanco per parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U03","slot":"known","audio_id":"2737d87d-c29b-4ae9-a5cb-e48988967c85"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U03","slot":"target1","audio_id":"2f8e9544-4a76-4b1b-b67a-d5c6fc36bd5a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U03","slot":"target2","audio_id":"40c044e4-c314-456b-878a-f48ee9a3c111"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0555L01U04","set":{"known_text":"he's too tired to help you today","target_text":"è troppo stanco per aiutarti oggi"},"expect":{"known_text":"I'm too tired to help you","target_text":"sono troppo stanco per aiutarti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U04","slot":"known","audio_id":"0a2e4ff1-de8e-44de-827b-edfd460f83d0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U04","slot":"target1","audio_id":"1df49095-9031-40d1-adf6-6a8bb1b20ad9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U04","slot":"target2","audio_id":"0dbd0043-ad75-4f04-9a39-14be6b69d3b0"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0555L01U05","set":{"known_text":"are you too tired to come with us?","target_text":"sei troppo stanco per venire con noi?"},"expect":{"known_text":"I'm too tired to come","target_text":"sono troppo stanco per venire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U05","slot":"known","audio_id":"e29a5a07-9260-49f6-9dde-04d648089a27"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U05","slot":"target1","audio_id":"a44c1e2a-b301-4039-a0f6-5728a4b95d97"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0555L01U05","slot":"target2","audio_id":"95655153-fc9f-4fc1-86af-f26724ea691f"}

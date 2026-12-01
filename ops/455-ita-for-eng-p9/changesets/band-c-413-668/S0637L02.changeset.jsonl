@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0637L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0637L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0637L02U10","set":{"known_text":"her bag is near the entrance","target_text":"la sua borsa è vicino all'ingresso"},"expect":{"known_text":"she must find her bag","target_text":"deve trovare la sua borsa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0637L02U10","slot":"known","audio_id":"c17eccd2-ecee-4d0d-abe4-fee9720628ea"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0637L02U10","slot":"target1","audio_id":"b4459869-f067-4a5e-8468-3d4ecd2da6d4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0637L02U10","slot":"target2","audio_id":"a2d48521-d8a1-41cb-9864-f45a6171db7a"}

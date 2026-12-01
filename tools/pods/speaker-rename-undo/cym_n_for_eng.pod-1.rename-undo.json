@@ -1,0 +1,15 @@
+{
+  "course_code": "cym_n_for_eng",
+  "event_id": "e6f46c8d-e5ef-4864-84c4-3fabe9c571b9",
+  "actor": "cs-370-pod-speaker-rename",
+  "created_at": "2026-12-01T18:18:57.320Z",
+  "how_to_undo": "POST /api/production/cym_n_for_eng/edit-batch {\"undo_file\":\"2026-12-01T18-18-57-319Z-e6f46c8d-e5ef-4864-84c4-3fabe9c571b9.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "pod.speaker.rename",
+      "pod_slug": "pod-1",
+      "from": "Siân",
+      "to": "Sarah"
+    }
+  ]
+}

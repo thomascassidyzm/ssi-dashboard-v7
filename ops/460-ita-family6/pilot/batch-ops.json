@@ -1,0 +1,194 @@
+[
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_eng:S0126L02U09",
+   "course_code": "ita_for_eng",
+   "seed_number": 126,
+   "lego_index": 2,
+   "known_text": "this is my friend's work",
+   "target_text": "questo è il lavoro del mio amico",
+   "position": 12,
+   "lego_position": "end",
+   "phrase_role": "use",
+   "introduce": true,
+   "status": "draft",
+   "register": null,
+   "difficulty": null,
+   "connected_lego_ids": [],
+   "target_text_roman": null,
+   "metadata": {
+    "score": 7,
+    "format": "build_use",
+    "pipeline": "backfill",
+    "scored_at": "2026-08-03T00:09:14.998Z",
+    "target_score": 7
+   },
+   "known_gloss_segments": null,
+   "word_count": 32,
+   "lego_count": 5,
+   "target_syllable_count": null,
+   "known_audio_id": "665c5e03-0dbc-40ea-8b77-270ec64c47b8",
+   "target1_audio_id": "40177ded-9942-4db1-82a1-c30ed9f67bbc",
+   "target2_audio_id": "62614d76-e338-4a92-9eb8-7ea958415eb3",
+   "decomposition": [
+    {
+     "legoId": "S0126L01",
+     "target": "questo",
+     "known": "this",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " è",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " il",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0126L02",
+     "target": " lavoro",
+     "known": "work",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0084L02",
+     "target": " del mio amico",
+     "known": "about my friend",
+     "isGhost": false
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_eng:S0126L01U11",
+  "expect": {
+   "known_text": "this is my friend's work",
+   "target_text": "questo è il lavoro del mio amico"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0356L02U06",
+  "set": {
+   "known_text": "he was sure they had something to discuss",
+   "target_text": "era sicuro che avevano qualcosa da discutere",
+   "word_count": 44,
+   "lego_position": "end",
+   "decomposition": [
+    {
+     "legoId": "S0112L01",
+     "target": "era",
+     "known": "it was",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " sicuro",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0356L01",
+     "target": " avevano",
+     "known": "they had",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0356L02",
+     "target": " qualcosa da discutere",
+     "known": "something to discuss",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she was sure they had something to discuss",
+   "target_text": "era sicura che avevano qualcosa da discutere"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0356L02U06",
+  "slot": "target1",
+  "audio_id": "cc499e20-8aa2-4a82-b946-343a2c8cc604"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0356L02U06",
+  "slot": "target2",
+  "audio_id": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0356L02U06",
+  "slot": "known",
+  "audio_id": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0445L02U01",
+  "set": {
+   "known_text": "she couldn't carry that",
+   "target_text": "non poteva portare quello",
+   "word_count": 25,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0311L01",
+     "target": "non poteva",
+     "known": "he couldn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0445L02",
+     "target": " portare",
+     "known": "to carry",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " quello",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she couldn't carry that",
+   "target_text": "non riusciva a portare quello"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0445L02U01",
+  "slot": "target1",
+  "audio_id": "01c81734-a51a-4d7d-a673-cc05999405e4"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0445L02U01",
+  "slot": "target2",
+  "audio_id": "7e5f9b9f-23eb-4f4d-8fb4-b71def4f69d6"
+ }
+]

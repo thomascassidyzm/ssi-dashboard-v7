@@ -1,0 +1,500 @@
+{
+ "ops": [
+  {
+   "op": "pod.cast.set",
+   "pod_slug": "pod-1-231",
+   "speakers": {
+    "Neighbour": {
+     "gender": "m",
+     "variants": [
+      "Neighbour",
+      "Neighbour (10:30 pm)",
+      "Neighbour (8 am)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Sarah": {
+     "gender": "f",
+     "variants": [
+      "Sarah"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Passenger": {
+     "gender": "m",
+     "variants": [
+      "Passenger"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Barista": {
+     "gender": "m",
+     "variants": [
+      "Barista",
+      "Barista (3 pm)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Friend": {
+     "gender": "m",
+     "variants": [
+      "Friend",
+      "Friend (7 pm)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "James": {
+     "gender": "m",
+     "variants": [
+      "James"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Anna": {
+     "gender": "f",
+     "variants": [
+      "Anna"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Narrator": {
+     "gender": "m",
+     "variants": [
+      "Narrator"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Barista": {
+     "gender": "f",
+     "variants": [
+      "Cafe Barista"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Customer 1": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Customer 2": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Customer 3": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 3"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Bartender": {
+     "gender": "m",
+     "variants": [
+      "Bartender"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Bar Customer 1": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Bar Customer 2": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Bar Customer 3": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 3"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Diner 1": {
+     "gender": "f",
+     "variants": [
+      "Diner 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Waiter": {
+     "gender": "m",
+     "variants": [
+      "Waiter"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Diner 2": {
+     "gender": "f",
+     "variants": [
+      "Diner 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Customer": {
+     "gender": "f",
+     "variants": [
+      "Customer"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Assistant": {
+     "gender": "m",
+     "variants": [
+      "Assistant"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Guest": {
+     "gender": "m",
+     "variants": [
+      "Guest"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Receptionist": {
+     "gender": "f",
+     "variants": [
+      "Receptionist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Pharmacist": {
+     "gender": "m",
+     "variants": [
+      "Pharmacist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Tourist": {
+     "gender": "f",
+     "variants": [
+      "Tourist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Local": {
+     "gender": "m",
+     "variants": [
+      "Local"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "16212f18-4955-4be9-a6cd-2196ce2c11d1",
+      "name": "Hao",
+      "provider": "cartesia"
+     }
+    },
+    "Driver": {
+     "gender": "f",
+     "variants": [
+      "Driver"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Learner": {
+     "gender": "f",
+     "variants": [
+      "Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Staff": {
+     "gender": "f",
+     "variants": [
+      "Staff"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    },
+    "Interlocutor": {
+     "gender": "f",
+     "variants": [
+      "Interlocutor"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "f9a4b3a6-b44b-469f-90e3-c8e19bd30e99",
+      "name": "Shuwen",
+      "provider": "cartesia"
+     }
+    }
+   },
+   "relabels": [],
+   "expect_current": {
+    "speakers": "44136fa355b3678a",
+    "lines": "d636893967ba1cb4",
+    "pod_cast": "74234e98afe7498f"
+   }
+  }
+ ]
+}

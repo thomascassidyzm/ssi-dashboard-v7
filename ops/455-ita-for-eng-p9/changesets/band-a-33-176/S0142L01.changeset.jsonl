@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0142L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0142L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0142L01U03","set":{"known_text":"you're very kind when you speak slowly","target_text":"sei molto gentile quando parli lentamente"},"expect":{"known_text":"it's so kind to help me","target_text":"è così gentile aiutarmi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L01U03","slot":"known","audio_id":"41b80358-8848-4c04-b16a-14c37bd7e883"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L01U03","slot":"target1","audio_id":"f6e5e362-e83e-4e76-b428-991f8ebdc676"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L01U03","slot":"target2","audio_id":"413cc9bb-2e1c-4bc0-9ee3-6973badaec10"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0142L01U05","set":{"known_text":"I think that she's kind to everyone","target_text":"penso che sia gentile con tutti"},"expect":{"known_text":"that's so kind","target_text":"è così gentile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L01U05","slot":"known","audio_id":"bdb61c3a-806d-4a3b-87bf-c16ad9874550"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L01U05","slot":"target1","audio_id":"f1e030e0-69e0-4c56-8470-b32abc836ca0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0142L01U05","slot":"target2","audio_id":"0a4845cd-e7ec-4d53-8db3-dd599b69d106"}

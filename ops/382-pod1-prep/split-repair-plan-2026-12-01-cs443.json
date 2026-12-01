@@ -1,0 +1,598 @@
+{
+ "what": "cs #443 split-repair plan for the 17 staged *_for_eng Pod 1 231 pods: one decision per slot the LIVE switchover refuses. DRY RUN, nothing applied.",
+ "planned_on": "QA copy ssi_copy_20261201t033000z (built 03:40Z), filtered to the slots the live switchover dry run named at 2026-12-01T18:39:56Z",
+ "apply_with": "node tools/pods/repair-residual-inherited-split-slots.cjs --pod=<course>:unrecorded --apply (re-plans from the database it runs against; every write is drift-checked against its before value)",
+ "courses": {
+  "bul_for_eng": {
+   "live_slots": 3,
+   "planned": 3,
+   "slots": [
+    {
+     "line_id": "bul_for_eng:unrecorded:SC04-S002",
+     "scene": 4,
+     "sentence": 2,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "629f0dac-1d5f-4426-9ca5-5618fe0df938",
+      "b08c9345-288e-4a90-b799-131afce9fcf9",
+      "9c34cf9a-02f2-4d9b-b527-a382ac7c0bdb",
+      "34b4a744-a0d8-40fb-9e0f-09d075cd2f4c"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "bul_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "4d6a79c4-14e2-4ffa-b0bd-2b8fd422bab3",
+      "47ddd1af-2b55-4fb9-b113-420eaa466404"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "bul_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "7f07099c-6e56-4098-8bd2-628d9a4967e5"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "cat_for_eng": {
+   "live_slots": 5,
+   "planned": 5,
+   "slots": [
+    {
+     "line_id": "cat_for_eng:unrecorded:SC01-S003",
+     "scene": 1,
+     "sentence": 3,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "70fb206c-d846-493f-9359-06d4d8ca8516",
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "cat_for_eng:unrecorded:SC01-S004",
+     "scene": 1,
+     "sentence": 4,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "0d8630be-dd26-4d56-9fca-3a3bd33019c3",
+      null,
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "cat_for_eng:unrecorded:SC07-S006",
+     "scene": 7,
+     "sentence": 6,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "aed05cb6-d045-4d9a-8df2-a70bfcb5ddad"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "cat_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "049d2992-9099-45db-9ba2-23e90a2ba876",
+      "0d7a8b49-7273-417c-9bbc-395f8e573fc1"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "cat_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "7122f53c-818f-4e9a-8e23-9350eabba9ec"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "dan_for_eng": {
+   "live_slots": 4,
+   "planned": 4,
+   "slots": [
+    {
+     "line_id": "dan_for_eng:unrecorded:SC03-S002",
+     "scene": 3,
+     "sentence": 2,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "179ebe4c-18c8-4f1e-91ec-7e3b16615395",
+      "c62c67d7-d97f-452a-bddf-23c86c576ca2",
+      "88d8f7ca-a8b9-4b53-b97a-395175f43cb5",
+      "ab00eb49-bb12-4ca2-9cfc-1f258bc043a4"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "dan_for_eng:unrecorded:SC07-S013",
+     "scene": 7,
+     "sentence": 13,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "8084f9b1-cba3-4b25-9b40-fa518bbb4301",
+      "9e41bf71-fc4e-4160-a422-fe4fdefd9c4f"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "dan_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "0edeea33-bff3-498c-99c9-a19d77ac3aba",
+      "0622f9ca-fb2b-4dd0-a414-4c303f5d32f9"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "dan_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "cd9fc0fc-8e6d-49e2-9cb8-b7c0ce074f6b"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "ell_for_eng": {
+   "live_slots": 1,
+   "planned": 1,
+   "slots": [
+    {
+     "line_id": "ell_for_eng:unrecorded:SC06-S010",
+     "scene": 6,
+     "sentence": 10,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "4db46d3e-a39e-40fb-acb5-d7135009b0f1",
+      "07d489f8-bf6b-4f9c-a228-d0fd3cdfaf73",
+      "282a82bd-1437-4e4e-acdd-af51929eaa0d",
+      "31028534-64a3-4224-964a-a25571a1834a",
+      "38c1f603-0921-4676-99ac-00eee8261f20"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "est_for_eng": {
+   "live_slots": 1,
+   "planned": 1,
+   "slots": [
+    {
+     "line_id": "est_for_eng:unrecorded:SC04-S002",
+     "scene": 4,
+     "sentence": 2,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "629f0dac-1d5f-4426-9ca5-5618fe0df938",
+      "b08c9345-288e-4a90-b799-131afce9fcf9",
+      "9c34cf9a-02f2-4d9b-b527-a382ac7c0bdb",
+      "34b4a744-a0d8-40fb-9e0f-09d075cd2f4c"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "fas_for_eng": {
+   "live_slots": 1,
+   "planned": 1,
+   "slots": [
+    {
+     "line_id": "fas_for_eng:unrecorded:SC02-S002",
+     "scene": 2,
+     "sentence": 2,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "31b5b723-f22e-4651-ba14-49cd059eb802",
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "heb_for_eng": {
+   "live_slots": 2,
+   "planned": 2,
+   "slots": [
+    {
+     "line_id": "heb_for_eng:unrecorded:SC08-S002",
+     "scene": 8,
+     "sentence": 2,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "85b6c705-01de-485a-b8ff-a326769dcbc2",
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "heb_for_eng:unrecorded:SC08-S014",
+     "scene": 8,
+     "sentence": 14,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "960406e5-30a8-45c2-91a4-2dc807d3b203",
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "hye_for_eng": {
+   "live_slots": 2,
+   "planned": 2,
+   "slots": [
+    {
+     "line_id": "hye_for_eng:unrecorded:SC04-S002",
+     "scene": 4,
+     "sentence": 2,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "629f0dac-1d5f-4426-9ca5-5618fe0df938",
+      "b08c9345-288e-4a90-b799-131afce9fcf9",
+      "9c34cf9a-02f2-4d9b-b527-a382ac7c0bdb",
+      "34b4a744-a0d8-40fb-9e0f-09d075cd2f4c"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "hye_for_eng:unrecorded:SC11-S003",
+     "scene": 11,
+     "sentence": 3,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "3ca1ba02-477c-44ee-ab80-67565474bcaa"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "lav_for_eng": {
+   "live_slots": 1,
+   "planned": 1,
+   "slots": [
+    {
+     "line_id": "lav_for_eng:unrecorded:SC04-S002",
+     "scene": 4,
+     "sentence": 2,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "629f0dac-1d5f-4426-9ca5-5618fe0df938",
+      "b08c9345-288e-4a90-b799-131afce9fcf9",
+      "9c34cf9a-02f2-4d9b-b527-a382ac7c0bdb",
+      "34b4a744-a0d8-40fb-9e0f-09d075cd2f4c"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "lit_for_eng": {
+   "live_slots": 6,
+   "planned": 5,
+   "slots": [
+    {
+     "line_id": "lit_for_eng:unrecorded:SC01-S003",
+     "scene": 1,
+     "sentence": 3,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "1100da83-ed73-48eb-a3af-98e4b1307cbb",
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "lit_for_eng:unrecorded:SC04-S002",
+     "scene": 4,
+     "sentence": 2,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "629f0dac-1d5f-4426-9ca5-5618fe0df938",
+      "b08c9345-288e-4a90-b799-131afce9fcf9",
+      "9c34cf9a-02f2-4d9b-b527-a382ac7c0bdb",
+      "34b4a744-a0d8-40fb-9e0f-09d075cd2f4c"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "lit_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "02dec8c9-cd2e-4210-8b5c-bf8bc6abe1a5",
+      "07368524-84c8-4c73-9cea-cb57457bf812"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "lit_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "50ca900f-b174-4555-bc10-1b65b6892dc6"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "lit_for_eng:unrecorded:SC14-S001",
+     "scene": 14,
+     "sentence": 1,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "59ca57fa-82a6-4209-b3fa-3a42a2da5adb",
+      "51a647d9-5634-4cba-a305-316b1939db47"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ],
+   "note": "the switchover prints 5 examples; 1 live slot(s) not named, so not in this file; the tool finds them at apply"
+  },
+  "nep_for_eng": {
+   "live_slots": 1,
+   "planned": 1,
+   "slots": [
+    {
+     "line_id": "nep_for_eng:unrecorded:SC03-S002",
+     "scene": 3,
+     "sentence": 2,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "179ebe4c-18c8-4f1e-91ec-7e3b16615395",
+      "5ceb3fd6-370f-4e1a-a66d-139c25c4665d",
+      "88d8f7ca-a8b9-4b53-b97a-395175f43cb5",
+      "ab00eb49-bb12-4ca2-9cfc-1f258bc043a4"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "nor_for_eng": {
+   "live_slots": 3,
+   "planned": 3,
+   "slots": [
+    {
+     "line_id": "nor_for_eng:unrecorded:SC11-S012",
+     "scene": 11,
+     "sentence": 12,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "040adca2-6bcd-4dee-9930-008892b54146",
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "nor_for_eng:unrecorded:SC14-S001",
+     "scene": 14,
+     "sentence": 1,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "d88b650c-ae17-4bd3-890b-f481d5cefb1f",
+      "07dda28a-0fa4-4ab0-afac-40c1667fdd3c"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "nor_for_eng:unrecorded:SC14-S001",
+     "scene": 14,
+     "sentence": 1,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "2efb56f2-aa1a-4113-8bc5-c8e3a8bfd6ad"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "pol_for_eng": {
+   "live_slots": 1,
+   "planned": 1,
+   "slots": [
+    {
+     "line_id": "pol_for_eng:unrecorded:SC04-S003",
+     "scene": 4,
+     "sentence": 3,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "6aaa90e7-3ebd-4288-a517-1abb6ea90147",
+      null,
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "swa_for_eng": {
+   "live_slots": 2,
+   "planned": 2,
+   "slots": [
+    {
+     "line_id": "swa_for_eng:unrecorded:SC06-S010",
+     "scene": 6,
+     "sentence": 10,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "cbf0b4f6-ac62-4e17-9542-72432f54032b",
+      null,
+      null,
+      null,
+      "eaf748b7-1034-4569-b39a-d23742bf7884"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "swa_for_eng:unrecorded:SC06-S011",
+     "scene": 6,
+     "sentence": 11,
+     "field": "takeg_audio_ids",
+     "action": "null",
+     "before": [
+      "4362e552-c2fb-49c9-bd94-d994435e670c",
+      "a67ef9c1-2e18-4d86-96e9-90c41f0988c0",
+      "d0582ff7-11ef-4309-9f2f-f0a7294b35c6",
+      null
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "tha_for_eng": {
+   "live_slots": 1,
+   "planned": 1,
+   "slots": [
+    {
+     "line_id": "tha_for_eng:unrecorded:SC14-S001",
+     "scene": 14,
+     "sentence": 1,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "a740ff4e-2100-46ba-94b7-8441ddee36e8",
+      "06740ea5-2d8e-4ab0-ba1a-c4ce391558da"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "tur_for_eng": {
+   "live_slots": 1,
+   "planned": 1,
+   "slots": [
+    {
+     "line_id": "tur_for_eng:unrecorded:SC12-S001",
+     "scene": 12,
+     "sentence": 1,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "a45eec97-6ed6-49b0-b9a8-d516a7cfebd5",
+      "400536d2-b1fe-4c44-a0c7-218a3226dc34"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  },
+  "ukr_for_eng": {
+   "live_slots": 2,
+   "planned": 2,
+   "slots": [
+    {
+     "line_id": "ukr_for_eng:unrecorded:SC04-S002",
+     "scene": 4,
+     "sentence": 2,
+     "field": "sentence_known_audio_ids",
+     "action": "null",
+     "before": [
+      "629f0dac-1d5f-4426-9ca5-5618fe0df938",
+      "b08c9345-288e-4a90-b799-131afce9fcf9",
+      "492df50b-a67f-4700-8318-936f9ae0d5c3",
+      "34b4a744-a0d8-40fb-9e0f-09d075cd2f4c"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's known text; falling back to the whole-turn clip"
+    },
+    {
+     "line_id": "ukr_for_eng:unrecorded:SC07-S004",
+     "scene": 7,
+     "sentence": 4,
+     "field": "sentence_audio_ids",
+     "action": "null",
+     "before": [
+      "08417c63-9a18-4f57-a630-598d6236a025",
+      "ddb5123b-ac1b-45be-9510-ddfb1680771b"
+     ],
+     "after": null,
+     "why": "no alive, verified clip exists for this row's target text; falling back to the whole-turn clip"
+    }
+   ]
+  }
+ },
+ "slots_planned": 36
+}

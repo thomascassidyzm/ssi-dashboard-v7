@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0420L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0420L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0420L02U04","set":{"known_text":"can you tell me how old he is?","target_text":"puoi dirmi quanti anni ha?"},"expect":{"known_text":"I want to know how old he is","target_text":"voglio sapere quanti anni ha"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0420L02U04","slot":"known","audio_id":"820641e7-ec24-4e1d-b183-5ee4a8c760cc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0420L02U04","slot":"target1","audio_id":"97f62e1c-421c-4e99-b2da-c641950caca9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0420L02U04","slot":"target2","audio_id":"f0afebf3-265a-4787-b8e2-c9d2f323946c"}

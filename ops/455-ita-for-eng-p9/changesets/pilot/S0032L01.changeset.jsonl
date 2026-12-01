@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0032L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0032L01 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.186Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0032L01U01","set":{"known_text":"do you want to show me the whole sentence?","target_text":"vuoi mostrarmi tutta la frase?"},"expect":{"known_text":"do you want to show me something?","target_text":"vuoi mostrarmi qualcosa?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0032L01U01","slot":"known","audio_id":"78113c42-3b3b-405c-b9bb-66e3b1a4f112"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0032L01U01","slot":"target1","audio_id":"4dd5bd54-857c-490d-9dd9-8da91fabfe93"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0032L01U01","slot":"target2","audio_id":"53ac8c0d-2eb9-4dc4-9f7c-df951c73edc9"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0032L01U04","set":{"known_text":"I'm not sure if you wanted to show me something","target_text":"non sono sicuro se volevi mostrarmi qualcosa"},"expect":{"known_text":"you wanted to show me something now","target_text":"volevi mostrarmi qualcosa adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0032L01U04","slot":"known","audio_id":"e9d49003-77bd-4061-8567-562977d99f45"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0032L01U04","slot":"target1","audio_id":"a98e9909-bad6-47a6-b6d3-65792d16c533"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0032L01U04","slot":"target2","audio_id":"992e746d-7337-4af4-9082-e00b9a32fa2a"}

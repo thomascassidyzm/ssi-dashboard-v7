@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0183L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0183L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0183L01U03","set":{"known_text":"I'm afraid I don't understand what you said","target_text":"temo di non capire quello che hai detto"},"expect":{"known_text":"I'm afraid I don't understand","target_text":"temo di non capire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0183L01U03","slot":"known","audio_id":"0ab68493-f698-4868-a21e-21f5c66498c9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0183L01U03","slot":"target1","audio_id":"7fb1dd26-a496-4b61-a4be-02696ab9e303"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0183L01U03","slot":"target2","audio_id":"3dbb99ff-3ea8-424d-80e2-8897d676288a"}

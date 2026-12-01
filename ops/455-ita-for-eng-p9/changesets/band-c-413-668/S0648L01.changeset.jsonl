@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0648L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0648L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0648L01U13","set":{"known_text":"what you said madam is not true","target_text":"quello che ha detto, signora, non è vero"},"expect":{"known_text":"I've forgotten what you said madam","target_text":"ho dimenticato quello che ha detto, signora"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0648L01U13","slot":"known","audio_id":"72f98c1a-0060-4918-82a2-3ee45faf7c52"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0648L01U13","slot":"target1","audio_id":"4b461e1f-5b0c-4b00-bbea-a3a39b0bc822"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0648L01U13","slot":"target2","audio_id":"52708d07-d7f3-4415-bcac-0db4a4ef85a6"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0426L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0426L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0426L03U04","set":{"known_text":"they say they're fine but they're unhappy","target_text":"dicono che stanno bene ma sono infelici"},"expect":{"known_text":"they want to win but they're unhappy","target_text":"vogliono vincere ma sono infelici"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0426L03U04","slot":"known","audio_id":"e9b1ef09-4d1c-4017-bd5b-88a813226ac7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0426L03U04","slot":"target1","audio_id":"12d96ed3-8c5f-4171-b0b3-1753ea4b3fe9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0426L03U04","slot":"target2","audio_id":"55a7b02f-eae9-42ef-bd11-ad7617e915e7"}

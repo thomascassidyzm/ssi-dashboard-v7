@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0008L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0008L01 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.183Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0008L01U05","set":{"known_text":"I want to try to speak with someone else as often as possible","target_text":"voglio provare a parlare con qualcun altro il più spesso possibile"},"expect":{"known_text":"I want to try to speak Italian now","target_text":"voglio provare a parlare italiano adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0008L01U05","slot":"known","audio_id":"3a80bd0c-ff08-418c-beba-b55c4e838e6a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0008L01U05","slot":"target1","audio_id":"850c68a7-5b45-4c9e-a8c4-bd6c0bca605f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0008L01U05","slot":"target2","audio_id":"d81df5fe-906c-4287-8130-5ad4f15729a5"}

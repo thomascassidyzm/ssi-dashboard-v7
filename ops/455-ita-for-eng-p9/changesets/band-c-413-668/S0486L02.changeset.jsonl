@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0486L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0486L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0486L02U05","set":{"known_text":"it's not true that they're beautiful","target_text":"non è vero che siano bellissimi"},"expect":{"known_text":"I believe they're beautiful","target_text":"credo che siano bellissimi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0486L02U05","slot":"known","audio_id":"2ed77d4c-073d-42f4-a023-4afff9a4b93b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0486L02U05","slot":"target1","audio_id":"9939da5a-34ca-4d2e-8a79-ecfc20102b06"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0486L02U05","slot":"target2","audio_id":"a99c1fd0-e266-411c-915f-f873bf2ec240"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0417L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0417L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0417L02U04","set":{"known_text":"it would be better not to kill those ants","target_text":"sarebbe meglio non uccidere quelle formiche"},"expect":{"known_text":"we couldn't allow them to kill those ants","target_text":"non potevamo permettere loro di uccidere quelle formiche"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0417L02U04","slot":"known","audio_id":"c3034e7f-3a10-4662-a2d0-ca414ecf61ac"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0417L02U04","slot":"target1","audio_id":"6c7dae76-6f3c-450e-82ca-8576b65bcbbe"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0417L02U04","slot":"target2","audio_id":"0e9290dc-4630-4716-9db3-04f0c3eac89a"}

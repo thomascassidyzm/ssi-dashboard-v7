@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0336L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0336L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.401Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0336L01U03","set":{"known_text":"I don't think that she can come because she's too busy","target_text":"non penso che lei possa venire perché è troppo occupata"},"expect":{"known_text":"I don't think that she can come now","target_text":"non penso che lei possa venire adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0336L01U03","slot":"known","audio_id":"33bb5cb4-3119-4a68-9393-3dc25c74bae2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0336L01U03","slot":"target1","audio_id":"f26a3a19-a6cc-4a71-a37e-06cea04b6082"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0336L01U03","slot":"target2","audio_id":"1c4e3783-e1e2-46d0-8470-6deeaebfcaef"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0225L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0225L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0225L01U03","set":{"known_text":"I know he would give you more time","target_text":"so che ti darebbe più tempo"},"expect":{"known_text":"he would give you an answer today","target_text":"ti darebbe una risposta oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0225L01U03","slot":"known","audio_id":"6b8d912a-e29a-46ba-ae44-8e710c25a2bd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0225L01U03","slot":"target1","audio_id":"5acdfea0-ce14-4626-9e89-514543624084"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0225L01U03","slot":"target2","audio_id":"945e3166-9333-4f72-bf94-4a442920e3ef"}

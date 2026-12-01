@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0435L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0435L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0435L01U02","set":{"known_text":"it would be easier if they wanted to","target_text":"sarebbe più facile se volessero"},"expect":{"known_text":"they could travel if they wanted to","target_text":"potrebbero viaggiare se volessero"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0435L01U02","slot":"known","audio_id":"0134b3e0-e9d8-4f00-8a89-45f1218f9420"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0435L01U02","slot":"target1","audio_id":"2cce53c8-b339-4ffc-98f4-f3a0dceca846"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0435L01U02","slot":"target2","audio_id":"6579919a-f202-4c31-a77a-7de31278e3ec"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0435L01U05","set":{"known_text":"it wouldn't be a problem if they wanted to stay","target_text":"non sarebbe un problema se volessero restare"},"expect":{"known_text":"they could eat if they wanted to","target_text":"potrebbero mangiare se volessero"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0435L01U05","slot":"known","audio_id":"d5a855ea-b042-4c5a-bc86-f1a50b4cdc1b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0435L01U05","slot":"target1","audio_id":"775bbbe0-ac9f-40a0-af06-7049d3036cab"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0435L01U05","slot":"target2","audio_id":"2acdfc2a-da86-4234-964c-c21cb90b1a88"}

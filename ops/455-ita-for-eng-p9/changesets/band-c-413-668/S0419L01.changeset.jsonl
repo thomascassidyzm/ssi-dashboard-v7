@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0419L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0419L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0419L01U03","set":{"known_text":"they don't need people to like them","target_text":"non hanno bisogno che la gente li apprezzi"},"expect":{"known_text":"we want people to like them","target_text":"vogliamo che la gente li apprezzi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0419L01U03","slot":"known","audio_id":"e2711597-7818-4eb4-b2da-c472527eb164"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0419L01U03","slot":"target1","audio_id":"38f723d0-ce8a-4bc4-9ca6-274fe35ed6d4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0419L01U03","slot":"target2","audio_id":"7b4b1aed-310f-456f-9cdd-c27819731c30"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0419L01U05","set":{"known_text":"they say that they want people to like them","target_text":"dicono che vogliono che la gente li apprezzi"},"expect":{"known_text":"I want people to like them","target_text":"voglio che la gente li apprezzi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0419L01U05","slot":"known","audio_id":"ddf37e21-4a4c-43de-904f-da59513e424a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0419L01U05","slot":"target1","audio_id":"42ae054e-0cea-4987-bda1-dbc485c400bb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0419L01U05","slot":"target2","audio_id":"450ba15c-9502-4179-9864-6c561ebfdf8a"}

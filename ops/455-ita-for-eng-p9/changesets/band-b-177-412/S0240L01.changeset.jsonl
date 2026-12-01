@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0240L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0240L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0240L01U04","set":{"known_text":"my father is learning Italian with me","target_text":"mio padre sta imparando l'italiano con me"},"expect":{"known_text":"my father wants to learn Italian","target_text":"mio padre vuole imparare italiano"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0240L01U04","slot":"known","audio_id":"1f6fe0e4-62b7-4bec-8e09-032868763238"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0240L01U04","slot":"target1","audio_id":"01ca61a0-b12b-41a0-882f-4c0e5cf7746b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0240L01U04","slot":"target2","audio_id":"5dd71d94-ef43-473c-b96c-7212c7c7df93"}

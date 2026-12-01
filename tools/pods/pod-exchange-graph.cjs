@@ -50,4 +50,34 @@ function buildExchangeWeights(rows, nameOf) {
   return { weights: w, dropped }
 }
 
-module.exports = { NON_EXCHANGE, buildExchangeWeights, norm }
+/**
+ * TWO_VOICE_ACCEPTED — same-voice exchanges a TWO-voice Pod 1 cast may carry (Tom, 2026-12-01 17:39Z, via his
+ * Watson: Pod 1 stays two voices, no third voice, no extra male voice, so human-voiced courses are not disadvantaged;
+ * every pod shares one script that already shipped on two voices, so the gate must not be stricter than the rule).
+ * Keyed `scene|labelA|labelB` with the labels sorted; a scene-unique "Scene N <label>" matches as <label>.
+ * Every entry is an exchange live Pod 1 pods ALREADY SERVE on one voice (tools/pods/pod-language-share-census.cjs on
+ * the 1 Dec 03:30Z copy, by served clip voice):
+ *   the odd cycle (scenes 16/17/21: Learner, Staff and Interlocutor take turns three ways, so two voices put one
+ *     pair on one voice) — exactly the pairs the 231-line two-voice pods serve on one voice: 16 Learner↔Staff,
+ *     17 Learner↔Staff, 17 Learner↔Interlocutor, 21 Learner↔Interlocutor (31 two-voice pod sides each, e.g. the
+ *     English known side of ara/deu/fra/ita/jpn/kor/nld/por/ron _for_eng), 21 Interlocutor↔Narrator 2 (4 sides);
+ *   men answer men (scenes 8/9): Bar Customer 2 ↔ Bartender / Narrator, Diner 2 ↔ Waiter / Narrator when those
+ *     customers are cast as men (spa_for_eng serves all four on Thiago; eng_for_spa's own cast makes them men).
+ * Deliberately NOT here: the many same-voice exchanges the old 142-line, mostly one-voice pods serve — those are a
+ * one-voice cast, not a two-voice script's forced pair.
+ * The gate (pod-cast-gate.cjs) accepts these only when the track uses at most two voices; anything else still fails.
+ */
+const TWO_VOICE_ACCEPTED = new Set([
+  '16|Learner|Staff', '17|Learner|Staff', '17|Interlocutor|Learner', '21|Interlocutor|Learner', '21|Interlocutor|Narrator 2',
+  '8|Bar Customer 2|Bartender', '8|Bar Customer 2|Narrator', '9|Diner 2|Waiter', '9|Diner 2|Narrator',
+])
+const sceneFree = (label) => String(label || '').replace(/^Scene \d+ /, '')
+function isTwoVoiceAccepted(scene, a, b) {
+  const [x, y] = [sceneFree(a), sceneFree(b)].sort()
+  return TWO_VOICE_ACCEPTED.has(`${Number(scene)}|${x}|${y}`)
+}
+
+/** The script's NAMED characters (Kai, 1 Dec: they keep one voice for the whole pod). */
+const NAMED_CHARACTERS = new Set(['Anna', 'James', 'Sarah'])
+
+module.exports = { NON_EXCHANGE, buildExchangeWeights, norm, TWO_VOICE_ACCEPTED, isTwoVoiceAccepted, NAMED_CHARACTERS }

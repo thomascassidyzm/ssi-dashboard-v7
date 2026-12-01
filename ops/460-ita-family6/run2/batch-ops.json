@@ -1,0 +1,1127 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0325L04U02",
+  "set": {
+   "known_text": "I think that he needs to consider what you said",
+   "target_text": "penso che debba considerare quello che hai detto",
+   "word_count": 48,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0325L01",
+     "target": "penso che debba",
+     "known": "I think that he needs to",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0325L04",
+     "target": " considerare",
+     "known": "to consider",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0078L02",
+     "target": " quello che hai detto",
+     "known": "what you said",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I think that he needs to consider it",
+   "target_text": "penso che debba considerarlo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0325L04U02",
+  "slot": "target1",
+  "audio_id": "1ae60814-8397-4382-ab6b-77bf25fec599"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0325L04U02",
+  "slot": "target2",
+  "audio_id": "04a0cd10-982d-4752-a0d3-c86b4a2f22b0"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0325L04U02",
+  "slot": "known",
+  "audio_id": "aabca818-3271-435f-8c28-0fca822322a9"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0353L01U06",
+  "set": {
+   "known_text": "she needed to leave early this morning",
+   "target_text": "doveva andare via presto stamattina",
+   "word_count": 35,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0353L01",
+     "target": "doveva",
+     "known": "she needed to",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0345L01",
+     "target": " andare via",
+     "known": "to leave",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0023L03",
+     "target": " presto",
+     "known": "soon",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0039L04",
+     "target": " stamattina",
+     "known": "this morning",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she needed to leave on her own",
+   "target_text": "doveva andare via da sola"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0353L01U06",
+  "slot": "target1",
+  "audio_id": "ddaa64e5-5eda-4fbf-ba75-47feba0dce0a"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0353L01U06",
+  "slot": "target2",
+  "audio_id": "086f97c5-44be-458b-af1d-f661024f4b36"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0353L01U06",
+  "slot": "known",
+  "audio_id": "a82ad8c6-1236-4fb0-b35f-8da1ee279479"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0357L01U06",
+  "set": {
+   "known_text": "she just wanted to go home now",
+   "target_text": "voleva solo andare a casa adesso",
+   "word_count": 32,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0052L01",
+     "target": "voleva",
+     "known": "he wanted to",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0357L01",
+     "target": " solo",
+     "known": "just",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0025L03",
+     "target": " andare",
+     "known": "to go",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " a",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " casa",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0001L05",
+     "target": " adesso",
+     "known": "now",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she just wanted to leave on her own",
+   "target_text": "voleva solo andare via da sola"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0357L01U06",
+  "slot": "target1",
+  "audio_id": "23ada643-80a3-4f05-9b5a-a79b7d4d56c5"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0357L01U06",
+  "slot": "target2",
+  "audio_id": "2fd78c21-4c28-4af7-a9eb-01a285dd8cbc"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0357L01U06",
+  "slot": "known",
+  "audio_id": "9e6227ea-3c90-4ea1-bee5-537310479b61"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0362L01U06",
+  "set": {
+   "known_text": "she was rather happy to stay at home",
+   "target_text": "era piuttosto felice di stare a casa",
+   "word_count": 36,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0112L01",
+     "target": "era",
+     "known": "it was",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0362L01",
+     "target": " piuttosto",
+     "known": "rather",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0344L01",
+     "target": " felice di",
+     "known": "happy to",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " stare",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " a",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " casa",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she just wanted to stay rather quiet",
+   "target_text": "voleva solo stare piuttosto tranquilla"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0362L01U06",
+  "slot": "target1",
+  "audio_id": "c5e76bb2-5a63-4cbe-b39d-aeb68105f9d1"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0362L01U06",
+  "slot": "target2",
+  "audio_id": "85802264-10dc-4b3e-ad85-c9c7b610fe52"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0362L01U06",
+  "slot": "known",
+  "audio_id": "3423592e-c124-45ce-b449-d37a1f01ff3e"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0362L03U04",
+  "set": {
+   "known_text": "she just wanted to stay at home after you left",
+   "target_text": "voleva solo stare a casa dopo che sei andato via",
+   "word_count": 48,
+   "lego_position": "end",
+   "decomposition": [
+    {
+     "legoId": "S0052L01",
+     "target": "voleva",
+     "known": "he wanted to",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0357L01",
+     "target": " solo",
+     "known": "just",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " stare",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " a",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " casa",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0362L03",
+     "target": " dopo che sei andato via",
+     "known": "after you left",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she just wanted to stay quiet after you left",
+   "target_text": "voleva solo stare tranquilla dopo che sei andato via"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0362L03U04",
+  "slot": "target1",
+  "audio_id": "4228596c-5ef2-4628-8080-8a663fea81d1"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0362L03U04",
+  "slot": "target2",
+  "audio_id": "ed348207-d406-42cb-8fbc-477f13a095a4"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0362L03U04",
+  "slot": "known",
+  "audio_id": "a7f2f8db-76a2-4c20-819b-84e933baedf2"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0364L01U03",
+  "set": {
+   "known_text": "I heard that he didn't need to appear angry",
+   "target_text": "ho sentito che non aveva bisogno di sembrare arrabbiato",
+   "word_count": 55,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0364L01",
+     "target": "ho sentito che",
+     "known": "I heard that",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0354L01",
+     "target": " non aveva bisogno di",
+     "known": "he didn't need to",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0122L02",
+     "target": " sembrare",
+     "known": "to seem",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0354L02",
+     "target": " arrabbiato",
+     "known": "angry",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I heard that she didn't need to appear angry",
+   "target_text": "ho sentito che non aveva bisogno di sembrare arrabbiata"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0364L01U03",
+  "slot": "target1",
+  "audio_id": "2d31298b-035f-447b-b95e-b6f18b3fd26d"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0364L01U03",
+  "slot": "target2",
+  "audio_id": "a23662ad-2318-4c4b-bd18-6e977a57f787"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0364L01U03",
+  "slot": "known",
+  "audio_id": "2fe43865-0fda-48d6-ad3c-3d3e5d8c40f2"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0364L01U06",
+  "set": {
+   "known_text": "I heard that he was rather silent",
+   "target_text": "ho sentito che era piuttosto silenzioso",
+   "word_count": 39,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0364L01",
+     "target": "ho sentito che",
+     "known": "I heard that",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0112L01",
+     "target": " era",
+     "known": "it was",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0362L01",
+     "target": " piuttosto",
+     "known": "rather",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0362L02",
+     "target": " silenzioso",
+     "known": "silent",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I heard that she was rather silent",
+   "target_text": "ho sentito che era piuttosto silenziosa"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0364L01U06",
+  "slot": "target1",
+  "audio_id": "4114ff6e-a292-4f0d-99a9-ad59d7ac73b6"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0364L01U06",
+  "slot": "target2",
+  "audio_id": "71ceadd4-0f85-43e2-a75f-e6ae1b86f1b5"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0364L01U06",
+  "slot": "known",
+  "audio_id": "305b06ed-d808-4746-bdff-346b6bb59ea2"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0445L03U02",
+  "set": {
+   "known_text": "she couldn't carry that suitcase",
+   "target_text": "non poteva portare quella valigia",
+   "word_count": 33,
+   "lego_position": "end",
+   "decomposition": [
+    {
+     "legoId": "S0311L01",
+     "target": "non poteva",
+     "known": "he couldn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0181L02",
+     "target": " portare",
+     "known": "to take",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0445L03",
+     "target": " quella valigia",
+     "known": "that suitcase",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she couldn't carry that suitcase",
+   "target_text": "non riusciva a portare quella valigia"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0445L03U02",
+  "slot": "target1",
+  "audio_id": "39ddbd91-ad66-4e13-9462-f4d4d692376b"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0445L03U02",
+  "slot": "target2",
+  "audio_id": "7a33e1ca-1a74-4c93-8cdc-fbae8965b94a"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0446L01U01",
+  "set": {
+   "known_text": "she couldn't break that",
+   "target_text": "non poteva rompere quello",
+   "word_count": 25,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0311L01",
+     "target": "non poteva",
+     "known": "he couldn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0446L01",
+     "target": " rompere",
+     "known": "to break",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " quello",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she couldn't break that",
+   "target_text": "non riusciva a rompere quello"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0446L01U01",
+  "slot": "target1",
+  "audio_id": "61724804-4801-4205-b1fe-ab682697484e"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0446L01U01",
+  "slot": "target2",
+  "audio_id": "e1eec302-e846-4b6a-923f-d86bebc76e5b"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0446L02U03",
+  "set": {
+   "known_text": "I couldn't break that window yesterday",
+   "target_text": "ieri non potevo rompere quella finestra",
+   "word_count": 39,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0030L03",
+     "target": "ieri",
+     "known": "yesterday",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0384L01",
+     "target": " non potevo",
+     "known": "I couldn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0446L01",
+     "target": " rompere",
+     "known": "to break",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0446L02",
+     "target": " quella finestra",
+     "known": "that window",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I couldn't break that window",
+   "target_text": "non riuscivo a rompere quella finestra"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0446L02U03",
+  "slot": "target1",
+  "audio_id": "bd02fee9-0cab-48a0-a923-dbd6a82d5aaf"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0446L02U03",
+  "slot": "target2",
+  "audio_id": "1dab1fef-0c6f-411d-8dfc-d5de2c3335f7"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0446L02U03",
+  "slot": "known",
+  "audio_id": "0a9a5008-9c24-49a0-8a6b-d904d15ce85a"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0450L01U01",
+  "set": {
+   "known_text": "she couldn't catch that",
+   "target_text": "non poteva prendere quello",
+   "word_count": 26,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0311L01",
+     "target": "non poteva",
+     "known": "he couldn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0450L01",
+     "target": " prendere",
+     "known": "to catch",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " quello",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she couldn't catch that",
+   "target_text": "non riusciva a prendere quello"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0450L01U01",
+  "slot": "target1",
+  "audio_id": "5fd56fea-7fd9-470b-8e1a-73a571a8ca33"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0450L01U01",
+  "slot": "target2",
+  "audio_id": "68c6713a-21e8-4309-8efc-9e9f5a8be43f"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0450L02U03",
+  "set": {
+   "known_text": "she couldn't catch the train",
+   "target_text": "non poteva prendere il treno",
+   "word_count": 28,
+   "lego_position": "end",
+   "decomposition": [
+    {
+     "legoId": "S0311L01",
+     "target": "non poteva",
+     "known": "he couldn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0450L01",
+     "target": " prendere",
+     "known": "to catch",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0450L02",
+     "target": " il treno",
+     "known": "the train",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she couldn't catch the train",
+   "target_text": "non riusciva a prendere il treno"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0450L02U03",
+  "slot": "target1",
+  "audio_id": "6bd488a9-9616-4928-927d-fc409421f3fe"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0450L02U03",
+  "slot": "target2",
+  "audio_id": "7d281cc7-1fe7-47dc-83fd-214f17f37f2e"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0474L01U06",
+  "set": {
+   "known_text": "she doesn't even want to speak Italian",
+   "target_text": "non vuole nemmeno parlare italiano",
+   "word_count": 34,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0034L01",
+     "target": "non vuole",
+     "known": "he doesn't want",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0474L01",
+     "target": " nemmeno",
+     "known": "even",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0001L02",
+     "target": " parlare",
+     "known": "to speak",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0001L03",
+     "target": " italiano",
+     "known": "Italian",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I don't even want it as a free offer",
+   "target_text": "non lo voglio nemmeno gratis"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0474L01U06",
+  "slot": "target1",
+  "audio_id": "a25bd1ea-5cf0-4943-ab73-5d817cf880cb"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0474L01U06",
+  "slot": "target2",
+  "audio_id": "2de50426-c13b-4585-a985-c9b134c5590e"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0474L01U06",
+  "slot": "known",
+  "audio_id": "dfa4a8b3-17b5-4620-8dbc-5dac036655d8"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0480L02U02",
+  "set": {
+   "known_text": "by now he's been sick since the second day",
+   "target_text": "ormai è malato dal secondo giorno",
+   "word_count": 33,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0480L02",
+     "target": "ormai",
+     "known": "by now",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " è",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0477L01",
+     "target": " malato",
+     "known": "sick",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0477L02",
+     "target": " dal secondo giorno",
+     "known": "since the second day",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "by now she's been sick since the second day",
+   "target_text": "ormai è malata dal secondo giorno"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0480L02U02",
+  "slot": "target1",
+  "audio_id": "2b2837dd-0f86-46be-9335-e2ca6423800f"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0480L02U02",
+  "slot": "target2",
+  "audio_id": "0ef543f1-c145-40df-ad7f-71597cc6a59c"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0480L02U02",
+  "slot": "known",
+  "audio_id": "b218e616-4a90-40b1-a160-79871dcdaf40"
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_eng:S0486L02U07",
+   "course_code": "ita_for_eng",
+   "seed_number": 486,
+   "lego_index": 2,
+   "known_text": "I think your eyes are beautiful",
+   "target_text": "penso che i tuoi occhi siano bellissimi",
+   "position": 16,
+   "lego_position": "middle",
+   "phrase_role": "use",
+   "introduce": true,
+   "status": "draft",
+   "register": null,
+   "difficulty": null,
+   "connected_lego_ids": [],
+   "target_text_roman": null,
+   "metadata": {
+    "score": 8,
+    "format": "build_use",
+    "scored_at": "2026-07-02T14:03:47.635Z"
+   },
+   "known_gloss_segments": null,
+   "word_count": 39,
+   "lego_count": 6,
+   "target_syllable_count": null,
+   "known_audio_id": "a770d41d-f5eb-44fd-86be-438ceab43d74",
+   "target1_audio_id": "e8b61e37-f9ae-4fb1-b2e3-b55b422b2a45",
+   "target2_audio_id": "196272b8-274a-4c72-8e79-621f1b25719c",
+   "decomposition": [
+    {
+     "legoId": "S0047L01",
+     "target": "penso",
+     "known": "I think",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0486L02",
+     "target": " che",
+     "known": "that they're beautiful",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " i",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " tuoi",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " occhi",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0486L02",
+     "target": " siano",
+     "known": "",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0486L02",
+     "target": " bellissimi",
+     "known": "",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_eng:S0486L01U06",
+  "expect": {
+   "known_text": "I think your eyes are beautiful",
+   "target_text": "penso che i tuoi occhi siano bellissimi"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0527L01U01",
+  "set": {
+   "known_text": "guess what I want to do today!",
+   "target_text": "indovina che cosa voglio fare oggi!",
+   "word_count": 35,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0527L01",
+     "target": "indovina",
+     "known": "guess!",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " cosa",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0001L01",
+     "target": " voglio",
+     "known": "I want",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0046L02",
+     "target": " fare",
+     "known": "to make",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0007L03",
+     "target": " oggi",
+     "known": "today",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": "!",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "guess who told me!",
+   "target_text": "indovina chi mi ha raccontato!"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0527L01U01",
+  "slot": "target1",
+  "audio_id": "d7d3e2c7-c471-44de-8f12-08ad08adc9c4"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0527L01U01",
+  "slot": "target2",
+  "audio_id": "454fd586-d182-43c6-81f0-2ac5aa244df4"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0527L01U01",
+  "slot": "known",
+  "audio_id": "10206c43-9e30-4173-89a3-25aee5eacf48"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0528L02U02",
+  "set": {
+   "known_text": "I'm supposed to keep the kitten for the whole family",
+   "target_text": "dovrei tenere il gattino per tutta la famiglia",
+   "word_count": 46,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0528L02",
+     "target": "dovrei tenere",
+     "known": "I'm supposed to keep",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0334L03",
+     "target": " il gattino",
+     "known": "the kitten",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0109L01",
+     "target": " per",
+     "known": "in order to",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0520L02",
+     "target": " tutta la famiglia",
+     "known": "the whole family",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I'm supposed to keep it for the whole family",
+   "target_text": "dovrei tenerlo per tutta la famiglia"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0528L02U02",
+  "slot": "target1",
+  "audio_id": "f0b3c868-c3e8-4358-a2bb-d54c96ba37f1"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0528L02U02",
+  "slot": "target2",
+  "audio_id": "73b76c05-2108-4fcd-b3bd-8bea501a141a"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0528L02U02",
+  "slot": "known",
+  "audio_id": "be4232c8-94e8-4fbf-b078-64f76a482cb8"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0563L02U02",
+  "set": {
+   "known_text": "she said she couldn't keep going any longer",
+   "target_text": "ha detto che non poteva continuare ancora a lungo",
+   "word_count": 49,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0313L01",
+     "target": "ha detto che non poteva",
+     "known": "he said that he couldn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0563L02",
+     "target": " continuare ancora a lungo",
+     "known": "to keep going any longer",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "she couldn't keep going any longer",
+   "target_text": "non riusciva a continuare ancora a lungo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0563L02U02",
+  "slot": "target1",
+  "audio_id": "ee33dcd8-e955-4812-a211-df8d0f98d419"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0563L02U02",
+  "slot": "target2",
+  "audio_id": "97fc6f05-62e4-488c-b8f0-7d5ac7ab85e4"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0563L02U02",
+  "slot": "known",
+  "audio_id": "7ec3f3bf-7eca-4410-9f90-0594896cc1aa"
+ }
+]

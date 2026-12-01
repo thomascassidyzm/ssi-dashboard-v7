@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0052L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0052L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.650Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0052L03U04","set":{"known_text":"it's useful to write a letter in Italian","target_text":"è utile scrivere una lettera in italiano"},"expect":{"known_text":"he wanted to write a letter","target_text":"voleva scrivere una lettera"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L03U04","slot":"known","audio_id":"d0b87b77-204e-47df-835a-30cb103d0334"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L03U04","slot":"target1","audio_id":"e1a73aa0-a4dd-42de-ae71-6586add41376"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L03U04","slot":"target2","audio_id":"5cb8a50b-35e3-47a6-b85a-558295b4acbe"}

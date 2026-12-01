@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0443L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0443L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0443L01U03","set":{"known_text":"why do you want to keep doing it?","target_text":"perché vuoi continuare a farlo?"},"expect":{"known_text":"they could keep doing it","target_text":"potrebbero continuare a farlo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0443L01U03","slot":"known","audio_id":"e82b9c3c-83f7-4d24-b43e-595dfdb560b2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0443L01U03","slot":"target1","audio_id":"ab878024-210e-414d-8c79-3ce7deae07f2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0443L01U03","slot":"target2","audio_id":"67171144-0d11-49bb-9b18-d25e6fa997a7"}

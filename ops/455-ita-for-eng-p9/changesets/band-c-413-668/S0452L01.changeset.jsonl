@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0452L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0452L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0452L01U04","set":{"known_text":"they didn't say anything about the problem","target_text":"non hanno detto niente sul problema"},"expect":{"known_text":"they didn't say when","target_text":"non hanno detto quando"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0452L01U04","slot":"known","audio_id":"291fa4b9-391f-4446-b213-7a3539e0cf4f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0452L01U04","slot":"target1","audio_id":"e7a3afd5-8e4b-4c6d-a226-723a93b7fb61"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0452L01U04","slot":"target2","audio_id":"2b922d5a-53f6-4b89-968a-2ac8ec89693e"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0452L01U05","set":{"known_text":"they didn't say what they thought","target_text":"non hanno detto che cosa pensavano"},"expect":{"known_text":"they didn't say how","target_text":"non hanno detto come"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0452L01U05","slot":"known","audio_id":"f3c111b4-b123-4866-83dc-7c1280c6339e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0452L01U05","slot":"target1","audio_id":"3d9df5e0-14ae-4daf-9b39-8a9abb86e69c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0452L01U05","slot":"target2","audio_id":"9964a5e8-12d4-4950-8d70-23f03a914dc8"}

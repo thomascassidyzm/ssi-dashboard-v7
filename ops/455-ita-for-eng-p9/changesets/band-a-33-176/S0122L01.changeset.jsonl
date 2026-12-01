@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0122L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0122L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0122L01U05","set":{"known_text":"it's starting to change how I speak","target_text":"sta cominciando a cambiare come parlo"},"expect":{"known_text":"it's starting to change a lot","target_text":"sta cominciando a cambiare molto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0122L01U05","slot":"known","audio_id":"94c18cbb-b407-4112-82c6-e166953a1500"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0122L01U05","slot":"target1","audio_id":"a138b782-0a19-4984-bd0e-a77c3a8abc38"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0122L01U05","slot":"target2","audio_id":"b1d91689-4fee-4e1a-8f04-7c4204037e99"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0298L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0298L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.399Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0298L01U02","set":{"known_text":"I've got nothing left to say, so I'm going to go home","target_text":"non ho più niente da dire, quindi sto per tornare a casa"},"expect":{"known_text":"I've got nothing left to do","target_text":"non ho più niente da fare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0298L01U02","slot":"known","audio_id":"336bf4aa-a3dc-4322-aa3a-c14c92217089"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0298L01U02","slot":"target1","audio_id":"712b7796-608b-4dad-a664-611b2f23dcaa"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0298L01U02","slot":"target2","audio_id":"edd6814b-b535-49e4-8032-aa91fcbce272"}

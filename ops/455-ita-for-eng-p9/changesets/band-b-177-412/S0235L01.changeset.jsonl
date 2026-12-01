@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0235L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0235L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.397Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0235L01U07","set":{"known_text":"where is the man who said that he wanted to tell you something?","target_text":"dove è l'uomo che ha detto che voleva dirti qualcosa?"},"expect":{"known_text":"I saw someone who said that he wanted to tell you something","target_text":"ho visto qualcuno che ha detto che voleva dirti qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0235L01U07","slot":"known","audio_id":"8b963997-283c-4ff2-b3d9-7d150b12ceea"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0235L01U07","slot":"target1","audio_id":"2ae2a84f-105c-4b0b-93c8-d1e5e79616ad"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0235L01U07","slot":"target2","audio_id":"8c47d0e5-81b8-4d2f-928e-e7075ecafbfb"}

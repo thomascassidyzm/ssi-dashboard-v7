@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0177L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0177L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.392Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0177L01U03","set":{"known_text":"I'll ask her how to say a word in Italian","target_text":"le chiederò come dire una parola in italiano"},"expect":{"known_text":"I'll ask her that","target_text":"le chiederò quello"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U03","slot":"known","audio_id":"a3d215fa-7a2a-4923-9d38-80acf03483a8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U03","slot":"target1","audio_id":"4e5c83eb-31ca-4bb3-8d90-bb74adef1d8a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U03","slot":"target2","audio_id":"b4056ef3-bb7b-4418-b4c3-40255a994ad9"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0177L01U04","set":{"known_text":"I'll ask her why she doesn't want to come","target_text":"le chiederò perché non vuole venire"},"expect":{"known_text":"I'll ask her something","target_text":"le chiederò qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U04","slot":"known","audio_id":"972ae1b2-03ed-4770-96e5-9aabc82c754c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U04","slot":"target1","audio_id":"3c85622a-f954-4d59-93ba-1649b30796d2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U04","slot":"target2","audio_id":"fe6070f8-4eb7-4421-a818-9488cc67b0c2"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0177L01U06","set":{"known_text":"tonight I'll ask her what she wants to do on Sunday","target_text":"stasera le chiederò che cosa vuole fare domenica"},"expect":{"known_text":"I'll ask her what she wants","target_text":"le chiederò che cosa vuole"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U06","slot":"known","audio_id":"a4d8e3ce-681f-4e22-9ebf-35f77824610c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U06","slot":"target1","audio_id":"b8117e9d-179d-4233-9870-0244b3204450"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0177L01U06","slot":"target2","audio_id":"745e21b4-7fea-4e55-aa36-e393b0cb12e4"}

@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0171L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0171L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0171L02U04","set":{"known_text":"why do you want me to help you with the letter?","target_text":"perché vuoi che ti aiuti con la lettera?"},"expect":{"known_text":"you want me to help you to finish","target_text":"vuoi che ti aiuti a finire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U04","slot":"known","audio_id":"4f6b339c-7dec-47b5-b6a0-94b3e6f1ff5d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U04","slot":"target1","audio_id":"ed8f5563-b5fa-4ba2-afe1-20781a966ecd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U04","slot":"target2","audio_id":"113b3215-a48b-4e00-a4af-6d73e4a52384"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0171L02U05","set":{"known_text":"I know that you want me to help you, but I'm not ready","target_text":"so che vuoi che ti aiuti, ma non sono pronto"},"expect":{"known_text":"you want me to help you to speak","target_text":"vuoi che ti aiuti a parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U05","slot":"known","audio_id":"bdc8ba5c-b43d-4985-bb94-2e9983e92ec5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U05","slot":"target1","audio_id":"bb052c3c-79f5-4e7e-9c75-f70ef71861d3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U05","slot":"target2","audio_id":"77367f85-f7f5-420c-8b5d-0faa120b8ce5"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0171L02U06","set":{"known_text":"you want me to help you to find the answer?","target_text":"vuoi che ti aiuti a trovare la risposta?"},"expect":{"known_text":"you want me to help you to remember","target_text":"vuoi che ti aiuti a ricordare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U06","slot":"known","audio_id":"85a437d4-9f48-444d-a991-5b4a0733c2c2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U06","slot":"target1","audio_id":"73167952-ead2-4e2e-97b9-e18f63bcf1b4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0171L02U06","slot":"target2","audio_id":"11578f53-03b5-4145-a582-8b4fce724910"}

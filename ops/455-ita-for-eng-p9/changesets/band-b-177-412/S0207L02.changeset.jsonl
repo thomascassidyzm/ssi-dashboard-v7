@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0207L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0207L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.395Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0207L02U02","set":{"known_text":"you needed to help me, but you didn't want to","target_text":"dovevi aiutarmi, ma non volevi"},"expect":{"known_text":"you needed to help me","target_text":"dovevi aiutarmi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L02U02","slot":"known","audio_id":"de9eebee-a09c-49b3-a82a-a4e6147a9459"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L02U02","slot":"target1","audio_id":"6ca13f14-dee0-4df1-80d7-a2fe7422619f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L02U02","slot":"target2","audio_id":"c977876b-11d4-4976-88af-c1736b8e3085"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0207L02U04","set":{"known_text":"you needed to tell me the truth","target_text":"dovevi dirmi la verità"},"expect":{"known_text":"you needed to tell me","target_text":"dovevi dirmi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L02U04","slot":"known","audio_id":"f0f1b388-7b3f-43ba-995f-de4d121c99fe"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L02U04","slot":"target1","audio_id":"0684c339-84ce-49b9-8c8b-4a14b5f74f9b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0207L02U04","slot":"target2","audio_id":"8feaf014-756f-4ce0-858a-e78b5e082611"}
