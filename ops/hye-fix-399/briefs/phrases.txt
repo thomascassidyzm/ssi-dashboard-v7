@@ -1,0 +1,18 @@
+PLAN ONLY — you write NOTHING to any database and render NO audio. You produce one TSV file and push it.
+
+TASK: correct the Eastern Armenian TARGET text of every PRACTICE PHRASE of hye_for_eng (Armenian for English speakers) seeds __A__-__B__. Kai (course owner) said yes on 1 Dec 17:49Z: "Happy for you to fix the Armenian", best effort, no native-speaker gate, no questions held. The course was badly garbled: non-words (խնամակ for "friend", կավեյ "coffee", ուշով "slowly"), calques (կլինևի կարողանալ "I'll be able" → կկարողանամ; չի գիտեմ → չգիտեմ; չի եմ → չեմ), unreformed spelling (վոր→որ, ե→է copula, եր→էր, եի→էի, այսոր→այսօր, ոգնել→օգնել, final -այ, եվ→և), phonetic garbles (կեզ→քեզ, կո→քո, տե→թե, որկան→որքան, article written յ: գիրքյ→գիրքը). The SEEDS and LEGOs have ALREADY been corrected (phase 1); the phrases must now agree with them.
+
+INPUT: git fetch origin cs/399-fix-hye-for-eng-retranslate-u-ro && git show FETCH_HEAD:ops/hye-fix-399/input/phrases-__A__-__B__.tsv
+Lines: "#SEED <id> <known> NEW=<corrected seed target>" heads each seed (context: the seed's corrected sentence). Then one line per phrase: id TAB known(English) TAB current target TAB NEED=<corrected LEGO texts this phrase is built from, | separated> TAB optional CAND=<the current target with old LEGO texts mechanically swapped for the corrected ones — a hint only, often still wrong> TAB optional CLIP=<what its existing recording says, when different>.
+Reference (consistency with phase 1): git show FETCH_HEAD:ops/hye-fix-399/plan/ (the seed+LEGO corrections with their sources), and FETCH_HEAD:ops/hye-fix-399/census-forms.tsv (a census's per-form proposals: tier A orthography reliable, B mostly, U guesses — judge yourself).
+
+RULES (SaySomethingin method; canon in course-methodology-canon.md at the repo root §3-§4 if needed):
+1. Never change the KNOWN (English) side. The Armenian must say what the English says.
+2. HARD: the corrected phrase must contain every NEED text verbatim (contiguous, ignoring case and end punctuation). If grammatical Armenian is impossible with a NEED text as given, write the best phrase that still contains it and mark conf=low with a note naming the LEGO — never drop a NEED.
+3. Standard modern Eastern literary Armenian, reformed orthography, and use the SAME form for the same meaning as phase 1 and across your band (one English prompt → one Armenian answer: if two phrases have identical English, give them identical Armenian). Keep each row's capitalisation style and end punctuation (?, ։ or none) — those await a separate ruling.
+4. Only output rows whose target actually changes. Where the current target is already correct and contains every NEED, leave it out.
+5. Cite per row: "reform-1940" (orthography), "wikt:<headword>", "grammar:<point>", or "lego:<legoId>" when the change is only adopting a corrected LEGO text. Confidence high/med/low (low is still applied). Class: U (wrong word / non-word / broken grammar), R (spelling only), M (merge of two spellings for one English).
+
+OUTPUT: one file ops/hye-fix-399/plan/phrases-__A__-__B__.tsv in your checkout, columns TAB-separated:
+id <TAB> new_target <TAB> class <TAB> conf <TAB> source <TAB> note(short English, may be empty)
+Self-check with a small script of your own over your TSV + the input (no database): every changed or unchanged phrase contains all its NEED texts; identical English → identical Armenian inside the band. Fix until clean (list in your report any you could not make clean). Commit that one file (git add that path only), push your branch, and report: branch name, row counts by class and confidence, unresolved rows. Keep the report short. No tests, no builds.
