@@ -42,7 +42,7 @@ PREV = {'north': ['report_(24)_anon.csv', 'report_(25)_anon.csv'],   # 1 Nov: Ol
         'south': ['report_(26)_anon.csv', 'report_(27)_anon.csv'],   # 1 Nov: OldCohorts S, Pawb0 S
         'youth': ['report_(23)_anon.csv']}
 NOW = {'north': ['report_(31)_anon.csv', 'report_(29)_anon.csv'],    # 1 Dec: OldCohorts N, Pawb0 N
-       'south': ['report_(30)_anon.csv'],                            # 1 Dec: Pawb0 S (+ OldCohorts S when it arrives)
+       'south': ['report_(32)_anon.csv', 'report_(30)_anon.csv'],    # 1 Dec: OldCohorts S (arrived 1 Dec), Pawb0 S
        'youth': ['report_(28)_anon.csv']}
 MONTH = 'Tachwedd'          # column J on Templed Adrodd
 COL = 10
@@ -136,9 +136,10 @@ def main():
         if 'OldCohorts' not in head or '2023_12' not in head:
             sys.exit(f'{p.name} is not an OldCohorts 2023_12 Pawb download (header: {head.split(",")[0]})')
         anon = anonymise_raw(p) if '@' in p.read_text(encoding='utf-8') else p
-        NOW['south'].insert(0, anon.name if anon.parent == HERE else str(anon))
-    else:
+        NOW['south'][0] = anon.name if anon.parent == HERE else str(anon)   # replaces the default OldCohorts S file
+    if not (HERE / NOW['south'][0]).exists():
         gaps.append('south_oldcohorts')
+        NOW['south'] = NOW['south'][1:]
 
     prev = {k: union_max(v) for k, v in PREV.items()}
     now = {k: union_max(v) for k, v in NOW.items()}
@@ -219,6 +220,37 @@ def main():
     reg_a, reg_y = len(adult_pop), len(youth_pop)
     provisional = bool(gaps)
 
+    # ── highlights (good news for Kai's meetings; anonymised: counts and minutes only, never a code) ──
+    H = []
+    if new_info:
+        everyone = pd.Index(sorted(set(adult_pop) | set(youth_pop)))
+        o_all = pd.concat([o_a, o_y]).groupby(level=0).max().reindex(everyone).fillna(0)
+        n_all = new['m'].reindex(everyone).fillna(0)
+        b_all = o_all + n_all
+        old_hist = set(cum_p.index) | set(cum_y.index) | old_pawb_pop | old_youth_set
+        tot_o, tot_n = o_all.sum(), n_all.sum()
+        both_active = int(((o_all > 0) & (n_all > 0)).sum())
+        moved = int(sum(1 for k in everyone if k in old_hist and n_all[k] > 0))
+        fresh = int(sum(1 for k in everyone if k not in old_hist and n_all[k] > 0))
+        top = b_all.sort_values(ascending=False).head(5)
+        H += [
+            f"November listening: {tot_o + tot_n:,.0f} minutes ({(tot_o + tot_n) / 60:,.0f} hours) across both apps; "
+            f"the new app carried {100 * tot_n / (tot_o + tot_n):.0f}% of it in its first month ({tot_n:,.0f} min new vs {tot_o:,.0f} min old).",
+            f"{S['adult_month']['g60'] + S['youth_month']['g60']} learners passed 60 minutes in November and "
+            f"{S['adult_month']['g100'] + S['youth_month']['g100']} passed 100 minutes "
+            f"(adults {S['adult_month']['g60']} and {S['adult_month']['g100']}; youth {S['youth_month']['g60']} and {S['youth_month']['g100']}).",
+            f"{S['adult_month']['g5'] + S['youth_month']['g5']} learners did more than 5 minutes in November (October, old app only: 231 adults, 2 youth).",
+            'Top learners by November minutes (both apps): ' + '; '.join(f'one learner: {v:,.0f} minutes' for v in top.values) + '.',
+            f"{int((n_all > 0).sum())} learners played in the new app in November: {moved} of them already had old-app history "
+            f"(moved across), and {fresh} were not in the old-app Canolfan lists at all (new to the scheme).",
+            f"{both_active} learners were active in BOTH apps in November.",
+            f"Youth: {int((n_y > 0).sum())} young learners played in the new app (old youth group: {int((o_y > 0).sum())} active); "
+            f"{S['youth_month']['g5']} passed 5 minutes, {S['youth_month']['g60']} passed 60, {S['youth_month']['g100']} passed 100; "
+            f"top young learner: {b_y.max():,.0f} minutes.",
+        ]
+    else:
+        H.append('Highlights need the new-app rows.')
+
     # ── workbook ──
     wb = openpyxl.load_workbook(TEMPLATE)
     ws = wb['Templed Adrodd']
@@ -245,7 +277,7 @@ def main():
         f'{both_courses}; summing instead of taking the higher would add {sum_minus_max:.1f} min.',
         'Youth (Iau) is reported on its own row and is NOT in the adult (Pawb) rows. Youth = the old youth group (OldCohorts 2024_06, ages 16-24) '
         '+ new-app learners who ticked "16 to 25". The new tick-box is 16-25; the old group was 16-24.',
-        f'Because youth is now taken out of the adult rows, {len(youth_codes & old_pawb_pop)} people who sit in both the old youth group and old Pawb '
+        f'Because youth is now taken out of the adult rows, {len(youth_codes & old_pawb_pop)} people who are in old Pawb AND count as youth (old youth group, or ticked 16-25 in the new app) '
         'are no longer in the adult figures (before this month they were). The adult cumulative row is therefore not exactly comparable with October.',
         'A learner who joined the new app with a different email address counts as two learners (Kai, 30 Nov: accepted, not hunted).',
         'Cumulative (since Nov 2023) = old-app all-time + new-app minutes since its start. Financial year = old-app since 2 Apr 2026 + new-app since its start.',
@@ -265,7 +297,7 @@ def main():
         f'Blended November: {txt(S["youth_month"])}; total {S["youth_month"]["total"]} min',
         f'  of which old app: {txt(S["youth_old"])}; of which new app: {txt(S["youth_new"])}',
         '',
-        f'Overlap (in the old app AND the new app, by hashed email): adult {overlap_a}, youth {overlap_y}' if new_info else 'Overlap: not measured (no new-app rows)',
+        f'Overlap (registered in the old-app Canolfan files AND the new app, by hashed email): adult {overlap_a}, youth {overlap_y}' if new_info else 'Overlap: not measured (no new-app rows)',
     ]
     if not new_info and a.newapp_summary:
         v = dict(pd.read_csv(a.newapp_summary, dtype=str).values)
@@ -277,6 +309,14 @@ def main():
         L.append('New-app rows: ' + ', '.join(f'{k} {v}' for k, v in new_info.items()))
     for i, line in enumerate(L, 1):
         nt.cell(i, 1, line)
+
+    if 'Uchafbwyntiau' in wb.sheetnames:
+        del wb['Uchafbwyntiau']
+    ht = wb.create_sheet('Uchafbwyntiau', 1)
+    ht.column_dimensions['A'].width = 140
+    ht.cell(1, 1, 'Uchafbwyntiau / Highlights — Tachwedd 2026 (anonymised: no names or emails)')
+    for i, line in enumerate(H, 3):
+        ht.cell(i, 1, '• ' + line)
 
     out_dir = Path(a.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -292,6 +332,7 @@ def main():
             pd.DataFrame({'Group': '', 'Learner': '', 'Email': now['youth'].index, 'App Mins': now['youth'].values}).to_csv(
                 HERE / 'reports_raw' / f'report-iau-{SNAP_DATE}.csv', index=False)
 
+    print('HIGHLIGHTS'); [print('- ' + h) for h in H]
     print(f'wrote {out}{"  (PROVISIONAL: missing " + ", ".join(gaps) + ")" if gaps else ""}')
     for k, v in S.items():
         print(f'{k:12s} {v}')
