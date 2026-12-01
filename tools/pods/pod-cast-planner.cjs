@@ -158,7 +158,7 @@ const combos = (arr, k, from = 0, acc = [], out = []) => {
 };
 
 /** PURE. Plan one side on two voices: English = the pair; otherwise the cheapest pair of the top candidates. */
-function planSide({ groups, edges, pool, english }) {
+function planSide({ groups, edges, pool, english, hardGender = true }) {
   if (english) {
     const r = solveColouring({ groups, voices: pool, edges, hardGender: true, budget: NODE_BUDGET * 5 });
     // why infeasible, when it is: a non-accepted exchange between two groups of the same (hard) sex
@@ -176,7 +176,7 @@ function planSide({ groups, edges, pool, english }) {
   for (const voices of combos(cand, 2)) {
     if (voices.every((v) => v.xai)) continue;
     sets++;
-    const r = solveColouring({ groups, voices, edges });
+    const r = solveColouring({ groups, voices, edges, hardGender });
     if (r && r.assign && (!best || r.cost < best.r.cost)) best = { voices, r };
   }
   return { voices: best ? best.voices : [], result: best ? best.r : null, search: best ? best.r.search : 'infeasible', sets };
@@ -200,7 +200,31 @@ async function loadSharedSet(pg, db) {
   // every English line), so letting them vote made every unnamed English role a man and the cast infeasible (first
   // 2-voice run, 1 Dec: Bartender and Bar Customer 1 both "m" in scene 8).
   for (const [id, rs] of rowsByPod) if (rs.length !== CANONICAL_ROWS) rowsByPod.delete(id);
-  return census({ pods: pods.filter((p) => rowsByPod.has(p.id)), rowsByPod, clips, voiceSex: () => null, scenes: [] }).majority;
+  const majority = census({ pods: pods.filter((p) => rowsByPod.has(p.id)), rowsByPod, clips, voiceSex: () => null, scenes: [] }).majority;
+  // THE SCRIPT'S SEX per canonical line (scene|sentence): the sex of the English voice the live canonical pods serve it
+  // in (Charlotte f, Tom-006 m), counted over every English side. Tom/Watson 1 Dec 18:3xZ: "if a live cast already
+  // avoids Tom-006 on both sides, that cast is the answer for eng_for_spa; copy it" — every live canonical pod but
+  // spa_for_eng casts a character the same sex on BOTH sides (Bar Customer 2 / Diner 2 are women: Charlotte opposite
+  // the Tom-006 Bartender / Waiter, and Viktoria / Inaya / Salma … on the other side), so every side, English or not,
+  // follows this. The 231-line structure is byte-identical across canonical pods, so the position is the key.
+  const { CHARLOTTE, TOM_006 } = require('../../services/shared/resolve-voice.cjs');
+  const sexOfEng = { [vkey(CHARLOTTE)]: 'f', [vkey(TOM_006)]: 'm' };
+  const tally = new Map();
+  for (const p of pods) {
+    const rs = rowsByPod.get(p.id); if (!rs) continue;
+    for (const s of SIDES) {
+      if (langOf(p.course_code, s) !== 'eng') continue;
+      for (const r of rs) {
+        const c = r[`${s}_audio_id`] && clips.get(r[`${s}_audio_id`]);
+        const sex = c && sexOfEng[vkey(c.voice_id)];
+        if (!sex) continue;
+        const k = `${r.scene_number}|${r.sentence_number}`;
+        const t = tally.get(k) || { f: 0, m: 0 }; t[sex]++; tally.set(k, t);
+      }
+    }
+  }
+  const scriptSex = new Map([...tally].map(([k, t]) => [k, t.f > t.m ? 'f' : t.m > t.f ? 'm' : null]));
+  return { majority, scriptSex };
 }
 
 async function loadInputs(pg, db, podId) {
@@ -228,7 +252,8 @@ async function loadInputs(pg, db, podId) {
 
 // ─── the plan for one pod (pure over the inputs) ───────────────────────────────────────────────────────────────
 
-function planPod(inp, shared) {
+function planPod(inp, sharedSet) {
+  const shared = sharedSet.majority, scriptSex = sharedSet.scriptSex;
   const { clipRefusal } = require('./link-pod-from-siblings.cjs');
   const { TOM_006, CHARLOTTE } = require('../../services/shared/resolve-voice.cjs');
   const { pod, rows, course, clips, library, langs, allPods, allCourses, voicesTable } = inp;
@@ -314,7 +339,7 @@ function planPod(inp, shared) {
     for (const g of groups) {
       // sex: a gender marker or a named character's; else (unnamed) the sex of the voice its SHARED clips are in; else the cast's
       const marker = g.lines.map((l) => extractGenderMarker(l.row.speaker)).find((m) => m === 'f' || m === 'm');
-      const sharedSex = (() => { const c = { f: 0, m: 0 }; for (const l of g.lines) { const x = l.shared && genderOfVoice(l.shared); if (x) c[x] += l.chars; } return c.f > c.m ? 'f' : c.m > c.f ? 'm' : null; })();
+      const sharedSex = (() => { const c = { f: 0, m: 0 }; for (const l of g.lines) { const x = scriptSex.get(`${l.row.scene_number}|${l.row.sentence_number}`); if (x) c[x] += l.chars; } return c.f > c.m ? 'f' : c.m > c.f ? 'm' : null; })();
       const e = (pod.speakers || {})[g.label];
       g.castGender = e && (e.gender === 'f' || e.gender === 'm') ? e.gender : null;
       g.expectGender = marker || NAME_GENDER[g.label] || (g.named ? null : sharedSex) || g.castGender || null;
@@ -329,6 +354,9 @@ function planPod(inp, shared) {
         .sort((a, b) => (b.score - a.score) || (a.xai - b.xai) || (b.casts - a.casts) || ((a.provider === 'cartesia' ? 0 : 1) - (b.provider === 'cartesia' ? 0 : 1)) || a.key.localeCompare(b.key));
     }
     plans[s] = { lang, english, groups, pool, ...planSide({ groups, edges, pool, english }) };
+    if (!plans[s].result && !english) { // a language whose library cannot cast both sexes: against-gender becomes a cost again
+      plans[s] = { lang, english, groups, pool, ...planSide({ groups, edges, pool, english, hardGender: false }), sexSoftened: true };
+    }
   }
 
   // ── labels, cast, links ────────────────────────────────────────────────────────────────────────────────────
@@ -383,6 +411,7 @@ function planPod(inp, shared) {
   // cost and links, per side
   const cost = {};
   const links = [];
+  const finals = { target: [], known: [] };
   for (const s of SIDES) {
     const plan = plans[s];
     const c = { lines: 0, kept: 0, charsKept: 0, linkShared: 0, charsLinkShared: 0, linkLibrary: 0, charsLinkLibrary: 0, render: 0, charsRender: 0, offShared: 0, renderByProvider: {}, clipsReplaced: 0 };
@@ -391,8 +420,10 @@ function planPod(inp, shared) {
       if (!v) continue;
       c.lines++;
       if (l.shared && l.shared !== v) c.offShared++;
-      if (l.linked === v) { c.kept++; c.charsKept += l.chars; continue; }
-      const clipId = l.clipFor.get(v);
+      // the SHARED clip wins over the course's own clip in the same voice: one recording per line per language (Tom 1 Dec)
+      const clipId = l.shared === v && l.sharedClip ? l.sharedClip : l.clipFor.get(v);
+      finals[s].push({ scene: l.row.scene_number, sentence: l.row.sentence_number, voice: v, clip: clipId || null, onShared: !!(clipId && clipId === l.sharedClip), hasShared: !!l.sharedClip });
+      if (l.linked === v && (!clipId || clipId === l.linkedClipId)) { c.kept++; c.charsKept += l.chars; continue; }
       if (clipId) {
         const isShared = l.sharedClip && clipId === l.sharedClip;
         if (isShared) { c.linkShared++; c.charsLinkShared += l.chars; } else { c.linkLibrary++; c.charsLinkLibrary += l.chars; }
@@ -430,7 +461,7 @@ function planPod(inp, shared) {
   } : null;
   const sideReport = (s) => {
     const p = plans[s];
-    return { language: p.lang, english: p.english, search: p.search, setsTried: p.sets, parts: p.result ? p.result.parts : null,
+    return { language: p.lang, english: p.english, search: p.search, setsTried: p.sets, sexSoftened: !!p.sexSoftened, parts: p.result ? p.result.parts : null,
       conflicts: p.conflicts || [], groupSex: p.groups.map((g) => ({ group: g.key, expect: g.expectGender, cast: g.castGender })),
       voices: (p.voices || []).map((v) => ({ voice: v.full || v.key, gender: v.gender, provider: v.provider, xai: !!v.xai })),
       poolSize: p.pool.length, xaiGroups: p.result ? [...p.result.assign.entries()].filter(([, v]) => (p.voices.find((x) => x.key === v) || {}).xai).map(([g]) => g) : [],
@@ -449,7 +480,7 @@ function planPod(inp, shared) {
       ...(rows.some((r) => !r.target_audio_id || !r.known_audio_id) ? [`audio on ${rows.filter((r) => !r.target_audio_id).length} target / ${rows.filter((r) => !r.known_audio_id).length} known lines`] : []),
     ],
     podCast: podCast && Object.keys(podCast).length ? `left as it was (${Object.keys(podCast).length} human cast entries)` : 'none; left absent',
-    op, links: castOk ? links : [],
+    op, links: castOk ? links : [], finals,
   };
 }
 
@@ -470,6 +501,7 @@ async function main() {
   const reports = [];
   try {
     const shared = await loadSharedSet(pg, db);
+    console.log(`script sex known for ${shared.scriptSex.size} canonical lines`);
     for (const podId of pods) {
       let rep;
       try { rep = planPod(await loadInputs(pg, db, podId), shared); }
@@ -490,6 +522,21 @@ async function main() {
         `gate=${rep.castGate ? (rep.castGate.castOk ? 'cast ok' : 'FAIL: ' + rep.castGate.failures.join(' | ').slice(0, 200)) : 'no plan'}`,
         `search=${t.search}/${k.search}`].join('\t'));
     }
+    // Is the planned English side ONE set across the courses planned together? (Tom 1 Dec: same cast, same clips.)
+    const byPos = new Map();
+    for (const rep of reports) for (const s of SIDES) {
+      if (!rep.finals || langOf(rep.course, s) !== 'eng') continue;
+      for (const f of rep.finals[s]) {
+        const k = `${f.scene}|${f.sentence}`;
+        if (!byPos.has(k)) byPos.set(k, new Map());
+        byPos.get(k).set(rep.course, f.clip ? `clip ${f.clip}` : `render in ${f.voice}`);
+      }
+    }
+    const differ = [...byPos].filter(([, m]) => new Set(m.values()).size > 1);
+    const english = { courses: [...new Set([...byPos.values()].flatMap((m) => [...m.keys()]))], positions: byPos.size, identical: byPos.size - differ.length,
+      differ: differ.map(([k, m]) => ({ line: k, byCourse: Object.fromEntries(m) })) };
+    fs.writeFileSync(path.join(dir, '_english-one-set.json'), JSON.stringify(english, null, 1));
+    console.log(`\nEnglish side across ${english.courses.length} courses: ${english.identical}/${english.positions} lines on the same clip everywhere; ${differ.length} differ (${differ.map(([k]) => k).join(' ')})`);
   } finally { await pg.end(); }
   console.log(`\nreports: ${dir}\npayloads: ${payloadDir}`);
 }
