@@ -61,7 +61,14 @@ const has = (name) => process.argv.includes(`--${name}`)
 function callPopty(agent, method, urlPath, bodyFile, key) {
   const args = [path.join(__dirname, '../agent-admin/call.cjs'), '--agent', agent, ...(key ? ['--key', key] : []), method, urlPath]
   if (bodyFile) args.push('--body-file', bodyFile)
-  return JSON.parse(execFileSync('node', args, { encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 }))
+  // To a FILE, not a pipe: call.cjs exits straight after console.log, and a pipe drops what it had
+  // not flushed (the 7,804-take list came back cut at 146 kB, cs #445). A file write is synchronous.
+  const outFile = path.join(require('os').tmpdir(), `take-signal-${process.pid}-${Date.now()}.json`)
+  const fd = fs.openSync(outFile, 'w')
+  try { execFileSync('node', args, { stdio: ['ignore', fd, 'inherit'] }) } finally { fs.closeSync(fd) }
+  const text = fs.readFileSync(outFile, 'utf8')
+  fs.unlinkSync(outFile)
+  return JSON.parse(text)
 }
 
 function syllables(text) {
