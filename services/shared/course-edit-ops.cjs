@@ -452,6 +452,7 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
   // Tiles follow the LEGO (cs #937): slots whose LEGO this batch changed (text edit, delete, insert),
   // and phrases whose decomposition the batch set itself or deleted (never second-guessed).
   const changedSlots = new Set();
+  const twinChecks = []; // cs #273: phrases to judge for question twins once every op of the batch has run
   const decompositionDecided = new Set();
   let committed = false;
   try {
@@ -550,7 +551,7 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
           const differ = COPY_CHECKED[plan.table].filter(c => !same(src[c] ?? null, row[c] ?? null));
           if (differ.length) throw new EditOpError(plan.index, `${plan.name} copy_of: not a verbatim copy of ${plan.copyOf.course} ${src.lego_id || src.id} (${differ.join(', ')} differ)`, 'COPY_MISMATCH');
         }
-        if (plan.table === 'course_practice_phrases' && !plan.restore) await assertNoQuestionTwin(client, courseCode, row, plan.index);
+        if (plan.table === 'course_practice_phrases' && !plan.restore) twinChecks.push({ id: row.id, index: plan.index });
         // Text first, audio links after (see header): an insert has no OLD, but the
         // phrase trigger refusing component presentation binds still reads NEW.
         const params = cols.map(c => paramValue(t, c, row[c]));
@@ -611,7 +612,7 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
             ...flags.map(f => ({ op: 'qaflag.restore', row: stripNeverSet(f, 'course_qa_flags') }))];
         } else {
           if (plan.table === 'course_practice_phrases' && !plan.restore && ('known_text' in plan.set || 'target_text' in plan.set)) {
-            await assertNoQuestionTwin(client, courseCode, { ...before, ...plan.set }, plan.index);
+            twinChecks.push({ id: before.id, index: plan.index });
           }
           if (romanGoesStale(before, plan.set)) throw new EditOpError(plan.index, `${plan.name}: ${ROMAN_STALE_MESSAGE}`, 'ROMAN_STALE');
           if (plan.link && plan.link.audioId) await checkLink(client, plan, before, courseCode);
@@ -643,6 +644,14 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
       if (cascadeUndo) undo.unshift(...cascadeUndo.map(asRestore));
       else if (u) undo.unshift(asRestore(u));
       results.push({ index: plan.index, op: plan.name, key: plan.where || plan.key, before: summarise(before, plan), after: summarise(after, plan), changed: !!u });
+    }
+
+    // QUESTION TWINS are judged on the batch's END state (cs #273, verifier #284): a merge that rewrites two
+    // unpunctuated rows onto their "?" sibling (jpn S0061L01 B01+B02) passes through a moment where one is
+    // rewritten and the other not yet. Each phrase this batch inserted or re-worded is re-read now, with its siblings.
+    for (const c of twinChecks) {
+      const now = (await selectRow(client, 'course_practice_phrases', { id: c.id }))[0];
+      if (now) await assertNoQuestionTwin(client, courseCode, now, c.index);
     }
 
     // TILES FOLLOW THE LEGO (cs #937, Kai's Watson finding #930): a tile names a slot, so when this
