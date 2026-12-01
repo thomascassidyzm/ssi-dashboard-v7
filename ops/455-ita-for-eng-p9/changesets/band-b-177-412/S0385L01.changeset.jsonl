@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0385L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0385L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.402Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0385L01U08","set":{"known_text":"I'd like to go to the party with her","target_text":"mi piacerebbe andare alla festa con lei"},"expect":{"known_text":"you shouldn't agree with her","target_text":"non dovresti essere d'accordo con lei"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0385L01U08","slot":"known","audio_id":"33e4a8f0-da4c-4a22-83e0-230d81ef693e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0385L01U08","slot":"target1","audio_id":"3ee1652e-e8e1-4de1-8a4b-2104228ccab1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0385L01U08","slot":"target2","audio_id":"f725233c-b806-4d6e-b905-83b47ac0d635"}

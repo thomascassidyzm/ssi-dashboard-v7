@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0300L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0300L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.400Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0300L01U03","set":{"known_text":"I don't want to seem nervous when I speak Italian","target_text":"non voglio sembrare nervoso quando parlo italiano"},"expect":{"known_text":"I don't want to seem nervous","target_text":"non voglio sembrare nervoso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0300L01U03","slot":"known","audio_id":"4f1ab275-6723-41fb-8f7e-8527fe6de391"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0300L01U03","slot":"target1","audio_id":"ba125b1f-9546-48e0-a8ce-99f3b3043bfb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0300L01U03","slot":"target2","audio_id":"4108c232-c331-4db4-87dd-1a5d85578249"}

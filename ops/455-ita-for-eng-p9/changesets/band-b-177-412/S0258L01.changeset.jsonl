@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0258L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0258L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.398Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0258L01U04","set":{"known_text":"what's the thing you wanted to show me?","target_text":"che cos'è la cosa che volevi mostrarmi?"},"expect":{"known_text":"I don't know what's this","target_text":"non so che cos'è questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0258L01U04","slot":"known","audio_id":"d6578b67-367d-423e-a53c-5a4e6e89c13f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0258L01U04","slot":"target1","audio_id":"38f28992-ba89-4039-9809-ca573da02b15"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0258L01U04","slot":"target2","audio_id":"61a5c896-7335-4de9-8666-c4739696c133"}

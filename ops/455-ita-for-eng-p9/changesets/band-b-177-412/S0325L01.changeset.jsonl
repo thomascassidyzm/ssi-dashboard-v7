@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0325L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0325L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.400Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0325L01U03","set":{"known_text":"I think that he needs to ask for help","target_text":"penso che debba chiedere aiuto"},"expect":{"known_text":"I think that he needs to learn Italian","target_text":"penso che debba imparare italiano"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L01U03","slot":"known","audio_id":"b96747f3-b560-4f6b-9205-ec17ed6512f0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L01U03","slot":"target1","audio_id":"19ee8317-b90d-49ca-a80a-5cacf2f8284d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0325L01U03","slot":"target2","audio_id":"94deaca7-c39a-4b40-950f-933e7b14e643"}

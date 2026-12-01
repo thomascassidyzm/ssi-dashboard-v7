@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0213L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0213L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.396Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0213L02U03","set":{"known_text":"they're trying to say something, but I don't understand","target_text":"stanno provando a dire qualcosa, ma non capisco"},"expect":{"known_text":"they're trying to explain","target_text":"stanno provando a spiegare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L02U03","slot":"known","audio_id":"959dd2fe-c608-44f7-8b1d-048289e1fb89"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L02U03","slot":"target1","audio_id":"120992ad-48f9-4a86-9422-90142c1ca094"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L02U03","slot":"target2","audio_id":"430cfc01-ed71-472c-a1b2-2c52cdf839d7"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0213L02U04","set":{"known_text":"why are they trying to remember the story?","target_text":"perché stanno provando a ricordare la storia?"},"expect":{"known_text":"they're trying to remember","target_text":"stanno provando a ricordare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L02U04","slot":"known","audio_id":"ed600be9-a5f5-44cb-ac4d-a1684fab8eb7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L02U04","slot":"target1","audio_id":"b45a7dca-1669-42f5-b598-c6220e45ff27"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L02U04","slot":"target2","audio_id":"1abd5f90-b2ca-4e86-a2a6-47dd62ebccea"}

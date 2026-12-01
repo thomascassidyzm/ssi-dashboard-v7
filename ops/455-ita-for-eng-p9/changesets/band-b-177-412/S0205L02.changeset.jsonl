@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0205L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0205L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.395Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0205L02U02","set":{"known_text":"I was trying to remember what I wanted to say","target_text":"stavo provando a ricordare quello che volevo dire"},"expect":{"known_text":"I was trying to help you","target_text":"stavo provando a aiutarti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0205L02U02","slot":"known","audio_id":"be5eeb13-619a-4272-9896-1778d690f8b5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0205L02U02","slot":"target1","audio_id":"5ac20873-068c-4de5-8440-846d43faf695"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0205L02U02","slot":"target2","audio_id":"b62ef87f-0c2c-4487-b4f9-ecbd1b44b310"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0205L02U05","set":{"known_text":"I was trying to find out what's going to happen tomorrow","target_text":"stavo provando a scoprire cosa succederà domani"},"expect":{"known_text":"I was trying to do it","target_text":"stavo provando a farlo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0205L02U05","slot":"known","audio_id":"97dbe96a-68e3-491b-a03b-9c5846ecae5f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0205L02U05","slot":"target1","audio_id":"ae5e5672-a503-4536-97cf-f949ef766d4c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0205L02U05","slot":"target2","audio_id":"deea96a8-60c4-4d8f-906d-5f2aeeb5189c"}

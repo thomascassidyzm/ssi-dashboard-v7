@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0299L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0299L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.400Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0299L02U01","set":{"known_text":"why don't you want to pay half?","target_text":"perché non vuoi pagare metà?"},"expect":{"known_text":"I want to pay half","target_text":"voglio pagare metà"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0299L02U01","slot":"known","audio_id":"5d1d1215-c530-44bf-8719-ad76c6693260"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0299L02U01","slot":"target1","audio_id":"bbb7f88c-748f-49aa-b948-09d8dbb148d3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0299L02U01","slot":"target2","audio_id":"c8fb16f5-4669-40e8-91a7-472bde866095"}

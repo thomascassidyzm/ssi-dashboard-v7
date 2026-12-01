@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0412L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0412L03 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.402Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0412L03U03","set":{"known_text":"they continue to win, but they aren't happy","target_text":"continuano a vincere, ma non sono felici"},"expect":{"known_text":"we shouldn't allow them to win","target_text":"non dovremmo permettere loro di vincere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0412L03U03","slot":"known","audio_id":"3d4bfe74-bc5f-4a05-964a-4e38afad81dc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0412L03U03","slot":"target1","audio_id":"937994d4-5abf-4534-80b9-b44079dbb638"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0412L03U03","slot":"target2","audio_id":"1fe7ffeb-1bd5-4933-ab96-22cb5f0ccef7"}
