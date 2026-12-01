@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0175L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0175L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0175L02U04","set":{"known_text":"let's talk on Sunday morning, if you can","target_text":"parliamo domenica mattina, se puoi"},"expect":{"known_text":"can you help me on Sunday morning?","target_text":"puoi aiutarmi domenica mattina?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L02U04","slot":"known","audio_id":"58043e31-f396-49c5-825f-867d3e115186"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L02U04","slot":"target1","audio_id":"a8f3a823-f938-4ef4-8285-41ef13ef725b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0175L02U04","slot":"target2","audio_id":"3e38bfcc-48d5-4c57-a742-267b29cfc3c0"}

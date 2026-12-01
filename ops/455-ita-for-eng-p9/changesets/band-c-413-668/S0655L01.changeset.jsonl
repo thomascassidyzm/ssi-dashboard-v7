@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0655L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0655L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.637Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0655L01U03","set":{"known_text":"I think that you're speaking too quickly, sir","target_text":"penso che stia parlando troppo velocemente, signore"},"expect":{"known_text":"I think that you're speaking very well, sir","target_text":"penso che stia parlando molto bene, signore"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0655L01U03","slot":"known","audio_id":"0a230bf2-287a-4d3b-a9b4-d7c623409df6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0655L01U03","slot":"target1","audio_id":"deb4b827-c52a-4d12-8e80-345398f4255f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0655L01U03","slot":"target2","audio_id":"0fdf1379-afa4-471e-bfaa-71b47055e0c7"}

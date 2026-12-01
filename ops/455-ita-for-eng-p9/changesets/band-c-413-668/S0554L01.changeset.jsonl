@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0554L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0554L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.632Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0554L01U04","set":{"known_text":"who left this towel on the table?","target_text":"chi ha lasciato questo asciugamano sul tavolo?"},"expect":{"known_text":"this towel is dirty","target_text":"questo asciugamano è sporco"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0554L01U04","slot":"known","audio_id":"3a1e4956-a76f-47f1-8bb6-4e97ddff614e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0554L01U04","slot":"target1","audio_id":"33947a3b-1613-410a-b3cc-7bb76a929417"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0554L01U04","slot":"target2","audio_id":"e5daf695-4cb1-49c0-8aca-cdd694ac5cd6"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0554L01U05","set":{"known_text":"this towel is my mother's","target_text":"questo asciugamano è di mia madre"},"expect":{"known_text":"this towel is here","target_text":"questo asciugamano è qui"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0554L01U05","slot":"known","audio_id":"5063caed-60ae-421d-b855-2a8c9d4d3203"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0554L01U05","slot":"target1","audio_id":"871168b7-5fd4-4edf-bd71-3ec90df0ba99"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0554L01U05","slot":"target2","audio_id":"436b6fa1-67f6-4051-9e14-72502372165f"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0022L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0022L01 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.186Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0022L01U05","set":{"known_text":"why do you want to meet someone else?","target_text":"perché vuoi incontrare qualcun altro?"},"expect":{"known_text":"I want to meet someone else today","target_text":"voglio incontrare qualcun altro oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0022L01U05","slot":"known","audio_id":"8544c687-79e5-4f62-ba89-f95392e5e695"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0022L01U05","slot":"target1","audio_id":"f3f6e003-1fe0-4595-95f0-2cc4e0b0c059"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0022L01U05","slot":"target2","audio_id":"0a834d48-d449-4605-8bb6-fc29d70affd7"}

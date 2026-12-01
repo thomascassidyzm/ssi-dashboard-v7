@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0152L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0152L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0152L01U03","set":{"known_text":"I would have done it as quickly as possible","target_text":"l'avrei fatto il più velocemente possibile"},"expect":{"known_text":"I would have done it with you","target_text":"l'avrei fatto con te"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0152L01U03","slot":"known","audio_id":"22a8e3ca-fdb6-4eca-9c4d-14f96b11747f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0152L01U03","slot":"target1","audio_id":"f5e72a65-4d7d-47a0-a179-a13dc3506d0e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0152L01U03","slot":"target2","audio_id":"95a4f383-49aa-4eb2-be92-596254ac35f8"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0152L01U06","set":{"known_text":"I would have done it, but it was too difficult","target_text":"l'avrei fatto, ma era troppo difficile"},"expect":{"known_text":"I would have done it better","target_text":"l'avrei fatto meglio"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0152L01U06","slot":"known","audio_id":"2d224aa9-3a23-4384-bca6-ca3b46fcb8c7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0152L01U06","slot":"target1","audio_id":"eccff6fb-ff7a-4508-b930-b3c44c2ae8e2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0152L01U06","slot":"target2","audio_id":"0f4d6841-46bd-4764-b429-8726b0af7c68"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0315L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0315L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.400Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0315L02U05","set":{"known_text":"I think that he couldn't come because he was tired","target_text":"penso che non potesse venire perché era stanco"},"expect":{"known_text":"I think that he couldn't come tomorrow","target_text":"penso che non potesse venire domani"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0315L02U05","slot":"known","audio_id":"f6d30522-2fb4-43e2-a2f2-b22f279df2fa"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0315L02U05","slot":"target1","audio_id":"4d076dd9-a53f-469e-beb7-2e583593526e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0315L02U05","slot":"target2","audio_id":"b1d45f4b-a06e-40c4-9581-c9e117f2a29c"}

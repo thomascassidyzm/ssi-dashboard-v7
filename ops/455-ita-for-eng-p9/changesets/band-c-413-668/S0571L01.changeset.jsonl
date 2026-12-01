@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0571L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0571L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0571L01U02","set":{"known_text":"it's a good idea, but it's not easy","target_text":"è una buona idea, ma non è facile"},"expect":{"known_text":"I believe it's a good idea","target_text":"credo che sia una buona idea"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0571L01U02","slot":"known","audio_id":"c8a86069-30cb-4cea-bbaa-3bf7f4c95175"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0571L01U02","slot":"target1","audio_id":"d69a80a6-18ac-47fc-a4c5-d44c7cfd9583"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0571L01U02","slot":"target2","audio_id":"5538f8cc-bb26-44eb-8c2e-4bfd5ae5b957"}

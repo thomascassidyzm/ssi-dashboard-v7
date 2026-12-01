@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0416L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0416L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0416L02U03","set":{"known_text":"why don't you want to lead the way?","target_text":"perché non vuoi guidare il percorso?"},"expect":{"known_text":"we could lead the way","target_text":"potremmo guidare il percorso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0416L02U03","slot":"known","audio_id":"2aa11405-f881-4a8a-878e-c0ecb575cffa"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0416L02U03","slot":"target1","audio_id":"e9a9f135-4215-40cc-8dbf-9bb90581600c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0416L02U03","slot":"target2","audio_id":"04299bec-1e24-4419-a0de-1d84e8fd5cfa"}

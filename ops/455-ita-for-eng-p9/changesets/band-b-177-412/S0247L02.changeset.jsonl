@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0247L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0247L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.398Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0247L02U04","set":{"known_text":"I thought that book was easy, but it's very difficult","target_text":"pensavo che quel libro fosse facile, ma è molto difficile"},"expect":{"known_text":"I thought that book was different","target_text":"pensavo che quel libro fosse diverso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U04","slot":"known","audio_id":"6b4df79a-8b29-459f-937a-5063f10087ca"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U04","slot":"target1","audio_id":"73db6b95-e6ba-4d1d-a010-2ab482a71180"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U04","slot":"target2","audio_id":"4899b002-32d5-4497-a258-3bf1dfd2954a"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0247L02U05","set":{"known_text":"I thought that book was for my mother, not for me","target_text":"pensavo che quel libro fosse per mia madre, non per me"},"expect":{"known_text":"I thought that book was fantastic","target_text":"pensavo che quel libro fosse fantastico"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U05","slot":"known","audio_id":"29fd702c-fe12-48d9-a7cb-a6225bc5ea3e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U05","slot":"target1","audio_id":"dea7a63c-8f97-47dd-9663-4eb3966b9aad"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U05","slot":"target2","audio_id":"effc2b99-18cc-454c-9f96-610733b2d729"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0247L02U08","set":{"known_text":"I thought that book was too difficult, but now I'm starting to understand","target_text":"pensavo che quel libro fosse troppo difficile, ma adesso sto cominciando a capire"},"expect":{"known_text":"I thought that book was too difficult","target_text":"pensavo che quel libro fosse troppo difficile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U08","slot":"known","audio_id":"d4f93a55-bec6-425c-856e-4c527fb15094"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U08","slot":"target1","audio_id":"904d97b4-ca9e-4087-a06d-98aacacb2db3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0247L02U08","slot":"target2","audio_id":"d777a522-1a08-4269-a805-d0bedfb01db8"}

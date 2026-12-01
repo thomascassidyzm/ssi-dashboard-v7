@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0625L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0625L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.635Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0625L01U06","set":{"known_text":"there's something to drink on the table","target_text":"c'è qualcosa da bere sul tavolo"},"expect":{"known_text":"do you have something to drink?","target_text":"hai qualcosa da bere?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0625L01U06","slot":"known","audio_id":"80f4a796-e76e-49fa-a0b7-adfb3ccfbbc6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0625L01U06","slot":"target1","audio_id":"dab5ef39-1d33-44f0-92c9-26952da9f79b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0625L01U06","slot":"target2","audio_id":"9d1a80b0-0951-4481-8f54-5524db6afe6a"}

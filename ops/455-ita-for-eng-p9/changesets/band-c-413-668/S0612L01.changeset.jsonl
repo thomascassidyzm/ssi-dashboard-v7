@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0612L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0612L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.635Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0612L01U03","set":{"known_text":"we would have bought a car, but we didn't have the money","target_text":"avremmo comprato un'auto, ma non avevamo i soldi"},"expect":{"known_text":"we would have bought something new","target_text":"avremmo comprato qualcosa di nuovo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U03","slot":"known","audio_id":"8b29f91e-31ef-4c84-a7a6-7b2d10223fcd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U03","slot":"target1","audio_id":"0653b7d2-71c3-42da-9d13-4545cc914fd7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U03","slot":"target2","audio_id":"470456e5-19ca-4f29-ad82-1471867c995e"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0612L01U04","set":{"known_text":"we would have bought something for my mother","target_text":"avremmo comprato qualcosa per mia madre"},"expect":{"known_text":"we would have bought something interesting","target_text":"avremmo comprato qualcosa di interessante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U04","slot":"known","audio_id":"da711e14-363d-4b61-98f3-a4ea615f668a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U04","slot":"target1","audio_id":"73e3c951-b6b2-4dcc-85a0-4f06450df5f5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U04","slot":"target2","audio_id":"f277ca8f-4397-4d5a-b831-2e771b5cf5a1"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0612L01U05","set":{"known_text":"we would have bought your ticket","target_text":"avremmo comprato il tuo biglietto"},"expect":{"known_text":"we would have bought something similar","target_text":"avremmo comprato qualcosa di simile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U05","slot":"known","audio_id":"969368e5-7202-41ec-b910-078858f2f1b7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U05","slot":"target1","audio_id":"012aa35e-89a5-40ca-8307-4e5b3da36ea8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0612L01U05","slot":"target2","audio_id":"74c908e7-3ee8-447e-ad21-4d7ae47e140f"}

@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0445L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0445L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0445L01U02","set":{"known_text":"I hope they will be able to help you","target_text":"spero che saranno in grado di aiutarti"},"expect":{"known_text":"they will be able to develop","target_text":"saranno in grado di sviluppare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U02","slot":"known","audio_id":"0f5d0d3e-925a-45e7-b51b-46c81e68d564"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U02","slot":"target1","audio_id":"66443a33-bf6f-411e-a2dd-693e3c841dfb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U02","slot":"target2","audio_id":"d4f377ed-4c05-4e10-beef-f578c634900e"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0445L01U03","set":{"known_text":"they will be able to decide what to do tomorrow","target_text":"saranno in grado di decidere che cosa fare domani"},"expect":{"known_text":"they will be able to decide","target_text":"saranno in grado di decidere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U03","slot":"known","audio_id":"4a0832f4-04df-41e1-a46a-dcf7b2e12411"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U03","slot":"target1","audio_id":"42aa333b-bbf4-4ff6-948d-8fefb55a774e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U03","slot":"target2","audio_id":"09e848e3-9d36-4661-9fa3-c87c943aa4d7"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0445L01U05","set":{"known_text":"will they be able to come with us?","target_text":"saranno in grado di venire con noi?"},"expect":{"known_text":"they will be able to continue","target_text":"saranno in grado di continuare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U05","slot":"known","audio_id":"4b8bcd12-08dc-493b-aade-b4d073a0bc1f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U05","slot":"target1","audio_id":"68d482a8-b135-45b6-b218-8133f9c74ce1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0445L01U05","slot":"target2","audio_id":"413853f0-51a1-40ff-ac00-9e7426a77e48"}

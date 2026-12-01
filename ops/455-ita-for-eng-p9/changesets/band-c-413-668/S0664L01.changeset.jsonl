@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0664L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0664L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.637Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0664L01U03","set":{"known_text":"we can go when you're all ready","target_text":"possiamo andare quando siete tutti pronti"},"expect":{"known_text":"are you all ready to speak?","target_text":"siete tutti pronti per parlare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0664L01U03","slot":"known","audio_id":"898744e7-c8cc-496e-8610-625ee135cc44"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0664L01U03","slot":"target1","audio_id":"7fd9e38d-46e7-462e-a207-45017e389ad1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0664L01U03","slot":"target2","audio_id":"a0246132-ea73-4901-8c53-3c441790c104"}

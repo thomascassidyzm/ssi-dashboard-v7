@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0098L04","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0098L04 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0098L04U07","set":{"known_text":"I wanted to say something else, but I can't remember","target_text":"volevo dire qualcos'altro, ma non riesco a ricordare"},"expect":{"known_text":"I want to find something else","target_text":"voglio trovare qualcos'altro"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0098L04U07","slot":"known","audio_id":"70d0fc06-bd05-4f96-9d89-af7d4a7fc970"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0098L04U07","slot":"target1","audio_id":"1b2ded00-65e3-43da-8058-b6b3315901bb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0098L04U07","slot":"target2","audio_id":"628d2fa7-882c-4cd6-a0a7-b9148cdad19a"}

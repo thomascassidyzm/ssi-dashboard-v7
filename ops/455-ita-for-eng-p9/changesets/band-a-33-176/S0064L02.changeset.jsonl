@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0064L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0064L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0064L02U08","set":{"known_text":"it's fun to learn Italian with my friends","target_text":"è divertente imparare italiano con i miei amici"},"expect":{"known_text":"speaking slowly is fun","target_text":"parlare lentamente è divertente"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0064L02U08","slot":"known","audio_id":"13020b4a-4735-40d4-839f-3815b9470a60"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0064L02U08","slot":"target1","audio_id":"46bbf78b-4de5-4c01-a7b9-e0328d4e74b3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0064L02U08","slot":"target2","audio_id":"0f3a1be1-a359-4c3b-a788-cdcd3df1070e"}

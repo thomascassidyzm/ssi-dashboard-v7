@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0398L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0398L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.402Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0398L02U02","set":{"known_text":"we need to become more patient, but it's not easy","target_text":"dobbiamo diventare più pazienti, ma non è facile"},"expect":{"known_text":"I want to become more patient with our children","target_text":"voglio diventare più pazienti con i nostri figli"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0398L02U02","slot":"known","audio_id":"dce0ee33-98de-4a8b-a80d-8750f344a4d6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0398L02U02","slot":"target1","audio_id":"3d9e6511-d926-42fe-86eb-26d265f7010e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0398L02U02","slot":"target2","audio_id":"c6bff97d-94a8-4289-b329-4ce6ac78d2ed"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0398L02U05","set":{"known_text":"we're trying to become more patient","target_text":"stiamo provando a diventare più pazienti"},"expect":{"known_text":"we want to become more patient now","target_text":"vogliamo diventare più pazienti adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0398L02U05","slot":"known","audio_id":"5794fa3d-9bd1-4604-84bb-23333c0e20b7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0398L02U05","slot":"target1","audio_id":"63cb9643-9651-43c0-bb52-1787edfee838"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0398L02U05","slot":"target2","audio_id":"7d49cc34-837f-48aa-a3f8-9b1778edf4b6"}

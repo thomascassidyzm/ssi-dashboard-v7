@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0248L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0248L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.398Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0248L02U02","set":{"known_text":"if it's rubbish, I want my money back","target_text":"se è una schifezza, voglio indietro i miei soldi"},"expect":{"known_text":"I want my money back tomorrow","target_text":"voglio indietro i miei soldi domani"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L02U02","slot":"known","audio_id":"3ab88a2b-49eb-4c2f-b992-1ec2d4654bd7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L02U02","slot":"target1","audio_id":"7f4cf87b-0682-40f3-9630-b4299329d2fd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0248L02U02","slot":"target2","audio_id":"1b79551d-7d9e-4086-bef8-930b7400752b"}

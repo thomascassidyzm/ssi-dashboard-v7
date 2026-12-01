@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0197L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0197L03 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.394Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0197L03U02","set":{"known_text":"my son works as a doctor, but he wants to be a teacher","target_text":"mio figlio lavora come medico, ma vuole essere insegnante"},"expect":{"known_text":"my son works as a doctor","target_text":"mio figlio lavora come medico"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0197L03U02","slot":"known","audio_id":"f4293efb-5351-422a-8994-3f6ac7f75699"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0197L03U02","slot":"target1","audio_id":"25206903-1341-4a6f-9274-d27f3cb9e326"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0197L03U02","slot":"target2","audio_id":"9f782e9b-e30c-47bf-b5f6-d57259d882d7"}

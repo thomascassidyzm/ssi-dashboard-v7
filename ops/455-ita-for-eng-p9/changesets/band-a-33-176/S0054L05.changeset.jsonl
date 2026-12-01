@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0054L05","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0054L05 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.650Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0054L05U02","set":{"known_text":"I'm not sure if I can give you a little more time","target_text":"non sono sicuro se posso darti un po' più di tempo"},"expect":{"known_text":"I want to give you a little more time","target_text":"voglio darti un po' più di tempo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0054L05U02","slot":"known","audio_id":"0e8db096-9b97-4b7a-b749-265517d6388c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0054L05U02","slot":"target1","audio_id":"7762af46-8a62-47ab-afa1-7a746d3feab3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0054L05U02","slot":"target2","audio_id":"77b53324-4cac-4935-b5be-8b9a63c52bba"}

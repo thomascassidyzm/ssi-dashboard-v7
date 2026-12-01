@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0391L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0391L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.402Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0391L01U04","set":{"known_text":"do you know the one who is walking over there?","target_text":"conosci quella che sta camminando laggiù?"},"expect":{"known_text":"the one who is walking didn't ask","target_text":"quella che sta camminando non ha chiesto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0391L01U04","slot":"known","audio_id":"5f5b49ad-4004-4040-934d-b58e2549e11c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0391L01U04","slot":"target1","audio_id":"7ef801b5-b4e7-4605-b343-7cf6814e4341"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0391L01U04","slot":"target2","audio_id":"6f331e73-3f82-44c2-80a0-695ebfaffeeb"}

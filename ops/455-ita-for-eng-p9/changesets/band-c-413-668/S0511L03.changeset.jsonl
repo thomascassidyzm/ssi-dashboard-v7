@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0511L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0511L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0511L03U06","set":{"known_text":"it took several hours because the bus was late","target_text":"ha impiegato diverse ore perché l'autobus era in ritardo"},"expect":{"known_text":"it took several hours to answer","target_text":"ha impiegato diverse ore per rispondere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0511L03U06","slot":"known","audio_id":"c002f3f0-e419-4451-ab10-b476c4162c99"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0511L03U06","slot":"target1","audio_id":"ad3f37a6-0bbd-4fcb-a8b0-ed3dd8052c46"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0511L03U06","slot":"target2","audio_id":"bd2a320a-5f93-4fcb-a835-73e0ea996ab4"}

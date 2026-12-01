@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0167L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0167L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0167L02U03","set":{"known_text":"I'm not sure if I can be there tomorrow afternoon","target_text":"non sono sicuro se posso esserci domani pomeriggio"},"expect":{"known_text":"I want to speak Italian tomorrow afternoon","target_text":"voglio parlare italiano domani pomeriggio"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0167L02U03","slot":"known","audio_id":"3ce636d4-db60-4660-a141-97e766e601e8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0167L02U03","slot":"target1","audio_id":"9e251783-fe73-4e8a-a3e8-4c254d7653c0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0167L02U03","slot":"target2","audio_id":"5ded0f9e-26e6-4eac-a28f-4f2f534849c5"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0167L02U05","set":{"known_text":"do you want to go to a restaurant tomorrow afternoon?","target_text":"vuoi andare a un ristorante domani pomeriggio?"},"expect":{"known_text":"what do you want to do tomorrow afternoon?","target_text":"che cosa vuoi fare domani pomeriggio?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0167L02U05","slot":"known","audio_id":"a6590b95-26a7-44c6-ae20-567ad951e251"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0167L02U05","slot":"target1","audio_id":"8e221c1e-446d-4db7-9f59-1898364ab1e6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0167L02U05","slot":"target2","audio_id":"f1fdb332-e232-4898-9905-71c5faa0ac82"}

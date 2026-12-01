@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0281L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0281L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.399Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0281L01U08","set":{"known_text":"I need a coffee because I'm tired","target_text":"ho bisogno di un caffè perché sono stanco"},"expect":{"known_text":"where is my coffee?","target_text":"dove è il mio caffè?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0281L01U08","slot":"known","audio_id":"ff518ad0-808a-4f79-84cd-c8fe91fa8166"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0281L01U08","slot":"target1","audio_id":"212fbfea-8eac-481d-9b5c-5c187fc1f444"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0281L01U08","slot":"target2","audio_id":"00fb4fa5-223c-4274-8619-2dbaa7cce6dd"}

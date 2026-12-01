@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0287L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0287L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.399Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0287L01U06","set":{"known_text":"how many people did you see yesterday?","target_text":"quante persone hai visto ieri?"},"expect":{"known_text":"how many people do you want?","target_text":"quante persone vuoi?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0287L01U06","slot":"known","audio_id":"a0604fa7-339e-4261-840e-607653c5091f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0287L01U06","slot":"target1","audio_id":"7389edbd-44ed-4698-bb72-ab4c7d509923"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0287L01U06","slot":"target2","audio_id":"fd136cec-8be5-44e8-be40-939c51e73313"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0287L01U07","set":{"known_text":"how many words do you know in Italian?","target_text":"quante parole conosci in italiano?"},"expect":{"known_text":"how many people like Italian?","target_text":"a quante persone piace l'italiano?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0287L01U07","slot":"known","audio_id":"7993703d-36cf-40fd-8bb5-ae3326056947"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0287L01U07","slot":"target1","audio_id":"4e05a11b-ac6b-44c2-bfbe-15f1d8a8a60e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0287L01U07","slot":"target2","audio_id":"e19d5f3b-34a2-4228-a4c1-2b8607552aa5"}

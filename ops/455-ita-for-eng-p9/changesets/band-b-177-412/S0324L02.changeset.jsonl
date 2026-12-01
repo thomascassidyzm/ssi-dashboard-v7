@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0324L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0324L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.400Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0324L02U04","set":{"known_text":"that student has both hands on the table","target_text":"quella studentessa ha entrambe le mani sul tavolo"},"expect":{"known_text":"that student has both hands and wants to learn","target_text":"quella studentessa ha entrambe le mani e vuole imparare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0324L02U04","slot":"known","audio_id":"1c3fd5bf-4894-44ef-b677-4ce3042e9c31"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0324L02U04","slot":"target1","audio_id":"53115e4e-8c96-4952-b661-e3a32dd7f541"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0324L02U04","slot":"target2","audio_id":"a88cf3c2-90b8-44e8-8e4d-bf5123604a39"}

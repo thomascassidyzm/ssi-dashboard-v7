@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0574L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0574L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0574L01U04","set":{"known_text":"it's not easy for everyone","target_text":"non è facile per tutti"},"expect":{"known_text":"it's good for everyone","target_text":"è bene per tutti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0574L01U04","slot":"known","audio_id":"dad55510-00f5-4151-b378-6a462ebaaa15"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0574L01U04","slot":"target1","audio_id":"82f24acd-3579-42c6-a468-3abc11a0b6a6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0574L01U04","slot":"target2","audio_id":"0e95f554-374f-4b79-8518-ac2761a122bf"}

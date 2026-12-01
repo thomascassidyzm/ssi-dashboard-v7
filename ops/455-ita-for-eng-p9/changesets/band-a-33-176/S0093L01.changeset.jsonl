@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0093L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0093L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0093L01U05","set":{"known_text":"it's time to meet people who speak Italian","target_text":"è ora di incontrare persone che parlano italiano"},"expect":{"known_text":"it's time to try now","target_text":"è ora di provare adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0093L01U05","slot":"known","audio_id":"1d3d437b-8dd3-435d-bb84-48284ba83c0f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0093L01U05","slot":"target1","audio_id":"a0670f84-5752-439b-972a-787b2bed4f58"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0093L01U05","slot":"target2","audio_id":"72e25b9b-f105-4a34-b550-0b92c0339789"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0093L01U07","set":{"known_text":"I'm a bit tired, but it's time to keep on learning","target_text":"sono un po' stanco, ma è ora di continuare a imparare"},"expect":{"known_text":"it's time to keep on","target_text":"è ora di continuare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0093L01U07","slot":"known","audio_id":"babba518-b2b4-4d61-a310-68adbc7eccf3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0093L01U07","slot":"target1","audio_id":"a47fffbc-7ec8-4570-870d-77562132a2f0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0093L01U07","slot":"target2","audio_id":"0efd5db6-6d54-4a4a-9431-107372158a91"}

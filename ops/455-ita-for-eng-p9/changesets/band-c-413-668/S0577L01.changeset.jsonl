@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0577L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0577L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0577L01U04","set":{"known_text":"we've been waiting but nothing happened","target_text":"abbiamo aspettato ma non è successo niente"},"expect":{"known_text":"we've been waiting together","target_text":"abbiamo aspettato insieme"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0577L01U04","slot":"known","audio_id":"2d6dff35-d500-49f7-9052-62fe11c08cf5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0577L01U04","slot":"target1","audio_id":"81f85ab7-3517-48bb-8c9a-f68d1ea4127c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0577L01U04","slot":"target2","audio_id":"f780a420-a6cf-424d-bb5a-e63982d52065"}

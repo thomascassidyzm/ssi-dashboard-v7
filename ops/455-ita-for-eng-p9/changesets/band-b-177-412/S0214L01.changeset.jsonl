@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0214L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0214L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.396Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0214L01U03","set":{"known_text":"I want to know if you had a good time","target_text":"voglio sapere se ti sei divertito"},"expect":{"known_text":"did you have a good time today?","target_text":"ti sei divertito oggi?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0214L01U03","slot":"known","audio_id":"4ec4ebea-e75d-4155-b3f2-4d0cae32a478"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0214L01U03","slot":"target1","audio_id":"7c244f24-2ad0-4fe8-a7aa-b09fce6d6922"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0214L01U03","slot":"target2","audio_id":"25dcbc3b-4e0c-4425-b40a-02dd6ed7de0c"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0214L01U08","set":{"known_text":"why didn't you have a good time?","target_text":"perché non ti sei divertito?"},"expect":{"known_text":"did you have a good time yesterday afternoon?","target_text":"ti sei divertito ieri pomeriggio?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0214L01U08","slot":"known","audio_id":"5d4d8dc1-ee3e-40d7-8439-b24d2d0d09fd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0214L01U08","slot":"target1","audio_id":"c781b71e-bba2-4822-ad85-ed6ac2fd540e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0214L01U08","slot":"target2","audio_id":"7e290d33-84e5-48ae-8201-24efee7eb7c3"}

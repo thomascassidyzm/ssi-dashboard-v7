@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0631L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0631L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0631L01U02","set":{"known_text":"what would you like to eat for supper?","target_text":"che cosa vuoi mangiare a cena?"},"expect":{"known_text":"what would you like to eat?","target_text":"che cosa vuoi da mangiare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0631L01U02","slot":"known","audio_id":"720f67ad-aa34-433c-aca8-f95302df0e4b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0631L01U02","slot":"target1","audio_id":"747f461f-68e1-4d8e-998d-652d06a2ae2b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0631L01U02","slot":"target2","audio_id":"06233db4-f6b2-48ed-805f-cacfc39a3b36"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0631L01U04","set":{"known_text":"what would you like? I can help you","target_text":"che cosa vuoi? posso aiutarti"},"expect":{"known_text":"what would you like to say?","target_text":"che cosa vuoi dire?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0631L01U04","slot":"known","audio_id":"fd4cfeab-2e88-44ba-a8be-36b98089f7b3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0631L01U04","slot":"target1","audio_id":"ad791685-2edd-46fa-859a-fb099e3d3783"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0631L01U04","slot":"target2","audio_id":"a189efd5-580a-4f9c-b6eb-88eb638696da"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0621L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0621L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.635Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0621L03U05","set":{"known_text":"I wouldn't have dared to ask for more money","target_text":"non avrei osato chiedere più soldi"},"expect":{"known_text":"I wouldn't have dared to speak","target_text":"non avrei osato parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0621L03U05","slot":"known","audio_id":"1603fd2d-e774-4794-bd2f-ecba165f4975"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0621L03U05","slot":"target1","audio_id":"b8790e67-97a7-432d-83ef-6f7a220bfaba"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0621L03U05","slot":"target2","audio_id":"02767ef5-e84b-4b25-ab05-4ab941d4aa2a"}

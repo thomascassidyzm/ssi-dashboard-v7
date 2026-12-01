@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0534L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0534L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.632Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0534L01U04","set":{"known_text":"let's not go out, I'm too tired","target_text":"non usciamo, sono troppo stanco"},"expect":{"known_text":"let's not go unless it's ready","target_text":"non usciamo a meno che sia pronto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0534L01U04","slot":"known","audio_id":"6c2bdc40-d34d-4caa-8096-c20af5f5ec24"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0534L01U04","slot":"target1","audio_id":"dec3b74e-f7cd-42df-9436-fea8ed214624"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0534L01U04","slot":"target2","audio_id":"41579a68-d5ab-4507-889e-ea1e18514e8c"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0534L01U06","set":{"known_text":"let's not go out until everybody else is ready","target_text":"non usciamo finché tutti gli altri sono pronti"},"expect":{"known_text":"let's not go out now","target_text":"non usciamo adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0534L01U06","slot":"known","audio_id":"6cfaee82-2158-4e74-ab67-63aa72a1ff02"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0534L01U06","slot":"target1","audio_id":"c661c844-23a8-45be-8625-a9d1e0ef9da6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0534L01U06","slot":"target2","audio_id":"15870c2e-1e2d-4bbd-9ded-9a3b0de0ec9c"}

@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0260L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0260L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.398Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0260L01U03","set":{"known_text":"I'm sorry, but I don't have the faintest idea","target_text":"mi dispiace, ma non ho la minima idea"},"expect":{"known_text":"you don't have the faintest idea","target_text":"non hai la minima idea"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U03","slot":"known","audio_id":"a88c9c6d-4283-4ff5-806a-c0d6a9fc2d43"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U03","slot":"target1","audio_id":"9daa89dd-33bd-425c-9a89-d3ecd2f866e6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U03","slot":"target2","audio_id":"94b10f02-318b-49b2-8989-da8c7ea0d2ec"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0260L01U04","set":{"known_text":"I didn't have the faintest idea what was going to happen","target_text":"non avevo la minima idea di che cosa sarebbe successo"},"expect":{"known_text":"I didn't have the faintest idea","target_text":"non avevo la minima idea"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U04","slot":"known","audio_id":"03e244ce-3f21-43f7-842a-27ae138e39fe"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U04","slot":"target1","audio_id":"3e9a43cf-eda4-45c3-a902-1920d7e102cc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U04","slot":"target2","audio_id":"b60b1b09-e250-45f5-b07b-828d0731a6c4"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0260L01U05","set":{"known_text":"do you have the faintest idea where it is?","target_text":"hai la minima idea di dove sia?"},"expect":{"known_text":"they don't have the faintest idea","target_text":"non hanno la minima idea"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U05","slot":"known","audio_id":"5cb13e53-eca0-4ee4-b1bc-a850bd975b7b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U05","slot":"target1","audio_id":"afc5158f-5982-4ca5-af95-520985d7eb51"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0260L01U05","slot":"target2","audio_id":"9563da2d-f2bd-4766-957d-2930df685f5b"}

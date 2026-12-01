@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0568L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0568L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0568L02U05","set":{"known_text":"I'm expecting to see my friends at the party","target_text":"mi aspetto di vedere i miei amici alla festa"},"expect":{"known_text":"I'm expecting to see something important","target_text":"mi aspetto di vedere qualcosa di importante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L02U05","slot":"known","audio_id":"e67d0486-a933-47df-85fd-823e29b2e318"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L02U05","slot":"target1","audio_id":"b15575a0-0af8-42d6-be0c-de6fe5604b50"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0568L02U05","slot":"target2","audio_id":"b99cdd1c-7a1b-442e-9246-66240d07c4c0"}

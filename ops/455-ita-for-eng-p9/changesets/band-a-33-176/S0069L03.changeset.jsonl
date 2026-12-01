@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0069L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0069L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0069L03U04","set":{"known_text":"it's not easy to look after the young dog all day","target_text":"non è facile badare al cane giovane tutto il giorno"},"expect":{"known_text":"he didn't want to look after the young dog","target_text":"non voleva badare al cane giovane"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0069L03U04","slot":"known","audio_id":"ae70ce01-5134-4f5f-bf1c-0764be7ae941"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0069L03U04","slot":"target1","audio_id":"ce3443c5-eb4c-4014-99ac-e4b9ca2967c7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0069L03U04","slot":"target2","audio_id":"9038ed6f-cdda-4b3c-9fc1-7c77ac88c63c"}
