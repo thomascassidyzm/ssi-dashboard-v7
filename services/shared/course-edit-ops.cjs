@@ -31,6 +31,7 @@ const { romanGoesStale, ROMAN_STALE_MESSAGE } = require('./roman-sync.cjs');
 const spokenWords = require('./clip-spoken-words.cjs');
 const legoReorder = require('./lego-reorder.cjs');
 const decompositionRefresh = require('./decomposition-refresh.cjs');
+const podEditOps = require('./pod-edit-ops.cjs'); // pod.speaker.rename, pod.line.text (cs #370·AN)
 
 const MAX_OPS = 2000;
 
@@ -121,6 +122,7 @@ const OP_HELP = {
   'gender.insert': { row: 'course_gender_expansions row (id optional)' },
   'gender.delete': { key: 'id' },
   'qaflag.restore': { row: 'a course_qa_flags row as read before a phrase.delete; phrase_id must start "<course>:"', note: 'written by the undo of a phrase delete, so the flags come back with the phrase' },
+  ...podEditOps.POD_OP_HELP,
   common: { expect: '{column: value} before-state assertion; drift aborts the whole request' },
 };
 
@@ -299,6 +301,9 @@ function planOp(op, index, courseCode) {
       }
       return { ...base, table: 'course_qa_flags', kind: 'insert', row: stripNeverSet(row, 'course_qa_flags'), key: null, courseCode };
     }
+    case 'pod.speaker.rename':
+    case 'pod.line.text':
+      return { ...base, ...podEditOps.planPodOp(op, index, courseCode, EditOpError) };
     default:
       throw new EditOpError(index, `unknown op "${name}" (known: ${Object.keys(OP_HELP).filter(k => k !== 'common').join(', ')})`);
   }
@@ -500,6 +505,14 @@ async function runPlans({ connect, courseCode, plans, apply, eventId, approval =
           : { op: 'audio.spoken', audio_id: clip.id, spoken_text: null };
         if (u) undo.unshift(u);
         results.push({ index: plan.index, op: plan.name, key: { audio_id: clip.id }, clip_text: clip.text, audio_revision: clip.audio_revision, before, after, changed });
+        continue;
+      }
+      if (plan.kind === 'pod') {
+        // Pod edits (pod-edit-ops.cjs): each refuses inside this transaction, so a refusal rolls back the whole batch.
+        const r = await podEditOps.runPodOp(client, plan, courseCode, { evId, apply,
+          fail: (i, msg, code) => { throw new EditOpError(i, msg, code); } });
+        undo.unshift(...r.undo_ops);
+        results.push({ index: plan.index, op: plan.name, key: plan.podId ? { pod_id: plan.podId } : { line_id: plan.lineId }, ...r.result, changed: r.changed });
         continue;
       }
       if (plan.kind === 'reorder') {
