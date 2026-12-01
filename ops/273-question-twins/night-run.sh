@@ -23,10 +23,12 @@ if [ "${OK:-0}" != 1 ]; then
 fi
 echo "pre-flight ok: cs198 idle, load gate green"
 
-apply "$D/fra_for_eng.changeset.jsonl"
-R=$(refused "$D/fra_for_eng.changeset.jsonl")
-if [ "$R" = "0" ] && [ -f "$D/fra_for_eng.changeset.jsonl.applied.jsonl" ]; then
-  for f in "$D"/*.changeset.jsonl; do [ "$(basename "$f")" = fra_for_eng.changeset.jsonl ] || apply "$f"; done
+# French goes first when the set has it (Tom's example); otherwise the first course in the set is the probe.
+FIRST="$D/fra_for_eng.changeset.jsonl"; [ -f "$FIRST" ] || FIRST=$(ls "$D"/*.changeset.jsonl | head -1)
+apply "$FIRST"
+R=$(refused "$FIRST")
+if [ "$R" = "0" ] && [ -f "$FIRST.applied.jsonl" ]; then
+  for f in "$D"/*.changeset.jsonl; do [ "$f" = "$FIRST" ] || apply "$f"; done
   M="WAKE: #273 night run done. $(summary)"
 else
   M="WAKE: #273 night run STOPPED after French (refused=$R, or no ledger). $(summary)"
