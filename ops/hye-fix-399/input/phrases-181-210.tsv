@@ -5,17 +5,17 @@ hye_for_eng:S0181L01B01	to take	տանել	NEED=տանել
 hye_for_eng:S0181L01U02	do you want to take?	ուզում ես տանել?	NEED=ուզում ես|տանել
 hye_for_eng:S0181L01U03	but I need to take	բայց պետք է տանել	NEED=բայց|պետք|է|տանել	CAND=բայց պէտք է տանէլ
 hye_for_eng:S0181L01U04	I want to take	Ես ուզում եմ տանել	NEED=Ես|ուզում եմ|տանել
-hye_for_eng:S0181L01U01	I'm going to take	Ես պիտի տանել	NEED=Ես|ինձ պետք լինի գնալ|տանել	CAND=Ես ինձ պետք լինի գնալ տանել
+hye_for_eng:S0181L01U01	I'm going to take	Ես պիտի տանել	NEED=Ես|պետք|տանել	CAND=Ես պետք տանել
 hye_for_eng:S0181L02B02	my mother now	իմ մայրիկին հիմա	NEED=իմ մայրիկին|հիմա
 hye_for_eng:S0181L02B01	my mother	իմ մայրիկին	NEED=իմ մայրիկին
-hye_for_eng:S0181L02U01	I'm going to take my mother	Ես պիտի տանել իմ մայրիկին	NEED=Ես|ինձ պետք լինի գնալ|տանել|իմ մայրիկին	CAND=Ես ինձ պետք լինի գնալ տանել իմ մայրիկին
+hye_for_eng:S0181L02U01	I'm going to take my mother	Ես պիտի տանել իմ մայրիկին	NEED=Ես|պետք|տանել|իմ մայրիկին	CAND=Ես պետք տանել իմ մայրիկին
 hye_for_eng:S0181L02U02	do you want to take my mother?	ուզում ես տանել իմ մայրիկին?	NEED=ուզում ես|տանել|իմ մայրիկին
 hye_for_eng:S0181L02U04	I want to take my mother	Ես ուզում եմ տանել իմ մայրիկին	NEED=Ես|ուզում եմ|տանել|իմ մայրիկին
 hye_for_eng:S0181L02U03	but I need to take my mother	բայց պետք է տանել իմ մայրիկին	NEED=բայց|պետք|է|տանել|իմ մայրիկին	CAND=բայց պէտք է տանէլ իմ մայրիկին
 hye_for_eng:S0181L03B01	to the doctor	բժկի ժայ	NEED=բժշկի մոտ	CAND=բժշկի մոտ
 hye_for_eng:S0181L03B03	to the doctor yesterday	բժկի ժայ երեկ	NEED=բժշկի մոտ|երեկ	CAND=բժշկի մոտ երեկ
 hye_for_eng:S0181L03B02	to the doctor now	բժկի ժայ հիմա	NEED=բժշկի մոտ|հիմա	CAND=բժշկի մոտ հիմա
-hye_for_eng:S0181L03U03	I'm going to take my mother to the doctor	Ես պիտի տանել իմ մայրիկին բժկի ժայ	NEED=Ես|ինձ պետք լինի գնալ|տանել|իմ մայրիկին|բժշկի մոտ	CAND=Ես ինձ պետք լինի գնալ տանել իմ մայրիկին բժշկի մոտ
+hye_for_eng:S0181L03U03	I'm going to take my mother to the doctor	Ես պիտի տանել իմ մայրիկին բժկի ժայ	NEED=Ես|պետք|տանել|իմ մայրիկին|բժշկի մոտ	CAND=Ես պետք տանել իմ մայրիկին բժշկի մոտ
 hye_for_eng:S0181L03U05	I want to take my mother to the doctor	Ես ուզում եմ տանել իմ մայրիկին բժկի ժայ	NEED=Ես|ուզում եմ|տանել|իմ մայրիկին|բժշկի մոտ	CAND=Ես ուզում եմ տանել իմ մայրիկին բժշկի մոտ
 hye_for_eng:S0181L03U04	but I need to take my mother to the doctor	բայց պետք է տանել իմ մայրիկին բժկի ժայ	NEED=բայց|պետք|է|տանել|իմ մայրիկին|բժշկի մոտ	CAND=բայց պէտք է տանէլ իմ մայրիկին բժշկի մոտ
 #SEED	S0182	Have you seen my keys anywhere?	NEW=տեսել ես իմ բանալիները որևէ տեղ?
@@ -94,8 +94,8 @@ hye_for_eng:S0186L01U04	talk about something	խոսել բանի մասին	NEED
 hye_for_eng:S0186L01U05	do you want to talk about something different next week	ուզում ես հաջորդ շաբաթ այլ բանի մասին խոսել	NEED=ուզում ես|հաջորդ|շաբաթ|այլ|բանի|մասին|խոսել
 #SEED	S0187	I'm happy so far.	NEW=Ես առայժմ գոհ եմ։
 hye_for_eng:S0187L01B02	learning so far	այսպևս սովորում	NEED=առայժմ	CAND=առայժմ սովորում
-hye_for_eng:S0187L01B03	speaking Armenian so far	այսպևս հայերեն խոսում	NEED=առայժմ|Հայերեն խոսել|խոսում	CAND=առայժմ հայերեն խոսում
-hye_for_eng:S0187L01U04	I'm speaking Armenian so far	այսպևս հայերեն խոսում եմ	NEED=առայժմ|Հայերեն խոսել|խոսում եմ	CAND=առայժմ հայերեն խոսում եմ
+hye_for_eng:S0187L01B03	speaking Armenian so far	այսպևս հայերեն խոսում	NEED=առայժմ|Հայերեն|խոսում	CAND=առայժմ հայերեն խոսում
+hye_for_eng:S0187L01U04	I'm speaking Armenian so far	այսպևս հայերեն խոսում եմ	NEED=առայժմ|Հայերեն|խոսում եմ	CAND=առայժմ հայերեն խոսում եմ
 hye_for_eng:S0187L01U05	I'm trying so far	այսպևս փորձում եմ	NEED=առայժմ|փորձում եմ	CAND=առայժմ փորձում եմ
 hye_for_eng:S0187L01U03	I'm learning so far	այսպևս սովորում եմ	NEED=առայժմ|եմ	CAND=առայժմ սովորում եմ
 hye_for_eng:S0187L01U06	I'm doing well so far	այսպևս շատ լավ եմ անում	NEED=առայժմ|շատ լավ|եմ|անում	CAND=առայժմ շատ լավ եմ անում

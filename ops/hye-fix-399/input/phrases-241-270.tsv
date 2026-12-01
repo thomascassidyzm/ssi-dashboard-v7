@@ -39,7 +39,7 @@ hye_for_eng:S0245L01B02	not happy	չի ուրախ	NEED=չէ|գոհ	CAND=չէ գ�
 hye_for_eng:S0245L01B01	happy	ուրախ	NEED=գոհ	CAND=գոհ
 hye_for_eng:S0245L01U02	why happy	ինչու ուրախ	NEED=ինչու|գոհ	CAND=ինչու գոհ
 hye_for_eng:S0245L01U01	she is happy	Նա ուրախ է	NEED=նա|գոհ|է	CAND=Նա գոհ է
-hye_for_eng:S0245L01U04	I'm happy to speak Armenian	ես ուրախ եմ հայերեն խոսել	NEED=Ես|գոհ|եմ|Հայերեն խոսել|խոսել	CAND=ես գոհ եմ հայերեն խոսել
+hye_for_eng:S0245L01U04	I'm happy to speak Armenian	ես ուրախ եմ հայերեն խոսել	NEED=Ես|գոհ|եմ|Հայերեն|խոսել	CAND=ես գոհ եմ հայերեն խոսել
 hye_for_eng:S0245L01U03	I am happy	Ես ուրախ եմ	NEED=Ես|գոհ|եմ	CAND=Ես գոհ եմ
 hye_for_eng:S0245L02B02	not short	չի կծարր	NEED=չէ|կարճ ժամանակ	CAND=չէ կարճ ժամանակ
 hye_for_eng:S0245L02B01	short	կծարր	NEED=կարճ ժամանակ	CAND=կարճ ժամանակ
@@ -293,10 +293,10 @@ hye_for_eng:S0261L02U01	I think it might be something important	Ես մտածո�
 hye_for_eng:S0262L01B03	who was speaking	Ով խոսում էր	NEED=Ով|խոսում|պետք էր
 hye_for_eng:S0262L01B01	who	Ով	NEED=Ով
 hye_for_eng:S0262L01B02	who was that?	Ով էր այն?	NEED=Ով|պետք էր|դա	CAND=Ով էր դա?
-hye_for_eng:S0262L01U05	who was speaking Armenian?	Ով Հայերեն խոսում էր?	NEED=Ով|Հայերեն խոսել|խոսում|պետք էր	CAND=Ով Հայերեն խոսել խոսում էր?
+hye_for_eng:S0262L01U05	who was speaking Armenian?	Ով Հայերեն խոսում էր?	NEED=Ով|Հայերեն|խոսում|պետք էր
 hye_for_eng:S0262L01U01	who was speaking a lot?	Ով շատ խոսում էր?	NEED=Ով|շատ|խոսում|պետք էր
 hye_for_eng:S0262L01U03	who was speaking yesterday?	Ով խոսում էր երեկ?	NEED=Ով|խոսում|պետք էր|երեկ
-hye_for_eng:S0262L01U04	who was speaking Armenian	Ով խոսում էր Հայերեն	NEED=Ով|խոսում|պետք էր|Հայերեն խոսել	CAND=Ով խոսում էր Հայերեն խոսել
+hye_for_eng:S0262L01U04	who was speaking Armenian	Ով խոսում էր Հայերեն	NEED=Ով|խոսում|պետք էր|Հայերեն
 hye_for_eng:S0262L02U08	why were you talking about him?	ինչու նրանից խոսում էր?	NEED=ինչու|որի հետ խոսում էիր
 hye_for_eng:S0262L02U06	were you talking about him yesterday?	նրանից խոսում էր երեկ?	NEED=որի հետ խոսում էիր|երեկ
 hye_for_eng:S0262L03B02	that man yesterday	այն մարդը երեկ	NEED=այն մարդը|երեկ
@@ -316,7 +316,7 @@ hye_for_eng:S0263L02B02	who you mean well	ովես նսանում լավ	NEED=ո
 hye_for_eng:S0263L02B01	who you mean	ովես նսանում	NEED=ում նկատի ունես	CAND=ում նկատի ունես
 hye_for_eng:S0263L02B03	who you mean now	ովես նսանում հիմա	NEED=ում նկատի ունես|հիմա	CAND=ում նկատի ունես հիմա
 hye_for_eng:S0263L02U03	but I don't know who you mean	բայց Ես չգիտեմ ովես նսանում	NEED=բայց|Ես|չգիտեմ|ում նկատի ունես	CAND=բայց Ես չգիտեմ ում նկատի ունես
-hye_for_eng:S0263L02U05	I don't know who you mean in Armenian	Ես չգիտեմ ովես նսանում Հայերեն	NEED=Ես|չգիտեմ|ում նկատի ունես|Հայերեն խոսել	CAND=Ես չգիտեմ ում նկատի ունես Հայերեն խոսել
+hye_for_eng:S0263L02U05	I don't know who you mean in Armenian	Ես չգիտեմ ովես նսանում Հայերեն	NEED=Ես|չգիտեմ|ում նկատի ունես|Հայերեն	CAND=Ես չգիտեմ ում նկատի ունես Հայերեն
 hye_for_eng:S0263L02U01	I don't know who you mean	Ես չգիտեմ ովես նսանում	NEED=Ես|չգիտեմ|ում նկատի ունես	CAND=Ես չգիտեմ ում նկատի ունես
 #SEED	S0264	An old man.	NEW=Մի ծեր մարդ։
 #SEED	S0265	A friend.	NEW=Մի ընկեր։
@@ -348,7 +348,7 @@ hye_for_eng:S0266L02U04	old friend of my father	իմ հայրի ծերի ընկ�
 #SEED	S0267	Have you heard from your friend?	NEW=Լսել ես քո ընկերից?
 hye_for_eng:S0267L01U06	do you want to listen?	ուզում ես Լուսել?	NEED=ուզում ես|Լսել	CAND=ուզում ես Լսել?
 hye_for_eng:S0267L01U07	I enjoy listening	սիրում եմ Լուսել	NEED=սիրում եմ|Լսել	CAND=սիրում եմ Լսել
-hye_for_eng:S0267L01U08	I want to listen to Armenian	ես ուզում եմ Լուսել հայերեն	NEED=Ես|ուզում եմ|Լսել|Հայերեն խոսել	CAND=ես ուզում եմ Լսել հայերեն
+hye_for_eng:S0267L01U08	I want to listen to Armenian	ես ուզում եմ Լուսել հայերեն	NEED=Ես|ուզում եմ|Լսել|Հայերեն	CAND=ես ուզում եմ Լսել հայերեն
 hye_for_eng:S0267L01U05	I want to listen	ես ուզում եմ Լուսել	NEED=Ես|ուզում եմ|Լսել	CAND=ես ուզում եմ Լսել
 hye_for_eng:S0267L02B01	from your friend	քո ընկերից	NEED=քո ընկերից
 hye_for_eng:S0267L02B03	from your friend yesterday	քո ընկերից երեկ	NEED=քո ընկերից|երեկ
