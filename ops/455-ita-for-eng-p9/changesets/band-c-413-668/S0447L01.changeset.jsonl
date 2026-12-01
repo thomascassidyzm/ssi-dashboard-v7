@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0447L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0447L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0447L01U04","set":{"known_text":"could you take us home after the party?","target_text":"potresti portarci a casa dopo la festa?"},"expect":{"known_text":"they need to take us home","target_text":"devono portarci a casa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0447L01U04","slot":"known","audio_id":"d27962b9-6e16-4810-80fb-46447920c080"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0447L01U04","slot":"target1","audio_id":"af42781b-46f9-49ad-841d-2a5e45e805d8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0447L01U04","slot":"target2","audio_id":"8eeb271f-2111-4268-a672-4be6f7b27681"}

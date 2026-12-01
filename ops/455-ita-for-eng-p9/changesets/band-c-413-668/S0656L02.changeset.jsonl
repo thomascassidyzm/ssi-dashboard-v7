@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0656L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0656L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.637Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0656L02U05","set":{"known_text":"next time I'd like to come with you all","target_text":"la prossima volta vorrei venire con voi tutti"},"expect":{"known_text":"I'd like to go with you all","target_text":"vorrei andare con voi tutti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U05","slot":"known","audio_id":"8dadfb91-6e5b-4ec9-bf1e-23a6323f8ef3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U05","slot":"target1","audio_id":"82186b90-e481-459d-aed4-33c2b5a74ee2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U05","slot":"target2","audio_id":"74734b68-0d81-4ebd-b444-6639b1c12e03"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0656L02U09","set":{"known_text":"she must speak with you all before she leaves","target_text":"deve parlare con voi tutti prima di partire"},"expect":{"known_text":"she must speak with you all","target_text":"deve parlare con voi tutti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U09","slot":"known","audio_id":"06f6df3a-05c2-4f31-873a-b27005f1a169"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U09","slot":"target1","audio_id":"a30aca40-7e12-483c-b8d6-3b9ff84305c5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U09","slot":"target2","audio_id":"27ea17cf-2214-4855-98d4-335801ab7da4"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0656L02U11","set":{"known_text":"it would be better to come back with you all tomorrow","target_text":"sarebbe meglio tornare con voi tutti domani"},"expect":{"known_text":"he might come back with you all","target_text":"potrebbe tornare con voi tutti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U11","slot":"known","audio_id":"9fba8b5a-d807-4d89-951a-b41b4a8eddf5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U11","slot":"target1","audio_id":"2d79ca01-4231-48bb-b247-b7cd5d608b39"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0656L02U11","slot":"target2","audio_id":"0d75d9bf-02ec-4490-a02d-b1472687aa50"}

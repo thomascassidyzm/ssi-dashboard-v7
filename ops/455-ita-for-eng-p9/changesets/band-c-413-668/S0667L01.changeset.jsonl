@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0667L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0667L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.637Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0667L01U04","set":{"known_text":"do you all mind if we go later?","target_text":"vi dispiace se andiamo più tardi?"},"expect":{"known_text":"do you all mind going?","target_text":"vi dispiace andare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0667L01U04","slot":"known","audio_id":"e823926f-5e49-45ed-ab86-0e89a598f268"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0667L01U04","slot":"target1","audio_id":"f318bebd-cfbd-4fba-821e-a24c6c91eee4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0667L01U04","slot":"target2","audio_id":"809d2cea-19c9-4b09-8618-e2a473fade74"}

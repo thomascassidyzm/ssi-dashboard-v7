@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0632L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0632L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0632L02U10","set":{"known_text":"is there a glass of water on the table?","target_text":"c'è un bicchiere d'acqua sul tavolo?"},"expect":{"known_text":"a glass of water would be better","target_text":"un bicchiere d'acqua sarebbe meglio"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0632L02U10","slot":"known","audio_id":"2cb347e8-3356-41f2-9671-d8c753f77076"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0632L02U10","slot":"target1","audio_id":"7f492064-edfb-40b7-b843-42658fb3a935"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0632L02U10","slot":"target2","audio_id":"1fc443be-6ec2-45c1-b73c-0a9a7500a914"}

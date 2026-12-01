@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0501L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0501L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0501L03U03","set":{"known_text":"I don't like arguing with my father","target_text":"non mi piace litigare con mio padre"},"expect":{"known_text":"he told them to stop arguing","target_text":"ha detto loro di smettere di litigare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0501L03U03","slot":"known","audio_id":"eda84de1-cfb4-4285-b5d0-2ae1466d239e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0501L03U03","slot":"target1","audio_id":"e2305f17-543f-4291-9136-e505c4d6e3b3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0501L03U03","slot":"target2","audio_id":"4b557b5d-c9e5-4b68-acf6-9254a752da80"}

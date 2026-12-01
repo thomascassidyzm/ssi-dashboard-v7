@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0604L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0604L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0604L02U03","set":{"known_text":"she offered to let us stay for a while","target_text":"si è offerta di lasciarci restare per un po'"},"expect":{"known_text":"she offered to let us share","target_text":"si è offerta di lasciarci condividere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L02U03","slot":"known","audio_id":"71183817-b577-45b0-bff1-4444174a6492"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L02U03","slot":"target1","audio_id":"3650c786-1f3f-443f-9ab2-574dcc8573a1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L02U03","slot":"target2","audio_id":"f0cf7e0f-a14c-4358-b271-9df8e57e973f"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0604L02U04","set":{"known_text":"she offered to let us use her car","target_text":"si è offerta di lasciarci usare la sua macchina"},"expect":{"known_text":"she offered to let us speak","target_text":"si è offerta di lasciarci parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L02U04","slot":"known","audio_id":"aab9c93b-1404-438d-9c85-c147657f0ef6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L02U04","slot":"target1","audio_id":"17e6769b-c5ac-4c98-8304-7709ebe041de"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L02U04","slot":"target2","audio_id":"9e1ca577-499e-433c-bc06-5174e85f5fe1"}

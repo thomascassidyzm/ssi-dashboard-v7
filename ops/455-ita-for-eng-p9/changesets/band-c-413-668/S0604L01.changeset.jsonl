@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0604L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0604L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0604L01U03","set":{"known_text":"she offered to drive us home","target_text":"si è offerta di portarci a casa"},"expect":{"known_text":"she offered to wait","target_text":"si è offerta di aspettare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L01U03","slot":"known","audio_id":"5198344c-0dd0-42d5-8734-8363af648e39"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L01U03","slot":"target1","audio_id":"982bcbad-e337-4b1f-81a0-8baacdd1b3ce"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L01U03","slot":"target2","audio_id":"62dad285-eea3-4435-80c3-828fb02b40a6"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0604L01U04","set":{"known_text":"she offered to help, but I said no","target_text":"si è offerta di aiutare, ma ho detto di no"},"expect":{"known_text":"she offered to share","target_text":"si è offerta di condividere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L01U04","slot":"known","audio_id":"c331c284-66c4-47eb-b1f5-946996abead3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L01U04","slot":"target1","audio_id":"6747a892-4d9e-411b-a7c7-6f4bce298ef6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0604L01U04","slot":"target2","audio_id":"11c5f486-78d8-411c-9829-281bee43a472"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0628L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0628L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.635Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0628L01U02","set":{"known_text":"do you like living in the city?","target_text":"ti piace vivere in città?"},"expect":{"known_text":"do you like coffee?","target_text":"ti piace il caffè?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0628L01U02","slot":"known","audio_id":"69da05c4-a5ed-4abc-aab5-31f94abda712"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0628L01U02","slot":"target1","audio_id":"a77bb86e-7016-40d2-b191-dd2cc5be6157"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0628L01U02","slot":"target2","audio_id":"0f4ac7b2-a0f2-4a15-bc59-2fb59f1a7f70"}
