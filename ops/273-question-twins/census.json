@@ -1,0 +1,4479 @@
+{
+ "at": "2026-12-01T14:44:52.147Z",
+ "courses": {
+  "afr_for_eng": {
+   "phrases": 3964,
+   "twins": [],
+   "crossLegoTextVariants": 3
+  },
+  "ara_eg_for_eng": {
+   "phrases": 11353,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "ara_for_eng": {
+   "phrases": 11639,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "ara_lb_for_eng": {
+   "phrases": 12067,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "ben_for_eng": {
+   "phrases": 5387,
+   "twins": [
+    {
+     "lego": "68:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "ben_for_eng:S0068L01B01",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "what are you looking for",
+       "target": "তুমি কী খুঁজছো",
+       "ka": "ef27584f-a308-43c8-8e47-b700b5aa5c44",
+       "t1": "c71ba25d-9413-4660-a78c-5a8db04aafd4",
+       "t2": "ec7b6859-9b44-4a34-99c2-4cc272d52ed4",
+       "known_clip": "what are you looking for"
+      },
+      {
+       "id": "ben_for_eng:S0068L01U05",
+       "role": "use",
+       "position": 12,
+       "status": "draft",
+       "known": "What are you looking for?",
+       "target": "তুমি কী খুঁজছো?",
+       "ka": "0c2942af-ecba-443a-85b6-8ac93cbd3a35",
+       "t1": "c71ba25d-9413-4660-a78c-5a8db04aafd4",
+       "t2": "ec7b6859-9b44-4a34-99c2-4cc272d52ed4",
+       "known_clip": "What are you looking for?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 2
+  },
+  "bul_for_eng": {
+   "phrases": 4327,
+   "twins": [],
+   "crossLegoTextVariants": 4
+  },
+  "cat_for_eng": {
+   "phrases": 4868,
+   "twins": [
+    {
+     "lego": "38:3",
+     "counts": {
+      "build": 3,
+      "use": 11
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "cat_for_eng:S0038L03U04",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "how long have you been learning catalan",
+       "target": "quant de temps fa que aprens català",
+       "ka": "73be1ff3-1391-4841-bc59-1e7357565e86",
+       "t1": "0022d547-7577-42ed-b1f6-40138c9fa65e",
+       "t2": "bc8ccc9a-0c4b-447f-a048-cbee7008744f",
+       "known_clip": "How long have you been learning Catalan?"
+      },
+      {
+       "id": "cat_for_eng:S0038L03U07",
+       "role": "use",
+       "position": 10,
+       "status": "draft",
+       "known": "how long have you been learning Catalan?",
+       "target": "quant de temps fa que aprens català?",
+       "ka": "73be1ff3-1391-4841-bc59-1e7357565e86",
+       "t1": "0022d547-7577-42ed-b1f6-40138c9fa65e",
+       "t2": "bc8ccc9a-0c4b-447f-a048-cbee7008744f",
+       "known_clip": "How long have you been learning Catalan?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 3
+  },
+  "cat_for_spa": {
+   "phrases": 5874,
+   "twins": [
+    {
+     "lego": "40:3",
+     "counts": {
+      "build": 5,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "both sides carry ? in one row"
+     ],
+     "rows": [
+      {
+       "id": "cat_for_spa:S0040L03B04",
+       "role": "build",
+       "position": 7,
+       "status": "draft",
+       "known": "cómo te sientes en este momento",
+       "target": "com et sents en aquest moment",
+       "ka": "7fb5c02c-3d16-41cf-b9b3-1c83c429f643",
+       "t1": "91af3c11-f3e5-429d-8fc5-d92a349a9f5b",
+       "t2": "791fbfd9-2f6d-4b7c-9a88-66d7f1128f81",
+       "known_clip": "cómo te sientes en este momento"
+      },
+      {
+       "id": "cat_for_spa:S0040L03U01",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "¿Cómo te sientes en este momento?",
+       "target": "com et sents en aquest moment?",
+       "ka": "82a3a97d-7cc0-493d-98ad-10e457741396",
+       "t1": "91af3c11-f3e5-429d-8fc5-d92a349a9f5b",
+       "t2": "791fbfd9-2f6d-4b7c-9a88-66d7f1128f81",
+       "known_clip": "¿Cómo te sientes en este momento?"
+      }
+     ]
+    },
+    {
+     "lego": "63:5",
+     "counts": {
+      "build": 5,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "both sides carry ? in one row"
+     ],
+     "rows": [
+      {
+       "id": "cat_for_spa:S0063L05B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "te importa",
+       "target": "t'importa",
+       "ka": "21a37501-4d74-48cf-83dd-e8b931e6c3a1",
+       "t1": "38313d1a-c7af-444a-b876-03d6da4a8bb3",
+       "t2": "53ba2b5e-0ba5-4880-a72e-10defbbac626",
+       "known_clip": "te importa"
+      },
+      {
+       "id": "cat_for_spa:S0063L05B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "te importa",
+       "target": "t'importa",
+       "ka": "21a37501-4d74-48cf-83dd-e8b931e6c3a1",
+       "t1": "38313d1a-c7af-444a-b876-03d6da4a8bb3",
+       "t2": "53ba2b5e-0ba5-4880-a72e-10defbbac626",
+       "known_clip": "te importa"
+      },
+      {
+       "id": "cat_for_spa:S0063L05B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "¿te importa?",
+       "target": "t'importa?",
+       "ka": "c58766a4-4ce8-44cf-97a3-ca85f27fa4dd",
+       "t1": "38313d1a-c7af-444a-b876-03d6da4a8bb3",
+       "t2": "53ba2b5e-0ba5-4880-a72e-10defbbac626",
+       "known_clip": "¿te importa?"
+      }
+     ]
+    },
+    {
+     "lego": "74:3",
+     "counts": {
+      "build": 4,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "both sides carry ? in one row"
+     ],
+     "rows": [
+      {
+       "id": "cat_for_spa:S0074L03B01",
+       "role": "build",
+       "position": 1,
+       "status": "draft",
+       "known": "tienes",
+       "target": "tens",
+       "ka": "b17b0ad6-1d08-475c-bab7-40eb40e18c69",
+       "t1": "d14539b4-130a-4c96-8c71-0ba8039bbbba",
+       "t2": "450ae1e8-17f8-4b15-9ccf-4463eba90781",
+       "known_clip": "tienes"
+      },
+      {
+       "id": "cat_for_spa:S0074L03B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "¿tienes?",
+       "target": "tens?",
+       "ka": "ed150a45-15a5-49c9-be88-30d56c14538d",
+       "t1": "d14539b4-130a-4c96-8c71-0ba8039bbbba",
+       "t2": "450ae1e8-17f8-4b15-9ccf-4463eba90781",
+       "known_clip": "¿tienes?"
+      }
+     ]
+    },
+    {
+     "lego": "78:3",
+     "counts": {
+      "build": 3,
+      "use": 3
+     },
+     "verdict": "question",
+     "signs": [
+      "both sides carry ? in one row"
+     ],
+     "rows": [
+      {
+       "id": "cat_for_spa:S0078L03B01",
+       "role": "build",
+       "position": 1,
+       "status": "draft",
+       "known": "cuándo",
+       "target": "quan",
+       "ka": "d70ab91f-d711-4f6c-9485-9e3e2fad9c22",
+       "t1": "cbad1df8-2bc4-4b82-abe7-c8301754881f",
+       "t2": "b1e608c1-040f-4ca7-8d2e-975c6be78fed",
+       "known_clip": "cuándo"
+      },
+      {
+       "id": "cat_for_spa:S0078L03B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "¿cuándo?",
+       "target": "quan?",
+       "ka": "c8788cc9-6e75-432d-b9d4-e9ea92db7d9c",
+       "t1": "cbad1df8-2bc4-4b82-abe7-c8301754881f",
+       "t2": "b1e608c1-040f-4ca7-8d2e-975c6be78fed",
+       "known_clip": "¿cuándo?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "ces_for_eng": {
+   "phrases": 4932,
+   "twins": [],
+   "crossLegoTextVariants": 3
+  },
+  "cym_anthem_for_jpn": {
+   "phrases": 147,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "cym_n_for_eng": {
+   "phrases": 4997,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "cym_s_for_eng": {
+   "phrases": 5364,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "dan_for_eng": {
+   "phrases": 4420,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "deu_at_for_eng": {
+   "phrases": 11827,
+   "twins": [
+    {
+     "lego": "631:1",
+     "counts": {
+      "build": 4,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "deu_at_for_eng:S0631L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "what would you like",
+       "target": "wos mechatst",
+       "ka": "742e7211-e242-4ba2-9db3-2870d4a0f42b",
+       "t1": "63a1ac23-79a8-4e34-ab99-1f3c10cbc3f8",
+       "t2": "8a5a088f-7e4b-44a6-b4c6-7b47eb6d830d",
+       "known_clip": "what would you like?"
+      },
+      {
+       "id": "deu_at_for_eng:S0631L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "what would you like?",
+       "target": "wos mechatst?",
+       "ka": "742e7211-e242-4ba2-9db3-2870d4a0f42b",
+       "t1": "41206e9a-649b-4ab5-886b-b56d3e4fae56",
+       "t2": "8a5a088f-7e4b-44a6-b4c6-7b47eb6d830d",
+       "known_clip": "what would you like?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "deu_for_eng": {
+   "phrases": 13368,
+   "twins": [],
+   "crossLegoTextVariants": 48
+  },
+  "deu_for_jpn": {
+   "phrases": 4569,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "deu_for_zho": {
+   "phrases": 4954,
+   "twins": [],
+   "crossLegoTextVariants": 3
+  },
+  "ell_for_eng": {
+   "phrases": 7247,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_ara": {
+   "phrases": 4916,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_ben": {
+   "phrases": 10855,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_deu": {
+   "phrases": 4971,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "eng_for_fra": {
+   "phrases": 5246,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_guj": {
+   "phrases": 11963,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "eng_for_hin": {
+   "phrases": 11279,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_ita": {
+   "phrases": 4951,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "eng_for_jpn": {
+   "phrases": 9081,
+   "twins": [],
+   "crossLegoTextVariants": 9
+  },
+  "eng_for_kan": {
+   "phrases": 12128,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_kor": {
+   "phrases": 4608,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "eng_for_mar": {
+   "phrases": 12200,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "eng_for_pan": {
+   "phrases": 11231,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_por": {
+   "phrases": 5142,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_sin": {
+   "phrases": 10207,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_spa": {
+   "phrases": 5462,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "eng_for_tam": {
+   "phrases": 11098,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_tel": {
+   "phrases": 11096,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_urd": {
+   "phrases": 10273,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eng_for_zho": {
+   "phrases": 4459,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "est_for_eng": {
+   "phrases": 4606,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "eus_for_eng": {
+   "phrases": 5700,
+   "twins": [],
+   "crossLegoTextVariants": 3
+  },
+  "eus_for_spa": {
+   "phrases": 4658,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "fas_for_eng": {
+   "phrases": 6116,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "fin_for_eng": {
+   "phrases": 12484,
+   "twins": [
+    {
+     "lego": "113:1",
+     "counts": {
+      "build": 3,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "fin_for_eng:S0113L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "why can't I remember it",
+       "target": "miksi mä en muista sitä",
+       "ka": "3ec68867-c70a-459d-b7cd-c27b2631fece",
+       "t1": "58c3dceb-9e86-47ae-9e9a-e7d16957bc61",
+       "t2": "41f5cee8-f679-4e1d-941c-1f8c243c5b57",
+       "known_clip": "why can't I remember it"
+      },
+      {
+       "id": "fin_for_eng:S0113L01U02",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "why can't I remember it?",
+       "target": "miksi mä en muista sitä?",
+       "ka": "b96efce3-66e9-4796-b34f-a3826bd72d2d",
+       "t1": "20160b13-a20e-48b0-a205-87729cbace45",
+       "t2": "5a98ebd3-bf73-42ec-84d8-49b4032fede4",
+       "known_clip": "why can't I remember it?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 5
+  },
+  "fra_ca_for_eng": {
+   "phrases": 11021,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "fra_for_eng": {
+   "phrases": 14315,
+   "twins": [
+    {
+     "lego": "21:2",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0021L02B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "are you learning his name",
+       "target": "apprends-tu son nom",
+       "ka": "ecd6a575-54f1-4934-9311-21638733d750",
+       "t1": "357c1251-04de-4d01-885b-3f846d897c77",
+       "t2": "619e20e2-2301-4f07-85d7-a0c4a7266db9",
+       "known_clip": "are you learning his name"
+      },
+      {
+       "id": "fra_for_eng:S0021L02U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "are you learning his name?",
+       "target": "apprends-tu son nom ?",
+       "ka": "8fa40d30-6587-4725-a3ae-7f90e6b2043c",
+       "t1": "028b1db0-d821-4a6e-a23f-76529f5e66fc",
+       "t2": "321155c5-d8aa-458a-a37d-f4ac24fd0893",
+       "known_clip": "are you learning his name?"
+      }
+     ]
+    },
+    {
+     "lego": "25:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0025L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "are you going to speak French",
+       "target": "est-ce que tu vas parler français",
+       "ka": "043fa872-a75b-42d7-a336-9afc63d56311",
+       "t1": "8d0e7b8c-c386-4dc9-95bb-8e90532bd94e",
+       "t2": "11c7879e-282a-47b9-9f3b-c4e56a104bdb",
+       "known_clip": "are you going to speak French?"
+      },
+      {
+       "id": "fra_for_eng:S0025L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "are you going to speak French?",
+       "target": "est-ce que tu vas parler français ?",
+       "ka": "043fa872-a75b-42d7-a336-9afc63d56311",
+       "t1": "96be1c05-f150-4dfe-bf42-4e764d32276a",
+       "t2": "07f386f5-33d3-42d7-bd9b-3eaf219cf1d6",
+       "known_clip": "are you going to speak French?"
+      }
+     ]
+    },
+    {
+     "lego": "25:2",
+     "counts": {
+      "build": 4,
+      "use": 9
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0025L02B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "are you going to help me",
+       "target": "est-ce que tu vas m'aider",
+       "ka": "63f211c3-76e0-4aef-ab96-2e3ae779d0ca",
+       "t1": "50fc151d-f19c-4b53-9140-769b75b99c9e",
+       "t2": "4bda2862-c5a7-45e4-8290-289c2869bec8",
+       "known_clip": "Are you going to help me?"
+      },
+      {
+       "id": "fra_for_eng:S0025L02U01",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "are you going to help me?",
+       "target": "est-ce que tu vas m'aider ?",
+       "ka": "63f211c3-76e0-4aef-ab96-2e3ae779d0ca",
+       "t1": "573d59fc-e24f-45f3-81ac-e5bdc4d2a292",
+       "t2": "0a4fb12f-67ee-4853-98df-94defd181fb1",
+       "known_clip": "Are you going to help me?"
+      }
+     ]
+    },
+    {
+     "lego": "25:3",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0025L03B03",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "are you going to help me before I have to go",
+       "target": "est-ce que tu vas m'aider avant que je doive partir",
+       "ka": "f18ba186-e111-4443-aa83-a65467f9b576",
+       "t1": "bbb5f5a8-f6a9-4f62-af24-83b49066d851",
+       "t2": "cbc62451-dd05-457e-ae35-7217097ac681",
+       "known_clip": "Are you going to help me before I have to go?"
+      },
+      {
+       "id": "fra_for_eng:S0025L03U01",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "are you going to help me before I have to go?",
+       "target": "est-ce que tu vas m'aider avant que je doive partir ?",
+       "ka": "f18ba186-e111-4443-aa83-a65467f9b576",
+       "t1": "11333328-443a-42b9-85cd-371701ceb0a8",
+       "t2": "d04ba8a4-067b-4c68-9a44-92687dcc672c",
+       "known_clip": "Are you going to help me before I have to go?"
+      }
+     ]
+    },
+    {
+     "lego": "33:2",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0033L02B03",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "how long have you been learning French",
+       "target": "depuis combien de temps apprends-tu le français",
+       "ka": "e654660d-8a73-452c-b3a6-d02dbb35bb4c",
+       "t1": "6c7ab586-ae11-4031-ac3e-9a0365dacae4",
+       "t2": "a5e5ac6a-a42c-4808-bb95-ac3b0ddf219a",
+       "known_clip": "how long have you been learning French?"
+      },
+      {
+       "id": "fra_for_eng:S0033L02U01",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "how long have you been learning French?",
+       "target": "depuis combien de temps apprends-tu le français ?",
+       "ka": "e654660d-8a73-452c-b3a6-d02dbb35bb4c",
+       "t1": "5e237d6d-015b-41da-b200-3c30ae7efbc2",
+       "t2": "51a20ce1-b2bb-4c3a-a2ab-b7d0fab749a2",
+       "known_clip": "how long have you been learning French?"
+      }
+     ]
+    },
+    {
+     "lego": "33:2",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0033L02B04",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "how long have you been speaking French",
+       "target": "depuis combien de temps tu parles français",
+       "ka": "c3e9a935-2896-41d2-9c9b-d19a4404b0a6",
+       "t1": "d667b6cd-f696-42d7-80d4-1eaa3125378d",
+       "t2": "5cf7e673-7198-4d88-8462-472e72b9db0a",
+       "known_clip": "how long have you been speaking French?"
+      },
+      {
+       "id": "fra_for_eng:S0033L02U03",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "how long have you been speaking French?",
+       "target": "depuis combien de temps tu parles français ?",
+       "ka": "c3e9a935-2896-41d2-9c9b-d19a4404b0a6",
+       "t1": "d3d1cda9-a7f0-45c0-9ec0-9f4848876804",
+       "t2": "7f154710-91ec-4bfc-8799-4ff1dd7f6520",
+       "known_clip": "how long have you been speaking French?"
+      }
+     ]
+    },
+    {
+     "lego": "40:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0040L01B02",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "how do you feel",
+       "target": "comment te sens-tu",
+       "ka": "18510e93-9488-4e5c-b755-cc1aae92a716",
+       "t1": "ed488cdc-0315-445d-9eeb-9a1c856a2051",
+       "t2": "79c2a9c5-3998-4640-ad8e-5c4e3a73e17a",
+       "known_clip": "how do you feel?"
+      },
+      {
+       "id": "fra_for_eng:S0040L01U01",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "how do you feel?",
+       "target": "comment te sens-tu ?",
+       "ka": "18510e93-9488-4e5c-b755-cc1aae92a716",
+       "t1": "fae56d3b-59f5-496c-86a0-86c1df749b4b",
+       "t2": "9d6096bf-6bab-4ac0-b123-d461d091efc2",
+       "known_clip": "how do you feel?"
+      }
+     ]
+    },
+    {
+     "lego": "40:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0040L01B03",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "do you feel tired",
+       "target": "te sens-tu fatigué",
+       "ka": "5f332c55-aaa6-4615-b0ce-892b0a78dffc",
+       "t1": "923feeb2-a962-4974-9adf-79283671a481",
+       "t2": "3b7c3cb1-0b97-4335-ba3b-2b389924dfaf",
+       "known_clip": "Do you feel tired?"
+      },
+      {
+       "id": "fra_for_eng:S0040L01U02",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "do you feel tired?",
+       "target": "te sens-tu fatigué ?",
+       "ka": "5f332c55-aaa6-4615-b0ce-892b0a78dffc",
+       "t1": "e586ae94-d1a5-4f02-8d43-1f2c5d648415",
+       "t2": "10205bee-7edd-4ffa-8283-cc4312058c2b",
+       "known_clip": "Do you feel tired?"
+      }
+     ]
+    },
+    {
+     "lego": "40:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0040L01B04",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "do you feel better",
+       "target": "te sens-tu mieux",
+       "ka": "2f0773de-817a-4be5-b04f-cbd12bad0953",
+       "t1": "411259bf-32c4-47df-8285-c4761f0560a6",
+       "t2": "466f9e0e-b591-4e3e-b503-bbcd1ae84e54",
+       "known_clip": "do you feel better?"
+      },
+      {
+       "id": "fra_for_eng:S0040L01U03",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "do you feel better?",
+       "target": "te sens-tu mieux ?",
+       "ka": "2f0773de-817a-4be5-b04f-cbd12bad0953",
+       "t1": "77b3b220-bb8c-4f70-a7ea-d617257b70d3",
+       "t2": "76433667-a3bb-4259-aaf4-59ecec1accad",
+       "known_clip": "do you feel better?"
+      }
+     ]
+    },
+    {
+     "lego": "40:2",
+     "counts": {
+      "build": 2,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0040L02B02",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "how do you feel at the moment",
+       "target": "comment te sens-tu en ce moment",
+       "ka": "47407d84-38f9-48ac-9c85-9932a5ff1326",
+       "t1": "cbd91345-ad8e-4159-bd04-fcb29fe6b02a",
+       "t2": "faf534d1-b99a-475b-b03f-ac6c335bee4e",
+       "known_clip": "How do you feel at the moment?"
+      },
+      {
+       "id": "fra_for_eng:S0040L02U01",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "how do you feel at the moment?",
+       "target": "comment te sens-tu en ce moment ?",
+       "ka": "47407d84-38f9-48ac-9c85-9932a5ff1326",
+       "t1": "3cacf24c-3b45-46c2-8478-23e543ae7d11",
+       "t2": "5ec85544-b4c5-40aa-9e86-e85b722d5aaa",
+       "known_clip": "How do you feel at the moment?"
+      }
+     ]
+    },
+    {
+     "lego": "63:2",
+     "counts": {
+      "build": 3,
+      "use": 7
+     },
+     "verdict": "unclear",
+     "signs": [
+      "known does not open like a question"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0063L02B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "you don't mind",
+       "target": "ça ne te dérange pas",
+       "ka": "b225e47d-7070-494e-8abe-15f25c8ace8d",
+       "t1": "e0c98c43-9cf5-410f-ba9c-37738574997c",
+       "t2": "4542c4e8-33bf-4752-8c59-e88d54553b07",
+       "known_clip": "you don't mind"
+      },
+      {
+       "id": "fra_for_eng:S0063L02U05",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "you don't mind?",
+       "target": "ça ne te dérange pas ?",
+       "ka": "eb323056-279a-414a-b956-08ce25067acd",
+       "t1": "ee3cbbb0-fe3f-4cd5-8084-21e70c73f0d5",
+       "t2": "c7fcf108-bae4-4cfd-8fe6-3d7456992868",
+       "known_clip": "you don't mind?"
+      }
+     ]
+    },
+    {
+     "lego": "67:2",
+     "counts": {
+      "build": 1,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0067L02B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "why do you want to stop",
+       "target": "pourquoi veux-tu t'arrêter",
+       "ka": "f6d964eb-467a-49da-83d8-d14f28425955",
+       "t1": "6d6e8b7e-7356-458d-878d-9baa285209ee",
+       "t2": "57eb4f09-cc61-4db8-a0d4-4752efe51fb6",
+       "known_clip": "Why do you want to stop?"
+      },
+      {
+       "id": "fra_for_eng:S0067L02U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "Why do you want to stop?",
+       "target": "pourquoi veux-tu t'arrêter ?",
+       "ka": "f6d964eb-467a-49da-83d8-d14f28425955",
+       "t1": "5b90e765-cd05-4648-a8d2-c4b723565feb",
+       "t2": "f8ce3b0a-35c6-4a34-8d5b-a7c686f0005c",
+       "known_clip": "Why do you want to stop?"
+      }
+     ]
+    },
+    {
+     "lego": "68:2",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0068L02B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "what are you looking for",
+       "target": "qu'est-ce que tu cherches",
+       "ka": "33f2d117-2615-4b3c-a7e7-e910354f3713",
+       "t1": "d2cb6a51-8e23-4fc9-a9aa-963c97ecdc69",
+       "t2": "b05d23a1-5be5-4f8f-a6bb-222366e44bf2",
+       "known_clip": "what are you looking for"
+      },
+      {
+       "id": "fra_for_eng:S0068L02U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "what are you looking for?",
+       "target": "qu'est-ce que tu cherches ?",
+       "ka": "0c2942af-ecba-443a-85b6-8ac93cbd3a35",
+       "t1": "5665939c-515d-488c-a008-ebef825de857",
+       "t2": "2d5fd153-426a-457e-9972-0b18e09b6403",
+       "known_clip": "What are you looking for?"
+      }
+     ]
+    },
+    {
+     "lego": "70:1",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0070L01B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "where is it",
+       "target": "où est-ce",
+       "ka": "6b2089c3-70f7-4211-b3b2-0f1d11768d88",
+       "t1": "a539bc52-f107-4fe4-874b-81a69e661af6",
+       "t2": "9defd058-12c9-427d-be59-4b741a1ce07d",
+       "known_clip": "where is it?"
+      },
+      {
+       "id": "fra_for_eng:S0070L01U08",
+       "role": "use",
+       "position": 11,
+       "status": "draft",
+       "known": "where is it?",
+       "target": "où est-ce ?",
+       "ka": "6b2089c3-70f7-4211-b3b2-0f1d11768d88",
+       "t1": "6cd7b6ad-6ae1-4102-b489-8a05e8b7544b",
+       "t2": "4a9f1020-7638-48d2-bea5-912459b3325c",
+       "known_clip": "where is it?"
+      }
+     ]
+    },
+    {
+     "lego": "75:2",
+     "counts": {
+      "build": 4,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0075L02B03",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "have you got more to learn",
+       "target": "as-tu encore des choses à apprendre",
+       "ka": "c797c478-eeba-455e-aa2b-8f07b2298497",
+       "t1": "5610f359-37e7-4a27-b36e-fbf0a41d811e",
+       "t2": "d3718257-b432-4fd1-a190-cc9a097cf424",
+       "known_clip": "Have you got more to learn?"
+      },
+      {
+       "id": "fra_for_eng:S0075L02U08",
+       "role": "use",
+       "position": 15,
+       "status": "draft",
+       "known": "have you got more to learn?",
+       "target": "as-tu encore des choses à apprendre ?",
+       "ka": "c797c478-eeba-455e-aa2b-8f07b2298497",
+       "t1": "5d2f60cd-d8de-482d-859e-fc823d1053aa",
+       "t2": "4d2fc42b-7505-47d8-8411-01463ec6ce52",
+       "known_clip": "Have you got more to learn?"
+      }
+     ]
+    },
+    {
+     "lego": "79:1",
+     "counts": {
+      "build": 4,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0079L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "when did you start",
+       "target": "quand as-tu commencé",
+       "ka": "bc293f45-bd1e-47c1-a308-7d58ac7707c6",
+       "t1": "08382226-6b64-4d80-80e5-dd6d1812f588",
+       "t2": "58858683-626f-4ddf-8165-d9f9b85ad588",
+       "known_clip": "when did you start?"
+      },
+      {
+       "id": "fra_for_eng:S0079L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "when did you start?",
+       "target": "quand as-tu commencé ?",
+       "ka": "bc293f45-bd1e-47c1-a308-7d58ac7707c6",
+       "t1": "c1132e87-2ffe-4c1f-b313-1365266763fb",
+       "t2": "cd18f3b5-99fb-4b6f-bb16-b14a640387d1",
+       "known_clip": "when did you start?"
+      }
+     ]
+    },
+    {
+     "lego": "79:1",
+     "counts": {
+      "build": 4,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0079L01B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "when did you say that",
+       "target": "quand as-tu dit ça",
+       "ka": "48c75aa9-44e9-4e5e-9772-40c542972e7f",
+       "t1": "155b1a6d-ee32-44c8-8f6e-df477ef14264",
+       "t2": "912028bd-df63-41ba-82f9-a310b9fbfc22",
+       "known_clip": "when did you say that?"
+      },
+      {
+       "id": "fra_for_eng:S0079L01U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "when did you say that?",
+       "target": "quand as-tu dit ça ?",
+       "ka": "48c75aa9-44e9-4e5e-9772-40c542972e7f",
+       "t1": "39218787-e63f-468d-8a98-04921c17417e",
+       "t2": "8545ac1c-4065-4840-b52b-45ba13093968",
+       "known_clip": "when did you say that?"
+      }
+     ]
+    },
+    {
+     "lego": "79:2",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0079L02B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "when did you start to learn",
+       "target": "quand as-tu commencé à apprendre",
+       "ka": "566b5533-15af-4fe6-b5d1-eb059b43d4fd",
+       "t1": "5bd0b18a-c652-492b-8a50-933fec0b6106",
+       "t2": "c3239dad-24f8-4c96-a717-1c9f20ea8f30",
+       "known_clip": "When did you start to learn?"
+      },
+      {
+       "id": "fra_for_eng:S0079L02U08",
+       "role": "use",
+       "position": 14,
+       "status": "draft",
+       "known": "when did you start to learn?",
+       "target": "quand as-tu commencé à apprendre ?",
+       "ka": "566b5533-15af-4fe6-b5d1-eb059b43d4fd",
+       "t1": "42335d48-3dcb-48ca-8017-79856664a72e",
+       "t2": "932a953f-05f4-48f4-b256-24aa30adb070",
+       "known_clip": "When did you start to learn?"
+      }
+     ]
+    },
+    {
+     "lego": "121:3",
+     "counts": {
+      "build": 2,
+      "use": 4
+     },
+     "verdict": "unclear",
+     "signs": [
+      "known does not open like a question"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0121L03B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "you don't like that",
+       "target": "tu n'aimes pas ça",
+       "ka": "24e6666f-7af7-45fe-bcfa-05a457023be7",
+       "t1": "9c8a69e7-ead6-4600-bdf5-8ebaa0dd7be7",
+       "t2": "76a558c2-a132-449e-8dd2-bdd422906bb8",
+       "known_clip": "you don't like that?"
+      },
+      {
+       "id": "fra_for_eng:S0121L03U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "you don't like that?",
+       "target": "tu n'aimes pas ça ?",
+       "ka": "24e6666f-7af7-45fe-bcfa-05a457023be7",
+       "t1": "ac87ba8a-be7a-489d-89c5-8216701b3fe0",
+       "t2": "90a269a5-f14f-41ae-bac4-ed0a0f025440",
+       "known_clip": "you don't like that?"
+      }
+     ]
+    },
+    {
+     "lego": "150:2",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0150L02U07",
+       "role": "use",
+       "position": 11,
+       "status": "draft",
+       "known": "Can you tell me what your name is?",
+       "target": "peux-tu me dire comment tu t'appelles?",
+       "ka": "cb2c714d-7ee5-4151-8bd2-c32a38d76186",
+       "t1": "d48b88c0-f944-43b4-b5d8-1bd190aebefd",
+       "t2": "19be963c-6545-4430-92a7-79e1cac0174d",
+       "known_clip": "Can you tell me what your name is?"
+      },
+      {
+       "id": "fra_for_eng:S0150L02U08",
+       "role": "use",
+       "position": 12,
+       "status": "draft",
+       "known": "Can you tell me what your name is?",
+       "target": "peux-tu me dire comment tu t'appelles ?",
+       "ka": "cb2c714d-7ee5-4151-8bd2-c32a38d76186",
+       "t1": "0a8b93ea-819a-4d8c-bafc-889b3238ccbe",
+       "t2": "be8281e9-b991-4d9e-bdc2-a408e8c11479",
+       "known_clip": "Can you tell me what your name is?"
+      }
+     ]
+    },
+    {
+     "lego": "160:1",
+     "counts": {
+      "build": 2,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question",
+      "target has a question sign"
+     ],
+     "rows": [
+      {
+       "id": "fra_for_eng:S0160L01U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "how do you say this word?",
+       "target": "comment dit-on ce mot ?",
+       "ka": "38e9e48b-f234-497a-a3a7-12a980585559",
+       "t1": "b6882c11-7c74-4ad6-947d-7fd25f70d6e7",
+       "t2": "96607d8f-c2e7-4673-ae58-a20c4fdf22c0",
+       "known_clip": "how do you say this word?"
+      },
+      {
+       "id": "fra_for_eng:S0160L01U03",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "how do you say this word?",
+       "target": "comment dit-on ce mot?",
+       "ka": "38e9e48b-f234-497a-a3a7-12a980585559",
+       "t1": "d71ccd11-550a-4b00-8b87-6983acf338ff",
+       "t2": "87364329-fed2-4308-b6a8-0cecfdbf4d20",
+       "known_clip": "how do you say this word?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 9
+  },
+  "fra_for_jpn": {
+   "phrases": 5158,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "fra_for_zho": {
+   "phrases": 4489,
+   "twins": [],
+   "crossLegoTextVariants": 2
+  },
+  "gle_for_eng": {
+   "phrases": 9220,
+   "twins": [
+    {
+     "lego": "81:1",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0081L01B03",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "when do you want to start",
+       "target": "cathain a bhfuil tú ag iarraidh tosú",
+       "ka": "53bbc69f-d5f7-4919-959d-7845cbabb26a",
+       "t1": "2490e1fa-a7a4-455f-9b49-634b2bf39819",
+       "t2": "8adcabb6-bd04-4c89-adde-dc9d72b093df",
+       "known_clip": "When do you want to start?"
+      },
+      {
+       "id": "gle_for_eng:S0081L01U01",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "when do you want to start?",
+       "target": "cathain a bhfuil tú ag iarraidh tosú?",
+       "ka": "53bbc69f-d5f7-4919-959d-7845cbabb26a",
+       "t1": "1b1e6ba7-75e1-4a5f-9293-08aa5efe23c9",
+       "t2": "a44a9622-b0cf-4aed-80bc-9f6eb0a52c03",
+       "known_clip": "When do you want to start?"
+      }
+     ]
+    },
+    {
+     "lego": "95:1",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0095L01B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "are you ready to go home",
+       "target": "an bhfuil tú réidh le dul abhaile",
+       "ka": "9110e94d-af8d-4123-9ec2-616ba0fde5c2",
+       "t1": "f6d97ab8-59ca-493e-960c-11a2dc935e84",
+       "t2": "2a4007a3-9c8e-4df4-85c7-94b1d708e2e7",
+       "known_clip": "are you ready to go home"
+      },
+      {
+       "id": "gle_for_eng:S0095L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "are you ready to go home?",
+       "target": "an bhfuil tú réidh le dul abhaile?",
+       "ka": "172e0f62-e2a4-4262-b84f-3170da50927e",
+       "t1": "a59e7269-922a-4138-8bce-dccdca551b62",
+       "t2": "534396c3-ee33-4d3e-bec4-ccd1715d2cd7",
+       "known_clip": "are you ready to go home?"
+      }
+     ]
+    },
+    {
+     "lego": "95:2",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0095L02B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "are you ready to go home on the next bus",
+       "target": "an bhfuil tú réidh le dul abhaile ar an gcéad bhus eile",
+       "ka": "c49b599b-4747-441f-bfd4-02728f5baa37",
+       "t1": "6fefb4a2-f068-4e91-b1c9-679123aaaed7",
+       "t2": "4293b0c9-3400-4356-ac4d-3e7717609d78",
+       "known_clip": "Are you ready to go home on the next bus?"
+      },
+      {
+       "id": "gle_for_eng:S0095L02U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "are you ready to go home on the next bus?",
+       "target": "an bhfuil tú réidh le dul abhaile ar an gcéad bhus eile?",
+       "ka": "c49b599b-4747-441f-bfd4-02728f5baa37",
+       "t1": "5e2bb9fd-2edc-4f59-a520-57941b88f16d",
+       "t2": "bb0db74c-94a9-46bc-aa1e-9dfeb6b61247",
+       "known_clip": "Are you ready to go home on the next bus?"
+      }
+     ]
+    },
+    {
+     "lego": "174:1",
+     "counts": {
+      "build": 2,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0174L01B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "do you understand me",
+       "target": "an dtuigeann tú mé",
+       "ka": "387d358c-e95b-4677-a3b2-5cabd2154c03",
+       "t1": "a1a7df78-2bec-42bb-a6cb-979c25dce8ba",
+       "t2": "d86a65fe-d6a7-4d96-b067-51f17e718ca4",
+       "known_clip": "do you understand me"
+      },
+      {
+       "id": "gle_for_eng:S0174L01U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "do you understand me?",
+       "target": "an dtuigeann tú mé?",
+       "ka": "4c1d3121-c85f-4413-ab17-a041fab3db5c",
+       "t1": "99b8fe72-7c25-4a2b-b1c6-41d66f2cea18",
+       "t2": "6bc91903-c833-4f6a-9fe0-b272c2fd3da2",
+       "known_clip": "Do you understand me?"
+      }
+     ]
+    },
+    {
+     "lego": "182:1",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0182L01B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "have you seen me",
+       "target": "an bhfaca tú mé",
+       "ka": "6d46d28d-1b0e-4278-a5ec-45644a13d5c8",
+       "t1": "ad6090b0-9139-4451-ba5a-5dcded1fbfb8",
+       "t2": "1b004f8c-423e-4ae9-8041-1bcb818a5f83",
+       "known_clip": "have you seen me"
+      },
+      {
+       "id": "gle_for_eng:S0182L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "have you seen me?",
+       "target": "an bhfaca tú mé?",
+       "ka": "60d64e43-3e91-4d0e-9e58-371d68fd3649",
+       "t1": "38ba0b6a-4ab6-429c-8e0f-dbcde11ebccc",
+       "t2": "83974f9b-e7bb-4186-b3cc-14bccfd25f19",
+       "known_clip": "Have you seen me?"
+      }
+     ]
+    },
+    {
+     "lego": "182:1",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0182L01B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "have you seen it",
+       "target": "an bhfaca tú é",
+       "ka": "2c6a0023-70fd-4db5-847c-e326c8f63a94",
+       "t1": "8450889e-fb16-40c0-b5f4-b0e554ffb62f",
+       "t2": "fea6c6df-8dcc-4112-b270-c75865b56e3f",
+       "known_clip": "have you seen it?"
+      },
+      {
+       "id": "gle_for_eng:S0182L01U03",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "have you seen it?",
+       "target": "an bhfaca tú é?",
+       "ka": "267e3232-bbe4-46d3-be28-8785e3858677",
+       "t1": "315ec345-e4ea-4bf6-9724-7a87e6b59fde",
+       "t2": "2de96ca0-43e0-4b2e-906b-f0f9096619a8",
+       "known_clip": "Have you seen it?"
+      }
+     ]
+    },
+    {
+     "lego": "182:2",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0182L02B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "have you seen my keys",
+       "target": "an bhfaca tú m'eochracha",
+       "ka": "7a2973ae-3c06-40bb-8413-4370cedb3ce3",
+       "t1": "878a2bf1-f309-4fdc-ac91-d6ee80892338",
+       "t2": "9e16ff17-71b2-4c27-9fa9-39c3d7d4ec2a",
+       "known_clip": "have you seen my keys?"
+      },
+      {
+       "id": "gle_for_eng:S0182L02U01",
+       "role": "use",
+       "position": 4,
+       "status": "draft",
+       "known": "have you seen my keys?",
+       "target": "an bhfaca tú m'eochracha?",
+       "ka": "6d86eee2-0924-4520-94b9-35c804bd9405",
+       "t1": "3d459da8-48bf-418a-9ef5-8e536112ef64",
+       "t2": "1b65f7f1-c21d-4cd5-93c2-70af54a18984",
+       "known_clip": "Have you seen my keys?"
+      }
+     ]
+    },
+    {
+     "lego": "182:3",
+     "counts": {
+      "build": 3,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0182L03B04",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "have you seen my keys anywhere",
+       "target": "an bhfaca tú m'eochracha in áit ar bith",
+       "ka": "23c85a8f-f95f-4498-8afc-3a0c3f04f49b",
+       "t1": "e1c0bfae-43df-497a-b360-c0f8927f3d32",
+       "t2": "77553fd5-3ec0-443b-98ef-d07e5823f681",
+       "known_clip": "Have you seen my keys anywhere?"
+      },
+      {
+       "id": "gle_for_eng:S0182L03U01",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "have you seen my keys anywhere?",
+       "target": "an bhfaca tú m'eochracha in áit ar bith?",
+       "ka": "fefaa770-ba2e-4d19-85ec-9d70f9749e17",
+       "t1": "5545639a-50bb-4609-a84d-9b2f7129dc16",
+       "t2": "6e5f9176-9a49-4ced-8de1-945931209540",
+       "known_clip": "Have you seen my keys anywhere?"
+      }
+     ]
+    },
+    {
+     "lego": "186:1",
+     "counts": {
+      "build": 3,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0186L01B04",
+       "role": "build",
+       "position": 7,
+       "status": "draft",
+       "known": "do you want to talk about something different",
+       "target": "an bhfuil tú ag iarraidh labhairt faoi rud éigin difriúil",
+       "ka": "61d8cafe-a3fe-45c0-9400-148393c4bdcb",
+       "t1": "ce9321b3-129c-4dae-bd07-030f956c4d80",
+       "t2": "a7dbd3fc-aec2-4c0c-91d3-dbd3f3cd8bcc",
+       "known_clip": "do you want to talk about something different?"
+      },
+      {
+       "id": "gle_for_eng:S0186L01U01",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "do you want to talk about something different?",
+       "target": "an bhfuil tú ag iarraidh labhairt faoi rud éigin difriúil?",
+       "ka": "ad14b548-3b6b-420d-9e4a-a8c802b2b610",
+       "t1": "6279d2c7-e94b-4a04-b132-e79cb2d52780",
+       "t2": "9de34988-466a-43d5-8b88-4ffd8cad6b64",
+       "known_clip": "Do you want to talk about something different?"
+      }
+     ]
+    },
+    {
+     "lego": "221:2",
+     "counts": {
+      "build": 3,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0221L02B04",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "did you watch the football",
+       "target": "ar fhéach tú ar an bpeil",
+       "ka": "43d1023a-6989-464e-a98e-2671e49c406d",
+       "t1": "95503791-f50c-41c1-ac76-b996cc156017",
+       "t2": "6ac9e918-b21d-4c83-a7e2-cf63a9e5043f",
+       "known_clip": "did you watch the football"
+      },
+      {
+       "id": "gle_for_eng:S0221L02U02",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "Did you watch the football?",
+       "target": "ar fhéach tú ar an bpeil?",
+       "ka": "3451fa5f-cc66-4c87-bea7-4b09d3950713",
+       "t1": "c033281f-6f37-4a7c-9c1f-93ea55009759",
+       "t2": "50b9fc75-7b9c-4c8e-958b-32dc32639741",
+       "known_clip": "Did you watch the football?"
+      }
+     ]
+    },
+    {
+     "lego": "221:3",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0221L03B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "did you watch a film",
+       "target": "ar fhéach tú ar scannán",
+       "ka": "b1e2491a-c122-4fb3-9eca-bad0afb1d226",
+       "t1": "e8e0ad36-f652-4657-9c32-5cfe624550d2",
+       "t2": "95609597-e4ed-41eb-b602-771112f20fd6",
+       "known_clip": "did you watch a film?"
+      },
+      {
+       "id": "gle_for_eng:S0221L03U03",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "Did you watch a film?",
+       "target": "ar fhéach tú ar scannán?",
+       "ka": "eb5a93aa-50f0-470f-88ca-7ea49c49f963",
+       "t1": "c4b97e61-1f80-4cae-9d67-b2c34e0613fa",
+       "t2": "c575fccb-d7ed-4ef1-9ac2-aa8b6fae78e3",
+       "known_clip": "Did you watch a film?"
+      }
+     ]
+    },
+    {
+     "lego": "262:1",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0262L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "who was that man you were talking to",
+       "target": "cé hé an fear sin a raibh tú ag caint leis",
+       "ka": "5116cb30-29b9-496f-8d25-c650b18f14e8",
+       "t1": "f88cfb77-317f-4d3f-a7ab-b4669601cfc2",
+       "t2": "8908d383-c4d2-455a-a863-8969870f140f",
+       "known_clip": "who was that man you were talking to"
+      },
+      {
+       "id": "gle_for_eng:S0262L01U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "who was that man you were talking to?",
+       "target": "cé hé an fear sin a raibh tú ag caint leis?",
+       "ka": "3ad2023f-5241-461a-ba5b-7bb8e8b8b014",
+       "t1": "dd50ef5d-30c1-4b0c-8712-cb554ee68564",
+       "t2": "fee59490-d020-4a2e-822d-ce75e50ee3e0",
+       "known_clip": "Who was that man you were talking to?"
+      }
+     ]
+    },
+    {
+     "lego": "262:1",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "gle_for_eng:S0262L01B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "who was that man you were talking to yesterday",
+       "target": "cé hé an fear sin a raibh tú ag caint leis inné",
+       "ka": "c179b9ca-20e4-468b-9a0a-9370809e56dc",
+       "t1": "5d735d0b-1e66-4b25-b86f-0bb4747a7933",
+       "t2": "2651e3cf-de8b-4053-96dc-170144749036",
+       "known_clip": "Who was that man you were talking to yesterday?"
+      },
+      {
+       "id": "gle_for_eng:S0262L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "who was that man you were talking to yesterday?",
+       "target": "cé hé an fear sin a raibh tú ag caint leis inné?",
+       "ka": "c179b9ca-20e4-468b-9a0a-9370809e56dc",
+       "t1": "ffd538bd-dcb2-44a9-83bf-e3185e09de7b",
+       "t2": "2651e3cf-de8b-4053-96dc-170144749036",
+       "known_clip": "Who was that man you were talking to yesterday?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 7
+  },
+  "glg_for_eng": {
+   "phrases": 4397,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "heb_for_eng": {
+   "phrases": 4567,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "hin_for_eng": {
+   "phrases": 5278,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "hrv_for_eng": {
+   "phrases": 5330,
+   "twins": [
+    {
+     "lego": "150:2",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "hrv_for_eng:S0150L02B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "can you tell me what your name is",
+       "target": "Možeš li mi reći kako se zoveš",
+       "ka": "cb2c714d-7ee5-4151-8bd2-c32a38d76186",
+       "t1": "702412e8-658f-4398-a88d-75f4e46f0e8c",
+       "t2": "7e05a0ef-841e-4f45-b3b2-2279ac9f0eca",
+       "known_clip": "Can you tell me what your name is?"
+      },
+      {
+       "id": "hrv_for_eng:S0150L02U01",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "can you tell me what your name is?",
+       "target": "možeš li mi reći kako se zoveš?",
+       "ka": "cb2c714d-7ee5-4151-8bd2-c32a38d76186",
+       "t1": "941d684b-6c18-4e89-8ce7-555f25d9c1a2",
+       "t2": "71b1e0e9-47c9-4384-8ba2-b949cdfe0da7",
+       "known_clip": "Can you tell me what your name is?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "hun_for_eng": {
+   "phrases": 4214,
+   "twins": [
+    {
+     "lego": "150:2",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "hun_for_eng:S0150L02B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "what is your name",
+       "target": "mi a neved",
+       "ka": "34263314-aeaa-49c6-9116-aa4082f2d954",
+       "t1": "f95c6f0f-015a-4e62-9e2c-1d795f955318",
+       "t2": "da60e529-3e13-4d57-be17-a632b291e223",
+       "known_clip": "What is your name?"
+      },
+      {
+       "id": "hun_for_eng:S0150L02U01",
+       "role": "use",
+       "position": 4,
+       "status": "draft",
+       "known": "what is your name?",
+       "target": "mi a neved?",
+       "ka": "34263314-aeaa-49c6-9116-aa4082f2d954",
+       "t1": "f95c6f0f-015a-4e62-9e2c-1d795f955318",
+       "t2": "da60e529-3e13-4d57-be17-a632b291e223",
+       "known_clip": "What is your name?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 4
+  },
+  "hye_for_eng": {
+   "phrases": 5004,
+   "twins": [],
+   "crossLegoTextVariants": 9
+  },
+  "isl_for_eng": {
+   "phrases": 4399,
+   "twins": [],
+   "crossLegoTextVariants": 4
+  },
+  "ita_for_eng": {
+   "phrases": 12236,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "ita_for_jpn": {
+   "phrases": 4714,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "ita_for_zho": {
+   "phrases": 4525,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "jpn_for_eng": {
+   "phrases": 12153,
+   "twins": [
+    {
+     "lego": "25:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0025L01B02",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "will you help now",
+       "target": "今、手伝ってくれる",
+       "ka": "3ae29026-7496-4d6e-8a0f-d5ad502d2dfd",
+       "t1": "5fb7e90f-e47e-40ff-884b-e51ea5c3c67c",
+       "t2": "f5dea472-f0c9-4ba9-b137-e72b698775a2",
+       "known_clip": "Will you help now?"
+      },
+      {
+       "id": "jpn_for_eng:S0025L01U01",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "will you help now?",
+       "target": "今、手伝ってくれる？",
+       "ka": "3ae29026-7496-4d6e-8a0f-d5ad502d2dfd",
+       "t1": "4e6d8945-34f8-4c1c-a1ca-276dd77ef233",
+       "t2": "93f87e9b-ea9c-4568-a446-273e9af52280",
+       "known_clip": "Will you help now?"
+      }
+     ]
+    },
+    {
+     "lego": "25:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0025L01B03",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "will you help later",
+       "target": "あとで手伝ってくれる",
+       "ka": "a6ebd7dc-e802-49a3-bf8e-8d86ba486d42",
+       "t1": "2cd6fbc3-8835-4bfb-bdb2-47d6d87e0ca9",
+       "t2": "b52cfb75-b671-42aa-a627-30989304ffdf",
+       "known_clip": "will you help later"
+      },
+      {
+       "id": "jpn_for_eng:S0025L01U02",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "will you help later?",
+       "target": "あとで手伝ってくれる？",
+       "ka": "a6ebd7dc-e802-49a3-bf8e-8d86ba486d42",
+       "t1": "a5f0f08a-ea18-4cb1-8e5e-174d2372228c",
+       "t2": "ab156086-a4e5-4c67-b2c8-695777e8ff6f",
+       "known_clip": "will you help later"
+      }
+     ]
+    },
+    {
+     "lego": "25:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0025L01B04",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "will you help a little",
+       "target": "少し手伝ってくれる",
+       "ka": "30030481-b69d-4e53-81f0-c03b81620618",
+       "t1": "a9f8f66d-77eb-4646-85d3-eb73df9ce353",
+       "t2": "eadbe104-41c1-4e56-ba58-4051a2c8869d",
+       "known_clip": "will you help a little"
+      },
+      {
+       "id": "jpn_for_eng:S0025L01U03",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "will you help a little?",
+       "target": "少し手伝ってくれる？",
+       "ka": "30030481-b69d-4e53-81f0-c03b81620618",
+       "t1": "522c781f-22d1-421b-9296-b566b39f50d0",
+       "t2": "45fa883e-582d-4f19-987b-9bca31a51bf4",
+       "known_clip": "will you help a little"
+      }
+     ]
+    },
+    {
+     "lego": "33:2",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0033L02B01",
+       "role": "build",
+       "position": 1,
+       "status": "draft",
+       "known": "how long have you been doing it",
+       "target": "どのくらいやってる",
+       "ka": null,
+       "t1": "3778d71d-247d-4d9f-8ac5-bf13f83246ec",
+       "t2": "cf8f38c2-eeb7-4da4-b260-85a748ddca6f",
+       "known_clip": null
+      },
+      {
+       "id": "jpn_for_eng:S0033L02U05",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "how long have you been doing it?",
+       "target": "どのくらいやってる？",
+       "ka": "c27da70b-4665-4d39-a960-b95323657c0c",
+       "t1": "051deefe-bd9a-401f-b08b-94c18c8609c5",
+       "t2": "c4b2d121-8bea-41bf-8e5b-1e0bd4a5d5bf",
+       "known_clip": "How long have you been doing it?"
+      }
+     ]
+    },
+    {
+     "lego": "33:2",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0033L02B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "how long have you been speaking",
+       "target": "どのくらい話してる",
+       "ka": null,
+       "t1": "fe44e1cd-92d5-4a0b-8245-22151b4ebde3",
+       "t2": "e8822abf-9b16-44e9-a797-56f24c612cf2",
+       "known_clip": null
+      },
+      {
+       "id": "jpn_for_eng:S0033L02U02",
+       "role": "use",
+       "position": 5,
+       "status": "draft",
+       "known": "how long have you been speaking?",
+       "target": "どのくらい話してる？",
+       "ka": "1ddbcf42-11bb-45ec-8ee7-d1a1282f6407",
+       "t1": "04601348-9ed9-4293-9ccd-d896da5d7609",
+       "t2": "f5660acf-8294-43d4-b7b6-45e9488a9a50",
+       "known_clip": "how long have you been speaking?"
+      }
+     ]
+    },
+    {
+     "lego": "59:2",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0059L02B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "do you know",
+       "target": "分かってる",
+       "ka": "3b1bb15e-5de6-4207-b503-8a1163bdaf64",
+       "t1": "d0d2db51-8b0d-4792-a858-83f53f6556d9",
+       "t2": "9af62654-4ea0-408d-8025-84e7e1e746c1",
+       "known_clip": "do you know"
+      },
+      {
+       "id": "jpn_for_eng:S0059L02U02",
+       "role": "use",
+       "position": 5,
+       "status": "draft",
+       "known": "do you know?",
+       "target": "分かってる？",
+       "ka": "3b1bb15e-5de6-4207-b503-8a1163bdaf64",
+       "t1": "52c8a090-af49-415f-bd81-c940343c92b0",
+       "t2": "0b7a6f02-c362-4d37-9e16-689a1feb0ebe",
+       "known_clip": "do you know"
+      }
+     ]
+    },
+    {
+     "lego": "61:1",
+     "counts": {
+      "build": 4,
+      "use": 3
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0061L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "could you say that again",
+       "target": "もう一度言って",
+       "ka": "642c66cd-822b-435b-adb2-24dea6e1849b",
+       "t1": "607625d8-f74e-43a7-9f2e-51ae814e7853",
+       "t2": "2262a563-15db-46a9-ae17-6bb2cc16a4f4",
+       "known_clip": "Could you say that again?"
+      },
+      {
+       "id": "jpn_for_eng:S0061L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "could you say that again",
+       "target": "もう一度言って",
+       "ka": "642c66cd-822b-435b-adb2-24dea6e1849b",
+       "t1": "607625d8-f74e-43a7-9f2e-51ae814e7853",
+       "t2": "2262a563-15db-46a9-ae17-6bb2cc16a4f4",
+       "known_clip": "Could you say that again?"
+      },
+      {
+       "id": "jpn_for_eng:S0061L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "could you say that again?",
+       "target": "もう一度言って？",
+       "ka": "642c66cd-822b-435b-adb2-24dea6e1849b",
+       "t1": "4c603ca1-b085-4c43-b913-d06da730e460",
+       "t2": "3378c571-57f7-4de5-b3e7-4644f5f88c8b",
+       "known_clip": "Could you say that again?"
+      }
+     ]
+    },
+    {
+     "lego": "63:1",
+     "counts": {
+      "build": 8,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0063L01B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "are you okay",
+       "target": "大丈夫",
+       "ka": "13f08fe0-b707-4b61-a67e-1b0c7258ee16",
+       "t1": "facd331c-202d-4151-960c-76077c2c0128",
+       "t2": "93cf6691-b789-4ba3-b1e6-dc2759ebf320",
+       "known_clip": "are you okay"
+      },
+      {
+       "id": "jpn_for_eng:S0063L01U01",
+       "role": "use",
+       "position": 5,
+       "status": "draft",
+       "known": "are you okay?",
+       "target": "大丈夫？",
+       "ka": "13f08fe0-b707-4b61-a67e-1b0c7258ee16",
+       "t1": "0eafbc05-23f6-4a4f-bfc8-d4068dc42176",
+       "t2": "7f823418-a4f6-42d1-ad88-a86e80a0b077",
+       "known_clip": "are you okay"
+      }
+     ]
+    },
+    {
+     "lego": "63:1",
+     "counts": {
+      "build": 8,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0063L01B04",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "is it okay",
+       "target": "大丈夫",
+       "ka": "ee75228b-c074-499f-9516-1cf98bee862e",
+       "t1": "facd331c-202d-4151-960c-76077c2c0128",
+       "t2": "93cf6691-b789-4ba3-b1e6-dc2759ebf320",
+       "known_clip": "Is it okay?"
+      },
+      {
+       "id": "jpn_for_eng:S0063L01U04",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "is it okay?",
+       "target": "大丈夫？",
+       "ka": "ee75228b-c074-499f-9516-1cf98bee862e",
+       "t1": "0eafbc05-23f6-4a4f-bfc8-d4068dc42176",
+       "t2": "7f823418-a4f6-42d1-ad88-a86e80a0b077",
+       "known_clip": "Is it okay?"
+      }
+     ]
+    },
+    {
+     "lego": "63:2",
+     "counts": {
+      "build": 3,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0063L02B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "is it okay if you help me",
+       "target": "手伝っても大丈夫",
+       "ka": null,
+       "t1": "92463a1f-5b68-4ed9-9ae6-c2e961fe6f11",
+       "t2": "6e21287a-4da5-4aae-8ac1-9b48478876ba",
+       "known_clip": null
+      },
+      {
+       "id": "jpn_for_eng:S0063L02U03",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "is it okay if you help me?",
+       "target": "手伝っても大丈夫？",
+       "ka": "c466a252-3cfa-404e-ab40-93073c2eeddc",
+       "t1": "97dd4aa2-449c-4b22-8531-181471d7ecb2",
+       "t2": "18808814-8c68-4998-b7a0-5c2d12f301cc",
+       "known_clip": "Is it okay if you help me?"
+      }
+     ]
+    },
+    {
+     "lego": "67:1",
+     "counts": {
+      "build": 2,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0067L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "why",
+       "target": "なんで",
+       "ka": "9ff1ea37-64ce-4784-87ee-814e5b7724e9",
+       "t1": "d26bdd32-b583-4ce0-a89f-1a9fb652569b",
+       "t2": "f8ee0ec0-1312-4414-b4f8-f34b23ed5234",
+       "known_clip": "why"
+      },
+      {
+       "id": "jpn_for_eng:S0067L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "why?",
+       "target": "なんで？",
+       "ka": null,
+       "t1": "0c80b916-97c7-4cdc-b8f4-03093b6c2eb0",
+       "t2": "dd78fcdc-8625-4335-8969-64f0a8f7bb0e",
+       "known_clip": null
+      }
+     ]
+    },
+    {
+     "lego": "67:2",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0067L02B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "do you want to stop",
+       "target": "止めたい",
+       "ka": "e81360cd-3f91-4df0-bd21-3da962e68f4f",
+       "t1": "ea28c6f9-ca06-4fcf-876d-a28cdae614fd",
+       "t2": "faac3381-5ac5-4958-b50e-470c4428e871",
+       "known_clip": "Do you want to stop?"
+      },
+      {
+       "id": "jpn_for_eng:S0067L02U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "do you want to stop?",
+       "target": "止めたい？",
+       "ka": "e81360cd-3f91-4df0-bd21-3da962e68f4f",
+       "t1": "5af28e8b-b001-4fae-8d8a-065311a6ff07",
+       "t2": "381c4f98-9c6f-418b-9535-1bf4d1fcf6bb",
+       "known_clip": "Do you want to stop?"
+      }
+     ]
+    },
+    {
+     "lego": "75:1",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0075L01B01",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "have you got more to learn",
+       "target": "まだ学ぶことある",
+       "ka": "c797c478-eeba-455e-aa2b-8f07b2298497",
+       "t1": "e50dab6e-617c-4481-ada0-e31310d35e5f",
+       "t2": "c0dbe4e7-c7c3-4439-b344-03aaa5a6a2fa",
+       "known_clip": "Have you got more to learn?"
+      },
+      {
+       "id": "jpn_for_eng:S0075L01B02",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "have you got more to learn",
+       "target": "まだ学ぶことある",
+       "ka": "c797c478-eeba-455e-aa2b-8f07b2298497",
+       "t1": "e50dab6e-617c-4481-ada0-e31310d35e5f",
+       "t2": "c0dbe4e7-c7c3-4439-b344-03aaa5a6a2fa",
+       "known_clip": "Have you got more to learn?"
+      },
+      {
+       "id": "jpn_for_eng:S0075L01U01",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "have you got more to learn",
+       "target": "まだ学ぶことある？",
+       "ka": "c797c478-eeba-455e-aa2b-8f07b2298497",
+       "t1": "a42466e8-7cea-4b15-8894-a4592570a48e",
+       "t2": "a80a2d6f-c5df-403d-8d26-22d673674cd3",
+       "known_clip": "Have you got more to learn?"
+      }
+     ]
+    },
+    {
+     "lego": "75:1",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0075L01B03",
+       "role": "build",
+       "position": 7,
+       "status": "draft",
+       "known": "do you have more to learn",
+       "target": "まだ学ぶことある",
+       "ka": "532d4a61-ebe4-4625-90c5-38fe75bd3363",
+       "t1": "e50dab6e-617c-4481-ada0-e31310d35e5f",
+       "t2": "c0dbe4e7-c7c3-4439-b344-03aaa5a6a2fa",
+       "known_clip": "do you have more to learn"
+      },
+      {
+       "id": "jpn_for_eng:S0075L01U05",
+       "role": "use",
+       "position": 13,
+       "status": "draft",
+       "known": "do you have more to learn",
+       "target": "まだ学ぶことある？",
+       "ka": "532d4a61-ebe4-4625-90c5-38fe75bd3363",
+       "t1": "a42466e8-7cea-4b15-8894-a4592570a48e",
+       "t2": "a80a2d6f-c5df-403d-8d26-22d673674cd3",
+       "known_clip": "do you have more to learn"
+      }
+     ]
+    },
+    {
+     "lego": "79:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0079L01B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "when did you go",
+       "target": "いつ行った",
+       "ka": "c71f8e87-ebba-4dcb-b477-3133ea82f08a",
+       "t1": "5380cba0-78f5-42a5-b550-5d306f8b4554",
+       "t2": "c67bf186-fd79-4557-9f2f-9ffb28cfcda2",
+       "known_clip": "when did you go"
+      },
+      {
+       "id": "jpn_for_eng:S0079L01U01",
+       "role": "use",
+       "position": 5,
+       "status": "draft",
+       "known": "when did you go",
+       "target": "いつ行った？",
+       "ka": "c71f8e87-ebba-4dcb-b477-3133ea82f08a",
+       "t1": "9ee561eb-80e2-4f8d-9b80-59b59d538f0d",
+       "t2": "b13d0dab-74fb-42e4-9120-88c2b4747204",
+       "known_clip": "when did you go"
+      }
+     ]
+    },
+    {
+     "lego": "79:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0079L01B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "when did you start",
+       "target": "いつ始めた",
+       "ka": "bc293f45-bd1e-47c1-a308-7d58ac7707c6",
+       "t1": "54add208-4a47-4ec3-883d-2979874035e9",
+       "t2": "85741c00-987e-4d9c-8e38-7771a4c74ec8",
+       "known_clip": "when did you start?"
+      },
+      {
+       "id": "jpn_for_eng:S0079L01U02",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "when did you start",
+       "target": "いつ始めた？",
+       "ka": "bc293f45-bd1e-47c1-a308-7d58ac7707c6",
+       "t1": "0b6b7d53-7655-4c60-8da4-4e221552e20e",
+       "t2": "b83a44a5-d32d-4d65-ae62-b1115ba8dba3",
+       "known_clip": "when did you start?"
+      }
+     ]
+    },
+    {
+     "lego": "82:2",
+     "counts": {
+      "build": 4,
+      "use": 9
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0082L02B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "why not",
+       "target": "なんで",
+       "ka": "5043ad33-d6ea-4fa1-a834-401d5a93faad",
+       "t1": "d26bdd32-b583-4ce0-a89f-1a9fb652569b",
+       "t2": "f8ee0ec0-1312-4414-b4f8-f34b23ed5234",
+       "known_clip": "why not?"
+      },
+      {
+       "id": "jpn_for_eng:S0082L02B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "why not",
+       "target": "なんで",
+       "ka": "5043ad33-d6ea-4fa1-a834-401d5a93faad",
+       "t1": "d26bdd32-b583-4ce0-a89f-1a9fb652569b",
+       "t2": "f8ee0ec0-1312-4414-b4f8-f34b23ed5234",
+       "known_clip": "why not?"
+      },
+      {
+       "id": "jpn_for_eng:S0082L02U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "why not?",
+       "target": "なんで？",
+       "ka": "5043ad33-d6ea-4fa1-a834-401d5a93faad",
+       "t1": "0c80b916-97c7-4cdc-b8f4-03093b6c2eb0",
+       "t2": "dd78fcdc-8625-4335-8969-64f0a8f7bb0e",
+       "known_clip": "why not?"
+      }
+     ]
+    },
+    {
+     "lego": "90:1",
+     "counts": {
+      "build": 3,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0090L01B03",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "can you speak more slowly",
+       "target": "もっとゆっくり話してくれる",
+       "ka": "4b4d6165-81d3-43e3-9904-1f6f1852047d",
+       "t1": "13fcdf8b-92b5-49ca-a795-1993b9d7a50d",
+       "t2": "ba5cb421-a3ef-421d-a625-fbc54bc53f19",
+       "known_clip": "Can you speak more slowly?"
+      },
+      {
+       "id": "jpn_for_eng:S0090L01U01",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "can you speak more slowly?",
+       "target": "もっとゆっくり話してくれる？",
+       "ka": "4b4d6165-81d3-43e3-9904-1f6f1852047d",
+       "t1": "ad145ea5-794a-4c77-8d2b-84b93a9504ca",
+       "t2": "266a4f94-ed4d-4e87-a44c-e8ec9829b2a0",
+       "known_clip": "Can you speak more slowly?"
+      }
+     ]
+    },
+    {
+     "lego": "194:1",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0194L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "what are you looking for",
+       "target": "何探してる",
+       "ka": "d36544df-af66-4a05-96c4-25ee9d44871f",
+       "t1": "5b5f26c4-f868-4e9e-bfef-2f476a7243fd",
+       "t2": "035c3049-8694-48cb-a836-c63be6dcdc38",
+       "known_clip": "what are you looking for"
+      },
+      {
+       "id": "jpn_for_eng:S0194L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "what are you looking for?",
+       "target": "何探してる？",
+       "ka": "0c2942af-ecba-443a-85b6-8ac93cbd3a35",
+       "t1": "579c07ba-1237-45bc-a60e-7bed68e02c67",
+       "t2": "5dcd5af2-4cec-40eb-b677-46bef2f22132",
+       "known_clip": "What are you looking for?"
+      }
+     ]
+    },
+    {
+     "lego": "281:2",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "jpn_for_eng:S0281L02B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "is it okay to wait until next week",
+       "target": "来週まで待っていい",
+       "ka": "1e67d8a6-1698-4b79-b429-f00ce317bef7",
+       "t1": "494b74fc-7f56-4711-89f2-c796e566040a",
+       "t2": "7fdf3435-0074-43b2-a439-dced03a39c18",
+       "known_clip": "is it okay to wait until next week"
+      },
+      {
+       "id": "jpn_for_eng:S0281L02U03",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "is it okay to wait until next week?",
+       "target": "来週まで待っていい？",
+       "ka": null,
+       "t1": "14d5a58b-591a-42f5-bce3-d76bc39f021c",
+       "t2": "2e5c2476-0683-43b1-8328-25e7f54043ee",
+       "known_clip": null
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 4
+  },
+  "kor_for_eng": {
+   "phrases": 12724,
+   "twins": [
+    {
+     "lego": "33:1",
+     "counts": {
+      "build": 2,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0033L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "how long has it been",
+       "target": "얼마나 됐어요",
+       "ka": "db4e962e-9c84-492a-a841-b024d061267f",
+       "t1": "ab7bb7bc-b16d-41ee-8a15-838f310e48ef",
+       "t2": "8557756b-d2bd-4d28-8e3f-d8e9813c6a55",
+       "known_clip": "How long has it been?"
+      },
+      {
+       "id": "kor_for_eng:S0033L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "how long has it been",
+       "target": "얼마나 됐어요",
+       "ka": "db4e962e-9c84-492a-a841-b024d061267f",
+       "t1": "ab7bb7bc-b16d-41ee-8a15-838f310e48ef",
+       "t2": "8557756b-d2bd-4d28-8e3f-d8e9813c6a55",
+       "known_clip": "How long has it been?"
+      },
+      {
+       "id": "kor_for_eng:S0033L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "how long has it been?",
+       "target": "얼마나 됐어요?",
+       "ka": "db4e962e-9c84-492a-a841-b024d061267f",
+       "t1": "8a0acbc8-6754-49ad-ae6f-03a9cf5ce7b7",
+       "t2": "a339eab3-6d71-4f98-a1f7-81f0a352e01c",
+       "known_clip": "How long has it been?"
+      }
+     ]
+    },
+    {
+     "lego": "40:2",
+     "counts": {
+      "build": 3,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0040L02B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "how does she feel now",
+       "target": "그녀는 지금 기분이 어때요",
+       "ka": "f3baefad-d61a-442d-a055-4bdc46bcafa2",
+       "t1": "dadf76a9-74f9-4b0e-96fa-c8e4982138cc",
+       "t2": "d6f2da0a-babe-4da0-8d8c-8aa2da1021bd",
+       "known_clip": "how does she feel now"
+      },
+      {
+       "id": "kor_for_eng:S0040L02U03",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "how does she feel now?",
+       "target": "그녀는 지금 기분이 어때요?",
+       "ka": "dce0f6e0-cf5a-417d-b18a-8e4b39997c9b",
+       "t1": "9c6e195c-f235-45db-9ea4-7019835e3c6c",
+       "t2": "3a01b1b8-ba1f-469e-b7ce-1dbea9fcf28b",
+       "known_clip": "how does she feel now?"
+      }
+     ]
+    },
+    {
+     "lego": "68:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0068L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "what are you looking for",
+       "target": "뭘 찾고 있어요",
+       "ka": "a9356f81-d14e-4ffd-b0d8-db3cee64404f",
+       "t1": "219ed4de-c46d-4703-8a8e-fec54f0df5dc",
+       "t2": "40121901-90da-4606-8ba6-3269d7e4877d",
+       "known_clip": "what are you looking for"
+      },
+      {
+       "id": "kor_for_eng:S0068L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "what are you looking for",
+       "target": "뭘 찾고 있어요",
+       "ka": "a9356f81-d14e-4ffd-b0d8-db3cee64404f",
+       "t1": "219ed4de-c46d-4703-8a8e-fec54f0df5dc",
+       "t2": "40121901-90da-4606-8ba6-3269d7e4877d",
+       "known_clip": "what are you looking for"
+      },
+      {
+       "id": "kor_for_eng:S0068L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "what are you looking for?",
+       "target": "뭘 찾고 있어요?",
+       "ka": "0c2942af-ecba-443a-85b6-8ac93cbd3a35",
+       "t1": "9eb39df6-eeca-4948-bbb4-5878fefd285d",
+       "t2": "ccb7c9f4-4ce8-47ec-9cd4-4a5085eacf88",
+       "known_clip": "What are you looking for?"
+      }
+     ]
+    },
+    {
+     "lego": "68:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0068L01B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "what is he looking for",
+       "target": "그는 뭘 찾고 있어요",
+       "ka": "510bdde3-0578-4a69-8f9a-0abec534a883",
+       "t1": "c53fda8c-9652-48bc-b655-9ed45b4dedb8",
+       "t2": "9d343d22-a054-48b1-b1ad-c41e5e2a751d",
+       "known_clip": "What is he looking for?"
+      },
+      {
+       "id": "kor_for_eng:S0068L01U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "what is he looking for?",
+       "target": "그는 뭘 찾고 있어요?",
+       "ka": "510bdde3-0578-4a69-8f9a-0abec534a883",
+       "t1": "841dc8c5-01ab-4c1a-b7fa-df6449ab0e86",
+       "t2": "0a0066b7-30a7-45e4-9603-50d4e8ce043b",
+       "known_clip": "What is he looking for?"
+      }
+     ]
+    },
+    {
+     "lego": "68:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0068L01B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "what is she looking for",
+       "target": "그녀는 뭘 찾고 있어요",
+       "ka": "6f79e468-1d37-4221-bf9e-74ab864cd507",
+       "t1": "9e39efd5-9c35-49b0-854b-38fa52257b55",
+       "t2": "8a7f18d9-eb2c-44e5-b2d2-2fb6e31ccb8c",
+       "known_clip": "what is she looking for"
+      },
+      {
+       "id": "kor_for_eng:S0068L01U03",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "what is she looking for?",
+       "target": "그녀는 뭘 찾고 있어요?",
+       "ka": "6f79e468-1d37-4221-bf9e-74ab864cd507",
+       "t1": "0831bfa0-fae6-4939-af0b-518113d3e432",
+       "t2": "4b0ee120-91dd-4025-8735-73595ab1a201",
+       "known_clip": "what is she looking for"
+      }
+     ]
+    },
+    {
+     "lego": "79:1",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0079L01B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "when did you start",
+       "target": "언제 시작했어요",
+       "ka": "bc293f45-bd1e-47c1-a308-7d58ac7707c6",
+       "t1": "d6bdb46c-45ad-4f04-8b60-ecf2b3a0988e",
+       "t2": "f57878cd-4b97-4548-aa36-19c2cb0f6a07",
+       "known_clip": "when did you start?"
+      },
+      {
+       "id": "kor_for_eng:S0079L01U01",
+       "role": "use",
+       "position": 4,
+       "status": "draft",
+       "known": "when did you start?",
+       "target": "언제 시작했어요?",
+       "ka": "bc293f45-bd1e-47c1-a308-7d58ac7707c6",
+       "t1": "d16d0f0b-85f9-488b-aecf-84ef8a117020",
+       "t2": "8fa219b1-4ae2-44c0-8faa-79a03afa6fe6",
+       "known_clip": "when did you start?"
+      }
+     ]
+    },
+    {
+     "lego": "79:1",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0079L01B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "when is it",
+       "target": "언제예요",
+       "ka": "3db1d823-61cd-481f-9424-284c0cf622e6",
+       "t1": "46759d09-1090-459b-af28-edda1af1144f",
+       "t2": "4a67d03b-8928-4a8d-a0ff-9c3f9bc19b3a",
+       "known_clip": "when is it"
+      },
+      {
+       "id": "kor_for_eng:S0079L01U02",
+       "role": "use",
+       "position": 5,
+       "status": "draft",
+       "known": "when is it?",
+       "target": "언제예요?",
+       "ka": "3db1d823-61cd-481f-9424-284c0cf622e6",
+       "t1": "d5b2537e-2ea6-49ae-9be8-019b468c8846",
+       "t2": "a4f39c37-89da-480b-ac96-7d2799259c94",
+       "known_clip": "when is it"
+      }
+     ]
+    },
+    {
+     "lego": "79:2",
+     "counts": {
+      "build": 2,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0079L02B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "when did you start to learn",
+       "target": "언제 배우기 시작했어요",
+       "ka": "566b5533-15af-4fe6-b5d1-eb059b43d4fd",
+       "t1": "c2bfdaee-d035-47ba-b929-041e7c11e477",
+       "t2": "e48218bb-f198-4adb-ae1f-ffefb134dfa4",
+       "known_clip": "When did you start to learn?"
+      },
+      {
+       "id": "kor_for_eng:S0079L02U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "when did you start to learn?",
+       "target": "언제 배우기 시작했어요?",
+       "ka": "566b5533-15af-4fe6-b5d1-eb059b43d4fd",
+       "t1": "84c61522-be88-4bce-8ce7-77966dd20331",
+       "t2": "eb7deab8-55ce-476a-9768-0722d76ecd2a",
+       "known_clip": "When did you start to learn?"
+      }
+     ]
+    },
+    {
+     "lego": "82:2",
+     "counts": {
+      "build": 1,
+      "use": 3
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0082L02B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "why not",
+       "target": "왜요",
+       "ka": "5043ad33-d6ea-4fa1-a834-401d5a93faad",
+       "t1": "56d75a62-a688-4b37-b589-6911aa098ee8",
+       "t2": "eb090b0b-c716-4c31-91c8-91f188ca39d6",
+       "known_clip": "why not?"
+      },
+      {
+       "id": "kor_for_eng:S0082L02U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "why not?",
+       "target": "왜요?",
+       "ka": "5043ad33-d6ea-4fa1-a834-401d5a93faad",
+       "t1": "e8261b60-271d-438c-8dc4-9bc0617ca382",
+       "t2": "00d1a002-cbc3-4566-9f1a-eec6222d7a4d",
+       "known_clip": "why not?"
+      }
+     ]
+    },
+    {
+     "lego": "113:1",
+     "counts": {
+      "build": 4,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0113L01B01",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "why can't I remember what you said",
+       "target": "왜 뭐라고 했는지 기억하지 못해요",
+       "ka": "2edfe1f1-327f-4a6b-beb3-ef005a2e096f",
+       "t1": "350cdaf5-3697-4171-8a65-39ed416260e0",
+       "t2": "2c107ac5-5594-4f41-b25e-a4805d1d211e",
+       "known_clip": "Why can't I remember what you said?"
+      },
+      {
+       "id": "kor_for_eng:S0113L01B02",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "why can't I remember what you said",
+       "target": "왜 뭐라고 했는지 기억하지 못해요",
+       "ka": "2edfe1f1-327f-4a6b-beb3-ef005a2e096f",
+       "t1": "350cdaf5-3697-4171-8a65-39ed416260e0",
+       "t2": "2c107ac5-5594-4f41-b25e-a4805d1d211e",
+       "known_clip": "Why can't I remember what you said?"
+      },
+      {
+       "id": "kor_for_eng:S0113L01U01",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "why can't I remember what you said?",
+       "target": "왜 뭐라고 했는지 기억하지 못해요?",
+       "ka": "2edfe1f1-327f-4a6b-beb3-ef005a2e096f",
+       "t1": "17c44616-b1cb-4ac0-a479-a8f629abced1",
+       "t2": "63e9dd7d-64d3-4f9f-8ca2-5577775771cb",
+       "known_clip": "Why can't I remember what you said?"
+      }
+     ]
+    },
+    {
+     "lego": "113:1",
+     "counts": {
+      "build": 4,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0113L01B03",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "but why can't I remember what you said",
+       "target": "하지만 왜 뭐라고 했는지 기억하지 못해요",
+       "ka": "c6d5b46f-7230-44c3-9058-29a63e20e75f",
+       "t1": "274ef66a-54a2-44e9-9e6c-e42123c38879",
+       "t2": "21079c73-03f9-43e5-8536-fa51b205595c",
+       "known_clip": "But why can't I remember what you said?"
+      },
+      {
+       "id": "kor_for_eng:S0113L01U02",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "but why can't I remember what you said?",
+       "target": "하지만 왜 뭐라고 했는지 기억하지 못해요?",
+       "ka": "c6d5b46f-7230-44c3-9058-29a63e20e75f",
+       "t1": "0c1f354f-2b26-4b77-91e0-525e53d0459a",
+       "t2": "8363806e-e42b-4ae9-915b-a26638d56c04",
+       "known_clip": "But why can't I remember what you said?"
+      }
+     ]
+    },
+    {
+     "lego": "113:1",
+     "counts": {
+      "build": 4,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0113L01B04",
+       "role": "build",
+       "position": 7,
+       "status": "draft",
+       "known": "so why can't I remember what you said",
+       "target": "그래서 왜 뭐라고 했는지 기억하지 못해요",
+       "ka": "931a2a81-d137-4053-9f58-8335b7ee02b5",
+       "t1": "a1c0418b-be27-48eb-ad3d-1469a14c1c7d",
+       "t2": "94c80c6a-d45f-477c-99e4-636d73f94121",
+       "known_clip": "So why can't I remember what you said?"
+      },
+      {
+       "id": "kor_for_eng:S0113L01U03",
+       "role": "use",
+       "position": 10,
+       "status": "draft",
+       "known": "so why can't I remember what you said?",
+       "target": "그래서 왜 뭐라고 했는지 기억하지 못해요?",
+       "ka": "931a2a81-d137-4053-9f58-8335b7ee02b5",
+       "t1": "7b2f56bb-e08e-4fe8-b16f-eb46ecbe6596",
+       "t2": "251a679c-4698-448e-82cf-d170280e9466",
+       "known_clip": "So why can't I remember what you said?"
+      }
+     ]
+    },
+    {
+     "lego": "119:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0119L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "can I ask you something",
+       "target": "뭔가 물어봐도 돼요",
+       "ka": "71f2d856-e14b-41ad-a3ca-1effc2f39ce9",
+       "t1": "068c37ee-4910-46f7-9d0f-47079b95c077",
+       "t2": "cd998de4-2514-4dac-a4b5-64dd7a2d8867",
+       "known_clip": "can I ask you something"
+      },
+      {
+       "id": "kor_for_eng:S0119L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "can I ask you something",
+       "target": "뭔가 물어봐도 돼요",
+       "ka": "71f2d856-e14b-41ad-a3ca-1effc2f39ce9",
+       "t1": "068c37ee-4910-46f7-9d0f-47079b95c077",
+       "t2": "cd998de4-2514-4dac-a4b5-64dd7a2d8867",
+       "known_clip": "can I ask you something"
+      },
+      {
+       "id": "kor_for_eng:S0119L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "can I ask you something?",
+       "target": "뭔가 물어봐도 돼요?",
+       "ka": "29d8420c-f0e6-4a87-914b-f707334cbf75",
+       "t1": "86c01a93-e837-4ef6-be83-2617c44c2e04",
+       "t2": "a4341274-160c-4234-b0e0-911b9e38fc15",
+       "known_clip": "can I ask you something?"
+      }
+     ]
+    },
+    {
+     "lego": "119:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0119L01B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "but can I ask you something",
+       "target": "하지만 뭔가 물어봐도 돼요",
+       "ka": "8d2c4036-3861-466e-892b-7c5501f6dc36",
+       "t1": "91c702b0-71a7-4753-a628-ab7be0d04bdc",
+       "t2": "302b9657-aabb-43c8-b1ab-7d75cd8460c4",
+       "known_clip": "but can I ask you something"
+      },
+      {
+       "id": "kor_for_eng:S0119L01U02",
+       "role": "use",
+       "position": 8,
+       "status": "draft",
+       "known": "but can I ask you something?",
+       "target": "하지만 뭔가 물어봐도 돼요?",
+       "ka": "8d2c4036-3861-466e-892b-7c5501f6dc36",
+       "t1": "332a26fe-3e45-49b2-ad9c-6931fc1436b1",
+       "t2": "793b0f89-a028-4212-b824-71a8954d69f4",
+       "known_clip": "but can I ask you something"
+      }
+     ]
+    },
+    {
+     "lego": "119:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0119L01B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "so can I ask you something",
+       "target": "그래서 뭔가 물어봐도 돼요",
+       "ka": "94f4fca2-5719-471e-8c35-cc4660573a9b",
+       "t1": "b348b257-db5c-4846-8cf2-27521eda0e98",
+       "t2": "1304ac87-577f-4c49-ab67-c0ff4d1be328",
+       "known_clip": "So can I ask you something?"
+      },
+      {
+       "id": "kor_for_eng:S0119L01U07",
+       "role": "use",
+       "position": 13,
+       "status": "draft",
+       "known": "so can I ask you something?",
+       "target": "그래서 뭔가 물어봐도 돼요?",
+       "ka": "94f4fca2-5719-471e-8c35-cc4660573a9b",
+       "t1": "b19f9324-a0a5-485a-912d-5ab08fea3a4c",
+       "t2": "817b6d41-9dea-462d-a7bc-2c1dc3d6f7a7",
+       "known_clip": "So can I ask you something?"
+      }
+     ]
+    },
+    {
+     "lego": "119:2",
+     "counts": {
+      "build": 2,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "kor_for_eng:S0119L02B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "can I ask you something before you leave",
+       "target": "떠나기 전에 뭔가 물어봐도 돼요",
+       "ka": "768af793-4d1e-4e39-b2d1-59cf82d17846",
+       "t1": "b71d9a8b-ad3b-4bbe-b034-d11a6984d1dd",
+       "t2": "e373e2c4-049c-4684-b098-935f9b5269c6",
+       "known_clip": "Can I ask you something before you leave?"
+      },
+      {
+       "id": "kor_for_eng:S0119L02U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "can I ask you something before you leave?",
+       "target": "떠나기 전에 뭔가 물어봐도 돼요?",
+       "ka": "768af793-4d1e-4e39-b2d1-59cf82d17846",
+       "t1": "3f6da239-05dd-4821-bdfb-dc8d887b4e72",
+       "t2": "de17d137-f2d8-4d24-9af3-2575da45e4f4",
+       "known_clip": "Can I ask you something before you leave?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 1
+  },
+  "kor_for_hin": {
+   "phrases": 12616,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "kor_for_tam": {
+   "phrases": 12404,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "lav_for_eng": {
+   "phrases": 4746,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "lit_for_eng": {
+   "phrases": 4728,
+   "twins": [
+    {
+     "lego": "203:3",
+     "counts": {
+      "build": 4,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "lit_for_eng:S0203L03B03",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "what would you do to help me",
+       "target": "ką darytum man padėti",
+       "ka": "a4bfbce5-8de2-4959-b575-5a32cf1b6464",
+       "t1": "8b7c1087-b73e-420b-a50c-a3a127db2cc5",
+       "t2": "4992c2e4-eeda-4b09-be55-89a8f0d7b0ba",
+       "known_clip": "what would you do to help me?"
+      },
+      {
+       "id": "lit_for_eng:S0203L03U07",
+       "role": "use",
+       "position": 13,
+       "status": "draft",
+       "known": "what would you do to help me?",
+       "target": "ką darytum man padėti?",
+       "ka": "a4bfbce5-8de2-4959-b575-5a32cf1b6464",
+       "t1": "8b7c1087-b73e-420b-a50c-a3a127db2cc5",
+       "t2": "4992c2e4-eeda-4b09-be55-89a8f0d7b0ba",
+       "known_clip": "what would you do to help me?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "nep_for_eng": {
+   "phrases": 6325,
+   "twins": [],
+   "crossLegoTextVariants": 4
+  },
+  "nld_for_eng": {
+   "phrases": 4227,
+   "twins": [
+    {
+     "lego": "262:2",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "nld_for_eng:S0262L02B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "who was that man",
+       "target": "wie was die man",
+       "ka": "0e788104-72f1-4d80-b22c-a96b4cfb047e",
+       "t1": "45d257bc-3521-4cdc-af1e-0ca8df8e11c5",
+       "t2": "5bb97f95-3496-4678-88f4-d785136ab19c",
+       "known_clip": "who was that man"
+      },
+      {
+       "id": "nld_for_eng:S0262L02U02",
+       "role": "use",
+       "position": 5,
+       "status": "draft",
+       "known": "who was that man?",
+       "target": "wie was die man?",
+       "ka": "d0fa37df-c1fa-4247-ae8f-d49496b352b1",
+       "t1": "18b40383-6c5a-4f25-bfea-2cb26037b846",
+       "t2": "7e184a8b-a481-445c-9f6d-9e2790f287b2",
+       "known_clip": "who was that man?"
+      }
+     ]
+    },
+    {
+     "lego": "283:1",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "nld_for_eng:S0283L01B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "which of your friends",
+       "target": "welke van je vrienden",
+       "ka": "31ce01bf-047e-43b7-b676-fbbb268d772d",
+       "t1": "c7a68798-c447-42fb-b8d1-8c6850f9bb52",
+       "t2": "052442a8-5b20-4ddf-a796-b99dfbbc8d68",
+       "known_clip": "Which of your friends"
+      },
+      {
+       "id": "nld_for_eng:S0283L01U03",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "which of your friends?",
+       "target": "welke van je vrienden?",
+       "ka": "289503a3-117b-4fa4-8dff-7bc9f2ca45c5",
+       "t1": "dec668ce-70be-4f69-ae72-2c7419c14696",
+       "t2": "e6517571-fc9e-40b9-ab9d-27b7194d7a78",
+       "known_clip": "which of your friends?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 5
+  },
+  "nor_for_eng": {
+   "phrases": 4316,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "pol_for_eng": {
+   "phrases": 4917,
+   "twins": [
+    {
+     "lego": "68:1",
+     "counts": {
+      "build": 3,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "pol_for_eng:S0068L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "what are you looking for",
+       "target": "czego szukasz",
+       "ka": "f2cf1141-d468-462b-8f68-561fbef1d0c5",
+       "t1": "49afea54-3f3e-4bc2-8c14-e28ec081f699",
+       "t2": "5d9c54cb-bb15-4d92-bbeb-0d84901703ae",
+       "known_clip": "what are you looking for"
+      },
+      {
+       "id": "pol_for_eng:S0068L01U06",
+       "role": "use",
+       "position": 11,
+       "status": "draft",
+       "known": "What are you looking for?",
+       "target": "Czego szukasz?",
+       "ka": "0c2942af-ecba-443a-85b6-8ac93cbd3a35",
+       "t1": "49afea54-3f3e-4bc2-8c14-e28ec081f699",
+       "t2": "5d9c54cb-bb15-4d92-bbeb-0d84901703ae",
+       "known_clip": "What are you looking for?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "por_br_for_eng": {
+   "phrases": 13681,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "por_for_eng": {
+   "phrases": 12528,
+   "twins": [
+    {
+     "lego": "63:2",
+     "counts": {
+      "build": 4,
+      "use": 6
+     },
+     "verdict": "unclear",
+     "signs": [
+      "known does not open like a question"
+     ],
+     "rows": [
+      {
+       "id": "por_for_eng:S0063L02B03",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "you don't mind doing that",
+       "target": "não te importas de fazer isso",
+       "ka": "c162794c-202f-4e2d-86ab-f0da9c448359",
+       "t1": "de8d302d-c156-4a7c-8e4f-017e702e2451",
+       "t2": "19877e41-e080-4167-a3ca-7696a45e7a9b",
+       "known_clip": "You don't mind doing that?"
+      },
+      {
+       "id": "por_for_eng:S0063L02U03",
+       "role": "use",
+       "position": 10,
+       "status": "draft",
+       "known": "you don't mind doing that?",
+       "target": "não te importas de fazer isso?",
+       "ka": "c162794c-202f-4e2d-86ab-f0da9c448359",
+       "t1": "acfb1d69-752f-4a12-be1e-ff2eb84c2238",
+       "t2": "a2a13ddd-9a5b-4d95-a2e6-34380acaf413",
+       "known_clip": "You don't mind doing that?"
+      }
+     ]
+    },
+    {
+     "lego": "82:2",
+     "counts": {
+      "build": 3,
+      "use": 9
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "por_for_eng:S0082L02B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "why not?",
+       "target": "porque não?",
+       "ka": "ae7453f1-f92d-408c-be88-1116a745345d",
+       "t1": "8788ab9d-39c8-44aa-b2ea-49e8efb9acf7",
+       "t2": "1ff15e7e-5c2b-4ff1-9001-3a6f4d3970f3",
+       "known_clip": "Why not?"
+      },
+      {
+       "id": "por_for_eng:S0082L02B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "why not",
+       "target": "porque não",
+       "ka": "5043ad33-d6ea-4fa1-a834-401d5a93faad",
+       "t1": "8b4b3cf6-102a-443a-ab57-0a1d31dce874",
+       "t2": "bea0e64a-388d-46a2-b8c0-9f54d3c749e3",
+       "known_clip": "why not?"
+      },
+      {
+       "id": "por_for_eng:S0082L02U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "why not?",
+       "target": "porque não?",
+       "ka": "ae7453f1-f92d-408c-be88-1116a745345d",
+       "t1": "8788ab9d-39c8-44aa-b2ea-49e8efb9acf7",
+       "t2": "1ff15e7e-5c2b-4ff1-9001-3a6f4d3970f3",
+       "known_clip": "Why not?"
+      }
+     ]
+    },
+    {
+     "lego": "99:2",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "unclear",
+     "signs": [
+      "known opens with an embedded clause"
+     ],
+     "rows": [
+      {
+       "id": "por_for_eng:S0099L02B01",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "why it's not working",
+       "target": "porque é que não está a funcionar",
+       "ka": "e0ffab16-c83c-47f7-8315-e57010104b61",
+       "t1": "da2f628e-d2ee-4f9b-b192-e7c29d5308bd",
+       "t2": "0acb5e4d-27e3-491a-a4b0-65321f2956f7",
+       "known_clip": "why it's not working"
+      },
+      {
+       "id": "por_for_eng:S0099L02B02",
+       "role": "build",
+       "position": 5,
+       "status": "draft",
+       "known": "why it's not working?",
+       "target": "porque é que não está a funcionar?",
+       "ka": "e0ffab16-c83c-47f7-8315-e57010104b61",
+       "t1": "0404eea9-397d-4df9-99a9-99c7836f20ac",
+       "t2": "daa01586-4e2f-47ef-a7ef-bb4f1f10c75a",
+       "known_clip": "why it's not working"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "ron_for_eng": {
+   "phrases": 5108,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "rus_for_eng": {
+   "phrases": 5812,
+   "twins": [],
+   "crossLegoTextVariants": 9
+  },
+  "spa_for_eng": {
+   "phrases": 15222,
+   "twins": [
+    {
+     "lego": "79:1",
+     "counts": {
+      "build": 4,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "spa_for_eng:S0079L01B01",
+       "role": "build",
+       "position": 2,
+       "status": "released",
+       "known": "when",
+       "target": "Cuándo",
+       "ka": "c35b7204-a4d7-4add-b9a6-0a725646f93d",
+       "t1": "8f9408cc-782c-463e-9f03-049557af5af8",
+       "t2": "390254d9-2696-407b-afb9-b28b7b6bacc1",
+       "known_clip": "when"
+      },
+      {
+       "id": "spa_for_eng:S0079L01B02",
+       "role": "build",
+       "position": 3,
+       "status": "released",
+       "known": "When?",
+       "target": "¿Cuándo?",
+       "ka": "11821ab6-4b2f-4335-a251-f09c6b7dcf30",
+       "t1": "1091ea43-1f6c-42ab-b82d-0079d67b13b1",
+       "t2": "987fafba-a366-4bf1-9b19-1379020d7381",
+       "known_clip": "When?"
+      }
+     ]
+    },
+    {
+     "lego": "258:1",
+     "counts": {
+      "build": 1,
+      "use": 11
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "spa_for_eng:S0258L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "released",
+       "known": "What's that blue thing over there",
+       "target": "Qué es esa cosa azul de allí",
+       "ka": "36240c5c-d61c-4520-b213-07453aa730d9",
+       "t1": "5d3261eb-2431-4557-955b-a4d778170e1f",
+       "t2": "6980dfdf-ee85-43be-8e78-db10dfaa4e4c",
+       "known_clip": "What's that blue thing over there?"
+      },
+      {
+       "id": "spa_for_eng:S0258L01U01",
+       "role": "use",
+       "position": 10,
+       "status": "released",
+       "known": "What's that blue thing over there?",
+       "target": "¿Qué es esa cosa azul de allí?",
+       "ka": "36240c5c-d61c-4520-b213-07453aa730d9",
+       "t1": "51479b5e-59cc-4060-b27b-ea19e59b15e8",
+       "t2": "3f8ba2ed-1418-4c53-93af-49428e5c2629",
+       "known_clip": "What's that blue thing over there?"
+      }
+     ]
+    },
+    {
+     "lego": "494:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "spa_for_eng:S0494L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "what happens",
+       "target": "qué pasa",
+       "ka": "69d1d8e3-6c73-4a68-ac32-0d3b8bdbc94f",
+       "t1": "bef608dd-1f28-4364-ab9d-e413148f2c64",
+       "t2": "078fd445-6e98-4edf-94f1-e6d0c58e536e",
+       "known_clip": "What happens"
+      },
+      {
+       "id": "spa_for_eng:S0494L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "what happens?",
+       "target": "¿qué pasa?",
+       "ka": "69d1d8e3-6c73-4a68-ac32-0d3b8bdbc94f",
+       "t1": "37b4d5fe-8ebd-446a-b244-b842b6096ac4",
+       "t2": "ca1dffaa-cbf3-4e8c-9e0d-a36bcff42071",
+       "known_clip": "What happens"
+      }
+     ]
+    },
+    {
+     "lego": "569:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "spa_for_eng:S0569L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "have you decided",
+       "target": "has decidido",
+       "ka": "946b7474-186d-49e9-8f7b-8cbae087e3ae",
+       "t1": "89d86814-449f-4544-98b5-562e68381131",
+       "t2": "18a99ba4-7e92-45ca-8186-95b457b9823a",
+       "known_clip": "have you decided?"
+      },
+      {
+       "id": "spa_for_eng:S0569L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "have you decided",
+       "target": "¿has decidido?",
+       "ka": "946b7474-186d-49e9-8f7b-8cbae087e3ae",
+       "t1": "5d2d2c2f-4096-4bd2-a87c-42a2ef1399ac",
+       "t2": "3c2d1523-f719-4ddf-8105-83a088ec7782",
+       "known_clip": "have you decided?"
+      }
+     ]
+    },
+    {
+     "lego": "572:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "spa_for_eng:S0572L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "have you forgotten",
+       "target": "has olvidado",
+       "ka": "ae03a558-4322-4817-a372-568a1db8e494",
+       "t1": "207b7574-40ee-4302-9103-ea49163292df",
+       "t2": "1675a5f4-56da-42be-8920-49a119b92a12",
+       "known_clip": "have you forgotten?"
+      },
+      {
+       "id": "spa_for_eng:S0572L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "have you forgotten",
+       "target": "¿has olvidado?",
+       "ka": "ae03a558-4322-4817-a372-568a1db8e494",
+       "t1": "230979c6-d4ee-4821-b4b6-4344a4766011",
+       "t2": "b80e7766-9a75-4939-ad90-81882e79e381",
+       "known_clip": "have you forgotten?"
+      }
+     ]
+    },
+    {
+     "lego": "637:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "spa_for_eng:S0637L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "where is her bag",
+       "target": "dónde está su bolso",
+       "ka": "7a719046-1be1-4c96-8133-d9f4fa5e6eb3",
+       "t1": "9463ca39-6aef-4ce7-b77f-8543131b7343",
+       "t2": "0fbd867d-3aaf-444b-bc5d-f5d6456f919f",
+       "known_clip": "where is her bag?"
+      },
+      {
+       "id": "spa_for_eng:S0637L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "where is her bag",
+       "target": "dónde está su bolso",
+       "ka": "7a719046-1be1-4c96-8133-d9f4fa5e6eb3",
+       "t1": "9463ca39-6aef-4ce7-b77f-8543131b7343",
+       "t2": "0fbd867d-3aaf-444b-bc5d-f5d6456f919f",
+       "known_clip": "where is her bag?"
+      },
+      {
+       "id": "spa_for_eng:S0637L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "where is her bag?",
+       "target": "¿dónde está su bolso?",
+       "ka": "7a719046-1be1-4c96-8133-d9f4fa5e6eb3",
+       "t1": "57ce9f65-3e62-4d2c-a0b0-bbada60ed7ec",
+       "t2": "3dafba2f-21ca-4c6f-9ee5-1e1c4ddd969f",
+       "known_clip": "where is her bag?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 8
+  },
+  "spa_for_jpn": {
+   "phrases": 7034,
+   "twins": [],
+   "crossLegoTextVariants": 2
+  },
+  "spa_for_zho": {
+   "phrases": 4084,
+   "twins": [
+    {
+     "lego": "200:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "both sides carry ? in one row"
+     ],
+     "rows": [
+      {
+       "id": "spa_for_zho:S0200L01B01",
+       "role": "build",
+       "position": 1,
+       "status": "draft",
+       "known": "当时会发生什么",
+       "target": "qué iba a pasar",
+       "ka": "437ed440-5b49-40bb-94e2-1ed747d4d2df",
+       "t1": "ccdaa394-2f2a-4a98-904b-4edf40793468",
+       "t2": "c412c5c0-d2d1-44b9-b12d-dfc253b23030",
+       "known_clip": "当时会发生什么"
+      },
+      {
+       "id": "spa_for_zho:S0200L01B02",
+       "role": "build",
+       "position": 2,
+       "status": "draft",
+       "known": "当时会发生什么？",
+       "target": "¿qué iba a pasar?",
+       "ka": "d1dd91c6-b4bc-4f2e-83d6-7075a1c3adee",
+       "t1": "4d8556f8-65bb-49a6-9d04-798550d205df",
+       "t2": "83677367-5809-46fd-8fd7-002fe1b1a6d9",
+       "known_clip": "当时会发生什么？"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "spa_mx_for_eng": {
+   "phrases": 12981,
+   "twins": [
+    {
+     "lego": "385:1",
+     "counts": {
+      "build": 4,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "spa_mx_for_eng:S0385L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "did you agree",
+       "target": "estuviste de acuerdo",
+       "ka": "a75cb1e1-7e54-43a5-bcbf-eed456a66b83",
+       "t1": "0d25920a-e22d-437d-9630-18afd1abba1f",
+       "t2": "8e27dc78-756e-4a5b-b322-db8e3180f58c",
+       "known_clip": "did you agree"
+      },
+      {
+       "id": "spa_mx_for_eng:S0385L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "did you agree?",
+       "target": "¿estuviste de acuerdo?",
+       "ka": "d99f34e2-5385-4438-bd0b-5ad91163dab0",
+       "t1": "c5484a79-1949-49c9-8782-c496078f2dee",
+       "t2": "5c4175c8-415e-407c-9c45-5ec31224ce4d",
+       "known_clip": "did you agree?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "srp_for_eng": {
+   "phrases": 4336,
+   "twins": [
+    {
+     "lego": "95:2",
+     "counts": {
+      "build": 3,
+      "use": 4
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "srp_for_eng:S0095L02B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "where are you going",
+       "target": "gde ideš",
+       "ka": "56e3f7d0-2765-4099-8623-1ff59784d508",
+       "t1": "e5aff9e8-4804-4824-8196-04d084a92420",
+       "t2": "dc93d5a5-ec90-470b-a3f6-f8be8a2db67f",
+       "known_clip": "where are you going?"
+      },
+      {
+       "id": "srp_for_eng:S0095L02U03",
+       "role": "use",
+       "position": 6,
+       "status": "draft",
+       "known": "where are you going?",
+       "target": "gde ideš",
+       "ka": "56e3f7d0-2765-4099-8623-1ff59784d508",
+       "t1": "e5aff9e8-4804-4824-8196-04d084a92420",
+       "t2": "dc93d5a5-ec90-470b-a3f6-f8be8a2db67f",
+       "known_clip": "where are you going?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 2
+  },
+  "swa_for_eng": {
+   "phrases": 5511,
+   "twins": [],
+   "crossLegoTextVariants": 2
+  },
+  "swe_for_eng": {
+   "phrases": 5051,
+   "twins": [],
+   "crossLegoTextVariants": 1
+  },
+  "tha_for_eng": {
+   "phrases": 4438,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "tur_for_eng": {
+   "phrases": 8844,
+   "twins": [],
+   "crossLegoTextVariants": 5
+  },
+  "ukr_for_eng": {
+   "phrases": 4636,
+   "twins": [],
+   "crossLegoTextVariants": 0
+  },
+  "zho_for_eng": {
+   "phrases": 10801,
+   "twins": [
+    {
+     "lego": "40:1",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_eng:S0040L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "how is your Chinese",
+       "target": "你的中文怎么样",
+       "ka": "ff3dd8ec-cd5e-4199-8efc-5f22b437190d",
+       "t1": "b16e457b-3278-457f-addf-de9fdf0b7536",
+       "t2": "109ef6bf-52f6-4c0b-8330-3af576e82c1a",
+       "known_clip": "how is your Chinese"
+      },
+      {
+       "id": "zho_for_eng:S0040L01U01",
+       "role": "use",
+       "position": 7,
+       "status": "draft",
+       "known": "how is your Chinese?",
+       "target": "你的中文怎么样？",
+       "ka": "ff3dd8ec-cd5e-4199-8efc-5f22b437190d",
+       "t1": "88c3ee43-9e0c-4211-91ac-91dcc248842d",
+       "t2": "b76774db-a022-4a5d-b619-80d44a6c8c71",
+       "known_clip": "how is your Chinese"
+      }
+     ]
+    },
+    {
+     "lego": "40:1",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_eng:S0040L01B04",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "how was yesterday",
+       "target": "昨天怎么样",
+       "ka": "412116bb-1ce5-4d47-915b-f52d46d53010",
+       "t1": "58908fda-0f29-46e4-9d49-03e672a329b8",
+       "t2": "7770a551-3d5e-4eaf-8d3c-6f9b29a28cb6",
+       "known_clip": "how was yesterday"
+      },
+      {
+       "id": "zho_for_eng:S0040L01U03",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "how was yesterday?",
+       "target": "昨天怎么样？",
+       "ka": "412116bb-1ce5-4d47-915b-f52d46d53010",
+       "t1": "41339e92-8de9-4e85-b4ea-300a3aa8dc94",
+       "t2": "7e0f819e-8efd-4c42-808c-b5e5721fa86a",
+       "known_clip": "how was yesterday"
+      }
+     ]
+    },
+    {
+     "lego": "79:1",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_eng:S0079L01B01",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "when did you start to learn",
+       "target": "你什么时候开始学的",
+       "ka": "566b5533-15af-4fe6-b5d1-eb059b43d4fd",
+       "t1": "ddc16c7e-c563-4d53-885f-c17bbbd30f04",
+       "t2": "48c1f92e-cae3-4ef4-86f8-aeefae25114f",
+       "known_clip": "When did you start to learn?"
+      },
+      {
+       "id": "zho_for_eng:S0079L01B02",
+       "role": "build",
+       "position": 7,
+       "status": "draft",
+       "known": "when did you start to learn?",
+       "target": "你什么时候开始学的？",
+       "ka": "4461f88e-20f2-456b-a59d-1e33d46f51c2",
+       "t1": "8f127097-ceba-4726-91fb-41979c05600b",
+       "t2": "c5a90249-8c06-46ae-8184-192129b6cadd",
+       "known_clip": "when did you start to learn?"
+      }
+     ]
+    },
+    {
+     "lego": "203:1",
+     "counts": {
+      "build": 3,
+      "use": 5
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_eng:S0203L01B01",
+       "role": "build",
+       "position": 10,
+       "status": "draft",
+       "known": "what would you do if I asked you to help me",
+       "target": "如果我请你帮我你会怎么做",
+       "ka": "f8b2c6fa-d7c2-4205-aa18-99e57cdbfd2a",
+       "t1": "ce332333-46b3-4ae9-aabc-a15eb7079a34",
+       "t2": "600d1714-13eb-4309-84dc-5dd77edc032b",
+       "known_clip": "What would you do if I asked you to help me?"
+      },
+      {
+       "id": "zho_for_eng:S0203L01U01",
+       "role": "use",
+       "position": 14,
+       "status": "draft",
+       "known": "what would you do if I asked you to help me?",
+       "target": "如果我请你帮我你会怎么做？",
+       "ka": "f8b2c6fa-d7c2-4205-aa18-99e57cdbfd2a",
+       "t1": "f173c9a1-10f6-42f6-b1ea-6edf73c29627",
+       "t2": "8968938f-4200-4144-be5c-1aa0695dcee9",
+       "known_clip": "What would you do if I asked you to help me?"
+      }
+     ]
+    },
+    {
+     "lego": "284:1",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_eng:S0284L01B02",
+       "role": "build",
+       "position": 6,
+       "status": "draft",
+       "known": "do you know my sister's friend",
+       "target": "你认识我妹妹的朋友吗",
+       "ka": "8b3b0391-45a3-46d5-ba6e-d438c71a1679",
+       "t1": "708c5549-cf94-439e-83ba-8fe0488c5197",
+       "t2": "013deabb-8aa3-42be-a334-cde410214db2",
+       "known_clip": "Do you know my sister's friend?"
+      },
+      {
+       "id": "zho_for_eng:S0284L01U01",
+       "role": "use",
+       "position": 9,
+       "status": "draft",
+       "known": "do you know my sister's friend?",
+       "target": "你认识我妹妹的朋友吗？",
+       "ka": "8b3b0391-45a3-46d5-ba6e-d438c71a1679",
+       "t1": "36afbc65-9d29-4a7a-933d-920ceefa74c8",
+       "t2": "e4e8809c-dbd2-4170-b828-b1b02a2e54be",
+       "known_clip": "Do you know my sister's friend?"
+      }
+     ]
+    },
+    {
+     "lego": "290:1",
+     "counts": {
+      "build": 2,
+      "use": 6
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_eng:S0290L01B04",
+       "role": "build",
+       "position": 7,
+       "status": "draft",
+       "known": "do you know if he knows the answer",
+       "target": "你知道他知不知道答案吗",
+       "ka": "f1d0b7fd-f4d3-488f-8a0d-887938b10f0f",
+       "t1": "69e45f9f-57ce-45fc-85b4-320f5494766c",
+       "t2": "dddc2ea1-5063-49aa-9398-afb5b85b6c27",
+       "known_clip": "Do you know if he knows the answer?"
+      },
+      {
+       "id": "zho_for_eng:S0290L01U04",
+       "role": "use",
+       "position": 11,
+       "status": "draft",
+       "known": "do you know if he knows the answer?",
+       "target": "你知道他知不知道答案吗？",
+       "ka": "f1d0b7fd-f4d3-488f-8a0d-887938b10f0f",
+       "t1": "ce742502-ff5d-4e2f-8471-221c030fdf29",
+       "t2": "25337417-d5e2-45d5-a8f1-4a89f711d053",
+       "known_clip": "Do you know if he knows the answer?"
+      }
+     ]
+    },
+    {
+     "lego": "652:1",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "unclear",
+     "signs": [
+      "known does not open like a question"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_eng:S0652L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "need what",
+       "target": "需要什么",
+       "ka": "1ca3e396-a197-4d69-8396-728ec1747a3b",
+       "t1": "b8f8eb55-704d-4909-89fb-c6de8b788f3d",
+       "t2": "50811570-10e2-4274-aa76-74843b70b6bd",
+       "known_clip": "need what?"
+      },
+      {
+       "id": "zho_for_eng:S0652L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "need what?",
+       "target": "需要什么？",
+       "ka": "1ca3e396-a197-4d69-8396-728ec1747a3b",
+       "t1": "fa6e9250-7e11-4cfa-8f12-bf1a335cf98b",
+       "t2": "25aed1cc-0f8b-48a8-b4cf-33eb3ba7769a",
+       "known_clip": "need what?"
+      }
+     ]
+    },
+    {
+     "lego": "657:1",
+     "counts": {
+      "build": 5,
+      "use": 8
+     },
+     "verdict": "question",
+     "signs": [
+      "known opens like a question"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_eng:S0657L01B01",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "how does it feel",
+       "target": "感觉怎么样",
+       "ka": "55cdec33-b74a-451d-93a7-f40ac2f4544b",
+       "t1": "a6759c06-0072-4ae5-abb7-68de9109af81",
+       "t2": "0d683b62-4dde-475b-b519-6659c536082b",
+       "known_clip": "How does it feel?"
+      },
+      {
+       "id": "zho_for_eng:S0657L01B02",
+       "role": "build",
+       "position": 4,
+       "status": "draft",
+       "known": "how does it feel?",
+       "target": "感觉怎么样？",
+       "ka": "55cdec33-b74a-451d-93a7-f40ac2f4544b",
+       "t1": "ea9de38d-c130-4ae8-977f-905920d99ccd",
+       "t2": "d868a6f2-e3d3-4221-9601-4063865d0212",
+       "known_clip": "How does it feel?"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 7
+  },
+  "zho_for_gle": {
+   "phrases": 113,
+   "twins": [
+    {
+     "lego": "5:2",
+     "counts": {
+      "build": 4,
+      "use": 7
+     },
+     "verdict": "question",
+     "signs": [
+      "both sides carry ? in one row"
+     ],
+     "rows": [
+      {
+       "id": "zho_for_gle:S0005L02B03",
+       "role": "build",
+       "position": 3,
+       "status": "draft",
+       "known": "conas cleachtadh a dhéanamh",
+       "target": "怎么练习",
+       "ka": "9261d9c3-b585-4ea0-9a45-a17fd45747cf",
+       "t1": "3d68ef0f-bff5-4792-9322-ac3637cd5a7d",
+       "t2": "a1c2ecd0-4571-41c6-9339-8a50b9606760",
+       "known_clip": "conas cleachtadh a dhéanamh"
+      },
+      {
+       "id": "zho_for_gle:S0005L02U06",
+       "role": "use",
+       "position": 10,
+       "status": "draft",
+       "known": "conas cleachtadh a dhéanamh?",
+       "target": "怎么练习？",
+       "ka": "9261d9c3-b585-4ea0-9a45-a17fd45747cf",
+       "t1": "3d68ef0f-bff5-4792-9322-ac3637cd5a7d",
+       "t2": "a1c2ecd0-4571-41c6-9339-8a50b9606760",
+       "known_clip": "conas cleachtadh a dhéanamh"
+      }
+     ]
+    }
+   ],
+   "crossLegoTextVariants": 0
+  },
+  "zho_for_hin": {
+   "phrases": 11798,
+   "twins": [],
+   "crossLegoTextVariants": 4
+  },
+  "zho_for_jpn": {
+   "phrases": 3867,
+   "twins": [],
+   "crossLegoTextVariants": 3
+  },
+  "zho_for_tam": {
+   "phrases": 10033,
+   "twins": [],
+   "crossLegoTextVariants": 2
+  }
+ }
+}
