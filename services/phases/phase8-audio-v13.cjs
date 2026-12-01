@@ -5762,7 +5762,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
       // route's existing re-record authority that may let a second performance past it.
       clipsInLanguage: (want) => require('../shared/clip-library.cjs').existingClipsInLanguage(want),
       rerecordGranted: (want) => require('../shared/rerecord-gate.cjs').rerecordGranted(want),
-      resolve: async ({ courseCode, role, language, voiceId, trial, text, legoId, podSentenceId, podRecast, podCast, podSide }) => {
+      resolve: async ({ courseCode, role, language, voiceId, trial, text, legoId, podSentenceId, podRecast, podSide }) => {
         // A human-voice course is refused whole, except its English known slot: Tom 2026-11-08 (r-2026-11-08-welsh-courses-
         // the-welsh-stays-human) for every cym_* course, and before it Aran 2026-10-29 (job #557) for nv2/sv2 in his own clone.
         // The slot's language is the one stated, else the role's own side, which needs the course row — so Breton and pdc are
@@ -5789,7 +5789,7 @@ function buildRenderDeps({ verifiedApproval = null } = {}) {
           const col = clipColumnFor(role)
           const { data: nowClip, error: clipErr } = podLine && col && podLine[col] ? await supabase.from('course_audio').select('voice_id').eq('id', podLine[col]).maybeSingle() : { data: null, error: null }
           if (clipErr) throw new Error(`course_audio unreadable: ${clipErr.message}`)
-          podVoice = podLineVoice({ pod: podRow, sentence: podLine || null, role, courseCode, currentClipVoice: (nowClip && nowClip.voice_id) || null, preferCast: podCast === true && !podRecast /* cs #383·AN */ })
+          podVoice = podLineVoice({ pod: podRow, sentence: podLine || null, role, courseCode, currentClipVoice: (nowClip && nowClip.voice_id) || null })
           // RECAST (job #799, Watson for Tom under r-2026-10-29 / r-2026-11-02 "re-voicing a course with its new cast … just do it"):
           // a scene whose clips are in retired or uncast voices is re-voiced WHOLE in the course's CURRENT cast, at the speaker's
           // gender — target side: resolveVoice for target1 (f) / target2 (m), the very answer the door enforces for slots; known
