@@ -29,7 +29,7 @@ const words = (s) => normK(s).replace(/\.\.\./g, ' ').split(' ').filter((w) => w
 // a Sinhala word may carry a case/verb suffix in context (පොත → පොතට): prefix match
 const containsWords = (hay, needle) => { const H = words(hay); return words(needle).every((w) => H.some((h) => h.startsWith(w))) }
 const BAD = [[/ලවා/, 'ලවා causative'], [/ඕනෑකමින්/, 'ඕනෑකමින්'], [/ලෙයික/, 'ලෙයික (English "liked")'], [/ඕනේ\s*(කළ|කර|නොකළ)/, 'ඕනේ කළ ("want-did")'],
-  [/න්නේ\s+(ඕනේ|ඕනෑ)/, '-න්නේ focus + ඕනේ'], [/න්නයි(\s|$)/, '-න්නයි infinitive'], [/ෆෝකි/, 'ෆෝකි non-word'], [/කිව්ව(\s|$|[.?])/, 'bare කිව්ව'], [/ගොඩ(\s|$)/, 'ගොඩ for "a lot"'], [/පරාණ/, 'පරාණ']]
+  [/න්නේ\s+(ඕනේ|ඕනෑ)/, '-න්නේ focus + ඕනේ'], [/න්නයි(\s|$)/, '-න්නයි infinitive'], [/ෆෝකි/, 'ෆෝකි non-word'], [/කිව්ව(?!\s*දේ)(\s|$|[.?])/, 'bare කිව්ව'], [/ගොඩ(\s|$)/, 'ගොඩ for "a lot"'], [/පරාණ/, 'පරාණ']]
 
 function build(bandFile) {
   const all = seeds()
