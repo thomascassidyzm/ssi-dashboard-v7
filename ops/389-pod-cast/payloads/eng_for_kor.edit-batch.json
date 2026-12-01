@@ -1,0 +1,648 @@
+{
+ "ops": [
+  {
+   "op": "pod.cast.set",
+   "pod_slug": "pod-1-231",
+   "speakers": {
+    "Neighbour": {
+     "gender": "m",
+     "variants": [
+      "Neighbour",
+      "Neighbour (10:30 pm)",
+      "Neighbour (8 am)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Sarah": {
+     "gender": "f",
+     "variants": [
+      "Sarah"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Passenger": {
+     "gender": "m",
+     "variants": [
+      "Passenger"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Barista": {
+     "gender": "m",
+     "variants": [
+      "Barista",
+      "Barista (3 pm)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Friend": {
+     "gender": "m",
+     "variants": [
+      "Friend",
+      "Friend (7 pm)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "James": {
+     "gender": "m",
+     "variants": [
+      "James"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Anna": {
+     "gender": "f",
+     "variants": [
+      "Anna"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Narrator": {
+     "gender": "m",
+     "variants": [
+      "Narrator"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Barista": {
+     "gender": "f",
+     "variants": [
+      "Cafe Barista"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Cafe Customer 1": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Customer 2": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Customer 3": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 3"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Bartender": {
+     "gender": "m",
+     "variants": [
+      "Bartender"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Bar Customer 1": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Bar Customer 2": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Bar Customer 3": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 3"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Diner 1": {
+     "gender": "f",
+     "variants": [
+      "Diner 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Waiter": {
+     "gender": "m",
+     "variants": [
+      "Waiter"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Diner 2": {
+     "gender": "f",
+     "variants": [
+      "Diner 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Customer": {
+     "gender": "f",
+     "variants": [
+      "Customer"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Assistant": {
+     "gender": "m",
+     "variants": [
+      "Assistant"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Guest": {
+     "gender": "m",
+     "variants": [
+      "Guest"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Receptionist": {
+     "gender": "f",
+     "variants": [
+      "Receptionist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Pharmacist": {
+     "gender": "m",
+     "variants": [
+      "Pharmacist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Tourist": {
+     "gender": "f",
+     "variants": [
+      "Tourist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Local": {
+     "gender": "m",
+     "variants": [
+      "Local"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Driver": {
+     "gender": "f",
+     "variants": [
+      "Driver"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Learner": {
+     "gender": "f",
+     "variants": [
+      "Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Scene 16 Staff": {
+     "gender": "m",
+     "variants": [
+      "Scene 16 Staff"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Scene 17 Learner": {
+     "gender": "f",
+     "variants": [
+      "Scene 17 Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Staff": {
+     "gender": "m",
+     "variants": [
+      "Staff"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Scene 17 Interlocutor": {
+     "gender": "m",
+     "variants": [
+      "Scene 17 Interlocutor"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Scene 17 Narrator": {
+     "gender": "m",
+     "variants": [
+      "Scene 17 Narrator"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    },
+    "Interlocutor": {
+     "gender": "m",
+     "variants": [
+      "Interlocutor"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "e1717dc3-b87b-4720-aa7f-b6db290e0609",
+      "name": "Taehyun",
+      "provider": "cartesia"
+     }
+    },
+    "Scene 21 Narrator": {
+     "gender": "f",
+     "variants": [
+      "Scene 21 Narrator"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "YuJin",
+      "locale": "ko-KR",
+      "provider": "azure",
+      "voice_id": "ko-KR-YuJinNeural"
+     }
+    }
+   },
+   "relabels": [
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC16-S009",
+     "from": "Staff",
+     "to": "Scene 16 Staff"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC17-S001",
+     "from": "Learner",
+     "to": "Scene 17 Learner"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC17-S003",
+     "from": "Learner",
+     "to": "Scene 17 Learner"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC17-S006",
+     "from": "Learner",
+     "to": "Scene 17 Learner"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC17-S007",
+     "from": "Learner",
+     "to": "Scene 17 Learner"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC17-S008",
+     "from": "Learner",
+     "to": "Scene 17 Learner"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC17-S009",
+     "from": "Interlocutor",
+     "to": "Scene 17 Interlocutor"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC17-S010",
+     "from": "Learner",
+     "to": "Scene 17 Learner"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC17-S011",
+     "from": "Narrator",
+     "to": "Scene 17 Narrator"
+    },
+    {
+     "line_id": "eng_for_kor:pod-1-231:SC21-S014",
+     "from": "Narrator",
+     "to": "Scene 21 Narrator"
+    }
+   ],
+   "expect_current": {
+    "speakers": "44136fa355b3678a",
+    "lines": "dd4c56755e8b01a3",
+    "pod_cast": "74234e98afe7498f"
+   }
+  }
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "ops": [
+  {
+   "op": "pod.cast.set",
+   "pod_slug": "pod-1-231",
+   "speakers": {
+    "Neighbour": {
+     "gender": "m",
+     "variants": [
+      "Neighbour",
+      "Neighbour (10:30 pm)",
+      "Neighbour (8 am)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Sarah": {
+     "gender": "f",
+     "variants": [
+      "Sarah"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Passenger": {
+     "gender": "m",
+     "variants": [
+      "Passenger"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Barista": {
+     "gender": "m",
+     "variants": [
+      "Barista",
+      "Barista (3 pm)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Friend": {
+     "gender": "m",
+     "variants": [
+      "Friend",
+      "Friend (7 pm)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "James": {
+     "gender": "m",
+     "variants": [
+      "James"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Anna": {
+     "gender": "f",
+     "variants": [
+      "Anna"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Narrator": {
+     "gender": "m",
+     "variants": [
+      "Narrator"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Cafe Barista": {
+     "gender": "f",
+     "variants": [
+      "Cafe Barista"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Cafe Customer 1": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Cafe Customer 2": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Cafe Customer 3": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 3"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Bartender": {
+     "gender": "m",
+     "variants": [
+      "Bartender"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Bar Customer 1": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Bar Customer 2": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Bar Customer 3": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 3"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Diner 1": {
+     "gender": "f",
+     "variants": [
+      "Diner 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Waiter": {
+     "gender": "m",
+     "variants": [
+      "Waiter"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Diner 2": {
+     "gender": "f",
+     "variants": [
+      "Diner 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Customer": {
+     "gender": "f",
+     "variants": [
+      "Customer"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Assistant": {
+     "gender": "m",
+     "variants": [
+      "Assistant"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Guest": {
+     "gender": "m",
+     "variants": [
+      "Guest"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Receptionist": {
+     "gender": "f",
+     "variants": [
+      "Receptionist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Pharmacist": {
+     "gender": "m",
+     "variants": [
+      "Pharmacist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Tourist": {
+     "gender": "f",
+     "variants": [
+      "Tourist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Local": {
+     "gender": "m",
+     "variants": [
+      "Local"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Driver": {
+     "gender": "f",
+     "variants": [
+      "Driver"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Learner": {
+     "gender": "f",
+     "variants": [
+      "Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Staff": {
+     "gender": "m",
+     "variants": [
+      "Staff"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Scene 17 Interlocutor": {
+     "gender": "m",
+     "variants": [
+      "Scene 17 Interlocutor"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Scene 21 Learner": {
+     "gender": "f",
+     "variants": [
+      "Scene 21 Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    },
+    "Interlocutor": {
+     "gender": "m",
+     "variants": [
+      "Interlocutor"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "name": "Salma",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-SalmaNeural"
+     }
+    },
+    "Scene 21 Narrator": {
+     "gender": "f",
+     "variants": [
+      "Scene 21 Narrator"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "name": "Shakir",
+      "locale": "ar-EG",
+      "provider": "azure",
+      "voice_id": "ar-EG-ShakirNeural"
+     }
+    }
+   },
+   "relabels": [
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC17-S009",
+     "from": "Interlocutor",
+     "to": "Scene 17 Interlocutor"
+    },
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC21-S001",
+     "from": "Learner",
+     "to": "Scene 21 Learner"
+    },
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC21-S002",
+     "from": "Learner",
+     "to": "Scene 21 Learner"
+    },
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC21-S003",
+     "from": "Learner",
+     "to": "Scene 21 Learner"
+    },
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC21-S004",
+     "from": "Learner",
+     "to": "Scene 21 Learner"
+    },
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC21-S007",
+     "from": "Learner",
+     "to": "Scene 21 Learner"
+    },
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC21-S009",
+     "from": "Learner",
+     "to": "Scene 21 Learner"
+    },
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC21-S010",
+     "from": "Learner",
+     "to": "Scene 21 Learner"
+    },
+    {
+     "line_id": "eng_for_ara:pod-1-231:SC21-S014",
+     "from": "Narrator",
+     "to": "Scene 21 Narrator"
+    }
+   ],
+   "expect_current": {
+    "speakers": "44136fa355b3678a",
+    "lines": "252a9cbf4d7b25f6",
+    "pod_cast": "74234e98afe7498f"
+   }
+  }
+ ]
+}
