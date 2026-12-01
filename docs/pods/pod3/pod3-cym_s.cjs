@@ -195,7 +195,7 @@ module.exports = {
    "speaker": "Dafydd",
    "speaker_source": "David",
    "english": "No, I gave that up a while ago. I'd been there since I left college and I realised I was bored stiff. I retrained as an electrician, believe it or not.",
-   "welsh": "Na, rhoies i'r gorau i hwnna ychydig yn ôl. Ro'n i wedi bod 'na ers i fi adael y coleg, a sylweddoles i bo fi wedi diflasu'n dwll. Ailhyfforddes i fel trydanwr, cred ti neu beidio.",
+   "welsh": "Na, rhoies i'r gorau i hwnna ychydig yn ôl. Ro'n i wedi bod 'na ers i fi adael y coleg, a sylweddoles i bo fi wedi diflasu'n dwll. Es i ati i ddysgu bod yn drydanwr, cred ti neu beidio.",
    "note": "\"bored stiff\" given as \"wedi diflasu'n dwll\"; \"a while ago\" = \"ychydig yn ôl\" (your rule)."
   },
   {
@@ -206,7 +206,7 @@ module.exports = {
    "speaker": "Lowri",
    "speaker_source": "Laura",
    "english": "You're joking. You used to be hopeless at anything practical.",
-   "welsh": "Ti'n tynnu 'nghoes i. Ro't ti'n anobeithiol gydag unrhyw beth ymarferol.",
+   "welsh": "Ti'n tynnu 'nghoes i. Do't ti'n dda i ddim gydag unrhyw beth ymarferol.",
    "note": "\"You're joking\" given as \"Ti'n tynnu 'nghoes i\"."
   },
   {
@@ -259,7 +259,7 @@ module.exports = {
    "speaker_source": "David",
    "english": "Here you are. And Lowri, it really is good to see you.",
    "english_source": "Here you are. And Laura, it really is good to see you.",
-   "welsh": "Dyma ti. A Lowri, ma'n wirioneddol braf dy weld di."
+   "welsh": "Dyma ti. A Lowri, ma'n braf iawn dy weld di, wir."
   },
   {
    "id": "S2-01",
@@ -421,7 +421,7 @@ module.exports = {
    "speaker": "Huw",
    "speaker_source": "Sam",
    "english": "Don't. I did the weekly shop yesterday and it came to over a hundred pounds, and I honestly couldn't tell you what I bought.",
-   "welsh": "Paid â sôn. Wnes i'r siopa wythnosol ddoe a dda'th e i dros gan punt, a wir, allen i ddim gweud wrthot ti beth brynes i.",
+   "welsh": "Paid â sôn. Wnes i siopa'r wythnos ddoe a dda'th e i dros gan punt, a wir, allen i ddim gweud wrthot ti beth brynes i.",
    "note": "\"Don't.\" given as \"Paid â sôn\"."
   },
   {
@@ -790,7 +790,7 @@ module.exports = {
    "speaker": "Ifan",
    "speaker_source": "Ben",
    "english": "I don't think I could manage without the maps. I'd never find anything.",
-   "welsh": "Dw i ddim yn credu gallen i ymdopi heb y mapiau. Fydden i byth yn ffindo dim byd."
+   "welsh": "Dw i ddim yn credu gallen i fyw heb y mapiau. Fydden i byth yn ffindo dim byd."
   },
   {
    "id": "S5-13",
@@ -863,7 +863,7 @@ module.exports = {
    "speaker_source": "Maria",
    "english": "That's partly what brought it to a head. I got what I'd been working towards for five years, and within a month I knew it wasn't what I wanted.",
    "welsh": "Dyna, mewn ffordd, beth ddaeth â'r cwbwl i'r berw. Ges i beth o'n i wedi bod yn gweithio tuag ato fe ers pum mlynedd, ac o fewn mis o'n i'n gwbod nad dyna beth o'n i moyn.",
-   "note": "IDIOM: \"brought it to a head\" given as \"dod â'r cwbwl i'r berw\" (bring it all to the boil). The North draft uses \"y sbardun\" instead; either can go in either."
+   "note": "IDIOM: \"brought it to a head\" given as \"dod â'r cwbwl i'r berw\" (bring it all to the boil)."
   },
   {
    "id": "S6-05",
@@ -956,7 +956,7 @@ module.exports = {
    "speaker": "Owain",
    "speaker_source": "Owen",
    "english": "Well, for what it's worth, I think you'd be very good at it. I'd just sleep on it for another week before you do anything you can't undo.",
-   "welsh": "Wel, am beth mae e'n werth, dw i'n credu byddet ti'n dda iawn wrthi. Bydden i jesd yn rhoi wythnos arall i'r peth setlo cyn i ti neud dim byd na alli di ei ddadwneud.",
+   "welsh": "Wel, am beth mae e'n werth, dw i'n credu byddet ti'n dda iawn wrthi. Bydden i jesd yn rhoi wythnos arall i'r peth setlo cyn i ti neud dim byd na alli di ei droi'n ôl.",
    "note": "IDIOM: \"sleep on it\" given as \"rhoi wythnos arall i'r peth setlo\" (give it another week to settle)."
   },
   {
@@ -1183,7 +1183,7 @@ module.exports = {
    "speaker": "James",
    "speaker_source": "James",
    "english": "I only moved a couple of hundred miles, so I can hardly compare. Even so, the first time one of the children corrected my pronunciation, something shifted.",
-   "welsh": "Dim ond cwpwl o gannoedd o filltiroedd symudes i, felly alla i prin gymharu. Ond er hynny, y tro cynta i un o'r plant gywiro'n ynganiad i, newidiodd rhywbeth."
+   "welsh": "Dim ond cwpwl o gannoedd o filltiroedd symudes i, felly alla i prin gymharu. Ond er hynny, y tro cynta i un o'r plant 'y nghywiro i ar shwt i weud gair, newidiodd rhywbeth."
   },
   {
    "id": "S8-08",
@@ -1204,8 +1204,8 @@ module.exports = {
    "speaker": "James",
    "speaker_source": "James",
    "english": "It dawned on me that this would be their language in a way it will never quite be mine. I found that oddly moving, and a little sad as well.",
-   "welsh": "Gwawriodd arna i mai eu hiaith nhw fydde hon mewn ffordd na fydd hi byth yn hollol 'yn un i. Wnaeth hynny 'nghyffwrdd i mewn ffordd od, a 'ngwneud i bach yn drist hefyd.",
-   "note": "\"It dawned on me\" given as \"Gwawriodd arna i\"."
+   "welsh": "Sylweddoles i mai eu hiaith nhw fydde hon mewn ffordd na fydd hi byth yn hollol 'yn un i. Wnaeth hynny 'nghyffwrdd i mewn ffordd od, a 'ngwneud i bach yn drist hefyd.",
+   "note": "\"It dawned on me\" given as \"Sylweddoles i\"."
   },
   {
    "id": "S8-10",
@@ -1316,7 +1316,7 @@ module.exports = {
    "speaker": "Sioned",
    "speaker_source": "Sophie",
    "english": "No, it isn't. I told you about losing that job in confidence, and I hadn't even told my own parents.",
-   "welsh": "Nag yw. Wedes i wrthot ti am golli'r swydd 'na yn gyfrinachol, a do'n i ddim hyd yn oed wedi gweud wrth fy rhieni fy hunan."
+   "welsh": "Nag yw. Wedes i wrthot ti am golli'r swydd 'na a hynny'n gyfrinach, a do'n i ddim hyd yn oed wedi gweud wrth fy rhieni fy hunan."
   },
   {
    "id": "S9-07",
@@ -1337,7 +1337,7 @@ module.exports = {
    "speaker": "Sioned",
    "speaker_source": "Sophie",
    "english": "I never thought that. I think you were careless, which in some ways is harder to forgive.",
-   "welsh": "Feddylies i erioed 'ny. Dw i'n credu mai bod yn ddiofal o't ti, ac mewn rhai ffyrdd ma hynny'n anoddach ei faddau."
+   "welsh": "Feddylies i erioed 'ny. Dw i'n credu mai bod yn ddi-feddwl o't ti, ac mewn rhai ffyrdd ma hynny'n anoddach ei faddau."
   },
   {
    "id": "S9-09",
@@ -1429,7 +1429,7 @@ module.exports = {
    "speaker": "Iwan",
    "speaker_source": "Luke",
    "english": "It's been boarded up for as long as I can remember. Surely flats are better than a ruin.",
-   "welsh": "Ma hi wedi bod ar gau ers cyn co'. Siawns bod fflatiau'n well nag adfail.",
+   "welsh": "Ma hi wedi bod ar gau ers cyn co'. Siawns bod fflatiau'n well na hen le'n mynd â'i ben iddo.",
    "note": "\"boarded up for as long as I can remember\" given as \"ar gau ers cyn co'\"."
   },
   {
@@ -1500,7 +1500,7 @@ module.exports = {
    "speaker": "Mair",
    "speaker_source": "Margaret",
    "english": "I stayed. I'd like to claim it was out of loyalty, but mostly I never got round to leaving, and then one day I noticed I didn't want to.",
-   "welsh": "Arhoses i. Bydden i'n lico gweud mai teyrngarwch oedd e, ond a gweud y gwir, wnes i jesd byth fynd ati i adael, ac wedyn un diwrnod sylwes i nad o'n i moyn.",
+   "welsh": "Arhoses i. Bydden i'n lico gweud mai bod yn driw i'r lle oedd e, ond a gweud y gwir, wnes i jesd byth fynd ati i adael, ac wedyn un diwrnod sylwes i nad o'n i moyn.",
    "note": "\"never got round to leaving\" given as \"byth fynd ati i adael\"."
   },
   {
@@ -1511,7 +1511,7 @@ module.exports = {
    "speaker": "Iwan",
    "speaker_source": "Luke",
    "english": "I think about going, now and then. There's so little work here that isn't seasonal.",
-   "welsh": "Dw i'n meddwl am fynd, bob hyn a hyn. Prin bod 'na waith 'ma sy ddim yn dymhorol."
+   "welsh": "Dw i'n meddwl am fynd, bob hyn a hyn. Prin bod 'na waith 'ma heblaw am waith yr haf."
   },
   {
    "id": "S10-12",
