@@ -206,11 +206,17 @@ const chunk = (arr, n) => Array.from({ length: Math.ceil(arr.length / n) }, (_, 
     { draftLang: DRAFT_LANG_ARG, referenceLang: REFERENCE_LANG_ARG })
 
   // Only unapproved drafts. This is what makes a re-run cheap and idempotent:
-  // an approved line is never re-verified.
+  // an approved line is never re-verified — UNLESS its approval was given to other
+  // words (cs #382·AN): Popty's pod-line edit (PATCH /api/admin/pod-sentences/:id)
+  // changes the text and leaves the old approval behind, and pod-switchover.cjs
+  // (isUnapprovedDraft) rightly counts such a line as unapproved. Without this a
+  // fixed line could never be read again and would block its pod for good.
   const { rows: lines } = await db.query(
     `SELECT id, known_text, target_text, ${REFERENCE_COL} AS reference_text, ${DRAFT_COL} AS draft_text
        FROM listening_pod_sentences
-      WHERE pod_id = $1 AND target_text_draft AND target_text_approved_at IS NULL
+      WHERE pod_id = $1 AND target_text_draft
+        AND (target_text_approved_at IS NULL
+             OR btrim(coalesce(target_text_review->>'${DRAFT_COL}_at_check', '')) IS DISTINCT FROM btrim(coalesce(${DRAFT_COL}, '')))
       ORDER BY global_order` + (LIMIT ? ` LIMIT ${LIMIT}` : ''), [POD])
 
   if (!lines.length) {

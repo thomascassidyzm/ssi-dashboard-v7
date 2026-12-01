@@ -23,12 +23,32 @@
  * A stamp whose pid is gone counts for its quiet window only (the process that
  * held the in-flight count is dead, so the count means nothing). Every failure
  * to write is swallowed: the stamp must never break a render.
+ *
+ * THE GATE CLOSES AT DRAIN START (cs #433, 2026-12-01: a restart was held 65 min
+ * because /api/audio/render calls every 2-4 min never left a 5-min gap). The
+ * moment the deploy tick holds a restart it writes STAMP_DIR/draining.json and
+ * re-touches it every holding tick. While that file is fresh (DRAIN_FRESH_MS)
+ * the middleware refuses NEW work with 503 POPTY_RESTARTING + Retry-After —
+ * nothing rendered, nothing spent, so the same call is safe to repeat — and the
+ * reader stops waiting for a quiet window: only requests already in flight hold
+ * the restart. The tick clears the file after the restart, so work resumes on
+ * the new code; a tick that stops holding for any reason stops touching it and
+ * the gate reopens by itself. Holds (a recordist) never close the gate: they can
+ * last hours. Dry runs never count as work and are never refused.
+ *
+ * ONLY CALLS THAT RUN COUNT (2026-12-01, after 525e008): a dry run is read by each route's OWN default (some
+ * routes are dry unless dryRun:false or apply:true), and the quiet window opens only on a call that answered
+ * < 400 — a refused call (POPTY_RESTARTING, a cap, no identity) rendered and spent nothing.
  */
 const fs = require('fs');
 const path = require('path');
 
 const STAMP_DIR = process.env.POPTY_WORK_STAMP_DIR || '/home/tomcassidy/.local/state/popty-work';
 const QUIET_MS = Number(process.env.POPTY_DRAIN_QUIET_MS) || 5 * 60 * 1000;
+const DRAIN_FILE = 'draining.json';
+const DRAIN_FRESH_MS = 5 * 60 * 1000;   // > two 2-min ticks: a tick that stops holding reopens the gate within this
+const DRAIN_SETTLE_MS = 30 * 1000;      // gate shut this long before the quiet window is waived
+const RETRY_AFTER_S = 120;
 
 // Routes whose interruption loses work: the one audio door, regenerations, and the content edit/apply doors.
 const WORK_ROUTE = [
@@ -37,8 +57,40 @@ const WORK_ROUTE = [
   /^\/api\/admin\/course-edit\/[^/]+\/edit-batch$/,
 ];
 
-function isWorkRequest (method, urlPath) {
-  return method === 'POST' && WORK_ROUTE.some((re) => re.test(urlPath));
+// Routes that are a DRY RUN unless the caller opts in (their own defaults, production-api.cjs): the stamp must read
+// a call exactly as the route will, or a default dry run holds a restart (cs #433 follow-up, 2026-12-01).
+const DRY_UNLESS_FALSE = [/^\/api\/audio\/(regenerate-role|regenerate-presentations|reuse-apply)(\/|$)/];   // dryRun defaults true
+const DRY_UNLESS_APPLY = [/\/edit-batch$/];                                                                    // runs only with apply: true
+const DRY_ONLY_IF_TRUE = [/^\/api\/production\/[^/]+\/edit$/];                                                // apply: dryRun !== true
+
+/** True when the route itself will treat this call as a dry run (renders, writes and spends nothing). */
+function isDryRun (urlPath, body) {
+  const b = body || {};
+  if (DRY_UNLESS_FALSE.some((re) => re.test(urlPath))) return b.dryRun !== false;
+  if (DRY_UNLESS_APPLY.some((re) => re.test(urlPath))) return b.apply !== true;
+  if (DRY_ONLY_IF_TRUE.some((re) => re.test(urlPath))) return b.dryRun === true;
+  return !!b.dryRun;   // /api/audio/render and the rest read !!req.body.dryRun
+}
+
+function isWorkRequest (method, urlPath, body) {
+  if (method !== 'POST' || !WORK_ROUTE.some((re) => re.test(urlPath))) return false;
+  return !isDryRun(urlPath, body);   // a dry run renders and spends nothing: cutting it loses nothing
+}
+
+/** {since, sha} while the deploy tick is holding a restart and keeping the file fresh; else null. */
+function readDraining ({ dir = STAMP_DIR, now = Date.now() } = {}) {
+  const file = path.join(dir, DRAIN_FILE);
+  try {
+    if (now - fs.statSync(file).mtimeMs > DRAIN_FRESH_MS) return null;
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch { return null; }
+}
+function markDraining ({ dir = STAMP_DIR, sha = null, now = Date.now() } = {}) {
+  const cur = readDraining({ dir, now });
+  writeJson(path.join(dir, DRAIN_FILE), { since: (cur && cur.since) || new Date(now).toISOString(), sha });
+}
+function clearDraining ({ dir = STAMP_DIR } = {}) {
+  try { fs.unlinkSync(path.join(dir, DRAIN_FILE)); } catch { /* not draining */ }
 }
 
 function writeJson (file, obj) {
@@ -51,14 +103,27 @@ function writeJson (file, obj) {
 /** Express middleware for unit `unit`. */
 function middleware (unit, { dir = STAMP_DIR } = {}) {
   const file = path.join(dir, `${unit}.json`);
-  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastRoute: null };
+  // lastWorkEnd: the end of the last call that RAN (answered < 400). Only it opens the quiet window: a call the
+  // route refused (rate cap, spend cap, no identity, bad body) did nothing, so it must not hold a restart.
+  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastWorkEnd: null, lastRoute: null, lastWho: null };
   const save = () => { try { writeJson(file, state); } catch { /* never break a request over a stamp */ } };
   return (req, res, next) => {
     const p = (req.originalUrl || req.url || '').split('?')[0];
-    if (!isWorkRequest(req.method, p)) return next();
-    state.inFlight++; state.lastStart = new Date().toISOString(); state.lastRoute = p; save();
+    if (!isWorkRequest(req.method, p, req.body)) return next();
+    const draining = readDraining({ dir });
+    if (draining) {
+      res.set('Retry-After', String(RETRY_AFTER_S));
+      return res.status(503).json({ ok: false, code: 'POPTY_RESTARTING', retryAfterS: RETRY_AFTER_S, error: `Popty is restarting for a deploy (draining since ${draining.since}). Nothing was rendered, applied or spent: send this same call again in about ${Math.round(RETRY_AFTER_S / 60)} min.` });
+    }
+    const who = req.headers && (req.headers['x-agent-id'] || req.headers['x-service-name']);
+    state.inFlight++; state.lastStart = new Date().toISOString(); state.lastRoute = p; state.lastWho = who ? String(who).slice(0, 80) : null; save();
     let done = false;
-    const end = () => { if (done) return; done = true; state.inFlight = Math.max(0, state.inFlight - 1); state.lastEnd = new Date().toISOString(); save(); };
+    const end = () => {
+      if (done) return; done = true;
+      state.inFlight = Math.max(0, state.inFlight - 1); state.lastEnd = new Date().toISOString();
+      if (res.statusCode < 400) state.lastWorkEnd = state.lastEnd;
+      save();
+    };
     res.on('finish', end); res.on('close', end);
     next();
   };
@@ -72,22 +137,29 @@ function pidAlive (pid) {
  * {busy, reasons[]} — pure given its injected readers, so a test can hold it still.
  * stamps: [{unit, pid, inFlight, lastStart, lastEnd, lastRoute}]; holds: [{name, reason, until, unit}].
  */
-function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = pidAlive, unitActive = () => false }) {
+function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = pidAlive, unitActive = () => false, draining = null }) {
   const reasons = [];
+  let holdActive = false;
+  // Gate shut long enough that nothing admitted before it can still be on its way in: only in-flight work counts.
+  const gateShut = !!(draining && draining.since && now - (Date.parse(draining.since) || now) >= DRAIN_SETTLE_MS);
   for (const s of stamps) {
     const live = s.pid && alive(s.pid);
-    if (live && s.inFlight > 0) { reasons.push(`${s.unit}: ${s.inFlight} render/apply request(s) in flight (${s.lastRoute})`); continue; }
+    const by = s.lastWho ? ` by ${s.lastWho}` : '';
+    if (live && s.inFlight > 0) { reasons.push(`${s.unit}: ${s.inFlight} render/apply request(s) in flight (${s.lastRoute}${by})`); continue; }
+    if (gateShut) continue;
     const ts = (v) => (v ? Date.parse(v) || 0 : 0);
-    const last = Math.max(ts(s.lastEnd), ts(s.lastStart));
-    if (last && now - last < quietMs) reasons.push(`${s.unit}: render/apply call ${Math.round((now - last) / 1000)} s ago (${s.lastRoute}); quiet after ${Math.round(quietMs / 60000)} min`);
+    // A stamp written by this code carries lastWorkEnd (null until a call has run); an older process's stamp does not.
+    const last = 'lastWorkEnd' in s ? ts(s.lastWorkEnd) : Math.max(ts(s.lastEnd), ts(s.lastStart));
+    if (last && now - last < quietMs) reasons.push(`${s.unit}: render/apply call ${Math.round((now - last) / 1000)} s ago (${s.lastRoute}${by}); quiet after ${Math.round(quietMs / 60000)} min`);
   }
   for (const h of holds) {
     const until = h.until ? Date.parse(h.until) || 0 : 0;
     if (until && until <= now) continue;
     if (h.unit && !unitActive(h.unit)) continue;
+    holdActive = true;
     reasons.push(`hold "${h.name}": ${h.reason || 'no reason given'}${h.unit ? ` (while ${h.unit} runs)` : ''}${until ? ` until ${new Date(until).toISOString()}` : ''}`);
   }
-  return { busy: reasons.length > 0, reasons };
+  return { busy: reasons.length > 0, reasons, holdActive, gateShut };
 }
 
 function readDirJson (dir) {
@@ -100,9 +172,9 @@ function readDirJson (dir) {
 
 /** Live read of the stamp dir. `unitActive(unit)` is supplied by the caller (it knows systemctl scope). */
 function drainState ({ dir = STAMP_DIR, now = Date.now(), quietMs = QUIET_MS, unitActive } = {}) {
-  const stamps = readDirJson(dir).map((s) => ({ unit: s.name, ...s }));
+  const stamps = readDirJson(dir).filter((s) => s.name !== 'draining').map((s) => ({ unit: s.name, ...s }));
   const holds = readDirJson(path.join(dir, 'holds'));
-  return judge({ stamps, holds, now, quietMs, unitActive });
+  return judge({ stamps, holds, now, quietMs, unitActive, draining: readDraining({ dir, now }) });
 }
 
-module.exports = { middleware, drainState, judge, isWorkRequest, writeJson, STAMP_DIR, QUIET_MS, WORK_ROUTE };
+module.exports = { middleware, drainState, judge, isWorkRequest, isDryRun, writeJson, readDraining, markDraining, clearDraining, STAMP_DIR, QUIET_MS, WORK_ROUTE, RETRY_AFTER_S };

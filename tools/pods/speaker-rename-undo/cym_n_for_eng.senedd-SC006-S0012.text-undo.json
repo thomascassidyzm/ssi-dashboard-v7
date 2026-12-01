@@ -1,0 +1,17 @@
+{
+  "course_code": "cym_n_for_eng",
+  "event_id": "9c652f25-fad5-4d65-8a30-edfe22bc82ad",
+  "actor": "cs-370-pod-speaker-rename",
+  "created_at": "2026-12-01T18:21:10.263Z",
+  "how_to_undo": "POST /api/production/cym_n_for_eng/edit-batch {\"undo_file\":\"2026-12-01T18-21-10-262Z-9c652f25-fad5-4d65-8a30-edfe22bc82ad.json\",\"apply\":true}",
+  "undo_ops": [
+    {
+      "op": "pod.line.text",
+      "line_id": "cym_n_for_eng:senedd-s4c-steve:SC006-S0012",
+      "set": {
+        "target_text": "Mae'r sesiwn yma wedi ei aildrefnu ers 14 Rhagfyr y llynedd yn dilyn salwch annisgwyl ac anffodus y cyn brif weithredwr, Sian Doyle.",
+        "known_text": "This session has been rearranged from 14 December last year following the unexpected and unfortunate illness of the former chief executive, Sian Doyle."
+      }
+    }
+  ]
+}

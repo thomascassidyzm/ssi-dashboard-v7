@@ -58,6 +58,22 @@
  *
  *   node tools/pods/repair-residual-inherited-split-slots.cjs --all
  *   node tools/pods/repair-residual-inherited-split-slots.cjs --course=ita_for_eng --apply
+ *   node tools/pods/repair-residual-inherited-split-slots.cjs --pod=pol_for_eng:unrecorded
+ *
+ * A STAGED POD (cs #443, 2026-12-01). pod-switchover.cjs refuses a staged pod whose split
+ * slots are byte-identical to the live pod-1's same (scene, sentence) slot under changed text,
+ * and it used to tell the operator to run repair-split-array-inheritance.cjs, whose TEXT test
+ * passes exactly that residue: it read "0 rows needing repair" on the staged *_for_eng Pod 1
+ * 231 pods while the switchover counted 37 slots. --pod=<course>:<slug> runs THIS tool, the
+ * same detector the switchover uses, on a non-live pod. Its ancestors are every other pod of
+ * the course, the live pod-1 first, so a slot carried from the pod being retired is found and
+ * a re-point candidate can come from it. The progress gate counts only split keys of the
+ * named pod's own rows (a staged pod nobody plays has none), as #382·AN did for the other tool.
+ *
+ * @db-live-write: --apply re-points or nulls inherited split arrays on the named pod's rows,
+ *   each write drift-checked in its predicate, snapshotted to the evidence log first (reversible
+ *   from it), one content_edit_events row naming this tool. Never renders, never deletes a clip.
+ *   DATABASE_URL from the environment first (agent-db), so a copy-pointed dry run reads the copy.
  */
 'use strict'
 
@@ -189,13 +205,16 @@ function replacementRefusal (ids, field, row, clips, speakers) {
  * @param {object} o.speakers           the live pod's cast map
  * @returns {{plan:Array, measured:object, wholeTurnFailures:string[], badRows:string[]}}
  */
-function planPod ({ rows, ancestorRowSets, clips, speakers }) {
+function planPod ({ rows, ancestorRowSets, findFromRowSets, clips, speakers }) {
   const { badRows, failures: wholeTurnFailures } = verifyWholeTurn(rows, clips, speakers)
 
   // Union the findings across every retired pod of this course: inheritance may
   // have come through more than one hop (retired-<date> → pod-1-retired-<date> → pod-1).
+  // A STAGED pod is judged against the live pod-1 alone (findFromRowSets), which is
+  // exactly the comparison pod-switchover.cjs makes, so the two counts cannot differ;
+  // re-point candidates still come from every ancestor.
   const findings = new Map()
-  for (const old of ancestorRowSets || []) {
+  for (const old of findFromRowSets || ancestorRowSets || []) {
     for (const f of findInheritedSplitAudio(old, rows)) {
       findings.set(`${f.id}|${f.field}`, f)
     }
@@ -285,26 +304,23 @@ module.exports = {
 if (require.main === module) main().catch((e) => { console.error('FAILED:', e.message); process.exit(1) })
 
 async function main () {
-  const { Client } = require('pg')
-  const REPO = path.resolve(__dirname, '../..')
+  const { connect } = require('../../services/shared/agent-db.cjs')
+  const { evidencePath } = require('../lib/evidence-path.cjs')
   const APPLY = process.argv.includes('--apply')
   const arg = (n) => {
     const a = process.argv.find((x) => x.startsWith(`--${n}=`))
     return a ? a.split('=').slice(1).join('=') : null
   }
   const ONE = arg('course')
+  const POD = arg('pod')
   const ALL = process.argv.includes('--all')
-  if (!ONE && !ALL) {
-    console.error('usage: repair-residual-inherited-split-slots.cjs (--all | --course=<code>) [--apply]')
+  if (!ONE && !ALL && !POD) {
+    console.error('usage: repair-residual-inherited-split-slots.cjs (--all | --course=<code> | --pod=<course>:<slug>) [--apply]')
     process.exit(2)
   }
 
-  const envText = fs.readFileSync(path.join(REPO, '.env.psql'), 'utf8')
-  const DATABASE_URL = (envText.match(/DATABASE_URL\s*=\s*"?([^"\n]+)"?/) || [])[1]
-  if (!DATABASE_URL) throw new Error('no DATABASE_URL in .env.psql')
-
-  const db = new Client({ connectionString: DATABASE_URL, ssl: { rejectUnauthorized: false } })
-  await db.connect()
+  // agent-db: DATABASE_URL from the environment first (a QA copy speaks no SSL), else .env.psql.
+  const db = await connect()
 
   const SELECT = `select id, pod_id, scene_number, sentence_number, global_order, speaker,
                          target_text, known_text, target_audio_id, known_audio_id,
@@ -312,12 +328,14 @@ async function main () {
                     from listening_pod_sentences where pod_id = $1
                    order by global_order, scene_number, sentence_number`
 
-  const pods = (await db.query(
-    `select id, course_code, visibility, speakers, created_at from listening_pods
-      where id like '%:pod-1' and visibility = 'live'
-        ${ONE ? 'and course_code = $1' : ''}
-      order by course_code`, ONE ? [ONE] : [])).rows
-  if (!pods.length) throw new Error('no live pod-1 found for that selection')
+  const pods = POD
+    ? (await db.query('select id, course_code, visibility, speakers, created_at from listening_pods where id = $1', [POD])).rows
+    : (await db.query(
+      `select id, course_code, visibility, speakers, created_at from listening_pods
+        where id like '%:pod-1' and visibility = 'live'
+          ${ONE ? 'and course_code = $1' : ''}
+        order by course_code`, ONE ? [ONE] : [])).rows
+  if (!pods.length) throw new Error(POD ? `no such pod: ${POD}` : 'no live pod-1 found for that selection')
 
   const stamp = new Date().toISOString().slice(0, 10)
   const summary = []
@@ -326,9 +344,15 @@ async function main () {
     const course = pod.course_code
     const rows = (await db.query(SELECT, [pod.id])).rows
 
-    const ancestors = (await db.query(
-      `select id from listening_pods where course_code = $1 and id <> $2 and visibility <> 'live'
-        order by created_at`, [course, pod.id])).rows
+    // A live pod's ancestors are the retired pods. A NAMED (staged) pod's are every other pod
+    // of the course, the live pod-1 first: that is the pod the switchover compares it with.
+    const ancestors = POD
+      ? (await db.query(
+        `select id from listening_pods where course_code = $1 and id <> $2
+          order by (id = $3) desc, created_at`, [course, pod.id, `${course}:pod-1`])).rows
+      : (await db.query(
+        `select id from listening_pods where course_code = $1 and id <> $2 and visibility <> 'live'
+          order by created_at`, [course, pod.id])).rows
     const ancestorRowSets = []
     for (const a of ancestors) ancestorRowSets.push((await db.query(SELECT, [a.id])).rows)
 
@@ -353,12 +377,19 @@ async function main () {
 
     const { plan, measured, held, wholeTurnFailures, badRows } = planPod({
       rows, ancestorRowSets, clips, speakers: pod.speakers,
+      findFromRowSets: POD && ancestors[0] && ancestors[0].id === `${course}:pod-1` ? [ancestorRowSets[0]] : null,
     })
 
     // GATE 1 — progress safety, per course.
-    const splitKeyed = Number((await db.query(
-      "select count(*) n from learner_pod_state where course_code = $1 and sentence_id like '%:s%'",
-      [course])).rows[0].n)
+    // A named pod counts only its OWN rows' split keys (`<row.id>:s<k>`): learners on the live
+    // pod-1 are not on a staged pod's rows, so nulling a staged slot cannot orphan them.
+    const splitKeyed = POD
+      ? Number((await db.query(
+        'select count(*) n from learner_pod_state where course_code = $1 and sentence_id like any($2::text[])',
+        [course, rows.map((r) => `${r.id}:s%`)])).rows[0].n)
+      : Number((await db.query(
+        "select count(*) n from learner_pod_state where course_code = $1 and sentence_id like '%:s%'",
+        [course])).rows[0].n)
 
     const slotCount = plan.reduce((n, p) => n + p.slots.length, 0)
     const repoints = plan.flatMap((p) => p.slots).filter((s) => s.action === 're-point').length
@@ -400,6 +431,15 @@ async function main () {
             written++
           }
         }
+        const { serviceIdentity } = require('../../services/shared/editor-identity.cjs')
+        const SURFACE = 'tools/pods/repair-residual-inherited-split-slots.cjs'
+        const identity = serviceIdentity(SURFACE, { role: 'content-editor' })
+        await db.query(
+          `INSERT INTO content_edit_events (course_code, surface, operation, actor_kind, actor_id, actor_label, actor_verified, actor_role, scope, detail)
+           VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
+          [course, SURFACE, 'pod-split-array-residual-repair', identity.kind, String(identity.id), String(identity.label),
+            identity.verified, identity.role, { pod_id: pod.id, line_ids: plan.map((p) => p.id) },
+            { slots: written, repoints, nulls, job: process.env.CS_JOB_LABEL || null }])
         await db.query('COMMIT')
       } catch (e) {
         await db.query('ROLLBACK')
@@ -408,8 +448,8 @@ async function main () {
       console.log(`    APPLIED — ${written} slot(s) written`)
     }
 
-    const logPath = path.join(REPO, 'docs/pods',
-      `${course}-residual-inherited-slots-${stamp}-${APPLY && !stopped ? 'applied' : 'dryrun'}-log.json`)
+    const logPath = evidencePath(
+      `docs/pods/${pod.id.replace(/[^a-z0-9]+/gi, '-')}-residual-inherited-slots-${stamp}-${APPLY && !stopped ? 'applied' : 'dryrun'}-log.json`)
     fs.writeFileSync(logPath, JSON.stringify({
       pod: pod.id,
       course,

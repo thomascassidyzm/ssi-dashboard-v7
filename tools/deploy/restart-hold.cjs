@@ -18,7 +18,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { STAMP_DIR, drainState, writeJson } = require('../../services/shared/work-stamp.cjs');
+const { STAMP_DIR, drainState, writeJson, readDraining } = require('../../services/shared/work-stamp.cjs');
 
 const DIR = process.env.POPTY_WORK_STAMP_DIR || STAMP_DIR;
 const REQ_DIR = path.join(DIR, 'requests');
@@ -78,6 +78,8 @@ function main (argv) {
   if (cmd === 'status') {
     const d = drainState({ dir: DIR, unitActive });
     console.log(d.busy ? `BUSY — restarts wait:\n  ${d.reasons.join('\n  ')}` : 'QUIET — a restart would run on the next tick');
+    const dr = readDraining({ dir: DIR });
+    if (dr) console.log(`DRAINING since ${dr.since} for ${String(dr.sha || '?').slice(0, 9)}: new render/apply calls get 503 POPTY_RESTARTING; only in-flight work holds the restart`);
     const reqs = readAll(REQ_DIR);
     console.log(reqs.length ? `${reqs.length} restart request(s) pending:\n  ${reqs.map((r) => `${r.at} ${r.by}: ${r.units.join('+')}${r.now ? ' NOW' : ''} — ${r.why}`).join('\n  ')}` : 'no restart requests pending');
     return 0;

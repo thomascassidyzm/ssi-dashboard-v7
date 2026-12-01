@@ -2917,7 +2917,12 @@ async function withPhraseBatch(db, recordist, queue, { includeRecorded = false, 
     const mine = recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])
     if (!mine.length) return queue
     const keys = recordedKeys || await recordedTextKeys(db, recordist)
-    const isRec = (l) => phraseLineRecorded(l, keys, recordist.spellings)
+    // A NAMED RE-QUEUE GRANT on the clip a copy's slot holds, for THIS reader, re-opens the phrase
+    // line exactly as it re-opens a seed or LEGO line (cs #896·AK). Written by the reader's own take
+    // review (take-review.cjs, cs #445): the old take keeps serving until the new one swaps into the
+    // same row (script-take-filing.cjs), and retireRequeueGrants then clears the grant.
+    const granted = await phraseGrantedClips(db, recordist)
+    const isRec = (l) => phraseLineRecorded(l, keys, recordist.spellings) && !l.copies.some((c) => c.clipId && granted.has(c.clipId))
     const primary = primaryPhraseCourse(mine)
     const { lines, summary } = phraseQueue.servePhraseBatch(mine, isRec, plan.batchCounts)
     // Every batch, counted, for the booth's home screen (job #347). Serves nothing.
@@ -4615,6 +4620,21 @@ async function linkLegoSlotsByWords({ db, recordist, role, text, audioId, inCour
   return out
 }
 
+/**
+ * Every clip of this reader's own voice whose want carries a re-queue grant for them (cs #445). Small:
+ * a grant is a deliberate act, so the read is language + voice + want-present, never the whole library.
+ */
+async function phraseGrantedClips(db, recordist) {
+  const { data, error } = await db.from('course_audio').select('id, rerecord_wanted')
+    .eq('language', recordist.language).in('voice_id', recordist.spellings)
+    .not('rerecord_wanted', 'is', null).limit(10000)
+  if (error) throw new Error(`re-queue grant read failed: ${error.message}`)
+  return new Set((data || []).filter((r) => {
+    const g = requeueGrant(r.rerecord_wanted)
+    return !!g && recordist.spellings.includes(g.voiceId)
+  }).map((r) => r.id))
+}
+
 /** The clip ids among `ids` whose want carries a re-queue grant (requeueGrant) for this reader. */
 async function clipsGrantedTo(db, ids, recordist) {
   const want = [...new Set((ids || []).filter(Boolean).map(String))]
@@ -4807,6 +4827,7 @@ async function clearRerecordWants({ db, recordist, text, sentenceId = null, keep
 }
 
 module.exports = {
+  requeueGrant,
   // Exported for the wire-shape test (recordist-queue-scene-wire.test.cjs).
   finishQueue,
   peekPhrasePlan,

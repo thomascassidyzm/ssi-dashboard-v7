@@ -5,8 +5,8 @@
 #   1. waits for the 22:05/22:10 night writers (item4-358, 868-night) to finish, then for <=2 other DB jobs, Popty's load gate
 #      governed and not red, and box load < 16 — bounded: if it cannot start by 03:00 UTC (the QA copy is rebuilt at 03:30)
 #      it skips the night and Kai's room is told why;
-#   2. scans the next 3 queue courses on the nightly QA copy (tools/nightly-course-scan/scan.cjs: local reads only, never live);
-#   3. dispatches ONE night worker (parent Kai's room, kind judgement) to hand-check and publish the tables; it advances the queue;
+#   2. scans the next per_night queue courses (queue.json, 3; per_night_override by UTC date) on the nightly QA copy (tools/nightly-course-scan/scan.cjs: local reads only, never live);
+#   3. dispatches one night worker per 3 courses (parent Kai's room, kind judgement) to hand-check and publish the tables; it advances the queue;
 #   4. queue empty -> tells Kai's room and disables its own timer.
 # Any non-zero exit fires OnFailure (cs-long-keep-nightly-course-scan-fail.service), which tells Kai's room too.
 set -u
@@ -54,7 +54,11 @@ if [ -z "$GATE_TODO" ] && [ ! -e "$D/CONTINUE" ]; then
   echo "paused after the gating courses ($GATE): all published, no CONTINUE (Kai's gate). touch $D/CONTINUE to resume"; exit 0
 fi
 if [ -n "$GATE_TODO" ]; then COURSES="$GATE_TODO"
-else COURSES=$(node tools/nightly-course-scan/scan.cjs --next 3) || exit 1; fi
+else
+  # cs #450: courses per night = queue.json per_night_override[<UTC date the run starts>] else per_night (3). Kai 1 Dec: 6 on 1 Dec only.
+  PER=$(node -p "const Q=require('./ops/nightly-course-scan/queue.json');(Q.per_night_override||{})['$(date -u +%F)']||Q.per_night||3") || exit 1
+  echo "per night tonight: $PER"
+  COURSES=$(node tools/nightly-course-scan/scan.cjs --next "$PER") || exit 1; fi
 if [ -z "$COURSES" ]; then
   notice "[nightly course scan] the queue is finished: every course in ops/nightly-course-scan/queue.json has a published table. Timer disabled."
   systemctl --user disable --now cs-long-keep-nightly-course-scan.timer; exit 0
@@ -73,5 +77,10 @@ for c in $COURSES; do
   nice -n 10 node tools/nightly-course-scan/scan.cjs "$c" || { notice "[nightly course scan] FAILED scanning $c"; exit 1; }
 done
 NIGHT="night $(TZ=Europe/London date +%a\ %-d\ %b)"
-node ops/nightly-course-scan/dispatch.cjs worker "$NIGHT" $COURSES || exit 1
+# cs #450: one night worker per 3 courses (its brief budgets 30-45 min for 3), so a 6-course night gets two workers
+set -- $COURSES; PARTS=$(( ($# + 2) / 3 )); P=1
+while [ $# -gt 0 ]; do
+  CH="$1 ${2:-} ${3:-}"; shift $(( $# < 3 ? $# : 3 ))
+  SCAN_PART="$P/$PARTS" node ops/nightly-course-scan/dispatch.cjs worker "$NIGHT" $CH || exit 1; P=$((P+1))
+done
 echo "=== end $(date -u +%FT%TZ)"

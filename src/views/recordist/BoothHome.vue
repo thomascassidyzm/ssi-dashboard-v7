@@ -41,6 +41,7 @@
     <section v-else>
       <h1 class="bh-h1">Hello {{ displayName }}</h1>
       <p class="bh-sub">Pick what you want to record. Everything is saved as you go.</p>
+      <p v-if="reviewLink" class="bh-sub"><router-link :to="reviewLink" data-test="take-review-link">▶ Review my takes — play them back and flag any to redo</router-link></p>
 
       <div class="bh-cols">
         <div class="bh-main">
@@ -155,6 +156,7 @@
 
 <script setup>
 import { computed, ref, onMounted, onBeforeUnmount } from 'vue'
+import { useRoute } from 'vue-router'
 import BoothTicks from './BoothTicks.vue'
 import BoothTeamStats from './BoothTeamStats.vue'
 import { homeLayout, batchOpenable, trackLocked, shownBatches, isStartedPod } from './booth-home.js'
@@ -172,6 +174,16 @@ const props = defineProps({
   pinStartedPod: { type: Boolean, default: false },
 })
 defineEmits(['open', 'card', 'home', 'tick'])
+
+// TAKE REVIEW (cs #445): the courses whose readers get the review page, by the voice id's language
+// suffix. Frisian first (Auke, 1 Dec 2026); add a course here to offer it to its readers.
+const TAKE_REVIEW_COURSE = { fry: 'fry_for_eng' }
+const route = useRoute() || { params: {}, query: {} }
+const reviewLink = computed(() => {
+  const v = String(route.params.voiceId || '')
+  const course = TAKE_REVIEW_COURSE[v.split('_').pop()]
+  return course ? { path: `/r/${encodeURIComponent(v)}/review`, query: { course, ...(route.query.k ? { k: route.query.k } : {}) } } : null
+})
 
 const n = (x) => Number(x || 0).toLocaleString('en-GB')
 const pct = (x) => `${x.total ? Math.max(Math.round(100 * x.recorded / x.total), x.recorded ? 1 : 0) : 0}%`
