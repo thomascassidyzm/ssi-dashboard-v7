@@ -1,0 +1,4281 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "e9064018-fb63-432c-af62-4ea3dcfe59f8",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0184L03U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0184L03U02",
+    "seed_number": 184,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我在办公室，这很好。",
+    "target_text": "sono in ufficio e questo è molto bene",
+    "known_audio_id": "91bf3ccf-8d69-4e03-ab86-312d56a4bc93",
+    "target1_audio_id": "93d5bc4e-a4c6-4d5c-94b2-83ac659ecd8b",
+    "target2_audio_id": "ba9d7a2e-e67b-4350-b00f-dd0a7e3c647b",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0185L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0185L01U02",
+    "seed_number": 185,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "你留下了她们，这很好。",
+    "target_text": "le hai lasciate e questo è molto bene",
+    "known_audio_id": "18fb5334-60ab-487d-88db-5303a83508ef",
+    "target1_audio_id": "df029fbc-2dbd-459b-bf73-cd2c780beb2d",
+    "target2_audio_id": "e82985bc-2da5-45fe-a707-3e168f631089",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0186L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0186L01U02",
+    "seed_number": 186,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "一些不一样的，这很好。",
+    "target_text": "qualcosa di diverso e questo è molto bene",
+    "known_audio_id": "8dec6c4e-4e17-40d5-8ae8-dcf2b928d002",
+    "target1_audio_id": "915c7aea-4a96-4a6e-a9b5-b3e2ab52703d",
+    "target2_audio_id": "2a764022-44f5-4898-b6ae-b19a7b92a12c",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0187L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0187L01U02",
+    "seed_number": 187,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "到目前为止，这很好。",
+    "target_text": "finora e questo è molto bene",
+    "known_audio_id": "66476805-7e77-4d11-be41-f382520702bb",
+    "target1_audio_id": "94049561-e5b2-4103-8dca-c0292011de90",
+    "target2_audio_id": "b78ea694-b899-4497-ba91-a2c9a690565a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0190L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0190L01U01",
+    "seed_number": 190,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "一些，这很好。",
+    "target_text": "alcune cose e questo è molto bene",
+    "known_audio_id": "beb84a23-8579-4fae-a5db-74f776b0c9a2",
+    "target1_audio_id": "850e989c-3292-4be4-a4b6-c617586a7bcb",
+    "target2_audio_id": "d3112300-d16b-4da8-9ef2-d439d9a13016",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0190L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0190L02U02",
+    "seed_number": 190,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "几个提问，这很好。",
+    "target_text": "domande e questo è molto bene",
+    "known_audio_id": "9a34c0ee-e9bf-4b24-b2ec-94cd6832d289",
+    "target1_audio_id": "b186ce06-1383-4708-ae0c-524de04c033f",
+    "target2_audio_id": "4686b6cb-6b8c-4afd-a007-0b4286da04c8",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0191L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0191L01U02",
+    "seed_number": 191,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "一点都不，这很好。",
+    "target_text": "affatto e questo è molto bene",
+    "known_audio_id": "b67b7989-1aae-493b-b95b-12fdbb7a158e",
+    "target1_audio_id": "adcce65f-39e6-46c1-97b3-69f2ed84e668",
+    "target2_audio_id": "95d90918-410d-44c7-baee-4bccb939e01a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0192L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0192L01U02",
+    "seed_number": 192,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "忙，这很好。",
+    "target_text": "occupato e questo è molto bene",
+    "known_audio_id": "1b39172b-ff49-4f0a-9cb7-a961f3c02b4b",
+    "target1_audio_id": "3c7a5634-6a44-40fe-b9f0-418b98e5ada1",
+    "target2_audio_id": "f5792ba0-5ae2-4ebd-b9ae-78a5feb5ab61",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0193L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0193L01U02",
+    "seed_number": 193,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "太忙了，这很好。",
+    "target_text": "troppo occupato e questo è molto bene",
+    "known_audio_id": "1fb16450-7d7f-4fbe-a1c2-26fd58d72798",
+    "target1_audio_id": "3e68cca9-d9ec-4e4d-be27-508328f15d4d",
+    "target2_audio_id": "00a8c9c7-3c2e-4ca1-8976-9c2a39b28bb2",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0194L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0194L01U02",
+    "seed_number": 194,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "你在找它，这很好。",
+    "target_text": "stai cercando questo e questo è molto bene",
+    "known_audio_id": "4ad83331-9fe9-4979-8d5f-629a2dbb68fb",
+    "target1_audio_id": "a69da5d9-67aa-4811-8e53-80fec9d85373",
+    "target2_audio_id": "34af950c-644a-4fb5-bed2-72aef793776a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0196L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0196L01U01",
+    "seed_number": 196,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "听说了，这很好。",
+    "target_text": "sentito e questo è molto bene",
+    "known_audio_id": "88575e67-69fd-485e-ba91-26db22a4ae19",
+    "target1_audio_id": "ca01248b-5fbe-4777-91c7-06d78bcf665e",
+    "target2_audio_id": "bc2e489e-3199-4599-88ed-9cefd4c5eea1",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0196L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0196L02U03",
+    "seed_number": 196,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "最新的，这很好。",
+    "target_text": "l'ultima e questo è molto bene",
+    "known_audio_id": "e694e234-ac57-43cb-ad73-1ecf4f3e9bcf",
+    "target1_audio_id": "c9ae85bf-f453-4806-b107-f68dbce9cf19",
+    "target2_audio_id": "cc711b49-00c2-4479-9d5f-170476cb38cd",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0198L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0198L01U01",
+    "seed_number": 198,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "女儿，这很好。",
+    "target_text": "figlia e questo è molto bene",
+    "known_audio_id": "6a49b57d-39a1-4831-a897-3a70f08e2a1a",
+    "target1_audio_id": "472cc85c-3103-4962-89f4-7db9ba6529b7",
+    "target2_audio_id": "c1d0f56d-fa10-4794-ae60-2635b72af921",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0198L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0198L02U02",
+    "seed_number": 198,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "政府，这很好。",
+    "target_text": "comune e questo è molto bene",
+    "known_audio_id": "520ad7bc-df4b-4146-823e-2f69a37a47ca",
+    "target1_audio_id": "a2b1fd25-2f80-4b7a-9531-e1ecb4a49f6d",
+    "target2_audio_id": "37001c36-02b4-4fc8-ae07-4ce0e2cfecd5",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0199L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0199L01U02",
+    "seed_number": 199,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "以前工作，这很好。",
+    "target_text": "lavorava e questo è molto bene",
+    "known_audio_id": "e6a7449e-f5cc-4cb9-a6cc-ac54518e930e",
+    "target1_audio_id": "7670d35b-4df9-4b36-9a21-735026728e23",
+    "target2_audio_id": "b107054c-0e5c-442a-9635-c15f0a8ad04c",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0200L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0200L01U01",
+    "seed_number": 200,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "他们说，这很好。",
+    "target_text": "dicono e questo è molto bene",
+    "known_audio_id": "02015945-18cf-46e1-be46-1d42efe52001",
+    "target1_audio_id": "bc965f7d-37bb-479b-8850-fc00ef8b3780",
+    "target2_audio_id": "0a588268-1677-4409-9a97-898a7ff508dd",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0200L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0200L02U01",
+    "seed_number": 200,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "他们想，这很好。",
+    "target_text": "vogliono e questo è molto bene",
+    "known_audio_id": "3af4493d-8d28-43cb-960a-86c1845234e6",
+    "target1_audio_id": "cafea60c-cbba-4a21-912d-3e3fb3f93dcf",
+    "target2_audio_id": "d4e32aec-947d-4acb-8ad3-02b8cdbec6e5",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0200L03U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0200L03U01",
+    "seed_number": 200,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "按时，这很好。",
+    "target_text": "in tempo e questo è molto bene",
+    "known_audio_id": "86bb5bc1-946a-4c66-a92c-fd72a7dcbb19",
+    "target1_audio_id": "d81551b2-60c7-4777-87be-e001c249c46c",
+    "target2_audio_id": "632fc15c-86e8-4b49-b5c9-74264301f3f5",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0200L04U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0200L04U02",
+    "seed_number": 200,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "确保，这很好。",
+    "target_text": "assicurarsi e questo è molto bene",
+    "known_audio_id": "bd2d7941-bd17-4ff0-8f74-8ecabee7518b",
+    "target1_audio_id": "cc2f5103-365d-458e-9445-72c83e0ed229",
+    "target2_audio_id": "62bfaf0e-281b-4728-9830-c2021caa9b7a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0201L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0201L01U02",
+    "seed_number": 201,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "会发生，这很好。",
+    "target_text": "succederà e questo è molto bene",
+    "known_audio_id": "27c8ebf5-dec6-4792-852a-cb8dd3defc96",
+    "target1_audio_id": "5b4ca2de-c9ff-412f-abc3-ec7069ff6d45",
+    "target2_audio_id": "e785d1ca-44bf-46dd-b8c6-b395b0ae52f1",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0203L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0203L01U01",
+    "seed_number": 203,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "你会怎么做，这很好。",
+    "target_text": "faresti e questo è molto bene",
+    "known_audio_id": "0610eb59-68db-412b-9671-af5190ba54c9",
+    "target1_audio_id": "0920b2bd-256f-491b-acc2-bae8ed28efa7",
+    "target2_audio_id": "03e08645-91c7-43d3-ad50-e753f07bac35",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0203L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0203L02U02",
+    "seed_number": 203,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "如果我请，这很好。",
+    "target_text": "chiedessi e questo è molto bene",
+    "known_audio_id": "6a368041-83e0-4c42-a110-286379810b9e",
+    "target1_audio_id": "2a8a12c7-c681-40f9-bec0-19f90c08b00e",
+    "target2_audio_id": "9609d158-ad18-45ee-a0bb-944de8aeba86",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L01U01",
+    "seed_number": 204,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "帮助了，这很好。",
+    "target_text": "aiutasse e questo è molto bene",
+    "known_audio_id": "8f3aeffa-a8f2-418b-b31f-c9c1b14b2ebf",
+    "target1_audio_id": "060fc80b-f558-4392-ae60-2d856de0333f",
+    "target2_audio_id": "c03f0a0a-ff15-4d82-9cf6-cc775e5a4bb3",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L02U02",
+    "seed_number": 204,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "处理，这很好。",
+    "target_text": "gestire e questo è molto bene",
+    "known_audio_id": "280feb9d-7526-49ba-9e1a-ef7a15ae80da",
+    "target1_audio_id": "9d5da529-ce87-4225-8a2a-1b8ae0d0dc44",
+    "target2_audio_id": "5f0fa263-d75e-4bca-86b2-4370df3b0f6f",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0205L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0205L01U02",
+    "seed_number": 205,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "忘记了，这很好。",
+    "target_text": "dimenticato e questo è molto bene",
+    "known_audio_id": "3108ade2-98d8-42fe-a804-954bba50ad93",
+    "target1_audio_id": "a8d67657-2ae8-4e01-b4a3-d9d90d2eef65",
+    "target2_audio_id": "15aa3cf3-efe8-419e-b17c-48718c18ed2d",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0206L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0206L01U01",
+    "seed_number": 206,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "机会，这很好。",
+    "target_text": "possibilità e questo è molto bene",
+    "known_audio_id": "33e7dda0-9861-4d31-b6aa-468fed5c2060",
+    "target1_audio_id": "6ccccfc2-f3d7-4648-a21d-6f698cd9cf06",
+    "target2_audio_id": "707c4242-60c1-49b9-9c6a-10820562e951",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0206L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0206L02U02",
+    "seed_number": 206,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "练习，这很好。",
+    "target_text": "esercitarmi e questo è molto bene",
+    "known_audio_id": "0ea6ed10-59da-4aac-a1d6-bf2e16e7bbcb",
+    "target1_audio_id": "1c248b95-acf8-4cf6-a465-6e781566cef4",
+    "target2_audio_id": "5f83ed43-8bdf-4a60-842e-e5e0f30205c9",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0207L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0207L01U01",
+    "seed_number": 207,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "那个，这很好。",
+    "target_text": "quello e questo è molto bene",
+    "known_audio_id": "b42fdee8-cb4f-41eb-804b-e6807fbc0506",
+    "target1_audio_id": "956cf3d6-24e0-416d-89ac-2f8cfb806676",
+    "target2_audio_id": "35a3c1d9-08cd-404c-ae40-2413107f6e33",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0207L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0207L02U02",
+    "seed_number": 207,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "你需要做，这很好。",
+    "target_text": "dovevi fare e questo è molto bene",
+    "known_audio_id": "3b4fe77a-7330-406c-b4d4-b2d460d0dba3",
+    "target1_audio_id": "92557cbf-80b0-4154-bc61-df9c77cce3b5",
+    "target2_audio_id": "8edbba17-c613-47c1-96b3-5a44d10b86f0",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0208L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0208L01U02",
+    "seed_number": 208,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "在说，这很好。",
+    "target_text": "diceva e questo è molto bene",
+    "known_audio_id": "fd6c6d5a-8c97-4635-8535-e51e949e939f",
+    "target1_audio_id": "968fc059-20bd-4f36-b617-b52688ae2df5",
+    "target2_audio_id": "44632e5a-357c-4a35-8398-a78d68da6da7",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 30,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L01U01",
+    "seed_number": 209,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "团体，这很好。",
+    "target_text": "gruppo e questo è molto bene",
+    "known_audio_id": "42b2a086-740d-455d-bccf-17e1ee380cee",
+    "target1_audio_id": "1e092563-366b-4b0b-8593-84cab348e68b",
+    "target2_audio_id": "12ab4a30-252a-404a-9339-eb6b4c158d5a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 31,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L02U01",
+    "seed_number": 209,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "互相见面，这很好。",
+    "target_text": "incontrandosi e questo è molto bene",
+    "known_audio_id": "f0477545-68af-45c3-94b8-f983c0b53498",
+    "target1_audio_id": "5ec34ce9-30df-4f00-bd1b-bcb3017d1f24",
+    "target2_audio_id": "78051179-6bb0-4723-a772-8a6994cb37bc",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 32,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L03U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L03U02",
+    "seed_number": 209,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "花时间，这很好。",
+    "target_text": "trascorrere e questo è molto bene",
+    "known_audio_id": "2327b286-12dc-44bc-90f8-525d395c3422",
+    "target1_audio_id": "ff6531b2-d8cb-4a53-8b6b-2f39b08b75fd",
+    "target2_audio_id": "bcf407d6-5f09-4e89-880b-6e371d0f72eb",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 33,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0210L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0210L01U01",
+    "seed_number": 210,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "他们认为，这很好。",
+    "target_text": "pensano e questo è molto bene",
+    "known_audio_id": "9be3cb17-5238-493e-90d7-350494a896d2",
+    "target1_audio_id": "60766cea-7f58-446a-a3ab-9e2be896a075",
+    "target2_audio_id": "b81dc098-c2da-47de-a4b9-9a839dab5457",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 34,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0210L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0210L02U02",
+    "seed_number": 210,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "讨论，这很好。",
+    "target_text": "discutere e questo è molto bene",
+    "known_audio_id": "5f3d83a6-0d26-4bd9-968c-60473411a60a",
+    "target1_audio_id": "c0bc6508-386d-4ff9-b8de-47d72ec7ed3c",
+    "target2_audio_id": "15cb0b6c-d9e4-4315-9d61-eb98f239081d",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 35,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0134L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0134L01U03",
+    "seed_number": 134,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "这不是问题，进展很好。",
+    "target_text": "questo non è un problema e sta andando molto bene",
+    "known_audio_id": "f43533f6-693c-4eb6-881a-fa9d9c12766f",
+    "target1_audio_id": "060e7ffd-103a-41eb-a94d-bc40c992d8fc",
+    "target2_audio_id": "296f10cf-dd9f-405b-9e13-e6ba74787db1",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 36,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0135L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0135L02U02",
+    "seed_number": 135,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "那很好，我很高兴。",
+    "target_text": "è molto buono e sono molto felice",
+    "known_audio_id": "0d8415d6-5524-4123-8fa9-c0622300da14",
+    "target1_audio_id": "cce3d4ef-9c43-4657-a450-783d93526835",
+    "target2_audio_id": "c682e29a-43b4-418e-881b-f3d5b2d6cfd9",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 37,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0143L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0143L01U05",
+    "seed_number": 143,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "这是同样的，我很高兴。",
+    "target_text": "è la stessa cosa e sono molto felice",
+    "known_audio_id": "f4bc37d4-8afc-42b0-92de-de7e3bf2b4e2",
+    "target1_audio_id": "5088f502-c2db-4226-be97-e6b866568cf4",
+    "target2_audio_id": "9a9a5152-116d-4c64-a173-9808979bcaab",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 38,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0143L03U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0143L03U04",
+    "seed_number": 143,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我们一直在做，我很高兴。",
+    "target_text": "stavamo facendo bene e sono molto felice",
+    "known_audio_id": "93b89a53-5ae6-4c7b-9225-f181b957977e",
+    "target1_audio_id": "62dc935b-0895-4490-95e9-0cbec49e4002",
+    "target2_audio_id": "e43bd532-f3ed-4844-8b3c-1c7132a0a6d4",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 39,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0143L03U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0143L03U05",
+    "seed_number": 143,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我们一直在找，我很高兴能继续。",
+    "target_text": "stavamo cercando di imparare e sono molto felice di continuare",
+    "known_audio_id": "ae95dd90-0a74-4aa2-a353-ff1c161b8c57",
+    "target1_audio_id": "e923f476-a47b-4c4d-92e9-ab091194e0de",
+    "target2_audio_id": "0f4f18ff-6246-4cec-8b1e-8bbe8725349a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0143L03U05",
+    "seed_number": 143,
+    "lego_index": 3,
+    "position": 8,
+    "known_text": "我们一直在找，我很高兴能继续。",
+    "target_text": "stavamo cercando di imparare e sono molto felice di continuare",
+    "word_count": 62,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:40:41.206Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:40:41.265Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "ae95dd90-0a74-4aa2-a353-ff1c161b8c57",
+    "target1_audio_id": "e923f476-a47b-4c4d-92e9-ab091194e0de",
+    "target2_audio_id": "0f4f18ff-6246-4cec-8b1e-8bbe8725349a",
+    "qa_checked": null,
+    "target1_duration_ms": 4632,
+    "target2_duration_ms": 4920,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我们一直在",
+      "legoId": "S0143L03",
+      "target": "stavamo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "在找",
+      "legoId": "S0068L01",
+      "target": " cercando",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "学",
+      "legoId": "S0002L01",
+      "target": " imparare",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " continuare",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0143L03U04",
+    "seed_number": 143,
+    "lego_index": 3,
+    "position": 7,
+    "known_text": "我们一直在做，我很高兴。",
+    "target_text": "stavamo facendo bene e sono molto felice",
+    "word_count": 40,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:40:41.206Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:40:41.265Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "93b89a53-5ae6-4c7b-9225-f181b957977e",
+    "target1_audio_id": "62dc935b-0895-4490-95e9-0cbec49e4002",
+    "target2_audio_id": "e43bd532-f3ed-4844-8b3c-1c7132a0a6d4",
+    "qa_checked": null,
+    "target1_duration_ms": 3192,
+    "target2_duration_ms": 3888,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我们一直在",
+      "legoId": "S0143L03",
+      "target": "stavamo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " facendo",
+      "isGhost": true
+     },
+     {
+      "known": "好",
+      "legoId": "S0013L02",
+      "target": " bene",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0143L01U05",
+    "seed_number": 143,
+    "lego_index": 1,
+    "position": 8,
+    "known_text": "这是同样的，我很高兴。",
+    "target_text": "è la stessa cosa e sono molto felice",
+    "word_count": 36,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:40:40.916Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:40:40.972Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "f4bc37d4-8afc-42b0-92de-de7e3bf2b4e2",
+    "target1_audio_id": "5088f502-c2db-4226-be97-e6b866568cf4",
+    "target2_audio_id": "9a9a5152-116d-4c64-a173-9808979bcaab",
+    "qa_checked": null,
+    "target1_duration_ms": 2904,
+    "target2_duration_ms": 3480,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " la",
+      "isGhost": true
+     },
+     {
+      "known": "同样的",
+      "legoId": "S0143L01",
+      "target": " stessa",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " cosa",
+      "isGhost": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0135L02U02",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "那很好，我很高兴。",
+    "target_text": "è molto buono e sono molto felice",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:27:28.421Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:27:28.476Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "0d8415d6-5524-4123-8fa9-c0622300da14",
+    "target1_audio_id": "cce3d4ef-9c43-4657-a450-783d93526835",
+    "target2_audio_id": "c682e29a-43b4-418e-881b-f3d5b2d6cfd9",
+    "qa_checked": null,
+    "target1_duration_ms": 2736,
+    "target2_duration_ms": 3408,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "好",
+      "legoId": "S0135L02",
+      "target": " buono",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0134L01U03",
+    "seed_number": 134,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "这不是问题，进展很好。",
+    "target_text": "questo non è un problema e sta andando molto bene",
+    "word_count": 49,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:26:24.047Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:26:24.099Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "f43533f6-693c-4eb6-881a-fa9d9c12766f",
+    "target1_audio_id": "060e7ffd-103a-41eb-a94d-bc40c992d8fc",
+    "target2_audio_id": "296f10cf-dd9f-405b-9e13-e6ba74787db1",
+    "qa_checked": null,
+    "target1_duration_ms": 3672,
+    "target2_duration_ms": 3768,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " non",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " un",
+      "isGhost": true
+     },
+     {
+      "known": "问题",
+      "legoId": "S0134L01",
+      "target": " problema",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0210L02U02",
+    "seed_number": 210,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "讨论，这很好。",
+    "target_text": "discutere e questo è molto bene",
+    "word_count": 31,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:31:06.923Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:31:06.976Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "5f3d83a6-0d26-4bd9-968c-60473411a60a",
+    "target1_audio_id": "c0bc6508-386d-4ff9-b8de-47d72ec7ed3c",
+    "target2_audio_id": "15cb0b6c-d9e4-4315-9d61-eb98f239081d",
+    "qa_checked": null,
+    "target1_duration_ms": 2760,
+    "target2_duration_ms": 3264,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "讨论",
+      "legoId": "S0210L02",
+      "target": "discutere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0210L01U01",
+    "seed_number": 210,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "他们认为，这很好。",
+    "target_text": "pensano e questo è molto bene",
+    "word_count": 29,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:31:06.794Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:31:06.852Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "9be3cb17-5238-493e-90d7-350494a896d2",
+    "target1_audio_id": "60766cea-7f58-446a-a3ab-9e2be896a075",
+    "target2_audio_id": "b81dc098-c2da-47de-a4b9-9a839dab5457",
+    "qa_checked": null,
+    "target1_duration_ms": 2448,
+    "target2_duration_ms": 3024,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "他们认为",
+      "legoId": "S0210L01",
+      "target": "pensano",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L03U02",
+    "seed_number": 209,
+    "lego_index": 3,
+    "position": 5,
+    "known_text": "花时间，这很好。",
+    "target_text": "trascorrere e questo è molto bene",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.784Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.836Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "2327b286-12dc-44bc-90f8-525d395c3422",
+    "target1_audio_id": "ff6531b2-d8cb-4a53-8b6b-2f39b08b75fd",
+    "target2_audio_id": "bcf407d6-5f09-4e89-880b-6e371d0f72eb",
+    "qa_checked": null,
+    "target1_duration_ms": 2760,
+    "target2_duration_ms": 3192,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "花时间",
+      "legoId": "S0209L03",
+      "target": "trascorrere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L02U01",
+    "seed_number": 209,
+    "lego_index": 2,
+    "position": 4,
+    "known_text": "互相见面，这很好。",
+    "target_text": "incontrandosi e questo è molto bene",
+    "word_count": 35,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.568Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.617Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "f0477545-68af-45c3-94b8-f983c0b53498",
+    "target1_audio_id": "5ec34ce9-30df-4f00-bd1b-bcb3017d1f24",
+    "target2_audio_id": "78051179-6bb0-4723-a772-8a6994cb37bc",
+    "qa_checked": null,
+    "target1_duration_ms": 3024,
+    "target2_duration_ms": 3336,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "互相见面",
+      "legoId": "S0209L02",
+      "target": "incontrandosi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L01U01",
+    "seed_number": 209,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "团体，这很好。",
+    "target_text": "gruppo e questo è molto bene",
+    "word_count": 28,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.433Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.480Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "42b2a086-740d-455d-bccf-17e1ee380cee",
+    "target1_audio_id": "1e092563-366b-4b0b-8593-84cab348e68b",
+    "target2_audio_id": "12ab4a30-252a-404a-9339-eb6b4c158d5a",
+    "qa_checked": null,
+    "target1_duration_ms": 2304,
+    "target2_duration_ms": 2952,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "团体",
+      "legoId": "S0209L01",
+      "target": "gruppo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0208L01U02",
+    "seed_number": 208,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "在说，这很好。",
+    "target_text": "diceva e questo è molto bene",
+    "word_count": 28,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:14.560Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:14.620Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "fd6c6d5a-8c97-4635-8535-e51e949e939f",
+    "target1_audio_id": "968fc059-20bd-4f36-b617-b52688ae2df5",
+    "target2_audio_id": "44632e5a-357c-4a35-8398-a78d68da6da7",
+    "qa_checked": null,
+    "target1_duration_ms": 2544,
+    "target2_duration_ms": 3096,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "在说",
+      "legoId": "S0208L01",
+      "target": "diceva",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0207L02U02",
+    "seed_number": 207,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "你需要做，这很好。",
+    "target_text": "dovevi fare e questo è molto bene",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:44.479Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:44.532Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "3b4fe77a-7330-406c-b4d4-b2d460d0dba3",
+    "target1_audio_id": "92557cbf-80b0-4154-bc61-df9c77cce3b5",
+    "target2_audio_id": "8edbba17-c613-47c1-96b3-5a44d10b86f0",
+    "qa_checked": null,
+    "target1_duration_ms": 2760,
+    "target2_duration_ms": 3408,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你需要",
+      "legoId": "S0207L02",
+      "target": "dovevi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "星期天早上",
+      "legoId": "S0175L01",
+      "target": " fare",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0207L01U01",
+    "seed_number": 207,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "那个，这很好。",
+    "target_text": "quello e questo è molto bene",
+    "word_count": 28,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:44.343Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:44.400Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "b42fdee8-cb4f-41eb-804b-e6807fbc0506",
+    "target1_audio_id": "956cf3d6-24e0-416d-89ac-2f8cfb806676",
+    "target2_audio_id": "35a3c1d9-08cd-404c-ae40-2413107f6e33",
+    "qa_checked": null,
+    "target1_duration_ms": 2304,
+    "target2_duration_ms": 2952,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "那个",
+      "legoId": "S0207L01",
+      "target": "quello",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0206L02U02",
+    "seed_number": 206,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "练习，这很好。",
+    "target_text": "esercitarmi e questo è molto bene",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:22.198Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:22.253Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "0ea6ed10-59da-4aac-a1d6-bf2e16e7bbcb",
+    "target1_audio_id": "1c248b95-acf8-4cf6-a465-6e781566cef4",
+    "target2_audio_id": "5f83ed43-8bdf-4a60-842e-e5e0f30205c9",
+    "qa_checked": null,
+    "target1_duration_ms": 2832,
+    "target2_duration_ms": 3336,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "练习",
+      "legoId": "S0206L02",
+      "target": "esercitarmi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0206L01U01",
+    "seed_number": 206,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "机会，这很好。",
+    "target_text": "possibilità e questo è molto bene",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:22.028Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:22.095Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "33e7dda0-9861-4d31-b6aa-468fed5c2060",
+    "target1_audio_id": "6ccccfc2-f3d7-4648-a21d-6f698cd9cf06",
+    "target2_audio_id": "707c4242-60c1-49b9-9c6a-10820562e951",
+    "qa_checked": null,
+    "target1_duration_ms": 2664,
+    "target2_duration_ms": 3264,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "机会",
+      "legoId": "S0206L01",
+      "target": "possibilità",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0205L01U02",
+    "seed_number": 205,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "忘记了，这很好。",
+    "target_text": "dimenticato e questo è molto bene",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:32.647Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:32.698Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "3108ade2-98d8-42fe-a804-954bba50ad93",
+    "target1_audio_id": "a8d67657-2ae8-4e01-b4a3-d9d90d2eef65",
+    "target2_audio_id": "15aa3cf3-efe8-419e-b17c-48718c18ed2d",
+    "qa_checked": null,
+    "target1_duration_ms": 2832,
+    "target2_duration_ms": 3312,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "忘记了",
+      "legoId": "S0205L01",
+      "target": "dimenticato",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0204L02U02",
+    "seed_number": 204,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "处理，这很好。",
+    "target_text": "gestire e questo è molto bene",
+    "word_count": 29,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:16.376Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:16.483Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "280feb9d-7526-49ba-9e1a-ef7a15ae80da",
+    "target1_audio_id": "9d5da529-ce87-4225-8a2a-1b8ae0d0dc44",
+    "target2_audio_id": "5f0fa263-d75e-4bca-86b2-4370df3b0f6f",
+    "qa_checked": null,
+    "target1_duration_ms": 2520,
+    "target2_duration_ms": 3096,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "处理",
+      "legoId": "S0204L02",
+      "target": "gestire",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0204L01U01",
+    "seed_number": 204,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "帮助了，这很好。",
+    "target_text": "aiutasse e questo è molto bene",
+    "word_count": 30,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:16.223Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:16.295Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "8f3aeffa-a8f2-418b-b31f-c9c1b14b2ebf",
+    "target1_audio_id": "060fc80b-f558-4392-ae60-2d856de0333f",
+    "target2_audio_id": "c03f0a0a-ff15-4d82-9cf6-cc775e5a4bb3",
+    "qa_checked": null,
+    "target1_duration_ms": 2688,
+    "target2_duration_ms": 3264,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "帮助了",
+      "legoId": "S0204L01",
+      "target": "aiutasse",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0203L02U02",
+    "seed_number": 203,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "如果我请，这很好。",
+    "target_text": "chiedessi e questo è molto bene",
+    "word_count": 31,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:27:43.185Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:27:43.269Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "6a368041-83e0-4c42-a110-286379810b9e",
+    "target1_audio_id": "2a8a12c7-c681-40f9-bec0-19f90c08b00e",
+    "target2_audio_id": "9609d158-ad18-45ee-a0bb-944de8aeba86",
+    "qa_checked": null,
+    "target1_duration_ms": 2520,
+    "target2_duration_ms": 3048,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "如果我请",
+      "legoId": "S0203L02",
+      "target": "chiedessi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0203L01U01",
+    "seed_number": 203,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "你会怎么做，这很好。",
+    "target_text": "faresti e questo è molto bene",
+    "word_count": 29,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:27:43.052Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:27:43.111Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "0610eb59-68db-412b-9671-af5190ba54c9",
+    "target1_audio_id": "0920b2bd-256f-491b-acc2-bae8ed28efa7",
+    "target2_audio_id": "03e08645-91c7-43d3-ad50-e753f07bac35",
+    "qa_checked": null,
+    "target1_duration_ms": 2376,
+    "target2_duration_ms": 3024,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你会怎么做",
+      "legoId": "S0203L01",
+      "target": "faresti",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0201L01U02",
+    "seed_number": 201,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "会发生，这很好。",
+    "target_text": "succederà e questo è molto bene",
+    "word_count": 31,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:26:45.167Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:26:45.218Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "27c8ebf5-dec6-4792-852a-cb8dd3defc96",
+    "target1_audio_id": "5b4ca2de-c9ff-412f-abc3-ec7069ff6d45",
+    "target2_audio_id": "e785d1ca-44bf-46dd-b8c6-b395b0ae52f1",
+    "qa_checked": null,
+    "target1_duration_ms": 2664,
+    "target2_duration_ms": 3240,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "发生",
+      "legoId": "S0201L01",
+      "target": "succederà",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0200L04U02",
+    "seed_number": 200,
+    "lego_index": 4,
+    "position": 5,
+    "known_text": "确保，这很好。",
+    "target_text": "assicurarsi e questo è molto bene",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:26:13.785Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:26:13.988Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "bd2d7941-bd17-4ff0-8f74-8ecabee7518b",
+    "target1_audio_id": "cc2f5103-365d-458e-9445-72c83e0ed229",
+    "target2_audio_id": "62bfaf0e-281b-4728-9830-c2021caa9b7a",
+    "qa_checked": null,
+    "target1_duration_ms": 2808,
+    "target2_duration_ms": 3312,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "确保",
+      "legoId": "S0200L04",
+      "target": "assicurarsi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0200L03U01",
+    "seed_number": 200,
+    "lego_index": 3,
+    "position": 4,
+    "known_text": "按时，这很好。",
+    "target_text": "in tempo e questo è molto bene",
+    "word_count": 30,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:26:13.652Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:26:13.709Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "86bb5bc1-946a-4c66-a92c-fd72a7dcbb19",
+    "target1_audio_id": "d81551b2-60c7-4777-87be-e001c249c46c",
+    "target2_audio_id": "632fc15c-86e8-4b49-b5c9-74264301f3f5",
+    "qa_checked": null,
+    "target1_duration_ms": 2544,
+    "target2_duration_ms": 3120,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "按时",
+      "legoId": "S0200L03",
+      "target": "in tempo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0200L02U01",
+    "seed_number": 200,
+    "lego_index": 2,
+    "position": 4,
+    "known_text": "他们想，这很好。",
+    "target_text": "vogliono e questo è molto bene",
+    "word_count": 30,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:26:13.522Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:26:13.569Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "3af4493d-8d28-43cb-960a-86c1845234e6",
+    "target1_audio_id": "cafea60c-cbba-4a21-912d-3e3fb3f93dcf",
+    "target2_audio_id": "d4e32aec-947d-4acb-8ad3-02b8cdbec6e5",
+    "qa_checked": null,
+    "target1_duration_ms": 2472,
+    "target2_duration_ms": 3096,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "他们想",
+      "legoId": "S0200L02",
+      "target": "vogliono",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0200L01U01",
+    "seed_number": 200,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "他们说，这很好。",
+    "target_text": "dicono e questo è molto bene",
+    "word_count": 28,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:26:13.402Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:26:13.448Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "02015945-18cf-46e1-be46-1d42efe52001",
+    "target1_audio_id": "bc965f7d-37bb-479b-8850-fc00ef8b3780",
+    "target2_audio_id": "0a588268-1677-4409-9a97-898a7ff508dd",
+    "qa_checked": null,
+    "target1_duration_ms": 2520,
+    "target2_duration_ms": 3024,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "他们说",
+      "legoId": "S0200L01",
+      "target": "dicono",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0199L01U02",
+    "seed_number": 199,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "以前工作，这很好。",
+    "target_text": "lavorava e questo è molto bene",
+    "word_count": 30,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:25:32.051Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:25:32.106Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "e6a7449e-f5cc-4cb9-a6cc-ac54518e930e",
+    "target1_audio_id": "7670d35b-4df9-4b36-9a21-735026728e23",
+    "target2_audio_id": "b107054c-0e5c-442a-9635-c15f0a8ad04c",
+    "qa_checked": null,
+    "target1_duration_ms": 2520,
+    "target2_duration_ms": 3192,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "以前工作",
+      "legoId": "S0199L01",
+      "target": "lavorava",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0198L02U02",
+    "seed_number": 198,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "政府，这很好。",
+    "target_text": "comune e questo è molto bene",
+    "word_count": 28,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:25:16.155Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:25:16.211Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "520ad7bc-df4b-4146-823e-2f69a37a47ca",
+    "target1_audio_id": "a2b1fd25-2f80-4b7a-9531-e1ecb4a49f6d",
+    "target2_audio_id": "37001c36-02b4-4fc8-ae07-4ce0e2cfecd5",
+    "qa_checked": null,
+    "target1_duration_ms": 2328,
+    "target2_duration_ms": 3024,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "政府",
+      "legoId": "S0198L02",
+      "target": "comune",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0198L01U01",
+    "seed_number": 198,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "女儿，这很好。",
+    "target_text": "figlia e questo è molto bene",
+    "word_count": 28,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:25:16.022Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:25:16.083Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "6a49b57d-39a1-4831-a897-3a70f08e2a1a",
+    "target1_audio_id": "472cc85c-3103-4962-89f4-7db9ba6529b7",
+    "target2_audio_id": "c1d0f56d-fa10-4794-ae60-2635b72af921",
+    "qa_checked": null,
+    "target1_duration_ms": 2328,
+    "target2_duration_ms": 2952,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "女儿",
+      "legoId": "S0198L01",
+      "target": "figlia",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0196L02U03",
+    "seed_number": 196,
+    "lego_index": 2,
+    "position": 8,
+    "known_text": "最新的，这很好。",
+    "target_text": "l'ultima e questo è molto bene",
+    "word_count": 30,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:23:50.865Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:23:50.922Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "e694e234-ac57-43cb-ad73-1ecf4f3e9bcf",
+    "target1_audio_id": "c9ae85bf-f453-4806-b107-f68dbce9cf19",
+    "target2_audio_id": "cc711b49-00c2-4479-9d5f-170476cb38cd",
+    "qa_checked": null,
+    "target1_duration_ms": 2544,
+    "target2_duration_ms": 3096,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "最新的",
+      "legoId": "S0196L02",
+      "target": "l'ultima",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0196L01U01",
+    "seed_number": 196,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "听说了，这很好。",
+    "target_text": "sentito e questo è molto bene",
+    "word_count": 29,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:23:50.651Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:23:50.701Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "88575e67-69fd-485e-ba91-26db22a4ae19",
+    "target1_audio_id": "ca01248b-5fbe-4777-91c7-06d78bcf665e",
+    "target2_audio_id": "bc2e489e-3199-4599-88ed-9cefd4c5eea1",
+    "qa_checked": null,
+    "target1_duration_ms": 2616,
+    "target2_duration_ms": 3120,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "听说了",
+      "legoId": "S0196L01",
+      "target": "sentito",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0194L01U02",
+    "seed_number": 194,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "你在找它，这很好。",
+    "target_text": "stai cercando questo e questo è molto bene",
+    "word_count": 42,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:21:50.473Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:21:50.520Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "4ad83331-9fe9-4979-8d5f-629a2dbb68fb",
+    "target1_audio_id": "a69da5d9-67aa-4811-8e53-80fec9d85373",
+    "target2_audio_id": "34af950c-644a-4fb5-bed2-72aef793776a",
+    "qa_checked": null,
+    "target1_duration_ms": 3384,
+    "target2_duration_ms": 3624,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "在找",
+      "legoId": "S0194L01",
+      "target": "stai cercando",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0193L01U02",
+    "seed_number": 193,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "太忙了，这很好。",
+    "target_text": "troppo occupato e questo è molto bene",
+    "word_count": 37,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:20:58.706Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:20:58.852Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "1fb16450-7d7f-4fbe-a1c2-26fd58d72798",
+    "target1_audio_id": "3e68cca9-d9ec-4e4d-be27-508328f15d4d",
+    "target2_audio_id": "00a8c9c7-3c2e-4ca1-8976-9c2a39b28bb2",
+    "qa_checked": null,
+    "target1_duration_ms": 2976,
+    "target2_duration_ms": 3408,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "太",
+      "legoId": "S0193L01",
+      "target": "troppo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "忙",
+      "legoId": "S0192L01",
+      "target": " occupato",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0192L01U02",
+    "seed_number": 192,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "忙，这很好。",
+    "target_text": "occupato e questo è molto bene",
+    "word_count": 30,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:20:38.808Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:20:38.865Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "1b39172b-ff49-4f0a-9cb7-a961f3c02b4b",
+    "target1_audio_id": "3c7a5634-6a44-40fe-b9f0-418b98e5ada1",
+    "target2_audio_id": "f5792ba0-5ae2-4ebd-b9ae-78a5feb5ab61",
+    "qa_checked": null,
+    "target1_duration_ms": 2544,
+    "target2_duration_ms": 3120,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "忙",
+      "legoId": "S0192L01",
+      "target": "occupato",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0191L01U02",
+    "seed_number": 191,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "一点都不，这很好。",
+    "target_text": "affatto e questo è molto bene",
+    "word_count": 29,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:20:14.992Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:20:15.046Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "b67b7989-1aae-493b-b95b-12fdbb7a158e",
+    "target1_audio_id": "adcce65f-39e6-46c1-97b3-69f2ed84e668",
+    "target2_audio_id": "95d90918-410d-44c7-baee-4bccb939e01a",
+    "qa_checked": null,
+    "target1_duration_ms": 2472,
+    "target2_duration_ms": 3120,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "一点都不",
+      "legoId": "S0191L01",
+      "target": "affatto",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0190L02U02",
+    "seed_number": 190,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "几个提问，这很好。",
+    "target_text": "domande e questo è molto bene",
+    "word_count": 29,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:19:52.468Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:19:52.529Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "9a34c0ee-e9bf-4b24-b2ec-94cd6832d289",
+    "target1_audio_id": "b186ce06-1383-4708-ae0c-524de04c033f",
+    "target2_audio_id": "4686b6cb-6b8c-4afd-a007-0b4286da04c8",
+    "qa_checked": null,
+    "target1_duration_ms": 2544,
+    "target2_duration_ms": 3096,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "几个提问",
+      "legoId": "S0190L02",
+      "target": "domande",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0190L01U01",
+    "seed_number": 190,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "一些，这很好。",
+    "target_text": "alcune cose e questo è molto bene",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:19:52.258Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:19:52.398Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "beb84a23-8579-4fae-a5db-74f776b0c9a2",
+    "target1_audio_id": "850e989c-3292-4be4-a4b6-c617586a7bcb",
+    "target2_audio_id": "d3112300-d16b-4da8-9ef2-d439d9a13016",
+    "qa_checked": null,
+    "target1_duration_ms": 2832,
+    "target2_duration_ms": 3384,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "一些",
+      "legoId": "S0190L01",
+      "target": "alcune",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " cose",
+      "isGhost": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0187L01U02",
+    "seed_number": 187,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "到目前为止，这很好。",
+    "target_text": "finora e questo è molto bene",
+    "word_count": 28,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:18:14.518Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:18:14.580Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "66476805-7e77-4d11-be41-f382520702bb",
+    "target1_audio_id": "94049561-e5b2-4103-8dca-c0292011de90",
+    "target2_audio_id": "b78ea694-b899-4497-ba91-a2c9a690565a",
+    "qa_checked": null,
+    "target1_duration_ms": 2376,
+    "target2_duration_ms": 2952,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "目前",
+      "legoId": "S0187L01",
+      "target": "finora",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0186L01U02",
+    "seed_number": 186,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "一些不一样的，这很好。",
+    "target_text": "qualcosa di diverso e questo è molto bene",
+    "word_count": 41,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:17:54.650Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:17:54.698Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "8dec6c4e-4e17-40d5-8ae8-dcf2b928d002",
+    "target1_audio_id": "915c7aea-4a96-4a6e-a9b5-b3e2ab52703d",
+    "target2_audio_id": "2a764022-44f5-4898-b6ae-b19a7b92a12c",
+    "qa_checked": null,
+    "target1_duration_ms": 3120,
+    "target2_duration_ms": 3600,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "一些东西",
+      "legoId": "S0004L01",
+      "target": "qualcosa",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "不一样的",
+      "legoId": "S0186L01",
+      "target": " diverso",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0185L01U02",
+    "seed_number": 185,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "你留下了她们，这很好。",
+    "target_text": "le hai lasciate e questo è molto bene",
+    "word_count": 37,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:17:39.483Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:17:39.531Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "18fb5334-60ab-487d-88db-5303a83508ef",
+    "target1_audio_id": "df029fbc-2dbd-459b-bf73-cd2c780beb2d",
+    "target2_audio_id": "e82985bc-2da5-45fe-a707-3e168f631089",
+    "qa_checked": null,
+    "target1_duration_ms": 2904,
+    "target2_duration_ms": 3336,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "对她",
+      "legoId": "S0177L01",
+      "target": "le",
+      "isGhost": false
+     },
+     {
+      "known": "你",
+      "legoId": "S0075L01",
+      "target": " hai",
+      "isGhost": false
+     },
+     {
+      "known": "留下了",
+      "legoId": "S0185L01",
+      "target": " lasciate",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0184L03U02",
+    "seed_number": 184,
+    "lego_index": 3,
+    "position": 5,
+    "known_text": "我在办公室，这很好。",
+    "target_text": "sono in ufficio e questo è molto bene",
+    "word_count": 37,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:17:11.703Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:17:11.763Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "91bf3ccf-8d69-4e03-ab86-312d56a4bc93",
+    "target1_audio_id": "93d5bc4e-a4c6-4d5c-94b2-83ac659ecd8b",
+    "target2_audio_id": "ba9d7a2e-e67b-4350-b00f-dd0a7e3c647b",
+    "qa_checked": null,
+    "target1_duration_ms": 3024,
+    "target2_duration_ms": 3456,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " in",
+      "isGhost": true
+     },
+     {
+      "known": "在办公室",
+      "legoId": "S0184L03",
+      "target": " ufficio",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  }
+ ],
+ "undo_file": "2026-12-01T14-18-33-446Z-e9064018-fb63-432c-af62-4ea3dcfe59f8.json"
+}

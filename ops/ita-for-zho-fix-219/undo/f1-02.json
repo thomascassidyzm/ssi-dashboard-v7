@@ -1,0 +1,1589 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "a1273546-11db-4368-b249-5790faba412b",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01B04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01B04",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想学点东西",
+    "target_text": "mi piacerebbe imparare qualcosa",
+    "known_audio_id": "07c97226-7466-4271-9870-7d738e84f8cd",
+    "target1_audio_id": "68a0e8c5-2de3-4cbf-a1f0-30348910cb97",
+    "target2_audio_id": "dd292148-b169-4e9f-821a-8793cbe8a8cd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01B04",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我很想学点东西",
+    "target_text": "mi piacerebbe imparare qualcosa",
+    "known_audio_id": null,
+    "target1_audio_id": "68a0e8c5-2de3-4cbf-a1f0-30348910cb97",
+    "target2_audio_id": "dd292148-b169-4e9f-821a-8793cbe8a8cd",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01B04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01B04",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想学点东西",
+    "target_text": "mi piacerebbe imparare qualcosa",
+    "target1_audio_id": "68a0e8c5-2de3-4cbf-a1f0-30348910cb97",
+    "target2_audio_id": "dd292148-b169-4e9f-821a-8793cbe8a8cd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01B04",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "ff1f2e78-d81c-424a-879b-2a73d91e99bb",
+    "known_text": "我很想学点东西",
+    "target_text": "mi piacerebbe imparare qualcosa",
+    "target1_audio_id": "68a0e8c5-2de3-4cbf-a1f0-30348910cb97",
+    "target2_audio_id": "dd292148-b169-4e9f-821a-8793cbe8a8cd",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U01",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想和你说意大利语",
+    "target_text": "mi piacerebbe parlare italiano con te",
+    "known_audio_id": "381d126a-83b0-4dec-8915-d3b1f361d293",
+    "target1_audio_id": "66295c66-b43e-45c2-8ebd-1f9bed841d0d",
+    "target2_audio_id": "192ab364-4e4e-4965-9993-8118b4174450",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U01",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我很想和你说意大利语",
+    "target_text": "mi piacerebbe parlare italiano con te",
+    "known_audio_id": "60f0bc5f-1455-4580-8294-6ed081901f08",
+    "target1_audio_id": "66295c66-b43e-45c2-8ebd-1f9bed841d0d",
+    "target2_audio_id": "192ab364-4e4e-4965-9993-8118b4174450",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U01",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "60f0bc5f-1455-4580-8294-6ed081901f08",
+    "known_text": "我很想和你说意大利语",
+    "target_text": "mi piacerebbe parlare italiano con te",
+    "target1_audio_id": "66295c66-b43e-45c2-8ebd-1f9bed841d0d",
+    "target2_audio_id": "192ab364-4e4e-4965-9993-8118b4174450",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U01",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "60f0bc5f-1455-4580-8294-6ed081901f08",
+    "known_text": "我很想和你说意大利语",
+    "target_text": "mi piacerebbe parlare italiano con te",
+    "target1_audio_id": "66295c66-b43e-45c2-8ebd-1f9bed841d0d",
+    "target2_audio_id": "192ab364-4e4e-4965-9993-8118b4174450",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 4,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U02",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想今天学点东西",
+    "target_text": "mi piacerebbe imparare qualcosa oggi",
+    "known_audio_id": "9d12f417-1aa0-4eac-8d4f-7fedfd88435d",
+    "target1_audio_id": "c929b3cf-a429-4163-8781-71380ae18c2f",
+    "target2_audio_id": "d9f4fa74-1998-486a-a4be-17e4e3dfcc6e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U02",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我很想今天学点东西",
+    "target_text": "mi piacerebbe imparare qualcosa oggi",
+    "known_audio_id": null,
+    "target1_audio_id": "c929b3cf-a429-4163-8781-71380ae18c2f",
+    "target2_audio_id": "d9f4fa74-1998-486a-a4be-17e4e3dfcc6e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U02",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想今天学点东西",
+    "target_text": "mi piacerebbe imparare qualcosa oggi",
+    "target1_audio_id": "c929b3cf-a429-4163-8781-71380ae18c2f",
+    "target2_audio_id": "d9f4fa74-1998-486a-a4be-17e4e3dfcc6e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U02",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "a398269b-a54a-4338-be30-77e6efc78e02",
+    "known_text": "我很想今天学点东西",
+    "target_text": "mi piacerebbe imparare qualcosa oggi",
+    "target1_audio_id": "c929b3cf-a429-4163-8781-71380ae18c2f",
+    "target2_audio_id": "d9f4fa74-1998-486a-a4be-17e4e3dfcc6e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U03",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想能说意大利语",
+    "target_text": "mi piacerebbe riuscire a parlare italiano",
+    "known_audio_id": "54db1f88-9f7f-4516-be09-c027ba9d7134",
+    "target1_audio_id": "3eaa0f77-3488-41e2-b329-2270d173d0c7",
+    "target2_audio_id": "5e98c62d-56dd-4ce6-a56a-0c7190f6cf92",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U03",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我很想能说意大利语",
+    "target_text": "mi piacerebbe riuscire a parlare italiano",
+    "known_audio_id": "d34b2ed4-e6aa-4e24-a8ff-ef4db4058e5d",
+    "target1_audio_id": "3eaa0f77-3488-41e2-b329-2270d173d0c7",
+    "target2_audio_id": "5e98c62d-56dd-4ce6-a56a-0c7190f6cf92",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U03",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "d34b2ed4-e6aa-4e24-a8ff-ef4db4058e5d",
+    "known_text": "我很想能说意大利语",
+    "target_text": "mi piacerebbe riuscire a parlare italiano",
+    "target1_audio_id": "3eaa0f77-3488-41e2-b329-2270d173d0c7",
+    "target2_audio_id": "5e98c62d-56dd-4ce6-a56a-0c7190f6cf92",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U03",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "d34b2ed4-e6aa-4e24-a8ff-ef4db4058e5d",
+    "known_text": "我很想能说意大利语",
+    "target_text": "mi piacerebbe riuscire a parlare italiano",
+    "target1_audio_id": "3eaa0f77-3488-41e2-b329-2270d173d0c7",
+    "target2_audio_id": "5e98c62d-56dd-4ce6-a56a-0c7190f6cf92",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 8,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U04",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想记住整个句子",
+    "target_text": "mi piacerebbe ricordare tutta la frase",
+    "known_audio_id": "6d4e5381-1291-4d88-9e99-787f9c99fcd0",
+    "target1_audio_id": "68ff7cb7-4369-4d6e-b4bd-0c3f83b5bee2",
+    "target2_audio_id": "c593d899-8805-45ae-8296-efc19b4a1c16",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U04",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我很想记住整个句子",
+    "target_text": "mi piacerebbe ricordare tutta la frase",
+    "known_audio_id": null,
+    "target1_audio_id": "68ff7cb7-4369-4d6e-b4bd-0c3f83b5bee2",
+    "target2_audio_id": "c593d899-8805-45ae-8296-efc19b4a1c16",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U04",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想记住整个句子",
+    "target_text": "mi piacerebbe ricordare tutta la frase",
+    "target1_audio_id": "68ff7cb7-4369-4d6e-b4bd-0c3f83b5bee2",
+    "target2_audio_id": "c593d899-8805-45ae-8296-efc19b4a1c16",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U04",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "141d22f7-aec4-4354-b273-d5d20254fcbb",
+    "known_text": "我很想记住整个句子",
+    "target_text": "mi piacerebbe ricordare tutta la frase",
+    "target1_audio_id": "68ff7cb7-4369-4d6e-b4bd-0c3f83b5bee2",
+    "target2_audio_id": "c593d899-8805-45ae-8296-efc19b4a1c16",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U05",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想现在和你说话",
+    "target_text": "mi piacerebbe parlare con te adesso",
+    "known_audio_id": "8205e59c-0510-4f15-8d0d-a4266533d8aa",
+    "target1_audio_id": "d945e796-e9e6-4d5f-b033-2f506d4f1bbf",
+    "target2_audio_id": "0f3f12c2-117d-40a2-b005-779819f2a7b2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U05",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我很想现在和你说话",
+    "target_text": "mi piacerebbe parlare con te adesso",
+    "known_audio_id": null,
+    "target1_audio_id": "d945e796-e9e6-4d5f-b033-2f506d4f1bbf",
+    "target2_audio_id": "0f3f12c2-117d-40a2-b005-779819f2a7b2",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L01U05",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想现在和你说话",
+    "target_text": "mi piacerebbe parlare con te adesso",
+    "target1_audio_id": "d945e796-e9e6-4d5f-b033-2f506d4f1bbf",
+    "target2_audio_id": "0f3f12c2-117d-40a2-b005-779819f2a7b2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L01U05",
+    "seed_number": 11,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "e9b904a0-4eb5-4321-81c4-6230ab1650e6",
+    "known_text": "我很想现在和你说话",
+    "target_text": "mi piacerebbe parlare con te adesso",
+    "target1_audio_id": "d945e796-e9e6-4d5f-b033-2f506d4f1bbf",
+    "target2_audio_id": "0f3f12c2-117d-40a2-b005-779819f2a7b2",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L02U01",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想说完以后说话",
+    "target_text": "mi piacerebbe parlare dopo che hai finito",
+    "known_audio_id": "c70f5746-7508-45bf-abaa-7fdae0027d6c",
+    "target1_audio_id": "5a824b80-e1c0-4e9f-934d-c57eb6d7ef66",
+    "target2_audio_id": "6ade625c-a3ff-4bbd-9006-1e88d8cd0dbd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L02U01",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我很想说完以后说话",
+    "target_text": "mi piacerebbe parlare dopo che hai finito",
+    "known_audio_id": null,
+    "target1_audio_id": "5a824b80-e1c0-4e9f-934d-c57eb6d7ef66",
+    "target2_audio_id": "6ade625c-a3ff-4bbd-9006-1e88d8cd0dbd",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L02U01",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想说完以后说话",
+    "target_text": "mi piacerebbe parlare dopo che hai finito",
+    "target1_audio_id": "5a824b80-e1c0-4e9f-934d-c57eb6d7ef66",
+    "target2_audio_id": "6ade625c-a3ff-4bbd-9006-1e88d8cd0dbd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L02U01",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "13b4a0d1-1423-477e-818e-2ac8d5b8de64",
+    "known_text": "我很想说完以后说话",
+    "target_text": "mi piacerebbe parlare dopo che hai finito",
+    "target1_audio_id": "5a824b80-e1c0-4e9f-934d-c57eb6d7ef66",
+    "target2_audio_id": "6ade625c-a3ff-4bbd-9006-1e88d8cd0dbd",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L02U03",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想说完以后记住",
+    "target_text": "mi piacerebbe ricordare dopo che hai finito",
+    "known_audio_id": "bd48541d-492b-4294-81ce-79a6c50c3a2e",
+    "target1_audio_id": "f3e6e6e3-8522-45d5-9100-cb9d6a8257a4",
+    "target2_audio_id": "d0d6a97b-4c18-46b2-9874-1542f890519e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L02U03",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我很想说完以后记住",
+    "target_text": "mi piacerebbe ricordare dopo che hai finito",
+    "known_audio_id": null,
+    "target1_audio_id": "f3e6e6e3-8522-45d5-9100-cb9d6a8257a4",
+    "target2_audio_id": "d0d6a97b-4c18-46b2-9874-1542f890519e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L02U03",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想说完以后记住",
+    "target_text": "mi piacerebbe ricordare dopo che hai finito",
+    "target1_audio_id": "f3e6e6e3-8522-45d5-9100-cb9d6a8257a4",
+    "target2_audio_id": "d0d6a97b-4c18-46b2-9874-1542f890519e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L02U03",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "cc426e17-fb8d-4c03-93bb-dd3619eb15eb",
+    "known_text": "我很想说完以后记住",
+    "target_text": "mi piacerebbe ricordare dopo che hai finito",
+    "target1_audio_id": "f3e6e6e3-8522-45d5-9100-cb9d6a8257a4",
+    "target2_audio_id": "d0d6a97b-4c18-46b2-9874-1542f890519e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L02U04",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想说完以后说意大利语",
+    "target_text": "mi piacerebbe parlare italiano dopo che hai finito",
+    "known_audio_id": "e6458d1b-0123-4a4a-b65e-425d10ce18aa",
+    "target1_audio_id": "72b40e88-8a0a-4568-b9d0-6162092161e4",
+    "target2_audio_id": "420c19a0-869e-4f77-88b3-bb4156c9171f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L02U04",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我很想说完以后说意大利语",
+    "target_text": "mi piacerebbe parlare italiano dopo che hai finito",
+    "known_audio_id": "faa88462-a91b-45de-bf52-6b1f149c28ff",
+    "target1_audio_id": "72b40e88-8a0a-4568-b9d0-6162092161e4",
+    "target2_audio_id": "420c19a0-869e-4f77-88b3-bb4156c9171f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L02U04",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "faa88462-a91b-45de-bf52-6b1f149c28ff",
+    "known_text": "我很想说完以后说意大利语",
+    "target_text": "mi piacerebbe parlare italiano dopo che hai finito",
+    "target1_audio_id": "72b40e88-8a0a-4568-b9d0-6162092161e4",
+    "target2_audio_id": "420c19a0-869e-4f77-88b3-bb4156c9171f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L02U04",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "faa88462-a91b-45de-bf52-6b1f149c28ff",
+    "known_text": "我很想说完以后说意大利语",
+    "target_text": "mi piacerebbe parlare italiano dopo che hai finito",
+    "target1_audio_id": "72b40e88-8a0a-4568-b9d0-6162092161e4",
+    "target2_audio_id": "420c19a0-869e-4f77-88b3-bb4156c9171f",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 18,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L02U06"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L02U06",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想在你说完以后能说。",
+    "target_text": "Mi piacerebbe riuscire a parlare dopo che hai finito.",
+    "known_audio_id": "976035e4-5c32-40a1-8f4d-01df2cf1438d",
+    "target1_audio_id": "0d709dfe-127f-4460-b793-a195b107fcda",
+    "target2_audio_id": "78c5a9eb-edfb-418b-9b85-e10ad8e9f7b6",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L02U06",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我很想在你说完以后能说。",
+    "target_text": "Mi piacerebbe riuscire a parlare dopo che hai finito.",
+    "known_audio_id": null,
+    "target1_audio_id": "0d709dfe-127f-4460-b793-a195b107fcda",
+    "target2_audio_id": "78c5a9eb-edfb-418b-9b85-e10ad8e9f7b6",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0011L02U06"
+   },
+   "before": {
+    "id": "ita_for_zho:S0011L02U06",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想在你说完以后能说。",
+    "target_text": "Mi piacerebbe riuscire a parlare dopo che hai finito.",
+    "target1_audio_id": "0d709dfe-127f-4460-b793-a195b107fcda",
+    "target2_audio_id": "78c5a9eb-edfb-418b-9b85-e10ad8e9f7b6",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0011L02U06",
+    "seed_number": 11,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "22f5a347-cbec-483e-8b48-1529352538f0",
+    "known_text": "我很想在你说完以后能说。",
+    "target_text": "Mi piacerebbe riuscire a parlare dopo che hai finito.",
+    "target1_audio_id": "0d709dfe-127f-4460-b793-a195b107fcda",
+    "target2_audio_id": "78c5a9eb-edfb-418b-9b85-e10ad8e9f7b6",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L01U01",
+    "seed_number": 12,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我不想猜任何东西",
+    "target_text": "non mi piacerebbe indovinare qualcosa",
+    "known_audio_id": "dd8de29a-62d1-41f0-8f92-85a488e798e5",
+    "target1_audio_id": "78b21894-4632-4796-9f50-9b3afeb1cd7e",
+    "target2_audio_id": "640e70bf-2977-44e0-adac-75f31a8e2c69",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L01U01",
+    "seed_number": 12,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我不太想猜任何东西",
+    "target_text": "non mi piacerebbe indovinare qualcosa",
+    "known_audio_id": null,
+    "target1_audio_id": "78b21894-4632-4796-9f50-9b3afeb1cd7e",
+    "target2_audio_id": "640e70bf-2977-44e0-adac-75f31a8e2c69",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L01U01",
+    "seed_number": 12,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我不太想猜任何东西",
+    "target_text": "non mi piacerebbe indovinare qualcosa",
+    "target1_audio_id": "78b21894-4632-4796-9f50-9b3afeb1cd7e",
+    "target2_audio_id": "640e70bf-2977-44e0-adac-75f31a8e2c69",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L01U01",
+    "seed_number": 12,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "b6256180-2e68-48c1-86f9-d3b2edc45eee",
+    "known_text": "我不太想猜任何东西",
+    "target_text": "non mi piacerebbe indovinare qualcosa",
+    "target1_audio_id": "78b21894-4632-4796-9f50-9b3afeb1cd7e",
+    "target2_audio_id": "640e70bf-2977-44e0-adac-75f31a8e2c69",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L01U02",
+    "seed_number": 12,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想猜点东西今天",
+    "target_text": "mi piacerebbe indovinare qualcosa oggi",
+    "known_audio_id": "771b272e-f648-4917-981f-c85b64ac8428",
+    "target1_audio_id": "7324c2d0-8f9a-48ff-8d0c-828b6f836adb",
+    "target2_audio_id": "9a8648d4-4cfb-43a4-98df-12f8362ef2bd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L01U02",
+    "seed_number": 12,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我很想猜点东西今天",
+    "target_text": "mi piacerebbe indovinare qualcosa oggi",
+    "known_audio_id": null,
+    "target1_audio_id": "7324c2d0-8f9a-48ff-8d0c-828b6f836adb",
+    "target2_audio_id": "9a8648d4-4cfb-43a4-98df-12f8362ef2bd",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L01U02",
+    "seed_number": 12,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想猜点东西今天",
+    "target_text": "mi piacerebbe indovinare qualcosa oggi",
+    "target1_audio_id": "7324c2d0-8f9a-48ff-8d0c-828b6f836adb",
+    "target2_audio_id": "9a8648d4-4cfb-43a4-98df-12f8362ef2bd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L01U02",
+    "seed_number": 12,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "6bc12348-a4fe-42fa-a6d1-59434415aad3",
+    "known_text": "我很想猜点东西今天",
+    "target_text": "mi piacerebbe indovinare qualcosa oggi",
+    "target1_audio_id": "7324c2d0-8f9a-48ff-8d0c-828b6f836adb",
+    "target2_audio_id": "9a8648d4-4cfb-43a4-98df-12f8362ef2bd",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L02U01",
+    "seed_number": 12,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想猜会发生什么",
+    "target_text": "mi piacerebbe indovinare cosa succederà",
+    "known_audio_id": "1091cd2e-389f-425f-8d64-d76f3e90d858",
+    "target1_audio_id": "a617ad6e-55d3-42c3-a7c9-eff169410b28",
+    "target2_audio_id": "e6898b75-3433-4a50-87f3-10d90889bb65",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L02U01",
+    "seed_number": 12,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我很想猜会发生什么",
+    "target_text": "mi piacerebbe indovinare cosa succederà",
+    "known_audio_id": null,
+    "target1_audio_id": "a617ad6e-55d3-42c3-a7c9-eff169410b28",
+    "target2_audio_id": "e6898b75-3433-4a50-87f3-10d90889bb65",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L02U01",
+    "seed_number": 12,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想猜会发生什么",
+    "target_text": "mi piacerebbe indovinare cosa succederà",
+    "target1_audio_id": "a617ad6e-55d3-42c3-a7c9-eff169410b28",
+    "target2_audio_id": "e6898b75-3433-4a50-87f3-10d90889bb65",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L02U01",
+    "seed_number": 12,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "620647db-0d08-4144-b310-7c10e80a50d6",
+    "known_text": "我很想猜会发生什么",
+    "target_text": "mi piacerebbe indovinare cosa succederà",
+    "target1_audio_id": "a617ad6e-55d3-42c3-a7c9-eff169410b28",
+    "target2_audio_id": "e6898b75-3433-4a50-87f3-10d90889bb65",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L02U03",
+    "seed_number": 12,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我不想猜会发生什么",
+    "target_text": "non mi piacerebbe indovinare cosa succederà",
+    "known_audio_id": "9943fc5e-e253-4d74-b421-bd0d7c6ba22c",
+    "target1_audio_id": "0ed67f94-328f-4dd4-b0c7-f21f05977a10",
+    "target2_audio_id": "dba6e32b-5861-427a-8179-76e601de64a9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L02U03",
+    "seed_number": 12,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我不太想猜会发生什么",
+    "target_text": "non mi piacerebbe indovinare cosa succederà",
+    "known_audio_id": null,
+    "target1_audio_id": "0ed67f94-328f-4dd4-b0c7-f21f05977a10",
+    "target2_audio_id": "dba6e32b-5861-427a-8179-76e601de64a9",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L02U03",
+    "seed_number": 12,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我不太想猜会发生什么",
+    "target_text": "non mi piacerebbe indovinare cosa succederà",
+    "target1_audio_id": "0ed67f94-328f-4dd4-b0c7-f21f05977a10",
+    "target2_audio_id": "dba6e32b-5861-427a-8179-76e601de64a9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L02U03",
+    "seed_number": 12,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "2112073a-e1e1-4009-ab6c-b57e5b85f523",
+    "known_text": "我不太想猜会发生什么",
+    "target_text": "non mi piacerebbe indovinare cosa succederà",
+    "target1_audio_id": "0ed67f94-328f-4dd4-b0c7-f21f05977a10",
+    "target2_audio_id": "dba6e32b-5861-427a-8179-76e601de64a9",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L03U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L03U01",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我想明天和你说意大利语",
+    "target_text": "mi piacerebbe parlare italiano con te domani",
+    "known_audio_id": "d3f5ca70-387e-47e0-b8af-f88b514d544b",
+    "target1_audio_id": "d404039f-0704-431a-a301-bcf2963502b9",
+    "target2_audio_id": "93423fae-0deb-4ee8-b429-9666075f72f2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L03U01",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我很想明天和你说意大利语",
+    "target_text": "mi piacerebbe parlare italiano con te domani",
+    "known_audio_id": "d95cc988-9ef7-4ad1-a644-8d5e97918a45",
+    "target1_audio_id": "d404039f-0704-431a-a301-bcf2963502b9",
+    "target2_audio_id": "93423fae-0deb-4ee8-b429-9666075f72f2",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L03U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L03U01",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": "d95cc988-9ef7-4ad1-a644-8d5e97918a45",
+    "known_text": "我很想明天和你说意大利语",
+    "target_text": "mi piacerebbe parlare italiano con te domani",
+    "target1_audio_id": "d404039f-0704-431a-a301-bcf2963502b9",
+    "target2_audio_id": "93423fae-0deb-4ee8-b429-9666075f72f2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L03U01",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": "d95cc988-9ef7-4ad1-a644-8d5e97918a45",
+    "known_text": "我很想明天和你说意大利语",
+    "target_text": "mi piacerebbe parlare italiano con te domani",
+    "target1_audio_id": "d404039f-0704-431a-a301-bcf2963502b9",
+    "target2_audio_id": "93423fae-0deb-4ee8-b429-9666075f72f2",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 30,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L03U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L03U02",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我不想猜明天会发生什么",
+    "target_text": "non mi piacerebbe indovinare cosa succederà domani",
+    "known_audio_id": "40a48506-8702-42a0-9935-9212943094ba",
+    "target1_audio_id": "11f65a2f-f153-418b-9984-2ceab3500eab",
+    "target2_audio_id": "da8c4f84-2f2c-45c2-81a7-029888fa134e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L03U02",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我不太想猜明天会发生什么",
+    "target_text": "non mi piacerebbe indovinare cosa succederà domani",
+    "known_audio_id": null,
+    "target1_audio_id": "11f65a2f-f153-418b-9984-2ceab3500eab",
+    "target2_audio_id": "da8c4f84-2f2c-45c2-81a7-029888fa134e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 31,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L03U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L03U02",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我不太想猜明天会发生什么",
+    "target_text": "non mi piacerebbe indovinare cosa succederà domani",
+    "target1_audio_id": "11f65a2f-f153-418b-9984-2ceab3500eab",
+    "target2_audio_id": "da8c4f84-2f2c-45c2-81a7-029888fa134e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L03U02",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": "3febda86-da0a-415b-b69c-7f2c9e8be642",
+    "known_text": "我不太想猜明天会发生什么",
+    "target_text": "non mi piacerebbe indovinare cosa succederà domani",
+    "target1_audio_id": "11f65a2f-f153-418b-9984-2ceab3500eab",
+    "target2_audio_id": "da8c4f84-2f2c-45c2-81a7-029888fa134e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 32,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L03U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L03U04",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我想明天能说意大利语",
+    "target_text": "mi piacerebbe riuscire a parlare italiano domani",
+    "known_audio_id": "b0519c7c-8c60-45a9-a28c-cc3e50bda6db",
+    "target1_audio_id": "ae1eb7a9-9135-4695-92b0-6898e0c7656c",
+    "target2_audio_id": "edd53f68-42fd-4f14-89ff-200e18767bf2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L03U04",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我很想明天能说意大利语",
+    "target_text": "mi piacerebbe riuscire a parlare italiano domani",
+    "known_audio_id": "0b474964-d509-4b81-a57e-ade11f7542d8",
+    "target1_audio_id": "ae1eb7a9-9135-4695-92b0-6898e0c7656c",
+    "target2_audio_id": "edd53f68-42fd-4f14-89ff-200e18767bf2",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 33,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0012L03U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0012L03U04",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": "0b474964-d509-4b81-a57e-ade11f7542d8",
+    "known_text": "我很想明天能说意大利语",
+    "target_text": "mi piacerebbe riuscire a parlare italiano domani",
+    "target1_audio_id": "ae1eb7a9-9135-4695-92b0-6898e0c7656c",
+    "target2_audio_id": "edd53f68-42fd-4f14-89ff-200e18767bf2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0012L03U04",
+    "seed_number": 12,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": "0b474964-d509-4b81-a57e-ade11f7542d8",
+    "known_text": "我很想明天能说意大利语",
+    "target_text": "mi piacerebbe riuscire a parlare italiano domani",
+    "target1_audio_id": "ae1eb7a9-9135-4695-92b0-6898e0c7656c",
+    "target2_audio_id": "edd53f68-42fd-4f14-89ff-200e18767bf2",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 34,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0013L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0013L02U05",
+    "seed_number": 13,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想今天说得好一点",
+    "target_text": "mi piacerebbe parlare bene oggi",
+    "known_audio_id": "1442355e-9246-42c8-8dea-db53a32afb79",
+    "target1_audio_id": "3c564942-ef5f-438b-8d00-37aaa63ce1f4",
+    "target2_audio_id": "5c61eb39-e9b8-4fd6-99a9-8c880fe9f322",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0013L02U05",
+    "seed_number": 13,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我很想今天说得好一点",
+    "target_text": "mi piacerebbe parlare bene oggi",
+    "known_audio_id": null,
+    "target1_audio_id": "3c564942-ef5f-438b-8d00-37aaa63ce1f4",
+    "target2_audio_id": "5c61eb39-e9b8-4fd6-99a9-8c880fe9f322",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 35,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0013L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0013L02U05",
+    "seed_number": 13,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想今天说得好一点",
+    "target_text": "mi piacerebbe parlare bene oggi",
+    "target1_audio_id": "3c564942-ef5f-438b-8d00-37aaa63ce1f4",
+    "target2_audio_id": "5c61eb39-e9b8-4fd6-99a9-8c880fe9f322",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0013L02U05",
+    "seed_number": 13,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "70876321-3738-4858-9e02-d9f939b4518d",
+    "known_text": "我很想今天说得好一点",
+    "target_text": "mi piacerebbe parlare bene oggi",
+    "target1_audio_id": "3c564942-ef5f-438b-8d00-37aaa63ce1f4",
+    "target2_audio_id": "5c61eb39-e9b8-4fd6-99a9-8c880fe9f322",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 36,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0014L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0014L01U05",
+    "seed_number": 14,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想明天整天说意大利语",
+    "target_text": "mi piacerebbe parlare italiano tutto il giorno domani",
+    "known_audio_id": "6a1a5f17-110d-4526-9c81-c881b82d504e",
+    "target1_audio_id": "bf81b499-fb17-432f-8e12-5ba9f0c29941",
+    "target2_audio_id": "4b6de3c8-1bb4-4f4b-84cb-dd08be814ce4",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0014L01U05",
+    "seed_number": 14,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我很想明天整天说意大利语",
+    "target_text": "mi piacerebbe parlare italiano tutto il giorno domani",
+    "known_audio_id": "88d3234b-bfe2-4e7e-bad5-d4e08a290abc",
+    "target1_audio_id": "bf81b499-fb17-432f-8e12-5ba9f0c29941",
+    "target2_audio_id": "4b6de3c8-1bb4-4f4b-84cb-dd08be814ce4",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 37,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0014L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0014L01U05",
+    "seed_number": 14,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "88d3234b-bfe2-4e7e-bad5-d4e08a290abc",
+    "known_text": "我很想明天整天说意大利语",
+    "target_text": "mi piacerebbe parlare italiano tutto il giorno domani",
+    "target1_audio_id": "bf81b499-fb17-432f-8e12-5ba9f0c29941",
+    "target2_audio_id": "4b6de3c8-1bb4-4f4b-84cb-dd08be814ce4",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0014L01U05",
+    "seed_number": 14,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "88d3234b-bfe2-4e7e-bad5-d4e08a290abc",
+    "known_text": "我很想明天整天说意大利语",
+    "target_text": "mi piacerebbe parlare italiano tutto il giorno domani",
+    "target1_audio_id": "bf81b499-fb17-432f-8e12-5ba9f0c29941",
+    "target2_audio_id": "4b6de3c8-1bb4-4f4b-84cb-dd08be814ce4",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 38,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0016L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0016L02U03",
+    "seed_number": 16,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想回来明天",
+    "target_text": "mi piacerebbe tornare domani",
+    "known_audio_id": "c2cb2661-a214-412e-9f93-d176e5d23e48",
+    "target1_audio_id": "d10838ba-0166-4b79-8e46-ae82b06ceba1",
+    "target2_audio_id": "152c6d74-88de-403a-8a55-ce32c7737fd4",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0016L02U03",
+    "seed_number": 16,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我很想回来明天",
+    "target_text": "mi piacerebbe tornare domani",
+    "known_audio_id": null,
+    "target1_audio_id": "d10838ba-0166-4b79-8e46-ae82b06ceba1",
+    "target2_audio_id": "152c6d74-88de-403a-8a55-ce32c7737fd4",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 39,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0016L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0016L02U03",
+    "seed_number": 16,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我很想回来明天",
+    "target_text": "mi piacerebbe tornare domani",
+    "target1_audio_id": "d10838ba-0166-4b79-8e46-ae82b06ceba1",
+    "target2_audio_id": "152c6d74-88de-403a-8a55-ce32c7737fd4",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0016L02U03",
+    "seed_number": 16,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "04a8432b-7c81-435f-9b46-b1d81509e06e",
+    "known_text": "我很想回来明天",
+    "target_text": "mi piacerebbe tornare domani",
+    "target1_audio_id": "d10838ba-0166-4b79-8e46-ae82b06ceba1",
+    "target2_audio_id": "152c6d74-88de-403a-8a55-ce32c7737fd4",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0016L02U03",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0016L02U03",
+   "set": {
+    "known_text": "我想回来明天",
+    "known_audio_id": "c2cb2661-a214-412e-9f93-d176e5d23e48"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0014L01U05",
+   "set": {
+    "known_text": "我想明天整天说意大利语",
+    "known_audio_id": "6a1a5f17-110d-4526-9c81-c881b82d504e"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0013L02U05",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0013L02U05",
+   "set": {
+    "known_text": "我想今天说得好一点",
+    "known_audio_id": "1442355e-9246-42c8-8dea-db53a32afb79"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L03U04",
+   "set": {
+    "known_text": "我想明天能说意大利语",
+    "known_audio_id": "b0519c7c-8c60-45a9-a28c-cc3e50bda6db"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L03U02",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L03U02",
+   "set": {
+    "known_text": "我不想猜明天会发生什么",
+    "known_audio_id": "40a48506-8702-42a0-9935-9212943094ba"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L03U01",
+   "set": {
+    "known_text": "我想明天和你说意大利语",
+    "known_audio_id": "d3f5ca70-387e-47e0-b8af-f88b514d544b"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L02U03",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L02U03",
+   "set": {
+    "known_text": "我不想猜会发生什么",
+    "known_audio_id": "9943fc5e-e253-4d74-b421-bd0d7c6ba22c"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L02U01",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L02U01",
+   "set": {
+    "known_text": "我想猜会发生什么",
+    "known_audio_id": "1091cd2e-389f-425f-8d64-d76f3e90d858"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L01U02",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L01U02",
+   "set": {
+    "known_text": "我想猜点东西今天",
+    "known_audio_id": "771b272e-f648-4917-981f-c85b64ac8428"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L01U01",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0012L01U01",
+   "set": {
+    "known_text": "我不想猜任何东西",
+    "known_audio_id": "dd8de29a-62d1-41f0-8f92-85a488e798e5"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L02U06",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L02U06",
+   "set": {
+    "known_text": "我想在你说完以后能说。",
+    "known_audio_id": "976035e4-5c32-40a1-8f4d-01df2cf1438d"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L02U04",
+   "set": {
+    "known_text": "我想说完以后说意大利语",
+    "known_audio_id": "e6458d1b-0123-4a4a-b65e-425d10ce18aa"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L02U03",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L02U03",
+   "set": {
+    "known_text": "我想说完以后记住",
+    "known_audio_id": "bd48541d-492b-4294-81ce-79a6c50c3a2e"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L02U01",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L02U01",
+   "set": {
+    "known_text": "我想说完以后说话",
+    "known_audio_id": "c70f5746-7508-45bf-abaa-7fdae0027d6c"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01U05",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01U05",
+   "set": {
+    "known_text": "我想现在和你说话",
+    "known_audio_id": "8205e59c-0510-4f15-8d0d-a4266533d8aa"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01U04",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01U04",
+   "set": {
+    "known_text": "我想记住整个句子",
+    "known_audio_id": "6d4e5381-1291-4d88-9e99-787f9c99fcd0"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01U03",
+   "set": {
+    "known_text": "我想能说意大利语",
+    "known_audio_id": "54db1f88-9f7f-4516-be09-c027ba9d7134"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01U02",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01U02",
+   "set": {
+    "known_text": "我想今天学点东西",
+    "known_audio_id": "9d12f417-1aa0-4eac-8d4f-7fedfd88435d"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01U01",
+   "set": {
+    "known_text": "我想和你说意大利语",
+    "known_audio_id": "381d126a-83b0-4dec-8915-d3b1f361d293"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01B04",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0011L01B04",
+   "set": {
+    "known_text": "我想学点东西",
+    "known_audio_id": "07c97226-7466-4271-9870-7d738e84f8cd"
+   }
+  }
+ ],
+ "undo_file": "2026-12-01T14-08-06-033Z-a1273546-11db-4368-b249-5790faba412b.json"
+}

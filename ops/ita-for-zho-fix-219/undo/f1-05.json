@@ -1,0 +1,1226 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "58ca0cfe-2898-44e7-8813-66ae3f5830c5",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L01U05",
+    "seed_number": 204,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想让她帮助，我想继续。",
+    "target_text": "volevo che lei ti aiutasse e voglio continuare",
+    "known_audio_id": "eb57f4c3-6ffe-445c-bb0d-9a3ad07a7e9e",
+    "target1_audio_id": "4b929c9b-32ef-4b3d-8601-a740fd69dc96",
+    "target2_audio_id": "eede8b7a-c007-48dd-ab6c-3deb4adca23a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0204L01U05",
+    "seed_number": 204,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我本来想让她帮助，我想继续。",
+    "target_text": "volevo che lei ti aiutasse e voglio continuare",
+    "known_audio_id": null,
+    "target1_audio_id": "4b929c9b-32ef-4b3d-8601-a740fd69dc96",
+    "target2_audio_id": "eede8b7a-c007-48dd-ab6c-3deb4adca23a",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L01U05",
+    "seed_number": 204,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我本来想让她帮助，我想继续。",
+    "target_text": "volevo che lei ti aiutasse e voglio continuare",
+    "target1_audio_id": "4b929c9b-32ef-4b3d-8601-a740fd69dc96",
+    "target2_audio_id": "eede8b7a-c007-48dd-ab6c-3deb4adca23a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0204L01U05",
+    "seed_number": 204,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "587be825-b448-4d6d-8917-c1bf69786b8c",
+    "known_text": "我本来想让她帮助，我想继续。",
+    "target_text": "volevo che lei ti aiutasse e voglio continuare",
+    "target1_audio_id": "4b929c9b-32ef-4b3d-8601-a740fd69dc96",
+    "target2_audio_id": "eede8b7a-c007-48dd-ab6c-3deb4adca23a",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L02U01",
+    "seed_number": 204,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想让她帮你处理安排。",
+    "target_text": "volevo che lei ti aiutasse a gestire le cose",
+    "known_audio_id": "a521b1b0-5355-4c34-91e2-6ab24fd59a30",
+    "target1_audio_id": "a82e4016-eaef-462b-bbfe-e47e6bbfe4f5",
+    "target2_audio_id": "ef65f129-af0f-4c55-8ce3-f8561429c30f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0204L02U01",
+    "seed_number": 204,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我本来想让她帮你处理安排。",
+    "target_text": "volevo che lei ti aiutasse a gestire le cose",
+    "known_audio_id": null,
+    "target1_audio_id": "a82e4016-eaef-462b-bbfe-e47e6bbfe4f5",
+    "target2_audio_id": "ef65f129-af0f-4c55-8ce3-f8561429c30f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L02U01",
+    "seed_number": 204,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我本来想让她帮你处理安排。",
+    "target_text": "volevo che lei ti aiutasse a gestire le cose",
+    "target1_audio_id": "a82e4016-eaef-462b-bbfe-e47e6bbfe4f5",
+    "target2_audio_id": "ef65f129-af0f-4c55-8ce3-f8561429c30f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0204L02U01",
+    "seed_number": 204,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "e945bcad-240e-4844-b943-8a47b41a4a6b",
+    "known_text": "我本来想让她帮你处理安排。",
+    "target_text": "volevo che lei ti aiutasse a gestire le cose",
+    "target1_audio_id": "a82e4016-eaef-462b-bbfe-e47e6bbfe4f5",
+    "target2_audio_id": "ef65f129-af0f-4c55-8ce3-f8561429c30f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0045L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0045L01U03",
+    "seed_number": 45,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想知道怎么多学。",
+    "target_text": "voglio sapere come imparare di più",
+    "known_audio_id": "6f8cd8b5-2105-4d2a-8268-46c04fcbe793",
+    "target1_audio_id": "4e7b9472-36ed-49f0-8824-b6c03b438d75",
+    "target2_audio_id": "ec790292-92e4-4fc9-8ee6-36dbfc69f657",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0045L01U03",
+    "seed_number": 45,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想要知道怎么多学。",
+    "target_text": "voglio sapere come imparare di più",
+    "known_audio_id": null,
+    "target1_audio_id": "4e7b9472-36ed-49f0-8824-b6c03b438d75",
+    "target2_audio_id": "ec790292-92e4-4fc9-8ee6-36dbfc69f657",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0045L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0045L01U03",
+    "seed_number": 45,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道怎么多学。",
+    "target_text": "voglio sapere come imparare di più",
+    "target1_audio_id": "4e7b9472-36ed-49f0-8824-b6c03b438d75",
+    "target2_audio_id": "ec790292-92e4-4fc9-8ee6-36dbfc69f657",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0045L01U03",
+    "seed_number": 45,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "83dae423-bdf4-4a6b-93b8-c077550b4d5d",
+    "known_text": "我想要知道怎么多学。",
+    "target_text": "voglio sapere come imparare di più",
+    "target1_audio_id": "4e7b9472-36ed-49f0-8824-b6c03b438d75",
+    "target2_audio_id": "ec790292-92e4-4fc9-8ee6-36dbfc69f657",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0057L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0057L02U04",
+    "seed_number": 57,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想知道我想说的。",
+    "target_text": "voglio sapere quello che voglio dire",
+    "known_audio_id": "4057f950-a607-4f5c-920e-9db2b859512f",
+    "target1_audio_id": "c5bdfd5e-81bc-431a-8800-25fd6a7f0a97",
+    "target2_audio_id": "5fa3b5af-7833-4964-b913-f9e480fca2db",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0057L02U04",
+    "seed_number": 57,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想要知道我想说的。",
+    "target_text": "voglio sapere quello che voglio dire",
+    "known_audio_id": null,
+    "target1_audio_id": "c5bdfd5e-81bc-431a-8800-25fd6a7f0a97",
+    "target2_audio_id": "5fa3b5af-7833-4964-b913-f9e480fca2db",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0057L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0057L02U04",
+    "seed_number": 57,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道我想说的。",
+    "target_text": "voglio sapere quello che voglio dire",
+    "target1_audio_id": "c5bdfd5e-81bc-431a-8800-25fd6a7f0a97",
+    "target2_audio_id": "5fa3b5af-7833-4964-b913-f9e480fca2db",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0057L02U04",
+    "seed_number": 57,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "fb455d47-4448-4d36-b66f-772318e95a37",
+    "known_text": "我想要知道我想说的。",
+    "target_text": "voglio sapere quello che voglio dire",
+    "target1_audio_id": "c5bdfd5e-81bc-431a-8800-25fd6a7f0a97",
+    "target2_audio_id": "5fa3b5af-7833-4964-b913-f9e480fca2db",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0057L03U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0057L03U03",
+    "seed_number": 57,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我想知道我想说的。",
+    "target_text": "voglio sapere quello che volevo dire",
+    "known_audio_id": "4057f950-a607-4f5c-920e-9db2b859512f",
+    "target1_audio_id": "5f08b833-d4fb-447a-835e-ad06dac41fd4",
+    "target2_audio_id": "ec494a4d-aaf7-4f6a-a5dd-98c1a2a6d4c1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0057L03U03",
+    "seed_number": 57,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我想要知道我本来想说的。",
+    "target_text": "voglio sapere quello che volevo dire",
+    "known_audio_id": null,
+    "target1_audio_id": "5f08b833-d4fb-447a-835e-ad06dac41fd4",
+    "target2_audio_id": "ec494a4d-aaf7-4f6a-a5dd-98c1a2a6d4c1",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0057L03U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0057L03U03",
+    "seed_number": 57,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道我本来想说的。",
+    "target_text": "voglio sapere quello che volevo dire",
+    "target1_audio_id": "5f08b833-d4fb-447a-835e-ad06dac41fd4",
+    "target2_audio_id": "ec494a4d-aaf7-4f6a-a5dd-98c1a2a6d4c1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0057L03U03",
+    "seed_number": 57,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": "6eec983a-a4e4-4e1b-8b76-d780d8c366b3",
+    "known_text": "我想要知道我本来想说的。",
+    "target_text": "voglio sapere quello che volevo dire",
+    "target1_audio_id": "5f08b833-d4fb-447a-835e-ad06dac41fd4",
+    "target2_audio_id": "ec494a4d-aaf7-4f6a-a5dd-98c1a2a6d4c1",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0058L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0058L02U04",
+    "seed_number": 58,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想知道够多词。",
+    "target_text": "voglio sapere abbastanza parole",
+    "known_audio_id": "16854ba5-0358-4ac2-9258-877e81a8f42f",
+    "target1_audio_id": "f3956595-c12a-4bd4-9778-b176c1cdca57",
+    "target2_audio_id": "04479e46-b249-4f09-8324-ef82661980fe",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0058L02U04",
+    "seed_number": 58,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想要知道够多词。",
+    "target_text": "voglio sapere abbastanza parole",
+    "known_audio_id": null,
+    "target1_audio_id": "f3956595-c12a-4bd4-9778-b176c1cdca57",
+    "target2_audio_id": "04479e46-b249-4f09-8324-ef82661980fe",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0058L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0058L02U04",
+    "seed_number": 58,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道够多词。",
+    "target_text": "voglio sapere abbastanza parole",
+    "target1_audio_id": "f3956595-c12a-4bd4-9778-b176c1cdca57",
+    "target2_audio_id": "04479e46-b249-4f09-8324-ef82661980fe",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0058L02U04",
+    "seed_number": 58,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "2b3ff45b-dea5-4d69-8d90-d155ba047278",
+    "known_text": "我想要知道够多词。",
+    "target_text": "voglio sapere abbastanza parole",
+    "target1_audio_id": "f3956595-c12a-4bd4-9778-b176c1cdca57",
+    "target2_audio_id": "04479e46-b249-4f09-8324-ef82661980fe",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0070L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0070L02U05",
+    "seed_number": 70,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想知道在哪里。",
+    "target_text": "voglio sapere dove",
+    "known_audio_id": "70082fed-b0ce-41fb-935c-4f6ea4e495eb",
+    "target1_audio_id": "cbdfa634-4a1c-456a-8c1f-f31700af759c",
+    "target2_audio_id": "166c592a-5ef8-4b14-9d0c-a67346a4b06f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0070L02U05",
+    "seed_number": 70,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想要知道在哪里。",
+    "target_text": "voglio sapere dove",
+    "known_audio_id": null,
+    "target1_audio_id": "cbdfa634-4a1c-456a-8c1f-f31700af759c",
+    "target2_audio_id": "166c592a-5ef8-4b14-9d0c-a67346a4b06f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0070L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0070L02U05",
+    "seed_number": 70,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道在哪里。",
+    "target_text": "voglio sapere dove",
+    "target1_audio_id": "cbdfa634-4a1c-456a-8c1f-f31700af759c",
+    "target2_audio_id": "166c592a-5ef8-4b14-9d0c-a67346a4b06f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0070L02U05",
+    "seed_number": 70,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "ab6a04bc-d2ed-49e6-ab4e-dc0cc4df23bd",
+    "known_text": "我想要知道在哪里。",
+    "target_text": "voglio sapere dove",
+    "target1_audio_id": "cbdfa634-4a1c-456a-8c1f-f31700af759c",
+    "target2_audio_id": "166c592a-5ef8-4b14-9d0c-a67346a4b06f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0071L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0071L02U01",
+    "seed_number": 71,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想知道真相。",
+    "target_text": "voglio sapere la verità",
+    "known_audio_id": "1114b3c7-f89d-498b-943a-ef1788994eca",
+    "target1_audio_id": "31823964-d32a-4236-b4b4-c17958393f31",
+    "target2_audio_id": "dff4dcf2-d972-468c-9c85-edaa81b9c545",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0071L02U01",
+    "seed_number": 71,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想要知道真相。",
+    "target_text": "voglio sapere la verità",
+    "known_audio_id": null,
+    "target1_audio_id": "31823964-d32a-4236-b4b4-c17958393f31",
+    "target2_audio_id": "dff4dcf2-d972-468c-9c85-edaa81b9c545",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0071L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0071L02U01",
+    "seed_number": 71,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道真相。",
+    "target_text": "voglio sapere la verità",
+    "target1_audio_id": "31823964-d32a-4236-b4b4-c17958393f31",
+    "target2_audio_id": "dff4dcf2-d972-468c-9c85-edaa81b9c545",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0071L02U01",
+    "seed_number": 71,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "c4019026-2e58-4d48-ac46-d86681045650",
+    "known_text": "我想要知道真相。",
+    "target_text": "voglio sapere la verità",
+    "target1_audio_id": "31823964-d32a-4236-b4b4-c17958393f31",
+    "target2_audio_id": "dff4dcf2-d972-468c-9c85-edaa81b9c545",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0080L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0080L02U03",
+    "seed_number": 80,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想知道我什么时候准备好。",
+    "target_text": "voglio sapere quando sarò pronto",
+    "known_audio_id": "0866a401-b592-48b6-9d40-a37ebf783ae4",
+    "target1_audio_id": "dd424576-88c7-4959-8288-d515666fafd6",
+    "target2_audio_id": "6a2fda93-6c9f-4b95-bf25-c391082f0ac2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0080L02U03",
+    "seed_number": 80,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想要知道我什么时候准备好。",
+    "target_text": "voglio sapere quando sarò pronto",
+    "known_audio_id": null,
+    "target1_audio_id": "dd424576-88c7-4959-8288-d515666fafd6",
+    "target2_audio_id": "6a2fda93-6c9f-4b95-bf25-c391082f0ac2",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0080L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0080L02U03",
+    "seed_number": 80,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道我什么时候准备好。",
+    "target_text": "voglio sapere quando sarò pronto",
+    "target1_audio_id": "dd424576-88c7-4959-8288-d515666fafd6",
+    "target2_audio_id": "6a2fda93-6c9f-4b95-bf25-c391082f0ac2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0080L02U03",
+    "seed_number": 80,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "c4b9b0ce-e2d5-4e8a-a3ff-7efd9e90a842",
+    "known_text": "我想要知道我什么时候准备好。",
+    "target_text": "voglio sapere quando sarò pronto",
+    "target1_audio_id": "dd424576-88c7-4959-8288-d515666fafd6",
+    "target2_audio_id": "6a2fda93-6c9f-4b95-bf25-c391082f0ac2",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0107L03U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0107L03U03",
+    "seed_number": 107,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我想知道你在做什么。",
+    "target_text": "voglio sapere cosa stavi facendo",
+    "known_audio_id": "6f22a411-fe6b-4787-a797-13a26c0fd567",
+    "target1_audio_id": "acee25c0-e4bb-4bad-bef4-992f9de1e3d3",
+    "target2_audio_id": "c03deeff-fd1f-4d30-bd63-d38d0c581569",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0107L03U03",
+    "seed_number": 107,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我想要知道你在做什么。",
+    "target_text": "voglio sapere cosa stavi facendo",
+    "known_audio_id": null,
+    "target1_audio_id": "acee25c0-e4bb-4bad-bef4-992f9de1e3d3",
+    "target2_audio_id": "c03deeff-fd1f-4d30-bd63-d38d0c581569",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0107L03U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0107L03U03",
+    "seed_number": 107,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道你在做什么。",
+    "target_text": "voglio sapere cosa stavi facendo",
+    "target1_audio_id": "acee25c0-e4bb-4bad-bef4-992f9de1e3d3",
+    "target2_audio_id": "c03deeff-fd1f-4d30-bd63-d38d0c581569",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0107L03U03",
+    "seed_number": 107,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": "0d0674d8-ec4d-4f98-bbed-ea6303fc063a",
+    "known_text": "我想要知道你在做什么。",
+    "target_text": "voglio sapere cosa stavi facendo",
+    "target1_audio_id": "acee25c0-e4bb-4bad-bef4-992f9de1e3d3",
+    "target2_audio_id": "c03deeff-fd1f-4d30-bd63-d38d0c581569",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0110L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0110L02U03",
+    "seed_number": 110,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想知道什么时候做完。",
+    "target_text": "voglio sapere quando finiamo",
+    "known_audio_id": "07ec55a3-f7fd-4f07-8057-6903016ca60a",
+    "target1_audio_id": "9cd0dbee-47c7-43ca-98c4-2906c443e76b",
+    "target2_audio_id": "845a779f-f1c2-4d6c-b981-817bd6487588",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0110L02U03",
+    "seed_number": 110,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想要知道什么时候做完。",
+    "target_text": "voglio sapere quando finiamo",
+    "known_audio_id": null,
+    "target1_audio_id": "9cd0dbee-47c7-43ca-98c4-2906c443e76b",
+    "target2_audio_id": "845a779f-f1c2-4d6c-b981-817bd6487588",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0110L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0110L02U03",
+    "seed_number": 110,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道什么时候做完。",
+    "target_text": "voglio sapere quando finiamo",
+    "target1_audio_id": "9cd0dbee-47c7-43ca-98c4-2906c443e76b",
+    "target2_audio_id": "845a779f-f1c2-4d6c-b981-817bd6487588",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0110L02U03",
+    "seed_number": 110,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "7e9f2276-6b02-422c-8538-b157d4ebf0ed",
+    "known_text": "我想要知道什么时候做完。",
+    "target_text": "voglio sapere quando finiamo",
+    "target1_audio_id": "9cd0dbee-47c7-43ca-98c4-2906c443e76b",
+    "target2_audio_id": "845a779f-f1c2-4d6c-b981-817bd6487588",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0122L02B04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0122L02B04",
+    "seed_number": 122,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想知道这正在进展如何。",
+    "target_text": "voglio sapere come sta andando",
+    "known_audio_id": "676ec8a5-7686-4f13-9e5f-d82a69b377ab",
+    "target1_audio_id": "67b7e489-da13-457a-8488-6ed8218cc3d8",
+    "target2_audio_id": "69d0a85f-2aa8-4acc-bd77-9739c3b8370c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0122L02B04",
+    "seed_number": 122,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想要知道这正在进展如何。",
+    "target_text": "voglio sapere come sta andando",
+    "known_audio_id": null,
+    "target1_audio_id": "67b7e489-da13-457a-8488-6ed8218cc3d8",
+    "target2_audio_id": "69d0a85f-2aa8-4acc-bd77-9739c3b8370c",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0122L02B04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0122L02B04",
+    "seed_number": 122,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道这正在进展如何。",
+    "target_text": "voglio sapere come sta andando",
+    "target1_audio_id": "67b7e489-da13-457a-8488-6ed8218cc3d8",
+    "target2_audio_id": "69d0a85f-2aa8-4acc-bd77-9739c3b8370c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0122L02B04",
+    "seed_number": 122,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "7c6a5f48-850b-4fdd-afec-cfd843ae644e",
+    "known_text": "我想要知道这正在进展如何。",
+    "target_text": "voglio sapere come sta andando",
+    "target1_audio_id": "67b7e489-da13-457a-8488-6ed8218cc3d8",
+    "target2_audio_id": "69d0a85f-2aa8-4acc-bd77-9739c3b8370c",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0150L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0150L01U02",
+    "seed_number": 150,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想知道你叫什么名字",
+    "target_text": "voglio sapere come ti chiami",
+    "known_audio_id": "3c7828b9-5489-4c51-8e70-79e36474ccb9",
+    "target1_audio_id": "2e24b06e-8e53-4d68-a775-8ae605adbabc",
+    "target2_audio_id": "e910e61e-5d4e-4b9e-acea-a52ad0a2a3e6",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0150L01U02",
+    "seed_number": 150,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想要知道你叫什么名字",
+    "target_text": "voglio sapere come ti chiami",
+    "known_audio_id": null,
+    "target1_audio_id": "2e24b06e-8e53-4d68-a775-8ae605adbabc",
+    "target2_audio_id": "e910e61e-5d4e-4b9e-acea-a52ad0a2a3e6",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0150L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0150L01U02",
+    "seed_number": 150,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道你叫什么名字",
+    "target_text": "voglio sapere come ti chiami",
+    "target1_audio_id": "2e24b06e-8e53-4d68-a775-8ae605adbabc",
+    "target2_audio_id": "e910e61e-5d4e-4b9e-acea-a52ad0a2a3e6",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0150L01U02",
+    "seed_number": 150,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "a7785e8e-b8ed-4c4f-8bba-ea6a0f0ecda2",
+    "known_text": "我想要知道你叫什么名字",
+    "target_text": "voglio sapere come ti chiami",
+    "target1_audio_id": "2e24b06e-8e53-4d68-a775-8ae605adbabc",
+    "target2_audio_id": "e910e61e-5d4e-4b9e-acea-a52ad0a2a3e6",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0151L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0151L01U05",
+    "seed_number": 151,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想知道我希望的事。",
+    "target_text": "voglio sapere quello che speravo",
+    "known_audio_id": "a331e1fb-0352-4a67-826c-229a7919ab0d",
+    "target1_audio_id": "aab9130f-19c4-4223-897d-c9e47a03534e",
+    "target2_audio_id": "1802b7a6-367d-472e-b226-bd470d9fa974",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0151L01U05",
+    "seed_number": 151,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想要知道我希望的事。",
+    "target_text": "voglio sapere quello che speravo",
+    "known_audio_id": null,
+    "target1_audio_id": "aab9130f-19c4-4223-897d-c9e47a03534e",
+    "target2_audio_id": "1802b7a6-367d-472e-b226-bd470d9fa974",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0151L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0151L01U05",
+    "seed_number": 151,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道我希望的事。",
+    "target_text": "voglio sapere quello che speravo",
+    "target1_audio_id": "aab9130f-19c4-4223-897d-c9e47a03534e",
+    "target2_audio_id": "1802b7a6-367d-472e-b226-bd470d9fa974",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0151L01U05",
+    "seed_number": 151,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "298e9630-bce3-4fe3-90ba-3bcb6e5b74a8",
+    "known_text": "我想要知道我希望的事。",
+    "target_text": "voglio sapere quello che speravo",
+    "target1_audio_id": "aab9130f-19c4-4223-897d-c9e47a03534e",
+    "target2_audio_id": "1802b7a6-367d-472e-b226-bd470d9fa974",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0293L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0293L01U02",
+    "seed_number": 293,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想知道他要在哪里见我。",
+    "target_text": "voglio sapere dove si incontrerà con me",
+    "known_audio_id": "51f65228-a826-4e6f-90cf-83b8ec685ab4",
+    "target1_audio_id": "1bc4f560-c78f-425c-bf92-0066de80d2ee",
+    "target2_audio_id": "fd52925e-d1db-4052-a7b3-3e7bd266bdd5",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0293L01U02",
+    "seed_number": 293,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想要知道他要在哪里见我。",
+    "target_text": "voglio sapere dove si incontrerà con me",
+    "known_audio_id": null,
+    "target1_audio_id": "1bc4f560-c78f-425c-bf92-0066de80d2ee",
+    "target2_audio_id": "fd52925e-d1db-4052-a7b3-3e7bd266bdd5",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0293L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0293L01U02",
+    "seed_number": 293,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "我想要知道他要在哪里见我。",
+    "target_text": "voglio sapere dove si incontrerà con me",
+    "target1_audio_id": "1bc4f560-c78f-425c-bf92-0066de80d2ee",
+    "target2_audio_id": "fd52925e-d1db-4052-a7b3-3e7bd266bdd5",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0293L01U02",
+    "seed_number": 293,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "f143b906-e204-4182-b3fe-f2fb78ed5cd9",
+    "known_text": "我想要知道他要在哪里见我。",
+    "target_text": "voglio sapere dove si incontrerà con me",
+    "target1_audio_id": "1bc4f560-c78f-425c-bf92-0066de80d2ee",
+    "target2_audio_id": "fd52925e-d1db-4052-a7b3-3e7bd266bdd5",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0293L01U02",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0293L01U02",
+   "set": {
+    "known_text": "我想知道他要在哪里见我。",
+    "known_audio_id": "51f65228-a826-4e6f-90cf-83b8ec685ab4"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0151L01U05",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0151L01U05",
+   "set": {
+    "known_text": "我想知道我希望的事。",
+    "known_audio_id": "a331e1fb-0352-4a67-826c-229a7919ab0d"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0150L01U02",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0150L01U02",
+   "set": {
+    "known_text": "我想知道你叫什么名字",
+    "known_audio_id": "3c7828b9-5489-4c51-8e70-79e36474ccb9"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0122L02B04",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0122L02B04",
+   "set": {
+    "known_text": "我想知道这正在进展如何。",
+    "known_audio_id": "676ec8a5-7686-4f13-9e5f-d82a69b377ab"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0110L02U03",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0110L02U03",
+   "set": {
+    "known_text": "我想知道什么时候做完。",
+    "known_audio_id": "07ec55a3-f7fd-4f07-8057-6903016ca60a"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0107L03U03",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0107L03U03",
+   "set": {
+    "known_text": "我想知道你在做什么。",
+    "known_audio_id": "6f22a411-fe6b-4787-a797-13a26c0fd567"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0080L02U03",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0080L02U03",
+   "set": {
+    "known_text": "我想知道我什么时候准备好。",
+    "known_audio_id": "0866a401-b592-48b6-9d40-a37ebf783ae4"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0071L02U01",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0071L02U01",
+   "set": {
+    "known_text": "我想知道真相。",
+    "known_audio_id": "1114b3c7-f89d-498b-943a-ef1788994eca"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0070L02U05",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0070L02U05",
+   "set": {
+    "known_text": "我想知道在哪里。",
+    "known_audio_id": "70082fed-b0ce-41fb-935c-4f6ea4e495eb"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0058L02U04",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0058L02U04",
+   "set": {
+    "known_text": "我想知道够多词。",
+    "known_audio_id": "16854ba5-0358-4ac2-9258-877e81a8f42f"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0057L03U03",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0057L03U03",
+   "set": {
+    "known_text": "我想知道我想说的。",
+    "known_audio_id": "4057f950-a607-4f5c-920e-9db2b859512f"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0057L02U04",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0057L02U04",
+   "set": {
+    "known_text": "我想知道我想说的。",
+    "known_audio_id": "4057f950-a607-4f5c-920e-9db2b859512f"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0045L01U03",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0045L01U03",
+   "set": {
+    "known_text": "我想知道怎么多学。",
+    "known_audio_id": "6f8cd8b5-2105-4d2a-8268-46c04fcbe793"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0204L02U01",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0204L02U01",
+   "set": {
+    "known_text": "我想让她帮你处理安排。",
+    "known_audio_id": "a521b1b0-5355-4c34-91e2-6ab24fd59a30"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0204L01U05",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0204L01U05",
+   "set": {
+    "known_text": "我想让她帮助，我想继续。",
+    "known_audio_id": "eb57f4c3-6ffe-445c-bb0d-9a3ad07a7e9e"
+   }
+  }
+ ],
+ "undo_file": "2026-12-01T14-17-01-444Z-58ca0cfe-2898-44e7-8813-66ae3f5830c5.json"
+}

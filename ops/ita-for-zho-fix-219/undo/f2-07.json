@@ -1,0 +1,4154 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "cd8631c3-ed96-4ffa-889b-06f66ba6a9e9",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L01U02",
+    "seed_number": 204,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "她帮助了你，进展很好。",
+    "target_text": "lei ti aiutasse e sta andando molto bene",
+    "known_audio_id": "d6292c86-e124-4a51-a3ac-7132caaa1f63",
+    "target1_audio_id": "9b20dce2-3742-4e7d-b5ba-3598dfe7c64c",
+    "target2_audio_id": "85638569-c638-4426-a984-c8f609627525",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L01U03",
+    "seed_number": 204,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想让她帮助你，我很高兴。",
+    "target_text": "volevo che lei ti aiutasse e sono molto felice",
+    "known_audio_id": "97944862-5273-4aa3-9ffb-6d7a7342989f",
+    "target1_audio_id": "54399605-ae6f-4881-967e-91828e36aebe",
+    "target2_audio_id": "907140b5-343c-4cfb-b6b4-32ad2a030082",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L01U04",
+    "seed_number": 204,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "帮助了，我认为可以。",
+    "target_text": "aiutasse e penso che sia possibile",
+    "known_audio_id": "a837cca3-a494-493d-a865-9418799abe43",
+    "target1_audio_id": "90f0695c-7e54-4b49-9741-8468c3d34951",
+    "target2_audio_id": "d57ec652-b1ca-4922-a211-613f6cc2dcbd",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L02U03",
+    "seed_number": 204,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我想处理，进展很好。",
+    "target_text": "voglio gestire e sta andando molto bene",
+    "known_audio_id": "248f56cf-375b-4526-81ca-5307d6bbdd74",
+    "target1_audio_id": "7dcbb66e-2f8f-4e7e-ad90-92041aa11291",
+    "target2_audio_id": "d7c8621d-7b58-4d8b-9a9d-c726fa33d0c4",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L02U04",
+    "seed_number": 204,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "处理这些事，我很高兴。",
+    "target_text": "gestire le cose e sono molto felice",
+    "known_audio_id": "dfea6539-153b-4bd6-8626-c3745c068fa2",
+    "target1_audio_id": "f5f04940-8e90-4988-b23c-da73ef752122",
+    "target2_audio_id": "2ceb3463-97b3-45f6-965a-08b07c1b9d55",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0204L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0204L02U05",
+    "seed_number": 204,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "处理，我认为可以。",
+    "target_text": "gestire e penso che sia possibile",
+    "known_audio_id": "10f4a151-7f7e-4098-9b17-099cf542016d",
+    "target1_audio_id": "9071e38a-736c-4a85-8b61-52e87b6e4ed5",
+    "target2_audio_id": "77d69af1-2600-4c2a-868b-75201a0451b2",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0205L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0205L01U03",
+    "seed_number": 205,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我忘记了，进展很好。",
+    "target_text": "ho dimenticato e sta andando molto bene",
+    "known_audio_id": "8c30bb63-4108-4475-ab58-ff6b6da5caf5",
+    "target1_audio_id": "ecfb9ea1-a846-428e-a6db-84c0336e7b3d",
+    "target2_audio_id": "a56c0c9b-1026-490e-abba-c492b599fb45",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0205L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0205L01U04",
+    "seed_number": 205,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我忘记了，我很高兴能继续。",
+    "target_text": "ho dimenticato e sono molto felice di continuare",
+    "known_audio_id": "b7451b20-9a29-4fcf-95c7-8c0a643f17f0",
+    "target1_audio_id": "218c0ee1-1e97-4824-82a6-20ed6aaaf639",
+    "target2_audio_id": "35463e0d-b7c8-49f0-81be-de3318515cc8",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0205L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0205L01U05",
+    "seed_number": 205,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我忘记了，我认为可以。",
+    "target_text": "ho dimenticato e penso che sia possibile",
+    "known_audio_id": "e530c728-d765-4335-9a5e-a6416d834da5",
+    "target1_audio_id": "27e48101-4473-4a1f-a414-d8ed4043663c",
+    "target2_audio_id": "4197a59d-ea1a-43b6-8fd9-e640f67bd3dc",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0206L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0206L01U02",
+    "seed_number": 206,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "有机会，进展很好。",
+    "target_text": "avere la possibilità e sta andando molto bene",
+    "known_audio_id": "d7c899a7-7212-47c7-ac12-0c876b561c5e",
+    "target1_audio_id": "dfe8fa2a-1c48-4477-a2c4-28befceb1168",
+    "target2_audio_id": "d17d015e-5801-4e29-98be-b966c6a476f8",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0206L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0206L01U03",
+    "seed_number": 206,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我喜欢有机会，我很高兴。",
+    "target_text": "mi piace avere la possibilità e sono molto felice",
+    "known_audio_id": "a18a449a-1bcf-4b9c-a33b-f95d72fd6816",
+    "target1_audio_id": "9d726b7c-744a-4014-aa1a-663610b1d2ee",
+    "target2_audio_id": "a0c6c5fa-a466-4a04-8f5d-12f044b6d905",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0206L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0206L01U04",
+    "seed_number": 206,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "有机会，我认为可以。",
+    "target_text": "avere la possibilità e penso che sia possibile",
+    "known_audio_id": "56773e85-818e-4db7-b14b-0b767728806f",
+    "target1_audio_id": "0dd78449-73b8-4b3c-88f4-9dec56974deb",
+    "target2_audio_id": "e058adaa-f9d6-46ce-8fb8-5b0cc7ba4974",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0206L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0206L02U03",
+    "seed_number": 206,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我练习说，进展很好。",
+    "target_text": "esercitarmi a parlare e sta andando molto bene",
+    "known_audio_id": "648ac0fc-594d-428d-b495-cc7bb1129644",
+    "target1_audio_id": "3c3eec95-4e7e-48d5-afef-02a19c14ef23",
+    "target2_audio_id": "06c6ad95-0952-4b32-80d6-9bee8a2977c6",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0206L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0206L02U04",
+    "seed_number": 206,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我练习，我很高兴。",
+    "target_text": "esercitarmi e sono molto felice",
+    "known_audio_id": "8f8aa2ae-8ca5-4f28-be40-5deac41f25e1",
+    "target1_audio_id": "ede22cca-5ec6-4304-8d3b-1b6d4f66e70a",
+    "target2_audio_id": "a5a7df78-c7a4-40cc-8e72-df1f2911a201",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0206L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0206L02U05",
+    "seed_number": 206,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我练习说，我认为可以。",
+    "target_text": "esercitarmi a parlare e penso che sia possibile",
+    "known_audio_id": "81d8d260-3c20-4bb6-a507-3279a4a5410b",
+    "target1_audio_id": "8f767991-fdcc-4a8c-b85a-ca3b08edb09b",
+    "target2_audio_id": "69e72811-c696-4653-b5d4-7ba0b39b12b6",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0207L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0207L01U02",
+    "seed_number": 207,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "做那个，进展很好。",
+    "target_text": "fare quello e sta andando molto bene",
+    "known_audio_id": "333681ae-7773-47cb-a58b-03ad414f36f6",
+    "target1_audio_id": "b91ff5fd-073e-4fea-a952-36b3cc016413",
+    "target2_audio_id": "24823ad6-d3aa-42d8-bad7-ed65ed90f55b",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0207L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0207L01U03",
+    "seed_number": 207,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "那个，我很高兴。",
+    "target_text": "quello e sono molto felice",
+    "known_audio_id": "538d2967-ea01-4911-b89f-fe8e62f600a7",
+    "target1_audio_id": "445a2d2c-91c3-4220-a482-103422a660df",
+    "target2_audio_id": "8e342da1-a0ec-4d3c-9983-4388ee2dc5d7",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0207L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0207L01U04",
+    "seed_number": 207,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "那个，我认为可以。",
+    "target_text": "quello e penso che sia possibile",
+    "known_audio_id": "f9212263-4c78-4ea8-a79b-b2861a58d742",
+    "target1_audio_id": "624c363e-01ca-46eb-92f1-d4e62794fa2b",
+    "target2_audio_id": "040b43d9-4887-4fd3-9c7c-a7a55e31609f",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0207L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0207L02U03",
+    "seed_number": 207,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "你需要做那个，进展很好。",
+    "target_text": "dovevi fare quello e sta andando molto bene",
+    "known_audio_id": "5fbffb98-286c-4756-a991-8ac80d2187fd",
+    "target1_audio_id": "9ac8579e-0ae9-4cfe-a9bb-77397d80b352",
+    "target2_audio_id": "4938da57-f795-4982-8193-ea5c2bcbda77",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0207L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0207L02U04",
+    "seed_number": 207,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "你需要做，我很高兴。",
+    "target_text": "dovevi fare e sono molto felice",
+    "known_audio_id": "f615b9e0-c063-4a95-a515-43d266d456e7",
+    "target1_audio_id": "467735bf-5bd8-4516-a5e3-c10f9b11cba8",
+    "target2_audio_id": "96849c59-b1fb-45cc-8235-9a92a39b654b",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0207L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0207L02U05",
+    "seed_number": 207,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "你需要做，我认为可以。",
+    "target_text": "dovevi fare e penso che sia possibile",
+    "known_audio_id": "f2e32814-0bb1-42a9-bbf9-4527a471da9e",
+    "target1_audio_id": "8af629ce-24a8-4587-8e86-fcdc659c63fc",
+    "target2_audio_id": "76a78b4e-5b71-4f9c-994c-125da0bd31aa",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0208L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0208L01U03",
+    "seed_number": 208,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "他在说，进展很好。",
+    "target_text": "lui diceva e sta andando molto bene",
+    "known_audio_id": "0792373a-1c80-4016-bc03-8f688200e1f1",
+    "target1_audio_id": "f4a31b82-ae76-4feb-9bd1-a07b8980f937",
+    "target2_audio_id": "dbad07dd-9ace-4d8d-8a04-94a149542f60",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0208L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0208L01U04",
+    "seed_number": 208,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "在说，我很高兴。",
+    "target_text": "diceva e sono molto felice",
+    "known_audio_id": "2827d4ea-d517-4ac4-834d-f27420c6c089",
+    "target1_audio_id": "b19a5ce8-1752-4952-995d-9084f5540d2c",
+    "target2_audio_id": "739a22b3-361b-4f0d-a901-6064bb7dccae",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0208L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0208L01U05",
+    "seed_number": 208,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "在说，我认为可以。",
+    "target_text": "diceva e penso che sia possibile",
+    "known_audio_id": "978f2dfb-3525-435d-aa78-39d2837e5a5b",
+    "target1_audio_id": "0c3e1351-9d3d-40b6-9059-69590aa8eaaa",
+    "target2_audio_id": "21d1c091-f0f9-4880-b57c-a74437efb067",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L01U02",
+    "seed_number": 209,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我们的团体，进展很好。",
+    "target_text": "il nostro gruppo e sta andando molto bene",
+    "known_audio_id": "410852fa-858d-4a61-af6a-b84d88e90723",
+    "target1_audio_id": "48e7870e-1a4f-436a-9f12-e8c37b603790",
+    "target2_audio_id": "4607dcd7-6852-4677-8130-872761908b99",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L01U03",
+    "seed_number": 209,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "一起作为团体，我很高兴。",
+    "target_text": "come gruppo e sono molto felice",
+    "known_audio_id": "47026d17-dd76-4eba-87d0-c1ee0d4e5cb5",
+    "target1_audio_id": "23a8c0a1-6189-4c35-bb54-00054838bc97",
+    "target2_audio_id": "755eafea-8a86-417c-a7ab-017717edcc81",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L01U04",
+    "seed_number": 209,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "团体，我认为可以。",
+    "target_text": "gruppo e penso che sia possibile",
+    "known_audio_id": "c6bada51-9e53-4e16-9fed-ba66de16afec",
+    "target1_audio_id": "e033eedf-e691-4526-98e4-f4d9b9f79124",
+    "target2_audio_id": "e6e8cb25-785d-44c4-80cc-81565bdab998",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L02U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L02U02",
+    "seed_number": 209,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "他们互相见面，进展很好。",
+    "target_text": "incontrandosi e sta andando molto bene",
+    "known_audio_id": "d7b2f3da-82d5-4a68-9015-64997354c646",
+    "target1_audio_id": "158b1f05-7710-4038-acd4-000344827f1c",
+    "target2_audio_id": "c9caa037-5b34-4a9a-a5fb-4be0ab212e57",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L02U03",
+    "seed_number": 209,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "一起互相见面，我很高兴。",
+    "target_text": "incontrandosi come gruppo e sono molto felice",
+    "known_audio_id": "3840857a-b092-481f-91ea-86fd0534b045",
+    "target1_audio_id": "38dd5d2a-4762-4d3b-b543-6e5d761aee22",
+    "target2_audio_id": "9ff493ad-39dd-41c3-8d86-494c19c4d46f",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L02U04",
+    "seed_number": 209,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "互相见面，我认为可以。",
+    "target_text": "incontrandosi e penso che sia possibile",
+    "known_audio_id": "cbb1c751-55de-4c42-ae7b-46166df7fc91",
+    "target1_audio_id": "4efadf62-86f4-45b8-9fdb-8c0d34f26cc4",
+    "target2_audio_id": "b6e56c9e-09c8-4857-9c26-c4ef9fa07845",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 30,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L03U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L03U03",
+    "seed_number": 209,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "花更多时间，进展很好。",
+    "target_text": "trascorrere più tempo e sta andando molto bene",
+    "known_audio_id": "a579dcee-e117-405c-a98d-de2a2737dbe1",
+    "target1_audio_id": "ca953011-62b1-4f88-9b84-6e2327b0c0a4",
+    "target2_audio_id": "28abc6b9-03a3-4780-82b5-87e32dd2d492",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 31,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L03U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L03U04",
+    "seed_number": 209,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "他们想花更多时间，我很高兴。",
+    "target_text": "vogliono trascorrere più tempo e sono molto felice",
+    "known_audio_id": "98a5dbfa-dbc7-4dde-a9c2-08ab602f89db",
+    "target1_audio_id": "8f04970b-53d2-4320-b1cb-b808d75c3d04",
+    "target2_audio_id": "7a7cac2e-eb8d-4751-80bb-89feb290436b",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 32,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0209L03U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0209L03U05",
+    "seed_number": 209,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "花时间，我认为可以。",
+    "target_text": "trascorrere e penso che sia possibile",
+    "known_audio_id": "92b9dcbb-e88f-49f5-97ce-a26bfe5482f0",
+    "target1_audio_id": "8bdcb65e-7d7c-4933-a6de-9ffab2b765a1",
+    "target2_audio_id": "1ca267f2-dc5a-47e2-92d5-741d2fabaf29",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 33,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0210L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0210L01U02",
+    "seed_number": 210,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "他们认为，进展很好。",
+    "target_text": "pensano e sta andando molto bene",
+    "known_audio_id": "8e313a89-946d-4b2e-9696-9a2cae368921",
+    "target1_audio_id": "7194955d-b15e-41fe-9ca3-66b3d9f18ba5",
+    "target2_audio_id": "d668b11f-7547-4d5d-a2d8-9920684d2f3b",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 34,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0210L01U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0210L01U03",
+    "seed_number": 210,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "他们认为我们需要，我很高兴。",
+    "target_text": "pensano che dobbiamo e sono molto felice",
+    "known_audio_id": "d03b8aba-39a6-45c0-999d-7c98a3258325",
+    "target1_audio_id": "cd004ebb-554d-4648-a430-fafeb7e91307",
+    "target2_audio_id": "f8c771ad-d8cc-4013-b078-2fa6fa301aa0",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 35,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0210L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0210L01U04",
+    "seed_number": 210,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "他们认为，我认为可以。",
+    "target_text": "pensano e penso che sia possibile",
+    "known_audio_id": "a2bbf5ac-4a25-4ae0-a466-d5ea83e5a1d0",
+    "target1_audio_id": "97ea4ae8-6869-44ae-bb45-36f4d357d178",
+    "target2_audio_id": "8964081c-cf25-4339-8498-e9eef219ba14",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 36,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0210L02U03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0210L02U03",
+    "seed_number": 210,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "讨论这个问题，进展很好。",
+    "target_text": "discutere di questo problema e sta andando molto bene",
+    "known_audio_id": "365f25f3-4d90-47f1-81eb-a5ff616eef0b",
+    "target1_audio_id": "fdf254cf-939a-439d-9732-edca17b1dce0",
+    "target2_audio_id": "199d35b0-4f8d-4aa9-9cb4-0111b3f1504d",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 37,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0210L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0210L02U04",
+    "seed_number": 210,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我们需要讨论，我很高兴。",
+    "target_text": "dobbiamo discutere e sono molto felice",
+    "known_audio_id": "81104d8d-54cc-4db4-b8b4-2a9261a428b8",
+    "target1_audio_id": "c13bcc59-5e2b-4106-bb75-4ce658921d4f",
+    "target2_audio_id": "be042701-de67-4846-9b15-392a4ad6c907",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 38,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0210L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0210L02U05",
+    "seed_number": 210,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "讨论，我认为可以。",
+    "target_text": "discutere e penso che sia possibile",
+    "known_audio_id": "dbc9015f-2401-4822-87f2-ab6d57f3dddb",
+    "target1_audio_id": "0f6c4d98-3e53-426b-8aac-0d16eba97987",
+    "target2_audio_id": "b308fea9-fd9a-4cd3-b6a8-4ebb1b7ecbf4",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0210L02U05",
+    "seed_number": 210,
+    "lego_index": 2,
+    "position": 8,
+    "known_text": "讨论，我认为可以。",
+    "target_text": "discutere e penso che sia possibile",
+    "word_count": 35,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:31:06.923Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:31:06.976Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "dbc9015f-2401-4822-87f2-ab6d57f3dddb",
+    "target1_audio_id": "0f6c4d98-3e53-426b-8aac-0d16eba97987",
+    "target2_audio_id": "b308fea9-fd9a-4cd3-b6a8-4ebb1b7ecbf4",
+    "qa_checked": null,
+    "target1_duration_ms": 2904,
+    "target2_duration_ms": 3408,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "讨论",
+      "legoId": "S0210L02",
+      "target": "discutere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0210L02U04",
+    "seed_number": 210,
+    "lego_index": 2,
+    "position": 7,
+    "known_text": "我们需要讨论，我很高兴。",
+    "target_text": "dobbiamo discutere e sono molto felice",
+    "word_count": 38,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:31:06.923Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:31:06.976Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "81104d8d-54cc-4db4-b8b4-2a9261a428b8",
+    "target1_audio_id": "c13bcc59-5e2b-4106-bb75-4ce658921d4f",
+    "target2_audio_id": "be042701-de67-4846-9b15-392a4ad6c907",
+    "qa_checked": null,
+    "target1_duration_ms": 3096,
+    "target2_duration_ms": 3624,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我们需要",
+      "legoId": "S0104L01",
+      "target": "dobbiamo",
+      "isGhost": false
+     },
+     {
+      "known": "讨论",
+      "legoId": "S0210L02",
+      "target": " discutere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0210L02U03",
+    "seed_number": 210,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "讨论这个问题，进展很好。",
+    "target_text": "discutere di questo problema e sta andando molto bene",
+    "word_count": 53,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:31:06.923Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:31:06.976Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "365f25f3-4d90-47f1-81eb-a5ff616eef0b",
+    "target1_audio_id": "fdf254cf-939a-439d-9732-edca17b1dce0",
+    "target2_audio_id": "199d35b0-4f8d-4aa9-9cb4-0111b3f1504d",
+    "qa_checked": null,
+    "target1_duration_ms": 4104,
+    "target2_duration_ms": 4176,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "讨论",
+      "legoId": "S0210L02",
+      "target": "discutere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "问题",
+      "legoId": "S0134L01",
+      "target": " problema",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0210L01U04",
+    "seed_number": 210,
+    "lego_index": 1,
+    "position": 7,
+    "known_text": "他们认为，我认为可以。",
+    "target_text": "pensano e penso che sia possibile",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:31:06.794Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:31:06.852Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "a2bbf5ac-4a25-4ae0-a466-d5ea83e5a1d0",
+    "target1_audio_id": "97ea4ae8-6869-44ae-bb45-36f4d357d178",
+    "target2_audio_id": "8964081c-cf25-4339-8498-e9eef219ba14",
+    "qa_checked": null,
+    "target1_duration_ms": 2664,
+    "target2_duration_ms": 3240,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "他们认为",
+      "legoId": "S0210L01",
+      "target": "pensano",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0210L01U03",
+    "seed_number": 210,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "他们认为我们需要，我很高兴。",
+    "target_text": "pensano che dobbiamo e sono molto felice",
+    "word_count": 40,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:31:06.794Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:31:06.852Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "d03b8aba-39a6-45c0-999d-7c98a3258325",
+    "target1_audio_id": "cd004ebb-554d-4648-a430-fafeb7e91307",
+    "target2_audio_id": "f8c771ad-d8cc-4013-b078-2fa6fa301aa0",
+    "qa_checked": null,
+    "target1_duration_ms": 2976,
+    "target2_duration_ms": 3624,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "他们认为",
+      "legoId": "S0210L01",
+      "target": "pensano",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " che",
+      "isGhost": true
+     },
+     {
+      "known": "我们需要",
+      "legoId": "S0104L01",
+      "target": " dobbiamo",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0210L01U02",
+    "seed_number": 210,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "他们认为，进展很好。",
+    "target_text": "pensano e sta andando molto bene",
+    "word_count": 32,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:31:06.794Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:31:06.852Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "8e313a89-946d-4b2e-9696-9a2cae368921",
+    "target1_audio_id": "7194955d-b15e-41fe-9ca3-66b3d9f18ba5",
+    "target2_audio_id": "d668b11f-7547-4d5d-a2d8-9920684d2f3b",
+    "qa_checked": null,
+    "target1_duration_ms": 2544,
+    "target2_duration_ms": 3168,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "他们认为",
+      "legoId": "S0210L01",
+      "target": "pensano",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L03U05",
+    "seed_number": 209,
+    "lego_index": 3,
+    "position": 8,
+    "known_text": "花时间，我认为可以。",
+    "target_text": "trascorrere e penso che sia possibile",
+    "word_count": 37,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.784Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.836Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "92b9dcbb-e88f-49f5-97ce-a26bfe5482f0",
+    "target1_audio_id": "8bdcb65e-7d7c-4933-a6de-9ffab2b765a1",
+    "target2_audio_id": "1ca267f2-dc5a-47e2-92d5-741d2fabaf29",
+    "qa_checked": null,
+    "target1_duration_ms": 3024,
+    "target2_duration_ms": 3384,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "花时间",
+      "legoId": "S0209L03",
+      "target": "trascorrere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L03U04",
+    "seed_number": 209,
+    "lego_index": 3,
+    "position": 7,
+    "known_text": "他们想花更多时间，我很高兴。",
+    "target_text": "vogliono trascorrere più tempo e sono molto felice",
+    "word_count": 50,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.784Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.836Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "98a5dbfa-dbc7-4dde-a9c2-08ab602f89db",
+    "target1_audio_id": "8f04970b-53d2-4320-b1cb-b808d75c3d04",
+    "target2_audio_id": "7a7cac2e-eb8d-4751-80bb-89feb290436b",
+    "qa_checked": null,
+    "target1_duration_ms": 3888,
+    "target2_duration_ms": 4200,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "他们想",
+      "legoId": "S0200L02",
+      "target": "vogliono",
+      "isGhost": false
+     },
+     {
+      "known": "花时间",
+      "legoId": "S0209L03",
+      "target": " trascorrere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " più",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " tempo",
+      "isGhost": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L03U03",
+    "seed_number": 209,
+    "lego_index": 3,
+    "position": 6,
+    "known_text": "花更多时间，进展很好。",
+    "target_text": "trascorrere più tempo e sta andando molto bene",
+    "word_count": 46,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.784Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.836Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "a579dcee-e117-405c-a98d-de2a2737dbe1",
+    "target1_audio_id": "ca953011-62b1-4f88-9b84-6e2327b0c0a4",
+    "target2_audio_id": "28abc6b9-03a3-4780-82b5-87e32dd2d492",
+    "qa_checked": null,
+    "target1_duration_ms": 3408,
+    "target2_duration_ms": 3816,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "花时间",
+      "legoId": "S0209L03",
+      "target": "trascorrere",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " più",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " tempo",
+      "isGhost": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L02U04",
+    "seed_number": 209,
+    "lego_index": 2,
+    "position": 7,
+    "known_text": "互相见面，我认为可以。",
+    "target_text": "incontrandosi e penso che sia possibile",
+    "word_count": 39,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.568Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.617Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "cbb1c751-55de-4c42-ae7b-46166df7fc91",
+    "target1_audio_id": "4efadf62-86f4-45b8-9fdb-8c0d34f26cc4",
+    "target2_audio_id": "b6e56c9e-09c8-4857-9c26-c4ef9fa07845",
+    "qa_checked": null,
+    "target1_duration_ms": 3312,
+    "target2_duration_ms": 3600,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "互相见面",
+      "legoId": "S0209L02",
+      "target": "incontrandosi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L02U03",
+    "seed_number": 209,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "一起互相见面，我很高兴。",
+    "target_text": "incontrandosi come gruppo e sono molto felice",
+    "word_count": 45,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.568Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.617Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "3840857a-b092-481f-91ea-86fd0534b045",
+    "target1_audio_id": "38dd5d2a-4762-4d3b-b543-6e5d761aee22",
+    "target2_audio_id": "9ff493ad-39dd-41c3-8d86-494c19c4d46f",
+    "qa_checked": null,
+    "target1_duration_ms": 3744,
+    "target2_duration_ms": 4032,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "互相见面",
+      "legoId": "S0209L02",
+      "target": "incontrandosi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "怎么",
+      "legoId": "S0003L01",
+      "target": " come",
+      "isGhost": false
+     },
+     {
+      "known": "团体",
+      "legoId": "S0209L01",
+      "target": " gruppo",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L02U02",
+    "seed_number": 209,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "他们互相见面，进展很好。",
+    "target_text": "incontrandosi e sta andando molto bene",
+    "word_count": 38,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.568Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.617Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "d7b2f3da-82d5-4a68-9015-64997354c646",
+    "target1_audio_id": "158b1f05-7710-4038-acd4-000344827f1c",
+    "target2_audio_id": "c9caa037-5b34-4a9a-a5fb-4be0ab212e57",
+    "qa_checked": null,
+    "target1_duration_ms": 3192,
+    "target2_duration_ms": 3528,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "互相见面",
+      "legoId": "S0209L02",
+      "target": "incontrandosi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L01U04",
+    "seed_number": 209,
+    "lego_index": 1,
+    "position": 7,
+    "known_text": "团体，我认为可以。",
+    "target_text": "gruppo e penso che sia possibile",
+    "word_count": 32,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.433Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.480Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "c6bada51-9e53-4e16-9fed-ba66de16afec",
+    "target1_audio_id": "e033eedf-e691-4526-98e4-f4d9b9f79124",
+    "target2_audio_id": "e6e8cb25-785d-44c4-80cc-81565bdab998",
+    "qa_checked": null,
+    "target1_duration_ms": 2544,
+    "target2_duration_ms": 3120,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "团体",
+      "legoId": "S0209L01",
+      "target": "gruppo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L01U03",
+    "seed_number": 209,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "一起作为团体，我很高兴。",
+    "target_text": "come gruppo e sono molto felice",
+    "word_count": 31,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.433Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.480Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "47026d17-dd76-4eba-87d0-c1ee0d4e5cb5",
+    "target1_audio_id": "23a8c0a1-6189-4c35-bb54-00054838bc97",
+    "target2_audio_id": "755eafea-8a86-417c-a7ab-017717edcc81",
+    "qa_checked": null,
+    "target1_duration_ms": 2688,
+    "target2_duration_ms": 3336,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "怎么",
+      "legoId": "S0003L01",
+      "target": "come",
+      "isGhost": false
+     },
+     {
+      "known": "团体",
+      "legoId": "S0209L01",
+      "target": " gruppo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0209L01U02",
+    "seed_number": 209,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "我们的团体，进展很好。",
+    "target_text": "il nostro gruppo e sta andando molto bene",
+    "word_count": 41,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:49.433Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:49.480Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "410852fa-858d-4a61-af6a-b84d88e90723",
+    "target1_audio_id": "48e7870e-1a4f-436a-9f12-e8c37b603790",
+    "target2_audio_id": "4607dcd7-6852-4677-8130-872761908b99",
+    "qa_checked": null,
+    "target1_duration_ms": 3120,
+    "target2_duration_ms": 3672,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "il",
+      "isGhost": true
+     },
+     {
+      "known": "我们的",
+      "legoId": "S0111L04",
+      "target": " nostro",
+      "isGhost": false
+     },
+     {
+      "known": "团体",
+      "legoId": "S0209L01",
+      "target": " gruppo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0208L01U05",
+    "seed_number": 208,
+    "lego_index": 1,
+    "position": 8,
+    "known_text": "在说，我认为可以。",
+    "target_text": "diceva e penso che sia possibile",
+    "word_count": 32,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:14.560Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:14.620Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "978f2dfb-3525-435d-aa78-39d2837e5a5b",
+    "target1_audio_id": "0c3e1351-9d3d-40b6-9059-69590aa8eaaa",
+    "target2_audio_id": "21d1c091-f0f9-4880-b57c-a74437efb067",
+    "qa_checked": null,
+    "target1_duration_ms": 2808,
+    "target2_duration_ms": 3312,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "在说",
+      "legoId": "S0208L01",
+      "target": "diceva",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0208L01U04",
+    "seed_number": 208,
+    "lego_index": 1,
+    "position": 7,
+    "known_text": "在说，我很高兴。",
+    "target_text": "diceva e sono molto felice",
+    "word_count": 26,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:14.560Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:14.620Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "2827d4ea-d517-4ac4-834d-f27420c6c089",
+    "target1_audio_id": "b19a5ce8-1752-4952-995d-9084f5540d2c",
+    "target2_audio_id": "739a22b3-361b-4f0d-a901-6064bb7dccae",
+    "qa_checked": null,
+    "target1_duration_ms": 2472,
+    "target2_duration_ms": 3120,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "在说",
+      "legoId": "S0208L01",
+      "target": "diceva",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0208L01U03",
+    "seed_number": 208,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "他在说，进展很好。",
+    "target_text": "lui diceva e sta andando molto bene",
+    "word_count": 35,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:30:14.560Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:30:14.620Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "0792373a-1c80-4016-bc03-8f688200e1f1",
+    "target1_audio_id": "f4a31b82-ae76-4feb-9bd1-a07b8980f937",
+    "target2_audio_id": "dbad07dd-9ace-4d8d-8a04-94a149542f60",
+    "qa_checked": null,
+    "target1_duration_ms": 2952,
+    "target2_duration_ms": 3408,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "lui",
+      "isGhost": true
+     },
+     {
+      "known": "在说",
+      "legoId": "S0208L01",
+      "target": " diceva",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0207L02U05",
+    "seed_number": 207,
+    "lego_index": 2,
+    "position": 8,
+    "known_text": "你需要做，我认为可以。",
+    "target_text": "dovevi fare e penso che sia possibile",
+    "word_count": 37,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:44.479Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:44.532Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "f2e32814-0bb1-42a9-bbf9-4527a471da9e",
+    "target1_audio_id": "8af629ce-24a8-4587-8e86-fcdc659c63fc",
+    "target2_audio_id": "76a78b4e-5b71-4f9c-994c-125da0bd31aa",
+    "qa_checked": null,
+    "target1_duration_ms": 2952,
+    "target2_duration_ms": 3552,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你需要",
+      "legoId": "S0207L02",
+      "target": "dovevi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "星期天早上",
+      "legoId": "S0175L01",
+      "target": " fare",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0207L02U04",
+    "seed_number": 207,
+    "lego_index": 2,
+    "position": 7,
+    "known_text": "你需要做，我很高兴。",
+    "target_text": "dovevi fare e sono molto felice",
+    "word_count": 31,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:44.479Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:44.532Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "f615b9e0-c063-4a95-a515-43d266d456e7",
+    "target1_audio_id": "467735bf-5bd8-4516-a5e3-c10f9b11cba8",
+    "target2_audio_id": "96849c59-b1fb-45cc-8235-9a92a39b654b",
+    "qa_checked": null,
+    "target1_duration_ms": 2760,
+    "target2_duration_ms": 3480,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你需要",
+      "legoId": "S0207L02",
+      "target": "dovevi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "星期天早上",
+      "legoId": "S0175L01",
+      "target": " fare",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0207L02U03",
+    "seed_number": 207,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "你需要做那个，进展很好。",
+    "target_text": "dovevi fare quello e sta andando molto bene",
+    "word_count": 43,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:44.479Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:44.532Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "5fbffb98-286c-4756-a991-8ac80d2187fd",
+    "target1_audio_id": "9ac8579e-0ae9-4cfe-a9bb-77397d80b352",
+    "target2_audio_id": "4938da57-f795-4982-8193-ea5c2bcbda77",
+    "qa_checked": null,
+    "target1_duration_ms": 3120,
+    "target2_duration_ms": 3696,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你需要",
+      "legoId": "S0207L02",
+      "target": "dovevi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "星期天早上",
+      "legoId": "S0175L01",
+      "target": " fare",
+      "isGhost": false
+     },
+     {
+      "known": "那个",
+      "legoId": "S0207L01",
+      "target": " quello",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0207L01U04",
+    "seed_number": 207,
+    "lego_index": 1,
+    "position": 7,
+    "known_text": "那个，我认为可以。",
+    "target_text": "quello e penso che sia possibile",
+    "word_count": 32,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:44.343Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:44.400Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "f9212263-4c78-4ea8-a79b-b2861a58d742",
+    "target1_audio_id": "624c363e-01ca-46eb-92f1-d4e62794fa2b",
+    "target2_audio_id": "040b43d9-4887-4fd3-9c7c-a7a55e31609f",
+    "qa_checked": null,
+    "target1_duration_ms": 2400,
+    "target2_duration_ms": 3048,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "那个",
+      "legoId": "S0207L01",
+      "target": "quello",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0207L01U03",
+    "seed_number": 207,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "那个，我很高兴。",
+    "target_text": "quello e sono molto felice",
+    "word_count": 26,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:44.343Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:44.400Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "538d2967-ea01-4911-b89f-fe8e62f600a7",
+    "target1_audio_id": "445a2d2c-91c3-4220-a482-103422a660df",
+    "target2_audio_id": "8e342da1-a0ec-4d3c-9983-4388ee2dc5d7",
+    "qa_checked": null,
+    "target1_duration_ms": 2232,
+    "target2_duration_ms": 3024,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "那个",
+      "legoId": "S0207L01",
+      "target": "quello",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0207L01U02",
+    "seed_number": 207,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "做那个，进展很好。",
+    "target_text": "fare quello e sta andando molto bene",
+    "word_count": 36,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:44.343Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:44.400Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "333681ae-7773-47cb-a58b-03ad414f36f6",
+    "target1_audio_id": "b91ff5fd-073e-4fea-a952-36b3cc016413",
+    "target2_audio_id": "24823ad6-d3aa-42d8-bad7-ed65ed90f55b",
+    "qa_checked": null,
+    "target1_duration_ms": 2688,
+    "target2_duration_ms": 3264,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "星期天早上",
+      "legoId": "S0175L01",
+      "target": "fare",
+      "isGhost": false
+     },
+     {
+      "known": "那个",
+      "legoId": "S0207L01",
+      "target": " quello",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0206L02U05",
+    "seed_number": 206,
+    "lego_index": 2,
+    "position": 8,
+    "known_text": "我练习说，我认为可以。",
+    "target_text": "esercitarmi a parlare e penso che sia possibile",
+    "word_count": 47,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:22.198Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:22.253Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "81d8d260-3c20-4bb6-a507-3279a4a5410b",
+    "target1_audio_id": "8f767991-fdcc-4a8c-b85a-ca3b08edb09b",
+    "target2_audio_id": "69e72811-c696-4653-b5d4-7ba0b39b12b6",
+    "qa_checked": null,
+    "target1_duration_ms": 3816,
+    "target2_duration_ms": 4056,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "练习",
+      "legoId": "S0206L02",
+      "target": "esercitarmi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " a",
+      "isGhost": true
+     },
+     {
+      "known": "说",
+      "legoId": "S0001L02",
+      "target": " parlare",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0206L02U04",
+    "seed_number": 206,
+    "lego_index": 2,
+    "position": 7,
+    "known_text": "我练习，我很高兴。",
+    "target_text": "esercitarmi e sono molto felice",
+    "word_count": 31,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:22.198Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:22.253Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "8f8aa2ae-8ca5-4f28-be40-5deac41f25e1",
+    "target1_audio_id": "ede22cca-5ec6-4304-8d3b-1b6d4f66e70a",
+    "target2_audio_id": "a5a7df78-c7a4-40cc-8e72-df1f2911a201",
+    "qa_checked": null,
+    "target1_duration_ms": 2808,
+    "target2_duration_ms": 3456,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "练习",
+      "legoId": "S0206L02",
+      "target": "esercitarmi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0206L02U03",
+    "seed_number": 206,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "我练习说，进展很好。",
+    "target_text": "esercitarmi a parlare e sta andando molto bene",
+    "word_count": 46,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:22.198Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:22.253Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "648ac0fc-594d-428d-b495-cc7bb1129644",
+    "target1_audio_id": "3c3eec95-4e7e-48d5-afef-02a19c14ef23",
+    "target2_audio_id": "06c6ad95-0952-4b32-80d6-9bee8a2977c6",
+    "qa_checked": null,
+    "target1_duration_ms": 3672,
+    "target2_duration_ms": 4056,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "练习",
+      "legoId": "S0206L02",
+      "target": "esercitarmi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " a",
+      "isGhost": true
+     },
+     {
+      "known": "说",
+      "legoId": "S0001L02",
+      "target": " parlare",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0206L01U04",
+    "seed_number": 206,
+    "lego_index": 1,
+    "position": 7,
+    "known_text": "有机会，我认为可以。",
+    "target_text": "avere la possibilità e penso che sia possibile",
+    "word_count": 46,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:22.028Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:22.095Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "56773e85-818e-4db7-b14b-0b767728806f",
+    "target1_audio_id": "0dd78449-73b8-4b3c-88f4-9dec56974deb",
+    "target2_audio_id": "e058adaa-f9d6-46ce-8fb8-5b0cc7ba4974",
+    "qa_checked": null,
+    "target1_duration_ms": 3456,
+    "target2_duration_ms": 3888,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "avere",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " la",
+      "isGhost": true
+     },
+     {
+      "known": "机会",
+      "legoId": "S0206L01",
+      "target": " possibilità",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0206L01U03",
+    "seed_number": 206,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "我喜欢有机会，我很高兴。",
+    "target_text": "mi piace avere la possibilità e sono molto felice",
+    "word_count": 49,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:22.028Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:22.095Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "a18a449a-1bcf-4b9c-a33b-f95d72fd6816",
+    "target1_audio_id": "9d726b7c-744a-4014-aa1a-663610b1d2ee",
+    "target2_audio_id": "a0c6c5fa-a466-4a04-8f5d-12f044b6d905",
+    "qa_checked": null,
+    "target1_duration_ms": 3744,
+    "target2_duration_ms": 4200,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我喜欢",
+      "legoId": "S0026L01",
+      "target": "mi piace",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " avere",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " la",
+      "isGhost": true
+     },
+     {
+      "known": "机会",
+      "legoId": "S0206L01",
+      "target": " possibilità",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0206L01U02",
+    "seed_number": 206,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "有机会，进展很好。",
+    "target_text": "avere la possibilità e sta andando molto bene",
+    "word_count": 45,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:29:22.028Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:29:22.095Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "d7c899a7-7212-47c7-ac12-0c876b561c5e",
+    "target1_audio_id": "dfe8fa2a-1c48-4477-a2c4-28befceb1168",
+    "target2_audio_id": "d17d015e-5801-4e29-98be-b966c6a476f8",
+    "qa_checked": null,
+    "target1_duration_ms": 3312,
+    "target2_duration_ms": 3912,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "avere",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " la",
+      "isGhost": true
+     },
+     {
+      "known": "机会",
+      "legoId": "S0206L01",
+      "target": " possibilità",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0205L01U05",
+    "seed_number": 205,
+    "lego_index": 1,
+    "position": 8,
+    "known_text": "我忘记了，我认为可以。",
+    "target_text": "ho dimenticato e penso che sia possibile",
+    "word_count": 40,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:32.647Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:32.698Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "e530c728-d765-4335-9a5e-a6416d834da5",
+    "target1_audio_id": "27e48101-4473-4a1f-a414-d8ed4043663c",
+    "target2_audio_id": "4197a59d-ea1a-43b6-8fd9-e640f67bd3dc",
+    "qa_checked": null,
+    "target1_duration_ms": 3024,
+    "target2_duration_ms": 3600,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "ho",
+      "isGhost": true
+     },
+     {
+      "known": "忘记了",
+      "legoId": "S0205L01",
+      "target": " dimenticato",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0205L01U04",
+    "seed_number": 205,
+    "lego_index": 1,
+    "position": 7,
+    "known_text": "我忘记了，我很高兴能继续。",
+    "target_text": "ho dimenticato e sono molto felice di continuare",
+    "word_count": 48,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:32.647Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:32.698Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "b7451b20-9a29-4fcf-95c7-8c0a643f17f0",
+    "target1_audio_id": "218c0ee1-1e97-4824-82a6-20ed6aaaf639",
+    "target2_audio_id": "35463e0d-b7c8-49f0-81be-de3318515cc8",
+    "qa_checked": null,
+    "target1_duration_ms": 3696,
+    "target2_duration_ms": 4128,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "ho",
+      "isGhost": true
+     },
+     {
+      "known": "忘记了",
+      "legoId": "S0205L01",
+      "target": " dimenticato",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " continuare",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0205L01U03",
+    "seed_number": 205,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "我忘记了，进展很好。",
+    "target_text": "ho dimenticato e sta andando molto bene",
+    "word_count": 39,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:32.647Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:32.698Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "8c30bb63-4108-4475-ab58-ff6b6da5caf5",
+    "target1_audio_id": "ecfb9ea1-a846-428e-a6db-84c0336e7b3d",
+    "target2_audio_id": "a56c0c9b-1026-490e-abba-c492b599fb45",
+    "qa_checked": null,
+    "target1_duration_ms": 2952,
+    "target2_duration_ms": 3528,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "ho",
+      "isGhost": true
+     },
+     {
+      "known": "忘记了",
+      "legoId": "S0205L01",
+      "target": " dimenticato",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0204L02U05",
+    "seed_number": 204,
+    "lego_index": 2,
+    "position": 8,
+    "known_text": "处理，我认为可以。",
+    "target_text": "gestire e penso che sia possibile",
+    "word_count": 33,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:16.376Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:16.483Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "10f4a151-7f7e-4098-9b17-099cf542016d",
+    "target1_audio_id": "9071e38a-736c-4a85-8b61-52e87b6e4ed5",
+    "target2_audio_id": "77d69af1-2600-4c2a-868b-75201a0451b2",
+    "qa_checked": null,
+    "target1_duration_ms": 2760,
+    "target2_duration_ms": 3312,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "处理",
+      "legoId": "S0204L02",
+      "target": "gestire",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0204L02U04",
+    "seed_number": 204,
+    "lego_index": 2,
+    "position": 7,
+    "known_text": "处理这些事，我很高兴。",
+    "target_text": "gestire le cose e sono molto felice",
+    "word_count": 35,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:16.376Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:16.483Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "dfea6539-153b-4bd6-8626-c3745c068fa2",
+    "target1_audio_id": "f5f04940-8e90-4988-b23c-da73ef752122",
+    "target2_audio_id": "2ceb3463-97b3-45f6-965a-08b07c1b9d55",
+    "qa_checked": null,
+    "target1_duration_ms": 2976,
+    "target2_duration_ms": 3528,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "处理",
+      "legoId": "S0204L02",
+      "target": "gestire",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "对她",
+      "legoId": "S0177L01",
+      "target": " le",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " cose",
+      "isGhost": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0204L02U03",
+    "seed_number": 204,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "我想处理，进展很好。",
+    "target_text": "voglio gestire e sta andando molto bene",
+    "word_count": 39,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:16.376Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:16.483Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "248f56cf-375b-4526-81ca-5307d6bbdd74",
+    "target1_audio_id": "7dcbb66e-2f8f-4e7e-ad90-92041aa11291",
+    "target2_audio_id": "d7c8621d-7b58-4d8b-9a9d-c726fa33d0c4",
+    "qa_checked": null,
+    "target1_duration_ms": 3096,
+    "target2_duration_ms": 3528,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我想",
+      "legoId": "S0001L01",
+      "target": "voglio",
+      "isGhost": false
+     },
+     {
+      "known": "处理",
+      "legoId": "S0204L02",
+      "target": " gestire",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 135,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0204L01U04",
+    "seed_number": 204,
+    "lego_index": 1,
+    "position": 7,
+    "known_text": "帮助了，我认为可以。",
+    "target_text": "aiutasse e penso che sia possibile",
+    "word_count": 34,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:16.223Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:16.295Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "a837cca3-a494-493d-a865-9418799abe43",
+    "target1_audio_id": "90f0695c-7e54-4b49-9741-8468c3d34951",
+    "target2_audio_id": "d57ec652-b1ca-4922-a211-613f6cc2dcbd",
+    "qa_checked": null,
+    "target1_duration_ms": 2904,
+    "target2_duration_ms": 3408,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "帮助了",
+      "legoId": "S0204L01",
+      "target": "aiutasse",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "觉得",
+      "legoId": "S0047L02",
+      "target": " penso che sia",
+      "isGhost": false
+     },
+     {
+      "known": "可能",
+      "legoId": "S0086L01",
+      "target": " possibile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0204L01U03",
+    "seed_number": 204,
+    "lego_index": 1,
+    "position": 6,
+    "known_text": "我想让她帮助你，我很高兴。",
+    "target_text": "volevo che lei ti aiutasse e sono molto felice",
+    "word_count": 46,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:16.223Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:16.295Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "97944862-5273-4aa3-9ffb-6d7a7342989f",
+    "target1_audio_id": "54399605-ae6f-4881-967e-91828e36aebe",
+    "target2_audio_id": "907140b5-343c-4cfb-b6b4-32ad2a030082",
+    "qa_checked": null,
+    "target1_duration_ms": 3552,
+    "target2_duration_ms": 4032,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "volevo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " che",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " lei",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ti",
+      "isGhost": true
+     },
+     {
+      "known": "帮助了",
+      "legoId": "S0204L01",
+      "target": " aiutasse",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0204L01U02",
+    "seed_number": 204,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "她帮助了你，进展很好。",
+    "target_text": "lei ti aiutasse e sta andando molto bene",
+    "word_count": 40,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:28:16.223Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:28:16.295Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "d6292c86-e124-4a51-a3ac-7132caaa1f63",
+    "target1_audio_id": "9b20dce2-3742-4e7d-b5ba-3598dfe7c64c",
+    "target2_audio_id": "85638569-c638-4426-a984-c8f609627525",
+    "qa_checked": null,
+    "target1_duration_ms": 3240,
+    "target2_duration_ms": 3672,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "lei",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ti",
+      "isGhost": true
+     },
+     {
+      "known": "帮助了",
+      "legoId": "S0204L01",
+      "target": " aiutasse",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  }
+ ],
+ "undo_file": "2026-12-01T14-21-59-425Z-cd8631c3-ed96-4ffa-889b-06f66ba6a9e9.json"
+}
