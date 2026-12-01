@@ -1,0 +1,348 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0485L01B03",
+  "set": {
+   "known_text": "not happier",
+   "target_text": "pas plus heureux",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "pas",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0485L01",
+     "target": " plus heureux",
+     "known": "happier",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "not happy",
+   "target_text": "pas heureux"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01B03",
+  "slot": "known",
+  "audio_id": "2f3214ab-ed12-4a55-8ace-df654abb6c2d"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01B03",
+  "slot": "target1",
+  "audio_id": "b5e38196-78b1-4119-9349-9c8f8608f812"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01B03",
+  "slot": "target2",
+  "audio_id": "8166253c-cb3c-40ed-a4bf-5e0f70cfe513"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0485L01U01",
+  "set": {
+   "known_text": "he's happier",
+   "target_text": "il est plus heureux",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "il",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " est",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0485L01",
+     "target": " plus heureux",
+     "known": "happier",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "he's very happy",
+   "target_text": "il est très heureux"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01U01",
+  "slot": "known",
+  "audio_id": "94b8314a-6cea-4d4e-814d-cbd2f565f2e7"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01U01",
+  "slot": "target1",
+  "audio_id": "1443fda9-8861-43be-9678-c5ccf9198ee2"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01U01",
+  "slot": "target2",
+  "audio_id": "ffb34256-f601-4fc8-ae30-0ee0f3dd1efe"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0485L01U02",
+  "set": {
+   "known_text": "he's not happier",
+   "target_text": "il n'est pas plus heureux",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "il",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0127L01",
+     "target": " n'est pas",
+     "known": "isn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0485L01",
+     "target": " plus heureux",
+     "known": "happier",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "he's not happy",
+   "target_text": "il n'est pas heureux"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01U02",
+  "slot": "known",
+  "audio_id": "0b6450c4-ab1b-41fa-a9bb-9a86e349070c"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01U02",
+  "slot": "target1",
+  "audio_id": "c95f7009-e526-4c89-8f33-e263cab54ca1"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "fra_for_eng:S0485L01U02",
+  "slot": "target2",
+  "audio_id": "ed1fb9b7-3bc8-4d5e-9b48-b0d9aa055be7"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0076L01U03",
+  "expect": {
+   "known_text": "I'm very happy now",
+   "target_text": "je suis très content maintenant"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0076L01U06",
+  "expect": {
+   "known_text": "I think that I'm very happy",
+   "target_text": "je pense que je suis très content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0165L01U08",
+  "expect": {
+   "known_text": "if that's true, I'm very happy",
+   "target_text": "si c'est vrai, je suis très content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0168L01U03",
+  "expect": {
+   "known_text": "and then I'll be happy",
+   "target_text": "et puis je serai content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0188L01U03",
+  "expect": {
+   "known_text": "so I'm happy",
+   "target_text": "donc je suis content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0218L01U07",
+  "expect": {
+   "known_text": "I didn't do much but I'm happy",
+   "target_text": "je n'ai pas fait grand-chose mais je suis content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0244L01U06",
+  "expect": {
+   "known_text": "I'm happy because I've already learnt a lot",
+   "target_text": "je suis content parce que j'ai déjà beaucoup appris"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0456L01U03",
+  "expect": {
+   "known_text": "he might be happy",
+   "target_text": "il pourrait être content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0599L02U02",
+  "expect": {
+   "known_text": "he is happy today",
+   "target_text": "il est content aujourd'hui"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0599L02U03",
+  "expect": {
+   "known_text": "are you happy?",
+   "target_text": "tu es content ?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0599L04B03",
+  "expect": {
+   "known_text": "I'd have been happy if you'd told me sooner",
+   "target_text": "j'aurais été content si tu me l'avais dit avant"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0599L04U04",
+  "expect": {
+   "known_text": "if you'd told me I would have been happy",
+   "target_text": "si tu me l'avais dit j'aurais été content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0106L02U07",
+  "expect": {
+   "known_text": "we don't need to feel happy about the answer",
+   "target_text": "nous n'avons pas besoin de nous sentir heureux de la réponse"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0145L01U01",
+  "expect": {
+   "known_text": "why are you not happy any more with me?",
+   "target_text": "pourquoi n'es-tu plus heureux avec moi ?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0145L01U04",
+  "expect": {
+   "known_text": "why are you not happy any more about this?",
+   "target_text": "pourquoi n'es-tu plus heureux à propos de cela ?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0485L01U03",
+  "expect": {
+   "known_text": "not happy at all",
+   "target_text": "pas heureux du tout"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0489L04U04",
+  "expect": {
+   "known_text": "you don't make me very happy",
+   "target_text": "tu ne me fais pas très heureux"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0489L04U05",
+  "expect": {
+   "known_text": "if you don't make me happy",
+   "target_text": "si tu ne me fais pas heureux"
+  }
+ },
+ {
+  "op": "gender.insert",
+  "row": {
+   "course_code": "fra_for_eng",
+   "original_text": "j'aurais été content de parler avec vous tous",
+   "expanded_m": "j'aurais été content de parler avec vous tous",
+   "expanded_f": "j'aurais été contente de parler avec vous tous",
+   "language": "fra",
+   "text_side": "target"
+  }
+ },
+ {
+  "op": "gender.update",
+  "id": "3182a10a-a47b-4ddf-b2a9-88fc517b0ba4",
+  "set": {
+   "original_text": "ça commence à sembler plus facile et je suis content de ça",
+   "expanded_m": "ça commence à sembler plus facile et je suis content de ça",
+   "expanded_f": "ça commence à sembler plus facile et je suis contente de ça"
+  }
+ },
+ {
+  "op": "gender.update",
+  "id": "757aa266-1f7a-4d94-91b7-0a91187fb9cf",
+  "set": {
+   "original_text": "nous espérions nous sentir contents de ça",
+   "expanded_m": "nous espérions nous sentir contents de ça",
+   "expanded_f": "nous espérions nous sentir contentes de ça"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0106L02",
+  "slot": "presentation",
+  "audio_id": "fba6cc14-48ac-4125-a9e5-1f4e41f630ee"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0408L04",
+  "slot": "presentation",
+  "audio_id": "4133b83c-7dc4-468b-9b62-e7dca7a80d75"
+ }
+]

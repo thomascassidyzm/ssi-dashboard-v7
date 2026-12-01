@@ -14,7 +14,9 @@ for l in P['legos']:
         reqs.append(('lego',l['id'],'target1',l['target'])); reqs.append(('lego',l['id'],'target2',l['target']))
 for i in P['intros']: reqs.append(('lego',i['id'],'presentation',i['text']))
 out=[]
+SKIP={('S0485L01B01','target1'),('S0485L01B01','target2'),('S0485L01','target1'),('S0485L01','target2')}
 for kind,id_,role,text in reqs:
+    if (id_,role) in SKIP: continue
     body={"courseCode":"fra_for_eng","role":role,"text":text,"purpose":"happy rule #223 (content vs heureux, Kai 1 Dec)","dryRun":MODE!='live'}
     if role=='presentation': body['legoId']=id_
     rq=urllib.request.Request('http://localhost:3470/api/audio/render',data=json.dumps(body).encode(),headers={'Content-Type':'application/json','x-agent-id':'kai-223'})
