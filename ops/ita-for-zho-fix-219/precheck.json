@@ -1,0 +1,495 @@
+{
+ "holds": [],
+ "notes": [
+  "S0180L01: every row was deleted, so an echo BUILD row 看我的书 = leggere il mio libro was added on the LEGO's own clips (P10 floor)",
+  "S0119L01: every row was deleted, so an echo BUILD row 你走之前 = prima che tu vada was added on the LEGO's own clips (P10 floor)",
+  "S0143L02: every row was deleted, so an echo BUILD row 我们说的 = di cui stavamo parlando was added on the LEGO's own clips (P10 floor)",
+  "S0160L01: every row was deleted, so an echo BUILD row 这个词 = questa parola was added on the LEGO's own clips (P10 floor)",
+  "S0201L01: every row was deleted, so an echo BUILD row 会发生什么 = cosa sarebbe successo was added on the LEGO's own clips (P10 floor)",
+  "seed 39: sentence already a played USE row live — nothing added",
+  "seed 174: listed, no home (P26) — 你能了解我说的吗？ / Capisci quello che sto dicendo?",
+  "seed 265: listed, no home (P26) — 一个朋友。 / Un amico.",
+  "seed 188: EXISTS live (plan thought it did not); all its LEGOs are not-new and basket-less, so its sentence is never said — listed, not touched: 所以我不需要改变。 / Quindi non ho bisogno di cambiare.",
+  "seed 189: EXISTS live (plan thought it did not); all its LEGOs are not-new and basket-less, so its sentence is never said — listed, not touched: 是的，那是个好主意。 / Sì, è una buona idea.",
+  "seed 244: EXISTS live (plan thought it did not); all its LEGOs are not-new and basket-less, so its sentence is never said — listed, not touched: 我已经学了很多了。 / Ho già imparato molto.",
+  "seed 282: EXISTS live (plan thought it did not); all its LEGOs are not-new and basket-less, so its sentence is never said — listed, not touched: 不，那没问题。 / No, non è un problema."
+ ],
+ "f5_rows": [
+  {
+   "seed": 43,
+   "row": "S0043L01U06",
+   "home": "S0043L01",
+   "home_lego": [
+    "在想",
+    "stavo pensando a"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 63,
+   "row": "S0063L03U06",
+   "home": "S0063L03",
+   "home_lego": [
+    "介意",
+    "sei sicuro di"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 64,
+   "row": "S0064L02U06",
+   "home": "S0064L02",
+   "home_lego": [
+    "好玩",
+    "divertente"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 65,
+   "row": "S0065L03U06",
+   "home": "S0065L03",
+   "home_lego": [
+    "测试自己",
+    "per mettersi alla prova"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 122,
+   "row": "S0122L03U06",
+   "home": "S0122L03",
+   "home_lego": [
+    "兴奋的",
+    "entusiasta"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 147,
+   "row": "S0147L03U05",
+   "home": "S0147L03",
+   "home_lego": [
+    "对我很好",
+    "è stata molto gentile"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 149,
+   "row": "S0149L03U06",
+   "home": "S0149L03",
+   "home_lego": [
+    "你会做完",
+    "che tu finisca"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 157,
+   "row": "S0157L01U06",
+   "home": "S0157L01",
+   "home_lego": [
+    "那里",
+    "lì"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 180,
+   "row": "S0180L01U06",
+   "home": "S0180L01",
+   "home_lego": [
+    "看我的书",
+    "leggere il mio libro"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 182,
+   "row": "S0182L02U06",
+   "home": "S0182L02",
+   "home_lego": [
+    "钥匙",
+    "chiavi"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 183,
+   "row": "S0183L02U06",
+   "home": "S0183L02",
+   "home_lego": [
+    "没看到",
+    "non le ho viste"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 185,
+   "row": "S0185L01U06",
+   "home": "S0185L01",
+   "home_lego": [
+    "留下了",
+    "lasciate"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 187,
+   "row": "S0187L01U06",
+   "home": "S0187L01",
+   "home_lego": [
+    "目前",
+    "finora"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 192,
+   "row": "S0192L01U06",
+   "home": "S0192L01",
+   "home_lego": [
+    "忙",
+    "occupato"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 193,
+   "row": "S0193L01U06",
+   "home": "S0193L01",
+   "home_lego": [
+    "太",
+    "troppo"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 199,
+   "row": "S0199L01U06",
+   "home": "S0199L01",
+   "home_lego": [
+    "以前工作",
+    "lavorava"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 201,
+   "row": "S0201L01U06",
+   "home": "S0201L01",
+   "home_lego": [
+    "会发生什么",
+    "cosa sarebbe successo"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 202,
+   "row": "S0202L01U07",
+   "home": "S0202L01",
+   "home_lego": [
+    "疑问",
+    "domanda"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 205,
+   "row": "S0205L01U06",
+   "home": "S0205L01",
+   "home_lego": [
+    "忘记了",
+    "dimenticato"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 209,
+   "row": "S0209L02U06",
+   "home": "S0209L02",
+   "home_lego": [
+    "互相见面",
+    "incontrandosi"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 210,
+   "row": "S0210L02U06",
+   "home": "S0210L02",
+   "home_lego": [
+    "讨论",
+    "discutere"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 212,
+   "row": "S0212L01U06",
+   "home": "S0212L01",
+   "home_lego": [
+    "帮助",
+    "chiedere aiuto"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 218,
+   "row": "S0218L01U05",
+   "home": "S0218L01",
+   "home_lego": [
+    "我做了",
+    "ho fatto"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 228,
+   "row": "S0228L01U06",
+   "home": "S0228L01",
+   "home_lego": [
+    "他练习",
+    "esercitarsi"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 237,
+   "row": "S0237L01U05",
+   "home": "S0237L01",
+   "home_lego": [
+    "它",
+    "lo"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 254,
+   "row": "S0254L01U05",
+   "home": "S0254L01",
+   "home_lego": [
+    "从……起",
+    "dalla"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 255,
+   "row": "S0255L01U07",
+   "home": "S0255L01",
+   "home_lego": [
+    "出发",
+    "partire"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 262,
+   "row": "S0262L01U06",
+   "home": "S0262L01",
+   "home_lego": [
+    "谁",
+    "chi"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 272,
+   "row": "S0272L01U05",
+   "home": "S0272L01",
+   "home_lego": [
+    "很棒的",
+    "un'ottima"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 279,
+   "row": "S0279L02U06",
+   "home": "S0279L02",
+   "home_lego": [
+    "那时有",
+    "c'era"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 286,
+   "row": "S0286L02U06",
+   "home": "S0286L02",
+   "home_lego": [
+    "对...来说喜欢的",
+    "a cui"
+   ],
+   "why": "P26 seed's own last new LEGO it contains"
+  },
+  {
+   "seed": 67,
+   "row": "S0021L01U06",
+   "home": "S0021L01",
+   "home_lego": [
+    "为什么",
+    "perché"
+   ],
+   "why": "P26 nearest earlier new LEGO (plan F5)"
+  },
+  {
+   "seed": 81,
+   "row": "S0079L01U06",
+   "home": "S0079L01",
+   "home_lego": [
+    "什么时候",
+    "quando"
+   ],
+   "why": "P26 nearest earlier new LEGO (plan F5)"
+  },
+  {
+   "seed": 93,
+   "row": "S0001L05U03",
+   "home": "S0001L05",
+   "home_lego": [
+    "现在",
+    "adesso"
+   ],
+   "why": "P26 nearest earlier new LEGO (plan F5)"
+  },
+  {
+   "seed": 96,
+   "row": "S0088L02U06",
+   "home": "S0088L02",
+   "home_lego": [
+    "还没准备好",
+    "non sono ancora pronto"
+   ],
+   "why": "P26 nearest earlier new LEGO (plan F5)"
+  },
+  {
+   "seed": 207,
+   "row": "S0089L01U06",
+   "home": "S0089L01",
+   "home_lego": [
+    "做了",
+    "fatto"
+   ],
+   "why": "P26 nearest earlier new LEGO (plan F5)"
+  },
+  {
+   "seed": 239,
+   "row": "S0181L03U06",
+   "home": "S0181L03",
+   "home_lego": [
+    "妈妈",
+    "madre"
+   ],
+   "why": "P26 nearest earlier new LEGO (plan F5)"
+  },
+  {
+   "seed": 245,
+   "row": "S0218L01U06",
+   "home": "S0218L01",
+   "home_lego": [
+    "我做了",
+    "ho fatto"
+   ],
+   "why": "P26 nearest earlier new LEGO (plan F5)"
+  },
+  {
+   "seed": 250,
+   "row": "S0098L02U04",
+   "home": "S0098L02",
+   "home_lego": [
+    "别的",
+    "qualcos'altro"
+   ],
+   "why": "P26 nearest earlier new LEGO (plan F5)"
+  }
+ ],
+ "floor_soft_below_2_use": [
+  "S0033L02",
+  "S0119L01",
+  "S0128L02",
+  "S0143L02",
+  "S0143L03",
+  "S0146L01",
+  "S0146L03",
+  "S0153L03",
+  "S0155L02",
+  "S0155L01",
+  "S0156L01",
+  "S0158L01",
+  "S0160L01",
+  "S0160L02",
+  "S0161L03",
+  "S0164L01",
+  "S0166L01",
+  "S0167L01",
+  "S0175L01",
+  "S0176L03",
+  "S0176L01",
+  "S0176L02",
+  "S0177L01",
+  "S0178L01",
+  "S0180L01",
+  "S0181L01",
+  "S0182L01",
+  "S0183L01",
+  "S0183L02",
+  "S0184L01",
+  "S0185L01",
+  "S0186L01",
+  "S0190L01",
+  "S0191L01",
+  "S0196L01",
+  "S0196L02",
+  "S0198L02",
+  "S0198L01",
+  "S0200L04",
+  "S0200L01",
+  "S0200L02",
+  "S0200L03",
+  "S0201L01",
+  "S0203L02",
+  "S0203L01",
+  "S0204L01",
+  "S0204L02",
+  "S0206L01",
+  "S0206L02",
+  "S0208L01",
+  "S0209L01",
+  "S0210L01",
+  "S0295L02"
+ ],
+ "counts": {
+  "f1": {
+   "audio.link": 95,
+   "lego.update": 5,
+   "phrase.delete": 12,
+   "phrase.insert": 4,
+   "phrase.update": 74,
+   "seed.update": 6
+  },
+  "f2": {
+   "phrase.delete": 279
+  },
+  "f3": {
+   "audio.link": 53,
+   "lego.update": 21,
+   "phrase.delete": 47,
+   "phrase.insert": 3,
+   "phrase.update": 1
+  },
+  "f4": {
+   "audio.link": 32,
+   "lego.update": 6,
+   "phrase.delete": 23,
+   "phrase.insert": 2,
+   "phrase.update": 5,
+   "seed.update": 1
+  },
+  "f5": {
+   "phrase.insert": 39
+  }
+ }
+}

@@ -1,0 +1,131 @@
+←Command
+ita_for_zho fix plan (plan only, nothing applied)
+ita_for_zho fix plan — PLAN ONLY, nothing applied
+New audio, counted from the exact proposed text: 1,791 characters (F1 voglio 960 · F3 wrong-meaning LEGOs 606 · F4 seed/LEGO mismatch incl. seed 34 225 · F2 filler 0 · F5 seed sentences 0). Rows deleted: 317. Rows whose text is edited and need their kept clip re-linked: listed per family.
+Source: every count and row here is read from the whole course (all 296 seeds, 626 LEGOs, 5,350 rows) on the 1 Dec 03:30Z nightly QA copy (ssi_copy_20261201t033000z), dumped by the nightly scan's own committed tool (tools/nightly-course-scan/scan.cjs ita_for_zho). Nothing here comes from the 30 Nov scan's sample estimates. Nothing was edited, rendered, queued or applied.
+Voices: this course's cast is Azure (zh-CN Xiaochen for Chinese, it-IT Benigno + Elsa for Italian), not Cartesia, so these characters go through Popty's one render route against the Azure cap. Every new Italian text is counted twice (two target voices) and every new Chinese text once. Library-first may make some of it free (e.g. voglio, 意大利语 almost certainly already exist as clips), so these are upper bounds.
+Headline: the course can be patched. It does not need a rebuild. Seed by seed, the only Italian words no LEGO ever teaches are voglio (10 seeds) and io (seed 25). The other problems are wrong glosses, 283 template filler rows, and 42 seed sentences that are never said. No audio slot is empty (all 5,350 rows have Chinese + both Italian clips): the scan's "silent" seeds are seeds that are never played, not ones missing clips.
+Kai: two yes/no questions, everything else is my call (cited)
+我很想 = mi piacerebbe (F1b). Rewording six seed sentences on the Chinese side only (11, 12, 92, 110, 170, 180: 我想→我很想, seed 12 我不想→我不太想) is a seed edit, so under L25 rung 2 / S15 the call is yours. I recommend YES. Without it, 我想 means voglio and mi piacerebbe at seeds 1 and 11, which is the K24 failure (basic word, very early). Of the 106 mi piacerebbe rows, most of the other 55 already say 我很想 or 很乐意, so this makes the course agree with itself.
+Delete the 207 grammatical-but-filler rows too (F2b), not only the 76 broken-Italian ones. I recommend YES. 49 new LEGOs drop below 2 USE and 5 drop to 0 USE. Under P10 that is SOFT, and the remedy is to author more phrases when those baskets are rebuilt. It never justifies keeping filler.
+Families, in order of learner impact
+# | Family | Rows touched | New chars | Kai | 
+F1 | voglio never taught + what teaching it obliges | 4 LEGOs, 73 edited rows, 6 seeds, 13 deleted; 473 played voglio rows then stand | 960 | Q1 | 
+F2 | Template filler rows | 283 deleted (265 played) | 0 | Q2 (part b) | 
+F3 | LEGO's Chinese teaches the wrong meaning | 21 LEGOs, ~30 rows deleted | 606 | — | 
+F4 | LEGO not in its seed / seed 34 sides differ | 6 LEGOs + seed 34 | 225 | — | 
+F5 | Seed sentence never said (incl. 11 dark seeds) | 40 USE rows added, 2 seeds listed | 0 | — | 
+F1 — voglio is never taught (L27, K2/K24)
+Verified: 481 rows say voglio (409 USE, 72 BUILD). 473 of them are played. No LEGO anywhere teaches it, and seed 1 ("Voglio parlare italiano con te adesso") has LEGOs L02–L05 only, with no L01. Ten seeds say it: 1, 7, 15, 19, 22, 241, 242, 248, 249, 251. The scan's "~476" was close. Seed 25's io ("prima che io debba andare") is the only other word no seed teaches.Why a LEGO is allowed here (and K15 does not forbid it): voglio is in seed 1's sentence, uncovered. L27 says to close that by adding a LEGO. K15 forbids adding LEGOs only for words no seed says.
+F1a — the core fix (4 LEGOs):
+LEGO | Now | Proposed | New chars | 
+S0001L01 (NEW) | — = — | 我想 = voglio | 14 | 
+S0025L03 | 要走 = debba andare | 我要走 = io debba andare | 33 | 
+S0180L01 | 我想 = vorrei | 看我的书 = leggere il mio libro | 44 | 
+S0295L02 | 我想要 = volevo | 没说我想 = non ho detto che volevo | 50 | 
+S0001L01 is a new LEGO (is_new, before L02). BUILD rows copy two existing rows with their own clips (0 chars): 我想说 = voglio parlare (now S0001L02U01) and 我想说意大利语 = voglio parlare italiano (now S0001L03U01). The seed sentence goes in as a USE row, reusing the seed's clips.
+S0025L03 grows to carry io (L27 grow). B03–B04 and U01–U06 already contain "io debba andare". B01 (要走 = debba andare) is changed to match the debut and takes its new clip. C01/C02 stay.
+S0180L01 vorrei is not in its seed (seed 180 says Mi piacerebbe: L26), and once seed 1 teaches it, 我想 = vorrei is a LEGO-level ZUT clash (K4). Re-cut to 看我的书 = leggere il mio libro, which is in the seed. Delete all 8 vorrei rows (K15: vorrei is in no seed): S0180L01 B02, B03, U02–U05, and S0293L01U05.
+S0295L02 我想要 = volevo: 想要 is not in seed 295 (L26), and bare 我想 would clash with voglio. Re-chunk to 没说我想 = non ho detto che volevo (8 syllables, within L3). Keep U03 and the seed row. Delete B02, B04, U01, U04 and U05: they do not contain the new chunk, and volevo is still taught at S0030L01/S0057L03.
+F1b — 我很想 = mi piacerebbe (Q1). 50 rows still prompt mi piacerebbe with bare 我想. Change 我想→我很想 (我不想→我不太想 for non mi piacerebbe), plus LEGO S0011L01 and seeds 11, 12, 92, 110, 170, 180. That is 477 chars for the rows and 78 for the seeds, Chinese only, so each row keeps its two Italian clips and needs them re-linked. 很想 is the standard softer 'would really like' (MDBG: 很想 "to really want"; a widely used gloss for I'd like beside 我想).
+Row | Now (Chinese) | Proposed | Italian (kept) | 
+81c9d125-5d15-4563-9ff7-3b445b2c3ef6 | 我想 | 我很想 | mi piacerebbe | 
+S0011L01B01 | 我想 | 我很想 | mi piacerebbe | 
+S0011L01B02 | 我想说话 | 我很想说话 | mi piacerebbe parlare | 
+S0011L01B03 | 我想能说话 | 我很想能说话 | mi piacerebbe riuscire a parlare | 
+S0011L01B04 | 我想学点东西 | 我很想学点东西 | mi piacerebbe imparare qualcosa | 
+seed 11 | 我想在你说完以后能说。 | 我很想在你说完以后能说。 | Mi piacerebbe riuscire a parlare dopo che hai finito. | 
+seed 12 | 我不想猜明天会发生什么。 | 我不太想猜明天会发生什么。 | Non mi piacerebbe indovinare cosa succederà domani. | 
+F1c — past volevo prompted with bare 我想 (K2). Chinese has no tense, so 我想让她帮助你 could be voglio or volevo. 10 rows have no other past cue: add 本来 ("originally / had meant to", MDBG), giving 我本来想. That is 121 chars, Chinese only, with Italian clips re-linked. Rows that are a seed sentence (S0057L03U01, S0127L01B02, S0178L02U01, S0295L03U01) and rows with a past cue (没说, 昨天…) are left alone.
+Row | Now | Proposed | Italian (kept) | 
+S0030L01U02 | 我想问你更多。 | 我本来想问你更多。 | volevo chiederti qualcosa di più | 
+S0057L03B02 | 所说的我想说的 | 所说的我本来想说的 | quello che volevo dire | 
+S0057L03B03 | 在乎知道我想说的 | 在乎知道我本来想说的 | mi importa di sapere quello che volevo dire | 
+S0057L03U02 | 我不记得我想说的。 | 我不记得我本来想说的。 | non ricordo quello che volevo dire | 
+F1d — 我想知道 is already mi chiedo (S0289L01, 15 rows). 13 rows use it for voglio sapere. Change to 我想要知道 (the plain "I want to know"), which is distinct once S0295L02 no longer teaches 我想要 = volevo. That is 143 chars, Chinese only, with clips re-linked.
+Row | Now | Proposed | Italian (kept) | 
+S0045L01U03 | 我想知道怎么多学。 | 我想要知道怎么多学。 | voglio sapere come imparare di più | 
+S0057L02U04 | 我想知道我想说的。 | 我想要知道我想说的。 | voglio sapere quello che voglio dire | 
+S0057L03U03 | 我想知道我想说的。 | 我想要知道我本来想说的。 | voglio sapere quello che volevo dire | 
+S0058L02U04 | 我想知道够多词。 | 我想要知道够多词。 | voglio sapere abbastanza parole | 
+Left unchanged after F1: 12 rows prompt voglio with 我要 or 我 alone. They are still deterministic in context and are not worth the churn. 6 voglio rows sit under not-new LEGOs and are never played (P25), so I left them alone.
+F2 — template filler rows (K16 HARD; P9)
+Verified: 283 rows (265 played) are a real sentence with one of four stock tails bolted on. The Chinese tails have nothing to do with the sentence (这很好 / 进展很好 / 我认为可以 / 我很高兴). These rows were produced by the generator; nobody authored them.
+F2a — 76 rows end "…e questo è molto bene". This is not Italian: bene is an adverb, so with essere it needs an adjective (è molto buono / bello) or va molto bene (Treccani, "bene"). K16 is HARD: delete.
+F2b — 207 rows end "…e sta andando molto bene" / "…e penso che sia possibile" / "…e sono molto felice". They are grammatical but meaningless as one thought, and the same tail repeats across 85 baskets (P9). Delete (Q2).
+| Row | Chinese | Italian |
+|---|---|---|
+| S0128L02U05 | 你像我以前认识的某人，这很好。 | sei come qualcuno che conoscevo e questo è molto bene |
+| S0147L02U01 | 我看到了，这很好。 | ho visto e questo è molto bene |
+| S0134L01U03 | 这不是问题，进展很好。 | questo non è un problema e sta andando molto bene |
+| S0158L01U02 | 我们说意大利语吧，我很高兴。 | parliamo italiano e sono molto felice |
+| S0186L01U04 | 聊一些不一样的，我很高兴。 | parlare di qualcosa di diverso e sono molto felice |
+0 chars. Effect: 49 new LEGOs fall below 2 USE and 5 fall to 0 USE. List those 54 baskets for authoring (P10).F3 — LEGO's Chinese teaches the wrong meaning (L25, K2)
+Checked by reading all 626 LEGOs against their seeds. The scan named 6, and I found 20. For each, the LEGO row and its debut get the new text. BUILD rows whose text equals the LEGO share its new clip. Where only the Chinese changes, the Italian clips are re-linked, and the other way round.
+LEGO | Now | Proposed | New chars | 
+S0001L03 | 中文 = italiano | 意大利语 = italiano | 4 | 
+S0033L02 | 意大利语 = l'italiano | 学意大利语 = imparando l'italiano | 45 | 
+S0156L01 | 去 = ristorante | 去饭店 = andare al ristorante | 43 | 
+S0263L01 | 谁 = intendi | 你指的是 = intendi | 4 | 
+S0146L04 | 好像 = sistemarlo | 修它 = sistemarlo | 2 | 
+S0146L03 | 找过 = cercato | 我们试着 = abbiamo cercato di | 40 | 
+S0260L01 | 一点 = minima | 一点都不知道 = non ho la minima idea | 48 | 
+S0114L01 | 好像 = stessi | 我觉得好像 = mi sento come se stessi | 51 | 
+S0128L02 | 你像 = conoscevo | 以前认识的 = che conoscevo | 31 | 
+S0175L01 | 星期天早上 = fare | 星期天早上 = domenica mattina | 32 | 
+S0099L02 | 不行 = funziona | 不行 = non funziona | 24 | 
+S0105L02 | 不知道 = sapeva | 他不知道 = non sapeva | 24 | 
+S0075L01 | 你 = hai | 你还有 = hai ancora | 23 | 
+S0086L02 | 了 = non era possibile | 不可能 = non era possibile | 3 | 
+S0119L01 | 你走 = prima | 你走之前 = prima che tu vada | 38 | 
+S0143L02 | 的方式 = cui | 我们说的 = di cui stavamo parlando | 50 | 
+S0149L03 | 我希望你 = finisca | 你会做完 = che tu finisca | 32 | 
+S0153L03 | 方式 = nello | 一样的方式 = nello stesso modo | 39 | 
+S0160L02 | 这个 = si dice | 怎么说 = come si dice | 27 | 
+S0176L04 | 明年 = l'anno | 明年 = l'anno prossimo | 30 | 
+S0178L01 | 虽然 = anche | 虽然 = anche se | 16 | 
+What each one obliges (rows deleted when they no longer contain their LEGO — P25):
+S0001L03: 中文 means Chinese. With 意大利语 = italiano at seed 1, S0033L02 意大利语 = l'italiano clashes. Re-gloss S0033L02 to 学意大利语 = imparando l'italiano, which is in seed 33. That changes only the LEGO and debut, and is costed under F3.
+S0146L03: 找过 means looked for, but the seed means tried. Delete its 8 找过 rows and move S0146L04B02 (我们试着修好它 = abbiamo cercato di sistemarlo) under it as BUILD.
+S0260L01: 一点 = un po' is already taught at S0009L02. Re-chunk to the whole idiom (counts as 8 syllables with the minima idea elision; if the L3 counter disagrees, use 一点都不…知道 = la minima idea). Delete the fragments B01/B02, plus U03/U04, which do not contain the chunk.
+S0114L01: 好像 already means sembra (S0146L01) and come se fossi (S0026L06). Re-chunk to the seed's 我觉得好像. Delete fragments B01–B03; U02/U05/U06 contain the chunk.
+S0175L01: the Chinese is right but the Italian is fare. Change the target to domenica mattina. Delete B01, B02, U02, U04 and U05 (none say domenica mattina). U01 is the seed sentence.
+S0128L02: delete U02 (does not contain che conoscevo).
+S0160L02 这个 = si dice: re-gloss to 怎么说 = come si dice. Under K23, keep the clash with 怎么说 = come dire (S0004) and explain it in the presentation. Prompt the si dice sense only inside "…用意大利语怎么说". Delete C01/C02 and the rows built on 大家说 ("everyone says", which is not what si dice means here): B01–B03, U01–U05. Keep U06, the seed sentence.
+S0201L01 (in F4) cosa sarebbe successo vs S0012L02 会发生什么 = cosa succederà: the same K23 standard applies, because Chinese marks no tense and the sense is carried by the seed.
+F4 — LEGO not in its seed, and seed 34 (L26, S15)
+Seed 34: the Chinese 我觉得我知道你的意思 ("I think I know what you mean") is a different sentence from the Italian "Non vuole stare zitto quando ci sono altre persone". All 3 LEGOs and every row in its basket follow the Italian, so the Chinese is the wrong side. Proposed: 当有其他人的时候，他不想安静。, which uses the LEGOs' own 当 / 有其他人 / 安静 (15 chars, Chinese seed clip only). S15 allows the edit because the seed is actually wrong, and it touches one side only.
+LEGO | Now | Proposed | New chars | 
+S0160L01 | 汉语。 = cinese | 这个词 = questa parola | 29 | 
+S0147L03 | 我以前是 = ero | 对我很好 = è stata molto gentile | 46 | 
+S0182L01 | 我的东西 = le mie cose | 我的钥匙 = le mie chiavi | 30 | 
+S0183L01 | 我担心 = temo | 我恐怕 = mi dispiace | 25 | 
+S0183L02 | 看到她们了 = averle viste | 没看到 = non le ho viste | 33 | 
+S0201L01 | 发生 = succederà | 会发生什么 = cosa sarebbe successo | 47 | 
+S0160L01 汉语 = cinese: the seed says in italiano. Delete its 8 cinese rows (K15: cinese is in no seed).
+S0147L03 ero, S0182L01 le mie cose: delete the rows that do not contain the new chunk (count settled at apply).
+S0025L04 帮 = aiutare (also not in seed 25) is left in place. Deleting it would orphan every aiutare row until seed 168. The fix belongs to whoever rebuilds that basket.
+F5 — seed sentences the learner never says (P26 HARD)
+Verified: 42 seed sentences are in no played basket. The scan said 41. 11 seeds have no new LEGO at all, so nothing in them plays: 67, 81, 93, 96, 174, 194, 207, 239, 245, 250, 265. The scan listed 10; 194 is a duplicate of seed 68 and already plays there. Seeds 188, 189, 244 and 282 do not exist in this course.
+Fix: add each sentence as a USE row, reusing the seed's own clips (0 chars). Every seed's clips should be present (Popty's estate map shows no audio blocker for this course), but the dump does not carry seed clip ids, so the apply job reads them.
+Seeds | Home LEGO | 
+39, 43, 63, 64, 65, 122, 147, 149, 157, 180, 182, 183, 185, 187, 192, 193, 199, 201, 202, 205, 209, 210, 212, 218, 228, 237, 254, 255, 262, 272, 279, 286 | each seed's own last new LEGO (do F1/F3/F4 first for 147, 180, 182, 183, 201) | 
+67 → S0021L01 · 81 → S0079L01 · 93 → S0001L05 · 96 → S0088L02 · 207 → S0089L01 · 239 → S0181L03 · 245 → S0218L01 · 250 → S0098L02 | nearest earlier new LEGO whose pair the sentence contains (P26) | 
+174, 265 | listed, no home (P26: never invented). 174's only LEGO 你能 = riesci is not in its seed | 
+Not in this plan (scan rows 4, 6, 7, 9, 10)
+ZUT 想 = volevi/vuoi (not-new S0031L01/S0081L01; F1 removes the 我想 half), not-new LEGOs that were never taught, components not in their LEGO, "…" prompts (S0053L02, S0088L01, S0286L02), and thin baskets. These are a second pass after F1–F5.The other two Italian courses
+ita_for_eng (d/92ec3930): F1 does not apply, because voglio is taught at S0001L01 (I want = voglio). F2 does not apply: 0 filler-tail rows. The seeds are a different, longer spine (663 seeds; 151 Italian seed sentences match zho). Its top family is P9 near-duplicate pairs (~500 estimated, not re-counted here).
+ita_for_jpn (d/9553f6ee): F1 does not apply (voglio is taught at S0001L01 and S0007L01) and F2 does not apply (0 filler rows). It shares 166 of its Italian seed sentences with zho. Its top family is dove never taught (L27, 20 rows across 11 seeds), followed by 38 silent audio slots. Both are the scan's counts, not re-counted here.
+Gaps (not verified)
+Library hits: no render dry run was allowed, so I could not check which new texts already exist as clips. The character totals are upper bounds.
+Seed clip ids for F5 are not in the scan dump; the apply job reads them.
+The 54 baskets that F2 leaves thin are counted but not listed one by one.
+The L3 syllable count for S0260L01 has not been checked against the counter.
+Appendix — exact row ids for the apply job (ids are ita_for_zho:<id>)
+F2a delete (K16): S0128L02U05, S0129L01U05, S0134L02U05, S0143L03U01, S0146L01U03, S0147L02U01, S0149L01B02, S0149L01U02, S0149L03U02, S0153L02U01, S0153L03U02, S0155L01U02, S0155L02U01, S0155L03U04, S0155L03U05, S0156L01U02, S0158L01U01, S0160L01U01, S0160L01U05, S0160L02U02, S0161L01U01, S0161L04U02, S0164L01U01, S0165L01B03, S0166L01U01, S0167L01U02, S0173L01B02, S0174L01U02, S0175L01U02, S0176L01U01, S0176L02U01, S0176L03U01, S0177L01U02, S0178L01U01, S0178L02U05, S0180L01U02, S0181L01U01, S0181L02U01, S0181L04U02, S0182L01U01, S0182L02U02, S0184L03U02, S0185L01U02, S0186L01U02, S0187L01U02, S0190L01U01, S0190L02U02, S0191L01U02, S0192L01U02, S0193L01U02, S0194L01U02, S0196L01U01, S0196L02U03, S0198L01U01, S0198L02U02, S0199L01U02, S0200L01U01, S0200L02U01, S0200L03U01, S0200L04U02, S0201L01U02, S0203L01U01, S0203L02U02, S0204L01U01, S0204L02U02, S0205L01U02, S0206L01U01, S0206L02U02, S0207L01U01, S0207L02U02, S0208L01U02, S0209L01U01, S0209L02U01, S0209L03U02, S0210L01U01, S0210L02U02F2b delete (Q2): S0134L01U03, S0135L02U02, S0143L01U05, S0143L03U04, S0143L03U05, S0144L01U01, S0144L01U02, S0144L01U05, S0146L01U01, S0146L01U05, S0146L03U02, S0146L03U03, S0146L03U04, S0146L04U03, S0146L04U04, S0146L04U05, S0147L02U02, S0147L02U03, S0149L01U03, S0149L02U01, S0149L03U05, S0153L01U01, S0153L01U02, S0153L01U03, S0153L02U03, S0153L02U05, S0153L03U03, S0153L03U04, S0153L03U05, S0155L01U01, S0155L01U03, S0155L01U04, S0155L02U02, S0155L02U03, S0155L02U04, S0156L01U03, S0156L01U04, S0156L01U05, S0157L01U03, S0157L01U05, S0158L01U02, S0158L01U03, S0158L01U04, S0160L01U02, S0160L01U03, S0160L01U04, S0160L02U03, S0160L02U05, S0161L01U02, S0161L01U04, S0161L03U03, S0161L04U03, S0161L04U04, S0164L01U02, S0164L01U04, S0165L01U02, S0165L01U03, S0165L01U04, S0166L01U04, S0167L01U03, S0167L01U05, S0172L01U02, S0172L01U03, S0172L01U04, S0173L01B03, S0173L01U02, S0173L01U03, S0174L01U03, S0174L01U04, S0174L01U05, S0175L01U04, S0176L01U02, S0176L01U04, S0176L02U02, S0176L02U03, S0176L02U04, S0176L03U02, S0176L03U03, S0176L03U04, S0176L04U02, S0176L04U03, S0176L04U05, S0177L01U03, S0177L01U04, S0177L01U05, S0178L01U02, S0178L01U03, S0178L02U03, S0178L02U04, S0180L01U03, S0180L01U04, S0180L01U05, S0181L01U02, S0181L01U03, S0181L01U04, S0181L03U02, S0181L03U03, S0181L03U04, S0181L04U03, S0181L04U04, S0182L01U02, S0182L01U03, S0182L01U05, S0182L02U03, S0182L02U04, S0182L02U05, S0183L01U02, S0183L01U03, S0183L02U03, S0183L02U04, S0184L01U02, S0184L01U03, S0184L01U04, S0184L02U02, S0184L02U05, S0184L03U03, S0185L01U03, S0185L01U04, S0185L01U05, S0186L01U03, S0186L01U04, S0186L01U05, S0190L01U02, S0190L01U04, S0190L01U05, S0190L02U03, S0190L02U05, S0191L01U03, S0191L01U04, S0191L01U05, S0192L01U03, S0192L01U04, S0193L01U03, S0193L01U04, S0194L01U04, S0196L01U02, S0196L02U02, S0196L02U04, S0196L02U05, S0198L01U02, S0198L01U03, S0198L01U04, S0198L02U03, S0198L02U04, S0198L02U05, S0199L01U03, S0199L01U04, S0199L01U05, S0200L01U02, S0200L01U03, S0200L01U04, S0200L02U02, S0200L02U03, S0200L02U04, S0200L03U02, S0200L03U03, S0200L03U04, S0200L04U03, S0200L04U04, S0200L04U05, S0201L01U03, S0201L01U04, S0201L01U05, S0203L01U02, S0203L01U04, S0203L02U03, S0203L02U04, S0203L02U05, S0204L01U02, S0204L01U03, S0204L01U04, S0204L02U03, S0204L02U04, S0204L02U05, S0205L01U03, S0205L01U04, S0205L01U05, S0206L01U02, S0206L01U03, S0206L01U04, S0206L02U03, S0206L02U04, S0206L02U05, S0207L01U02, S0207L01U03, S0207L01U04, S0207L02U03, S0207L02U04, S0207L02U05, S0208L01U03, S0208L01U04, S0208L01U05, S0209L01U02, S0209L01U03, S0209L01U04, S0209L02U02, S0209L02U03, S0209L02U04, S0209L03U03, S0209L03U04, S0209L03U05, S0210L01U02, S0210L01U03, S0210L01U04, S0210L02U03, S0210L02U04, S0210L02U05
+F1b 我想→我很想 (Chinese only, re-link Italian): 81c9d125-5d15-4563-9ff7-3b445b2c3ef6 我很想; S0011L01B01 我很想; S0011L01B02 我很想说话; S0011L01B03 我很想能说话; S0011L01B04 我很想学点东西; S0011L01U01 我很想和你说意大利语; S0011L01U02 我很想今天学点东西; S0011L01U03 我很想能说意大利语; S0011L01U04 我很想记住整个句子; S0011L01U05 我很想现在和你说话; S0011L02U01 我很想说完以后说话; S0011L02U03 我很想说完以后记住; S0011L02U04 我很想说完以后说意大利语; S0011L02U06 我很想在你说完以后能说。; S0012L01U01 我不太想猜任何东西; S0012L01U02 我很想猜点东西今天; S0012L02U01 我很想猜会发生什么; S0012L02U03 我不太想猜会发生什么; S0012L03U01 我很想明天和你说意大利语; S0012L03U02 我不太想猜明天会发生什么; S0012L03U04 我很想明天能说意大利语; S0013L02U05 我很想今天说得好一点; S0014L01U05 我很想明天整天说意大利语; S0016L02U03 我很想回来明天; S0016L02U04 我很想今天回来; S0016L03U03 我很想和别人一起说意大利语; S0016L04U03 我很想以后和你说意大利语; S0017L02U05 我不太想猜答案; S0018L02U03 我很想今天见面; S0018L02U04 我很想和你见面; S0018L03U02 我很想今天晚上六点和你说意大利语; S0018L03U05 我很想今天晚上六点学点东西; S0019L01U05 但是我很想和你见面; S0022L04U05 我很想和说意大利语的人说话; S0034L02U07 我很想在你想的时候和你说话; S0037L02U03 我很想多想想它。; S0037L03U05 我很想多仔细学。; S0053L01U04 我很想读他的故事; S0092L01U01 我很想继续做。; S0092L01U02 我很想继续说。; S0092L01U03 我很想继续学。; S0092L02U01 我很想继续做这个。; S0092L03U01 我很想继续做这个一会儿。; S0103L02U05 我很想在意大利语里理解更多词; S0110L02U01 我很想做完后说话。; S0110L03U02 做完以后我很想放松。; S0110L03U06 我们是朋友，做完以后我很想放松。; S0111L05U04 我很想更多了解大脑; S0125L02U06 我很想听听你的主意; S0170L02U01 我很想让你告诉我你需要什么。
+F1c add 本来: S0030L01U02 我本来想问你更多。; S0057L03B02 所说的我本来想说的; S0057L03B03 在乎知道我本来想说的; S0057L03U02 我不记得我本来想说的。; S0071L03U05 我本来想让他听到真相。; S0127L01U01 那不是我本来想见你的原因，我有别的理由。; S0139L01U01 对不起，这不是我本来想要的。; S0204L01B03 我本来想让她帮助你。; S0204L01U05 我本来想让她帮助，我想继续。; S0204L02U01 我本来想让她帮你处理安排。
+F1d 我想要知道: S0045L01U03 我想要知道怎么多学。; S0057L02U04 我想要知道我想说的。; S0057L03U03 我想要知道我本来想说的。; S0058L02U04 我想要知道够多词。; S0070L02U05 我想要知道在哪里。; S0071L02U01 我想要知道真相。; S0080L02U03 我想要知道我什么时候准备好。; S0107L03U03 我想要知道你在做什么。; S0110L02U03 我想要知道什么时候做完。; S0122L02B04 我想要知道这正在进展如何。; S0150L01U02 我想要知道你叫什么名字; S0151L01U05 我想要知道我希望的事。; S0293L01U02 我想要知道他要在哪里见我。
+  Go ahead
+  🎤
+  ↑
