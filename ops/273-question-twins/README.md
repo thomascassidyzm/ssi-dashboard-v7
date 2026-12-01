@@ -28,3 +28,9 @@ Correction, 1 Dec (Astra): the 2 jpn groups (S0067L01, S0281L02) were held as "n
 have two target clips but NO KNOWN clip. `known-clips.json` names the library's existing known clip for each survivor's
 exact words (Popty render route, dryRun, source "library", 0 characters); plan.cjs links it to the survivor, then
 merges the twin as usual. 4 more jpn ops (111 in all), dry-run clean on live. Residue to expect after the night run: 5.
+
+STRICT FILTER, 1 Dec before the first night (Tom's room): merge only when BOTH sides are the survivor's exact words once a
+trailing "?" (and the space before it) is removed. 88 of the 109 merge ops pass (the original 107 plus the 2 jpn ones);
+21 are held in plan-log.json `held_not_strict`: 13 leading "¿", 7 capitals only, 1 both. None has different words.
+Tonight: 90 ops in 13 courses (88 merges + 2 jpn known-clip links), all dry-run clean on live. Residue to expect after the
+night run: the 5 unclear groups plus the groups still holding a held_not_strict row.
