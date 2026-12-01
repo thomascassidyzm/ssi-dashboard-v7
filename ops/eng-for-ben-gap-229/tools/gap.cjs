@@ -186,7 +186,26 @@ async function readback() {
   console.log(`readback: ${rows.length} rows, ${silent.length} silent, ${wrong.length} wrong`, wrong.slice(0, 20))
 }
 
+async function listen() {
+  const { renders } = JSON.parse(fs.readFileSync(F.plan, 'utf8'))
+  const log = readJsonl(F.renders).filter((r) => r.ok && r.source === 'rendered' && r.s3Key)
+  const dir = path.join(process.env.CS_SCRATCH || require('os').tmpdir(), 'ben229-clips'); fs.mkdirSync(dir, { recursive: true })
+  const clips = []
+  for (const [i, r] of log.entries()) {
+    const f = path.join(dir, `${i + 1}.mp3`)
+    if (!fs.existsSync(f)) { const res = await fetch(`https://ssi-audio-stage.s3.eu-west-1.amazonaws.com/${r.s3Key}`); if (!res.ok) { console.log(`listen: ${r.s3Key} HTTP ${res.status}`); continue } fs.writeFileSync(f, Buffer.from(await res.arrayBuffer())) }
+    const slots = (renders.find((x) => x.role === r.role && x.text === r.text) || { slots: [] }).slots.map((x) => (x.lego || x.phrase.split(':')[1])).join(', ')
+    clips.push({ label: `${i + 1}. ${slots} · ${r.role} · ${r.text} · clip ${r.audioId} · UNHEARD`, file: f })
+  }
+  const spec = path.join(dir, 'listen-page.json')
+  fs.writeFileSync(spec, JSON.stringify({ title: `eng_for_ben known-side gap (#229) — ${clips.length} new clips, UNHEARD`, review: true,
+    intro: 'Every clip newly rendered for the 9 LEGOs whose Bengali prompt had a "…" (canon L35, Kai 1 Dec): the Bengali prompts and LEGO intros without the pause, and the new English for S0599L02 (happy to drive) and S0630L01 (can I have). All UNHEARD. Clips re-used from the library are not here.', clips }, null, 1))
+  const out = execFileSync('node', [path.join(require('os').homedir(), 'command-surface/tools/clip-page.cjs'), spec], { encoding: 'utf8' })
+  console.log(`listen: ${out.trim()}`)
+  fs.writeFileSync(path.join(DIR, 'listen-page.url'), out.trim() + '\n')
+}
+
 const [cmd, flag] = process.argv.slice(2)
-const run = { plan, render: () => render(flag === '--dry'), changeset, readback }[cmd]
+const run = { plan, render: () => render(flag === '--dry'), changeset, readback, listen }[cmd]
 if (!run) { console.error('usage: gap.cjs plan|render [--dry]|changeset|readback'); process.exit(64) }
 Promise.resolve(run()).catch((e) => { console.error(e); process.exit(1) })
