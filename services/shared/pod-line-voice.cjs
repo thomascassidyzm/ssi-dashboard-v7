@@ -35,12 +35,15 @@ function castFor(speakers, label) {
 /** The audio column a role's side reads on a pod row. */
 const clipColumnFor = (role) => (SIDE[role] === 'known' ? 'known_audio_id' : SIDE[role] === 'target' ? 'target_audio_id' : null)
 
-function podLineVoice({ pod, sentence, role, courseCode, currentClipVoice = null }) {
+// preferCast (cs #383·AN, 2026-12-01): the caller asks for the POD CAST's voice for this speaker even though the line already has
+// a clip — the one way a pod line moves to a voice its cast map was deliberately changed to (pod.speaker.voice, pod-edit-ops.cjs),
+// Still never hand-picked: the voice is the cast map's, read from the database.
+function podLineVoice({ pod, sentence, role, courseCode, currentClipVoice = null, preferCast = false }) {
   const side = SIDE[role]
   if (!side) return { error: `a pod line is voiced on the known or target side only — role ${role} does not apply`, code: 'POD_ROLE' }
   if (!sentence) return { error: 'no such pod sentence', code: 'NO_POD_SENTENCE' }
   if (!pod || pod.course_code !== courseCode) return { error: `${sentence.id} is not a pod line of ${courseCode}`, code: 'NO_POD_SENTENCE' }
-  if (currentClipVoice) {
+  if (currentClipVoice && !preferCast) {
     const m = PREFIX.exec(currentClipVoice)
     const provider = m ? m[1] : 'cartesia'
     const bare = String(currentClipVoice).replace(PREFIX, '')

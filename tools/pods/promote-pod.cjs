@@ -94,7 +94,7 @@ const { Client } = require('pg')
 // ONE definition of content readiness, shared with the other door onto the live slug.
 // Do not reimplement it here: two implementations of one rule is how the known-side
 // hole of 2026-09-02 came back (docs/pods/known-side-gate-2026-09-02.md).
-const { readinessBlockers, isUnreviewedMachineText } = require('./pod-switchover.cjs')
+const { readinessBlockers, isUnreviewedMachineText, isUnapprovedDraft } = require('./pod-switchover.cjs')
 const { nameLineProblemsForRows, loadSiblingLines } = require('./pod-language-names.cjs')
 
 const has = (n) => process.argv.includes(`--${n}`)
@@ -185,7 +185,7 @@ function promotionBlockers ({ rows, srcId, course, fromSlug, clashes = [], allow
     n: rows.length,
     no_text: ALLOW_EMPTY_TARGET >= rows.filter(r => !trimmed(r.target_text)).length
       ? 0 : rows.filter(r => !trimmed(r.target_text)).length,
-    draft: ALLOW_DRAFTS ? 0 : rows.filter(r => r.target_text_draft).length,
+    draft: ALLOW_DRAFTS ? 0 : rows.filter(isUnapprovedDraft).length,   // a verifier-approved draft is settled (cs #382, pod-switchover.cjs)
     // The second door (job #309). Independent of target_text_draft on purpose: the
     // hole this closes was a path that forgot to set that flag, so a gate reading
     // only it waved five model-written lines per course through as clean. No

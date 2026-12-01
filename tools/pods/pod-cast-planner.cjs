@@ -57,10 +57,12 @@ const { checkPodCast } = require('./pod-cast-gate.cjs');
 const { castStateFingerprint } = require('../../services/shared/pod-edit-ops.cjs');
 
 /**
- * THE ENGLISH THIRD-VOICE SWITCH. OFF until Tom rules on his Watson's Y/N ("a third English voice only where the
- * script would otherwise put the same voice on both sides of an exchange"). Turning it on is two edits here and
- * nothing else: on: true, and voiceId — REQUIRED, no default: the second male English voice job #383·AN is
- * choosing (held for Tom) had published no voice id when this was written, so none is guessed.
+ * THE ENGLISH THIRD-VOICE SWITCH. OFF. Tom's Watson put the Y/N ("a third English voice only where the script would
+ * otherwise put the same voice on both sides of an exchange"); Tom 2026-12-01 17:39Z, as quoted in the revert of
+ * cs #383·AN's second male voice (12979f551): "Pod 1 stays two voices only … so human-voiced courses are not
+ * disadvantaged". So this stays off. Turning it on is two edits here and nothing else: on: true, and voiceId —
+ * REQUIRED, no default (no voice is guessed). Every report also carries `twoVoice`: the exchanges a two-voice cast
+ * would leave same-voice, i.e. exactly what a relaxed cast gate would have to accept.
  */
 const ENGLISH_POD_THIRD_VOICE = Object.freeze({ on: false, voiceId: null, gender: 'm' });
 
@@ -369,8 +371,25 @@ function planPod(inp, { named, maxK, englishThird }) {
     }
   }
 
-  // ── turn the colourings into labels, a cast and a payload ────────────────────────────────────────────────
+  // ── the two-voice view (Tom 17:39Z "Pod 1 stays two voices"): the fewest same-voice exchanges two voices leave ──
   const t = plans.target, k = plans.known;
+  const twoVoice = (() => {
+    const two = pickVoices(t.pool, 2);
+    if (!two) return { possible: false, note: `only ${t.pool.length} ${t.lang} voice(s) in the library` };
+    const r = solveColouring({ groups: t.groups, voices: two, edges: t.edges, hard: false });
+    if (!r || !r.assign) return { possible: false, note: 'no two-voice assignment (xAI-only groups?)' };
+    const same = [...t.edges.entries()].filter(([e]) => { const [a, b] = e.split('\t'); return r.assign.get(a) === r.assign.get(b); })
+      .map(([e, turns]) => {
+        const [a, b] = e.split('\t');
+        const at = rows.findIndex((x, i) => i > 0 && x.scene_number === rows[i - 1].scene_number
+          && new Set([groupKey(canonicalSpeakerName(rows[i - 1].speaker), x.scene_number, named), groupKey(canonicalSpeakerName(x.speaker), x.scene_number, named)]).size === 2
+          && [a, b].includes(groupKey(canonicalSpeakerName(rows[i - 1].speaker), x.scene_number, named)) && [a, b].includes(groupKey(canonicalSpeakerName(x.speaker), x.scene_number, named)));
+        return { a, b, turns, voice: r.assign.get(a), first: at > 0 ? { scene: rows[at].scene_number, from: `${rows[at - 1].sentence_number} ${rows[at - 1].speaker}: ${rows[at - 1].target_text}`, to: `${rows[at].sentence_number} ${rows[at].speaker}: ${rows[at].target_text}` } : null };
+      });
+    return { possible: true, voices: two.map((v) => v.full || v.key), sameVoiceExchanges: same.length, sameVoiceTurns: same.reduce((n, s) => n + s.turns, 0), charsToRender: r.parts.chars, same };
+  })();
+
+  // ── turn the colourings into labels, a cast and a payload ────────────────────────────────────────────────
   const targetOk = t.result && t.result.assign && !t.held;
   const voiceOfGroup = (plan, label, scene) => (plan.result && plan.result.assign ? plan.result.assign.get(groupKey(label, scene, named)) : null);
   // a label keeps its name in the scenes on its majority (target voice, known voice) pair; other scenes get "Scene N Label"
@@ -475,7 +494,7 @@ function planPod(inp, { named, maxK, englishThird }) {
   return {
     pod: pod.id, course: pod.course_code, slug: pod.slug, rows: rows.length, status,
     named: [...named], englishSwitch: { ...ENGLISH_POD_THIRD_VOICE, ...(englishThird ? { on: true, voiceId: englishThird.voiceId } : {}) },
-    target: sideReport('target'), known: sideReport('known'),
+    target: sideReport('target'), known: sideReport('known'), twoVoice,
     relabels: relabels.length, relabelNotes, linesChangingVoice,
     charsToRender: cost.target.charsRender + cost.known.charsRender, charsLinkable: cost.target.charsLinkable + cost.known.charsLinkable,
     castGate: gate ? { ok: castGateOk, failures: gate.failures, sameVoicePairs: gate.sameVoicePairs.length, uncast: gate.uncast, voicesInUse: gate.voicesInUse, clipFailures: gate.clipFailures } : null,
@@ -519,7 +538,7 @@ async function main() {
         `third=${t.thirdVoiceGroups.length}`, `relabels=${rep.relabels}`, `changeVoice=${rep.linesChangingVoice}`,
         `render=${rep.charsToRender}`, `linkable=${rep.charsLinkable}`, `kept=${t.cost.charsKept + k.cost.charsKept}`,
         `gate=${rep.castGate ? (rep.castGate.ok ? 'cast ok' : 'cast FAIL') : 'not run'}${rep.castGate && rep.castGate.clipFailures.length ? ` +${rep.castGate.clipFailures.length} clip` : ''}`,
-        `search=${t.search}`, rep.op ? `payload ${pf}` : '', t.held ? `HELD: ${t.heldWhy}` : ''].join('\t'));
+        `search=${t.search}`, `2-voice residue=${rep.twoVoice.possible ? `${rep.twoVoice.sameVoiceExchanges} pair(s)/${rep.twoVoice.sameVoiceTurns} turn(s)` : rep.twoVoice.note}`, rep.op ? `payload ${pf}` : '', t.held ? `HELD: ${t.heldWhy}` : ''].join('\t'));
     }
   } finally { await pg.end(); }
   fs.writeFileSync(path.join(dir, 'summary.json'), JSON.stringify(reports.map((r) => ({ course: r.course, status: r.status, k: r.target && r.target.k, thirdGroups: r.target && r.target.thirdVoiceGroups.length, relabels: r.relabels, linesChangingVoice: r.linesChangingVoice, charsToRender: r.charsToRender, charsLinkable: r.charsLinkable, castGate: r.castGate && r.castGate.ok, switchoverStillRefuses: r.switchoverStillRefuses, error: r.error })), null, 1));

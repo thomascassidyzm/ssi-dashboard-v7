@@ -33,6 +33,14 @@
 'use strict'
 
 const DECLARED_POD_CASTS = {
+  // POD 2, NORTH (job #387·AN): Aran's casting on the #373·AN review page, accepted whole 2026-12-01 17:30Z. Every role is its
+  // OWN key even where two share one voice (Beth shares Catrin with Anna for now; the unnamed roles likewise), so moving one
+  // to a second voice later is a saved cast for that one speaker, no line touched. f resolves to Catrin, m to Aran (North).
+  // Anna, James and the Narrator are already cast on the course by Pod 1 (Catrin / Aran / Aran); that cast wins, and agrees.
+  'cym_n_for_eng:pod-2': {
+    Anna: 'f', Beth: 'f', Newsreader: 'f', Villager: 'f', Councillor: 'f', Resident: 'f',
+    James: 'm', Presenter: 'm', Forecaster: 'm', Reporter: 'm', 'Shop Owner': 'm', Narrator: 'm',
+  },
   'cym_s_for_eng:health': {
     'Nurse Siân': 'f',
     Doctor: 'f',
