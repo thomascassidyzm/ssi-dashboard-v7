@@ -6,7 +6,8 @@ keeps the holds of ONE course on seeds that are not saved yet (seed-grid route),
 held basket to POST /api/phrases/v4/revalidate/:course (course-builder :3471), which runs every
 gate, the declaration floors and the drop-one-phrase step and WRITES NOTHING.
 
-Earlier unsaved siblings are passed as seed_legos only when the hold key recorded them (":with:").
+Earlier unsaved siblings are passed as seed_legos: from the hold key when it recorded them (":with:"),
+otherwise from the held records of the same seed's earlier LEGOs (what the builder had decomposed).
 
 Usage: revalidate-holds.py <course> [--seeds 91,112] [--out results.jsonl] [--concurrency 2]
 Output: one JSON line per hold: {key, seed, lego, ok, dropped[], failing_gates, decl_floor_failures, build, use}
@@ -56,11 +57,11 @@ def seed_legos_from_key(key):
     return out
 
 
-def judge(course, h):
+def judge(course, h, siblings=None):
     body = {'seed': h['seed'], 'lego': h['lego'], 'build': h['build'], 'use': h['use']}
     if h.get('lego_known') and h.get('lego_target'):
         body.update(lego_known=h['lego_known'], lego_target=h['lego_target'])
-    sl = seed_legos_from_key(h['key'])
+    sl = seed_legos_from_key(h['key']) or siblings
     if sl:
         body['seed_legos'] = sl
     try:
@@ -87,9 +88,14 @@ def main():
         want = {int(x) for x in a.seeds.split(',')}
         holds = [h for h in holds if h['seed'] in want]
     holds.sort(key=lambda h: (h['seed'], h['lego']))
+    by_seed = {}
+    for h in holds:
+        by_seed.setdefault(h['seed'], {})[h['lego']] = h
+    sib = lambda h: [{'lego_index': i, 'known': o['lego_known'], 'target': o['lego_target']}
+                     for i, o in sorted(by_seed[h['seed']].items()) if i < h['lego'] and o.get('lego_known') and o.get('lego_target')] or None
     out = open(a.out, 'a', encoding='utf8') if a.out else sys.stdout
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(3, a.concurrency))) as ex:
-        for res in ex.map(lambda h: judge(a.course, h), holds):
+        for res in ex.map(lambda h: judge(a.course, h, sib(h)), holds):
             out.write(json.dumps(res, ensure_ascii=False) + '\n'); out.flush()
             print(f"S{res['seed']}L{res['lego']} {'PASS' if res['ok'] else 'held'}"
                   f"{' dropped ' + str(len(res.get('dropped') or [])) if res.get('dropped') else ''}", file=sys.stderr)
