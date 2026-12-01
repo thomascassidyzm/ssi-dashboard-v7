@@ -1,0 +1,519 @@
+S	S0271	Would you like to come with us next month?	Ուզում եիս գալ մենք հետ հարյի ամիս?
+L	S0271L01	you were wanting	Ուզում եիս	M comps=wanting:Ուզում;you were (past):եիս
+L	S0271L02	next month	հարյի ամիս	M comps=next (haryi):հարյի;month (amis):ամիս
+P	hye_for_eng:S0271L01B03	you were wanting to speak	Ուզում եիս խոսել	tiles=271L01:Ուզում եիս|1L03:խոսել
+P	hye_for_eng:S0271L01B01	you were wanting	Ուզում եիս	tiles=271L01:Ուզում եիս
+P	hye_for_eng:S0271L01B02	you were wanting to come	Ուզում եիս գալ	tiles=271L01:Ուզում եիս|168L03:գալ
+P	hye_for_eng:S0271L01C02	you were (past)	եիս	component tiles=null:եիս
+P	hye_for_eng:S0271L01C01	wanting	Ուզում	component tiles=127L01:Ուզում
+P	hye_for_eng:S0271L01U05	would you like to speak Armenian?	Ուզում եիս խոսել Հայերեն?	use tiles=271L01:Ուզում եիս|1L03:խոսել|1L04:Հայերեն|null:?
+P	hye_for_eng:S0271L01U07	would you like to learn Armenian?	Ուզում եիս սովորել հայերեն?	use tiles=271L01:Ուզում եիս|224L03:սովորել|1L04:հայերեն|null:?
+P	hye_for_eng:S0271L01U03	would you like to speak a lot?	Ուզում եիս շատ խոսել?	use tiles=271L01:Ուզում եիս|166L01:շատ|1L03:խոսել|null:?
+P	hye_for_eng:S0271L01U02	would you like to come now?	Ուզում եիս գալ հիմա?	use tiles=271L01:Ուզում եիս|168L03:գալ|1L06:հիմա|null:?
+P	hye_for_eng:S0271L02B03	next month now	հարյի ամիս հիմա	tiles=271L02:հարյի ամիս|1L06:հիմա
+P	hye_for_eng:S0271L02B02	next month well	հարյի ամիս լավ	tiles=271L02:հարյի ամիս|29L02:լավ
+P	hye_for_eng:S0271L02B01	next month	հարյի ամիս	tiles=271L02:հարյի ամիս
+P	hye_for_eng:S0271L02C02	month (amis)	ամիս	component tiles=null:ամիս
+P	hye_for_eng:S0271L02C01	next (haryi)	հարյի	component tiles=null:հարյի
+P	hye_for_eng:S0271L02U02	would you like to come next month?	Ուզում եիս գալ հարյի ամիս?	use tiles=271L01:Ուզում եիս|168L03:գալ|271L02:հարյի ամիս|null:?
+P	hye_for_eng:S0271L02U04	would you like to come with us next month?	Ուզում եիս գալ մենք հետ հարյի ամիս?	use tiles=271L01:Ուզում եիս|168L03:գալ|111L01:մենք|31L02:հետ|271L02:հարյի ամիս|null:?
+P	hye_for_eng:S0271L02U05	next month I want to speak Armenian	հարյի ամիս Ես ուզում եմ խոսել Հայերեն	use tiles=271L02:հարյի ամիս|2L01:Ես|1L02:ուզում եմ|1L03:խոսել|1L04:Հայերեն
+P	hye_for_eng:S0271L02U03	I want to come next month	Ես ուզում եմ գալ հարյի ամիս	use tiles=2L01:Ես|1L02:ուզում եմ|168L03:գալ|271L02:հարյի ամիս
+P	hye_for_eng:S0271L02U01	I'm going to come next month	Ես պիտի գալ հարյի ամիս	use tiles=2L01:Ես|201L01:պիտի|168L03:գալ|271L02:հարյի ամիս
+S	S0272	Yes that sounds like a great idea.	Այո, այն նման ե մեծ գաղասարկի։
+L	S0272L01	great	մեծ	A
+L	S0272L02	idea	գաղասարկի	A repeat
+P	hye_for_eng:S0272L01B03	yes great	այո մեծ	tiles=97L01:այո|272L01:մեծ
+P	hye_for_eng:S0272L01B01	great	մեծ	tiles=272L01:մեծ
+P	hye_for_eng:S0272L01B02	not great	չի մեծ	tiles=43L02:չի|272L01:մեծ
+P	hye_for_eng:S0272L01U01	she is great	Նա մեծ է	use tiles=52L01:Նա|272L01:մեծ|142L01:ե
+P	hye_for_eng:S0272L01U02	why great	ինչու մեծ	use tiles=145L01:ինչու|272L01:մեծ
+P	hye_for_eng:S0272L01U03	that is great	այն մեծ է	use tiles=61L02:այն|272L01:մեծ|142L01:ե
+P	hye_for_eng:S0272L01U04	yes that is great	այո այն մեծ է	use tiles=97L01:այո|61L02:այն|272L01:մեծ|142L01:ե
+P	hye_for_eng:S0272L02B03	great idea	մեծ գաղասարկի	tiles=272L01:մեծ|272L02:գաղասարկի
+P	hye_for_eng:S0272L02B02	not idea	չի գաղասարկի	tiles=43L02:չի|272L02:գաղասարկի
+P	hye_for_eng:S0272L02U02	why idea	ինչու գաղասարկի	use tiles=145L01:ինչու|272L02:գաղասարկի
+P	hye_for_eng:S0272L02U05	yes that sounds like a great idea	Այո այն նման է մեծ գաղասարկի	use tiles=97L01:Այո|61L02:այն|100L02:նման|142L01:ե|272L01:մեծ|272L02:գաղասարկի
+P	hye_for_eng:S0272L02U01	yes idea	այո գաղասարկի	use tiles=97L01:այո|272L02:գաղասարկի
+P	hye_for_eng:S0272L02U04	sounds like a great idea	այն նման է մեծ գաղասարկի	use tiles=61L02:այն|100L02:նման|142L01:ե|272L01:մեծ|272L02:գաղասարկի
+S	S0273	No unfortunately I've got too much work.	Վոչ, ջբախտաբար ես շադ աշխատանք ունեմ։
+L	S0273L01	unfortunately	ջբախտաբար	A
+L	S0273L02	work	աշխատանք	A
+P	hye_for_eng:S0273L01B03	I unfortunately	ջբախտաբար Ես	tiles=273L01:ջբախտաբար|2L01:Ես
+P	hye_for_eng:S0273L01B02	not unfortunately	չի ջբախտաբար	tiles=43L02:չի|273L01:ջբախտաբար
+P	hye_for_eng:S0273L01B01	unfortunately	ջբախտաբար	tiles=273L01:ջբախտաբար
+P	hye_for_eng:S0273L01U02	no unfortunately	ոչ ջբախտաբար	use tiles=96L01:վոչ|273L01:ջբախտաբար
+P	hye_for_eng:S0273L01U05	unfortunately I have too much	ջբախտաբար ես շատ ունեմ	use tiles=273L01:ջբախտաբար|2L01:ես|null:շադ|null:ունեմ
+P	hye_for_eng:S0273L01U04	unfortunately I have	ջբախտաբար ես ունեմ	use tiles=273L01:ջբախտաբար|2L01:ես|null:ունեմ
+P	hye_for_eng:S0273L01U03	why unfortunately	ինչու ջբախտաբար	use tiles=145L01:ինչու|273L01:ջբախտաբար
+P	hye_for_eng:S0273L01U01	yes unfortunately	այո ջբախտաբար	use tiles=97L01:այո|273L01:ջբախտաբար
+P	hye_for_eng:S0273L02B02	not work	չի աշխատանք	tiles=43L02:չի|273L02:աշխատանք
+P	hye_for_eng:S0273L02B03	too much work	շատ աշխատանք	tiles=null:շադ|273L02:աշխատանք
+P	hye_for_eng:S0273L02B01	work	աշխատանք	tiles=273L02:աշխատանք
+P	hye_for_eng:S0273L02U02	why work	ինչու աշխատանք	use tiles=145L01:ինչու|273L02:աշխատանք
+P	hye_for_eng:S0273L02U05	no unfortunately I have too much work	Ոչ ջբախտաբար ես շատ աշխատանք ունեմ	use tiles=96L01:Վոչ|273L01:ջբախտաբար|2L01:ես|null:շադ|273L02:աշխատանք|null:ունեմ
+P	hye_for_eng:S0273L02U01	yes work	այո աշխատանք	use tiles=97L01:այո|273L02:աշխատանք
+P	hye_for_eng:S0273L02U03	I have work	Ես աշխատանք ունեմ	use tiles=2L01:Ես|273L02:աշխատանք|null:ունեմ
+S	S0274	Do you have to leave in a few days?	Պետք ե գնաս մի քանի որի մեջ?
+L	S0274L01	day	որի	A
+P	hye_for_eng:S0274L01B03	yes day	այո որի	tiles=97L01:այո|274L01:որի
+P	hye_for_eng:S0274L01U03	I know a day	գիտեմ մի որի	use tiles=59L01:գիտեմ|null:մի|274L01:որի
+P	hye_for_eng:S0274L01U02	a few days	մի քանի որի	use tiles=null:մի|155L02:քանի|274L01:որի
+P	hye_for_eng:S0274L01U01	why day	ինչու որի	use tiles=145L01:ինչու|274L01:որի
+P	hye_for_eng:S0274L01U04	in a few days	մի քանի որի մեջ	use tiles=null:մի|155L02:քանի|274L01:որի|108L02:մեջ
+P	hye_for_eng:S0274L01U05	leave in a few days	գնաս մի քանի որի մեջ	use tiles=249L03:գնաս|null:մի|155L02:քանի|274L01:որի|108L02:մեջ
+S	S0275	Longer.	Ավել երղար։
+L	S0275L01	long	երղար	A	CLIP=երկար
+P	hye_for_eng:S0275L01B01	long	երկար	tiles=275L01:երղար
+P	hye_for_eng:S0275L01B03	not long	չի երկար	tiles=43L02:չի|275L01:երղար
+P	hye_for_eng:S0275L01U06	I know it is longer	գիտեմ Ավել երկար է	use tiles=59L01:գիտեմ|242L01:Ավել|275L01:երղար|142L01:ե
+P	hye_for_eng:S0275L01U03	she is long	Նա երկար է	use tiles=52L01:Նա|275L01:երղար|142L01:ե
+P	hye_for_eng:S0275L01U05	not longer	չի ավելի երկար	use tiles=43L02:չի|242L01:ավել|275L01:երղար
+P	hye_for_eng:S0275L01U02	longer	ավելի երկար	use tiles=242L01:ավել|275L01:երղար
+P	hye_for_eng:S0275L01U01	yes long	այո երկար	use tiles=97L01:այո|275L01:երղար
+P	hye_for_eng:S0275L01U04	why long	ինչու երկար	use tiles=145L01:ինչու|275L01:երղար
+S	S0276	No I can stay here for a little longer.	Վոչ, ես կարող եմ աստեղ մանալ մի քիչ ավել։
+L	S0276L01	here	աստեղ	A
+L	S0276L02	to stay	մանալ	A
+P	hye_for_eng:S0276L01B01	here	աստեղ	tiles=276L01:աստեղ
+P	hye_for_eng:S0276L01B02	not here	չի աստեղ	tiles=43L02:չի|276L01:աստեղ
+P	hye_for_eng:S0276L01U01	yes here	այո աստեղ	use tiles=97L01:այո|276L01:աստեղ
+P	hye_for_eng:S0276L01U02	why here	ինչու աստեղ	use tiles=145L01:ինչու|276L01:աստեղ
+P	hye_for_eng:S0276L01U05	I can be here a little	կարող եմ աստեղ մի քիչ	use tiles=225L03:կարող|129L01:եմ|276L01:աստեղ|null:մի|180L02:քիչ
+P	hye_for_eng:S0276L01U06	no I can be here a little longer	ոչ ես կարող եմ աստեղ մի քիչ ավելի	use tiles=96L01:վոչ|2L01:ես|225L03:կարող|129L01:եմ|276L01:աստեղ|null:մի|180L02:քիչ|242L01:ավել
+P	hye_for_eng:S0276L01U03	I am here	Ես աստեղ եմ	use tiles=2L01:Ես|276L01:աստեղ|129L01:եմ
+P	hye_for_eng:S0276L02B01	to stay	մանալ	tiles=276L02:մանալ
+P	hye_for_eng:S0276L02B02	not stay	չի մանալ	tiles=43L02:չի|276L02:մանալ
+P	hye_for_eng:S0276L02B03	yes stay	այո մանալ	tiles=97L01:այո|276L02:մանալ
+P	hye_for_eng:S0276L02U01	why stay	ինչու մանալ	use tiles=145L01:ինչու|276L02:մանալ
+P	hye_for_eng:S0276L02U02	stay here	աստեղ մանալ	use tiles=276L01:աստեղ|276L02:մանալ
+P	hye_for_eng:S0276L02U06	no I can stay here a little longer	Ոչ ես կարող եմ աստեղ մանալ մի քիչ ավելի	use tiles=96L01:Վոչ|2L01:ես|225L03:կարող|129L01:եմ|276L01:աստեղ|276L02:մանալ|null:մի|180L02:քիչ|242L01:ավել
+P	hye_for_eng:S0276L02U04	I can stay here	կարող եմ աստեղ մանալ	use tiles=225L03:կարող|129L01:եմ|276L01:աստեղ|276L02:մանալ
+P	hye_for_eng:S0276L02U03	I can stay	կարող եմ մանալ	use tiles=225L03:կարող|129L01:եմ|276L02:մանալ
+P	hye_for_eng:S0276L02U05	I can stay here longer	ես կարող եմ աստեղ մանալ մի քիչ ավելի	use tiles=2L01:ես|225L03:կարող|129L01:եմ|276L01:աստեղ|276L02:մանալ|null:մի|180L02:քիչ|242L01:ավել
+S	S0277	Yes I've got an important meeting early next week.	Այո, ես կարեվորի համաջույր ունեմ հարյի շապատ շուտովմ։
+L	S0277L01	an important meeting	համաջույր	A
+L	S0277L02	early	շուտովմ	A
+P	hye_for_eng:S0277L01B02	not meeting	չի համաջույր	tiles=43L02:չի|277L01:համաջույր
+P	hye_for_eng:S0277L01B03	yes meeting	այո համաջույր	tiles=97L01:այո|277L01:համաջույր
+P	hye_for_eng:S0277L01B01	meeting	համաջույր	tiles=277L01:համաջույր
+P	hye_for_eng:S0277L01U03	important meeting	կարևոր համաջույր	use tiles=261L01:կարեվորի|277L01:համաջույր
+P	hye_for_eng:S0277L01U04	I have an important meeting	կարևոր համաջույր ունեմ	use tiles=261L01:կարեվորի|277L01:համաջույր|null:ունեմ
+P	hye_for_eng:S0277L01U01	why meeting	ինչու համաջույր	use tiles=145L01:ինչու|277L01:համաջույր
+P	hye_for_eng:S0277L01U05	yes I have an important meeting	այո ես կարևոր համաջույր ունեմ	use tiles=97L01:այո|2L01:ես|261L01:կարեվորի|277L01:համաջույր|null:ունեմ
+P	hye_for_eng:S0277L01U06	I have an important meeting next week	ես կարևոր համաջույր ունեմ հարյի շապատ	use tiles=2L01:ես|261L01:կարեվորի|277L01:համաջույր|null:ունեմ|null:հարյի|null:շապատ
+P	hye_for_eng:S0277L01U02	I have a meeting	համաջույր ունեմ	use tiles=277L01:համաջույր|null:ունեմ
+P	hye_for_eng:S0277L02B03	yes early	այո շուտովմ	tiles=97L01:այո|277L02:շուտովմ
+P	hye_for_eng:S0277L02B02	not early	չի շուտովմ	tiles=43L02:չի|277L02:շուտովմ
+P	hye_for_eng:S0277L02U04	meeting next week early	համաջույր ունեմ հարյի շապատ շուտովմ	use tiles=277L01:համաջույր|null:ունեմ|null:հարյի|null:շապատ|277L02:շուտովմ
+P	hye_for_eng:S0277L02U02	early next week	հարյի շապատ շուտովմ	use tiles=null:հարյի|null:շապատ|277L02:շուտովմ
+P	hye_for_eng:S0277L02U01	why early	ինչու շուտովմ	use tiles=145L01:ինչու|277L02:շուտովմ
+P	hye_for_eng:S0277L02U03	meeting early	համաջույր ունեմ շուտովմ	use tiles=277L01:համաջույր|null:ունեմ|277L02:շուտովմ
+P	hye_for_eng:S0277L02U05	I have an important meeting early	ես կարևոր համաջույր ունեմ շուտովմ	use tiles=2L01:ես|261L01:կարեվորի|277L01:համաջույր|null:ունեմ|277L02:շուտովմ
+P	hye_for_eng:S0277L02U06	yes I have an important meeting early next week	Այո ես կարևոր համաջույր ունեմ հարյի շապատ շուտովմ	use tiles=97L01:Այո|2L01:ես|261L01:կարեվորի|277L01:համաջույր|null:ունեմ|null:հարյի|null:շապատ|277L02:շուտովմ
+S	S0278	Did you have to finish everything last night?	Պետք եիտ ավարտեիս ամենա ինչ երեկի գիշեր?		CLIP=Պետք էր ավարտեիս ամենա ինչ երեկի գիշեր
+L	S0278L01	you finished	ավարտեիս	A
+L	S0278L02	every	ամեն	A
+P	hye_for_eng:S0278L01B01	you finished	ավարտեիս	tiles=278L01:ավարտեիս
+P	hye_for_eng:S0278L01B03	yes you finished	այո ավարտեիս	tiles=97L01:այո|278L01:ավարտեիս
+P	hye_for_eng:S0278L01B02	not you finished	չի ավարտեիս	tiles=43L02:չի|278L01:ավարտեիս
+P	hye_for_eng:S0278L01U02	you needed to finish	պետք էր ավարտեիս	use tiles=59L02:պետք|207L03:եիտ|278L01:ավարտեիս
+P	hye_for_eng:S0278L01U03	you finished last night	ավարտեիս երեկի գիշեր	use tiles=278L01:ավարտեիս|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0278L01U01	why you finished	ինչու ավարտեիս	use tiles=145L01:ինչու|278L01:ավարտեիս
+P	hye_for_eng:S0278L01U05	you needed to finish last night	պետք էր ավարտեիս երեկի գիշեր	use tiles=59L02:պետք|207L03:եիտ|278L01:ավարտեիս|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0278L01U06	you needed to finish what last night	պետք էր ավարտեիս ինչ երեկի գիշեր	use tiles=59L02:պետք|207L03:եիտ|278L01:ավարտեիս|132L02:ինչ|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0278L02B03	yes every	այո ամենա	tiles=97L01:այո|null:ամենա
+P	hye_for_eng:S0278L02B02	not every	չի ամենա	tiles=43L02:չի|null:ամենա
+P	hye_for_eng:S0278L02B01	every	ամենա	tiles=null:ամենա
+P	hye_for_eng:S0278L02U04	last night everything	ամենա ինչ երեկի գիշեր	use tiles=null:ամենա|132L02:ինչ|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0278L02U06	did you have to finish everything last night	Պետք էր ավարտեիս ամենա ինչ երեկի գիշեր	use tiles=59L02:Պետք|207L03:եիտ|278L01:ավարտեիս|null:ամենա|132L02:ինչ|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0278L02U02	why every	ինչու ամենա	use tiles=145L01:ինչու|null:ամենա
+P	hye_for_eng:S0278L02U03	finish everything	ավարտեիս ամենա ինչ	use tiles=278L01:ավարտեիս|null:ամենա|132L02:ինչ
+P	hye_for_eng:S0278L02U01	everything	ամենա ինչ	use tiles=null:ամենա|132L02:ինչ
+S	S0279	Yes because there wasn't much time left.	Այո, վորովհետեվ շադ ժամանակ մնտացել չեի։
+L	S0279L01	left	մնտացել	A
+P	hye_for_eng:S0279L01B01	left	մնացել	tiles=279L01:մնտացել
+P	hye_for_eng:S0279L01B02	not left	չի մնացել	tiles=43L02:չի|279L01:մնտացել
+P	hye_for_eng:S0279L01B03	yes left	այո մնացել	tiles=97L01:այո|279L01:մնտացել
+P	hye_for_eng:S0279L01U02	time left	ժամանակ մնացել	use tiles=27L03:ժամանակ|279L01:մնտացել
+P	hye_for_eng:S0279L01U03	much time left	շատ ժամանակ մնացել	use tiles=null:շադ|27L03:ժամանակ|279L01:մնտացել
+P	hye_for_eng:S0279L01U06	yes because there wasn't much time left	Այո որովհետև շատ ժամանակ մնացել չեի	use tiles=97L01:Այո|130L02:վորովհետեվ|null:շադ|27L03:ժամանակ|279L01:մնտացել|55L04:չեի
+P	hye_for_eng:S0279L01U01	why left	ինչու մնացել	use tiles=145L01:ինչու|279L01:մնտացել
+P	hye_for_eng:S0279L01U05	because there wasn't much time left	որովհետև շատ ժամանակ մնացել չեի	use tiles=130L02:վորովհետեվ|null:շադ|27L03:ժամանակ|279L01:մնտացել|55L04:չեի
+S	S0280	No I only had to do the most important job.	Վոչ, ես մինայն պետք եի անեամ ամենակարեվոր գործե։
+L	S0280L01	job	գործե	A comps=	CLIP=գործը
+L	S0280L02	most important	ամենակարեվոր	A comps=	CLIP=ամենակարևոր
+L	S0280L03	to complete	անեամ	A comps=
+L	S0280L04	had to	պետք	A comps=
+L	S0280L05	solely	մինայն	A comps=
+P	hye_for_eng:S0280L01B01	job	գործը	tiles=280L01:գործե
+P	hye_for_eng:S0280L01B03	I want a job	ուզում եմ գործը	tiles=1L02:ուզում եմ|280L01:գործե
+P	hye_for_eng:S0280L01U04	I want a good job	Ես ուզում եմ գործը լավ	use tiles=2L01:Ես|1L02:ուզում եմ|280L01:գործե|29L02:լավ
+P	hye_for_eng:S0280L01U03	do you think the job is good?	մտածում եմ որ գործը լավ?	use tiles=210L01:մտաձում|129L01:եմ|138L01:վոր|280L01:գործե|29L02:լավ|null:?
+P	hye_for_eng:S0280L01U01	I think the job is good	Ես մտածում եմ որ գործը լավ	use tiles=2L01:Ես|210L01:մտաձում|129L01:եմ|138L01:վոր|280L01:գործե|29L02:լավ
+P	hye_for_eng:S0280L02B01	most important	ամենակարևոր	tiles=280L02:ամենակարեվոր
+P	hye_for_eng:S0280L02B03	want most important job	ուզում եմ ամենակարևոր գործը	tiles=1L02:ուզում եմ|280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L02B02	most important job	ամենակարևոր գործը	tiles=280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L02U05	I only want the most important	Ես ուզում եմ ամենակարևոր	use tiles=2L01:Ես|1L02:ուզում եմ|280L02:ամենակարեվոր
+P	hye_for_eng:S0280L02U04	I think most important is good	Ես մտածում եմ որ ամենակարևոր լավ	use tiles=2L01:Ես|210L01:մտաձում|129L01:եմ|138L01:վոր|280L02:ամենակարեվոր|29L02:լավ
+P	hye_for_eng:S0280L02U02	I want to do the most important job	Ես ուզում եմ ամենակարևոր գործը	use tiles=2L01:Ես|1L02:ուզում եմ|280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L02U01	I think the most important job is good	Ես մտածում եմ որ ամենակարևոր գործը լավ	use tiles=2L01:Ես|210L01:մտաձում|129L01:եմ|138L01:վոր|280L02:ամենակարեվոր|280L01:գործե|29L02:լավ
+P	hye_for_eng:S0280L03B01	to complete	անեմ	tiles=280L03:անեամ
+P	hye_for_eng:S0280L03B02	complete the job	անեմ գործը	tiles=280L03:անեամ|280L01:գործե
+P	hye_for_eng:S0280L03B03	complete the most important job	անեմ ամենակարևոր գործը	tiles=280L03:անեամ|280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L03U02	I want to complete the job	Ես ուզում եմ անեմ գործը	use tiles=2L01:Ես|1L02:ուզում եմ|280L03:անեամ|280L01:գործե
+P	hye_for_eng:S0280L03U05	I want to complete a good job	Ես ուզում եմ անեմ լավ գործը	use tiles=2L01:Ես|1L02:ուզում եմ|280L03:անեամ|29L02:լավ|280L01:գործե
+P	hye_for_eng:S0280L03U04	I think I should complete the most important job	Ես մտածում եմ որ անեմ ամենակարևոր գործը	use tiles=2L01:Ես|210L01:մտաձում|129L01:եմ|138L01:վոր|280L03:անեամ|280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L03U01	I had to complete the most important job	ես պետք էի անեմ ամենակարևոր գործը	use tiles=2L01:ես|59L02:պետք|246L01:եի|280L03:անեամ|280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L04B03	had to complete the most important	պետք էի անեմ ամենակարևոր	tiles=280L04:պետք|246L01:եի|280L03:անեամ|280L02:ամենակարեվոր
+P	hye_for_eng:S0280L04B01	had to	պետք	tiles=280L04:պետք
+P	hye_for_eng:S0280L04B02	had to complete	պետք էի անեմ	tiles=280L04:պետք|246L01:եի|280L03:անեամ
+P	hye_for_eng:S0280L04U02	I had to complete the job	ես պետք էի անեմ գործը	use tiles=2L01:ես|280L04:պետք|246L01:եի|280L03:անեամ|280L01:գործե
+P	hye_for_eng:S0280L04U04	I think I had to complete the most important job	Ես մտածում եմ որ պետք էի անեմ ամենակարևոր գործը	use tiles=2L01:Ես|210L01:մտաձում|129L01:եմ|138L01:վոր|280L04:պետք|246L01:եի|280L03:անեամ|280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L04U01	I had to complete the most important job	ես պետք էի անեմ ամենակարևոր գործը	use tiles=2L01:ես|280L04:պետք|246L01:եի|280L03:անեամ|280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L05B01	solely	միայն	tiles=280L05:մինայն
+P	hye_for_eng:S0280L05B03	solely had to complete the most important	միայն պետք էի անեմ ամենակարևոր	tiles=280L05:մինայն|59L02:պետք|246L01:եի|280L03:անեամ|280L02:ամենակարեվոր
+P	hye_for_eng:S0280L05B02	solely had to	միայն պետք էի	tiles=280L05:մինայն|59L02:պետք|246L01:եի
+P	hye_for_eng:S0280L05U01	no I only had to complete the most important job	Ոչ ես միայն պետք էի անեմ ամենակարևոր գործը	use tiles=96L01:Վոչ|2L01:ես|280L05:մինայն|59L02:պետք|246L01:եի|280L03:անեամ|280L02:ամենակարեվոր|280L01:գործե
+P	hye_for_eng:S0280L05U04	I solely had to complete the job	ես միայն պետք էի անեմ գործը	use tiles=2L01:ես|280L05:մինայն|59L02:պետք|246L01:եի|280L03:անեամ|280L01:գործե
+P	hye_for_eng:S0280L05U03	I think I solely had to complete it	Ես մտածում եմ որ միայն պետք էի անեմ	use tiles=2L01:Ես|210L01:մտաձում|129L01:եմ|138L01:վոր|280L05:մինայն|59L02:պետք|246L01:եի|280L03:անեամ
+P	hye_for_eng:S0280L05U02	I solely want to complete the important job	Ես ուզում եմ միայն անեմ ամենակարևոր գործը	use tiles=2L01:Ես|1L02:ուզում եմ|280L05:մինայն|280L03:անեամ|280L02:ամենակարեվոր|280L01:գործե
+S	S0281	Do you mind if I finish my coffee before you start?	Քեզ չե խանագարումյ ետե ես իմ կավեյ ավարտածնեմ մինչեվ սկսես?		CLIP=քեզ չե խանագարումյ եթե Ես իմ կավեյ ավարտեմ մինչև սկսես?
+L	S0281L01	don't mind if	չե խանագարումյ ետե	M comps=not/don't:չե;mind/bother:խանագարումյ;if (ete):ետե	CLIP=չե խանագարումյ եթե
+L	S0281L02	my coffee	իմ կավեյ	M comps=my:իմ;coffee:կավեյ
+L	S0281L03	finish before you start	ավարտածնեմ մինչեվ սկսես	M comps=to finish:ավարտածնեմ;before/until:մինչեվ;you start:սկսես	CLIP=ավարտեմ մինչև սկսես
+P	hye_for_eng:S0281L01B03	do you mind if?	քեզ չե խանագարումյ եթե?	tiles=null:քեզ|281L01:չե խանագարումյ ետե|null:?
+P	hye_for_eng:S0281L01B02	don't mind if now	չե խանագարումյ եթե հիմա	tiles=281L01:չե խանագարումյ ետե|1L06:հիմա
+P	hye_for_eng:S0281L01B01	don't mind if	չե խանագարումյ եթե	tiles=281L01:չե խանագարումյ ետե
+P	hye_for_eng:S0281L01C02	mind/bother	խանագարումյ	component tiles=null:խանագարումյ
+P	hye_for_eng:S0281L01C03	if (ete)	եթե	component tiles=203L02:ետե
+P	hye_for_eng:S0281L01C01	not/don't	չե	component tiles=null:չե
+P	hye_for_eng:S0281L01U07	don't mind if I try	չե խանագարումյ եթե ես փորձել	use tiles=281L01:չե խանագարումյ ետե|2L01:ես|7L01:փորձել
+P	hye_for_eng:S0281L01U01	don't mind if I speak	չե խանագարումյ եթե Ես խոսել	use tiles=281L01:չե խանագարումյ ետե|2L01:Ես|1L03:խոսել
+P	hye_for_eng:S0281L01U05	do you mind if I speak Armenian?	քեզ չե խանագարումյ եթե Ես խոսել Հայերեն?	use tiles=null:քեզ|281L01:չե խանագարումյ ետե|2L01:Ես|1L03:խոսել|1L04:Հայերեն|null:?
+P	hye_for_eng:S0281L01U03	do you mind if I speak?	քեզ չե խանագարումյ եթե Ես խոսել?	use tiles=null:քեզ|281L01:չե խանագարումյ ետե|2L01:Ես|1L03:խոսել|null:?
+P	hye_for_eng:S0281L02B01	my coffee	իմ կավեյ	tiles=281L02:իմ կավեյ
+P	hye_for_eng:S0281L02B02	my coffee a lot	իմ կավեյ շատ	tiles=281L02:իմ կավեյ|166L01:շատ
+P	hye_for_eng:S0281L02B03	my coffee now	իմ կավեյ հիմա	tiles=281L02:իմ կավեյ|1L06:հիմա
+P	hye_for_eng:S0281L02C02	coffee	կավեյ	component tiles=null:կավեյ
+P	hye_for_eng:S0281L02C01	my	իմ	component tiles=126L03:իմ
+P	hye_for_eng:S0281L02U04	I really want my coffee	Ես շատ ուզում եմ իմ կավեյ	use tiles=2L01:Ես|166L01:շատ|1L02:ուզում եմ|281L02:իմ կավեյ
+P	hye_for_eng:S0281L02U05	but I want my coffee	բայց Ես ուզում եմ իմ կավեյ	use tiles=246L03:բայց|2L01:Ես|1L02:ուզում եմ|281L02:իմ կավեյ
+P	hye_for_eng:S0281L02U01	do you want my coffee?	ուզում ես իմ կավեյ?	use tiles=20L01:ուզում ես|281L02:իմ կավեյ|null:?
+P	hye_for_eng:S0281L02U02	I want my coffee	Ես ուզում եմ իմ կավեյ	use tiles=2L01:Ես|1L02:ուզում եմ|281L02:իմ կավեյ
+P	hye_for_eng:S0281L03B03	finish before you start now	ավարտեմ մինչև սկսես հիմա	tiles=281L03:ավարտածնեմ մինչեվ սկսես|1L06:հիմա
+P	hye_for_eng:S0281L03B01	finish before you start	ավարտեմ մինչև սկսես	tiles=281L03:ավարտածնեմ մինչեվ սկսես
+P	hye_for_eng:S0281L03B02	finish well before you start	ավարտեմ լավ մինչև սկսես	tiles=281L03:ավարտածնեմ|null:լավ|281L03:մինչեվ|281L03:սկսես
+P	hye_for_eng:S0281L03C02	before/until	մինչև	component tiles=237L02:մինչեվ
+P	hye_for_eng:S0281L03C03	you start	սկսես	component tiles=null:սկսես
+P	hye_for_eng:S0281L03C01	to finish	ավարտեմ	component tiles=null:ավարտածնեմ
+P	hye_for_eng:S0281L03U01	I'm going to finish before you start	Ես պիտի ավարտեմ մինչև սկսես	use tiles=2L01:Ես|201L01:պիտի|281L03:ավարտածնեմ մինչեվ սկսես
+P	hye_for_eng:S0281L03U03	I want to finish before you start	Ես ուզում եմ ավարտեմ մինչև սկսես	use tiles=2L01:Ես|1L02:ուզում եմ|281L03:ավարտածնեմ մինչեվ սկսես
+P	hye_for_eng:S0281L03U04	I want to finish my coffee before you start	Ես ուզում եմ իմ կավեյ ավարտեմ մինչև սկսես	use tiles=2L01:Ես|1L02:ուզում եմ|281L02:իմ կավեյ|281L03:ավարտածնեմ մինչեվ սկսես
+P	hye_for_eng:S0281L03U02	I'm going to finish well before you start	Ես պիտի ավարտեմ լավ մինչև սկսես	use tiles=2L01:Ես|201L01:պիտի|281L03:ավարտածնեմ|null:լավ|281L03:մինչեվ|281L03:սկսես
+P	hye_for_eng:S0281L03U05	do you mind if I finish my coffee before you start?	քեզ չե խանագարումյ եթե Ես իմ կավեյ ավարտեմ մինչև սկսես?	use tiles=null:քեզ|281L01:չե խանագարումյ ետե|2L01:Ես|281L02:իմ կավեյ|281L03:ավարտածնեմ մինչեվ սկսես|null:?
+S	S0282	No that's not a problem.	Վոչ, խտանդիրե չե։
+L	S0282L01	the problem	խտնանդիրյ	A
+P	hye_for_eng:S0282L01B02	not the problem	չի խտանդիրե	tiles=43L02:չի|null:խտանդիրե
+P	hye_for_eng:S0282L01B03	not a problem	չե խտանդիրե	tiles=null:չե|null:խտանդիրե
+P	hye_for_eng:S0282L01U02	yes the problem	այո խտանդիրե	use tiles=97L01:այո|null:խտանդիրե
+P	hye_for_eng:S0282L01U05	no that's not a problem	ոչ խտանդիրե չե	use tiles=96L01:վոչ|null:խտանդիրե|null:չե
+P	hye_for_eng:S0282L01U03	why the problem	ինչու խտանդիրե	use tiles=145L01:ինչու|null:խտանդիրե
+P	hye_for_eng:S0282L01U01	that's not a problem	խտանդիրե չե	use tiles=null:խտանդիրե|null:չե
+P	hye_for_eng:S0282L01U04	I don't know the problem	չգիտեմ խտանդիրե	use tiles=263L01:չգիտեմ|null:խտանդիրե
+S	S0283	Which of your friends speak Armenian?	Կո յնկերներից վորքյ են խոսում հաերենի?
+L	S0283L01	from your friends	կո յնկերներից	M comps=your:կո;from friends (plural):յնկերներից	CLIP=քո ընկերներից
+L	S0283L02	which ones	վորքյ	A
+L	S0283L03	armenian (spoken form)	հայերենի	A
+P	hye_for_eng:S0283L01B02	from your friends now	քո ընկերներից հիմա	tiles=283L01:կո յնկերներից|1L06:հիմա
+P	hye_for_eng:S0283L01B01	from your friends	քո ընկերներից	tiles=283L01:կո յնկերներից
+P	hye_for_eng:S0283L01B03	from your friends yesterday	քո ընկերներից երեկ	tiles=283L01:կո յնկերներից|30L01:երեկ
+P	hye_for_eng:S0283L01C02	from friends (plural)	ընկերներից	component tiles=null:յնկերներից
+P	hye_for_eng:S0283L01C01	your	քո	component tiles=119L04:կո
+P	hye_for_eng:S0283L01U06	do you want to hear from your friends?	ուզում ես Լուսել քո ընկերներից?	use tiles=20L01:ուզում ես|267L01:Լուսել|283L01:կո յնկերներից|null:?
+P	hye_for_eng:S0283L01U08	I know your friends speak Armenian	ես Գիտեմ որ քո ընկերներից հայերեն խոսում են	use tiles=2L01:ես|59L01:Գիտեմ|138L01:վոր|283L01:կո յնկերներից|1L04:հայերեն|22L03:խոսում են
+P	hye_for_eng:S0283L01U05	I want to hear from your friends	ես ուզում եմ Լուսել քո ընկերներից	use tiles=2L01:ես|1L02:ուզում եմ|267L01:Լուսել|283L01:կո յնկերներից
+P	hye_for_eng:S0283L02B01	which ones	վորքյ	tiles=283L02:վորքյ
+P	hye_for_eng:S0283L02B03	which ones now	վորքյ հիմա	tiles=283L02:վորքյ|1L06:հիմա
+P	hye_for_eng:S0283L02B02	which ones well	վորքյ լավ	tiles=283L02:վորքյ|29L02:լավ
+P	hye_for_eng:S0283L02U05	which of your friends speak?	քո ընկերներից վորքյ խոսում են?	use tiles=283L01:կո յնկերներից|283L02:վորքյ|22L03:խոսում են|null:?
+P	hye_for_eng:S0283L02U02	which ones are speaking now?	վորքյ խոսում են հիմա?	use tiles=283L02:վորքյ|22L03:խոսում են|1L06:հիմա|null:?
+P	hye_for_eng:S0283L02U01	which ones are speaking?	վորքյ խոսում են?	use tiles=283L02:վորքյ|22L03:խոսում են|null:?
+P	hye_for_eng:S0283L02U04	which ones speak Armenian?	վորքյ խոսում են Հայերեն?	use tiles=283L02:վորքյ|22L03:խոսում են|1L04:Հայերեն|null:?
+P	hye_for_eng:S0283L03B03	armenian a lot	հայերենի շատ	tiles=283L03:հայերենի|166L01:շատ
+P	hye_for_eng:S0283L03B02	armenian well	հայերենի լավ	tiles=283L03:հայերենի|29L02:լավ
+P	hye_for_eng:S0283L03U03	they speak Armenian well	Նրանք լավ խոսում են հայերենի	use tiles=87L01:Նրանք|29L02:լավ|22L03:խոսում են|283L03:հայերենի
+P	hye_for_eng:S0283L03U02	I want to speak Armenian	Ես ուզում եմ խոսել հայերենի	use tiles=2L01:Ես|1L02:ուզում եմ|1L03:խոսել|283L03:հայերենի
+P	hye_for_eng:S0283L03U04	they speak Armenian a lot	Նրանք շատ խոսում են հայերենի	use tiles=87L01:Նրանք|166L01:շատ|22L03:խոսում են|283L03:հայերենի
+P	hye_for_eng:S0283L03U01	which ones speak Armenian?	վորքյ խոսում են հայերենի?	use tiles=283L02:վորքյ|22L03:խոսում են|283L03:հայերենի|null:?
+P	hye_for_eng:S0283L03U05	which of your friends speak Armenian?	քո ընկերներից վորքյ են խոսում հայերենի?	use tiles=283L01:կո յնկերներից|283L02:վորքյ|null:են|117L03:խոսում|283L03:հայերենի|null:?
+S	S0284	Do you know my sister's friend?	Գիտես կո կոոյրյի յնկերյ?		CLIP=Գիտես քո կոոյրյի ընկերը
+L	S0284L01	your sister's	կոոյրյի	A
+L	S0284L02	friend	յնկերյ	A repeat	CLIP=ընկերը
+P	hye_for_eng:S0284L01B03	yes your sister's	այո կոոյրյի	tiles=97L01:այո|284L01:կոոյրյի
+P	hye_for_eng:S0284L01B02	not your sister's	չի կոոյրյի	tiles=43L02:չի|284L01:կոոյրյի
+P	hye_for_eng:S0284L01U05	do you know your sister's friend	Գիտես քո կոոյրյի ընկեր	use tiles=49L02:Գիտես|119L04:կո|284L01:կոոյրյի|265L01:յնկեր
+P	hye_for_eng:S0284L01U02	I know your sister's	գիտեմ քո կոոյրյի	use tiles=59L01:գիտեմ|119L04:կո|284L01:կոոյրյի
+P	hye_for_eng:S0284L01U01	why your sister's	ինչու կոոյրյի	use tiles=145L01:ինչու|284L01:կոոյրյի
+P	hye_for_eng:S0284L01U04	your sister's friend	քո կոոյրյի ընկեր	use tiles=119L04:կո|284L01:կոոյրյի|265L01:յնկեր
+P	hye_for_eng:S0284L02B01	the friend	ընկերը	tiles=284L02:յնկերյ
+P	hye_for_eng:S0284L02B02	not the friend	չի ընկերը	tiles=43L02:չի|284L02:յնկերյ
+P	hye_for_eng:S0284L02B03	yes the friend	այո ընկերը	tiles=97L01:այո|284L02:յնկերյ
+P	hye_for_eng:S0284L02U01	why the friend	ինչու ընկերը	use tiles=145L01:ինչու|284L02:յնկերյ
+P	hye_for_eng:S0284L02U02	I know the friend	գիտեմ ընկերը	use tiles=59L01:գիտեմ|284L02:յնկերյ
+P	hye_for_eng:S0284L02U05	do you know my sister's friend	Գիտես քո կոոյրյի ընկերը	use tiles=49L02:Գիտես|119L04:կո|284L01:կոոյրյի|284L02:յնկերյ
+P	hye_for_eng:S0284L02U03	do you know the friend	գիտես ընկերը	use tiles=49L02:գիտես|284L02:յնկերյ
+P	hye_for_eng:S0284L02U04	your sister's friend	քո կոոյրյի ընկերը	use tiles=119L04:կո|284L01:կոոյրյի|284L02:յնկերյ
+S	S0285	She speaks Armenian.	Նա խոսում ե հաերենի։
+L	S0285L01	she speaks	Նա խոսում ե	M comps=she/he:Նա;speaking/talking:խոսում;is (3sg):ե	CLIP=Նա խոսում է
+L	S0285L02	armenian	հաերենի	A repeat
+P	hye_for_eng:S0285L01B01	she speaks	Նա խոսում է	tiles=285L01:Նա խոսում ե
+P	hye_for_eng:S0285L01B03	I know she speaks	գիտեմ Նա խոսում է	tiles=59L01:գիտեմ|285L01:Նա խոսում ե
+P	hye_for_eng:S0285L01C01	she/he	Նա	component tiles=52L01:Նա
+P	hye_for_eng:S0285L01C03	is (3sg)	է	component tiles=142L01:ե
+P	hye_for_eng:S0285L01C02	speaking/talking	խոսում	component tiles=117L03:խոսում
+P	hye_for_eng:S0285L02B03	not Armenian	չի հայերեն	tiles=43L02:չի|285L02:հաերենի
+P	hye_for_eng:S0285L02B02	I know Armenian	գիտեմ հայերեն	tiles=59L01:գիտեմ|285L02:հաերենի
+P	hye_for_eng:S0285L02U02	armenian	հայերեն	use tiles=285L02:հաերենի
+P	hye_for_eng:S0285L02U01	she speaks Armenian	Նա խոսում է հայերեն	use tiles=285L01:Նա խոսում ե|285L02:հաերենի
+P	hye_for_eng:S0285L02U03	I know she speaks Armenian	գիտեմ Նա խոսում է հայերեն	use tiles=59L01:գիտեմ|285L01:Նա խոսում ե|285L02:հաերենի
+S	S0286	People who like speaking Armenian.	Մարդիկ վոր սիրում են հաերենի խոսել։
+L	S0286L01	to speak	խոսել	A repeat
+S	S0287	How many people do you know who like watching television?	Ինչ քանի մարդիկ գիտես վոր սիրում են տելեվիսիոն նաել?
+L	S0287L01	to watch	նաել	A	CLIP=նայել
+P	hye_for_eng:S0287L01B03	yes watch	այո նայել	tiles=97L01:այո|287L01:նաել
+P	hye_for_eng:S0287L01B02	not watch	չի նայել	tiles=43L02:չի|287L01:նաել
+P	hye_for_eng:S0287L01B01	to watch	նայել	tiles=287L01:նաել
+P	hye_for_eng:S0287L01U03	watch TV	տելեվիսիոն նայել	use tiles=220L01:տելեվիսիոն|287L01:նաել
+P	hye_for_eng:S0287L01U05	people who like watching TV	մարդիկ որ սիրում են տելեվիսիոն նայել	use tiles=null:մարդիկ|138L01:վոր|206L01:սիրում|null:են|220L01:տելեվիսիոն|287L01:նաել
+P	hye_for_eng:S0287L01U01	why watch	ինչու նայել	use tiles=145L01:ինչու|287L01:նաել
+P	hye_for_eng:S0287L01U04	like watching TV	սիրում են տելեվիսիոն նայել	use tiles=206L01:սիրում|null:են|220L01:տելեվիսիոն|287L01:նաել
+P	hye_for_eng:S0287L01U02	like to watch	սիրում նայել	use tiles=206L01:սիրում|287L01:նաել
+S	S0288	Most people I know like watching television.	Մարդկանց մեջիսակուտյունյ վոր գիտեմ սիրում են տելեվիսիոն նաել։
+L	S0288L01	of people	Մարդկանց	A
+L	S0288L02	the majority	մեջիսակուտյունյ	A
+P	hye_for_eng:S0288L01B02	not of people	չի մարդկանց	tiles=43L02:չի|288L01:մարդկանց
+P	hye_for_eng:S0288L01B03	yes of people	այո մարդկանց	tiles=97L01:այո|288L01:մարդկանց
+P	hye_for_eng:S0288L01B01	of people	Մարդկանց	tiles=288L01:Մարդկանց
+P	hye_for_eng:S0288L01U02	why of people	ինչու մարդկանց	use tiles=145L01:ինչու|288L01:մարդկանց
+P	hye_for_eng:S0288L01U05	I know people who like watching	մարդկանց որ գիտեմ սիրում են նայել	use tiles=288L01:մարդկանց|138L01:վոր|59L01:գիտեմ|206L01:սիրում|null:են|287L01:նաել
+P	hye_for_eng:S0288L01U03	I know of people	գիտեմ մարդկանց	use tiles=59L01:գիտեմ|288L01:մարդկանց
+P	hye_for_eng:S0288L01U01	who of people	մարդկանց որ	use tiles=288L01:մարդկանց|138L01:վոր
+P	hye_for_eng:S0288L01U04	I know people who	մարդկանց որ գիտեմ	use tiles=288L01:մարդկանց|138L01:վոր|59L01:գիտեմ
+P	hye_for_eng:S0288L01U06	I know people who watch TV	մարդկանց որ գիտեմ սիրում են տելեվիսիոն նայել	use tiles=288L01:մարդկանց|138L01:վոր|59L01:գիտեմ|206L01:սիրում|null:են|220L01:տելեվիսիոն|287L01:նաել
+P	hye_for_eng:S0288L02B03	yes the majority	այո մեջիսակուտյունյ	tiles=97L01:այո|288L02:մեջիսակուտյունյ
+P	hye_for_eng:S0288L02B02	not the majority	չի մեջիսակուտյունյ	tiles=43L02:չի|288L02:մեջիսակուտյունյ
+P	hye_for_eng:S0288L02U01	why the majority	ինչու մեջիսակուտյունյ	use tiles=145L01:ինչու|288L02:մեջիսակուտյունյ
+P	hye_for_eng:S0288L02U02	the majority of people	մարդկանց մեջիսակուտյունյ	use tiles=288L01:մարդկանց|288L02:մեջիսակուտյունյ
+P	hye_for_eng:S0288L02U04	most people I know	մարդկանց մեջիսակուտյունյ որ գիտեմ	use tiles=288L01:մարդկանց|288L02:մեջիսակուտյունյ|138L01:վոր|59L01:գիտեմ
+P	hye_for_eng:S0288L02U05	most people I know like TV	մարդկանց մեջիսակուտյունյ որ գիտեմ սիրում են տելեվիսիոն	use tiles=288L01:մարդկանց|288L02:մեջիսակուտյունյ|138L01:վոր|59L01:գիտեմ|206L01:սիրում|null:են|220L01:տելեվիսիոն
+P	hye_for_eng:S0288L02U03	the majority who I know	մեջիսակուտյունյ որ գիտեմ	use tiles=288L02:մեջիսակուտյունյ|138L01:վոր|59L01:գիտեմ
+P	hye_for_eng:S0288L02U06	most people I know like watching television	Մարդկանց մեջիսակուտյունյ որ գիտեմ սիրում են տելեվիսիոն նայել	use tiles=288L01:Մարդկանց|288L02:մեջիսակուտյունյ|138L01:վոր|59L01:գիտեմ|206L01:սիրում|null:են|220L01:տելեվիսիոն|287L01:նաել
+S	S0289	I wonder if she's going to be there this afternoon.	Խետակնորում եմ արդու նա այնտեղ կլինի այսոր կեսդորի։
+L	S0289L01	I wonder if	Խետակնորում եմ արդու	M comps=wonder/curious:Խետակնորում;I am:եմ;whether/if (ardou):արդու
+L	S0289L02	will be there	այնտեղ կլինի	M comps=there:այնտեղ;will be:կլինի
+L	S0289L03	this afternoon	այսոր կեսդորի	M comps=today:այսոր;afternoon (kesdori):կեսդորի	CLIP=այսօր կեսօրի
+P	hye_for_eng:S0289L01B02	I wonder if that	Խետակնորում եմ արդու որ	tiles=289L01:Խետակնորում եմ արդու|138L01:վոր
+P	hye_for_eng:S0289L01B01	I wonder if	Խետակնորում եմ արդու	tiles=289L01:Խետակնորում եմ արդու
+P	hye_for_eng:S0289L01B03	I wonder if now	Խետակնորում եմ արդու հիմա	tiles=289L01:Խետակնորում եմ արդու|1L06:հիմա
+P	hye_for_eng:S0289L01C01	wonder/curious	Խետակնորում	component tiles=null:Խետակնորում
+P	hye_for_eng:S0289L01C03	whether/if (ardou)	արդու	component tiles=null:արդու
+P	hye_for_eng:S0289L01C02	I am	եմ	component tiles=129L01:եմ
+P	hye_for_eng:S0289L01U02	I wonder if she speaks Armenian	Խետակնորում եմ արդու նա խոսել Հայերեն	use tiles=289L01:Խետակնորում եմ արդու|52L01:նա|286L01:խոսել|1L04:Հայերեն
+P	hye_for_eng:S0289L01U05	I wonder if I want to speak Armenian	Խետակնորում եմ արդու ուզում եմ խոսել Հայերեն	use tiles=289L01:Խետակնորում եմ արդու|1L02:ուզում եմ|286L01:խոսել|1L04:Հայերեն
+P	hye_for_eng:S0289L01U04	I wonder if they're speaking Armenian	Խետակնորում եմ արդու Նրանք խոսել Հայերեն	use tiles=289L01:Խետակնորում եմ արդու|87L01:Նրանք|286L01:խոսել|1L04:Հայերեն
+P	hye_for_eng:S0289L01U01	I wonder if she's coming	Խետակնորում եմ արդու նա գալ	use tiles=289L01:Խետակնորում եմ արդու|52L01:նա|168L03:գալ
+P	hye_for_eng:S0289L02B03	will be there well	այնտեղ կլինի լավ	tiles=289L02:այնտեղ կլինի|29L02:լավ
+P	hye_for_eng:S0289L02B02	she will be there	նա այնտեղ կլինի	tiles=52L01:նա|289L02:այնտեղ կլինի
+P	hye_for_eng:S0289L02B01	will be there	այնտեղ կլինի	tiles=289L02:այնտեղ կլինի
+P	hye_for_eng:S0289L02C01	there	այնտեղ	component tiles=258L01:այնտեղ
+P	hye_for_eng:S0289L02C02	will be	կլինի	component tiles=null:կլինի
+P	hye_for_eng:S0289L02U01	will be there now	այնտեղ կլինի հիմա	use tiles=289L02:այնտեղ կլինի|1L06:հիմա
+P	hye_for_eng:S0289L02U05	I wonder if she will be there	Խետակնորում եմ արդու նա այնտեղ կլինի	use tiles=289L01:Խետակնորում եմ արդու|52L01:նա|289L02:այնտեղ կլինի
+P	hye_for_eng:S0289L02U02	she will be there a lot	նա շատ այնտեղ կլինի	use tiles=52L01:նա|166L01:շատ|289L02:այնտեղ կլինի
+P	hye_for_eng:S0289L02U04	she will be there today	նա այնտեղ կլինի այսօր	use tiles=52L01:նա|289L02:այնտեղ կլինի|114L02:այսոր
+P	hye_for_eng:S0289L03B03	this afternoon a lot	այսօր կեսօրի շատ	tiles=289L03:այսոր կեսդորի|166L01:շատ
+P	hye_for_eng:S0289L03B02	this afternoon well	այսօր կեսօրի լավ	tiles=289L03:այսոր կեսդորի|29L02:լավ
+P	hye_for_eng:S0289L03B01	this afternoon	այսօր կեսօրի	tiles=289L03:այսոր կեսդորի
+P	hye_for_eng:S0289L03C02	afternoon (kesdori)	կեսօրի	component tiles=null:կեսդորի
+P	hye_for_eng:S0289L03C01	today	այսօր	component tiles=114L02:այսոր
+P	hye_for_eng:S0289L03U02	she will be there this afternoon	նա այնտեղ կլինի այսօր կեսօրի	use tiles=52L01:նա|289L02:այնտեղ կլինի|289L03:այսոր կեսդորի
+P	hye_for_eng:S0289L03U03	I want to come this afternoon	Ես ուզում եմ գալ այսօր կեսօրի	use tiles=2L01:Ես|1L02:ուզում եմ|168L03:գալ|289L03:այսոր կեսդորի
+P	hye_for_eng:S0289L03U04	I want to speak this afternoon	Ես ուզում եմ խոսել այսօր կեսօրի	use tiles=2L01:Ես|1L02:ուզում եմ|286L01:խոսել|289L03:այսոր կեսդորի
+P	hye_for_eng:S0289L03U01	I'm going to come this afternoon	Ես պիտի գալ այսօր կեսօրի	use tiles=2L01:Ես|201L01:պիտի|168L03:գալ|289L03:այսոր կեսդորի
+P	hye_for_eng:S0289L03U05	I wonder if she will be there this afternoon	Խետակնորում եմ արդու նա այնտեղ կլինի այսօր կեսօրի	use tiles=289L01:Խետակնորում եմ արդու|52L01:նա|289L02:այնտեղ կլինի|289L03:այսոր կեսդորի
+S	S0290	I wonder if he knows the answer.	Խետակնորում եմ արդու նա գիտե պատասխանե։
+L	S0290L01	I wonder	Խետակնորում եմ	M repeat comps=wondering/curious:Խետակնորում;am:եմ
+L	S0290L02	whether	արդու	A repeat
+L	S0290L03	he knows the answer	նա գիտե պատասխանե	M comps=he/she:նա;knows (3sg):գիտե;the answer:պատասխանե	CLIP=նա գիտի պատասխանը
+P	hye_for_eng:S0290L03B01	he knows the answer	նա գիտի պատասխանը	tiles=290L03:նա գիտե պատասխանե
+P	hye_for_eng:S0290L03C03	the answer	պատասխանը	component tiles=232L03:պատասխանե
+P	hye_for_eng:S0290L03C02	knows (3sg)	գիտի	component tiles=233L01:գիտե
+P	hye_for_eng:S0290L03C01	he/she	նա	component tiles=52L01:նա
+P	hye_for_eng:S0290L03U03	I know he knows the answer	գիտեմ նա գիտի պատասխանը	use tiles=59L01:գիտեմ|290L03:նա գիտե պատասխանե
+P	hye_for_eng:S0290L03U01	I wonder if he knows the answer	Խետակնորում եմ արդու նա գիտի պատասխանը	use tiles=289L01:Խետակնորում եմ արդու|290L03:նա գիտե պատասխանե
+S	S0291	I hope I'll be able to speak better soon.	Ես հույս ունեմ վոր շուլով կարող եմ լինել ավել լավ խոսել։		CLIP=Ես համբերում եմ վոր շուլով կարող եմ լինել ավել լավ խոսել։
+L	S0291L01	I'm hoping	հույս ունեմ	M comps=hoping/waiting:համբերում;I am:եմ
+L	S0291L02	to be able soon	կարող լինել շուլով	M comps=able/can:կարող;to be:լինել;soon (shoullov):շուլով	CLIP=կարող լինել շուտով
+L	S0291L03	more	ավել	A repeat
+P	hye_for_eng:S0291L01B01	I'm hoping	հույս ունեմ	tiles=291L01:հույս ունեմ
+P	hye_for_eng:S0291L01B02	I hope that	հույս ունեմ որ	tiles=291L01:հույս ունեմ|138L01:վոր
+P	hye_for_eng:S0291L01B03	I hope now	հույս ունեմ հիմա	tiles=291L01:հույս ունեմ|1L06:հիմա
+P	hye_for_eng:S0291L01C01	hoping/waiting	հույս	component tiles=null:հույս
+P	hye_for_eng:S0291L01C02	I am	եմ	component tiles=129L01:եմ
+P	hye_for_eng:S0291L01U04	I hope to speak well	հույս ունեմ որ խոսել լավ	use tiles=291L01:հույս ունեմ|138L01:վոր|286L01:խոսել|29L02:լավ
+P	hye_for_eng:S0291L01U05	I hope to speak Armenian	հույս ունեմ որ խոսել Հայերեն	use tiles=291L01:հույս ունեմ|138L01:վոր|286L01:խոսել|1L04:Հայերեն
+P	hye_for_eng:S0291L01U03	because I hope	որովհետև հույս ունեմ	use tiles=130L02:վորովհետեվ|291L01:հույս ունեմ
+P	hye_for_eng:S0291L01U02	but I hope that	բայց հույս ունեմ որ	use tiles=246L03:բայց|291L01:հույս ունեմ|138L01:վոր
+P	hye_for_eng:S0291L02B03	to be able soon and speak	կարող լինել շուտով խոսել	tiles=291L02:կարող լինել շուլով|286L01:խոսել
+P	hye_for_eng:S0291L02B01	to be able soon	կարող լինել շուտով	tiles=291L02:կարող լինել շուլով
+P	hye_for_eng:S0291L02B02	to be able soon well	կարող լինել շուտով լավ	tiles=291L02:կարող լինել շուլով|29L02:լավ
+P	hye_for_eng:S0291L02C03	soon (shoullov)	շուտով	component tiles=null:շուլով
+P	hye_for_eng:S0291L02C01	able/can	կարող	component tiles=225L03:կարող
+P	hye_for_eng:S0291L02C02	to be	լինել	component tiles=11L01:լինել
+P	hye_for_eng:S0291L02U09	I want to be able soon	ուզում եմ կարող լինել շուտով	use tiles=1L02:ուզում եմ|291L02:կարող լինել շուլով
+P	hye_for_eng:S0291L02U10	I hope I'll be able to learn soon	հույս ունեմ որ կարող լինել շուտով սովորել	use tiles=291L01:հույս ունեմ|138L01:վոր|291L02:կարող լինել շուլով|224L03:սովորել
+P	hye_for_eng:S0291L02U07	I hope I'll be able to meet people soon	հույս ունեմ որ կարող լինել շուտով մարդիկի հանդիպել	use tiles=291L01:հույս ունեմ|138L01:վոր|291L02:կարող լինել շուլով|22L02:մարդիկի|18L04:հանդիպել
+P	hye_for_eng:S0291L02U05	I hope I'll be able to speak soon	հույս ունեմ որ կարող լինել շուտով խոսել	use tiles=291L01:հույս ունեմ|138L01:վոր|291L02:կարող լինել շուլով|286L01:խոսել
+P	hye_for_eng:S0291L02U11	I'm trying to be able to speak Armenian soon	փորձում եմ կարող լինել շուտով հայերեն խոսել	use tiles=2L03:փորձում եմ|291L02:կարող լինել շուլով|1L04:հայերեն|286L01:խոսել
+P	hye_for_eng:S0291L02U08	I hope I'll be able to explain soon	հույս ունեմ որ կարող լինել շուտով բացատրել	use tiles=291L01:հույս ունեմ|138L01:վոր|291L02:կարող լինել շուլով|8L02:բացատրել
+P	hye_for_eng:S0291L02U06	I hope I'll be able to learn soon	հույս ունեմ որ կարող լինել շուտով սովորել	use tiles=291L01:հույս ունեմ|138L01:վոր|291L02:կարող լինել շուլով|224L03:սովորել
+S	S0292	I hope you'll be able to come to the party.	Ես հույս ունեմ վոր կարող կես գալ խեյխին։		CLIP=Ես համբերում եմ վոր կարող կես գալ խեյխին։
+L	S0292L01	you (kes)	կես	A
+L	S0292L02	party	խեյխին	A
+P	hye_for_eng:S0292L01B03	can you speak?	կես կարող խոսել?	tiles=292L01:կես|225L03:կարող|286L01:խոսել|null:?
+P	hye_for_eng:S0292L01B02	you can come	կես կարող գալ	tiles=292L01:կես|225L03:կարող|168L03:գալ
+P	hye_for_eng:S0292L01B01	you	կես	tiles=292L01:կես
+P	hye_for_eng:S0292L01U01	you can come now	կես կարող գալ հիմա	use tiles=292L01:կես|225L03:կարող|168L03:գալ|1L06:հիմա
+P	hye_for_eng:S0292L01U03	can you come soon?	կես կարող գալ շուտով?	use tiles=292L01:կես|225L03:կարող|168L03:գալ|null:շուլով?
+P	hye_for_eng:S0292L01U04	you can speak Armenian	կես կարող խոսել Հայերեն	use tiles=292L01:կես|225L03:կարող|286L01:խոսել|1L04:Հայերեն
+P	hye_for_eng:S0292L01U02	you can speak well	կես կարող խոսել լավ	use tiles=292L01:կես|225L03:կարող|286L01:խոսել|29L02:լավ
+P	hye_for_eng:S0292L02B01	party	խեյխին	tiles=292L02:խեյխին
+P	hye_for_eng:S0292L02B03	party now	խեյխին հիմա	tiles=292L02:խեյխին|1L06:հիմա
+P	hye_for_eng:S0292L02B02	party well	խեյխին լավ	tiles=292L02:խեյխին|29L02:լավ
+P	hye_for_eng:S0292L02U03	I want to come to the party	Ես ուզում եմ գալ խեյխին	use tiles=2L01:Ես|1L02:ուզում եմ|168L03:գալ|292L02:խեյխին
+P	hye_for_eng:S0292L02U04	I want to speak at the party	Ես ուզում եմ խոսել խեյխին	use tiles=2L01:Ես|1L02:ուզում եմ|286L01:խոսել|292L02:խեյխին
+P	hye_for_eng:S0292L02U01	I'm going to come to the party	Ես պիտի գալ խեյխին	use tiles=2L01:Ես|201L01:պիտի|168L03:գալ|292L02:խեյխին
+P	hye_for_eng:S0292L02U02	can you come to the party?	կես կարող գալ խեյխին?	use tiles=292L01:կես|225L03:կարող|168L03:գալ|292L02:խեյխին|null:?
+S	S0293	I have to find out where he's going to meet me.	Պետք ե իմանամ ուր պիտի նա ինձ հանդիպեե։
+L	S0293L01	I'll find out	իմանամ	A comps=
+L	S0293L02	he'll meet me	հանդիպեե	A comps=
+P	hye_for_eng:S0293L01B01	I'll find out	իմանամ	tiles=293L01:իմանամ
+P	hye_for_eng:S0293L01B03	I have to find out where	Պետք է իմանամ ուր	tiles=59L02:Պետք|142L01:ե|293L01:իմանամ|177L01:ուր
+P	hye_for_eng:S0293L01B02	I'll find out where	իմանամ ուր	tiles=293L01:իմանամ|177L01:ուր
+P	hye_for_eng:S0293L01U05	I want to find out where he's going	ուզում եմ իմանամ ուր պիտի նա	use tiles=1L02:ուզում եմ|293L01:իմանամ|177L01:ուր|201L01:պիտի|52L01:նա
+P	hye_for_eng:S0293L01U02	do you want to find out?	ուզում ես իմանամ?	use tiles=20L01:ուզում ես|293L01:իմանամ|null:?
+P	hye_for_eng:S0293L01U01	I want to find out	ուզում եմ իմանամ	use tiles=1L02:ուզում եմ|293L01:իմանամ
+P	hye_for_eng:S0293L01U04	I have to find out	Պետք է իմանամ	use tiles=59L02:Պետք|142L01:ե|293L01:իմանամ
+P	hye_for_eng:S0293L02B03	where he's going to meet me	ուր պիտի նա ինձ հանդիպեե	tiles=177L01:ուր|201L01:պիտի|52L01:նա|140L02:ինձ|293L02:հանդիպեե
+P	hye_for_eng:S0293L02B01	he'll meet me	հանդիպեե	tiles=293L02:հանդիպեե
+P	hye_for_eng:S0293L02U04	I think he wants to meet me	մտածում եմ որ նա ուզում ինձ հանդիպեե	use tiles=210L01:մտաձում|129L01:եմ|138L01:վոր|52L01:նա|127L01:ուզում|140L02:ինձ|293L02:հանդիպեե
+P	hye_for_eng:S0293L02U01	I want to know where he'll meet me	ուզում եմ իմանամ ուր ինձ հանդիպեե	use tiles=1L02:ուզում եմ|293L01:իմանամ|177L01:ուր|140L02:ինձ|293L02:հանդիպեե
+P	hye_for_eng:S0293L02U05	where does he plan to meet?	ուր պիտի նա հանդիպեե?	use tiles=177L01:ուր|201L01:պիտի|52L01:նա|293L02:հանդիպեե|null:?
+P	hye_for_eng:S0293L02U03	I have to find out where he'll meet me	Պետք է իմանամ ուր պիտի նա ինձ հանդիպեե	use tiles=59L02:Պետք|142L01:ե|293L01:իմանամ|177L01:ուր|201L01:պիտի|52L01:նա|140L02:ինձ|293L02:հանդիպեե
+S	S0294	I don't have enough time to call you tonight.	Ես բավարական ժամանակ չունեմ քեզ զվանել այսոր գիշեր։
+L	S0294L01	enough time	բավարական ժամանակ	M comps=enough (bavariakan):բավարական;time:ժամանակ
+L	S0294L02	I don't have	չունեմ	A repeat
+L	S0294L03	to call	զվանել	A
+P	hye_for_eng:S0294L01B03	enough time to speak	բավարական ժամանակ խոսել	tiles=294L01:բավարական ժամանակ|286L01:խոսել
+P	hye_for_eng:S0294L01B02	enough time now	բավարական ժամանակ հիմա	tiles=294L01:բավարական ժամանակ|1L06:հիմա
+P	hye_for_eng:S0294L01B01	enough time	բավարական ժամանակ	tiles=294L01:բավարական ժամանակ
+P	hye_for_eng:S0294L01C01	enough (bavariakan)	բավարական	component tiles=null:բավարական
+P	hye_for_eng:S0294L01C02	time	ժամանակ	component tiles=27L03:ժամանակ
+P	hye_for_eng:S0294L01U01	I don't have enough time	Ես չունեմ բավարական ժամանակ	use tiles=2L01:Ես|294L02:չունեմ|294L01:բավարական ժամանակ
+P	hye_for_eng:S0294L01U06	I don't have enough time to learn	ես չունեմ բավարական ժամանակ սովորել	use tiles=2L01:ես|294L02:չունեմ|294L01:բավարական ժամանակ|224L03:սովորել
+P	hye_for_eng:S0294L01U03	I want enough time to speak	Ես ուզում եմ բավարական ժամանակ խոսել	use tiles=2L01:Ես|1L02:ուզում եմ|294L01:բավարական ժամանակ|286L01:խոսել
+P	hye_for_eng:S0294L01U04	I don't have enough time to come now	Ես չունեմ բավարական ժամանակ գալ հիմա	use tiles=2L01:Ես|294L02:չունեմ|294L01:բավարական ժամանակ|168L03:գալ|1L06:հիմա
+P	hye_for_eng:S0294L03B01	to call	զվանել	tiles=294L03:զվանել
+P	hye_for_eng:S0294L03B03	to call now	զվանել հիմա	tiles=294L03:զվանել|1L06:հիմա
+P	hye_for_eng:S0294L03B02	to call well	զվանել լավ	tiles=294L03:զվանել|29L02:լավ
+P	hye_for_eng:S0294L03U03	I want to call you tonight	Ես ուզում եմ զվանել քեզ այսօր գիշեր	use tiles=2L01:Ես|1L02:ուզում եմ|294L03:զվանել|null:քեզ|114L02:այսոր|154L03:գիշեր
+P	hye_for_eng:S0294L03U02	I'm going to call you tonight	Ես պիտի զվանել քեզ այսօր գիշեր	use tiles=2L01:Ես|201L01:պիտի|294L03:զվանել|null:քեզ|114L02:այսոր|154L03:գիշեր
+P	hye_for_eng:S0294L03U01	I want to call you today	Ես ուզում եմ զվանել քեզ այսօր	use tiles=2L01:Ես|1L02:ուզում եմ|294L03:զվանել|null:քեզ|114L02:այսոր
+P	hye_for_eng:S0294L03U05	I don't have enough time to call you tonight	Ես չունեմ բավարական ժամանակ քեզ զվանել այսօր գիշեր	use tiles=2L01:Ես|294L02:չունեմ|294L01:բավարական ժամանակ|null:քեզ|294L03:զվանել|114L02:այսոր|154L03:գիշեր
+S	S0295	I didn't say that I wanted to finish in a day.	Ես չասեյի վոր ուզում եմ ավարտածնել մեկ որովանյ։
+L	S0295L01	in a day	որովանյ	A comps=
+L	S0295L02	I didn't say	չասեյի	A comps=	CLIP=չասեի
+P	hye_for_eng:S0295L01B03	one day	մեկ որովանյ	tiles=217L01:մեկ|295L01:որովանյ
+P	hye_for_eng:S0295L01B01	in a day	որովանյ	tiles=295L01:որովանյ
+P	hye_for_eng:S0295L01B02	finish in a day	ավարտել մեկ որովանյ	tiles=240L03:ավարտածնել|217L01:մեկ|295L01:որովանյ
+P	hye_for_eng:S0295L01U05	I think I can finish in a day	մտածում եմ որ կարող եմ ավարտել մեկ որովանյ	use tiles=210L01:մտաձում|129L01:եմ|10L03:վոր կարող եմ|240L03:ավարտածնել|217L01:մեկ|295L01:որովանյ
+P	hye_for_eng:S0295L01U01	can you finish in a day?	կարող ես ավարտել մեկ որովանյ?	use tiles=225L03:կարող|2L01:ես|240L03:ավարտածնել|217L01:մեկ|295L01:որովանյ|null:?
+P	hye_for_eng:S0295L01U03	it's not possible in a day	չե կարող մեկ որովանյ	use tiles=null:չե|225L03:կարող|217L01:մեկ|295L01:որովանյ
+P	hye_for_eng:S0295L01U04	I want to finish in a day	ուզում եմ ավարտել մեկ որովանյ	use tiles=1L02:ուզում եմ|240L03:ավարտածնել|217L01:մեկ|295L01:որովանյ
+P	hye_for_eng:S0295L02B03	I didn't say I wanted to finish	չասեի որ ուզում եմ ավարտել	tiles=295L02:չասեյի|138L01:վոր|1L02:ուզում եմ|240L03:ավարտածնել
+P	hye_for_eng:S0295L02B01	I didn't say	չասեի	tiles=295L02:չասեյի
+P	hye_for_eng:S0295L02B02	I didn't say that	չասեի որ	tiles=295L02:չասեյի|138L01:վոր
+P	hye_for_eng:S0295L02U05	I didn't say I know	չասեի որ գիտեմ	use tiles=295L02:չասեյի|138L01:վոր|59L01:գիտեմ
+P	hye_for_eng:S0295L02U03	I didn't say I could finish in a day	չասեի որ կարող եմ ավարտել մեկ որովանյ	use tiles=295L02:չասեյի|10L03:վոր կարող եմ|240L03:ավարտածնել|217L01:մեկ|295L01:որովանյ
+P	hye_for_eng:S0295L02U01	I didn't say that I wanted to finish in a day	Ես չասեի որ ուզում եմ ավարտել մեկ որովանյ	use tiles=2L01:Ես|295L02:չասեյի|138L01:վոր|1L02:ուզում եմ|240L03:ավարտածնել|217L01:մեկ|295L01:որովանյ
+S	S0296	I said that I needed a little more time.	Ես ասեյի վոր պետք ե մի քիչ ավել ժամանակ։
+L	S0296L01	I said that	ասեյի	A comps=
+L	S0296L02	a little more	մի քիչ ավել	M comps=a little:քիչ;more:ավել	CLIP=մի քիչ ավելի
+P	hye_for_eng:S0296L01B01	I said that	ասեի որ	tiles=296L01:ասեյի|138L01:վոր
+P	hye_for_eng:S0296L01B02	I said that it's	ասեի որ լավ	tiles=296L01:ասեյի|138L01:վոր|29L02:լավ
+P	hye_for_eng:S0296L01B03	I said that I need a little	ասեի որ պետք է մի քիչ	tiles=296L01:ասեյի|138L01:վոր|59L02:պետք|142L01:ե|null:մի|180L02:քիչ
+P	hye_for_eng:S0296L01U05	I said that I know	ասեի որ գիտեմ	use tiles=296L01:ասեյի|138L01:վոր|59L01:գիտեմ
+P	hye_for_eng:S0296L01U02	I said that it was good	ասեի որ լավ է	use tiles=296L01:ասեյի|138L01:վոր|29L02:լավ|142L01:ե
+P	hye_for_eng:S0296L01U04	I said that I needed more time	ասեի որ պետք է ավելի ժամանակ	use tiles=296L01:ասեյի|138L01:վոր|59L02:պետք|142L01:ե|291L03:ավել|27L03:ժամանակ
+P	hye_for_eng:S0296L01U01	I said that I needed a little more time	Ես ասեի որ պետք է մի քիչ ավելի ժամանակ	use tiles=2L01:Ես|296L01:ասեյի|138L01:վոր|59L02:պետք|142L01:ե|296L02:մի քիչ ավել|27L03:ժամանակ
+P	hye_for_eng:S0296L02B03	need a little more	պետք է մի քիչ ավելի	tiles=59L02:պետք|142L01:ե|296L02:մի քիչ ավել
+P	hye_for_eng:S0296L02B01	a little more	մի քիչ ավելի	tiles=296L02:մի քիչ ավել
+P	hye_for_eng:S0296L02B02	a little more time	մի քիչ ավելի ժամանակ	tiles=296L02:մի քիչ ավել|27L03:ժամանակ
+P	hye_for_eng:S0296L02B04	I said I need a little more	ասեի որ պետք է մի քիչ ավելի	tiles=237L01:ասեյի|138L01:վոր|59L02:պետք|142L01:ե|296L02:մի քիչ ավել
+P	hye_for_eng:S0296L02C01	a little	քիչ	component tiles=180L02:քիչ
+P	hye_for_eng:S0296L02C02	more	ավելի	component tiles=291L03:ավել
+P	hye_for_eng:S0296L02U02	I need a little more time	պետք է մի քիչ ավելի ժամանակ	use tiles=59L02:պետք|142L01:ե|296L02:մի քիչ ավել|27L03:ժամանակ
+P	hye_for_eng:S0296L02U03	do you need a little more time?	պետք ես մի քիչ ավելի ժամանակ?	use tiles=59L02:պետք|2L01:ես|296L02:մի քիչ ավել|27L03:ժամանակ|null:?
+P	hye_for_eng:S0296L02U05	I want a little more time	ուզում եմ մի քիչ ավելի ժամանակ	use tiles=1L02:ուզում եմ|296L02:մի քիչ ավել|27L03:ժամանակ
+P	hye_for_eng:S0296L02U04	I think I need a little more time	մտածում եմ որ պետք է մի քիչ ավելի ժամանակ	use tiles=210L01:մտաձում|129L01:եմ|138L01:վոր|59L02:պետք|142L01:ե|296L02:մի քիչ ավել|27L03:ժամանակ
+P	hye_for_eng:S0296L02U01	I said that I needed a little more time	Ես ասեի որ պետք է մի քիչ ավելի ժամանակ	use tiles=2L01:Ես|237L01:ասեյի|138L01:վոր|59L02:պետք|142L01:ե|296L02:մի քիչ ավել|27L03:ժամանակ
+S	S0297	I don't know many people who speak Armenian.	Ես շադ մարդիկ չգիտեմ վոր խոսում են հաերենի։
+L	S0297L01	I	Ես	A repeat
+S	S0298	I've got nothing left to say.	Ես վոչինչ մնտացել չունեմ ասել։
+L	S0298L01	I	Ես	A repeat
+L	S0298L02	nothing	վոչինչ	A
+L	S0298L03	left	մնտացել	A
+P	hye_for_eng:S0298L02U01	we were surprised about nothing	մենք զարմացած էինք որ ոչինչ	use tiles=111L01:մենք|77L02:զարմացած|118L03:եինք|138L01:վոր|298L02:վոչինչ
+P	hye_for_eng:S0298L02U02	I love that she was surprised about nothing	ես սիրում եմ որ նա զարմացած էր որ ոչինչ	use tiles=297L01:ես|51L03:սիրում եմ|138L01:վոր|52L01:նա|77L02:զարմացած|52L02:եր|138L01:վոր|298L02:վոչինչ
+P	hye_for_eng:S0298L02U03	she loved that we were surprised about nothing	նա սիրում էր որ մենք զարմացած էինք որ ոչինչ	use tiles=52L01:նա|206L01:սիրում|52L02:եր|138L01:վոր|111L01:մենք|77L02:զարմացած|118L03:եինք|138L01:վոր|298L02:վոչինչ
+P	hye_for_eng:S0298L03U01	we were surprised about remaining	մենք զարմացած էինք որ մնացել	use tiles=111L01:մենք|77L02:զարմացած|118L03:եինք|138L01:վոր|298L03:մնտացել
+P	hye_for_eng:S0298L03U04	we were surprised she loved remaining	մենք զարմացած էինք որ նա սիրում էր որ մնացել	use tiles=111L01:մենք|77L02:զարմացած|118L03:եինք|138L01:վոր|52L01:նա|206L01:սիրում|52L02:եր|138L01:վոր|298L03:մնտացել
+P	hye_for_eng:S0298L03U03	she loved that we were surprised about remaining	նա սիրում էր որ մենք զարմացած էինք որ մնացել	use tiles=52L01:նա|206L01:սիրում|52L02:եր|138L01:վոր|111L01:մենք|77L02:զարմացած|118L03:եինք|138L01:վոր|298L03:մնտացել
+P	hye_for_eng:S0298L03U02	I love that she was surprised about remaining	ես սիրում եմ որ նա զարմացած էր որ մնացել	use tiles=297L01:ես|51L03:սիրում եմ|138L01:վոր|52L01:նա|77L02:զարմացած|52L02:եր|138L01:վոր|298L03:մնտացել
+S	S0299	He wants to pay half.	Նա ուզում ե կարեկ վչարել։
+L	S0299L01	half	կարեկ	A
+L	S0299L02	to pay	վչարել	A	CLIP=վճարել
+P	hye_for_eng:S0299L01B03	I want half	Ես ուզում եմ կարեկ	tiles=297L01:Ես|1L02:ուզում եմ|299L01:կարեկ
+P	hye_for_eng:S0299L01B01	half	կարեկ	tiles=299L01:կարեկ
+P	hye_for_eng:S0299L01B02	she wants half	Նա ուզում է կարեկ	tiles=16L01:Նա ուզում ե|299L01:կարեկ
+P	hye_for_eng:S0299L01U01	she doesn't want half	Նա չի ուզում կարեկ	use tiles=52L01:Նա|43L02:չի|127L01:ուզում|299L01:կարեկ
+P	hye_for_eng:S0299L01U02	do you want half?	դու ուզում ես կարեկ	use tiles=207L01:դու|20L01:ուզում ես|299L01:կարեկ
+P	hye_for_eng:S0299L01U05	I don't want half now	Ես չեմ ուզում կարեկ հիմա	use tiles=297L01:Ես|12L01:չեմ ուզում|299L01:կարեկ|1L06:հիմա
+P	hye_for_eng:S0299L01U04	we want half	մենք ուզում ենք կարեկ	use tiles=18L01:մենք ուզում ենք|299L01:կարեկ
+P	hye_for_eng:S0299L02B03	do you want to pay?	դու ուզում ես վճարել	tiles=207L01:դու|20L01:ուզում ես|299L02:վչարել
+P	hye_for_eng:S0299L02B02	I want to pay	Ես ուզում եմ վճարել	tiles=297L01:Ես|1L02:ուզում եմ|299L02:վչարել
+P	hye_for_eng:S0299L02B01	to pay	վճարել	tiles=299L02:վչարել
+P	hye_for_eng:S0299L02U03	she doesn't want to pay now	Նա չի ուզում վճարել հիմա	use tiles=52L01:Նա|43L02:չի|127L01:ուզում|299L02:վչարել|1L06:հիմա
+P	hye_for_eng:S0299L02U05	we want to pay half	մենք ուզում ենք կարեկ վճարել	use tiles=18L01:մենք ուզում ենք|299L01:կարեկ|299L02:վչարել
+P	hye_for_eng:S0299L02U02	she wants to pay half	Նա ուզում է կարեկ վճարել	use tiles=16L01:Նա ուզում ե|299L01:կարեկ|299L02:վչարել
+P	hye_for_eng:S0299L02U01	I don't want to pay	Ես չեմ ուզում վճարել	use tiles=297L01:Ես|12L01:չեմ ուզում|299L02:վչարել
+P	hye_for_eng:S0299L02U04	I need to pay half	Ես պետք ունեմ կարեկ վճարել	use tiles=297L01:Ես|44L02:պետկ ունեմ|299L01:կարեկ|299L02:վչարել
+S	S0300	She doesn't want to seem unfriendly.	Նա չի ուզում անբնախալկ երեվել։
+L	S0300L01	unfriendly	անբնախալկ	A
+L	S0300L02	to seem	երեվել	A	CLIP=երևալ
+P	hye_for_eng:S0300L01B02	not unfriendly	չի անբնախալկ	tiles=43L02:չի|300L01:անբնախալկ
+P	hye_for_eng:S0300L01B03	yes unfriendly	այո անբնախալկ	tiles=97L01:այո|300L01:անբնախալկ
+P	hye_for_eng:S0300L01U02	she seems unfriendly	նա անբնախալկ է	use tiles=52L01:նա|300L01:անբնախալկ|142L01:ե
+P	hye_for_eng:S0300L01U01	unfriendly that	անբնախալկ որ	use tiles=300L01:անբնախալկ|138L01:վոր
+P	hye_for_eng:S0300L01U03	why unfriendly	ինչու անբնախալկ	use tiles=145L01:ինչու|300L01:անբնախալկ
+P	hye_for_eng:S0300L01U05	I know unfriendly	գիտեմ անբնախալկ	use tiles=59L01:գիտեմ|300L01:անբնախալկ
+P	hye_for_eng:S0300L01U06	she doesn't want to be unfriendly	նա չի ուզում անբնախալկ	use tiles=52L01:նա|43L02:չի|127L01:ուզում|300L01:անբնախալկ
+P	hye_for_eng:S0300L02B03	yes to seem	այո երևալ	tiles=97L01:այո|300L02:երեվել
+P	hye_for_eng:S0300L02B01	to seem	երևալ	tiles=300L02:երեվել
+P	hye_for_eng:S0300L02B02	not to seem	չի երևալ	tiles=43L02:չի|300L02:երեվել
+P	hye_for_eng:S0300L02U03	why to seem	ինչու երևալ	use tiles=145L01:ինչու|300L02:երեվել
+P	hye_for_eng:S0300L02U06	she doesn't want to seem unfriendly	Նա չի ուզում անբնախալկ երևալ	use tiles=52L01:Նա|43L02:չի|127L01:ուզում|300L01:անբնախալկ|300L02:երեվել
+P	hye_for_eng:S0300L02U04	to seem unfriendly	անբնախալկ երևալ	use tiles=300L01:անբնախալկ|300L02:երեվել
+P	hye_for_eng:S0300L02U01	to seem good	երևալ լավ	use tiles=300L02:երեվել|29L02:լավ
+P	hye_for_eng:S0300L02U05	I want to seem well	ուզում եմ լավ երևալ	use tiles=1L02:ուզում եմ|29L02:լավ|300L02:երեվել
