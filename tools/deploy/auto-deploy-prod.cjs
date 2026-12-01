@@ -348,6 +348,10 @@ async function main() {
       const heldMin = Math.round((Date.now() - Date.parse(since)) / 60000);
       const long = Date.now() - Date.parse(since) > LONG_HOLD_MS && !(held && held.longNoticed);
       writeMark(HELD_MARK, JSON.stringify({ sha: remote, since, longNoticed: !!(held && held.longNoticed) || long }));
+      // Shut the door on NEW render/apply calls while we wait (cs #433): a steady trickle can otherwise keep the
+      // quiet window shut for ever (65 min on 2026-12-01). In-flight work finishes; refused calls get a retryable
+      // 503 and resume on the new code. A booth hold keeps the door open — it can run for hours.
+      try { if (drain.holdActive) workStamp.clearDraining({ dir: STAMP_DIR }); else workStamp.markDraining({ dir: STAMP_DIR, sha: remote }); } catch (e) { log(`draining mark failed: ${e.message}`); }
       log(`HELD ${remote.slice(0, 7)} for drain (${heldMin} min so far; served ${before.slice(0, 7)}; ${requests.length} request(s)): would restart ${gate.cutting.join(', ')} — ${drain.reasons.join('; ')}`);
       // A DOWN unit cuts nothing: retry it now, on the code already on disk.
       for (const u of UNITS.filter((x) => !activeBefore[x])) log(`down-unit retry during hold: ${u} → ${restartUnit(u) ? 'active' : 'STILL DOWN'}`);
@@ -356,7 +360,9 @@ async function main() {
           long ? `Auto-deploy: still holding a Popty restart after ${heldMin} min — the work holding it is still running.` : 'Auto-deploy: holding a Popty restart until running work finishes (drain gate, cs #285).',
           `  would restart: ${gate.cutting.join(', ')}${before !== remote ? ` (main at ${remote.slice(0, 7)}, served ${before.slice(0, 7)})` : ''}`,
           ...drain.reasons.map((r) => `  busy: ${r}`),
-          'It goes out as ONE restart once Popty has been quiet 5 min. To cut in anyway: node tools/deploy/restart-hold.cjs request --now --why "<why>".',
+          drain.holdActive
+            ? 'A hold is set, so new renders still run; it goes out as ONE restart once the hold ends and Popty has been quiet 5 min. To cut in anyway: node tools/deploy/restart-hold.cjs request --now --why "<why>".'
+            : 'New render/apply calls are refused (503 POPTY_RESTARTING, retry in ~2 min, nothing spent) until it goes out; it goes out as ONE restart as soon as the calls already running finish.',
         ].join('\n'));
       }
       process.exit(0);
@@ -404,6 +410,7 @@ async function main() {
   const activeAfter = { ...activeBefore };
   for (const unit of toRestart) activeAfter[unit] = restartUnit(unit);
   if (heldMark) clearMark(HELD_MARK);
+  try { workStamp.clearDraining({ dir: STAMP_DIR }); } catch { /* not draining */ }
   // Requests are served once every unit they named is back up; a failed one stays queued for the retry.
   for (const r of requests) {
     const named = Array.isArray(r.units) && r.units.length ? r.units : UNITS;
