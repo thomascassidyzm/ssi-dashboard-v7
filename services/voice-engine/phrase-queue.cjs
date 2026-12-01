@@ -203,7 +203,8 @@ function courseRoleLines(courseCode, units, role, { holderOf, isMine, flagged = 
       if (holder && !isMine(holder)) return
       // Deduped by SPOKEN WORDS (job #198): a '?' or a curly apostrophe is not a second recording.
       const key = spokenWordsKey(text)
-      const copy = { phraseId: u.phrase.id, courseCode, text, holder: holder || null, flagged: flagged.has(u.phrase.id), ...(standIn ? { standIn } : {}) }
+      // clipId: the clip this copy's slot holds, so a re-queue grant on it (take review, cs #445) can re-open the line.
+      const copy = { phraseId: u.phrase.id, courseCode, text, holder: holder || null, clipId: u.phrase[`${role}_audio_id`] || null, flagged: flagged.has(u.phrase.id), ...(standIn ? { standIn } : {}) }
       const have = lines.get(key)
       if (have) { have.copies.push(copy); return }
       lines.set(key, {

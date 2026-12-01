@@ -1,5 +1,9 @@
 {
-  "_readme": "Order of the nightly read-only course scan (cs #237·AL, Kai approved 24 Nov 2026). Three a night from Wed 25 Nov. Derivation: GET :3470/api/estate-map at 24 Nov 17:10Z, released (new_app_status live|beta), minus jpn_for_eng, fry_for_eng, cym_for_kor (fixed this fortnight; Kai). Paid = target language in the app's BIG_10 or Welsh (ssi-learning-app api/_utils/audioAccess.ts). GAP: no read route or committed tool gives learner traffic per course, so within paid/unpaid the order is live before beta, then estate-map order (traffic proxy, not traffic). Progress is NOT kept here: ~/.cs-long/nightly-course-scan/scanned.txt. Welsh (cym_*) is placed after the other paid courses (canon R0.12). The 16 Nov fold-in items are handled on NIGHT 1 whatever their course position (carry Kai's answer forward, else data only). Reordered 25 Nov 2026 (cs #381·AL, Kai 25 Nov ~14:47Z): paid first, big targets Italian, Spanish, French, German, Arabic, Chinese (every course with that target, _for_eng first); Korean and Japanese targets parked (see \"parked\", which scan.cjs ignores) until their full course is built; then remaining paid, then Welsh, then the 35 non-paid. jpn_for_eng and kor_for_eng re-added 30 Nov after full rebuilds 29 Nov (Kai), directly after the three Italian courses and behind the gate (cs #675·AL); kor_for_hin/kor_for_tam stay parked.",
+  "_readme": "Order of the nightly read-only course scan (cs #237·AL, Kai approved 24 Nov 2026). Three a night from Wed 25 Nov. Derivation: GET :3470/api/estate-map at 24 Nov 17:10Z, released (new_app_status live|beta), minus jpn_for_eng, fry_for_eng, cym_for_kor (fixed this fortnight; Kai). Paid = target language in the app's BIG_10 or Welsh (ssi-learning-app api/_utils/audioAccess.ts). GAP: no read route or committed tool gives learner traffic per course, so within paid/unpaid the order is live before beta, then estate-map order (traffic proxy, not traffic). Progress is NOT kept here: ~/.cs-long/nightly-course-scan/scanned.txt. Welsh (cym_*) is placed after the other paid courses (canon R0.12). The 16 Nov fold-in items are handled on NIGHT 1 whatever their course position (carry Kai's answer forward, else data only). Reordered 25 Nov 2026 (cs #381·AL, Kai 25 Nov ~14:47Z): paid first, big targets Italian, Spanish, French, German, Arabic, Chinese (every course with that target, _for_eng first); Korean and Japanese targets parked (see \"parked\", which scan.cjs ignores) until their full course is built; then remaining paid, then Welsh, then the 35 non-paid. jpn_for_eng and kor_for_eng re-added 30 Nov after full rebuilds 29 Nov (Kai), directly after the three Italian courses and behind the gate (cs #675·AL); kor_for_hin/kor_for_tam stay parked. Reordered 1 Dec 2026 (cs #450, Kai 1 Dec 18:34Z after the BIG Italian verdict): tonight's six (spa_for_eng, spa_mx_for_eng, fra_for_eng, deu_for_eng, ara_for_eng, zho_for_eng) directly after Italian, then jpn_for_eng/kor_for_eng held by not_before 2026-12-05 (scan.cjs --next skips an entry before its UTC date), the rest in their previous order. Courses per night: per_night, or per_night_override keyed on the UTC date the run starts.",
+  "per_night": 3,
+  "per_night_override": {
+    "2026-12-01": 6
+  },
   "not_fold_in": {
     "fry_for_eng": "16 Nov items seed 126 (wize/manier) and word order after I think/I know (115 rows): fry stays out of the scan; night 1 worker checks Kai's answer first, else reads them as data only, ruling Kai's.",
     "naltun": "16 Nov: wants to build a variant in Popty - Kai's reply, not a course scan item."
@@ -24,20 +28,6 @@
       "seeds": 300
     },
     {
-      "course": "jpn_for_eng",
-      "paid": true,
-      "status": "live",
-      "seeds": 668,
-      "note": "re-added 30 Nov after full rebuilds 29 Nov (Kai); behind the Italian gate"
-    },
-    {
-      "course": "kor_for_eng",
-      "paid": true,
-      "status": "live",
-      "seeds": 668,
-      "note": "re-added 30 Nov after full rebuilds 29 Nov (Kai); behind the Italian gate"
-    },
-    {
       "course": "spa_for_eng",
       "paid": true,
       "status": "live",
@@ -50,6 +40,47 @@
       "seeds": 668
     },
     {
+      "course": "fra_for_eng",
+      "paid": true,
+      "status": "beta",
+      "seeds": 668,
+      "fold_in": "16 Nov item: Stuart (old-app \"Error generating audio\") is a person to reply to, Kai's call - not a scan item; carry forward only."
+    },
+    {
+      "course": "deu_for_eng",
+      "paid": true,
+      "status": "beta",
+      "seeds": 668
+    },
+    {
+      "course": "ara_for_eng",
+      "paid": true,
+      "status": "beta",
+      "seeds": 668
+    },
+    {
+      "course": "zho_for_eng",
+      "paid": true,
+      "status": "live",
+      "seeds": 668
+    },
+    {
+      "course": "jpn_for_eng",
+      "paid": true,
+      "status": "live",
+      "seeds": 668,
+      "note": "re-recorded nights 1-4 Dec (jpn/kor A2C, cs #386·AN); scan from 5 Dec",
+      "not_before": "2026-12-05"
+    },
+    {
+      "course": "kor_for_eng",
+      "paid": true,
+      "status": "live",
+      "seeds": 668,
+      "note": "re-recorded nights 1-4 Dec (jpn/kor A2C, cs #386·AN); scan from 5 Dec",
+      "not_before": "2026-12-05"
+    },
+    {
       "course": "spa_for_jpn",
       "paid": true,
       "status": "beta",
@@ -60,13 +91,6 @@
       "paid": true,
       "status": "beta",
       "seeds": 300
-    },
-    {
-      "course": "fra_for_eng",
-      "paid": true,
-      "status": "beta",
-      "seeds": 668,
-      "fold_in": "16 Nov item: Stuart (old-app \"Error generating audio\") is a person to reply to, Kai's call - not a scan item; carry forward only."
     },
     {
       "course": "fra_ca_for_eng",
@@ -87,12 +111,6 @@
       "seeds": 300
     },
     {
-      "course": "deu_for_eng",
-      "paid": true,
-      "status": "beta",
-      "seeds": 668
-    },
-    {
       "course": "deu_at_for_eng",
       "paid": true,
       "status": "beta",
@@ -111,12 +129,6 @@
       "seeds": 300
     },
     {
-      "course": "ara_for_eng",
-      "paid": true,
-      "status": "beta",
-      "seeds": 668
-    },
-    {
       "course": "ara_eg_for_eng",
       "paid": true,
       "status": "beta",
@@ -126,12 +138,6 @@
       "course": "ara_lb_for_eng",
       "paid": true,
       "status": "beta",
-      "seeds": 668
-    },
-    {
-      "course": "zho_for_eng",
-      "paid": true,
-      "status": "live",
       "seeds": 668
     },
     {
