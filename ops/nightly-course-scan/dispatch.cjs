@@ -15,8 +15,8 @@ const path = require('path')
 const http = require('http')
 const { spawnSync } = require('child_process')
 
-const KAI_ROOM = '9ee96cbd-470d-4215-97d1-7f60b527a03f'
-const JUDGE_ROOM = '0771c4ec-a4cd-44f4-b21e-fe0bc5e6a9cc' // Kai's room of 25 Nov (cs #387·AL); KAI_ROOM above is his older one
+const KAI_ROOM = '8d774db2-2566-4929-8401-f0f744878150' // Kai's CURRENT room (cs #450, 1 Dec); was 9ee96cbd, his old one
+const JUDGE_ROOM = KAI_ROOM // cs #450: was 0771c4ec (Kai's 25 Nov room); the judge already ran (#144·AN), any re-run reports where he reads now
 const ARMING_JOB = '78276ec4-3d92-4870-b145-de7d178ce00e' // cs #237·AL, which armed this; its token is the one in the file
 const POPTY = '/home/tomcassidy/SSi/ssi-dashboard-v7-clean'
 const D = path.join(os.homedir(), '.cs-long/nightly-course-scan')
@@ -46,15 +46,17 @@ async function main() {
     const dir = path.join(os.homedir(), 'ssi-evidence/ssi-dashboard-v7/ops/nightly-course-scan', st.db)
     const Q = JSON.parse(fs.readFileSync(path.join(__dirname, 'queue.json'), 'utf8'))
     const fold = courses.map((c) => Q.queue.find((q) => q.course === c)).filter((q) => q && (q.fold_in || q.note)).map((q) => `- ${q.course}: ${[q.fold_in, q.note].filter(Boolean).join(' ')}`)
-    const first = !fs.existsSync(path.join(D, 'fold-16nov.done')) // the worker that handles the 16 Nov items touches it
+    const part = process.env.SCAN_PART || '' // "1/2", "2/2" when the night is split (cs #450); only part 1 takes the 16 Nov items
+    const first = !fs.existsSync(path.join(D, 'fold-16nov.done')) && !/^[2-9]/.test(part) // the worker that handles the 16 Nov items touches it
     const night1 = first ? ['', 'NIGHT 1 ONLY — the 16 Nov items, whatever their queue position. For each: first look for Kai\'s answer (his memory ~/.cs-colleague-memory/kai, DIARY.md, and anything newer than 24 Nov 17:00Z); if he answered, carry it forward and do not re-check; if not, check it as DATA ONLY and leave the ruling to him. When all are handled, run: touch ~/.cs-long/nightly-course-scan/fold-16nov.done',
       ...Object.entries(Q.not_fold_in).map(([k, v]) => `- ${k}: ${v}`),
       ...Q.queue.filter((q) => q.fold_in && !courses.includes(q.course)).map((q) => `- ${q.course}: ${q.fold_in}`)] : []
     const brief = fs.readFileSync(path.join(__dirname, 'worker-brief.md'), 'utf8')
       .replaceAll('{{NIGHT}}', night).replaceAll('{{COURSES}}', courses.join(', ')).replaceAll('{{DIR}}', dir)
       .replaceAll('{{COPY}}', `${st.db} (built ${st.built})`)
+      .replaceAll('{{ROOM}}', KAI_ROOM)
       .replaceAll('{{FOLD}}', [...fold, ...night1].join('\n') || '(none tonight)')
-    body = { cwd: POPTY, label: `nightly course scan ${night}: ${courses.join(' ')}`, prompt: brief, parent: KAI_ROOM,
+    body = { cwd: POPTY, label: `nightly course scan ${night}${part ? ` (part ${part})` : ''}: ${courses.join(' ')}`, prompt: brief, parent: KAI_ROOM,
       when: 'night', kind: 'judgement', needs: ['db-copy'] }
   } else if (mode === 'notice') {
     body = { cwd: POPTY, label: 'nightly course scan: notice for Kai', parent: KAI_ROOM, kind: 'check',

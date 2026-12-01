@@ -174,7 +174,12 @@ function planSide({ groups, edges, pool, english, hardGender = true }) {
   const cand = [...pool.filter((v) => !v.xai).slice(0, CANDIDATES), ...pool.filter((v) => v.xai).slice(0, 2)];
   let best = null, sets = 0;
   for (const voices of combos(cand, 2)) {
-    if (voices.every((v) => v.xai)) continue;
+    // An all-xAI pair IS a candidate (cs #443, 1 Dec). Skipping it forced one non-xAI voice into
+    // every plan, so a pod already cast on two xAI voices with every line recorded (pol_for_eng,
+    // tha_for_eng) had its male half re-voiced: 3,268 / 2,897 chars that Kai's rule says not to
+    // spend ("it's only if you need to rerecord lines that we should switch the whole cast").
+    // Nothing new is rendered in xAI either way: solveColouring prices an xAI voice at Infinity
+    // for any group with a line missing in it, so an all-xAI pair only wins when it costs 0.
     sets++;
     const r = solveColouring({ groups, voices, edges, hardGender });
     if (r && r.assign && (!best || r.cost < best.r.cost)) best = { voices, r };
