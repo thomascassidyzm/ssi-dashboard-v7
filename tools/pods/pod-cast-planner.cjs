@@ -160,7 +160,11 @@ const combos = (arr, k, from = 0, acc = [], out = []) => {
 function planSide({ groups, edges, pool, english }) {
   if (english) {
     const r = solveColouring({ groups, voices: pool, edges, hardGender: true, budget: NODE_BUDGET * 5 });
-    return { voices: pool, result: r && r.assign ? r : null, search: r ? r.search : 'infeasible', sets: 1 };
+    // why infeasible, when it is: a non-accepted exchange between two groups of the same (hard) sex
+    const sexOf = new Map(groups.map((g) => [g.key, g.expectGender]));
+    const conflicts = [...edges.entries()].filter(([k, e]) => { const [a, b] = k.split('\t'); return !e.accepted && sexOf.get(a) && sexOf.get(a) === sexOf.get(b); })
+      .map(([k, e]) => ({ pair: k.replace('\t', ' <-> '), sex: sexOf.get(k.split('\t')[0]), turns: e.turns }));
+    return { voices: pool, result: r && r.assign ? r : null, search: r ? r.search : 'infeasible', sets: 1, conflicts };
   }
   if (pool.length < 2) {
     const r = pool.length ? solveColouring({ groups, voices: pool, edges: new Map(), budget: NODE_BUDGET }) : null;
@@ -422,6 +426,7 @@ function planPod(inp, shared) {
   const sideReport = (s) => {
     const p = plans[s];
     return { language: p.lang, english: p.english, search: p.search, setsTried: p.sets, parts: p.result ? p.result.parts : null,
+      conflicts: p.conflicts || [], groupSex: p.groups.map((g) => ({ group: g.key, expect: g.expectGender, cast: g.castGender })),
       voices: (p.voices || []).map((v) => ({ voice: v.full || v.key, gender: v.gender, provider: v.provider, xai: !!v.xai })),
       poolSize: p.pool.length, xaiGroups: p.result ? [...p.result.assign.entries()].filter(([, v]) => (p.voices.find((x) => x.key === v) || {}).xai).map(([g]) => g) : [],
       assignment: p.result ? [...p.result.assign.entries()].map(([g, v]) => ({ group: g, voice: v })) : [], cost: cost[s] };
