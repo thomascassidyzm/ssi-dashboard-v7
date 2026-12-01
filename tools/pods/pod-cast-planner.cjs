@@ -184,7 +184,11 @@ function solveColouring({ groups, voices, edges, hard = true, budget = NODE_BUDG
 }
 
 /** PURE. Pick k voices from a ranked pool: the best female and the best male first, then the next best. */
-function pickVoices(pool, k) {
+function pickVoices(poolIn, k) {
+  // An xAI voice can only KEEP a group whose every line already exists in it (Kai: no new xAI render), so it is a
+  // weaker voice than any renderable one: it never takes a slot ahead of one (eus_for_spa's Spanish known side,
+  // 1 Dec: Elvira + an xAI man made two voices look infeasible when Elvira + any renderable man was fine).
+  const pool = [...poolIn.filter((v) => !v.xai), ...poolIn.filter((v) => v.xai)];
   const out = [];
   const f = pool.find((v) => v.gender === 'f'), m = pool.find((v) => v.gender === 'm');
   for (const v of [f, m]) if (v && out.length < k && !out.includes(v)) out.push(v);
