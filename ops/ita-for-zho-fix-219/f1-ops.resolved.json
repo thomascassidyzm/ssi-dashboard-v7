@@ -1,0 +1,1741 @@
+[
+ {
+  "op": "lego.update",
+  "lego_id": "S0001L01",
+  "set": {
+   "known_text": "我想"
+  },
+  "expect": {
+   "known_text": "想",
+   "target_text": "voglio"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0001L01",
+  "slot": "known",
+  "audio_id": "c0a5a3f1-e9ea-4e18-90c6-e62d19233b60"
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0001L01B01",
+   "seed_number": 1,
+   "lego_index": 1,
+   "position": 1,
+   "known_text": "我想",
+   "target_text": "voglio",
+   "phrase_role": "build",
+   "word_count": 6,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "F1a echo of the LEGO"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "c0a5a3f1-e9ea-4e18-90c6-e62d19233b60",
+   "target1_audio_id": "904310a6-40ec-4980-888a-d165c63b38b9",
+   "target2_audio_id": "3fe218d3-4a3f-40f1-be18-b6921cf2e2ae"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0001L01B02",
+   "seed_number": 1,
+   "lego_index": 1,
+   "position": 2,
+   "known_text": "我想说",
+   "target_text": "voglio parlare",
+   "phrase_role": "build",
+   "word_count": 14,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "F1a copy of S0001L02U01 with its clips"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "d683d0ff-1593-4472-aff2-7a907f0020ce",
+   "target1_audio_id": "ceaf7ffb-9a8c-416d-b761-b8524ceaae83",
+   "target2_audio_id": "8ea69537-37da-4f0c-869d-58b06be904d1"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0001L01B03",
+   "seed_number": 1,
+   "lego_index": 1,
+   "position": 3,
+   "known_text": "我想说意大利语",
+   "target_text": "voglio parlare italiano",
+   "phrase_role": "build",
+   "word_count": 23,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "F1a copy of S0001L03U01 with its clips"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "e66757ad-616f-40c8-96a3-2a39787f094d",
+   "target1_audio_id": "40965e48-4899-4c59-b69b-b77ea4e26279",
+   "target2_audio_id": "aba9c2ed-1386-4c90-8c41-7a08fc69e253"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0025L03",
+  "set": {
+   "known_text": "我要走",
+   "target_text": "io debba andare",
+   "components": [
+    {
+     "known": "我",
+     "target": "io"
+    },
+    {
+     "known": "要",
+     "target": "debba",
+     "introduce": false
+    },
+    {
+     "known": "走",
+     "target": "andare"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "要走",
+   "target_text": "debba andare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0025L03",
+  "slot": "known",
+  "audio_id": "9ed35646-fe40-4956-8a27-f1bb4a717a07"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0025L03",
+  "slot": "target1",
+  "audio_id": "3806c301-104d-4154-a176-8a38f0e8ae78"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0025L03",
+  "slot": "target2",
+  "audio_id": "862a2f51-3763-4b0a-859c-52c0d9dab8d8"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0025L03B01",
+  "set": {
+   "known_text": "我要走",
+   "target_text": "io debba andare"
+  },
+  "expect": {
+   "known_text": "要走",
+   "target_text": "debba andare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0025L03B01",
+  "slot": "known",
+  "audio_id": "9ed35646-fe40-4956-8a27-f1bb4a717a07"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0025L03B01",
+  "slot": "target1",
+  "audio_id": "3806c301-104d-4154-a176-8a38f0e8ae78"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0025L03B01",
+  "slot": "target2",
+  "audio_id": "862a2f51-3763-4b0a-859c-52c0d9dab8d8"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0180L01U02",
+  "expect": {
+   "known_text": "我想继续，这很好。",
+   "target_text": "vorrei continuare e questo è molto bene"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0180L01U03",
+  "expect": {
+   "known_text": "我想学习意大利语，进展很好。",
+   "target_text": "vorrei imparare l'italiano e sta andando molto bene"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0180L01U04",
+  "expect": {
+   "known_text": "我想继续，我认为可以。",
+   "target_text": "vorrei continuare e penso che sia possibile"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0180L01U05",
+  "expect": {
+   "known_text": "我想学习意大利语，我很高兴。",
+   "target_text": "vorrei imparare l'italiano e sono molto felice"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0293L01U05",
+  "expect": {
+   "known_text": "我真想知道他要见我。",
+   "target_text": "vorrei sapere dove si incontrerà con me"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0295L02",
+  "set": {
+   "known_text": "没说我想",
+   "target_text": "non ho detto che volevo"
+  },
+  "expect": {
+   "known_text": "我想要",
+   "target_text": "volevo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0295L02",
+  "slot": "known",
+  "audio_id": "28186579-7d65-4220-a0ad-7334ca00aa68"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0295L02",
+  "slot": "target1",
+  "audio_id": "ccca283b-e437-41b6-976c-2bf074739177"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0295L02",
+  "slot": "target2",
+  "audio_id": "aea72da8-a441-4777-a8aa-7d5e9150ecdc"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0295L02B01",
+  "set": {
+   "known_text": "没说我想",
+   "target_text": "non ho detto che volevo"
+  },
+  "expect": {
+   "known_text": "我想要",
+   "target_text": "volevo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0295L02B01",
+  "slot": "known",
+  "audio_id": "28186579-7d65-4220-a0ad-7334ca00aa68"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0295L02B01",
+  "slot": "target1",
+  "audio_id": "ccca283b-e437-41b6-976c-2bf074739177"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0295L02B01",
+  "slot": "target2",
+  "audio_id": "aea72da8-a441-4777-a8aa-7d5e9150ecdc"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0295L02B02",
+  "expect": {
+   "known_text": "我想要完成",
+   "target_text": "volevo finire"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0295L02B04",
+  "expect": {
+   "known_text": "我想要在那里",
+   "target_text": "volevo essere lì"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0295L02U01",
+  "expect": {
+   "known_text": "我想要完成工作。",
+   "target_text": "volevo finire il lavoro"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0295L02U04",
+  "expect": {
+   "known_text": "我想要更多时间。",
+   "target_text": "volevo più tempo"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0295L02U05",
+  "expect": {
+   "known_text": "我想要在这里。",
+   "target_text": "volevo essere qui"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0011L01",
+  "set": {
+   "known_text": "我很想"
+  },
+  "expect": {
+   "known_text": "我想",
+   "target_text": "mi piacerebbe"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0011L01",
+  "slot": "known",
+  "audio_id": "433417cf-1217-442e-b542-f3b188ef94ec"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01B01",
+  "set": {
+   "known_text": "我很想"
+  },
+  "expect": {
+   "known_text": "我想",
+   "target_text": "mi piacerebbe"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01B01",
+  "slot": "known",
+  "audio_id": "433417cf-1217-442e-b542-f3b188ef94ec"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01B02",
+  "set": {
+   "known_text": "我很想说话"
+  },
+  "expect": {
+   "known_text": "我想说话",
+   "target_text": "mi piacerebbe parlare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01B02",
+  "slot": "known",
+  "audio_id": "de298f28-0edd-4e81-99c9-3ee2325465d1"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01B03",
+  "set": {
+   "known_text": "我很想能说话"
+  },
+  "expect": {
+   "known_text": "我想能说话",
+   "target_text": "mi piacerebbe riuscire a parlare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01B03",
+  "slot": "known",
+  "audio_id": "2f37b378-85d3-4c64-8454-f5540e44fa5d"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01B04",
+  "set": {
+   "known_text": "我很想学点东西"
+  },
+  "expect": {
+   "known_text": "我想学点东西",
+   "target_text": "mi piacerebbe imparare qualcosa"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01B04",
+  "slot": "known",
+  "audio_id": "ff1f2e78-d81c-424a-879b-2a73d91e99bb"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01U01",
+  "set": {
+   "known_text": "我很想和你说意大利语"
+  },
+  "expect": {
+   "known_text": "我想和你说意大利语",
+   "target_text": "mi piacerebbe parlare italiano con te"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01U01",
+  "slot": "known",
+  "audio_id": "60f0bc5f-1455-4580-8294-6ed081901f08"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01U02",
+  "set": {
+   "known_text": "我很想今天学点东西"
+  },
+  "expect": {
+   "known_text": "我想今天学点东西",
+   "target_text": "mi piacerebbe imparare qualcosa oggi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01U02",
+  "slot": "known",
+  "audio_id": "a398269b-a54a-4338-be30-77e6efc78e02"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01U03",
+  "set": {
+   "known_text": "我很想能说意大利语"
+  },
+  "expect": {
+   "known_text": "我想能说意大利语",
+   "target_text": "mi piacerebbe riuscire a parlare italiano"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01U03",
+  "slot": "known",
+  "audio_id": "d34b2ed4-e6aa-4e24-a8ff-ef4db4058e5d"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01U04",
+  "set": {
+   "known_text": "我很想记住整个句子"
+  },
+  "expect": {
+   "known_text": "我想记住整个句子",
+   "target_text": "mi piacerebbe ricordare tutta la frase"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01U04",
+  "slot": "known",
+  "audio_id": "141d22f7-aec4-4354-b273-d5d20254fcbb"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L01U05",
+  "set": {
+   "known_text": "我很想现在和你说话"
+  },
+  "expect": {
+   "known_text": "我想现在和你说话",
+   "target_text": "mi piacerebbe parlare con te adesso"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L01U05",
+  "slot": "known",
+  "audio_id": "e9b904a0-4eb5-4321-81c4-6230ab1650e6"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L02U01",
+  "set": {
+   "known_text": "我很想说完以后说话"
+  },
+  "expect": {
+   "known_text": "我想说完以后说话",
+   "target_text": "mi piacerebbe parlare dopo che hai finito"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L02U01",
+  "slot": "known",
+  "audio_id": "13b4a0d1-1423-477e-818e-2ac8d5b8de64"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L02U03",
+  "set": {
+   "known_text": "我很想说完以后记住"
+  },
+  "expect": {
+   "known_text": "我想说完以后记住",
+   "target_text": "mi piacerebbe ricordare dopo che hai finito"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L02U03",
+  "slot": "known",
+  "audio_id": "cc426e17-fb8d-4c03-93bb-dd3619eb15eb"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L02U04",
+  "set": {
+   "known_text": "我很想说完以后说意大利语"
+  },
+  "expect": {
+   "known_text": "我想说完以后说意大利语",
+   "target_text": "mi piacerebbe parlare italiano dopo che hai finito"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L02U04",
+  "slot": "known",
+  "audio_id": "faa88462-a91b-45de-bf52-6b1f149c28ff"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0011L02U06",
+  "set": {
+   "known_text": "我很想在你说完以后能说。"
+  },
+  "expect": {
+   "known_text": "我想在你说完以后能说。",
+   "target_text": "Mi piacerebbe riuscire a parlare dopo che hai finito."
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0011L02U06",
+  "slot": "known",
+  "audio_id": "22f5a347-cbec-483e-8b48-1529352538f0"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0012L01U01",
+  "set": {
+   "known_text": "我不太想猜任何东西"
+  },
+  "expect": {
+   "known_text": "我不想猜任何东西",
+   "target_text": "non mi piacerebbe indovinare qualcosa"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0012L01U01",
+  "slot": "known",
+  "audio_id": "b6256180-2e68-48c1-86f9-d3b2edc45eee"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0012L01U02",
+  "set": {
+   "known_text": "我很想猜点东西今天"
+  },
+  "expect": {
+   "known_text": "我想猜点东西今天",
+   "target_text": "mi piacerebbe indovinare qualcosa oggi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0012L01U02",
+  "slot": "known",
+  "audio_id": "6bc12348-a4fe-42fa-a6d1-59434415aad3"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0012L02U01",
+  "set": {
+   "known_text": "我很想猜会发生什么"
+  },
+  "expect": {
+   "known_text": "我想猜会发生什么",
+   "target_text": "mi piacerebbe indovinare cosa succederà"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0012L02U01",
+  "slot": "known",
+  "audio_id": "620647db-0d08-4144-b310-7c10e80a50d6"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0012L02U03",
+  "set": {
+   "known_text": "我不太想猜会发生什么"
+  },
+  "expect": {
+   "known_text": "我不想猜会发生什么",
+   "target_text": "non mi piacerebbe indovinare cosa succederà"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0012L02U03",
+  "slot": "known",
+  "audio_id": "2112073a-e1e1-4009-ab6c-b57e5b85f523"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0012L03U01",
+  "set": {
+   "known_text": "我很想明天和你说意大利语"
+  },
+  "expect": {
+   "known_text": "我想明天和你说意大利语",
+   "target_text": "mi piacerebbe parlare italiano con te domani"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0012L03U01",
+  "slot": "known",
+  "audio_id": "d95cc988-9ef7-4ad1-a644-8d5e97918a45"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0012L03U02",
+  "set": {
+   "known_text": "我不太想猜明天会发生什么"
+  },
+  "expect": {
+   "known_text": "我不想猜明天会发生什么",
+   "target_text": "non mi piacerebbe indovinare cosa succederà domani"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0012L03U02",
+  "slot": "known",
+  "audio_id": "3febda86-da0a-415b-b69c-7f2c9e8be642"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0012L03U04",
+  "set": {
+   "known_text": "我很想明天能说意大利语"
+  },
+  "expect": {
+   "known_text": "我想明天能说意大利语",
+   "target_text": "mi piacerebbe riuscire a parlare italiano domani"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0012L03U04",
+  "slot": "known",
+  "audio_id": "0b474964-d509-4b81-a57e-ade11f7542d8"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0013L02U05",
+  "set": {
+   "known_text": "我很想今天说得好一点"
+  },
+  "expect": {
+   "known_text": "我想今天说得好一点",
+   "target_text": "mi piacerebbe parlare bene oggi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0013L02U05",
+  "slot": "known",
+  "audio_id": "70876321-3738-4858-9e02-d9f939b4518d"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0014L01U05",
+  "set": {
+   "known_text": "我很想明天整天说意大利语"
+  },
+  "expect": {
+   "known_text": "我想明天整天说意大利语",
+   "target_text": "mi piacerebbe parlare italiano tutto il giorno domani"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0014L01U05",
+  "slot": "known",
+  "audio_id": "88d3234b-bfe2-4e7e-bad5-d4e08a290abc"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0016L02U03",
+  "set": {
+   "known_text": "我很想回来明天"
+  },
+  "expect": {
+   "known_text": "我想回来明天",
+   "target_text": "mi piacerebbe tornare domani"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0016L02U03",
+  "slot": "known",
+  "audio_id": "04a8432b-7c81-435f-9b46-b1d81509e06e"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0016L02U04",
+  "set": {
+   "known_text": "我很想今天回来"
+  },
+  "expect": {
+   "known_text": "我想今天回来",
+   "target_text": "mi piacerebbe tornare oggi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0016L02U04",
+  "slot": "known",
+  "audio_id": "e37fb480-4677-4d39-9231-0ed6bfe1c7fb"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0016L03U03",
+  "set": {
+   "known_text": "我很想和别人一起说意大利语"
+  },
+  "expect": {
+   "known_text": "我想和别人一起说意大利语",
+   "target_text": "mi piacerebbe parlare italiano con tutti gli altri"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0016L03U03",
+  "slot": "known",
+  "audio_id": "d65ea9b5-4fbc-42f1-a50c-507b7881f2f4"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0016L04U03",
+  "set": {
+   "known_text": "我很想以后和你说意大利语"
+  },
+  "expect": {
+   "known_text": "我想以后和你说意大利语",
+   "target_text": "mi piacerebbe parlare italiano con te più tardi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0016L04U03",
+  "slot": "known",
+  "audio_id": "caab9aab-354c-4cdb-a9cb-f2b78c769499"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0017L02U05",
+  "set": {
+   "known_text": "我不太想猜答案"
+  },
+  "expect": {
+   "known_text": "我不想猜答案",
+   "target_text": "non mi piacerebbe indovinare la risposta"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0017L02U05",
+  "slot": "known",
+  "audio_id": "203d9cb6-cce8-40f9-909b-4171ddca03e1"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0018L02U03",
+  "set": {
+   "known_text": "我很想今天见面"
+  },
+  "expect": {
+   "known_text": "我想今天见面",
+   "target_text": "mi piacerebbe incontrarci oggi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0018L02U03",
+  "slot": "known",
+  "audio_id": "2ff0945b-d113-4241-8fd9-fc8c056b5c84"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0018L02U04",
+  "set": {
+   "known_text": "我很想和你见面"
+  },
+  "expect": {
+   "known_text": "我想和你见面",
+   "target_text": "mi piacerebbe incontrarci con te"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0018L02U04",
+  "slot": "known",
+  "audio_id": "5045db6e-2ead-42a0-8055-96b8a1365b16"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0018L03U02",
+  "set": {
+   "known_text": "我很想今天晚上六点和你说意大利语"
+  },
+  "expect": {
+   "known_text": "我想今天晚上六点和你说意大利语",
+   "target_text": "mi piacerebbe parlare italiano con te alle sei di questa sera"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0018L03U02",
+  "slot": "known",
+  "audio_id": "8c3348bc-72e3-48ac-bfb6-62207b3c667e"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0018L03U05",
+  "set": {
+   "known_text": "我很想今天晚上六点学点东西"
+  },
+  "expect": {
+   "known_text": "我想今天晚上六点学点东西",
+   "target_text": "mi piacerebbe imparare qualcosa alle sei di questa sera"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0018L03U05",
+  "slot": "known",
+  "audio_id": "9d91c6af-56b2-4f79-a2a8-71a2ea3fd601"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0019L01U05",
+  "set": {
+   "known_text": "但是我很想和你见面"
+  },
+  "expect": {
+   "known_text": "但是我想和你见面",
+   "target_text": "ma mi piacerebbe incontrarci con te"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0019L01U05",
+  "slot": "known",
+  "audio_id": "03659fe2-cd1c-43b6-bb0b-56565abf8438"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0022L04U05",
+  "set": {
+   "known_text": "我很想和说意大利语的人说话"
+  },
+  "expect": {
+   "known_text": "我想和说意大利语的人说话",
+   "target_text": "mi piacerebbe parlare con persone che parlano italiano"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0022L04U05",
+  "slot": "known",
+  "audio_id": "0cb659f5-542a-49e9-a0ad-48876c818e13"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0034L02U07",
+  "set": {
+   "known_text": "我很想在你想的时候和你说话"
+  },
+  "expect": {
+   "known_text": "我想在你想的时候和你说话",
+   "target_text": "mi piacerebbe parlare con te quando vuoi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0034L02U07",
+  "slot": "known",
+  "audio_id": "480309bb-e649-4202-83ee-6e95b12e6246"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0037L02U03",
+  "set": {
+   "known_text": "我很想多想想它。"
+  },
+  "expect": {
+   "known_text": "我想多想想它。",
+   "target_text": "mi piacerebbe pensarci di più"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0037L02U03",
+  "slot": "known",
+  "audio_id": "18ff4188-bb04-40ef-83f6-d2d3945937a1"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0037L03U05",
+  "set": {
+   "known_text": "我很想多仔细学。"
+  },
+  "expect": {
+   "known_text": "我想多仔细学。",
+   "target_text": "mi piacerebbe imparare attentamente di più"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0037L03U05",
+  "slot": "known",
+  "audio_id": "905a1a8a-da2b-40e1-8bcf-76b61fc9c7c6"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0053L01U04",
+  "set": {
+   "known_text": "我很想读他的故事"
+  },
+  "expect": {
+   "known_text": "我想读他的故事",
+   "target_text": "mi piacerebbe leggere la sua storia"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0053L01U04",
+  "slot": "known",
+  "audio_id": "9768637e-5b66-44dc-9039-0691b887e4d9"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0092L01U01",
+  "set": {
+   "known_text": "我很想继续做。"
+  },
+  "expect": {
+   "known_text": "我想继续做。",
+   "target_text": "mi piacerebbe continuare a fare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0092L01U01",
+  "slot": "known",
+  "audio_id": "4bd6ab14-416b-4fc5-b28c-e53f75735051"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0092L01U02",
+  "set": {
+   "known_text": "我很想继续说。"
+  },
+  "expect": {
+   "known_text": "我想继续说。",
+   "target_text": "mi piacerebbe continuare a parlare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0092L01U02",
+  "slot": "known",
+  "audio_id": "0dcabd4c-811e-4582-93a5-edafe6c1d77c"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0092L01U03",
+  "set": {
+   "known_text": "我很想继续学。"
+  },
+  "expect": {
+   "known_text": "我想继续学。",
+   "target_text": "mi piacerebbe continuare a imparare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0092L01U03",
+  "slot": "known",
+  "audio_id": "ce8519cd-fd0e-4fdc-999d-96979bd78450"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0092L02U01",
+  "set": {
+   "known_text": "我很想继续做这个。"
+  },
+  "expect": {
+   "known_text": "我想继续做这个。",
+   "target_text": "mi piacerebbe continuare a farlo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0092L02U01",
+  "slot": "known",
+  "audio_id": "2017988a-da0e-4ac0-8897-dc4724f6be9c"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0092L03U01",
+  "set": {
+   "known_text": "我很想继续做这个一会儿。"
+  },
+  "expect": {
+   "known_text": "我想继续做这个一会儿。",
+   "target_text": "mi piacerebbe continuare a farlo per un po'"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0092L03U01",
+  "slot": "known",
+  "audio_id": "ac037d2f-63f4-4f39-b2b4-c3b41d521410"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0103L02U05",
+  "set": {
+   "known_text": "我很想在意大利语里理解更多词"
+  },
+  "expect": {
+   "known_text": "我想在意大利语里理解更多词",
+   "target_text": "mi piacerebbe capire molte più parole in italiano"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0103L02U05",
+  "slot": "known",
+  "audio_id": "b90afc34-0c9c-4f65-bea4-da19c794cfed"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0110L02U01",
+  "set": {
+   "known_text": "我很想做完后说话。"
+  },
+  "expect": {
+   "known_text": "我想做完后说话。",
+   "target_text": "mi piacerebbe parlare dopo che finiamo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0110L02U01",
+  "slot": "known",
+  "audio_id": "214c1a8f-a3af-4eae-8975-64f443b38941"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0110L03U02",
+  "set": {
+   "known_text": "做完以后我很想放松。"
+  },
+  "expect": {
+   "known_text": "做完以后我想放松。",
+   "target_text": "dopo che finiamo mi piacerebbe rilassarmi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0110L03U02",
+  "slot": "known",
+  "audio_id": "bd7f0667-3edc-4780-aa7d-99839c0264a1"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0110L03U06",
+  "set": {
+   "known_text": "我们是朋友，做完以后我很想放松。"
+  },
+  "expect": {
+   "known_text": "我们是朋友，做完以后我想放松。",
+   "target_text": "Siamo amici, e dopo che finiamo mi piacerebbe rilassarmi."
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0110L03U06",
+  "slot": "known",
+  "audio_id": "66439853-ea83-4511-88f1-b75852c8f764"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0111L05U04",
+  "set": {
+   "known_text": "我很想更多了解大脑"
+  },
+  "expect": {
+   "known_text": "我想更多了解大脑",
+   "target_text": "mi piacerebbe imparare di più sul cervello"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0111L05U04",
+  "slot": "known",
+  "audio_id": "b29263e9-c909-49cc-878c-9d47a5455dee"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0125L02U06",
+  "set": {
+   "known_text": "我很想听听你的主意"
+  },
+  "expect": {
+   "known_text": "我想听听你的主意",
+   "target_text": "mi piacerebbe sentire la tua idea"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0125L02U06",
+  "slot": "known",
+  "audio_id": "e53744af-48cc-4d83-94cb-edbd919beeb8"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0170L02U01",
+  "set": {
+   "known_text": "我很想让你告诉我你需要什么。"
+  },
+  "expect": {
+   "known_text": "我想让你告诉我你需要什么。",
+   "target_text": "mi piacerebbe che tu mi dicessi di cosa hai bisogno"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0170L02U01",
+  "slot": "known",
+  "audio_id": "9c038c2d-6e1b-4628-983f-008ae3d64c38"
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 11,
+  "set": {
+   "known_text": "我很想在你说完以后能说。"
+  },
+  "expect": {
+   "known_text": "我想在你说完以后能说。"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "seed",
+  "seed_number": 11,
+  "slot": "known",
+  "audio_id": "22f5a347-cbec-483e-8b48-1529352538f0"
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 12,
+  "set": {
+   "known_text": "我不太想猜明天会发生什么。"
+  },
+  "expect": {
+   "known_text": "我不想猜明天会发生什么。"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "seed",
+  "seed_number": 12,
+  "slot": "known",
+  "audio_id": "3febda86-da0a-415b-b69c-7f2c9e8be642"
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 92,
+  "set": {
+   "known_text": "我很想继续做这个一会儿。"
+  },
+  "expect": {
+   "known_text": "我想继续做这个一会儿。"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "seed",
+  "seed_number": 92,
+  "slot": "known",
+  "audio_id": "ac037d2f-63f4-4f39-b2b4-c3b41d521410"
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 110,
+  "set": {
+   "known_text": "我们是朋友，做完以后我很想放松。"
+  },
+  "expect": {
+   "known_text": "我们是朋友，做完以后我想放松。"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "seed",
+  "seed_number": 110,
+  "slot": "known",
+  "audio_id": "66439853-ea83-4511-88f1-b75852c8f764"
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 170,
+  "set": {
+   "known_text": "我很想让你告诉我你需要什么。"
+  },
+  "expect": {
+   "known_text": "我想让你告诉我你需要什么。"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "seed",
+  "seed_number": 170,
+  "slot": "known",
+  "audio_id": "9c038c2d-6e1b-4628-983f-008ae3d64c38"
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 180,
+  "set": {
+   "known_text": "我很想看一会儿我的书。"
+  },
+  "expect": {
+   "known_text": "我想看一会儿我的书。"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "seed",
+  "seed_number": 180,
+  "slot": "known",
+  "audio_id": "95bc0d0e-72ff-41ff-9c0e-d4726c9773e0"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0030L01U02",
+  "set": {
+   "known_text": "我本来想问你更多。"
+  },
+  "expect": {
+   "known_text": "我想问你更多。",
+   "target_text": "volevo chiederti qualcosa di più"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0030L01U02",
+  "slot": "known",
+  "audio_id": "96465579-22e9-4554-be30-2b8bb8d9f7d5"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0057L03B02",
+  "set": {
+   "known_text": "所说的我本来想说的"
+  },
+  "expect": {
+   "known_text": "所说的我想说的",
+   "target_text": "quello che volevo dire"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0057L03B02",
+  "slot": "known",
+  "audio_id": "5cc2c1f9-5b6d-4afb-8e32-b0b1ce566a0a"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0057L03B03",
+  "set": {
+   "known_text": "在乎知道我本来想说的"
+  },
+  "expect": {
+   "known_text": "在乎知道我想说的",
+   "target_text": "mi importa di sapere quello che volevo dire"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0057L03B03",
+  "slot": "known",
+  "audio_id": "da1f1360-4508-4822-a054-10119607fe3c"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0057L03U02",
+  "set": {
+   "known_text": "我不记得我本来想说的。"
+  },
+  "expect": {
+   "known_text": "我不记得我想说的。",
+   "target_text": "non ricordo quello che volevo dire"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0057L03U02",
+  "slot": "known",
+  "audio_id": "39eb64e4-8e9d-4fa1-ba11-da73853a6b73"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0071L03U05",
+  "set": {
+   "known_text": "我本来想让他听到真相。"
+  },
+  "expect": {
+   "known_text": "我想让他听到真相。",
+   "target_text": "volevo che lui sentisse la verità"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0071L03U05",
+  "slot": "known",
+  "audio_id": "67a1ec38-d481-47f4-88e0-d9c3766b4c76"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0127L01U01",
+  "set": {
+   "known_text": "那不是我本来想见你的原因，我有别的理由。"
+  },
+  "expect": {
+   "known_text": "那不是我想见你的原因，我有别的理由。",
+   "target_text": "non è per questo che volevo vederti, è per qualcos'altro"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0127L01U01",
+  "slot": "known",
+  "audio_id": "b659078d-aa68-4719-b8d6-53f4bcfafa95"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0139L01U01",
+  "set": {
+   "known_text": "对不起，这不是我本来想要的。"
+  },
+  "expect": {
+   "known_text": "对不起，这不是我想要的。",
+   "target_text": "mi dispiace perché non è quello che volevo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0139L01U01",
+  "slot": "known",
+  "audio_id": "5501eb35-846d-4899-b873-7dfec87b4092"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0204L01B03",
+  "set": {
+   "known_text": "我本来想让她帮助你。"
+  },
+  "expect": {
+   "known_text": "我想让她帮助你。",
+   "target_text": "volevo che lei ti aiutasse"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0204L01B03",
+  "slot": "known",
+  "audio_id": "b78bdc19-4db7-45be-b08b-d11d4873c3af"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0204L01U05",
+  "set": {
+   "known_text": "我本来想让她帮助，我想继续。"
+  },
+  "expect": {
+   "known_text": "我想让她帮助，我想继续。",
+   "target_text": "volevo che lei ti aiutasse e voglio continuare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0204L01U05",
+  "slot": "known",
+  "audio_id": "587be825-b448-4d6d-8917-c1bf69786b8c"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0204L02U01",
+  "set": {
+   "known_text": "我本来想让她帮你处理安排。"
+  },
+  "expect": {
+   "known_text": "我想让她帮你处理安排。",
+   "target_text": "volevo che lei ti aiutasse a gestire le cose"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0204L02U01",
+  "slot": "known",
+  "audio_id": "e945bcad-240e-4844-b943-8a47b41a4a6b"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0045L01U03",
+  "set": {
+   "known_text": "我想要知道怎么多学。"
+  },
+  "expect": {
+   "known_text": "我想知道怎么多学。",
+   "target_text": "voglio sapere come imparare di più"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0045L01U03",
+  "slot": "known",
+  "audio_id": "83dae423-bdf4-4a6b-93b8-c077550b4d5d"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0057L02U04",
+  "set": {
+   "known_text": "我想要知道我想说的。"
+  },
+  "expect": {
+   "known_text": "我想知道我想说的。",
+   "target_text": "voglio sapere quello che voglio dire"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0057L02U04",
+  "slot": "known",
+  "audio_id": "fb455d47-4448-4d36-b66f-772318e95a37"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0057L03U03",
+  "set": {
+   "known_text": "我想要知道我本来想说的。"
+  },
+  "expect": {
+   "known_text": "我想知道我想说的。",
+   "target_text": "voglio sapere quello che volevo dire"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0057L03U03",
+  "slot": "known",
+  "audio_id": "6eec983a-a4e4-4e1b-8b76-d780d8c366b3"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0058L02U04",
+  "set": {
+   "known_text": "我想要知道够多词。"
+  },
+  "expect": {
+   "known_text": "我想知道够多词。",
+   "target_text": "voglio sapere abbastanza parole"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0058L02U04",
+  "slot": "known",
+  "audio_id": "2b3ff45b-dea5-4d69-8d90-d155ba047278"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0070L02U05",
+  "set": {
+   "known_text": "我想要知道在哪里。"
+  },
+  "expect": {
+   "known_text": "我想知道在哪里。",
+   "target_text": "voglio sapere dove"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0070L02U05",
+  "slot": "known",
+  "audio_id": "ab6a04bc-d2ed-49e6-ab4e-dc0cc4df23bd"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0071L02U01",
+  "set": {
+   "known_text": "我想要知道真相。"
+  },
+  "expect": {
+   "known_text": "我想知道真相。",
+   "target_text": "voglio sapere la verità"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0071L02U01",
+  "slot": "known",
+  "audio_id": "c4019026-2e58-4d48-ac46-d86681045650"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0080L02U03",
+  "set": {
+   "known_text": "我想要知道我什么时候准备好。"
+  },
+  "expect": {
+   "known_text": "我想知道我什么时候准备好。",
+   "target_text": "voglio sapere quando sarò pronto"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0080L02U03",
+  "slot": "known",
+  "audio_id": "c4b9b0ce-e2d5-4e8a-a3ff-7efd9e90a842"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0107L03U03",
+  "set": {
+   "known_text": "我想要知道你在做什么。"
+  },
+  "expect": {
+   "known_text": "我想知道你在做什么。",
+   "target_text": "voglio sapere cosa stavi facendo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0107L03U03",
+  "slot": "known",
+  "audio_id": "0d0674d8-ec4d-4f98-bbed-ea6303fc063a"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0110L02U03",
+  "set": {
+   "known_text": "我想要知道什么时候做完。"
+  },
+  "expect": {
+   "known_text": "我想知道什么时候做完。",
+   "target_text": "voglio sapere quando finiamo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0110L02U03",
+  "slot": "known",
+  "audio_id": "7e9f2276-6b02-422c-8538-b157d4ebf0ed"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0122L02B04",
+  "set": {
+   "known_text": "我想要知道这正在进展如何。"
+  },
+  "expect": {
+   "known_text": "我想知道这正在进展如何。",
+   "target_text": "voglio sapere come sta andando"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0122L02B04",
+  "slot": "known",
+  "audio_id": "7c6a5f48-850b-4fdd-afec-cfd843ae644e"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0150L01U02",
+  "set": {
+   "known_text": "我想要知道你叫什么名字"
+  },
+  "expect": {
+   "known_text": "我想知道你叫什么名字",
+   "target_text": "voglio sapere come ti chiami"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0150L01U02",
+  "slot": "known",
+  "audio_id": "a7785e8e-b8ed-4c4f-8bba-ea6a0f0ecda2"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0151L01U05",
+  "set": {
+   "known_text": "我想要知道我希望的事。"
+  },
+  "expect": {
+   "known_text": "我想知道我希望的事。",
+   "target_text": "voglio sapere quello che speravo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0151L01U05",
+  "slot": "known",
+  "audio_id": "298e9630-bce3-4fe3-90ba-3bcb6e5b74a8"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0293L01U02",
+  "set": {
+   "known_text": "我想要知道他要在哪里见我。"
+  },
+  "expect": {
+   "known_text": "我想知道他要在哪里见我。",
+   "target_text": "voglio sapere dove si incontrerà con me"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0293L01U02",
+  "slot": "known",
+  "audio_id": "f143b906-e204-4182-b3fe-f2fb78ed5cd9"
+ }
+]

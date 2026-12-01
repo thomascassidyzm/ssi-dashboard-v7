@@ -1,0 +1,605 @@
+[
+ {
+  "op": "lego.update",
+  "lego_id": "S0160L01",
+  "set": {
+   "known_text": "这个词",
+   "target_text": "questa parola"
+  },
+  "expect": {
+   "known_text": "汉语。",
+   "target_text": "cinese"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0160L01",
+  "slot": "known",
+  "audio_id": "91433e86-aaa5-4baa-9c6f-fbfd0a65bfb8"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0160L01",
+  "slot": "target1",
+  "audio_id": "636a7f50-3ae3-4a3a-9180-3eb421830341"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0160L01",
+  "slot": "target2",
+  "audio_id": "4fc097b7-8848-4080-87ab-68170fcd13fe"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L01B01",
+  "expect": {
+   "known_text": "用汉语。",
+   "target_text": "in cinese"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L01B02",
+  "expect": {
+   "known_text": "汉语很好。",
+   "target_text": "il cinese è molto bene"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L01B03",
+  "expect": {
+   "known_text": "我想学汉语。",
+   "target_text": "voglio imparare il cinese"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0160L01B04",
+   "seed_number": 160,
+   "lego_index": 1,
+   "position": 9,
+   "known_text": "这个词",
+   "target_text": "questa parola",
+   "phrase_role": "build",
+   "word_count": 13,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "echo of S0160L01 after its rows went"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "91433e86-aaa5-4baa-9c6f-fbfd0a65bfb8",
+   "target1_audio_id": "636a7f50-3ae3-4a3a-9180-3eb421830341",
+   "target2_audio_id": "4fc097b7-8848-4080-87ab-68170fcd13fe"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0147L03",
+  "set": {
+   "known_text": "对我很好",
+   "target_text": "è stata molto gentile"
+  },
+  "expect": {
+   "known_text": "我以前是",
+   "target_text": "ero"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0147L03",
+  "slot": "known",
+  "audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0147L03",
+  "slot": "target1",
+  "audio_id": "782af200-6b77-4155-a35f-3b50c082dd4a"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0147L03",
+  "slot": "target2",
+  "audio_id": "d9b8758c-1c16-42c0-ab45-89a99adc6c7b"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0147L03B01",
+  "set": {
+   "known_text": "对我很好",
+   "target_text": "è stata molto gentile"
+  },
+  "expect": {
+   "known_text": "我以前是。",
+   "target_text": "ero"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0147L03B01",
+  "slot": "known",
+  "audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0147L03B01",
+  "slot": "target1",
+  "audio_id": "782af200-6b77-4155-a35f-3b50c082dd4a"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0147L03B01",
+  "slot": "target2",
+  "audio_id": "d9b8758c-1c16-42c0-ab45-89a99adc6c7b"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0147L03B03",
+  "expect": {
+   "known_text": "我以前很紧张。",
+   "target_text": "ero molto nervoso"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0147L03U02",
+  "expect": {
+   "known_text": "我以前很紧张，但现在好多了。",
+   "target_text": "ero molto nervoso ma ora sta andando molto bene"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0147L03U04",
+  "expect": {
+   "known_text": "我以前很紧张，她看到了。",
+   "target_text": "ero molto nervoso e ha visto"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0182L01",
+  "set": {
+   "known_text": "我的钥匙",
+   "target_text": "le mie chiavi"
+  },
+  "expect": {
+   "known_text": "我的东西",
+   "target_text": "le mie cose"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0182L01",
+  "slot": "known",
+  "audio_id": "9e3556e9-f129-427f-b263-6e5e45263281"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0182L01",
+  "slot": "target1",
+  "audio_id": "c62e339e-41ce-4cd4-b807-b16245f50e39"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0182L01",
+  "slot": "target2",
+  "audio_id": "b50ef030-bf30-458e-b177-cb4709f3bc15"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0182L01B01",
+  "set": {
+   "known_text": "我的钥匙",
+   "target_text": "le mie chiavi"
+  },
+  "expect": {
+   "known_text": "我的东西。",
+   "target_text": "le mie cose"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0182L01B01",
+  "slot": "known",
+  "audio_id": "9e3556e9-f129-427f-b263-6e5e45263281"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0182L01B01",
+  "slot": "target1",
+  "audio_id": "c62e339e-41ce-4cd4-b807-b16245f50e39"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0182L01B01",
+  "slot": "target2",
+  "audio_id": "b50ef030-bf30-458e-b177-cb4709f3bc15"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0182L01U04",
+  "expect": {
+   "known_text": "我的东西，这很重要。",
+   "target_text": "le mie cose e questo è molto importante"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0183L01",
+  "set": {
+   "known_text": "我恐怕",
+   "target_text": "mi dispiace"
+  },
+  "expect": {
+   "known_text": "我担心",
+   "target_text": "temo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0183L01",
+  "slot": "known",
+  "audio_id": "cae73018-afd7-4c24-abd2-77500776d41d"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0183L01",
+  "slot": "target1",
+  "audio_id": "e17a8aed-0dcd-420f-b074-ac87fe119620"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0183L01",
+  "slot": "target2",
+  "audio_id": "2b3ea9c4-4988-4a05-b0c2-302e76f0dbb5"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0183L01B01",
+  "set": {
+   "known_text": "我恐怕",
+   "target_text": "mi dispiace"
+  },
+  "expect": {
+   "known_text": "我担心。",
+   "target_text": "temo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0183L01B01",
+  "slot": "known",
+  "audio_id": "cae73018-afd7-4c24-abd2-77500776d41d"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0183L01B01",
+  "slot": "target1",
+  "audio_id": "e17a8aed-0dcd-420f-b074-ac87fe119620"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0183L01B01",
+  "slot": "target2",
+  "audio_id": "2b3ea9c4-4988-4a05-b0c2-302e76f0dbb5"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L01B02",
+  "expect": {
+   "known_text": "我担心这个。",
+   "target_text": "temo questo"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L01B03",
+  "expect": {
+   "known_text": "我担心不行。",
+   "target_text": "temo di non riuscire"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L01U01",
+  "expect": {
+   "known_text": "我担心，这很难。",
+   "target_text": "temo e questo è molto difficile"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L01U04",
+  "expect": {
+   "known_text": "我担心，我认为可以。",
+   "target_text": "temo ma penso che sia possibile"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L01U05",
+  "expect": {
+   "known_text": "我担心，我想继续学习。",
+   "target_text": "temo ma voglio continuare a imparare"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0183L02",
+  "set": {
+   "known_text": "没看到",
+   "target_text": "non le ho viste",
+   "type": "A",
+   "components": null
+  },
+  "expect": {
+   "known_text": "看到她们了",
+   "target_text": "averle viste"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0183L02",
+  "slot": "known",
+  "audio_id": "257cad8c-9157-4e66-ac0c-25a0a07a3bfe"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0183L02",
+  "slot": "target1",
+  "audio_id": "71f65337-053d-4f86-a3d6-0048b52e2c4a"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0183L02",
+  "slot": "target2",
+  "audio_id": "ec01835c-e90d-45f6-9b8e-3277c8511b8d"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L02C01",
+  "expect": {
+   "known_text": "看到她们",
+   "target_text": "averle"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L02C02",
+  "expect": {
+   "known_text": "了",
+   "target_text": "viste"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0183L02B01",
+  "set": {
+   "known_text": "没看到",
+   "target_text": "non le ho viste"
+  },
+  "expect": {
+   "known_text": "看到她们了",
+   "target_text": "averle viste"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0183L02B01",
+  "slot": "known",
+  "audio_id": "257cad8c-9157-4e66-ac0c-25a0a07a3bfe"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0183L02B01",
+  "slot": "target1",
+  "audio_id": "71f65337-053d-4f86-a3d6-0048b52e2c4a"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0183L02B01",
+  "slot": "target2",
+  "audio_id": "ec01835c-e90d-45f6-9b8e-3277c8511b8d"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L02B02",
+  "expect": {
+   "known_text": "没有看到她们。",
+   "target_text": "non averle viste"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L02B03",
+  "expect": {
+   "known_text": "我没有看到她们。",
+   "target_text": "temo di non averle viste"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L02U01",
+  "expect": {
+   "known_text": "没有，我恐怕没看到。",
+   "target_text": "no, temo di non averle viste"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L02U02",
+  "expect": {
+   "known_text": "没有看到她们，这很难。",
+   "target_text": "non averle viste e questo è molto difficile"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0183L02U05",
+  "expect": {
+   "known_text": "我担心没有看到她们，我想继续。",
+   "target_text": "temo di non averle viste e voglio continuare"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0201L01",
+  "set": {
+   "known_text": "会发生什么",
+   "target_text": "cosa sarebbe successo"
+  },
+  "expect": {
+   "known_text": "发生",
+   "target_text": "succederà"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0201L01",
+  "slot": "known",
+  "audio_id": "cb06900e-4cc1-4678-9dfe-7b271dbccc57"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0201L01",
+  "slot": "target1",
+  "audio_id": "13c056fa-2cd9-4355-b2a5-be2844a5d486"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0201L01",
+  "slot": "target2",
+  "audio_id": "95affee3-3e32-4f52-9875-2c683fb5e095"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0201L01B01",
+  "expect": {
+   "known_text": "会发生。",
+   "target_text": "succederà"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0201L01B02",
+  "expect": {
+   "known_text": "那会发生。",
+   "target_text": "questo succederà"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0201L01B03",
+  "expect": {
+   "known_text": "那会发生，很快。",
+   "target_text": "succederà presto"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0201L01U01",
+  "expect": {
+   "known_text": "我们想知道会发生什么。",
+   "target_text": "vogliamo sapere cosa succederà"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0201L01B04",
+   "seed_number": 201,
+   "lego_index": 1,
+   "position": 9,
+   "known_text": "会发生什么",
+   "target_text": "cosa sarebbe successo",
+   "phrase_role": "build",
+   "word_count": 21,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "echo of S0201L01 after its rows went"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "cb06900e-4cc1-4678-9dfe-7b271dbccc57",
+   "target1_audio_id": "13c056fa-2cd9-4355-b2a5-be2844a5d486",
+   "target2_audio_id": "95affee3-3e32-4f52-9875-2c683fb5e095"
+  }
+ },
+ {
+  "op": "seed.update",
+  "seed_number": 34,
+  "set": {
+   "known_text": "当有其他人的时候，他不想安静。"
+  },
+  "expect": {
+   "known_text": "我觉得我知道你的意思。"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "seed",
+  "seed_number": 34,
+  "slot": "known",
+  "audio_id": "3408dfcf-bbd9-49bf-90f2-e6cfc25099d9"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0034L03U01",
+  "set": {
+   "known_text": "当有其他人的时候，他不想安静。"
+  },
+  "expect": {
+   "known_text": "他不想安静，当有其他人的时候。",
+   "target_text": "non vuole stare zitto quando ci sono altre persone"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0034L03U01",
+  "slot": "known",
+  "audio_id": "3408dfcf-bbd9-49bf-90f2-e6cfc25099d9"
+ }
+]

@@ -180,57 +180,6 @@
   "audio_id": "@AUDIO:target2:io debba andare"
  },
  {
-  "op": "lego.update",
-  "lego_id": "S0180L01",
-  "set": {
-   "known_text": "看我的书",
-   "target_text": "leggere il mio libro"
-  },
-  "expect": {
-   "known_text": "我想",
-   "target_text": "vorrei"
-  }
- },
- {
-  "op": "audio.link",
-  "target": "lego",
-  "lego_id": "S0180L01",
-  "slot": "known",
-  "audio_id": "@AUDIO:known:看我的书"
- },
- {
-  "op": "audio.link",
-  "target": "lego",
-  "lego_id": "S0180L01",
-  "slot": "target1",
-  "audio_id": "@AUDIO:target1:leggere il mio libro"
- },
- {
-  "op": "audio.link",
-  "target": "lego",
-  "lego_id": "S0180L01",
-  "slot": "target2",
-  "audio_id": "@AUDIO:target2:leggere il mio libro"
- },
- {
-  "op": "phrase.delete",
-  "phrase_id": "ita_for_zho:S0180L01B02",
-  "expect": {
-   "known_text": "我想继续。",
-   "target_text": "vorrei continuare"
-  },
-  "_why": "F1a vorrei is in no seed (K15)"
- },
- {
-  "op": "phrase.delete",
-  "phrase_id": "ita_for_zho:S0180L01B03",
-  "expect": {
-   "known_text": "我想学习意大利语。",
-   "target_text": "vorrei imparare l'italiano"
-  },
-  "_why": "F1a vorrei is in no seed (K15)"
- },
- {
   "op": "phrase.delete",
   "phrase_id": "ita_for_zho:S0180L01U02",
   "expect": {
@@ -274,33 +223,6 @@
    "target_text": "vorrei sapere dove si incontrerà con me"
   },
   "_why": "F1a vorrei is in no seed (K15)"
- },
- {
-  "op": "phrase.insert",
-  "row": {
-   "id": "ita_for_zho:S0180L01B04",
-   "seed_number": 180,
-   "lego_index": 1,
-   "position": 9,
-   "known_text": "看我的书",
-   "target_text": "leggere il mio libro",
-   "phrase_role": "build",
-   "word_count": 20,
-   "lego_count": 1,
-   "metadata": {
-    "format": "build_use",
-    "source": "cs-219-ita-for-zho-fix",
-    "why": "F1a echo: S0180L01 lost every vorrei row"
-   },
-   "status": "draft",
-   "connected_lego_ids": [],
-   "lego_position": "middle",
-   "introduce": false,
-   "known_audio_id": "@AUDIO:known:看我的书",
-   "target1_audio_id": "@AUDIO:target1:leggere il mio libro",
-   "target2_audio_id": "@AUDIO:target2:leggere il mio libro"
-  },
-  "_why": "F1a echo: S0180L01 lost every vorrei row"
  },
  {
   "op": "lego.update",

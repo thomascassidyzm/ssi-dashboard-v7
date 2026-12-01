@@ -183,10 +183,17 @@ lego_update(1, 'S0025L03', '我要走', 'io debba andare', '要走', 'debba anda
             extra={'components': [{'known': '我', 'target': 'io'}, {'known': '要', 'target': 'debba', 'introduce': False}, {'known': '走', 'target': 'andare'}]})
 phrase_text_update(1, 'S0025L03B01', '我要走', 'io debba andare', '要走', 'debba andare', audio_from_lego=('我要走', 'io debba andare'))
 
-lego_update(1, 'S0180L01', '看我的书', 'leggere il mio libro', '我想', 'vorrei')
+# HELD at apply (cs #219): the render door could not make "leggere il mio libro" (GENDER_PREP_MISSING, 4 tries), so the
+# S0180L01 re-cut waits; its two non-filler vorrei rows B02/B03 stay so the LEGO is not emptied. Set HOLD_S0180L01=False to finish.
+HOLD_S0180L01 = os.environ.get('HOLD_S0180L01', '1') == '1'
+if HOLD_S0180L01:
+    hold(1, 'S0180L01', 'render door could not make "leggere il mio libro" (GENDER_PREP_MISSING, expansion model failed, 4 tries): re-cut, B02/B03 deletes and seed 180 sentence row wait for a later run')
+else:
+    lego_update(1, 'S0180L01', '看我的书', 'leggere il mio libro', '我想', 'vorrei')
 for s in [s for s in sorted(P) if ' vorrei ' in norm_it(P[s]['target_text'])]:
+    if HOLD_S0180L01 and s in ('S0180L01B02', 'S0180L01B03'): continue
     phrase_delete(1, s, 'F1a vorrei is in no seed (K15)')
-ensure_not_empty(1, 'S0180L01', 'F1a echo: S0180L01 lost every vorrei row')
+if not HOLD_S0180L01: ensure_not_empty(1, 'S0180L01', 'F1a echo: S0180L01 lost every vorrei row')
 
 lego_update(1, 'S0295L02', '没说我想', 'non ho detto che volevo', '我想要', 'volevo')
 phrase_text_update(1, 'S0295L02B01', '没说我想', 'non ho detto che volevo', '我想要', 'volevo', audio_from_lego=('没说我想', 'non ho detto che volevo'))

@@ -1,7 +1,29 @@
 {
- "holds": [],
+ "holds": [
+  {
+   "family": 1,
+   "item": "S0180L01",
+   "why": "render door could not make \"leggere il mio libro\" (GENDER_PREP_MISSING, expansion model failed, 4 tries): re-cut, B02/B03 deletes and seed 180 sentence row wait for a later run",
+   "live": null,
+   "expected": null
+  },
+  {
+   "family": 5,
+   "item": "seed 180",
+   "why": "no new LEGO of the seed has its target inside the sentence",
+   "live": [
+    [
+     "S0180L01",
+     [
+      "我想",
+      "vorrei"
+     ]
+    ]
+   ],
+   "expected": null
+  }
+ ],
  "notes": [
-  "S0180L01: every row was deleted, so an echo BUILD row 看我的书 = leggere il mio libro was added on the LEGO's own clips (P10 floor)",
   "S0119L01: every row was deleted, so an echo BUILD row 你走之前 = prima che tu vada was added on the LEGO's own clips (P10 floor)",
   "S0143L02: every row was deleted, so an echo BUILD row 我们说的 = di cui stavamo parlando was added on the LEGO's own clips (P10 floor)",
   "S0160L01: every row was deleted, so an echo BUILD row 这个词 = questa parola was added on the LEGO's own clips (P10 floor)",
@@ -92,16 +114,6 @@
    "home_lego": [
     "那里",
     "lì"
-   ],
-   "why": "P26 seed's own last new LEGO it contains"
-  },
-  {
-   "seed": 180,
-   "row": "S0180L01U06",
-   "home": "S0180L01",
-   "home_lego": [
-    "看我的书",
-    "leggere il mio libro"
    ],
    "why": "P26 seed's own last new LEGO it contains"
   },
@@ -463,10 +475,10 @@
  ],
  "counts": {
   "f1": {
-   "audio.link": 95,
-   "lego.update": 5,
-   "phrase.delete": 12,
-   "phrase.insert": 4,
+   "audio.link": 92,
+   "lego.update": 4,
+   "phrase.delete": 10,
+   "phrase.insert": 3,
    "phrase.update": 74,
    "seed.update": 6
   },
@@ -489,7 +501,7 @@
    "seed.update": 1
   },
   "f5": {
-   "phrase.insert": 39
+   "phrase.insert": 38
   }
  }
 }

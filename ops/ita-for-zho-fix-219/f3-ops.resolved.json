@@ -1,0 +1,1084 @@
+[
+ {
+  "op": "lego.update",
+  "lego_id": "S0001L03",
+  "set": {
+   "known_text": "意大利语"
+  },
+  "expect": {
+   "known_text": "中文",
+   "target_text": "italiano"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0001L03",
+  "slot": "known",
+  "audio_id": "5d827c7b-30c7-4dcc-b851-6f21e6b1747b"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0033L02",
+  "set": {
+   "known_text": "学意大利语",
+   "target_text": "imparando l'italiano"
+  },
+  "expect": {
+   "known_text": "意大利语",
+   "target_text": "l'italiano"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0033L02",
+  "slot": "known",
+  "audio_id": "66fbaf29-2e41-474a-a0ba-af73a5a637cb"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0033L02",
+  "slot": "target1",
+  "audio_id": "8cbd22a1-521e-4199-8940-b0620d4b09b2"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0033L02",
+  "slot": "target2",
+  "audio_id": "1343d148-6f76-4acf-abad-cec02ba6d21f"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0033L02B03",
+  "expect": {
+   "known_text": "要学意大利语",
+   "target_text": "imparare l'italiano"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0033L02U03",
+  "expect": {
+   "known_text": "我想多学意大利语。",
+   "target_text": "voglio imparare l'italiano di più"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0033L02U04",
+  "expect": {
+   "known_text": "我期待说意大利语。",
+   "target_text": "non vedo l'ora di parlare l'italiano"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0156L01",
+  "set": {
+   "known_text": "去饭店",
+   "target_text": "andare al ristorante"
+  },
+  "expect": {
+   "known_text": "去",
+   "target_text": "ristorante"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0156L01",
+  "slot": "known",
+  "audio_id": "97f54d13-bd99-455a-bd8a-37894c138f1e"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0156L01",
+  "slot": "target1",
+  "audio_id": "9733a63f-81e2-4779-b297-95da466de692"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0156L01",
+  "slot": "target2",
+  "audio_id": "7a036442-d898-44b9-a5a7-d2e3d834310e"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0263L01",
+  "set": {
+   "known_text": "你指的是"
+  },
+  "expect": {
+   "known_text": "谁",
+   "target_text": "intendi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0263L01",
+  "slot": "known",
+  "audio_id": "d9ad15b4-2703-4286-a7e5-04ac7df0b614"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0146L04",
+  "set": {
+   "known_text": "修它"
+  },
+  "expect": {
+   "known_text": "好像",
+   "target_text": "sistemarlo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0146L04",
+  "slot": "known",
+  "audio_id": "57e9554b-20cf-4c16-a2b5-8456a2d8d0a4"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0146L03",
+  "set": {
+   "known_text": "我们试着",
+   "target_text": "abbiamo cercato di"
+  },
+  "expect": {
+   "known_text": "找过",
+   "target_text": "cercato"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0146L03",
+  "slot": "known",
+  "audio_id": "025ab70c-e4fc-46c7-971d-1cd81e82e652"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0146L03",
+  "slot": "target1",
+  "audio_id": "3ae9158d-6851-4998-85bd-533c8a89e9e4"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0146L03",
+  "slot": "target2",
+  "audio_id": "058e7169-867d-43eb-a703-dff342556dd5"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0146L03B01",
+  "expect": {
+   "known_text": "我们找过了。",
+   "target_text": "abbiamo cercato"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0146L03B02",
+  "expect": {
+   "known_text": "我找过了。",
+   "target_text": "ho cercato"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0146L03B03",
+  "expect": {
+   "known_text": "我们找了很多。",
+   "target_text": "abbiamo cercato molto"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0146L03U01",
+  "expect": {
+   "known_text": "我们找过了，但好像不行。",
+   "target_text": "abbiamo cercato ma sembra non funzionare"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0146L03U05",
+  "expect": {
+   "known_text": "我们找过了，这是同样的东西。",
+   "target_text": "abbiamo cercato e sembra la stessa cosa"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0146L03B04",
+   "seed_number": 146,
+   "lego_index": 3,
+   "position": 9,
+   "known_text": "我们试着修好它。",
+   "target_text": "abbiamo cercato di sistemarlo",
+   "phrase_role": "build",
+   "word_count": 29,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "moved from S0146L04B02 (plan F3)"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "2981d1e1-ec8a-4af9-a318-3a338f863e0d",
+   "target1_audio_id": "c41f944e-8551-43fc-b6e7-aca5611bdfe7",
+   "target2_audio_id": "697ff6cb-325d-447d-890e-fbdf3f6345e3"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0146L04B02",
+  "expect": {
+   "known_text": "我们试着修好它。",
+   "target_text": "abbiamo cercato di sistemarlo"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0260L01",
+  "set": {
+   "known_text": "一点都不知道",
+   "target_text": "non ho la minima idea"
+  },
+  "expect": {
+   "known_text": "一点",
+   "target_text": "minima"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0260L01",
+  "slot": "known",
+  "audio_id": "b1e810b6-6b57-43d4-9275-90a43e75911f"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0260L01",
+  "slot": "target1",
+  "audio_id": "2215e993-b956-4b6d-8a30-4207710fcc5f"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0260L01",
+  "slot": "target2",
+  "audio_id": "0859cc88-a789-4d1f-9137-189a161b72bb"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0260L01B01",
+  "expect": {
+   "known_text": "没有一点点。",
+   "target_text": "non ho la minima"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0260L01B02",
+  "expect": {
+   "known_text": "一点点想法。",
+   "target_text": "la minima idea"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0260L01U03",
+  "expect": {
+   "known_text": "他一点都不知道怎么做。",
+   "target_text": "non ha la minima idea di come fare"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0260L01U04",
+  "expect": {
+   "known_text": "你有一点点想法吗？",
+   "target_text": "hai la minima idea?"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0114L01",
+  "set": {
+   "known_text": "我觉得好像",
+   "target_text": "mi sento come se stessi"
+  },
+  "expect": {
+   "known_text": "好像",
+   "target_text": "stessi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0114L01",
+  "slot": "known",
+  "audio_id": "03d60312-08e5-42d1-8385-f739c2901149"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0114L01",
+  "slot": "target1",
+  "audio_id": "6e2af80d-e671-4486-8ad9-3f84280e0da0"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0114L01",
+  "slot": "target2",
+  "audio_id": "6e2af80d-e671-4486-8ad9-3f84280e0da0"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0114L01B01",
+  "expect": {
+   "known_text": "好像",
+   "target_text": "stessi"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0114L01B02",
+  "expect": {
+   "known_text": "好像我在",
+   "target_text": "stessi andando"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0114L01B03",
+  "expect": {
+   "known_text": "好像在做",
+   "target_text": "come se stessi"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0128L02",
+  "set": {
+   "known_text": "以前认识的",
+   "target_text": "che conoscevo"
+  },
+  "expect": {
+   "known_text": "你像",
+   "target_text": "conoscevo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0128L02",
+  "slot": "known",
+  "audio_id": "02111da5-1d01-4ccd-9bc6-18368d6aea61"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0128L02",
+  "slot": "target1",
+  "audio_id": "d2657fe2-ef86-4b00-97da-559afd592a00"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0128L02",
+  "slot": "target2",
+  "audio_id": "fe854422-0b9c-4b79-a85c-7ff28d01932a"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0128L02U02",
+  "expect": {
+   "known_text": "我以前认识某人像你一样。",
+   "target_text": "conoscevo qualcuno come te e volevo vederti"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0175L01",
+  "set": {
+   "target_text": "domenica mattina"
+  },
+  "expect": {
+   "known_text": "星期天早上",
+   "target_text": "fare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0175L01",
+  "slot": "target1",
+  "audio_id": "e3eefb47-1b77-4a46-a6aa-de7f1bb8c112"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0175L01",
+  "slot": "target2",
+  "audio_id": "c6da268a-92b0-4430-ae77-7e36df3de2b1"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0175L01B01",
+  "expect": {
+   "known_text": "你想做什么？",
+   "target_text": "cosa vuoi fare?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0175L01B02",
+  "expect": {
+   "known_text": "我想做很多。",
+   "target_text": "voglio fare molto"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0175L01U05",
+  "expect": {
+   "known_text": "我想做一些有趣的事",
+   "target_text": "mi piacerebbe fare qualcosa di interessante"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0099L02",
+  "set": {
+   "target_text": "non funziona"
+  },
+  "expect": {
+   "known_text": "不行",
+   "target_text": "funziona"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0099L02",
+  "slot": "target1",
+  "audio_id": "284e12fb-2388-4fe4-9bf5-38c61aa8a845"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0099L02",
+  "slot": "target2",
+  "audio_id": "f3eb3b9e-4dac-4c56-8ba2-01113d37c623"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_zho:S0099L02B01",
+  "set": {
+   "target_text": "non funziona"
+  },
+  "expect": {
+   "known_text": "不行",
+   "target_text": "funziona"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0099L02B01",
+  "slot": "target1",
+  "audio_id": "284e12fb-2388-4fe4-9bf5-38c61aa8a845"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_zho:S0099L02B01",
+  "slot": "target2",
+  "audio_id": "f3eb3b9e-4dac-4c56-8ba2-01113d37c623"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0105L02",
+  "set": {
+   "known_text": "他不知道",
+   "target_text": "non sapeva"
+  },
+  "expect": {
+   "known_text": "不知道",
+   "target_text": "sapeva"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0105L02",
+  "slot": "known",
+  "audio_id": "dcdfc9ec-5ccc-473a-a6b3-5de876a57820"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0105L02",
+  "slot": "target1",
+  "audio_id": "45beed20-43fa-41ac-9df5-68153364b7a5"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0105L02",
+  "slot": "target2",
+  "audio_id": "6ceb3255-a0fd-4407-a11a-2be6ca7bd455"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0105L02B01",
+  "expect": {
+   "known_text": "知道答案",
+   "target_text": "sapeva la risposta"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0105L02B02",
+  "expect": {
+   "known_text": "知道得好",
+   "target_text": "sapeva bene"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0105L02U03",
+  "expect": {
+   "known_text": "他知道一些。",
+   "target_text": "sapeva qualcosa"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0105L02U05",
+  "expect": {
+   "known_text": "他知道怎么做。",
+   "target_text": "sapeva fare"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0075L01",
+  "set": {
+   "known_text": "你还有",
+   "target_text": "hai ancora"
+  },
+  "expect": {
+   "known_text": "你",
+   "target_text": "hai"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0075L01",
+  "slot": "known",
+  "audio_id": "507292ca-0489-477f-a64a-d43aedbab696"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0075L01",
+  "slot": "target1",
+  "audio_id": "b4b4dd92-c202-4ec7-9a29-98c80fa6adea"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0075L01",
+  "slot": "target2",
+  "audio_id": "2afb7002-1d12-4715-9b0a-337a1fd32ef5"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0075L01B01",
+  "expect": {
+   "known_text": "你有时间吗",
+   "target_text": "hai tempo?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0075L01B02",
+  "expect": {
+   "known_text": "你有很多要学的",
+   "target_text": "hai molto da imparare"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0075L01B03",
+  "expect": {
+   "known_text": "你有很多要理解的",
+   "target_text": "hai molto da capire"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0075L01U03",
+  "expect": {
+   "known_text": "你有时间和我说意大利语吗？",
+   "target_text": "hai tempo per parlare italiano con me?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0075L01U04",
+  "expect": {
+   "known_text": "你有时间帮我学习吗？",
+   "target_text": "hai tempo per aiutarmi a imparare?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0075L01U05",
+  "expect": {
+   "known_text": "你有时间学意大利语吗？",
+   "target_text": "hai tempo per imparare l'italiano?"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0086L02",
+  "set": {
+   "known_text": "不可能"
+  },
+  "expect": {
+   "known_text": "了",
+   "target_text": "non era possibile"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0086L02",
+  "slot": "known",
+  "audio_id": "93a83293-711c-4e10-b64b-0541552f6fbf"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0119L01",
+  "set": {
+   "known_text": "你走之前",
+   "target_text": "prima che tu vada"
+  },
+  "expect": {
+   "known_text": "你走",
+   "target_text": "prima"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0119L01",
+  "slot": "known",
+  "audio_id": "c43c2ed0-7319-4072-bfef-03efaa0681d2"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0119L01",
+  "slot": "target1",
+  "audio_id": "4f1082de-889f-47b8-8c26-0541b1dbaf69"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0119L01",
+  "slot": "target2",
+  "audio_id": "8b1c4698-8ed6-4de5-97b1-b5edbdee40a5"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0119L01B01",
+  "expect": {
+   "known_text": "之前",
+   "target_text": "prima"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0119L01B02",
+  "expect": {
+   "known_text": "走之前",
+   "target_text": "prima di andare"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0119L01B03",
+  "expect": {
+   "known_text": "之前做",
+   "target_text": "prima di fare"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0119L01U01",
+  "expect": {
+   "known_text": "之前我想问你。",
+   "target_text": "prima di andare, voglio chiederti qualcosa"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0119L01U02",
+  "expect": {
+   "known_text": "之前我需要多练习。",
+   "target_text": "prima di andare, ho bisogno di imparare di più"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0119L01U05",
+  "expect": {
+   "known_text": "在你走之前我问你。",
+   "target_text": "prima di andare, posso chiederti qualcosa?"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0119L01B04",
+   "seed_number": 119,
+   "lego_index": 1,
+   "position": 9,
+   "known_text": "你走之前",
+   "target_text": "prima che tu vada",
+   "phrase_role": "build",
+   "word_count": 17,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "echo of S0119L01 after its rows went"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "c43c2ed0-7319-4072-bfef-03efaa0681d2",
+   "target1_audio_id": "4f1082de-889f-47b8-8c26-0541b1dbaf69",
+   "target2_audio_id": "8b1c4698-8ed6-4de5-97b1-b5edbdee40a5"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0143L02",
+  "set": {
+   "known_text": "我们说的",
+   "target_text": "di cui stavamo parlando"
+  },
+  "expect": {
+   "known_text": "的方式",
+   "target_text": "cui"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0143L02",
+  "slot": "known",
+  "audio_id": "baee01fc-3f59-4f51-8790-aef8b06fd7fc"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0143L02",
+  "slot": "target1",
+  "audio_id": "b1501fb7-470e-47e7-8337-4d6d8ffb2eaf"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0143L02",
+  "slot": "target2",
+  "audio_id": "bd845eac-c938-4caf-bbba-67a9e039e49f"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0143L02U05",
+  "expect": {
+   "known_text": "我学习的方式很重要",
+   "target_text": "il modo in cui imparo è importante"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0143L02U06",
+  "expect": {
+   "known_text": "我喜欢你学习的方式",
+   "target_text": "mi piace il modo in cui stai imparando"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0143L02B01",
+   "seed_number": 143,
+   "lego_index": 2,
+   "position": 10,
+   "known_text": "我们说的",
+   "target_text": "di cui stavamo parlando",
+   "phrase_role": "build",
+   "word_count": 23,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "echo of S0143L02 after its rows went"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "baee01fc-3f59-4f51-8790-aef8b06fd7fc",
+   "target1_audio_id": "b1501fb7-470e-47e7-8337-4d6d8ffb2eaf",
+   "target2_audio_id": "bd845eac-c938-4caf-bbba-67a9e039e49f"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0149L03",
+  "set": {
+   "known_text": "你会做完",
+   "target_text": "che tu finisca"
+  },
+  "expect": {
+   "known_text": "我希望你",
+   "target_text": "finisca"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0149L03",
+  "slot": "known",
+  "audio_id": "911a7081-cf56-478c-b803-847b9fe1bc8e"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0149L03",
+  "slot": "target1",
+  "audio_id": "804bc06f-0baa-4872-8c26-0d6e90f6f8b7"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0149L03",
+  "slot": "target2",
+  "audio_id": "97607151-27da-424d-90a4-614f4706e2f7"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0149L03B03",
+  "expect": {
+   "known_text": "快做完。",
+   "target_text": "finisca presto"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0153L03",
+  "set": {
+   "known_text": "一样的方式",
+   "target_text": "nello stesso modo"
+  },
+  "expect": {
+   "known_text": "方式",
+   "target_text": "nello"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0153L03",
+  "slot": "known",
+  "audio_id": "60fb9690-02d1-4523-8147-81de2fbb4584"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0153L03",
+  "slot": "target1",
+  "audio_id": "0d2df27d-bb2f-4faf-b854-951985d7d17f"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0153L03",
+  "slot": "target2",
+  "audio_id": "50870510-92c5-49b3-89d2-9a292cd0bc47"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0153L03B02",
+  "expect": {
+   "known_text": "在同样的时间里。",
+   "target_text": "nello stesso tempo"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0160L02",
+  "set": {
+   "known_text": "怎么说",
+   "target_text": "come si dice",
+   "type": "A",
+   "components": null
+  },
+  "expect": {
+   "known_text": "这个",
+   "target_text": "si dice"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0160L02",
+  "slot": "known",
+  "audio_id": "6219c78e-7d92-4b3d-aab5-6d4308509ced"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0160L02",
+  "slot": "target1",
+  "audio_id": "bca9e256-5dbf-4201-9576-1d6fcb5e4b00"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0160L02",
+  "slot": "target2",
+  "audio_id": "5ef0ccaf-6718-4541-b5d5-b859523dbc33"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L02C01",
+  "expect": {
+   "known_text": "大家",
+   "target_text": "si"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L02C02",
+  "expect": {
+   "known_text": "说",
+   "target_text": "dice"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L02B01",
+  "expect": {
+   "known_text": "大家说",
+   "target_text": "si dice"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L02B02",
+  "expect": {
+   "known_text": "用中文大家说。",
+   "target_text": "si dice in cinese"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L02B03",
+  "expect": {
+   "known_text": "这个词大家说。",
+   "target_text": "si dice questa parola"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L02U01",
+  "expect": {
+   "known_text": "这个词用中文怎么说？",
+   "target_text": "come si dice questa parola in cinese?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0160L02U04",
+  "expect": {
+   "known_text": "大家说，我想知道。",
+   "target_text": "si dice e voglio sapere"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0176L04",
+  "set": {
+   "target_text": "l'anno prossimo"
+  },
+  "expect": {
+   "known_text": "明年",
+   "target_text": "l'anno"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0176L04",
+  "slot": "target1",
+  "audio_id": "6fed30d6-abdd-4de6-b70d-b3ef1e3d485e"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0176L04",
+  "slot": "target2",
+  "audio_id": "127a6c78-09af-459d-a2d4-61a3f505e38c"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0178L01",
+  "set": {
+   "target_text": "anche se"
+  },
+  "expect": {
+   "known_text": "虽然",
+   "target_text": "anche"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0178L01",
+  "slot": "target1",
+  "audio_id": "0030190c-66b1-4fa2-b144-acb63a887abc"
+ },
+ {
+  "op": "audio.link",
+  "target": "lego",
+  "lego_id": "S0178L01",
+  "slot": "target2",
+  "audio_id": "acb8e07a-ecd1-40b1-ae40-51e66d417d39"
+ }
+]
