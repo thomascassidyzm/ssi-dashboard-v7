@@ -116,7 +116,7 @@ function groupEdges(rows, named) {
  *   hard:   true = an edge may never be same-voice; false = each same-voice edge costs W.collision
  * Returns {assign: Map group→voice key, cost, parts, search:'exact'|'budget'} or null when no assignment exists.
  */
-function solveColouring({ groups, voices, edges, hard = true, budget = NODE_BUDGET }) {
+function solveColouring({ groups, voices, edges, hard = true, budget = NODE_BUDGET, hardGender = false }) {
   const n = groups.length, K = voices.length;
   if (!n) return { assign: new Map(), cost: 0, parts: { chars: 0, relabels: 0, gender: 0, third: 0, collisions: 0 }, search: 'exact' };
   const idx = new Map(groups.map((g, i) => [g.key, i]));
@@ -132,6 +132,9 @@ function solveColouring({ groups, voices, edges, hard = true, budget = NODE_BUDG
     for (const l of g.lines) if (!l.has.has(v.key)) chars += l.chars;
     if (v.xai && chars > 0) return Infinity;
     const gender = g.expectGender && v.gender && v.gender !== g.expectGender ? 1 : 0;
+    // ENGLISH: a pod line's English is its speaker's sex — Charlotte (f) / Tom-006 (m), Tom r-2026-11-08, enforced at the
+    // render door by englishPodKnownVoice (services/shared/pod-line-voice.cjs). Against-gender is refused there, so here too.
+    if (hardGender && gender) return Infinity;
     return chars * W.char + gender * W.gender + (v.third ? W.third : 0);
   }));
   // order: most-constrained first (degree), named first, then script order
@@ -213,7 +216,7 @@ function planSide({ lines, rows, named, pool, maxK, hardFirst, english = null, e
   const gs = [...groups.values()];
   const edges = groupEdges(rows, named);
   const tries = [];
-  const attempt = (voices, hard) => solveColouring({ groups: gs, voices, edges, hard });
+  const attempt = (voices, hard) => solveColouring({ groups: gs, voices, edges, hard, hardGender: !!english });
   if (english) {
     const two = pool.slice(0, 2);
     const r2 = attempt(two, true);
@@ -223,8 +226,8 @@ function planSide({ lines, rows, named, pool, maxK, hardFirst, english = null, e
     const third = english.third || { key: 'ENGLISH_THIRD_VOICE (unset)', gender: ENGLISH_POD_THIRD_VOICE.gender, xai: false, third: true, placeholder: true };
     const r3 = attempt([...two, { ...third, third: true }], true);
     tries.push({ k: 3, voices: [...two.map((v) => v.key), third.key], ok: !!(r3 && r3.assign), third: true });
-    return { k: r3 && r3.assign ? 3 : null, voices: [...two, { ...third, third: true }], result: r3, groups: gs, edges, tries, hard: true,
-      held: !english.third, heldWhy: 'English pod lines are Charlotte/Tom-006 only (Tom 26/29 Oct); two voices leave a same-voice exchange; a third English voice awaits Tom\'s ruling (ENGLISH_POD_THIRD_VOICE is off)' };
+    return { k: r3 && r3.assign ? 3 : null, held3: true, voices: [...two, { ...third, third: true }], result: r3, groups: gs, edges, tries, hard: true,
+      held: !english.third, heldWhy: 'English pod lines are Charlotte (f) / Tom-006 (m) by the speaker\'s sex (Tom 26/29 Oct, r-2026-11-08); here two voices leave a same-voice exchange; Tom 17:39Z 1 Dec kept Pod 1 to two voices, so ENGLISH_POD_THIRD_VOICE stays off — see twoVoice for the exchange a relaxed gate would have to accept' };
   }
   // Which k voices: every k-set of the strongest candidates is solved and the cheapest kept (the greedy "best woman,
   // best man" pick dropped eng_for_spa's Spanish voice that 141 known clips are already in). Candidates: the top
@@ -384,7 +387,7 @@ function planPod(inp, { named, maxK, englishThird }) {
     if (s === 'known' && plans[s].held) {
       // the known side is not gated: an English known side that two voices cannot clean is planned soft on two
       const two = pool.slice(0, 2);
-      const soft = solveColouring({ groups: plans[s].groups, voices: two, edges: plans[s].edges, hard: false });
+      const soft = solveColouring({ groups: plans[s].groups, voices: two, edges: plans[s].edges, hard: false, hardGender: true });
       plans[s] = { ...plans[s], k: 2, voices: two, result: soft, hard: false, held: false, heldWhy: null };
     }
   }
@@ -394,7 +397,7 @@ function planPod(inp, { named, maxK, englishThird }) {
   const twoVoice = (() => {
     const two = pickVoices(t.pool, 2);
     if (!two) return { possible: false, note: `only ${t.pool.length} ${t.lang} voice(s) in the library` };
-    const r = solveColouring({ groups: t.groups, voices: two, edges: t.edges, hard: false });
+    const r = solveColouring({ groups: t.groups, voices: two, edges: t.edges, hard: false, hardGender: t.lang === 'eng' });
     if (!r || !r.assign) return { possible: false, note: 'no two-voice assignment (xAI-only groups?)' };
     const same = [...t.edges.entries()].filter(([e]) => { const [a, b] = e.split('\t'); return r.assign.get(a) === r.assign.get(b); })
       .map(([e, turns]) => {
