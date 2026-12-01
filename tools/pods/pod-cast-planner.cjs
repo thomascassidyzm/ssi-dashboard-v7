@@ -71,6 +71,8 @@ const NAME_GENDER = { Sarah: 'f', Anna: 'f', James: 'm' };
 const SIDES = ['target', 'known'];
 const W = { third: 1e13, collision: 1e11, char: 1e3, relabel: 10, gender: 1 };
 const NODE_BUDGET = 3e6;
+const CANDIDATES = 6;       // renderable voices tried per side (by linkable characters)
+const COMBO_BUDGET = 4e5;   // search nodes per candidate voice set
 
 const vkey = (v) => String(v || '').replace(/^(xai_|azure_)/, '').replace(/^(xai_|azure_|cartesia_|elevenlabs_|google_)/, '');
 const langOf = (course, side) => { const [t, k] = String(course).split('_for_'); return (side === 'target' ? t : k || '').split('_')[0]; };
@@ -224,13 +226,25 @@ function planSide({ lines, rows, named, pool, maxK, hardFirst, english = null, e
     return { k: r3 && r3.assign ? 3 : null, voices: [...two, { ...third, third: true }], result: r3, groups: gs, edges, tries, hard: true,
       held: !english.third, heldWhy: 'English pod lines are Charlotte/Tom-006 only (Tom 26/29 Oct); two voices leave a same-voice exchange; a third English voice awaits Tom\'s ruling (ENGLISH_POD_THIRD_VOICE is off)' };
   }
+  // Which k voices: every k-set of the strongest candidates is solved and the cheapest kept (the greedy "best woman,
+  // best man" pick dropped eng_for_spa's Spanish voice that 141 known clips are already in). Candidates: the top
+  // renderable voices by linkable characters plus the top xAI ones (which can only keep zero-render groups).
+  const cand = [...pool.filter((v) => !v.xai).slice(0, CANDIDATES), ...pool.filter((v) => v.xai).slice(0, 2)];
+  const combos = (arr, k, from = 0, acc = [], out = []) => {
+    if (acc.length === k) { out.push(acc.slice()); return out; }
+    for (let i = from; i < arr.length; i++) { acc.push(arr[i]); combos(arr, k, i + 1, acc, out); acc.pop(); }
+    return out;
+  };
   for (const hard of hardFirst ? [true, false] : [false]) {
-    for (let k = 2; k <= Math.min(maxK, pool.length); k++) {
-      const voices = pickVoices(pool, k);
-      if (!voices) continue;
-      const r = attempt(voices, hard);
-      tries.push({ k, voices: voices.map((v) => v.key), ok: !!(r && r.assign), hard, search: r ? r.search : 'infeasible' });
-      if (r && r.assign) return { k, voices, result: r, groups: gs, edges, tries, hard };
+    for (let k = 2; k <= Math.min(maxK, cand.length); k++) {
+      let best = null;
+      for (const voices of combos(cand, k)) {
+        if (voices.every((v) => v.xai)) continue;
+        const r = solveColouring({ groups: gs, voices, edges, hard, budget: COMBO_BUDGET });
+        if (r && r.assign && (!best || r.cost < best.r.cost)) best = { voices, r };
+      }
+      tries.push({ k, ok: !!best, hard, sets: combos(cand, k).length, voices: best ? best.voices.map((v) => v.key) : null, search: best ? best.r.search : 'infeasible' });
+      if (best) return { k, voices: best.voices, result: best.r, groups: gs, edges, tries, hard };
     }
   }
   // a pool of one: everyone on it (soft) — reported as such
