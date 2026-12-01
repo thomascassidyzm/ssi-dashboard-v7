@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0076L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0076L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0076L01U07","set":{"known_text":"I'm very happy with how I speak Italian","target_text":"sono molto contento di come parlo italiano"},"expect":{"known_text":"I'm very happy with it today","target_text":"sono molto contento di quello oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0076L01U07","slot":"known","audio_id":"bcb38141-489c-4125-a142-6e7c66eba0b7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0076L01U07","slot":"target1","audio_id":"86944d6c-a3c8-45aa-b795-a1902681835e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0076L01U07","slot":"target2","audio_id":"879ef36f-d18a-486b-8c81-5c9f99c67a1f"}

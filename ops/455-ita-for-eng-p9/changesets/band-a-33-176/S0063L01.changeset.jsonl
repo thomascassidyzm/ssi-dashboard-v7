@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0063L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0063L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0063L01U03","set":{"known_text":"you don't mind if I speak Italian with you?","target_text":"non ti dispiace se parlo italiano con te?"},"expect":{"known_text":"you don't mind speaking Italian?","target_text":"non ti dispiace parlare italiano?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0063L01U03","slot":"known","audio_id":"35ff5e7f-987a-433d-b9b9-c20ad94a9807"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0063L01U03","slot":"target1","audio_id":"33194313-48e7-4a01-a749-e0175b5dc77d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0063L01U03","slot":"target2","audio_id":"b5acd6d1-8cac-4745-b85f-25c55d7579b0"}

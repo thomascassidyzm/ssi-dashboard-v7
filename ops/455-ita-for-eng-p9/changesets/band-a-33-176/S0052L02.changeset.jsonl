@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0052L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0052L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0052L02U05","set":{"known_text":"I'd like to be able to write in Italian as often as possible","target_text":"mi piacerebbe poter scrivere in italiano il più spesso possibile"},"expect":{"known_text":"he wanted to write something","target_text":"voleva scrivere qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L02U05","slot":"known","audio_id":"02f3d273-55ad-4d28-83f2-533e7ce5c451"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L02U05","slot":"target1","audio_id":"2876b594-bbb6-4838-90ae-32bb4efcd44d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L02U05","slot":"target2","audio_id":"a7a5e676-4cbd-44a1-882d-6318b8254a48"}

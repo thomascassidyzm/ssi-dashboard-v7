@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0155L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0155L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0155L01U04","set":{"known_text":"I don't mind helping you look after the dog","target_text":"non mi dispiace aiutarti a badare al cane"},"expect":{"known_text":"I don't mind helping you","target_text":"non mi dispiace aiutarti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0155L01U04","slot":"known","audio_id":"b49eecc7-2b14-4228-aecf-9c0876e36945"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0155L01U04","slot":"target1","audio_id":"952e516f-a2be-4bcd-a54f-35d6827676cf"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0155L01U04","slot":"target2","audio_id":"961dcac1-aa1f-4c1e-925a-41b685edf664"}

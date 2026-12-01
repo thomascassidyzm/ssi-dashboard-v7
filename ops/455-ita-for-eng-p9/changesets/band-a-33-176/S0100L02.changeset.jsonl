@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0100L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0100L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0100L02U07","set":{"known_text":"you shouldn't worry about making mistakes","target_text":"non dovresti preoccuparti di fare errori"},"expect":{"known_text":"you shouldn't worry about playing","target_text":"non dovresti preoccuparti di suonare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0100L02U07","slot":"known","audio_id":"a525b8a5-2414-4444-9f00-0e40d7c52ae9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0100L02U07","slot":"target1","audio_id":"851f60bc-565a-4b92-98af-bf1f96f8d340"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0100L02U07","slot":"target2","audio_id":"66b858cd-1bd7-4dfb-8223-160cbcdf6fac"}

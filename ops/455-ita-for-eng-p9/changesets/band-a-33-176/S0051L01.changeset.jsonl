@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0051L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0051L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0051L01U07","set":{"known_text":"he doesn't want to do other things with me","target_text":"non vuole fare altre cose con me"},"expect":{"known_text":"I like to do other things","target_text":"mi piace fare altre cose"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0051L01U07","slot":"known","audio_id":"c17f2828-efda-415d-bcc1-7d8562182ceb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0051L01U07","slot":"target1","audio_id":"dcfa0e3d-c2da-4f42-b567-d86e00817424"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0051L01U07","slot":"target2","audio_id":"71d164ec-5808-4885-b5a0-994a17313faa"}

@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0060L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0060L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0060L01U01","set":{"known_text":"I don't know how to explain what I mean","target_text":"non so come spiegare quello che intendo"},"expect":{"known_text":"I don't know how to do it","target_text":"non so come fare questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L01U01","slot":"known","audio_id":"a5bbb88b-0122-4393-8b03-764f6f09cf5f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L01U01","slot":"target1","audio_id":"57727b0b-39df-41db-8325-e7e1b02e1276"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L01U01","slot":"target2","audio_id":"5e5ddd0d-cde4-492f-8df2-263bed632c1f"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0060L01U05","set":{"known_text":"I don't know how to answer quickly","target_text":"non so come rispondere velocemente"},"expect":{"known_text":"I don't know how to read it","target_text":"non so come leggere questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L01U05","slot":"known","audio_id":"84d82533-7ef3-47dd-bef9-793ede9d94b0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L01U05","slot":"target1","audio_id":"5e19d62c-5011-415c-a202-904ca33249e6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L01U05","slot":"target2","audio_id":"9f031465-9ef4-4783-8db2-04fde914c96f"}
