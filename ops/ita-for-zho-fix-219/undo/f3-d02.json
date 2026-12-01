@@ -1,0 +1,2911 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "117a3a3c-eeb1-4761-81c2-acf52eb52079",
+ "results": [
+  {
+   "index": 0,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0160L02"
+   },
+   "before": {
+    "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": "S0160L02",
+    "known_text": "这个",
+    "target_text": "si dice",
+    "type": "M",
+    "components": [
+     {
+      "known": "\"大家\"",
+      "target": "\"si\""
+     },
+     {
+      "known": "\"说\"",
+      "target": "\"dice\""
+     }
+    ],
+    "known_audio_id": "bd2ee244-4ee6-4352-b523-71bbf40c9099",
+    "target1_audio_id": "f6c1e316-692e-4424-a948-7691ef44b708",
+    "target2_audio_id": "24dc24e8-4265-4c4a-b4fc-b5136168ef72",
+    "presentation_audio_id": "168831e3-cbfa-49ad-8ab3-4736fd8d4308"
+   },
+   "after": {
+    "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": "S0160L02",
+    "known_text": "怎么说",
+    "target_text": "come si dice",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0160L02"
+   },
+   "before": {
+    "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": "S0160L02",
+    "known_audio_id": null,
+    "known_text": "怎么说",
+    "target_text": "come si dice",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": "S0160L02",
+    "known_audio_id": "6219c78e-7d92-4b3d-aab5-6d4308509ced",
+    "known_text": "怎么说",
+    "target_text": "come si dice",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0160L02"
+   },
+   "before": {
+    "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": "S0160L02",
+    "target1_audio_id": null,
+    "known_text": "怎么说",
+    "target_text": "come si dice",
+    "known_audio_id": "6219c78e-7d92-4b3d-aab5-6d4308509ced",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": "S0160L02",
+    "target1_audio_id": "bca9e256-5dbf-4201-9576-1d6fcb5e4b00",
+    "known_text": "怎么说",
+    "target_text": "come si dice",
+    "known_audio_id": "6219c78e-7d92-4b3d-aab5-6d4308509ced",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0160L02"
+   },
+   "before": {
+    "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": "S0160L02",
+    "target2_audio_id": null,
+    "known_text": "怎么说",
+    "target_text": "come si dice",
+    "known_audio_id": "6219c78e-7d92-4b3d-aab5-6d4308509ced",
+    "target1_audio_id": "bca9e256-5dbf-4201-9576-1d6fcb5e4b00",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": "S0160L02",
+    "target2_audio_id": "5ef0ccaf-6718-4541-b5d5-b859523dbc33",
+    "known_text": "怎么说",
+    "target_text": "come si dice",
+    "known_audio_id": "6219c78e-7d92-4b3d-aab5-6d4308509ced",
+    "target1_audio_id": "bca9e256-5dbf-4201-9576-1d6fcb5e4b00",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L02C01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L02C01",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "大家",
+    "target_text": "si",
+    "known_audio_id": "5e4a2f4f-8b90-4887-90ee-dbb74486401b",
+    "target1_audio_id": "c74f9ce2-06b7-4d5f-bd8e-7c34ae175be0",
+    "target2_audio_id": "ee8e82ec-3019-439b-a200-cbc86c9a2f0c",
+    "presentation_audio_id": "65c811a8-8ca2-4563-bccb-111ff6536bfc"
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L02C02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L02C02",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "说",
+    "target_text": "dice",
+    "known_audio_id": "64ffdd2d-5a9a-4bbd-8f4c-6826e600aca1",
+    "target1_audio_id": "2154450d-e121-46d7-951c-a439e96a8764",
+    "target2_audio_id": "8913be4b-0ea1-4f54-9aab-d520b59d8a09",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L02B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L02B01",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "大家说",
+    "target_text": "si dice",
+    "known_audio_id": "5c3400eb-1ef4-4a2d-8035-66b43cbecafa",
+    "target1_audio_id": "f6c1e316-692e-4424-a948-7691ef44b708",
+    "target2_audio_id": "24dc24e8-4265-4c4a-b4fc-b5136168ef72",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L02B02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L02B02",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "用中文大家说。",
+    "target_text": "si dice in cinese",
+    "known_audio_id": "e4991871-8d95-4ac1-90ac-7cd74bd347be",
+    "target1_audio_id": "08a53bee-a55c-4e14-ac2a-daa8404025ba",
+    "target2_audio_id": "9e933b69-972a-4574-88b7-21637fe17eec",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L02B03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L02B03",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "这个词大家说。",
+    "target_text": "si dice questa parola",
+    "known_audio_id": "4e5b7faa-0d1d-4a99-b893-7d128e236c67",
+    "target1_audio_id": "eae3ecf5-d9ef-4279-9af1-6e113351b498",
+    "target2_audio_id": "d2bc450a-8154-45b3-8b2f-5df54bb324ac",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L02U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L02U01",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "这个词用中文怎么说？",
+    "target_text": "come si dice questa parola in cinese?",
+    "known_audio_id": "fb04c9f1-fd7d-43ee-8e36-da07f9b82b05",
+    "target1_audio_id": "fef849f0-b02a-4232-abaf-69c5c9a205c2",
+    "target2_audio_id": "68dd4146-a516-4ed2-8923-157f0575daca",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L02U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L02U04",
+    "seed_number": 160,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "大家说，我想知道。",
+    "target_text": "si dice e voglio sapere",
+    "known_audio_id": "90765758-5661-4416-9aa3-352340037c59",
+    "target1_audio_id": "84681555-afe2-4b67-a166-2cbbf22180c8",
+    "target2_audio_id": "02474e71-ab47-44aa-b6b9-2b0f19588b93",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0176L04"
+   },
+   "before": {
+    "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+    "seed_number": 176,
+    "lego_index": 4,
+    "lego_id": "S0176L04",
+    "target_text": "l'anno",
+    "known_text": "明年",
+    "known_audio_id": "88a72a68-83e6-40db-8c68-e044f36cf67c",
+    "target1_audio_id": "1a977a90-d0df-4493-bfe3-9e6f5b7d4613",
+    "target2_audio_id": "b05cf002-3f9c-4753-a085-fafa1e6b8f17",
+    "presentation_audio_id": "15992e25-d92f-4e53-890b-72af24b165d3"
+   },
+   "after": {
+    "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+    "seed_number": 176,
+    "lego_index": 4,
+    "lego_id": "S0176L04",
+    "target_text": "l'anno prossimo",
+    "known_text": "明年",
+    "known_audio_id": "88a72a68-83e6-40db-8c68-e044f36cf67c",
+    "target1_audio_id": "9f81ea04-f5ab-4bf3-8042-aa68d661148b",
+    "target2_audio_id": "f565fd15-9180-4a59-8334-8a4cd12c1776",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0176L04"
+   },
+   "before": {
+    "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+    "seed_number": 176,
+    "lego_index": 4,
+    "lego_id": "S0176L04",
+    "target1_audio_id": "9f81ea04-f5ab-4bf3-8042-aa68d661148b",
+    "known_text": "明年",
+    "target_text": "l'anno prossimo",
+    "known_audio_id": "88a72a68-83e6-40db-8c68-e044f36cf67c",
+    "target2_audio_id": "f565fd15-9180-4a59-8334-8a4cd12c1776",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+    "seed_number": 176,
+    "lego_index": 4,
+    "lego_id": "S0176L04",
+    "target1_audio_id": "6fed30d6-abdd-4de6-b70d-b3ef1e3d485e",
+    "known_text": "明年",
+    "target_text": "l'anno prossimo",
+    "known_audio_id": "88a72a68-83e6-40db-8c68-e044f36cf67c",
+    "target2_audio_id": "f565fd15-9180-4a59-8334-8a4cd12c1776",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0176L04"
+   },
+   "before": {
+    "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+    "seed_number": 176,
+    "lego_index": 4,
+    "lego_id": "S0176L04",
+    "target2_audio_id": "f565fd15-9180-4a59-8334-8a4cd12c1776",
+    "known_text": "明年",
+    "target_text": "l'anno prossimo",
+    "known_audio_id": "88a72a68-83e6-40db-8c68-e044f36cf67c",
+    "target1_audio_id": "6fed30d6-abdd-4de6-b70d-b3ef1e3d485e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+    "seed_number": 176,
+    "lego_index": 4,
+    "lego_id": "S0176L04",
+    "target2_audio_id": "127a6c78-09af-459d-a2d4-61a3f505e38c",
+    "known_text": "明年",
+    "target_text": "l'anno prossimo",
+    "known_audio_id": "88a72a68-83e6-40db-8c68-e044f36cf67c",
+    "target1_audio_id": "6fed30d6-abdd-4de6-b70d-b3ef1e3d485e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0178L01"
+   },
+   "before": {
+    "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+    "seed_number": 178,
+    "lego_index": 1,
+    "lego_id": "S0178L01",
+    "target_text": "anche",
+    "known_text": "虽然",
+    "known_audio_id": "898d22ca-5755-44c3-9c0e-9b6453d876f5",
+    "target1_audio_id": "85e4a5a3-3cb7-4610-b4e7-ead40d9b43cb",
+    "target2_audio_id": "81bb3e93-6ed9-4736-a03b-02e374887a8d",
+    "presentation_audio_id": "b27ffb90-c9a4-467e-8a9b-816ed3d78faf"
+   },
+   "after": {
+    "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+    "seed_number": 178,
+    "lego_index": 1,
+    "lego_id": "S0178L01",
+    "target_text": "anche se",
+    "known_text": "虽然",
+    "known_audio_id": "898d22ca-5755-44c3-9c0e-9b6453d876f5",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0178L01"
+   },
+   "before": {
+    "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+    "seed_number": 178,
+    "lego_index": 1,
+    "lego_id": "S0178L01",
+    "target1_audio_id": null,
+    "known_text": "虽然",
+    "target_text": "anche se",
+    "known_audio_id": "898d22ca-5755-44c3-9c0e-9b6453d876f5",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+    "seed_number": 178,
+    "lego_index": 1,
+    "lego_id": "S0178L01",
+    "target1_audio_id": "0030190c-66b1-4fa2-b144-acb63a887abc",
+    "known_text": "虽然",
+    "target_text": "anche se",
+    "known_audio_id": "898d22ca-5755-44c3-9c0e-9b6453d876f5",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0178L01"
+   },
+   "before": {
+    "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+    "seed_number": 178,
+    "lego_index": 1,
+    "lego_id": "S0178L01",
+    "target2_audio_id": null,
+    "known_text": "虽然",
+    "target_text": "anche se",
+    "known_audio_id": "898d22ca-5755-44c3-9c0e-9b6453d876f5",
+    "target1_audio_id": "0030190c-66b1-4fa2-b144-acb63a887abc",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+    "seed_number": 178,
+    "lego_index": 1,
+    "lego_id": "S0178L01",
+    "target2_audio_id": "acb8e07a-ecd1-40b1-ae40-51e66d417d39",
+    "known_text": "虽然",
+    "target_text": "anche se",
+    "known_audio_id": "898d22ca-5755-44c3-9c0e-9b6453d876f5",
+    "target1_audio_id": "0030190c-66b1-4fa2-b144-acb63a887abc",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": null,
+   "op": "tiles.refresh",
+   "key": {
+    "lego_ids": [
+     "S0160L02",
+     "S0176L04",
+     "S0178L01"
+    ]
+   },
+   "considered": 16,
+   "rewritten": [
+    {
+     "phrase_id": "ita_for_zho:S0178L01B02",
+     "before": [
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": "anche",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " se",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " molto",
+       "isGhost": true
+      },
+      {
+       "known": "难",
+       "legoId": "S0066L01",
+       "target": " difficile",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0178L01",
+       "target": "anche se",
+       "known": "虽然",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " è",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " molto",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0066L01",
+       "target": " difficile",
+       "known": "难",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0178L01B01",
+     "before": [
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": "anche",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " se",
+       "isGhost": true
+      },
+      {
+       "known": "我想",
+       "legoId": "S0001L01",
+       "target": " voglio",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " continuare",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0178L01",
+       "target": "anche se",
+       "known": "虽然",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0001L01",
+       "target": " voglio",
+       "known": "我想",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " continuare",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0178L01U04",
+     "before": [
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": "anche",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " se",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " molto",
+       "isGhost": true
+      },
+      {
+       "known": "难",
+       "legoId": "S0066L01",
+       "target": " difficile",
+       "isGhost": false
+      },
+      {
+       "known": "我想",
+       "legoId": "S0001L01",
+       "target": " voglio",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " continuare",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0178L01",
+       "target": "anche se",
+       "known": "虽然",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " è",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " molto",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0066L01",
+       "target": " difficile",
+       "known": "难",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0001L01",
+       "target": " voglio",
+       "known": "我想",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " continuare",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0248L01U05",
+     "before": [
+      {
+       "known": "你认为",
+       "legoId": "S0135L01",
+       "target": "pensi",
+       "isGhost": false
+      },
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": " anche",
+       "isGhost": false
+      },
+      {
+       "known": "你",
+       "legoId": "S0238L01",
+       "target": " tu",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sia",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " una",
+       "isGhost": true
+      },
+      {
+       "known": "是垃圾。",
+       "legoId": "S0248L01",
+       "target": " schifezza",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0135L01",
+       "target": "pensi",
+       "known": "你认为",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " anche",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0238L01",
+       "target": " tu",
+       "known": "你",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " sia",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " una",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0248L01",
+       "target": " schifezza",
+       "known": "是垃圾。",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0178L02U01",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ho",
+       "isGhost": true
+      },
+      {
+       "known": "有了",
+       "legoId": "S0178L02",
+       "target": " avuto",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " tempo,",
+       "isGhost": true
+      },
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": " anche",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " se",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " volevo",
+       "isGhost": true
+      },
+      {
+       "known": "见你",
+       "legoId": "S0127L01",
+       "target": " vederti",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ho",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " avuto",
+       "known": "有了",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " tempo,",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L01",
+       "target": " anche se",
+       "known": "虽然",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " volevo",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0127L01",
+       "target": " vederti",
+       "known": "见你",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0290L01B03",
+     "before": [
+      {
+       "known": "他",
+       "legoId": "S0290L01",
+       "target": "lui",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "她说",
+       "legoId": "S0285L01",
+       "target": " parla",
+       "isGhost": false
+      },
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": " anche",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0290L01",
+       "target": "lui",
+       "known": "他",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0285L01",
+       "target": " parla",
+       "known": "她说",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " anche",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0240L01U02",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "suo",
+       "isGhost": true
+      },
+      {
+       "known": "爸爸",
+       "legoId": "S0240L01",
+       "target": " padre",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sta",
+       "isGhost": true
+      },
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": " anche",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " imparando",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "suo",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0240L01",
+       "target": " padre",
+       "known": "爸爸",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " sta",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " anche",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " imparando",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0233L03U02",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "tua",
+       "isGhost": true
+      },
+      {
+       "known": "姐姐",
+       "legoId": "S0233L03",
+       "target": " sorella",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sta",
+       "isGhost": true
+      },
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": " anche",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " imparando?",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "tua",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0233L03",
+       "target": " sorella",
+       "known": "姐姐",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " sta",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " anche",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " imparando?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0176L04B02",
+     "before": [
+      {
+       "known": "明年",
+       "legoId": "S0176L04",
+       "target": "l'anno",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " prossimo",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " continuare",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0176L04",
+       "target": "l'anno prossimo",
+       "known": "明年",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " continuare",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0176L04U04",
+     "before": [
+      {
+       "known": "明年",
+       "legoId": "S0176L04",
+       "target": "l'anno",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " prossimo",
+       "isGhost": true
+      },
+      {
+       "known": "他会",
+       "legoId": "S0176L03",
+       "target": " riuscirà",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ad",
+       "isGhost": true
+      },
+      {
+       "known": "帮",
+       "legoId": "S0025L04",
+       "target": " aiutare",
+       "isGhost": false
+      },
+      {
+       "known": "而且",
+       "legoId": "S0015L01",
+       "target": " e",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " questo",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " molto",
+       "isGhost": true
+      },
+      {
+       "known": "重要",
+       "legoId": "S0065L01",
+       "target": " importante",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0176L04",
+       "target": "l'anno prossimo",
+       "known": "明年",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0176L03",
+       "target": " riuscirà",
+       "known": "他会",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " ad",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0025L04",
+       "target": " aiutare",
+       "known": "帮",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0015L01",
+       "target": " e",
+       "known": "而且",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " questo",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " è",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " molto",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0065L01",
+       "target": " importante",
+       "known": "重要",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0269L01U05",
+     "before": [
+      {
+       "known": "你的",
+       "legoId": "S0269L01",
+       "target": "tuo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "爸爸",
+       "legoId": "S0240L01",
+       "target": " padre",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sta",
+       "isGhost": true
+      },
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": " anche",
+       "isGhost": false
+      },
+      {
+       "known": "学意大利语",
+       "legoId": "S0033L02",
+       "target": " imparando l'italiano",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0269L01",
+       "target": "tuo",
+       "known": "你的",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0240L01",
+       "target": " padre",
+       "known": "爸爸",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " sta",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " anche",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0033L02",
+       "target": " imparando l'italiano",
+       "known": "学意大利语",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0292L01U05",
+     "before": [
+      {
+       "known": "我想",
+       "legoId": "S0001L01",
+       "target": "voglio",
+       "isGhost": false
+      },
+      {
+       "known": "来",
+       "legoId": "S0292L01",
+       "target": " venire",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": " anche",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " io",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0001L01",
+       "target": "voglio",
+       "known": "我想",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0292L01",
+       "target": " venire",
+       "known": "来",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " anche",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " io",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0176L04U01",
+     "before": [
+      {
+       "known": "对他",
+       "legoId": "S0176L01",
+       "target": "gli",
+       "isGhost": false
+      },
+      {
+       "known": "我会问",
+       "legoId": "S0176L02",
+       "target": " chiederò",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " se",
+       "isGhost": true
+      },
+      {
+       "known": "他会",
+       "legoId": "S0176L03",
+       "target": " riuscirà",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ad",
+       "isGhost": true
+      },
+      {
+       "known": "帮",
+       "legoId": "S0025L04",
+       "target": " aiutare",
+       "isGhost": false
+      },
+      {
+       "known": "明年",
+       "legoId": "S0176L04",
+       "target": " l'anno",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " prossimo",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0176L01",
+       "target": "gli",
+       "known": "对他",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0176L02",
+       "target": " chiederò",
+       "known": "我会问",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " se",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0176L03",
+       "target": " riuscirà",
+       "known": "他会",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " ad",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0025L04",
+       "target": " aiutare",
+       "known": "帮",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0176L04",
+       "target": " l'anno prossimo",
+       "known": "明年",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0176L04B01",
+     "before": [
+      {
+       "known": "明年",
+       "legoId": "S0176L04",
+       "target": "l'anno",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " prossimo",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0176L04",
+       "target": "l'anno prossimo",
+       "known": "明年",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0178L01B03",
+     "before": [
+      {
+       "known": "虽然",
+       "legoId": "S0178L01",
+       "target": "anche",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " se",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sono",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " molto",
+       "isGhost": true
+      },
+      {
+       "known": "高兴",
+       "legoId": "S0129L01",
+       "target": " felice",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0178L01",
+       "target": "anche se",
+       "known": "虽然",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " sono",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " molto",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0129L01",
+       "target": " felice",
+       "known": "高兴",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0176L04B03",
+     "before": [
+      {
+       "known": "明年",
+       "legoId": "S0176L04",
+       "target": "l'anno",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " prossimo",
+       "isGhost": true
+      },
+      {
+       "known": "他会",
+       "legoId": "S0176L03",
+       "target": " riuscirà",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ad",
+       "isGhost": true
+      },
+      {
+       "known": "帮",
+       "legoId": "S0025L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0176L04",
+       "target": "l'anno prossimo",
+       "known": "明年",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0176L03",
+       "target": " riuscirà",
+       "known": "他会",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " ad",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0025L04",
+       "target": " aiutare",
+       "known": "帮",
+       "isGhost": false
+      }
+     ]
+    }
+   ],
+   "needs_a_person": [],
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0176L04B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "明年",
+      "legoId": "S0176L04",
+      "target": "l'anno",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " prossimo",
+      "isGhost": true
+     },
+     {
+      "known": "他会",
+      "legoId": "S0176L03",
+      "target": " riuscirà",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ad",
+      "isGhost": true
+     },
+     {
+      "known": "帮",
+      "legoId": "S0025L04",
+      "target": " aiutare",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0178L01B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": "anche",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " se",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0176L04B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "明年",
+      "legoId": "S0176L04",
+      "target": "l'anno",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " prossimo",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0176L04U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "对他",
+      "legoId": "S0176L01",
+      "target": "gli",
+      "isGhost": false
+     },
+     {
+      "known": "我会问",
+      "legoId": "S0176L02",
+      "target": " chiederò",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " se",
+      "isGhost": true
+     },
+     {
+      "known": "他会",
+      "legoId": "S0176L03",
+      "target": " riuscirà",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ad",
+      "isGhost": true
+     },
+     {
+      "known": "帮",
+      "legoId": "S0025L04",
+      "target": " aiutare",
+      "isGhost": false
+     },
+     {
+      "known": "明年",
+      "legoId": "S0176L04",
+      "target": " l'anno",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " prossimo",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0292L01U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "我想",
+      "legoId": "S0001L01",
+      "target": "voglio",
+      "isGhost": false
+     },
+     {
+      "known": "来",
+      "legoId": "S0292L01",
+      "target": " venire",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": " anche",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " io",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 135
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0269L01U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "你的",
+      "legoId": "S0269L01",
+      "target": "tuo",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "爸爸",
+      "legoId": "S0240L01",
+      "target": " padre",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sta",
+      "isGhost": true
+     },
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": " anche",
+      "isGhost": false
+     },
+     {
+      "known": "学意大利语",
+      "legoId": "S0033L02",
+      "target": " imparando l'italiano",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 143
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0176L04U04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "明年",
+      "legoId": "S0176L04",
+      "target": "l'anno",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " prossimo",
+      "isGhost": true
+     },
+     {
+      "known": "他会",
+      "legoId": "S0176L03",
+      "target": " riuscirà",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ad",
+      "isGhost": true
+     },
+     {
+      "known": "帮",
+      "legoId": "S0025L04",
+      "target": " aiutare",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "重要",
+      "legoId": "S0065L01",
+      "target": " importante",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0176L04B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "明年",
+      "legoId": "S0176L04",
+      "target": "l'anno",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " prossimo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " continuare",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0233L03U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "tua",
+      "isGhost": true
+     },
+     {
+      "known": "姐姐",
+      "legoId": "S0233L03",
+      "target": " sorella",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sta",
+      "isGhost": true
+     },
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": " anche",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " imparando?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0240L01U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "suo",
+      "isGhost": true
+     },
+     {
+      "known": "爸爸",
+      "legoId": "S0240L01",
+      "target": " padre",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sta",
+      "isGhost": true
+     },
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": " anche",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " imparando",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0290L01B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "他",
+      "legoId": "S0290L01",
+      "target": "lui",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "她说",
+      "legoId": "S0285L01",
+      "target": " parla",
+      "isGhost": false
+     },
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": " anche",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0178L02U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "non",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ho",
+      "isGhost": true
+     },
+     {
+      "known": "有了",
+      "legoId": "S0178L02",
+      "target": " avuto",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " tempo,",
+      "isGhost": true
+     },
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": " anche",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " se",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " volevo",
+      "isGhost": true
+     },
+     {
+      "known": "见你",
+      "legoId": "S0127L01",
+      "target": " vederti",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0248L01U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "你认为",
+      "legoId": "S0135L01",
+      "target": "pensi",
+      "isGhost": false
+     },
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": " anche",
+      "isGhost": false
+     },
+     {
+      "known": "你",
+      "legoId": "S0238L01",
+      "target": " tu",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " che",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sia",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " una",
+      "isGhost": true
+     },
+     {
+      "known": "是垃圾。",
+      "legoId": "S0248L01",
+      "target": " schifezza",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0178L01U04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": "anche",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " se",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "难",
+      "legoId": "S0066L01",
+      "target": " difficile",
+      "isGhost": false
+     },
+     {
+      "known": "我想",
+      "legoId": "S0001L01",
+      "target": " voglio",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " continuare",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 135
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0178L01B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": "anche",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " se",
+      "isGhost": true
+     },
+     {
+      "known": "我想",
+      "legoId": "S0001L01",
+      "target": " voglio",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " continuare",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 135
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0178L01B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "虽然",
+      "legoId": "S0178L01",
+      "target": "anche",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " se",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "难",
+      "legoId": "S0066L01",
+      "target": " difficile",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "baabc825-4be6-4b1a-9b95-e49bd7b30bfe",
+   "set": {
+    "target_text": "anche",
+    "target1_audio_id": "85e4a5a3-3cb7-4610-b4e7-ead40d9b43cb",
+    "target2_audio_id": "81bb3e93-6ed9-4736-a03b-02e374887a8d",
+    "presentation_audio_id": "b27ffb90-c9a4-467e-8a9b-816ed3d78faf"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+   "set": {
+    "target2_audio_id": "f565fd15-9180-4a59-8334-8a4cd12c1776"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+   "set": {
+    "target1_audio_id": "9f81ea04-f5ab-4bf3-8042-aa68d661148b"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "de707cd4-94e4-4ed4-bb37-92e1d960117e",
+   "set": {
+    "target_text": "l'anno",
+    "target1_audio_id": "1a977a90-d0df-4493-bfe3-9e6f5b7d4613",
+    "target2_audio_id": "b05cf002-3f9c-4753-a085-fafa1e6b8f17",
+    "presentation_audio_id": "15992e25-d92f-4e53-890b-72af24b165d3"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L02U04",
+    "seed_number": 160,
+    "lego_index": 2,
+    "position": 9,
+    "known_text": "大家说，我想知道。",
+    "target_text": "si dice e voglio sapere",
+    "word_count": 23,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:57:20.814Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.863Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "90765758-5661-4416-9aa3-352340037c59",
+    "target1_audio_id": "84681555-afe2-4b67-a166-2cbbf22180c8",
+    "target2_audio_id": "02474e71-ab47-44aa-b6b9-2b0f19588b93",
+    "qa_checked": null,
+    "target1_duration_ms": 2112,
+    "target2_duration_ms": 2832,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "这个",
+      "legoId": "S0160L02",
+      "target": "si dice",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "我想",
+      "legoId": "S0001L01",
+      "target": " voglio",
+      "isGhost": false
+     },
+     {
+      "known": "知道",
+      "legoId": "S0045L01",
+      "target": " sapere",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 135,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L02U01",
+    "seed_number": 160,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "这个词用中文怎么说？",
+    "target_text": "come si dice questa parola in cinese?",
+    "word_count": 37,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:57:20.814Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.863Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "fb04c9f1-fd7d-43ee-8e36-da07f9b82b05",
+    "target1_audio_id": "fef849f0-b02a-4232-abaf-69c5c9a205c2",
+    "target2_audio_id": "68dd4146-a516-4ed2-8923-157f0575daca",
+    "qa_checked": null,
+    "target1_duration_ms": 2688,
+    "target2_duration_ms": 3408,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "怎么",
+      "legoId": "S0003L01",
+      "target": "come",
+      "isGhost": false
+     },
+     {
+      "known": "这个",
+      "legoId": "S0160L02",
+      "target": " si dice",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questa",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " parola",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " in",
+      "isGhost": true
+     },
+     {
+      "known": "汉语。",
+      "legoId": "S0160L01",
+      "target": " cinese",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L02B03",
+    "seed_number": 160,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "这个词大家说。",
+    "target_text": "si dice questa parola",
+    "word_count": 21,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.863Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "4e5b7faa-0d1d-4a99-b893-7d128e236c67",
+    "target1_audio_id": "eae3ecf5-d9ef-4279-9af1-6e113351b498",
+    "target2_audio_id": "d2bc450a-8154-45b3-8b2f-5df54bb324ac",
+    "qa_checked": null,
+    "target1_duration_ms": 2016,
+    "target2_duration_ms": 2760,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "这个",
+      "legoId": "S0160L02",
+      "target": "si dice",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questa",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " parola",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L02B02",
+    "seed_number": 160,
+    "lego_index": 2,
+    "position": 4,
+    "known_text": "用中文大家说。",
+    "target_text": "si dice in cinese",
+    "word_count": 17,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.863Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "e4991871-8d95-4ac1-90ac-7cd74bd347be",
+    "target1_audio_id": "08a53bee-a55c-4e14-ac2a-daa8404025ba",
+    "target2_audio_id": "9e933b69-972a-4574-88b7-21637fe17eec",
+    "qa_checked": null,
+    "target1_duration_ms": 1968,
+    "target2_duration_ms": 2592,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "这个",
+      "legoId": "S0160L02",
+      "target": "si dice",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " in",
+      "isGhost": true
+     },
+     {
+      "known": "汉语。",
+      "legoId": "S0160L01",
+      "target": " cinese",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L02B01",
+    "seed_number": 160,
+    "lego_index": 2,
+    "position": 3,
+    "known_text": "大家说",
+    "target_text": "si dice",
+    "word_count": 7,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "buildup": "lego"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.863Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "5c3400eb-1ef4-4a2d-8035-66b43cbecafa",
+    "target1_audio_id": "f6c1e316-692e-4424-a948-7691ef44b708",
+    "target2_audio_id": "24dc24e8-4265-4c4a-b4fc-b5136168ef72",
+    "qa_checked": null,
+    "target1_duration_ms": 1320,
+    "target2_duration_ms": 2040,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "这个",
+      "legoId": "S0160L02",
+      "target": "si dice",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L02C02",
+    "seed_number": 160,
+    "lego_index": 2,
+    "position": 2,
+    "known_text": "说",
+    "target_text": "dice",
+    "word_count": 6,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "buildup": "component",
+     "component_index": 1
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.863Z",
+    "target_syllable_count": null,
+    "phrase_role": "component",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "64ffdd2d-5a9a-4bbd-8f4c-6826e600aca1",
+    "target1_audio_id": "2154450d-e121-46d7-951c-a439e96a8764",
+    "target2_audio_id": "8913be4b-0ea1-4f54-9aab-d520b59d8a09",
+    "qa_checked": null,
+    "target1_duration_ms": 1008,
+    "target2_duration_ms": 1944,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "dice",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L02C01",
+    "seed_number": 160,
+    "lego_index": 2,
+    "position": 1,
+    "known_text": "大家",
+    "target_text": "si",
+    "word_count": 4,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "buildup": "component",
+     "component_index": 0
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.863Z",
+    "target_syllable_count": null,
+    "phrase_role": "component",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "5e4a2f4f-8b90-4887-90ee-dbb74486401b",
+    "target1_audio_id": "c74f9ce2-06b7-4d5f-bd8e-7c34ae175be0",
+    "target2_audio_id": "ee8e82ec-3019-439b-a200-cbc86c9a2f0c",
+    "qa_checked": null,
+    "target1_duration_ms": 864,
+    "target2_duration_ms": 1512,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": "65c811a8-8ca2-4563-bccb-111ff6536bfc",
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "si",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ef30a6a4-8c5a-4d96-b272-cfd2329d7be6",
+   "set": {
+    "type": "M",
+    "known_text": "这个",
+    "target_text": "si dice",
+    "components": [
+     {
+      "known": "\"大家\"",
+      "target": "\"si\""
+     },
+     {
+      "known": "\"说\"",
+      "target": "\"dice\""
+     }
+    ],
+    "known_audio_id": "bd2ee244-4ee6-4352-b523-71bbf40c9099",
+    "target1_audio_id": "f6c1e316-692e-4424-a948-7691ef44b708",
+    "target2_audio_id": "24dc24e8-4265-4c4a-b4fc-b5136168ef72",
+    "presentation_audio_id": "168831e3-cbfa-49ad-8ab3-4736fd8d4308"
+   }
+  }
+ ],
+ "undo_file": "2026-12-01T14-26-01-508Z-117a3a3c-eeb1-4761-81c2-acf52eb52079.json"
+}

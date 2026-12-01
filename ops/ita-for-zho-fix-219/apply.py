@@ -32,6 +32,8 @@ for o in ops:
         groups[-1].append(dict(o, _t=u))
     else:
         groups.append([dict(o, _t=u)])
+# DEBUT_WITHOUT_PRACTICE is checked when the LEGO row changes, so a LEGO's new practice rows are inserted FIRST.
+groups = [[o for o in g if o['op'] == 'phrase.insert'] + [o for o in g if o['op'] != 'phrase.insert'] for g in groups]
 chunks, cur = [], []
 for g in groups:
     if len(cur) + len(g) > int(os.environ.get("CHUNK", "100")):

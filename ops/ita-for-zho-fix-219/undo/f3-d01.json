@@ -1,0 +1,3611 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "d0355606-5b71-4682-a613-5ae1f55fdefb",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ita_for_zho:S0119L01B04"
+   },
+   "before": null,
+   "after": {
+    "id": "ita_for_zho:S0119L01B04",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "你走之前",
+    "target_text": "prima che tu vada",
+    "known_audio_id": "c43c2ed0-7319-4072-bfef-03efaa0681d2",
+    "target1_audio_id": "4f1082de-889f-47b8-8c26-0541b1dbaf69",
+    "target2_audio_id": "8b1c4698-8ed6-4de5-97b1-b5edbdee40a5",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ita_for_zho:S0119L01U06"
+   },
+   "before": null,
+   "after": {
+    "id": "ita_for_zho:S0119L01U06",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "你走之前我能问你什么吗？",
+    "target_text": "Posso chiederti qualcosa prima che tu vada?",
+    "known_audio_id": "60e6b0ac-8031-40c1-968c-2bf2c29ad2ff",
+    "target1_audio_id": "348c662e-d5e1-416f-b60e-4324a6a580b0",
+    "target2_audio_id": "003c6ecf-0cae-4017-a57b-fc5ad12044f6",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0119L01"
+   },
+   "before": {
+    "id": "b630f944-c684-44bc-8814-d1f237902157",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": "S0119L01",
+    "known_text": "你走",
+    "target_text": "prima",
+    "known_audio_id": "640ec2ee-8b34-4dc2-bb6d-2b32780968c9",
+    "target1_audio_id": "409f0df6-00b8-4dd8-b942-e8ee075abce8",
+    "target2_audio_id": "e77d629e-71e9-407f-af77-f8f0c4c5c160",
+    "presentation_audio_id": "9c9b62e0-3622-4a4f-b179-8c1503cbb822"
+   },
+   "after": {
+    "id": "b630f944-c684-44bc-8814-d1f237902157",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": "S0119L01",
+    "known_text": "你走之前",
+    "target_text": "prima che tu vada",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0119L01"
+   },
+   "before": {
+    "id": "b630f944-c684-44bc-8814-d1f237902157",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": "S0119L01",
+    "known_audio_id": null,
+    "known_text": "你走之前",
+    "target_text": "prima che tu vada",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "b630f944-c684-44bc-8814-d1f237902157",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": "S0119L01",
+    "known_audio_id": "c43c2ed0-7319-4072-bfef-03efaa0681d2",
+    "known_text": "你走之前",
+    "target_text": "prima che tu vada",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0119L01"
+   },
+   "before": {
+    "id": "b630f944-c684-44bc-8814-d1f237902157",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": "S0119L01",
+    "target1_audio_id": null,
+    "known_text": "你走之前",
+    "target_text": "prima che tu vada",
+    "known_audio_id": "c43c2ed0-7319-4072-bfef-03efaa0681d2",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "b630f944-c684-44bc-8814-d1f237902157",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": "S0119L01",
+    "target1_audio_id": "4f1082de-889f-47b8-8c26-0541b1dbaf69",
+    "known_text": "你走之前",
+    "target_text": "prima che tu vada",
+    "known_audio_id": "c43c2ed0-7319-4072-bfef-03efaa0681d2",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0119L01"
+   },
+   "before": {
+    "id": "b630f944-c684-44bc-8814-d1f237902157",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": "S0119L01",
+    "target2_audio_id": null,
+    "known_text": "你走之前",
+    "target_text": "prima che tu vada",
+    "known_audio_id": "c43c2ed0-7319-4072-bfef-03efaa0681d2",
+    "target1_audio_id": "4f1082de-889f-47b8-8c26-0541b1dbaf69",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "b630f944-c684-44bc-8814-d1f237902157",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": "S0119L01",
+    "target2_audio_id": "8b1c4698-8ed6-4de5-97b1-b5edbdee40a5",
+    "known_text": "你走之前",
+    "target_text": "prima che tu vada",
+    "known_audio_id": "c43c2ed0-7319-4072-bfef-03efaa0681d2",
+    "target1_audio_id": "4f1082de-889f-47b8-8c26-0541b1dbaf69",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0119L01B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0119L01B01",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "之前",
+    "target_text": "prima",
+    "known_audio_id": "b041e944-1ac6-48b7-a928-511768b99b95",
+    "target1_audio_id": "409f0df6-00b8-4dd8-b942-e8ee075abce8",
+    "target2_audio_id": "e77d629e-71e9-407f-af77-f8f0c4c5c160",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0119L01B02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0119L01B02",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "走之前",
+    "target_text": "prima di andare",
+    "known_audio_id": "0cd45813-7d31-454d-9732-b65652ab3478",
+    "target1_audio_id": "a6193792-0e3a-464a-9e8d-0a7fdf36b761",
+    "target2_audio_id": "6d8d7961-d22e-4b76-9750-db5ad80863fe",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0119L01B03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0119L01B03",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "之前做",
+    "target_text": "prima di fare",
+    "known_audio_id": "b270e7a4-276b-40fc-ab4e-bf0c3e0bccf0",
+    "target1_audio_id": "9b7df39f-3c35-4a04-8b7c-410b867cadc9",
+    "target2_audio_id": "c9c70591-77c8-4b08-8afd-48fb8a143136",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0119L01U01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0119L01U01",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "之前我想问你。",
+    "target_text": "prima di andare, voglio chiederti qualcosa",
+    "known_audio_id": "3985a0a4-3707-4942-98dc-3788c6c0ac74",
+    "target1_audio_id": "36a6b975-fdbc-47bf-bbf9-20f67479d08e",
+    "target2_audio_id": "3649cbe5-e8c6-4301-9fd5-78dd6b801149",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0119L01U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0119L01U02",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "之前我需要多练习。",
+    "target_text": "prima di andare, ho bisogno di imparare di più",
+    "known_audio_id": "b5bf3cce-85eb-415a-82ec-fcb305f14ccc",
+    "target1_audio_id": "4d6f5a0c-b95c-4cf7-9c5e-308fa19f8295",
+    "target2_audio_id": "cc1e6336-caf9-4e9f-930b-02e060bbac3c",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0119L01U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0119L01U05",
+    "seed_number": 119,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "在你走之前我问你。",
+    "target_text": "prima di andare, posso chiederti qualcosa?",
+    "known_audio_id": "ad57a4e9-9b78-45d4-8fc0-49f390d2ed37",
+    "target1_audio_id": "49e6ed31-34ab-480e-a30b-136097d266aa",
+    "target2_audio_id": "d5389537-7c46-4fb4-9014-6d6f3fb5074a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ita_for_zho:S0143L02B01"
+   },
+   "before": null,
+   "after": {
+    "id": "ita_for_zho:S0143L02B01",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我们说的",
+    "target_text": "di cui stavamo parlando",
+    "known_audio_id": "baee01fc-3f59-4f51-8790-aef8b06fd7fc",
+    "target1_audio_id": "b1501fb7-470e-47e7-8337-4d6d8ffb2eaf",
+    "target2_audio_id": "bd845eac-c938-4caf-bbba-67a9e039e49f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ita_for_zho:S0143L02U07"
+   },
+   "before": null,
+   "after": {
+    "id": "ita_for_zho:S0143L02U07",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "这个和我们刚才说的是一样的东西。",
+    "target_text": "È la stessa cosa di cui stavamo parlando prima.",
+    "known_audio_id": "ca4a31c0-3823-4a2e-9c98-ed31b8360283",
+    "target1_audio_id": "ba9fa0a3-4d1a-4ee9-b93f-54acbad4ed79",
+    "target2_audio_id": "51786c8e-ef63-4fa5-8e6e-4bd091850fbc",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0143L02"
+   },
+   "before": {
+    "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": "S0143L02",
+    "known_text": "的方式",
+    "target_text": "cui",
+    "known_audio_id": "ff98903d-0e4b-43c9-8ca9-66700754218d",
+    "target1_audio_id": "f5cdf1fa-cd76-4cf0-a01c-5da68ffcb8c5",
+    "target2_audio_id": "590f11d3-9f33-443b-a73d-6064d9680d05",
+    "presentation_audio_id": "752d04ed-f524-44c6-9c4d-771e6dc64b39"
+   },
+   "after": {
+    "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": "S0143L02",
+    "known_text": "我们说的",
+    "target_text": "di cui stavamo parlando",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0143L02"
+   },
+   "before": {
+    "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": "S0143L02",
+    "known_audio_id": null,
+    "known_text": "我们说的",
+    "target_text": "di cui stavamo parlando",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": "S0143L02",
+    "known_audio_id": "baee01fc-3f59-4f51-8790-aef8b06fd7fc",
+    "known_text": "我们说的",
+    "target_text": "di cui stavamo parlando",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0143L02"
+   },
+   "before": {
+    "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": "S0143L02",
+    "target1_audio_id": null,
+    "known_text": "我们说的",
+    "target_text": "di cui stavamo parlando",
+    "known_audio_id": "baee01fc-3f59-4f51-8790-aef8b06fd7fc",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": "S0143L02",
+    "target1_audio_id": "b1501fb7-470e-47e7-8337-4d6d8ffb2eaf",
+    "known_text": "我们说的",
+    "target_text": "di cui stavamo parlando",
+    "known_audio_id": "baee01fc-3f59-4f51-8790-aef8b06fd7fc",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0143L02"
+   },
+   "before": {
+    "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": "S0143L02",
+    "target2_audio_id": null,
+    "known_text": "我们说的",
+    "target_text": "di cui stavamo parlando",
+    "known_audio_id": "baee01fc-3f59-4f51-8790-aef8b06fd7fc",
+    "target1_audio_id": "b1501fb7-470e-47e7-8337-4d6d8ffb2eaf",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": "S0143L02",
+    "target2_audio_id": "bd845eac-c938-4caf-bbba-67a9e039e49f",
+    "known_text": "我们说的",
+    "target_text": "di cui stavamo parlando",
+    "known_audio_id": "baee01fc-3f59-4f51-8790-aef8b06fd7fc",
+    "target1_audio_id": "b1501fb7-470e-47e7-8337-4d6d8ffb2eaf",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0143L02U05"
+   },
+   "before": {
+    "id": "ita_for_zho:S0143L02U05",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我学习的方式很重要",
+    "target_text": "il modo in cui imparo è importante",
+    "known_audio_id": "fb95ee23-b962-4cea-8630-ef6bca4ade04",
+    "target1_audio_id": "75611c9f-44f4-47d2-a93f-91b5c3d09636",
+    "target2_audio_id": "38867957-5fb3-418d-ba2a-883cd3470da5",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0143L02U06"
+   },
+   "before": {
+    "id": "ita_for_zho:S0143L02U06",
+    "seed_number": 143,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "我喜欢你学习的方式",
+    "target_text": "mi piace il modo in cui stai imparando",
+    "known_audio_id": "30a310a4-cbd9-40c0-ba83-75d6fda023c7",
+    "target1_audio_id": "e3c3caf6-e8b1-4b74-9b17-a2007023c205",
+    "target2_audio_id": "e9015c78-cb64-49f0-b12f-57fe6f46ae01",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0149L03"
+   },
+   "before": {
+    "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": "S0149L03",
+    "known_text": "我希望你",
+    "target_text": "finisca",
+    "known_audio_id": "f6c0f80c-29f4-4f6d-add6-cccb80ec4106",
+    "target1_audio_id": "4adfe5ff-b399-452c-b8ac-fa46c22c01f1",
+    "target2_audio_id": "7a00d8bd-5fdf-40c3-99fb-4f658c3331f9",
+    "presentation_audio_id": "31687b29-0a27-43d6-93a1-1f3dd94a4314"
+   },
+   "after": {
+    "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": "S0149L03",
+    "known_text": "你会做完",
+    "target_text": "che tu finisca",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0149L03"
+   },
+   "before": {
+    "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": "S0149L03",
+    "known_audio_id": null,
+    "known_text": "你会做完",
+    "target_text": "che tu finisca",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": "S0149L03",
+    "known_audio_id": "911a7081-cf56-478c-b803-847b9fe1bc8e",
+    "known_text": "你会做完",
+    "target_text": "che tu finisca",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0149L03"
+   },
+   "before": {
+    "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": "S0149L03",
+    "target1_audio_id": null,
+    "known_text": "你会做完",
+    "target_text": "che tu finisca",
+    "known_audio_id": "911a7081-cf56-478c-b803-847b9fe1bc8e",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": "S0149L03",
+    "target1_audio_id": "804bc06f-0baa-4872-8c26-0d6e90f6f8b7",
+    "known_text": "你会做完",
+    "target_text": "che tu finisca",
+    "known_audio_id": "911a7081-cf56-478c-b803-847b9fe1bc8e",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0149L03"
+   },
+   "before": {
+    "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": "S0149L03",
+    "target2_audio_id": null,
+    "known_text": "你会做完",
+    "target_text": "che tu finisca",
+    "known_audio_id": "911a7081-cf56-478c-b803-847b9fe1bc8e",
+    "target1_audio_id": "804bc06f-0baa-4872-8c26-0d6e90f6f8b7",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": "S0149L03",
+    "target2_audio_id": "97607151-27da-424d-90a4-614f4706e2f7",
+    "known_text": "你会做完",
+    "target_text": "che tu finisca",
+    "known_audio_id": "911a7081-cf56-478c-b803-847b9fe1bc8e",
+    "target1_audio_id": "804bc06f-0baa-4872-8c26-0d6e90f6f8b7",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0149L03B03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0149L03B03",
+    "seed_number": 149,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "快做完。",
+    "target_text": "finisca presto",
+    "known_audio_id": "a17c36b0-6986-47d2-9a55-d8e0ef70a323",
+    "target1_audio_id": "f4847da7-c718-4385-91ee-8af9517ad754",
+    "target2_audio_id": "497dfc7a-1255-40da-81af-7f1dbfb2db7a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0153L03"
+   },
+   "before": {
+    "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": "S0153L03",
+    "known_text": "方式",
+    "target_text": "nello",
+    "known_audio_id": "8bc2bcf4-b888-4f33-bfea-67576f91d8d2",
+    "target1_audio_id": "1f532b34-de83-4b8e-ae4b-81f5b6ff69f5",
+    "target2_audio_id": "2a78797c-0979-478d-8d3b-90f5601accda",
+    "presentation_audio_id": "5cff751a-fee5-4894-9b88-2e3511e7ccc4"
+   },
+   "after": {
+    "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": "S0153L03",
+    "known_text": "一样的方式",
+    "target_text": "nello stesso modo",
+    "known_audio_id": null,
+    "target1_audio_id": "1a6ca73b-0495-4650-b089-c2c1ac891cbd",
+    "target2_audio_id": "723201c6-e493-4d0b-b037-691ae430e6b9",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0153L03"
+   },
+   "before": {
+    "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": "S0153L03",
+    "known_audio_id": null,
+    "known_text": "一样的方式",
+    "target_text": "nello stesso modo",
+    "target1_audio_id": "1a6ca73b-0495-4650-b089-c2c1ac891cbd",
+    "target2_audio_id": "723201c6-e493-4d0b-b037-691ae430e6b9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": "S0153L03",
+    "known_audio_id": "60fb9690-02d1-4523-8147-81de2fbb4584",
+    "known_text": "一样的方式",
+    "target_text": "nello stesso modo",
+    "target1_audio_id": "1a6ca73b-0495-4650-b089-c2c1ac891cbd",
+    "target2_audio_id": "723201c6-e493-4d0b-b037-691ae430e6b9",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0153L03"
+   },
+   "before": {
+    "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": "S0153L03",
+    "target1_audio_id": "1a6ca73b-0495-4650-b089-c2c1ac891cbd",
+    "known_text": "一样的方式",
+    "target_text": "nello stesso modo",
+    "known_audio_id": "60fb9690-02d1-4523-8147-81de2fbb4584",
+    "target2_audio_id": "723201c6-e493-4d0b-b037-691ae430e6b9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": "S0153L03",
+    "target1_audio_id": "0d2df27d-bb2f-4faf-b854-951985d7d17f",
+    "known_text": "一样的方式",
+    "target_text": "nello stesso modo",
+    "known_audio_id": "60fb9690-02d1-4523-8147-81de2fbb4584",
+    "target2_audio_id": "723201c6-e493-4d0b-b037-691ae430e6b9",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0153L03"
+   },
+   "before": {
+    "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": "S0153L03",
+    "target2_audio_id": "723201c6-e493-4d0b-b037-691ae430e6b9",
+    "known_text": "一样的方式",
+    "target_text": "nello stesso modo",
+    "known_audio_id": "60fb9690-02d1-4523-8147-81de2fbb4584",
+    "target1_audio_id": "0d2df27d-bb2f-4faf-b854-951985d7d17f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": "S0153L03",
+    "target2_audio_id": "50870510-92c5-49b3-89d2-9a292cd0bc47",
+    "known_text": "一样的方式",
+    "target_text": "nello stesso modo",
+    "known_audio_id": "60fb9690-02d1-4523-8147-81de2fbb4584",
+    "target1_audio_id": "0d2df27d-bb2f-4faf-b854-951985d7d17f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0153L03B02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0153L03B02",
+    "seed_number": 153,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "在同样的时间里。",
+    "target_text": "nello stesso tempo",
+    "known_audio_id": "a6ad8ff5-56ca-4f69-b5ab-1318cad7e0a0",
+    "target1_audio_id": "7a90ddf4-72bd-4c5f-8bf1-c33c75d9dd06",
+    "target2_audio_id": "de2ba4ef-5f16-4cb3-944e-8a702cd58c9c",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": null,
+   "op": "tiles.refresh",
+   "key": {
+    "lego_ids": [
+     "S0119L01",
+     "S0143L02",
+     "S0149L03",
+     "S0153L03"
+    ]
+   },
+   "considered": 16,
+   "rewritten": [
+    {
+     "phrase_id": "ita_for_zho:S0153L03B01",
+     "before": [
+      {
+       "known": "方式",
+       "legoId": "S0153L03",
+       "target": "nello",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " stesso",
+       "isGhost": true
+      },
+      {
+       "known": "方法",
+       "legoId": "S0094L02",
+       "target": " modo",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0153L03",
+       "target": "nello stesso modo",
+       "known": "一样的方式",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0144L02B01",
+     "before": [
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": "prima",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " di",
+       "isGhost": true
+      },
+      {
+       "known": "这么多",
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "isGhost": false
+      },
+      {
+       "known": "比我想",
+       "legoId": "S0144L02",
+       "target": " volessi",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "prima",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " di",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "known": "这么多",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0144L02",
+       "target": " volessi",
+       "known": "比我想",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0281L01B02",
+     "before": [
+      {
+       "known": "我喝完",
+       "legoId": "S0281L01",
+       "target": "se finisco",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": " prima",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0281L01",
+       "target": "se finisco",
+       "known": "我喝完",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0281L02B02",
+     "before": [
+      {
+       "known": "我的咖啡",
+       "legoId": "S0281L02",
+       "target": "il mio caffè",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": " prima",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0281L02",
+       "target": "il mio caffè",
+       "known": "我的咖啡",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0144L01U03",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "mi",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sono",
+       "isGhost": true
+      },
+      {
+       "known": "醒了",
+       "legoId": "S0144L01",
+       "target": " svegliato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": " prima",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " di",
+       "isGhost": true
+      },
+      {
+       "known": "这么多",
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "isGhost": false
+      },
+      {
+       "known": "以为",
+       "legoId": "S0124L01",
+       "target": " pensavo",
+       "isGhost": false
+      },
+      {
+       "known": "而且",
+       "legoId": "S0015L01",
+       "target": " e",
+       "isGhost": false
+      },
+      {
+       "known": "我想",
+       "legoId": "S0001L01",
+       "target": " voglio",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " continuare",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "mi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " sono",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0144L01",
+       "target": " svegliato",
+       "known": "醒了",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " di",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "known": "这么多",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0124L01",
+       "target": " pensavo",
+       "known": "以为",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0015L01",
+       "target": " e",
+       "known": "而且",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0001L01",
+       "target": " voglio",
+       "known": "我想",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " continuare",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0149L03B02",
+     "before": [
+      {
+       "known": "我希望",
+       "legoId": "S0149L02",
+       "target": "spero",
+       "isGhost": false
+      },
+      {
+       "known": "让你",
+       "legoId": "S0015L02",
+       "target": " che tu",
+       "isGhost": false
+      },
+      {
+       "known": "我希望你",
+       "legoId": "S0149L03",
+       "target": " finisca",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0149L02",
+       "target": "spero",
+       "known": "我希望",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0149L03",
+       "target": " che tu finisca",
+       "known": "你会做完",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0122L02B03",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "tutto",
+       "isGhost": true
+      },
+      {
+       "known": "正在进展",
+       "legoId": "S0122L02",
+       "target": " sta andando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "更好",
+       "legoId": "S0029L02",
+       "target": " meglio",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " di",
+       "isGhost": true
+      },
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": " prima",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "tutto",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0122L02",
+       "target": " sta andando",
+       "known": "正在进展",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0029L02",
+       "target": " meglio",
+       "known": "更好",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " di",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0144L02U01",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "mi",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sono",
+       "isGhost": true
+      },
+      {
+       "known": "醒了",
+       "legoId": "S0144L01",
+       "target": " svegliato",
+       "isGhost": false
+      },
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": " prima",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " di",
+       "isGhost": true
+      },
+      {
+       "known": "这么多",
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "isGhost": false
+      },
+      {
+       "known": "比我想",
+       "legoId": "S0144L02",
+       "target": " volessi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "今天早上",
+       "legoId": "S0039L02",
+       "target": " stamattina",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "mi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " sono",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0144L01",
+       "target": " svegliato",
+       "known": "醒了",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " di",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "known": "这么多",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0144L02",
+       "target": " volessi",
+       "known": "比我想",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0039L02",
+       "target": " stamattina",
+       "known": "今天早上",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0144L02U02",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "mi",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sono",
+       "isGhost": true
+      },
+      {
+       "known": "醒了",
+       "legoId": "S0144L01",
+       "target": " svegliato",
+       "isGhost": false
+      },
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": " prima",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " di",
+       "isGhost": true
+      },
+      {
+       "known": "这么多",
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "isGhost": false
+      },
+      {
+       "known": "比我想",
+       "legoId": "S0144L02",
+       "target": " volessi",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "mi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " sono",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0144L01",
+       "target": " svegliato",
+       "known": "醒了",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " di",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "known": "这么多",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0144L02",
+       "target": " volessi",
+       "known": "比我想",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0153L03U01",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " l'avrei",
+       "isGhost": true
+      },
+      {
+       "known": "说了。",
+       "legoId": "S0153L02",
+       "target": " detto",
+       "isGhost": false
+      },
+      {
+       "known": "完全",
+       "legoId": "S0153L01",
+       "target": " esattamente",
+       "isGhost": false
+      },
+      {
+       "known": "方式",
+       "legoId": "S0153L03",
+       "target": " nello",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " stesso",
+       "isGhost": true
+      },
+      {
+       "known": "方法",
+       "legoId": "S0094L02",
+       "target": " modo",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " l'avrei",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0153L02",
+       "target": " detto",
+       "known": "说了。",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0153L01",
+       "target": " esattamente",
+       "known": "完全",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0153L03",
+       "target": " nello stesso modo",
+       "known": "一样的方式",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0144L01B03",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "mi",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sono",
+       "isGhost": true
+      },
+      {
+       "known": "醒了",
+       "legoId": "S0144L01",
+       "target": " svegliato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": " prima",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " di",
+       "isGhost": true
+      },
+      {
+       "known": "这么多",
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "isGhost": false
+      },
+      {
+       "known": "以为",
+       "legoId": "S0124L01",
+       "target": " pensavo",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "mi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " sono",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0144L01",
+       "target": " svegliato",
+       "known": "醒了",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " di",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0076L03",
+       "target": " quanto",
+       "known": "这么多",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0124L01",
+       "target": " pensavo",
+       "known": "以为",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0149L03U03",
+     "before": [
+      {
+       "known": "我希望",
+       "legoId": "S0149L02",
+       "target": "spero",
+       "isGhost": false
+      },
+      {
+       "known": "让你",
+       "legoId": "S0015L02",
+       "target": " che tu",
+       "isGhost": false
+      },
+      {
+       "known": "我希望你",
+       "legoId": "S0149L03",
+       "target": " finisca",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "而且",
+       "legoId": "S0015L01",
+       "target": " e",
+       "isGhost": false
+      },
+      {
+       "known": "因此",
+       "legoId": "S0149L01",
+       "target": " quindi",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sono",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " molto",
+       "isGhost": true
+      },
+      {
+       "known": "高兴",
+       "legoId": "S0129L01",
+       "target": " felice",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0149L02",
+       "target": "spero",
+       "known": "我希望",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0149L03",
+       "target": " che tu finisca",
+       "known": "你会做完",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0015L01",
+       "target": " e",
+       "known": "而且",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0149L01",
+       "target": " quindi",
+       "known": "因此",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " sono",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " molto",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0129L01",
+       "target": " felice",
+       "known": "高兴",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0143L04U01",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "è",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "同样的",
+       "legoId": "S0143L01",
+       "target": " stessa",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " di",
+       "isGhost": true
+      },
+      {
+       "known": "的方式",
+       "legoId": "S0143L02",
+       "target": " cui",
+       "isGhost": false
+      },
+      {
+       "known": "我们一直在",
+       "legoId": "S0143L03",
+       "target": " stavamo",
+       "isGhost": false
+      },
+      {
+       "known": "谈话",
+       "legoId": "S0143L04",
+       "target": " parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "你走",
+       "legoId": "S0119L01",
+       "target": " prima",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "è",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " la",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0143L01",
+       "target": " stessa",
+       "known": "同样的",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " cosa",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " di",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " cui",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0143L03",
+       "target": " stavamo",
+       "known": "我们一直在",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0143L04",
+       "target": " parlando",
+       "known": "谈话",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0153L03B03",
+     "before": [
+      {
+       "known": "方式",
+       "legoId": "S0153L03",
+       "target": "nello",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " stesso",
+       "isGhost": true
+      },
+      {
+       "known": "方法",
+       "legoId": "S0094L02",
+       "target": " modo",
+       "isGhost": false
+      },
+      {
+       "known": "完全",
+       "legoId": "S0153L01",
+       "target": " esattamente",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0153L03",
+       "target": "nello stesso modo",
+       "known": "一样的方式",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0153L01",
+       "target": " esattamente",
+       "known": "完全",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0149L03U01",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " molto",
+       "isGhost": true
+      },
+      {
+       "known": "难",
+       "legoId": "S0066L01",
+       "target": " difficile",
+       "isGhost": false
+      },
+      {
+       "known": "因此",
+       "legoId": "S0149L01",
+       "target": " quindi",
+       "isGhost": false
+      },
+      {
+       "known": "我希望",
+       "legoId": "S0149L02",
+       "target": " spero",
+       "isGhost": false
+      },
+      {
+       "known": "让你",
+       "legoId": "S0015L02",
+       "target": " che tu",
+       "isGhost": false
+      },
+      {
+       "known": "我希望你",
+       "legoId": "S0149L03",
+       "target": " finisca",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "很快",
+       "legoId": "S0023L03",
+       "target": " presto",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " è",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " molto",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0066L01",
+       "target": " difficile",
+       "known": "难",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0149L01",
+       "target": " quindi",
+       "known": "因此",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0149L02",
+       "target": " spero",
+       "known": "我希望",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0149L03",
+       "target": " che tu finisca",
+       "known": "你会做完",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0023L03",
+       "target": " presto",
+       "known": "很快",
+       "isGhost": false
+      }
+     ]
+    }
+   ],
+   "needs_a_person": [
+    "ita_for_zho:S0249L01C01"
+   ],
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0149L03U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "non",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "难",
+      "legoId": "S0066L01",
+      "target": " difficile",
+      "isGhost": false
+     },
+     {
+      "known": "因此",
+      "legoId": "S0149L01",
+      "target": " quindi",
+      "isGhost": false
+     },
+     {
+      "known": "我希望",
+      "legoId": "S0149L02",
+      "target": " spero",
+      "isGhost": false
+     },
+     {
+      "known": "让你",
+      "legoId": "S0015L02",
+      "target": " che tu",
+      "isGhost": false
+     },
+     {
+      "known": "我希望你",
+      "legoId": "S0149L03",
+      "target": " finisca",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "很快",
+      "legoId": "S0023L03",
+      "target": " presto",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0153L03B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "方式",
+      "legoId": "S0153L03",
+      "target": "nello",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " stesso",
+      "isGhost": true
+     },
+     {
+      "known": "方法",
+      "legoId": "S0094L02",
+      "target": " modo",
+      "isGhost": false
+     },
+     {
+      "known": "完全",
+      "legoId": "S0153L01",
+      "target": " esattamente",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0143L04U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " la",
+      "isGhost": true
+     },
+     {
+      "known": "同样的",
+      "legoId": "S0143L01",
+      "target": " stessa",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " cosa",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "的方式",
+      "legoId": "S0143L02",
+      "target": " cui",
+      "isGhost": false
+     },
+     {
+      "known": "我们一直在",
+      "legoId": "S0143L03",
+      "target": " stavamo",
+      "isGhost": false
+     },
+     {
+      "known": "谈话",
+      "legoId": "S0143L04",
+      "target": " parlando",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": " prima",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0149L03U03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "我希望",
+      "legoId": "S0149L02",
+      "target": "spero",
+      "isGhost": false
+     },
+     {
+      "known": "让你",
+      "legoId": "S0015L02",
+      "target": " che tu",
+      "isGhost": false
+     },
+     {
+      "known": "我希望你",
+      "legoId": "S0149L03",
+      "target": " finisca",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "因此",
+      "legoId": "S0149L01",
+      "target": " quindi",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "高兴",
+      "legoId": "S0129L01",
+      "target": " felice",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0144L01B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "mi",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "醒了",
+      "legoId": "S0144L01",
+      "target": " svegliato",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": " prima",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "这么多",
+      "legoId": "S0076L03",
+      "target": " quanto",
+      "isGhost": false
+     },
+     {
+      "known": "以为",
+      "legoId": "S0124L01",
+      "target": " pensavo",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0153L03U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "non",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " l'avrei",
+      "isGhost": true
+     },
+     {
+      "known": "说了。",
+      "legoId": "S0153L02",
+      "target": " detto",
+      "isGhost": false
+     },
+     {
+      "known": "完全",
+      "legoId": "S0153L01",
+      "target": " esattamente",
+      "isGhost": false
+     },
+     {
+      "known": "方式",
+      "legoId": "S0153L03",
+      "target": " nello",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " stesso",
+      "isGhost": true
+     },
+     {
+      "known": "方法",
+      "legoId": "S0094L02",
+      "target": " modo",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0144L02U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "mi",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "醒了",
+      "legoId": "S0144L01",
+      "target": " svegliato",
+      "isGhost": false
+     },
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": " prima",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "这么多",
+      "legoId": "S0076L03",
+      "target": " quanto",
+      "isGhost": false
+     },
+     {
+      "known": "比我想",
+      "legoId": "S0144L02",
+      "target": " volessi",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0144L02U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "mi",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "醒了",
+      "legoId": "S0144L01",
+      "target": " svegliato",
+      "isGhost": false
+     },
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": " prima",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "这么多",
+      "legoId": "S0076L03",
+      "target": " quanto",
+      "isGhost": false
+     },
+     {
+      "known": "比我想",
+      "legoId": "S0144L02",
+      "target": " volessi",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "今天早上",
+      "legoId": "S0039L02",
+      "target": " stamattina",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0122L02B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "tutto",
+      "isGhost": true
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "更好",
+      "legoId": "S0029L02",
+      "target": " meglio",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": " prima",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0149L03B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "我希望",
+      "legoId": "S0149L02",
+      "target": "spero",
+      "isGhost": false
+     },
+     {
+      "known": "让你",
+      "legoId": "S0015L02",
+      "target": " che tu",
+      "isGhost": false
+     },
+     {
+      "known": "我希望你",
+      "legoId": "S0149L03",
+      "target": " finisca",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0144L01U03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "mi",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " sono",
+      "isGhost": true
+     },
+     {
+      "known": "醒了",
+      "legoId": "S0144L01",
+      "target": " svegliato",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": " prima",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "这么多",
+      "legoId": "S0076L03",
+      "target": " quanto",
+      "isGhost": false
+     },
+     {
+      "known": "以为",
+      "legoId": "S0124L01",
+      "target": " pensavo",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "我想",
+      "legoId": "S0001L01",
+      "target": " voglio",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " continuare",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 135
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0281L02B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "我的咖啡",
+      "legoId": "S0281L02",
+      "target": "il mio caffè",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": " prima",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0281L01B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "我喝完",
+      "legoId": "S0281L01",
+      "target": "se finisco",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": " prima",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0144L02B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": "prima",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "这么多",
+      "legoId": "S0076L03",
+      "target": " quanto",
+      "isGhost": false
+     },
+     {
+      "known": "比我想",
+      "legoId": "S0144L02",
+      "target": " volessi",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0153L03B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "方式",
+      "legoId": "S0153L03",
+      "target": "nello",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " stesso",
+      "isGhost": true
+     },
+     {
+      "known": "方法",
+      "legoId": "S0094L02",
+      "target": " modo",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0153L03B02",
+    "seed_number": 153,
+    "lego_index": 3,
+    "position": 2,
+    "known_text": "在同样的时间里。",
+    "target_text": "nello stesso tempo",
+    "word_count": 18,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:53:26.663Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "a6ad8ff5-56ca-4f69-b5ab-1318cad7e0a0",
+    "target1_audio_id": "7a90ddf4-72bd-4c5f-8bf1-c33c75d9dd06",
+    "target2_audio_id": "de2ba4ef-5f16-4cb3-944e-8a702cd58c9c",
+    "qa_checked": null,
+    "target1_duration_ms": 1824,
+    "target2_duration_ms": 2616,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "方式",
+      "legoId": "S0153L03",
+      "target": "nello",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " stesso",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " tempo",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+   "set": {
+    "target2_audio_id": "723201c6-e493-4d0b-b037-691ae430e6b9"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+   "set": {
+    "target1_audio_id": "1a6ca73b-0495-4650-b089-c2c1ac891cbd"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "8d4cfa26-64d1-4f76-a0de-8a8d3c3618aa",
+   "set": {
+    "known_text": "方式",
+    "target_text": "nello",
+    "known_audio_id": "8bc2bcf4-b888-4f33-bfea-67576f91d8d2",
+    "target1_audio_id": "1f532b34-de83-4b8e-ae4b-81f5b6ff69f5",
+    "target2_audio_id": "2a78797c-0979-478d-8d3b-90f5601accda",
+    "presentation_audio_id": "5cff751a-fee5-4894-9b88-2e3511e7ccc4"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0149L03B03",
+    "seed_number": 149,
+    "lego_index": 3,
+    "position": 3,
+    "known_text": "快做完。",
+    "target_text": "finisca presto",
+    "word_count": 14,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:47:54.946Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "a17c36b0-6986-47d2-9a55-d8e0ef70a323",
+    "target1_audio_id": "f4847da7-c718-4385-91ee-8af9517ad754",
+    "target2_audio_id": "497dfc7a-1255-40da-81af-7f1dbfb2db7a",
+    "qa_checked": null,
+    "target1_duration_ms": 1680,
+    "target2_duration_ms": 2304,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我希望你",
+      "legoId": "S0149L03",
+      "target": "finisca",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "很快",
+      "legoId": "S0023L03",
+      "target": " presto",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "1e47c062-390e-43a8-b098-17faaa6f6a46",
+   "set": {
+    "known_text": "我希望你",
+    "target_text": "finisca",
+    "known_audio_id": "f6c0f80c-29f4-4f6d-add6-cccb80ec4106",
+    "target1_audio_id": "4adfe5ff-b399-452c-b8ac-fa46c22c01f1",
+    "target2_audio_id": "7a00d8bd-5fdf-40c3-99fb-4f658c3331f9",
+    "presentation_audio_id": "31687b29-0a27-43d6-93a1-1f3dd94a4314"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0143L02U06",
+    "seed_number": 143,
+    "lego_index": 2,
+    "position": 9,
+    "known_text": "我喜欢你学习的方式",
+    "target_text": "mi piace il modo in cui stai imparando",
+    "word_count": 38,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "pipeline": "backfill",
+     "scored_at": "2026-05-12T19:17:15.698Z",
+     "target_score": 8
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-12T19:17:15.737Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "30a310a4-cbd9-40c0-ba83-75d6fda023c7",
+    "target1_audio_id": "e3c3caf6-e8b1-4b74-9b17-a2007023c205",
+    "target2_audio_id": "e9015c78-cb64-49f0-b12f-57fe6f46ae01",
+    "qa_checked": null,
+    "target1_duration_ms": 2904,
+    "target2_duration_ms": 3336,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我喜欢",
+      "legoId": "S0026L01",
+      "target": "mi piace",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " il",
+      "isGhost": true
+     },
+     {
+      "known": "方法",
+      "legoId": "S0094L02",
+      "target": " modo",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " in",
+      "isGhost": true
+     },
+     {
+      "known": "的方式",
+      "legoId": "S0143L02",
+      "target": " cui",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "在学",
+      "legoId": "S0021L02",
+      "target": " stai imparando",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0143L02U05",
+    "seed_number": 143,
+    "lego_index": 2,
+    "position": 8,
+    "known_text": "我学习的方式很重要",
+    "target_text": "il modo in cui imparo è importante",
+    "word_count": 34,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "pipeline": "backfill",
+     "scored_at": "2026-05-12T12:14:23.148Z",
+     "target_score": 7
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-05-12T12:14:23.184Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "fb95ee23-b962-4cea-8630-ef6bca4ade04",
+    "target1_audio_id": "75611c9f-44f4-47d2-a93f-91b5c3d09636",
+    "target2_audio_id": "38867957-5fb3-418d-ba2a-883cd3470da5",
+    "qa_checked": null,
+    "target1_duration_ms": 2880,
+    "target2_duration_ms": 3312,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "il",
+      "isGhost": true
+     },
+     {
+      "known": "方法",
+      "legoId": "S0094L02",
+      "target": " modo",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " in",
+      "isGhost": true
+     },
+     {
+      "known": "的方式",
+      "legoId": "S0143L02",
+      "target": " cui",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "我学",
+      "legoId": "S0038L01",
+      "target": " imparo",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "重要",
+      "legoId": "S0065L01",
+      "target": " importante",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "d4bde122-1a2c-4f49-ade5-b55d7fb71907",
+   "set": {
+    "known_text": "的方式",
+    "target_text": "cui",
+    "known_audio_id": "ff98903d-0e4b-43c9-8ca9-66700754218d",
+    "target1_audio_id": "f5cdf1fa-cd76-4cf0-a01c-5da68ffcb8c5",
+    "target2_audio_id": "590f11d3-9f33-443b-a73d-6064d9680d05",
+    "presentation_audio_id": "752d04ed-f524-44c6-9c4d-771e6dc64b39"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_zho:S0143L02U07"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_zho:S0143L02B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0119L01U05",
+    "seed_number": 119,
+    "lego_index": 1,
+    "position": 8,
+    "known_text": "在你走之前我问你。",
+    "target_text": "prima di andare, posso chiederti qualcosa?",
+    "word_count": 41,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:00:20.961Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:00:21.013Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "ad57a4e9-9b78-45d4-8fc0-49f390d2ed37",
+    "target1_audio_id": "49e6ed31-34ab-480e-a30b-136097d266aa",
+    "target2_audio_id": "d5389537-7c46-4fb4-9014-6d6f3fb5074a",
+    "qa_checked": null,
+    "target1_duration_ms": 3336,
+    "target2_duration_ms": 3816,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": "prima",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "去",
+      "legoId": "S0025L01",
+      "target": " andare",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " posso",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " chiederti",
+      "isGhost": true
+     },
+     {
+      "known": "一些东西",
+      "legoId": "S0004L01",
+      "target": " qualcosa",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0119L01U02",
+    "seed_number": 119,
+    "lego_index": 1,
+    "position": 5,
+    "known_text": "之前我需要多练习。",
+    "target_text": "prima di andare, ho bisogno di imparare di più",
+    "word_count": 46,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:00:20.961Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:00:21.013Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "b5bf3cce-85eb-415a-82ec-fcb305f14ccc",
+    "target1_audio_id": "4d6f5a0c-b95c-4cf7-9c5e-308fa19f8295",
+    "target2_audio_id": "cc1e6336-caf9-4e9f-930b-02e060bbac3c",
+    "qa_checked": null,
+    "target1_duration_ms": 3600,
+    "target2_duration_ms": 4104,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": "prima",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "去",
+      "legoId": "S0025L01",
+      "target": " andare",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "需要",
+      "legoId": "S0044L02",
+      "target": " ho bisogno di",
+      "isGhost": false
+     },
+     {
+      "known": "学",
+      "legoId": "S0002L01",
+      "target": " imparare",
+      "isGhost": false
+     },
+     {
+      "known": "多一点",
+      "legoId": "S0023L02",
+      "target": " di più",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0119L01U01",
+    "seed_number": 119,
+    "lego_index": 1,
+    "position": 4,
+    "known_text": "之前我想问你。",
+    "target_text": "prima di andare, voglio chiederti qualcosa",
+    "word_count": 42,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:00:20.961Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:00:21.013Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "3985a0a4-3707-4942-98dc-3788c6c0ac74",
+    "target1_audio_id": "36a6b975-fdbc-47bf-bbf9-20f67479d08e",
+    "target2_audio_id": "3649cbe5-e8c6-4301-9fd5-78dd6b801149",
+    "qa_checked": null,
+    "target1_duration_ms": 3240,
+    "target2_duration_ms": 3888,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": "prima",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "去",
+      "legoId": "S0025L01",
+      "target": " andare",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "我想",
+      "legoId": "S0001L01",
+      "target": " voglio",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " chiederti",
+      "isGhost": true
+     },
+     {
+      "known": "一些东西",
+      "legoId": "S0004L01",
+      "target": " qualcosa",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 135,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0119L01B03",
+    "seed_number": 119,
+    "lego_index": 1,
+    "position": 3,
+    "known_text": "之前做",
+    "target_text": "prima di fare",
+    "word_count": 13,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:00:21.013Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "b270e7a4-276b-40fc-ab4e-bf0c3e0bccf0",
+    "target1_audio_id": "9b7df39f-3c35-4a04-8b7c-410b867cadc9",
+    "target2_audio_id": "c9c70591-77c8-4b08-8afd-48fb8a143136",
+    "qa_checked": null,
+    "target1_duration_ms": 1368,
+    "target2_duration_ms": 2160,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": "prima",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "做",
+      "legoId": "S0051L01",
+      "target": " fare",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0119L01B02",
+    "seed_number": 119,
+    "lego_index": 1,
+    "position": 2,
+    "known_text": "走之前",
+    "target_text": "prima di andare",
+    "word_count": 15,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:00:21.013Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "0cd45813-7d31-454d-9732-b65652ab3478",
+    "target1_audio_id": "a6193792-0e3a-464a-9e8d-0a7fdf36b761",
+    "target2_audio_id": "6d8d7961-d22e-4b76-9750-db5ad80863fe",
+    "qa_checked": null,
+    "target1_duration_ms": 1440,
+    "target2_duration_ms": 2256,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": "prima",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " di",
+      "isGhost": true
+     },
+     {
+      "known": "去",
+      "legoId": "S0025L01",
+      "target": " andare",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0119L01B01",
+    "seed_number": 119,
+    "lego_index": 1,
+    "position": 1,
+    "known_text": "之前",
+    "target_text": "prima",
+    "word_count": 5,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:00:21.013Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "b041e944-1ac6-48b7-a928-511768b99b95",
+    "target1_audio_id": "409f0df6-00b8-4dd8-b942-e8ee075abce8",
+    "target2_audio_id": "e77d629e-71e9-407f-af77-f8f0c4c5c160",
+    "qa_checked": null,
+    "target1_duration_ms": 960,
+    "target2_duration_ms": 1752,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "你走",
+      "legoId": "S0119L01",
+      "target": "prima",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "b630f944-c684-44bc-8814-d1f237902157",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "b630f944-c684-44bc-8814-d1f237902157",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "b630f944-c684-44bc-8814-d1f237902157",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "b630f944-c684-44bc-8814-d1f237902157",
+   "set": {
+    "known_text": "你走",
+    "target_text": "prima",
+    "known_audio_id": "640ec2ee-8b34-4dc2-bb6d-2b32780968c9",
+    "target1_audio_id": "409f0df6-00b8-4dd8-b942-e8ee075abce8",
+    "target2_audio_id": "e77d629e-71e9-407f-af77-f8f0c4c5c160",
+    "presentation_audio_id": "9c9b62e0-3622-4a4f-b179-8c1503cbb822"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_zho:S0119L01U06"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_zho:S0119L01B04"
+  }
+ ],
+ "undo_file": "2026-12-01T14-25-50-863Z-d0355606-5b71-4682-a613-5ae1f55fdefb.json"
+}

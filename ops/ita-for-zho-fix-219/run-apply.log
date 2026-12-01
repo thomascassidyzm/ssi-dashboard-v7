@@ -1,0 +1,62 @@
+load gate: waiting 13.27783203125
+load gate: waiting 20.033203125
+load gate: waiting 18.75341796875
+load gate: waiting 13.20849609375
+f1 chunk 1/5: dry run ok, 39 ops, 31 changed
+f1 chunk 1 APPLY REFUSED: {"ok": false, "raw": "L01\",\"target\":\"voglio\",\"known\":\"我想\",\"isGhost\":false},{\"legoId\":\"S0025L01\",\"target\":\" andare\",\"known\":\"去\",\"isGhost\":false},{\"legoId\":\"S0095L02\",\"target\":\" col prossimo autobus\",\"known\":\"坐下一班车\",\"isGhost\":false,\"isSalient\":true}]},{\"phrase_id\":\"ita_for_zho:S0092L01U02\",\"before\":[{\"known\":\"我想\",\"legoId\":\"S0011L01\",\"target\":\"mi piacerebbe\",\"isGhost\":false},{\"known\":\"继续\",\"legoId\":\"S0092L01\",\"target\":\" continuare a\",\"isGhost\":false,\"isSalient\":true},{\"known\":\"说\",\"legoId\":\"S0001L02\",\"target\":\" parlare\",\"isGhost\":false}],\"after\":[{\"legoId\":\"S0011L01\",\"target\":\"mi piacerebbe\",\"known\":\"我很想\",\"isGhost\":false},{\"legoId\":\"S0092L01\",\"target\":\" continuare a\",\"known\":\"继续\",\"isGhost\":false,\"isSalient\":true},{\"legoId\":\"S0001L02\",\"target\":\" parlare\",\"known\":\"说\",\"isGhost\":false}]},{\"phrase_id\":\"ita_for_zho:S0176L01B01\",\"before\":[{\"known\":\"对他\",\"legoId\":\"S0176L01\",\"target\":\"gli\",\"isGhost\":false,\"isSalient\":true},{\"known\":\"想\",\"legoId\":\"S0001L01\",\"target\":\" voglio\",\"isGhost\":false},{\"known\":\"\",\"legoId\":null,\"target\":\" dire\",\"isGhost\":true}],\"after\":[{\"legoId\":\"S0176L01\",\"target\":\"gli\",\"known\":\"对他\",\"isGhost\":false,\"isSalient\":true},{\"legoId\":\"S0001L01\",\"target\":\" voglio\",\"known\":\"我想\",\"isGhost\":false},{\"legoId\":null,\"target\":\" dire\",\"known\":\"\",\"isGhost\":true}]},{\"phrase_id\":\"ita_for_zho:S0295L02U03\",\"before\":[{\"known\":\"\",\"legoId\":null,\"target\":\"non\",\"isGhost\":true},{\"known\":\"\",\"legoId\":null,\"target\":\" ho\",\"isGhost\":true},{\"known\":\"说过\",\"legoId\":\"S0295L01\",\"target\":\" detto\",\"isGhost\":false},{\"known\":\"\",\"legoId\":null,\"target\":\" che\",\"isGhost\":true},{\"known\":\"我想要\",\"legoId\":\"S0295L02\",\"target\":\" volevo\",\"isGhost\":false,\"isSalient\":true},{\"known\":\"完成\",\"legoId\":\"S0050L01\",\"target\":\" finire\",\"isGhost\":false}],\"after\":[{\"legoId\":\"S0295L02\",\"target\":\"non ho detto che volevo\",\"known\":\"没说我想\",\"isGhost\":false,\"isSalient\":true},{\"legoId\":\"S0050L01\",\"target\":\" finire\",\"known\":\"完成\",\"isGhost\":false}]},{\"phrase_id\":\"ita_for_zho:S0111L05U04\",\"before\":[{\"known\":\"我想\",\"legoId\":\"S0011L01\",\"target\":\"mi piacerebbe\",\"isGh", "stderr": ""}
+f1 chunk 2/5: dry run ok, 40 ops, 34 changed
+f1 chunk 2: APPLIED event a1273546-11db-4368-b249-5790faba412b
+f1 chunk 3/5: dry run ok, 40 ops, 36 changed
+f1 chunk 3: APPLIED event a64fb286-78d9-4c62-b88c-d1e8e655e9d7
+load gate: waiting 12.58837890625
+f1 chunk 4/5: dry run ok, 40 ops, 40 changed
+load gate: waiting 16.1484375
+load gate: waiting 22.501953125
+load gate: waiting 23.666015625
+load gate: waiting 20.22216796875
+load gate: waiting 13.6376953125
+f1 chunk 4: APPLIED event 91f33b69-276b-4d1a-a1c9-8f4a4795482a
+load gate: waiting 13.412109375
+f1 chunk 5/5: dry run ok, 30 ops, 30 changed
+f1 chunk 5: APPLIED event 58ca0cfe-2898-44e7-8813-66ae3f5830c5
+f2 chunk 1/7: dry run ok, 40 ops, 40 changed
+f2 chunk 1: APPLIED event f095b01f-e7d7-4f71-8b11-c3f4605b414a
+f2 chunk 2/7 DRY RUN REFUSED: {"ok": false, "raw_head": "", "raw_len": 0, "stderr": "node:internal/process/promises:394\n    triggerUncaughtException(err, true /* fromPromise */);\n    ^\n\n[TypeError: fetch failed] {\n  [cause]: SocketError: other side closed\n      at Socket.onHttpSocketEnd (node:internal/deps/undici/undici:7825:26)\n      at Socket.emit (node:events:521:24)\n      at endReadableNT (node:internal/streams/readable:1729:12)\n      at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {\n    code: 'UND_ERR_SOCKET',\n    socket: {\n      localAddress: '127.0.0.1',\n      localPort: 33448,\n      remoteAddress: '127.0.0.1',\n      remotePort: 3470,\n      remoteFamily: 'IPv4',\n      timeout: undefined,\n      bytesWritten: 6986,\n      bytesRead: 0\n    }\n  }\n}\n\nNode.js v24.18.0\n"}
+f2 chunk 2/7: dry run ok, 40 ops, 40 changed
+f2 chunk 2: APPLIED event e9064018-fb63-432c-af62-4ea3dcfe59f8
+load gate: waiting 12.212890625
+load gate: waiting 13.78271484375
+f2 chunk 3/7: dry run ok, 40 ops, 40 changed
+f2 chunk 3: APPLIED event 8a8f90d8-0e49-4d79-9abc-2290271e7d74
+f2 chunk 4/7: dry run ok, 40 ops, 40 changed
+f2 chunk 4: APPLIED event bb9644f6-dd06-47c2-99c1-78f22f1e1366
+f2 chunk 5/7: dry run ok, 40 ops, 40 changed
+f2 chunk 5: APPLIED event 86c91598-1673-4db8-b900-c8620878189b
+f2 chunk 6/7: dry run ok, 40 ops, 40 changed
+f2 chunk 6: APPLIED event 46e5d69a-9f79-4220-9218-2d7b2e3e4b73
+f2 chunk 7/7: dry run ok, 39 ops, 39 changed
+f2 chunk 7: APPLIED event cd8631c3-ed96-4ffa-889b-06f66ba6a9e9
+f3 chunk 1/4: dry run ok, 40 ops, 36 changed
+f3 chunk 1: APPLIED event 58cbedc0-fa46-455b-9a7c-c2d1c9cdfe05
+f3 chunk 2/4: dry run ok, 40 ops, 37 changed
+f3 chunk 2: APPLIED event acb855e9-1874-4b7b-857e-fdfe6e86a646
+f3 chunk 3/4: dry run ok, 39 ops, 39 changed
+f3 chunk 3 APPLY REFUSED: {"error": "DEBUT_WITHOUT_PRACTICE: ita_for_zho S0119L01 \"你走之前\" → \"prima che tu vada\" would be left with no practice phrase (LEGO target rewritten so its phrases no longer practise it)", "code": "23514", "applied": false}
+f3 chunk 1/2: dry run ok, 39 ops, 39 changed
+f3 chunk 1 APPLY REFUSED: {"error": "DEBUT_WITHOUT_PRACTICE: ita_for_zho S0119L01 \"你走之前\" → \"prima che tu vada\" would be left with no practice phrase (LEGO target rewritten so its phrases no longer practise it)", "code": "23514", "applied": false}
+f3 chunk 1/2: dry run ok, 39 ops, 39 changed
+f3 chunk 1 APPLY REFUSED: {"error": "DEBUT_WITHOUT_PRACTICE: ita_for_zho S0119L01 \"你走之前\" → \"prima che tu vada\" would be left with no practice phrase (LEGO target rewritten so its phrases no longer practise it)", "code": "23514", "applied": false}
+f3 chunk 1/2: dry run ok, 30 ops, 30 changed
+f3 chunk 1: APPLIED event d0355606-5b71-4682-a613-5ae1f55fdefb
+f3 chunk 2/2: dry run ok, 17 ops, 17 changed
+f3 chunk 2: APPLIED event 117a3a3c-eeb1-4761-81c2-acf52eb52079
+f4 chunk 1/3: dry run ok, 29 ops, 29 changed
+f4 chunk 1 APPLY REFUSED: {"error": "DEBUT_WITHOUT_PRACTICE: ita_for_zho S0182L01 \"我的钥匙\" → \"le mie chiavi\" would be left with no practice phrase (LEGO target rewritten so its phrases no longer practise it)", "code": "23514", "applied": false}
+f4 chunk 1/3: dry run ok, 30 ops, 30 changed
+f4 chunk 1: APPLIED event 85cb05bb-f26f-4ec6-8ef7-cd4006e14ef2
+f4 chunk 2/3: dry run ok, 40 ops, 38 changed
+f4 chunk 2: APPLIED event cdead7c5-a2f9-44e2-a517-0346124dff92
+f4 chunk 3/3: dry run ok, 4 ops, 4 changed
+f4 chunk 3: APPLIED event 5ae19753-cf72-4e41-ab08-198b0649796e
+f5 chunk 1/1: dry run ok, 35 ops, 35 changed
+f5 chunk 1: APPLIED event 8b9ad204-5509-4c07-bf68-5bbb17f1858f

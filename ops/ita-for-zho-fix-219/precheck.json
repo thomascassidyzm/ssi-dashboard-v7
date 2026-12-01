@@ -24,11 +24,17 @@
   }
  ],
  "notes": [
-  "S0119L01: every row was deleted, so an echo BUILD row 你走之前 = prima che tu vada was added on the LEGO's own clips (P10 floor)",
-  "S0143L02: every row was deleted, so an echo BUILD row 我们说的 = di cui stavamo parlando was added on the LEGO's own clips (P10 floor)",
-  "S0160L01: every row was deleted, so an echo BUILD row 这个词 = questa parola was added on the LEGO's own clips (P10 floor)",
-  "S0201L01: every row was deleted, so an echo BUILD row 会发生什么 = cosa sarebbe successo was added on the LEGO's own clips (P10 floor)",
+  "S0119L01: every row was deleted, so an echo BUILD row 你走之前 = prima che tu vada (LEGO clips) and seed 119's own sentence as USE (seed clips) were added",
+  "S0143L02: every row was deleted, so an echo BUILD row 我们说的 = di cui stavamo parlando (LEGO clips) and seed 143's own sentence as USE (seed clips) were added",
+  "S0160L01: every row was deleted, so an echo BUILD row 这个词 = questa parola (LEGO clips) and seed 160's own sentence as USE (seed clips) were added",
+  "S0182L01: every row was deleted, so an echo BUILD row 我的钥匙 = le mie chiavi (LEGO clips) and seed 182's own sentence as USE (seed clips) were added",
+  "S0183L01: every row was deleted, so an echo BUILD row 我恐怕 = mi dispiace (LEGO clips) and seed 183's own sentence as USE (seed clips) were added",
+  "S0183L02: every row was deleted, so an echo BUILD row 没看到 = non le ho viste (LEGO clips) and seed 183's own sentence as USE (seed clips) were added",
+  "S0201L01: every row was deleted, so an echo BUILD row 会发生什么 = cosa sarebbe successo (LEGO clips) and seed 201's own sentence as USE (seed clips) were added",
   "seed 39: sentence already a played USE row live — nothing added",
+  "seed 182: sentence already added by F3/F4 under its re-glossed LEGO",
+  "seed 183: sentence already added by F3/F4 under its re-glossed LEGO",
+  "seed 201: sentence already added by F3/F4 under its re-glossed LEGO",
   "seed 174: listed, no home (P26) — 你能了解我说的吗？ / Capisci quello che sto dicendo?",
   "seed 265: listed, no home (P26) — 一个朋友。 / Un amico.",
   "seed 188: EXISTS live (plan thought it did not); all its LEGOs are not-new and basket-less, so its sentence is never said — listed, not touched: 所以我不需要改变。 / Quindi non ho bisogno di cambiare.",
@@ -118,26 +124,6 @@
    "why": "P26 seed's own last new LEGO it contains"
   },
   {
-   "seed": 182,
-   "row": "S0182L02U06",
-   "home": "S0182L02",
-   "home_lego": [
-    "钥匙",
-    "chiavi"
-   ],
-   "why": "P26 seed's own last new LEGO it contains"
-  },
-  {
-   "seed": 183,
-   "row": "S0183L02U06",
-   "home": "S0183L02",
-   "home_lego": [
-    "没看到",
-    "non le ho viste"
-   ],
-   "why": "P26 seed's own last new LEGO it contains"
-  },
-  {
    "seed": 185,
    "row": "S0185L01U06",
    "home": "S0185L01",
@@ -184,16 +170,6 @@
    "home_lego": [
     "以前工作",
     "lavorava"
-   ],
-   "why": "P26 seed's own last new LEGO it contains"
-  },
-  {
-   "seed": 201,
-   "row": "S0201L01U06",
-   "home": "S0201L01",
-   "home_lego": [
-    "会发生什么",
-    "cosa sarebbe successo"
    ],
    "why": "P26 seed's own last new LEGO it contains"
   },
@@ -446,6 +422,7 @@
   "S0180L01",
   "S0181L01",
   "S0182L01",
+  "S0182L02",
   "S0183L01",
   "S0183L02",
   "S0184L01",
@@ -489,19 +466,19 @@
    "audio.link": 53,
    "lego.update": 21,
    "phrase.delete": 47,
-   "phrase.insert": 3,
+   "phrase.insert": 5,
    "phrase.update": 1
   },
   "f4": {
    "audio.link": 32,
    "lego.update": 6,
    "phrase.delete": 23,
-   "phrase.insert": 2,
+   "phrase.insert": 7,
    "phrase.update": 5,
    "seed.update": 1
   },
   "f5": {
-   "phrase.insert": 38
+   "phrase.insert": 35
   }
  }
 }

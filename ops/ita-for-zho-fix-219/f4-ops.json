@@ -87,6 +87,33 @@
   "_why": "echo of S0160L01 after its rows went"
  },
  {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0160L01U06",
+   "seed_number": 160,
+   "lego_index": 1,
+   "position": 10,
+   "known_text": "这个词用意大利语怎么说？",
+   "target_text": "Come si dice questa parola in italiano?",
+   "phrase_role": "use",
+   "word_count": 39,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "seed 160 sentence: debut guard needs a row beyond the echo"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "d705ca4e-c4a0-4ace-9189-0b7282338875",
+   "target1_audio_id": "af7aea1b-c8b1-4aa5-91ea-5131ec30f5b8",
+   "target2_audio_id": "d25be76d-b1e0-42db-856f-00ad7bb37339"
+  },
+  "_why": "seed 160 sentence: debut guard needs a row beyond the echo"
+ },
+ {
   "op": "lego.update",
   "lego_id": "S0147L03",
   "set": {
@@ -255,6 +282,33 @@
   "_why": "no longer contains its LEGO le mie chiavi (P25)"
  },
  {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0182L01U06",
+   "seed_number": 182,
+   "lego_index": 1,
+   "position": 9,
+   "known_text": "你有没有看到我的钥匙？",
+   "target_text": "Hai visto le mie chiavi da qualche parte?",
+   "phrase_role": "use",
+   "word_count": 41,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "seed 182 sentence: debut guard needs a row beyond the echo"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "5adb74c6-c412-48a8-9c7a-f29410d508d6",
+   "target1_audio_id": "d098bc07-7f06-4cb3-9b76-b55b59379f03",
+   "target2_audio_id": "52041a51-b9ad-4140-b830-e89324065f9f"
+  },
+  "_why": "seed 182 sentence: debut guard needs a row beyond the echo"
+ },
+ {
   "op": "lego.update",
   "lego_id": "S0183L01",
   "set": {
@@ -364,6 +418,33 @@
    "target_text": "temo ma voglio continuare a imparare"
   },
   "_why": "no longer contains its LEGO mi dispiace (P25)"
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0183L01U06",
+   "seed_number": 183,
+   "lego_index": 1,
+   "position": 9,
+   "known_text": "没有，我恐怕没看到。",
+   "target_text": "No, mi dispiace, non le ho viste.",
+   "phrase_role": "use",
+   "word_count": 33,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "seed 183 sentence: debut guard needs a row beyond the echo"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "f43f5ffe-76c0-45c6-b7b1-8df2a6fdf94a",
+   "target1_audio_id": "cdcb5e2e-cf8e-4a22-86a6-a64ff01acd6a",
+   "target2_audio_id": "0a438766-5d87-4092-a5fd-817f5ac0fbf2"
+  },
+  "_why": "seed 183 sentence: debut guard needs a row beyond the echo"
  },
  {
   "op": "lego.update",
@@ -497,6 +578,33 @@
   "_why": "no longer contains its LEGO non le ho viste (P25)"
  },
  {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0183L02U06",
+   "seed_number": 183,
+   "lego_index": 2,
+   "position": 12,
+   "known_text": "没有，我恐怕没看到。",
+   "target_text": "No, mi dispiace, non le ho viste.",
+   "phrase_role": "use",
+   "word_count": 33,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "seed 183 sentence: debut guard needs a row beyond the echo"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "f43f5ffe-76c0-45c6-b7b1-8df2a6fdf94a",
+   "target1_audio_id": "cdcb5e2e-cf8e-4a22-86a6-a64ff01acd6a",
+   "target2_audio_id": "0a438766-5d87-4092-a5fd-817f5ac0fbf2"
+  },
+  "_why": "seed 183 sentence: debut guard needs a row beyond the echo"
+ },
+ {
   "op": "lego.update",
   "lego_id": "S0201L01",
   "set": {
@@ -591,6 +699,33 @@
    "target2_audio_id": "@AUDIO:target2:cosa sarebbe successo"
   },
   "_why": "echo of S0201L01 after its rows went"
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_zho:S0201L01U06",
+   "seed_number": 201,
+   "lego_index": 1,
+   "position": 10,
+   "known_text": "我们想知道会发生什么。",
+   "target_text": "Volevamo sapere cosa sarebbe successo.",
+   "phrase_role": "use",
+   "word_count": 38,
+   "lego_count": 1,
+   "metadata": {
+    "format": "build_use",
+    "source": "cs-219-ita-for-zho-fix",
+    "why": "seed 201 sentence: debut guard needs a row beyond the echo"
+   },
+   "status": "draft",
+   "connected_lego_ids": [],
+   "lego_position": "middle",
+   "introduce": false,
+   "known_audio_id": "b69986cd-682c-4a60-8ed7-918fcd1e9866",
+   "target1_audio_id": "b95fb324-a27b-4c96-83a5-290617aa7bc0",
+   "target2_audio_id": "8aea3df5-8651-4f3d-a407-d4acfb70b01b"
+  },
+  "_why": "seed 201 sentence: debut guard needs a row beyond the echo"
  },
  {
   "op": "seed.update",

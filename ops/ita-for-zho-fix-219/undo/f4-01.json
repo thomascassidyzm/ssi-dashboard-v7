@@ -1,0 +1,1881 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "85cb05bb-f26f-4ec6-8ef7-cd4006e14ef2",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ita_for_zho:S0160L01B04"
+   },
+   "before": null,
+   "after": {
+    "id": "ita_for_zho:S0160L01B04",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "这个词",
+    "target_text": "questa parola",
+    "known_audio_id": "91433e86-aaa5-4baa-9c6f-fbfd0a65bfb8",
+    "target1_audio_id": "636a7f50-3ae3-4a3a-9180-3eb421830341",
+    "target2_audio_id": "4fc097b7-8848-4080-87ab-68170fcd13fe",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ita_for_zho:S0160L01U06"
+   },
+   "before": null,
+   "after": {
+    "id": "ita_for_zho:S0160L01U06",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "这个词用意大利语怎么说？",
+    "target_text": "Come si dice questa parola in italiano?",
+    "known_audio_id": "d705ca4e-c4a0-4ace-9189-0b7282338875",
+    "target1_audio_id": "af7aea1b-c8b1-4aa5-91ea-5131ec30f5b8",
+    "target2_audio_id": "d25be76d-b1e0-42db-856f-00ad7bb37339",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0160L01"
+   },
+   "before": {
+    "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": "S0160L01",
+    "known_text": "汉语。",
+    "target_text": "cinese",
+    "known_audio_id": "0b5ab7a1-b169-4bfd-aefe-2fe98af738fa",
+    "target1_audio_id": "46faa7ea-f3f7-4af2-ad4b-b876ffcddb2e",
+    "target2_audio_id": "1b2071f0-b3f8-4778-97c6-032924283adc",
+    "presentation_audio_id": "a3774831-c8c0-4d6b-83b1-542921fff4d5"
+   },
+   "after": {
+    "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": "S0160L01",
+    "known_text": "这个词",
+    "target_text": "questa parola",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0160L01"
+   },
+   "before": {
+    "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": "S0160L01",
+    "known_audio_id": null,
+    "known_text": "这个词",
+    "target_text": "questa parola",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": "S0160L01",
+    "known_audio_id": "91433e86-aaa5-4baa-9c6f-fbfd0a65bfb8",
+    "known_text": "这个词",
+    "target_text": "questa parola",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0160L01"
+   },
+   "before": {
+    "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": "S0160L01",
+    "target1_audio_id": null,
+    "known_text": "这个词",
+    "target_text": "questa parola",
+    "known_audio_id": "91433e86-aaa5-4baa-9c6f-fbfd0a65bfb8",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": "S0160L01",
+    "target1_audio_id": "636a7f50-3ae3-4a3a-9180-3eb421830341",
+    "known_text": "这个词",
+    "target_text": "questa parola",
+    "known_audio_id": "91433e86-aaa5-4baa-9c6f-fbfd0a65bfb8",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0160L01"
+   },
+   "before": {
+    "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": "S0160L01",
+    "target2_audio_id": null,
+    "known_text": "这个词",
+    "target_text": "questa parola",
+    "known_audio_id": "91433e86-aaa5-4baa-9c6f-fbfd0a65bfb8",
+    "target1_audio_id": "636a7f50-3ae3-4a3a-9180-3eb421830341",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": "S0160L01",
+    "target2_audio_id": "4fc097b7-8848-4080-87ab-68170fcd13fe",
+    "known_text": "这个词",
+    "target_text": "questa parola",
+    "known_audio_id": "91433e86-aaa5-4baa-9c6f-fbfd0a65bfb8",
+    "target1_audio_id": "636a7f50-3ae3-4a3a-9180-3eb421830341",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L01B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L01B01",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "用汉语。",
+    "target_text": "in cinese",
+    "known_audio_id": "8a8a6765-6ab1-4594-aefc-77b51fff2fd6",
+    "target1_audio_id": "c38668f0-a60f-40da-a12a-58fecb506818",
+    "target2_audio_id": "6ebbde37-f31c-40e8-b7c2-cc0cf0d84e3b",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L01B02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L01B02",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "汉语很好。",
+    "target_text": "il cinese è molto bene",
+    "known_audio_id": "c1253f84-b3dc-49bc-be57-87877063ae9a",
+    "target1_audio_id": "e902e123-34cd-48fd-b4a0-68fac11be2f5",
+    "target2_audio_id": "058d6d03-7c65-400f-bd2e-0cc863f42bcd",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0160L01B03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0160L01B03",
+    "seed_number": 160,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我想学汉语。",
+    "target_text": "voglio imparare il cinese",
+    "known_audio_id": "12463d01-ad34-48ad-a888-85c6dd7c8567",
+    "target1_audio_id": "767c0390-eab4-4bde-8704-59efee44fd3d",
+    "target2_audio_id": "c6f5afd0-ecf4-4667-bb1b-1437ecae08d6",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0147L03"
+   },
+   "before": {
+    "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": "S0147L03",
+    "known_text": "我以前是",
+    "target_text": "ero",
+    "known_audio_id": "99ef6b44-fec1-4789-9a19-fb7a483d983b",
+    "target1_audio_id": "bb4734de-234b-4431-8473-349e38879474",
+    "target2_audio_id": "4290af76-6965-4e4d-ae45-97d5133989bf",
+    "presentation_audio_id": "20e9e02a-21ba-406f-9cd3-515c910495fe"
+   },
+   "after": {
+    "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": "S0147L03",
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0147L03"
+   },
+   "before": {
+    "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": "S0147L03",
+    "known_audio_id": null,
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": "S0147L03",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0147L03"
+   },
+   "before": {
+    "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": "S0147L03",
+    "target1_audio_id": null,
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": "S0147L03",
+    "target1_audio_id": "782af200-6b77-4155-a35f-3b50c082dd4a",
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0147L03"
+   },
+   "before": {
+    "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": "S0147L03",
+    "target2_audio_id": null,
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "target1_audio_id": "782af200-6b77-4155-a35f-3b50c082dd4a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": "S0147L03",
+    "target2_audio_id": "d9b8758c-1c16-42c0-ab45-89a99adc6c7b",
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "target1_audio_id": "782af200-6b77-4155-a35f-3b50c082dd4a",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0147L03B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0147L03B01",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我以前是。",
+    "target_text": "ero",
+    "known_audio_id": "99ef6b44-fec1-4789-9a19-fb7a483d983b",
+    "target1_audio_id": "bb4734de-234b-4431-8473-349e38879474",
+    "target2_audio_id": "4290af76-6965-4e4d-ae45-97d5133989bf",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0147L03B01",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0147L03B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0147L03B01",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0147L03B01",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0147L03B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0147L03B01",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0147L03B01",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "target1_audio_id": "782af200-6b77-4155-a35f-3b50c082dd4a",
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0147L03B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0147L03B01",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "target1_audio_id": "782af200-6b77-4155-a35f-3b50c082dd4a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0147L03B01",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "target2_audio_id": "d9b8758c-1c16-42c0-ab45-89a99adc6c7b",
+    "known_text": "对我很好",
+    "target_text": "è stata molto gentile",
+    "known_audio_id": "bd914029-4edd-4c0a-98d6-9dba912bbae1",
+    "target1_audio_id": "782af200-6b77-4155-a35f-3b50c082dd4a",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0147L03B03"
+   },
+   "before": {
+    "id": "ita_for_zho:S0147L03B03",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我以前很紧张。",
+    "target_text": "ero molto nervoso",
+    "known_audio_id": "cd857645-b6c9-4477-81bc-a0a29fed7e7d",
+    "target1_audio_id": "a61e5f07-2f42-4d9c-8472-9ae9ca88922f",
+    "target2_audio_id": "3c942d3e-ad4b-4c82-b923-3b09aa3ca98d",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0147L03U02"
+   },
+   "before": {
+    "id": "ita_for_zho:S0147L03U02",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我以前很紧张，但现在好多了。",
+    "target_text": "ero molto nervoso ma ora sta andando molto bene",
+    "known_audio_id": "77115e5a-fb08-4c17-bc43-702acea249b6",
+    "target1_audio_id": "296db337-091a-43b9-87a0-ba112dc662e0",
+    "target2_audio_id": "847458bb-9cff-4e41-bf1a-c99e4cc7d753",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0147L03U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0147L03U04",
+    "seed_number": 147,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "我以前很紧张，她看到了。",
+    "target_text": "ero molto nervoso e ha visto",
+    "known_audio_id": "ba548357-6b45-480c-bd6e-1663b2460837",
+    "target1_audio_id": "227de473-9146-46b3-a75d-de0864c5207f",
+    "target2_audio_id": "ad89e0d5-3753-41e9-ad91-00151b9495d9",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.insert",
+   "key": {
+    "id": "ita_for_zho:S0182L01U06"
+   },
+   "before": null,
+   "after": {
+    "id": "ita_for_zho:S0182L01U06",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "你有没有看到我的钥匙？",
+    "target_text": "Hai visto le mie chiavi da qualche parte?",
+    "known_audio_id": "5adb74c6-c412-48a8-9c7a-f29410d508d6",
+    "target1_audio_id": "d098bc07-7f06-4cb3-9b76-b55b59379f03",
+    "target2_audio_id": "52041a51-b9ad-4140-b830-e89324065f9f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "lego.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0182L01"
+   },
+   "before": {
+    "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": "S0182L01",
+    "known_text": "我的东西",
+    "target_text": "le mie cose",
+    "known_audio_id": "ef832987-6f35-4e47-9f9b-315acc3bd158",
+    "target1_audio_id": "fd855a9e-eab4-4007-937f-42cd57f81877",
+    "target2_audio_id": "9e8f4d58-e783-4a75-b334-4b9a26d6ad35",
+    "presentation_audio_id": "4adeaa19-881a-422e-89c5-f3f64d198feb"
+   },
+   "after": {
+    "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": "S0182L01",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "ff6e0952-47d9-438c-a0a3-0d572d080e94",
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0182L01"
+   },
+   "before": {
+    "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": "S0182L01",
+    "known_audio_id": "ff6e0952-47d9-438c-a0a3-0d572d080e94",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": "S0182L01",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0182L01"
+   },
+   "before": {
+    "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": "S0182L01",
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": "S0182L01",
+    "target1_audio_id": "c62e339e-41ce-4cd4-b807-b16245f50e39",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "lego_id": "S0182L01"
+   },
+   "before": {
+    "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": "S0182L01",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "target1_audio_id": "c62e339e-41ce-4cd4-b807-b16245f50e39",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": "S0182L01",
+    "target2_audio_id": "b50ef030-bf30-458e-b177-cb4709f3bc15",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "target1_audio_id": "c62e339e-41ce-4cd4-b807-b16245f50e39",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0182L01B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0182L01B01",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我的东西。",
+    "target_text": "le mie cose",
+    "known_audio_id": "ef832987-6f35-4e47-9f9b-315acc3bd158",
+    "target1_audio_id": "fd855a9e-eab4-4007-937f-42cd57f81877",
+    "target2_audio_id": "9e8f4d58-e783-4a75-b334-4b9a26d6ad35",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0182L01B01",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "ff6e0952-47d9-438c-a0a3-0d572d080e94",
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0182L01B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0182L01B01",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "ff6e0952-47d9-438c-a0a3-0d572d080e94",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0182L01B01",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0182L01B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0182L01B01",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0182L01B01",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "c62e339e-41ce-4cd4-b807-b16245f50e39",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "audio.link",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0182L01B01"
+   },
+   "before": {
+    "id": "ita_for_zho:S0182L01B01",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "target1_audio_id": "c62e339e-41ce-4cd4-b807-b16245f50e39",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ita_for_zho:S0182L01B01",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "b50ef030-bf30-458e-b177-cb4709f3bc15",
+    "known_text": "我的钥匙",
+    "target_text": "le mie chiavi",
+    "known_audio_id": "9e3556e9-f129-427f-b263-6e5e45263281",
+    "target1_audio_id": "c62e339e-41ce-4cd4-b807-b16245f50e39",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "ita_for_zho",
+    "id": "ita_for_zho:S0182L01U04"
+   },
+   "before": {
+    "id": "ita_for_zho:S0182L01U04",
+    "seed_number": 182,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "我的东西，这很重要。",
+    "target_text": "le mie cose e questo è molto importante",
+    "known_audio_id": "e4bcb872-aa7d-4231-b35f-991562dffbc8",
+    "target1_audio_id": "b34a5039-eec8-46a0-b537-c441f844f569",
+    "target2_audio_id": "1ed2adca-891b-4a9a-b8b9-9a3d5db25410",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": null,
+   "op": "tiles.refresh",
+   "key": {
+    "lego_ids": [
+     "S0160L01",
+     "S0147L03",
+     "S0182L01"
+    ]
+   },
+   "considered": 3,
+   "rewritten": [
+    {
+     "phrase_id": "ita_for_zho:S0147L03B01",
+     "before": [
+      {
+       "known": "我以前是",
+       "legoId": "S0147L03",
+       "target": "ero",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0147L03",
+       "target": "è stata molto gentile",
+       "known": "对我很好",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0182L01B01",
+     "before": [
+      {
+       "known": "我的东西",
+       "legoId": "S0182L01",
+       "target": "le mie cose",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0182L01",
+       "target": "le mie chiavi",
+       "known": "我的钥匙",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "ita_for_zho:S0147L03U01",
+     "before": [
+      {
+       "known": "那曾经",
+       "legoId": "S0130L01",
+       "target": "è stata",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " molto",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " gentile",
+       "isGhost": true
+      },
+      {
+       "known": "和我",
+       "legoId": "S0015L03",
+       "target": " con me",
+       "isGhost": false
+      },
+      {
+       "known": "当",
+       "legoId": "S0034L02",
+       "target": " quando",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ha",
+       "isGhost": true
+      },
+      {
+       "known": "看到",
+       "legoId": "S0147L02",
+       "target": " visto",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "我以前是",
+       "legoId": "S0147L03",
+       "target": " ero",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "很紧张。",
+       "legoId": "S0147L01",
+       "target": " nervoso",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0147L03",
+       "target": "è stata molto gentile",
+       "known": "对我很好",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0015L03",
+       "target": " con me",
+       "known": "和我",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0034L02",
+       "target": " quando",
+       "known": "当",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " ha",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0147L02",
+       "target": " visto",
+       "known": "看到",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ero",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0147L01",
+       "target": " nervoso",
+       "known": "很紧张。",
+       "isGhost": false
+      }
+     ]
+    }
+   ],
+   "needs_a_person": [],
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0147L03U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "那曾经",
+      "legoId": "S0130L01",
+      "target": "è stata",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " gentile",
+      "isGhost": true
+     },
+     {
+      "known": "和我",
+      "legoId": "S0015L03",
+      "target": " con me",
+      "isGhost": false
+     },
+     {
+      "known": "当",
+      "legoId": "S0034L02",
+      "target": " quando",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ha",
+      "isGhost": true
+     },
+     {
+      "known": "看到",
+      "legoId": "S0147L02",
+      "target": " visto",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " che",
+      "isGhost": true
+     },
+     {
+      "known": "我以前是",
+      "legoId": "S0147L03",
+      "target": " ero",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "很紧张。",
+      "legoId": "S0147L01",
+      "target": " nervoso",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0182L01B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "我的东西",
+      "legoId": "S0182L01",
+      "target": "le mie cose",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0147L03B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "我以前是",
+      "legoId": "S0147L03",
+      "target": "ero",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0182L01U04",
+    "seed_number": 182,
+    "lego_index": 1,
+    "position": 7,
+    "known_text": "我的东西，这很重要。",
+    "target_text": "le mie cose e questo è molto importante",
+    "word_count": 39,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T12:13:06.653Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T12:13:06.704Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "e4bcb872-aa7d-4231-b35f-991562dffbc8",
+    "target1_audio_id": "b34a5039-eec8-46a0-b537-c441f844f569",
+    "target2_audio_id": "1ed2adca-891b-4a9a-b8b9-9a3d5db25410",
+    "qa_checked": null,
+    "target1_duration_ms": 3264,
+    "target2_duration_ms": 3624,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我的东西",
+      "legoId": "S0182L01",
+      "target": "le mie cose",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " questo",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "重要",
+      "legoId": "S0065L01",
+      "target": " importante",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0182L01B01",
+   "set": {
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0182L01B01",
+   "set": {
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0182L01B01",
+   "set": {
+    "known_audio_id": "ff6e0952-47d9-438c-a0a3-0d572d080e94"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0182L01B01",
+   "set": {
+    "known_text": "我的东西。",
+    "target_text": "le mie cose",
+    "known_audio_id": "ef832987-6f35-4e47-9f9b-315acc3bd158",
+    "target1_audio_id": "fd855a9e-eab4-4007-937f-42cd57f81877",
+    "target2_audio_id": "9e8f4d58-e783-4a75-b334-4b9a26d6ad35"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+   "set": {
+    "target2_audio_id": "ac15adf0-ad85-4278-a416-2909598c29c3"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+   "set": {
+    "target1_audio_id": "fa34713e-3bec-46d2-903a-fca5e7d06243"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+   "set": {
+    "known_audio_id": "ff6e0952-47d9-438c-a0a3-0d572d080e94"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "5cf30ff6-08ca-4796-87c6-7b33a79b46ee",
+   "set": {
+    "known_text": "我的东西",
+    "target_text": "le mie cose",
+    "known_audio_id": "ef832987-6f35-4e47-9f9b-315acc3bd158",
+    "target1_audio_id": "fd855a9e-eab4-4007-937f-42cd57f81877",
+    "target2_audio_id": "9e8f4d58-e783-4a75-b334-4b9a26d6ad35",
+    "presentation_audio_id": "4adeaa19-881a-422e-89c5-f3f64d198feb"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_zho:S0182L01U06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0147L03U04",
+    "seed_number": 147,
+    "lego_index": 3,
+    "position": 7,
+    "known_text": "我以前很紧张，她看到了。",
+    "target_text": "ero molto nervoso e ha visto",
+    "word_count": 28,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:45:59.340Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:45:59.400Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "ba548357-6b45-480c-bd6e-1663b2460837",
+    "target1_audio_id": "227de473-9146-46b3-a75d-de0864c5207f",
+    "target2_audio_id": "ad89e0d5-3753-41e9-ad91-00151b9495d9",
+    "qa_checked": null,
+    "target1_duration_ms": 2376,
+    "target2_duration_ms": 3096,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我以前是",
+      "legoId": "S0147L03",
+      "target": "ero",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "很紧张。",
+      "legoId": "S0147L01",
+      "target": " nervoso",
+      "isGhost": false
+     },
+     {
+      "known": "而且",
+      "legoId": "S0015L01",
+      "target": " e",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ha",
+      "isGhost": true
+     },
+     {
+      "known": "看到",
+      "legoId": "S0147L02",
+      "target": " visto",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0147L03U02",
+    "seed_number": 147,
+    "lego_index": 3,
+    "position": 5,
+    "known_text": "我以前很紧张，但现在好多了。",
+    "target_text": "ero molto nervoso ma ora sta andando molto bene",
+    "word_count": 47,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-04-29T11:45:59.340Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:45:59.400Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "77115e5a-fb08-4c17-bc43-702acea249b6",
+    "target1_audio_id": "296db337-091a-43b9-87a0-ba112dc662e0",
+    "target2_audio_id": "847458bb-9cff-4e41-bf1a-c99e4cc7d753",
+    "qa_checked": null,
+    "target1_duration_ms": 3672,
+    "target2_duration_ms": 4104,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我以前是",
+      "legoId": "S0147L03",
+      "target": "ero",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "很紧张。",
+      "legoId": "S0147L01",
+      "target": " nervoso",
+      "isGhost": false
+     },
+     {
+      "known": "但是",
+      "legoId": "S0019L01",
+      "target": " ma",
+      "isGhost": false
+     },
+     {
+      "known": "此刻",
+      "legoId": "S0093L01",
+      "target": " ora",
+      "isGhost": false
+     },
+     {
+      "known": "正在进展",
+      "legoId": "S0122L02",
+      "target": " sta andando",
+      "isGhost": false
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0147L03B03",
+    "seed_number": 147,
+    "lego_index": 3,
+    "position": 3,
+    "known_text": "我以前很紧张。",
+    "target_text": "ero molto nervoso",
+    "word_count": 17,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:45:59.400Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "cd857645-b6c9-4477-81bc-a0a29fed7e7d",
+    "target1_audio_id": "a61e5f07-2f42-4d9c-8472-9ae9ca88922f",
+    "target2_audio_id": "3c942d3e-ad4b-4c82-b923-3b09aa3ca98d",
+    "qa_checked": null,
+    "target1_duration_ms": 1872,
+    "target2_duration_ms": 2544,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我以前是",
+      "legoId": "S0147L03",
+      "target": "ero",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " molto",
+      "isGhost": true
+     },
+     {
+      "known": "很紧张。",
+      "legoId": "S0147L01",
+      "target": " nervoso",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0147L03B01",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0147L03B01",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0147L03B01",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_zho:S0147L03B01",
+   "set": {
+    "known_text": "我以前是。",
+    "target_text": "ero",
+    "known_audio_id": "99ef6b44-fec1-4789-9a19-fb7a483d983b",
+    "target1_audio_id": "bb4734de-234b-4431-8473-349e38879474",
+    "target2_audio_id": "4290af76-6965-4e4d-ae45-97d5133989bf"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "0ea1fbdc-4bd6-4b0d-a89f-4ae0bf277de3",
+   "set": {
+    "known_text": "我以前是",
+    "target_text": "ero",
+    "known_audio_id": "99ef6b44-fec1-4789-9a19-fb7a483d983b",
+    "target1_audio_id": "bb4734de-234b-4431-8473-349e38879474",
+    "target2_audio_id": "4290af76-6965-4e4d-ae45-97d5133989bf",
+    "presentation_audio_id": "20e9e02a-21ba-406f-9cd3-515c910495fe"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L01B03",
+    "seed_number": 160,
+    "lego_index": 1,
+    "position": 3,
+    "known_text": "我想学汉语。",
+    "target_text": "voglio imparare il cinese",
+    "word_count": 25,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.750Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "known_audio_id": "12463d01-ad34-48ad-a888-85c6dd7c8567",
+    "target1_audio_id": "767c0390-eab4-4bde-8704-59efee44fd3d",
+    "target2_audio_id": "c6f5afd0-ecf4-4667-bb1b-1437ecae08d6",
+    "qa_checked": null,
+    "target1_duration_ms": 2088,
+    "target2_duration_ms": 2760,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "我想",
+      "legoId": "S0001L01",
+      "target": "voglio",
+      "isGhost": false
+     },
+     {
+      "known": "学",
+      "legoId": "S0002L01",
+      "target": " imparare",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " il",
+      "isGhost": true
+     },
+     {
+      "known": "汉语。",
+      "legoId": "S0160L01",
+      "target": " cinese",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": 135,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L01B02",
+    "seed_number": 160,
+    "lego_index": 1,
+    "position": 2,
+    "known_text": "汉语很好。",
+    "target_text": "il cinese è molto bene",
+    "word_count": 22,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.750Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "c1253f84-b3dc-49bc-be57-87877063ae9a",
+    "target1_audio_id": "e902e123-34cd-48fd-b4a0-68fac11be2f5",
+    "target2_audio_id": "058d6d03-7c65-400f-bd2e-0cc863f42bcd",
+    "qa_checked": null,
+    "target1_duration_ms": 2256,
+    "target2_duration_ms": 2760,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "il",
+      "isGhost": true
+     },
+     {
+      "known": "汉语。",
+      "legoId": "S0160L01",
+      "target": " cinese",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " è",
+      "isGhost": true
+     },
+     {
+      "known": "很好",
+      "legoId": "S0013L03",
+      "target": " molto bene",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_zho:S0160L01B01",
+    "seed_number": 160,
+    "lego_index": 1,
+    "position": 1,
+    "known_text": "用汉语。",
+    "target_text": "in cinese",
+    "word_count": 9,
+    "lego_count": 1,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-29T11:57:20.750Z",
+    "target_syllable_count": null,
+    "phrase_role": "build",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "8a8a6765-6ab1-4594-aefc-77b51fff2fd6",
+    "target1_audio_id": "c38668f0-a60f-40da-a12a-58fecb506818",
+    "target2_audio_id": "6ebbde37-f31c-40e8-b7c2-cc0cf0d84e3b",
+    "qa_checked": null,
+    "target1_duration_ms": 1440,
+    "target2_duration_ms": 2088,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "in",
+      "isGhost": true
+     },
+     {
+      "known": "汉语。",
+      "legoId": "S0160L01",
+      "target": " cinese",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+   "set": {
+    "target2_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+   "set": {
+    "target1_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ba5b3f0c-af27-425e-9881-7df828c6614d",
+   "set": {
+    "known_text": "汉语。",
+    "target_text": "cinese",
+    "known_audio_id": "0b5ab7a1-b169-4bfd-aefe-2fe98af738fa",
+    "target1_audio_id": "46faa7ea-f3f7-4af2-ad4b-b876ffcddb2e",
+    "target2_audio_id": "1b2071f0-b3f8-4778-97c6-032924283adc",
+    "presentation_audio_id": "a3774831-c8c0-4d6b-83b1-542921fff4d5"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_zho:S0160L01U06"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_zho:S0160L01B04"
+  }
+ ],
+ "undo_file": "2026-12-01T14-27-12-702Z-85cb05bb-f26f-4ec6-8ef7-cd4006e14ef2.json"
+}

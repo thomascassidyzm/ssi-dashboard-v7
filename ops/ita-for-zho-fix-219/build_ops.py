@@ -24,6 +24,8 @@ lego_now = {lid: (l['known_text'], l['target_text']) for lid, l in L.items()}
 holds, notes, clips = [], [], set()
 fam = {n: [] for n in range(1, 6)}
 inserted = {}         # lego_id -> list of inserted short ids
+seed_rows_added = set()
+post_target = {}      # short id -> target text after this plan (updates + inserts)
 
 
 def norm_it(s):
@@ -66,6 +68,7 @@ def phrase_text_update(f, short, new_known=None, new_target=None, expect_known=N
     if new_known is not None and new_known != p['known_text']: st['known_text'] = new_known
     if new_target is not None and new_target != p['target_text']: st['target_text'] = new_target
     if not st: return True
+    post_target[short] = st.get('target_text', p['target_text'])
     fam[f].append({'op': 'phrase.update', 'phrase_id': pid(short), 'set': st, 'expect': ex})
     k = st.get('known_text', p['known_text']); t = st.get('target_text', p['target_text'])
     if 'known_text' in st:
@@ -126,6 +129,7 @@ def phrase_insert(f, lid, role, known, target, audio, why, short=None):
            'status': 'draft', 'connected_lego_ids': [], 'lego_position': 'middle', 'introduce': False,
            'known_audio_id': audio[0], 'target1_audio_id': audio[1], 'target2_audio_id': audio[2]}
     inserted.setdefault(lid, []).append(short)
+    post_target[short] = target
     fam[f].append({'op': 'phrase.insert', 'row': row, '_why': why})
     return short
 
@@ -148,10 +152,20 @@ def rows_of(lid, roles=('build', 'use')):
 
 def ensure_not_empty(f, lid, why):
     left = rows_of(lid) + [s for s in inserted.get(lid, [])]
-    if not left:
-        k, t = lego_now[lid]
-        phrase_insert(f, lid, 'build', k, t, lego_audio(lid), why)
-        notes.append(f'{lid}: every row was deleted, so an echo BUILD row {k} = {t} was added on the LEGO\'s own clips (P10 floor)')
+    k, t = lego_now[lid]
+    beyond = [x for x in left if norm_it(post_target.get(x, P[x]['target_text'] if x in P else '')) != norm_it(t)]
+    if not beyond:
+        if not left:
+            phrase_insert(f, lid, 'build', k, t, lego_audio(lid), why)
+        # The DB's debut guard (20260930_debut_practice_guard.sql) wants one BUILD/USE row BEYOND the bare LEGO, so the
+        # seed's own sentence goes in too (P26 pattern, the seed's own clips, 0 chars) when it carries the new target.
+        sd = S[L[lid]['seed_number']]
+        if norm_it(t) in norm_it(sd['target_text']):
+            phrase_insert(f, lid, 'use', sd['known_text'], sd['target_text'], (sd['known_audio_id'], sd['target1_audio_id'], sd['target2_audio_id']), f'seed {sd["seed_number"]} sentence: debut guard needs a row beyond the echo')
+            seed_rows_added.add(sd['seed_number'])
+            notes.append(f'{lid}: every row was deleted, so an echo BUILD row {k} = {t} (LEGO clips) and seed {sd["seed_number"]}\'s own sentence as USE (seed clips) were added')
+        else:
+            hold(f, lid, 'emptied and its seed sentence does not carry the new target: debut guard would refuse')
 
 
 def section(start, end):
@@ -330,6 +344,8 @@ f5_rows = []
 for n in F5_OWN + list(F5_MAP):
     s = S.get(n)
     if not s: hold(5, f'seed {n}', 'seed not found'); continue
+    if n in seed_rows_added:
+        notes.append(f'seed {n}: sentence already added by F3/F4 under its re-glossed LEGO'); continue
     if norm_it(s['target_text']) in played_targets:
         notes.append(f'seed {n}: sentence already a played USE row live — nothing added'); continue
     if not (s['known_audio_id'] and s['target1_audio_id'] and s['target2_audio_id']):
