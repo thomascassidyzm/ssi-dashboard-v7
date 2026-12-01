@@ -354,6 +354,7 @@ async function main() {
   require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'switch-pod-clip-pointers.cjs'), planFile, '--apply'], { stdio: 'inherit' });
 }
 
-module.exports = { buildLinkPlan, clipRefusal, parseSource, parseRelabel, libKey };
+// loadPod / loadLibrary are exported so pod-scene-cast-cost.cjs prices a pod from EXACTLY the rows and library this tool links from.
+module.exports = { buildLinkPlan, clipRefusal, parseSource, parseRelabel, libKey, loadPod, loadLibrary, textKey };
 
 if (require.main === module) main().catch((e) => { console.error(`FAILED: ${e.message}`); process.exit(1); });
