@@ -15,8 +15,13 @@ const path = require('path')
 const http = require('http')
 const { spawnSync } = require('child_process')
 
-const KAI_ROOM = '8d774db2-2566-4929-8401-f0f744878150' // Kai's CURRENT room (cs #450, 1 Dec); was 9ee96cbd, his old one
-const JUDGE_ROOM = KAI_ROOM // cs #450: was 0771c4ec (Kai's 25 Nov room); the judge already ran (#144·AN), any re-run reports where he reads now
+// cs #453: NOT a constant. Kai's room id changes at every chat clear (9ee96cbd -> 8d774db2 -> e567576b in one week), so a
+// hard-coded id strands the night's reports in an archived room. It is resolved at dispatch time from the surface's live
+// room directory (GET /api/rooms/directory as the token's owner, Kai): his one live Watson ('command') room. If that read
+// fails or is ambiguous we do NOT guess and do NOT fall back to an old id: Kai is told via surface-notice toPerson:"kai"
+// (the surface resolves his live room itself), the arming job is woken, and we exit 1 so OnFailure relays too.
+let KAI_ROOM = null
+let JUDGE_ROOM = null // cs #450: judge reports where Kai reads now, same as the workers
 const ARMING_JOB = '78276ec4-3d92-4870-b145-de7d178ce00e' // cs #237·AL, which armed this; its token is the one in the file
 const POPTY = '/home/tomcassidy/SSi/ssi-dashboard-v7-clean'
 const D = path.join(os.homedir(), '.cs-long/nightly-course-scan')
@@ -33,15 +38,60 @@ function post(body) {
   })
 }
 
+function get(p) {
+  return new Promise((resolve) => {
+    const r = http.request({ host: 'localhost', port: 4317, path: p, method: 'GET', headers: { 'x-cs-conv': tok } },
+      (res) => { let t = ''; res.on('data', (c) => { t += c }); res.on('end', () => resolve({ code: res.statusCode, text: t })) })
+    r.on('error', (e) => resolve({ code: 0, text: String(e.message) })); r.setTimeout(30000, () => r.destroy()); r.end()
+  })
+}
+
+function noticeKai(text) {
+  return new Promise((resolve) => {
+    const b = JSON.stringify({ toPerson: 'kai', text, relay: 'nightly-course-scan' })
+    const r = http.request({ host: 'localhost', port: 4317, path: '/api/surface-notice', method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-cs-conv': tok, 'Content-Length': Buffer.byteLength(b) } },
+    (res) => { let t = ''; res.on('data', (c) => { t += c }); res.on('end', () => resolve({ code: res.statusCode, text: t.slice(0, 300) })) })
+    r.on('error', (e) => resolve({ code: 0, text: String(e.message) })); r.setTimeout(15000, () => r.destroy()); r.end(b)
+  })
+}
+
+async function resolveKaiRoom() {
+  let why = ''
+  for (let i = 1; i <= 6; i++) {   // ~3 minutes: rides out a surface restart
+    const r = await get('/api/rooms/directory')
+    if (r.code === 200) {
+      let rooms = []; try { rooms = JSON.parse(r.text).rooms || [] } catch { why = 'unparseable directory'; }
+      const live = rooms.filter((x) => x && x.kind === 'command' && x.live && /^[0-9a-f-]{36}$/.test(x.convId || ''))
+      if (live.length === 1) return live[0].convId
+      why = `${live.length} live Watson rooms in the directory (${live.map((x) => x.convId.slice(0, 8)).join(', ') || 'none'})`
+      break   // a clean answer that is ambiguous will not fix itself by retrying
+    }
+    why = `directory ${r.code} ${r.text.slice(0, 120)}`
+    await sleep(30000)
+  }
+  return { error: why }
+}
+
 function fallbackWake(text) {
   spawnSync(process.execPath, [path.join(os.homedir(), 'command-surface/tools/cs-wake-send.cjs'), ARMING_JOB, tok, text], { stdio: 'inherit' })
 }
 
 async function main() {
   const [mode, ...a] = process.argv.slice(2)
+  const dry = a.includes('--dry-run')
+  const room = await resolveKaiRoom()
+  if (typeof room !== 'string') {
+    const msg = `[nightly course scan] LOUD: could not resolve Kai's current Watson room at ${new Date().toISOString()} (${room.error}); ${mode} NOT dispatched — ${a.join(' ')}`
+    console.error(msg)
+    if (!dry) { const n = await noticeKai(msg); console.error(`surface-notice toPerson kai: ${n.code} ${n.text}`); fallbackWake(msg) }
+    process.exit(1)
+  }
+  KAI_ROOM = JUDGE_ROOM = room
+  console.log(`resolved Kai's room: ${room}`)
   let body
   if (mode === 'worker') {
-    const [night, ...courses] = a
+    const [night, ...courses] = a.filter((x) => x !== '--dry-run')
     const st = JSON.parse(fs.readFileSync(path.join(os.homedir(), 'ssi-restore/copy-state.json'), 'utf8'))
     const dir = path.join(os.homedir(), 'ssi-evidence/ssi-dashboard-v7/ops/nightly-course-scan', st.db)
     const Q = JSON.parse(fs.readFileSync(path.join(__dirname, 'queue.json'), 'utf8'))
@@ -60,7 +110,7 @@ async function main() {
       when: 'night', kind: 'judgement', needs: ['db-copy'] }
   } else if (mode === 'notice') {
     body = { cwd: POPTY, label: 'nightly course scan: notice for Kai', parent: KAI_ROOM, kind: 'check',
-      prompt: `Relay this notice from the nightly read-only course scan (cs #237·AL) to Kai in ONE short plain-English paragraph, then stop. Do not fix, re-run or investigate anything beyond reading the log it names, and do not dispatch anything. Notice: ${a.join(' ')}` }
+      prompt: `Relay this notice from the nightly read-only course scan (cs #237·AL) to Kai in ONE short plain-English paragraph, then stop. Do not fix, re-run or investigate anything beyond reading the log it names, and do not dispatch anything. Notice: ${a.filter((x) => x !== '--dry-run').join(' ')}` }
   } else if (mode === 'judge') {
     // cs #675·AL: no verdict without tables. The gating courses are the first three in the queue (Italian); if any has no
     // published.tsv row the judge is NOT dispatched and Kai's room is told loudly; the runner's pause branch dispatches it
@@ -90,7 +140,8 @@ async function main() {
   } else if (mode === 'judge-notice') {
     body = { cwd: POPTY, label: 'nightly course scan judge: failure notice', parent: JUDGE_ROOM, kind: 'check',
       prompt: `Relay this notice from the nightly course scan's judge timer (cs #387·AL/#675·AL) in ONE short plain-English paragraph into this room, then stop. No toPerson; do not fix, re-run or dispatch anything. The scan stays PAUSED (no ~/.cs-long/nightly-course-scan/CONTINUE) until someone judges the Italian tables. Notice: ${a.join(' ')}` }
-  } else { console.error('usage: dispatch.cjs worker <night> <course>... | notice "<text>" | judge [--dry-run] | judge-notice "<text>"'); process.exit(2) }
+  } else { console.error('usage: dispatch.cjs worker <night> <course>... | notice "<text>" | judge [--dry-run] | judge-notice "<text>"  (worker/notice also take --dry-run: print the body, send nothing)'); process.exit(2) }
+  if (dry) { console.log(JSON.stringify({ ...body, prompt: body.prompt.slice(0, 300) + ` … [${body.prompt.length} chars; {{ROOM}} left unfilled: ${body.prompt.includes('{{ROOM}}')}; room id in prompt: ${body.prompt.includes(KAI_ROOM)}]` }, null, 2)); return }
   const r = await post(body)
   console.log(`dispatch ${mode}: ${r.code} ${r.text}`)
   if (r.code < 200 || r.code >= 300) { fallbackWake(`[nightly course scan] dispatch of ${mode} REFUSED (${r.code}): ${r.text.slice(0, 200)} — ${mode === 'notice' ? a.join(' ') : 'courses ' + a.slice(1).join(' ')}`); process.exit(1) }
