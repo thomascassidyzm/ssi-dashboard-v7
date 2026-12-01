@@ -93,6 +93,7 @@ OPENING = {k: v for line in OPENING_SPEC.splitlines() for v in [line.split('=', 
 def add_opening(key, text):
     clause = OPENING.get(key)
     if not clause: return text
+    if text.lower().startswith(clause.lower() + ','): return text  # already applied
     if not text.lower().startswith(clause.lower() + ' '): sys.exit(f'{key}: does not open with {clause!r}: {text!r}')
     return text[:len(clause)] + ',' + text[len(clause):]
 
