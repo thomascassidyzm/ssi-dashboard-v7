@@ -168,8 +168,30 @@ function locate(p, { lego, legoTarget = null, legoId = null }) {
       const tag = (x) => (x === '^' || x === '$' ? x : `t:${x}`);
       return { pos: tw.pos, left: tag(tw.left), right: tag(tw.right), located_by: 'target' };
     }
+    const un = walkUnspaced(p.target_text, legoTarget);
+    if (un) return { ...un, located_by: 'target' };
   }
   return { ...w, located_by: null };
+}
+
+/**
+ * UNSPACED SCRIPTS (cs #960). The segmenter cuts Japanese by dictionary and in context, so the LEGO's
+ * own words need not line up with the phrase's: くれたら segments as くれ|たら inside 書いてくれたら, and the
+ * word walk above misses it (hold store: 26 jpn phrases in 2 baskets, S489 L4 くれなかったら, S501 L3 くれたら).
+ * Only when neither text has a space, the chunk is found as a substring and its neighbours are the
+ * segmenter's words either side of it, 't:'-prefixed like the step above. Spaced scripts never reach this,
+ * so "na" can never match inside "nabídka". It only turns an 'absent' into a found LEGO, so no axis can fall.
+ */
+const hasSpace = (s) => [...String(s)].some(ch => ch.trim() === '');
+function walkUnspaced(target, legoTarget) {
+  const t = String(target || '').toLowerCase().trim(), l = String(legoTarget || '').toLowerCase().trim();
+  if (!t || !l || hasSpace(t) || hasSpace(l)) return null;
+  const at = t.indexOf(l);
+  if (at === -1) return null;
+  const before = TARGET_WORD(t.slice(0, at)), after = TARGET_WORD(t.slice(at + l.length));
+  return { pos: !before.length ? 'initial' : (!after.length ? 'final' : 'medial'),
+           left: before.length ? `t:${before[before.length - 1]}` : '^',
+           right: after.length ? `t:${after[0]}` : '$' };
 }
 
 const FLOORS = { frame: 0.34, pos: 0.34, neigh: 0.30, junct: 0.50, split: 1.0 };
