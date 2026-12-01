@@ -45,3 +45,21 @@ Progress (lego_progress etc.) is keyed by LEGO id and still describes what the l
 Re-said LEGOs that had an intro get `ඉංග්‍රීසියෙන් '<LEGO>' කියන්නේ මෙහෙමයි:` ("In English, '<LEGO>' is said like this:"),
 replacing `ඉංග්‍රීසිෙන්. '<old>' ඉතින්. :` (misspelt; quoted the calque). Voice: Sameera — the cast gate refuses
 new Thilini audio in this course (VOICE_NOT_CAST), so re-said intros change narrator; untouched intros keep Thilini.
+
+## Authoring rules (every band, every author)
+1. **Each row's Sinhala says THAT row's English** — the learner hears the Sinhala and must produce exactly the English beside it.
+   Where a LEGO's or phrase's English does not match its seed (e.g. S0352L02 "he can't have it" in "…he wouldn't be able to"),
+   translate the row's English anyway; build-band flags the L26 miss and it goes in the band's results as an English-side flag. Never fix English.
+2. **Colloquial spoken Sinhala**, as the S0348/S0367/S0420 rewrites in d/dd608ffc; no literary forms where a spoken one exists
+   (ගෑනු කෙනා not ස්ත්‍රිය, පිට්ටනිය not ක්‍රීඩාංගනේ for a field). But S15: a row that is already correct and natural is NOT
+   rewritten — leave it out of the band file (then its clip stays, free).
+3. **LEGO Sinhala = a chunk of the new seed Sinhala** (L26), word order as the seed has it; split chunks take " ... " (ඇයට ... ඕනේ).
+   Case/verb suffixes in context are fine (පොත in පොතට). Every phrase under a LEGO carries that LEGO's Sinhala (P17).
+4. **ZUT**: one Sinhala prompt → one English target, course-wide. build-band exits 2 on any NEW clash; resolve it (different wording,
+   or the established form). Components (C rows) are never played and are exempt, but re-say them so they match their LEGO.
+5. **Delete** (`ID | -`) only phrases that are "X කිව්ව" template rows (Sinhala ends in bare කිව්ව, English "said X"/"who said X"),
+   and only if the LEGO keeps ≥1 BUILD and ≥2 USE phrases (P10); otherwise re-say it.
+6. Lexicon table above is binding; extend it in this README if you settle a new course-wide choice, and cite Madura
+   (maduraonline.com/?find=<word>), Wiktionary or Gair & Paolillo (1997) for any non-obvious word in a `# ` comment line in the band file.
+7. Held items: seed 226 (determiner redesign held — re-say only calqued Sinhala, flag it); seed 432 ඔයා vs ඔයාට — use the
+   grammatically correct form per sentence and cite it.
