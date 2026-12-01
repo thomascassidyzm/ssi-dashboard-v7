@@ -99,6 +99,29 @@ async function main() {
   const clipsFile = path.join(outDir, 'clips.json');
   const clips = fs.existsSync(clipsFile) ? JSON.parse(fs.readFileSync(clipsFile, 'utf8')) : {};
   const first = plan(api, rows, {});
+  // GENDER FIRST (cs #460 pilot, 1 Dec): the route's gender prep asks a model for a female reading of any new text and
+  // wrote "era sicura…" for a THIRD-person "he was sure" row, so target1 spoke the untaught feminine. Before any render,
+  // every new target text gets a stored "no variant" row (expanded_f/m null → spoken as written), except the rows whose
+  // gendered word really is the speaker (SPEAKER_GENDER), whose existing/ensured reading is kept.
+  const SPEAKER_GENDER = new Set(['S0215L01U08']); // "sono uscito per…": female seat says "sono uscita", correct
+  const gops = [];
+  for (const t of [...new Set(first.need.filter((n) => n.slot !== 'known' && !SPEAKER_GENDER.has(n.id)).map((n) => n.text))]) {
+    const r = await fetch(`${POPTY}/api/production/${COURSE}/gender-expansions?text=${encodeURIComponent(t)}`, { headers: { 'x-agent-id': AGENT } }).then((x) => x.json());
+    const row = (r.rows || [])[0];
+    if (!row) gops.push({ op: 'gender.insert', row: { course_code: COURSE, original_text: t, language: 'ita', expanded_f: null, expanded_m: null, text_side: 'target', processed_at: new Date().toISOString() } });
+    else if (row.expanded_f || row.expanded_m) gops.push({ op: 'gender.update', id: row.id, set: { expanded_f: null, expanded_m: null } });
+  }
+  if (gops.length) {
+    const gd = await post(`${POPTY}/api/production/${COURSE}/edit-batch`, { ops: gops });
+    console.log(`gender rows: ${gops.length} ops, dry run ${gd.status} ${gd.body.error || ''}`);
+    if (gd.status !== 200) return;
+    if (process.env.RENDER === '1') {
+      const ga = await post(`${POPTY}/api/production/${COURSE}/edit-batch`, { ops: gops, apply: true });
+      fs.writeFileSync(path.join(outDir, `gender-applied-${ga.body.event_id || 'failed'}.json`), JSON.stringify({ ops: gops, response: ga.body }, null, 1));
+      console.log(`gender rows APPLIED ${ga.status} event ${ga.body.event_id}`);
+      if (ga.status !== 200) return;
+    }
+  }
   // quote: dry-run every slot (library first); with RENDER=1 make it for real
   let would = 0; const refused = [];
   for (const n of first.need) {
@@ -107,7 +130,9 @@ async function main() {
     const res = await post(`${POPTY}/api/audio/render`, body);
     if (res.status !== 200 || !res.body.ok) { refused.push({ ...n, status: res.status, code: res.body.code, error: res.body.error }); continue; }
     would += res.body.wouldSpendChars || res.body.charsSpent || 0;
-    if (res.body.audioId) { clips[n.id] = clips[n.id] || {}; clips[n.id][n.slot] = res.body.audioId; clips[n.id][`${n.slot}_source`] = res.body.source; clips[n.id][`${n.slot}_chars`] = res.body.charsSpent || 0; }
+    // a target clip whose spoken words differ from the row text is not linked (except a real speaker-gender reading)
+    if (res.body.audioId && n.slot !== 'known' && !SPEAKER_GENDER.has(n.id) && res.body.renderText && res.body.renderText !== n.text) { refused.push({ ...n, code: 'SPOKEN_DIFFERS', spoken: res.body.renderText, audioId: res.body.audioId }); continue; }
+    if (res.body.audioId) { clips[n.id] = clips[n.id] || {}; clips[n.id][n.slot] = res.body.audioId; clips[n.id][`${n.slot}_spoken`] = res.body.renderText || n.text; clips[n.id][`${n.slot}_source`] = res.body.source; clips[n.id][`${n.slot}_chars`] = res.body.charsSpent || 0; }
     console.log(`  ${n.id} ${n.slot} ${res.body.source} ${res.body.wouldSpendChars || res.body.charsSpent || 0} "${n.text}"`);
   }
   console.log(`${first.need.length} slots, ${process.env.RENDER === '1' ? 'spent' : 'would spend'} ${would} chars, ${refused.length} refused`);

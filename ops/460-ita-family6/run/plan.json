@@ -1,0 +1,611 @@
+[
+ {
+  "id": "S0026L03U03",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I want to speak with you nearly all day",
+   "voglio parlare con te quasi tutto il giorno"
+  ],
+  "from": [
+   "I'd like to feel nearly ready to start",
+   "mi piacerebbe sentirmi quasi pronto a cominciare"
+  ],
+  "early": "pronto @S0026L04",
+  "note": "cannot move: S0026L04 is \"pronto ad andare\", the row says \"pronto a cominciare\" (K50 break)"
+ },
+ {
+  "id": "S0047L01U01",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I think I'd like to practise speaking more",
+   "penso che mi piacerebbe fare pratica parlando di più"
+  ],
+  "from": [
+   "I think it's good to practise speaking",
+   "penso che sia bene fare pratica parlando"
+  ],
+  "early": "sia @S0047L02",
+  "note": "cannot move: no \"che sia una buona cosa\". Conditional after \"penso che\" is standard for a hypothetical (Treccani, \"congiuntivo o condizionale\")"
+ },
+ {
+  "id": "S0047L01U03",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I think you'd like to speak Italian with me",
+   "penso che ti piacerebbe parlare italiano con me"
+  ],
+  "from": [
+   "I think it's useful to speak more",
+   "penso che sia utile parlare di più"
+  ],
+  "early": "sia @S0047L02",
+  "note": "as U01"
+ },
+ {
+  "id": "S0047L01U04",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I think about you all day",
+   "penso a te tutto il giorno"
+  ],
+  "from": [
+   "I think it's good to learn more",
+   "penso che sia bene imparare di più"
+  ],
+  "early": "sia @S0047L02",
+  "note": "\"pensare a\" = think about (Treccani, pensare)"
+ },
+ {
+  "id": "S0114L01U06",
+  "action": "fixed455",
+  "to": null,
+  "new": null,
+  "from": [
+   "when I speak with you, I feel as if I were speaking Italian very well",
+   "quando parlo con te, mi sento come se stessi parlando italiano molto bene"
+  ],
+  "early": "—",
+  "note": "already rewritten by #455 to taught words (checked P1 both sides, all 3 slots voiced)"
+ },
+ {
+  "id": "S0117L01B02",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "it's definitely better now",
+   "è sicuramente meglio adesso"
+  ],
+  "from": [
+   "I'm definitely doing better",
+   "sto sicuramente andando meglio"
+  ],
+  "early": "andando @S0117 seed sentence (last LEGO only)",
+  "note": "cannot move: S0117L03 is \"l'ultima volta\"; BUILD grows outward from B03 \"sicuramente meglio\""
+ },
+ {
+  "id": "S0117L03B04",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "the last time we talked Italian",
+   "l'ultima volta che abbiamo parlato italiano"
+  ],
+  "from": [
+   "better than last time",
+   "meglio dell'ultima volta"
+  ],
+  "early": "dell' @S0204L04",
+  "note": ""
+ },
+ {
+  "id": "S0117L03U08",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "the last time we talked it was very interesting",
+   "l'ultima volta che abbiamo parlato era molto interessante"
+  ],
+  "from": [
+   "I'm doing better than last time we talked to each other",
+   "sto andando meglio dell'ultima volta che abbiamo parlato"
+  ],
+  "early": "dell' @S0204L04",
+  "note": ""
+ },
+ {
+  "id": "S0117L03U09",
+  "action": "none",
+  "to": null,
+  "new": null,
+  "from": [
+   "I'm definitely doing better than I was last time we talked to each other",
+   "sto sicuramente andando meglio di quando abbiamo parlato l'ultima volta"
+  ],
+  "early": "andando: seed sentence, row IS the seed sentence under the last LEGO",
+  "note": "false positive"
+ },
+ {
+  "id": "S0118L01U07",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "we were with you at home",
+   "eravamo con te a casa"
+  ],
+  "from": [
+   "we were a little tired",
+   "eravamo un po' stanchi"
+  ],
+  "early": "stanchi @S0455L04",
+  "note": ""
+ },
+ {
+  "id": "S0137L01U01",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "my friends aren't perfect",
+   "i miei amici non sono perfetti"
+  ],
+  "from": [
+   "we don't have to be perfect to speak Italian",
+   "non dobbiamo essere perfetti per parlare italiano"
+  ],
+  "early": "essere @S0137L03",
+  "note": "cannot move: S0137L03 is \"che essere\" (than to be); this che is a different word"
+ },
+ {
+  "id": "S0137L01U04",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "last time we were perfect",
+   "l'ultima volta eravamo perfetti"
+  ],
+  "from": [
+   "I think we don't have to be perfect",
+   "penso che non dobbiamo essere perfetti"
+  ],
+  "early": "essere @S0137L03",
+  "note": "as U01"
+ },
+ {
+  "id": "S0137L03U02",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I think it is better to make mistakes than to be perfect",
+   "penso che sia meglio fare errori che essere perfetti"
+  ],
+  "from": [
+   "I think it is better to make mistakes than to be sure",
+   "penso che sia meglio fare errori che essere sicuri"
+  ],
+  "early": "sicuri: never taught (sicuro @S0010L02)",
+  "note": ""
+ },
+ {
+  "id": "S0213L02U06",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "they're trying to find the answer",
+   "stanno provando a trovare la risposta"
+  ],
+  "from": [
+   "they're trying to find it",
+   "stanno provando a trovarlo"
+  ],
+  "early": "trovarlo: never taught (P27 bound form)",
+  "note": ""
+ },
+ {
+  "id": "S0215L01U08",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I went out to find my friends",
+   "sono uscito per trovare i miei amici"
+  ],
+  "from": [
+   "I went out to find it",
+   "sono uscito per trovarlo"
+  ],
+  "early": "trovarlo: never taught (P27 bound form)",
+  "note": ""
+ },
+ {
+  "id": "S0281L04B03",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I want to speak Italian before you go",
+   "voglio parlare italiano prima che tu vada"
+  ],
+  "from": [
+   "before you start",
+   "prima che tu cominci"
+  ],
+  "early": "cominci @S0281L05",
+  "note": "not moved: L04 would drop to 2 BUILDs (floor 3, P5); the fragment stays a BUILD"
+ },
+ {
+  "id": "S0281L04U03",
+  "action": "move",
+  "to": "S0281L05",
+  "new": null,
+  "from": [
+   "I want to finish before you start",
+   "voglio finire prima che tu cominci"
+  ],
+  "early": "cominci @S0281L05",
+  "note": ""
+ },
+ {
+  "id": "S0281L04U04",
+  "action": "move",
+  "to": "S0281L05",
+  "new": null,
+  "from": [
+   "can I finish my coffee before you start?",
+   "posso finire il mio caffè prima che tu cominci?"
+  ],
+  "early": "cominci @S0281L05",
+  "note": ""
+ },
+ {
+  "id": "S0281L04U06",
+  "action": "move",
+  "to": "S0281L05",
+  "new": null,
+  "from": [
+   "I'll see you before you start",
+   "ti vedo prima che tu cominci"
+  ],
+  "early": "cominci @S0281L05",
+  "note": ""
+ },
+ {
+  "id": "S0316L01U05",
+  "action": "none",
+  "to": null,
+  "new": null,
+  "from": [
+   "he said he wants to show his brother something",
+   "ha detto che vuole mostrare qualcosa a suo fratello"
+  ],
+  "early": "mostrare: component of S0032L01",
+  "note": "false positive"
+ },
+ {
+  "id": "S0325L04U02",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I think that he needs to consider what you said",
+   "penso che debba considerare quello che hai detto"
+  ],
+  "from": [
+   "I think that he needs to consider it",
+   "penso che debba considerarlo"
+  ],
+  "early": "considerarlo: never taught (P27)",
+  "note": ""
+ },
+ {
+  "id": "S0353L01U06",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she needed to leave early this morning",
+   "doveva andare via presto stamattina"
+  ],
+  "from": [
+   "she needed to leave on her own",
+   "doveva andare via da sola"
+  ],
+  "early": "sola: never taught",
+  "note": ""
+ },
+ {
+  "id": "S0357L01U06",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she just wanted to go home now",
+   "voleva solo andare a casa adesso"
+  ],
+  "from": [
+   "she just wanted to leave on her own",
+   "voleva solo andare via da sola"
+  ],
+  "early": "sola: never taught",
+  "note": ""
+ },
+ {
+  "id": "S0362L01U06",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she was rather happy to stay at home",
+   "era piuttosto felice di stare a casa"
+  ],
+  "from": [
+   "she just wanted to stay rather quiet",
+   "voleva solo stare piuttosto tranquilla"
+  ],
+  "early": "tranquilla: never taught (tranquillo @S0361L01)",
+  "note": ""
+ },
+ {
+  "id": "S0362L03U04",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she just wanted to stay at home after you left",
+   "voleva solo stare a casa dopo che sei andato via"
+  ],
+  "from": [
+   "she just wanted to stay quiet after you left",
+   "voleva solo stare tranquilla dopo che sei andato via"
+  ],
+  "early": "tranquilla: never taught",
+  "note": ""
+ },
+ {
+  "id": "S0364L01U03",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I heard that he didn't need to appear angry",
+   "ho sentito che non aveva bisogno di sembrare arrabbiato"
+  ],
+  "from": [
+   "I heard that she didn't need to appear angry",
+   "ho sentito che non aveva bisogno di sembrare arrabbiata"
+  ],
+  "early": "arrabbiata: never taught (arrabbiato @S0354L02)",
+  "note": ""
+ },
+ {
+  "id": "S0364L01U06",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I heard that he was rather silent",
+   "ho sentito che era piuttosto silenzioso"
+  ],
+  "from": [
+   "I heard that she was rather silent",
+   "ho sentito che era piuttosto silenziosa"
+  ],
+  "early": "silenziosa: never taught (silenzioso @S0362L02)",
+  "note": ""
+ },
+ {
+  "id": "S0445L03U02",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she couldn't carry that suitcase",
+   "non poteva portare quella valigia"
+  ],
+  "from": [
+   "she couldn't carry that suitcase",
+   "non riusciva a portare quella valigia"
+  ],
+  "early": "riusciva: never taught",
+  "note": "K36"
+ },
+ {
+  "id": "S0446L01U01",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she couldn't break that",
+   "non poteva rompere quello"
+  ],
+  "from": [
+   "she couldn't break that",
+   "non riusciva a rompere quello"
+  ],
+  "early": "riusciva: never taught",
+  "note": "K36"
+ },
+ {
+  "id": "S0446L02U03",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I couldn't break that window yesterday",
+   "ieri non potevo rompere quella finestra"
+  ],
+  "from": [
+   "I couldn't break that window",
+   "non riuscivo a rompere quella finestra"
+  ],
+  "early": "riuscivo @S0518L04",
+  "note": "K36 (potevo @S0148L02); \"ieri\" added: bare \"non potevo rompere quella finestra\" is a one-word twin of U05 \"non dovremmo rompere quella finestra\""
+ },
+ {
+  "id": "S0450L01U01",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she couldn't catch that",
+   "non poteva prendere quello"
+  ],
+  "from": [
+   "she couldn't catch that",
+   "non riusciva a prendere quello"
+  ],
+  "early": "riusciva: never taught",
+  "note": "K36"
+ },
+ {
+  "id": "S0450L02U03",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she couldn't catch the train",
+   "non poteva prendere il treno"
+  ],
+  "from": [
+   "she couldn't catch the train",
+   "non riusciva a prendere il treno"
+  ],
+  "early": "riusciva: never taught",
+  "note": "K36"
+ },
+ {
+  "id": "S0466L03B02",
+  "action": "none",
+  "to": null,
+  "new": null,
+  "from": [
+   "to throw over the wall",
+   "buttare oltre il muro"
+  ],
+  "early": "buttare: component of S0466L02",
+  "note": "false positive"
+ },
+ {
+  "id": "S0474L01U06",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she doesn't even want to speak Italian",
+   "non vuole nemmeno parlare italiano"
+  ],
+  "from": [
+   "I don't even want it as a free offer",
+   "non lo voglio nemmeno gratis"
+  ],
+  "early": "gratis @S0474L02",
+  "note": "seed sentence under L01; not moved: S0474L02U01 already says \"non lo voglio nemmeno gratis\" (moving makes a same-Italian pair in one basket)"
+ },
+ {
+  "id": "S0480L02U02",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "by now he's been sick since the second day",
+   "ormai è malato dal secondo giorno"
+  ],
+  "from": [
+   "by now she's been sick since the second day",
+   "ormai è malata dal secondo giorno"
+  ],
+  "early": "malata: never taught (malato @S0477L01)",
+  "note": ""
+ },
+ {
+  "id": "S0486L01U06",
+  "action": "move",
+  "to": "S0486L02",
+  "new": null,
+  "from": [
+   "I think your eyes are beautiful",
+   "penso che i tuoi occhi siano bellissimi"
+  ],
+  "early": "bellissimi @S0486L02",
+  "note": "the seed sentence, under its last LEGO (K49 split \"che … siano bellissimi\")"
+ },
+ {
+  "id": "S0486L01U07",
+  "action": "fixed455",
+  "to": null,
+  "new": null,
+  "from": [
+   "I can't stop looking at your eyes",
+   "non riesco a smettere di guardare i tuoi occhi"
+  ],
+  "early": "—",
+  "note": "already rewritten by #455 to taught words (checked P1 both sides, all 3 slots voiced)"
+ },
+ {
+  "id": "S0527L01U01",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "guess what I want to do today!",
+   "indovina che cosa voglio fare oggi!"
+  ],
+  "from": [
+   "guess who told me!",
+   "indovina chi mi ha raccontato!"
+  ],
+  "early": "raccontato @S0527L02",
+  "note": "not moved: S0527L02B02 \"indovina chi mi ha raccontato\" is the same row without \"!\""
+ },
+ {
+  "id": "S0528L02U02",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "I'm supposed to keep the kitten for the whole family",
+   "dovrei tenere il gattino per tutta la famiglia"
+  ],
+  "from": [
+   "I'm supposed to keep it for the whole family",
+   "dovrei tenerlo per tutta la famiglia"
+  ],
+  "early": "tenerlo: never taught (P27)",
+  "note": ""
+ },
+ {
+  "id": "S0563L02U02",
+  "action": "reword",
+  "to": null,
+  "new": [
+   "she said she couldn't keep going any longer",
+   "ha detto che non poteva continuare ancora a lungo"
+  ],
+  "from": [
+   "she couldn't keep going any longer",
+   "non riusciva a continuare ancora a lungo"
+  ],
+  "early": "riusciva: never taught",
+  "note": "K35 said…couldn't -> poteva; bare \"non poteva continuare…\" is a one-word twin of U03 \"non voglio continuare…\""
+ },
+ {
+  "id": "S0564L01U04",
+  "action": "fixed455",
+  "to": null,
+  "new": null,
+  "from": [
+   "thank you very much, without your help I wouldn't have been able to finish",
+   "grazie mille, senza il tuo aiuto non sarei riuscito a finire"
+  ],
+  "early": "—",
+  "note": "already rewritten by #455 to taught words (checked P1 both sides, all 3 slots voiced)"
+ },
+ {
+  "id": "S0568L01U05",
+  "action": "fixed455",
+  "to": null,
+  "new": null,
+  "from": [
+   "I hope to see an improvement next week",
+   "spero di vedere un miglioramento la settimana prossima"
+  ],
+  "early": "—",
+  "note": "already rewritten by #455 to taught words (checked P1 both sides, all 3 slots voiced)"
+ },
+ {
+  "id": "S0588L01U01",
+  "action": "none",
+  "to": null,
+  "new": null,
+  "from": [
+   "I wanted to grow up and leave",
+   "volevo crescere e lasciare"
+  ],
+  "early": "lasciare: component of S0334L01",
+  "note": "false positive"
+ }
+]

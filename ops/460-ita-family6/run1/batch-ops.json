@@ -1,0 +1,1189 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0026L03U03",
+  "set": {
+   "known_text": "I want to speak with you nearly all day",
+   "target_text": "voglio parlare con te quasi tutto il giorno",
+   "word_count": 43,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0001L01",
+     "target": "voglio",
+     "known": "I want",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0001L02",
+     "target": " parlare",
+     "known": "to speak",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0001L04",
+     "target": " con te",
+     "known": "with you",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0026L03",
+     "target": " quasi",
+     "known": "nearly",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0014L01",
+     "target": " tutto il giorno",
+     "known": "all day",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I'd like to feel nearly ready to start",
+   "target_text": "mi piacerebbe sentirmi quasi pronto a cominciare"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0026L03U03",
+  "slot": "target1",
+  "audio_id": "d8419fc7-901d-412a-afab-4b66c0e549e2"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0026L03U03",
+  "slot": "target2",
+  "audio_id": "6aabb820-d228-402c-939f-d3a007586f83"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0026L03U03",
+  "slot": "known",
+  "audio_id": "3d1abe99-185b-4274-8682-d4b41d62908f"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0047L01U01",
+  "set": {
+   "known_text": "I think I'd like to practise speaking more",
+   "target_text": "penso che mi piacerebbe fare pratica parlando di più",
+   "word_count": 52,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0047L01",
+     "target": "penso",
+     "known": "I think",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0011L01",
+     "target": " mi piacerebbe",
+     "known": "I'd like",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0005L02",
+     "target": " fare pratica parlando",
+     "known": "to practise speaking",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0023L02",
+     "target": " di più",
+     "known": "more",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I think it's good to practise speaking",
+   "target_text": "penso che sia bene fare pratica parlando"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U01",
+  "slot": "target1",
+  "audio_id": "87c2d439-d3e2-4a4c-952c-fd449121c5cb"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U01",
+  "slot": "target2",
+  "audio_id": "10ec9d3f-67bb-4c9d-9836-09b90056ff50"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U01",
+  "slot": "known",
+  "audio_id": "66a34615-ed56-409a-9806-34e93d58deea"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0047L01U03",
+  "set": {
+   "known_text": "I think you'd like to speak Italian with me",
+   "target_text": "penso che ti piacerebbe parlare italiano con me",
+   "word_count": 47,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0047L01",
+     "target": "penso",
+     "known": "I think",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " ti",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " piacerebbe",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0001L02",
+     "target": " parlare",
+     "known": "to speak",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0001L03",
+     "target": " italiano",
+     "known": "Italian",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0015L03",
+     "target": " con me",
+     "known": "with me",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I think it's useful to speak more",
+   "target_text": "penso che sia utile parlare di più"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U03",
+  "slot": "target1",
+  "audio_id": "0edd539d-1bb1-4171-ac15-b35d5a18a603"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U03",
+  "slot": "target2",
+  "audio_id": "9da757f9-8f8e-4845-98f5-19968fc1789b"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U03",
+  "slot": "known",
+  "audio_id": "12fda961-9190-4823-8d2a-0cdd1651d6c5"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0047L01U04",
+  "set": {
+   "known_text": "I think about you all day",
+   "target_text": "penso a te tutto il giorno",
+   "word_count": 26,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0047L01",
+     "target": "penso",
+     "known": "I think",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " a",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " te",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0014L01",
+     "target": " tutto il giorno",
+     "known": "all day",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I think it's good to learn more",
+   "target_text": "penso che sia bene imparare di più"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U04",
+  "slot": "target1",
+  "audio_id": "4adb8fef-2fba-48a6-80e5-e6f629e974a8"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U04",
+  "slot": "target2",
+  "audio_id": "977da204-d248-4c18-a7ef-61558c09bc2b"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0047L01U04",
+  "slot": "known",
+  "audio_id": "0f06baeb-8a10-4ac2-8525-9506f84cd73c"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0117L01B02",
+  "set": {
+   "known_text": "it's definitely better now",
+   "target_text": "è sicuramente meglio adesso",
+   "word_count": 27,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "è",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0117L01",
+     "target": " sicuramente",
+     "known": "definitely",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0029L02",
+     "target": " meglio",
+     "known": "better",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0001L05",
+     "target": " adesso",
+     "known": "now",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I'm definitely doing better",
+   "target_text": "sto sicuramente andando meglio"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L01B02",
+  "slot": "target1",
+  "audio_id": "1f73ccf3-6bee-4790-ab49-27bcc99107e2"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L01B02",
+  "slot": "target2",
+  "audio_id": "7b5f5989-4128-47fc-a25c-ec9d9534ba3a"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L01B02",
+  "slot": "known",
+  "audio_id": "64dd7751-960c-4562-ab46-713dd090e431"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0117L03B04",
+  "set": {
+   "known_text": "the last time we talked Italian",
+   "target_text": "l'ultima volta che abbiamo parlato italiano",
+   "word_count": 43,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0117L03",
+     "target": "l'ultima volta",
+     "known": "last time",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0117L02",
+     "target": " abbiamo parlato",
+     "known": "we talked to each other",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0001L03",
+     "target": " italiano",
+     "known": "Italian",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "better than last time",
+   "target_text": "meglio dell'ultima volta"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L03B04",
+  "slot": "target1",
+  "audio_id": "0b459bb8-ca94-4890-b011-49ae73466d09"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L03B04",
+  "slot": "target2",
+  "audio_id": "62acf22b-fc83-4412-ae08-3f440cd5e161"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L03B04",
+  "slot": "known",
+  "audio_id": "58be610b-b311-45ce-a5a6-13d555c24b17"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0117L03U08",
+  "set": {
+   "known_text": "the last time we talked it was very interesting",
+   "target_text": "l'ultima volta che abbiamo parlato era molto interessante",
+   "word_count": 57,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0117L03",
+     "target": "l'ultima volta",
+     "known": "last time",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0117L02",
+     "target": " abbiamo parlato",
+     "known": "we talked to each other",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0112L01",
+     "target": " era",
+     "known": "it was",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " molto",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " interessante",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I'm doing better than last time we talked to each other",
+   "target_text": "sto andando meglio dell'ultima volta che abbiamo parlato"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L03U08",
+  "slot": "target1",
+  "audio_id": "88cb395e-d246-4941-a498-010d9c026e91"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L03U08",
+  "slot": "target2",
+  "audio_id": "30c269b4-ffcc-427f-80b9-1f7b2bafc518"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0117L03U08",
+  "slot": "known",
+  "audio_id": "39ed9718-2da9-4d4f-a61d-df74da5a6c6d"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0118L01U07",
+  "set": {
+   "known_text": "we were with you at home",
+   "target_text": "eravamo con te a casa",
+   "word_count": 21,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0118L01",
+     "target": "eravamo",
+     "known": "we were",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0001L04",
+     "target": " con te",
+     "known": "with you",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " a",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " casa",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "we were a little tired",
+   "target_text": "eravamo un po' stanchi"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0118L01U07",
+  "slot": "target1",
+  "audio_id": "8d14bd53-27d2-4598-af13-3b011524e3ab"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0118L01U07",
+  "slot": "target2",
+  "audio_id": "00588ab7-0f59-4aa4-909d-818ea14c9cfb"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0118L01U07",
+  "slot": "known",
+  "audio_id": "46184784-3a79-429b-bfbf-1ae3589e3d32"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0137L01U01",
+  "set": {
+   "known_text": "my friends aren't perfect",
+   "target_text": "i miei amici non sono perfetti",
+   "word_count": 30,
+   "lego_position": "end",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "i",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " miei",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " amici",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " non",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0039L01",
+     "target": " sono",
+     "known": "I am",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0137L01",
+     "target": " perfetti",
+     "known": "perfect",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "we don't have to be perfect to speak Italian",
+   "target_text": "non dobbiamo essere perfetti per parlare italiano"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L01U01",
+  "slot": "target1",
+  "audio_id": "2f01deee-5ff5-4221-a397-7d2a2146f299"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L01U01",
+  "slot": "target2",
+  "audio_id": "7ace4d56-a4e8-4eca-a0fa-99ace9527195"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L01U01",
+  "slot": "known",
+  "audio_id": "94c27be8-480e-419e-b281-ed1241e571a7"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0137L01U04",
+  "set": {
+   "known_text": "last time we were perfect",
+   "target_text": "l'ultima volta eravamo perfetti",
+   "word_count": 31,
+   "lego_position": "end",
+   "decomposition": [
+    {
+     "legoId": "S0117L03",
+     "target": "l'ultima volta",
+     "known": "last time",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0118L01",
+     "target": " eravamo",
+     "known": "we were",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0137L01",
+     "target": " perfetti",
+     "known": "perfect",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I think we don't have to be perfect",
+   "target_text": "penso che non dobbiamo essere perfetti"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L01U04",
+  "slot": "target1",
+  "audio_id": "cbc1947c-1fc7-4600-ac60-dae48767c88c"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L01U04",
+  "slot": "target2",
+  "audio_id": "1aacf1cb-7133-4aec-af54-69868634a654"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L01U04",
+  "slot": "known",
+  "audio_id": "90ccd3ee-9fc9-4c26-9e6c-4b5753d1410c"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0137L03U02",
+  "set": {
+   "known_text": "I think it is better to make mistakes than to be perfect",
+   "target_text": "penso che sia meglio fare errori che essere perfetti",
+   "word_count": 52,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0072L01",
+     "target": "penso che",
+     "known": "I think that",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " sia",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0029L02",
+     "target": " meglio",
+     "known": "better",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0046L02",
+     "target": " fare",
+     "known": "to make",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0046L03",
+     "target": " errori",
+     "known": "mistakes",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0137L03",
+     "target": " che essere",
+     "known": "than to be",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0137L01",
+     "target": " perfetti",
+     "known": "perfect",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I think it is better to make mistakes than to be sure",
+   "target_text": "penso che sia meglio fare errori che essere sicuri"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L03U02",
+  "slot": "target1",
+  "audio_id": "19e73747-c124-4936-895f-3c43da1b10e9"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L03U02",
+  "slot": "target2",
+  "audio_id": "e4497e97-30c0-41d1-be48-72c29f984ba0"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0137L03U02",
+  "slot": "known",
+  "audio_id": "06c0fe42-00e0-46b2-acde-f16f13c14fb6"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0213L02U06",
+  "set": {
+   "known_text": "they're trying to find the answer",
+   "target_text": "stanno provando a trovare la risposta",
+   "word_count": 37,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0213L02",
+     "target": "stanno",
+     "known": "they're",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " provando",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " a",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0066L02",
+     "target": " trovare",
+     "known": "find",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0017L03",
+     "target": " la risposta",
+     "known": "the answer",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "they're trying to find it",
+   "target_text": "stanno provando a trovarlo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0213L02U06",
+  "slot": "target1",
+  "audio_id": "46981ed6-f59d-4f05-a766-86ac5b9217b6"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0213L02U06",
+  "slot": "target2",
+  "audio_id": "a49e2761-1128-4886-8503-12bbbb8aebb6"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0213L02U06",
+  "slot": "known",
+  "audio_id": "c28a2d1f-f571-4395-a89c-2e9f3ae832e7"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0215L01U08",
+  "set": {
+   "known_text": "I went out to find my friends",
+   "target_text": "sono uscito per trovare i miei amici",
+   "word_count": 36,
+   "lego_position": "start",
+   "decomposition": [
+    {
+     "legoId": "S0215L01",
+     "target": "sono uscito",
+     "known": "I went out",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0109L01",
+     "target": " per",
+     "known": "in order to",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0066L02",
+     "target": " trovare",
+     "known": "find",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " i",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " miei",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " amici",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I went out to find it",
+   "target_text": "sono uscito per trovarlo"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0215L01U08",
+  "slot": "target1",
+  "audio_id": "9eab45a2-d7af-46b6-a7b0-5ed7f16ea035"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0215L01U08",
+  "slot": "target2",
+  "audio_id": "052e1c09-2cc0-4568-ad37-d9ffd528024a"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0215L01U08",
+  "slot": "known",
+  "audio_id": "fdd93106-af7a-4df8-a5fa-23a0aa070edd"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0281L04B03",
+  "set": {
+   "known_text": "I want to speak Italian before you go",
+   "target_text": "voglio parlare italiano prima che tu vada",
+   "word_count": 41,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0001L01",
+     "target": "voglio",
+     "known": "I want",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0001L02",
+     "target": " parlare",
+     "known": "to speak",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0001L03",
+     "target": " italiano",
+     "known": "Italian",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0281L04",
+     "target": " prima che tu",
+     "known": "before you",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " vada",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "before you start",
+   "target_text": "prima che tu cominci"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0281L04B03",
+  "slot": "target1",
+  "audio_id": "b4d05cd5-0770-43e1-8081-afcf7b0ff5d7"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0281L04B03",
+  "slot": "target2",
+  "audio_id": "ff93d1fb-2f50-46da-9f3b-63a6c754a1e8"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0281L04B03",
+  "slot": "known",
+  "audio_id": "c2534445-221c-449b-bc08-ca2396d6cdfc"
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_eng:S0281L05U10",
+   "course_code": "ita_for_eng",
+   "seed_number": 281,
+   "lego_index": 5,
+   "known_text": "I want to finish before you start",
+   "target_text": "voglio finire prima che tu cominci",
+   "position": 13,
+   "lego_position": "end",
+   "phrase_role": "use",
+   "introduce": true,
+   "status": "draft",
+   "register": null,
+   "difficulty": null,
+   "connected_lego_ids": [],
+   "target_text_roman": null,
+   "metadata": {
+    "score": 7,
+    "format": "build_use",
+    "pipeline": "backfill",
+    "scored_at": "2026-06-17T10:03:59.326Z",
+    "target_score": 7
+   },
+   "known_gloss_segments": null,
+   "word_count": 34,
+   "lego_count": 6,
+   "target_syllable_count": null,
+   "known_audio_id": "7fc7c31d-1d97-4877-9225-3dce358e775b",
+   "target1_audio_id": "aa0ea81d-f356-4e4b-9859-9073e34cfc2d",
+   "target2_audio_id": "1fb6470d-ae84-4fa8-a6b5-4ec112650993",
+   "decomposition": [
+    {
+     "legoId": "S0001L01",
+     "target": "voglio",
+     "known": "I want",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0050L02",
+     "target": " finire",
+     "known": "to finish",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0281L04",
+     "target": " prima che tu",
+     "known": "before you",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0281L05",
+     "target": " cominci",
+     "known": "you start",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_eng:S0281L04U03",
+  "expect": {
+   "known_text": "I want to finish before you start",
+   "target_text": "voglio finire prima che tu cominci"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_eng:S0281L05U11",
+   "course_code": "ita_for_eng",
+   "seed_number": 281,
+   "lego_index": 5,
+   "known_text": "can I finish my coffee before you start?",
+   "target_text": "posso finire il mio caffè prima che tu cominci?",
+   "position": 14,
+   "lego_position": "end",
+   "phrase_role": "use",
+   "introduce": true,
+   "status": "draft",
+   "register": null,
+   "difficulty": null,
+   "connected_lego_ids": [],
+   "target_text_roman": null,
+   "metadata": {
+    "score": 7,
+    "format": "build_use",
+    "pipeline": "backfill",
+    "scored_at": "2026-06-17T10:03:59.326Z",
+    "target_score": 7
+   },
+   "known_gloss_segments": null,
+   "word_count": 47,
+   "lego_count": 9,
+   "target_syllable_count": null,
+   "known_audio_id": "781ff18f-f253-49fb-932a-6b5884493be7",
+   "target1_audio_id": "1de03823-e088-4ddd-a729-6a027c2bd702",
+   "target2_audio_id": "0541bbe7-7adf-4e62-b267-cc316e04919e",
+   "decomposition": [
+    {
+     "legoId": "S0010L01",
+     "target": "posso",
+     "known": "I can",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0050L02",
+     "target": " finire",
+     "known": "to finish",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " il",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0180L01",
+     "target": " mio",
+     "known": "my",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0281L01",
+     "target": " caffè",
+     "known": "coffee",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0281L04",
+     "target": " prima che tu",
+     "known": "before you",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0281L05",
+     "target": " cominci",
+     "known": "you start",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": "?",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_eng:S0281L04U04",
+  "expect": {
+   "known_text": "can I finish my coffee before you start?",
+   "target_text": "posso finire il mio caffè prima che tu cominci?"
+  }
+ },
+ {
+  "op": "phrase.insert",
+  "row": {
+   "id": "ita_for_eng:S0281L05U12",
+   "course_code": "ita_for_eng",
+   "seed_number": 281,
+   "lego_index": 5,
+   "known_text": "I'll see you before you start",
+   "target_text": "ti vedo prima che tu cominci",
+   "position": 15,
+   "lego_position": "end",
+   "phrase_role": "use",
+   "introduce": true,
+   "status": "draft",
+   "register": null,
+   "difficulty": null,
+   "connected_lego_ids": [],
+   "target_text_roman": null,
+   "metadata": {
+    "format": "backfill",
+    "pipeline": "forwardref-fix",
+    "source_score": null
+   },
+   "known_gloss_segments": null,
+   "word_count": 28,
+   "lego_count": 6,
+   "target_syllable_count": null,
+   "known_audio_id": "cbc12acd-ad65-4562-bf6c-143ccb86c76f",
+   "target1_audio_id": "2ebdbb4f-f67a-4af1-91ac-0b6160a6b0df",
+   "target2_audio_id": "3bfabd3e-1b01-4765-9f3e-f9c6f84255b8",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "ti",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " vedo",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0281L04",
+     "target": " prima che tu",
+     "known": "before you",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0281L05",
+     "target": " cominci",
+     "known": "you start",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_eng:S0281L04U06",
+  "expect": {
+   "known_text": "I'll see you before you start",
+   "target_text": "ti vedo prima che tu cominci"
+  }
+ }
+]
