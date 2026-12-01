@@ -27,6 +27,9 @@ DAYS = [  # (label, UTC window, replacement courses) — fixes come from fixes.j
     ('Day 7', 'spa_for_zho (built by hand, cs #486)', []),
     # cs #785·AK: A2C round 2, Kai Y 23 Nov 11:02Z ("Yes on tonight's run"), 500k Cartesia cap, from the day-of tel census.
     ('Day 8', '23 Nov ~13:00Z to 24 Nov 07:00Z', ['eng_for_tel']),
+    # cs #386·AN: jpn/kor remainder (fact sheet d/04dddc7a option A, Kai's assistant go 1 Dec), 85k Cartesia cap, night writes.
+    # Built from a jpn+kor-only census, so Day 1's (spent) entry charges these first; the batch file is what matters.
+    ('Day 9', '1-2 Dec from 23:30 UK', ['jpn_for_eng', 'kor_for_eng']),
 ]
 TOTAL_CAP, DAY_CAP = 2_000_000, 600_000
 
