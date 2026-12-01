@@ -171,7 +171,7 @@ S0065L03	ստուգել։	U	med	wikt:ստուգել	amended: infinitive; seed ha
 S0066	Դժվար չէ պատասխանը գտնել։	R	high	wikt:գտնել;grammar:negative-copula-չէ	չի է -> չէ; գտել -> գտնել
 S0066L02	գտնել։	R	high	wikt:գտնել	
 S0067	Ինչու ես ուզում դադարել?	U	high	wikt:դադարել	կանալ non-word
-S0067L01	ուզում դադարել?	U	high	wikt:դադարել	
+S0067L01	դադարել?	U	med	wikt:դադարել	amended in phrase pass: verb only, so "do you want to stop" phrases (ուզում ես դադարել) tile
 S0068	Ինչ ես փնտրում?	R	high	wikt:փնտրել	
 S0068L01	փնտրում?	R	high	wikt:փնտրել	
 S0069	Նա չէր ուզում ամբողջ կեսօրը երիտասարդ շանը խնամել։	U	high	grammar:negative-prefix-չ;wikt:խնամել	չի ուզում էր -> չէր ուզում; խնամվել (passive) -> խնամել; object շանը
@@ -180,7 +180,7 @@ S0069L02	շանը	U	med	grammar:definite-animate-object-dative
 S0069L03	ամբողջ կեսօրը	U	high	wikt:կեսօր	"all afternoon" needs ամբողջ
 S0069L04	խնամել։	U	high	wikt:խնամել	
 S0070	Նա չէր ուզում ինձ ասել, թե որտեղ էր։	U	high	grammar:negative-prefix-չ;reform-1940	չի ուզում եր -> չէր ուզում; վորտեղ->որտեղ
-S0070L01	որտեղ էր	U	med	reform-1940	LEGO now carries "it was"
+S0070L01	որտեղ	R	high	reform-1940	amended in phrase pass: վորտեղ->որտեղ only; "where" phrases need the bare word
 S0071	Մենք չէինք ուզում որևէ մեկին թույլ տալ լսել ճշմարտությունը։	U	high	wikt:ճշմարտություն;wikt:թույլ_տալ	non-words throughout
 S0071L01	ճշմարտությունը	R	high	wikt:ճշմարտություն	clip agrees
 S0071L02	լսել	R	high	wikt:լսել	
@@ -195,7 +195,7 @@ S0075	Դու ավելի շատ սովորելու կարիք ունես?	U	med	g
 S0076	Ես շատ գոհ եմ նրանից, թե որքան եմ արդեն սովորել։	U	high	wikt:գոհ;wikt:արդեն	"happy with" = գոհ; արկեն->արդեն
 S0076L01	շատ գոհ	U	med	wikt:գոհ	
 S0076L02	որքան	R	med	wikt:որքան	literary for ինչքան
-S0076L03	արդեն սովորել։	U	med	wikt:արդեն	
+S0076L03	արդեն։	R	high	wikt:արդեն	amended in phrase pass: արկեն->արդեն only
 S0077	Ես զարմացած եմ, թե որքան արագ եմ սկսում հասկանալ։	U	high	wikt:որքան;wikt:հասկանալ	ինչպես -> որքան; հասկանել -> հասկանալ
 S0077L03	հասկանալ։	R	high	wikt:հասկանալ	
 S0078	Ես չեմ հասկանում, թե ինչ ասացիր։	U	high	grammar:negative-auxiliary-չեմ;grammar:aorist-ասացիր	
@@ -205,7 +205,6 @@ S0080L01	պատրաստ	M	high	wikt:պատրաստ	merge: ready ×3 -> պատր�
 S0082	Ես քեզ չեմ սպասի։ Ինչու ոչ?	U	med	grammar:negative-future-չեմ+subjunctive	չի կսպասեմ -> չեմ սպասի; "why not" was missing ոչ
 S0082L01	չեմ սպասի	U	low	grammar:negative-future-չեմ+subjunctive	negative future of կսպասեմ
 S0083	Ես համաձայնում եմ այն բանի հետ, ինչ դու ասացիր քո ընկերոջ մասին։	U	high	wikt:ընկեր;grammar:aorist-ասացիր	
-S0083L03	քո ընկերոջ մասին	U	med	wikt:ընկեր	LEGO now holds "your friend"
 S0083L04	քո ընկերոջ	U	high	wikt:ընկեր	
 S0084	Ես չեմ համաձայնում այն բանի հետ, ինչ նա ասաց իմ ընկերոջ մասին։	U	high	grammar:negative-auxiliary-չեմ;wikt:ընկեր	
 S0084L01	ասաց	R	high	grammar:aorist-ասաց	
