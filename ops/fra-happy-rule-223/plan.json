@@ -1,0 +1,74 @@
+{
+ "legos": [
+  {"id":"S0076L01","known":"I'm very happy with","why":"content LEGO: seed says 'happy with'; gloss carries the cue","components":[["I'm","je suis"],["very happy with","très content"]]},
+  {"id":"S0344L01","known":"happy to","why":"content LEGO: seed says 'happy to help you'"},
+  {"id":"S0448L02","known":"they'll be happy to","why":"content LEGO: seed says 'happy to help'","components":[["they'll be happy to","ils seront contents"]]},
+  {"id":"S0599L02","known":"happy to","why":"content LEGO (not new): seed says 'happy to drive'"},
+  {"id":"S0599L03","known":"I would have been happy to","why":"content LEGO: seed says 'happy to drive'","components":[["I would have been","j'aurais été"],["happy to","content"]]},
+  {"id":"S0485L01","target":"plus heureux","why":"seed 485 gloss mismatch: 'happier' is 'plus heureux' in the seed"}
+ ],
+ "intros": [
+  {"id":"S0076L01","text":"The French for: 'I'm very happy with', as in — 'I'm very happy with how much I've learnt already', is: <break time=\"300ms\"/> <break time=\"10ms\"/>"},
+  {"id":"S0344L01","text":"The French for: 'happy to', as in — 'who said that he's happy to help you', is: <break time=\"300ms\"/> <break time=\"10ms\"/>"},
+  {"id":"S0448L02","text":"The French for: 'they'll be happy to', as in — 'yes they'll be happy to help', is: <break time=\"300ms\"/> <break time=\"10ms\"/>"},
+  {"id":"S0599L02","text":"The French for: 'happy to', as in — 'I'd have been happy to drive if you'd told me', is: <break time=\"300ms\"/> <break time=\"10ms\"/>"},
+  {"id":"S0599L03","text":"The French for: 'I would have been happy to', as in — 'I'd have been happy to drive if you'd told me', is: <break time=\"300ms\"/> <break time=\"10ms\"/>"},
+  {"id":"S0106L02","text":"The French for: 'feel happy', meaning joyful, as in — 'we don't need to feel happy, we just need to work hard', is: <break time=\"300ms\"/> <break time=\"10ms\"/>"},
+  {"id":"S0408L04","text":"The French for: 'happy', meaning joyful, as in — 'a happy family', is: <break time=\"300ms\"/> <break time=\"10ms\"/>"}
+ ],
+ "phrases": [
+  {"id":"S0076L01C02","known":"very happy with","why":"content: carry the seed's 'with'"},
+  {"id":"S0076L01B01","known":"I'm very happy with","why":"content: LEGO-equal build carries the cue"},
+  {"id":"S0129L01B02","known":"so happy that","why":"content: carry the seed's 'that'"},
+  {"id":"S0129L01B03","known":"I'm so happy that","why":"content: carry the seed's 'that'"},
+  {"id":"S0344L01B01","known":"happy to","why":"content: LEGO-equal build"},
+  {"id":"S0344L01B02","known":"he is happy to","why":"content: build step towards 'he is happy to play'"},
+  {"id":"S0448L02B01","known":"happy to","why":"content: LEGO-equal build"},
+  {"id":"S0448L02B02","known":"very happy to help","target":"très contents d'aider","why":"content: expanded from the seed's own 'to help'"},
+  {"id":"S0448L02B03","known":"not happy to help","target":"pas contents d'aider","why":"content: expanded from the seed's own 'to help'"},
+  {"id":"S0448L02U01","known":"they will be happy to help","target":"ils seront contents d'aider","why":"content: expanded from the seed's own 'to help'"},
+  {"id":"S0448L02U02","known":"they are very happy to help","target":"ils sont très contents d'aider","why":"content: expanded from the seed's own 'to help'"},
+  {"id":"S0448L02U03","known":"they are not happy to help","target":"ils ne sont pas contents d'aider","why":"content: expanded from the seed's own 'to help'"},
+  {"id":"S0448L02U04","known":"they are happy to help","target":"ils sont contents d'aider","why":"content: expanded from the seed's own 'to help'"},
+  {"id":"S0448L02U05","known":"they will be very happy to help","target":"ils seront très contents d'aider","why":"content: expanded from the seed's own 'to help'"},
+  {"id":"S0599L02B01","known":"happy to","why":"content: LEGO-equal build"},
+  {"id":"S0599L02B02","known":"I am happy to","why":"content: build step towards 'I am happy to drive'"},
+  {"id":"S0599L03C02","known":"happy to","why":"content: component carries the seed's 'to'"},
+  {"id":"S0599L03B01","known":"I would have been happy to","why":"content: LEGO-equal build"},
+  {"id":"S0107L01U04","target":"nous espérions nous sentir contents de ça","why":"'happy about this' is the pleased-about sense: content"},
+  {"id":"S0110L03U03","target":"j'aimerais me détendre et me sentir content de ça","why":"'happy about this' is the pleased-about sense: content"},
+  {"id":"S0485L01B01","target":"plus heureux","why":"seed 485: happier = plus heureux (LEGO re-glossed)"},
+  {"id":"S0485L01B03","known":"not happier","target":"pas plus heureux","why":"recut to carry the LEGO plus heureux"},
+  {"id":"S0485L01U01","known":"he's happier","target":"il est plus heureux","why":"recut to carry the LEGO plus heureux"},
+  {"id":"S0485L01U02","known":"he's not happier","target":"il n'est pas plus heureux","why":"recut to carry the LEGO plus heureux"}
+ ],
+ "deletes": [
+  {"id":"S0076L01U03","why":"bare 'happy' with content and nothing in the French to cue with/to/that"},
+  {"id":"S0076L01U06","why":"bare 'happy' with content, no complement"},
+  {"id":"S0165L01U08","why":"bare 'happy' with content, no complement"},
+  {"id":"S0168L01U03","why":"bare 'happy' with content, no complement"},
+  {"id":"S0188L01U03","why":"bare 'happy' with content, no complement"},
+  {"id":"S0218L01U07","why":"bare 'happy' with content, no complement"},
+  {"id":"S0244L01U06","why":"bare 'I'm happy because' with content: reads joyful, French says content"},
+  {"id":"S0456L01U03","why":"bare 'happy' with content, no complement"},
+  {"id":"S0599L02U02","why":"bare 'happy' with content, no complement (dark basket)"},
+  {"id":"S0599L02U03","why":"bare 'happy' with content, no complement (dark basket)"},
+  {"id":"S0599L04B03","why":"bare 'happy if…' with content, no complement"},
+  {"id":"S0599L04U04","why":"bare 'happy' with content, no complement"},
+  {"id":"S0106L02U07","why":"'happy about the answer' is content, but the row sits under the heureux LEGO feel happy"},
+  {"id":"S0145L01U01","why":"'happy with me' cues content, but the row sits under the heureux LEGO"},
+  {"id":"S0145L01U04","why":"'happy about this' cues content, but the row sits under the heureux LEGO"},
+  {"id":"S0485L01U03","why":"'not happy at all' cannot carry plus heureux without invented words"},
+  {"id":"S0489L04U04","why":"wrong French: 'tu ne me fais pas très heureux'"},
+  {"id":"S0489L04U05","why":"wrong French: 'si tu ne me fais pas heureux'"}
+ ],
+ "gender": [
+  {"insert":{"original_text":"j'aurais été content de parler avec vous tous","expanded_m":"j'aurais été content de parler avec vous tous","expanded_f":"j'aurais été contente de parler avec vous tous","language":"fra","text_side":"target"},"why":"seed 656 phrase S0656L01U16 had no female form"},
+  {"update":"3182a10a-a47b-4ddf-b2a9-88fc517b0ba4","set":{"original_text":"ça commence à sembler plus facile et je suis content de ça","expanded_m":"ça commence à sembler plus facile et je suis content de ça","expanded_f":"ça commence à sembler plus facile et je suis contente de ça"},"why":"seed 122: expansion keyed 'Ça' (capital) never matched the row 'ça'"},
+  {"update":"757aa266-1f7a-4d94-91b7-0a91187fb9cf","set":{"original_text":"nous espérions nous sentir contents de ça","expanded_m":"nous espérions nous sentir contents de ça","expanded_f":"nous espérions nous sentir contentes de ça"},"why":"follows S0107L01U04"},
+  {"update":"248c34c8-6a53-499e-b6dc-8c014e588a44","set":{"original_text":"j'aimerais me détendre et me sentir content de ça","expanded_m":"j'aimerais me détendre et me sentir content de ça","expanded_f":"j'aimerais me détendre et me sentir contente de ça"},"why":"follows S0110L03U03"}
+ ],
+ "held": [
+  {"id":"S0187 seed + S0187L01U04","why":"'I'm happy so far' = 'Je suis content jusqu'ici': bare happy on content in the SEED; the English cannot carry with/to/that without inventing words and the alternative is changing the seed French (heureux) — held per brief"}
+ ]
+}

@@ -1,0 +1,868 @@
+[
+ {
+  "op": "lego.update",
+  "lego_id": "S0076L01",
+  "set": {
+   "known_text": "I'm very happy with",
+   "components": [
+    {
+     "known": "I'm",
+     "target": "je suis"
+    },
+    {
+     "known": "very happy with",
+     "target": "très content"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I'm very happy",
+   "target_text": "je suis très content"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0344L01",
+  "set": {
+   "known_text": "happy to"
+  },
+  "expect": {
+   "known_text": "happy",
+   "target_text": "content"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0448L02",
+  "set": {
+   "known_text": "they'll be happy to",
+   "components": [
+    {
+     "known": "they'll be happy to",
+     "target": "ils seront contents"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "they'll be happy",
+   "target_text": "ils seront contents"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0599L02",
+  "set": {
+   "known_text": "happy to"
+  },
+  "expect": {
+   "known_text": "happy",
+   "target_text": "content"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0599L03",
+  "set": {
+   "known_text": "I would have been happy to",
+   "components": [
+    {
+     "known": "I would have been",
+     "target": "j'aurais été"
+    },
+    {
+     "known": "happy to",
+     "target": "content"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I would have been happy",
+   "target_text": "j'aurais été content"
+  }
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0485L01",
+  "set": {
+   "target_text": "plus heureux"
+  },
+  "expect": {
+   "known_text": "happier",
+   "target_text": "heureux"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0076L01C02",
+  "set": {
+   "known_text": "very happy with"
+  },
+  "expect": {
+   "known_text": "very happy",
+   "target_text": "très content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0076L01B01",
+  "set": {
+   "known_text": "I'm very happy with"
+  },
+  "expect": {
+   "known_text": "I'm very happy",
+   "target_text": "je suis très content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0129L01B02",
+  "set": {
+   "known_text": "so happy that"
+  },
+  "expect": {
+   "known_text": "so happy",
+   "target_text": "tellement content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0129L01B03",
+  "set": {
+   "known_text": "I'm so happy that"
+  },
+  "expect": {
+   "known_text": "I'm so happy",
+   "target_text": "je suis tellement content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0344L01B01",
+  "set": {
+   "known_text": "happy to"
+  },
+  "expect": {
+   "known_text": "happy",
+   "target_text": "content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0344L01B02",
+  "set": {
+   "known_text": "he is happy to"
+  },
+  "expect": {
+   "known_text": "he is happy",
+   "target_text": "il est content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0448L02B01",
+  "set": {
+   "known_text": "happy to"
+  },
+  "expect": {
+   "known_text": "happy",
+   "target_text": "contents"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0448L02B02",
+  "set": {
+   "known_text": "very happy to help",
+   "target_text": "très contents d'aider",
+   "decomposition": [
+    {
+     "known": "very",
+     "legoId": "S0330L02",
+     "target": "très",
+     "isGhost": false
+    },
+    {
+     "known": "happy (pl.)",
+     "legoId": "S0448L02",
+     "target": " contents",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " d'aider",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "very happy",
+   "target_text": "très contents"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0448L02B03",
+  "set": {
+   "known_text": "not happy to help",
+   "target_text": "pas contents d'aider",
+   "decomposition": [
+    {
+     "known": "",
+     "legoId": null,
+     "target": "pas",
+     "isGhost": true
+    },
+    {
+     "known": "happy (pl.)",
+     "legoId": "S0448L02",
+     "target": " contents",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " d'aider",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "not happy",
+   "target_text": "pas contents"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0448L02U01",
+  "set": {
+   "known_text": "they will be happy to help",
+   "target_text": "ils seront contents d'aider",
+   "decomposition": [
+    {
+     "legoId": "S0448L02",
+     "target": "ils seront contents",
+     "known": "they'll be happy to",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " d'aider",
+     "known": "",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "they will be happy",
+   "target_text": "ils seront contents"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0448L02U02",
+  "set": {
+   "known_text": "they are very happy to help",
+   "target_text": "ils sont très contents d'aider",
+   "decomposition": [
+    {
+     "known": "they are",
+     "legoId": "S0426L04",
+     "target": "ils sont",
+     "isGhost": false
+    },
+    {
+     "known": "very",
+     "legoId": "S0330L02",
+     "target": " très",
+     "isGhost": false
+    },
+    {
+     "known": "happy (pl.)",
+     "legoId": "S0448L02",
+     "target": " contents",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " d'aider",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "they are very happy",
+   "target_text": "ils sont très contents"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0448L02U03",
+  "set": {
+   "known_text": "they are not happy to help",
+   "target_text": "ils ne sont pas contents d'aider",
+   "decomposition": [
+    {
+     "known": "they are not",
+     "legoId": "S0431L01",
+     "target": "ils ne sont pas",
+     "isGhost": false
+    },
+    {
+     "known": "happy (pl.)",
+     "legoId": "S0448L02",
+     "target": " contents",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " d'aider",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "they are not happy",
+   "target_text": "ils ne sont pas contents"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0448L02U04",
+  "set": {
+   "known_text": "they are happy to help",
+   "target_text": "ils sont contents d'aider",
+   "decomposition": [
+    {
+     "known": "they are",
+     "legoId": "S0426L04",
+     "target": "ils sont",
+     "isGhost": false
+    },
+    {
+     "known": "happy (pl.)",
+     "legoId": "S0448L02",
+     "target": " contents",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "known": "",
+     "legoId": null,
+     "target": " d'aider",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "they are happy",
+   "target_text": "ils sont contents"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0448L02U05",
+  "set": {
+   "known_text": "they will be very happy to help",
+   "target_text": "ils seront très contents d'aider",
+   "decomposition": [
+    {
+     "legoId": "S0448L02",
+     "target": "ils",
+     "known": "they'll be happy to",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0448L02",
+     "target": " seront",
+     "known": "",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " très",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0448L02",
+     "target": " contents",
+     "known": "",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " d'aider",
+     "known": "",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "they will be very happy",
+   "target_text": "ils seront très contents"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0599L02B01",
+  "set": {
+   "known_text": "happy to"
+  },
+  "expect": {
+   "known_text": "happy",
+   "target_text": "content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0599L02B02",
+  "set": {
+   "known_text": "I am happy to"
+  },
+  "expect": {
+   "known_text": "I am happy",
+   "target_text": "je suis content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0599L03C02",
+  "set": {
+   "known_text": "happy to"
+  },
+  "expect": {
+   "known_text": "happy",
+   "target_text": "content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0599L03B01",
+  "set": {
+   "known_text": "I would have been happy to"
+  },
+  "expect": {
+   "known_text": "I would have been happy",
+   "target_text": "j'aurais été content"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0107L01U04",
+  "set": {
+   "target_text": "nous espérions nous sentir contents de ça",
+   "decomposition": [
+    {
+     "legoId": "S0107L01",
+     "target": "nous espérions",
+     "known": "we hoped to",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " nous",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " sentir",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " contents",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " de",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " ça",
+     "known": "",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "we hoped to feel happy about this",
+   "target_text": "nous espérions nous sentir heureux de ça"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0110L03U03",
+  "set": {
+   "target_text": "j'aimerais me détendre et me sentir content de ça",
+   "decomposition": [
+    {
+     "legoId": "S0110L03",
+     "target": "j'aimerais me détendre",
+     "known": "I'd like to relax",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0015L01",
+     "target": " et",
+     "known": "and",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0041L04",
+     "target": " me sentir",
+     "known": "to feel",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " content",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " de",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " ça",
+     "known": "",
+     "isGhost": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "I'd like to relax and feel happy about this",
+   "target_text": "j'aimerais me détendre et me sentir heureux de ça"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0485L01B01",
+  "set": {
+   "target_text": "plus heureux",
+   "decomposition": [
+    {
+     "legoId": "S0485L01",
+     "target": "plus heureux",
+     "known": "happier",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "happier",
+   "target_text": "heureux"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0485L01B03",
+  "set": {
+   "known_text": "not happier",
+   "target_text": "pas plus heureux",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "pas",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0485L01",
+     "target": " plus heureux",
+     "known": "happier",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "not happy",
+   "target_text": "pas heureux"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0485L01U01",
+  "set": {
+   "known_text": "he's happier",
+   "target_text": "il est plus heureux",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "il",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " est",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0485L01",
+     "target": " plus heureux",
+     "known": "happier",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "he's very happy",
+   "target_text": "il est très heureux"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "fra_for_eng:S0485L01U02",
+  "set": {
+   "known_text": "he's not happier",
+   "target_text": "il n'est pas plus heureux",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "il",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0127L01",
+     "target": " n'est pas",
+     "known": "isn't",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0485L01",
+     "target": " plus heureux",
+     "known": "happier",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ],
+   "decomposition_course_version": null
+  },
+  "expect": {
+   "known_text": "he's not happy",
+   "target_text": "il n'est pas heureux"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0076L01U03",
+  "expect": {
+   "known_text": "I'm very happy now",
+   "target_text": "je suis très content maintenant"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0076L01U06",
+  "expect": {
+   "known_text": "I think that I'm very happy",
+   "target_text": "je pense que je suis très content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0165L01U08",
+  "expect": {
+   "known_text": "if that's true, I'm very happy",
+   "target_text": "si c'est vrai, je suis très content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0168L01U03",
+  "expect": {
+   "known_text": "and then I'll be happy",
+   "target_text": "et puis je serai content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0188L01U03",
+  "expect": {
+   "known_text": "so I'm happy",
+   "target_text": "donc je suis content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0218L01U07",
+  "expect": {
+   "known_text": "I didn't do much but I'm happy",
+   "target_text": "je n'ai pas fait grand-chose mais je suis content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0244L01U06",
+  "expect": {
+   "known_text": "I'm happy because I've already learnt a lot",
+   "target_text": "je suis content parce que j'ai déjà beaucoup appris"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0456L01U03",
+  "expect": {
+   "known_text": "he might be happy",
+   "target_text": "il pourrait être content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0599L02U02",
+  "expect": {
+   "known_text": "he is happy today",
+   "target_text": "il est content aujourd'hui"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0599L02U03",
+  "expect": {
+   "known_text": "are you happy?",
+   "target_text": "tu es content ?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0599L04B03",
+  "expect": {
+   "known_text": "I'd have been happy if you'd told me sooner",
+   "target_text": "j'aurais été content si tu me l'avais dit avant"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0599L04U04",
+  "expect": {
+   "known_text": "if you'd told me I would have been happy",
+   "target_text": "si tu me l'avais dit j'aurais été content"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0106L02U07",
+  "expect": {
+   "known_text": "we don't need to feel happy about the answer",
+   "target_text": "nous n'avons pas besoin de nous sentir heureux de la réponse"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0145L01U01",
+  "expect": {
+   "known_text": "why are you not happy any more with me?",
+   "target_text": "pourquoi n'es-tu plus heureux avec moi ?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0145L01U04",
+  "expect": {
+   "known_text": "why are you not happy any more about this?",
+   "target_text": "pourquoi n'es-tu plus heureux à propos de cela ?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0485L01U03",
+  "expect": {
+   "known_text": "not happy at all",
+   "target_text": "pas heureux du tout"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0489L04U04",
+  "expect": {
+   "known_text": "you don't make me very happy",
+   "target_text": "tu ne me fais pas très heureux"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "fra_for_eng:S0489L04U05",
+  "expect": {
+   "known_text": "if you don't make me happy",
+   "target_text": "si tu ne me fais pas heureux"
+  }
+ },
+ {
+  "op": "gender.insert",
+  "row": {
+   "course_code": "fra_for_eng",
+   "original_text": "j'aurais été content de parler avec vous tous",
+   "expanded_m": "j'aurais été content de parler avec vous tous",
+   "expanded_f": "j'aurais été contente de parler avec vous tous",
+   "language": "fra",
+   "text_side": "target"
+  }
+ },
+ {
+  "op": "gender.update",
+  "id": "3182a10a-a47b-4ddf-b2a9-88fc517b0ba4",
+  "set": {
+   "original_text": "ça commence à sembler plus facile et je suis content de ça",
+   "expanded_m": "ça commence à sembler plus facile et je suis content de ça",
+   "expanded_f": "ça commence à sembler plus facile et je suis contente de ça"
+  }
+ },
+ {
+  "op": "gender.update",
+  "id": "757aa266-1f7a-4d94-91b7-0a91187fb9cf",
+  "set": {
+   "original_text": "nous espérions nous sentir contents de ça",
+   "expanded_m": "nous espérions nous sentir contents de ça",
+   "expanded_f": "nous espérions nous sentir contentes de ça"
+  }
+ },
+ {
+  "op": "gender.update",
+  "id": "248c34c8-6a53-499e-b6dc-8c014e588a44",
+  "set": {
+   "original_text": "j'aimerais me détendre et me sentir content de ça",
+   "expanded_m": "j'aimerais me détendre et me sentir content de ça",
+   "expanded_f": "j'aimerais me détendre et me sentir contente de ça"
+  }
+ }
+]
