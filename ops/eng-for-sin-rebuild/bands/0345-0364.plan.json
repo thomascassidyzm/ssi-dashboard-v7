@@ -1,0 +1,9884 @@
+{
+ "band": "0345-0364.txt",
+ "built_at": "2026-12-01T12:33:54.885Z",
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 345,
+   "set": {
+    "known_text": "ඔහු තාම යන්න සූදානම් නෑ කියලා කිව්වේ කවුද?"
+   },
+   "expect": {
+    "known_text": "ඔහු තාම යන්නයි සූදානම් නෑ කියලා කිව්ව."
+   },
+   "_id": "S0345"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0345L01",
+   "set": {
+    "known_text": "යන්න"
+   },
+   "expect": {
+    "known_text": "යන්නයි"
+   },
+   "_id": "S0345L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ec82ad82-deca-4216-85ae-22eaa0b269cc",
+   "set": {
+    "known_text": "යන්න"
+   },
+   "expect": {
+    "known_text": "යන්නයි"
+   },
+   "_id": "S0345L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L01B01",
+   "set": {
+    "known_text": "යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "යන්නයි ඕනේ"
+   },
+   "_id": "S0345L01B01"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "eng_for_sin:S0345L01B02",
+   "expect": {
+    "known_text": "යන්නයි කිව්ව"
+   },
+   "_id": "S0345L01B02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "eng_for_sin:S0345L01B03",
+   "expect": {
+    "known_text": "ඇය යන්නයි කිව්ව"
+   },
+   "_id": "S0345L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L01U01",
+   "set": {
+    "known_text": "මට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම යන්නයි ඕනේ"
+   },
+   "_id": "S0345L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L01U02",
+   "set": {
+    "known_text": "ඔහුට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහු යන්නයි ඕනේ"
+   },
+   "_id": "S0345L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L01U03",
+   "set": {
+    "known_text": "ඇයට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඇය යන්නයි ඕනේ"
+   },
+   "_id": "S0345L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L01U04",
+   "set": {
+    "known_text": "ඔහුට යන්න ඕනේ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු යන්නයි ඕනේ"
+   },
+   "_id": "S0345L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L01U05",
+   "set": {
+    "known_text": "අපිට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "අපි යන්නයි ඕනේ"
+   },
+   "_id": "S0345L01U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L01U06",
+   "set": {
+    "known_text": "මට දොස්තර ළඟට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම දොස්තර ළඟට යන්නයි ඕනේ"
+   },
+   "_id": "S0345L01U06"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L01U07",
+   "set": {
+    "known_text": "මට බස් රථයෙන් යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම බස් රථයෙන් යන්නයි ඕනේ"
+   },
+   "_id": "S0345L01U07"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L02B02",
+   "set": {
+    "known_text": "ඔහු කොහෙත්ම සූදානම් නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ගොඩ සූදානම් නෑ"
+   },
+   "_id": "S0345L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L02B04",
+   "set": {
+    "known_text": "ඔහු සූදානම් නෑ කියලා අපි හිතනවා"
+   },
+   "expect": {
+    "known_text": "අපි හිතනවා ඔහු සූදානම් නෑ"
+   },
+   "_id": "S0345L02B04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L02U01",
+   "set": {
+    "known_text": "ඔහු සූදානම් නෑ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු සූදානම් නෑ"
+   },
+   "_id": "S0345L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L02U03",
+   "set": {
+    "known_text": "ඔහු සූදානම් නෑ කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඔහු සූදානම් නෑ"
+   },
+   "_id": "S0345L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0345L02U04",
+   "set": {
+    "known_text": "ඔහු දැන් සූදානම් නෑ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු දැන් සූදානම් නෑ"
+   },
+   "_id": "S0345L02U04"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 346,
+   "set": {
+    "known_text": "මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න මට ඕනේ වුණා."
+   },
+   "expect": {
+    "known_text": "ඇගේ පොත මම ලෙයිකයි කියලා ඇය දන්නයි මම ඕනේ කළා."
+   },
+   "_id": "S0346"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0346L01",
+   "set": {
+    "known_text": "මම ... කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි"
+   },
+   "_id": "S0346L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "48040334-a192-4d22-80e9-39078cf19193",
+   "set": {
+    "known_text": "මම ... කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි"
+   },
+   "_id": "S0346L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L01C02",
+   "set": {
+    "known_text": "කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ලෙයිකයි"
+   },
+   "_id": "S0346L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L01B01",
+   "set": {
+    "known_text": "මම කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි"
+   },
+   "_id": "S0346L01B01"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "eng_for_sin:S0346L01B02",
+   "expect": {
+    "known_text": "මම ලෙයිකයි කිව්ව"
+   },
+   "_id": "S0346L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L01U02",
+   "set": {
+    "known_text": "මම ඒකට කැමති වුණා කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා මම ලෙයිකයි"
+   },
+   "_id": "S0346L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L01U03",
+   "set": {
+    "known_text": "මම ඔහුට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඔහුව ලෙයිකයි"
+   },
+   "_id": "S0346L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L01U04",
+   "set": {
+    "known_text": "මම ඇයට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඇයව ලෙයිකයි"
+   },
+   "_id": "S0346L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L02B02",
+   "set": {
+    "known_text": "මම ඇගේ පොතට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි ඇගේ පොත"
+   },
+   "_id": "S0346L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L02B03",
+   "set": {
+    "known_text": "ඇගේ පොත ගොඩක්"
+   },
+   "expect": {
+    "known_text": "ඇගේ පොත ගොඩ"
+   },
+   "_id": "S0346L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L02U01",
+   "set": {
+    "known_text": "ඔහු ඇගේ පොතට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ලෙයිකයි ඇගේ පොත"
+   },
+   "_id": "S0346L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L02U04",
+   "set": {
+    "known_text": "මට ඇගේ පොත ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ ඇගේ පොත"
+   },
+   "_id": "S0346L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L02U05",
+   "set": {
+    "known_text": "ඔහුට ඇගේ පොත ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ ඇගේ පොත"
+   },
+   "_id": "S0346L02U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0346L03",
+   "set": {
+    "known_text": "ඇය දැනගන්න"
+   },
+   "expect": {
+    "known_text": "ඇය දන්නයි"
+   },
+   "_id": "S0346L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "d22019f1-2bf7-43fc-9253-01c8be85c89a",
+   "set": {
+    "known_text": "ඇය දැනගන්න"
+   },
+   "expect": {
+    "known_text": "ඇය දන්නයි"
+   },
+   "_id": "S0346L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L03C02",
+   "set": {
+    "known_text": "දැනගන්න"
+   },
+   "expect": {
+    "known_text": "දන්නයි"
+   },
+   "_id": "S0346L03C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L03B02",
+   "set": {
+    "known_text": "ඇය දැනගන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඇය දන්නයි ඕනේ"
+   },
+   "_id": "S0346L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L03B03",
+   "set": {
+    "known_text": "මම කැමති වුණා කියලා ඇය දැනගන්න"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි ඇය දන්නයි"
+   },
+   "_id": "S0346L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L03U01",
+   "set": {
+    "known_text": "ඇය දැනගන්න මට ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ ඇය දන්නයි"
+   },
+   "_id": "S0346L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L03U02",
+   "set": {
+    "known_text": "මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න"
+   },
+   "expect": {
+    "known_text": "ඇය දන්නයි මම ලෙයිකයි ඇගේ පොත"
+   },
+   "_id": "S0346L03U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L03U03",
+   "set": {
+    "known_text": "ඇය දැනගන්න ඔහුට ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ ඇය දන්නයි"
+   },
+   "_id": "S0346L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L03U04",
+   "set": {
+    "known_text": "ඇය දැනගන්න මට ඕනේ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඕනේ ඇය දන්නයි"
+   },
+   "_id": "S0346L03U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L03U05",
+   "set": {
+    "known_text": "මම ඒකට කැමති වුණා කියලා ඇය දැනගන්න"
+   },
+   "expect": {
+    "known_text": "ඇය දන්නයි මම ලෙයිකයි"
+   },
+   "_id": "S0346L03U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0346L04",
+   "set": {
+    "known_text": "මට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා"
+   },
+   "_id": "S0346L04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "7c08b235-132d-4761-ac2f-668d497d2a66",
+   "set": {
+    "known_text": "මට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා"
+   },
+   "_id": "S0346L04:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04C01",
+   "set": {
+    "known_text": "මට"
+   },
+   "expect": {
+    "known_text": "මම"
+   },
+   "_id": "S0346L04C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04C02",
+   "set": {
+    "known_text": "ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඕනේ කළා"
+   },
+   "_id": "S0346L04C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04B02",
+   "set": {
+    "known_text": "මට යන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා යන්නයි"
+   },
+   "_id": "S0346L04B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04B03",
+   "set": {
+    "known_text": "මට ඇගේ පොත ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා ඇගේ පොත"
+   },
+   "_id": "S0346L04B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04U01",
+   "set": {
+    "known_text": "ඇය දැනගන්න මට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා ඇය දන්නයි"
+   },
+   "_id": "S0346L04U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04U02",
+   "set": {
+    "known_text": "මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න මට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඇගේ පොත මම ලෙයිකයි කියලා ඇය දන්නයි මම ඕනේ කළා"
+   },
+   "_id": "S0346L04U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04U03",
+   "set": {
+    "known_text": "මට ඇගේ පොත ගොඩක් ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා ඇගේ පොත ගොඩ"
+   },
+   "_id": "S0346L04U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04U04",
+   "set": {
+    "known_text": "මට ඒක ගොඩක් ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා ගොඩ"
+   },
+   "_id": "S0346L04U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0346L04U05",
+   "set": {
+    "known_text": "ඔහු දැනගන්න මට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා ඔහු දන්නයි"
+   },
+   "_id": "S0346L04U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 347,
+   "set": {
+    "known_text": "සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා."
+   },
+   "expect": {
+    "known_text": "සතියකට කලිං මොකක් සිද්ධ වෙනවාද කියලා ඔහු දන්නයි ඕනේ."
+   },
+   "_id": "S0347"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0347L01",
+   "set": {
+    "known_text": "ඔහුට දැනගන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු දන්නයි ඕනේ"
+   },
+   "_id": "S0347L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "9a3fafc2-e26e-4de5-8563-141bda12574d",
+   "set": {
+    "known_text": "ඔහුට දැනගන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු දන්නයි ඕනේ"
+   },
+   "_id": "S0347L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L01C01",
+   "set": {
+    "known_text": "ඔහුට"
+   },
+   "expect": {
+    "known_text": "ඔහු"
+   },
+   "_id": "S0347L01C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L01C02",
+   "set": {
+    "known_text": "දැනගන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "දන්නයි ඕනේ"
+   },
+   "_id": "S0347L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L01B02",
+   "set": {
+    "known_text": "ඔහුට අද දැනගන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු දන්නයි ඕනේ අද"
+   },
+   "_id": "S0347L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L01B03",
+   "set": {
+    "known_text": "ඔහුට ගොඩක් දැනගන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු දන්නයි ඕනේ ගොඩ"
+   },
+   "_id": "S0347L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L01U01",
+   "set": {
+    "known_text": "ඔහුට දැනගන්න ඕනේ වුණා කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඔහු දන්නයි ඕනේ"
+   },
+   "_id": "S0347L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L01U02",
+   "set": {
+    "known_text": "ඔහුට දැනගන්න ඕනේ වුණා කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු දන්නයි ඕනේ"
+   },
+   "_id": "S0347L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L01U03",
+   "set": {
+    "known_text": "ඔහුට ඇගේ පොත ගැන දැනගන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු දන්නයි ඕනේ ඇගේ පොත ගැන"
+   },
+   "_id": "S0347L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L01U04",
+   "set": {
+    "known_text": "ඔහුට අදත් දැනගන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු දන්නයි ඕනේ අදත්"
+   },
+   "_id": "S0347L01U04"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0347L02",
+   "set": {
+    "known_text": "මොකක්ද වෙමින් තිබුණේ"
+   },
+   "expect": {
+    "known_text": "මොකක් සිද්ධ වෙනවාද"
+   },
+   "_id": "S0347L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fb48161c-bae5-4ca4-b2cc-4c75cd768155",
+   "set": {
+    "known_text": "මොකක්ද වෙමින් තිබුණේ"
+   },
+   "expect": {
+    "known_text": "මොකක් සිද්ධ වෙනවාද"
+   },
+   "_id": "S0347L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L02C01",
+   "set": {
+    "known_text": "මොකක්ද"
+   },
+   "expect": {
+    "known_text": "මොකක්"
+   },
+   "_id": "S0347L02C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L02C02",
+   "set": {
+    "known_text": "වෙමින් තිබුණේ"
+   },
+   "expect": {
+    "known_text": "සිද්ධ වෙනවාද"
+   },
+   "_id": "S0347L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L02B01",
+   "set": {
+    "known_text": "මොකක්ද වෙමින් තිබුණේ?"
+   },
+   "expect": {
+    "known_text": "මොකක් සිද්ධ වෙනවාද?"
+   },
+   "_id": "S0347L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L02B02",
+   "set": {
+    "known_text": "අද මොකක්ද වෙමින් තිබුණේ?"
+   },
+   "expect": {
+    "known_text": "මොකක් සිද්ධ වෙනවාද අද?"
+   },
+   "_id": "S0347L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L02U01",
+   "set": {
+    "known_text": "මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු දන්නයි ඕනේ මොකක් සිද්ධ වෙනවාද"
+   },
+   "_id": "S0347L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L02U02",
+   "set": {
+    "known_text": "මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඇයට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඇය දන්නයි ඕනේ මොකක් සිද්ධ වෙනවාද"
+   },
+   "_id": "S0347L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L02U03",
+   "set": {
+    "known_text": "මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න මට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම දන්නයි ඕනේ මොකක් සිද්ධ වෙනවාද"
+   },
+   "_id": "S0347L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L02U04",
+   "set": {
+    "known_text": "මොකක්ද වෙමින් තිබුණේ කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව මොකක් සිද්ධ වෙනවාද"
+   },
+   "_id": "S0347L02U04"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0347L03",
+   "set": {
+    "known_text": "සතියකට කලින්"
+   },
+   "expect": {
+    "known_text": "සතියකට කලිං"
+   },
+   "_id": "S0347L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "02136f54-d0aa-4d40-ac74-8adea22cb39c",
+   "set": {
+    "known_text": "සතියකට කලින්"
+   },
+   "expect": {
+    "known_text": "සතියකට කලිං"
+   },
+   "_id": "S0347L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L03C02",
+   "set": {
+    "known_text": "කලින්"
+   },
+   "expect": {
+    "known_text": "කලිං"
+   },
+   "_id": "S0347L03C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L03B02",
+   "set": {
+    "known_text": "සතියකට කලින් මොකක්ද වෙමින් තිබුණේ?"
+   },
+   "expect": {
+    "known_text": "මොකක් සිද්ධ වෙනවාද සතියකට කලිං?"
+   },
+   "_id": "S0347L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L03B03",
+   "set": {
+    "known_text": "සතියකට කලින් ඔහුට දැනගන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු දන්නයි ඕනේ සතියකට කලිං"
+   },
+   "_id": "S0347L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L03U01",
+   "set": {
+    "known_text": "සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "සතියකට කලිං මොකක් සිද්ධ වෙනවාද කියලා ඔහු දන්නයි ඕනේ"
+   },
+   "_id": "S0347L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L03U02",
+   "set": {
+    "known_text": "සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඇයට ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඇය දන්නයි ඕනේ මොකක් සිද්ධ වෙනවාද සතියකට කලිං"
+   },
+   "_id": "S0347L03U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L03U04",
+   "set": {
+    "known_text": "සතියකට කලින් ඔහු ඒකට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ලෙයිකයි සතියකට කලිං"
+   },
+   "_id": "S0347L03U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0347L03U05",
+   "set": {
+    "known_text": "සතියකට කලින් මට ඒක ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "මම ඕනේ කළා සතියකට කලිං"
+   },
+   "_id": "S0347L03U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 348,
+   "set": {
+    "known_text": "මොකක්ද වෙන්න යන්නේ කියලා දැනගන්න ඇයට ඕනේ වුණේ නෑ."
+   },
+   "expect": {
+    "known_text": "මොකක් සිද්ධ වෙනවාද කියලා දැනගන්නේ ඇය ඕනෑකමින් ඕනේ නොකළා."
+   },
+   "_id": "S0348"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0348L01",
+   "set": {
+    "known_text": "දැනගන්න"
+   },
+   "expect": {
+    "known_text": "දැනගන්නේ"
+   },
+   "_id": "S0348L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "7369d05a-f381-4909-a78e-4709161da9b5",
+   "set": {
+    "known_text": "දැනගන්න"
+   },
+   "expect": {
+    "known_text": "දැනගන්නේ"
+   },
+   "_id": "S0348L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L01B01",
+   "set": {
+    "known_text": "දැනගන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "දැනගන්නේ ඕනේ"
+   },
+   "_id": "S0348L01B01"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "eng_for_sin:S0348L01B02",
+   "expect": {
+    "known_text": "දැනගන්නේ කිව්ව"
+   },
+   "_id": "S0348L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L01B03",
+   "set": {
+    "known_text": "ඔහුට දැනගන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට දැනගන්නේ ඕනේ"
+   },
+   "_id": "S0348L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L01U01",
+   "set": {
+    "known_text": "මට දැනගන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම දැනගන්නේ ඕනේ"
+   },
+   "_id": "S0348L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L01U02",
+   "set": {
+    "known_text": "ඇයට දැනගන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඇය දැනගන්නේ ඕනේ"
+   },
+   "_id": "S0348L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L01U03",
+   "set": {
+    "known_text": "ඔහුට දැනගන්න ඕනේ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහුට දැනගන්නේ ඕනේ"
+   },
+   "_id": "S0348L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L01U04",
+   "set": {
+    "known_text": "අපිට දැනගන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "අපි දැනගන්නේ ඕනේ"
+   },
+   "_id": "S0348L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L01U05",
+   "set": {
+    "known_text": "මට ඇගේ පොත ගැන දැනගන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම ඇගේ පොත ගැන දැනගන්නේ ඕනේ"
+   },
+   "_id": "S0348L01U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0348L02",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඇය ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0348L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "0867e47a-a80f-4ad3-9dda-5fccd2885f0a",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඇය ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0348L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02C01",
+   "set": {
+    "known_text": "ඇයට"
+   },
+   "expect": {
+    "known_text": "ඇය"
+   },
+   "_id": "S0348L02C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02C02",
+   "set": {
+    "known_text": "ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0348L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02B02",
+   "set": {
+    "known_text": "ඇයට අද ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඇය ඕනෑකමින් ඕනේ නොකළා අද"
+   },
+   "_id": "S0348L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02B03",
+   "set": {
+    "known_text": "ඇයට කොහෙත්ම ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඇය ඕනෑකමින් ඕනේ නොකළා ගොඩ"
+   },
+   "_id": "S0348L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02U01",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ නෑ කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව ඇය ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0348L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02U02",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ නෑ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඇය ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0348L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02U03",
+   "set": {
+    "known_text": "දැනගන්න ඇයට ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඇය දැනගන්නේ ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0348L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02U04",
+   "set": {
+    "known_text": "තමන්ට ඕනේ වුණේ නෑ කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඇය ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0348L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0348L02U05",
+   "set": {
+    "known_text": "ඇයට දැන් ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඇය දැන් ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0348L02U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 349,
+   "set": {
+    "known_text": "සිකුරාදා රෑ වෙරළට යන්න ඔහුට ඕනේ වුණාද?"
+   },
+   "expect": {
+    "known_text": "සිකුරාදා රෑ ඔහු වෙරළට යන්නයි ඕනේ කළාද?"
+   },
+   "_id": "S0349"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L01U01",
+   "set": {
+    "known_text": "මට සිකුරාදා යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම සිකුරාදා යන්නයි ඕනේ"
+   },
+   "_id": "S0349L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L01U02",
+   "set": {
+    "known_text": "ඔහු සිකුරාදාට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු සිකුරාදා ලෙයිකයි"
+   },
+   "_id": "S0349L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L01U03",
+   "set": {
+    "known_text": "ඇයට සිකුරාදා ගැන දැනගන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඇය සිකුරාදා දන්නයි ඕනේ"
+   },
+   "_id": "S0349L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L01U04",
+   "set": {
+    "known_text": "මම සිකුරාදා ගැන හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා සිකුරාදා"
+   },
+   "_id": "S0349L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L01U05",
+   "set": {
+    "known_text": "ඔහුට සිකුරාදා ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ කළා සිකුරාදා"
+   },
+   "_id": "S0349L01U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L02B01",
+   "set": {
+    "known_text": "වෙරළට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "වෙරළට යන්නයි ඕනේ"
+   },
+   "_id": "S0349L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L02B02",
+   "set": {
+    "known_text": "වෙරළට යන්න"
+   },
+   "expect": {
+    "known_text": "වෙරළට යන්නයි"
+   },
+   "_id": "S0349L02B02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "eng_for_sin:S0349L02B03",
+   "expect": {
+    "known_text": "ඔහු වෙරළට යන්නයි කිව්ව"
+   },
+   "_id": "S0349L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L02U01",
+   "set": {
+    "known_text": "මට වෙරළට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මම වෙරළට යන්නයි ඕනේ"
+   },
+   "_id": "S0349L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L02U02",
+   "set": {
+    "known_text": "අපිට වෙරළට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "අපි වෙරළට යන්නයි ඕනේ"
+   },
+   "_id": "S0349L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L02U03",
+   "set": {
+    "known_text": "ඔහුට වෙරළට යන්න ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ කළා වෙරළට යන්නයි"
+   },
+   "_id": "S0349L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L02U04",
+   "set": {
+    "known_text": "ඇය වෙරළට යන්න කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ඇය වෙරළට යන්නයි ලෙයිකයි"
+   },
+   "_id": "S0349L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L02U05",
+   "set": {
+    "known_text": "මම වෙරළට යන එක ගැන හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා වෙරළට යන්නයි"
+   },
+   "_id": "S0349L02U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0349L03",
+   "set": {
+    "known_text": "යන්න ඔහුට ඕනේ වුණාද"
+   },
+   "expect": {
+    "known_text": "ඔහු යන්නයි ඕනේ කළාද"
+   },
+   "_id": "S0349L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "222845d1-ab6b-4813-8bdc-2bdece0031c2",
+   "set": {
+    "known_text": "යන්න ඔහුට ඕනේ වුණාද"
+   },
+   "expect": {
+    "known_text": "ඔහු යන්නයි ඕනේ කළාද"
+   },
+   "_id": "S0349L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L03C01",
+   "set": {
+    "known_text": "ඔහුට"
+   },
+   "expect": {
+    "known_text": "ඔහු"
+   },
+   "_id": "S0349L03C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L03C02",
+   "set": {
+    "known_text": "යන්න ... ඕනේ වුණාද"
+   },
+   "expect": {
+    "known_text": "යන්නයි ඕනේ කළාද"
+   },
+   "_id": "S0349L03C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L03B01",
+   "set": {
+    "known_text": "යන්න ඔහුට ඕනේ වුණාද?"
+   },
+   "expect": {
+    "known_text": "ඔහු යන්නයි ඕනේ කළාද?"
+   },
+   "_id": "S0349L03B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L03B02",
+   "set": {
+    "known_text": "අද යන්න ඔහුට ඕනේ වුණාද?"
+   },
+   "expect": {
+    "known_text": "ඔහු අද යන්නයි ඕනේ කළාද?"
+   },
+   "_id": "S0349L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L03U01",
+   "set": {
+    "known_text": "සිකුරාදා රෑ වෙරළට යන්න ඔහුට ඕනේ වුණාද?"
+   },
+   "expect": {
+    "known_text": "සිකුරාදා රෑ ඔහු වෙරළට යන්නයි ඕනේ කළාද?"
+   },
+   "_id": "S0349L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L03U02",
+   "set": {
+    "known_text": "වෙරළට යන්න ඔහුට ඕනේ වුණාද?"
+   },
+   "expect": {
+    "known_text": "ඔහු වෙරළට යන්නයි ඕනේ කළාද?"
+   },
+   "_id": "S0349L03U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L03U03",
+   "set": {
+    "known_text": "සිකුරාදා යන්න ඔහුට ඕනේ වුණාද?"
+   },
+   "expect": {
+    "known_text": "ඔහු සිකුරාදා යන්නයි ඕනේ කළාද?"
+   },
+   "_id": "S0349L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0349L03U04",
+   "set": {
+    "known_text": "අද රෑ යන්න ඔහුට ඕනේ වුණාද?"
+   },
+   "expect": {
+    "known_text": "ඔහු අද රෑ යන්නයි ඕනේ කළාද?"
+   },
+   "_id": "S0349L03U04"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 350,
+   "set": {
+    "known_text": "ඔව්, පරණ යාළුවෝ කිහිප දෙනෙක් දකින්න ඔහුට ඕනේ වුණා."
+   },
+   "expect": {
+    "known_text": "ඔව් ඔහු පරාණ යාළුවන් ටිකක් දකින්නයි ඕනේ."
+   },
+   "_id": "S0350"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0350L01",
+   "set": {
+    "known_text": "පරණ"
+   },
+   "expect": {
+    "known_text": "පරාණ"
+   },
+   "_id": "S0350L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eaf817af-3aac-45b8-8421-692f4b341fef",
+   "set": {
+    "known_text": "පරණ"
+   },
+   "expect": {
+    "known_text": "පරාණ"
+   },
+   "_id": "S0350L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L01B01",
+   "set": {
+    "known_text": "පරණ පොත"
+   },
+   "expect": {
+    "known_text": "පරාණ පොත"
+   },
+   "_id": "S0350L01B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L01B02",
+   "set": {
+    "known_text": "පරණ යාළුවෝ"
+   },
+   "expect": {
+    "known_text": "පරාණ යාළුවන්"
+   },
+   "_id": "S0350L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L01B03",
+   "set": {
+    "known_text": "හරිම පරණ"
+   },
+   "expect": {
+    "known_text": "ගොඩ පරාණ"
+   },
+   "_id": "S0350L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L01U01",
+   "set": {
+    "known_text": "මම පරණ පොතට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි පරාණ පොත"
+   },
+   "_id": "S0350L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L01U02",
+   "set": {
+    "known_text": "ඔහුට පරණ පොත ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ පරාණ පොත"
+   },
+   "_id": "S0350L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L01U03",
+   "set": {
+    "known_text": "ඇය හරිම වයසයි"
+   },
+   "expect": {
+    "known_text": "ඇය ගොඩ පරාණ"
+   },
+   "_id": "S0350L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L01U04",
+   "set": {
+    "known_text": "ඒක හරිම පරණයි කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ගොඩ පරාණ"
+   },
+   "_id": "S0350L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L01U05",
+   "set": {
+    "known_text": "ඔහු පරණ යාළුවන්ට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු පරාණ යාළුවන් ලෙයිකයි"
+   },
+   "_id": "S0350L01U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0350L03",
+   "set": {
+    "known_text": "ඔහුට දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනේ"
+   },
+   "_id": "S0350L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "954018ba-2b51-4e45-a249-59c42924cc67",
+   "set": {
+    "known_text": "ඔහුට දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනේ"
+   },
+   "_id": "S0350L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03C01",
+   "set": {
+    "known_text": "ඔහුට"
+   },
+   "expect": {
+    "known_text": "ඔහු"
+   },
+   "_id": "S0350L03C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03C02",
+   "set": {
+    "known_text": "දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "දකින්නයි ඕනේ"
+   },
+   "_id": "S0350L03C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03B02",
+   "set": {
+    "known_text": "ඔහුට අද දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනේ අද"
+   },
+   "_id": "S0350L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03B03",
+   "set": {
+    "known_text": "ඔහුට ගොඩක් දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනේ ගොඩ"
+   },
+   "_id": "S0350L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03U01",
+   "set": {
+    "known_text": "ඔහුට යාළුවෝ කිහිප දෙනෙක් දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනේ යාළුවන් ටිකක්"
+   },
+   "_id": "S0350L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03U02",
+   "set": {
+    "known_text": "ඔහුට පරණ යාළුවෝ කිහිප දෙනෙක් දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනේ පරාණ යාළුවන් ටිකක්"
+   },
+   "_id": "S0350L03U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03U03",
+   "set": {
+    "known_text": "ඔහුට දකින්න ඕනේ කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඔහු දකින්නයි ඕනේ"
+   },
+   "_id": "S0350L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03U04",
+   "set": {
+    "known_text": "ඔහුට දකින්න ඕනේ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු දකින්නයි ඕනේ"
+   },
+   "_id": "S0350L03U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0350L03U05",
+   "set": {
+    "known_text": "ඔහුට ඇගේ පොත දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනේ ඇගේ පොත"
+   },
+   "_id": "S0350L03U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 351,
+   "set": {
+    "known_text": "නෑ, මාව තනියම දාලා යන්න ඔහුට ඕනේ වුණේ නෑ."
+   },
+   "expect": {
+    "known_text": "නෑ මාව තනියම දාන්නේ ඔහු ඕනෑකමින් ඕනේ නොකළා."
+   },
+   "_id": "S0351"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0351L02",
+   "set": {
+    "known_text": "මාව තනියම දාලා යන්න"
+   },
+   "expect": {
+    "known_text": "මාව තනියම දාන්නේ"
+   },
+   "_id": "S0351L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fbb5182a-8250-4054-97ea-0799eb6149e8",
+   "set": {
+    "known_text": "මාව තනියම දාලා යන්න"
+   },
+   "expect": {
+    "known_text": "මාව තනියම දාන්නේ"
+   },
+   "_id": "S0351L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L02C02",
+   "set": {
+    "known_text": "තනියම දාලා යන්න"
+   },
+   "expect": {
+    "known_text": "තනියම දාන්නේ"
+   },
+   "_id": "S0351L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L02B02",
+   "set": {
+    "known_text": "මාව තනියම දාලා යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මාව තනියම දාන්නේ ඕනේ"
+   },
+   "_id": "S0351L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L02B03",
+   "set": {
+    "known_text": "අද මාව තනියම දාලා යන්න"
+   },
+   "expect": {
+    "known_text": "අද මාව තනියම දාන්නේ"
+   },
+   "_id": "S0351L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L02U01",
+   "set": {
+    "known_text": "ඔහුට මාව තනියම දාලා යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ මාව තනියම දාන්නේ"
+   },
+   "_id": "S0351L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L02U02",
+   "set": {
+    "known_text": "ඇයට මාව තනියම දාලා යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඇයට ඕනේ මාව තනියම දාන්නේ"
+   },
+   "_id": "S0351L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L02U03",
+   "set": {
+    "known_text": "මාව තනියම දාලා යන්න කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව මාව තනියම දාන්නේ"
+   },
+   "_id": "S0351L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L02U05",
+   "set": {
+    "known_text": "ඔයා මාව තනියම දාලා යනවා මට ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ ඔයා මාව තනියම දාන්නේ"
+   },
+   "_id": "S0351L02U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0351L03",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "97747ad1-4d3a-4d73-ba2a-b5e0a873e675",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03C01",
+   "set": {
+    "known_text": "ඔහුට"
+   },
+   "expect": {
+    "known_text": "ඔහු"
+   },
+   "_id": "S0351L03C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03C02",
+   "set": {
+    "known_text": "ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03B02",
+   "set": {
+    "known_text": "ඔහුට අද ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු අද ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03B03",
+   "set": {
+    "known_text": "ඔහුට කොහෙත්ම ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ගොඩ ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03B04",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණේ නෑ කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඔහු ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03B04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03U01",
+   "set": {
+    "known_text": "නෑ, මාව තනියම දාලා යන්න ඔහුට ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "නෑ මාව තනියම දාන්නේ ඔහු ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03U02",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණේ නෑ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03U03",
+   "set": {
+    "known_text": "දකින්න ඔහුට ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0351L03U04",
+   "set": {
+    "known_text": "පරණ යාළුවෝ දකින්න ඔහුට ඕනේ වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු පරාණ යාළුවන් දකින්නයි ඕනෑකමින් ඕනේ නොකළා"
+   },
+   "_id": "S0351L03U04"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 352,
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණත් ඔහුට ඒක කරන්න බැරි වෙයි."
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම් ඔහුට ලැබෙන්නේ නෑ."
+   },
+   "_id": "S0352"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0352L01",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණත්"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම්"
+   },
+   "_id": "S0352L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "c3810ddc-66bd-4e28-baac-6f5c30f3393e",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණත්"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම්"
+   },
+   "_id": "S0352L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L01C01",
+   "set": {
+    "known_text": "ඔහුට"
+   },
+   "expect": {
+    "known_text": "ඔහු"
+   },
+   "_id": "S0352L01C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L01C02",
+   "set": {
+    "known_text": "ඕනේ වුණත්"
+   },
+   "expect": {
+    "known_text": "ඕනේ නම්"
+   },
+   "_id": "S0352L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L01B02",
+   "set": {
+    "known_text": "අද ඔහුට ඕනේ වුණත්"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම් අද"
+   },
+   "_id": "S0352L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L01B03",
+   "set": {
+    "known_text": "ඔහුට ගොඩක් ඕනේ වුණත්"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම් ගොඩ"
+   },
+   "_id": "S0352L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L01U01",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණත්, මම ඒක කරන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම් මම කරන්නේ නෑ"
+   },
+   "_id": "S0352L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L01U02",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණත්, ඇය දන්නවා"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම් ඇය දන්නවා"
+   },
+   "_id": "S0352L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L01U03",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණත්, අපි යනවා"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම් අපි යන්නයි"
+   },
+   "_id": "S0352L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L01U04",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණත්, ඇය සූදානම් නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම් ඇය සූදානම් නෑ"
+   },
+   "_id": "S0352L01U04"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0352L02",
+   "set": {
+    "known_text": "ඔහුට ඒක ලැබෙන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0352L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "24a7ba8b-ee24-4700-8ab2-c27e1cc43e1d",
+   "set": {
+    "known_text": "ඔහුට ඒක ලැබෙන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0352L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L02C02",
+   "set": {
+    "known_text": "ඒක ලැබෙන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0352L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L02B01",
+   "set": {
+    "known_text": "ඔහුට ඒක ලැබෙන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0352L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L02B02",
+   "set": {
+    "known_text": "ඔහුට අද ඒක ලැබෙන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ලැබෙන්නේ නෑ අද"
+   },
+   "_id": "S0352L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L02U01",
+   "set": {
+    "known_text": "ඔහුට ඕනේ වුණත්, ඔහුට ඒක ලැබෙන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනේ නම් ඔහුට ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0352L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L02U02",
+   "set": {
+    "known_text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඔහුට ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0352L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L02U03",
+   "set": {
+    "known_text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහුට ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0352L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0352L02U04",
+   "set": {
+    "known_text": "දැන් ඔහුට ඒක ලැබෙන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ලැබෙන්නේ නෑ දැන්"
+   },
+   "_id": "S0352L02U04"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 353,
+   "set": {
+    "known_text": "ඇයට පිට්ටනිය වටේ දුවන්න අවශ්‍ය වුණා."
+   },
+   "expect": {
+    "known_text": "ඇයට ක්‍රීඩාංගනේ වටේ දිව යන්නයි ඕනේ."
+   },
+   "_id": "S0353"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0353L01",
+   "set": {
+    "known_text": "පිට්ටනිය"
+   },
+   "expect": {
+    "known_text": "ක්‍රීඩාංගනේ"
+   },
+   "_id": "S0353L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "74fffdbf-9d5d-4605-a8a8-9cea000d2a13",
+   "set": {
+    "known_text": "පිට්ටනිය"
+   },
+   "expect": {
+    "known_text": "ක්‍රීඩාංගනේ"
+   },
+   "_id": "S0353L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L01B01",
+   "set": {
+    "known_text": "පිට්ටනිය වටේ"
+   },
+   "expect": {
+    "known_text": "ක්‍රීඩාංගනේ වටේ"
+   },
+   "_id": "S0353L01B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L01B03",
+   "set": {
+    "known_text": "පිට්ටනිය දකින්න"
+   },
+   "expect": {
+    "known_text": "ක්‍රීඩාංගනේ දකින්නයි"
+   },
+   "_id": "S0353L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L01U01",
+   "set": {
+    "known_text": "මම පිට්ටනියට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි ක්‍රීඩාංගනේ"
+   },
+   "_id": "S0353L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L01U02",
+   "set": {
+    "known_text": "ඔහුට පිට්ටනිය දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ ක්‍රීඩාංගනේ දකින්නයි"
+   },
+   "_id": "S0353L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L01U03",
+   "set": {
+    "known_text": "ඇය පිට්ටනිය ගැන කතා කළා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ක්‍රීඩාංගනේ"
+   },
+   "_id": "S0353L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L01U04",
+   "set": {
+    "known_text": "මම පිට්ටනිය ගැන හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ක්‍රීඩාංගනේ"
+   },
+   "_id": "S0353L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L01U05",
+   "set": {
+    "known_text": "අපි පිට්ටනියට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "අපි ලෙයිකයි ක්‍රීඩාංගනේ"
+   },
+   "_id": "S0353L01U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L01B04",
+   "set": {
+    "known_text": "පිට්ටනිය හොයන්න"
+   },
+   "expect": {
+    "known_text": "ක්‍රීඩාංගනේ හොයන්න"
+   },
+   "_id": "S0353L01B04"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0353L02",
+   "set": {
+    "known_text": "වටේ දුවන්න"
+   },
+   "expect": {
+    "known_text": "වටේ දිව යන්නයි"
+   },
+   "_id": "S0353L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "a316fee5-bf39-4af8-9930-4c2e8c52e3b9",
+   "set": {
+    "known_text": "වටේ දුවන්න"
+   },
+   "expect": {
+    "known_text": "වටේ දිව යන්නයි"
+   },
+   "_id": "S0353L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L02C02",
+   "set": {
+    "known_text": "දුවන්න"
+   },
+   "expect": {
+    "known_text": "දිව යන්නයි"
+   },
+   "_id": "S0353L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L02B02",
+   "set": {
+    "known_text": "වටේ දුවන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "වටේ දිව යන්නයි ඕනේ"
+   },
+   "_id": "S0353L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L02B03",
+   "set": {
+    "known_text": "පිට්ටනිය වටේ දුවන්න"
+   },
+   "expect": {
+    "known_text": "ක්‍රීඩාංගනේ වටේ දිව යන්නයි"
+   },
+   "_id": "S0353L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L02U01",
+   "set": {
+    "known_text": "මට වටේ දුවන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ වටේ දිව යන්නයි"
+   },
+   "_id": "S0353L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L02U02",
+   "set": {
+    "known_text": "ඔහුට වටේ දුවන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ වටේ දිව යන්නයි"
+   },
+   "_id": "S0353L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L02U03",
+   "set": {
+    "known_text": "අපි වටේ දුවන්න කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "අපි ලෙයිකයි වටේ දිව යන්නයි"
+   },
+   "_id": "S0353L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L02U05",
+   "set": {
+    "known_text": "වටේ දුවන්න කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව වටේ දිව යන්නයි"
+   },
+   "_id": "S0353L02U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0353L03",
+   "set": {
+    "known_text": "ඇයට ... අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ... ඕනේ"
+   },
+   "_id": "S0353L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "7b790d33-a88e-4087-9192-e6f59df2da57",
+   "set": {
+    "known_text": "ඇයට ... අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ... ඕනේ"
+   },
+   "_id": "S0353L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03C02",
+   "set": {
+    "known_text": "අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඕනේ"
+   },
+   "_id": "S0353L03C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03B01",
+   "set": {
+    "known_text": "ඇයට අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ... ඕනේ"
+   },
+   "_id": "S0353L03B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03B02",
+   "set": {
+    "known_text": "ඇයට අද අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ඕනේ අද"
+   },
+   "_id": "S0353L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03B03",
+   "set": {
+    "known_text": "ඇයට ගොඩක් අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ඕනේ ගොඩ"
+   },
+   "_id": "S0353L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03B04",
+   "set": {
+    "known_text": "ඇයට දැන් අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ඕනේ දැන්"
+   },
+   "_id": "S0353L03B04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03U01",
+   "set": {
+    "known_text": "ඇයට පිට්ටනිය වටේ දුවන්න අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ක්‍රීඩාංගනේ වටේ දිව යන්නයි ඕනේ"
+   },
+   "_id": "S0353L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03U02",
+   "set": {
+    "known_text": "ඇයට පිට්ටනිය දකින්න අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ඕනේ ක්‍රීඩාංගනේ දකින්නයි"
+   },
+   "_id": "S0353L03U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03U03",
+   "set": {
+    "known_text": "ඇයට අවශ්‍ය වුණා කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව ඇයට ඕනේ"
+   },
+   "_id": "S0353L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03U04",
+   "set": {
+    "known_text": "ඇයට අවශ්‍ය වුණා කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඇයට ඕනේ"
+   },
+   "_id": "S0353L03U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0353L03U05",
+   "set": {
+    "known_text": "ඇයට පරණ පොත අවශ්‍ය වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ඕනේ පරාණ පොත"
+   },
+   "_id": "S0353L03U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 354,
+   "set": {
+    "known_text": "තරහෙන් වගේ ඉන්න ඔහුට අවශ්‍ය වුණේ නෑ."
+   },
+   "expect": {
+    "known_text": "ඔහු කෝපිටු වෙලා ඉන්නේ ඕනෑ නොවුණා."
+   },
+   "_id": "S0354"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0354L01",
+   "set": {
+    "known_text": "තරහෙන් වගේ ඉන්න"
+   },
+   "expect": {
+    "known_text": "කෝපිටු වෙලා ඉන්නේ"
+   },
+   "_id": "S0354L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "57df42fe-e2a8-47ce-a87d-5da9128a28d4",
+   "set": {
+    "known_text": "තරහෙන් වගේ ඉන්න"
+   },
+   "expect": {
+    "known_text": "කෝපිටු වෙලා ඉන්නේ"
+   },
+   "_id": "S0354L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L01C01",
+   "set": {
+    "known_text": "තරහෙන්"
+   },
+   "expect": {
+    "known_text": "කෝපිටු වෙලා"
+   },
+   "_id": "S0354L01C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L01C02",
+   "set": {
+    "known_text": "ඉන්න"
+   },
+   "expect": {
+    "known_text": "ඉන්නේ"
+   },
+   "_id": "S0354L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L01B02",
+   "set": {
+    "known_text": "තරහෙන් වගේ ඉන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "කෝපිටු වෙලා ඉන්නේ ඕනේ"
+   },
+   "_id": "S0354L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L01B03",
+   "set": {
+    "known_text": "මම තරහෙන් වගේ ඉන්න කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි කෝපිටු වෙලා ඉන්නේ"
+   },
+   "_id": "S0354L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L01U01",
+   "set": {
+    "known_text": "මට තරහෙන් වගේ ඉන්න ඕනේ නෑ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ නෑ කෝපිටු වෙලා ඉන්නේ"
+   },
+   "_id": "S0354L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L01U02",
+   "set": {
+    "known_text": "ඔහුට තරහෙන් වගේ ඉන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ කෝපිටු වෙලා ඉන්නේ"
+   },
+   "_id": "S0354L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L01U03",
+   "set": {
+    "known_text": "තරහෙන් වගේ ඉන්න කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව කෝපිටු වෙලා ඉන්නේ"
+   },
+   "_id": "S0354L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L01U05",
+   "set": {
+    "known_text": "අපි තරහෙන් වගේ ඉන්න කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "අපි ලෙයිකයි කෝපිටු වෙලා ඉන්නේ"
+   },
+   "_id": "S0354L01U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0354L02",
+   "set": {
+    "known_text": "ඔහුට ... අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ... ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ac55e7c7-e87e-44c8-93cc-028fa9376fa6",
+   "set": {
+    "known_text": "ඔහුට ... අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ... ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02C01",
+   "set": {
+    "known_text": "ඔහුට"
+   },
+   "expect": {
+    "known_text": "ඔහු"
+   },
+   "_id": "S0354L02C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02C02",
+   "set": {
+    "known_text": "අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02B01",
+   "set": {
+    "known_text": "ඔහුට අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ... ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02B02",
+   "set": {
+    "known_text": "ඔහුට අද අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනෑ නොවුණා අද"
+   },
+   "_id": "S0354L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02B03",
+   "set": {
+    "known_text": "ඔහුට කොහෙත්ම අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඕනෑ නොවුණා ගොඩ"
+   },
+   "_id": "S0354L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02U01",
+   "set": {
+    "known_text": "තරහෙන් වගේ ඉන්න ඔහුට අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු කෝපිටු වෙලා ඉන්නේ ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02U02",
+   "set": {
+    "known_text": "ඔහුට අවශ්‍ය වුණේ නෑ කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඔහු ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02U03",
+   "set": {
+    "known_text": "ඔහුට අවශ්‍ය වුණේ නෑ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02U04",
+   "set": {
+    "known_text": "දකින්න ඔහුට අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු දකින්නයි ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0354L02U05",
+   "set": {
+    "known_text": "වටේ දුවන්න ඔහුට අවශ්‍ය වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු වටේ දිව යන්නයි ඕනෑ නොවුණා"
+   },
+   "_id": "S0354L02U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 355,
+   "set": {
+    "known_text": "ඔයා දන්න ඒ ගෑනු කෙනා එක්ක කතා කරන්න ඇයට අවශ්‍ය වුණාද?"
+   },
+   "expect": {
+    "known_text": "ඔයා දන්නා ඒ ස්ත්‍රිය ලවා ඇයට කතා කරන්නේ ඕනේ ද?"
+   },
+   "_id": "S0355"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0355L01",
+   "set": {
+    "known_text": "ඔයා දන්න ඒ ගෑනු කෙනා"
+   },
+   "expect": {
+    "known_text": "ඔයා දන්නා ඒ ස්ත්‍රිය"
+   },
+   "_id": "S0355L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "4d4ebb0e-ed93-43e5-bea2-7e2c7840932d",
+   "set": {
+    "known_text": "ඔයා දන්න ඒ ගෑනු කෙනා"
+   },
+   "expect": {
+    "known_text": "ඔයා දන්නා ඒ ස්ත්‍රිය"
+   },
+   "_id": "S0355L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L01C01",
+   "set": {
+    "known_text": "ඔයා දන්න"
+   },
+   "expect": {
+    "known_text": "ඔයා දන්නා"
+   },
+   "_id": "S0355L01C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L01C02",
+   "set": {
+    "known_text": "ඒ ගෑනු කෙනා"
+   },
+   "expect": {
+    "known_text": "ඒ ස්ත්‍රිය"
+   },
+   "_id": "S0355L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L01U01",
+   "set": {
+    "known_text": "ඔහු ඔයා දන්න ඒ ගෑනු කෙනාට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ලෙයිකයි ඔයා දන්නා ඒ ස්ත්‍රිය"
+   },
+   "_id": "S0355L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L01U03",
+   "set": {
+    "known_text": "ඔහුට ඔයා දන්න ඒ ගෑනු කෙනා ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ ඔයා දන්නා ඒ ස්ත්‍රිය"
+   },
+   "_id": "S0355L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L01U04",
+   "set": {
+    "known_text": "මම ඔයා දන්න ඒ ගෑනු කෙනා ගැන හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔයා දන්නා ඒ ස්ත්‍රිය"
+   },
+   "_id": "S0355L01U04"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0355L02",
+   "set": {
+    "known_text": "ඇය එක්ක කතා කරන්න"
+   },
+   "expect": {
+    "known_text": "ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fe70c994-5eab-4b07-aea4-ea6b5df3a332",
+   "set": {
+    "known_text": "ඇය එක්ක කතා කරන්න"
+   },
+   "expect": {
+    "known_text": "ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02C01",
+   "set": {
+    "known_text": "ඇය එක්ක"
+   },
+   "expect": {
+    "known_text": "ඇයට"
+   },
+   "_id": "S0355L02C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02C02",
+   "set": {
+    "known_text": "කතා කරන්න"
+   },
+   "expect": {
+    "known_text": "කතා කරන්නේ"
+   },
+   "_id": "S0355L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02B02",
+   "set": {
+    "known_text": "ඇය එක්ක කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඇයට කතා කරන්නේ ඕනේ"
+   },
+   "_id": "S0355L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02B03",
+   "set": {
+    "known_text": "ඔහුට ඇය එක්ක කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02U01",
+   "set": {
+    "known_text": "මට ඇය එක්ක කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02U03",
+   "set": {
+    "known_text": "ඇය එක්ක කතා කරන්න කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02U05",
+   "set": {
+    "known_text": "අපිට ඇය එක්ක කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "අපිට ඕනේ ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02U06",
+   "set": {
+    "known_text": "මට පැයකටත් අඩු වෙලාවකින් ඇය එක්ක කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ පැයකටත් අඩු වෙලාවකින් ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02U06"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02U07",
+   "set": {
+    "known_text": "මට හයට ඇය එක්ක කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ හයට ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02U07"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02U08",
+   "set": {
+    "known_text": "මට ඒ මිනිහා ගැන ඇය එක්ක කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ ඒ මිනිහා ගැන ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02U08"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L02U09",
+   "set": {
+    "known_text": "අපි ඉවර කරන්න කලින් මට ඇය එක්ක කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ ඉවර කරන්නට කලිං ඇයට කතා කරන්නේ"
+   },
+   "_id": "S0355L02U09"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0355L03",
+   "set": {
+    "known_text": "ඕනේද"
+   },
+   "expect": {
+    "known_text": "ඕනේ ද"
+   },
+   "_id": "S0355L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "08e501b3-4639-48e0-aa58-57e654124ab6",
+   "set": {
+    "known_text": "ඕනේද"
+   },
+   "expect": {
+    "known_text": "ඕනේ ද"
+   },
+   "_id": "S0355L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03B01",
+   "set": {
+    "known_text": "ඔයාට ඒක ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඕනේ ද ඔයාට?"
+   },
+   "_id": "S0355L03B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03B02",
+   "set": {
+    "known_text": "ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඔයාට ඕනේ ද?"
+   },
+   "_id": "S0355L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03B03",
+   "set": {
+    "known_text": "ඔයාට අද ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඕනේ ද අද?"
+   },
+   "_id": "S0355L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U01",
+   "set": {
+    "known_text": "ඔයාට ඇය එක්ක කතා කරන්න ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඔයාට ඕනේ ද ඇයට කතා කරන්නේ?"
+   },
+   "_id": "S0355L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U02",
+   "set": {
+    "known_text": "ඔයා දන්න ඒ ගෑනු කෙනා ඇය එක්ක කතා කරනවා ඔයාට ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඔයා දන්නා ඒ ස්ත්‍රිය ලවා ඇයට කතා කරන්නේ ඕනේ ද?"
+   },
+   "_id": "S0355L03U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U03",
+   "set": {
+    "known_text": "ඔයාට ඒ ගෑනු කෙනා ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඔයාට ඕනේ ද ඒ ස්ත්‍රිය?"
+   },
+   "_id": "S0355L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U04",
+   "set": {
+    "known_text": "ඔයාට පරණ පොත ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඔයාට ඕනේ ද පරාණ පොත?"
+   },
+   "_id": "S0355L03U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U05",
+   "set": {
+    "known_text": "ඔයාට වටේ දුවන්න ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඔයාට ඕනේ ද වටේ දිව යන්නයි?"
+   },
+   "_id": "S0355L03U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U06",
+   "set": {
+    "known_text": "ඔයාට රසවත් පොතක් ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඔයාට ඕනේ ද රසවත් පොතක්?"
+   },
+   "_id": "S0355L03U06"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U07",
+   "set": {
+    "known_text": "ඔයාට ඒ පොතම ඕනේද?"
+   },
+   "expect": {
+    "known_text": "ඔයාට ඕනේ ද ඒකම පොත?"
+   },
+   "_id": "S0355L03U07"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U08",
+   "set": {
+    "known_text": "ඔයාට තවත් ක්‍රමයක් ඕනේද?"
+   },
+   "expect": {
+    "known_text": "තවත් ක්‍රමයක් ඕනේද?"
+   },
+   "_id": "S0355L03U08"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0355L03U09",
+   "set": {
+    "known_text": "ඔයාට තවත් ටීවී එකක් ඕනේද?"
+   },
+   "expect": {
+    "known_text": "තවත් ටිවියක් ඕනේද?"
+   },
+   "_id": "S0355L03U09"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 356,
+   "set": {
+    "known_text": "ඔව්, ඒ අයට සාකච්ඡා කරන්න වැදගත් දෙයක් තිබුණා."
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට සාකච්ඡා කරන්නයි වැදගත් දෙයක් තිබිල."
+   },
+   "_id": "S0356"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L01B02",
+   "set": {
+    "known_text": "වැදගත් දෙයක් තිබුණා"
+   },
+   "expect": {
+    "known_text": "වැදගත් දෙයක් තිබිල"
+   },
+   "_id": "S0356L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L01B03",
+   "set": {
+    "known_text": "ඒ අයට වැදගත් දෙයක් තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඒ අයට වැදගත් දෙයක්"
+   },
+   "_id": "S0356L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L01U01",
+   "set": {
+    "known_text": "ඔහුට වැදගත් දෙයක් තිබුණා"
+   },
+   "expect": {
+    "known_text": "ඔහුට තිබිල වැදගත් දෙයක්"
+   },
+   "_id": "S0356L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L01U02",
+   "set": {
+    "known_text": "ඇයට වැදගත් දෙයක් තිබුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඇයට තිබිල නෑ වැදගත් දෙයක්"
+   },
+   "_id": "S0356L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L01U03",
+   "set": {
+    "known_text": "මට වැදගත් දෙයක් තිබුණාද?"
+   },
+   "expect": {
+    "known_text": "මට තිබිල වැදගත් දෙයක්ද?"
+   },
+   "_id": "S0356L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L01U04",
+   "set": {
+    "known_text": "ඔහුට වැදගත් දෙයක් තිබුණා කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහුට තිබිල වැදගත් දෙයක්"
+   },
+   "_id": "S0356L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L01U05",
+   "set": {
+    "known_text": "ඒක වැදගත් දෙයක් කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා වැදගත් දෙයක්"
+   },
+   "_id": "S0356L01U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L01U09",
+   "set": {
+    "known_text": "ඒක වැදගත් දෙයක් වගේ ඇහෙනවා"
+   },
+   "expect": {
+    "known_text": "ඒ වැදගත් දෙයක් වගේ ඇහෙනවා"
+   },
+   "_id": "S0356L01U09"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0356L02",
+   "set": {
+    "known_text": "සාකච්ඡා කරන්න"
+   },
+   "expect": {
+    "known_text": "සාකච්ඡා කරන්නයි"
+   },
+   "_id": "S0356L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ad122e9a-53c2-412e-b6ce-14c4f7fac252",
+   "set": {
+    "known_text": "සාකච්ඡා කරන්න"
+   },
+   "expect": {
+    "known_text": "සාකච්ඡා කරන්නයි"
+   },
+   "_id": "S0356L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L02C02",
+   "set": {
+    "known_text": "කරන්න"
+   },
+   "expect": {
+    "known_text": "කරන්නයි"
+   },
+   "_id": "S0356L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L02B02",
+   "set": {
+    "known_text": "සාකච්ඡා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "සාකච්ඡා කරන්නයි ඕනේ"
+   },
+   "_id": "S0356L02B02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "eng_for_sin:S0356L02B03",
+   "expect": {
+    "known_text": "සාකච්ඡා කරන්නයි කිව්ව"
+   },
+   "_id": "S0356L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L02B04",
+   "set": {
+    "known_text": "අද සාකච්ඡා කරන්න"
+   },
+   "expect": {
+    "known_text": "සාකච්ඡා කරන්නයි අද"
+   },
+   "_id": "S0356L02B04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L02U01",
+   "set": {
+    "known_text": "මට ඒක සාකච්ඡා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ සාකච්ඡා කරන්නයි"
+   },
+   "_id": "S0356L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L02U02",
+   "set": {
+    "known_text": "ඔහුට ඒක සාකච්ඡා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ සාකච්ඡා කරන්නයි"
+   },
+   "_id": "S0356L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L02U03",
+   "set": {
+    "known_text": "ඒ අයට ඒක සාකච්ඡා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඒ අයට ඕනේ සාකච්ඡා කරන්නයි"
+   },
+   "_id": "S0356L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L02U04",
+   "set": {
+    "known_text": "මට ඒක සාකච්ඡා කරන්න ඕනේ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඕනේ සාකච්ඡා කරන්නයි"
+   },
+   "_id": "S0356L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L02U05",
+   "set": {
+    "known_text": "ඒක සාකච්ඡා කරන්න කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව සාකච්ඡා කරන්නයි"
+   },
+   "_id": "S0356L02U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0356L03",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට ... තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට"
+   },
+   "_id": "S0356L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "7190fc8d-3929-4151-9e8b-77db38f6f71f",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට ... තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට"
+   },
+   "_id": "S0356L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L03C02",
+   "set": {
+    "known_text": "ඒ අයට ... තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඒ අයට"
+   },
+   "_id": "S0356L03C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L03B01",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට"
+   },
+   "_id": "S0356L03B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L03B02",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට ගොඩක් තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට ගොඩ"
+   },
+   "_id": "S0356L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L03B03",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට අද තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට අද"
+   },
+   "_id": "S0356L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L03U01",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට සාකච්ඡා කරන්න වැදගත් දෙයක් තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට සාකච්ඡා කරන්නයි වැදගත් දෙයක් තිබිල"
+   },
+   "_id": "S0356L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L03U02",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට වැදගත් දෙයක් තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට වැදගත් දෙයක්"
+   },
+   "_id": "S0356L03U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L03U03",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට පරණ පොත තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට පරාණ පොත"
+   },
+   "_id": "S0356L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0356L03U04",
+   "set": {
+    "known_text": "ඔව්, ඒ අයට පිට්ටනිය තියෙනවා"
+   },
+   "expect": {
+    "known_text": "ඔව් ඒ අයට ක්‍රීඩාංගනේ"
+   },
+   "_id": "S0356L03U04"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 357,
+   "set": {
+    "known_text": "නෑ, ඇයට ඕනේ වුණේ ඇයට පණිවිඩයක් යවන්න විතරයි."
+   },
+   "expect": {
+    "known_text": "නෑ ඇය ඇයට දැනුම් දෙන්නයි ඕනේ කළේ."
+   },
+   "_id": "S0357"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0357L01",
+   "set": {
+    "known_text": "ඇයට පණිවිඩයක් යවන්න"
+   },
+   "expect": {
+    "known_text": "ඇයට දැනුම් දෙන්නයි"
+   },
+   "_id": "S0357L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cdb4193f-7c00-42ad-a374-1401aca4c9ce",
+   "set": {
+    "known_text": "ඇයට පණිවිඩයක් යවන්න"
+   },
+   "expect": {
+    "known_text": "ඇයට දැනුම් දෙන්නයි"
+   },
+   "_id": "S0357L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L01C02",
+   "set": {
+    "known_text": "පණිවිඩයක් යවන්න"
+   },
+   "expect": {
+    "known_text": "දැනුම් දෙන්නයි"
+   },
+   "_id": "S0357L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L01B02",
+   "set": {
+    "known_text": "ඇයට පණිවිඩයක් යවන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඇයට දැනුම් දෙන්නයි ඕනේ"
+   },
+   "_id": "S0357L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L01B03",
+   "set": {
+    "known_text": "අද ඇයට පණිවිඩයක් යවන්න"
+   },
+   "expect": {
+    "known_text": "ඇයට දැනුම් දෙන්නයි අද"
+   },
+   "_id": "S0357L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L01U01",
+   "set": {
+    "known_text": "මට ඇයට පණිවිඩයක් යවන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ ඇයට දැනුම් දෙන්නයි"
+   },
+   "_id": "S0357L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L01U02",
+   "set": {
+    "known_text": "මට ඇයට පණිවිඩයක් යවන්න ඕනේ නෑ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ නෑ ඇයට දැනුම් දෙන්නයි"
+   },
+   "_id": "S0357L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L01U03",
+   "set": {
+    "known_text": "ඒ අයට ඇයට පණිවිඩයක් යවන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඒ අයට ඕනේ ඇයට දැනුම් දෙන්නයි"
+   },
+   "_id": "S0357L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L01U04",
+   "set": {
+    "known_text": "ඇයට පණිවිඩයක් යවන්න කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව ඇයට දැනුම් දෙන්නයි"
+   },
+   "_id": "S0357L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L01U05",
+   "set": {
+    "known_text": "අපිට ඇයට පණිවිඩයක් යවන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "අපිට ඕනේ ඇයට දැනුම් දෙන්නයි"
+   },
+   "_id": "S0357L01U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0357L02",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ"
+   },
+   "expect": {
+    "known_text": "ඇය ... ඕනේ කළේ"
+   },
+   "_id": "S0357L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "3f51d616-a31b-4d51-b540-faef869c22ca",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ"
+   },
+   "expect": {
+    "known_text": "ඇය ... ඕනේ කළේ"
+   },
+   "_id": "S0357L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02C01",
+   "set": {
+    "known_text": "ඇයට"
+   },
+   "expect": {
+    "known_text": "ඇය"
+   },
+   "_id": "S0357L02C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02C02",
+   "set": {
+    "known_text": "ඕනේ වුණේ"
+   },
+   "expect": {
+    "known_text": "ඕනේ කළේ"
+   },
+   "_id": "S0357L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02B01",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ"
+   },
+   "expect": {
+    "known_text": "ඇය ... ඕනේ කළේ"
+   },
+   "_id": "S0357L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02B02",
+   "set": {
+    "known_text": "ඇයට අද ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඇය ඕනේ කළේ අද"
+   },
+   "_id": "S0357L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02B03",
+   "set": {
+    "known_text": "ඇයට ගොඩක් ඕනේ වුණා"
+   },
+   "expect": {
+    "known_text": "ඇය ඕනේ කළේ ගොඩ"
+   },
+   "_id": "S0357L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02U01",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ ඇයට පණිවිඩයක් යවන්න"
+   },
+   "expect": {
+    "known_text": "ඇය ඇයට දැනුම් දෙන්නයි ඕනේ කළේ"
+   },
+   "_id": "S0357L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02U02",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණා කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව ඇය ඕනේ කළේ"
+   },
+   "_id": "S0357L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02U03",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණා කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඇය ඕනේ කළේ"
+   },
+   "_id": "S0357L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02U04",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ ඒක සාකච්ඡා කරන්න"
+   },
+   "expect": {
+    "known_text": "ඇය සාකච්ඡා කරන්නයි ඕනේ කළේ"
+   },
+   "_id": "S0357L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0357L02U05",
+   "set": {
+    "known_text": "ඇයට ඕනේ වුණේ වටේ දුවන්න"
+   },
+   "expect": {
+    "known_text": "ඇය වටේ දිව යන්නයි ඕනේ කළේ"
+   },
+   "_id": "S0357L02U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 358,
+   "set": {
+    "known_text": "ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා කියලා ඔයාගේ යාළුවා කිව්වා."
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වා ඇයට ඉහළ ළඟ යන්නේ ලැබෙන්නේ නෑ කියලා."
+   },
+   "_id": "S0358"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0358L01",
+   "set": {
+    "known_text": "මුදුන"
+   },
+   "expect": {
+    "known_text": "ඉහළ ළඟ"
+   },
+   "_id": "S0358L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "335d965e-7e07-4e9e-bc00-0d8ad86b3f74",
+   "set": {
+    "known_text": "මුදුන"
+   },
+   "expect": {
+    "known_text": "ඉහළ ළඟ"
+   },
+   "_id": "S0358L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L01B01",
+   "set": {
+    "known_text": "මුදුනට"
+   },
+   "expect": {
+    "known_text": "ඉහළ ළඟ"
+   },
+   "_id": "S0358L01B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L01B02",
+   "set": {
+    "known_text": "මුදුන දකින්න"
+   },
+   "expect": {
+    "known_text": "ඉහළ ළඟ දකින්නයි"
+   },
+   "_id": "S0358L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L01U01",
+   "set": {
+    "known_text": "මට මුදුන දකින්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ ඉහළ ළඟ දකින්නයි"
+   },
+   "_id": "S0358L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L01U02",
+   "set": {
+    "known_text": "ඔහුට මුදුන ලැබෙන්නේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ලැබෙන්නේ නෑ ඉහළ ළඟ"
+   },
+   "_id": "S0358L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L01U03",
+   "set": {
+    "known_text": "ඇය මුදුන ගැන කතා කළා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඉහළ ළඟ"
+   },
+   "_id": "S0358L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L01U04",
+   "set": {
+    "known_text": "මම මුදුන ගැන හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඉහළ ළඟ"
+   },
+   "_id": "S0358L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L01U05",
+   "set": {
+    "known_text": "ඒ අයට මුදුනට යන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඒ අයට ඕනේ ඉහළ ළඟ"
+   },
+   "_id": "S0358L01U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0358L02",
+   "set": {
+    "known_text": "ඇයට ... ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ... යන්නේ ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fe4b2dbb-2f96-442d-a70c-8334a1c82af9",
+   "set": {
+    "known_text": "ඇයට ... ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ... යන්නේ ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02C02",
+   "set": {
+    "known_text": "ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "යන්නේ ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02B01",
+   "set": {
+    "known_text": "ඇයට ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ... යන්නේ ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02B02",
+   "set": {
+    "known_text": "අද ඇයට ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට යන්නේ ලැබෙන්නේ නෑ අද"
+   },
+   "_id": "S0358L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02B03",
+   "set": {
+    "known_text": "ඇයට කොහෙත්ම ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට යන්නේ ලැබෙන්නේ නෑ ගොඩ"
+   },
+   "_id": "S0358L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02U01",
+   "set": {
+    "known_text": "ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ඉහළ ළඟ යන්නේ ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02U02",
+   "set": {
+    "known_text": "ඇයට ළඟා වෙන්න බැරි වුණා කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව ඇයට යන්නේ ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02U03",
+   "set": {
+    "known_text": "ඇයට ළඟා වෙන්න බැරි වුණා කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඇයට යන්නේ ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02U04",
+   "set": {
+    "known_text": "ඇයට පිට්ටනියට ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ක්‍රීඩාංගනේ යන්නේ ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L02U05",
+   "set": {
+    "known_text": "ඇයට කොහෙත්ම මුදුනට ළඟා වෙන්න බැරි වුණා"
+   },
+   "expect": {
+    "known_text": "ඇයට ඉහළ ළඟ යන්නේ ලැබෙන්නේ නෑ ගොඩ"
+   },
+   "_id": "S0358L02U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L03B02",
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා අද කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වා අද"
+   },
+   "_id": "S0358L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L03B03",
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා ගොඩක් දේවල් කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වා ගොඩ"
+   },
+   "_id": "S0358L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L03U01",
+   "set": {
+    "known_text": "ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා කියලා ඔයාගේ යාළුවා කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වා ඇයට ඉහළ ළඟ යන්නේ ලැබෙන්නේ නෑ කියලා"
+   },
+   "_id": "S0358L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L03U03",
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා ඇගේ පොත ගැන කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වා ඇගේ පොත"
+   },
+   "_id": "S0358L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L03U04",
+   "set": {
+    "known_text": "ඇය සූදානම් නෑ කියලා ඔයාගේ යාළුවා කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වා ඇය සූදානම් නෑ"
+   },
+   "_id": "S0358L03U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0358L03U05",
+   "set": {
+    "known_text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඔයාගේ යාළුවා කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වා ඔහුට ලැබෙන්නේ නෑ"
+   },
+   "_id": "S0358L03U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 359,
+   "set": {
+    "known_text": "ඔහුට වමට හැරෙන්න පුළුවන් කියලා ඔයාගේ යාළුවා කිව්වා."
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වා ඔහුට වමට හැරෙන්නේ ලැබෙනවා කියලා."
+   },
+   "_id": "S0359"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0359L01",
+   "set": {
+    "known_text": "වමට හැරෙන්න"
+   },
+   "expect": {
+    "known_text": "වමට හැරෙන්නේ"
+   },
+   "_id": "S0359L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "d16c0f16-4488-4237-b1f3-d23504f3fc2a",
+   "set": {
+    "known_text": "වමට හැරෙන්න"
+   },
+   "expect": {
+    "known_text": "වමට හැරෙන්නේ"
+   },
+   "_id": "S0359L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0359L01C02",
+   "set": {
+    "known_text": "හැරෙන්න"
+   },
+   "expect": {
+    "known_text": "හැරෙන්නේ"
+   },
+   "_id": "S0359L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0359L01B02",
+   "set": {
+    "known_text": "වමට හැරෙන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "වමට හැරෙන්නේ ඕනේ"
+   },
+   "_id": "S0359L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0359L01B03",
+   "set": {
+    "known_text": "අද වමට හැරෙන්න"
+   },
+   "expect": {
+    "known_text": "වමට හැරෙන්නේ අද"
+   },
+   "_id": "S0359L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0359L01U01",
+   "set": {
+    "known_text": "මට වමට හැරෙන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ වමට හැරෙන්නේ"
+   },
+   "_id": "S0359L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0359L01U02",
+   "set": {
+    "known_text": "වමට හැරෙන්න කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව වමට හැරෙන්නේ"
+   },
+   "_id": "S0359L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0359L01U03",
+   "set": {
+    "known_text": "වමට හැරෙන්න කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව වමට හැරෙන්නේ"
+   },
+   "_id": "S0359L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0359L01U04",
+   "set": {
+    "known_text": "ඒ අයට වමට හැරෙන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඒ අයට ඕනේ වමට හැරෙන්නේ"
+   },
+   "_id": "S0359L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0359L01U05",
+   "set": {
+    "known_text": "මට වමට හැරෙන්න ඕනේ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඕනේ වමට හැරෙන්නේ"
+   },
+   "_id": "S0359L01U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 360,
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා වෙන මොනවා හරි කිව්වාද?"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා තවත් දෙයක් කිව්වාද?"
+   },
+   "_id": "S0360"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0360L01",
+   "set": {
+    "known_text": "වෙන මොනවා හරි"
+   },
+   "expect": {
+    "known_text": "තවත් දෙයක්"
+   },
+   "_id": "S0360L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "a3d55a7f-d5f1-47da-a12a-74f84dc5f2c5",
+   "set": {
+    "known_text": "වෙන මොනවා හරි"
+   },
+   "expect": {
+    "known_text": "තවත් දෙයක්"
+   },
+   "_id": "S0360L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L01B01",
+   "set": {
+    "known_text": "වෙන මොනවා හරි"
+   },
+   "expect": {
+    "known_text": "තවත් දෙයක්"
+   },
+   "_id": "S0360L01B01"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "eng_for_sin:S0360L01B02",
+   "expect": {
+    "known_text": "තවත් දෙයක් කිව්ව"
+   },
+   "_id": "S0360L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L01B03",
+   "set": {
+    "known_text": "වෙන මොනවා හරි ඕනේ"
+   },
+   "expect": {
+    "known_text": "තවත් දෙයක් ඕනේ"
+   },
+   "_id": "S0360L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L01U01",
+   "set": {
+    "known_text": "ඔහු වෙන මොනවා හරි කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව තවත් දෙයක්"
+   },
+   "_id": "S0360L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L01U02",
+   "set": {
+    "known_text": "ඇය වෙන මොනවා හරි කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව තවත් දෙයක්"
+   },
+   "_id": "S0360L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L01U03",
+   "set": {
+    "known_text": "මට වෙන මොනවා හරි ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ තවත් දෙයක්"
+   },
+   "_id": "S0360L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L01U04",
+   "set": {
+    "known_text": "ඒ අයට වෙන මොනවා හරි ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඒ අයට ඕනේ තවත් දෙයක්"
+   },
+   "_id": "S0360L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L01U05",
+   "set": {
+    "known_text": "ඒක වෙන මොනවා හරි කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා තවත් දෙයක්"
+   },
+   "_id": "S0360L01U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L01U06",
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා මට වෙන මොනවා හරි කියන්න හදනවා"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා මට තවත් දෙයක් කියන්න හදනවා"
+   },
+   "_id": "S0360L01U06"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L02B01",
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වාද?"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා ... කිව්වාද?"
+   },
+   "_id": "S0360L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L02B02",
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා අද කිව්වාද?"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වාද අද?"
+   },
+   "_id": "S0360L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L02B03",
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා ගොඩක් දේවල් කිව්වාද?"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වාද ගොඩ?"
+   },
+   "_id": "S0360L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L02U01",
+   "set": {
+    "known_text": "ඔයාගේ යාළුවා වෙන මොනවා හරි කිව්වාද?"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා තවත් දෙයක් කිව්වාද?"
+   },
+   "_id": "S0360L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L02U03",
+   "set": {
+    "known_text": "වමට හැරෙන්න කියලා ඔයාගේ යාළුවා කිව්වාද?"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වාද වමට හැරෙන්නේ?"
+   },
+   "_id": "S0360L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L02U04",
+   "set": {
+    "known_text": "ඇය සූදානම් නෑ කියලා ඔයාගේ යාළුවා කිව්වාද?"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වාද ඇය සූදානම් නෑ?"
+   },
+   "_id": "S0360L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0360L02U05",
+   "set": {
+    "known_text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඔයාගේ යාළුවා කිව්වාද?"
+   },
+   "expect": {
+    "known_text": "ඔයාගේ යාළුවා කිව්වාද ඔහුට ලැබෙන්නේ නෑ?"
+   },
+   "_id": "S0360L02U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 361,
+   "set": {
+    "known_text": "ඔහු නිශ්ශබ්දව හිටියා."
+   },
+   "expect": {
+    "known_text": "ඔහු නිශ්ශබ්ද."
+   },
+   "_id": "S0361"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0361L01",
+   "set": {
+    "known_text": "නිශ්ශබ්දව"
+   },
+   "expect": {
+    "known_text": "නිශ්ශබ්ද"
+   },
+   "_id": "S0361L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "3b1c35e7-bda7-48bd-9ccf-ddb8a5a9ba18",
+   "set": {
+    "known_text": "නිශ්ශබ්දව"
+   },
+   "expect": {
+    "known_text": "නිශ්ශබ්ද"
+   },
+   "_id": "S0361L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0361L01B02",
+   "set": {
+    "known_text": "අද නිශ්ශබ්දව"
+   },
+   "expect": {
+    "known_text": "අද නිශ්ශබ්ද"
+   },
+   "_id": "S0361L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0361L01U01",
+   "set": {
+    "known_text": "ඔහු හරිම නිශ්ශබ්දව ඉන්නවා"
+   },
+   "expect": {
+    "known_text": "ඔහු ගොඩ නිශ්ශබ්ද"
+   },
+   "_id": "S0361L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0361L01U03",
+   "set": {
+    "known_text": "ඔහු නිශ්ශබ්දව ඉන්නවා කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු නිශ්ශබ්ද"
+   },
+   "_id": "S0361L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0361L01U04",
+   "set": {
+    "known_text": "ඇය අද නිශ්ශබ්දව ඉන්නවා"
+   },
+   "expect": {
+    "known_text": "ඇය අද නිශ්ශබ්ද"
+   },
+   "_id": "S0361L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0361L01U05",
+   "set": {
+    "known_text": "ඇය නිශ්ශබ්දව ඉන්නවා කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව ඇය නිශ්ශබ්ද"
+   },
+   "_id": "S0361L01U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 362,
+   "set": {
+    "known_text": "නෑ, ඔයා ගියාට පස්සේ ඔහු තරමක් නිශ්ශබ්දව හිටියා."
+   },
+   "expect": {
+    "known_text": "නෑ ඔයා ගිය ඊට පස්සේ ඔහු ගොඩ නිශ්ශබ්ද."
+   },
+   "_id": "S0362"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0362L01",
+   "set": {
+    "known_text": "ඔයා ගියාට පස්සේ"
+   },
+   "expect": {
+    "known_text": "ඔයා ගිය ඊට පස්සේ"
+   },
+   "_id": "S0362L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "2b2a0d0e-c2e4-46bb-89bb-401af2bd3e12",
+   "set": {
+    "known_text": "ඔයා ගියාට පස්සේ"
+   },
+   "expect": {
+    "known_text": "ඔයා ගිය ඊට පස්සේ"
+   },
+   "_id": "S0362L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L01C01",
+   "set": {
+    "known_text": "ඔයා ගියාට"
+   },
+   "expect": {
+    "known_text": "ඔයා ගිය"
+   },
+   "_id": "S0362L01C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L01C02",
+   "set": {
+    "known_text": "පස්සේ"
+   },
+   "expect": {
+    "known_text": "ඊට පස්සේ"
+   },
+   "_id": "S0362L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L01B02",
+   "set": {
+    "known_text": "අද ඔයා ගියාට පස්සේ"
+   },
+   "expect": {
+    "known_text": "ඔයා ගිය ඊට පස්සේ අද"
+   },
+   "_id": "S0362L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L01U01",
+   "set": {
+    "known_text": "ඔයා ගියාට පස්සේ ඔහු නිශ්ශබ්දව හිටියා"
+   },
+   "expect": {
+    "known_text": "ඔයා ගිය ඊට පස්සේ ඔහු නිශ්ශබ්ද"
+   },
+   "_id": "S0362L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L01U03",
+   "set": {
+    "known_text": "ඔයා ගියාට පස්සේ අපි ඒකට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ඔයා ගිය ඊට පස්සේ අපි ලෙයිකයි"
+   },
+   "_id": "S0362L01U03"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0362L02",
+   "set": {
+    "known_text": "තරමක් නිශ්ශබ්දව"
+   },
+   "expect": {
+    "known_text": "ගොඩ නිශ්ශබ්ද"
+   },
+   "_id": "S0362L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "28436c90-9279-41aa-9801-eb3cd0d5498d",
+   "set": {
+    "known_text": "තරමක් නිශ්ශබ්දව"
+   },
+   "expect": {
+    "known_text": "ගොඩ නිශ්ශබ්ද"
+   },
+   "_id": "S0362L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L02B01",
+   "set": {
+    "known_text": "ඔහු දැන් තරමක් නිශ්ශබ්දව හිටියා"
+   },
+   "expect": {
+    "known_text": "ඔහු ගොඩ නිශ්ශබ්ද දැන්"
+   },
+   "_id": "S0362L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L02B02",
+   "set": {
+    "known_text": "ඇය තරමක් නිශ්ශබ්දව හිටියා"
+   },
+   "expect": {
+    "known_text": "ඇය ගොඩ නිශ්ශබ්ද"
+   },
+   "_id": "S0362L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L02B03",
+   "set": {
+    "known_text": "අද තරමක් නිශ්ශබ්දව"
+   },
+   "expect": {
+    "known_text": "ගොඩ නිශ්ශබ්ද අද"
+   },
+   "_id": "S0362L02B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L02U01",
+   "set": {
+    "known_text": "ඔහු අද තරමක් නිශ්ශබ්දව හිටියා"
+   },
+   "expect": {
+    "known_text": "ඔහු ගොඩ නිශ්ශබ්ද අද"
+   },
+   "_id": "S0362L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L02U02",
+   "set": {
+    "known_text": "ඇය අද තරමක් නිශ්ශබ්දව හිටියා"
+   },
+   "expect": {
+    "known_text": "ඇය ගොඩ නිශ්ශබ්ද අද"
+   },
+   "_id": "S0362L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L02U03",
+   "set": {
+    "known_text": "ඔහු තරමක් නිශ්ශබ්දව හිටියා කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු ගොඩ නිශ්ශබ්ද"
+   },
+   "_id": "S0362L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L02U04",
+   "set": {
+    "known_text": "ඇය තරමක් නිශ්ශබ්දව හිටියා කියලා ඔහු කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඔහු කිව්ව ඇය ගොඩ නිශ්ශබ්ද"
+   },
+   "_id": "S0362L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0362L02U05",
+   "set": {
+    "known_text": "ඒ අය තරමක් නිශ්ශබ්දව හිටියා"
+   },
+   "expect": {
+    "known_text": "ඒ අයට ගොඩ නිශ්ශබ්ද"
+   },
+   "_id": "S0362L02U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 363,
+   "set": {
+    "known_text": "ඔව්, ඔහුට ගොඩක් කතා කරන්න හිතුණා."
+   },
+   "expect": {
+    "known_text": "ඔව් ඔහු ගොඩ කතා කරන්නයි හිතුණා."
+   },
+   "_id": "S0363"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0363L01",
+   "set": {
+    "known_text": "ගොඩක් කතා කරන්න"
+   },
+   "expect": {
+    "known_text": "ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "5a950e3d-e17e-4151-a121-4afa86496b64",
+   "set": {
+    "known_text": "ගොඩක් කතා කරන්න"
+   },
+   "expect": {
+    "known_text": "ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01C01",
+   "set": {
+    "known_text": "ගොඩක්"
+   },
+   "expect": {
+    "known_text": "ගොඩ"
+   },
+   "_id": "S0363L01C01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01C02",
+   "set": {
+    "known_text": "කතා කරන්න"
+   },
+   "expect": {
+    "known_text": "කතා කරන්නයි"
+   },
+   "_id": "S0363L01C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01B02",
+   "set": {
+    "known_text": "ගොඩක් කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ගොඩ කතා කරන්නයි ඕනේ"
+   },
+   "_id": "S0363L01B02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "eng_for_sin:S0363L01B03",
+   "expect": {
+    "known_text": "ගොඩ කතා කරන්නයි කිව්ව"
+   },
+   "_id": "S0363L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01U01",
+   "set": {
+    "known_text": "මට ගොඩක් කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01U02",
+   "set": {
+    "known_text": "ඔහුට ගොඩක් කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01U03",
+   "set": {
+    "known_text": "ගොඩක් කතා කරන්න කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01U05",
+   "set": {
+    "known_text": "ඒ අයට ගොඩක් කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඒ අයට ඕනේ ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01U05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01U06",
+   "set": {
+    "known_text": "මට පැයකටත් අඩු වෙලාවකින් ගොඩක් කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ පැයකටත් අඩු වෙලාවකින් ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01U06"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01U07",
+   "set": {
+    "known_text": "මට කණ්ඩායම එක්ක ගොඩක් කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ කණ්ඩායම එක්ක ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01U07"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L01U08",
+   "set": {
+    "known_text": "මට ආර්ථිකය ගැන ගොඩක් කතා කරන්න ඕනේ"
+   },
+   "expect": {
+    "known_text": "මට ඕනේ ආර්ථිකය ගැන ගොඩ කතා කරන්නයි"
+   },
+   "_id": "S0363L01U08"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0363L02",
+   "set": {
+    "known_text": "ඔහු ... වගේ පෙනුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ... හිතුණා"
+   },
+   "_id": "S0363L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "88baccd9-298c-4a3c-a753-1d8e7e862c37",
+   "set": {
+    "known_text": "ඔහු ... වගේ පෙනුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ... හිතුණා"
+   },
+   "_id": "S0363L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L02C02",
+   "set": {
+    "known_text": "වගේ පෙනුණා"
+   },
+   "expect": {
+    "known_text": "හිතුණා"
+   },
+   "_id": "S0363L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L02B01",
+   "set": {
+    "known_text": "ඔහු ... වගේ පෙනුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ... හිතුණා"
+   },
+   "_id": "S0363L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L02U01",
+   "set": {
+    "known_text": "ඔහු ගොඩක් කතා කරනවා වගේ පෙනුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ගොඩ කතා කරන්නයි හිතුණා"
+   },
+   "_id": "S0363L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L02U04",
+   "set": {
+    "known_text": "ඔහු නිශ්ශබ්ද වගේ පෙනුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු නිශ්ශබ්ද හිතුණා"
+   },
+   "_id": "S0363L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0363L02U05",
+   "set": {
+    "known_text": "ඔහු කතා කරන්න කැමති වගේ පෙනුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ලෙයිකයි කතා කරන්නයි හිතුණා"
+   },
+   "_id": "S0363L02U05"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 364,
+   "set": {
+    "known_text": "ඔහු ඒ තැනට කැමති වුණේ නෑ කියලා මට ඇහුණා."
+   },
+   "expect": {
+    "known_text": "ඔහු ඒ තැනේ ලෙයිකළේ නෑ කියලා මම ඇහුවා."
+   },
+   "_id": "S0364"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0364L01",
+   "set": {
+    "known_text": "ඒ තැන"
+   },
+   "expect": {
+    "known_text": "ඒ තැනේ"
+   },
+   "_id": "S0364L01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "81917b0b-5245-4779-b6b2-b037439d4e5f",
+   "set": {
+    "known_text": "ඒ තැන"
+   },
+   "expect": {
+    "known_text": "ඒ තැනේ"
+   },
+   "_id": "S0364L01:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L01B01",
+   "set": {
+    "known_text": "ඒ තැනට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "ඒ තැනේ ලෙයිකයි"
+   },
+   "_id": "S0364L01B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L01B02",
+   "set": {
+    "known_text": "ඒ තැන ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඒ තැනේ ඕනේ"
+   },
+   "_id": "S0364L01B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L01B03",
+   "set": {
+    "known_text": "ඒ තැන දකින්න"
+   },
+   "expect": {
+    "known_text": "ඒ තැනේ දකින්නයි"
+   },
+   "_id": "S0364L01B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L01U01",
+   "set": {
+    "known_text": "මම ඒ තැනට කැමති වුණා"
+   },
+   "expect": {
+    "known_text": "මම ලෙයිකයි ඒ තැනේ"
+   },
+   "_id": "S0364L01U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L01U02",
+   "set": {
+    "known_text": "ඔහුට ඒ තැන ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඔහුට ඕනේ ඒ තැනේ"
+   },
+   "_id": "S0364L01U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L01U03",
+   "set": {
+    "known_text": "ඇය ඒ තැන ගැන කතා කළා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඒ තැනේ"
+   },
+   "_id": "S0364L01U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L01U04",
+   "set": {
+    "known_text": "මම ඒ තැන ගැන හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඒ තැනේ"
+   },
+   "_id": "S0364L01U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L01U05",
+   "set": {
+    "known_text": "ඒ අයට ඒ තැන ඕනේ"
+   },
+   "expect": {
+    "known_text": "ඒ අයට ඕනේ ඒ තැනේ"
+   },
+   "_id": "S0364L01U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0364L02",
+   "set": {
+    "known_text": "ඔහු ... කැමති වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ... ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "485ae143-fe1a-4d12-8343-73a0e58e0bca",
+   "set": {
+    "known_text": "ඔහු ... කැමති වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ... ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L02C02",
+   "set": {
+    "known_text": "කැමති වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L02B01",
+   "set": {
+    "known_text": "ඔහු කැමති වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ... ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02B01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L02B02",
+   "set": {
+    "known_text": "ඔහු අද කැමති වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ලෙයිකළේ නෑ අද"
+   },
+   "_id": "S0364L02B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L02U01",
+   "set": {
+    "known_text": "ඔහු ඒ තැනට කැමති වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඒ තැනේ ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L02U02",
+   "set": {
+    "known_text": "ඔහු කැමති වුණේ නෑ කියලා ඇය කිව්වා"
+   },
+   "expect": {
+    "known_text": "ඇය කිව්ව ඔහු ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02U02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L02U03",
+   "set": {
+    "known_text": "ඔහු කැමති වුණේ නෑ කියලා මම හිතනවා"
+   },
+   "expect": {
+    "known_text": "මම හිතනවා ඔහු ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L02U04",
+   "set": {
+    "known_text": "ඔහු පිට්ටනියට කැමති වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ක්‍රීඩාංගනේ ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L02U05",
+   "set": {
+    "known_text": "ඔහු මුදුනට කැමති වුණේ නෑ"
+   },
+   "expect": {
+    "known_text": "ඔහු ඉහළ ළඟ ලෙයිකළේ නෑ"
+   },
+   "_id": "S0364L02U05"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0364L03",
+   "set": {
+    "known_text": "කියලා මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "කියලා මම ඇහුවා"
+   },
+   "_id": "S0364L03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "31d409db-63a4-448a-8024-2d8c69e6cf10",
+   "set": {
+    "known_text": "කියලා මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "කියලා මම ඇහුවා"
+   },
+   "_id": "S0364L03:debut"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L03C02",
+   "set": {
+    "known_text": "මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "මම ඇහුවා"
+   },
+   "_id": "S0364L03C02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L03B02",
+   "set": {
+    "known_text": "ඔහු කැමති වුණේ නෑ කියලා මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ලෙයිකළේ නෑ කියලා මම ඇහුවා"
+   },
+   "_id": "S0364L03B02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L03B03",
+   "set": {
+    "known_text": "අද ඒක මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "මම ඇහුවා කියලා අද"
+   },
+   "_id": "S0364L03B03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L03U01",
+   "set": {
+    "known_text": "ඔහු ඒ තැනට කැමති වුණේ නෑ කියලා මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "ඔහු ඒ තැනේ ලෙයිකළේ නෑ කියලා මම ඇහුවා"
+   },
+   "_id": "S0364L03U01"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L03U03",
+   "set": {
+    "known_text": "ඇය තරමක් නිශ්ශබ්දව හිටියා කියලා මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "ඇය ගොඩ නිශ්ශබ්ද කියලා මම ඇහුවා"
+   },
+   "_id": "S0364L03U03"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L03U04",
+   "set": {
+    "known_text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "ඔහුට ලැබෙන්නේ නෑ කියලා මම ඇහුවා"
+   },
+   "_id": "S0364L03U04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "eng_for_sin:S0364L03U05",
+   "set": {
+    "known_text": "ඒ අයට වැදගත් දෙයක් තිබුණා කියලා මට ඇහුණා"
+   },
+   "expect": {
+    "known_text": "ඒ අයට වැදගත් දෙයක් තිබිල කියලා මම ඇහුවා"
+   },
+   "_id": "S0364L03U05"
+  }
+ ],
+ "clips": [
+  {
+   "text": "ඔහු තාම යන්න සූදානම් නෑ කියලා කිව්වේ කවුද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 345
+    }
+   ]
+  },
+  {
+   "text": "යන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0345L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ec82ad82-deca-4216-85ae-22eaa0b269cc"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'යන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0345L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L01B01"
+    }
+   ]
+  },
+  {
+   "text": "මට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට යන්න ඕනේ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L01U04"
+    }
+   ]
+  },
+  {
+   "text": "අපිට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L01U05"
+    }
+   ]
+  },
+  {
+   "text": "මට දොස්තර ළඟට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L01U06"
+    }
+   ]
+  },
+  {
+   "text": "මට බස් රථයෙන් යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L01U07"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු කොහෙත්ම සූදානම් නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු සූදානම් නෑ කියලා අපි හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L02B04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු සූදානම් නෑ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු සූදානම් නෑ කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L02U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු දැන් සූදානම් නෑ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0345L02U04"
+    }
+   ]
+  },
+  {
+   "text": "මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න මට ඕනේ වුණා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 346
+    }
+   ]
+  },
+  {
+   "text": "මම ... කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0346L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "48040334-a192-4d22-80e9-39078cf19193"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'මම ... කැමති වුණා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0346L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L01C02"
+    }
+   ]
+  },
+  {
+   "text": "මම කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L01B01"
+    }
+   ]
+  },
+  {
+   "text": "මම ඒකට කැමති වුණා කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L01U02"
+    }
+   ]
+  },
+  {
+   "text": "මම ඔහුට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L01U03"
+    }
+   ]
+  },
+  {
+   "text": "මම ඇයට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L01U04"
+    }
+   ]
+  },
+  {
+   "text": "මම ඇගේ පොතට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඇගේ පොත ගොඩක්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L02B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු ඇගේ පොතට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L02U01"
+    }
+   ]
+  },
+  {
+   "text": "මට ඇගේ පොත ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඇගේ පොත ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඇය දැනගන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0346L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "d22019f1-2bf7-43fc-9253-01c8be85c89a"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඇය දැනගන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0346L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "දැනගන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L03C02"
+    },
+    {
+     "target": "lego",
+     "lego_id": "S0348L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "7369d05a-f381-4909-a78e-4709161da9b5"
+    }
+   ]
+  },
+  {
+   "text": "ඇය දැනගන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L03B02"
+    }
+   ]
+  },
+  {
+   "text": "මම කැමති වුණා කියලා ඇය දැනගන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L03B03"
+    }
+   ]
+  },
+  {
+   "text": "ඇය දැනගන්න මට ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L03U01"
+    }
+   ]
+  },
+  {
+   "text": "මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L03U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇය දැනගන්න ඔහුට ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L03U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇය දැනගන්න මට ඕනේ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L03U04"
+    }
+   ]
+  },
+  {
+   "text": "මම ඒකට කැමති වුණා කියලා ඇය දැනගන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L03U05"
+    }
+   ]
+  },
+  {
+   "text": "මට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0346L04"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "7c08b235-132d-4761-ac2f-668d497d2a66"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'මට ඕනේ වුණා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0346L04",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "මට",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04C01"
+    }
+   ]
+  },
+  {
+   "text": "ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04C02"
+    }
+   ]
+  },
+  {
+   "text": "මට යන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04B02"
+    }
+   ]
+  },
+  {
+   "text": "මට ඇගේ පොත ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04B03"
+    }
+   ]
+  },
+  {
+   "text": "ඇය දැනගන්න මට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04U01"
+    }
+   ]
+  },
+  {
+   "text": "මම ඇගේ පොතට කැමති වුණා කියලා ඇය දැනගන්න මට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04U02"
+    }
+   ]
+  },
+  {
+   "text": "මට ඇගේ පොත ගොඩක් ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04U03"
+    }
+   ]
+  },
+  {
+   "text": "මට ඒක ගොඩක් ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු දැනගන්න මට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0346L04U05"
+    }
+   ]
+  },
+  {
+   "text": "සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 347
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට දැනගන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0347L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "9a3fafc2-e26e-4de5-8563-141bda12574d"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔහුට දැනගන්න ඕනේ වුණා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0347L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L01C01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L03C01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03C01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03C01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L01C01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02C01"
+    }
+   ]
+  },
+  {
+   "text": "දැනගන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L01C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අද දැනගන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L01B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ගොඩක් දැනගන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L01B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට දැනගන්න ඕනේ වුණා කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට දැනගන්න ඕනේ වුණා කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඇගේ පොත ගැන දැනගන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අදත් දැනගන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L01U04"
+    }
+   ]
+  },
+  {
+   "text": "මොකක්ද වෙමින් තිබුණේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0347L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "fb48161c-bae5-4ca4-b2cc-4c75cd768155"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'මොකක්ද වෙමින් තිබුණේ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0347L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "මොකක්ද",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L02C01"
+    }
+   ]
+  },
+  {
+   "text": "වෙමින් තිබුණේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L02C02"
+    }
+   ]
+  },
+  {
+   "text": "මොකක්ද වෙමින් තිබුණේ?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L02B01"
+    }
+   ]
+  },
+  {
+   "text": "අද මොකක්ද වෙමින් තිබුණේ?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L02B02"
+    }
+   ]
+  },
+  {
+   "text": "මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L02U01"
+    }
+   ]
+  },
+  {
+   "text": "මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඇයට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L02U02"
+    }
+   ]
+  },
+  {
+   "text": "මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න මට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L02U03"
+    }
+   ]
+  },
+  {
+   "text": "මොකක්ද වෙමින් තිබුණේ කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L02U04"
+    }
+   ]
+  },
+  {
+   "text": "සතියකට කලින්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0347L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "02136f54-d0aa-4d40-ac74-8adea22cb39c"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'සතියකට කලින්' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0347L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "කලින්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L03C02"
+    }
+   ]
+  },
+  {
+   "text": "සතියකට කලින් මොකක්ද වෙමින් තිබුණේ?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L03B02"
+    }
+   ]
+  },
+  {
+   "text": "සතියකට කලින් ඔහුට දැනගන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L03B03"
+    }
+   ]
+  },
+  {
+   "text": "සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඔහුට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L03U01"
+    }
+   ]
+  },
+  {
+   "text": "සතියකට කලින් මොකක්ද වෙමින් තිබුණේ කියලා දැනගන්න ඇයට ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L03U02"
+    }
+   ]
+  },
+  {
+   "text": "සතියකට කලින් ඔහු ඒකට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L03U04"
+    }
+   ]
+  },
+  {
+   "text": "සතියකට කලින් මට ඒක ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0347L03U05"
+    }
+   ]
+  },
+  {
+   "text": "මොකක්ද වෙන්න යන්නේ කියලා දැනගන්න ඇයට ඕනේ වුණේ නෑ.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 348
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'දැනගන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0348L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "දැනගන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L01B01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට දැනගන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L01B03"
+    }
+   ]
+  },
+  {
+   "text": "මට දැනගන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට දැනගන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට දැනගන්න ඕනේ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L01U03"
+    }
+   ]
+  },
+  {
+   "text": "අපිට දැනගන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L01U04"
+    }
+   ]
+  },
+  {
+   "text": "මට ඇගේ පොත ගැන දැනගන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0348L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "0867e47a-a80f-4ad3-9dda-5fccd2885f0a"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඇයට ඕනේ වුණේ නෑ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0348L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02C01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02C01"
+    }
+   ]
+  },
+  {
+   "text": "ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02C02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03C02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට අද ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට කොහෙත්ම ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02B03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණේ නෑ කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණේ නෑ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02U02"
+    }
+   ]
+  },
+  {
+   "text": "දැනගන්න ඇයට ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02U03"
+    }
+   ]
+  },
+  {
+   "text": "තමන්ට ඕනේ වුණේ නෑ කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට දැන් ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0348L02U05"
+    }
+   ]
+  },
+  {
+   "text": "සිකුරාදා රෑ වෙරළට යන්න ඔහුට ඕනේ වුණාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 349
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L03U01"
+    }
+   ]
+  },
+  {
+   "text": "මට සිකුරාදා යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු සිකුරාදාට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට සිකුරාදා ගැන දැනගන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L01U03"
+    }
+   ]
+  },
+  {
+   "text": "මම සිකුරාදා ගැන හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට සිකුරාදා ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L01U05"
+    }
+   ]
+  },
+  {
+   "text": "වෙරළට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L02B01"
+    }
+   ]
+  },
+  {
+   "text": "වෙරළට යන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L02B02"
+    }
+   ]
+  },
+  {
+   "text": "මට වෙරළට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L02U01"
+    }
+   ]
+  },
+  {
+   "text": "අපිට වෙරළට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L02U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට වෙරළට යන්න ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L02U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇය වෙරළට යන්න කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L02U04"
+    }
+   ]
+  },
+  {
+   "text": "මම වෙරළට යන එක ගැන හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L02U05"
+    }
+   ]
+  },
+  {
+   "text": "යන්න ඔහුට ඕනේ වුණාද",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0349L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "222845d1-ab6b-4813-8bdc-2bdece0031c2"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'යන්න ඔහුට ඕනේ වුණාද' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0349L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "යන්න ... ඕනේ වුණාද",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L03C02"
+    }
+   ]
+  },
+  {
+   "text": "යන්න ඔහුට ඕනේ වුණාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L03B01"
+    }
+   ]
+  },
+  {
+   "text": "අද යන්න ඔහුට ඕනේ වුණාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L03B02"
+    }
+   ]
+  },
+  {
+   "text": "වෙරළට යන්න ඔහුට ඕනේ වුණාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L03U02"
+    }
+   ]
+  },
+  {
+   "text": "සිකුරාදා යන්න ඔහුට ඕනේ වුණාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L03U03"
+    }
+   ]
+  },
+  {
+   "text": "අද රෑ යන්න ඔහුට ඕනේ වුණාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0349L03U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, පරණ යාළුවෝ කිහිප දෙනෙක් දකින්න ඔහුට ඕනේ වුණා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 350
+    }
+   ]
+  },
+  {
+   "text": "පරණ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0350L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eaf817af-3aac-45b8-8421-692f4b341fef"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'පරණ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0350L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "පරණ පොත",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L01B01"
+    }
+   ]
+  },
+  {
+   "text": "පරණ යාළුවෝ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L01B02"
+    }
+   ]
+  },
+  {
+   "text": "හරිම පරණ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L01B03"
+    }
+   ]
+  },
+  {
+   "text": "මම පරණ පොතට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට පරණ පොත ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇය හරිම වයසයි",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඒක හරිම පරණයි කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු පරණ යාළුවන්ට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0350L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "954018ba-2b51-4e45-a249-59c42924cc67"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔහුට දකින්න ඕනේ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0350L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අද දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ගොඩක් දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට යාළුවෝ කිහිප දෙනෙක් දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට පරණ යාළුවෝ කිහිප දෙනෙක් දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට දකින්න ඕනේ කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට දකින්න ඕනේ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඇගේ පොත දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0350L03U05"
+    }
+   ]
+  },
+  {
+   "text": "නෑ, මාව තනියම දාලා යන්න ඔහුට ඕනේ වුණේ නෑ.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 351
+    }
+   ]
+  },
+  {
+   "text": "මාව තනියම දාලා යන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0351L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "fbb5182a-8250-4054-97ea-0799eb6149e8"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'මාව තනියම දාලා යන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0351L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "තනියම දාලා යන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L02C02"
+    }
+   ]
+  },
+  {
+   "text": "මාව තනියම දාලා යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L02B02"
+    }
+   ]
+  },
+  {
+   "text": "අද මාව තනියම දාලා යන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L02B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට මාව තනියම දාලා යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට මාව තනියම දාලා යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L02U02"
+    }
+   ]
+  },
+  {
+   "text": "මාව තනියම දාලා යන්න කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L02U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔයා මාව තනියම දාලා යනවා මට ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0351L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "97747ad1-4d3a-4d73-ba2a-b5e0a873e675"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔහුට ඕනේ වුණේ නෑ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0351L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අද ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට කොහෙත්ම ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණේ නෑ කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03B04"
+    }
+   ]
+  },
+  {
+   "text": "නෑ, මාව තනියම දාලා යන්න ඔහුට ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණේ නෑ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03U02"
+    }
+   ]
+  },
+  {
+   "text": "දකින්න ඔහුට ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03U03"
+    }
+   ]
+  },
+  {
+   "text": "පරණ යාළුවෝ දකින්න ඔහුට ඕනේ වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0351L03U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණත් ඔහුට ඒක කරන්න බැරි වෙයි.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 352
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණත්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0352L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "c3810ddc-66bd-4e28-baac-6f5c30f3393e"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔහුට ඕනේ වුණත්' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0352L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඕනේ වුණත්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L01C02"
+    }
+   ]
+  },
+  {
+   "text": "අද ඔහුට ඕනේ වුණත්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L01B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ගොඩක් ඕනේ වුණත්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L01B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණත්, මම ඒක කරන්නේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණත්, ඇය දන්නවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණත්, අපි යනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණත්, ඇය සූදානම් නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඒක ලැබෙන්නේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0352L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "24a7ba8b-ee24-4700-8ab2-c27e1cc43e1d"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L02B01"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔහුට ඒක ලැබෙන්නේ නෑ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0352L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඒක ලැබෙන්නේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L02C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අද ඒක ලැබෙන්නේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඕනේ වුණත්, ඔහුට ඒක ලැබෙන්නේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L02U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L02U03"
+    }
+   ]
+  },
+  {
+   "text": "දැන් ඔහුට ඒක ලැබෙන්නේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0352L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට පිට්ටනිය වටේ දුවන්න අවශ්‍ය වුණා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 353
+    }
+   ]
+  },
+  {
+   "text": "පිට්ටනිය",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0353L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "74fffdbf-9d5d-4605-a8a8-9cea000d2a13"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'පිට්ටනිය' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0353L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "පිට්ටනිය වටේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L01B01"
+    }
+   ]
+  },
+  {
+   "text": "පිට්ටනිය දකින්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L01B03"
+    }
+   ]
+  },
+  {
+   "text": "මම පිට්ටනියට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට පිට්ටනිය දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇය පිට්ටනිය ගැන කතා කළා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L01U03"
+    }
+   ]
+  },
+  {
+   "text": "මම පිට්ටනිය ගැන හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L01U04"
+    }
+   ]
+  },
+  {
+   "text": "අපි පිට්ටනියට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L01U05"
+    }
+   ]
+  },
+  {
+   "text": "පිට්ටනිය හොයන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L01B04"
+    }
+   ]
+  },
+  {
+   "text": "වටේ දුවන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0353L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "a316fee5-bf39-4af8-9930-4c2e8c52e3b9"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'වටේ දුවන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0353L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "දුවන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L02C02"
+    }
+   ]
+  },
+  {
+   "text": "වටේ දුවන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L02B02"
+    }
+   ]
+  },
+  {
+   "text": "පිට්ටනිය වටේ දුවන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L02B03"
+    }
+   ]
+  },
+  {
+   "text": "මට වටේ දුවන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට වටේ දුවන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L02U02"
+    }
+   ]
+  },
+  {
+   "text": "අපි වටේ දුවන්න කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L02U03"
+    }
+   ]
+  },
+  {
+   "text": "වටේ දුවන්න කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ... අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0353L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "7b790d33-a88e-4087-9192-e6f59df2da57"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඇයට ... අවශ්‍ය වුණා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0353L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03C02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03B01"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට අද අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03B02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ගොඩක් අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03B03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට දැන් අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03B04"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට පිට්ටනිය වටේ දුවන්න අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට පිට්ටනිය දකින්න අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට අවශ්‍ය වුණා කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට අවශ්‍ය වුණා කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03U04"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට පරණ පොත අවශ්‍ය වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0353L03U05"
+    }
+   ]
+  },
+  {
+   "text": "තරහෙන් වගේ ඉන්න ඔහුට අවශ්‍ය වුණේ නෑ.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 354
+    }
+   ]
+  },
+  {
+   "text": "තරහෙන් වගේ ඉන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0354L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "57df42fe-e2a8-47ce-a87d-5da9128a28d4"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'තරහෙන් වගේ ඉන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0354L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "තරහෙන්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L01C01"
+    }
+   ]
+  },
+  {
+   "text": "ඉන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L01C02"
+    }
+   ]
+  },
+  {
+   "text": "තරහෙන් වගේ ඉන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L01B02"
+    }
+   ]
+  },
+  {
+   "text": "මම තරහෙන් වගේ ඉන්න කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L01B03"
+    }
+   ]
+  },
+  {
+   "text": "මට තරහෙන් වගේ ඉන්න ඕනේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට තරහෙන් වගේ ඉන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L01U02"
+    }
+   ]
+  },
+  {
+   "text": "තරහෙන් වගේ ඉන්න කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L01U03"
+    }
+   ]
+  },
+  {
+   "text": "අපි තරහෙන් වගේ ඉන්න කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ... අවශ්‍ය වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0354L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ac55e7c7-e87e-44c8-93cc-028fa9376fa6"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔහුට ... අවශ්‍ය වුණේ නෑ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0354L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "අවශ්‍ය වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අවශ්‍ය වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02B01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අද අවශ්‍ය වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට කොහෙත්ම අවශ්‍ය වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02B03"
+    }
+   ]
+  },
+  {
+   "text": "තරහෙන් වගේ ඉන්න ඔහුට අවශ්‍ය වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අවශ්‍ය වුණේ නෑ කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට අවශ්‍ය වුණේ නෑ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02U03"
+    }
+   ]
+  },
+  {
+   "text": "දකින්න ඔහුට අවශ්‍ය වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02U04"
+    }
+   ]
+  },
+  {
+   "text": "වටේ දුවන්න ඔහුට අවශ්‍ය වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0354L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔයා දන්න ඒ ගෑනු කෙනා එක්ක කතා කරන්න ඇයට අවශ්‍ය වුණාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 355
+    }
+   ]
+  },
+  {
+   "text": "ඔයා දන්න ඒ ගෑනු කෙනා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0355L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "4d4ebb0e-ed93-43e5-bea2-7e2c7840932d"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔයා දන්න ඒ ගෑනු කෙනා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0355L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඔයා දන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L01C01"
+    }
+   ]
+  },
+  {
+   "text": "ඒ ගෑනු කෙනා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L01C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු ඔයා දන්න ඒ ගෑනු කෙනාට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඔයා දන්න ඒ ගෑනු කෙනා ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L01U03"
+    }
+   ]
+  },
+  {
+   "text": "මම ඔයා දන්න ඒ ගෑනු කෙනා ගැන හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඇය එක්ක කතා කරන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0355L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "fe70c994-5eab-4b07-aea4-ea6b5df3a332"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඇය එක්ක කතා කරන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0355L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඇය එක්ක",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02C01"
+    }
+   ]
+  },
+  {
+   "text": "කතා කරන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02C02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01C02"
+    }
+   ]
+  },
+  {
+   "text": "ඇය එක්ක කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඇය එක්ක කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02B03"
+    }
+   ]
+  },
+  {
+   "text": "මට ඇය එක්ක කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇය එක්ක කතා කරන්න කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02U03"
+    }
+   ]
+  },
+  {
+   "text": "අපිට ඇය එක්ක කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02U05"
+    }
+   ]
+  },
+  {
+   "text": "මට පැයකටත් අඩු වෙලාවකින් ඇය එක්ක කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02U06"
+    }
+   ]
+  },
+  {
+   "text": "මට හයට ඇය එක්ක කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02U07"
+    }
+   ]
+  },
+  {
+   "text": "මට ඒ මිනිහා ගැන ඇය එක්ක කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02U08"
+    }
+   ]
+  },
+  {
+   "text": "අපි ඉවර කරන්න කලින් මට ඇය එක්ක කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L02U09"
+    }
+   ]
+  },
+  {
+   "text": "ඕනේද",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0355L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "08e501b3-4639-48e0-aa58-57e654124ab6"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඕනේද' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0355L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට ඒක ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03B01"
+    }
+   ]
+  },
+  {
+   "text": "ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට අද ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට ඇය එක්ක කතා කරන්න ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔයා දන්න ඒ ගෑනු කෙනා ඇය එක්ක කතා කරනවා ඔයාට ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට ඒ ගෑනු කෙනා ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට පරණ පොත ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට වටේ දුවන්න ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට රසවත් පොතක් ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U06"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට ඒ පොතම ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U07"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට තවත් ක්‍රමයක් ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U08"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාට තවත් ටීවී එකක් ඕනේද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0355L03U09"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට සාකච්ඡා කරන්න වැදගත් දෙයක් තිබුණා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 356
+    }
+   ]
+  },
+  {
+   "text": "වැදගත් දෙයක් තිබුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L01B02"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට වැදගත් දෙයක් තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L01B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට වැදගත් දෙයක් තිබුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට වැදගත් දෙයක් තිබුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L01U02"
+    }
+   ]
+  },
+  {
+   "text": "මට වැදගත් දෙයක් තිබුණාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට වැදගත් දෙයක් තිබුණා කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඒක වැදගත් දෙයක් කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඒක වැදගත් දෙයක් වගේ ඇහෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L01U09"
+    }
+   ]
+  },
+  {
+   "text": "සාකච්ඡා කරන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0356L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ad122e9a-53c2-412e-b6ce-14c4f7fac252"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'සාකච්ඡා කරන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0356L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "කරන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L02C02"
+    }
+   ]
+  },
+  {
+   "text": "සාකච්ඡා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L02B02"
+    }
+   ]
+  },
+  {
+   "text": "අද සාකච්ඡා කරන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L02B04"
+    }
+   ]
+  },
+  {
+   "text": "මට ඒක සාකච්ඡා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඒක සාකච්ඡා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L02U02"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට ඒක සාකච්ඡා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L02U03"
+    }
+   ]
+  },
+  {
+   "text": "මට ඒක සාකච්ඡා කරන්න ඕනේ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඒක සාකච්ඡා කරන්න කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට ... තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0356L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "7190fc8d-3929-4151-9e8b-77db38f6f71f"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔව්, ඒ අයට ... තියෙනවා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0356L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට ... තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L03C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L03B01"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට ගොඩක් තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L03B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට අද තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L03B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට සාකච්ඡා කරන්න වැදගත් දෙයක් තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L03U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට වැදගත් දෙයක් තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L03U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට පරණ පොත තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L03U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඒ අයට පිට්ටනිය තියෙනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0356L03U04"
+    }
+   ]
+  },
+  {
+   "text": "නෑ, ඇයට ඕනේ වුණේ ඇයට පණිවිඩයක් යවන්න විතරයි.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 357
+    }
+   ]
+  },
+  {
+   "text": "ඇයට පණිවිඩයක් යවන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0357L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "cdb4193f-7c00-42ad-a374-1401aca4c9ce"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඇයට පණිවිඩයක් යවන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0357L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "පණිවිඩයක් යවන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L01C02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට පණිවිඩයක් යවන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L01B02"
+    }
+   ]
+  },
+  {
+   "text": "අද ඇයට පණිවිඩයක් යවන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L01B03"
+    }
+   ]
+  },
+  {
+   "text": "මට ඇයට පණිවිඩයක් යවන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L01U01"
+    }
+   ]
+  },
+  {
+   "text": "මට ඇයට පණිවිඩයක් යවන්න ඕනේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට ඇයට පණිවිඩයක් යවන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට පණිවිඩයක් යවන්න කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L01U04"
+    }
+   ]
+  },
+  {
+   "text": "අපිට ඇයට පණිවිඩයක් යවන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0357L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "3f51d616-a31b-4d51-b540-faef869c22ca"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02B01"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඇයට ඕනේ වුණේ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0357L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඕනේ වුණේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02C02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට අද ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ගොඩක් ඕනේ වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02B03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණේ ඇයට පණිවිඩයක් යවන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණා කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණා කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණේ ඒක සාකච්ඡා කරන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ඕනේ වුණේ වටේ දුවන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0357L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා කියලා ඔයාගේ යාළුවා කිව්වා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 358
+    }
+   ]
+  },
+  {
+   "text": "මුදුන",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0358L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "335d965e-7e07-4e9e-bc00-0d8ad86b3f74"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'මුදුන' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0358L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "මුදුනට",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L01B01"
+    }
+   ]
+  },
+  {
+   "text": "මුදුන දකින්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L01B02"
+    }
+   ]
+  },
+  {
+   "text": "මට මුදුන දකින්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට මුදුන ලැබෙන්නේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇය මුදුන ගැන කතා කළා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L01U03"
+    }
+   ]
+  },
+  {
+   "text": "මම මුදුන ගැන හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට මුදුනට යන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ... ළඟා වෙන්න බැරි වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0358L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "fe4b2dbb-2f96-442d-a70c-8334a1c82af9"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඇයට ... ළඟා වෙන්න බැරි වුණා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0358L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ළඟා වෙන්න බැරි වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02C02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ළඟා වෙන්න බැරි වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02B01"
+    }
+   ]
+  },
+  {
+   "text": "අද ඇයට ළඟා වෙන්න බැරි වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට කොහෙත්ම ළඟා වෙන්න බැරි වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02B03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ළඟා වෙන්න බැරි වුණා කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට ළඟා වෙන්න බැරි වුණා කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට පිට්ටනියට ළඟා වෙන්න බැරි වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට කොහෙත්ම මුදුනට ළඟා වෙන්න බැරි වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාගේ යාළුවා අද කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L03B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාගේ යාළුවා ගොඩක් දේවල් කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L03B03"
+    }
+   ]
+  },
+  {
+   "text": "ඇයට මුදුනට ළඟා වෙන්න බැරි වුණා කියලා ඔයාගේ යාළුවා කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L03U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාගේ යාළුවා ඇගේ පොත ගැන කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L03U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇය සූදානම් නෑ කියලා ඔයාගේ යාළුවා කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L03U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඔයාගේ යාළුවා කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0358L03U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට වමට හැරෙන්න පුළුවන් කියලා ඔයාගේ යාළුවා කිව්වා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 359
+    }
+   ]
+  },
+  {
+   "text": "වමට හැරෙන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0359L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "d16c0f16-4488-4237-b1f3-d23504f3fc2a"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'වමට හැරෙන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0359L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "හැරෙන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0359L01C02"
+    }
+   ]
+  },
+  {
+   "text": "වමට හැරෙන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0359L01B02"
+    }
+   ]
+  },
+  {
+   "text": "අද වමට හැරෙන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0359L01B03"
+    }
+   ]
+  },
+  {
+   "text": "මට වමට හැරෙන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0359L01U01"
+    }
+   ]
+  },
+  {
+   "text": "වමට හැරෙන්න කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0359L01U02"
+    }
+   ]
+  },
+  {
+   "text": "වමට හැරෙන්න කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0359L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට වමට හැරෙන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0359L01U04"
+    }
+   ]
+  },
+  {
+   "text": "මට වමට හැරෙන්න ඕනේ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0359L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාගේ යාළුවා වෙන මොනවා හරි කිව්වාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 360
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L02U01"
+    }
+   ]
+  },
+  {
+   "text": "වෙන මොනවා හරි",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0360L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "a3d55a7f-d5f1-47da-a12a-74f84dc5f2c5"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L01B01"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'වෙන මොනවා හරි' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0360L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "වෙන මොනවා හරි ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L01B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු වෙන මොනවා හරි කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇය වෙන මොනවා හරි කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L01U02"
+    }
+   ]
+  },
+  {
+   "text": "මට වෙන මොනවා හරි ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට වෙන මොනවා හරි ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඒක වෙන මොනවා හරි කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාගේ යාළුවා මට වෙන මොනවා හරි කියන්න හදනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L01U06"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාගේ යාළුවා කිව්වාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L02B01"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාගේ යාළුවා අද කිව්වාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔයාගේ යාළුවා ගොඩක් දේවල් කිව්වාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L02B03"
+    }
+   ]
+  },
+  {
+   "text": "වමට හැරෙන්න කියලා ඔයාගේ යාළුවා කිව්වාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L02U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇය සූදානම් නෑ කියලා ඔයාගේ යාළුවා කිව්වාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා ඔයාගේ යාළුවා කිව්වාද?",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0360L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු නිශ්ශබ්දව හිටියා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 361
+    }
+   ]
+  },
+  {
+   "text": "නිශ්ශබ්දව",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0361L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "3b1c35e7-bda7-48bd-9ccf-ddb8a5a9ba18"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'නිශ්ශබ්දව' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0361L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "අද නිශ්ශබ්දව",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0361L01B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු හරිම නිශ්ශබ්දව ඉන්නවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0361L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු නිශ්ශබ්දව ඉන්නවා කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0361L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇය අද නිශ්ශබ්දව ඉන්නවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0361L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඇය නිශ්ශබ්දව ඉන්නවා කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0361L01U05"
+    }
+   ]
+  },
+  {
+   "text": "නෑ, ඔයා ගියාට පස්සේ ඔහු තරමක් නිශ්ශබ්දව හිටියා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 362
+    }
+   ]
+  },
+  {
+   "text": "ඔයා ගියාට පස්සේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0362L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "2b2a0d0e-c2e4-46bb-89bb-401af2bd3e12"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔයා ගියාට පස්සේ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0362L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඔයා ගියාට",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L01C01"
+    }
+   ]
+  },
+  {
+   "text": "පස්සේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L01C02"
+    }
+   ]
+  },
+  {
+   "text": "අද ඔයා ගියාට පස්සේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L01B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔයා ගියාට පස්සේ ඔහු නිශ්ශබ්දව හිටියා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔයා ගියාට පස්සේ අපි ඒකට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L01U03"
+    }
+   ]
+  },
+  {
+   "text": "තරමක් නිශ්ශබ්දව",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0362L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "28436c90-9279-41aa-9801-eb3cd0d5498d"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'තරමක් නිශ්ශබ්දව' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0362L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු දැන් තරමක් නිශ්ශබ්දව හිටියා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L02B01"
+    }
+   ]
+  },
+  {
+   "text": "ඇය තරමක් නිශ්ශබ්දව හිටියා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L02B02"
+    }
+   ]
+  },
+  {
+   "text": "අද තරමක් නිශ්ශබ්දව",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L02B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු අද තරමක් නිශ්ශබ්දව හිටියා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇය අද තරමක් නිශ්ශබ්දව හිටියා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L02U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු තරමක් නිශ්ශබ්දව හිටියා කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L02U03"
+    }
+   ]
+  },
+  {
+   "text": "ඇය තරමක් නිශ්ශබ්දව හිටියා කියලා ඔහු කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අය තරමක් නිශ්ශබ්දව හිටියා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0362L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔව්, ඔහුට ගොඩක් කතා කරන්න හිතුණා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 363
+    }
+   ]
+  },
+  {
+   "text": "ගොඩක් කතා කරන්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0363L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "5a950e3d-e17e-4151-a121-4afa86496b64"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ගොඩක් කතා කරන්න' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0363L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ගොඩක්",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01C01"
+    }
+   ]
+  },
+  {
+   "text": "ගොඩක් කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01B02"
+    }
+   ]
+  },
+  {
+   "text": "මට ගොඩක් කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ගොඩක් කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ගොඩක් කතා කරන්න කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01U03"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට ගොඩක් කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01U05"
+    }
+   ]
+  },
+  {
+   "text": "මට පැයකටත් අඩු වෙලාවකින් ගොඩක් කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01U06"
+    }
+   ]
+  },
+  {
+   "text": "මට කණ්ඩායම එක්ක ගොඩක් කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01U07"
+    }
+   ]
+  },
+  {
+   "text": "මට ආර්ථිකය ගැන ගොඩක් කතා කරන්න ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L01U08"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු ... වගේ පෙනුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0363L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "88baccd9-298c-4a3c-a753-1d8e7e862c37"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L02B01"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔහු ... වගේ පෙනුණා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0363L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "වගේ පෙනුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L02C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු ගොඩක් කතා කරනවා වගේ පෙනුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු නිශ්ශබ්ද වගේ පෙනුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු කතා කරන්න කැමති වගේ පෙනුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0363L02U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු ඒ තැනට කැමති වුණේ නෑ කියලා මට ඇහුණා.",
+   "role": "known",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 364
+    }
+   ]
+  },
+  {
+   "text": "ඒ තැන",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0364L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "81917b0b-5245-4779-b6b2-b037439d4e5f"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඒ තැන' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0364L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "ඒ තැනට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L01B01"
+    }
+   ]
+  },
+  {
+   "text": "ඒ තැන ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L01B02"
+    }
+   ]
+  },
+  {
+   "text": "ඒ තැන දකින්න",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L01B03"
+    }
+   ]
+  },
+  {
+   "text": "මම ඒ තැනට කැමති වුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L01U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඒ තැන ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L01U02"
+    }
+   ]
+  },
+  {
+   "text": "ඇය ඒ තැන ගැන කතා කළා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L01U03"
+    }
+   ]
+  },
+  {
+   "text": "මම ඒ තැන ගැන හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L01U04"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට ඒ තැන ඕනේ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L01U05"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු ... කැමති වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0364L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "485ae143-fe1a-4d12-8343-73a0e58e0bca"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'ඔහු ... කැමති වුණේ නෑ' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0364L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "කැමති වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L02C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු කැමති වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L02B01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු අද කැමති වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L02B02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු ඒ තැනට කැමති වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L02U01"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු කැමති වුණේ නෑ කියලා ඇය කිව්වා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L02U02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු කැමති වුණේ නෑ කියලා මම හිතනවා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L02U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු පිට්ටනියට කැමති වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L02U04"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු මුදුනට කැමති වුණේ නෑ",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L02U05"
+    }
+   ]
+  },
+  {
+   "text": "කියලා මට ඇහුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0364L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "31d409db-63a4-448a-8024-2d8c69e6cf10"
+    }
+   ]
+  },
+  {
+   "text": "ඉංග්‍රීසියෙන් 'කියලා මට ඇහුණා' කියන්නේ මෙහෙමයි:",
+   "role": "presentation",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0364L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "text": "මට ඇහුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L03C02"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු කැමති වුණේ නෑ කියලා මට ඇහුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L03B02"
+    }
+   ]
+  },
+  {
+   "text": "අද ඒක මට ඇහුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L03B03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහු ඒ තැනට කැමති වුණේ නෑ කියලා මට ඇහුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L03U01"
+    }
+   ]
+  },
+  {
+   "text": "ඇය තරමක් නිශ්ශබ්දව හිටියා කියලා මට ඇහුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L03U03"
+    }
+   ]
+  },
+  {
+   "text": "ඔහුට ඒක ලැබෙන්නේ නෑ කියලා මට ඇහුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L03U04"
+    }
+   ]
+  },
+  {
+   "text": "ඒ අයට වැදගත් දෙයක් තිබුණා කියලා මට ඇහුණා",
+   "role": "known",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "eng_for_sin:S0364L03U05"
+    }
+   ]
+  }
+ ],
+ "flags": [
+  "L26 S0352L02 \"he can't have it\" = ඔහුට ඒක ලැබෙන්නේ නෑ  not in seed: ඔහුට ඕනේ වුණත් ඔහුට ඒක කරන්න බැරි වෙයි.  (seed EN: Even if he wanted to he wouldn't be able to.)",
+  "L26 S0355L03 \"do you want\" = ඕනේද  not in seed: ඔයා දන්න ඒ ගෑනු කෙනා එක්ක කතා කරන්න ඇයට අවශ්‍ය වුණාද?  (seed EN: Did she need to talk to that woman you know?)",
+  "L26 S0356L03 \"yes, they have\" = ඔව්, ඒ අයට ... තියෙනවා  not in seed: ඔව්, ඒ අයට සාකච්ඡා කරන්න වැදගත් දෙයක් තිබුණා.  (seed EN: Yes they had something important to discuss.)",
+  "L26 S0363L02 \"he seemed to\" = ඔහු ... වගේ පෙනුණා  not in seed: ඔව්, ඔහුට ගොඩක් කතා කරන්න හිතුණා.  (seed EN: Yes he felt like talking a lot.)"
+ ],
+ "warns": [
+  "S0345L02: authored text equals the live text (no-op)",
+  "S0345L02:debut: authored text equals the live text (no-op)",
+  "P17 S0348L02U04: \"තමන්ට ඕනේ වුණේ නෑ කියලා ඇය කිව්වා\" does not hold LEGO \"ඇයට ඕනේ වුණේ නෑ\"",
+  "P17 S0350L01U03: \"ඇය හරිම වයසයි\" does not hold LEGO \"පරණ\"",
+  "P17 S0351L02U05: \"ඔයා මාව තනියම දාලා යනවා මට ඕනේ\" does not hold LEGO \"මාව තනියම දාලා යන්න\"",
+  "P17 S0357L02B02: \"ඇයට අද ඕනේ වුණා\" does not hold LEGO \"ඇයට ඕනේ වුණේ\"",
+  "P17 S0357L02B03: \"ඇයට ගොඩක් ඕනේ වුණා\" does not hold LEGO \"ඇයට ඕනේ වුණේ\"",
+  "P17 S0357L02U02: \"ඇයට ඕනේ වුණා කියලා ඔහු කිව්වා\" does not hold LEGO \"ඇයට ඕනේ වුණේ\"",
+  "P17 S0357L02U03: \"ඇයට ඕනේ වුණා කියලා මම හිතනවා\" does not hold LEGO \"ඇයට ඕනේ වුණේ\"",
+  "S0358L03: authored text equals the live text (no-op)",
+  "S0358L03:debut: authored text equals the live text (no-op)",
+  "S0361L01B04: authored text equals the live text (no-op)",
+  "P17 S0364L03B03: \"අද ඒක මට ඇහුණා\" does not hold LEGO \"කියලා මට ඇහුණා\""
+ ]
+}
