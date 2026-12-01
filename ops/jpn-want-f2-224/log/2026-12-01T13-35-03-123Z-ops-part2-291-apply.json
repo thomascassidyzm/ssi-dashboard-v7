@@ -1,0 +1,1150 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 291,
+    "set": {
+     "target_text": "もっと上手に話せるようになるといいな",
+     "target_text_roman": "motto joozu ni hanaseru yoo ni naru to ii na.",
+     "target1_audio_id": "45a29251-6086-4fd8-9a4f-9f1c43a9b9e8",
+     "target2_audio_id": "e7b71b07-d8ed-41ea-81b9-30da16f4a5be",
+     "approved_at": null
+    },
+    "expect": {
+     "known_text": "I hope I'll be able to speak better soon",
+     "target_text": "もっと上手に話せるようになりたい",
+     "target1_audio_id": "553494c1-1f8d-43f3-a687-18b4b67771eb"
+    }
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0291L02",
+    "set": {
+     "target_text": "上手に話せるようになるといいな",
+     "target_text_roman": "joozu ni hanaseru yoo ni naru to ii na",
+     "components": [
+      {
+       "known": "well",
+       "target": "上手に"
+      },
+      {
+       "known": "be able to speak",
+       "target": "話せる"
+      },
+      {
+       "known": "become",
+       "target": "ようになる"
+      },
+      {
+       "known": "I hope",
+       "target": "といいな"
+      }
+     ],
+     "target1_audio_id": "33cf545a-1ea4-45b7-b00a-5ff2aa9c374a",
+     "target2_audio_id": "944d30eb-f00c-43a1-af9e-de435385cf26"
+    },
+    "expect": {
+     "known_text": "I hope I'll be able to speak better",
+     "target_text": "上手に話せるようになりたい",
+     "target1_audio_id": "f5f6c2d3-cacb-4e86-98c8-497f89439a91"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B04",
+    "set": {
+     "target_text": "もっと上手に話せるようになるといいな",
+     "target_text_roman": "motto joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "45a29251-6086-4fd8-9a4f-9f1c43a9b9e8",
+     "target2_audio_id": "e7b71b07-d8ed-41ea-81b9-30da16f4a5be"
+    },
+    "expect": {
+     "seed_number": 291,
+     "lego_index": 2,
+     "known_text": "I hope I'll be able to speak better soon",
+     "target_text": "もっと上手に話せるようになりたい",
+     "target1_audio_id": "553494c1-1f8d-43f3-a687-18b4b67771eb"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B01",
+    "set": {
+     "target_text": "上手に話せるようになるといいな",
+     "target_text_roman": "joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "33cf545a-1ea4-45b7-b00a-5ff2aa9c374a",
+     "target2_audio_id": "944d30eb-f00c-43a1-af9e-de435385cf26"
+    },
+    "expect": {
+     "seed_number": 291,
+     "lego_index": 2,
+     "known_text": "I hope I'll be able to speak better",
+     "target_text": "上手に話せるようになりたい",
+     "target1_audio_id": "f5f6c2d3-cacb-4e86-98c8-497f89439a91"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B03",
+    "set": {
+     "target_text": "人と上手に話せるようになるといいな",
+     "target_text_roman": "hito to joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "ce48d55b-6e53-4305-9f35-389e53bf0bad",
+     "target2_audio_id": "ddac3044-1bac-49f6-b445-6c0aa2d86f3c"
+    },
+    "expect": {
+     "seed_number": 291,
+     "lego_index": 2,
+     "known_text": "I hope I'll be able to speak better with people",
+     "target_text": "人と上手に話せるようになりたい",
+     "target1_audio_id": "b93d6d3a-a53f-4175-8adb-8d1369bec7c4"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02C04",
+    "set": {
+     "target_text": "といいな",
+     "target_text_roman": "to ii na",
+     "target1_audio_id": "c64b7407-93ef-4b00-8f0b-eb2fdfc3027e",
+     "target2_audio_id": "c19fd73a-1ab4-41ba-8a49-d32829441408",
+     "known_audio_id": "21853663-d49e-42e4-80d3-449dd20f4f0b",
+     "known_text": "hope"
+    },
+    "expect": {
+     "seed_number": 291,
+     "lego_index": 2,
+     "known_text": "want",
+     "target_text": "たい",
+     "target1_audio_id": "72d789e9-da66-4303-b411-7f43d73fcfee"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U03",
+    "set": {
+     "target_text": "もう少し上手に話せるようになるといいな",
+     "target_text_roman": "moo sukoshi joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "8a4e6a25-e6fc-487a-a2bb-eaf0d4b8c9ed",
+     "target2_audio_id": "fce4c895-751e-49c6-b2bd-aa1945c0302d"
+    },
+    "expect": {
+     "seed_number": 291,
+     "lego_index": 2,
+     "known_text": "I hope I'll be able to speak a little better",
+     "target_text": "もう少し上手に話せるようになりたい",
+     "target1_audio_id": "cc028d6a-d795-4cc2-b9d7-fed2fdab7312"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U02",
+    "set": {
+     "target_text": "友だちと上手に話せるようになるといいな",
+     "target_text_roman": "tomodachi to joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "a62fcc4f-2803-4e9e-a950-d549077199b8",
+     "target2_audio_id": "d9247d40-eb9b-4299-84d5-bd003d1c6c8f"
+    },
+    "expect": {
+     "seed_number": 291,
+     "lego_index": 2,
+     "known_text": "I hope I'll be able to speak with my friend better",
+     "target_text": "友だちと上手に話せるようになりたい",
+     "target1_audio_id": "bbd55813-2330-4736-bf5e-33f3063af825"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U04",
+    "set": {
+     "target_text": "母とも上手に話せるようになるといいな",
+     "target_text_roman": "haha tomo joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "39d5ff94-fb24-4552-b3ee-01498bdf95b9",
+     "target2_audio_id": "86ef5c8a-ebc8-4d93-80c3-039e02728051"
+    },
+    "expect": {
+     "seed_number": 291,
+     "lego_index": 2,
+     "known_text": "I hope I'll be able to speak well with my mother too",
+     "target_text": "母とも上手に話せるようになりたい",
+     "target1_audio_id": "31d7495c-0325-4bed-a594-3d2e95696c40"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U01",
+    "set": {
+     "target_text": "日本語で上手に話せるようになるといいな",
+     "target_text_roman": "nihongo de joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "f5b0e737-65d5-4392-9a14-a627240aaf84",
+     "target2_audio_id": "9747d494-7559-4d47-b71a-92532f35a6c5"
+    },
+    "expect": {
+     "seed_number": 291,
+     "lego_index": 2,
+     "known_text": "I hope I'll be able to speak Japanese better",
+     "target_text": "日本語で上手に話せるようになりたい",
+     "target1_audio_id": "bfb465cf-1913-445d-bd97-3ed5904415be"
+    }
+   }
+  ],
+  "apply": true,
+  "previewTiles": false,
+  "changeset": {
+   "id": "jpn_for_eng-cs224-ops-part2-291",
+   "batch": 1
+  }
+ },
+ "status": 200,
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "95b9c569-878f-4457-8850-10172f01f477",
+  "results": [
+   {
+    "index": 0,
+    "op": "seed.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "seed_number": 291
+    },
+    "before": {
+     "id": "43b74753-5aae-4745-b72d-10d05eceefca",
+     "seed_number": 291,
+     "target_text": "もっと上手に話せるようになりたい",
+     "target_text_roman": "motto joozu ni hanaseru yoo ni naritai.",
+     "target1_audio_id": "553494c1-1f8d-43f3-a687-18b4b67771eb",
+     "target2_audio_id": "f31ef343-6be3-4906-a196-3575f086ead1",
+     "approved_at": "2026-06-17T22:02:21.188Z",
+     "known_text": "I hope I'll be able to speak better soon",
+     "known_audio_id": "5265e5a8-43ee-4c9c-82c6-1fd4376819e1"
+    },
+    "after": {
+     "id": "43b74753-5aae-4745-b72d-10d05eceefca",
+     "seed_number": 291,
+     "target_text": "もっと上手に話せるようになるといいな",
+     "target_text_roman": "motto joozu ni hanaseru yoo ni naru to ii na.",
+     "target1_audio_id": "45a29251-6086-4fd8-9a4f-9f1c43a9b9e8",
+     "target2_audio_id": "e7b71b07-d8ed-41ea-81b9-30da16f4a5be",
+     "approved_at": null,
+     "known_text": "I hope I'll be able to speak better soon",
+     "known_audio_id": "5265e5a8-43ee-4c9c-82c6-1fd4376819e1"
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "lego.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "lego_id": "S0291L02"
+    },
+    "before": {
+     "id": "d6c18677-0f5c-4a97-823c-3329ba8401b5",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": "S0291L02",
+     "target_text": "上手に話せるようになりたい",
+     "target_text_roman": "joozu ni hanaseru yoo ni naritai",
+     "components": [
+      {
+       "known": "well",
+       "target": "上手に"
+      },
+      {
+       "known": "be able to speak",
+       "target": "話せる"
+      },
+      {
+       "known": "become",
+       "target": "ようになる"
+      },
+      {
+       "known": "want",
+       "target": "たい"
+      }
+     ],
+     "target1_audio_id": "f5f6c2d3-cacb-4e86-98c8-497f89439a91",
+     "target2_audio_id": "e02a4c5f-e49a-4300-89f2-96039a96e5c3",
+     "known_text": "I hope I'll be able to speak better",
+     "known_audio_id": "8a7d5f43-bdb8-4910-bf04-2c463829fbbb",
+     "presentation_audio_id": "af4387ef-96cc-4064-b763-f96a753e8e68"
+    },
+    "after": {
+     "id": "d6c18677-0f5c-4a97-823c-3329ba8401b5",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": "S0291L02",
+     "target_text": "上手に話せるようになるといいな",
+     "target_text_roman": "joozu ni hanaseru yoo ni naru to ii na",
+     "components": [
+      {
+       "known": "well",
+       "target": "上手に"
+      },
+      {
+       "known": "be able to speak",
+       "target": "話せる"
+      },
+      {
+       "known": "become",
+       "target": "ようになる"
+      },
+      {
+       "known": "I hope",
+       "target": "といいな"
+      }
+     ],
+     "target1_audio_id": "33cf545a-1ea4-45b7-b00a-5ff2aa9c374a",
+     "target2_audio_id": "944d30eb-f00c-43a1-af9e-de435385cf26",
+     "known_text": "I hope I'll be able to speak better",
+     "known_audio_id": "8a7d5f43-bdb8-4910-bf04-2c463829fbbb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0291L02B04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0291L02B04",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "もっと上手に話せるようになりたい",
+     "target_text_roman": "motto joozu ni hanaseru yoo ni naritai",
+     "target1_audio_id": "553494c1-1f8d-43f3-a687-18b4b67771eb",
+     "target2_audio_id": "f31ef343-6be3-4906-a196-3575f086ead1",
+     "known_text": "I hope I'll be able to speak better soon",
+     "known_audio_id": "5265e5a8-43ee-4c9c-82c6-1fd4376819e1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0291L02B04",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "もっと上手に話せるようになるといいな",
+     "target_text_roman": "motto joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "45a29251-6086-4fd8-9a4f-9f1c43a9b9e8",
+     "target2_audio_id": "e7b71b07-d8ed-41ea-81b9-30da16f4a5be",
+     "known_text": "I hope I'll be able to speak better soon",
+     "known_audio_id": "5265e5a8-43ee-4c9c-82c6-1fd4376819e1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0291L02B01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0291L02B01",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "上手に話せるようになりたい",
+     "target_text_roman": "joozu ni hanaseru yoo ni naritai",
+     "target1_audio_id": "f5f6c2d3-cacb-4e86-98c8-497f89439a91",
+     "target2_audio_id": "e02a4c5f-e49a-4300-89f2-96039a96e5c3",
+     "known_text": "I hope I'll be able to speak better",
+     "known_audio_id": "8a7d5f43-bdb8-4910-bf04-2c463829fbbb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0291L02B01",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "上手に話せるようになるといいな",
+     "target_text_roman": "joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "33cf545a-1ea4-45b7-b00a-5ff2aa9c374a",
+     "target2_audio_id": "944d30eb-f00c-43a1-af9e-de435385cf26",
+     "known_text": "I hope I'll be able to speak better",
+     "known_audio_id": "8a7d5f43-bdb8-4910-bf04-2c463829fbbb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0291L02B03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0291L02B03",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "人と上手に話せるようになりたい",
+     "target_text_roman": "hito to joozu ni hanaseru yoo ni naritai",
+     "target1_audio_id": "b93d6d3a-a53f-4175-8adb-8d1369bec7c4",
+     "target2_audio_id": "ea9e9aa1-9640-4f63-a1af-959fa3453e04",
+     "known_text": "I hope I'll be able to speak better with people",
+     "known_audio_id": "72b86f3c-e29d-47c8-8099-7b7c07c9be46",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0291L02B03",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "人と上手に話せるようになるといいな",
+     "target_text_roman": "hito to joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "ce48d55b-6e53-4305-9f35-389e53bf0bad",
+     "target2_audio_id": "ddac3044-1bac-49f6-b445-6c0aa2d86f3c",
+     "known_text": "I hope I'll be able to speak better with people",
+     "known_audio_id": "72b86f3c-e29d-47c8-8099-7b7c07c9be46",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0291L02C04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0291L02C04",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "たい",
+     "target_text_roman": "tai",
+     "target1_audio_id": "72d789e9-da66-4303-b411-7f43d73fcfee",
+     "target2_audio_id": "4b393a33-192f-495d-b17b-c838c413bede",
+     "known_audio_id": "e201a0af-34b0-49cd-9b80-99c589d48037",
+     "known_text": "want",
+     "presentation_audio_id": "d9a45c76-6960-4a90-9727-13e460c64b41"
+    },
+    "after": {
+     "id": "jpn_for_eng:S0291L02C04",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "といいな",
+     "target_text_roman": "to ii na",
+     "target1_audio_id": "c64b7407-93ef-4b00-8f0b-eb2fdfc3027e",
+     "target2_audio_id": "c19fd73a-1ab4-41ba-8a49-d32829441408",
+     "known_audio_id": "21853663-d49e-42e4-80d3-449dd20f4f0b",
+     "known_text": "hope",
+     "presentation_audio_id": "d9a45c76-6960-4a90-9727-13e460c64b41"
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0291L02U03"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0291L02U03",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "もう少し上手に話せるようになりたい",
+     "target_text_roman": "moo sukoshi joozu ni hanaseru yoo ni naritai",
+     "target1_audio_id": "cc028d6a-d795-4cc2-b9d7-fed2fdab7312",
+     "target2_audio_id": "672ac98b-8766-4e3e-a103-741ec110365e",
+     "known_text": "I hope I'll be able to speak a little better",
+     "known_audio_id": "25e7a329-bfc0-47cd-aeb2-d20e681422ef",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0291L02U03",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "もう少し上手に話せるようになるといいな",
+     "target_text_roman": "moo sukoshi joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "8a4e6a25-e6fc-487a-a2bb-eaf0d4b8c9ed",
+     "target2_audio_id": "fce4c895-751e-49c6-b2bd-aa1945c0302d",
+     "known_text": "I hope I'll be able to speak a little better",
+     "known_audio_id": "25e7a329-bfc0-47cd-aeb2-d20e681422ef",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0291L02U02"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0291L02U02",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "友だちと上手に話せるようになりたい",
+     "target_text_roman": "tomodachi to joozu ni hanaseru yoo ni naritai",
+     "target1_audio_id": "bbd55813-2330-4736-bf5e-33f3063af825",
+     "target2_audio_id": "a4894450-576c-47a3-b631-f5b9fcbf11e0",
+     "known_text": "I hope I'll be able to speak with my friend better",
+     "known_audio_id": "d8f32e06-e01d-4110-8597-f7ec71809dc0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0291L02U02",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "友だちと上手に話せるようになるといいな",
+     "target_text_roman": "tomodachi to joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "a62fcc4f-2803-4e9e-a950-d549077199b8",
+     "target2_audio_id": "d9247d40-eb9b-4299-84d5-bd003d1c6c8f",
+     "known_text": "I hope I'll be able to speak with my friend better",
+     "known_audio_id": "d8f32e06-e01d-4110-8597-f7ec71809dc0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0291L02U04"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0291L02U04",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "母とも上手に話せるようになりたい",
+     "target_text_roman": "haha tomo joozu ni hanaseru yoo ni naritai",
+     "target1_audio_id": "31d7495c-0325-4bed-a594-3d2e95696c40",
+     "target2_audio_id": "b950fa18-c9c1-4aa7-a01a-bba222d9f924",
+     "known_text": "I hope I'll be able to speak well with my mother too",
+     "known_audio_id": "2dc8e805-1ad3-4868-9bd0-c278fd6e8091",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0291L02U04",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "母とも上手に話せるようになるといいな",
+     "target_text_roman": "haha tomo joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "39d5ff94-fb24-4552-b3ee-01498bdf95b9",
+     "target2_audio_id": "86ef5c8a-ebc8-4d93-80c3-039e02728051",
+     "known_text": "I hope I'll be able to speak well with my mother too",
+     "known_audio_id": "2dc8e805-1ad3-4868-9bd0-c278fd6e8091",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "jpn_for_eng",
+     "id": "jpn_for_eng:S0291L02U01"
+    },
+    "before": {
+     "id": "jpn_for_eng:S0291L02U01",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "日本語で上手に話せるようになりたい",
+     "target_text_roman": "nihongo de joozu ni hanaseru yoo ni naritai",
+     "target1_audio_id": "bfb465cf-1913-445d-bd97-3ed5904415be",
+     "target2_audio_id": "f01fd606-7115-462d-a97a-aaae08351cc4",
+     "known_text": "I hope I'll be able to speak Japanese better",
+     "known_audio_id": "7202f938-5729-4553-bf01-e86d3585fd41",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "jpn_for_eng:S0291L02U01",
+     "seed_number": 291,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "日本語で上手に話せるようになるといいな",
+     "target_text_roman": "nihongo de joozu ni hanaseru yoo ni naru to ii na",
+     "target1_audio_id": "f5b0e737-65d5-4392-9a14-a627240aaf84",
+     "target2_audio_id": "9747d494-7559-4d47-b71a-92532f35a6c5",
+     "known_text": "I hope I'll be able to speak Japanese better",
+     "known_audio_id": "7202f938-5729-4553-bf01-e86d3585fd41",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0291L02"
+     ]
+    },
+    "considered": 7,
+    "rewritten": [
+     {
+      "phrase_id": "jpn_for_eng:S0291L02B04",
+      "before": [
+       {
+        "known": "more",
+        "legoId": "S0023L02",
+        "target": "もっと",
+        "isGhost": false
+       },
+       {
+        "known": "I hope I'll be able to speak better",
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになりたい",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0023L02",
+        "target": "もっと",
+        "known": "more",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになるといいな",
+        "known": "I hope I'll be able to speak better",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0291L02B03",
+      "before": [
+       {
+        "known": "people who",
+        "legoId": "S0286L01",
+        "target": "人",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "と",
+        "isGhost": true
+       },
+       {
+        "known": "I hope I'll be able to speak better",
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになりたい",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0286L01",
+        "target": "人",
+        "known": "people who",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "と",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになるといいな",
+        "known": "I hope I'll be able to speak better",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0291L02U03",
+      "before": [
+       {
+        "known": "a little more",
+        "legoId": "S0054L01",
+        "target": "もう少し",
+        "isGhost": false
+       },
+       {
+        "known": "I hope I'll be able to speak better",
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになりたい",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0054L01",
+        "target": "もう少し",
+        "known": "a little more",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになるといいな",
+        "known": "I hope I'll be able to speak better",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0291L02U02",
+      "before": [
+       {
+        "known": "with my friends",
+        "legoId": "S0051L03",
+        "target": "友だちと",
+        "isGhost": false
+       },
+       {
+        "known": "I hope I'll be able to speak better",
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになりたい",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0051L03",
+        "target": "友だちと",
+        "known": "with my friends",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになるといいな",
+        "known": "I hope I'll be able to speak better",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0291L02U01",
+      "before": [
+       {
+        "known": "in Japanese",
+        "legoId": "S0004L03",
+        "target": "日本語で",
+        "isGhost": false
+       },
+       {
+        "known": "I hope I'll be able to speak better",
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになりたい",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0004L03",
+        "target": "日本語で",
+        "known": "in Japanese",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになるといいな",
+        "known": "I hope I'll be able to speak better",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0291L02B01",
+      "before": [
+       {
+        "known": "I hope I'll be able to speak better",
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになりたい",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになるといいな",
+        "known": "I hope I'll be able to speak better",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "jpn_for_eng:S0291L02U04",
+      "before": [
+       {
+        "known": "mother",
+        "legoId": "S0181L02",
+        "target": "母",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "と",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "も",
+        "isGhost": true
+       },
+       {
+        "known": "I hope I'll be able to speak better",
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになりたい",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0181L02",
+        "target": "母",
+        "known": "mother",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "と",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": "も",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0291L02",
+        "target": "上手に話せるようになるといいな",
+        "known": "I hope I'll be able to speak better",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "mother",
+       "legoId": "S0181L02",
+       "target": "母",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "と",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "も",
+       "isGhost": true
+      },
+      {
+       "known": "I hope I'll be able to speak better",
+       "legoId": "S0291L02",
+       "target": "上手に話せるようになりたい",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I hope I'll be able to speak better",
+       "legoId": "S0291L02",
+       "target": "上手に話せるようになりたい",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "in Japanese",
+       "legoId": "S0004L03",
+       "target": "日本語で",
+       "isGhost": false
+      },
+      {
+       "known": "I hope I'll be able to speak better",
+       "legoId": "S0291L02",
+       "target": "上手に話せるようになりたい",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "with my friends",
+       "legoId": "S0051L03",
+       "target": "友だちと",
+       "isGhost": false
+      },
+      {
+       "known": "I hope I'll be able to speak better",
+       "legoId": "S0291L02",
+       "target": "上手に話せるようになりたい",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "a little more",
+       "legoId": "S0054L01",
+       "target": "もう少し",
+       "isGhost": false
+      },
+      {
+       "known": "I hope I'll be able to speak better",
+       "legoId": "S0291L02",
+       "target": "上手に話せるようになりたい",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "people who",
+       "legoId": "S0286L01",
+       "target": "人",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "と",
+       "isGhost": true
+      },
+      {
+       "known": "I hope I'll be able to speak better",
+       "legoId": "S0291L02",
+       "target": "上手に話せるようになりたい",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "more",
+       "legoId": "S0023L02",
+       "target": "もっと",
+       "isGhost": false
+      },
+      {
+       "known": "I hope I'll be able to speak better",
+       "legoId": "S0291L02",
+       "target": "上手に話せるようになりたい",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U01",
+    "set": {
+     "target_text": "日本語で上手に話せるようになりたい",
+     "target1_audio_id": "bfb465cf-1913-445d-bd97-3ed5904415be",
+     "target2_audio_id": "f01fd606-7115-462d-a97a-aaae08351cc4",
+     "target_text_roman": "nihongo de joozu ni hanaseru yoo ni naritai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U04",
+    "set": {
+     "target_text": "母とも上手に話せるようになりたい",
+     "target1_audio_id": "31d7495c-0325-4bed-a594-3d2e95696c40",
+     "target2_audio_id": "b950fa18-c9c1-4aa7-a01a-bba222d9f924",
+     "target_text_roman": "haha tomo joozu ni hanaseru yoo ni naritai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U02",
+    "set": {
+     "target_text": "友だちと上手に話せるようになりたい",
+     "target1_audio_id": "bbd55813-2330-4736-bf5e-33f3063af825",
+     "target2_audio_id": "a4894450-576c-47a3-b631-f5b9fcbf11e0",
+     "target_text_roman": "tomodachi to joozu ni hanaseru yoo ni naritai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02U03",
+    "set": {
+     "target_text": "もう少し上手に話せるようになりたい",
+     "target1_audio_id": "cc028d6a-d795-4cc2-b9d7-fed2fdab7312",
+     "target2_audio_id": "672ac98b-8766-4e3e-a103-741ec110365e",
+     "target_text_roman": "moo sukoshi joozu ni hanaseru yoo ni naritai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02C04",
+    "set": {
+     "known_text": "want",
+     "target_text": "たい",
+     "known_audio_id": "e201a0af-34b0-49cd-9b80-99c589d48037",
+     "target1_audio_id": "72d789e9-da66-4303-b411-7f43d73fcfee",
+     "target2_audio_id": "4b393a33-192f-495d-b17b-c838c413bede",
+     "target_text_roman": "tai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B03",
+    "set": {
+     "target_text": "人と上手に話せるようになりたい",
+     "target1_audio_id": "b93d6d3a-a53f-4175-8adb-8d1369bec7c4",
+     "target2_audio_id": "ea9e9aa1-9640-4f63-a1af-959fa3453e04",
+     "target_text_roman": "hito to joozu ni hanaseru yoo ni naritai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B01",
+    "set": {
+     "target_text": "上手に話せるようになりたい",
+     "target1_audio_id": "f5f6c2d3-cacb-4e86-98c8-497f89439a91",
+     "target2_audio_id": "e02a4c5f-e49a-4300-89f2-96039a96e5c3",
+     "target_text_roman": "joozu ni hanaseru yoo ni naritai"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "jpn_for_eng:S0291L02B04",
+    "set": {
+     "target_text": "もっと上手に話せるようになりたい",
+     "target1_audio_id": "553494c1-1f8d-43f3-a687-18b4b67771eb",
+     "target2_audio_id": "f31ef343-6be3-4906-a196-3575f086ead1",
+     "target_text_roman": "motto joozu ni hanaseru yoo ni naritai"
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "d6c18677-0f5c-4a97-823c-3329ba8401b5",
+    "set": {
+     "target_text": "上手に話せるようになりたい",
+     "components": [
+      {
+       "known": "well",
+       "target": "上手に"
+      },
+      {
+       "known": "be able to speak",
+       "target": "話せる"
+      },
+      {
+       "known": "become",
+       "target": "ようになる"
+      },
+      {
+       "known": "want",
+       "target": "たい"
+      }
+     ],
+     "target1_audio_id": "f5f6c2d3-cacb-4e86-98c8-497f89439a91",
+     "target2_audio_id": "e02a4c5f-e49a-4300-89f2-96039a96e5c3",
+     "presentation_audio_id": "af4387ef-96cc-4064-b763-f96a753e8e68",
+     "target_text_roman": "joozu ni hanaseru yoo ni naritai"
+    }
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 291,
+    "set": {
+     "target_text": "もっと上手に話せるようになりたい",
+     "target1_audio_id": "553494c1-1f8d-43f3-a687-18b4b67771eb",
+     "target2_audio_id": "f31ef343-6be3-4906-a196-3575f086ead1",
+     "approved_at": "2026-06-17T22:02:21.188Z",
+     "target_text_roman": "motto joozu ni hanaseru yoo ni naritai."
+    }
+   }
+  ],
+  "undo_file": "2026-12-01T13-35-03-071Z-95b9c569-878f-4457-8850-10172f01f477.json"
+ }
+}
