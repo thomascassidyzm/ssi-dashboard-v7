@@ -166,8 +166,27 @@ const LOWER_FIRST = new Set(['S1034L02B04', 'S1046L03U01', 'S1046L04B01', 'S1046
   'S1066L02U01', 'S1066L02U06', 'S1066L02U07'].map((id) => `cym_nv2_for_eng:${id}`));
 const lowerFirst = (t) => t.charAt(0).toLowerCase() + t.slice(1);
 
+// Deborah, 2026-12-02: a comma after the either/or opener, both languages, on top of the capital fix. Given as the
+// final text; refused unless it differs from the live row by commas and capitals only (so the spoken words are the same).
+const ROW_FINAL = {
+  'cym_nv2_for_eng:S1066L02U01': { target: 'anodd neu hawdd, does dim ots gen i', known: 'difficult or easy, I don’t care' },
+  'cym_nv2_for_eng:S1066L02U07': { target: 'anodd neu hawdd, dw i isio gorffen heddiw', known: 'difficult or easy, I want to finish today' },
+};
+const sameWords = (a, b) => a.replace(/,/g, '').toLowerCase() === b.replace(/,/g, '').toLowerCase();
+/** Where a single inserted comma sits in `after` (for the decomposition), or null. */
+function commaAt(before, after) {
+  for (let i = 0; i < after.length; i++) if (after[i] !== before[i]) return after[i] === ',' && after.slice(i + 1) === before.slice(i) ? i : null;
+  return null;
+}
+
 /** classify(), with Aran's row-by-row rulings on top. */
 function classifyRow(id, known, target) {
+  const f = ROW_FINAL[id];
+  if (f) {
+    if (!sameWords(f.target, target) || !sameWords(f.known, known)) throw new Error(`${id}: the final text is not the live text plus commas/capitals (live: "${target}" / "${known}")`);
+    return { verdict: 'change', kind: 'either/or + capital', newTarget: f.target !== target ? f.target : null, newKnown: f.known !== known ? f.known : null,
+      cyEnd: commaAt(target, f.target) };
+  }
   const v = classifyComma(id, known, target);
   if (!LOWER_FIRST.has(id)) return v;
   const base = v.verdict === 'change' ? v : { verdict: 'change', kind: 'capital', newTarget: null, newKnown: null };

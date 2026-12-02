@@ -16,6 +16,7 @@ Status: **queued, not yet applied.** The edits go in tonight from 22:05 UK throu
 3. **Aran:** comma after "yn anffodus" / "unfortunately". "beth bynnag" and "ta beth" take it only where they mean "anyway", not "whatever …". "felly" is unchanged.
 4. **Aran:** South S1429L01U07 (#9432) gets the comma. S1528L01U07 (#11719) stays as it is.
 5. **Deborah (capitals, her call):** the English of 9 North rows starts lower case. #2090, #2238, #2244, #2250, #2340, #2482, #2505, #2510 and #2511 are folded into the same edit as any comma on the row.
+6. **Deborah:** a comma after the either/or opener in #2505 and #2511 ("anodd neu hawdd," / "difficult or easy,"), merged with their capital fix.
 """)
 for c, name in [('cym_nv2_for_eng', 'North'), ('cym_sv2_for_eng', 'South')]:
     d = json.load(open(f'{D}/{c}.plan.json')); pr = proof(c); ch = d['chg']
