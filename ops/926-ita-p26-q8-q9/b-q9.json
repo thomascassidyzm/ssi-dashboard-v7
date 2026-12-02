@@ -1,0 +1,519 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0202L01U08",
+   "expect": {
+    "target_text": "penso che nessuno fosse sicuro di che cosa fare",
+    "known_text": "I think nobody was sure what to do"
+   },
+   "set": {
+    "target_text": "penso che nessuno fosse sicuro di cosa fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0202L01U08",
+   "slot": "target1",
+   "audio_id": "5964af2f-97be-4c17-89f7-370c760a372d",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0202L01U08",
+   "slot": "target2",
+   "audio_id": "e95d38a4-f75c-4b9e-be3f-dde74f6dd034"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0203L01U08",
+   "expect": {
+    "target_text": "penso che nessuno sia sicuro di che cosa faresti",
+    "known_text": "I think nobody is sure what you would do"
+   },
+   "set": {
+    "target_text": "penso che nessuno sia sicuro di cosa faresti"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0203L01U08",
+   "slot": "target1",
+   "audio_id": "d52d3073-bcaa-440c-90b6-9e5244af8c2e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0203L01U08",
+   "slot": "target2",
+   "audio_id": "14b30c2b-7798-4905-a38a-3a7eb753bfbc"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0572L02U02",
+   "expect": {
+    "target_text": "non sono sicuro di che cosa è successo",
+    "known_text": "I'm not sure what happened"
+   },
+   "set": {
+    "target_text": "non sono sicuro di cosa è successo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0572L02U02",
+   "slot": "target1",
+   "audio_id": "d3f2e617-e19d-43a0-80cf-4a4fc506ac38",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0572L02U02",
+   "slot": "target2",
+   "audio_id": "e7558d65-1aaa-4d42-8368-9e42a6d177ae"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0260L01U07",
+   "expect": {
+    "target_text": "non ho la minima idea che fare",
+    "known_text": "I don't have the faintest idea what to do"
+   },
+   "set": {
+    "target_text": "non ho la minima idea di cosa fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0260L01U07",
+   "slot": "target1",
+   "audio_id": "6d6165eb-849a-4554-9cb6-538259134131",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0260L01U07",
+   "slot": "target2",
+   "audio_id": "a92be378-4181-46dc-94b3-cda1a84ff8f1"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0047L01U02",
+   "expect": {
+    "target_text": "penso che parli italiano molto bene",
+    "known_text": "I think you speak Italian very well"
+   },
+   "set": {
+    "target_text": "penso che tu parli italiano molto bene"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0047L01U02",
+   "slot": "target1",
+   "audio_id": "78861e9f-0249-4864-9a2a-ddce2f1c5998",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0047L01U02",
+   "slot": "target2",
+   "audio_id": "c3134d68-d83e-4d57-a54d-14a7a6ccfa38"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0149L01U09",
+   "expect": {
+    "target_text": "ti ho detto questo, quindi spero che ci pensi",
+    "known_text": "I told you this, so I hope you think about it"
+   },
+   "set": {
+    "target_text": "ti ho detto questo, quindi spero che tu ci pensi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0149L01U09",
+   "slot": "target1",
+   "audio_id": "3993f9c3-d8a6-4748-91ea-af3093458e5c",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0149L01U09",
+   "slot": "target2",
+   "audio_id": "9835509f-c12d-462b-a7b1-a013d73dd834"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0281L05U04",
+   "expect": {
+    "target_text": "tu cominci prima di me",
+    "known_text": "you start before me"
+   },
+   "set": {
+    "target_text": "cominci prima di me"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0281L05U04",
+   "slot": "target1",
+   "audio_id": "808d3903-e3c7-45d5-a502-31614fde196a",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0281L05U04",
+   "slot": "target2",
+   "audio_id": "941a4783-eb04-4d35-a2f2-40d3e03285eb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0281L05U08",
+   "expect": {
+    "target_text": "tu cominci prima del tuo amico",
+    "known_text": "you start before your friend"
+   },
+   "set": {
+    "target_text": "cominci prima del tuo amico"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0281L05U08",
+   "slot": "target1",
+   "audio_id": "51fbc103-f864-436e-bc40-52db686d2d61",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0281L05U08",
+   "slot": "target2",
+   "audio_id": "0f00e448-e1eb-4568-a5ce-13864c098d32"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0198L02B04",
+   "expect": {
+    "target_text": "lei lavora per il comune",
+    "known_text": "she works for the council"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0281L05B01",
+   "expect": {
+    "target_text": "tu cominci",
+    "known_text": "you start"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0464L03",
+   "expect": {
+    "target_text": "lei lo ha dimenticato"
+   },
+   "set": {
+    "target_text": "lo ha dimenticato",
+    "type": "A",
+    "components": null,
+    "target1_audio_id": "fcd67193-f983-483a-86b6-9ec27aaf1d5a",
+    "target2_audio_id": "f6528a32-e0c3-420e-b8be-38418a51fe2a"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0464L03C01",
+   "expect": {
+    "target_text": "lei",
+    "known_text": "she"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0464L03C02",
+   "expect": {
+    "target_text": "lo ha dimenticato",
+    "known_text": "forgot it"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0464L03B01",
+   "expect": {
+    "target_text": "lei lo ha dimenticato",
+    "known_text": "she forgot it"
+   },
+   "set": {
+    "target_text": "lo ha dimenticato"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03B01",
+   "slot": "target1",
+   "audio_id": "fcd67193-f983-483a-86b6-9ec27aaf1d5a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03B01",
+   "slot": "target2",
+   "audio_id": "f6528a32-e0c3-420e-b8be-38418a51fe2a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0464L03B02",
+   "expect": {
+    "target_text": "lei lo ha dimenticato una volta",
+    "known_text": "she forgot it once"
+   },
+   "set": {
+    "target_text": "lo ha dimenticato una volta"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03B02",
+   "slot": "target1",
+   "audio_id": "b28e041a-4d2a-48b1-8fe8-29a0e6077efd",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03B02",
+   "slot": "target2",
+   "audio_id": "673256ac-b613-495f-8632-bb2125a593a8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0464L03B03",
+   "expect": {
+    "target_text": "una volta ma lei lo ha dimenticato",
+    "known_text": "once but she forgot it"
+   },
+   "set": {
+    "target_text": "una volta ma lo ha dimenticato"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03B03",
+   "slot": "target1",
+   "audio_id": "af401842-0da9-4f44-af65-704a4e5797bd",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03B03",
+   "slot": "target2",
+   "audio_id": "9bc57db3-5847-44a8-8b79-434f3108d948"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0464L03U01",
+   "expect": {
+    "target_text": "le ho detto una volta ma lei lo ha dimenticato",
+    "known_text": "I told her once but she forgot it"
+   },
+   "set": {
+    "target_text": "le ho detto una volta ma lo ha dimenticato"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U01",
+   "slot": "target1",
+   "audio_id": "682898fe-1040-49b2-9747-e3f8c190b89e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U01",
+   "slot": "target2",
+   "audio_id": "e3bb5a23-824a-42dc-b1f9-65916261df1b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0464L03U02",
+   "expect": {
+    "target_text": "lei lo ha dimenticato anche se le ho detto",
+    "known_text": "she forgot it even though I told her"
+   },
+   "set": {
+    "target_text": "lo ha dimenticato anche se le ho detto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U02",
+   "slot": "target1",
+   "audio_id": "65cc8a12-a1f1-40e8-afb2-916074448802",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U02",
+   "slot": "target2",
+   "audio_id": "ac3ca1e1-3d07-44e2-86f2-831293a603eb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0464L03U03",
+   "expect": {
+    "target_text": "lei lo ha dimenticato e non era molto probabile",
+    "known_text": "she forgot it and it wasn't very likely"
+   },
+   "set": {
+    "target_text": "lo ha dimenticato e non era molto probabile"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U03",
+   "slot": "target1",
+   "audio_id": "1f06ffb0-f7fa-43ae-877e-f43b83b421d6",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U03",
+   "slot": "target2",
+   "audio_id": "a3b235cf-cc5a-440d-9efe-6721b983a2b4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0464L03U04",
+   "expect": {
+    "target_text": "lei lo ha dimenticato quindi le ho detto di nuovo",
+    "known_text": "she forgot it so I told her again"
+   },
+   "set": {
+    "target_text": "lo ha dimenticato quindi le ho detto di nuovo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U04",
+   "slot": "target1",
+   "audio_id": "0d019444-37aa-45c4-9a59-a079054254e8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U04",
+   "slot": "target2",
+   "audio_id": "e004d345-8b84-4222-a6fa-6f6282820968"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0464L03U05",
+   "expect": {
+    "target_text": "lei lo ha dimenticato di nuovo, il numero della mia stanza",
+    "known_text": "she forgot my room number again"
+   },
+   "set": {
+    "target_text": "lo ha dimenticato di nuovo, il numero della mia stanza"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U05",
+   "slot": "target1",
+   "audio_id": "47a6ae3b-4dcf-4548-b49c-bb21fa2e0a54",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0464L03U05",
+   "slot": "target2",
+   "audio_id": "2ad05cb5-12e0-416e-ad11-3264610cda75"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0468L03U01",
+   "expect": {
+    "target_text": "è un mondo grande ma lei lo ha dimenticato lo stesso",
+    "known_text": "it's a big world but she still forgot it"
+   },
+   "set": {
+    "target_text": "è un mondo grande ma lo ha dimenticato lo stesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0468L03U01",
+   "slot": "target1",
+   "audio_id": "b86572a2-3f24-4374-8256-f17587a175c5",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0468L03U01",
+   "slot": "target2",
+   "audio_id": "2e421264-79de-4dd8-9b68-6ecf5e2d197c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0472L03U04",
+   "expect": {
+    "target_text": "parte del problema è che lei lo ha dimenticato",
+    "known_text": "part of the problem is that she forgot it"
+   },
+   "set": {
+    "target_text": "parte del problema è che lo ha dimenticato"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0472L03U04",
+   "slot": "target1",
+   "audio_id": "80f06a37-8b4e-4e58-8a36-b4063c631f40",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0472L03U04",
+   "slot": "target2",
+   "audio_id": "06316b2b-5fb0-4b8a-b894-54d9de6771eb"
+  }
+ ],
+ "kai_go": "Kai 2 Dec 12:37Z audit d/db923b9c Q9: 'The other four consistency calls, as recommended? Y'",
+ "reason": "cs #926: Kai 2 Dec 12:37Z audit d/db923b9c Q9: 'The other four consistency calls, as recommended? Y'"
+}

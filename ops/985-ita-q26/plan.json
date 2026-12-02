@@ -1,0 +1,28 @@
+{
+ "course": "ita_for_eng",
+ "job": "#986·AN (commission #985·AN)",
+ "ruling": "Kai YES 2 Dec 13:53Z, audit d/db923b9c Q26 'The three smaller pairs, as #457·AN recommended?' — fixes as tabled in #457·AN d/c1431291 sections 9 and 11",
+ "precheck": "live GET /api/production/ita_for_eng/seeds 2 Dec 13:57Z: all 5 rows match d/c1431291 text, English and decomposition; 3 'di acqua' rows confirmed (44 acqua rows in total, 41 d'acqua)",
+ "changes": [
+  { "id": "ita_for_eng:S0323L02U03", "why": "anywhere in a negative = da nessuna parte (28 Sep rule, S0376L02)",
+    "expect": { "known_text": "she doesn't need to go anywhere on foot this time", "target_text": "non ha bisogno di andare da qualche parte a piedi questa volta" },
+    "set": { "target_text": "non ha bisogno di andare da nessuna parte a piedi questa volta" } },
+  { "id": "ita_for_eng:S0314L01U06", "why": "negative → da nessuna parte; 'useful' dropped both sides (#457: da nessuna parte utile is awkward)",
+    "expect": { "known_text": "she said she couldn't put it anywhere useful", "target_text": "ha detto che non poteva metterlo da qualche parte utile" },
+    "set": { "known_text": "she said she couldn't put it anywhere", "target_text": "ha detto che non poteva metterlo da nessuna parte" } },
+  { "id": "ita_for_eng:S0220L02U01", "why": "head-on clash with S0217L01U01 (same English, d'acqua); row sits under LEGO 'a bit of | un po' di' so it keeps the LEGO with tempo (S0054L03)",
+    "expect": { "known_text": "I want a bit of water", "target_text": "voglio un po' di acqua" },
+    "set": { "known_text": "I want a bit of time", "target_text": "voglio un po' di tempo" } },
+  { "id": "ita_for_eng:S0414L01U01", "why": "di acqua under LEGO 'a bottle of | una bottiglia di'; #457 fix uses vino from seed 414",
+    "expect": { "known_text": "could we have a bottle of water?", "target_text": "potremmo avere una bottiglia di acqua?" },
+    "set": { "known_text": "could we have a bottle of wine?", "target_text": "potremmo avere una bottiglia di vino?" } }
+ ],
+ "deletes": [
+  { "id": "ita_for_eng:S0220L02U04", "why": "di acqua; S0217L03B03/U02 already drill ho bevuto un po' d'acqua",
+    "expect": { "known_text": "I drank a bit of water", "target_text": "ho bevuto un po' di acqua" } }
+ ],
+ "not_touched": {
+  "stia": "penso che tu stia / penso che stia — Kai: keep both (Part 2, no change)",
+  "S0412L01U04": "we couldn't stop somewhere | non potevamo fermarsi da qualche parte — #457 proposed delete (fermarsi agreement slip), NOT in Q26 text; held as a gap"
+ }
+}

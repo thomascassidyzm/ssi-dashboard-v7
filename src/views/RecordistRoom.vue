@@ -88,9 +88,10 @@
               </li>
             </ol>
             <span v-if="sampleUploading" class="setup-note">Still uploading — you can listen and decide now.</span>
+            <p v-if="sampleBlock" class="note error" data-test="sample-blocked">{{ sampleBlock }}</p>
             <div class="sample-actions">
               <button class="btn-ghost" type="button" data-test="sample-redo" :disabled="sampleApproving || busy" @click="redoSample">Redo these</button>
-              <button class="btn-begin" type="button" data-test="sample-approve" :disabled="sampleApproving || busy" @click="approveSample">{{ sampleApproving ? 'Saving…' : 'Sounds right — carry on' }}</button>
+              <button v-if="!sampleBlock" class="btn-begin" type="button" data-test="sample-approve" :disabled="sampleApproving || busy" @click="approveSample">{{ sampleApproving ? 'Saving…' : 'Sounds right — carry on' }}</button>
             </div>
           </div>
           <p v-if="sampleNote" class="note" data-test="sample-note">{{ sampleNote }}</p>
@@ -136,6 +137,14 @@
           <span class="meter" :class="{ clip: recorder.clipping.value && !micHeld, held: micHeld }"><canvas ref="waveCanvas" class="wave"></canvas></span>
         </span>
       </div>
+      <!-- THE MIC GUARD (cs #13·AO): a mic plugged in or pulled out mid-session, said where he is looking. -->
+      <p v-if="phase === 'recording' && micNotice" class="mic-changed mid" role="alert" data-test="mic-guard-notice">{{ micNotice }}</p>
+      <!-- THE TAKE THAT SOUNDS WORSE THAN HIS USUAL (cs #13·AO): the server compares each take with this
+           speaker's own recent plug-in-mic takes and says so on the very next answer. -->
+      <p v-if="(phase === 'recording' || phase === 'done') && qualityNotice" class="mic-changed mid" role="alert" data-test="take-quality-notice">
+        {{ qualityNotice }}
+        <button type="button" class="setline-change" @click="queue.dismissQualityDrop()">OK</button>
+      </p>
       <!-- THE AUTO-ADVANCE SWITCH, WHERE HE CAN REACH IT MID-SESSION (Aran, 2026-09-10: "if I
            pause for thought, it starts flicking through items"). At the top, far from Again and
            Next. Silent on a gapped read, where auto-advance is off by construction. -->
@@ -636,8 +645,9 @@
             <div v-if="recorder.devices.value.length > 1" class="mic-pick">
               <label class="mic-label">Microphone</label>
               <select v-model="selectedDeviceId" class="mic-select">
-                <option v-for="(d, i) in recorder.devices.value" :key="d.deviceId" :value="d.deviceId">{{ d.label || `Microphone ${i + 1}` }}</option>
+                <option v-for="(d, i) in recorder.devices.value" :key="d.deviceId" :value="d.deviceId" :disabled="micOptionBlocked(d)">{{ d.label || `Microphone ${i + 1}` }}</option>
               </select>
+              <small v-if="pluggedMicPresent" class="mic-note">A plug-in mic is connected, so the booth always records on it.</small>
             </div>
 
             <div class="setup-pick" role="radiogroup" aria-label="Phone?">
@@ -646,7 +656,7 @@
                 <span><strong>Phone?</strong>
                   <small>Hold at comfortable reading distance so you can clearly see the phone screen. About the distance you hold the phone when texting. iPhone 16 or later for best results.</small></span>
               </label>
-              <label class="toggle-row">
+              <label v-if="!forcedProfile" class="toggle-row">
                 <input type="radio" name="setup" value="pro" v-model="captureProfile" />
                 <span><strong>Recording with a professional plugged-in mic</strong></span>
               </label>
@@ -770,6 +780,7 @@ import { useTapRecorder, resolveCaptureProfile } from '@/composables/useTapRecor
 import { autoAdvanceDue, takeIsSilent, fileTakeOnAdvance, fileTakeOnStop } from '@/composables/boothTakePolicy'
 import { againReopensFiledLine } from '@/composables/boothAgainTarget'
 import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice } from './recordist/booth-settings.js'
+import { realMics, classifyMic, isIOSDevice, currentDeviceClass, forcedProfileFor } from './recordist/mic-guard.js'
 import { useRecordistQueue, DURABLE_TAKES_FEATURE } from '@/composables/useRecordistQueue'
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
@@ -802,7 +813,7 @@ import { loadFailureMessage } from './recordist/load-failure-message.js'
 import { shouldRefreshQueue } from './recordist/queue-refresh.js'
 import { stripBreakdownMarkers } from '@/utils/breakdownMarkers'
 import { fitRail } from './recordist/rail-fit.js'
-import { readSampleGate, approveSampleGate, approveSampleGateOnUnload, releaseWhenSettled, measureSampleTake, SAMPLE_SIZE } from './recordist/sample-gate.js'
+import { readSampleGate, approveSampleGate, approveSampleGateOnUnload, releaseWhenSettled, measureSampleTake, sampleBlockReason, SAMPLE_SIZE } from './recordist/sample-gate.js'
 
 const props = defineProps({ voiceId: { type: String, required: true } })
 // The page around a booth with language tabs (RecordistBooth.vue) holds the other tabs still mid-take.
@@ -886,18 +897,29 @@ const selectedDeviceId = ref(null)
 // is in recordist/booth-settings.js. That stale key is cleared on sight so no
 // browser is still carrying one.
 const recommendedProfile = resolveCaptureProfile()
-const captureProfile = ref(recommendedProfile)
+// A PHONE KEEPS ITS VOICE PROCESSING ON (cs #21·AO, Tom 2 Dec: "some people are recording on iPhones,
+// which do need the voice processing to be reasonable"). On a phone the setup is always 'phone' (on
+// WebKit echoCancellation is what selects the voice audio unit): no remembered 'pro' and no radio
+// can put a phone on the raw tap. A laptop or desktop keeps the artist's choice, and #13·AO's guard
+// still makes a plug-in mic win there. boothClass also keys the server's quality baseline.
+const boothClass = currentDeviceClass()
+const forcedProfile = forcedProfileFor(boothClass)
+const captureProfile = ref(forcedProfile || recommendedProfile)
+watch(captureProfile, (p) => { if (forcedProfile && p !== forcedProfile) captureProfile.value = forcedProfile })
 try { localStorage.removeItem('recordist.captureProfile') } catch { /* private mode */ }
 // The mic this take was read into, and how it was asked for — the take's
 // provenance row. The profile belongs in it: two takes of the same line under
 // the two profiles are different recordings, and nothing else on the clip says
 // which one you are listening to.
 function micLabel() {
+  // The mic the browser ACTUALLY opened (its track label), never list[0] or what was asked for: the
+  // old guess named the first mic in the menu while the take came off the default (cs #13·AO).
+  const opened = recorder.openedMic.value
   const list = recorder.devices.value || []
   const chosen = selectedDeviceId.value
     ? list.find(d => d.deviceId === selectedDeviceId.value)
     : list[0]
-  const mic = (chosen && chosen.label) || null
+  const mic = (opened && opened.label) || (chosen && chosen.label) || null
   // What the browser ACTUALLY did, not only what was asked for. The profile is
   // a request; getSettings() is the answer, and the two can differ — WebKit
   // ignores autoGainControl entirely. Without it, a take from after the
@@ -906,8 +928,20 @@ function micLabel() {
   const got = a
     ? `got:ec${a.echoCancellation ? 1 : 0}ns${a.noiseSuppression ? 1 : 0}agc${a.autoGainControl ? 1 : 0}@${Math.round((a.sampleRate || 0) / 1000)}k`
     : null
-  return [mic, `capture:${captureProfile.value}`, got].filter(Boolean).join(' · ')
+  // class:<phone|plugged_in> keys the take to this speaker's own baseline for that kind of device
+  // (services/voice-engine/take-quality-drift.cjs, cs #21·AO). Before the UA, so the 300-char cap never cuts it.
+  return [mic, `capture:${captureProfile.value}`, got, `class:${boothClass}`].filter(Boolean).join(' · ')
 }
+// Which menu entries the guard rules out: with a plug-in mic connected, only plug-in mics (cs #13·AO).
+const pluggedMicPresent = computed(() => realMics(recorder.devices.value, { isIOS: isIOSDevice() }).some(m => m.kind === 'wired'))
+function micOptionBlocked(d) {
+  return pluggedMicPresent.value && classifyMic(d.label, { isIOS: isIOSDevice() }) !== 'wired'
+}
+// The server's word on the latest take, when it sounds a lot worse than this speaker's usual.
+const qualityNotice = computed(() => {
+  const q = queue.qualityDrop && queue.qualityDrop.value
+  return q ? q.message : null
+})
 // THE ONE CURSOR (Aran, 2026-10-15). `index` is the line he is on, and it is the
 // ONLY notion of position in a batch. There used to be two: Next snapped to "the
 // next line not yet recorded" (nextIndexFrom), and Back popped a remembered list
@@ -2338,7 +2372,7 @@ async function begin() {
   if (at === -1) return
   micError.value = null
   try {
-    await recorder.start(selectedDeviceId.value || null, captureProfile.value)
+    await openMic()
   } catch (err) {
     micError.value = friendlyMicError(err)
     return
@@ -2744,10 +2778,83 @@ function pauseTake() {
 // "Starts from fresh when they hit play" — releaseMic() discards whatever the
 // held recorder caught while he was away and re-opens the SAME line clean. It is
 // the same door playback and editing come back through.
-function resumeTake() {
+async function resumeTake() {
   if (!paused.value) return
+  // The mic guard closed the mic under this pause (a mic was pulled out): open it again first.
+  if (!recorder.isOpen()) {
+    if (micSwapping.value) return
+    micSwapping.value = true
+    try {
+      try { await openMic() } catch (err) { micNotice.value = friendlyMicError(err); return }
+      const m = recorder.openedMic.value
+      // Never on the computer's own mic without saying so: the session was on a plug-in mic, it went,
+      // and none is back. The FIRST Resume says it; a second Resume is the artist choosing it.
+      if (lostPluggedMic.value && m && m.kind !== 'wired' && !builtInConfirmed.value) {
+        await recorder.stop()
+        builtInConfirmed.value = true
+        micNotice.value = `No plug-in mic found. Plug it in and tap Resume, or tap Resume again to record on ${m.label || "this device's own mic"}.`
+        return
+      }
+      lostPluggedMic.value = false
+      builtInConfirmed.value = false
+      micNotice.value = null
+      paused.value = false
+      micHeld.value = false
+      await settleThenReveal()
+    } finally { micSwapping.value = false }
+    return
+  }
+  micNotice.value = null
   releaseMic()
 }
+
+// ── THE MIC GUARD, MID-SESSION (cs #13·AO) ──────────────────────────────────
+// Tom, 2 Dec: "we can NEVER allow a built in mic to overrule a plugged in mic". useTapRecorder opens
+// the mic src/views/recordist/mic-guard.js chooses and checks the track; here is what the booth does
+// when a mic is plugged in or pulled out with the session open. The line being read is thrown away
+// (as Pause does), and the session waits on Resume:
+//   plugged in  -> reopened on the plug-in mic at once, said in one line;
+//   pulled out  -> the mic is closed, never silently reopened on the built-in.
+const micNotice = ref(null)
+const micSwapping = ref(false)
+const lostPluggedMic = ref(false)
+const builtInConfirmed = ref(false)
+function previousMicLabel() {
+  return previousMicKey && previousMicKey.startsWith('label:') ? previousMicKey.slice(6) : null
+}
+async function openMic() {
+  await recorder.start(selectedDeviceId.value || null, captureProfile.value, { preferredLabel: previousMicLabel() })
+  const m = recorder.openedMic.value
+  // The menu shows the mic really in use, so a hand-picked built-in visibly loses to the plug-in mic.
+  if (m && m.deviceId && selectedDeviceId.value !== m.deviceId) selectedDeviceId.value = m.deviceId
+}
+async function onMicTrip(trip) {
+  if (!trip || phase.value !== 'recording' || micSwapping.value || sampleHeld.value) return
+  micSwapping.value = true
+  try {
+    if (playingId.value) stopPlayback()
+    lastAuto = null
+    paused.value = true
+    micHeld.value = true
+    try { recorder.discardLine() } catch { /* the stream is already gone */ }
+    // Takes still running out their tail finish first, as at Stop: a pulled mic must not cut a line
+    // already read.
+    await Promise.all([...closingTakes.values()])
+    const wasWired = recorder.openedMic.value && recorder.openedMic.value.kind === 'wired'
+    await recorder.stop()
+    if (trip.kind === 'arrived') {
+      try {
+        await openMic()
+        micNotice.value = `Switched to ${(recorder.openedMic.value && recorder.openedMic.value.label) || trip.label}. Tap Resume to carry on.`
+      } catch (err) { micNotice.value = friendlyMicError(err) }
+    } else {
+      lostPluggedMic.value = lostPluggedMic.value || wasWired
+      builtInConfirmed.value = false
+      micNotice.value = `${trip.label || 'Your mic'} was disconnected, so recording stopped. Plug it back in and tap Resume.`
+    }
+  } finally { micSwapping.value = false }
+}
+watch(() => recorder.micTrip.value, (trip) => { if (trip) onMicTrip(trip) })
 
 function togglePause() {
   if (paused.value) resumeTake()
@@ -2861,7 +2968,7 @@ async function recordOne(lineId) {
   // A take still playing is stopped first: the mic must never open on the speaker (F57).
   if (playingId.value) stopPlayback()
   try {
-    await recorder.start(selectedDeviceId.value || null, captureProfile.value)
+    await openMic()
   } catch (err) { micError.value = friendlyMicError(err); return }
   // A jump from the done screen is not a step along the path he walked, so it
   // starts its own: Back must never take him from here into a queue position he
@@ -3800,10 +3907,11 @@ watch([captureProfile, autoAdvance, showRecorded, maxSeed], rememberBoothSetting
 
 // WHICH MIC, once the browser will say. Labels only exist after permission, so
 // this runs again when the list refreshes rather than only once.
-watch([() => recorder.devices.value, selectedDeviceId], () => {
+watch([() => recorder.devices.value, selectedDeviceId, () => recorder.openedMic.value], () => {
   const list = recorder.devices.value || []
   if (!list.length) return
-  const chosen = (selectedDeviceId.value ? list.find(d => d.deviceId === selectedDeviceId.value) : null) || list[0]
+  const chosen = recorder.openedMic.value
+    || (selectedDeviceId.value ? list.find(d => d.deviceId === selectedDeviceId.value) : null) || list[0]
   const key = micKeyFor(chosen)
   micNow.value = key
   if (key === settingsMicKey) return
@@ -3922,10 +4030,12 @@ watch(sampleHeld, async (held) => {
     if (sampleChecks.value[id]) continue
     sampleChecks.value = { ...sampleChecks.value, [id]: { measuring: true } }
     const url = localTakeUrls.get(id) || storedUrlFor(id)
-    const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, withKey: withBoothKey })
+    const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, deviceClass: boothClass, withKey: withBoothKey })
     sampleChecks.value = { ...sampleChecks.value, [id]: r ? { measured: !!r.measured, hints: r.hints || [] } : { measured: false, hints: [] } }
   }
 })
+// Measured, not only heard (cs #21·AO): enough flagged takes and the series does not start.
+const sampleBlock = computed(() => sampleBlockReason(sampleChecks.value, sampleIds.value.length))
 function sampleCheckWords(id) {
   const c = sampleChecks.value[id]
   if (!c || c.measuring) return 'checking…'
@@ -3936,13 +4046,13 @@ function sampleCheckWords(id) {
 // the bulk. If the store is down the booth carries on anyway (never stranded); this tab remembers
 // the pass, so a reload here does not ask again (sample-gate.js approveSampleGate).
 async function approveSample() {
-  if (sampleApproving.value) return
+  if (sampleApproving.value || sampleBlock.value) return
   sampleApproving.value = true
   stopPlayback()
   // Reopen the mic while the review still holds reloads. If permission fails, leave the
   // review and its answer buttons available for retry, rather than losing the resume point.
   if (sampleResumeId) {
-    try { await recorder.start(selectedDeviceId.value || null, captureProfile.value) }
+    try { await openMic() }
     catch (err) { micError.value = friendlyMicError(err); sampleApproving.value = false; return }
   }
   const next = lines.value.findIndex(l => l.id === sampleResumeId)
@@ -3975,7 +4085,8 @@ function acknowledgeSample() {
 // A reload or a closed tab under the check is carrying on as well (job #574): pagehide is the
 // last event a closing page is sure to get, and the send is one the browser finishes without us.
 function onSamplePageHide() {
-  if (!sampleHeld.value) return
+  // A preview the numbers held back is never approved by walking away from it (cs #21·AO).
+  if (!sampleHeld.value || sampleBlock.value) return
   approveSampleGateOnUnload({ base: apiBase(), voiceId: props.voiceId, withKey: withBoothKey })
 }
 window.addEventListener('pagehide', onSamplePageHide)
@@ -3985,7 +4096,7 @@ window.addEventListener('pagehide', onSamplePageHide)
 watch(sampleHeld, (on) => { if (on) holdReload(sampleReloadKey, true) })
 onBeforeUnmount(() => {
   window.removeEventListener('pagehide', onSamplePageHide)
-  if (sampleHeld.value) acknowledgeSample()
+  if (sampleHeld.value && !sampleBlock.value) acknowledgeSample()
   else holdReload(sampleReloadKey, false)
 })
 // Redo: the same lines again, from the first. Each new take replaces its earlier one exactly as
@@ -4204,6 +4315,8 @@ kbd {
 }
 
 .mic-pick { margin: 1rem 0; }
+.mic-changed.mid { max-width: 46rem; margin: 0.4rem auto 0; }
+.mic-note { display: block; margin-top: 0.3rem; font-size: 0.8rem; opacity: 0.8; }
 .mic-changed { margin: 0.6rem 0 0; padding: 0.6rem 0.8rem; border-radius: 8px; border: 1px solid var(--color-amber, #f59e0b); color: inherit; font-size: 0.9rem; line-height: 1.4; }
 .mic-label { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-paper-dim, #c1c1bb); margin-bottom: 0.35rem; }
 .mic-select {

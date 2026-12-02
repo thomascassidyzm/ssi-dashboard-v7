@@ -1,0 +1,294 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0407L01",
+   "expect": {
+    "target_text": "dare un buon esempio"
+   },
+   "set": {
+    "target_text": "dare il buon esempio",
+    "components": [
+     {
+      "known": "to give",
+      "target": "dare"
+     },
+     {
+      "known": "a good example",
+      "target": "il buon esempio"
+     }
+    ],
+    "target1_audio_id": "af2e7d75-b52b-486c-9a82-48bddb822b80",
+    "target2_audio_id": "892becec-c9b3-441f-add8-8bf28287005e"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01C02",
+   "expect": {
+    "target_text": "un buon",
+    "known_text": "a good"
+   },
+   "set": {
+    "known_text": "a good example",
+    "target_text": "il buon esempio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01C02",
+   "slot": "known",
+   "audio_id": "b670c1ac-45fe-443d-9ae8-a4b4a09c1c0e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01C02",
+   "slot": "target1",
+   "audio_id": "54f6f70d-73e6-44d3-ba79-01cadd52ad77"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01C02",
+   "slot": "target2",
+   "audio_id": "3d6e5ae0-ee18-48f1-954c-d33d3cbd46c4"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0407L01C03",
+   "expect": {
+    "target_text": "esempio",
+    "known_text": "example"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01B01",
+   "expect": {
+    "target_text": "dare un buon esempio",
+    "known_text": "to set a good example"
+   },
+   "set": {
+    "target_text": "dare il buon esempio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01B01",
+   "slot": "target1",
+   "audio_id": "af2e7d75-b52b-486c-9a82-48bddb822b80"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01B01",
+   "slot": "target2",
+   "audio_id": "892becec-c9b3-441f-add8-8bf28287005e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01B02",
+   "expect": {
+    "target_text": "dovremmo dare un buon esempio",
+    "known_text": "we should give a good example"
+   },
+   "set": {
+    "target_text": "dovremmo dare il buon esempio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01B02",
+   "slot": "target1",
+   "audio_id": "f807a1dd-d6ab-4aa8-b008-2063227abe44"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01B02",
+   "slot": "target2",
+   "audio_id": "57ac7ae3-5f0d-4665-a393-cd36564eea83"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01B03",
+   "expect": {
+    "target_text": "voglio dare un buon esempio",
+    "known_text": "I want to give a good example"
+   },
+   "set": {
+    "target_text": "voglio dare il buon esempio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01B03",
+   "slot": "target1",
+   "audio_id": "f13953ac-30ed-4f79-888e-c5b1cf3fbd5d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01B03",
+   "slot": "target2",
+   "audio_id": "ffa6d147-45da-424b-834f-3dfada717449"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01U01",
+   "expect": {
+    "target_text": "dovremmo provare a dare un buon esempio",
+    "known_text": "we should try to set a good example"
+   },
+   "set": {
+    "target_text": "dovremmo provare a dare il buon esempio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U01",
+   "slot": "target1",
+   "audio_id": "a3b34d8c-8d60-4e3f-b1a9-f2055e69023a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U01",
+   "slot": "target2",
+   "audio_id": "926bbb24-da3f-4fe9-8c9f-90ec86bf2c04"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01U02",
+   "expect": {
+    "target_text": "ha chiesto di dare un buon esempio",
+    "known_text": "she asked to set a good example"
+   },
+   "set": {
+    "target_text": "ha chiesto di dare il buon esempio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U02",
+   "slot": "target1",
+   "audio_id": "d3a2472a-1dcf-4627-8e64-042d7288f26b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U02",
+   "slot": "target2",
+   "audio_id": "11820da1-77e8-4526-95cb-1918bd7ef442"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01U03",
+   "expect": {
+    "target_text": "voglio dare un buon esempio adesso",
+    "known_text": "I want to set a good example now"
+   },
+   "set": {
+    "target_text": "voglio dare il buon esempio adesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U03",
+   "slot": "target1",
+   "audio_id": "eddf2f99-6941-4ad5-a171-0898a3b8382a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U03",
+   "slot": "target2",
+   "audio_id": "15d27ac0-6f05-4799-bf89-38cad5ad3253"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01U04",
+   "expect": {
+    "target_text": "tutti gli altri volevano dare un buon esempio",
+    "known_text": "everybody else wanted to set a good example"
+   },
+   "set": {
+    "target_text": "tutti gli altri volevano dare il buon esempio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U04",
+   "slot": "target1",
+   "audio_id": "a79904cf-a438-4197-8c6b-9e79cda6e508"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U04",
+   "slot": "target2",
+   "audio_id": "6a8db655-1ef6-4f59-8379-099998b7a4a7"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L01U05",
+   "expect": {
+    "target_text": "sarebbe meglio dare un buon esempio",
+    "known_text": "it would be better to set a good example"
+   },
+   "set": {
+    "target_text": "sarebbe meglio dare il buon esempio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U05",
+   "slot": "target1",
+   "audio_id": "d7a2b7ac-c811-463f-875f-b95af4d9febd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L01U05",
+   "slot": "target2",
+   "audio_id": "c8a4bf85-d81c-4a99-b089-2f60d24eb760"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0407L02U01",
+   "expect": {
+    "target_text": "non dovremmo provare a dare un buon esempio?",
+    "known_text": "shouldn't we try to set a good example?"
+   },
+   "set": {
+    "target_text": "non dovremmo provare a dare il buon esempio?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L02U01",
+   "slot": "target1",
+   "audio_id": "2e33c08a-77ae-4f57-991b-debbcd6feca1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0407L02U01",
+   "slot": "target2",
+   "audio_id": "a4117d4c-0e89-41ce-aec6-e250c1ed1d96"
+  }
+ ],
+ "kai_go": "Kai 2 Dec ~12:35Z audit d/db923b9c Q7: seed 407 keeps dare il buon esempio, LEGO re-cut: Y",
+ "reason": "cs #926: Kai 2 Dec ~12:35Z audit d/db923b9c Q7: seed 407 keeps dare il buon esempio, LEGO re-cut: Y"
+}

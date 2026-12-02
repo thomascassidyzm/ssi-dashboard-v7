@@ -1,0 +1,265 @@
+{
+ "status": 503,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0167L01",
+   "set": {
+    "known_text": "you have to"
+   },
+   "expect": {
+    "known_text": "you need to",
+    "target_text": "devi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0167L01",
+   "slot": "known",
+   "audio_id": "e36ee77a-63ba-46ea-a7db-64c47cc204af"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01B01",
+   "set": {
+    "known_text": "you have to speak"
+   },
+   "expect": {
+    "known_text": "you need to speak",
+    "target_text": "devi parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01B01",
+   "slot": "known",
+   "audio_id": "3b4767b3-b5a0-4065-b48c-f7634e34430b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01B02",
+   "set": {
+    "known_text": "you have to do"
+   },
+   "expect": {
+    "known_text": "you need to do",
+    "target_text": "devi fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01B02",
+   "slot": "known",
+   "audio_id": "14944fc1-cf7c-4d9d-ace3-96a06a70c2b9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01B03",
+   "set": {
+    "known_text": "you have to practise"
+   },
+   "expect": {
+    "known_text": "you need to practise",
+    "target_text": "devi fare pratica"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01B03",
+   "slot": "known",
+   "audio_id": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0167L01",
+   "kind": "lego",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to",
+   "after": "you have to",
+   "italian": "devi",
+   "old_clip": "96cfb44f-76a0-44c0-929f-afb5e39dfd79",
+   "clip": "e36ee77a-63ba-46ea-a7db-64c47cc204af",
+   "source": "rendered",
+   "chars": 11,
+   "would": 11,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0167L01",
+   "kind": "intro",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "The Italian for: 'you need to', as in — 'if you need to work tomorrow, I can wait', is:",
+   "after": "The Italian for: 'you have to', as in — 'if you have to work tomorrow, I can wait', is:",
+   "italian": "devi",
+   "old_clip": "5608de16-19ed-460c-a680-a066bac2c7b8",
+   "clip": "4bce2816-01be-4c51-9844-3664c6a9a77c",
+   "source": "rendered",
+   "chars": 87,
+   "would": 87,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0167L01B01",
+   "kind": "build",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to speak",
+   "after": "you have to speak",
+   "italian": "devi parlare",
+   "old_clip": "e2930eef-5509-4e85-8904-482229b64f96",
+   "clip": "3b4767b3-b5a0-4065-b48c-f7634e34430b",
+   "source": "rendered",
+   "chars": 17,
+   "would": 17,
+   "rederived": false
+  },
+  {
+   "id": "S0167L01B02",
+   "kind": "build",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to do",
+   "after": "you have to do",
+   "italian": "devi fare",
+   "old_clip": "46ff9157-6f4b-4887-ad93-5c9cb403911d",
+   "clip": "14944fc1-cf7c-4d9d-ace3-96a06a70c2b9",
+   "source": "rendered",
+   "chars": 14,
+   "would": 14,
+   "rederived": false
+  },
+  {
+   "id": "S0167L01B03",
+   "kind": "build",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to practise",
+   "after": "you have to practise",
+   "italian": "devi fare pratica",
+   "old_clip": "8b5644d4-e004-4431-97a4-cf2ba2478892",
+   "clip": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  }
+ ],
+ "held": [
+  {
+   "id": "S0167L01U01",
+   "kind": "use",
+   "live_known": "what do you need to do?",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L01U02",
+   "kind": "use",
+   "live_known": "you need to speak Italian",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L01U03",
+   "kind": "use",
+   "live_known": "you need to practise more",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L01U04",
+   "kind": "use",
+   "live_known": "what do you need to do today?",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L01U05",
+   "kind": "use",
+   "live_known": "you need to speak with me",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L02U01",
+   "kind": "use",
+   "live_known": "what do you need to do tomorrow afternoon?",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L02U02",
+   "kind": "use",
+   "live_known": "you need to speak Italian tomorrow afternoon",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "seed167",
+   "kind": "seed",
+   "live_known": "what do you need to do tomorrow afternoon?",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0168L01U01",
+   "kind": "use",
+   "live_known": "and then I need to think about what to do",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0171L03B03",
+   "kind": "build",
+   "live_known": "I need to look for it",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0171L03U07",
+   "kind": "use",
+   "live_known": "we need to look for it together",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0173L01B03",
+   "kind": "build",
+   "live_known": "I need to manage on my own",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0175L02U01",
+   "kind": "use",
+   "live_known": "I need to do it on Sunday morning",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0179L02U02",
+   "kind": "use",
+   "live_known": "I need to do it on Sunday afternoon",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0180L01U02",
+   "kind": "use",
+   "live_known": "I need to read my book",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0180L02U01",
+   "kind": "use",
+   "live_known": "I need to stay for a while",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0181L03U07",
+   "kind": "use",
+   "live_known": "my friend said I need to go to the doctor",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  }
+ ],
+ "response": {
+  "ok": false,
+  "code": "POPTY_RESTARTING",
+  "retryAfterS": 120,
+  "error": "Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+ }
+}

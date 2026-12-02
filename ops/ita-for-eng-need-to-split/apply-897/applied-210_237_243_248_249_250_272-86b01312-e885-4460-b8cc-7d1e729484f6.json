@@ -1,0 +1,4310 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0210L02",
+   "set": {
+    "known_text": "we have to"
+   },
+   "expect": {
+    "known_text": "we need to",
+    "target_text": "dobbiamo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0210L02",
+   "slot": "known",
+   "audio_id": "8c2b6695-c434-46d8-8899-45df47489684"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L02B01",
+   "set": {
+    "known_text": "we have to"
+   },
+   "expect": {
+    "known_text": "we need to",
+    "target_text": "dobbiamo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L02B01",
+   "slot": "known",
+   "audio_id": "8c2b6695-c434-46d8-8899-45df47489684"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L02B02",
+   "set": {
+    "known_text": "have to"
+   },
+   "expect": {
+    "known_text": "need to",
+    "target_text": "dobbiamo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L02B02",
+   "slot": "known",
+   "audio_id": "c8d52389-a943-4e18-9a17-75b88549d75e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L02U01",
+   "set": {
+    "known_text": "we have to do it"
+   },
+   "expect": {
+    "known_text": "we need to do it",
+    "target_text": "dobbiamo farlo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L02U01",
+   "slot": "known",
+   "audio_id": "d3f757ec-fa62-437c-8f27-c63cb9050b21"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L02U02",
+   "set": {
+    "known_text": "we have to help"
+   },
+   "expect": {
+    "known_text": "we need to help",
+    "target_text": "dobbiamo aiutare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L02U02",
+   "slot": "known",
+   "audio_id": "7283d909-7a5e-43e3-b344-f8df23970bce"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L02U03",
+   "set": {
+    "known_text": "we have to understand why it's not working"
+   },
+   "expect": {
+    "known_text": "we need to understand why it's not working",
+    "target_text": "dobbiamo capire perché non funziona"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L02U03",
+   "slot": "known",
+   "audio_id": "e989b11d-04de-4518-8e8d-43309e844917"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L02U04",
+   "set": {
+    "known_text": "we have to learn Italian"
+   },
+   "expect": {
+    "known_text": "we need to learn Italian",
+    "target_text": "dobbiamo imparare l'italiano"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L02U04",
+   "slot": "known",
+   "audio_id": "edc90b33-660a-4114-ac87-dc7e6eee1572"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L02U07",
+   "set": {
+    "known_text": "we have to spend more time learning"
+   },
+   "expect": {
+    "known_text": "we need to spend more time learning",
+    "target_text": "dobbiamo passare più tempo imparando"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L02U07",
+   "slot": "known",
+   "audio_id": "3299be77-8f54-4f0c-99e7-8dfc86615158"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L03U01",
+   "set": {
+    "known_text": "we have to discuss this"
+   },
+   "expect": {
+    "known_text": "we need to discuss this",
+    "target_text": "dobbiamo discutere questo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L03U01",
+   "slot": "known",
+   "audio_id": "996c9fc5-da5e-4c79-94e5-e127d74bd139"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L03U04",
+   "set": {
+    "known_text": "we have to discuss the question"
+   },
+   "expect": {
+    "known_text": "we need to discuss the question",
+    "target_text": "dobbiamo discutere la domanda"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L03U04",
+   "slot": "known",
+   "audio_id": "f2dba3ca-ea2c-4b1f-b54e-ba0294db75ed"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0210L03U06",
+   "set": {
+    "known_text": "they think that we have to discuss the problem"
+   },
+   "expect": {
+    "known_text": "they think that we need to discuss the problem",
+    "target_text": "pensano che dobbiamo discutere il problema"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0210L03U06",
+   "slot": "known",
+   "audio_id": "6e9edd1f-746d-4c9f-946b-0559c004f344"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 210,
+   "set": {
+    "known_text": "they think that we have to discuss the problem"
+   },
+   "expect": {
+    "known_text": "they think that we need to discuss the problem",
+    "target_text": "pensano che dobbiamo discutere il problema"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 210,
+   "slot": "known",
+   "audio_id": "6e9edd1f-746d-4c9f-946b-0559c004f344"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0237L02B03",
+   "set": {
+    "known_text": "I have to finish before the weekend"
+   },
+   "expect": {
+    "known_text": "I need to finish before the weekend",
+    "target_text": "devo finire prima del fine settimana"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0237L02B03",
+   "slot": "known",
+   "audio_id": "b12f0041-55ed-485c-befa-116737f8538a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0237L02U06",
+   "set": {
+    "known_text": "I have to talk to you before the weekend"
+   },
+   "expect": {
+    "known_text": "I need to talk to you before the weekend",
+    "target_text": "devo parlare con te prima del fine settimana"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0237L02U06",
+   "slot": "known",
+   "audio_id": "630d36ff-637a-4d6b-8a10-727d0db6a65b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0243L02U06",
+   "set": {
+    "known_text": "I have to find the same thing to eat"
+   },
+   "expect": {
+    "known_text": "I need to find the same thing to eat",
+    "target_text": "devo trovare la stessa cosa da mangiare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0243L02U06",
+   "slot": "known",
+   "audio_id": "e5b74e7a-2bc0-4a53-a5b0-26ca3b188723"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0248L02U03",
+   "set": {
+    "known_text": "I have to get my money back"
+   },
+   "expect": {
+    "known_text": "I need to get my money back",
+    "target_text": "devo prendere indietro i miei soldi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0248L02U03",
+   "slot": "known",
+   "audio_id": "a295082a-3d59-441b-a672-14103e53df8c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0249L01U06",
+   "set": {
+    "known_text": "I have to talk to you before you go"
+   },
+   "expect": {
+    "known_text": "I need to talk to you before you go",
+    "target_text": "devo parlare con te prima che tu vada"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0249L01U06",
+   "slot": "known",
+   "audio_id": "84dd6499-f38d-4d8e-9d30-02fb81d6c41b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0249L01U08",
+   "set": {
+    "known_text": "I have to ask you something before you go"
+   },
+   "expect": {
+    "known_text": "I need to ask you something before you go",
+    "target_text": "devo chiederti qualcosa prima che tu vada"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0249L01U08",
+   "slot": "known",
+   "audio_id": "323fb8ab-cc44-4f84-96c0-6f2fc9eb7dc3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0250L02U01",
+   "set": {
+    "known_text": "I have to know before I answer"
+   },
+   "expect": {
+    "known_text": "I need to know before I answer",
+    "target_text": "devo sapere prima che io risponda"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0250L02U01",
+   "slot": "known",
+   "audio_id": "5b483754-fcd2-480a-8143-6bb4d9b3753b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0250L02U06",
+   "set": {
+    "known_text": "I have to understand this before I answer"
+   },
+   "expect": {
+    "known_text": "I need to understand this before I answer",
+    "target_text": "devo capire questo prima che io risponda"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0250L02U06",
+   "slot": "known",
+   "audio_id": "ab16ec79-ba7e-4c66-baab-fd4afcbce3f9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0272L01U06",
+   "set": {
+    "known_text": "sounds like we have to start soon"
+   },
+   "expect": {
+    "known_text": "sounds like we need to start soon",
+    "target_text": "sembra che dobbiamo cominciare presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0272L01U06",
+   "slot": "known",
+   "audio_id": "1637d05f-bbf2-4eb8-94ed-6e7f649ec7ce"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0210L02",
+   "kind": "lego",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "we need to",
+   "after": "we have to",
+   "italian": "dobbiamo",
+   "old_clip": "1629cfbe-2af8-44bc-b6be-37e48b5b59ef",
+   "clip": "8c2b6695-c434-46d8-8899-45df47489684",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0210L02",
+   "kind": "intro",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "The Italian for: 'we need to', as in — 'they think that we need to help', is:",
+   "after": "The Italian for: 'we have to', as in — 'they think that we have to help', is:",
+   "italian": "dobbiamo",
+   "old_clip": "0c7ca4ad-7e63-4cf1-91bd-778966eba51a",
+   "clip": "adbd9e02-e27c-4604-ad3b-7be90e6e5a9b",
+   "source": "rendered",
+   "chars": 77,
+   "would": 77,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0210L02B01",
+   "kind": "build",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "we need to",
+   "after": "we have to",
+   "italian": "dobbiamo",
+   "old_clip": "1629cfbe-2af8-44bc-b6be-37e48b5b59ef",
+   "clip": "8c2b6695-c434-46d8-8899-45df47489684",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0210L02B02",
+   "kind": "build",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "need to",
+   "after": "have to",
+   "italian": "dobbiamo",
+   "old_clip": "e75683a0-3ac7-4d7a-85e6-fa45673401d7",
+   "clip": "c8d52389-a943-4e18-9a17-75b88549d75e",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0210L02U01",
+   "kind": "use",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "we need to do it",
+   "after": "we have to do it",
+   "italian": "dobbiamo farlo",
+   "old_clip": "d0bc3ac8-f8ed-400d-b498-1fdce202a5f1",
+   "clip": "d3f757ec-fa62-437c-8f27-c63cb9050b21",
+   "source": "rendered",
+   "chars": 16,
+   "would": 16,
+   "rederived": false
+  },
+  {
+   "id": "S0210L02U02",
+   "kind": "use",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "we need to help",
+   "after": "we have to help",
+   "italian": "dobbiamo aiutare",
+   "old_clip": "652f766d-f425-4cb3-8bc6-c362ad5c812f",
+   "clip": "7283d909-7a5e-43e3-b344-f8df23970bce",
+   "source": "rendered",
+   "chars": 15,
+   "would": 15,
+   "rederived": false
+  },
+  {
+   "id": "S0210L02U03",
+   "kind": "use",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "we need to understand why it's not working",
+   "after": "we have to understand why it's not working",
+   "italian": "dobbiamo capire perché non funziona",
+   "old_clip": "7499a65f-cec7-455f-8b67-9e9e58f9e973",
+   "clip": "e989b11d-04de-4518-8e8d-43309e844917",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": true
+  },
+  {
+   "id": "S0210L02U04",
+   "kind": "use",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "we need to learn Italian",
+   "after": "we have to learn Italian",
+   "italian": "dobbiamo imparare l'italiano",
+   "old_clip": "2e94d643-7162-414a-a2d6-4b95af90b514",
+   "clip": "edc90b33-660a-4114-ac87-dc7e6eee1572",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0210L02U07",
+   "kind": "use",
+   "seed": 210,
+   "lego": "S0210L02",
+   "before": "we need to spend more time learning",
+   "after": "we have to spend more time learning",
+   "italian": "dobbiamo passare più tempo imparando",
+   "old_clip": "ac0d30a9-b37a-4122-bcf9-8d8457cc7d30",
+   "clip": "3299be77-8f54-4f0c-99e7-8dfc86615158",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0210L03U01",
+   "kind": "use",
+   "seed": 210,
+   "lego": "S0210L03",
+   "before": "we need to discuss this",
+   "after": "we have to discuss this",
+   "italian": "dobbiamo discutere questo",
+   "old_clip": "5e9bd290-5b00-4a32-88b6-57379ebd85d3",
+   "clip": "996c9fc5-da5e-4c79-94e5-e127d74bd139",
+   "source": "rendered",
+   "chars": 23,
+   "would": 23,
+   "rederived": false
+  },
+  {
+   "id": "S0210L03U04",
+   "kind": "use",
+   "seed": 210,
+   "lego": "S0210L03",
+   "before": "we need to discuss the question",
+   "after": "we have to discuss the question",
+   "italian": "dobbiamo discutere la domanda",
+   "old_clip": "7b6be174-bc01-4f90-8cdc-d3aa6285922b",
+   "clip": "f2dba3ca-ea2c-4b1f-b54e-ba0294db75ed",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0210L03U06",
+   "kind": "use",
+   "seed": 210,
+   "lego": "S0210L03",
+   "before": "they think that we need to discuss the problem",
+   "after": "they think that we have to discuss the problem",
+   "italian": "pensano che dobbiamo discutere il problema",
+   "old_clip": "c307be71-6783-42f3-b060-2d88adf54fac",
+   "clip": "6e9edd1f-746d-4c9f-946b-0559c004f344",
+   "source": "rendered",
+   "chars": 46,
+   "would": 46,
+   "rederived": false
+  },
+  {
+   "id": "seed210",
+   "kind": "seed",
+   "seed": 210,
+   "lego": "",
+   "before": "they think that we need to discuss the problem",
+   "after": "they think that we have to discuss the problem",
+   "italian": "pensano che dobbiamo discutere il problema",
+   "old_clip": "c307be71-6783-42f3-b060-2d88adf54fac",
+   "clip": "6e9edd1f-746d-4c9f-946b-0559c004f344",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0237L02B03",
+   "kind": "build",
+   "seed": 237,
+   "lego": "S0237L02",
+   "before": "I need to finish before the weekend",
+   "after": "I have to finish before the weekend",
+   "italian": "devo finire prima del fine settimana",
+   "old_clip": "1722dedb-31a7-4f4e-8e37-829572c6acf8",
+   "clip": "b12f0041-55ed-485c-befa-116737f8538a",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0237L02U06",
+   "kind": "use",
+   "seed": 237,
+   "lego": "S0237L02",
+   "before": "I need to talk to you before the weekend",
+   "after": "I have to talk to you before the weekend",
+   "italian": "devo parlare con te prima del fine settimana",
+   "old_clip": "fb7bc50f-2eb7-4075-a402-30fe5e730e89",
+   "clip": "630d36ff-637a-4d6b-8a10-727d0db6a65b",
+   "source": "rendered",
+   "chars": 40,
+   "would": 40,
+   "rederived": false
+  },
+  {
+   "id": "S0243L02U06",
+   "kind": "use",
+   "seed": 243,
+   "lego": "S0243L02",
+   "before": "I need to find the same thing to eat",
+   "after": "I have to find the same thing to eat",
+   "italian": "devo trovare la stessa cosa da mangiare",
+   "old_clip": "cbcfa63d-7129-4089-9c97-b66c6b5544b6",
+   "clip": "e5b74e7a-2bc0-4a53-a5b0-26ca3b188723",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false
+  },
+  {
+   "id": "S0248L02U03",
+   "kind": "use",
+   "seed": 248,
+   "lego": "S0248L02",
+   "before": "I need to get my money back",
+   "after": "I have to get my money back",
+   "italian": "devo prendere indietro i miei soldi",
+   "old_clip": "efba3e08-ebee-47ce-bd72-986189408e13",
+   "clip": "a295082a-3d59-441b-a672-14103e53df8c",
+   "source": "rendered",
+   "chars": 27,
+   "would": 27,
+   "rederived": false
+  },
+  {
+   "id": "S0249L01U06",
+   "kind": "use",
+   "seed": 249,
+   "lego": "S0249L01",
+   "before": "I need to talk to you before you go",
+   "after": "I have to talk to you before you go",
+   "italian": "devo parlare con te prima che tu vada",
+   "old_clip": "60214aa1-c40d-42a1-aee4-4f8e3f0b5385",
+   "clip": "84dd6499-f38d-4d8e-9d30-02fb81d6c41b",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0249L01U08",
+   "kind": "use",
+   "seed": 249,
+   "lego": "S0249L01",
+   "before": "I need to ask you something before you go",
+   "after": "I have to ask you something before you go",
+   "italian": "devo chiederti qualcosa prima che tu vada",
+   "old_clip": "26549d62-9f57-4fdb-9443-132f9d5bb77f",
+   "clip": "323fb8ab-cc44-4f84-96c0-6f2fc9eb7dc3",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false
+  },
+  {
+   "id": "S0250L02U01",
+   "kind": "use",
+   "seed": 250,
+   "lego": "S0250L02",
+   "before": "I need to know before I answer",
+   "after": "I have to know before I answer",
+   "italian": "devo sapere prima che io risponda",
+   "old_clip": "fc072629-188b-499e-9f16-e9d3852657dd",
+   "clip": "5b483754-fcd2-480a-8143-6bb4d9b3753b",
+   "source": "rendered",
+   "chars": 30,
+   "would": 30,
+   "rederived": false
+  },
+  {
+   "id": "S0250L02U06",
+   "kind": "use",
+   "seed": 250,
+   "lego": "S0250L02",
+   "before": "I need to understand this before I answer",
+   "after": "I have to understand this before I answer",
+   "italian": "devo capire questo prima che io risponda",
+   "old_clip": "be716355-9c17-4a35-b97c-2b2abd74e0fb",
+   "clip": "ab16ec79-ba7e-4c66-baab-fd4afcbce3f9",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false
+  },
+  {
+   "id": "S0272L01U06",
+   "kind": "use",
+   "seed": 272,
+   "lego": "S0272L01",
+   "before": "sounds like we need to start soon",
+   "after": "sounds like we have to start soon",
+   "italian": "sembra che dobbiamo cominciare presto",
+   "old_clip": "df38f4b0-c518-442d-9fbc-7ab9310e3100",
+   "clip": "1637d05f-bbf2-4eb8-94ed-6e7f649ec7ce",
+   "source": "rendered",
+   "chars": 33,
+   "would": 33,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "86b01312-e885-4460-b8cc-7d1e729484f6",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0210L02"
+    },
+    "before": {
+     "id": "fce26685-aca0-4d59-9a0f-ec3d5c01a5ba",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": "S0210L02",
+     "known_text": "we need to",
+     "target_text": "dobbiamo",
+     "known_audio_id": "1629cfbe-2af8-44bc-b6be-37e48b5b59ef",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": "adbd9e02-e27c-4604-ad3b-7be90e6e5a9b"
+    },
+    "after": {
+     "id": "fce26685-aca0-4d59-9a0f-ec3d5c01a5ba",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": "S0210L02",
+     "known_text": "we have to",
+     "target_text": "dobbiamo",
+     "known_audio_id": "8c2b6695-c434-46d8-8899-45df47489684",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0210L02"
+    },
+    "before": {
+     "id": "fce26685-aca0-4d59-9a0f-ec3d5c01a5ba",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": "S0210L02",
+     "known_audio_id": "8c2b6695-c434-46d8-8899-45df47489684",
+     "known_text": "we have to",
+     "target_text": "dobbiamo",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fce26685-aca0-4d59-9a0f-ec3d5c01a5ba",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": "S0210L02",
+     "known_audio_id": "8c2b6695-c434-46d8-8899-45df47489684",
+     "known_text": "we have to",
+     "target_text": "dobbiamo",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02B01",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to",
+     "target_text": "dobbiamo",
+     "known_audio_id": "1629cfbe-2af8-44bc-b6be-37e48b5b59ef",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02B01",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to",
+     "target_text": "dobbiamo",
+     "known_audio_id": "8c2b6695-c434-46d8-8899-45df47489684",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02B01",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8c2b6695-c434-46d8-8899-45df47489684",
+     "known_text": "we have to",
+     "target_text": "dobbiamo",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02B01",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8c2b6695-c434-46d8-8899-45df47489684",
+     "known_text": "we have to",
+     "target_text": "dobbiamo",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02B02",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "need to",
+     "target_text": "dobbiamo",
+     "known_audio_id": "e75683a0-3ac7-4d7a-85e6-fa45673401d7",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02B02",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "have to",
+     "target_text": "dobbiamo",
+     "known_audio_id": "c8d52389-a943-4e18-9a17-75b88549d75e",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02B02",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c8d52389-a943-4e18-9a17-75b88549d75e",
+     "known_text": "have to",
+     "target_text": "dobbiamo",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02B02",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c8d52389-a943-4e18-9a17-75b88549d75e",
+     "known_text": "have to",
+     "target_text": "dobbiamo",
+     "target1_audio_id": "0bbddc1e-3700-4248-b361-81aca5e27a97",
+     "target2_audio_id": "07b5a2c8-34a8-4de9-b358-4da3b977cb6e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U01",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to do it",
+     "target_text": "dobbiamo farlo",
+     "known_audio_id": "d0bc3ac8-f8ed-400d-b498-1fdce202a5f1",
+     "target1_audio_id": "537425d0-1c58-40ff-a7e2-6cb1fa6c04c7",
+     "target2_audio_id": "f6d636a5-7c62-49dd-82fa-fd90da5a7791",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U01",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to do it",
+     "target_text": "dobbiamo farlo",
+     "known_audio_id": "d3f757ec-fa62-437c-8f27-c63cb9050b21",
+     "target1_audio_id": "537425d0-1c58-40ff-a7e2-6cb1fa6c04c7",
+     "target2_audio_id": "f6d636a5-7c62-49dd-82fa-fd90da5a7791",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U01",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d3f757ec-fa62-437c-8f27-c63cb9050b21",
+     "known_text": "we have to do it",
+     "target_text": "dobbiamo farlo",
+     "target1_audio_id": "537425d0-1c58-40ff-a7e2-6cb1fa6c04c7",
+     "target2_audio_id": "f6d636a5-7c62-49dd-82fa-fd90da5a7791",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U01",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d3f757ec-fa62-437c-8f27-c63cb9050b21",
+     "known_text": "we have to do it",
+     "target_text": "dobbiamo farlo",
+     "target1_audio_id": "537425d0-1c58-40ff-a7e2-6cb1fa6c04c7",
+     "target2_audio_id": "f6d636a5-7c62-49dd-82fa-fd90da5a7791",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U02",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to help",
+     "target_text": "dobbiamo aiutare",
+     "known_audio_id": "652f766d-f425-4cb3-8bc6-c362ad5c812f",
+     "target1_audio_id": "8aa2db04-7f93-4d7c-8161-28cbe10c82d1",
+     "target2_audio_id": "9a7561b7-f9a0-4562-9e4a-0e8601cf839d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U02",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to help",
+     "target_text": "dobbiamo aiutare",
+     "known_audio_id": "7283d909-7a5e-43e3-b344-f8df23970bce",
+     "target1_audio_id": "8aa2db04-7f93-4d7c-8161-28cbe10c82d1",
+     "target2_audio_id": "9a7561b7-f9a0-4562-9e4a-0e8601cf839d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U02",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7283d909-7a5e-43e3-b344-f8df23970bce",
+     "known_text": "we have to help",
+     "target_text": "dobbiamo aiutare",
+     "target1_audio_id": "8aa2db04-7f93-4d7c-8161-28cbe10c82d1",
+     "target2_audio_id": "9a7561b7-f9a0-4562-9e4a-0e8601cf839d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U02",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7283d909-7a5e-43e3-b344-f8df23970bce",
+     "known_text": "we have to help",
+     "target_text": "dobbiamo aiutare",
+     "target1_audio_id": "8aa2db04-7f93-4d7c-8161-28cbe10c82d1",
+     "target2_audio_id": "9a7561b7-f9a0-4562-9e4a-0e8601cf839d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U03",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to understand why it's not working",
+     "target_text": "dobbiamo capire perché non funziona",
+     "known_audio_id": "7499a65f-cec7-455f-8b67-9e9e58f9e973",
+     "target1_audio_id": "b69eb184-d7c4-424a-9a9b-5794b1fb6a94",
+     "target2_audio_id": "854471af-5829-4d63-b983-8ee45bd3a663",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U03",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to understand why it's not working",
+     "target_text": "dobbiamo capire perché non funziona",
+     "known_audio_id": "e989b11d-04de-4518-8e8d-43309e844917",
+     "target1_audio_id": "b69eb184-d7c4-424a-9a9b-5794b1fb6a94",
+     "target2_audio_id": "854471af-5829-4d63-b983-8ee45bd3a663",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U03",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "e989b11d-04de-4518-8e8d-43309e844917",
+     "known_text": "we have to understand why it's not working",
+     "target_text": "dobbiamo capire perché non funziona",
+     "target1_audio_id": "b69eb184-d7c4-424a-9a9b-5794b1fb6a94",
+     "target2_audio_id": "854471af-5829-4d63-b983-8ee45bd3a663",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U03",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "e989b11d-04de-4518-8e8d-43309e844917",
+     "known_text": "we have to understand why it's not working",
+     "target_text": "dobbiamo capire perché non funziona",
+     "target1_audio_id": "b69eb184-d7c4-424a-9a9b-5794b1fb6a94",
+     "target2_audio_id": "854471af-5829-4d63-b983-8ee45bd3a663",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U04",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to learn Italian",
+     "target_text": "dobbiamo imparare l'italiano",
+     "known_audio_id": "2e94d643-7162-414a-a2d6-4b95af90b514",
+     "target1_audio_id": "d157a85b-8d61-4e6f-8a95-b6ae97c3b32b",
+     "target2_audio_id": "1d9eb703-4deb-4921-b638-dd132a96b98f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U04",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to learn Italian",
+     "target_text": "dobbiamo imparare l'italiano",
+     "known_audio_id": "edc90b33-660a-4114-ac87-dc7e6eee1572",
+     "target1_audio_id": "d157a85b-8d61-4e6f-8a95-b6ae97c3b32b",
+     "target2_audio_id": "1d9eb703-4deb-4921-b638-dd132a96b98f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U04",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "edc90b33-660a-4114-ac87-dc7e6eee1572",
+     "known_text": "we have to learn Italian",
+     "target_text": "dobbiamo imparare l'italiano",
+     "target1_audio_id": "d157a85b-8d61-4e6f-8a95-b6ae97c3b32b",
+     "target2_audio_id": "1d9eb703-4deb-4921-b638-dd132a96b98f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U04",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "edc90b33-660a-4114-ac87-dc7e6eee1572",
+     "known_text": "we have to learn Italian",
+     "target_text": "dobbiamo imparare l'italiano",
+     "target1_audio_id": "d157a85b-8d61-4e6f-8a95-b6ae97c3b32b",
+     "target2_audio_id": "1d9eb703-4deb-4921-b638-dd132a96b98f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U07",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to spend more time learning",
+     "target_text": "dobbiamo passare più tempo imparando",
+     "known_audio_id": "ac0d30a9-b37a-4122-bcf9-8d8457cc7d30",
+     "target1_audio_id": "6abf966a-6875-49df-987b-4d5f5dc5962f",
+     "target2_audio_id": "e8c99312-e2d8-49bb-b5a2-6ad10415f6db",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U07",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to spend more time learning",
+     "target_text": "dobbiamo passare più tempo imparando",
+     "known_audio_id": "3299be77-8f54-4f0c-99e7-8dfc86615158",
+     "target1_audio_id": "6abf966a-6875-49df-987b-4d5f5dc5962f",
+     "target2_audio_id": "e8c99312-e2d8-49bb-b5a2-6ad10415f6db",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L02U07",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3299be77-8f54-4f0c-99e7-8dfc86615158",
+     "known_text": "we have to spend more time learning",
+     "target_text": "dobbiamo passare più tempo imparando",
+     "target1_audio_id": "6abf966a-6875-49df-987b-4d5f5dc5962f",
+     "target2_audio_id": "e8c99312-e2d8-49bb-b5a2-6ad10415f6db",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L02U07",
+     "seed_number": 210,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3299be77-8f54-4f0c-99e7-8dfc86615158",
+     "known_text": "we have to spend more time learning",
+     "target_text": "dobbiamo passare più tempo imparando",
+     "target1_audio_id": "6abf966a-6875-49df-987b-4d5f5dc5962f",
+     "target2_audio_id": "e8c99312-e2d8-49bb-b5a2-6ad10415f6db",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L03U01",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we need to discuss this",
+     "target_text": "dobbiamo discutere questo",
+     "known_audio_id": "5e9bd290-5b00-4a32-88b6-57379ebd85d3",
+     "target1_audio_id": "3e96836d-49da-4c8c-ae46-c9ff5f39a45d",
+     "target2_audio_id": "004cdd8b-6801-4e63-b726-400f0809a091",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L03U01",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we have to discuss this",
+     "target_text": "dobbiamo discutere questo",
+     "known_audio_id": "996c9fc5-da5e-4c79-94e5-e127d74bd139",
+     "target1_audio_id": "3e96836d-49da-4c8c-ae46-c9ff5f39a45d",
+     "target2_audio_id": "004cdd8b-6801-4e63-b726-400f0809a091",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L03U01",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "996c9fc5-da5e-4c79-94e5-e127d74bd139",
+     "known_text": "we have to discuss this",
+     "target_text": "dobbiamo discutere questo",
+     "target1_audio_id": "3e96836d-49da-4c8c-ae46-c9ff5f39a45d",
+     "target2_audio_id": "004cdd8b-6801-4e63-b726-400f0809a091",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L03U01",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "996c9fc5-da5e-4c79-94e5-e127d74bd139",
+     "known_text": "we have to discuss this",
+     "target_text": "dobbiamo discutere questo",
+     "target1_audio_id": "3e96836d-49da-4c8c-ae46-c9ff5f39a45d",
+     "target2_audio_id": "004cdd8b-6801-4e63-b726-400f0809a091",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L03U04",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we need to discuss the question",
+     "target_text": "dobbiamo discutere la domanda",
+     "known_audio_id": "7b6be174-bc01-4f90-8cdc-d3aa6285922b",
+     "target1_audio_id": "e8024787-d20b-423d-b3bb-39037996d8c6",
+     "target2_audio_id": "4b91a4aa-7689-4609-85f3-0c7912093097",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L03U04",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we have to discuss the question",
+     "target_text": "dobbiamo discutere la domanda",
+     "known_audio_id": "f2dba3ca-ea2c-4b1f-b54e-ba0294db75ed",
+     "target1_audio_id": "e8024787-d20b-423d-b3bb-39037996d8c6",
+     "target2_audio_id": "4b91a4aa-7689-4609-85f3-0c7912093097",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L03U04",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "f2dba3ca-ea2c-4b1f-b54e-ba0294db75ed",
+     "known_text": "we have to discuss the question",
+     "target_text": "dobbiamo discutere la domanda",
+     "target1_audio_id": "e8024787-d20b-423d-b3bb-39037996d8c6",
+     "target2_audio_id": "4b91a4aa-7689-4609-85f3-0c7912093097",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L03U04",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "f2dba3ca-ea2c-4b1f-b54e-ba0294db75ed",
+     "known_text": "we have to discuss the question",
+     "target_text": "dobbiamo discutere la domanda",
+     "target1_audio_id": "e8024787-d20b-423d-b3bb-39037996d8c6",
+     "target2_audio_id": "4b91a4aa-7689-4609-85f3-0c7912093097",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L03U06",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "they think that we need to discuss the problem",
+     "target_text": "pensano che dobbiamo discutere il problema",
+     "known_audio_id": "c307be71-6783-42f3-b060-2d88adf54fac",
+     "target1_audio_id": "3b1c6895-5ed0-4b98-95be-e70090a369c8",
+     "target2_audio_id": "ab98970d-ad8e-490a-a32b-8c7d96d2a864",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L03U06",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "they think that we have to discuss the problem",
+     "target_text": "pensano che dobbiamo discutere il problema",
+     "known_audio_id": "6e9edd1f-746d-4c9f-946b-0559c004f344",
+     "target1_audio_id": "3b1c6895-5ed0-4b98-95be-e70090a369c8",
+     "target2_audio_id": "ab98970d-ad8e-490a-a32b-8c7d96d2a864",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0210L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0210L03U06",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "6e9edd1f-746d-4c9f-946b-0559c004f344",
+     "known_text": "they think that we have to discuss the problem",
+     "target_text": "pensano che dobbiamo discutere il problema",
+     "target1_audio_id": "3b1c6895-5ed0-4b98-95be-e70090a369c8",
+     "target2_audio_id": "ab98970d-ad8e-490a-a32b-8c7d96d2a864",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0210L03U06",
+     "seed_number": 210,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "6e9edd1f-746d-4c9f-946b-0559c004f344",
+     "known_text": "they think that we have to discuss the problem",
+     "target_text": "pensano che dobbiamo discutere il problema",
+     "target1_audio_id": "3b1c6895-5ed0-4b98-95be-e70090a369c8",
+     "target2_audio_id": "ab98970d-ad8e-490a-a32b-8c7d96d2a864",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 210
+    },
+    "before": {
+     "id": "70bee1df-054b-400b-939f-7217435ba748",
+     "seed_number": 210,
+     "known_text": "they think that we need to discuss the problem",
+     "target_text": "pensano che dobbiamo discutere il problema",
+     "known_audio_id": "c307be71-6783-42f3-b060-2d88adf54fac",
+     "target1_audio_id": "3b1c6895-5ed0-4b98-95be-e70090a369c8",
+     "target2_audio_id": "ab98970d-ad8e-490a-a32b-8c7d96d2a864"
+    },
+    "after": {
+     "id": "70bee1df-054b-400b-939f-7217435ba748",
+     "seed_number": 210,
+     "known_text": "they think that we have to discuss the problem",
+     "target_text": "pensano che dobbiamo discutere il problema",
+     "known_audio_id": "6e9edd1f-746d-4c9f-946b-0559c004f344",
+     "target1_audio_id": "3b1c6895-5ed0-4b98-95be-e70090a369c8",
+     "target2_audio_id": "ab98970d-ad8e-490a-a32b-8c7d96d2a864"
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 210
+    },
+    "before": {
+     "id": "70bee1df-054b-400b-939f-7217435ba748",
+     "seed_number": 210,
+     "known_audio_id": "6e9edd1f-746d-4c9f-946b-0559c004f344",
+     "known_text": "they think that we have to discuss the problem",
+     "target_text": "pensano che dobbiamo discutere il problema",
+     "target1_audio_id": "3b1c6895-5ed0-4b98-95be-e70090a369c8",
+     "target2_audio_id": "ab98970d-ad8e-490a-a32b-8c7d96d2a864"
+    },
+    "after": {
+     "id": "70bee1df-054b-400b-939f-7217435ba748",
+     "seed_number": 210,
+     "known_audio_id": "6e9edd1f-746d-4c9f-946b-0559c004f344",
+     "known_text": "they think that we have to discuss the problem",
+     "target_text": "pensano che dobbiamo discutere il problema",
+     "target1_audio_id": "3b1c6895-5ed0-4b98-95be-e70090a369c8",
+     "target2_audio_id": "ab98970d-ad8e-490a-a32b-8c7d96d2a864"
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0237L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0237L02B03",
+     "seed_number": 237,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to finish before the weekend",
+     "target_text": "devo finire prima del fine settimana",
+     "known_audio_id": "1722dedb-31a7-4f4e-8e37-829572c6acf8",
+     "target1_audio_id": "aee49012-c79b-4e47-ac3d-b12d55bc5a26",
+     "target2_audio_id": "40794c63-fbb5-4fc6-98b3-c8a99079d53c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0237L02B03",
+     "seed_number": 237,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to finish before the weekend",
+     "target_text": "devo finire prima del fine settimana",
+     "known_audio_id": "b12f0041-55ed-485c-befa-116737f8538a",
+     "target1_audio_id": "aee49012-c79b-4e47-ac3d-b12d55bc5a26",
+     "target2_audio_id": "40794c63-fbb5-4fc6-98b3-c8a99079d53c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0237L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0237L02B03",
+     "seed_number": 237,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b12f0041-55ed-485c-befa-116737f8538a",
+     "known_text": "I have to finish before the weekend",
+     "target_text": "devo finire prima del fine settimana",
+     "target1_audio_id": "aee49012-c79b-4e47-ac3d-b12d55bc5a26",
+     "target2_audio_id": "40794c63-fbb5-4fc6-98b3-c8a99079d53c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0237L02B03",
+     "seed_number": 237,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b12f0041-55ed-485c-befa-116737f8538a",
+     "known_text": "I have to finish before the weekend",
+     "target_text": "devo finire prima del fine settimana",
+     "target1_audio_id": "aee49012-c79b-4e47-ac3d-b12d55bc5a26",
+     "target2_audio_id": "40794c63-fbb5-4fc6-98b3-c8a99079d53c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0237L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0237L02U06",
+     "seed_number": 237,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to talk to you before the weekend",
+     "target_text": "devo parlare con te prima del fine settimana",
+     "known_audio_id": "fb7bc50f-2eb7-4075-a402-30fe5e730e89",
+     "target1_audio_id": "7ccbd9c8-62c5-490a-8a67-fe49ab9f3404",
+     "target2_audio_id": "0c536ad1-a30a-42be-96bc-1a15db700f6b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0237L02U06",
+     "seed_number": 237,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to talk to you before the weekend",
+     "target_text": "devo parlare con te prima del fine settimana",
+     "known_audio_id": "630d36ff-637a-4d6b-8a10-727d0db6a65b",
+     "target1_audio_id": "7ccbd9c8-62c5-490a-8a67-fe49ab9f3404",
+     "target2_audio_id": "0c536ad1-a30a-42be-96bc-1a15db700f6b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0237L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0237L02U06",
+     "seed_number": 237,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "630d36ff-637a-4d6b-8a10-727d0db6a65b",
+     "known_text": "I have to talk to you before the weekend",
+     "target_text": "devo parlare con te prima del fine settimana",
+     "target1_audio_id": "7ccbd9c8-62c5-490a-8a67-fe49ab9f3404",
+     "target2_audio_id": "0c536ad1-a30a-42be-96bc-1a15db700f6b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0237L02U06",
+     "seed_number": 237,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "630d36ff-637a-4d6b-8a10-727d0db6a65b",
+     "known_text": "I have to talk to you before the weekend",
+     "target_text": "devo parlare con te prima del fine settimana",
+     "target1_audio_id": "7ccbd9c8-62c5-490a-8a67-fe49ab9f3404",
+     "target2_audio_id": "0c536ad1-a30a-42be-96bc-1a15db700f6b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0243L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0243L02U06",
+     "seed_number": 243,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to find the same thing to eat",
+     "target_text": "devo trovare la stessa cosa da mangiare",
+     "known_audio_id": "cbcfa63d-7129-4089-9c97-b66c6b5544b6",
+     "target1_audio_id": "fd25fb0d-3ae3-4330-81c3-a7110765b32b",
+     "target2_audio_id": "40b37434-8cbb-4c63-ad9a-93d792b08117",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0243L02U06",
+     "seed_number": 243,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to find the same thing to eat",
+     "target_text": "devo trovare la stessa cosa da mangiare",
+     "known_audio_id": "e5b74e7a-2bc0-4a53-a5b0-26ca3b188723",
+     "target1_audio_id": "fd25fb0d-3ae3-4330-81c3-a7110765b32b",
+     "target2_audio_id": "40b37434-8cbb-4c63-ad9a-93d792b08117",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0243L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0243L02U06",
+     "seed_number": 243,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "e5b74e7a-2bc0-4a53-a5b0-26ca3b188723",
+     "known_text": "I have to find the same thing to eat",
+     "target_text": "devo trovare la stessa cosa da mangiare",
+     "target1_audio_id": "fd25fb0d-3ae3-4330-81c3-a7110765b32b",
+     "target2_audio_id": "40b37434-8cbb-4c63-ad9a-93d792b08117",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0243L02U06",
+     "seed_number": 243,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "e5b74e7a-2bc0-4a53-a5b0-26ca3b188723",
+     "known_text": "I have to find the same thing to eat",
+     "target_text": "devo trovare la stessa cosa da mangiare",
+     "target1_audio_id": "fd25fb0d-3ae3-4330-81c3-a7110765b32b",
+     "target2_audio_id": "40b37434-8cbb-4c63-ad9a-93d792b08117",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0248L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0248L02U03",
+     "seed_number": 248,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to get my money back",
+     "target_text": "devo prendere indietro i miei soldi",
+     "known_audio_id": "efba3e08-ebee-47ce-bd72-986189408e13",
+     "target1_audio_id": "9c317bc3-632b-493a-a4d2-ab5cadddfeea",
+     "target2_audio_id": "31d59a04-e46b-425e-b4ac-4cbc31aae387",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0248L02U03",
+     "seed_number": 248,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to get my money back",
+     "target_text": "devo prendere indietro i miei soldi",
+     "known_audio_id": "a295082a-3d59-441b-a672-14103e53df8c",
+     "target1_audio_id": "9c317bc3-632b-493a-a4d2-ab5cadddfeea",
+     "target2_audio_id": "31d59a04-e46b-425e-b4ac-4cbc31aae387",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0248L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0248L02U03",
+     "seed_number": 248,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "a295082a-3d59-441b-a672-14103e53df8c",
+     "known_text": "I have to get my money back",
+     "target_text": "devo prendere indietro i miei soldi",
+     "target1_audio_id": "9c317bc3-632b-493a-a4d2-ab5cadddfeea",
+     "target2_audio_id": "31d59a04-e46b-425e-b4ac-4cbc31aae387",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0248L02U03",
+     "seed_number": 248,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "a295082a-3d59-441b-a672-14103e53df8c",
+     "known_text": "I have to get my money back",
+     "target_text": "devo prendere indietro i miei soldi",
+     "target1_audio_id": "9c317bc3-632b-493a-a4d2-ab5cadddfeea",
+     "target2_audio_id": "31d59a04-e46b-425e-b4ac-4cbc31aae387",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0249L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0249L01U06",
+     "seed_number": 249,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to talk to you before you go",
+     "target_text": "devo parlare con te prima che tu vada",
+     "known_audio_id": "60214aa1-c40d-42a1-aee4-4f8e3f0b5385",
+     "target1_audio_id": "f27ea7c3-f0c3-43ee-a48b-25266eaaff44",
+     "target2_audio_id": "97f1a8fe-eb63-43b3-a13d-03625a9f1c8a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0249L01U06",
+     "seed_number": 249,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to talk to you before you go",
+     "target_text": "devo parlare con te prima che tu vada",
+     "known_audio_id": "84dd6499-f38d-4d8e-9d30-02fb81d6c41b",
+     "target1_audio_id": "f27ea7c3-f0c3-43ee-a48b-25266eaaff44",
+     "target2_audio_id": "97f1a8fe-eb63-43b3-a13d-03625a9f1c8a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0249L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0249L01U06",
+     "seed_number": 249,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "84dd6499-f38d-4d8e-9d30-02fb81d6c41b",
+     "known_text": "I have to talk to you before you go",
+     "target_text": "devo parlare con te prima che tu vada",
+     "target1_audio_id": "f27ea7c3-f0c3-43ee-a48b-25266eaaff44",
+     "target2_audio_id": "97f1a8fe-eb63-43b3-a13d-03625a9f1c8a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0249L01U06",
+     "seed_number": 249,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "84dd6499-f38d-4d8e-9d30-02fb81d6c41b",
+     "known_text": "I have to talk to you before you go",
+     "target_text": "devo parlare con te prima che tu vada",
+     "target1_audio_id": "f27ea7c3-f0c3-43ee-a48b-25266eaaff44",
+     "target2_audio_id": "97f1a8fe-eb63-43b3-a13d-03625a9f1c8a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0249L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0249L01U08",
+     "seed_number": 249,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to ask you something before you go",
+     "target_text": "devo chiederti qualcosa prima che tu vada",
+     "known_audio_id": "26549d62-9f57-4fdb-9443-132f9d5bb77f",
+     "target1_audio_id": "a9659274-5474-4b7b-a983-f6a83dec19c2",
+     "target2_audio_id": "fa8e3c32-7951-4660-9655-6c6e06d35cff",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0249L01U08",
+     "seed_number": 249,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to ask you something before you go",
+     "target_text": "devo chiederti qualcosa prima che tu vada",
+     "known_audio_id": "323fb8ab-cc44-4f84-96c0-6f2fc9eb7dc3",
+     "target1_audio_id": "a9659274-5474-4b7b-a983-f6a83dec19c2",
+     "target2_audio_id": "fa8e3c32-7951-4660-9655-6c6e06d35cff",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0249L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0249L01U08",
+     "seed_number": 249,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "323fb8ab-cc44-4f84-96c0-6f2fc9eb7dc3",
+     "known_text": "I have to ask you something before you go",
+     "target_text": "devo chiederti qualcosa prima che tu vada",
+     "target1_audio_id": "a9659274-5474-4b7b-a983-f6a83dec19c2",
+     "target2_audio_id": "fa8e3c32-7951-4660-9655-6c6e06d35cff",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0249L01U08",
+     "seed_number": 249,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "323fb8ab-cc44-4f84-96c0-6f2fc9eb7dc3",
+     "known_text": "I have to ask you something before you go",
+     "target_text": "devo chiederti qualcosa prima che tu vada",
+     "target1_audio_id": "a9659274-5474-4b7b-a983-f6a83dec19c2",
+     "target2_audio_id": "fa8e3c32-7951-4660-9655-6c6e06d35cff",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 36,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0250L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0250L02U01",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to know before I answer",
+     "target_text": "devo sapere prima che io risponda",
+     "known_audio_id": "fc072629-188b-499e-9f16-e9d3852657dd",
+     "target1_audio_id": "bad6521f-3aca-4b3d-98c0-46699aa6f2a6",
+     "target2_audio_id": "2856e3e1-5085-4fcc-81dd-30b652a5c900",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0250L02U01",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to know before I answer",
+     "target_text": "devo sapere prima che io risponda",
+     "known_audio_id": "5b483754-fcd2-480a-8143-6bb4d9b3753b",
+     "target1_audio_id": "bad6521f-3aca-4b3d-98c0-46699aa6f2a6",
+     "target2_audio_id": "2856e3e1-5085-4fcc-81dd-30b652a5c900",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0250L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0250L02U01",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5b483754-fcd2-480a-8143-6bb4d9b3753b",
+     "known_text": "I have to know before I answer",
+     "target_text": "devo sapere prima che io risponda",
+     "target1_audio_id": "bad6521f-3aca-4b3d-98c0-46699aa6f2a6",
+     "target2_audio_id": "2856e3e1-5085-4fcc-81dd-30b652a5c900",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0250L02U01",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5b483754-fcd2-480a-8143-6bb4d9b3753b",
+     "known_text": "I have to know before I answer",
+     "target_text": "devo sapere prima che io risponda",
+     "target1_audio_id": "bad6521f-3aca-4b3d-98c0-46699aa6f2a6",
+     "target2_audio_id": "2856e3e1-5085-4fcc-81dd-30b652a5c900",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 38,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0250L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0250L02U06",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to understand this before I answer",
+     "target_text": "devo capire questo prima che io risponda",
+     "known_audio_id": "be716355-9c17-4a35-b97c-2b2abd74e0fb",
+     "target1_audio_id": "78ec528c-c291-4a85-ac00-7d95c09f1d7e",
+     "target2_audio_id": "a9ccfdcc-fc18-4961-a428-b0759aa6cd5f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0250L02U06",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to understand this before I answer",
+     "target_text": "devo capire questo prima che io risponda",
+     "known_audio_id": "ab16ec79-ba7e-4c66-baab-fd4afcbce3f9",
+     "target1_audio_id": "78ec528c-c291-4a85-ac00-7d95c09f1d7e",
+     "target2_audio_id": "a9ccfdcc-fc18-4961-a428-b0759aa6cd5f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0250L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0250L02U06",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "ab16ec79-ba7e-4c66-baab-fd4afcbce3f9",
+     "known_text": "I have to understand this before I answer",
+     "target_text": "devo capire questo prima che io risponda",
+     "target1_audio_id": "78ec528c-c291-4a85-ac00-7d95c09f1d7e",
+     "target2_audio_id": "a9ccfdcc-fc18-4961-a428-b0759aa6cd5f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0250L02U06",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "ab16ec79-ba7e-4c66-baab-fd4afcbce3f9",
+     "known_text": "I have to understand this before I answer",
+     "target_text": "devo capire questo prima che io risponda",
+     "target1_audio_id": "78ec528c-c291-4a85-ac00-7d95c09f1d7e",
+     "target2_audio_id": "a9ccfdcc-fc18-4961-a428-b0759aa6cd5f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 40,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0272L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0272L01U06",
+     "seed_number": 272,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "sounds like we need to start soon",
+     "target_text": "sembra che dobbiamo cominciare presto",
+     "known_audio_id": "df38f4b0-c518-442d-9fbc-7ab9310e3100",
+     "target1_audio_id": "a31799c4-bae2-478f-9fae-a5b214770f93",
+     "target2_audio_id": "ef05a1df-cc7a-47d2-9423-4c11a85135c6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0272L01U06",
+     "seed_number": 272,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "sounds like we have to start soon",
+     "target_text": "sembra che dobbiamo cominciare presto",
+     "known_audio_id": "1637d05f-bbf2-4eb8-94ed-6e7f649ec7ce",
+     "target1_audio_id": "a31799c4-bae2-478f-9fae-a5b214770f93",
+     "target2_audio_id": "ef05a1df-cc7a-47d2-9423-4c11a85135c6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0272L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0272L01U06",
+     "seed_number": 272,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1637d05f-bbf2-4eb8-94ed-6e7f649ec7ce",
+     "known_text": "sounds like we have to start soon",
+     "target_text": "sembra che dobbiamo cominciare presto",
+     "target1_audio_id": "a31799c4-bae2-478f-9fae-a5b214770f93",
+     "target2_audio_id": "ef05a1df-cc7a-47d2-9423-4c11a85135c6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0272L01U06",
+     "seed_number": 272,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1637d05f-bbf2-4eb8-94ed-6e7f649ec7ce",
+     "known_text": "sounds like we have to start soon",
+     "target_text": "sembra che dobbiamo cominciare presto",
+     "target1_audio_id": "a31799c4-bae2-478f-9fae-a5b214770f93",
+     "target2_audio_id": "ef05a1df-cc7a-47d2-9423-4c11a85135c6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0210L02"
+     ]
+    },
+    "considered": 26,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0446L01U04",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to break",
+        "legoId": "S0446L01",
+        "target": " rompere",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "this",
+        "legoId": "S0126L01",
+        "target": " questo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0446L01",
+        "target": " rompere",
+        "known": "to break",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0126L01",
+        "target": " questo",
+        "known": "this",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0450L01U04",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to catch",
+        "legoId": "S0450L01",
+        "target": " prendere",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "this",
+        "legoId": "S0126L01",
+        "target": " questo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0450L01",
+        "target": " prendere",
+        "known": "to catch",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0126L01",
+        "target": " questo",
+        "known": "this",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0443L02U04",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to do it",
+        "legoId": "S0092L02",
+        "target": " farlo",
+        "isGhost": false
+       },
+       {
+        "known": "the same way",
+        "legoId": "S0443L02",
+        "target": " allo stesso modo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0092L02",
+        "target": " farlo",
+        "known": "to do it",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0443L02",
+        "target": " allo stesso modo",
+        "known": "the same way",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L02U01",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to do it",
+        "legoId": "S0092L02",
+        "target": " farlo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0092L02",
+        "target": " farlo",
+        "known": "to do it",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0275L01U08",
+      "before": [
+       {
+        "known": "I think that",
+        "legoId": "S0072L01",
+        "target": "penso che",
+        "isGhost": false
+       },
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": " dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " lavorare",
+        "isGhost": true
+       },
+       {
+        "known": "longer",
+        "legoId": "S0275L01",
+        "target": " più a lungo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " su",
+        "isGhost": true
+       },
+       {
+        "known": "this",
+        "legoId": "S0126L01",
+        "target": " questo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0072L01",
+        "target": "penso che",
+        "known": "I think that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0210L02",
+        "target": " dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " lavorare",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0275L01",
+        "target": " più a lungo",
+        "known": "longer",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": " su",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0126L01",
+        "target": " questo",
+        "known": "this",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0395L03U01",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to turn left",
+        "legoId": "S0395L02",
+        "target": " girare a sinistra",
+        "isGhost": false
+       },
+       {
+        "known": "at the next corner",
+        "legoId": "S0395L03",
+        "target": " al prossimo angolo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0395L02",
+        "target": " girare a sinistra",
+        "known": "to turn left",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0395L03",
+        "target": " al prossimo angolo",
+        "known": "at the next corner",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0276L02U06",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to stay",
+        "legoId": "S0276L01",
+        "target": " restare",
+        "isGhost": false
+       },
+       {
+        "known": "for a little longer",
+        "legoId": "S0276L02",
+        "target": " ancora per un po'",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "I think",
+        "legoId": "S0047L01",
+        "target": " penso",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0276L01",
+        "target": " restare",
+        "known": "to stay",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0276L02",
+        "target": " ancora per un po'",
+        "known": "for a little longer",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0047L01",
+        "target": " penso",
+        "known": "I think",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0403L03U05",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to remain quiet",
+        "legoId": "S0403L03",
+        "target": " rimanere in silenzio",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0403L03",
+        "target": " rimanere in silenzio",
+        "known": "to remain quiet",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0395L02U03",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to turn left",
+        "legoId": "S0395L02",
+        "target": " girare a sinistra",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "towards the bus",
+        "legoId": "S0391L02",
+        "target": " verso l'autobus",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0395L02",
+        "target": " girare a sinistra",
+        "known": "to turn left",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0391L02",
+        "target": " verso l'autobus",
+        "known": "towards the bus",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0396L03U03",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "waiting",
+        "legoId": "S0155L02",
+        "target": " aspettare",
+        "isGhost": false
+       },
+       {
+        "known": "until",
+        "legoId": "S0396L03",
+        "target": " finché",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "that isn't",
+        "legoId": "S0159L01",
+        "target": " non è",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " pronto",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0155L02",
+        "target": " aspettare",
+        "known": "waiting",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0396L03",
+        "target": " finché",
+        "known": "until",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0159L01",
+        "target": " non è",
+        "known": "that isn't",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " pronto",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0275L01U06",
+      "before": [
+       {
+        "known": "you think that",
+        "legoId": "S0135L01",
+        "target": "pensi che",
+        "isGhost": false
+       },
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": " dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " lavorare",
+        "isGhost": true
+       },
+       {
+        "known": "longer",
+        "legoId": "S0275L01",
+        "target": " più a lungo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "today",
+        "legoId": "S0007L03",
+        "target": " oggi",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0135L01",
+        "target": "pensi che",
+        "known": "you think that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0210L02",
+        "target": " dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " lavorare",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0275L01",
+        "target": " più a lungo",
+        "known": "longer",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0007L03",
+        "target": " oggi",
+        "known": "today",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "?",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L02B03",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0395L02U01",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to turn left",
+        "legoId": "S0395L02",
+        "target": " girare a sinistra",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "now",
+        "legoId": "S0001L05",
+        "target": " adesso",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0395L02",
+        "target": " girare a sinistra",
+        "known": "to turn left",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0001L05",
+        "target": " adesso",
+        "known": "now",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0395L02B02",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to turn left",
+        "legoId": "S0395L02",
+        "target": " girare a sinistra",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0395L02",
+        "target": " girare a sinistra",
+        "known": "to turn left",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0396L05U01",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "waiting",
+        "legoId": "S0155L02",
+        "target": " aspettare",
+        "isGhost": false
+       },
+       {
+        "known": "until",
+        "legoId": "S0396L03",
+        "target": " finché",
+        "isGhost": false
+       },
+       {
+        "known": "everybody else",
+        "legoId": "S0396L04",
+        "target": " tutti gli altri",
+        "isGhost": false
+       },
+       {
+        "known": "they are ready",
+        "legoId": "S0396L05",
+        "target": " sono pronti",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0155L02",
+        "target": " aspettare",
+        "known": "waiting",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0396L03",
+        "target": " finché",
+        "known": "until",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0396L04",
+        "target": " tutti gli altri",
+        "known": "everybody else",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0396L05",
+        "target": " sono pronti",
+        "known": "they are ready",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0403L04U04",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to remain quiet",
+        "legoId": "S0403L03",
+        "target": " rimanere in silenzio",
+        "isGhost": false
+       },
+       {
+        "known": "for as long as possible",
+        "legoId": "S0403L04",
+        "target": " il più a lungo possibile",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0403L03",
+        "target": " rimanere in silenzio",
+        "known": "to remain quiet",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0403L04",
+        "target": " il più a lungo possibile",
+        "known": "for as long as possible",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L02B02",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L02U02",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L02B01",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L02U03",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "understand",
+        "legoId": "S0074L01",
+        "target": " capire",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0074L01",
+        "target": " capire",
+        "known": "understand",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0021L01",
+        "target": " perché",
+        "known": "why",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " non",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0099L03",
+        "target": " funziona",
+        "known": "it works",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L02U04",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to learn",
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " l'italiano",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " l'italiano",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L02U07",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to spend more time",
+        "legoId": "S0209L02",
+        "target": " passare più tempo",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " imparando",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0209L02",
+        "target": " passare più tempo",
+        "known": "to spend more time",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " imparando",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L03U01",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to discuss",
+        "legoId": "S0210L03",
+        "target": " discutere",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "this",
+        "legoId": "S0126L01",
+        "target": " questo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0210L03",
+        "target": " discutere",
+        "known": "to discuss",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0126L01",
+        "target": " questo",
+        "known": "this",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L03U04",
+      "before": [
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to discuss",
+        "legoId": "S0210L03",
+        "target": " discutere",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " la",
+        "isGhost": true
+       },
+       {
+        "known": "question",
+        "legoId": "S0202L03",
+        "target": " domanda",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L02",
+        "target": "dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0210L03",
+        "target": " discutere",
+        "known": "to discuss",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": " la",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0202L03",
+        "target": " domanda",
+        "known": "question",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0210L03U06",
+      "before": [
+       {
+        "known": "they think that",
+        "legoId": "S0210L01",
+        "target": "pensano che",
+        "isGhost": false
+       },
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": " dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "to discuss",
+        "legoId": "S0210L03",
+        "target": " discutere",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " il",
+        "isGhost": true
+       },
+       {
+        "known": "problem",
+        "legoId": "S0134L01",
+        "target": " problema",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0210L01",
+        "target": "pensano che",
+        "known": "they think that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0210L02",
+        "target": " dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0210L03",
+        "target": " discutere",
+        "known": "to discuss",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": " il",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0134L01",
+        "target": " problema",
+        "known": "problem",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0272L01U06",
+      "before": [
+       {
+        "known": "sounds like",
+        "legoId": "S0272L01",
+        "target": "sembra",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "we need to",
+        "legoId": "S0210L02",
+        "target": " dobbiamo",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " cominciare",
+        "isGhost": true
+       },
+       {
+        "known": "soon",
+        "legoId": "S0023L03",
+        "target": " presto",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0272L01",
+        "target": "sembra",
+        "known": "sounds like",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": " che",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0210L02",
+        "target": " dobbiamo",
+        "known": "we have to",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " cominciare",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0023L03",
+        "target": " presto",
+        "known": "soon",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0272L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "sounds like",
+       "legoId": "S0272L01",
+       "target": "sembra",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": " dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cominciare",
+       "isGhost": true
+      },
+      {
+       "known": "soon",
+       "legoId": "S0023L03",
+       "target": " presto",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L03U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they think that",
+       "legoId": "S0210L01",
+       "target": "pensano che",
+       "isGhost": false
+      },
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": " dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0210L03",
+       "target": " discutere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " il",
+       "isGhost": true
+      },
+      {
+       "known": "problem",
+       "legoId": "S0134L01",
+       "target": " problema",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L03U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0210L03",
+       "target": " discutere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "question",
+       "legoId": "S0202L03",
+       "target": " domanda",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L03U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to discuss",
+       "legoId": "S0210L03",
+       "target": " discutere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to spend more time",
+       "legoId": "S0209L02",
+       "target": " passare più tempo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " imparando",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to learn",
+       "legoId": "S0002L02",
+       "target": " imparare",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " l'italiano",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "understand",
+       "legoId": "S0074L01",
+       "target": " capire",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0403L04U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to remain quiet",
+       "legoId": "S0403L03",
+       "target": " rimanere in silenzio",
+       "isGhost": false
+      },
+      {
+       "known": "for as long as possible",
+       "legoId": "S0403L04",
+       "target": " il più a lungo possibile",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L05U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "waiting",
+       "legoId": "S0155L02",
+       "target": " aspettare",
+       "isGhost": false
+      },
+      {
+       "known": "until",
+       "legoId": "S0396L03",
+       "target": " finché",
+       "isGhost": false
+      },
+      {
+       "known": "everybody else",
+       "legoId": "S0396L04",
+       "target": " tutti gli altri",
+       "isGhost": false
+      },
+      {
+       "known": "they are ready",
+       "legoId": "S0396L05",
+       "target": " sono pronti",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0395L02B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to turn left",
+       "legoId": "S0395L02",
+       "target": " girare a sinistra",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0395L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to turn left",
+       "legoId": "S0395L02",
+       "target": " girare a sinistra",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "now",
+       "legoId": "S0001L05",
+       "target": " adesso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0275L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you think that",
+       "legoId": "S0135L01",
+       "target": "pensi che",
+       "isGhost": false
+      },
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": " dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " lavorare",
+       "isGhost": true
+      },
+      {
+       "known": "longer",
+       "legoId": "S0275L01",
+       "target": " più a lungo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "today",
+       "legoId": "S0007L03",
+       "target": " oggi",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L03U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "waiting",
+       "legoId": "S0155L02",
+       "target": " aspettare",
+       "isGhost": false
+      },
+      {
+       "known": "until",
+       "legoId": "S0396L03",
+       "target": " finché",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "that isn't",
+       "legoId": "S0159L01",
+       "target": " non è",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " pronto",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0395L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to turn left",
+       "legoId": "S0395L02",
+       "target": " girare a sinistra",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "towards the bus",
+       "legoId": "S0391L02",
+       "target": " verso l'autobus",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0403L03U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to remain quiet",
+       "legoId": "S0403L03",
+       "target": " rimanere in silenzio",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0276L02U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to stay",
+       "legoId": "S0276L01",
+       "target": " restare",
+       "isGhost": false
+      },
+      {
+       "known": "for a little longer",
+       "legoId": "S0276L02",
+       "target": " ancora per un po'",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "I think",
+       "legoId": "S0047L01",
+       "target": " penso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0395L03U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to turn left",
+       "legoId": "S0395L02",
+       "target": " girare a sinistra",
+       "isGhost": false
+      },
+      {
+       "known": "at the next corner",
+       "legoId": "S0395L03",
+       "target": " al prossimo angolo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0275L01U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I think that",
+       "legoId": "S0072L01",
+       "target": "penso che",
+       "isGhost": false
+      },
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": " dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " lavorare",
+       "isGhost": true
+      },
+      {
+       "known": "longer",
+       "legoId": "S0275L01",
+       "target": " più a lungo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " su",
+       "isGhost": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0443L02U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      },
+      {
+       "known": "the same way",
+       "legoId": "S0443L02",
+       "target": " allo stesso modo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0450L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to catch",
+       "legoId": "S0450L01",
+       "target": " prendere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2066
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0446L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we need to",
+       "legoId": "S0210L02",
+       "target": "dobbiamo",
+       "isGhost": false
+      },
+      {
+       "known": "to break",
+       "legoId": "S0446L01",
+       "target": " rompere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0272L01U06",
+    "set": {
+     "known_text": "sounds like we need to start soon",
+     "known_audio_id": "df38f4b0-c518-442d-9fbc-7ab9310e3100"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0250L02U06",
+    "set": {
+     "known_text": "I need to understand this before I answer",
+     "known_audio_id": "be716355-9c17-4a35-b97c-2b2abd74e0fb"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0250L02U01",
+    "set": {
+     "known_text": "I need to know before I answer",
+     "known_audio_id": "fc072629-188b-499e-9f16-e9d3852657dd"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0249L01U08",
+    "set": {
+     "known_text": "I need to ask you something before you go",
+     "known_audio_id": "26549d62-9f57-4fdb-9443-132f9d5bb77f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0249L01U06",
+    "set": {
+     "known_text": "I need to talk to you before you go",
+     "known_audio_id": "60214aa1-c40d-42a1-aee4-4f8e3f0b5385"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0248L02U03",
+    "set": {
+     "known_text": "I need to get my money back",
+     "known_audio_id": "efba3e08-ebee-47ce-bd72-986189408e13"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0243L02U06",
+    "set": {
+     "known_text": "I need to find the same thing to eat",
+     "known_audio_id": "cbcfa63d-7129-4089-9c97-b66c6b5544b6"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0237L02U06",
+    "set": {
+     "known_text": "I need to talk to you before the weekend",
+     "known_audio_id": "fb7bc50f-2eb7-4075-a402-30fe5e730e89"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0237L02B03",
+    "set": {
+     "known_text": "I need to finish before the weekend",
+     "known_audio_id": "1722dedb-31a7-4f4e-8e37-829572c6acf8"
+    },
+    "restore": true
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 210,
+    "set": {
+     "known_text": "they think that we need to discuss the problem",
+     "known_audio_id": "c307be71-6783-42f3-b060-2d88adf54fac"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L03U06",
+    "set": {
+     "known_text": "they think that we need to discuss the problem",
+     "known_audio_id": "c307be71-6783-42f3-b060-2d88adf54fac"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L03U04",
+    "set": {
+     "known_text": "we need to discuss the question",
+     "known_audio_id": "7b6be174-bc01-4f90-8cdc-d3aa6285922b"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L03U01",
+    "set": {
+     "known_text": "we need to discuss this",
+     "known_audio_id": "5e9bd290-5b00-4a32-88b6-57379ebd85d3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U07",
+    "set": {
+     "known_text": "we need to spend more time learning",
+     "known_audio_id": "ac0d30a9-b37a-4122-bcf9-8d8457cc7d30"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U04",
+    "set": {
+     "known_text": "we need to learn Italian",
+     "known_audio_id": "2e94d643-7162-414a-a2d6-4b95af90b514"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U03",
+    "set": {
+     "known_text": "we need to understand why it's not working",
+     "known_audio_id": "7499a65f-cec7-455f-8b67-9e9e58f9e973"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U02",
+    "set": {
+     "known_text": "we need to help",
+     "known_audio_id": "652f766d-f425-4cb3-8bc6-c362ad5c812f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02U01",
+    "set": {
+     "known_text": "we need to do it",
+     "known_audio_id": "d0bc3ac8-f8ed-400d-b498-1fdce202a5f1"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02B02",
+    "set": {
+     "known_text": "need to",
+     "known_audio_id": "e75683a0-3ac7-4d7a-85e6-fa45673401d7"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0210L02B01",
+    "set": {
+     "known_text": "we need to",
+     "known_audio_id": "1629cfbe-2af8-44bc-b6be-37e48b5b59ef"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "fce26685-aca0-4d59-9a0f-ec3d5c01a5ba",
+    "set": {
+     "known_text": "we need to",
+     "known_audio_id": "1629cfbe-2af8-44bc-b6be-37e48b5b59ef",
+     "presentation_audio_id": "adbd9e02-e27c-4604-ad3b-7be90e6e5a9b"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T13-52-01-092Z-86b01312-e885-4460-b8cc-7d1e729484f6.json"
+ }
+}

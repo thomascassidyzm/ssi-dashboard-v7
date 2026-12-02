@@ -1,0 +1,1833 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0326L01",
+   "set": {
+    "known_text": "I don't think that she has to",
+    "components": [
+     {
+      "known": "I don't think that",
+      "target": "non penso che"
+     },
+     {
+      "known": "she",
+      "target": "lei"
+     },
+     {
+      "known": "has to",
+      "target": "debba"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to",
+    "target_text": "non penso che lei debba"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0326L01",
+   "slot": "known",
+   "audio_id": "7159b34e-8017-4954-8914-a3466cb2b9d9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L01B02",
+   "set": {
+    "known_text": "I don't think that she has to"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to",
+    "target_text": "non penso che lei debba"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L01B02",
+   "slot": "known",
+   "audio_id": "7159b34e-8017-4954-8914-a3466cb2b9d9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L01B03",
+   "set": {
+    "known_text": "I don't think that she has to come"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to come",
+    "target_text": "non penso che lei debba venire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L01B03",
+   "slot": "known",
+   "audio_id": "49a910b3-d160-4626-92a3-30af559f1fa8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L01C03",
+   "set": {
+    "known_text": "has to"
+   },
+   "expect": {
+    "known_text": "needs to",
+    "target_text": "debba"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L01C03",
+   "slot": "known",
+   "audio_id": "1d062cb5-eb32-4520-b57e-110a2faf9a2b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L01U01",
+   "set": {
+    "known_text": "I don't think that she has to come, because we've got time"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to come, because we've got time",
+    "target_text": "non penso che lei debba venire, perché abbiamo tempo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L01U01",
+   "slot": "known",
+   "audio_id": "a8a079fa-44ff-4612-a72a-79d675c7fe0c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L01U02",
+   "set": {
+    "known_text": "I don't think that she has to work today"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to work today",
+    "target_text": "non penso che lei debba lavorare oggi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L01U02",
+   "slot": "known",
+   "audio_id": "3f6b66d1-faea-49a2-8419-07e7ca09264e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L01U03",
+   "set": {
+    "known_text": "I don't think that she has to wait"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to wait",
+    "target_text": "non penso che lei debba aspettare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L01U03",
+   "slot": "known",
+   "audio_id": "f7f9c455-b748-4099-87b2-f4b837c49280"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L01U04",
+   "set": {
+    "known_text": "I don't think that she has to come now"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to come now",
+    "target_text": "non penso che lei debba venire adesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L01U04",
+   "slot": "known",
+   "audio_id": "35e48261-631a-4ea9-81ec-6c0f1f55351a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L01U05",
+   "set": {
+    "known_text": "I don't think that she has to speak with me"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to speak with me",
+    "target_text": "non penso che lei debba parlare con me"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L01U05",
+   "slot": "known",
+   "audio_id": "601456d6-3e9b-4c2c-9062-1275e68ce772"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L02B02",
+   "set": {
+    "known_text": "I don't think that she has to sell"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to sell",
+    "target_text": "non penso che lei debba vendere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L02B02",
+   "slot": "known",
+   "audio_id": "8a3eb6f0-adee-4c87-a03f-5ec3a25a378d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L02U02",
+   "set": {
+    "known_text": "I don't think that she has to sell the car"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to sell the car",
+    "target_text": "non penso che lei debba vendere la macchina"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L02U02",
+   "slot": "known",
+   "audio_id": "5b5083cf-b85b-4161-b5c5-05733edd3b0d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L02U04",
+   "set": {
+    "known_text": "I think that she has to sell the car"
+   },
+   "expect": {
+    "known_text": "I think that she needs to sell the car",
+    "target_text": "penso che lei debba vendere la macchina"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L02U04",
+   "slot": "known",
+   "audio_id": "2069334e-d083-42b6-8530-d5e55ada0482"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L03U01",
+   "set": {
+    "known_text": "I don't think that she has to sell the company"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to sell the company",
+    "target_text": "non penso che lei debba vendere l'azienda"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L03U01",
+   "slot": "known",
+   "audio_id": "53d4f195-9baf-4124-812b-2658ad0fa0d4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L03U03",
+   "set": {
+    "known_text": "I think that she has to sell the company"
+   },
+   "expect": {
+    "known_text": "I think that she needs to sell the company",
+    "target_text": "penso che lei debba vendere l'azienda"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L03U03",
+   "slot": "known",
+   "audio_id": "2ec12d27-0f33-4959-a11a-e447889ead72"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0326L03U05",
+   "set": {
+    "known_text": "I don't think that she has to sell the company now"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to sell the company now",
+    "target_text": "non penso che lei debba vendere l'azienda adesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0326L03U05",
+   "slot": "known",
+   "audio_id": "632dc82f-4aab-4320-a7a3-bdf867584ee1"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 326,
+   "set": {
+    "known_text": "I don't think that she has to sell the company"
+   },
+   "expect": {
+    "known_text": "I don't think that she needs to sell the company",
+    "target_text": "non penso che lei debba vendere l'azienda"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 326,
+   "slot": "known",
+   "audio_id": "53d4f195-9baf-4124-812b-2658ad0fa0d4"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0326L01",
+   "kind": "lego",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "I don't think that she needs to",
+   "after": "I don't think that she has to",
+   "italian": "non penso che lei debba",
+   "old_clip": "0e1be2cc-f472-46ee-9142-37b74786aa39",
+   "clip": "7159b34e-8017-4954-8914-a3466cb2b9d9",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false,
+   "components": [
+    {
+     "known": "I don't think that",
+     "target": "non penso che"
+    },
+    {
+     "known": "she",
+     "target": "lei"
+    },
+    {
+     "known": "has to",
+     "target": "debba"
+    }
+   ]
+  },
+  {
+   "id": "intro:S0326L01",
+   "kind": "intro",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "The Italian for: 'I don't think that she needs to', as in — 'I don't think that she needs to sell the company', is:",
+   "after": "The Italian for: 'I don't think that she has to', as in — 'I don't think that she has to sell the company', is:",
+   "italian": "non penso che lei debba",
+   "old_clip": "1e9a25ca-171b-4a9f-8743-3aa31687f13d",
+   "clip": "f4143ad2-37f1-4fc8-8463-4757aecedf90",
+   "source": "rendered",
+   "chars": 111,
+   "would": 111,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0326L01B02",
+   "kind": "build",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "I don't think that she needs to",
+   "after": "I don't think that she has to",
+   "italian": "non penso che lei debba",
+   "old_clip": "0e1be2cc-f472-46ee-9142-37b74786aa39",
+   "clip": "7159b34e-8017-4954-8914-a3466cb2b9d9",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0326L01B03",
+   "kind": "build",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "I don't think that she needs to come",
+   "after": "I don't think that she has to come",
+   "italian": "non penso che lei debba venire",
+   "old_clip": "0f86eb1f-e834-48f3-bf08-cdbd1b808fbf",
+   "clip": "49a910b3-d160-4626-92a3-30af559f1fa8",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "S0326L01C03",
+   "kind": "component",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "needs to",
+   "after": "has to",
+   "italian": "debba",
+   "old_clip": "59520b5e-cba3-441e-a62b-d3b23ce36d93",
+   "clip": "1d062cb5-eb32-4520-b57e-110a2faf9a2b",
+   "source": "rendered",
+   "chars": 6,
+   "would": 6,
+   "rederived": false
+  },
+  {
+   "id": "S0326L01U01",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "I don't think that she needs to come, because we've got time",
+   "after": "I don't think that she has to come, because we've got time",
+   "italian": "non penso che lei debba venire, perché abbiamo tempo",
+   "old_clip": "a4643d5f-26dc-410f-8c5f-d45732da546e",
+   "clip": "a8a079fa-44ff-4612-a72a-79d675c7fe0c",
+   "source": "rendered",
+   "chars": 58,
+   "would": 58,
+   "rederived": true
+  },
+  {
+   "id": "S0326L01U02",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "I don't think that she needs to work today",
+   "after": "I don't think that she has to work today",
+   "italian": "non penso che lei debba lavorare oggi",
+   "old_clip": "1d6a7738-8e2c-4954-8be6-8fce156761ca",
+   "clip": "3f6b66d1-faea-49a2-8419-07e7ca09264e",
+   "source": "rendered",
+   "chars": 40,
+   "would": 40,
+   "rederived": false
+  },
+  {
+   "id": "S0326L01U03",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "I don't think that she needs to wait",
+   "after": "I don't think that she has to wait",
+   "italian": "non penso che lei debba aspettare",
+   "old_clip": "06df8744-4641-4bfe-b573-e0d4e6a28243",
+   "clip": "f7f9c455-b748-4099-87b2-f4b837c49280",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "S0326L01U04",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "I don't think that she needs to come now",
+   "after": "I don't think that she has to come now",
+   "italian": "non penso che lei debba venire adesso",
+   "old_clip": "a48b20ed-8a70-44f0-8596-a9a019e3dc67",
+   "clip": "35e48261-631a-4ea9-81ec-6c0f1f55351a",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0326L01U05",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L01",
+   "before": "I don't think that she needs to speak with me",
+   "after": "I don't think that she has to speak with me",
+   "italian": "non penso che lei debba parlare con me",
+   "old_clip": "a0957b9e-f6b4-446d-a855-0dd982e1c30d",
+   "clip": "601456d6-3e9b-4c2c-9062-1275e68ce772",
+   "source": "rendered",
+   "chars": 43,
+   "would": 43,
+   "rederived": false
+  },
+  {
+   "id": "S0326L02B02",
+   "kind": "build",
+   "seed": 326,
+   "lego": "S0326L02",
+   "before": "I don't think that she needs to sell",
+   "after": "I don't think that she has to sell",
+   "italian": "non penso che lei debba vendere",
+   "old_clip": "144ee466-b792-44d8-a4c0-da69e9acfcbe",
+   "clip": "8a3eb6f0-adee-4c87-a03f-5ec3a25a378d",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "S0326L02U02",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L02",
+   "before": "I don't think that she needs to sell the car",
+   "after": "I don't think that she has to sell the car",
+   "italian": "non penso che lei debba vendere la macchina",
+   "old_clip": "320e922a-ecab-49d9-97f1-cfa3ef2c46f7",
+   "clip": "5b5083cf-b85b-4161-b5c5-05733edd3b0d",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": false
+  },
+  {
+   "id": "S0326L02U04",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L02",
+   "before": "I think that she needs to sell the car",
+   "after": "I think that she has to sell the car",
+   "italian": "penso che lei debba vendere la macchina",
+   "old_clip": "e9c556d9-d846-4b8b-ba92-73415ffa97cf",
+   "clip": "2069334e-d083-42b6-8530-d5e55ada0482",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false
+  },
+  {
+   "id": "S0326L03U01",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L03",
+   "before": "I don't think that she needs to sell the company",
+   "after": "I don't think that she has to sell the company",
+   "italian": "non penso che lei debba vendere l'azienda",
+   "old_clip": "43c2ff61-5889-466b-802d-bdd90a1e1635",
+   "clip": "53d4f195-9baf-4124-812b-2658ad0fa0d4",
+   "source": "rendered",
+   "chars": 46,
+   "would": 46,
+   "rederived": false
+  },
+  {
+   "id": "S0326L03U03",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L03",
+   "before": "I think that she needs to sell the company",
+   "after": "I think that she has to sell the company",
+   "italian": "penso che lei debba vendere l'azienda",
+   "old_clip": "c77b26d0-f346-42ce-8d7f-320e4ac417cc",
+   "clip": "2ec12d27-0f33-4959-a11a-e447889ead72",
+   "source": "rendered",
+   "chars": 40,
+   "would": 40,
+   "rederived": false
+  },
+  {
+   "id": "S0326L03U05",
+   "kind": "use",
+   "seed": 326,
+   "lego": "S0326L03",
+   "before": "I don't think that she needs to sell the company now",
+   "after": "I don't think that she has to sell the company now",
+   "italian": "non penso che lei debba vendere l'azienda adesso",
+   "old_clip": "9c27189a-87b9-4f5e-bb69-7171343c413d",
+   "clip": "632dc82f-4aab-4320-a7a3-bdf867584ee1",
+   "source": "rendered",
+   "chars": 50,
+   "would": 50,
+   "rederived": false
+  },
+  {
+   "id": "seed326",
+   "kind": "seed",
+   "seed": 326,
+   "lego": "",
+   "before": "I don't think that she needs to sell the company",
+   "after": "I don't think that she has to sell the company",
+   "italian": "non penso che lei debba vendere l'azienda",
+   "old_clip": "43c2ff61-5889-466b-802d-bdd90a1e1635",
+   "clip": "53d4f195-9baf-4124-812b-2658ad0fa0d4",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0326L01"
+    },
+    "before": {
+     "id": "2703d5c8-c51e-4d3d-996c-7035c35405fd",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": "S0326L01",
+     "known_text": "I don't think that she needs to",
+     "components": [
+      {
+       "known": "I don't think that",
+       "target": "non penso che"
+      },
+      {
+       "known": "she",
+       "target": "lei"
+      },
+      {
+       "known": "needs to",
+       "target": "debba"
+      }
+     ],
+     "target_text": "non penso che lei debba",
+     "known_audio_id": "0e1be2cc-f472-46ee-9142-37b74786aa39",
+     "target1_audio_id": "3bf40775-7876-4e02-806b-bd9bfe718e75",
+     "target2_audio_id": "7e250d7a-3a74-4c07-86e9-ee65c6a0cbef",
+     "presentation_audio_id": "f4143ad2-37f1-4fc8-8463-4757aecedf90"
+    },
+    "after": {
+     "id": "2703d5c8-c51e-4d3d-996c-7035c35405fd",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": "S0326L01",
+     "known_text": "I don't think that she has to",
+     "components": [
+      {
+       "known": "I don't think that",
+       "target": "non penso che"
+      },
+      {
+       "known": "she",
+       "target": "lei"
+      },
+      {
+       "known": "has to",
+       "target": "debba"
+      }
+     ],
+     "target_text": "non penso che lei debba",
+     "known_audio_id": "7159b34e-8017-4954-8914-a3466cb2b9d9",
+     "target1_audio_id": "3bf40775-7876-4e02-806b-bd9bfe718e75",
+     "target2_audio_id": "7e250d7a-3a74-4c07-86e9-ee65c6a0cbef",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0326L01"
+    },
+    "before": {
+     "id": "2703d5c8-c51e-4d3d-996c-7035c35405fd",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": "S0326L01",
+     "known_audio_id": "7159b34e-8017-4954-8914-a3466cb2b9d9",
+     "known_text": "I don't think that she has to",
+     "target_text": "non penso che lei debba",
+     "target1_audio_id": "3bf40775-7876-4e02-806b-bd9bfe718e75",
+     "target2_audio_id": "7e250d7a-3a74-4c07-86e9-ee65c6a0cbef",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "2703d5c8-c51e-4d3d-996c-7035c35405fd",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": "S0326L01",
+     "known_audio_id": "7159b34e-8017-4954-8914-a3466cb2b9d9",
+     "known_text": "I don't think that she has to",
+     "target_text": "non penso che lei debba",
+     "target1_audio_id": "3bf40775-7876-4e02-806b-bd9bfe718e75",
+     "target2_audio_id": "7e250d7a-3a74-4c07-86e9-ee65c6a0cbef",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01B02",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to",
+     "target_text": "non penso che lei debba",
+     "known_audio_id": "0e1be2cc-f472-46ee-9142-37b74786aa39",
+     "target1_audio_id": "3bf40775-7876-4e02-806b-bd9bfe718e75",
+     "target2_audio_id": "7e250d7a-3a74-4c07-86e9-ee65c6a0cbef",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01B02",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she has to",
+     "target_text": "non penso che lei debba",
+     "known_audio_id": "7159b34e-8017-4954-8914-a3466cb2b9d9",
+     "target1_audio_id": "3bf40775-7876-4e02-806b-bd9bfe718e75",
+     "target2_audio_id": "7e250d7a-3a74-4c07-86e9-ee65c6a0cbef",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01B02",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7159b34e-8017-4954-8914-a3466cb2b9d9",
+     "known_text": "I don't think that she has to",
+     "target_text": "non penso che lei debba",
+     "target1_audio_id": "3bf40775-7876-4e02-806b-bd9bfe718e75",
+     "target2_audio_id": "7e250d7a-3a74-4c07-86e9-ee65c6a0cbef",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01B02",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7159b34e-8017-4954-8914-a3466cb2b9d9",
+     "known_text": "I don't think that she has to",
+     "target_text": "non penso che lei debba",
+     "target1_audio_id": "3bf40775-7876-4e02-806b-bd9bfe718e75",
+     "target2_audio_id": "7e250d7a-3a74-4c07-86e9-ee65c6a0cbef",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01B03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to come",
+     "target_text": "non penso che lei debba venire",
+     "known_audio_id": "0f86eb1f-e834-48f3-bf08-cdbd1b808fbf",
+     "target1_audio_id": "99b02197-efe7-4d84-adb6-115747f05d0b",
+     "target2_audio_id": "983b773b-0b84-4af3-bdd1-a913c3a24dcd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01B03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she has to come",
+     "target_text": "non penso che lei debba venire",
+     "known_audio_id": "49a910b3-d160-4626-92a3-30af559f1fa8",
+     "target1_audio_id": "99b02197-efe7-4d84-adb6-115747f05d0b",
+     "target2_audio_id": "983b773b-0b84-4af3-bdd1-a913c3a24dcd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01B03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "49a910b3-d160-4626-92a3-30af559f1fa8",
+     "known_text": "I don't think that she has to come",
+     "target_text": "non penso che lei debba venire",
+     "target1_audio_id": "99b02197-efe7-4d84-adb6-115747f05d0b",
+     "target2_audio_id": "983b773b-0b84-4af3-bdd1-a913c3a24dcd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01B03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "49a910b3-d160-4626-92a3-30af559f1fa8",
+     "known_text": "I don't think that she has to come",
+     "target_text": "non penso che lei debba venire",
+     "target1_audio_id": "99b02197-efe7-4d84-adb6-115747f05d0b",
+     "target2_audio_id": "983b773b-0b84-4af3-bdd1-a913c3a24dcd",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01C03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01C03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "needs to",
+     "target_text": "debba",
+     "known_audio_id": "59520b5e-cba3-441e-a62b-d3b23ce36d93",
+     "target1_audio_id": "ef9be0b8-9931-442d-b878-1eeeecb9ad15",
+     "target2_audio_id": "501b9c25-dd9a-4efa-ab85-5a4d1aa3304b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01C03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "has to",
+     "target_text": "debba",
+     "known_audio_id": "1d062cb5-eb32-4520-b57e-110a2faf9a2b",
+     "target1_audio_id": "ef9be0b8-9931-442d-b878-1eeeecb9ad15",
+     "target2_audio_id": "501b9c25-dd9a-4efa-ab85-5a4d1aa3304b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01C03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01C03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1d062cb5-eb32-4520-b57e-110a2faf9a2b",
+     "known_text": "has to",
+     "target_text": "debba",
+     "target1_audio_id": "ef9be0b8-9931-442d-b878-1eeeecb9ad15",
+     "target2_audio_id": "501b9c25-dd9a-4efa-ab85-5a4d1aa3304b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01C03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1d062cb5-eb32-4520-b57e-110a2faf9a2b",
+     "known_text": "has to",
+     "target_text": "debba",
+     "target1_audio_id": "ef9be0b8-9931-442d-b878-1eeeecb9ad15",
+     "target2_audio_id": "501b9c25-dd9a-4efa-ab85-5a4d1aa3304b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U01",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to come, because we've got time",
+     "target_text": "non penso che lei debba venire, perché abbiamo tempo",
+     "known_audio_id": "a4643d5f-26dc-410f-8c5f-d45732da546e",
+     "target1_audio_id": "2d72ae98-9b78-4c5d-946c-4c144edba1b0",
+     "target2_audio_id": "4f50bf07-c74a-4caf-9e06-139aad408def",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U01",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she has to come, because we've got time",
+     "target_text": "non penso che lei debba venire, perché abbiamo tempo",
+     "known_audio_id": "a8a079fa-44ff-4612-a72a-79d675c7fe0c",
+     "target1_audio_id": "2d72ae98-9b78-4c5d-946c-4c144edba1b0",
+     "target2_audio_id": "4f50bf07-c74a-4caf-9e06-139aad408def",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U01",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a8a079fa-44ff-4612-a72a-79d675c7fe0c",
+     "known_text": "I don't think that she has to come, because we've got time",
+     "target_text": "non penso che lei debba venire, perché abbiamo tempo",
+     "target1_audio_id": "2d72ae98-9b78-4c5d-946c-4c144edba1b0",
+     "target2_audio_id": "4f50bf07-c74a-4caf-9e06-139aad408def",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U01",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a8a079fa-44ff-4612-a72a-79d675c7fe0c",
+     "known_text": "I don't think that she has to come, because we've got time",
+     "target_text": "non penso che lei debba venire, perché abbiamo tempo",
+     "target1_audio_id": "2d72ae98-9b78-4c5d-946c-4c144edba1b0",
+     "target2_audio_id": "4f50bf07-c74a-4caf-9e06-139aad408def",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U02",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to work today",
+     "target_text": "non penso che lei debba lavorare oggi",
+     "known_audio_id": "1d6a7738-8e2c-4954-8be6-8fce156761ca",
+     "target1_audio_id": "ce03231b-15d9-4be5-b738-ce2a2e9a8f24",
+     "target2_audio_id": "3b35cfcb-992a-44df-aa07-1c7719e1f2c0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U02",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she has to work today",
+     "target_text": "non penso che lei debba lavorare oggi",
+     "known_audio_id": "3f6b66d1-faea-49a2-8419-07e7ca09264e",
+     "target1_audio_id": "ce03231b-15d9-4be5-b738-ce2a2e9a8f24",
+     "target2_audio_id": "3b35cfcb-992a-44df-aa07-1c7719e1f2c0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U02",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3f6b66d1-faea-49a2-8419-07e7ca09264e",
+     "known_text": "I don't think that she has to work today",
+     "target_text": "non penso che lei debba lavorare oggi",
+     "target1_audio_id": "ce03231b-15d9-4be5-b738-ce2a2e9a8f24",
+     "target2_audio_id": "3b35cfcb-992a-44df-aa07-1c7719e1f2c0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U02",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3f6b66d1-faea-49a2-8419-07e7ca09264e",
+     "known_text": "I don't think that she has to work today",
+     "target_text": "non penso che lei debba lavorare oggi",
+     "target1_audio_id": "ce03231b-15d9-4be5-b738-ce2a2e9a8f24",
+     "target2_audio_id": "3b35cfcb-992a-44df-aa07-1c7719e1f2c0",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to wait",
+     "target_text": "non penso che lei debba aspettare",
+     "known_audio_id": "06df8744-4641-4bfe-b573-e0d4e6a28243",
+     "target1_audio_id": "cce42ccf-93f2-453c-af0d-bb9c4ad17af0",
+     "target2_audio_id": "3f8b5219-e068-47ea-bf41-fd2b84037005",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she has to wait",
+     "target_text": "non penso che lei debba aspettare",
+     "known_audio_id": "f7f9c455-b748-4099-87b2-f4b837c49280",
+     "target1_audio_id": "cce42ccf-93f2-453c-af0d-bb9c4ad17af0",
+     "target2_audio_id": "3f8b5219-e068-47ea-bf41-fd2b84037005",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "f7f9c455-b748-4099-87b2-f4b837c49280",
+     "known_text": "I don't think that she has to wait",
+     "target_text": "non penso che lei debba aspettare",
+     "target1_audio_id": "cce42ccf-93f2-453c-af0d-bb9c4ad17af0",
+     "target2_audio_id": "3f8b5219-e068-47ea-bf41-fd2b84037005",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U03",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "f7f9c455-b748-4099-87b2-f4b837c49280",
+     "known_text": "I don't think that she has to wait",
+     "target_text": "non penso che lei debba aspettare",
+     "target1_audio_id": "cce42ccf-93f2-453c-af0d-bb9c4ad17af0",
+     "target2_audio_id": "3f8b5219-e068-47ea-bf41-fd2b84037005",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U04",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to come now",
+     "target_text": "non penso che lei debba venire adesso",
+     "known_audio_id": "a48b20ed-8a70-44f0-8596-a9a019e3dc67",
+     "target1_audio_id": "73aaa85f-e398-476f-9484-6ff42e6be5a9",
+     "target2_audio_id": "62741813-b25f-44a9-a2f8-b7e6986db73a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U04",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she has to come now",
+     "target_text": "non penso che lei debba venire adesso",
+     "known_audio_id": "35e48261-631a-4ea9-81ec-6c0f1f55351a",
+     "target1_audio_id": "73aaa85f-e398-476f-9484-6ff42e6be5a9",
+     "target2_audio_id": "62741813-b25f-44a9-a2f8-b7e6986db73a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U04",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "35e48261-631a-4ea9-81ec-6c0f1f55351a",
+     "known_text": "I don't think that she has to come now",
+     "target_text": "non penso che lei debba venire adesso",
+     "target1_audio_id": "73aaa85f-e398-476f-9484-6ff42e6be5a9",
+     "target2_audio_id": "62741813-b25f-44a9-a2f8-b7e6986db73a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U04",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "35e48261-631a-4ea9-81ec-6c0f1f55351a",
+     "known_text": "I don't think that she has to come now",
+     "target_text": "non penso che lei debba venire adesso",
+     "target1_audio_id": "73aaa85f-e398-476f-9484-6ff42e6be5a9",
+     "target2_audio_id": "62741813-b25f-44a9-a2f8-b7e6986db73a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U05",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to speak with me",
+     "target_text": "non penso che lei debba parlare con me",
+     "known_audio_id": "a0957b9e-f6b4-446d-a855-0dd982e1c30d",
+     "target1_audio_id": "927a8f5c-a7d8-4469-b34a-0d8d2930d7c4",
+     "target2_audio_id": "2223eeb4-191a-4187-a197-d387e4d17e90",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U05",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't think that she has to speak with me",
+     "target_text": "non penso che lei debba parlare con me",
+     "known_audio_id": "601456d6-3e9b-4c2c-9062-1275e68ce772",
+     "target1_audio_id": "927a8f5c-a7d8-4469-b34a-0d8d2930d7c4",
+     "target2_audio_id": "2223eeb4-191a-4187-a197-d387e4d17e90",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L01U05",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "601456d6-3e9b-4c2c-9062-1275e68ce772",
+     "known_text": "I don't think that she has to speak with me",
+     "target_text": "non penso che lei debba parlare con me",
+     "target1_audio_id": "927a8f5c-a7d8-4469-b34a-0d8d2930d7c4",
+     "target2_audio_id": "2223eeb4-191a-4187-a197-d387e4d17e90",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L01U05",
+     "seed_number": 326,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "601456d6-3e9b-4c2c-9062-1275e68ce772",
+     "known_text": "I don't think that she has to speak with me",
+     "target_text": "non penso che lei debba parlare con me",
+     "target1_audio_id": "927a8f5c-a7d8-4469-b34a-0d8d2930d7c4",
+     "target2_audio_id": "2223eeb4-191a-4187-a197-d387e4d17e90",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L02B02",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to sell",
+     "target_text": "non penso che lei debba vendere",
+     "known_audio_id": "144ee466-b792-44d8-a4c0-da69e9acfcbe",
+     "target1_audio_id": "c102098d-dc8f-4929-bed5-d04108d0ece4",
+     "target2_audio_id": "81e3db84-69b5-438a-8be1-98c91299313d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L02B02",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I don't think that she has to sell",
+     "target_text": "non penso che lei debba vendere",
+     "known_audio_id": "8a3eb6f0-adee-4c87-a03f-5ec3a25a378d",
+     "target1_audio_id": "c102098d-dc8f-4929-bed5-d04108d0ece4",
+     "target2_audio_id": "81e3db84-69b5-438a-8be1-98c91299313d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L02B02",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8a3eb6f0-adee-4c87-a03f-5ec3a25a378d",
+     "known_text": "I don't think that she has to sell",
+     "target_text": "non penso che lei debba vendere",
+     "target1_audio_id": "c102098d-dc8f-4929-bed5-d04108d0ece4",
+     "target2_audio_id": "81e3db84-69b5-438a-8be1-98c91299313d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L02B02",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8a3eb6f0-adee-4c87-a03f-5ec3a25a378d",
+     "known_text": "I don't think that she has to sell",
+     "target_text": "non penso che lei debba vendere",
+     "target1_audio_id": "c102098d-dc8f-4929-bed5-d04108d0ece4",
+     "target2_audio_id": "81e3db84-69b5-438a-8be1-98c91299313d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L02U02",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to sell the car",
+     "target_text": "non penso che lei debba vendere la macchina",
+     "known_audio_id": "320e922a-ecab-49d9-97f1-cfa3ef2c46f7",
+     "target1_audio_id": "5b720033-8b05-42f2-b9ca-6c2b98d37e48",
+     "target2_audio_id": "ad57f06b-7266-4838-a5fb-6ddaa996e9d3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L02U02",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I don't think that she has to sell the car",
+     "target_text": "non penso che lei debba vendere la macchina",
+     "known_audio_id": "5b5083cf-b85b-4161-b5c5-05733edd3b0d",
+     "target1_audio_id": "5b720033-8b05-42f2-b9ca-6c2b98d37e48",
+     "target2_audio_id": "ad57f06b-7266-4838-a5fb-6ddaa996e9d3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L02U02",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5b5083cf-b85b-4161-b5c5-05733edd3b0d",
+     "known_text": "I don't think that she has to sell the car",
+     "target_text": "non penso che lei debba vendere la macchina",
+     "target1_audio_id": "5b720033-8b05-42f2-b9ca-6c2b98d37e48",
+     "target2_audio_id": "ad57f06b-7266-4838-a5fb-6ddaa996e9d3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L02U02",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5b5083cf-b85b-4161-b5c5-05733edd3b0d",
+     "known_text": "I don't think that she has to sell the car",
+     "target_text": "non penso che lei debba vendere la macchina",
+     "target1_audio_id": "5b720033-8b05-42f2-b9ca-6c2b98d37e48",
+     "target2_audio_id": "ad57f06b-7266-4838-a5fb-6ddaa996e9d3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L02U04",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think that she needs to sell the car",
+     "target_text": "penso che lei debba vendere la macchina",
+     "known_audio_id": "e9c556d9-d846-4b8b-ba92-73415ffa97cf",
+     "target1_audio_id": "611be635-e61f-46ea-ad1d-b276248ba643",
+     "target2_audio_id": "5b4e0392-174b-4a9d-af85-ad751118df9c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L02U04",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think that she has to sell the car",
+     "target_text": "penso che lei debba vendere la macchina",
+     "known_audio_id": "2069334e-d083-42b6-8530-d5e55ada0482",
+     "target1_audio_id": "611be635-e61f-46ea-ad1d-b276248ba643",
+     "target2_audio_id": "5b4e0392-174b-4a9d-af85-ad751118df9c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L02U04",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "2069334e-d083-42b6-8530-d5e55ada0482",
+     "known_text": "I think that she has to sell the car",
+     "target_text": "penso che lei debba vendere la macchina",
+     "target1_audio_id": "611be635-e61f-46ea-ad1d-b276248ba643",
+     "target2_audio_id": "5b4e0392-174b-4a9d-af85-ad751118df9c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L02U04",
+     "seed_number": 326,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "2069334e-d083-42b6-8530-d5e55ada0482",
+     "known_text": "I think that she has to sell the car",
+     "target_text": "penso che lei debba vendere la macchina",
+     "target1_audio_id": "611be635-e61f-46ea-ad1d-b276248ba643",
+     "target2_audio_id": "5b4e0392-174b-4a9d-af85-ad751118df9c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L03U01",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to sell the company",
+     "target_text": "non penso che lei debba vendere l'azienda",
+     "known_audio_id": "43c2ff61-5889-466b-802d-bdd90a1e1635",
+     "target1_audio_id": "757799e6-dddb-4aca-b96d-88f9680a6373",
+     "target2_audio_id": "201fbddd-644b-40bc-b620-b8980010daea",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L03U01",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I don't think that she has to sell the company",
+     "target_text": "non penso che lei debba vendere l'azienda",
+     "known_audio_id": "53d4f195-9baf-4124-812b-2658ad0fa0d4",
+     "target1_audio_id": "757799e6-dddb-4aca-b96d-88f9680a6373",
+     "target2_audio_id": "201fbddd-644b-40bc-b620-b8980010daea",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L03U01",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "53d4f195-9baf-4124-812b-2658ad0fa0d4",
+     "known_text": "I don't think that she has to sell the company",
+     "target_text": "non penso che lei debba vendere l'azienda",
+     "target1_audio_id": "757799e6-dddb-4aca-b96d-88f9680a6373",
+     "target2_audio_id": "201fbddd-644b-40bc-b620-b8980010daea",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L03U01",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "53d4f195-9baf-4124-812b-2658ad0fa0d4",
+     "known_text": "I don't think that she has to sell the company",
+     "target_text": "non penso che lei debba vendere l'azienda",
+     "target1_audio_id": "757799e6-dddb-4aca-b96d-88f9680a6373",
+     "target2_audio_id": "201fbddd-644b-40bc-b620-b8980010daea",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L03U03",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I think that she needs to sell the company",
+     "target_text": "penso che lei debba vendere l'azienda",
+     "known_audio_id": "c77b26d0-f346-42ce-8d7f-320e4ac417cc",
+     "target1_audio_id": "e0c9552a-9352-4094-b9c6-7f611c1426d7",
+     "target2_audio_id": "9fcd85e6-1562-4bd0-a195-f706a936ddfc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L03U03",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I think that she has to sell the company",
+     "target_text": "penso che lei debba vendere l'azienda",
+     "known_audio_id": "2ec12d27-0f33-4959-a11a-e447889ead72",
+     "target1_audio_id": "e0c9552a-9352-4094-b9c6-7f611c1426d7",
+     "target2_audio_id": "9fcd85e6-1562-4bd0-a195-f706a936ddfc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L03U03",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "2ec12d27-0f33-4959-a11a-e447889ead72",
+     "known_text": "I think that she has to sell the company",
+     "target_text": "penso che lei debba vendere l'azienda",
+     "target1_audio_id": "e0c9552a-9352-4094-b9c6-7f611c1426d7",
+     "target2_audio_id": "9fcd85e6-1562-4bd0-a195-f706a936ddfc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L03U03",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "2ec12d27-0f33-4959-a11a-e447889ead72",
+     "known_text": "I think that she has to sell the company",
+     "target_text": "penso che lei debba vendere l'azienda",
+     "target1_audio_id": "e0c9552a-9352-4094-b9c6-7f611c1426d7",
+     "target2_audio_id": "9fcd85e6-1562-4bd0-a195-f706a936ddfc",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L03U05",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I don't think that she needs to sell the company now",
+     "target_text": "non penso che lei debba vendere l'azienda adesso",
+     "known_audio_id": "9c27189a-87b9-4f5e-bb69-7171343c413d",
+     "target1_audio_id": "68c45842-89e4-4913-98c4-8a9ee287193a",
+     "target2_audio_id": "e3b0c2f9-5903-461c-8644-a17c4c01fda5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L03U05",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I don't think that she has to sell the company now",
+     "target_text": "non penso che lei debba vendere l'azienda adesso",
+     "known_audio_id": "632dc82f-4aab-4320-a7a3-bdf867584ee1",
+     "target1_audio_id": "68c45842-89e4-4913-98c4-8a9ee287193a",
+     "target2_audio_id": "e3b0c2f9-5903-461c-8644-a17c4c01fda5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0326L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0326L03U05",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "632dc82f-4aab-4320-a7a3-bdf867584ee1",
+     "known_text": "I don't think that she has to sell the company now",
+     "target_text": "non penso che lei debba vendere l'azienda adesso",
+     "target1_audio_id": "68c45842-89e4-4913-98c4-8a9ee287193a",
+     "target2_audio_id": "e3b0c2f9-5903-461c-8644-a17c4c01fda5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0326L03U05",
+     "seed_number": 326,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "632dc82f-4aab-4320-a7a3-bdf867584ee1",
+     "known_text": "I don't think that she has to sell the company now",
+     "target_text": "non penso che lei debba vendere l'azienda adesso",
+     "target1_audio_id": "68c45842-89e4-4913-98c4-8a9ee287193a",
+     "target2_audio_id": "e3b0c2f9-5903-461c-8644-a17c4c01fda5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 326
+    },
+    "before": {
+     "id": "459180be-fecd-4298-bc90-99dc6ed27353",
+     "seed_number": 326,
+     "known_text": "I don't think that she needs to sell the company",
+     "target_text": "non penso che lei debba vendere l'azienda",
+     "known_audio_id": "43c2ff61-5889-466b-802d-bdd90a1e1635",
+     "target1_audio_id": "757799e6-dddb-4aca-b96d-88f9680a6373",
+     "target2_audio_id": "201fbddd-644b-40bc-b620-b8980010daea"
+    },
+    "after": {
+     "id": "459180be-fecd-4298-bc90-99dc6ed27353",
+     "seed_number": 326,
+     "known_text": "I don't think that she has to sell the company",
+     "target_text": "non penso che lei debba vendere l'azienda",
+     "known_audio_id": "53d4f195-9baf-4124-812b-2658ad0fa0d4",
+     "target1_audio_id": "757799e6-dddb-4aca-b96d-88f9680a6373",
+     "target2_audio_id": "201fbddd-644b-40bc-b620-b8980010daea"
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 326
+    },
+    "before": {
+     "id": "459180be-fecd-4298-bc90-99dc6ed27353",
+     "seed_number": 326,
+     "known_audio_id": "53d4f195-9baf-4124-812b-2658ad0fa0d4",
+     "known_text": "I don't think that she has to sell the company",
+     "target_text": "non penso che lei debba vendere l'azienda",
+     "target1_audio_id": "757799e6-dddb-4aca-b96d-88f9680a6373",
+     "target2_audio_id": "201fbddd-644b-40bc-b620-b8980010daea"
+    },
+    "after": {
+     "id": "459180be-fecd-4298-bc90-99dc6ed27353",
+     "seed_number": 326,
+     "known_audio_id": "53d4f195-9baf-4124-812b-2658ad0fa0d4",
+     "known_text": "I don't think that she has to sell the company",
+     "target_text": "non penso che lei debba vendere l'azienda",
+     "target1_audio_id": "757799e6-dddb-4aca-b96d-88f9680a6373",
+     "target2_audio_id": "201fbddd-644b-40bc-b620-b8980010daea"
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0326L01"
+     ]
+    },
+    "skipped": true,
+    "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 326,
+    "set": {
+     "known_text": "I don't think that she needs to sell the company",
+     "known_audio_id": "43c2ff61-5889-466b-802d-bdd90a1e1635"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L03U05",
+    "set": {
+     "known_text": "I don't think that she needs to sell the company now",
+     "known_audio_id": "9c27189a-87b9-4f5e-bb69-7171343c413d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L03U03",
+    "set": {
+     "known_text": "I think that she needs to sell the company",
+     "known_audio_id": "c77b26d0-f346-42ce-8d7f-320e4ac417cc"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L03U01",
+    "set": {
+     "known_text": "I don't think that she needs to sell the company",
+     "known_audio_id": "43c2ff61-5889-466b-802d-bdd90a1e1635"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L02U04",
+    "set": {
+     "known_text": "I think that she needs to sell the car",
+     "known_audio_id": "e9c556d9-d846-4b8b-ba92-73415ffa97cf"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L02U02",
+    "set": {
+     "known_text": "I don't think that she needs to sell the car",
+     "known_audio_id": "320e922a-ecab-49d9-97f1-cfa3ef2c46f7"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L02B02",
+    "set": {
+     "known_text": "I don't think that she needs to sell",
+     "known_audio_id": "144ee466-b792-44d8-a4c0-da69e9acfcbe"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L01U05",
+    "set": {
+     "known_text": "I don't think that she needs to speak with me",
+     "known_audio_id": "a0957b9e-f6b4-446d-a855-0dd982e1c30d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L01U04",
+    "set": {
+     "known_text": "I don't think that she needs to come now",
+     "known_audio_id": "a48b20ed-8a70-44f0-8596-a9a019e3dc67"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L01U03",
+    "set": {
+     "known_text": "I don't think that she needs to wait",
+     "known_audio_id": "06df8744-4641-4bfe-b573-e0d4e6a28243"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L01U02",
+    "set": {
+     "known_text": "I don't think that she needs to work today",
+     "known_audio_id": "1d6a7738-8e2c-4954-8be6-8fce156761ca"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L01U01",
+    "set": {
+     "known_text": "I don't think that she needs to come, because we've got time",
+     "known_audio_id": "a4643d5f-26dc-410f-8c5f-d45732da546e"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L01C03",
+    "set": {
+     "known_text": "needs to",
+     "known_audio_id": "59520b5e-cba3-441e-a62b-d3b23ce36d93"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L01B03",
+    "set": {
+     "known_text": "I don't think that she needs to come",
+     "known_audio_id": "0f86eb1f-e834-48f3-bf08-cdbd1b808fbf"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0326L01B02",
+    "set": {
+     "known_text": "I don't think that she needs to",
+     "known_audio_id": "0e1be2cc-f472-46ee-9142-37b74786aa39"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "2703d5c8-c51e-4d3d-996c-7035c35405fd",
+    "set": {
+     "known_text": "I don't think that she needs to",
+     "components": [
+      {
+       "known": "I don't think that",
+       "target": "non penso che"
+      },
+      {
+       "known": "she",
+       "target": "lei"
+      },
+      {
+       "known": "needs to",
+       "target": "debba"
+      }
+     ],
+     "known_audio_id": "0e1be2cc-f472-46ee-9142-37b74786aa39",
+     "presentation_audio_id": "f4143ad2-37f1-4fc8-8463-4757aecedf90"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
