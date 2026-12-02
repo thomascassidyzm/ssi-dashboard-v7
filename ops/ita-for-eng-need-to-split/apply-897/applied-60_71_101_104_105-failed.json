@@ -1,0 +1,209 @@
+{
+ "status": 503,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0071L02B02",
+   "set": {
+    "known_text": "I have to know the truth"
+   },
+   "expect": {
+    "known_text": "I need to know the truth",
+    "target_text": "devo sapere la verità"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0071L02B02",
+   "slot": "known",
+   "audio_id": "7bcf8834-a268-4e45-9ad4-c1b972163385"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0104L01",
+   "set": {
+    "known_text": "we have to change",
+    "components": [
+     {
+      "known": "we have to",
+      "target": "dobbiamo"
+     },
+     {
+      "known": "to change",
+      "target": "cambiare"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "we need to change",
+    "target_text": "dobbiamo cambiare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0104L01",
+   "slot": "known",
+   "audio_id": "5689d745-57c9-4190-9229-bbdddc92712d"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0060L01U08",
+   "kind": "use",
+   "status": "already",
+   "after": "I don't know how to do what I have to do"
+  },
+  {
+   "id": "S0071L02B02",
+   "kind": "build",
+   "seed": 71,
+   "lego": "S0071L02",
+   "before": "I need to know the truth",
+   "after": "I have to know the truth",
+   "italian": "devo sapere la verità",
+   "old_clip": "9adb5345-4f26-4a7d-bb25-d7ff626e0cc1",
+   "clip": "7bcf8834-a268-4e45-9ad4-c1b972163385",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0101L02U01",
+   "kind": "use",
+   "status": "already",
+   "after": "I have to know more about this"
+  },
+  {
+   "id": "S0101L03U07",
+   "kind": "use",
+   "status": "already",
+   "after": "I have to know more about this language"
+  },
+  {
+   "id": "S0104L01",
+   "kind": "lego",
+   "seed": 104,
+   "lego": "S0104L01",
+   "before": "we need to change",
+   "after": "we have to change",
+   "italian": "dobbiamo cambiare",
+   "old_clip": "581aa365-ddd6-41e0-8abe-6e65a3d9ac4e",
+   "clip": "5689d745-57c9-4190-9229-bbdddc92712d",
+   "source": "rendered",
+   "chars": 17,
+   "would": 17,
+   "rederived": false,
+   "components": [
+    {
+     "known": "we have to",
+     "target": "dobbiamo"
+    },
+    {
+     "known": "to change",
+     "target": "cambiare"
+    }
+   ]
+  },
+  {
+   "id": "intro:S0104L01",
+   "kind": "intro",
+   "status": "already",
+   "after": "The Italian for: 'we have to change', as in — 'we have to change many more things', is:"
+  },
+  {
+   "id": "S0104L01B02",
+   "kind": "build",
+   "status": "already",
+   "after": "we have to change this"
+  },
+  {
+   "id": "S0104L01C01",
+   "kind": "component",
+   "status": "already",
+   "after": "we have to"
+  },
+  {
+   "id": "S0104L01U02",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change this language"
+  },
+  {
+   "id": "S0104L01U03",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change that now"
+  },
+  {
+   "id": "S0104L01U05",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change what I think"
+  },
+  {
+   "id": "S0104L01U06",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change the answer"
+  },
+  {
+   "id": "S0104L01U08",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change many more things"
+  },
+  {
+   "id": "S0104L02U06",
+   "kind": "use",
+   "status": "already",
+   "after": "I have to know what we're doing"
+  },
+  {
+   "id": "S0105L01U03",
+   "kind": "use",
+   "status": "already",
+   "after": "that is why we have to change this"
+  }
+ ],
+ "held": [
+  {
+   "id": "S0104L01B01",
+   "kind": "build",
+   "live_known": "we need to change",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0104L01B03",
+   "kind": "build",
+   "live_known": "we need to change that",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0104L01U01",
+   "kind": "use",
+   "live_known": "we need to change something",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0104L02U09",
+   "kind": "use",
+   "live_known": "we need to change what we're doing",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "seed104",
+   "kind": "seed",
+   "live_known": "we need to change what we're doing",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  }
+ ],
+ "response": {
+  "ok": false,
+  "code": "POPTY_RESTARTING",
+  "retryAfterS": 120,
+  "error": "Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+ }
+}

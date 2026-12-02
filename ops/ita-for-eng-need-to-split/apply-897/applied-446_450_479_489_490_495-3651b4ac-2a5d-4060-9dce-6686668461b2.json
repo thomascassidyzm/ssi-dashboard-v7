@@ -1,0 +1,807 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0446L01U04",
+   "set": {
+    "known_text": "we have to break this"
+   },
+   "expect": {
+    "known_text": "we need to break this",
+    "target_text": "dobbiamo rompere questo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0446L01U04",
+   "slot": "known",
+   "audio_id": "791b8a93-4606-42de-b5fa-2df37750ea97"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0450L01U04",
+   "set": {
+    "known_text": "we have to take this"
+   },
+   "expect": {
+    "known_text": "we need to take this",
+    "target_text": "dobbiamo prendere questo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0450L01U04",
+   "slot": "known",
+   "audio_id": "b086f0b0-cb63-4242-acf1-81cc9f3968df"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0450L03U03",
+   "set": {
+    "known_text": "they have to decide by themselves"
+   },
+   "expect": {
+    "known_text": "they need to decide by themselves",
+    "target_text": "devono decidere da soli"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0450L03U03",
+   "slot": "known",
+   "audio_id": "1b9264a4-bac3-4779-aedd-0b22287be545"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0479L01U04",
+   "set": {
+    "known_text": "the least we have to do"
+   },
+   "expect": {
+    "known_text": "the least we need to do",
+    "target_text": "il minimo che dobbiamo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0479L01U04",
+   "slot": "known",
+   "audio_id": "0abbe0fa-946e-4b06-94d1-4e40985fd14c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0489L04U05",
+   "set": {
+    "known_text": "if you don't make me something now I need to go"
+   },
+   "expect": {
+    "known_text": "if you don't make me something now I'll have to go",
+    "target_text": "se non mi fai qualcosa adesso ho bisogno di andare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0489L04U05",
+   "slot": "known",
+   "audio_id": "d394a7f8-7b32-4566-9559-590ac69e0a6c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0490L01U02",
+   "set": {
+    "known_text": "then we have to talk"
+   },
+   "expect": {
+    "known_text": "then we need to talk",
+    "target_text": "allora dobbiamo parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0490L01U02",
+   "slot": "known",
+   "audio_id": "43b62e4a-a693-4f94-ba54-2d0b03185967"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0495L02U04",
+   "set": {
+    "known_text": "you have to be strong when it matters"
+   },
+   "expect": {
+    "known_text": "you need to be strong when it matters",
+    "target_text": "devi essere forte quando conta"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0495L02U04",
+   "slot": "known",
+   "audio_id": "a2bf4ce2-b59f-47df-b619-6207cb438a6c"
+  }
+ ],
+ "notes": [
+  {
+   "id": "intro:S0446L01",
+   "kind": "intro",
+   "seed": 446,
+   "lego": "S0446L01",
+   "before": "The Italian for: 'to break', as in — 'we need to break it', is:",
+   "after": "The Italian for: 'to break', as in — 'we have to break it', is:",
+   "italian": "rompere",
+   "old_clip": "3341cd3a-b1c7-432a-8818-9773ec0abca9",
+   "clip": "35fedf87-2a5f-4206-9312-27f81090f10b",
+   "source": "rendered",
+   "chars": 63,
+   "would": 63,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0446L01U04",
+   "kind": "use",
+   "seed": 446,
+   "lego": "S0446L01",
+   "before": "we need to break this",
+   "after": "we have to break this",
+   "italian": "dobbiamo rompere questo",
+   "old_clip": "feab3d8c-d4a8-48a4-8441-59cb81c0158e",
+   "clip": "791b8a93-4606-42de-b5fa-2df37750ea97",
+   "source": "rendered",
+   "chars": 21,
+   "would": 21,
+   "rederived": false
+  },
+  {
+   "id": "S0450L01U04",
+   "kind": "use",
+   "seed": 450,
+   "lego": "S0450L01",
+   "before": "we need to take this",
+   "after": "we have to take this",
+   "italian": "dobbiamo prendere questo",
+   "old_clip": "9efe0397-cd61-4922-91e2-aa2be863ed34",
+   "clip": "b086f0b0-cb63-4242-acf1-81cc9f3968df",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  },
+  {
+   "id": "S0450L03U03",
+   "kind": "use",
+   "seed": 450,
+   "lego": "S0450L03",
+   "before": "they need to decide by themselves",
+   "after": "they have to decide by themselves",
+   "italian": "devono decidere da soli",
+   "old_clip": "b182e8ab-399d-4c79-8760-4bff80d6832c",
+   "clip": "1b9264a4-bac3-4779-aedd-0b22287be545",
+   "source": "rendered",
+   "chars": 33,
+   "would": 33,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0479L01",
+   "kind": "intro",
+   "seed": 479,
+   "lego": "S0479L01",
+   "before": "The Italian for: 'least', as in — 'the least we need to do', is:",
+   "after": "The Italian for: 'least', as in — 'the least we have to do', is:",
+   "italian": "minimo",
+   "old_clip": "16a096e7-e799-4915-a100-7d01ca48a97d",
+   "clip": "16ff29ed-a4b6-4e42-b05f-10342183ff1f",
+   "source": "rendered",
+   "chars": 64,
+   "would": 64,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0479L01U04",
+   "kind": "use",
+   "seed": 479,
+   "lego": "S0479L01",
+   "before": "the least we need to do",
+   "after": "the least we have to do",
+   "italian": "il minimo che dobbiamo fare",
+   "old_clip": "1d7f105e-ea7b-4db1-b2e0-a2083200f70c",
+   "clip": "0abbe0fa-946e-4b06-94d1-4e40985fd14c",
+   "source": "rendered",
+   "chars": 23,
+   "would": 23,
+   "rederived": false
+  },
+  {
+   "id": "S0489L04U05",
+   "kind": "use",
+   "seed": 489,
+   "lego": "S0489L04",
+   "before": "if you don't make me something now I'll have to go",
+   "after": "if you don't make me something now I need to go",
+   "italian": "se non mi fai qualcosa adesso ho bisogno di andare",
+   "old_clip": "f06977d5-7f86-4e97-a27a-31640c2e19c8",
+   "clip": "d394a7f8-7b32-4566-9559-590ac69e0a6c",
+   "source": "rendered",
+   "chars": 47,
+   "would": 47,
+   "rederived": false
+  },
+  {
+   "id": "S0490L01U02",
+   "kind": "use",
+   "seed": 490,
+   "lego": "S0490L01",
+   "before": "then we need to talk",
+   "after": "then we have to talk",
+   "italian": "allora dobbiamo parlare",
+   "old_clip": "e3384b1f-9b1d-4014-864a-8cc719affc43",
+   "clip": "43b62e4a-a693-4f94-ba54-2d0b03185967",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  },
+  {
+   "id": "S0495L02U04",
+   "kind": "use",
+   "seed": 495,
+   "lego": "S0495L02",
+   "before": "you need to be strong when it matters",
+   "after": "you have to be strong when it matters",
+   "italian": "devi essere forte quando conta",
+   "old_clip": "4f6c5d50-d137-49e1-8554-b225bce5e3b7",
+   "clip": "a2bf4ce2-b59f-47df-b619-6207cb438a6c",
+   "source": "rendered",
+   "chars": 37,
+   "would": 37,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "3651b4ac-2a5d-4060-9dce-6686668461b2",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0446L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0446L01U04",
+     "seed_number": 446,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to break this",
+     "target_text": "dobbiamo rompere questo",
+     "known_audio_id": "feab3d8c-d4a8-48a4-8441-59cb81c0158e",
+     "target1_audio_id": "ccaf0357-9784-4fcf-99e2-537e164b2ebe",
+     "target2_audio_id": "55c7b233-df58-48fb-823b-602dca87fce1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0446L01U04",
+     "seed_number": 446,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to break this",
+     "target_text": "dobbiamo rompere questo",
+     "known_audio_id": "791b8a93-4606-42de-b5fa-2df37750ea97",
+     "target1_audio_id": "ccaf0357-9784-4fcf-99e2-537e164b2ebe",
+     "target2_audio_id": "55c7b233-df58-48fb-823b-602dca87fce1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0446L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0446L01U04",
+     "seed_number": 446,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "791b8a93-4606-42de-b5fa-2df37750ea97",
+     "known_text": "we have to break this",
+     "target_text": "dobbiamo rompere questo",
+     "target1_audio_id": "ccaf0357-9784-4fcf-99e2-537e164b2ebe",
+     "target2_audio_id": "55c7b233-df58-48fb-823b-602dca87fce1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0446L01U04",
+     "seed_number": 446,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "791b8a93-4606-42de-b5fa-2df37750ea97",
+     "known_text": "we have to break this",
+     "target_text": "dobbiamo rompere questo",
+     "target1_audio_id": "ccaf0357-9784-4fcf-99e2-537e164b2ebe",
+     "target2_audio_id": "55c7b233-df58-48fb-823b-602dca87fce1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0450L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0450L01U04",
+     "seed_number": 450,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to take this",
+     "target_text": "dobbiamo prendere questo",
+     "known_audio_id": "9efe0397-cd61-4922-91e2-aa2be863ed34",
+     "target1_audio_id": "81c03c16-3b1a-4bc1-8898-543c7c53b2ec",
+     "target2_audio_id": "012d28e2-5ea3-449d-9e27-4a415f24b05e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0450L01U04",
+     "seed_number": 450,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to take this",
+     "target_text": "dobbiamo prendere questo",
+     "known_audio_id": "b086f0b0-cb63-4242-acf1-81cc9f3968df",
+     "target1_audio_id": "81c03c16-3b1a-4bc1-8898-543c7c53b2ec",
+     "target2_audio_id": "012d28e2-5ea3-449d-9e27-4a415f24b05e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0450L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0450L01U04",
+     "seed_number": 450,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b086f0b0-cb63-4242-acf1-81cc9f3968df",
+     "known_text": "we have to take this",
+     "target_text": "dobbiamo prendere questo",
+     "target1_audio_id": "81c03c16-3b1a-4bc1-8898-543c7c53b2ec",
+     "target2_audio_id": "012d28e2-5ea3-449d-9e27-4a415f24b05e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0450L01U04",
+     "seed_number": 450,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b086f0b0-cb63-4242-acf1-81cc9f3968df",
+     "known_text": "we have to take this",
+     "target_text": "dobbiamo prendere questo",
+     "target1_audio_id": "81c03c16-3b1a-4bc1-8898-543c7c53b2ec",
+     "target2_audio_id": "012d28e2-5ea3-449d-9e27-4a415f24b05e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0450L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0450L03U03",
+     "seed_number": 450,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "they need to decide by themselves",
+     "target_text": "devono decidere da soli",
+     "known_audio_id": "b182e8ab-399d-4c79-8760-4bff80d6832c",
+     "target1_audio_id": "8b21cf10-4d40-419d-95a8-22cfe3fa0d56",
+     "target2_audio_id": "b5a5c5fc-765c-4691-839c-1c030313776c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0450L03U03",
+     "seed_number": 450,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "they have to decide by themselves",
+     "target_text": "devono decidere da soli",
+     "known_audio_id": "1b9264a4-bac3-4779-aedd-0b22287be545",
+     "target1_audio_id": "8b21cf10-4d40-419d-95a8-22cfe3fa0d56",
+     "target2_audio_id": "b5a5c5fc-765c-4691-839c-1c030313776c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0450L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0450L03U03",
+     "seed_number": 450,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "1b9264a4-bac3-4779-aedd-0b22287be545",
+     "known_text": "they have to decide by themselves",
+     "target_text": "devono decidere da soli",
+     "target1_audio_id": "8b21cf10-4d40-419d-95a8-22cfe3fa0d56",
+     "target2_audio_id": "b5a5c5fc-765c-4691-839c-1c030313776c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0450L03U03",
+     "seed_number": 450,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "1b9264a4-bac3-4779-aedd-0b22287be545",
+     "known_text": "they have to decide by themselves",
+     "target_text": "devono decidere da soli",
+     "target1_audio_id": "8b21cf10-4d40-419d-95a8-22cfe3fa0d56",
+     "target2_audio_id": "b5a5c5fc-765c-4691-839c-1c030313776c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0479L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0479L01U04",
+     "seed_number": 479,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "the least we need to do",
+     "target_text": "il minimo che dobbiamo fare",
+     "known_audio_id": "1d7f105e-ea7b-4db1-b2e0-a2083200f70c",
+     "target1_audio_id": "de98faef-106a-46d2-a772-0ff8e123373f",
+     "target2_audio_id": "7272f858-d1a3-4c9b-aa2d-2dd84dd03c5f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0479L01U04",
+     "seed_number": 479,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "the least we have to do",
+     "target_text": "il minimo che dobbiamo fare",
+     "known_audio_id": "0abbe0fa-946e-4b06-94d1-4e40985fd14c",
+     "target1_audio_id": "de98faef-106a-46d2-a772-0ff8e123373f",
+     "target2_audio_id": "7272f858-d1a3-4c9b-aa2d-2dd84dd03c5f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0479L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0479L01U04",
+     "seed_number": 479,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0abbe0fa-946e-4b06-94d1-4e40985fd14c",
+     "known_text": "the least we have to do",
+     "target_text": "il minimo che dobbiamo fare",
+     "target1_audio_id": "de98faef-106a-46d2-a772-0ff8e123373f",
+     "target2_audio_id": "7272f858-d1a3-4c9b-aa2d-2dd84dd03c5f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0479L01U04",
+     "seed_number": 479,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0abbe0fa-946e-4b06-94d1-4e40985fd14c",
+     "known_text": "the least we have to do",
+     "target_text": "il minimo che dobbiamo fare",
+     "target1_audio_id": "de98faef-106a-46d2-a772-0ff8e123373f",
+     "target2_audio_id": "7272f858-d1a3-4c9b-aa2d-2dd84dd03c5f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0489L04U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0489L04U05",
+     "seed_number": 489,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "if you don't make me something now I'll have to go",
+     "target_text": "se non mi fai qualcosa adesso ho bisogno di andare",
+     "known_audio_id": "f06977d5-7f86-4e97-a27a-31640c2e19c8",
+     "target1_audio_id": "c4615df8-f4d4-4d69-b584-a6ef363ad62e",
+     "target2_audio_id": "534ab73f-0818-43c3-bffa-d12ac395f7a1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0489L04U05",
+     "seed_number": 489,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "if you don't make me something now I need to go",
+     "target_text": "se non mi fai qualcosa adesso ho bisogno di andare",
+     "known_audio_id": "d394a7f8-7b32-4566-9559-590ac69e0a6c",
+     "target1_audio_id": "c4615df8-f4d4-4d69-b584-a6ef363ad62e",
+     "target2_audio_id": "534ab73f-0818-43c3-bffa-d12ac395f7a1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0489L04U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0489L04U05",
+     "seed_number": 489,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "d394a7f8-7b32-4566-9559-590ac69e0a6c",
+     "known_text": "if you don't make me something now I need to go",
+     "target_text": "se non mi fai qualcosa adesso ho bisogno di andare",
+     "target1_audio_id": "c4615df8-f4d4-4d69-b584-a6ef363ad62e",
+     "target2_audio_id": "534ab73f-0818-43c3-bffa-d12ac395f7a1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0489L04U05",
+     "seed_number": 489,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "d394a7f8-7b32-4566-9559-590ac69e0a6c",
+     "known_text": "if you don't make me something now I need to go",
+     "target_text": "se non mi fai qualcosa adesso ho bisogno di andare",
+     "target1_audio_id": "c4615df8-f4d4-4d69-b584-a6ef363ad62e",
+     "target2_audio_id": "534ab73f-0818-43c3-bffa-d12ac395f7a1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0490L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0490L01U02",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "then we need to talk",
+     "target_text": "allora dobbiamo parlare",
+     "known_audio_id": "e3384b1f-9b1d-4014-864a-8cc719affc43",
+     "target1_audio_id": "5f2f3d7d-f918-4a5f-acb8-529ab27ec9a9",
+     "target2_audio_id": "426c2fff-15b7-4a94-9827-5deddabe06b8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0490L01U02",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "then we have to talk",
+     "target_text": "allora dobbiamo parlare",
+     "known_audio_id": "43b62e4a-a693-4f94-ba54-2d0b03185967",
+     "target1_audio_id": "5f2f3d7d-f918-4a5f-acb8-529ab27ec9a9",
+     "target2_audio_id": "426c2fff-15b7-4a94-9827-5deddabe06b8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0490L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0490L01U02",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "43b62e4a-a693-4f94-ba54-2d0b03185967",
+     "known_text": "then we have to talk",
+     "target_text": "allora dobbiamo parlare",
+     "target1_audio_id": "5f2f3d7d-f918-4a5f-acb8-529ab27ec9a9",
+     "target2_audio_id": "426c2fff-15b7-4a94-9827-5deddabe06b8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0490L01U02",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "43b62e4a-a693-4f94-ba54-2d0b03185967",
+     "known_text": "then we have to talk",
+     "target_text": "allora dobbiamo parlare",
+     "target1_audio_id": "5f2f3d7d-f918-4a5f-acb8-529ab27ec9a9",
+     "target2_audio_id": "426c2fff-15b7-4a94-9827-5deddabe06b8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0495L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0495L02U04",
+     "seed_number": 495,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you need to be strong when it matters",
+     "target_text": "devi essere forte quando conta",
+     "known_audio_id": "4f6c5d50-d137-49e1-8554-b225bce5e3b7",
+     "target1_audio_id": "651e5a76-bbfa-47ad-8779-485e58e7b042",
+     "target2_audio_id": "6602bc4d-8a92-4dad-8fa7-1f4894a9857b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0495L02U04",
+     "seed_number": 495,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you have to be strong when it matters",
+     "target_text": "devi essere forte quando conta",
+     "known_audio_id": "a2bf4ce2-b59f-47df-b619-6207cb438a6c",
+     "target1_audio_id": "651e5a76-bbfa-47ad-8779-485e58e7b042",
+     "target2_audio_id": "6602bc4d-8a92-4dad-8fa7-1f4894a9857b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0495L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0495L02U04",
+     "seed_number": 495,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "a2bf4ce2-b59f-47df-b619-6207cb438a6c",
+     "known_text": "you have to be strong when it matters",
+     "target_text": "devi essere forte quando conta",
+     "target1_audio_id": "651e5a76-bbfa-47ad-8779-485e58e7b042",
+     "target2_audio_id": "6602bc4d-8a92-4dad-8fa7-1f4894a9857b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0495L02U04",
+     "seed_number": 495,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "a2bf4ce2-b59f-47df-b619-6207cb438a6c",
+     "known_text": "you have to be strong when it matters",
+     "target_text": "devi essere forte quando conta",
+     "target1_audio_id": "651e5a76-bbfa-47ad-8779-485e58e7b042",
+     "target2_audio_id": "6602bc4d-8a92-4dad-8fa7-1f4894a9857b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0495L02U04",
+    "set": {
+     "known_text": "you need to be strong when it matters",
+     "known_audio_id": "4f6c5d50-d137-49e1-8554-b225bce5e3b7"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0490L01U02",
+    "set": {
+     "known_text": "then we need to talk",
+     "known_audio_id": "e3384b1f-9b1d-4014-864a-8cc719affc43"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0489L04U05",
+    "set": {
+     "known_text": "if you don't make me something now I'll have to go",
+     "known_audio_id": "f06977d5-7f86-4e97-a27a-31640c2e19c8"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0479L01U04",
+    "set": {
+     "known_text": "the least we need to do",
+     "known_audio_id": "1d7f105e-ea7b-4db1-b2e0-a2083200f70c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0450L03U03",
+    "set": {
+     "known_text": "they need to decide by themselves",
+     "known_audio_id": "b182e8ab-399d-4c79-8760-4bff80d6832c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0450L01U04",
+    "set": {
+     "known_text": "we need to take this",
+     "known_audio_id": "9efe0397-cd61-4922-91e2-aa2be863ed34"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0446L01U04",
+    "set": {
+     "known_text": "we need to break this",
+     "known_audio_id": "feab3d8c-d4a8-48a4-8441-59cb81c0158e"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T14-43-48-571Z-3651b4ac-2a5d-4060-9dce-6686668461b2.json"
+ }
+}

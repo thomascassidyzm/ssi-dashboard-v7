@@ -1,0 +1,2092 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0420L01",
+   "set": {
+    "known_text": "they don't have to",
+    "components": [
+     {
+      "known": "they don't have to",
+      "target": "non devono"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "they don't need to",
+    "target_text": "non devono"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0420L01",
+   "slot": "known",
+   "audio_id": "4f99e73d-83e2-4c67-a78d-ac181b73abcc"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L01B01",
+   "set": {
+    "known_text": "they don't have to"
+   },
+   "expect": {
+    "known_text": "they don't need to",
+    "target_text": "non devono"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L01B01",
+   "slot": "known",
+   "audio_id": "4f99e73d-83e2-4c67-a78d-ac181b73abcc"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L01B02",
+   "set": {
+    "known_text": "they don't have to speak"
+   },
+   "expect": {
+    "known_text": "they don't need to speak",
+    "target_text": "non devono parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L01B02",
+   "slot": "known",
+   "audio_id": "d092413f-ece0-4c24-996f-38fe68d54855"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L01B03",
+   "set": {
+    "known_text": "they don't have to ask"
+   },
+   "expect": {
+    "known_text": "they don't need to ask",
+    "target_text": "non devono chiedere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L01B03",
+   "slot": "known",
+   "audio_id": "dfaddd7d-8992-467f-b957-abf541e5c97f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L01U01",
+   "set": {
+    "known_text": "they don't have to eat tonight"
+   },
+   "expect": {
+    "known_text": "they don't need to eat tonight",
+    "target_text": "non devono mangiare stasera"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L01U01",
+   "slot": "known",
+   "audio_id": "5921133f-86e8-4332-a228-5fe380038f54"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L01U02",
+   "set": {
+    "known_text": "they don't have to remain quiet"
+   },
+   "expect": {
+    "known_text": "they don't need to remain quiet",
+    "target_text": "non devono rimanere in silenzio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L01U02",
+   "slot": "known",
+   "audio_id": "0a499a9c-459e-4332-858e-9573f3bd6df4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L01U03",
+   "set": {
+    "known_text": "they don't have to book a table"
+   },
+   "expect": {
+    "known_text": "they don't need to book a table",
+    "target_text": "non devono prenotare un tavolo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L01U03",
+   "slot": "known",
+   "audio_id": "3e0e5e05-7f5c-4a4e-8af6-668c0620da2f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L01U04",
+   "set": {
+    "known_text": "they don't have to win"
+   },
+   "expect": {
+    "known_text": "they don't need to win",
+    "target_text": "non devono vincere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L01U04",
+   "slot": "known",
+   "audio_id": "9c2d1313-c0f7-4a5e-8d59-7bf8627542fa"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L01U05",
+   "set": {
+    "known_text": "they don't have to lead the way"
+   },
+   "expect": {
+    "known_text": "they don't need to lead the way",
+    "target_text": "non devono guidare il percorso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L01U05",
+   "slot": "known",
+   "audio_id": "f6626ea4-ca3d-4a18-becc-d6f658ef6c84"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0420L02U01",
+   "set": {
+    "known_text": "they don't have to ask how old he is"
+   },
+   "expect": {
+    "known_text": "they don't need to ask how old he is",
+    "target_text": "non devono chiedere quanti anni ha"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0420L02U01",
+   "slot": "known",
+   "audio_id": "88c25d5c-9791-4a02-a7ae-83369e49f74d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0421L01U02",
+   "set": {
+    "known_text": "because they don't have to ask"
+   },
+   "expect": {
+    "known_text": "because they don't need to ask",
+    "target_text": "perché non devono chiedere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0421L01U02",
+   "slot": "known",
+   "audio_id": "c7ac9d43-07ef-4fb2-aa1d-bcfdda6ba6d4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0423L01U01",
+   "set": {
+    "known_text": "do they have to ask such an obvious question?"
+   },
+   "expect": {
+    "known_text": "do they need to ask such an obvious question?",
+    "target_text": "devono fare una domanda così ovvia?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0423L01U01",
+   "slot": "known",
+   "audio_id": "88cce79c-08cf-4c1d-ba71-bf2d4d555126"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 423,
+   "set": {
+    "known_text": "do they have to ask such an obvious question?"
+   },
+   "expect": {
+    "known_text": "do they need to ask such an obvious question?",
+    "target_text": "devono fare una domanda così ovvia?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 423,
+   "slot": "known",
+   "audio_id": "88cce79c-08cf-4c1d-ba71-bf2d4d555126"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0420L01",
+   "kind": "lego",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to",
+   "after": "they don't have to",
+   "italian": "non devono",
+   "old_clip": "8c506204-40a0-4be2-937e-f2ea1120d43b",
+   "clip": "4f99e73d-83e2-4c67-a78d-ac181b73abcc",
+   "source": "rendered",
+   "chars": 18,
+   "would": 18,
+   "rederived": false,
+   "components": [
+    {
+     "known": "they don't have to",
+     "target": "non devono"
+    }
+   ]
+  },
+  {
+   "id": "intro:S0420L01",
+   "kind": "intro",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "The Italian for: 'they don't need to', is:",
+   "after": "The Italian for: 'they don't have to', is:",
+   "italian": "non devono",
+   "old_clip": "25d24bfb-e201-40d5-a21d-5eb43be6427e",
+   "clip": "06f49bb1-91c8-4cb5-b3db-aa441a0fc3c6",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0420L01B01",
+   "kind": "build",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to",
+   "after": "they don't have to",
+   "italian": "non devono",
+   "old_clip": "8c506204-40a0-4be2-937e-f2ea1120d43b",
+   "clip": "4f99e73d-83e2-4c67-a78d-ac181b73abcc",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0420L01B02",
+   "kind": "build",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to speak",
+   "after": "they don't have to speak",
+   "italian": "non devono parlare",
+   "old_clip": "a11e8090-4361-4a66-b9a4-e8b57b1c8381",
+   "clip": "d092413f-ece0-4c24-996f-38fe68d54855",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0420L01B03",
+   "kind": "build",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to ask",
+   "after": "they don't have to ask",
+   "italian": "non devono chiedere",
+   "old_clip": "ad9ad5cb-51a6-49f8-9c83-f65d0b0dc8a5",
+   "clip": "dfaddd7d-8992-467f-b957-abf541e5c97f",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false
+  },
+  {
+   "id": "S0420L01U01",
+   "kind": "use",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to eat tonight",
+   "after": "they don't have to eat tonight",
+   "italian": "non devono mangiare stasera",
+   "old_clip": "77ad36ce-0cfb-40c3-8f73-6f0140ab7877",
+   "clip": "5921133f-86e8-4332-a228-5fe380038f54",
+   "source": "rendered",
+   "chars": 30,
+   "would": 30,
+   "rederived": false
+  },
+  {
+   "id": "S0420L01U02",
+   "kind": "use",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to remain quiet",
+   "after": "they don't have to remain quiet",
+   "italian": "non devono rimanere in silenzio",
+   "old_clip": "b232e4f2-1634-42f2-ae30-6b9716b2c9dc",
+   "clip": "0a499a9c-459e-4332-858e-9573f3bd6df4",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0420L01U03",
+   "kind": "use",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to book a table",
+   "after": "they don't have to book a table",
+   "italian": "non devono prenotare un tavolo",
+   "old_clip": "82526086-8c6a-48bb-986f-1056bc181ce5",
+   "clip": "3e0e5e05-7f5c-4a4e-8af6-668c0620da2f",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0420L01U04",
+   "kind": "use",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to win",
+   "after": "they don't have to win",
+   "italian": "non devono vincere",
+   "old_clip": "f1ed1c5e-3764-49ed-84bb-7a33e069f646",
+   "clip": "9c2d1313-c0f7-4a5e-8d59-7bf8627542fa",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false
+  },
+  {
+   "id": "S0420L01U05",
+   "kind": "use",
+   "seed": 420,
+   "lego": "S0420L01",
+   "before": "they don't need to lead the way",
+   "after": "they don't have to lead the way",
+   "italian": "non devono guidare il percorso",
+   "old_clip": "bd6f213d-8069-42c6-8798-fdf657edd24e",
+   "clip": "f6626ea4-ca3d-4a18-becc-d6f658ef6c84",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0420L02U01",
+   "kind": "use",
+   "seed": 420,
+   "lego": "S0420L02",
+   "before": "they don't need to ask how old he is",
+   "after": "they don't have to ask how old he is",
+   "italian": "non devono chiedere quanti anni ha",
+   "old_clip": "fa21f604-5332-4307-98c4-3b3ecb96b231",
+   "clip": "88c25d5c-9791-4a02-a7ae-83369e49f74d",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false
+  },
+  {
+   "id": "S0421L01U02",
+   "kind": "use",
+   "seed": 421,
+   "lego": "S0421L01",
+   "before": "because they don't need to ask",
+   "after": "because they don't have to ask",
+   "italian": "perché non devono chiedere",
+   "old_clip": "3a296f23-4e30-43b9-824d-1469851443d3",
+   "clip": "c7ac9d43-07ef-4fb2-aa1d-bcfdda6ba6d4",
+   "source": "rendered",
+   "chars": 30,
+   "would": 30,
+   "rederived": false
+  },
+  {
+   "id": "S0423L01U01",
+   "kind": "use",
+   "seed": 423,
+   "lego": "S0423L01",
+   "before": "do they need to ask such an obvious question?",
+   "after": "do they have to ask such an obvious question?",
+   "italian": "devono fare una domanda così ovvia?",
+   "old_clip": "818ae955-ac76-4a3c-80a9-47611c782e2f",
+   "clip": "88cce79c-08cf-4c1d-ba71-bf2d4d555126",
+   "source": "rendered",
+   "chars": 45,
+   "would": 45,
+   "rederived": false
+  },
+  {
+   "id": "seed423",
+   "kind": "seed",
+   "seed": 423,
+   "lego": "",
+   "before": "do they need to ask such an obvious question?",
+   "after": "do they have to ask such an obvious question?",
+   "italian": "devono fare una domanda così ovvia?",
+   "old_clip": "818ae955-ac76-4a3c-80a9-47611c782e2f",
+   "clip": "88cce79c-08cf-4c1d-ba71-bf2d4d555126",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "a2ef612b-73f6-45cb-a5eb-c7a46d0b9244",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0420L01"
+    },
+    "before": {
+     "id": "b77263c8-eb6a-4f27-8271-d793524e6bea",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": "S0420L01",
+     "known_text": "they don't need to",
+     "components": [
+      {
+       "known": "they don't need",
+       "target": "non devono"
+      }
+     ],
+     "target_text": "non devono",
+     "known_audio_id": "8c506204-40a0-4be2-937e-f2ea1120d43b",
+     "target1_audio_id": "05f16108-02a7-47e5-8ba8-a4eefbfe9675",
+     "target2_audio_id": "f82fd1e5-18b9-4efe-948b-1b1202ab5920",
+     "presentation_audio_id": "06f49bb1-91c8-4cb5-b3db-aa441a0fc3c6"
+    },
+    "after": {
+     "id": "b77263c8-eb6a-4f27-8271-d793524e6bea",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": "S0420L01",
+     "known_text": "they don't have to",
+     "components": [
+      {
+       "known": "they don't have to",
+       "target": "non devono"
+      }
+     ],
+     "target_text": "non devono",
+     "known_audio_id": "4f99e73d-83e2-4c67-a78d-ac181b73abcc",
+     "target1_audio_id": "05f16108-02a7-47e5-8ba8-a4eefbfe9675",
+     "target2_audio_id": "f82fd1e5-18b9-4efe-948b-1b1202ab5920",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0420L01"
+    },
+    "before": {
+     "id": "b77263c8-eb6a-4f27-8271-d793524e6bea",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": "S0420L01",
+     "known_audio_id": "4f99e73d-83e2-4c67-a78d-ac181b73abcc",
+     "known_text": "they don't have to",
+     "target_text": "non devono",
+     "target1_audio_id": "05f16108-02a7-47e5-8ba8-a4eefbfe9675",
+     "target2_audio_id": "f82fd1e5-18b9-4efe-948b-1b1202ab5920",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "b77263c8-eb6a-4f27-8271-d793524e6bea",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": "S0420L01",
+     "known_audio_id": "4f99e73d-83e2-4c67-a78d-ac181b73abcc",
+     "known_text": "they don't have to",
+     "target_text": "non devono",
+     "target1_audio_id": "05f16108-02a7-47e5-8ba8-a4eefbfe9675",
+     "target2_audio_id": "f82fd1e5-18b9-4efe-948b-1b1202ab5920",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01B01",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't need to",
+     "target_text": "non devono",
+     "known_audio_id": "8c506204-40a0-4be2-937e-f2ea1120d43b",
+     "target1_audio_id": "05f16108-02a7-47e5-8ba8-a4eefbfe9675",
+     "target2_audio_id": "f82fd1e5-18b9-4efe-948b-1b1202ab5920",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01B01",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't have to",
+     "target_text": "non devono",
+     "known_audio_id": "4f99e73d-83e2-4c67-a78d-ac181b73abcc",
+     "target1_audio_id": "05f16108-02a7-47e5-8ba8-a4eefbfe9675",
+     "target2_audio_id": "f82fd1e5-18b9-4efe-948b-1b1202ab5920",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01B01",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4f99e73d-83e2-4c67-a78d-ac181b73abcc",
+     "known_text": "they don't have to",
+     "target_text": "non devono",
+     "target1_audio_id": "05f16108-02a7-47e5-8ba8-a4eefbfe9675",
+     "target2_audio_id": "f82fd1e5-18b9-4efe-948b-1b1202ab5920",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01B01",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4f99e73d-83e2-4c67-a78d-ac181b73abcc",
+     "known_text": "they don't have to",
+     "target_text": "non devono",
+     "target1_audio_id": "05f16108-02a7-47e5-8ba8-a4eefbfe9675",
+     "target2_audio_id": "f82fd1e5-18b9-4efe-948b-1b1202ab5920",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01B02",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't need to speak",
+     "target_text": "non devono parlare",
+     "known_audio_id": "a11e8090-4361-4a66-b9a4-e8b57b1c8381",
+     "target1_audio_id": "37611134-b0fa-40cc-bf61-e2f0e89ed2cd",
+     "target2_audio_id": "eb156c17-7331-4bb9-a7f2-884c13b062d3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01B02",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't have to speak",
+     "target_text": "non devono parlare",
+     "known_audio_id": "d092413f-ece0-4c24-996f-38fe68d54855",
+     "target1_audio_id": "37611134-b0fa-40cc-bf61-e2f0e89ed2cd",
+     "target2_audio_id": "eb156c17-7331-4bb9-a7f2-884c13b062d3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01B02",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d092413f-ece0-4c24-996f-38fe68d54855",
+     "known_text": "they don't have to speak",
+     "target_text": "non devono parlare",
+     "target1_audio_id": "37611134-b0fa-40cc-bf61-e2f0e89ed2cd",
+     "target2_audio_id": "eb156c17-7331-4bb9-a7f2-884c13b062d3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01B02",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d092413f-ece0-4c24-996f-38fe68d54855",
+     "known_text": "they don't have to speak",
+     "target_text": "non devono parlare",
+     "target1_audio_id": "37611134-b0fa-40cc-bf61-e2f0e89ed2cd",
+     "target2_audio_id": "eb156c17-7331-4bb9-a7f2-884c13b062d3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01B03",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't need to ask",
+     "target_text": "non devono chiedere",
+     "known_audio_id": "ad9ad5cb-51a6-49f8-9c83-f65d0b0dc8a5",
+     "target1_audio_id": "2229919e-3dd6-413f-b1ea-95cae9e90771",
+     "target2_audio_id": "a0cc4ca2-1fd2-4730-a9df-68c3bfee5210",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01B03",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't have to ask",
+     "target_text": "non devono chiedere",
+     "known_audio_id": "dfaddd7d-8992-467f-b957-abf541e5c97f",
+     "target1_audio_id": "2229919e-3dd6-413f-b1ea-95cae9e90771",
+     "target2_audio_id": "a0cc4ca2-1fd2-4730-a9df-68c3bfee5210",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01B03",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "dfaddd7d-8992-467f-b957-abf541e5c97f",
+     "known_text": "they don't have to ask",
+     "target_text": "non devono chiedere",
+     "target1_audio_id": "2229919e-3dd6-413f-b1ea-95cae9e90771",
+     "target2_audio_id": "a0cc4ca2-1fd2-4730-a9df-68c3bfee5210",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01B03",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "dfaddd7d-8992-467f-b957-abf541e5c97f",
+     "known_text": "they don't have to ask",
+     "target_text": "non devono chiedere",
+     "target1_audio_id": "2229919e-3dd6-413f-b1ea-95cae9e90771",
+     "target2_audio_id": "a0cc4ca2-1fd2-4730-a9df-68c3bfee5210",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U01",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't need to eat tonight",
+     "target_text": "non devono mangiare stasera",
+     "known_audio_id": "77ad36ce-0cfb-40c3-8f73-6f0140ab7877",
+     "target1_audio_id": "a16756c5-8a6a-406c-ad50-ef300cb4be8a",
+     "target2_audio_id": "a9b6aa80-f300-445f-96c1-797b1f003e10",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U01",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't have to eat tonight",
+     "target_text": "non devono mangiare stasera",
+     "known_audio_id": "5921133f-86e8-4332-a228-5fe380038f54",
+     "target1_audio_id": "a16756c5-8a6a-406c-ad50-ef300cb4be8a",
+     "target2_audio_id": "a9b6aa80-f300-445f-96c1-797b1f003e10",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U01",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5921133f-86e8-4332-a228-5fe380038f54",
+     "known_text": "they don't have to eat tonight",
+     "target_text": "non devono mangiare stasera",
+     "target1_audio_id": "a16756c5-8a6a-406c-ad50-ef300cb4be8a",
+     "target2_audio_id": "a9b6aa80-f300-445f-96c1-797b1f003e10",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U01",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5921133f-86e8-4332-a228-5fe380038f54",
+     "known_text": "they don't have to eat tonight",
+     "target_text": "non devono mangiare stasera",
+     "target1_audio_id": "a16756c5-8a6a-406c-ad50-ef300cb4be8a",
+     "target2_audio_id": "a9b6aa80-f300-445f-96c1-797b1f003e10",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U02",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't need to remain quiet",
+     "target_text": "non devono rimanere in silenzio",
+     "known_audio_id": "b232e4f2-1634-42f2-ae30-6b9716b2c9dc",
+     "target1_audio_id": "c2269628-6449-482d-bc5c-e8c3996ea509",
+     "target2_audio_id": "f4b738ff-6e21-4d50-af6c-5b122897dd0b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U02",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't have to remain quiet",
+     "target_text": "non devono rimanere in silenzio",
+     "known_audio_id": "0a499a9c-459e-4332-858e-9573f3bd6df4",
+     "target1_audio_id": "c2269628-6449-482d-bc5c-e8c3996ea509",
+     "target2_audio_id": "f4b738ff-6e21-4d50-af6c-5b122897dd0b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U02",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0a499a9c-459e-4332-858e-9573f3bd6df4",
+     "known_text": "they don't have to remain quiet",
+     "target_text": "non devono rimanere in silenzio",
+     "target1_audio_id": "c2269628-6449-482d-bc5c-e8c3996ea509",
+     "target2_audio_id": "f4b738ff-6e21-4d50-af6c-5b122897dd0b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U02",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0a499a9c-459e-4332-858e-9573f3bd6df4",
+     "known_text": "they don't have to remain quiet",
+     "target_text": "non devono rimanere in silenzio",
+     "target1_audio_id": "c2269628-6449-482d-bc5c-e8c3996ea509",
+     "target2_audio_id": "f4b738ff-6e21-4d50-af6c-5b122897dd0b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U03",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't need to book a table",
+     "target_text": "non devono prenotare un tavolo",
+     "known_audio_id": "82526086-8c6a-48bb-986f-1056bc181ce5",
+     "target1_audio_id": "0fcccf8e-8e64-4882-b575-daf0a6b45ad2",
+     "target2_audio_id": "6de5d628-9cd2-4e6f-b310-b72369c63d1e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U03",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't have to book a table",
+     "target_text": "non devono prenotare un tavolo",
+     "known_audio_id": "3e0e5e05-7f5c-4a4e-8af6-668c0620da2f",
+     "target1_audio_id": "0fcccf8e-8e64-4882-b575-daf0a6b45ad2",
+     "target2_audio_id": "6de5d628-9cd2-4e6f-b310-b72369c63d1e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U03",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3e0e5e05-7f5c-4a4e-8af6-668c0620da2f",
+     "known_text": "they don't have to book a table",
+     "target_text": "non devono prenotare un tavolo",
+     "target1_audio_id": "0fcccf8e-8e64-4882-b575-daf0a6b45ad2",
+     "target2_audio_id": "6de5d628-9cd2-4e6f-b310-b72369c63d1e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U03",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3e0e5e05-7f5c-4a4e-8af6-668c0620da2f",
+     "known_text": "they don't have to book a table",
+     "target_text": "non devono prenotare un tavolo",
+     "target1_audio_id": "0fcccf8e-8e64-4882-b575-daf0a6b45ad2",
+     "target2_audio_id": "6de5d628-9cd2-4e6f-b310-b72369c63d1e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U04",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't need to win",
+     "target_text": "non devono vincere",
+     "known_audio_id": "f1ed1c5e-3764-49ed-84bb-7a33e069f646",
+     "target1_audio_id": "fa939eae-f000-4dd9-a7b0-e7888258720e",
+     "target2_audio_id": "d19c92ee-aa95-440b-aa4d-7f23ca212f8e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U04",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't have to win",
+     "target_text": "non devono vincere",
+     "known_audio_id": "9c2d1313-c0f7-4a5e-8d59-7bf8627542fa",
+     "target1_audio_id": "fa939eae-f000-4dd9-a7b0-e7888258720e",
+     "target2_audio_id": "d19c92ee-aa95-440b-aa4d-7f23ca212f8e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U04",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9c2d1313-c0f7-4a5e-8d59-7bf8627542fa",
+     "known_text": "they don't have to win",
+     "target_text": "non devono vincere",
+     "target1_audio_id": "fa939eae-f000-4dd9-a7b0-e7888258720e",
+     "target2_audio_id": "d19c92ee-aa95-440b-aa4d-7f23ca212f8e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U04",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9c2d1313-c0f7-4a5e-8d59-7bf8627542fa",
+     "known_text": "they don't have to win",
+     "target_text": "non devono vincere",
+     "target1_audio_id": "fa939eae-f000-4dd9-a7b0-e7888258720e",
+     "target2_audio_id": "d19c92ee-aa95-440b-aa4d-7f23ca212f8e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U05",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't need to lead the way",
+     "target_text": "non devono guidare il percorso",
+     "known_audio_id": "bd6f213d-8069-42c6-8798-fdf657edd24e",
+     "target1_audio_id": "5e3a8dfd-586f-4dc9-a2ae-eabe51fef7ea",
+     "target2_audio_id": "7a1fc58a-5d21-42b0-b05b-fe772bfe300e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U05",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they don't have to lead the way",
+     "target_text": "non devono guidare il percorso",
+     "known_audio_id": "f6626ea4-ca3d-4a18-becc-d6f658ef6c84",
+     "target1_audio_id": "5e3a8dfd-586f-4dc9-a2ae-eabe51fef7ea",
+     "target2_audio_id": "7a1fc58a-5d21-42b0-b05b-fe772bfe300e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L01U05",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "f6626ea4-ca3d-4a18-becc-d6f658ef6c84",
+     "known_text": "they don't have to lead the way",
+     "target_text": "non devono guidare il percorso",
+     "target1_audio_id": "5e3a8dfd-586f-4dc9-a2ae-eabe51fef7ea",
+     "target2_audio_id": "7a1fc58a-5d21-42b0-b05b-fe772bfe300e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L01U05",
+     "seed_number": 420,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "f6626ea4-ca3d-4a18-becc-d6f658ef6c84",
+     "known_text": "they don't have to lead the way",
+     "target_text": "non devono guidare il percorso",
+     "target1_audio_id": "5e3a8dfd-586f-4dc9-a2ae-eabe51fef7ea",
+     "target2_audio_id": "7a1fc58a-5d21-42b0-b05b-fe772bfe300e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L02U01",
+     "seed_number": 420,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they don't need to ask how old he is",
+     "target_text": "non devono chiedere quanti anni ha",
+     "known_audio_id": "fa21f604-5332-4307-98c4-3b3ecb96b231",
+     "target1_audio_id": "94b2b802-4507-4f1f-ba99-2bac800ee441",
+     "target2_audio_id": "0cd2b19d-684a-493c-b802-de0f5a4b4a11",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L02U01",
+     "seed_number": 420,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they don't have to ask how old he is",
+     "target_text": "non devono chiedere quanti anni ha",
+     "known_audio_id": "88c25d5c-9791-4a02-a7ae-83369e49f74d",
+     "target1_audio_id": "94b2b802-4507-4f1f-ba99-2bac800ee441",
+     "target2_audio_id": "0cd2b19d-684a-493c-b802-de0f5a4b4a11",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0420L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0420L02U01",
+     "seed_number": 420,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "88c25d5c-9791-4a02-a7ae-83369e49f74d",
+     "known_text": "they don't have to ask how old he is",
+     "target_text": "non devono chiedere quanti anni ha",
+     "target1_audio_id": "94b2b802-4507-4f1f-ba99-2bac800ee441",
+     "target2_audio_id": "0cd2b19d-684a-493c-b802-de0f5a4b4a11",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0420L02U01",
+     "seed_number": 420,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "88c25d5c-9791-4a02-a7ae-83369e49f74d",
+     "known_text": "they don't have to ask how old he is",
+     "target_text": "non devono chiedere quanti anni ha",
+     "target1_audio_id": "94b2b802-4507-4f1f-ba99-2bac800ee441",
+     "target2_audio_id": "0cd2b19d-684a-493c-b802-de0f5a4b4a11",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0421L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0421L01U02",
+     "seed_number": 421,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because they don't need to ask",
+     "target_text": "perché non devono chiedere",
+     "known_audio_id": "3a296f23-4e30-43b9-824d-1469851443d3",
+     "target1_audio_id": "1a128e35-458e-46b8-bb89-14602956104e",
+     "target2_audio_id": "9ac4641b-9b60-498b-88c9-6ac2172cd048",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0421L01U02",
+     "seed_number": 421,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "because they don't have to ask",
+     "target_text": "perché non devono chiedere",
+     "known_audio_id": "c7ac9d43-07ef-4fb2-aa1d-bcfdda6ba6d4",
+     "target1_audio_id": "1a128e35-458e-46b8-bb89-14602956104e",
+     "target2_audio_id": "9ac4641b-9b60-498b-88c9-6ac2172cd048",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0421L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0421L01U02",
+     "seed_number": 421,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c7ac9d43-07ef-4fb2-aa1d-bcfdda6ba6d4",
+     "known_text": "because they don't have to ask",
+     "target_text": "perché non devono chiedere",
+     "target1_audio_id": "1a128e35-458e-46b8-bb89-14602956104e",
+     "target2_audio_id": "9ac4641b-9b60-498b-88c9-6ac2172cd048",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0421L01U02",
+     "seed_number": 421,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c7ac9d43-07ef-4fb2-aa1d-bcfdda6ba6d4",
+     "known_text": "because they don't have to ask",
+     "target_text": "perché non devono chiedere",
+     "target1_audio_id": "1a128e35-458e-46b8-bb89-14602956104e",
+     "target2_audio_id": "9ac4641b-9b60-498b-88c9-6ac2172cd048",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0423L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0423L01U01",
+     "seed_number": 423,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do they need to ask such an obvious question?",
+     "target_text": "devono fare una domanda così ovvia?",
+     "known_audio_id": "818ae955-ac76-4a3c-80a9-47611c782e2f",
+     "target1_audio_id": "47bac49a-4b57-4204-a065-797a3132eafd",
+     "target2_audio_id": "098acd6a-b78e-4d00-8f2d-245d7f3e8ee9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0423L01U01",
+     "seed_number": 423,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do they have to ask such an obvious question?",
+     "target_text": "devono fare una domanda così ovvia?",
+     "known_audio_id": "88cce79c-08cf-4c1d-ba71-bf2d4d555126",
+     "target1_audio_id": "47bac49a-4b57-4204-a065-797a3132eafd",
+     "target2_audio_id": "098acd6a-b78e-4d00-8f2d-245d7f3e8ee9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0423L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0423L01U01",
+     "seed_number": 423,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "88cce79c-08cf-4c1d-ba71-bf2d4d555126",
+     "known_text": "do they have to ask such an obvious question?",
+     "target_text": "devono fare una domanda così ovvia?",
+     "target1_audio_id": "47bac49a-4b57-4204-a065-797a3132eafd",
+     "target2_audio_id": "098acd6a-b78e-4d00-8f2d-245d7f3e8ee9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0423L01U01",
+     "seed_number": 423,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "88cce79c-08cf-4c1d-ba71-bf2d4d555126",
+     "known_text": "do they have to ask such an obvious question?",
+     "target_text": "devono fare una domanda così ovvia?",
+     "target1_audio_id": "47bac49a-4b57-4204-a065-797a3132eafd",
+     "target2_audio_id": "098acd6a-b78e-4d00-8f2d-245d7f3e8ee9",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 423
+    },
+    "before": {
+     "id": "a1ecb39b-793d-4a27-aeda-15dbea5ff147",
+     "seed_number": 423,
+     "known_text": "do they need to ask such an obvious question?",
+     "target_text": "devono fare una domanda così ovvia?",
+     "known_audio_id": "818ae955-ac76-4a3c-80a9-47611c782e2f",
+     "target1_audio_id": "47bac49a-4b57-4204-a065-797a3132eafd",
+     "target2_audio_id": "098acd6a-b78e-4d00-8f2d-245d7f3e8ee9"
+    },
+    "after": {
+     "id": "a1ecb39b-793d-4a27-aeda-15dbea5ff147",
+     "seed_number": 423,
+     "known_text": "do they have to ask such an obvious question?",
+     "target_text": "devono fare una domanda così ovvia?",
+     "known_audio_id": "88cce79c-08cf-4c1d-ba71-bf2d4d555126",
+     "target1_audio_id": "47bac49a-4b57-4204-a065-797a3132eafd",
+     "target2_audio_id": "098acd6a-b78e-4d00-8f2d-245d7f3e8ee9"
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 423
+    },
+    "before": {
+     "id": "a1ecb39b-793d-4a27-aeda-15dbea5ff147",
+     "seed_number": 423,
+     "known_audio_id": "88cce79c-08cf-4c1d-ba71-bf2d4d555126",
+     "known_text": "do they have to ask such an obvious question?",
+     "target_text": "devono fare una domanda così ovvia?",
+     "target1_audio_id": "47bac49a-4b57-4204-a065-797a3132eafd",
+     "target2_audio_id": "098acd6a-b78e-4d00-8f2d-245d7f3e8ee9"
+    },
+    "after": {
+     "id": "a1ecb39b-793d-4a27-aeda-15dbea5ff147",
+     "seed_number": 423,
+     "known_audio_id": "88cce79c-08cf-4c1d-ba71-bf2d4d555126",
+     "known_text": "do they have to ask such an obvious question?",
+     "target_text": "devono fare una domanda così ovvia?",
+     "target1_audio_id": "47bac49a-4b57-4204-a065-797a3132eafd",
+     "target2_audio_id": "098acd6a-b78e-4d00-8f2d-245d7f3e8ee9"
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0420L01"
+     ]
+    },
+    "considered": 10,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0420L01B02",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to speak",
+        "legoId": "S0001L02",
+        "target": " parlare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0001L02",
+        "target": " parlare",
+        "known": "to speak",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0420L01U02",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to remain quiet",
+        "legoId": "S0403L03",
+        "target": " rimanere in silenzio",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0403L03",
+        "target": " rimanere in silenzio",
+        "known": "to remain quiet",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0420L01B01",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0420L01B03",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to ask for",
+        "legoId": "S0212L01",
+        "target": " chiedere",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0212L01",
+        "target": " chiedere",
+        "known": "to ask for",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0420L01U01",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to eat",
+        "legoId": "S0400L01",
+        "target": " mangiare",
+        "isGhost": false
+       },
+       {
+        "known": "tonight",
+        "legoId": "S0031L02",
+        "target": " stasera",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0400L01",
+        "target": " mangiare",
+        "known": "to eat",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0031L02",
+        "target": " stasera",
+        "known": "tonight",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0420L01U03",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to book",
+        "legoId": "S0405L01",
+        "target": " prenotare",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " un",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " tavolo",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0405L01",
+        "target": " prenotare",
+        "known": "to book",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " un",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " tavolo",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0420L01U04",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to win",
+        "legoId": "S0412L03",
+        "target": " vincere",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0412L03",
+        "target": " vincere",
+        "known": "to win",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0420L01U05",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to lead the way",
+        "legoId": "S0416L02",
+        "target": " guidare il percorso",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0416L02",
+        "target": " guidare il percorso",
+        "known": "to lead the way",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0420L02U01",
+      "before": [
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "isGhost": false
+       },
+       {
+        "known": "to ask for",
+        "legoId": "S0212L01",
+        "target": " chiedere",
+        "isGhost": false
+       },
+       {
+        "known": "how old he is",
+        "legoId": "S0420L02",
+        "target": " quanti anni ha",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0420L01",
+        "target": "non devono",
+        "known": "they don't have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0212L01",
+        "target": " chiedere",
+        "known": "to ask for",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0420L02",
+        "target": " quanti anni ha",
+        "known": "how old he is",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0421L01U02",
+      "before": [
+       {
+        "known": "because",
+        "legoId": "S0421L01",
+        "target": "perché",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "they don't need to",
+        "legoId": "S0420L01",
+        "target": " non devono",
+        "isGhost": false
+       },
+       {
+        "known": "to ask for",
+        "legoId": "S0212L01",
+        "target": " chiedere",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0421L01",
+        "target": "perché",
+        "known": "because",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0420L01",
+        "target": " non devono",
+        "known": "they don't have to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0212L01",
+        "target": " chiedere",
+        "known": "to ask for",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0421L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "because",
+       "legoId": "S0421L01",
+       "target": "perché",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": " non devono",
+       "isGhost": false
+      },
+      {
+       "known": "to ask for",
+       "legoId": "S0212L01",
+       "target": " chiedere",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false
+      },
+      {
+       "known": "to ask for",
+       "legoId": "S0212L01",
+       "target": " chiedere",
+       "isGhost": false
+      },
+      {
+       "known": "how old he is",
+       "legoId": "S0420L02",
+       "target": " quanti anni ha",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to lead the way",
+       "legoId": "S0416L02",
+       "target": " guidare il percorso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to win",
+       "legoId": "S0412L03",
+       "target": " vincere",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to book",
+       "legoId": "S0405L01",
+       "target": " prenotare",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " un",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " tavolo",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to eat",
+       "legoId": "S0400L01",
+       "target": " mangiare",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0031L02",
+       "target": " stasera",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2066
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to ask for",
+       "legoId": "S0212L01",
+       "target": " chiedere",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to remain quiet",
+       "legoId": "S0403L03",
+       "target": " rimanere in silenzio",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "they don't need to",
+       "legoId": "S0420L01",
+       "target": "non devono",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to speak",
+       "legoId": "S0001L02",
+       "target": " parlare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 423,
+    "set": {
+     "known_text": "do they need to ask such an obvious question?",
+     "known_audio_id": "818ae955-ac76-4a3c-80a9-47611c782e2f"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0423L01U01",
+    "set": {
+     "known_text": "do they need to ask such an obvious question?",
+     "known_audio_id": "818ae955-ac76-4a3c-80a9-47611c782e2f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0421L01U02",
+    "set": {
+     "known_text": "because they don't need to ask",
+     "known_audio_id": "3a296f23-4e30-43b9-824d-1469851443d3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L02U01",
+    "set": {
+     "known_text": "they don't need to ask how old he is",
+     "known_audio_id": "fa21f604-5332-4307-98c4-3b3ecb96b231"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U05",
+    "set": {
+     "known_text": "they don't need to lead the way",
+     "known_audio_id": "bd6f213d-8069-42c6-8798-fdf657edd24e"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U04",
+    "set": {
+     "known_text": "they don't need to win",
+     "known_audio_id": "f1ed1c5e-3764-49ed-84bb-7a33e069f646"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U03",
+    "set": {
+     "known_text": "they don't need to book a table",
+     "known_audio_id": "82526086-8c6a-48bb-986f-1056bc181ce5"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U02",
+    "set": {
+     "known_text": "they don't need to remain quiet",
+     "known_audio_id": "b232e4f2-1634-42f2-ae30-6b9716b2c9dc"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01U01",
+    "set": {
+     "known_text": "they don't need to eat tonight",
+     "known_audio_id": "77ad36ce-0cfb-40c3-8f73-6f0140ab7877"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01B03",
+    "set": {
+     "known_text": "they don't need to ask",
+     "known_audio_id": "ad9ad5cb-51a6-49f8-9c83-f65d0b0dc8a5"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01B02",
+    "set": {
+     "known_text": "they don't need to speak",
+     "known_audio_id": "a11e8090-4361-4a66-b9a4-e8b57b1c8381"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0420L01B01",
+    "set": {
+     "known_text": "they don't need to",
+     "known_audio_id": "8c506204-40a0-4be2-937e-f2ea1120d43b"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "b77263c8-eb6a-4f27-8271-d793524e6bea",
+    "set": {
+     "known_text": "they don't need to",
+     "components": [
+      {
+       "known": "they don't need",
+       "target": "non devono"
+      }
+     ],
+     "known_audio_id": "8c506204-40a0-4be2-937e-f2ea1120d43b",
+     "presentation_audio_id": "06f49bb1-91c8-4cb5-b3db-aa441a0fc3c6"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T14-40-34-408Z-a2ef612b-73f6-45cb-a5eb-c7a46d0b9244.json"
+ }
+}

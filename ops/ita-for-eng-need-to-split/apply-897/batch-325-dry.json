@@ -1,0 +1,1613 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0325L01",
+   "set": {
+    "known_text": "I think that he has to",
+    "components": [
+     {
+      "known": "I think that",
+      "target": "penso che"
+     },
+     {
+      "known": "he has to",
+      "target": "debba"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "I think that he needs to",
+    "target_text": "penso che debba"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0325L01",
+   "slot": "known",
+   "audio_id": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L01B01",
+   "set": {
+    "known_text": "I think that he has to"
+   },
+   "expect": {
+    "known_text": "I think that he needs to",
+    "target_text": "penso che debba"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L01B01",
+   "slot": "known",
+   "audio_id": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L01B02",
+   "set": {
+    "known_text": "I think that he has to work"
+   },
+   "expect": {
+    "known_text": "I think that he needs to work",
+    "target_text": "penso che debba lavorare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L01B02",
+   "slot": "known",
+   "audio_id": "25323972-1b37-4962-8a4d-9a1c8cae64e5"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L01B03",
+   "set": {
+    "known_text": "I think that he has to learn"
+   },
+   "expect": {
+    "known_text": "I think that he needs to learn",
+    "target_text": "penso che debba imparare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L01B03",
+   "slot": "known",
+   "audio_id": "b184d91d-69e8-41b1-af63-2b006385de61"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L01U01",
+   "set": {
+    "known_text": "I think that he has to speak Italian"
+   },
+   "expect": {
+    "known_text": "I think that he needs to speak Italian",
+    "target_text": "penso che debba parlare italiano"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L01U01",
+   "slot": "known",
+   "audio_id": "15435d24-8d8a-469f-b3a5-b6cbfcc5f339"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L01U02",
+   "set": {
+    "known_text": "I think that he has to work today"
+   },
+   "expect": {
+    "known_text": "I think that he needs to work today",
+    "target_text": "penso che debba lavorare oggi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L01U02",
+   "slot": "known",
+   "audio_id": "c948af16-c437-41f7-a243-5c2bb55dc5c9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L01U03",
+   "set": {
+    "known_text": "I think that he has to ask for help"
+   },
+   "expect": {
+    "known_text": "I think that he needs to ask for help",
+    "target_text": "penso che debba chiedere aiuto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L01U03",
+   "slot": "known",
+   "audio_id": "100c2801-8229-4869-b71f-15606390a419"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L01U04",
+   "set": {
+    "known_text": "I think that he has to practise more"
+   },
+   "expect": {
+    "known_text": "I think that he needs to practise more",
+    "target_text": "penso che debba fare pratica di più"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L01U04",
+   "slot": "known",
+   "audio_id": "5a055f75-311c-44cd-8f01-45565793dc71"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L01U05",
+   "set": {
+    "known_text": "I think that he has to speak with me"
+   },
+   "expect": {
+    "known_text": "I think that he needs to speak with me",
+    "target_text": "penso che debba parlare con me"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L01U05",
+   "slot": "known",
+   "audio_id": "bb811181-aeb9-456a-a2d2-e1ca5f794f6d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L04B01",
+   "set": {
+    "known_text": "I think that he has to consider"
+   },
+   "expect": {
+    "known_text": "I think that he needs to consider",
+    "target_text": "penso che debba considerare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L04B01",
+   "slot": "known",
+   "audio_id": "f4abb870-f0dd-47b4-b64e-2c7db17a6453"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L04U01",
+   "set": {
+    "known_text": "I think that he has to consider ten possible problems"
+   },
+   "expect": {
+    "known_text": "I think that he needs to consider ten possible problems",
+    "target_text": "penso che debba considerare dieci possibili problemi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L04U01",
+   "slot": "known",
+   "audio_id": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L04U02",
+   "set": {
+    "known_text": "I think that he has to consider what you said"
+   },
+   "expect": {
+    "known_text": "I think that he needs to consider what you said",
+    "target_text": "penso che debba considerare quello che hai detto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L04U02",
+   "slot": "known",
+   "audio_id": "3cca9e5e-1dd7-4e48-8d65-2e1ddd93f99a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0325L04U04",
+   "set": {
+    "known_text": "I think that he has to consider ten problems"
+   },
+   "expect": {
+    "known_text": "I think that he needs to consider ten problems",
+    "target_text": "penso che debba considerare dieci problemi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0325L04U04",
+   "slot": "known",
+   "audio_id": "54aa5df7-37e2-465b-a738-f0e17965e335"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 325,
+   "set": {
+    "known_text": "I think that he has to consider ten possible problems"
+   },
+   "expect": {
+    "known_text": "I think that he needs to consider ten possible problems",
+    "target_text": "penso che debba considerare dieci possibili problemi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 325,
+   "slot": "known",
+   "audio_id": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0325L01",
+   "kind": "lego",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to",
+   "after": "I think that he has to",
+   "italian": "penso che debba",
+   "old_clip": "ac852e03-e6aa-494e-be04-0f471aafe0e8",
+   "clip": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false,
+   "components": [
+    {
+     "known": "I think that",
+     "target": "penso che"
+    },
+    {
+     "known": "he has to",
+     "target": "debba"
+    }
+   ]
+  },
+  {
+   "id": "intro:S0325L01",
+   "kind": "intro",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "The Italian for: 'I think that he needs to', as in — 'I think that he needs to consider ten possible problems', is:",
+   "after": "The Italian for: 'I think that he has to', as in — 'I think that he has to consider ten possible problems', is:",
+   "italian": "penso che debba",
+   "old_clip": "1e54ef6e-c4fa-4349-b7d6-409b796e00bd",
+   "clip": "07b43b19-c85f-42eb-842d-69b408229677",
+   "source": "rendered",
+   "chars": 111,
+   "would": 111,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "intro:S0325L04",
+   "kind": "intro",
+   "seed": 325,
+   "lego": "S0325L04",
+   "before": "The Italian for: 'to consider', as in — 'I think that he needs to consider ten possible problems', is:",
+   "after": "The Italian for: 'to consider', as in — 'I think that he has to consider ten possible problems', is:",
+   "italian": "considerare",
+   "old_clip": "6f6cc7af-c577-41e2-8766-934e4cc7350e",
+   "clip": "c6711219-379a-4512-8ad5-5d0b722e5062",
+   "source": "rendered",
+   "chars": 100,
+   "would": 100,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0325L01B01",
+   "kind": "build",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to",
+   "after": "I think that he has to",
+   "italian": "penso che debba",
+   "old_clip": "ac852e03-e6aa-494e-be04-0f471aafe0e8",
+   "clip": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0325L01B02",
+   "kind": "build",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to work",
+   "after": "I think that he has to work",
+   "italian": "penso che debba lavorare",
+   "old_clip": "ef12a514-6896-40d1-9876-ba5ec989bea3",
+   "clip": "25323972-1b37-4962-8a4d-9a1c8cae64e5",
+   "source": "rendered",
+   "chars": 27,
+   "would": 27,
+   "rederived": false
+  },
+  {
+   "id": "S0325L01B03",
+   "kind": "build",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to learn",
+   "after": "I think that he has to learn",
+   "italian": "penso che debba imparare",
+   "old_clip": "02cf4336-50aa-4137-87bf-a6fca980f054",
+   "clip": "b184d91d-69e8-41b1-af63-2b006385de61",
+   "source": "rendered",
+   "chars": 28,
+   "would": 28,
+   "rederived": false
+  },
+  {
+   "id": "S0325L01U01",
+   "kind": "use",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to speak Italian",
+   "after": "I think that he has to speak Italian",
+   "italian": "penso che debba parlare italiano",
+   "old_clip": "22265dfb-cd1d-4f6c-a30c-61dec8c6b713",
+   "clip": "15435d24-8d8a-469f-b3a5-b6cbfcc5f339",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false
+  },
+  {
+   "id": "S0325L01U02",
+   "kind": "use",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to work today",
+   "after": "I think that he has to work today",
+   "italian": "penso che debba lavorare oggi",
+   "old_clip": "ba50e397-fdc4-47e7-9847-84e72c08fda2",
+   "clip": "c948af16-c437-41f7-a243-5c2bb55dc5c9",
+   "source": "rendered",
+   "chars": 33,
+   "would": 33,
+   "rederived": false
+  },
+  {
+   "id": "S0325L01U03",
+   "kind": "use",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to ask for help",
+   "after": "I think that he has to ask for help",
+   "italian": "penso che debba chiedere aiuto",
+   "old_clip": "b96747f3-b560-4f6b-9205-ec17ed6512f0",
+   "clip": "100c2801-8229-4869-b71f-15606390a419",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": true
+  },
+  {
+   "id": "S0325L01U04",
+   "kind": "use",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to practise more",
+   "after": "I think that he has to practise more",
+   "italian": "penso che debba fare pratica di più",
+   "old_clip": "c5bbc1aa-d091-498a-adb9-74d32d0c1ec4",
+   "clip": "5a055f75-311c-44cd-8f01-45565793dc71",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false
+  },
+  {
+   "id": "S0325L01U05",
+   "kind": "use",
+   "seed": 325,
+   "lego": "S0325L01",
+   "before": "I think that he needs to speak with me",
+   "after": "I think that he has to speak with me",
+   "italian": "penso che debba parlare con me",
+   "old_clip": "f4880240-31e6-4aae-a45f-b4d31e9b17c1",
+   "clip": "bb811181-aeb9-456a-a2d2-e1ca5f794f6d",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false
+  },
+  {
+   "id": "S0325L04B01",
+   "kind": "build",
+   "seed": 325,
+   "lego": "S0325L04",
+   "before": "I think that he needs to consider",
+   "after": "I think that he has to consider",
+   "italian": "penso che debba considerare",
+   "old_clip": "008adbd5-2cf6-4444-aa51-b7bcf44089b3",
+   "clip": "f4abb870-f0dd-47b4-b64e-2c7db17a6453",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0325L04U01",
+   "kind": "use",
+   "seed": 325,
+   "lego": "S0325L04",
+   "before": "I think that he needs to consider ten possible problems",
+   "after": "I think that he has to consider ten possible problems",
+   "italian": "penso che debba considerare dieci possibili problemi",
+   "old_clip": "5ed0f3e8-cdbc-4c6f-846f-3ba788cb8cde",
+   "clip": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769",
+   "source": "rendered",
+   "chars": 53,
+   "would": 53,
+   "rederived": false
+  },
+  {
+   "id": "S0325L04U02",
+   "kind": "use",
+   "seed": 325,
+   "lego": "S0325L04",
+   "before": "I think that he needs to consider what you said",
+   "after": "I think that he has to consider what you said",
+   "italian": "penso che debba considerare quello che hai detto",
+   "old_clip": "aabca818-3271-435f-8c28-0fca822322a9",
+   "clip": "3cca9e5e-1dd7-4e48-8d65-2e1ddd93f99a",
+   "source": "rendered",
+   "chars": 45,
+   "would": 45,
+   "rederived": true
+  },
+  {
+   "id": "S0325L04U04",
+   "kind": "use",
+   "seed": 325,
+   "lego": "S0325L04",
+   "before": "I think that he needs to consider ten problems",
+   "after": "I think that he has to consider ten problems",
+   "italian": "penso che debba considerare dieci problemi",
+   "old_clip": "f9e6d5d1-78ec-4878-a99e-c416cda9e7c3",
+   "clip": "54aa5df7-37e2-465b-a738-f0e17965e335",
+   "source": "rendered",
+   "chars": 44,
+   "would": 44,
+   "rederived": false
+  },
+  {
+   "id": "seed325",
+   "kind": "seed",
+   "seed": 325,
+   "lego": "",
+   "before": "I think that he needs to consider ten possible problems",
+   "after": "I think that he has to consider ten possible problems",
+   "italian": "penso che debba considerare dieci possibili problemi",
+   "old_clip": "5ed0f3e8-cdbc-4c6f-846f-3ba788cb8cde",
+   "clip": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0325L01"
+    },
+    "before": {
+     "id": "b32fb4d9-f668-4641-9ece-5017821ff491",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": "S0325L01",
+     "known_text": "I think that he needs to",
+     "components": [
+      {
+       "known": "I think that",
+       "target": "penso che"
+      },
+      {
+       "known": "he needs to",
+       "target": "debba"
+      }
+     ],
+     "target_text": "penso che debba",
+     "known_audio_id": "ac852e03-e6aa-494e-be04-0f471aafe0e8",
+     "target1_audio_id": "eec4b406-11cc-496f-b404-f481d1301e1c",
+     "target2_audio_id": "0b6a1bcf-4e1c-4f65-83c1-8456b0debe78",
+     "presentation_audio_id": "07b43b19-c85f-42eb-842d-69b408229677"
+    },
+    "after": {
+     "id": "b32fb4d9-f668-4641-9ece-5017821ff491",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": "S0325L01",
+     "known_text": "I think that he has to",
+     "components": [
+      {
+       "known": "I think that",
+       "target": "penso che"
+      },
+      {
+       "known": "he has to",
+       "target": "debba"
+      }
+     ],
+     "target_text": "penso che debba",
+     "known_audio_id": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12",
+     "target1_audio_id": "eec4b406-11cc-496f-b404-f481d1301e1c",
+     "target2_audio_id": "0b6a1bcf-4e1c-4f65-83c1-8456b0debe78",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0325L01"
+    },
+    "before": {
+     "id": "b32fb4d9-f668-4641-9ece-5017821ff491",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": "S0325L01",
+     "known_audio_id": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12",
+     "known_text": "I think that he has to",
+     "target_text": "penso che debba",
+     "target1_audio_id": "eec4b406-11cc-496f-b404-f481d1301e1c",
+     "target2_audio_id": "0b6a1bcf-4e1c-4f65-83c1-8456b0debe78",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "b32fb4d9-f668-4641-9ece-5017821ff491",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": "S0325L01",
+     "known_audio_id": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12",
+     "known_text": "I think that he has to",
+     "target_text": "penso che debba",
+     "target1_audio_id": "eec4b406-11cc-496f-b404-f481d1301e1c",
+     "target2_audio_id": "0b6a1bcf-4e1c-4f65-83c1-8456b0debe78",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01B01",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he needs to",
+     "target_text": "penso che debba",
+     "known_audio_id": "ac852e03-e6aa-494e-be04-0f471aafe0e8",
+     "target1_audio_id": "eec4b406-11cc-496f-b404-f481d1301e1c",
+     "target2_audio_id": "0b6a1bcf-4e1c-4f65-83c1-8456b0debe78",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01B01",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he has to",
+     "target_text": "penso che debba",
+     "known_audio_id": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12",
+     "target1_audio_id": "eec4b406-11cc-496f-b404-f481d1301e1c",
+     "target2_audio_id": "0b6a1bcf-4e1c-4f65-83c1-8456b0debe78",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01B01",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12",
+     "known_text": "I think that he has to",
+     "target_text": "penso che debba",
+     "target1_audio_id": "eec4b406-11cc-496f-b404-f481d1301e1c",
+     "target2_audio_id": "0b6a1bcf-4e1c-4f65-83c1-8456b0debe78",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01B01",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "40824ff9-0ba2-42a2-aff3-734ec3b2cc12",
+     "known_text": "I think that he has to",
+     "target_text": "penso che debba",
+     "target1_audio_id": "eec4b406-11cc-496f-b404-f481d1301e1c",
+     "target2_audio_id": "0b6a1bcf-4e1c-4f65-83c1-8456b0debe78",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01B02",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he needs to work",
+     "target_text": "penso che debba lavorare",
+     "known_audio_id": "ef12a514-6896-40d1-9876-ba5ec989bea3",
+     "target1_audio_id": "eae8aad0-2bd7-4860-9094-fe50fa6962ba",
+     "target2_audio_id": "a418bc1f-fb9b-4aab-99c1-3fe43e3b52f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01B02",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he has to work",
+     "target_text": "penso che debba lavorare",
+     "known_audio_id": "25323972-1b37-4962-8a4d-9a1c8cae64e5",
+     "target1_audio_id": "eae8aad0-2bd7-4860-9094-fe50fa6962ba",
+     "target2_audio_id": "a418bc1f-fb9b-4aab-99c1-3fe43e3b52f4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01B02",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "25323972-1b37-4962-8a4d-9a1c8cae64e5",
+     "known_text": "I think that he has to work",
+     "target_text": "penso che debba lavorare",
+     "target1_audio_id": "eae8aad0-2bd7-4860-9094-fe50fa6962ba",
+     "target2_audio_id": "a418bc1f-fb9b-4aab-99c1-3fe43e3b52f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01B02",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "25323972-1b37-4962-8a4d-9a1c8cae64e5",
+     "known_text": "I think that he has to work",
+     "target_text": "penso che debba lavorare",
+     "target1_audio_id": "eae8aad0-2bd7-4860-9094-fe50fa6962ba",
+     "target2_audio_id": "a418bc1f-fb9b-4aab-99c1-3fe43e3b52f4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01B03",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he needs to learn",
+     "target_text": "penso che debba imparare",
+     "known_audio_id": "02cf4336-50aa-4137-87bf-a6fca980f054",
+     "target1_audio_id": "a5ffa557-029c-4df2-be0c-83a6575de172",
+     "target2_audio_id": "d6f67640-bdf9-4ae0-9f0b-927aeaedce3c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01B03",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he has to learn",
+     "target_text": "penso che debba imparare",
+     "known_audio_id": "b184d91d-69e8-41b1-af63-2b006385de61",
+     "target1_audio_id": "a5ffa557-029c-4df2-be0c-83a6575de172",
+     "target2_audio_id": "d6f67640-bdf9-4ae0-9f0b-927aeaedce3c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01B03",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b184d91d-69e8-41b1-af63-2b006385de61",
+     "known_text": "I think that he has to learn",
+     "target_text": "penso che debba imparare",
+     "target1_audio_id": "a5ffa557-029c-4df2-be0c-83a6575de172",
+     "target2_audio_id": "d6f67640-bdf9-4ae0-9f0b-927aeaedce3c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01B03",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b184d91d-69e8-41b1-af63-2b006385de61",
+     "known_text": "I think that he has to learn",
+     "target_text": "penso che debba imparare",
+     "target1_audio_id": "a5ffa557-029c-4df2-be0c-83a6575de172",
+     "target2_audio_id": "d6f67640-bdf9-4ae0-9f0b-927aeaedce3c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U01",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he needs to speak Italian",
+     "target_text": "penso che debba parlare italiano",
+     "known_audio_id": "22265dfb-cd1d-4f6c-a30c-61dec8c6b713",
+     "target1_audio_id": "2f846efd-193f-4b43-b757-2b0bc5a4e88e",
+     "target2_audio_id": "f8a8234b-007f-4a13-8e93-6deb6daed762",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U01",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he has to speak Italian",
+     "target_text": "penso che debba parlare italiano",
+     "known_audio_id": "15435d24-8d8a-469f-b3a5-b6cbfcc5f339",
+     "target1_audio_id": "2f846efd-193f-4b43-b757-2b0bc5a4e88e",
+     "target2_audio_id": "f8a8234b-007f-4a13-8e93-6deb6daed762",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U01",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "15435d24-8d8a-469f-b3a5-b6cbfcc5f339",
+     "known_text": "I think that he has to speak Italian",
+     "target_text": "penso che debba parlare italiano",
+     "target1_audio_id": "2f846efd-193f-4b43-b757-2b0bc5a4e88e",
+     "target2_audio_id": "f8a8234b-007f-4a13-8e93-6deb6daed762",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U01",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "15435d24-8d8a-469f-b3a5-b6cbfcc5f339",
+     "known_text": "I think that he has to speak Italian",
+     "target_text": "penso che debba parlare italiano",
+     "target1_audio_id": "2f846efd-193f-4b43-b757-2b0bc5a4e88e",
+     "target2_audio_id": "f8a8234b-007f-4a13-8e93-6deb6daed762",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U02",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he needs to work today",
+     "target_text": "penso che debba lavorare oggi",
+     "known_audio_id": "ba50e397-fdc4-47e7-9847-84e72c08fda2",
+     "target1_audio_id": "02bda615-3400-48a2-b9f1-9e38f3f188f8",
+     "target2_audio_id": "953d7c5b-4847-435b-a5d8-397849be110e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U02",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he has to work today",
+     "target_text": "penso che debba lavorare oggi",
+     "known_audio_id": "c948af16-c437-41f7-a243-5c2bb55dc5c9",
+     "target1_audio_id": "02bda615-3400-48a2-b9f1-9e38f3f188f8",
+     "target2_audio_id": "953d7c5b-4847-435b-a5d8-397849be110e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U02",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c948af16-c437-41f7-a243-5c2bb55dc5c9",
+     "known_text": "I think that he has to work today",
+     "target_text": "penso che debba lavorare oggi",
+     "target1_audio_id": "02bda615-3400-48a2-b9f1-9e38f3f188f8",
+     "target2_audio_id": "953d7c5b-4847-435b-a5d8-397849be110e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U02",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c948af16-c437-41f7-a243-5c2bb55dc5c9",
+     "known_text": "I think that he has to work today",
+     "target_text": "penso che debba lavorare oggi",
+     "target1_audio_id": "02bda615-3400-48a2-b9f1-9e38f3f188f8",
+     "target2_audio_id": "953d7c5b-4847-435b-a5d8-397849be110e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U03",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he needs to ask for help",
+     "target_text": "penso che debba chiedere aiuto",
+     "known_audio_id": "b96747f3-b560-4f6b-9205-ec17ed6512f0",
+     "target1_audio_id": "19ee8317-b90d-49ca-a80a-5cacf2f8284d",
+     "target2_audio_id": "94deaca7-c39a-4b40-950f-933e7b14e643",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U03",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he has to ask for help",
+     "target_text": "penso che debba chiedere aiuto",
+     "known_audio_id": "100c2801-8229-4869-b71f-15606390a419",
+     "target1_audio_id": "19ee8317-b90d-49ca-a80a-5cacf2f8284d",
+     "target2_audio_id": "94deaca7-c39a-4b40-950f-933e7b14e643",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U03",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "100c2801-8229-4869-b71f-15606390a419",
+     "known_text": "I think that he has to ask for help",
+     "target_text": "penso che debba chiedere aiuto",
+     "target1_audio_id": "19ee8317-b90d-49ca-a80a-5cacf2f8284d",
+     "target2_audio_id": "94deaca7-c39a-4b40-950f-933e7b14e643",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U03",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "100c2801-8229-4869-b71f-15606390a419",
+     "known_text": "I think that he has to ask for help",
+     "target_text": "penso che debba chiedere aiuto",
+     "target1_audio_id": "19ee8317-b90d-49ca-a80a-5cacf2f8284d",
+     "target2_audio_id": "94deaca7-c39a-4b40-950f-933e7b14e643",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U04",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he needs to practise more",
+     "target_text": "penso che debba fare pratica di più",
+     "known_audio_id": "c5bbc1aa-d091-498a-adb9-74d32d0c1ec4",
+     "target1_audio_id": "eef41802-48a6-423b-aa60-8766bf01e173",
+     "target2_audio_id": "e1f5a270-b22b-4a67-bec3-4c2ffe534413",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U04",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he has to practise more",
+     "target_text": "penso che debba fare pratica di più",
+     "known_audio_id": "5a055f75-311c-44cd-8f01-45565793dc71",
+     "target1_audio_id": "eef41802-48a6-423b-aa60-8766bf01e173",
+     "target2_audio_id": "e1f5a270-b22b-4a67-bec3-4c2ffe534413",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U04",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5a055f75-311c-44cd-8f01-45565793dc71",
+     "known_text": "I think that he has to practise more",
+     "target_text": "penso che debba fare pratica di più",
+     "target1_audio_id": "eef41802-48a6-423b-aa60-8766bf01e173",
+     "target2_audio_id": "e1f5a270-b22b-4a67-bec3-4c2ffe534413",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U04",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5a055f75-311c-44cd-8f01-45565793dc71",
+     "known_text": "I think that he has to practise more",
+     "target_text": "penso che debba fare pratica di più",
+     "target1_audio_id": "eef41802-48a6-423b-aa60-8766bf01e173",
+     "target2_audio_id": "e1f5a270-b22b-4a67-bec3-4c2ffe534413",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U05",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he needs to speak with me",
+     "target_text": "penso che debba parlare con me",
+     "known_audio_id": "f4880240-31e6-4aae-a45f-b4d31e9b17c1",
+     "target1_audio_id": "2d9b4145-93a0-4705-ae0e-f9bd36eedd2f",
+     "target2_audio_id": "3a44dce4-1420-4e8e-89fb-40cd1f421c59",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U05",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he has to speak with me",
+     "target_text": "penso che debba parlare con me",
+     "known_audio_id": "bb811181-aeb9-456a-a2d2-e1ca5f794f6d",
+     "target1_audio_id": "2d9b4145-93a0-4705-ae0e-f9bd36eedd2f",
+     "target2_audio_id": "3a44dce4-1420-4e8e-89fb-40cd1f421c59",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L01U05",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bb811181-aeb9-456a-a2d2-e1ca5f794f6d",
+     "known_text": "I think that he has to speak with me",
+     "target_text": "penso che debba parlare con me",
+     "target1_audio_id": "2d9b4145-93a0-4705-ae0e-f9bd36eedd2f",
+     "target2_audio_id": "3a44dce4-1420-4e8e-89fb-40cd1f421c59",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L01U05",
+     "seed_number": 325,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bb811181-aeb9-456a-a2d2-e1ca5f794f6d",
+     "known_text": "I think that he has to speak with me",
+     "target_text": "penso che debba parlare con me",
+     "target1_audio_id": "2d9b4145-93a0-4705-ae0e-f9bd36eedd2f",
+     "target2_audio_id": "3a44dce4-1420-4e8e-89fb-40cd1f421c59",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L04B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L04B01",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think that he needs to consider",
+     "target_text": "penso che debba considerare",
+     "known_audio_id": "008adbd5-2cf6-4444-aa51-b7bcf44089b3",
+     "target1_audio_id": "88aee174-e874-4c79-8431-ffbdcb19fdb4",
+     "target2_audio_id": "2bfb70e3-f4f2-4923-9753-e96d869a389f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L04B01",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think that he has to consider",
+     "target_text": "penso che debba considerare",
+     "known_audio_id": "f4abb870-f0dd-47b4-b64e-2c7db17a6453",
+     "target1_audio_id": "88aee174-e874-4c79-8431-ffbdcb19fdb4",
+     "target2_audio_id": "2bfb70e3-f4f2-4923-9753-e96d869a389f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L04B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L04B01",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "f4abb870-f0dd-47b4-b64e-2c7db17a6453",
+     "known_text": "I think that he has to consider",
+     "target_text": "penso che debba considerare",
+     "target1_audio_id": "88aee174-e874-4c79-8431-ffbdcb19fdb4",
+     "target2_audio_id": "2bfb70e3-f4f2-4923-9753-e96d869a389f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L04B01",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "f4abb870-f0dd-47b4-b64e-2c7db17a6453",
+     "known_text": "I think that he has to consider",
+     "target_text": "penso che debba considerare",
+     "target1_audio_id": "88aee174-e874-4c79-8431-ffbdcb19fdb4",
+     "target2_audio_id": "2bfb70e3-f4f2-4923-9753-e96d869a389f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L04U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L04U01",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think that he needs to consider ten possible problems",
+     "target_text": "penso che debba considerare dieci possibili problemi",
+     "known_audio_id": "5ed0f3e8-cdbc-4c6f-846f-3ba788cb8cde",
+     "target1_audio_id": "9bd13a99-f53a-4685-96be-3ee28a6bd04e",
+     "target2_audio_id": "deb267b3-4751-4e0f-9578-b8ec9bae5410",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L04U01",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think that he has to consider ten possible problems",
+     "target_text": "penso che debba considerare dieci possibili problemi",
+     "known_audio_id": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769",
+     "target1_audio_id": "9bd13a99-f53a-4685-96be-3ee28a6bd04e",
+     "target2_audio_id": "deb267b3-4751-4e0f-9578-b8ec9bae5410",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L04U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L04U01",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769",
+     "known_text": "I think that he has to consider ten possible problems",
+     "target_text": "penso che debba considerare dieci possibili problemi",
+     "target1_audio_id": "9bd13a99-f53a-4685-96be-3ee28a6bd04e",
+     "target2_audio_id": "deb267b3-4751-4e0f-9578-b8ec9bae5410",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L04U01",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769",
+     "known_text": "I think that he has to consider ten possible problems",
+     "target_text": "penso che debba considerare dieci possibili problemi",
+     "target1_audio_id": "9bd13a99-f53a-4685-96be-3ee28a6bd04e",
+     "target2_audio_id": "deb267b3-4751-4e0f-9578-b8ec9bae5410",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L04U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L04U02",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think that he needs to consider what you said",
+     "target_text": "penso che debba considerare quello che hai detto",
+     "known_audio_id": "aabca818-3271-435f-8c28-0fca822322a9",
+     "target1_audio_id": "1ae60814-8397-4382-ab6b-77bf25fec599",
+     "target2_audio_id": "04a0cd10-982d-4752-a0d3-c86b4a2f22b0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L04U02",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think that he has to consider what you said",
+     "target_text": "penso che debba considerare quello che hai detto",
+     "known_audio_id": "3cca9e5e-1dd7-4e48-8d65-2e1ddd93f99a",
+     "target1_audio_id": "1ae60814-8397-4382-ab6b-77bf25fec599",
+     "target2_audio_id": "04a0cd10-982d-4752-a0d3-c86b4a2f22b0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L04U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L04U02",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "3cca9e5e-1dd7-4e48-8d65-2e1ddd93f99a",
+     "known_text": "I think that he has to consider what you said",
+     "target_text": "penso che debba considerare quello che hai detto",
+     "target1_audio_id": "1ae60814-8397-4382-ab6b-77bf25fec599",
+     "target2_audio_id": "04a0cd10-982d-4752-a0d3-c86b4a2f22b0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L04U02",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "3cca9e5e-1dd7-4e48-8d65-2e1ddd93f99a",
+     "known_text": "I think that he has to consider what you said",
+     "target_text": "penso che debba considerare quello che hai detto",
+     "target1_audio_id": "1ae60814-8397-4382-ab6b-77bf25fec599",
+     "target2_audio_id": "04a0cd10-982d-4752-a0d3-c86b4a2f22b0",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L04U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L04U04",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think that he needs to consider ten problems",
+     "target_text": "penso che debba considerare dieci problemi",
+     "known_audio_id": "f9e6d5d1-78ec-4878-a99e-c416cda9e7c3",
+     "target1_audio_id": "1bbbdf5c-81fe-4230-85fb-b8543b630e0d",
+     "target2_audio_id": "92061fd3-41bf-4c6c-b541-ef2903bcdc8a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L04U04",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I think that he has to consider ten problems",
+     "target_text": "penso che debba considerare dieci problemi",
+     "known_audio_id": "54aa5df7-37e2-465b-a738-f0e17965e335",
+     "target1_audio_id": "1bbbdf5c-81fe-4230-85fb-b8543b630e0d",
+     "target2_audio_id": "92061fd3-41bf-4c6c-b541-ef2903bcdc8a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0325L04U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0325L04U04",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "54aa5df7-37e2-465b-a738-f0e17965e335",
+     "known_text": "I think that he has to consider ten problems",
+     "target_text": "penso che debba considerare dieci problemi",
+     "target1_audio_id": "1bbbdf5c-81fe-4230-85fb-b8543b630e0d",
+     "target2_audio_id": "92061fd3-41bf-4c6c-b541-ef2903bcdc8a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0325L04U04",
+     "seed_number": 325,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "54aa5df7-37e2-465b-a738-f0e17965e335",
+     "known_text": "I think that he has to consider ten problems",
+     "target_text": "penso che debba considerare dieci problemi",
+     "target1_audio_id": "1bbbdf5c-81fe-4230-85fb-b8543b630e0d",
+     "target2_audio_id": "92061fd3-41bf-4c6c-b541-ef2903bcdc8a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 325
+    },
+    "before": {
+     "id": "e2a395ce-99c1-404b-a7d7-d3de0deb6b09",
+     "seed_number": 325,
+     "known_text": "I think that he needs to consider ten possible problems",
+     "target_text": "penso che debba considerare dieci possibili problemi",
+     "known_audio_id": "5ed0f3e8-cdbc-4c6f-846f-3ba788cb8cde",
+     "target1_audio_id": "9bd13a99-f53a-4685-96be-3ee28a6bd04e",
+     "target2_audio_id": "deb267b3-4751-4e0f-9578-b8ec9bae5410"
+    },
+    "after": {
+     "id": "e2a395ce-99c1-404b-a7d7-d3de0deb6b09",
+     "seed_number": 325,
+     "known_text": "I think that he has to consider ten possible problems",
+     "target_text": "penso che debba considerare dieci possibili problemi",
+     "known_audio_id": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769",
+     "target1_audio_id": "9bd13a99-f53a-4685-96be-3ee28a6bd04e",
+     "target2_audio_id": "deb267b3-4751-4e0f-9578-b8ec9bae5410"
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 325
+    },
+    "before": {
+     "id": "e2a395ce-99c1-404b-a7d7-d3de0deb6b09",
+     "seed_number": 325,
+     "known_audio_id": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769",
+     "known_text": "I think that he has to consider ten possible problems",
+     "target_text": "penso che debba considerare dieci possibili problemi",
+     "target1_audio_id": "9bd13a99-f53a-4685-96be-3ee28a6bd04e",
+     "target2_audio_id": "deb267b3-4751-4e0f-9578-b8ec9bae5410"
+    },
+    "after": {
+     "id": "e2a395ce-99c1-404b-a7d7-d3de0deb6b09",
+     "seed_number": 325,
+     "known_audio_id": "6685a2cb-c097-4e4f-b0e2-36ae6e61b769",
+     "known_text": "I think that he has to consider ten possible problems",
+     "target_text": "penso che debba considerare dieci possibili problemi",
+     "target1_audio_id": "9bd13a99-f53a-4685-96be-3ee28a6bd04e",
+     "target2_audio_id": "deb267b3-4751-4e0f-9578-b8ec9bae5410"
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0325L01"
+     ]
+    },
+    "skipped": true,
+    "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 325,
+    "set": {
+     "known_text": "I think that he needs to consider ten possible problems",
+     "known_audio_id": "5ed0f3e8-cdbc-4c6f-846f-3ba788cb8cde"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L04U04",
+    "set": {
+     "known_text": "I think that he needs to consider ten problems",
+     "known_audio_id": "f9e6d5d1-78ec-4878-a99e-c416cda9e7c3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L04U02",
+    "set": {
+     "known_text": "I think that he needs to consider what you said",
+     "known_audio_id": "aabca818-3271-435f-8c28-0fca822322a9"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L04U01",
+    "set": {
+     "known_text": "I think that he needs to consider ten possible problems",
+     "known_audio_id": "5ed0f3e8-cdbc-4c6f-846f-3ba788cb8cde"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L04B01",
+    "set": {
+     "known_text": "I think that he needs to consider",
+     "known_audio_id": "008adbd5-2cf6-4444-aa51-b7bcf44089b3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L01U05",
+    "set": {
+     "known_text": "I think that he needs to speak with me",
+     "known_audio_id": "f4880240-31e6-4aae-a45f-b4d31e9b17c1"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L01U04",
+    "set": {
+     "known_text": "I think that he needs to practise more",
+     "known_audio_id": "c5bbc1aa-d091-498a-adb9-74d32d0c1ec4"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L01U03",
+    "set": {
+     "known_text": "I think that he needs to ask for help",
+     "known_audio_id": "b96747f3-b560-4f6b-9205-ec17ed6512f0"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L01U02",
+    "set": {
+     "known_text": "I think that he needs to work today",
+     "known_audio_id": "ba50e397-fdc4-47e7-9847-84e72c08fda2"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L01U01",
+    "set": {
+     "known_text": "I think that he needs to speak Italian",
+     "known_audio_id": "22265dfb-cd1d-4f6c-a30c-61dec8c6b713"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L01B03",
+    "set": {
+     "known_text": "I think that he needs to learn",
+     "known_audio_id": "02cf4336-50aa-4137-87bf-a6fca980f054"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L01B02",
+    "set": {
+     "known_text": "I think that he needs to work",
+     "known_audio_id": "ef12a514-6896-40d1-9876-ba5ec989bea3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0325L01B01",
+    "set": {
+     "known_text": "I think that he needs to",
+     "known_audio_id": "ac852e03-e6aa-494e-be04-0f471aafe0e8"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "b32fb4d9-f668-4641-9ece-5017821ff491",
+    "set": {
+     "known_text": "I think that he needs to",
+     "components": [
+      {
+       "known": "I think that",
+       "target": "penso che"
+      },
+      {
+       "known": "he needs to",
+       "target": "debba"
+      }
+     ],
+     "known_audio_id": "ac852e03-e6aa-494e-be04-0f471aafe0e8",
+     "presentation_audio_id": "07b43b19-c85f-42eb-842d-69b408229677"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

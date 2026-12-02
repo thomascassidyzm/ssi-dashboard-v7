@@ -1,0 +1,903 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0071L02B02",
+   "set": {
+    "known_text": "I have to know the truth"
+   },
+   "expect": {
+    "known_text": "I need to know the truth",
+    "target_text": "devo sapere la verità"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0071L02B02",
+   "slot": "known",
+   "audio_id": "7bcf8834-a268-4e45-9ad4-c1b972163385"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0104L01",
+   "set": {
+    "known_text": "we have to change",
+    "components": [
+     {
+      "known": "we have to",
+      "target": "dobbiamo"
+     },
+     {
+      "known": "to change",
+      "target": "cambiare"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "we need to change",
+    "target_text": "dobbiamo cambiare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0104L01",
+   "slot": "known",
+   "audio_id": "5689d745-57c9-4190-9229-bbdddc92712d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0104L01B01",
+   "set": {
+    "known_text": "we have to change"
+   },
+   "expect": {
+    "known_text": "we need to change",
+    "target_text": "dobbiamo cambiare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0104L01B01",
+   "slot": "known",
+   "audio_id": "5689d745-57c9-4190-9229-bbdddc92712d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0104L01B03",
+   "set": {
+    "known_text": "we have to change that"
+   },
+   "expect": {
+    "known_text": "we need to change that",
+    "target_text": "dobbiamo cambiare quello"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0104L01B03",
+   "slot": "known",
+   "audio_id": "66fa7a45-53b5-41af-ab02-f7e383eec7e9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0104L01U01",
+   "set": {
+    "known_text": "we have to change something"
+   },
+   "expect": {
+    "known_text": "we need to change something",
+    "target_text": "dobbiamo cambiare qualcosa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0104L01U01",
+   "slot": "known",
+   "audio_id": "230643cd-67e4-4864-81db-268b2bc90f2b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0104L02U09",
+   "set": {
+    "known_text": "we have to change what we're doing"
+   },
+   "expect": {
+    "known_text": "we need to change what we're doing",
+    "target_text": "dobbiamo cambiare quello che stiamo facendo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0104L02U09",
+   "slot": "known",
+   "audio_id": "cf928851-2f6f-420c-86b5-8938d6b72942"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 104,
+   "set": {
+    "known_text": "we have to change what we're doing"
+   },
+   "expect": {
+    "known_text": "we need to change what we're doing",
+    "target_text": "dobbiamo cambiare quello che stiamo facendo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 104,
+   "slot": "known",
+   "audio_id": "cf928851-2f6f-420c-86b5-8938d6b72942"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0060L01U08",
+   "kind": "use",
+   "status": "already",
+   "after": "I don't know how to do what I have to do"
+  },
+  {
+   "id": "S0071L02B02",
+   "kind": "build",
+   "seed": 71,
+   "lego": "S0071L02",
+   "before": "I need to know the truth",
+   "after": "I have to know the truth",
+   "italian": "devo sapere la verità",
+   "old_clip": "9adb5345-4f26-4a7d-bb25-d7ff626e0cc1",
+   "clip": "7bcf8834-a268-4e45-9ad4-c1b972163385",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0101L02U01",
+   "kind": "use",
+   "status": "already",
+   "after": "I have to know more about this"
+  },
+  {
+   "id": "S0101L03U07",
+   "kind": "use",
+   "status": "already",
+   "after": "I have to know more about this language"
+  },
+  {
+   "id": "S0104L01",
+   "kind": "lego",
+   "seed": 104,
+   "lego": "S0104L01",
+   "before": "we need to change",
+   "after": "we have to change",
+   "italian": "dobbiamo cambiare",
+   "old_clip": "581aa365-ddd6-41e0-8abe-6e65a3d9ac4e",
+   "clip": "5689d745-57c9-4190-9229-bbdddc92712d",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false,
+   "components": [
+    {
+     "known": "we have to",
+     "target": "dobbiamo"
+    },
+    {
+     "known": "to change",
+     "target": "cambiare"
+    }
+   ]
+  },
+  {
+   "id": "intro:S0104L01",
+   "kind": "intro",
+   "status": "already",
+   "after": "The Italian for: 'we have to change', as in — 'we have to change many more things', is:"
+  },
+  {
+   "id": "S0104L01B01",
+   "kind": "build",
+   "seed": 104,
+   "lego": "S0104L01",
+   "before": "we need to change",
+   "after": "we have to change",
+   "italian": "dobbiamo cambiare",
+   "old_clip": "581aa365-ddd6-41e0-8abe-6e65a3d9ac4e",
+   "clip": "5689d745-57c9-4190-9229-bbdddc92712d",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0104L01B02",
+   "kind": "build",
+   "status": "already",
+   "after": "we have to change this"
+  },
+  {
+   "id": "S0104L01B03",
+   "kind": "build",
+   "seed": 104,
+   "lego": "S0104L01",
+   "before": "we need to change that",
+   "after": "we have to change that",
+   "italian": "dobbiamo cambiare quello",
+   "old_clip": "a2372ebc-6af2-4acf-9618-fa3ab22ade3c",
+   "clip": "66fa7a45-53b5-41af-ab02-f7e383eec7e9",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false
+  },
+  {
+   "id": "S0104L01C01",
+   "kind": "component",
+   "status": "already",
+   "after": "we have to"
+  },
+  {
+   "id": "S0104L01U01",
+   "kind": "use",
+   "seed": 104,
+   "lego": "S0104L01",
+   "before": "we need to change something",
+   "after": "we have to change something",
+   "italian": "dobbiamo cambiare qualcosa",
+   "old_clip": "daba4510-bfdc-46d0-9433-86dd58acf526",
+   "clip": "230643cd-67e4-4864-81db-268b2bc90f2b",
+   "source": "rendered",
+   "chars": 27,
+   "would": 27,
+   "rederived": false
+  },
+  {
+   "id": "S0104L01U02",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change this language"
+  },
+  {
+   "id": "S0104L01U03",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change that now"
+  },
+  {
+   "id": "S0104L01U05",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change what I think"
+  },
+  {
+   "id": "S0104L01U06",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change the answer"
+  },
+  {
+   "id": "S0104L01U08",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change many more things"
+  },
+  {
+   "id": "S0104L02U06",
+   "kind": "use",
+   "status": "already",
+   "after": "I have to know what we're doing"
+  },
+  {
+   "id": "S0104L02U09",
+   "kind": "use",
+   "seed": 104,
+   "lego": "S0104L02",
+   "before": "we need to change what we're doing",
+   "after": "we have to change what we're doing",
+   "italian": "dobbiamo cambiare quello che stiamo facendo",
+   "old_clip": "4806fc10-1ba2-4284-a2fa-05618922d7ea",
+   "clip": "cf928851-2f6f-420c-86b5-8938d6b72942",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "seed104",
+   "kind": "seed",
+   "seed": 104,
+   "lego": "",
+   "before": "we need to change what we're doing",
+   "after": "we have to change what we're doing",
+   "italian": "dobbiamo cambiare quello che stiamo facendo",
+   "old_clip": "4806fc10-1ba2-4284-a2fa-05618922d7ea",
+   "clip": "cf928851-2f6f-420c-86b5-8938d6b72942",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0105L01U03",
+   "kind": "use",
+   "status": "already",
+   "after": "that is why we have to change this"
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0071L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0071L02B02",
+     "seed_number": 71,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to know the truth",
+     "target_text": "devo sapere la verità",
+     "known_audio_id": "9adb5345-4f26-4a7d-bb25-d7ff626e0cc1",
+     "target1_audio_id": "a7bcf6c7-7233-4b59-8051-790f19297e59",
+     "target2_audio_id": "b76c2bec-f995-4c66-a2a6-d61275ca9a33",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0071L02B02",
+     "seed_number": 71,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to know the truth",
+     "target_text": "devo sapere la verità",
+     "known_audio_id": "7bcf8834-a268-4e45-9ad4-c1b972163385",
+     "target1_audio_id": "a7bcf6c7-7233-4b59-8051-790f19297e59",
+     "target2_audio_id": "b76c2bec-f995-4c66-a2a6-d61275ca9a33",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0071L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0071L02B02",
+     "seed_number": 71,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7bcf8834-a268-4e45-9ad4-c1b972163385",
+     "known_text": "I have to know the truth",
+     "target_text": "devo sapere la verità",
+     "target1_audio_id": "a7bcf6c7-7233-4b59-8051-790f19297e59",
+     "target2_audio_id": "b76c2bec-f995-4c66-a2a6-d61275ca9a33",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0071L02B02",
+     "seed_number": 71,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7bcf8834-a268-4e45-9ad4-c1b972163385",
+     "known_text": "I have to know the truth",
+     "target_text": "devo sapere la verità",
+     "target1_audio_id": "a7bcf6c7-7233-4b59-8051-790f19297e59",
+     "target2_audio_id": "b76c2bec-f995-4c66-a2a6-d61275ca9a33",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0104L01"
+    },
+    "before": {
+     "id": "7a0230dd-fdde-4697-9bc7-b5d84f5a49d8",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": "S0104L01",
+     "known_text": "we need to change",
+     "components": [
+      {
+       "known": "we need",
+       "target": "dobbiamo"
+      },
+      {
+       "known": "to change",
+       "target": "cambiare"
+      }
+     ],
+     "target_text": "dobbiamo cambiare",
+     "known_audio_id": "581aa365-ddd6-41e0-8abe-6e65a3d9ac4e",
+     "target1_audio_id": "fda43323-c20f-4d64-b142-f0fcea4c4d3c",
+     "target2_audio_id": "5c1dd0c8-f9f7-4bf8-a5cb-e2126c32f20b",
+     "presentation_audio_id": "bfc86ac8-174a-482a-bd0a-3b3bc66e4081"
+    },
+    "after": {
+     "id": "7a0230dd-fdde-4697-9bc7-b5d84f5a49d8",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": "S0104L01",
+     "known_text": "we have to change",
+     "components": [
+      {
+       "known": "we have to",
+       "target": "dobbiamo"
+      },
+      {
+       "known": "to change",
+       "target": "cambiare"
+      }
+     ],
+     "target_text": "dobbiamo cambiare",
+     "known_audio_id": "5689d745-57c9-4190-9229-bbdddc92712d",
+     "target1_audio_id": "fda43323-c20f-4d64-b142-f0fcea4c4d3c",
+     "target2_audio_id": "5c1dd0c8-f9f7-4bf8-a5cb-e2126c32f20b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0104L01"
+    },
+    "before": {
+     "id": "7a0230dd-fdde-4697-9bc7-b5d84f5a49d8",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": "S0104L01",
+     "known_audio_id": "5689d745-57c9-4190-9229-bbdddc92712d",
+     "known_text": "we have to change",
+     "target_text": "dobbiamo cambiare",
+     "target1_audio_id": "fda43323-c20f-4d64-b142-f0fcea4c4d3c",
+     "target2_audio_id": "5c1dd0c8-f9f7-4bf8-a5cb-e2126c32f20b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "7a0230dd-fdde-4697-9bc7-b5d84f5a49d8",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": "S0104L01",
+     "known_audio_id": "5689d745-57c9-4190-9229-bbdddc92712d",
+     "known_text": "we have to change",
+     "target_text": "dobbiamo cambiare",
+     "target1_audio_id": "fda43323-c20f-4d64-b142-f0fcea4c4d3c",
+     "target2_audio_id": "5c1dd0c8-f9f7-4bf8-a5cb-e2126c32f20b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0104L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0104L01B01",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to change",
+     "target_text": "dobbiamo cambiare",
+     "known_audio_id": "581aa365-ddd6-41e0-8abe-6e65a3d9ac4e",
+     "target1_audio_id": "fda43323-c20f-4d64-b142-f0fcea4c4d3c",
+     "target2_audio_id": "5c1dd0c8-f9f7-4bf8-a5cb-e2126c32f20b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0104L01B01",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to change",
+     "target_text": "dobbiamo cambiare",
+     "known_audio_id": "5689d745-57c9-4190-9229-bbdddc92712d",
+     "target1_audio_id": "fda43323-c20f-4d64-b142-f0fcea4c4d3c",
+     "target2_audio_id": "5c1dd0c8-f9f7-4bf8-a5cb-e2126c32f20b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0104L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0104L01B01",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5689d745-57c9-4190-9229-bbdddc92712d",
+     "known_text": "we have to change",
+     "target_text": "dobbiamo cambiare",
+     "target1_audio_id": "fda43323-c20f-4d64-b142-f0fcea4c4d3c",
+     "target2_audio_id": "5c1dd0c8-f9f7-4bf8-a5cb-e2126c32f20b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0104L01B01",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5689d745-57c9-4190-9229-bbdddc92712d",
+     "known_text": "we have to change",
+     "target_text": "dobbiamo cambiare",
+     "target1_audio_id": "fda43323-c20f-4d64-b142-f0fcea4c4d3c",
+     "target2_audio_id": "5c1dd0c8-f9f7-4bf8-a5cb-e2126c32f20b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0104L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0104L01B03",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to change that",
+     "target_text": "dobbiamo cambiare quello",
+     "known_audio_id": "a2372ebc-6af2-4acf-9618-fa3ab22ade3c",
+     "target1_audio_id": "dfbd2d16-e7bf-48b2-b467-c6ed90699ff9",
+     "target2_audio_id": "8ff82efd-00e4-426c-b5f7-90273b54df0a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0104L01B03",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to change that",
+     "target_text": "dobbiamo cambiare quello",
+     "known_audio_id": "66fa7a45-53b5-41af-ab02-f7e383eec7e9",
+     "target1_audio_id": "dfbd2d16-e7bf-48b2-b467-c6ed90699ff9",
+     "target2_audio_id": "8ff82efd-00e4-426c-b5f7-90273b54df0a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0104L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0104L01B03",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "66fa7a45-53b5-41af-ab02-f7e383eec7e9",
+     "known_text": "we have to change that",
+     "target_text": "dobbiamo cambiare quello",
+     "target1_audio_id": "dfbd2d16-e7bf-48b2-b467-c6ed90699ff9",
+     "target2_audio_id": "8ff82efd-00e4-426c-b5f7-90273b54df0a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0104L01B03",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "66fa7a45-53b5-41af-ab02-f7e383eec7e9",
+     "known_text": "we have to change that",
+     "target_text": "dobbiamo cambiare quello",
+     "target1_audio_id": "dfbd2d16-e7bf-48b2-b467-c6ed90699ff9",
+     "target2_audio_id": "8ff82efd-00e4-426c-b5f7-90273b54df0a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0104L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0104L01U01",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to change something",
+     "target_text": "dobbiamo cambiare qualcosa",
+     "known_audio_id": "daba4510-bfdc-46d0-9433-86dd58acf526",
+     "target1_audio_id": "18ac063d-a29f-4171-acfb-94a0128ca810",
+     "target2_audio_id": "a3ed5b32-1df4-4322-92a1-0ab883756c96",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0104L01U01",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to change something",
+     "target_text": "dobbiamo cambiare qualcosa",
+     "known_audio_id": "230643cd-67e4-4864-81db-268b2bc90f2b",
+     "target1_audio_id": "18ac063d-a29f-4171-acfb-94a0128ca810",
+     "target2_audio_id": "a3ed5b32-1df4-4322-92a1-0ab883756c96",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0104L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0104L01U01",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "230643cd-67e4-4864-81db-268b2bc90f2b",
+     "known_text": "we have to change something",
+     "target_text": "dobbiamo cambiare qualcosa",
+     "target1_audio_id": "18ac063d-a29f-4171-acfb-94a0128ca810",
+     "target2_audio_id": "a3ed5b32-1df4-4322-92a1-0ab883756c96",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0104L01U01",
+     "seed_number": 104,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "230643cd-67e4-4864-81db-268b2bc90f2b",
+     "known_text": "we have to change something",
+     "target_text": "dobbiamo cambiare qualcosa",
+     "target1_audio_id": "18ac063d-a29f-4171-acfb-94a0128ca810",
+     "target2_audio_id": "a3ed5b32-1df4-4322-92a1-0ab883756c96",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0104L02U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0104L02U09",
+     "seed_number": 104,
+     "lego_index": 2,
+     "lego_id": "S0104L02",
+     "known_text": "we need to change what we're doing",
+     "target_text": "dobbiamo cambiare quello che stiamo facendo",
+     "known_audio_id": "4806fc10-1ba2-4284-a2fa-05618922d7ea",
+     "target1_audio_id": "215a9783-e138-406a-9673-9cbb4d9a92a5",
+     "target2_audio_id": "73776ab1-5d98-4bae-897d-2170413b16f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0104L02U09",
+     "seed_number": 104,
+     "lego_index": 2,
+     "lego_id": "S0104L02",
+     "known_text": "we have to change what we're doing",
+     "target_text": "dobbiamo cambiare quello che stiamo facendo",
+     "known_audio_id": "cf928851-2f6f-420c-86b5-8938d6b72942",
+     "target1_audio_id": "215a9783-e138-406a-9673-9cbb4d9a92a5",
+     "target2_audio_id": "73776ab1-5d98-4bae-897d-2170413b16f4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0104L02U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0104L02U09",
+     "seed_number": 104,
+     "lego_index": 2,
+     "lego_id": "S0104L02",
+     "known_audio_id": "cf928851-2f6f-420c-86b5-8938d6b72942",
+     "known_text": "we have to change what we're doing",
+     "target_text": "dobbiamo cambiare quello che stiamo facendo",
+     "target1_audio_id": "215a9783-e138-406a-9673-9cbb4d9a92a5",
+     "target2_audio_id": "73776ab1-5d98-4bae-897d-2170413b16f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0104L02U09",
+     "seed_number": 104,
+     "lego_index": 2,
+     "lego_id": "S0104L02",
+     "known_audio_id": "cf928851-2f6f-420c-86b5-8938d6b72942",
+     "known_text": "we have to change what we're doing",
+     "target_text": "dobbiamo cambiare quello che stiamo facendo",
+     "target1_audio_id": "215a9783-e138-406a-9673-9cbb4d9a92a5",
+     "target2_audio_id": "73776ab1-5d98-4bae-897d-2170413b16f4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 104
+    },
+    "before": {
+     "id": "8d7c1fca-3a1b-4c97-a6e7-99fe584cb8cf",
+     "seed_number": 104,
+     "known_text": "we need to change what we're doing",
+     "target_text": "dobbiamo cambiare quello che stiamo facendo",
+     "known_audio_id": "4806fc10-1ba2-4284-a2fa-05618922d7ea",
+     "target1_audio_id": "215a9783-e138-406a-9673-9cbb4d9a92a5",
+     "target2_audio_id": "73776ab1-5d98-4bae-897d-2170413b16f4"
+    },
+    "after": {
+     "id": "8d7c1fca-3a1b-4c97-a6e7-99fe584cb8cf",
+     "seed_number": 104,
+     "known_text": "we have to change what we're doing",
+     "target_text": "dobbiamo cambiare quello che stiamo facendo",
+     "known_audio_id": "cf928851-2f6f-420c-86b5-8938d6b72942",
+     "target1_audio_id": "215a9783-e138-406a-9673-9cbb4d9a92a5",
+     "target2_audio_id": "73776ab1-5d98-4bae-897d-2170413b16f4"
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 104
+    },
+    "before": {
+     "id": "8d7c1fca-3a1b-4c97-a6e7-99fe584cb8cf",
+     "seed_number": 104,
+     "known_audio_id": "cf928851-2f6f-420c-86b5-8938d6b72942",
+     "known_text": "we have to change what we're doing",
+     "target_text": "dobbiamo cambiare quello che stiamo facendo",
+     "target1_audio_id": "215a9783-e138-406a-9673-9cbb4d9a92a5",
+     "target2_audio_id": "73776ab1-5d98-4bae-897d-2170413b16f4"
+    },
+    "after": {
+     "id": "8d7c1fca-3a1b-4c97-a6e7-99fe584cb8cf",
+     "seed_number": 104,
+     "known_audio_id": "cf928851-2f6f-420c-86b5-8938d6b72942",
+     "known_text": "we have to change what we're doing",
+     "target_text": "dobbiamo cambiare quello che stiamo facendo",
+     "target1_audio_id": "215a9783-e138-406a-9673-9cbb4d9a92a5",
+     "target2_audio_id": "73776ab1-5d98-4bae-897d-2170413b16f4"
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0104L01"
+     ]
+    },
+    "skipped": true,
+    "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 104,
+    "set": {
+     "known_text": "we need to change what we're doing",
+     "known_audio_id": "4806fc10-1ba2-4284-a2fa-05618922d7ea"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0104L02U09",
+    "set": {
+     "known_text": "we need to change what we're doing",
+     "known_audio_id": "4806fc10-1ba2-4284-a2fa-05618922d7ea"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0104L01U01",
+    "set": {
+     "known_text": "we need to change something",
+     "known_audio_id": "daba4510-bfdc-46d0-9433-86dd58acf526"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0104L01B03",
+    "set": {
+     "known_text": "we need to change that",
+     "known_audio_id": "a2372ebc-6af2-4acf-9618-fa3ab22ade3c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0104L01B01",
+    "set": {
+     "known_text": "we need to change",
+     "known_audio_id": "581aa365-ddd6-41e0-8abe-6e65a3d9ac4e"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "7a0230dd-fdde-4697-9bc7-b5d84f5a49d8",
+    "set": {
+     "known_text": "we need to change",
+     "components": [
+      {
+       "known": "we need",
+       "target": "dobbiamo"
+      },
+      {
+       "known": "to change",
+       "target": "cambiare"
+      }
+     ],
+     "known_audio_id": "581aa365-ddd6-41e0-8abe-6e65a3d9ac4e",
+     "presentation_audio_id": "bfc86ac8-174a-482a-bd0a-3b3bc66e4081"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0071L02B02",
+    "set": {
+     "known_text": "I need to know the truth",
+     "known_audio_id": "9adb5345-4f26-4a7d-bb25-d7ff626e0cc1"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

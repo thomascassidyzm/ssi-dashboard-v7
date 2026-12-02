@@ -1,0 +1,261 @@
+{
+ "status": 503,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L01B01",
+   "set": {
+    "known_text": "I think that she has to offer"
+   },
+   "expect": {
+    "known_text": "I think that she needs to offer",
+    "target_text": "penso che debba offrire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L01B01",
+   "slot": "known",
+   "audio_id": "0b1b0930-c5fd-4a05-90b4-954a18d35a52"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L01B03",
+   "set": {
+    "known_text": "do you think that she has to offer"
+   },
+   "expect": {
+    "known_text": "do you think that she needs to offer",
+    "target_text": "pensi che debba offrire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L01B03",
+   "slot": "known",
+   "audio_id": "7612af10-471c-40d9-a109-4207862b4a68"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L01U01",
+   "set": {
+    "known_text": "do you think that she has to offer something?"
+   },
+   "expect": {
+    "known_text": "do you think that she needs to offer something?",
+    "target_text": "pensi che debba offrire qualcosa?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L01U01",
+   "slot": "known",
+   "audio_id": "2608b261-6423-494d-b95f-4248323100d3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L01U03",
+   "set": {
+    "known_text": "I think that she has to offer something"
+   },
+   "expect": {
+    "known_text": "I think that she needs to offer something",
+    "target_text": "penso che debba offrire qualcosa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L01U03",
+   "slot": "known",
+   "audio_id": "2a28b80f-944a-404a-a1dd-e7e4ccb516d6"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L02U01",
+   "set": {
+    "known_text": "do you think that she has to offer another way?"
+   },
+   "expect": {
+    "known_text": "do you think that she needs to offer another way?",
+    "target_text": "pensi che debba offrire un'altra possibilità?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L02U01",
+   "slot": "known",
+   "audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L02U03",
+   "set": {
+    "known_text": "I think that she has to offer another way"
+   },
+   "expect": {
+    "known_text": "I think that she needs to offer another way",
+    "target_text": "penso che debba offrire un'altra possibilità"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L02U03",
+   "slot": "known",
+   "audio_id": "8ee79bfa-7139-47ef-9357-6b6802f510a2"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 327,
+   "set": {
+    "known_text": "do you think that she has to offer another way?"
+   },
+   "expect": {
+    "known_text": "do you think that she needs to offer another way?",
+    "target_text": "pensi che debba offrire un'altra possibilità?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 327,
+   "slot": "known",
+   "audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f"
+  }
+ ],
+ "notes": [
+  {
+   "id": "intro:S0327L01",
+   "kind": "intro",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "The Italian for: 'to offer', as in — 'do you think that she needs to offer another way?', is:",
+   "after": "The Italian for: 'to offer', as in — 'do you think that she has to offer another way?', is:",
+   "italian": "offrire",
+   "old_clip": "6ec833ea-8ccf-423e-9ccc-7912124795ed",
+   "clip": "82bd01f4-9197-411b-90bb-a56b66f5e269",
+   "source": "rendered",
+   "chars": 91,
+   "would": 91,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0327L01B01",
+   "kind": "build",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "I think that she needs to offer",
+   "after": "I think that she has to offer",
+   "italian": "penso che debba offrire",
+   "old_clip": "5ed6b294-f7f2-4aaa-b16a-54796af24f9f",
+   "clip": "0b1b0930-c5fd-4a05-90b4-954a18d35a52",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
+  },
+  {
+   "id": "S0327L01B03",
+   "kind": "build",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "do you think that she needs to offer",
+   "after": "do you think that she has to offer",
+   "italian": "pensi che debba offrire",
+   "old_clip": "8ccb9a70-24c1-42f4-9d1e-bd61b7ba5e1d",
+   "clip": "7612af10-471c-40d9-a109-4207862b4a68",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "S0327L01U01",
+   "kind": "use",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "do you think that she needs to offer something?",
+   "after": "do you think that she has to offer something?",
+   "italian": "pensi che debba offrire qualcosa?",
+   "old_clip": "ae6b6167-6435-49cd-84c6-9aa61072b2d5",
+   "clip": "2608b261-6423-494d-b95f-4248323100d3",
+   "source": "rendered",
+   "chars": 45,
+   "would": 45,
+   "rederived": false
+  },
+  {
+   "id": "S0327L01U03",
+   "kind": "use",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "I think that she needs to offer something",
+   "after": "I think that she has to offer something",
+   "italian": "penso che debba offrire qualcosa",
+   "old_clip": "45ec20e3-a012-4cd6-8f6f-78b932996dad",
+   "clip": "2a28b80f-944a-404a-a1dd-e7e4ccb516d6",
+   "source": "rendered",
+   "chars": 39,
+   "would": 39,
+   "rederived": false
+  },
+  {
+   "id": "S0327L02U01",
+   "kind": "use",
+   "seed": 327,
+   "lego": "S0327L02",
+   "before": "do you think that she needs to offer another way?",
+   "after": "do you think that she has to offer another way?",
+   "italian": "pensi che debba offrire un'altra possibilità?",
+   "old_clip": "ce8f112f-fe5b-4bf8-a72a-993ea28d9963",
+   "clip": "d52055b6-9908-444c-bac3-4738faeedc3f",
+   "source": "rendered",
+   "chars": 47,
+   "would": 47,
+   "rederived": false
+  },
+  {
+   "id": "S0327L02U03",
+   "kind": "use",
+   "seed": 327,
+   "lego": "S0327L02",
+   "before": "I think that she needs to offer another way",
+   "after": "I think that she has to offer another way",
+   "italian": "penso che debba offrire un'altra possibilità",
+   "old_clip": "1f3d1b82-8147-4aa7-a64f-b9b96b5a9e12",
+   "clip": "8ee79bfa-7139-47ef-9357-6b6802f510a2",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false
+  },
+  {
+   "id": "seed327",
+   "kind": "seed",
+   "seed": 327,
+   "lego": "",
+   "before": "do you think that she needs to offer another way?",
+   "after": "do you think that she has to offer another way?",
+   "italian": "pensi che debba offrire un'altra possibilità?",
+   "old_clip": "ce8f112f-fe5b-4bf8-a72a-993ea28d9963",
+   "clip": "d52055b6-9908-444c-bac3-4738faeedc3f",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": false,
+  "code": "POPTY_RESTARTING",
+  "retryAfterS": 120,
+  "error": "Popty is restarting for a deploy (draining since 2026-12-02T14:25:40.683Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+ }
+}
