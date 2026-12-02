@@ -3823,6 +3823,11 @@ function applyVoiceoverGrants(lines, clips, recordist) {
   const spellings = (recordist && (recordist.spellings || [recordist.voiceId])) || []
   const byKey = new Map()
   for (const c of clips || []) {
+    // A PINNED GRANT IS ASKED FOR ONCE, ON 'Record these first' (cs #80·AO, Aran 2 Dec 2026: his 12 built-in-mic
+    // Miliwn a Mwy Pod takes go to the top of his booth). A want with pin_top is already a pinned stand-alone line
+    // (buildLanguageLines PINNED_KIND) whose take regenerates this same clip row in place (recordRerecordClip), so
+    // the voiceover line leaves it alone: no re-open on its own card, no claim — otherwise it shows twice.
+    if (c.rerecord_wanted && c.rerecord_wanted.pin_top === true) continue
     const g = requeueGrant(c.rerecord_wanted)
     if (!g || !spellings.includes(g.voiceId)) continue
     const k = `${c.course_code}|${c.role}|${spokenWordsKey(c.text)}`
