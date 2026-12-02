@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0299L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0299L01 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.651Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0299L01U05","set":{"known_text":"誰が払うつもりですか？","target_text":"chi va a pagare?"},"expect":{"known_text":"いつ払いますか？","target_text":"quando vuoi pagare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0299L01U05","slot":"known","audio_id":"31169227-ad7a-4670-ad17-1b6dc4ba8cfb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0299L01U05","slot":"target1","audio_id":"fbda0a67-8521-4db7-8baf-565ca8404841"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0299L01U05","slot":"target2","audio_id":"b9b11996-fcf2-4f76-9cb6-ba5b931be875"}
