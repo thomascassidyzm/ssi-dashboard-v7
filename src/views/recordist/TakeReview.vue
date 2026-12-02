@@ -57,7 +57,7 @@
 <script setup>
 import { ref, computed, onMounted, nextTick, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import { recordingUrl, withBoothKey } from '@/services/recordingApi'
+import { recordingUrl, withBoothKey, ensureBoothKey } from '@/services/recordingApi'
 
 const route = useRoute()
 const voiceId = computed(() => String(route.params.voiceId || ''))
@@ -146,6 +146,8 @@ async function flagAndNext() {
 async function load() {
   error.value = ''
   try {
+    // Signed in with no key on this device: fetch it first, so the take clips (<audio src>) carry it.
+    await ensureBoothKey(voiceId.value)
     const res = await fetch(api(`/review?course=${encodeURIComponent(course.value)}`))
     const body = await res.json().catch(() => ({}))
     if (!res.ok) throw new Error(body.error || `HTTP ${res.status}`)

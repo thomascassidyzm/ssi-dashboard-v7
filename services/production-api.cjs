@@ -670,6 +670,20 @@ const boothKeyGate = boothLinks.createBoothKeyGate({
     const { voicesForEmail } = require('./voice-engine/recordist-queue.cjs')
     return (await voicesForEmail(supabaseClient.getClient(), user.email)).some((v) => v.voiceId === voiceKeyId)
   },
+  // A signed same-host agent (Kai's take-reading tools, the room's wakers) passes the key gate as
+  // itself; the route still checks its scope. Verified once and stamped, as agentFrontDoor does,
+  // because a signature is single-use. A failed signature stamps nothing and the route answers it.
+  verifyAgent: (() => {
+    const verifier = agentAdminIdentity.createAgentAdminVerifier({ logger })
+    return (req) => {
+      if (req.agentAdmin) return true
+      const r = verifier.check(req, null)
+      if (!r || !r.ok) return false
+      req.agentAdmin = r
+      req.headers['x-agent-id'] = r.agent
+      return true
+    }
+  })(),
   logger,
 })
 logger.info(`[BoothKey] private booth links: grace ${boothKeyGate.graceOn() ? 'ON (id-only links served and logged)' : 'OFF (id-only links refused)'}`)
