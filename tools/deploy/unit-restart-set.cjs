@@ -78,6 +78,17 @@ function requireArgs (src) {
 function specsOf (arg) {
   // require() / require(...) in prose: no identifier, nothing it could load.
   if (!/[\w$]/.test(arg)) return { specs: [], resolvable: true };
+  // require(/* outside-repo */ f): a path built outside this repository (~/command-surface/…, $CS_HOME/…).
+  // No repo deploy can change such a file, so it can never be a reason to restart — resolvable, no specs.
+  // Use it ONLY for paths that cannot point inside the repo; an in-repo fallback must be its own literal
+  // require so the walk follows it (services/shared/db-load-gate.cjs, cs #886·AN).
+  // require(require.resolve(X)) loads exactly what X names: judge X (db-load-governor.cjs's pg lookup).
+  const nested = /^require\.resolve\s*\(([\s\S]*)\)$/.exec(arg);
+  if (nested) return specsOf(nested[1].trim());
+  // require.resolve('some-package', { paths: [...] }): a bare package name as the first argument is
+  // node_modules whatever the options say — covered by the lockfile rule, like a plain require of it.
+  if (/^(["'])(@[\w.-]+\/)?[\w.-]+\1\s*,/.test(arg) && !/^(["'])\./.test(arg)) return { specs: [], resolvable: true };
+  if (/^\/\*\s*outside-repo\s*\*\/\s*[\w$.]+$/.test(arg)) return { specs: [], resolvable: true };
   const lit = /^(["'])([^"'`$]*)\1$/.exec(arg);
   if (lit) return { specs: [{ spec: lit[2] }], resolvable: true, literal: true };
   const tpl = /^`([^`]*)`$/.exec(arg);
@@ -164,11 +175,40 @@ function graphOf ({ readFile, listDir = () => null, entries }) {
 }
 
 /** Does this unit's code name the file — by basename or any ancestor dir? */
+// WORK-PRODUCT TOP-LEVEL DIRS (cs #886·AN, 2 Dec). Estate doctrine has workers commit shared scratch to
+// ops/<chain>/, so most Popty commits are ops/<job>/… files no unit reads — yet the bare ancestor "ops" is a
+// substring of every unit's code ('ops', /api/ops/…), so each one "named" every file under ops/ and every
+// merge restarted all three units: 16 full restarts on 2 Dec by 12:30Z, dropping in-flight API calls
+// (#865·AN: ":3470 hanging all morning"). The bare top-level name stops counting for these dirs UNLESS a
+// unit builds a dynamic path directly under it ('ops', someVar / `ops/${…}` / 'ops/' + …) — that keeps the
+// rule "narrow only on proof". Real readers name a subdir and are still caught: by full path
+// ('ops/casting-access.jsonl'), or by a quoted segment, which is how path.join(ROOT, 'ops', 'pod-drill-cuts')
+// spells ops/pod-drill-cuts/…
+const WORK_PRODUCT_TOP = new Set(['ops']);
+const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const dynamicUnder = (text, dir) => new RegExp(`['"\`]${esc(dir)}['"\`]\\s*,\\s*[^\\s'"\`]|['"\`]${esc(dir)}/['"\`]\\s*\\+|\`${esc(dir)}/\\$\\{`).test(text);
+
+const isWorkProduct = (f) => WORK_PRODUCT_TOP.has(f.split('/')[0]);
+
 function mentions (graph, f) {
-  const names = [path.posix.basename(f)];
   const parts = f.split('/');
-  for (let i = parts.length - 1; i > 0; i--) names.push(parts.slice(0, i).join('/'));
-  return names.some((n) => graph.text.includes(n));
+  if (!isWorkProduct(f)) {
+    const names = [path.posix.basename(f)];
+    for (let i = parts.length - 1; i > 0; i--) names.push(parts.slice(0, i).join('/'));
+    return names.some((n) => graph.text.includes(n));
+  }
+  // under ops/: a dynamic path straight under it could read anything — every file counts as named
+  if (dynamicUnder(graph.text, parts[0])) return true;
+  // the file or any ancestor below the top level, by path ('ops/casting-access.jsonl', 'ops/pod-drill/wired.json')
+  for (let i = parts.length; i > 1; i--) if (graph.text.includes(parts.slice(0, i).join('/'))) return true;
+  // or a quoted directory segment below the top level: path.join(…, 'ops', 'pod-drill-cuts'). The basename
+  // counts only for a file directly in ops/ (path.join(ROOT, 'ops', 'tts-spend-budgets.json')): deeper down a
+  // quoted 'README.md' elsewhere in a unit is not a read of ops/<job>/README.md — its directory must be named
+  const last = parts.length === 2 ? parts.length : parts.length - 1;
+  for (let i = 1; i < last; i++) {
+    if (new RegExp(`['"\`]${esc(parts[i])}['"\`/]`).test(graph.text)) return true;
+  }
+  return false;
 }
 
 /**
@@ -196,6 +236,9 @@ function unitsFor (changedLive, graphs) {
     }
     const namers = all.filter((u) => mentions(graphs[u], f));
     if (namers.length) { for (const u of namers) units.add(u); reasons.push(`${f} named by ${namers.join(', ')} (read or forked by path)`); continue; }
+    // a work product no unit names (mentions() already counted every file under ops/ as named if any unit
+    // builds a dynamic path there) is inert to the running services: a worker's committed scratch (#886·AN)
+    if (isWorkProduct(f)) { reasons.push(`${f} is a work product no unit reads — no restart`); continue; }
     restartAll(`${f} cannot be placed in any unit's graph — restarting all to be safe`);
   }
   return { units: all.filter((u) => units.has(u)), reasons };
