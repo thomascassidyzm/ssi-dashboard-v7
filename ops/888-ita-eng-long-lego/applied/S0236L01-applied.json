@@ -1,0 +1,1941 @@
+{
+ "log": [
+  "S0236L01 → \"she was going to try to | stava per provare ad\" (new, keeps its 12 rows); S0236L02 inserted not-new \"who said that | che ha detto che\" = S0235L01",
+  "  new S0236L01B05 build (bare LEGO): she was going to try to | stava per provare ad"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0236L01",
+   "set": {
+    "known_text": "she was going to try to",
+    "target_text": "stava per provare ad",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "who said that she was going to try to",
+    "target_text": "che ha detto che stava per provare ad"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0236L01",
+   "slot": "known",
+   "audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0236L01",
+   "slot": "target1",
+   "audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0236L01",
+   "slot": "target2",
+   "audio_id": "249ab5a1-abc3-40ac-8b23-d8fd74bcbff4"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0236L01",
+   "slot": "presentation",
+   "audio_id": "db694f98-40f3-413f-ad17-20abce0e605e"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 236,
+    "lego_index": 2,
+    "known_text": "who said that",
+    "target_text": "che ha detto che",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0236L02",
+   "slot": "known",
+   "audio_id": "033fb6f4-7c69-47ad-999d-679366b0e9e2"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0236L02",
+   "slot": "target1",
+   "audio_id": "fe3e10e6-0bd8-4d29-993a-bec82d1cfc5c"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0236L02",
+   "slot": "target2",
+   "audio_id": "19fa2194-72f5-4be9-93db-8cc9e9ba4857"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0236L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "she was going to try to",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 20,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 236,
+    "target_text": "stava per provare ad",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0236L01B05",
+   "slot": "known",
+   "audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0236L01B05",
+   "slot": "target1",
+   "audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0236L01B05",
+   "slot": "target2",
+   "audio_id": "249ab5a1-abc3-40ac-8b23-d8fd74bcbff4"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "43fe7729-ae92-4493-9e63-21d71bae423a",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0236L01"
+    },
+    "before": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "known_text": "who said that she was going to try to",
+     "target_text": "che ha detto che stava per provare ad",
+     "type": "M",
+     "components": [
+      {
+       "known": "who said that she was going to try to",
+       "target": "che ha detto che stava per provare ad"
+      }
+     ],
+     "known_audio_id": "eab8c0c5-5d71-45ec-a780-052b438e6c2f",
+     "target1_audio_id": "147029f7-12ce-4bbe-896b-246eb77e5307",
+     "target2_audio_id": "ea51e326-12f0-427f-a96c-649df692ffb2",
+     "presentation_audio_id": "777fc339-13db-44b1-8f38-8f0521d5e06f"
+    },
+    "after": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0236L01"
+    },
+    "before": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "known_audio_id": null,
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0236L01"
+    },
+    "before": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "target1_audio_id": null,
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "target1_audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b",
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0236L01"
+    },
+    "before": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "target2_audio_id": null,
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target1_audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "target2_audio_id": "249ab5a1-abc3-40ac-8b23-d8fd74bcbff4",
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target1_audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0236L01"
+    },
+    "before": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "presentation_audio_id": null,
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target1_audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b",
+     "target2_audio_id": "249ab5a1-abc3-40ac-8b23-d8fd74bcbff4"
+    },
+    "after": {
+     "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": "S0236L01",
+     "presentation_audio_id": "db694f98-40f3-413f-ad17-20abce0e605e",
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target1_audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b",
+     "target2_audio_id": "249ab5a1-abc3-40ac-8b23-d8fd74bcbff4"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 236,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+     "seed_number": 236,
+     "lego_index": 2,
+     "lego_id": "S0236L02",
+     "known_text": "who said that",
+     "target_text": "che ha detto che",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0236L02"
+    },
+    "before": {
+     "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+     "seed_number": 236,
+     "lego_index": 2,
+     "lego_id": "S0236L02",
+     "known_audio_id": null,
+     "known_text": "who said that",
+     "target_text": "che ha detto che",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+     "seed_number": 236,
+     "lego_index": 2,
+     "lego_id": "S0236L02",
+     "known_audio_id": "033fb6f4-7c69-47ad-999d-679366b0e9e2",
+     "known_text": "who said that",
+     "target_text": "che ha detto che",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0236L02"
+    },
+    "before": {
+     "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+     "seed_number": 236,
+     "lego_index": 2,
+     "lego_id": "S0236L02",
+     "target1_audio_id": null,
+     "known_text": "who said that",
+     "target_text": "che ha detto che",
+     "known_audio_id": "033fb6f4-7c69-47ad-999d-679366b0e9e2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+     "seed_number": 236,
+     "lego_index": 2,
+     "lego_id": "S0236L02",
+     "target1_audio_id": "fe3e10e6-0bd8-4d29-993a-bec82d1cfc5c",
+     "known_text": "who said that",
+     "target_text": "che ha detto che",
+     "known_audio_id": "033fb6f4-7c69-47ad-999d-679366b0e9e2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0236L02"
+    },
+    "before": {
+     "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+     "seed_number": 236,
+     "lego_index": 2,
+     "lego_id": "S0236L02",
+     "target2_audio_id": null,
+     "known_text": "who said that",
+     "target_text": "che ha detto che",
+     "known_audio_id": "033fb6f4-7c69-47ad-999d-679366b0e9e2",
+     "target1_audio_id": "fe3e10e6-0bd8-4d29-993a-bec82d1cfc5c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+     "seed_number": 236,
+     "lego_index": 2,
+     "lego_id": "S0236L02",
+     "target2_audio_id": "19fa2194-72f5-4be9-93db-8cc9e9ba4857",
+     "known_text": "who said that",
+     "target_text": "che ha detto che",
+     "known_audio_id": "033fb6f4-7c69-47ad-999d-679366b0e9e2",
+     "target1_audio_id": "fe3e10e6-0bd8-4d29-993a-bec82d1cfc5c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0236L01B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0236L01B05",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0236L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0236L01B05",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0236L01B05",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0236L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0236L01B05",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0236L01B05",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b",
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0236L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0236L01B05",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target1_audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0236L01B05",
+     "seed_number": 236,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "249ab5a1-abc3-40ac-8b23-d8fd74bcbff4",
+     "known_text": "she was going to try to",
+     "target_text": "stava per provare ad",
+     "known_audio_id": "6a892a39-9552-460c-88dc-ee859dc8c4d2",
+     "target1_audio_id": "59ad2ad2-a5d2-4a2a-9823-0d7016ace46b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0236L01",
+      "S0236L02"
+     ]
+    },
+    "considered": 12,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0236L01U06",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "la",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " mia",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " amica",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " è",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " qui",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "la",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " mia",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " amica",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " è",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0138L01",
+        "target": " qui",
+        "known": "here",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01U05",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ho",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " visto",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " qualcuno",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "ho",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " visto",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " qualcuno",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01B01",
+      "before": [
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": "che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0235L01",
+        "target": "che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01B02",
+      "before": [
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": "che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0235L01",
+        "target": "che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01U03",
+      "before": [
+       {
+        "known": "you get to know",
+        "legoId": "S0133L01",
+        "target": "conosci",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " qualcuno",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0133L01",
+        "target": "conosci",
+        "known": "you get to know",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " qualcuno",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "?",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01U08",
+      "before": [
+       {
+        "known": "I think that",
+        "legoId": "S0072L01",
+        "target": "penso che",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " qualcuno",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " fosse",
+        "isGhost": true
+       },
+       {
+        "known": "here",
+        "legoId": "S0138L01",
+        "target": " qui",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0072L01",
+        "target": "penso che",
+        "known": "I think that",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " qualcuno",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " fosse",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0138L01",
+        "target": " qui",
+        "known": "here",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01U07",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "la",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " donna",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       },
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": " era",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " felice",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "la",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " donna",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0112L01",
+        "target": " era",
+        "known": "it was",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " felice",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01U02",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "conosco",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " qualcuno",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "conosco",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " qualcuno",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01U04",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "conosco",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " la",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " donna",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "conosco",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " la",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " donna",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01B03",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "qualcuno",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "qualcuno",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01B04",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "una",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " donna",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "una",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " donna",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0236L01U01",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "c'era",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " una",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " donna",
+        "isGhost": true
+       },
+       {
+        "known": "who said that she was going to try to",
+        "legoId": "S0236L01",
+        "target": " che ha detto che stava per provare ad",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to help",
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "c'era",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " una",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " donna",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0235L01",
+        "target": " che ha detto che",
+        "known": "who said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0236L01",
+        "target": " stava per provare ad",
+        "known": "she was going to try to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0168L04",
+        "target": " aiutare",
+        "known": "to help",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "c'era",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " una",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " donna",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01B04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "una",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " donna",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "qualcuno",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " donna",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " qualcuno",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "la",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " donna",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      },
+      {
+       "known": "it was",
+       "legoId": "S0112L01",
+       "target": " era",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " felice",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I think that",
+       "legoId": "S0072L01",
+       "target": "penso che",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " qualcuno",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " fosse",
+       "isGhost": true
+      },
+      {
+       "known": "here",
+       "legoId": "S0138L01",
+       "target": " qui",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you get to know",
+       "legoId": "S0133L01",
+       "target": "conosci",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " qualcuno",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": "che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": "che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ho",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " visto",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " qualcuno",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "la",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " mia",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " amica",
+       "isGhost": true
+      },
+      {
+       "known": "who said that she was going to try to",
+       "legoId": "S0236L01",
+       "target": " che ha detto che stava per provare ad",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to help",
+       "legoId": "S0168L04",
+       "target": " aiutare",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " qui",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0236L01B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0236L01B05",
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "4a638bbd-1a3f-4b68-8cda-52975736b45e"
+   },
+   {
+    "op": "lego.update",
+    "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "e1321703-e9dc-4851-b7de-0665f916a60a",
+    "set": {
+     "type": "M",
+     "known_text": "who said that she was going to try to",
+     "target_text": "che ha detto che stava per provare ad",
+     "components": [
+      {
+       "known": "who said that she was going to try to",
+       "target": "che ha detto che stava per provare ad"
+      }
+     ],
+     "known_audio_id": "eab8c0c5-5d71-45ec-a780-052b438e6c2f",
+     "target1_audio_id": "147029f7-12ce-4bbe-896b-246eb77e5307",
+     "target2_audio_id": "ea51e326-12f0-427f-a96c-649df692ffb2",
+     "presentation_audio_id": "777fc339-13db-44b1-8f38-8f0521d5e06f"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T16-18-44-451Z-43fe7729-ae92-4493-9e63-21d71bae423a.json"
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "log": [],
+ "ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L02U12",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "it's easier since we tried to practise speaking",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 62,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "è più facile da quando abbiamo provato a fare pratica parlando",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U12",
+   "slot": "known",
+   "audio_id": "a747c04d-aa3c-43bf-807c-8a00260c0dee"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U12",
+   "slot": "target1",
+   "audio_id": "fd0168a9-0f2a-4cf3-9e3f-b4487b931d9d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U12",
+   "slot": "target2",
+   "audio_id": "84eafdda-0fed-41b9-b48e-7878247de3f1"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L02U13",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I feel better since we tried to work hard",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 57,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "mi sento meglio da quando abbiamo provato a lavorare sodo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U13",
+   "slot": "known",
+   "audio_id": "092e6edd-eb0d-4e71-a3f6-fdadc99be12d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U13",
+   "slot": "target1",
+   "audio_id": "89630726-b442-4202-b1b8-a02d8813534e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U13",
+   "slot": "target2",
+   "audio_id": "bcd63689-6ac4-476f-925c-b72bf6ddebe1"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "0813cc9b-e9ef-46a1-823b-f7c428b71c1b",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L02U12"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L02U12",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "it's easier since we tried to practise speaking",
+     "target_text": "è più facile da quando abbiamo provato a fare pratica parlando",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U12",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "it's easier since we tried to practise speaking",
+     "target_text": "è più facile da quando abbiamo provato a fare pratica parlando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U12",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "a747c04d-aa3c-43bf-807c-8a00260c0dee",
+     "known_text": "it's easier since we tried to practise speaking",
+     "target_text": "è più facile da quando abbiamo provato a fare pratica parlando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U12",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "it's easier since we tried to practise speaking",
+     "target_text": "è più facile da quando abbiamo provato a fare pratica parlando",
+     "known_audio_id": "a747c04d-aa3c-43bf-807c-8a00260c0dee",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U12",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "fd0168a9-0f2a-4cf3-9e3f-b4487b931d9d",
+     "known_text": "it's easier since we tried to practise speaking",
+     "target_text": "è più facile da quando abbiamo provato a fare pratica parlando",
+     "known_audio_id": "a747c04d-aa3c-43bf-807c-8a00260c0dee",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U12",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "it's easier since we tried to practise speaking",
+     "target_text": "è più facile da quando abbiamo provato a fare pratica parlando",
+     "known_audio_id": "a747c04d-aa3c-43bf-807c-8a00260c0dee",
+     "target1_audio_id": "fd0168a9-0f2a-4cf3-9e3f-b4487b931d9d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U12",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "84eafdda-0fed-41b9-b48e-7878247de3f1",
+     "known_text": "it's easier since we tried to practise speaking",
+     "target_text": "è più facile da quando abbiamo provato a fare pratica parlando",
+     "known_audio_id": "a747c04d-aa3c-43bf-807c-8a00260c0dee",
+     "target1_audio_id": "fd0168a9-0f2a-4cf3-9e3f-b4487b931d9d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L02U13"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L02U13",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I feel better since we tried to work hard",
+     "target_text": "mi sento meglio da quando abbiamo provato a lavorare sodo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U13"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U13",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I feel better since we tried to work hard",
+     "target_text": "mi sento meglio da quando abbiamo provato a lavorare sodo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U13",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "092e6edd-eb0d-4e71-a3f6-fdadc99be12d",
+     "known_text": "I feel better since we tried to work hard",
+     "target_text": "mi sento meglio da quando abbiamo provato a lavorare sodo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U13"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U13",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I feel better since we tried to work hard",
+     "target_text": "mi sento meglio da quando abbiamo provato a lavorare sodo",
+     "known_audio_id": "092e6edd-eb0d-4e71-a3f6-fdadc99be12d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U13",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "89630726-b442-4202-b1b8-a02d8813534e",
+     "known_text": "I feel better since we tried to work hard",
+     "target_text": "mi sento meglio da quando abbiamo provato a lavorare sodo",
+     "known_audio_id": "092e6edd-eb0d-4e71-a3f6-fdadc99be12d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U13"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U13",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I feel better since we tried to work hard",
+     "target_text": "mi sento meglio da quando abbiamo provato a lavorare sodo",
+     "known_audio_id": "092e6edd-eb0d-4e71-a3f6-fdadc99be12d",
+     "target1_audio_id": "89630726-b442-4202-b1b8-a02d8813534e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U13",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "bcd63689-6ac4-476f-925c-b72bf6ddebe1",
+     "known_text": "I feel better since we tried to work hard",
+     "target_text": "mi sento meglio da quando abbiamo provato a lavorare sodo",
+     "known_audio_id": "092e6edd-eb0d-4e71-a3f6-fdadc99be12d",
+     "target1_audio_id": "89630726-b442-4202-b1b8-a02d8813534e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U13",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U13",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U13",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L02U13",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U12",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U12",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U12",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L02U12",
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T16-12-06-572Z-0813cc9b-e9ef-46a1-823b-f7c428b71c1b.json"
+ }
+}

@@ -1,0 +1,5859 @@
+{
+ "log": [
+  "S0146L02 → \"since we tried | da quando abbiamo provato\" (new basket); S0146L03 inserted new \"to fix it | a sistemarlo\" (gets the old rows)",
+  "  delete component S0146L02C02 to fix it | a sistemarlo",
+  "  delete component S0146L02C01 since we tried | da quando abbiamo provato",
+  "  move S0146L02B01 → S0146L03B01 (holds the whole old LEGO): since we tried to fix it | da quando abbiamo provato a sistemarlo",
+  "  move S0146L02B04 → S0146L03B02 (holds the whole old LEGO): I think since we tried to fix it | penso da quando abbiamo provato a sistemarlo",
+  "  move S0146L02B03 → S0146L03B03 (holds the whole old LEGO): since we tried to fix it yesterday | da quando abbiamo provato a sistemarlo ieri",
+  "  move S0146L02U03 → S0146L03U01 (holds the whole old LEGO): I've been thinking since we tried to fix it | sto pensando da quando abbiamo provato a sistemarlo",
+  "  move S0146L02U06 → S0146L03U02 (holds the whole old LEGO): nothing works since we tried to fix it | niente funziona da quando abbiamo provato a sistemarlo",
+  "  move S0146L02U05 → S0146L03U03 (holds the whole old LEGO): everything is worse since we tried to fix it | tutto è peggio da quando abbiamo provato a sistemarlo",
+  "  move S0146L02U04 → S0146L03U04 (holds the whole old LEGO): I'm worried since we tried to fix it | mi preoccupo da quando abbiamo provato a sistemarlo",
+  "  move S0146L02U01 → S0146L03U05 (holds the whole old LEGO): everything since we tried to fix it | tutto da quando abbiamo provato a sistemarlo",
+  "  move S0146L02U09 → S0146L03U06 (holds the whole old LEGO): nothing seems to be working since we tried to fix it | niente sembra funzionare da quando abbiamo provato a sistemarlo",
+  "  move S0146L02U02 → S0146L03U07 (holds the whole old LEGO): it's difficult since we tried to fix it | è difficile da quando abbiamo provato a sistemarlo",
+  "  move S0146L02U08 → S0146L03U08 (holds the whole old LEGO): I'm not happy since we tried to fix it | non sono contento da quando abbiamo provato a sistemarlo",
+  "  move S0146L02U07 → S0146L03U09 (holds the whole old LEGO): I don't know what to do since we tried to fix it | non so che cosa fare da quando abbiamo provato a sistemarlo",
+  "  new S0146L02B05 build (bare LEGO): since we tried | da quando abbiamo provato",
+  "  new S0146L03B04 build (bare LEGO): to fix it | a sistemarlo",
+  "  new S0146L02B06 build: since we tried to learn | da quando abbiamo provato a imparare",
+  "  new S0146L02B07 build: since we tried to speak | da quando abbiamo provato a parlare",
+  "  new S0146L02B08 build: since we tried to finish | da quando abbiamo provato a finire",
+  "  new S0146L02U10 use: I want to learn more since we tried to speak Italian | voglio imparare di più da quando abbiamo provato a parlare italiano",
+  "  new S0146L02U11 use: I like it more since we tried to speak with you | mi piace di più da quando abbiamo provato a parlare con te",
+  "  new S0146L02U12 use: it's easier since we tried to practise speaking | è più facile da quando abbiamo provato a fare pratica parlando",
+  "  new S0146L02U13 use: I feel better since we tried to work hard | mi sento meglio da quando abbiamo provato a lavorare sodo"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0146L02",
+   "set": {
+    "known_text": "since we tried",
+    "target_text": "da quando abbiamo provato",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "since we tried to fix it",
+    "target_text": "da quando abbiamo provato a sistemarlo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0146L02",
+   "slot": "known",
+   "audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0146L02",
+   "slot": "target1",
+   "audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0146L02",
+   "slot": "target2",
+   "audio_id": "4c509e8d-13af-43f7-95bc-0c5bf83a4010"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0146L02",
+   "slot": "presentation",
+   "audio_id": "a39bfe2f-cc15-4af7-9824-d5e53a9bb5f4"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 146,
+    "lego_index": 3,
+    "known_text": "to fix it",
+    "target_text": "a sistemarlo",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0146L03",
+   "slot": "known",
+   "audio_id": "642e9b16-3df4-4cf1-9160-371690728210"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0146L03",
+   "slot": "target1",
+   "audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0146L03",
+   "slot": "target2",
+   "audio_id": "7e0c8f48-c6af-415a-9438-d0a7e5258370"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0146L03",
+   "slot": "presentation",
+   "audio_id": "fded76b5-8800-4145-a423-f9d7193b7085"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02C02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02C01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0146L02B01",
+     "moved_by": "cs #894"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4096,
+    "hand_order": null,
+    "known_text": "since we tried to fix it",
+    "lego_count": 1,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 38,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 146,
+    "target_text": "da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B01",
+   "slot": "known",
+   "audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B01",
+   "slot": "target1",
+   "audio_id": "f798a002-9dff-48a8-9254-6ab2fabd4391",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B01",
+   "slot": "target2",
+   "audio_id": "d890af3e-adfd-4ba0-b67c-dffd2f309af2",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0146L02B04",
+     "moved_by": "cs #894"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4352,
+    "hand_order": null,
+    "known_text": "I think since we tried to fix it",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 44,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 146,
+    "target_text": "penso da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B02",
+   "slot": "known",
+   "audio_id": "a1f6b01b-f969-478e-be66-2b160f955d15",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B02",
+   "slot": "target1",
+   "audio_id": "d5c0a037-1ddf-4cde-9f5a-c6a411395e4b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B02",
+   "slot": "target2",
+   "audio_id": "e318cf68-9264-41a4-94aa-fd3a834d09e8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02B04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0146L02B03",
+     "moved_by": "cs #894"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134221824,
+    "hand_order": null,
+    "known_text": "since we tried to fix it yesterday",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 43,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 146,
+    "target_text": "da quando abbiamo provato a sistemarlo ieri",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B03",
+   "slot": "known",
+   "audio_id": "842b18a4-058e-478c-ba6c-ad43a05a053a",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B03",
+   "slot": "target1",
+   "audio_id": "5d398486-93fc-4e9d-b790-cdc843d15328",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B03",
+   "slot": "target2",
+   "audio_id": "8179d30a-9b1d-453d-8eef-b180b5e32af9",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02B03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:25.295Z",
+     "moved_from": "S0146L02U03",
+     "moved_by": "cs #894"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 268439556,
+    "hand_order": null,
+    "known_text": "I've been thinking since we tried to fix it",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 52,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U01",
+   "slot": "known",
+   "audio_id": "baaf6cb6-3560-4b45-bd4e-86b9eaba3cfc",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U01",
+   "slot": "target1",
+   "audio_id": "bd1ffe2d-6653-4830-a02c-63b13afcd82b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U01",
+   "slot": "target2",
+   "audio_id": "2da89c52-e2de-4531-b6a7-dcdad6a7db16",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:25.295Z",
+     "moved_from": "S0146L02U06",
+     "moved_by": "cs #894"
+    },
+    "position": 13,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4198400,
+    "hand_order": null,
+    "known_text": "nothing works since we tried to fix it",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 55,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U02",
+   "slot": "known",
+   "audio_id": "288b89ab-7b05-4dc5-bbe7-39b3b313b1ed",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U02",
+   "slot": "target1",
+   "audio_id": "72df4c28-a72f-4970-9edb-bc829012a6ec",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U02",
+   "slot": "target2",
+   "audio_id": "f9918dff-9ea5-4409-bc2e-a82514cc3685",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:25.295Z",
+     "moved_from": "S0146L02U05",
+     "moved_by": "cs #894"
+    },
+    "position": 12,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 8392704,
+    "hand_order": null,
+    "known_text": "everything is worse since we tried to fix it",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 54,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U03",
+   "slot": "known",
+   "audio_id": "efc08abe-c3cf-41e4-ab8f-eb7dd716e167",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U03",
+   "slot": "target1",
+   "audio_id": "bef07ce2-318c-455c-b3b1-8b5c72a4c01e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U03",
+   "slot": "target2",
+   "audio_id": "16852ccd-63b8-46e6-a08d-dd6e73781e56",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U05"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:25.295Z",
+     "moved_from": "S0146L02U04",
+     "moved_by": "cs #894"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4096,
+    "hand_order": null,
+    "known_text": "I'm worried since we tried to fix it",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 52,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U04",
+   "slot": "known",
+   "audio_id": "3654cfc9-6703-4f4b-92d1-839406810a27",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U04",
+   "slot": "target1",
+   "audio_id": "b29ab754-cd62-423c-bff1-38c43893efe8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U04",
+   "slot": "target2",
+   "audio_id": "67d2c580-46eb-4281-9c5f-0c57ade2ecaf",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:25.295Z",
+     "moved_from": "S0146L02U01",
+     "moved_by": "cs #894"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4096,
+    "hand_order": null,
+    "known_text": "everything since we tried to fix it",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 44,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "tutto da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U05",
+   "slot": "known",
+   "audio_id": "8cd7dd73-a488-4df6-800c-8028468d92c1",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U05",
+   "slot": "target1",
+   "audio_id": "60c1ae7a-cb49-4eb0-8af4-54440b06c669",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U05",
+   "slot": "target2",
+   "audio_id": "449d5c7e-19b2-4542-aa9e-a51c388ea474",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U06",
+    "status": "draft",
+    "lego_id": "S0146L02",
+    "metadata": {
+     "job": "#635·I",
+     "why": "own last new LEGO",
+     "format": "build_use",
+     "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+     "seed_sentence_of": 146,
+     "moved_from": "S0146L02U09",
+     "moved_by": "cs #894"
+    },
+    "position": 16,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4198404,
+    "hand_order": null,
+    "known_text": "nothing seems to be working since we tried to fix it",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 63,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U06",
+   "slot": "known",
+   "audio_id": "97c6d9f1-2ba8-4455-85e3-d451475dbef9",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U06",
+   "slot": "target1",
+   "audio_id": "dc5cee15-8807-4b38-9f34-ebc3c03e2227",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U06",
+   "slot": "target2",
+   "audio_id": "46332ab4-fc17-4959-93bb-e4ff419e8061",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U09"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:25.295Z",
+     "moved_from": "S0146L02U02",
+     "moved_by": "cs #894"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 135168,
+    "hand_order": null,
+    "known_text": "it's difficult since we tried to fix it",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 51,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U07",
+   "slot": "known",
+   "audio_id": "1dfeed0c-8ddf-4f95-9534-ad6d40215da1",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U07",
+   "slot": "target1",
+   "audio_id": "94436737-5dab-4af9-b735-f9e7d7d41a8f",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U07",
+   "slot": "target2",
+   "audio_id": "356f955b-2f11-446e-abbf-39b76e06ca24",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:25.295Z",
+     "moved_from": "S0146L02U08",
+     "moved_by": "cs #894"
+    },
+    "position": 15,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4198400,
+    "hand_order": null,
+    "known_text": "I'm not happy since we tried to fix it",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 57,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U08",
+   "slot": "known",
+   "audio_id": "cd1a6d58-a906-40aa-bb78-1bf3963fa39f",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U08",
+   "slot": "target1",
+   "audio_id": "5adb43f2-72a5-41ad-bb28-d01659f14cbc",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U08",
+   "slot": "target2",
+   "audio_id": "40e98d75-876c-46fd-bafd-7881323839ab",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U08"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:25.295Z",
+     "moved_from": "S0146L02U07",
+     "moved_by": "cs #894"
+    },
+    "position": 14,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 6296064,
+    "hand_order": null,
+    "known_text": "I don't know what to do since we tried to fix it",
+    "lego_count": 12,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:37:18.726+00:00",
+    "word_count": 56,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U09",
+   "slot": "known",
+   "audio_id": "0cf05b6c-6378-4c91-b130-be9520260135",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U09",
+   "slot": "target1",
+   "audio_id": "c55214c5-6aac-4b4a-811e-5cbf41498fc7",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03U09",
+   "slot": "target2",
+   "audio_id": "a99f7017-0321-41fc-95fc-79b5d7321789",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0146L02U07"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L02B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "since we tried",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 25,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 146,
+    "target_text": "da quando abbiamo provato",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B05",
+   "slot": "known",
+   "audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B05",
+   "slot": "target1",
+   "audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B05",
+   "slot": "target2",
+   "audio_id": "4c509e8d-13af-43f7-95bc-0c5bf83a4010"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L03B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "to fix it",
+    "lego_count": 1,
+    "lego_index": 3,
+    "word_count": 12,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 146,
+    "target_text": "a sistemarlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B04",
+   "slot": "known",
+   "audio_id": "642e9b16-3df4-4cf1-9160-371690728210"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B04",
+   "slot": "target1",
+   "audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L03B04",
+   "slot": "target2",
+   "audio_id": "7e0c8f48-c6af-415a-9438-d0a7e5258370"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L02B06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "since we tried to learn",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 146,
+    "target_text": "da quando abbiamo provato a imparare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B06",
+   "slot": "known",
+   "audio_id": "d5557eb9-8bb4-4d85-97f2-cc538572464d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B06",
+   "slot": "target1",
+   "audio_id": "69766dbf-1a2e-42d3-acbc-58dd891e880c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B06",
+   "slot": "target2",
+   "audio_id": "bbe807d3-3b57-48bb-86c6-2ad069fa5800"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L02B07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "since we tried to speak",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 35,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 146,
+    "target_text": "da quando abbiamo provato a parlare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B07",
+   "slot": "known",
+   "audio_id": "43b3995f-a768-4112-b49c-913569b042a9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B07",
+   "slot": "target1",
+   "audio_id": "6c452ae3-848c-43cd-b69e-b46237a75fda"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B07",
+   "slot": "target2",
+   "audio_id": "4815b857-518b-45d6-905a-6621bf3e5a15"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L02B08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "since we tried to finish",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 34,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 146,
+    "target_text": "da quando abbiamo provato a finire",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B08",
+   "slot": "known",
+   "audio_id": "6ec8fb06-9ffe-414b-b181-223a9706d46e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B08",
+   "slot": "target1",
+   "audio_id": "63d8bbab-e1a6-41e8-8838-3154cddceff0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02B08",
+   "slot": "target2",
+   "audio_id": "09b92026-6047-4687-831e-74c967543eed"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L02U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I want to learn more since we tried to speak Italian",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 67,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "voglio imparare di più da quando abbiamo provato a parlare italiano",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U10",
+   "slot": "known",
+   "audio_id": "b0746a1f-8ef0-4132-89fb-7c058e5ccbf9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U10",
+   "slot": "target1",
+   "audio_id": "9f353dee-af08-4dd2-895e-8c57231df4bf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U10",
+   "slot": "target2",
+   "audio_id": "b05937f6-b2b7-4626-ab47-a6f96511900d"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0146L02U11",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I like it more since we tried to speak with you",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 58,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 146,
+    "target_text": "mi piace di più da quando abbiamo provato a parlare con te",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U11",
+   "slot": "known",
+   "audio_id": "c4ea5838-f781-4187-86c2-e565dac7c180"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U11",
+   "slot": "target1",
+   "audio_id": "849a62d3-6d02-4904-8321-bbcfba8bba61"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0146L02U11",
+   "slot": "target2",
+   "audio_id": "38d9cff2-68a7-46fa-935e-d0ff8e52e40f"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "e96fbfb6-ea80-41cd-9e4b-b06c9a840ceb",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L02"
+    },
+    "before": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "type": "M",
+     "components": [
+      {
+       "known": "since we tried",
+       "target": "da quando abbiamo provato"
+      },
+      {
+       "known": "to fix it",
+       "target": "a sistemarlo"
+      }
+     ],
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "target1_audio_id": "f798a002-9dff-48a8-9254-6ab2fabd4391",
+     "target2_audio_id": "d890af3e-adfd-4ba0-b67c-dffd2f309af2",
+     "presentation_audio_id": "c1593198-3aa4-4a64-a53c-03dc98593c22"
+    },
+    "after": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L02"
+    },
+    "before": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "known_audio_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L02"
+    },
+    "before": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "target1_audio_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L02"
+    },
+    "before": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "target2_audio_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "target2_audio_id": "4c509e8d-13af-43f7-95bc-0c5bf83a4010",
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L02"
+    },
+    "before": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "presentation_audio_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "target2_audio_id": "4c509e8d-13af-43f7-95bc-0c5bf83a4010"
+    },
+    "after": {
+     "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "presentation_audio_id": "a39bfe2f-cc15-4af7-9824-d5e53a9bb5f4",
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "target2_audio_id": "4c509e8d-13af-43f7-95bc-0c5bf83a4010"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 146,
+     "lego_index": 3
+    },
+    "before": null,
+    "after": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L03"
+    },
+    "before": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "known_audio_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L03"
+    },
+    "before": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "target1_audio_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L03"
+    },
+    "before": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "target2_audio_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "target2_audio_id": "7e0c8f48-c6af-415a-9438-d0a7e5258370",
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0146L03"
+    },
+    "before": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "presentation_audio_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "target2_audio_id": "7e0c8f48-c6af-415a-9438-d0a7e5258370"
+    },
+    "after": {
+     "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L03",
+     "presentation_audio_id": "fded76b5-8800-4145-a423-f9d7193b7085",
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "target2_audio_id": "7e0c8f48-c6af-415a-9438-d0a7e5258370"
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02C02",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "8e79c322-3b9c-4699-bb01-a7c38153dd92",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "target2_audio_id": "7e0c8f48-c6af-415a-9438-d0a7e5258370",
+     "presentation_audio_id": "54d8d5f5-29a3-40b1-8e2c-33101d2f6817"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02C01",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "80d250cd-9446-4218-962f-1a1545186a0d",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "target2_audio_id": "4c509e8d-13af-43f7-95bc-0c5bf83a4010",
+     "presentation_audio_id": "7066e885-c004-4485-bb8e-e8c7a92f47da"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03B01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03B01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "f798a002-9dff-48a8-9254-6ab2fabd4391",
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "target1_audio_id": "f798a002-9dff-48a8-9254-6ab2fabd4391",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "d890af3e-adfd-4ba0-b67c-dffd2f309af2",
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "target1_audio_id": "f798a002-9dff-48a8-9254-6ab2fabd4391",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B01",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "target1_audio_id": "f798a002-9dff-48a8-9254-6ab2fabd4391",
+     "target2_audio_id": "d890af3e-adfd-4ba0-b67c-dffd2f309af2",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03B02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03B02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "a1f6b01b-f969-478e-be66-2b160f955d15",
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "a1f6b01b-f969-478e-be66-2b160f955d15",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "d5c0a037-1ddf-4cde-9f5a-c6a411395e4b",
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "a1f6b01b-f969-478e-be66-2b160f955d15",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "a1f6b01b-f969-478e-be66-2b160f955d15",
+     "target1_audio_id": "d5c0a037-1ddf-4cde-9f5a-c6a411395e4b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "e318cf68-9264-41a4-94aa-fd3a834d09e8",
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "a1f6b01b-f969-478e-be66-2b160f955d15",
+     "target1_audio_id": "d5c0a037-1ddf-4cde-9f5a-c6a411395e4b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B04",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "a1f6b01b-f969-478e-be66-2b160f955d15",
+     "target1_audio_id": "d5c0a037-1ddf-4cde-9f5a-c6a411395e4b",
+     "target2_audio_id": "e318cf68-9264-41a4-94aa-fd3a834d09e8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03B03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "842b18a4-058e-478c-ba6c-ad43a05a053a",
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "known_audio_id": "842b18a4-058e-478c-ba6c-ad43a05a053a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "5d398486-93fc-4e9d-b790-cdc843d15328",
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "known_audio_id": "842b18a4-058e-478c-ba6c-ad43a05a053a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "known_audio_id": "842b18a4-058e-478c-ba6c-ad43a05a053a",
+     "target1_audio_id": "5d398486-93fc-4e9d-b790-cdc843d15328",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "8179d30a-9b1d-453d-8eef-b180b5e32af9",
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "known_audio_id": "842b18a4-058e-478c-ba6c-ad43a05a053a",
+     "target1_audio_id": "5d398486-93fc-4e9d-b790-cdc843d15328",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B03",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "known_audio_id": "842b18a4-058e-478c-ba6c-ad43a05a053a",
+     "target1_audio_id": "5d398486-93fc-4e9d-b790-cdc843d15328",
+     "target2_audio_id": "8179d30a-9b1d-453d-8eef-b180b5e32af9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "baaf6cb6-3560-4b45-bd4e-86b9eaba3cfc",
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "baaf6cb6-3560-4b45-bd4e-86b9eaba3cfc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "bd1ffe2d-6653-4830-a02c-63b13afcd82b",
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "baaf6cb6-3560-4b45-bd4e-86b9eaba3cfc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "baaf6cb6-3560-4b45-bd4e-86b9eaba3cfc",
+     "target1_audio_id": "bd1ffe2d-6653-4830-a02c-63b13afcd82b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U01",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "2da89c52-e2de-4531-b6a7-dcdad6a7db16",
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "baaf6cb6-3560-4b45-bd4e-86b9eaba3cfc",
+     "target1_audio_id": "bd1ffe2d-6653-4830-a02c-63b13afcd82b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U03",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "baaf6cb6-3560-4b45-bd4e-86b9eaba3cfc",
+     "target1_audio_id": "bd1ffe2d-6653-4830-a02c-63b13afcd82b",
+     "target2_audio_id": "2da89c52-e2de-4531-b6a7-dcdad6a7db16",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "288b89ab-7b05-4dc5-bbe7-39b3b313b1ed",
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "288b89ab-7b05-4dc5-bbe7-39b3b313b1ed",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "72df4c28-a72f-4970-9edb-bc829012a6ec",
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "288b89ab-7b05-4dc5-bbe7-39b3b313b1ed",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "288b89ab-7b05-4dc5-bbe7-39b3b313b1ed",
+     "target1_audio_id": "72df4c28-a72f-4970-9edb-bc829012a6ec",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U02",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "f9918dff-9ea5-4409-bc2e-a82514cc3685",
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "288b89ab-7b05-4dc5-bbe7-39b3b313b1ed",
+     "target1_audio_id": "72df4c28-a72f-4970-9edb-bc829012a6ec",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "288b89ab-7b05-4dc5-bbe7-39b3b313b1ed",
+     "target1_audio_id": "72df4c28-a72f-4970-9edb-bc829012a6ec",
+     "target2_audio_id": "f9918dff-9ea5-4409-bc2e-a82514cc3685",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "efc08abe-c3cf-41e4-ab8f-eb7dd716e167",
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "efc08abe-c3cf-41e4-ab8f-eb7dd716e167",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "bef07ce2-318c-455c-b3b1-8b5c72a4c01e",
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "efc08abe-c3cf-41e4-ab8f-eb7dd716e167",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "efc08abe-c3cf-41e4-ab8f-eb7dd716e167",
+     "target1_audio_id": "bef07ce2-318c-455c-b3b1-8b5c72a4c01e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U03",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "16852ccd-63b8-46e6-a08d-dd6e73781e56",
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "efc08abe-c3cf-41e4-ab8f-eb7dd716e167",
+     "target1_audio_id": "bef07ce2-318c-455c-b3b1-8b5c72a4c01e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "efc08abe-c3cf-41e4-ab8f-eb7dd716e167",
+     "target1_audio_id": "bef07ce2-318c-455c-b3b1-8b5c72a4c01e",
+     "target2_audio_id": "16852ccd-63b8-46e6-a08d-dd6e73781e56",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "3654cfc9-6703-4f4b-92d1-839406810a27",
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "3654cfc9-6703-4f4b-92d1-839406810a27",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "b29ab754-cd62-423c-bff1-38c43893efe8",
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "3654cfc9-6703-4f4b-92d1-839406810a27",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "3654cfc9-6703-4f4b-92d1-839406810a27",
+     "target1_audio_id": "b29ab754-cd62-423c-bff1-38c43893efe8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "67d2c580-46eb-4281-9c5f-0c57ade2ecaf",
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "3654cfc9-6703-4f4b-92d1-839406810a27",
+     "target1_audio_id": "b29ab754-cd62-423c-bff1-38c43893efe8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U04",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "3654cfc9-6703-4f4b-92d1-839406810a27",
+     "target1_audio_id": "b29ab754-cd62-423c-bff1-38c43893efe8",
+     "target2_audio_id": "67d2c580-46eb-4281-9c5f-0c57ade2ecaf",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U05",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U05",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U05",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "8cd7dd73-a488-4df6-800c-8028468d92c1",
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U05",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "8cd7dd73-a488-4df6-800c-8028468d92c1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U05",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "60c1ae7a-cb49-4eb0-8af4-54440b06c669",
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "8cd7dd73-a488-4df6-800c-8028468d92c1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U05",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "8cd7dd73-a488-4df6-800c-8028468d92c1",
+     "target1_audio_id": "60c1ae7a-cb49-4eb0-8af4-54440b06c669",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U05",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "449d5c7e-19b2-4542-aa9e-a51c388ea474",
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "8cd7dd73-a488-4df6-800c-8028468d92c1",
+     "target1_audio_id": "60c1ae7a-cb49-4eb0-8af4-54440b06c669",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U01",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "8cd7dd73-a488-4df6-800c-8028468d92c1",
+     "target1_audio_id": "60c1ae7a-cb49-4eb0-8af4-54440b06c669",
+     "target2_audio_id": "449d5c7e-19b2-4542-aa9e-a51c388ea474",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U06",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L02",
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U06",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L02",
+     "known_audio_id": null,
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U06",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L02",
+     "known_audio_id": "97c6d9f1-2ba8-4455-85e3-d451475dbef9",
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U06",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L02",
+     "target1_audio_id": null,
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "97c6d9f1-2ba8-4455-85e3-d451475dbef9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U06",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L02",
+     "target1_audio_id": "dc5cee15-8807-4b38-9f34-ebc3c03e2227",
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "97c6d9f1-2ba8-4455-85e3-d451475dbef9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U06",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L02",
+     "target2_audio_id": null,
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "97c6d9f1-2ba8-4455-85e3-d451475dbef9",
+     "target1_audio_id": "dc5cee15-8807-4b38-9f34-ebc3c03e2227",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U06",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": "S0146L02",
+     "target2_audio_id": "46332ab4-fc17-4959-93bb-e4ff419e8061",
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "97c6d9f1-2ba8-4455-85e3-d451475dbef9",
+     "target1_audio_id": "dc5cee15-8807-4b38-9f34-ebc3c03e2227",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U09",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": "S0146L02",
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "97c6d9f1-2ba8-4455-85e3-d451475dbef9",
+     "target1_audio_id": "dc5cee15-8807-4b38-9f34-ebc3c03e2227",
+     "target2_audio_id": "46332ab4-fc17-4959-93bb-e4ff419e8061",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U07",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U07",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U07",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "1dfeed0c-8ddf-4f95-9534-ad6d40215da1",
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U07",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "1dfeed0c-8ddf-4f95-9534-ad6d40215da1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U07",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "94436737-5dab-4af9-b735-f9e7d7d41a8f",
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "1dfeed0c-8ddf-4f95-9534-ad6d40215da1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U07",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "1dfeed0c-8ddf-4f95-9534-ad6d40215da1",
+     "target1_audio_id": "94436737-5dab-4af9-b735-f9e7d7d41a8f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U07",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "356f955b-2f11-446e-abbf-39b76e06ca24",
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "1dfeed0c-8ddf-4f95-9534-ad6d40215da1",
+     "target1_audio_id": "94436737-5dab-4af9-b735-f9e7d7d41a8f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U02",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "1dfeed0c-8ddf-4f95-9534-ad6d40215da1",
+     "target1_audio_id": "94436737-5dab-4af9-b735-f9e7d7d41a8f",
+     "target2_audio_id": "356f955b-2f11-446e-abbf-39b76e06ca24",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U08",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U08",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U08",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "cd1a6d58-a906-40aa-bb78-1bf3963fa39f",
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U08",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "cd1a6d58-a906-40aa-bb78-1bf3963fa39f",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U08",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "5adb43f2-72a5-41ad-bb28-d01659f14cbc",
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "cd1a6d58-a906-40aa-bb78-1bf3963fa39f",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U08",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "cd1a6d58-a906-40aa-bb78-1bf3963fa39f",
+     "target1_audio_id": "5adb43f2-72a5-41ad-bb28-d01659f14cbc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U08",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "40e98d75-876c-46fd-bafd-7881323839ab",
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "cd1a6d58-a906-40aa-bb78-1bf3963fa39f",
+     "target1_audio_id": "5adb43f2-72a5-41ad-bb28-d01659f14cbc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "cd1a6d58-a906-40aa-bb78-1bf3963fa39f",
+     "target1_audio_id": "5adb43f2-72a5-41ad-bb28-d01659f14cbc",
+     "target2_audio_id": "40e98d75-876c-46fd-bafd-7881323839ab",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03U09"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03U09",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U09",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U09",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "0cf05b6c-6378-4c91-b130-be9520260135",
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U09",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "0cf05b6c-6378-4c91-b130-be9520260135",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U09",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "c55214c5-6aac-4b4a-811e-5cbf41498fc7",
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "0cf05b6c-6378-4c91-b130-be9520260135",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03U09",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "0cf05b6c-6378-4c91-b130-be9520260135",
+     "target1_audio_id": "c55214c5-6aac-4b4a-811e-5cbf41498fc7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03U09",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "a99f7017-0321-41fc-95fc-79b5d7321789",
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "0cf05b6c-6378-4c91-b130-be9520260135",
+     "target1_audio_id": "c55214c5-6aac-4b4a-811e-5cbf41498fc7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "known_audio_id": "0cf05b6c-6378-4c91-b130-be9520260135",
+     "target1_audio_id": "c55214c5-6aac-4b4a-811e-5cbf41498fc7",
+     "target2_audio_id": "a99f7017-0321-41fc-95fc-79b5d7321789",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L02B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L02B05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "4c509e8d-13af-43f7-95bc-0c5bf83a4010",
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "known_audio_id": "070dfecc-52a8-45f4-9573-72ea171fb6fa",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L03B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L03B04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L03B04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L03B04",
+     "seed_number": 146,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "7e0c8f48-c6af-415a-9438-d0a7e5258370",
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "known_audio_id": "642e9b16-3df4-4cf1-9160-371690728210",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L02B06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L02B06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "since we tried to learn",
+     "target_text": "da quando abbiamo provato a imparare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "since we tried to learn",
+     "target_text": "da quando abbiamo provato a imparare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d5557eb9-8bb4-4d85-97f2-cc538572464d",
+     "known_text": "since we tried to learn",
+     "target_text": "da quando abbiamo provato a imparare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "since we tried to learn",
+     "target_text": "da quando abbiamo provato a imparare",
+     "known_audio_id": "d5557eb9-8bb4-4d85-97f2-cc538572464d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "69766dbf-1a2e-42d3-acbc-58dd891e880c",
+     "known_text": "since we tried to learn",
+     "target_text": "da quando abbiamo provato a imparare",
+     "known_audio_id": "d5557eb9-8bb4-4d85-97f2-cc538572464d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "since we tried to learn",
+     "target_text": "da quando abbiamo provato a imparare",
+     "known_audio_id": "d5557eb9-8bb4-4d85-97f2-cc538572464d",
+     "target1_audio_id": "69766dbf-1a2e-42d3-acbc-58dd891e880c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "bbe807d3-3b57-48bb-86c6-2ad069fa5800",
+     "known_text": "since we tried to learn",
+     "target_text": "da quando abbiamo provato a imparare",
+     "known_audio_id": "d5557eb9-8bb4-4d85-97f2-cc538572464d",
+     "target1_audio_id": "69766dbf-1a2e-42d3-acbc-58dd891e880c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 84,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L02B07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L02B07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "since we tried to speak",
+     "target_text": "da quando abbiamo provato a parlare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 85,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "since we tried to speak",
+     "target_text": "da quando abbiamo provato a parlare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "43b3995f-a768-4112-b49c-913569b042a9",
+     "known_text": "since we tried to speak",
+     "target_text": "da quando abbiamo provato a parlare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 86,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "since we tried to speak",
+     "target_text": "da quando abbiamo provato a parlare",
+     "known_audio_id": "43b3995f-a768-4112-b49c-913569b042a9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "6c452ae3-848c-43cd-b69e-b46237a75fda",
+     "known_text": "since we tried to speak",
+     "target_text": "da quando abbiamo provato a parlare",
+     "known_audio_id": "43b3995f-a768-4112-b49c-913569b042a9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 87,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "since we tried to speak",
+     "target_text": "da quando abbiamo provato a parlare",
+     "known_audio_id": "43b3995f-a768-4112-b49c-913569b042a9",
+     "target1_audio_id": "6c452ae3-848c-43cd-b69e-b46237a75fda",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "4815b857-518b-45d6-905a-6621bf3e5a15",
+     "known_text": "since we tried to speak",
+     "target_text": "da quando abbiamo provato a parlare",
+     "known_audio_id": "43b3995f-a768-4112-b49c-913569b042a9",
+     "target1_audio_id": "6c452ae3-848c-43cd-b69e-b46237a75fda",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 88,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L02B08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L02B08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "since we tried to finish",
+     "target_text": "da quando abbiamo provato a finire",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 89,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "since we tried to finish",
+     "target_text": "da quando abbiamo provato a finire",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "6ec8fb06-9ffe-414b-b181-223a9706d46e",
+     "known_text": "since we tried to finish",
+     "target_text": "da quando abbiamo provato a finire",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 90,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "since we tried to finish",
+     "target_text": "da quando abbiamo provato a finire",
+     "known_audio_id": "6ec8fb06-9ffe-414b-b181-223a9706d46e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "63d8bbab-e1a6-41e8-8838-3154cddceff0",
+     "known_text": "since we tried to finish",
+     "target_text": "da quando abbiamo provato a finire",
+     "known_audio_id": "6ec8fb06-9ffe-414b-b181-223a9706d46e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 91,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02B08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "since we tried to finish",
+     "target_text": "da quando abbiamo provato a finire",
+     "known_audio_id": "6ec8fb06-9ffe-414b-b181-223a9706d46e",
+     "target1_audio_id": "63d8bbab-e1a6-41e8-8838-3154cddceff0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02B08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "09b92026-6047-4687-831e-74c967543eed",
+     "known_text": "since we tried to finish",
+     "target_text": "da quando abbiamo provato a finire",
+     "known_audio_id": "6ec8fb06-9ffe-414b-b181-223a9706d46e",
+     "target1_audio_id": "63d8bbab-e1a6-41e8-8838-3154cddceff0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 92,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L02U10"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L02U10",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want to learn more since we tried to speak Italian",
+     "target_text": "voglio imparare di più da quando abbiamo provato a parlare italiano",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 93,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U10",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I want to learn more since we tried to speak Italian",
+     "target_text": "voglio imparare di più da quando abbiamo provato a parlare italiano",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U10",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b0746a1f-8ef0-4132-89fb-7c058e5ccbf9",
+     "known_text": "I want to learn more since we tried to speak Italian",
+     "target_text": "voglio imparare di più da quando abbiamo provato a parlare italiano",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 94,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U10",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I want to learn more since we tried to speak Italian",
+     "target_text": "voglio imparare di più da quando abbiamo provato a parlare italiano",
+     "known_audio_id": "b0746a1f-8ef0-4132-89fb-7c058e5ccbf9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U10",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "9f353dee-af08-4dd2-895e-8c57231df4bf",
+     "known_text": "I want to learn more since we tried to speak Italian",
+     "target_text": "voglio imparare di più da quando abbiamo provato a parlare italiano",
+     "known_audio_id": "b0746a1f-8ef0-4132-89fb-7c058e5ccbf9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 95,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U10",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I want to learn more since we tried to speak Italian",
+     "target_text": "voglio imparare di più da quando abbiamo provato a parlare italiano",
+     "known_audio_id": "b0746a1f-8ef0-4132-89fb-7c058e5ccbf9",
+     "target1_audio_id": "9f353dee-af08-4dd2-895e-8c57231df4bf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U10",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "b05937f6-b2b7-4626-ab47-a6f96511900d",
+     "known_text": "I want to learn more since we tried to speak Italian",
+     "target_text": "voglio imparare di più da quando abbiamo provato a parlare italiano",
+     "known_audio_id": "b0746a1f-8ef0-4132-89fb-7c058e5ccbf9",
+     "target1_audio_id": "9f353dee-af08-4dd2-895e-8c57231df4bf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 96,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0146L02U11"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0146L02U11",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I like it more since we tried to speak with you",
+     "target_text": "mi piace di più da quando abbiamo provato a parlare con te",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 97,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U11",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I like it more since we tried to speak with you",
+     "target_text": "mi piace di più da quando abbiamo provato a parlare con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U11",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c4ea5838-f781-4187-86c2-e565dac7c180",
+     "known_text": "I like it more since we tried to speak with you",
+     "target_text": "mi piace di più da quando abbiamo provato a parlare con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 98,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U11",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I like it more since we tried to speak with you",
+     "target_text": "mi piace di più da quando abbiamo provato a parlare con te",
+     "known_audio_id": "c4ea5838-f781-4187-86c2-e565dac7c180",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U11",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "849a62d3-6d02-4904-8321-bbcfba8bba61",
+     "known_text": "I like it more since we tried to speak with you",
+     "target_text": "mi piace di più da quando abbiamo provato a parlare con te",
+     "known_audio_id": "c4ea5838-f781-4187-86c2-e565dac7c180",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 99,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0146L02U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0146L02U11",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I like it more since we tried to speak with you",
+     "target_text": "mi piace di più da quando abbiamo provato a parlare con te",
+     "known_audio_id": "c4ea5838-f781-4187-86c2-e565dac7c180",
+     "target1_audio_id": "849a62d3-6d02-4904-8321-bbcfba8bba61",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0146L02U11",
+     "seed_number": 146,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "38d9cff2-68a7-46fa-935e-d0ff8e52e40f",
+     "known_text": "I like it more since we tried to speak with you",
+     "target_text": "mi piace di più da quando abbiamo provato a parlare con te",
+     "known_audio_id": "c4ea5838-f781-4187-86c2-e565dac7c180",
+     "target1_audio_id": "849a62d3-6d02-4904-8321-bbcfba8bba61",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0146L02",
+      "S0146L03"
+     ]
+    },
+    "considered": 0,
+    "rewritten": [],
+    "needs_a_person": [],
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U11",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U11",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U11",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L02U11",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L02U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L02B08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L02B07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L02B06",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L02B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L02B05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U07",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 14,
+     "known_text": "I don't know what to do since we tried to fix it",
+     "target_text": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+     "word_count": 56,
+     "lego_count": 12,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:25.295Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "0cf05b6c-6378-4c91-b130-be9520260135",
+     "target1_audio_id": "c55214c5-6aac-4b4a-811e-5cbf41498fc7",
+     "target2_audio_id": "a99f7017-0321-41fc-95fc-79b5d7321789",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3440,
+     "target2_duration_ms": 3200,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " so",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 6296064,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U08",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 15,
+     "known_text": "I'm not happy since we tried to fix it",
+     "target_text": "non sono contento da quando abbiamo provato a sistemarlo",
+     "word_count": 57,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:25.295Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "cd1a6d58-a906-40aa-bb78-1bf3963fa39f",
+     "target1_audio_id": "5adb43f2-72a5-41ad-bb28-d01659f14cbc",
+     "target2_audio_id": "40e98d75-876c-46fd-bafd-7881323839ab",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3280,
+     "target2_duration_ms": 3200,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "I am",
+       "legoId": "S0039L01",
+       "target": " sono",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " contento",
+       "isGhost": true
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4198400,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U02",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 9,
+     "known_text": "it's difficult since we tried to fix it",
+     "target_text": "è difficile da quando abbiamo provato a sistemarlo",
+     "word_count": 51,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:25.295Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "1dfeed0c-8ddf-4f95-9534-ad6d40215da1",
+     "target1_audio_id": "94436737-5dab-4af9-b735-f9e7d7d41a8f",
+     "target2_audio_id": "356f955b-2f11-446e-abbf-39b76e06ca24",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3200,
+     "target2_duration_ms": 2960,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "È",
+       "isGhost": true
+      },
+      {
+       "known": "difficult",
+       "legoId": "S0066L01",
+       "target": " difficile",
+       "isGhost": false
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 135168,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U09",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 16,
+     "known_text": "nothing seems to be working since we tried to fix it",
+     "target_text": "niente sembra funzionare da quando abbiamo provato a sistemarlo",
+     "word_count": 63,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "job": "#635·I",
+      "why": "own last new LEGO",
+      "format": "build_use",
+      "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+      "seed_sentence_of": 146
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-09-28T23:01:55.746Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "97c6d9f1-2ba8-4455-85e3-d451475dbef9",
+     "target1_audio_id": "dc5cee15-8807-4b38-9f34-ebc3c03e2227",
+     "target2_audio_id": "46332ab4-fc17-4959-93bb-e4ff419e8061",
+     "qa_checked": null,
+     "target1_duration_ms": 4240,
+     "target2_duration_ms": 3600,
+     "lego_id": "S0146L02",
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4198404,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U01",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 8,
+     "known_text": "everything since we tried to fix it",
+     "target_text": "tutto da quando abbiamo provato a sistemarlo",
+     "word_count": 44,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:25.295Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "8cd7dd73-a488-4df6-800c-8028468d92c1",
+     "target1_audio_id": "60c1ae7a-cb49-4eb0-8af4-54440b06c669",
+     "target2_audio_id": "449d5c7e-19b2-4542-aa9e-a51c388ea474",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3040,
+     "target2_duration_ms": 2880,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "everything",
+       "legoId": "S0045L03",
+       "target": "tutto",
+       "isGhost": false
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4096,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U04",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 11,
+     "known_text": "I'm worried since we tried to fix it",
+     "target_text": "mi preoccupo da quando abbiamo provato a sistemarlo",
+     "word_count": 52,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:25.295Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "3654cfc9-6703-4f4b-92d1-839406810a27",
+     "target1_audio_id": "b29ab754-cd62-423c-bff1-38c43893efe8",
+     "target2_audio_id": "67d2c580-46eb-4281-9c5f-0c57ade2ecaf",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3280,
+     "target2_duration_ms": 2800,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "mi",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " preoccupo",
+       "isGhost": true
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4096,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U05",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 12,
+     "known_text": "everything is worse since we tried to fix it",
+     "target_text": "tutto è peggio da quando abbiamo provato a sistemarlo",
+     "word_count": 54,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:25.295Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "efc08abe-c3cf-41e4-ab8f-eb7dd716e167",
+     "target1_audio_id": "bef07ce2-318c-455c-b3b1-8b5c72a4c01e",
+     "target2_audio_id": "16852ccd-63b8-46e6-a08d-dd6e73781e56",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3440,
+     "target2_duration_ms": 3200,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "everything",
+       "legoId": "S0045L03",
+       "target": "tutto",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "worse",
+       "legoId": "S0114L02",
+       "target": " peggio",
+       "isGhost": false
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 8392704,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U06",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 13,
+     "known_text": "nothing works since we tried to fix it",
+     "target_text": "niente funziona da quando abbiamo provato a sistemarlo",
+     "word_count": 55,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:25.295Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "288b89ab-7b05-4dc5-bbe7-39b3b313b1ed",
+     "target1_audio_id": "72df4c28-a72f-4970-9edb-bc829012a6ec",
+     "target2_audio_id": "f9918dff-9ea5-4409-bc2e-a82514cc3685",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3600,
+     "target2_duration_ms": 3200,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "anything",
+       "legoId": "S0035L02",
+       "target": "niente",
+       "isGhost": false
+      },
+      {
+       "known": "it works",
+       "legoId": "S0099L03",
+       "target": " funziona",
+       "isGhost": false
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4198400,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02U03",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 10,
+     "known_text": "I've been thinking since we tried to fix it",
+     "target_text": "sto pensando da quando abbiamo provato a sistemarlo",
+     "word_count": 52,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:25.295Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "baaf6cb6-3560-4b45-bd4e-86b9eaba3cfc",
+     "target1_audio_id": "bd1ffe2d-6653-4830-a02c-63b13afcd82b",
+     "target2_audio_id": "2da89c52-e2de-4531-b6a7-dcdad6a7db16",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3440,
+     "target2_duration_ms": 2960,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "sto",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " pensando",
+       "isGhost": true
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 268439556,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03U01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02B03",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 6,
+     "known_text": "since we tried to fix it yesterday",
+     "target_text": "da quando abbiamo provato a sistemarlo ieri",
+     "word_count": 43,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "842b18a4-058e-478c-ba6c-ad43a05a053a",
+     "target1_audio_id": "5d398486-93fc-4e9d-b790-cdc843d15328",
+     "target2_audio_id": "8179d30a-9b1d-453d-8eef-b180b5e32af9",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 3040,
+     "target2_duration_ms": 2480,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": "da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "yesterday",
+       "legoId": "S0030L03",
+       "target": " ieri",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134221824,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02B04",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 7,
+     "known_text": "I think since we tried to fix it",
+     "target_text": "penso da quando abbiamo provato a sistemarlo",
+     "word_count": 44,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "a1f6b01b-f969-478e-be66-2b160f955d15",
+     "target1_audio_id": "d5c0a037-1ddf-4cde-9f5a-c6a411395e4b",
+     "target2_audio_id": "e318cf68-9264-41a4-94aa-fd3a834d09e8",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 2960,
+     "target2_duration_ms": 2800,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "penso",
+       "isGhost": true
+      },
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": " da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4352,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03B02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02B01",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 4,
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "word_count": 38,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "lego"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:25.345Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "target1_audio_id": "f798a002-9dff-48a8-9254-6ab2fabd4391",
+     "target2_audio_id": "d890af3e-adfd-4ba0-b67c-dffd2f309af2",
+     "qa_checked": "2026-02-11T02:37:18.726Z",
+     "target1_duration_ms": 2560,
+     "target2_duration_ms": 2320,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "since we tried to fix it",
+       "legoId": "S0146L02",
+       "target": "da quando abbiamo provato a sistemarlo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4096,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0146L03B01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0146L03B01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02C01",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "since we tried",
+     "target_text": "da quando abbiamo provato",
+     "word_count": 25,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:02:39.401Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "80d250cd-9446-4218-962f-1a1545186a0d",
+     "target1_audio_id": "0e703d3b-f2d1-464f-9dda-7142e71e8628",
+     "target2_audio_id": "4c509e8d-13af-43f7-95bc-0c5bf83a4010",
+     "qa_checked": null,
+     "target1_duration_ms": 1760,
+     "target2_duration_ms": 1360,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "7066e885-c004-4485-bb8e-e8c7a92f47da",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "da",
+       "isGhost": true
+      },
+      {
+       "known": "when",
+       "legoId": "S0081L01",
+       "target": " quando",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " abbiamo",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " provato",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0146L02C02",
+     "seed_number": 146,
+     "lego_index": 2,
+     "position": 2,
+     "known_text": "to fix it",
+     "target_text": "a sistemarlo",
+     "word_count": 12,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:02:39.401Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "8e79c322-3b9c-4699-bb01-a7c38153dd92",
+     "target1_audio_id": "a4a4cfd8-549c-437c-b0e6-a00a4b8a3ada",
+     "target2_audio_id": "7e0c8f48-c6af-415a-9438-d0a7e5258370",
+     "qa_checked": null,
+     "target1_duration_ms": 1280,
+     "target2_duration_ms": 1200,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "54d8d5f5-29a3-40b1-8e2c-33101d2f6817",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "a",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sistemarlo",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "56fdbbee-eff3-4cf3-bc7c-64ce7d4596d5"
+   },
+   {
+    "op": "lego.update",
+    "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "3b407699-d376-4655-9c59-1ecce3861e80",
+    "set": {
+     "type": "M",
+     "known_text": "since we tried to fix it",
+     "target_text": "da quando abbiamo provato a sistemarlo",
+     "components": [
+      {
+       "known": "since we tried",
+       "target": "da quando abbiamo provato"
+      },
+      {
+       "known": "to fix it",
+       "target": "a sistemarlo"
+      }
+     ],
+     "known_audio_id": "104f8a26-366f-46c1-8bc3-26d20d354e09",
+     "target1_audio_id": "f798a002-9dff-48a8-9254-6ab2fabd4391",
+     "target2_audio_id": "d890af3e-adfd-4ba0-b67c-dffd2f309af2",
+     "presentation_audio_id": "c1593198-3aa4-4a64-a53c-03dc98593c22"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T16-11-04-218Z-e96fbfb6-ea80-41cd-9e4b-b06c9a840ceb.json"
+ }
+}

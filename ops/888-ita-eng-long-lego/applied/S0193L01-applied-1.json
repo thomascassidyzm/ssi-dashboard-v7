@@ -1,0 +1,5787 @@
+{
+ "log": [
+  "S0193L01 → \"I'm sorry but | mi dispiace, ma\" (new basket); S0193L02 inserted new \"I'm too busy | sono troppo occupato\" (gets the old rows)",
+  "  delete component S0193L01C01 I'm sorry but | mi dispiace, ma",
+  "  delete component S0193L01C02 I'm too busy | sono troppo occupato",
+  "  move S0193L01B03 → S0193L02B01 (holds the whole old LEGO): I'm sorry but I'm too busy today | mi dispiace, ma sono troppo occupato oggi",
+  "  move S0193L01B01 → S0193L02B02 (holds the whole old LEGO): I'm sorry but I'm too busy | mi dispiace, ma sono troppo occupato",
+  "  move S0193L01B04 → S0193L02B03 (holds the whole old LEGO): I'm sorry but I'm too busy now | mi dispiace, ma sono troppo occupato adesso",
+  "  move S0193L01U02 → S0193L02U01 (holds the whole old LEGO): I'm sorry but I'm too busy, could you come back later on? | mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+  "  move S0193L01U05 → S0193L02U02 (holds the whole old LEGO): I'm sorry but I'm too busy, I'll be able to help you tomorrow | mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+  "  move S0193L01U01 → S0193L02U03 (holds the whole old LEGO): I'm sorry but I'm too busy to do it | mi dispiace, ma sono troppo occupato per farlo",
+  "  move S0193L01U07 → S0193L02U04 (holds the whole old LEGO): I'm sorry but I'm too busy to see you tomorrow night | mi dispiace, ma sono troppo occupato per vederti domani sera",
+  "  move S0193L01U04 → S0193L02U05 (holds the whole old LEGO): I'm sorry but I'm too busy to do it now | mi dispiace, ma sono troppo occupato per farlo adesso",
+  "  move S0193L01U03 → S0193L02U06 (holds the whole old LEGO): I'm sorry but I'm too busy to think about it | mi dispiace, ma sono troppo occupato per pensarci",
+  "  move S0193L01U06 → S0193L02U07 (holds the whole old LEGO): I'm sorry but I'm too busy to talk now | mi dispiace, ma sono troppo occupato per parlare adesso",
+  "  move S0193L01U08 → S0193L02U08 (holds the whole old LEGO): I'm sorry but I'm too busy to help you with that | mi dispiace, ma sono troppo occupato per aiutarti con questo",
+  "  new S0193L01B05 build (bare LEGO): I'm sorry but | mi dispiace, ma",
+  "  new S0193L02B04 build (bare LEGO): I'm too busy | sono troppo occupato",
+  "  new S0193L01B06 build: I'm sorry but I can't | mi dispiace, ma non posso",
+  "  new S0193L01B07 build: I'm sorry but I have to go | mi dispiace, ma devo andare",
+  "  new S0193L01B08 build: I'm sorry but not today | mi dispiace, ma non oggi",
+  "  new S0193L01U09 use: I'm sorry but I can't speak with you now | mi dispiace, ma non posso parlare con te adesso",
+  "  new S0193L01U10 use: I'm sorry but I don't want to do it | mi dispiace, ma non voglio farlo",
+  "  new S0193L01U11 use: I'm sorry but I think it's too difficult | mi dispiace, ma penso che sia troppo difficile",
+  "  new S0193L01U12 use: I'm sorry but I don't understand | mi dispiace, ma non capisco",
+  "  new S0193L01U13 use: I'm sorry but we have to wait | mi dispiace, ma dobbiamo aspettare",
+  "  new S0193L01U14 use: I'm sorry but I have to leave now | mi dispiace, ma devo andare via adesso",
+  "  new S0193L01U15 use: I'm sorry but I'm not sure | mi dispiace, ma non sono sicuro"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0193L01",
+   "set": {
+    "known_text": "I'm sorry but",
+    "target_text": "mi dispiace, ma",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "I'm sorry but I'm too busy",
+    "target_text": "mi dispiace, ma sono troppo occupato"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0193L01",
+   "slot": "known",
+   "audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0193L01",
+   "slot": "target1",
+   "audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0193L01",
+   "slot": "target2",
+   "audio_id": "777f3d71-4f92-4b23-8726-77aec0628cb6"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0193L01",
+   "slot": "presentation",
+   "audio_id": "314fb35d-8069-4b82-94a8-bdfe82cd0219"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 193,
+    "lego_index": 2,
+    "known_text": "I'm too busy",
+    "target_text": "sono troppo occupato",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0193L02",
+   "slot": "known",
+   "audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0193L02",
+   "slot": "target1",
+   "audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0193L02",
+   "slot": "target2",
+   "audio_id": "eea8332a-fce6-420e-b2a1-27cb1451e516"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0193L02",
+   "slot": "presentation",
+   "audio_id": "2228435c-d0c9-4753-96f0-a1dc4b31fff5"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01C01"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01C02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0193L01B03",
+     "moved_by": "cs #894"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134234112,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy today",
+    "lego_count": 7,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 42,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato oggi",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B01",
+   "slot": "known",
+   "audio_id": "edb55484-1290-4bfa-aa00-8e82a34f1390",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B01",
+   "slot": "target1",
+   "audio_id": "43974dcd-3745-44dc-bd1f-42d859e7d11a",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B01",
+   "slot": "target2",
+   "audio_id": "02e71fee-3efe-4cf1-a6b0-318bf7ca5dbe",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01B03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0193L01B01",
+     "moved_by": "cs #894"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy",
+    "lego_count": 1,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B02",
+   "slot": "known",
+   "audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B02",
+   "slot": "target1",
+   "audio_id": "a3011f14-6a88-4bea-aead-03c180881406",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B02",
+   "slot": "target2",
+   "audio_id": "c19aae2a-e96b-412f-8fe3-33ff8cac64f2",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0193L01B04",
+     "moved_by": "cs #894"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134234112,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy now",
+    "lego_count": 8,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 43,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato adesso",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B03",
+   "slot": "known",
+   "audio_id": "778af3dc-0b00-4798-ba35-a5253ba34e78",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B03",
+   "slot": "target1",
+   "audio_id": "f27a48af-5065-4b24-8383-7d92c6260a94",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B03",
+   "slot": "target2",
+   "audio_id": "34a7e0a3-3d39-4a95-b28e-27c0a394151e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01B04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:36.113Z",
+     "moved_from": "S0193L01U02",
+     "moved_by": "cs #894"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+    "lego_count": 9,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 50,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U01",
+   "slot": "known",
+   "audio_id": "a3f22679-3084-4682-b74d-a001a82f65fa",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U01",
+   "slot": "target1",
+   "audio_id": "fe900508-71e7-4fde-81f0-e6814f008b89",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U01",
+   "slot": "target2",
+   "audio_id": "3911ce0d-4b1a-48d8-87dc-ef40ea38a3e4",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01U02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:36.113Z",
+     "moved_from": "S0193L01U05",
+     "moved_by": "cs #894"
+    },
+    "position": 12,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+    "lego_count": 10,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 54,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U02",
+   "slot": "known",
+   "audio_id": "86a3c583-5bb0-487e-b398-641d43a122c7",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U02",
+   "slot": "target1",
+   "audio_id": "015bb887-2d32-4309-a9c3-a01123459187",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U02",
+   "slot": "target2",
+   "audio_id": "144f6b64-73b9-4410-bfb1-e4da86642735",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01U05"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 3,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:36.113Z",
+     "moved_from": "S0193L01U01",
+     "moved_by": "cs #894"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy to do it",
+    "lego_count": 9,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 46,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U03",
+   "slot": "known",
+   "audio_id": "926ae605-7cde-433a-80dc-67136114c595",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U03",
+   "slot": "target1",
+   "audio_id": "fbef2733-a08a-41cf-87f6-c4fbc14a4b73",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U03",
+   "slot": "target2",
+   "audio_id": "7ad16991-606b-4423-baf4-df70a9e24c72",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01U01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:36.113Z",
+     "moved_from": "S0193L01U07",
+     "moved_by": "cs #894"
+    },
+    "position": 14,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134217728,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+    "lego_count": 11,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 61,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U04",
+   "slot": "known",
+   "audio_id": "4565d892-e2eb-4bf2-9397-71631e5a6732",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U04",
+   "slot": "target1",
+   "audio_id": "5370766b-f599-4983-9965-7b5c34969dfb",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U04",
+   "slot": "target2",
+   "audio_id": "2b6ef74e-4fef-4ff2-b02b-b42bd6f6517e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01U07"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:36.113Z",
+     "moved_from": "S0193L01U04",
+     "moved_by": "cs #894"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134217728,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy to do it now",
+    "lego_count": 10,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 54,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U05",
+   "slot": "known",
+   "audio_id": "5269d0d1-1967-4395-a6e7-077eef5bba25",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U05",
+   "slot": "target1",
+   "audio_id": "df156d8e-8dde-4e41-8e8c-c6398ccde162",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U05",
+   "slot": "target2",
+   "audio_id": "b774a1e9-f5c4-4900-8c88-361ca4be3283",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01U04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:36.113Z",
+     "moved_from": "S0193L01U03",
+     "moved_by": "cs #894"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy to think about it",
+    "lego_count": 10,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 50,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U06",
+   "slot": "known",
+   "audio_id": "d9d35a60-c9c3-40fa-baf1-ffaf1d016547",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U06",
+   "slot": "target1",
+   "audio_id": "c6785443-0334-4b90-a105-887175eed142",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U06",
+   "slot": "target2",
+   "audio_id": "13fa2cf2-0c01-4d2a-864c-d2aa6b459d64",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:36.113Z",
+     "moved_from": "S0193L01U06",
+     "moved_by": "cs #894"
+    },
+    "position": 13,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy to talk now",
+    "lego_count": 11,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 56,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U07",
+   "slot": "known",
+   "audio_id": "3f547215-c27a-4b12-8127-1806454a09fd",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U07",
+   "slot": "target1",
+   "audio_id": "938f5f12-0903-47bb-882c-b858e89b0fd6",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U07",
+   "slot": "target2",
+   "audio_id": "d209c1b8-335e-439b-a258-d0de980ab23d",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01U06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:36.113Z",
+     "moved_from": "S0193L01U08",
+     "moved_by": "cs #894"
+    },
+    "position": 15,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "I'm sorry but I'm too busy to help you with that",
+    "lego_count": 11,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:35.27+00:00",
+    "word_count": 61,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U08",
+   "slot": "known",
+   "audio_id": "41007eda-0fd1-48d5-b670-149e32ff69b2",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U08",
+   "slot": "target1",
+   "audio_id": "4cb7a0e6-aa16-4a4a-ad26-52b361cab594",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02U08",
+   "slot": "target2",
+   "audio_id": "f89e1207-528f-472f-b951-92b1cf0325f3",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0193L01U08"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 15,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B05",
+   "slot": "known",
+   "audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B05",
+   "slot": "target1",
+   "audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B05",
+   "slot": "target2",
+   "audio_id": "777f3d71-4f92-4b23-8726-77aec0628cb6"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L02B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm too busy",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 20,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 193,
+    "target_text": "sono troppo occupato",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B04",
+   "slot": "known",
+   "audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B04",
+   "slot": "target1",
+   "audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L02B04",
+   "slot": "target2",
+   "audio_id": "eea8332a-fce6-420e-b2a1-27cb1451e516"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L01B06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but I can't",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 25,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma non posso",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B06",
+   "slot": "known",
+   "audio_id": "c4ce621d-c2f1-4f03-9c15-451aa65cd71d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B06",
+   "slot": "target1",
+   "audio_id": "f37c6ca3-a5f9-4172-ac8b-561e19587ef2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B06",
+   "slot": "target2",
+   "audio_id": "5456a1bb-bf48-4168-ab11-f880a26689fe"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L01B07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but I have to go",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 27,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma devo andare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B07",
+   "slot": "known",
+   "audio_id": "fc895c6f-f91d-4828-8959-be9f1863afc1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B07",
+   "slot": "target1",
+   "audio_id": "2d9b1ec4-b7d4-479e-b485-d9ba848013fc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B07",
+   "slot": "target2",
+   "audio_id": "d591a6d4-7538-4455-ae5a-3714cfd348e9"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L01B08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but not today",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 24,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma non oggi",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B08",
+   "slot": "known",
+   "audio_id": "7f98046b-49a8-4b02-8ff8-4d7a3c7c7ff8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B08",
+   "slot": "target1",
+   "audio_id": "bd7132e9-a98c-4587-ad3e-da0357cebb22"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01B08",
+   "slot": "target2",
+   "audio_id": "6088c081-b2b9-4b0b-9711-bb4236da5f6f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L01U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but I can't speak with you now",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma non posso parlare con te adesso",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U09",
+   "slot": "known",
+   "audio_id": "316cd72c-f809-41da-8807-67de4660ce89"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U09",
+   "slot": "target1",
+   "audio_id": "5efc76f1-18bf-4161-a70c-1d5307cdb234"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U09",
+   "slot": "target2",
+   "audio_id": "9c96b2f8-2a39-44bd-b581-1261f19859c9"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L01U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but I don't want to do it",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 32,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma non voglio farlo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U10",
+   "slot": "known",
+   "audio_id": "3fc88e20-67d8-4671-a0f8-b4d7c4d0e67c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U10",
+   "slot": "target1",
+   "audio_id": "4ca7bf33-f92e-4b70-8168-840f1c610a48"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U10",
+   "slot": "target2",
+   "audio_id": "13f33bb2-e169-4061-a23b-ddbf0f57e637"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0193L01U11",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm sorry but I think it's too difficult",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 46,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 193,
+    "target_text": "mi dispiace, ma penso che sia troppo difficile",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U11",
+   "slot": "known",
+   "audio_id": "a8b706be-9475-49d8-8997-db81a305b01d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U11",
+   "slot": "target1",
+   "audio_id": "994fb76f-b182-4670-9f2f-041d54114665"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0193L01U11",
+   "slot": "target2",
+   "audio_id": "66cb2c23-6dcd-46ce-a01f-18a8ec2729d0"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "32d63228-ae7b-4db1-a1ee-0e4e42678bea",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L01"
+    },
+    "before": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "type": "M",
+     "components": [
+      {
+       "known": "I'm sorry but",
+       "target": "mi dispiace, ma"
+      },
+      {
+       "known": "I'm too busy",
+       "target": "sono troppo occupato"
+      }
+     ],
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "target1_audio_id": "a3011f14-6a88-4bea-aead-03c180881406",
+     "target2_audio_id": "c19aae2a-e96b-412f-8fe3-33ff8cac64f2",
+     "presentation_audio_id": "dbb5651a-e9cf-48bd-b7eb-23d204a40a6b"
+    },
+    "after": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L01"
+    },
+    "before": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "known_audio_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L01"
+    },
+    "before": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L01"
+    },
+    "before": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "target2_audio_id": "777f3d71-4f92-4b23-8726-77aec0628cb6",
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L01"
+    },
+    "before": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "presentation_audio_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "target2_audio_id": "777f3d71-4f92-4b23-8726-77aec0628cb6"
+    },
+    "after": {
+     "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": "S0193L01",
+     "presentation_audio_id": "314fb35d-8069-4b82-94a8-bdfe82cd0219",
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "target2_audio_id": "777f3d71-4f92-4b23-8726-77aec0628cb6"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 193,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L02"
+    },
+    "before": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "known_audio_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L02"
+    },
+    "before": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "target1_audio_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L02"
+    },
+    "before": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "target2_audio_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "target2_audio_id": "eea8332a-fce6-420e-b2a1-27cb1451e516",
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0193L02"
+    },
+    "before": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "presentation_audio_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "target2_audio_id": "eea8332a-fce6-420e-b2a1-27cb1451e516"
+    },
+    "after": {
+     "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": "S0193L02",
+     "presentation_audio_id": "2228435c-d0c9-4753-96f0-a1dc4b31fff5",
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "target2_audio_id": "eea8332a-fce6-420e-b2a1-27cb1451e516"
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01C01",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "aabe33ba-b9d1-4168-8771-1a7c7cc603a8",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "target2_audio_id": "777f3d71-4f92-4b23-8726-77aec0628cb6",
+     "presentation_audio_id": "0a2c3fd3-3239-4611-84bd-3597ffe66f2a"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01C02",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "10b1e3e8-1871-46df-a6c4-ccd00388df3e",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "target2_audio_id": "eea8332a-fce6-420e-b2a1-27cb1451e516",
+     "presentation_audio_id": "0f2f7219-2111-4d9a-8dec-b6a441b82d86"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02B01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02B01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "edb55484-1290-4bfa-aa00-8e82a34f1390",
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "known_audio_id": "edb55484-1290-4bfa-aa00-8e82a34f1390",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "43974dcd-3745-44dc-bd1f-42d859e7d11a",
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "known_audio_id": "edb55484-1290-4bfa-aa00-8e82a34f1390",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "known_audio_id": "edb55484-1290-4bfa-aa00-8e82a34f1390",
+     "target1_audio_id": "43974dcd-3745-44dc-bd1f-42d859e7d11a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "02e71fee-3efe-4cf1-a6b0-318bf7ca5dbe",
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "known_audio_id": "edb55484-1290-4bfa-aa00-8e82a34f1390",
+     "target1_audio_id": "43974dcd-3745-44dc-bd1f-42d859e7d11a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B03",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "known_audio_id": "edb55484-1290-4bfa-aa00-8e82a34f1390",
+     "target1_audio_id": "43974dcd-3745-44dc-bd1f-42d859e7d11a",
+     "target2_audio_id": "02e71fee-3efe-4cf1-a6b0-318bf7ca5dbe",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02B02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02B02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "a3011f14-6a88-4bea-aead-03c180881406",
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "target1_audio_id": "a3011f14-6a88-4bea-aead-03c180881406",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "c19aae2a-e96b-412f-8fe3-33ff8cac64f2",
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "target1_audio_id": "a3011f14-6a88-4bea-aead-03c180881406",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B01",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "target1_audio_id": "a3011f14-6a88-4bea-aead-03c180881406",
+     "target2_audio_id": "c19aae2a-e96b-412f-8fe3-33ff8cac64f2",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02B03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "778af3dc-0b00-4798-ba35-a5253ba34e78",
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "known_audio_id": "778af3dc-0b00-4798-ba35-a5253ba34e78",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "f27a48af-5065-4b24-8383-7d92c6260a94",
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "known_audio_id": "778af3dc-0b00-4798-ba35-a5253ba34e78",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "known_audio_id": "778af3dc-0b00-4798-ba35-a5253ba34e78",
+     "target1_audio_id": "f27a48af-5065-4b24-8383-7d92c6260a94",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "34a7e0a3-3d39-4a95-b28e-27c0a394151e",
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "known_audio_id": "778af3dc-0b00-4798-ba35-a5253ba34e78",
+     "target1_audio_id": "f27a48af-5065-4b24-8383-7d92c6260a94",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B04",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "known_audio_id": "778af3dc-0b00-4798-ba35-a5253ba34e78",
+     "target1_audio_id": "f27a48af-5065-4b24-8383-7d92c6260a94",
+     "target2_audio_id": "34a7e0a3-3d39-4a95-b28e-27c0a394151e",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02U01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02U01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "a3f22679-3084-4682-b74d-a001a82f65fa",
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "known_audio_id": "a3f22679-3084-4682-b74d-a001a82f65fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "fe900508-71e7-4fde-81f0-e6814f008b89",
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "known_audio_id": "a3f22679-3084-4682-b74d-a001a82f65fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "known_audio_id": "a3f22679-3084-4682-b74d-a001a82f65fa",
+     "target1_audio_id": "fe900508-71e7-4fde-81f0-e6814f008b89",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U01",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "3911ce0d-4b1a-48d8-87dc-ef40ea38a3e4",
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "known_audio_id": "a3f22679-3084-4682-b74d-a001a82f65fa",
+     "target1_audio_id": "fe900508-71e7-4fde-81f0-e6814f008b89",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U02",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "known_audio_id": "a3f22679-3084-4682-b74d-a001a82f65fa",
+     "target1_audio_id": "fe900508-71e7-4fde-81f0-e6814f008b89",
+     "target2_audio_id": "3911ce0d-4b1a-48d8-87dc-ef40ea38a3e4",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02U02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02U02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "86a3c583-5bb0-487e-b398-641d43a122c7",
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "known_audio_id": "86a3c583-5bb0-487e-b398-641d43a122c7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "015bb887-2d32-4309-a9c3-a01123459187",
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "known_audio_id": "86a3c583-5bb0-487e-b398-641d43a122c7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "known_audio_id": "86a3c583-5bb0-487e-b398-641d43a122c7",
+     "target1_audio_id": "015bb887-2d32-4309-a9c3-a01123459187",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U02",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "144f6b64-73b9-4410-bfb1-e4da86642735",
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "known_audio_id": "86a3c583-5bb0-487e-b398-641d43a122c7",
+     "target1_audio_id": "015bb887-2d32-4309-a9c3-a01123459187",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "known_audio_id": "86a3c583-5bb0-487e-b398-641d43a122c7",
+     "target1_audio_id": "015bb887-2d32-4309-a9c3-a01123459187",
+     "target2_audio_id": "144f6b64-73b9-4410-bfb1-e4da86642735",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02U03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02U03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "926ae605-7cde-433a-80dc-67136114c595",
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "known_audio_id": "926ae605-7cde-433a-80dc-67136114c595",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "fbef2733-a08a-41cf-87f6-c4fbc14a4b73",
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "known_audio_id": "926ae605-7cde-433a-80dc-67136114c595",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "known_audio_id": "926ae605-7cde-433a-80dc-67136114c595",
+     "target1_audio_id": "fbef2733-a08a-41cf-87f6-c4fbc14a4b73",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U03",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "7ad16991-606b-4423-baf4-df70a9e24c72",
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "known_audio_id": "926ae605-7cde-433a-80dc-67136114c595",
+     "target1_audio_id": "fbef2733-a08a-41cf-87f6-c4fbc14a4b73",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U01",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "known_audio_id": "926ae605-7cde-433a-80dc-67136114c595",
+     "target1_audio_id": "fbef2733-a08a-41cf-87f6-c4fbc14a4b73",
+     "target2_audio_id": "7ad16991-606b-4423-baf4-df70a9e24c72",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02U04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02U04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "4565d892-e2eb-4bf2-9397-71631e5a6732",
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "known_audio_id": "4565d892-e2eb-4bf2-9397-71631e5a6732",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "5370766b-f599-4983-9965-7b5c34969dfb",
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "known_audio_id": "4565d892-e2eb-4bf2-9397-71631e5a6732",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "known_audio_id": "4565d892-e2eb-4bf2-9397-71631e5a6732",
+     "target1_audio_id": "5370766b-f599-4983-9965-7b5c34969dfb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "2b6ef74e-4fef-4ff2-b02b-b42bd6f6517e",
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "known_audio_id": "4565d892-e2eb-4bf2-9397-71631e5a6732",
+     "target1_audio_id": "5370766b-f599-4983-9965-7b5c34969dfb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "known_audio_id": "4565d892-e2eb-4bf2-9397-71631e5a6732",
+     "target1_audio_id": "5370766b-f599-4983-9965-7b5c34969dfb",
+     "target2_audio_id": "2b6ef74e-4fef-4ff2-b02b-b42bd6f6517e",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02U05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02U05",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U05",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U05",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5269d0d1-1967-4395-a6e7-077eef5bba25",
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U05",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "known_audio_id": "5269d0d1-1967-4395-a6e7-077eef5bba25",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U05",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "df156d8e-8dde-4e41-8e8c-c6398ccde162",
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "known_audio_id": "5269d0d1-1967-4395-a6e7-077eef5bba25",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U05",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "known_audio_id": "5269d0d1-1967-4395-a6e7-077eef5bba25",
+     "target1_audio_id": "df156d8e-8dde-4e41-8e8c-c6398ccde162",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U05",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "b774a1e9-f5c4-4900-8c88-361ca4be3283",
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "known_audio_id": "5269d0d1-1967-4395-a6e7-077eef5bba25",
+     "target1_audio_id": "df156d8e-8dde-4e41-8e8c-c6398ccde162",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U04",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "known_audio_id": "5269d0d1-1967-4395-a6e7-077eef5bba25",
+     "target1_audio_id": "df156d8e-8dde-4e41-8e8c-c6398ccde162",
+     "target2_audio_id": "b774a1e9-f5c4-4900-8c88-361ca4be3283",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02U06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02U06",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U06",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U06",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d9d35a60-c9c3-40fa-baf1-ffaf1d016547",
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U06",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "known_audio_id": "d9d35a60-c9c3-40fa-baf1-ffaf1d016547",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U06",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "c6785443-0334-4b90-a105-887175eed142",
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "known_audio_id": "d9d35a60-c9c3-40fa-baf1-ffaf1d016547",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U06",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "known_audio_id": "d9d35a60-c9c3-40fa-baf1-ffaf1d016547",
+     "target1_audio_id": "c6785443-0334-4b90-a105-887175eed142",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U06",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "13fa2cf2-0c01-4d2a-864c-d2aa6b459d64",
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "known_audio_id": "d9d35a60-c9c3-40fa-baf1-ffaf1d016547",
+     "target1_audio_id": "c6785443-0334-4b90-a105-887175eed142",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U03",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "known_audio_id": "d9d35a60-c9c3-40fa-baf1-ffaf1d016547",
+     "target1_audio_id": "c6785443-0334-4b90-a105-887175eed142",
+     "target2_audio_id": "13fa2cf2-0c01-4d2a-864c-d2aa6b459d64",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02U07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02U07",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U07",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U07",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3f547215-c27a-4b12-8127-1806454a09fd",
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U07",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "known_audio_id": "3f547215-c27a-4b12-8127-1806454a09fd",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U07",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "938f5f12-0903-47bb-882c-b858e89b0fd6",
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "known_audio_id": "3f547215-c27a-4b12-8127-1806454a09fd",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U07",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "known_audio_id": "3f547215-c27a-4b12-8127-1806454a09fd",
+     "target1_audio_id": "938f5f12-0903-47bb-882c-b858e89b0fd6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U07",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "d209c1b8-335e-439b-a258-d0de980ab23d",
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "known_audio_id": "3f547215-c27a-4b12-8127-1806454a09fd",
+     "target1_audio_id": "938f5f12-0903-47bb-882c-b858e89b0fd6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "known_audio_id": "3f547215-c27a-4b12-8127-1806454a09fd",
+     "target1_audio_id": "938f5f12-0903-47bb-882c-b858e89b0fd6",
+     "target2_audio_id": "d209c1b8-335e-439b-a258-d0de980ab23d",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02U08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02U08",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U08",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U08",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "41007eda-0fd1-48d5-b670-149e32ff69b2",
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U08",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "known_audio_id": "41007eda-0fd1-48d5-b670-149e32ff69b2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U08",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "4cb7a0e6-aa16-4a4a-ad26-52b361cab594",
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "known_audio_id": "41007eda-0fd1-48d5-b670-149e32ff69b2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02U08",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "known_audio_id": "41007eda-0fd1-48d5-b670-149e32ff69b2",
+     "target1_audio_id": "4cb7a0e6-aa16-4a4a-ad26-52b361cab594",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02U08",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "f89e1207-528f-472f-b951-92b1cf0325f3",
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "known_audio_id": "41007eda-0fd1-48d5-b670-149e32ff69b2",
+     "target1_audio_id": "4cb7a0e6-aa16-4a4a-ad26-52b361cab594",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "known_audio_id": "41007eda-0fd1-48d5-b670-149e32ff69b2",
+     "target1_audio_id": "4cb7a0e6-aa16-4a4a-ad26-52b361cab594",
+     "target2_audio_id": "f89e1207-528f-472f-b951-92b1cf0325f3",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L01B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L01B05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "777f3d71-4f92-4b23-8726-77aec0628cb6",
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "known_audio_id": "c182e8e4-9921-4dc7-bb28-2425a287600c",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L02B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L02B04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L02B04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L02B04",
+     "seed_number": 193,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "eea8332a-fce6-420e-b2a1-27cb1451e516",
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "known_audio_id": "b76ffcee-aa7f-4a48-ae74-5de55abae952",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L01B06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L01B06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I can't",
+     "target_text": "mi dispiace, ma non posso",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I can't",
+     "target_text": "mi dispiace, ma non posso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c4ce621d-c2f1-4f03-9c15-451aa65cd71d",
+     "known_text": "I'm sorry but I can't",
+     "target_text": "mi dispiace, ma non posso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I can't",
+     "target_text": "mi dispiace, ma non posso",
+     "known_audio_id": "c4ce621d-c2f1-4f03-9c15-451aa65cd71d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "f37c6ca3-a5f9-4172-ac8b-561e19587ef2",
+     "known_text": "I'm sorry but I can't",
+     "target_text": "mi dispiace, ma non posso",
+     "known_audio_id": "c4ce621d-c2f1-4f03-9c15-451aa65cd71d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I can't",
+     "target_text": "mi dispiace, ma non posso",
+     "known_audio_id": "c4ce621d-c2f1-4f03-9c15-451aa65cd71d",
+     "target1_audio_id": "f37c6ca3-a5f9-4172-ac8b-561e19587ef2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "5456a1bb-bf48-4168-ab11-f880a26689fe",
+     "known_text": "I'm sorry but I can't",
+     "target_text": "mi dispiace, ma non posso",
+     "known_audio_id": "c4ce621d-c2f1-4f03-9c15-451aa65cd71d",
+     "target1_audio_id": "f37c6ca3-a5f9-4172-ac8b-561e19587ef2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L01B07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L01B07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I have to go",
+     "target_text": "mi dispiace, ma devo andare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I have to go",
+     "target_text": "mi dispiace, ma devo andare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "fc895c6f-f91d-4828-8959-be9f1863afc1",
+     "known_text": "I'm sorry but I have to go",
+     "target_text": "mi dispiace, ma devo andare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I have to go",
+     "target_text": "mi dispiace, ma devo andare",
+     "known_audio_id": "fc895c6f-f91d-4828-8959-be9f1863afc1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "2d9b1ec4-b7d4-479e-b485-d9ba848013fc",
+     "known_text": "I'm sorry but I have to go",
+     "target_text": "mi dispiace, ma devo andare",
+     "known_audio_id": "fc895c6f-f91d-4828-8959-be9f1863afc1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I have to go",
+     "target_text": "mi dispiace, ma devo andare",
+     "known_audio_id": "fc895c6f-f91d-4828-8959-be9f1863afc1",
+     "target1_audio_id": "2d9b1ec4-b7d4-479e-b485-d9ba848013fc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "d591a6d4-7538-4455-ae5a-3714cfd348e9",
+     "known_text": "I'm sorry but I have to go",
+     "target_text": "mi dispiace, ma devo andare",
+     "known_audio_id": "fc895c6f-f91d-4828-8959-be9f1863afc1",
+     "target1_audio_id": "2d9b1ec4-b7d4-479e-b485-d9ba848013fc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L01B08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L01B08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but not today",
+     "target_text": "mi dispiace, ma non oggi",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 84,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but not today",
+     "target_text": "mi dispiace, ma non oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7f98046b-49a8-4b02-8ff8-4d7a3c7c7ff8",
+     "known_text": "I'm sorry but not today",
+     "target_text": "mi dispiace, ma non oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 85,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but not today",
+     "target_text": "mi dispiace, ma non oggi",
+     "known_audio_id": "7f98046b-49a8-4b02-8ff8-4d7a3c7c7ff8",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "bd7132e9-a98c-4587-ad3e-da0357cebb22",
+     "known_text": "I'm sorry but not today",
+     "target_text": "mi dispiace, ma non oggi",
+     "known_audio_id": "7f98046b-49a8-4b02-8ff8-4d7a3c7c7ff8",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 86,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01B08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but not today",
+     "target_text": "mi dispiace, ma non oggi",
+     "known_audio_id": "7f98046b-49a8-4b02-8ff8-4d7a3c7c7ff8",
+     "target1_audio_id": "bd7132e9-a98c-4587-ad3e-da0357cebb22",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01B08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "6088c081-b2b9-4b0b-9711-bb4236da5f6f",
+     "known_text": "I'm sorry but not today",
+     "target_text": "mi dispiace, ma non oggi",
+     "known_audio_id": "7f98046b-49a8-4b02-8ff8-4d7a3c7c7ff8",
+     "target1_audio_id": "bd7132e9-a98c-4587-ad3e-da0357cebb22",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 87,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L01U09",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I can't speak with you now",
+     "target_text": "mi dispiace, ma non posso parlare con te adesso",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 88,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U09",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I can't speak with you now",
+     "target_text": "mi dispiace, ma non posso parlare con te adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U09",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "316cd72c-f809-41da-8807-67de4660ce89",
+     "known_text": "I'm sorry but I can't speak with you now",
+     "target_text": "mi dispiace, ma non posso parlare con te adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 89,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U09",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I can't speak with you now",
+     "target_text": "mi dispiace, ma non posso parlare con te adesso",
+     "known_audio_id": "316cd72c-f809-41da-8807-67de4660ce89",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U09",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "5efc76f1-18bf-4161-a70c-1d5307cdb234",
+     "known_text": "I'm sorry but I can't speak with you now",
+     "target_text": "mi dispiace, ma non posso parlare con te adesso",
+     "known_audio_id": "316cd72c-f809-41da-8807-67de4660ce89",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 90,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U09",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I can't speak with you now",
+     "target_text": "mi dispiace, ma non posso parlare con te adesso",
+     "known_audio_id": "316cd72c-f809-41da-8807-67de4660ce89",
+     "target1_audio_id": "5efc76f1-18bf-4161-a70c-1d5307cdb234",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U09",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "9c96b2f8-2a39-44bd-b581-1261f19859c9",
+     "known_text": "I'm sorry but I can't speak with you now",
+     "target_text": "mi dispiace, ma non posso parlare con te adesso",
+     "known_audio_id": "316cd72c-f809-41da-8807-67de4660ce89",
+     "target1_audio_id": "5efc76f1-18bf-4161-a70c-1d5307cdb234",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 91,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L01U10"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L01U10",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I don't want to do it",
+     "target_text": "mi dispiace, ma non voglio farlo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 92,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U10",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I don't want to do it",
+     "target_text": "mi dispiace, ma non voglio farlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U10",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3fc88e20-67d8-4671-a0f8-b4d7c4d0e67c",
+     "known_text": "I'm sorry but I don't want to do it",
+     "target_text": "mi dispiace, ma non voglio farlo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 93,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U10",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I don't want to do it",
+     "target_text": "mi dispiace, ma non voglio farlo",
+     "known_audio_id": "3fc88e20-67d8-4671-a0f8-b4d7c4d0e67c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U10",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "4ca7bf33-f92e-4b70-8168-840f1c610a48",
+     "known_text": "I'm sorry but I don't want to do it",
+     "target_text": "mi dispiace, ma non voglio farlo",
+     "known_audio_id": "3fc88e20-67d8-4671-a0f8-b4d7c4d0e67c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 94,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U10",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I don't want to do it",
+     "target_text": "mi dispiace, ma non voglio farlo",
+     "known_audio_id": "3fc88e20-67d8-4671-a0f8-b4d7c4d0e67c",
+     "target1_audio_id": "4ca7bf33-f92e-4b70-8168-840f1c610a48",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U10",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "13f33bb2-e169-4061-a23b-ddbf0f57e637",
+     "known_text": "I'm sorry but I don't want to do it",
+     "target_text": "mi dispiace, ma non voglio farlo",
+     "known_audio_id": "3fc88e20-67d8-4671-a0f8-b4d7c4d0e67c",
+     "target1_audio_id": "4ca7bf33-f92e-4b70-8168-840f1c610a48",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 95,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0193L01U11"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0193L01U11",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm sorry but I think it's too difficult",
+     "target_text": "mi dispiace, ma penso che sia troppo difficile",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 96,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U11",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sorry but I think it's too difficult",
+     "target_text": "mi dispiace, ma penso che sia troppo difficile",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U11",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a8b706be-9475-49d8-8997-db81a305b01d",
+     "known_text": "I'm sorry but I think it's too difficult",
+     "target_text": "mi dispiace, ma penso che sia troppo difficile",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 97,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U11",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sorry but I think it's too difficult",
+     "target_text": "mi dispiace, ma penso che sia troppo difficile",
+     "known_audio_id": "a8b706be-9475-49d8-8997-db81a305b01d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U11",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "994fb76f-b182-4670-9f2f-041d54114665",
+     "known_text": "I'm sorry but I think it's too difficult",
+     "target_text": "mi dispiace, ma penso che sia troppo difficile",
+     "known_audio_id": "a8b706be-9475-49d8-8997-db81a305b01d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 98,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0193L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0193L01U11",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sorry but I think it's too difficult",
+     "target_text": "mi dispiace, ma penso che sia troppo difficile",
+     "known_audio_id": "a8b706be-9475-49d8-8997-db81a305b01d",
+     "target1_audio_id": "994fb76f-b182-4670-9f2f-041d54114665",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0193L01U11",
+     "seed_number": 193,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "66cb2c23-6dcd-46ce-a01f-18a8ec2729d0",
+     "known_text": "I'm sorry but I think it's too difficult",
+     "target_text": "mi dispiace, ma penso che sia troppo difficile",
+     "known_audio_id": "a8b706be-9475-49d8-8997-db81a305b01d",
+     "target1_audio_id": "994fb76f-b182-4670-9f2f-041d54114665",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0193L01",
+      "S0193L02"
+     ]
+    },
+    "considered": 0,
+    "rewritten": [],
+    "needs_a_person": [],
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U11",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U11",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U11",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L01U11",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L01U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L01B08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L01B07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L01B06",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L01B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L01B05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01U08",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 15,
+     "known_text": "I'm sorry but I'm too busy to help you with that",
+     "target_text": "mi dispiace, ma sono troppo occupato per aiutarti con questo",
+     "word_count": 61,
+     "lego_count": 11,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:36.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "41007eda-0fd1-48d5-b670-149e32ff69b2",
+     "target1_audio_id": "4cb7a0e6-aa16-4a4a-ad26-52b361cab594",
+     "target2_audio_id": "f89e1207-528f-472f-b951-92b1cf0325f3",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3760,
+     "target2_duration_ms": 3864,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "in order to",
+       "legoId": "S0109L01",
+       "target": " per",
+       "isGhost": false
+      },
+      {
+       "known": "to help you",
+       "legoId": "S0062L01",
+       "target": " aiutarti",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " con",
+       "isGhost": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01U06",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 13,
+     "known_text": "I'm sorry but I'm too busy to talk now",
+     "target_text": "mi dispiace, ma sono troppo occupato per parlare adesso",
+     "word_count": 56,
+     "lego_count": 11,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:36.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "3f547215-c27a-4b12-8127-1806454a09fd",
+     "target1_audio_id": "938f5f12-0903-47bb-882c-b858e89b0fd6",
+     "target2_audio_id": "d209c1b8-335e-439b-a258-d0de980ab23d",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3520,
+     "target2_duration_ms": 3624,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " per",
+       "isGhost": true
+      },
+      {
+       "known": "to speak",
+       "legoId": "S0001L02",
+       "target": " parlare",
+       "isGhost": false
+      },
+      {
+       "known": "now",
+       "legoId": "S0001L05",
+       "target": " adesso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01U03",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 10,
+     "known_text": "I'm sorry but I'm too busy to think about it",
+     "target_text": "mi dispiace, ma sono troppo occupato per pensarci",
+     "word_count": 50,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:36.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "d9d35a60-c9c3-40fa-baf1-ffaf1d016547",
+     "target1_audio_id": "c6785443-0334-4b90-a105-887175eed142",
+     "target2_audio_id": "13fa2cf2-0c01-4d2a-864c-d2aa6b459d64",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3520,
+     "target2_duration_ms": 3552,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " per",
+       "isGhost": true
+      },
+      {
+       "known": "to think about it",
+       "legoId": "S0037L02",
+       "target": " pensarci",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01U04",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 11,
+     "known_text": "I'm sorry but I'm too busy to do it now",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo adesso",
+     "word_count": 54,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:36.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "5269d0d1-1967-4395-a6e7-077eef5bba25",
+     "target1_audio_id": "df156d8e-8dde-4e41-8e8c-c6398ccde162",
+     "target2_audio_id": "b774a1e9-f5c4-4900-8c88-361ca4be3283",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3760,
+     "target2_duration_ms": 3552,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "in order to",
+       "legoId": "S0109L01",
+       "target": " per",
+       "isGhost": false
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      },
+      {
+       "known": "now",
+       "legoId": "S0001L05",
+       "target": " adesso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134217728,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02U05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01U07",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 14,
+     "known_text": "I'm sorry but I'm too busy to see you tomorrow night",
+     "target_text": "mi dispiace, ma sono troppo occupato per vederti domani sera",
+     "word_count": 61,
+     "lego_count": 11,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:36.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "4565d892-e2eb-4bf2-9397-71631e5a6732",
+     "target1_audio_id": "5370766b-f599-4983-9965-7b5c34969dfb",
+     "target2_audio_id": "2b6ef74e-4fef-4ff2-b02b-b42bd6f6517e",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3840,
+     "target2_duration_ms": 3624,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " per",
+       "isGhost": true
+      },
+      {
+       "known": "to see you",
+       "legoId": "S0127L01",
+       "target": " vederti",
+       "isGhost": false
+      },
+      {
+       "known": "tomorrow night",
+       "legoId": "S0192L02",
+       "target": " domani sera",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134217728,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02U04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01U01",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 8,
+     "known_text": "I'm sorry but I'm too busy to do it",
+     "target_text": "mi dispiace, ma sono troppo occupato per farlo",
+     "word_count": 46,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 3,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:36.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "926ae605-7cde-433a-80dc-67136114c595",
+     "target1_audio_id": "fbef2733-a08a-41cf-87f6-c4fbc14a4b73",
+     "target2_audio_id": "7ad16991-606b-4423-baf4-df70a9e24c72",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3120,
+     "target2_duration_ms": 3240,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "in order to",
+       "legoId": "S0109L01",
+       "target": " per",
+       "isGhost": false
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02U03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01U05",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 12,
+     "known_text": "I'm sorry but I'm too busy, I'll be able to help you tomorrow",
+     "target_text": "mi dispiace, ma sono troppo occupato, potrò aiutarti domani",
+     "word_count": 54,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:36.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "86a3c583-5bb0-487e-b398-641d43a122c7",
+     "target1_audio_id": "015bb887-2d32-4309-a9c3-a01123459187",
+     "target2_audio_id": "144f6b64-73b9-4410-bfb1-e4da86642735",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3520,
+     "target2_duration_ms": 3384,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "in order to",
+       "legoId": "S0109L01",
+       "target": " per",
+       "isGhost": false
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      },
+      {
+       "known": "tomorrow",
+       "legoId": "S0012L04",
+       "target": " domani",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02U02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01U02",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 9,
+     "known_text": "I'm sorry but I'm too busy, could you come back later on?",
+     "target_text": "mi dispiace, ma sono troppo occupato, potresti tornare più tardi?",
+     "word_count": 50,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:36.113Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "a3f22679-3084-4682-b74d-a001a82f65fa",
+     "target1_audio_id": "fe900508-71e7-4fde-81f0-e6814f008b89",
+     "target2_audio_id": "3911ce0d-4b1a-48d8-87dc-ef40ea38a3e4",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3280,
+     "target2_duration_ms": 3384,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "in order to",
+       "legoId": "S0109L01",
+       "target": " per",
+       "isGhost": false
+      },
+      {
+       "known": "to help you",
+       "legoId": "S0062L01",
+       "target": " aiutarti",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02U01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01B04",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 7,
+     "known_text": "I'm sorry but I'm too busy now",
+     "target_text": "mi dispiace, ma sono troppo occupato adesso",
+     "word_count": 43,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "778af3dc-0b00-4798-ba35-a5253ba34e78",
+     "target1_audio_id": "f27a48af-5065-4b24-8383-7d92c6260a94",
+     "target2_audio_id": "34a7e0a3-3d39-4a95-b28e-27c0a394151e",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 2800,
+     "target2_duration_ms": 3000,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "now",
+       "legoId": "S0001L05",
+       "target": " adesso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134234112,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01B01",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "word_count": 36,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "lego"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-02T01:19:37.236Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "target1_audio_id": "a3011f14-6a88-4bea-aead-03c180881406",
+     "target2_audio_id": "c19aae2a-e96b-412f-8fe3-33ff8cac64f2",
+     "qa_checked": null,
+     "target1_duration_ms": 2480,
+     "target2_duration_ms": 2664,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02B02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01B03",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 6,
+     "known_text": "I'm sorry but I'm too busy today",
+     "target_text": "mi dispiace, ma sono troppo occupato oggi",
+     "word_count": 42,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:36.159Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "edb55484-1290-4bfa-aa00-8e82a34f1390",
+     "target1_audio_id": "43974dcd-3745-44dc-bd1f-42d859e7d11a",
+     "target2_audio_id": "02e71fee-3efe-4cf1-a6b0-318bf7ca5dbe",
+     "qa_checked": "2026-02-11T02:38:35.270Z",
+     "target1_duration_ms": 3040,
+     "target2_duration_ms": 3000,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sorry but I'm too busy",
+       "legoId": "S0193L01",
+       "target": "mi dispiace, ma sono troppo occupato",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "today",
+       "legoId": "S0007L03",
+       "target": " oggi",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134234112,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0193L02B01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0193L02B01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01C02",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "I'm too busy",
+     "target_text": "sono troppo occupato",
+     "word_count": 20,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:03:18.782Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "10b1e3e8-1871-46df-a6c4-ccd00388df3e",
+     "target1_audio_id": "f35b37e1-0518-4922-9efe-f91aab8ad92f",
+     "target2_audio_id": "eea8332a-fce6-420e-b2a1-27cb1451e516",
+     "qa_checked": null,
+     "target1_duration_ms": 1520,
+     "target2_duration_ms": 1464,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "0f2f7219-2111-4d9a-8dec-b6a441b82d86",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I am",
+       "legoId": "S0039L01",
+       "target": "sono",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " troppo",
+       "isGhost": true
+      },
+      {
+       "known": "busy",
+       "legoId": "S0192L01",
+       "target": " occupato",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0193L01C01",
+     "seed_number": 193,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "I'm sorry but",
+     "target_text": "mi dispiace, ma",
+     "word_count": 15,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:03:18.782Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "aabe33ba-b9d1-4168-8771-1a7c7cc603a8",
+     "target1_audio_id": "ea9ad4be-c23e-429e-851d-5b982aa82da9",
+     "target2_audio_id": "777f3d71-4f92-4b23-8726-77aec0628cb6",
+     "qa_checked": null,
+     "target1_duration_ms": 2000,
+     "target2_duration_ms": 1360,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "0a2c3fd3-3239-4611-84bd-3597ffe66f2a",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "mi",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " dispiace,",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0019L01",
+       "target": " ma",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "2f71f68c-f564-4440-b6f1-eb0b86784f77"
+   },
+   {
+    "op": "lego.update",
+    "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "c040fb89-91e4-4ccc-8f17-491488dbe5d7",
+    "set": {
+     "type": "M",
+     "known_text": "I'm sorry but I'm too busy",
+     "target_text": "mi dispiace, ma sono troppo occupato",
+     "components": [
+      {
+       "known": "I'm sorry but",
+       "target": "mi dispiace, ma"
+      },
+      {
+       "known": "I'm too busy",
+       "target": "sono troppo occupato"
+      }
+     ],
+     "known_audio_id": "5580f9cc-280c-4a94-9370-8cb4c22e744a",
+     "target1_audio_id": "a3011f14-6a88-4bea-aead-03c180881406",
+     "target2_audio_id": "c19aae2a-e96b-412f-8fe3-33ff8cac64f2",
+     "presentation_audio_id": "dbb5651a-e9cf-48bd-b7eb-23d204a40a6b"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T16-14-53-716Z-32d63228-ae7b-4db1-a1ee-0e4e42678bea.json"
+ }
+}

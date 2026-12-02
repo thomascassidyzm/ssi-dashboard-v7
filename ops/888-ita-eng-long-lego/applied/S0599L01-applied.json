@@ -1,0 +1,5468 @@
+{
+ "log": [
+  "S0599L01 → \"I would have been | sarei stato\" (new basket); S0599L03 inserted new \"happy to drive | felice di guidare\" (gets the old rows)",
+  "  delete component S0599L01C01 I would have been | sarei stato",
+  "  delete component S0599L01C03 to drive | di guidare",
+  "  delete component S0599L01C02 happy | felice",
+  "  move S0599L01B02 → S0599L03B01 (holds the whole old LEGO): I would have been happy to drive today | sarei stato felice di guidare oggi",
+  "  move S0599L01B03 → S0599L03B02 (holds the whole old LEGO): I would have been happy to drive again | sarei stato felice di guidare di nuovo",
+  "  move S0599L01B01 → S0599L03B03 (holds the whole old LEGO): I would have been happy to drive | sarei stato felice di guidare",
+  "  move S0599L01U05 → S0599L03U01 (holds the whole old LEGO): I would have been happy to drive, but I was too tired | sarei stato felice di guidare, ma ero troppo stanco",
+  "  move S0599L01U02 → S0599L03U02 (holds the whole old LEGO): I think I would have been happy to drive | penso che sarei stato felice di guidare",
+  "  move S0599L01U03 → S0599L03U03 (holds the whole old LEGO): I would have been happy to drive on Saturday | sarei stato felice di guidare sabato",
+  "  move S0599L01U01 → S0599L03U04 (holds the whole old LEGO): I would have been happy to drive with you | sarei stato felice di guidare con te",
+  "  move S0599L01U04 → S0599L03U05 (holds the whole old LEGO): I would have been happy to drive home | sarei stato felice di guidare fino a casa",
+  "  move S0599L02U01 → S0599L03U06 (S0599L02 row reaches forward to \"felice di guidare\"): I'd have been happy to drive if you'd told me | sarei stato felice di guidare se me l'avessi detto",
+  "  new S0599L01B04 build (bare LEGO): I would have been | sarei stato",
+  "  new S0599L03B04 build (bare LEGO): happy to drive | felice di guidare",
+  "  new S0599L01B05 build: I would have been happy | sarei stato felice",
+  "  new S0599L01B06 build: I would have been here | sarei stato qui",
+  "  new S0599L01B07 build: I would have been there | sarei stato lì",
+  "  new S0599L01U06 use: I would have been happy to help you | sarei stato felice di aiutarti",
+  "  new S0599L01U07 use: I think I would have been ready | penso che sarei stato pronto",
+  "  new S0599L01U08 use: I would have been there with you | sarei stato lì con te",
+  "  new S0599L01U09 use: I would have been at home all day | sarei stato a casa tutto il giorno",
+  "  new S0599L01U10 use: of course I would have been happy | certo che sarei stato felice"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0599L01",
+   "set": {
+    "known_text": "I would have been",
+    "target_text": "sarei stato",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "I would have been happy to drive",
+    "target_text": "sarei stato felice di guidare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0599L01",
+   "slot": "known",
+   "audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0599L01",
+   "slot": "target1",
+   "audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0599L01",
+   "slot": "target2",
+   "audio_id": "25adf016-0295-4312-8fe1-3a9bd9448c07"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0599L01",
+   "slot": "presentation",
+   "audio_id": "5cff6a9b-1f2f-44c5-82c4-b73d5df3f798"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 599,
+    "lego_index": 3,
+    "known_text": "happy to drive",
+    "target_text": "felice di guidare",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0599L03",
+   "slot": "known",
+   "audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0599L03",
+   "slot": "target1",
+   "audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0599L03",
+   "slot": "target2",
+   "audio_id": "ed689d85-88a6-4c99-85cf-096ee24cdec7"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0599L03",
+   "slot": "presentation",
+   "audio_id": "abb448f9-9fef-4ef6-97ca-4d0605f1b4dc"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01C01"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01C03"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01C02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0599L01B02",
+     "moved_by": "cs #894"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134283264,
+    "hand_order": null,
+    "known_text": "I would have been happy to drive today",
+    "lego_count": 6,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 34,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di guidare oggi",
+    "lego_position": "start",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B01",
+   "slot": "known",
+   "audio_id": "613f9fa3-4ea4-4bd1-b321-55238eb01ee5",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B01",
+   "slot": "target1",
+   "audio_id": "d878cb4b-27b4-42da-9f9d-fc9f07243065",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B01",
+   "slot": "target2",
+   "audio_id": "b0a5e041-73fd-4e61-95ba-d1a543900756",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01B02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0599L01B03",
+     "moved_by": "cs #894"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134283264,
+    "hand_order": null,
+    "known_text": "I would have been happy to drive again",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 38,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di guidare di nuovo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B02",
+   "slot": "known",
+   "audio_id": "34b1f418-2bf9-4cf7-81f6-a70eb702853b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B02",
+   "slot": "target1",
+   "audio_id": "c4adccfb-ed5c-42e2-a37d-67263d915385",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B02",
+   "slot": "target2",
+   "audio_id": "5ebf58ae-44bf-406e-8ff4-ed18ee03e425",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01B03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0599L01B01",
+     "moved_by": "cs #894"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 65536,
+    "hand_order": null,
+    "known_text": "I would have been happy to drive",
+    "lego_count": 5,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 29,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di guidare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B03",
+   "slot": "known",
+   "audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B03",
+   "slot": "target1",
+   "audio_id": "c9c8caca-8348-474a-9436-888090497aa6",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B03",
+   "slot": "target2",
+   "audio_id": "0d5c770d-9111-4d48-acd4-34b8d02296f3",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:12:59.471Z",
+     "moved_from": "S0599L01U05",
+     "moved_by": "cs #894"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "I would have been happy to drive, but I was too tired",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 39,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+    "lego_position": "start",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U01",
+   "slot": "known",
+   "audio_id": "71c68ae3-c830-423a-9834-c7f170de4a72",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U01",
+   "slot": "target1",
+   "audio_id": "b7149c2e-ae85-44c2-b538-82b5f4ce044f",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U01",
+   "slot": "target2",
+   "audio_id": "d462948b-0624-439e-a941-90278bf4dfdf",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01U05"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:12:59.471Z",
+     "moved_from": "S0599L01U02",
+     "moved_by": "cs #894"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 65792,
+    "hand_order": null,
+    "known_text": "I think I would have been happy to drive",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 39,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "penso che sarei stato felice di guidare",
+    "lego_position": "start",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U02",
+   "slot": "known",
+   "audio_id": "44cd00bc-92fd-4e8a-918d-6d8f2a523355",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U02",
+   "slot": "target1",
+   "audio_id": "4e952134-460b-4fb7-b966-395e0be50ecd",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U02",
+   "slot": "target2",
+   "audio_id": "89640c0f-85b9-49a7-b8ad-15148df9ac60",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01U02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:12:59.471Z",
+     "moved_from": "S0599L01U03",
+     "moved_by": "cs #894"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134283264,
+    "hand_order": null,
+    "known_text": "I would have been happy to drive on Saturday",
+    "lego_count": 6,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di guidare sabato",
+    "lego_position": "start",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U03",
+   "slot": "known",
+   "audio_id": "4bba0885-8926-4b05-af27-b338ed75a5f9",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U03",
+   "slot": "target1",
+   "audio_id": "7edc52e9-d4fb-44be-abfc-1129764db491",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U03",
+   "slot": "target2",
+   "audio_id": "4d494c6b-004f-431f-844c-58c48e51120b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:12:59.471Z",
+     "moved_from": "S0599L01U01",
+     "moved_by": "cs #894"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 65536,
+    "hand_order": null,
+    "known_text": "I would have been happy to drive with you",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di guidare con te",
+    "lego_position": "start",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U04",
+   "slot": "known",
+   "audio_id": "04fa43b3-3ea2-401b-874c-17dffb50d166",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U04",
+   "slot": "target1",
+   "audio_id": "1436c726-764a-423f-af33-2eb888ab5e5c",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U04",
+   "slot": "target2",
+   "audio_id": "e23c6449-e461-41d2-ae9a-776c15051127",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01U01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:12:59.471Z",
+     "moved_from": "S0599L01U04",
+     "moved_by": "cs #894"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 65536,
+    "hand_order": null,
+    "known_text": "I would have been happy to drive home",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 41,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di guidare fino a casa",
+    "lego_position": "start",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U05",
+   "slot": "known",
+   "audio_id": "185b1c7c-30f5-457a-bb0f-7967e2efdc25",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U05",
+   "slot": "target1",
+   "audio_id": "92f6fb81-4ffa-4d07-a76b-12af12956cbc",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U05",
+   "slot": "target2",
+   "audio_id": "dc3c3a1c-cbf0-4aed-8c9b-f4f9d5756b62",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L01U04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:12:59.625Z",
+     "moved_from": "S0599L02U01",
+     "moved_by": "cs #894"
+    },
+    "position": 12,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 73728,
+    "hand_order": null,
+    "known_text": "I'd have been happy to drive if you'd told me",
+    "lego_count": 10,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 52,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di guidare se me l'avessi detto",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U06",
+   "slot": "known",
+   "audio_id": "e593430a-7480-40ba-a0ce-a033455e13d0",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U06",
+   "slot": "target1",
+   "audio_id": "c94b10b1-e9f6-45b8-bbf6-9f4fd7f16138",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03U06",
+   "slot": "target2",
+   "audio_id": "2037ecb5-f3b4-4cb9-b485-949e89cb7df3",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0599L02U01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I would have been",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 11,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 599,
+    "target_text": "sarei stato",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B04",
+   "slot": "known",
+   "audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B04",
+   "slot": "target1",
+   "audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B04",
+   "slot": "target2",
+   "audio_id": "25adf016-0295-4312-8fe1-3a9bd9448c07"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L03B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "happy to drive",
+    "lego_count": 1,
+    "lego_index": 3,
+    "word_count": 17,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 599,
+    "target_text": "felice di guidare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B04",
+   "slot": "known",
+   "audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B04",
+   "slot": "target1",
+   "audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L03B04",
+   "slot": "target2",
+   "audio_id": "ed689d85-88a6-4c99-85cf-096ee24cdec7"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I would have been happy",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 18,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 599,
+    "target_text": "sarei stato felice",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B05",
+   "slot": "known",
+   "audio_id": "e27bd647-ba2b-4ed6-9c97-a13407ccfdaa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B05",
+   "slot": "target1",
+   "audio_id": "843bd445-30a5-4730-8eef-3a59584c214f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B05",
+   "slot": "target2",
+   "audio_id": "778d32ed-35a3-4d28-b276-1ddce826962e"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01B06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I would have been here",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 15,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 599,
+    "target_text": "sarei stato qui",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B06",
+   "slot": "known",
+   "audio_id": "20f29076-71bc-4646-a7f4-4513e0d1ebfa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B06",
+   "slot": "target1",
+   "audio_id": "6297ae6f-5c17-408a-97bb-325f35f220fd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B06",
+   "slot": "target2",
+   "audio_id": "5e98a254-3d9e-4891-b3a5-f2761b38e0be"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01B07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I would have been there",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 14,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 599,
+    "target_text": "sarei stato lì",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B07",
+   "slot": "known",
+   "audio_id": "1aba088e-3af9-438a-9d41-123e6e2bda9a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B07",
+   "slot": "target1",
+   "audio_id": "8a621d79-712d-437e-a218-0b703d5d1877"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01B07",
+   "slot": "target2",
+   "audio_id": "ad0c04a8-a0e2-4512-8a9d-54121f4bdc88"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I would have been happy to help you",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 30,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "sarei stato felice di aiutarti",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U06",
+   "slot": "known",
+   "audio_id": "8642511a-0b33-4a5c-83d6-d6c98c8375e9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U06",
+   "slot": "target1",
+   "audio_id": "3d0798cf-bf73-45c0-8703-43814606e12b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U06",
+   "slot": "target2",
+   "audio_id": "02ea811a-ff8d-4789-8b9d-e23d420dd7c4"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I think I would have been ready",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 28,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "penso che sarei stato pronto",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U07",
+   "slot": "known",
+   "audio_id": "c11a055e-b675-424c-bfe5-9731979a8f24"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U07",
+   "slot": "target1",
+   "audio_id": "8e7f111f-7fc3-4656-a7a6-6a742150bb67"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U07",
+   "slot": "target2",
+   "audio_id": "14ae1fc9-6de0-4c70-9e72-59b7a0da2455"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I would have been there with you",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 21,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "sarei stato lì con te",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U08",
+   "slot": "known",
+   "audio_id": "43c848d9-3cac-42f5-b2ae-ae1e082031f5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U08",
+   "slot": "target1",
+   "audio_id": "1aa93e18-1a9d-4129-a0a4-6fb59340bcad"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U08",
+   "slot": "target2",
+   "audio_id": "c2c0015a-0a74-430d-8576-3a7bc0ca3fc2"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I would have been at home all day",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 34,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "sarei stato a casa tutto il giorno",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U09",
+   "slot": "known",
+   "audio_id": "e7c51e92-9147-4cf0-8eb8-5ddc6f68c9e5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U09",
+   "slot": "target1",
+   "audio_id": "462d125e-0909-4939-8ad0-7c105b612b83"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U09",
+   "slot": "target2",
+   "audio_id": "f304dd95-4c35-4c21-9759-794eea18ddf4"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0599L01U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "of course I would have been happy",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 28,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 599,
+    "target_text": "certo che sarei stato felice",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U10",
+   "slot": "known",
+   "audio_id": "be2d9ca1-00fd-44f8-9c9f-2f05e1feaeb0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U10",
+   "slot": "target1",
+   "audio_id": "e7cf254e-5743-4a67-8a0b-714141eb4d57"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0599L01U10",
+   "slot": "target2",
+   "audio_id": "01476b23-4684-45d7-b9b3-96bc53ccdbf2"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "e848831d-6a44-4940-a3a1-ccf7f9930e92",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L01"
+    },
+    "before": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "type": "M",
+     "components": [
+      {
+       "known": "I would have been",
+       "target": "sarei stato"
+      },
+      {
+       "known": "happy",
+       "target": "felice"
+      },
+      {
+       "known": "to drive",
+       "target": "di guidare"
+      }
+     ],
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "target1_audio_id": "c9c8caca-8348-474a-9436-888090497aa6",
+     "target2_audio_id": "0d5c770d-9111-4d48-acd4-34b8d02296f3",
+     "presentation_audio_id": "e2d8d7ff-0c78-4781-a9fd-cc349faf6d48"
+    },
+    "after": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L01"
+    },
+    "before": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "known_audio_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L01"
+    },
+    "before": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "target1_audio_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L01"
+    },
+    "before": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "target2_audio_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "target2_audio_id": "25adf016-0295-4312-8fe1-3a9bd9448c07",
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L01"
+    },
+    "before": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "presentation_audio_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "target2_audio_id": "25adf016-0295-4312-8fe1-3a9bd9448c07"
+    },
+    "after": {
+     "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": "S0599L01",
+     "presentation_audio_id": "5cff6a9b-1f2f-44c5-82c4-b73d5df3f798",
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "target2_audio_id": "25adf016-0295-4312-8fe1-3a9bd9448c07"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 599,
+     "lego_index": 3
+    },
+    "before": null,
+    "after": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L03"
+    },
+    "before": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "known_audio_id": null,
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L03"
+    },
+    "before": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "target1_audio_id": null,
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "target1_audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f",
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L03"
+    },
+    "before": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "target2_audio_id": null,
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target1_audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "target2_audio_id": "ed689d85-88a6-4c99-85cf-096ee24cdec7",
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target1_audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0599L03"
+    },
+    "before": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "presentation_audio_id": null,
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target1_audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f",
+     "target2_audio_id": "ed689d85-88a6-4c99-85cf-096ee24cdec7"
+    },
+    "after": {
+     "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": "S0599L03",
+     "presentation_audio_id": "abb448f9-9fef-4ef6-97ca-4d0605f1b4dc",
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target1_audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f",
+     "target2_audio_id": "ed689d85-88a6-4c99-85cf-096ee24cdec7"
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01C01",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "target2_audio_id": "25adf016-0295-4312-8fe1-3a9bd9448c07",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01C03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01C03",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "to drive",
+     "target_text": "di guidare",
+     "known_audio_id": "5c6b93c5-6ed1-410f-a9ac-a7e2aebf0426",
+     "target1_audio_id": "f3435a77-939e-480e-bf80-17d983b9cdb5",
+     "target2_audio_id": "6bd5cb9d-0c4a-41c5-a181-81e46573f53d",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01C02",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "happy",
+     "target_text": "felice",
+     "known_audio_id": "47f87401-67a4-4802-9217-0fae795eccef",
+     "target1_audio_id": "9e1daabb-1e75-464e-9a5a-1a855017b6ff",
+     "target2_audio_id": "32d1d83c-3e45-4fca-8f37-b15e4a81afdd",
+     "presentation_audio_id": "a9c0c865-f844-46ab-a683-a19c3f1e19b8"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03B01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03B01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "613f9fa3-4ea4-4bd1-b321-55238eb01ee5",
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "known_audio_id": "613f9fa3-4ea4-4bd1-b321-55238eb01ee5",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "d878cb4b-27b4-42da-9f9d-fc9f07243065",
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "known_audio_id": "613f9fa3-4ea4-4bd1-b321-55238eb01ee5",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "known_audio_id": "613f9fa3-4ea4-4bd1-b321-55238eb01ee5",
+     "target1_audio_id": "d878cb4b-27b4-42da-9f9d-fc9f07243065",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "b0a5e041-73fd-4e61-95ba-d1a543900756",
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "known_audio_id": "613f9fa3-4ea4-4bd1-b321-55238eb01ee5",
+     "target1_audio_id": "d878cb4b-27b4-42da-9f9d-fc9f07243065",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B02",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "known_audio_id": "613f9fa3-4ea4-4bd1-b321-55238eb01ee5",
+     "target1_audio_id": "d878cb4b-27b4-42da-9f9d-fc9f07243065",
+     "target2_audio_id": "b0a5e041-73fd-4e61-95ba-d1a543900756",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03B02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03B02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "34b1f418-2bf9-4cf7-81f6-a70eb702853b",
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "known_audio_id": "34b1f418-2bf9-4cf7-81f6-a70eb702853b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "c4adccfb-ed5c-42e2-a37d-67263d915385",
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "known_audio_id": "34b1f418-2bf9-4cf7-81f6-a70eb702853b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "known_audio_id": "34b1f418-2bf9-4cf7-81f6-a70eb702853b",
+     "target1_audio_id": "c4adccfb-ed5c-42e2-a37d-67263d915385",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "5ebf58ae-44bf-406e-8ff4-ed18ee03e425",
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "known_audio_id": "34b1f418-2bf9-4cf7-81f6-a70eb702853b",
+     "target1_audio_id": "c4adccfb-ed5c-42e2-a37d-67263d915385",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B03",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "known_audio_id": "34b1f418-2bf9-4cf7-81f6-a70eb702853b",
+     "target1_audio_id": "c4adccfb-ed5c-42e2-a37d-67263d915385",
+     "target2_audio_id": "5ebf58ae-44bf-406e-8ff4-ed18ee03e425",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03B03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "c9c8caca-8348-474a-9436-888090497aa6",
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "target1_audio_id": "c9c8caca-8348-474a-9436-888090497aa6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "0d5c770d-9111-4d48-acd4-34b8d02296f3",
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "target1_audio_id": "c9c8caca-8348-474a-9436-888090497aa6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B01",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "target1_audio_id": "c9c8caca-8348-474a-9436-888090497aa6",
+     "target2_audio_id": "0d5c770d-9111-4d48-acd4-34b8d02296f3",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03U01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03U01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "71c68ae3-c830-423a-9834-c7f170de4a72",
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "known_audio_id": "71c68ae3-c830-423a-9834-c7f170de4a72",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "b7149c2e-ae85-44c2-b538-82b5f4ce044f",
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "known_audio_id": "71c68ae3-c830-423a-9834-c7f170de4a72",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "known_audio_id": "71c68ae3-c830-423a-9834-c7f170de4a72",
+     "target1_audio_id": "b7149c2e-ae85-44c2-b538-82b5f4ce044f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U01",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "d462948b-0624-439e-a941-90278bf4dfdf",
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "known_audio_id": "71c68ae3-c830-423a-9834-c7f170de4a72",
+     "target1_audio_id": "b7149c2e-ae85-44c2-b538-82b5f4ce044f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "known_audio_id": "71c68ae3-c830-423a-9834-c7f170de4a72",
+     "target1_audio_id": "b7149c2e-ae85-44c2-b538-82b5f4ce044f",
+     "target2_audio_id": "d462948b-0624-439e-a941-90278bf4dfdf",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03U02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03U02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "44cd00bc-92fd-4e8a-918d-6d8f2a523355",
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "known_audio_id": "44cd00bc-92fd-4e8a-918d-6d8f2a523355",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "4e952134-460b-4fb7-b966-395e0be50ecd",
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "known_audio_id": "44cd00bc-92fd-4e8a-918d-6d8f2a523355",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "known_audio_id": "44cd00bc-92fd-4e8a-918d-6d8f2a523355",
+     "target1_audio_id": "4e952134-460b-4fb7-b966-395e0be50ecd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U02",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "89640c0f-85b9-49a7-b8ad-15148df9ac60",
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "known_audio_id": "44cd00bc-92fd-4e8a-918d-6d8f2a523355",
+     "target1_audio_id": "4e952134-460b-4fb7-b966-395e0be50ecd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U02",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "known_audio_id": "44cd00bc-92fd-4e8a-918d-6d8f2a523355",
+     "target1_audio_id": "4e952134-460b-4fb7-b966-395e0be50ecd",
+     "target2_audio_id": "89640c0f-85b9-49a7-b8ad-15148df9ac60",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03U03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03U03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "4bba0885-8926-4b05-af27-b338ed75a5f9",
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "known_audio_id": "4bba0885-8926-4b05-af27-b338ed75a5f9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "7edc52e9-d4fb-44be-abfc-1129764db491",
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "known_audio_id": "4bba0885-8926-4b05-af27-b338ed75a5f9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "known_audio_id": "4bba0885-8926-4b05-af27-b338ed75a5f9",
+     "target1_audio_id": "7edc52e9-d4fb-44be-abfc-1129764db491",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U03",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "4d494c6b-004f-431f-844c-58c48e51120b",
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "known_audio_id": "4bba0885-8926-4b05-af27-b338ed75a5f9",
+     "target1_audio_id": "7edc52e9-d4fb-44be-abfc-1129764db491",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U03",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "known_audio_id": "4bba0885-8926-4b05-af27-b338ed75a5f9",
+     "target1_audio_id": "7edc52e9-d4fb-44be-abfc-1129764db491",
+     "target2_audio_id": "4d494c6b-004f-431f-844c-58c48e51120b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03U04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03U04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "04fa43b3-3ea2-401b-874c-17dffb50d166",
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "known_audio_id": "04fa43b3-3ea2-401b-874c-17dffb50d166",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "1436c726-764a-423f-af33-2eb888ab5e5c",
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "known_audio_id": "04fa43b3-3ea2-401b-874c-17dffb50d166",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "known_audio_id": "04fa43b3-3ea2-401b-874c-17dffb50d166",
+     "target1_audio_id": "1436c726-764a-423f-af33-2eb888ab5e5c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "e23c6449-e461-41d2-ae9a-776c15051127",
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "known_audio_id": "04fa43b3-3ea2-401b-874c-17dffb50d166",
+     "target1_audio_id": "1436c726-764a-423f-af33-2eb888ab5e5c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U01",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "known_audio_id": "04fa43b3-3ea2-401b-874c-17dffb50d166",
+     "target1_audio_id": "1436c726-764a-423f-af33-2eb888ab5e5c",
+     "target2_audio_id": "e23c6449-e461-41d2-ae9a-776c15051127",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03U05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03U05",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U05",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U05",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "185b1c7c-30f5-457a-bb0f-7967e2efdc25",
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U05",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "known_audio_id": "185b1c7c-30f5-457a-bb0f-7967e2efdc25",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U05",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "92f6fb81-4ffa-4d07-a76b-12af12956cbc",
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "known_audio_id": "185b1c7c-30f5-457a-bb0f-7967e2efdc25",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U05",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "known_audio_id": "185b1c7c-30f5-457a-bb0f-7967e2efdc25",
+     "target1_audio_id": "92f6fb81-4ffa-4d07-a76b-12af12956cbc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U05",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "dc3c3a1c-cbf0-4aed-8c9b-f4f9d5756b62",
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "known_audio_id": "185b1c7c-30f5-457a-bb0f-7967e2efdc25",
+     "target1_audio_id": "92f6fb81-4ffa-4d07-a76b-12af12956cbc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "known_audio_id": "185b1c7c-30f5-457a-bb0f-7967e2efdc25",
+     "target1_audio_id": "92f6fb81-4ffa-4d07-a76b-12af12956cbc",
+     "target2_audio_id": "dc3c3a1c-cbf0-4aed-8c9b-f4f9d5756b62",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03U06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03U06",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U06",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U06",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "e593430a-7480-40ba-a0ce-a033455e13d0",
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U06",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "known_audio_id": "e593430a-7480-40ba-a0ce-a033455e13d0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U06",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "c94b10b1-e9f6-45b8-bbf6-9f4fd7f16138",
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "known_audio_id": "e593430a-7480-40ba-a0ce-a033455e13d0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03U06",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "known_audio_id": "e593430a-7480-40ba-a0ce-a033455e13d0",
+     "target1_audio_id": "c94b10b1-e9f6-45b8-bbf6-9f4fd7f16138",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03U06",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "2037ecb5-f3b4-4cb9-b485-949e89cb7df3",
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "known_audio_id": "e593430a-7480-40ba-a0ce-a033455e13d0",
+     "target1_audio_id": "c94b10b1-e9f6-45b8-bbf6-9f4fd7f16138",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L02U01",
+     "seed_number": 599,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "known_audio_id": "e593430a-7480-40ba-a0ce-a033455e13d0",
+     "target1_audio_id": "c94b10b1-e9f6-45b8-bbf6-9f4fd7f16138",
+     "target2_audio_id": "2037ecb5-f3b4-4cb9-b485-949e89cb7df3",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01B04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "25adf016-0295-4312-8fe1-3a9bd9448c07",
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L03B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L03B04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f",
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L03B04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target1_audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L03B04",
+     "seed_number": 599,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "ed689d85-88a6-4c99-85cf-096ee24cdec7",
+     "known_text": "happy to drive",
+     "target_text": "felice di guidare",
+     "known_audio_id": "663b5f59-f28a-427b-92f0-5aaf076d8e4e",
+     "target1_audio_id": "1c3e77c7-162d-4fcc-8c9b-e10903ed326f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01B05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy",
+     "target_text": "sarei stato felice",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy",
+     "target_text": "sarei stato felice",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e27bd647-ba2b-4ed6-9c97-a13407ccfdaa",
+     "known_text": "I would have been happy",
+     "target_text": "sarei stato felice",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy",
+     "target_text": "sarei stato felice",
+     "known_audio_id": "e27bd647-ba2b-4ed6-9c97-a13407ccfdaa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "843bd445-30a5-4730-8eef-3a59584c214f",
+     "known_text": "I would have been happy",
+     "target_text": "sarei stato felice",
+     "known_audio_id": "e27bd647-ba2b-4ed6-9c97-a13407ccfdaa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy",
+     "target_text": "sarei stato felice",
+     "known_audio_id": "e27bd647-ba2b-4ed6-9c97-a13407ccfdaa",
+     "target1_audio_id": "843bd445-30a5-4730-8eef-3a59584c214f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "778d32ed-35a3-4d28-b276-1ddce826962e",
+     "known_text": "I would have been happy",
+     "target_text": "sarei stato felice",
+     "known_audio_id": "e27bd647-ba2b-4ed6-9c97-a13407ccfdaa",
+     "target1_audio_id": "843bd445-30a5-4730-8eef-3a59584c214f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01B06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01B06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been here",
+     "target_text": "sarei stato qui",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been here",
+     "target_text": "sarei stato qui",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "20f29076-71bc-4646-a7f4-4513e0d1ebfa",
+     "known_text": "I would have been here",
+     "target_text": "sarei stato qui",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been here",
+     "target_text": "sarei stato qui",
+     "known_audio_id": "20f29076-71bc-4646-a7f4-4513e0d1ebfa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "6297ae6f-5c17-408a-97bb-325f35f220fd",
+     "known_text": "I would have been here",
+     "target_text": "sarei stato qui",
+     "known_audio_id": "20f29076-71bc-4646-a7f4-4513e0d1ebfa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been here",
+     "target_text": "sarei stato qui",
+     "known_audio_id": "20f29076-71bc-4646-a7f4-4513e0d1ebfa",
+     "target1_audio_id": "6297ae6f-5c17-408a-97bb-325f35f220fd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "5e98a254-3d9e-4891-b3a5-f2761b38e0be",
+     "known_text": "I would have been here",
+     "target_text": "sarei stato qui",
+     "known_audio_id": "20f29076-71bc-4646-a7f4-4513e0d1ebfa",
+     "target1_audio_id": "6297ae6f-5c17-408a-97bb-325f35f220fd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01B07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01B07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been there",
+     "target_text": "sarei stato lì",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been there",
+     "target_text": "sarei stato lì",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1aba088e-3af9-438a-9d41-123e6e2bda9a",
+     "known_text": "I would have been there",
+     "target_text": "sarei stato lì",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been there",
+     "target_text": "sarei stato lì",
+     "known_audio_id": "1aba088e-3af9-438a-9d41-123e6e2bda9a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "8a621d79-712d-437e-a218-0b703d5d1877",
+     "known_text": "I would have been there",
+     "target_text": "sarei stato lì",
+     "known_audio_id": "1aba088e-3af9-438a-9d41-123e6e2bda9a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01B07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been there",
+     "target_text": "sarei stato lì",
+     "known_audio_id": "1aba088e-3af9-438a-9d41-123e6e2bda9a",
+     "target1_audio_id": "8a621d79-712d-437e-a218-0b703d5d1877",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01B07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "ad0c04a8-a0e2-4512-8a9d-54121f4bdc88",
+     "known_text": "I would have been there",
+     "target_text": "sarei stato lì",
+     "known_audio_id": "1aba088e-3af9-438a-9d41-123e6e2bda9a",
+     "target1_audio_id": "8a621d79-712d-437e-a218-0b703d5d1877",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01U06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01U06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been happy to help you",
+     "target_text": "sarei stato felice di aiutarti",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been happy to help you",
+     "target_text": "sarei stato felice di aiutarti",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8642511a-0b33-4a5c-83d6-d6c98c8375e9",
+     "known_text": "I would have been happy to help you",
+     "target_text": "sarei stato felice di aiutarti",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been happy to help you",
+     "target_text": "sarei stato felice di aiutarti",
+     "known_audio_id": "8642511a-0b33-4a5c-83d6-d6c98c8375e9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "3d0798cf-bf73-45c0-8703-43814606e12b",
+     "known_text": "I would have been happy to help you",
+     "target_text": "sarei stato felice di aiutarti",
+     "known_audio_id": "8642511a-0b33-4a5c-83d6-d6c98c8375e9",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been happy to help you",
+     "target_text": "sarei stato felice di aiutarti",
+     "known_audio_id": "8642511a-0b33-4a5c-83d6-d6c98c8375e9",
+     "target1_audio_id": "3d0798cf-bf73-45c0-8703-43814606e12b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U06",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "02ea811a-ff8d-4789-8b9d-e23d420dd7c4",
+     "known_text": "I would have been happy to help you",
+     "target_text": "sarei stato felice di aiutarti",
+     "known_audio_id": "8642511a-0b33-4a5c-83d6-d6c98c8375e9",
+     "target1_audio_id": "3d0798cf-bf73-45c0-8703-43814606e12b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01U07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01U07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think I would have been ready",
+     "target_text": "penso che sarei stato pronto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I think I would have been ready",
+     "target_text": "penso che sarei stato pronto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c11a055e-b675-424c-bfe5-9731979a8f24",
+     "known_text": "I think I would have been ready",
+     "target_text": "penso che sarei stato pronto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 84,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I think I would have been ready",
+     "target_text": "penso che sarei stato pronto",
+     "known_audio_id": "c11a055e-b675-424c-bfe5-9731979a8f24",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "8e7f111f-7fc3-4656-a7a6-6a742150bb67",
+     "known_text": "I think I would have been ready",
+     "target_text": "penso che sarei stato pronto",
+     "known_audio_id": "c11a055e-b675-424c-bfe5-9731979a8f24",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 85,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I think I would have been ready",
+     "target_text": "penso che sarei stato pronto",
+     "known_audio_id": "c11a055e-b675-424c-bfe5-9731979a8f24",
+     "target1_audio_id": "8e7f111f-7fc3-4656-a7a6-6a742150bb67",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U07",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "14ae1fc9-6de0-4c70-9e72-59b7a0da2455",
+     "known_text": "I think I would have been ready",
+     "target_text": "penso che sarei stato pronto",
+     "known_audio_id": "c11a055e-b675-424c-bfe5-9731979a8f24",
+     "target1_audio_id": "8e7f111f-7fc3-4656-a7a6-6a742150bb67",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 86,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01U08",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been there with you",
+     "target_text": "sarei stato lì con te",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 87,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U08",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been there with you",
+     "target_text": "sarei stato lì con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U08",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "43c848d9-3cac-42f5-b2ae-ae1e082031f5",
+     "known_text": "I would have been there with you",
+     "target_text": "sarei stato lì con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 88,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U08",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been there with you",
+     "target_text": "sarei stato lì con te",
+     "known_audio_id": "43c848d9-3cac-42f5-b2ae-ae1e082031f5",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U08",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "1aa93e18-1a9d-4129-a0a4-6fb59340bcad",
+     "known_text": "I would have been there with you",
+     "target_text": "sarei stato lì con te",
+     "known_audio_id": "43c848d9-3cac-42f5-b2ae-ae1e082031f5",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 89,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U08",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been there with you",
+     "target_text": "sarei stato lì con te",
+     "known_audio_id": "43c848d9-3cac-42f5-b2ae-ae1e082031f5",
+     "target1_audio_id": "1aa93e18-1a9d-4129-a0a4-6fb59340bcad",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U08",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "c2c0015a-0a74-430d-8576-3a7bc0ca3fc2",
+     "known_text": "I would have been there with you",
+     "target_text": "sarei stato lì con te",
+     "known_audio_id": "43c848d9-3cac-42f5-b2ae-ae1e082031f5",
+     "target1_audio_id": "1aa93e18-1a9d-4129-a0a4-6fb59340bcad",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 90,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01U09",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I would have been at home all day",
+     "target_text": "sarei stato a casa tutto il giorno",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 91,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U09",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I would have been at home all day",
+     "target_text": "sarei stato a casa tutto il giorno",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U09",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e7c51e92-9147-4cf0-8eb8-5ddc6f68c9e5",
+     "known_text": "I would have been at home all day",
+     "target_text": "sarei stato a casa tutto il giorno",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 92,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U09",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I would have been at home all day",
+     "target_text": "sarei stato a casa tutto il giorno",
+     "known_audio_id": "e7c51e92-9147-4cf0-8eb8-5ddc6f68c9e5",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U09",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "462d125e-0909-4939-8ad0-7c105b612b83",
+     "known_text": "I would have been at home all day",
+     "target_text": "sarei stato a casa tutto il giorno",
+     "known_audio_id": "e7c51e92-9147-4cf0-8eb8-5ddc6f68c9e5",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 93,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U09",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I would have been at home all day",
+     "target_text": "sarei stato a casa tutto il giorno",
+     "known_audio_id": "e7c51e92-9147-4cf0-8eb8-5ddc6f68c9e5",
+     "target1_audio_id": "462d125e-0909-4939-8ad0-7c105b612b83",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U09",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "f304dd95-4c35-4c21-9759-794eea18ddf4",
+     "known_text": "I would have been at home all day",
+     "target_text": "sarei stato a casa tutto il giorno",
+     "known_audio_id": "e7c51e92-9147-4cf0-8eb8-5ddc6f68c9e5",
+     "target1_audio_id": "462d125e-0909-4939-8ad0-7c105b612b83",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 94,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0599L01U10"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0599L01U10",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "of course I would have been happy",
+     "target_text": "certo che sarei stato felice",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 95,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U10",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "of course I would have been happy",
+     "target_text": "certo che sarei stato felice",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U10",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "be2d9ca1-00fd-44f8-9c9f-2f05e1feaeb0",
+     "known_text": "of course I would have been happy",
+     "target_text": "certo che sarei stato felice",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 96,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U10",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "of course I would have been happy",
+     "target_text": "certo che sarei stato felice",
+     "known_audio_id": "be2d9ca1-00fd-44f8-9c9f-2f05e1feaeb0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U10",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "e7cf254e-5743-4a67-8a0b-714141eb4d57",
+     "known_text": "of course I would have been happy",
+     "target_text": "certo che sarei stato felice",
+     "known_audio_id": "be2d9ca1-00fd-44f8-9c9f-2f05e1feaeb0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 97,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0599L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0599L01U10",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "of course I would have been happy",
+     "target_text": "certo che sarei stato felice",
+     "known_audio_id": "be2d9ca1-00fd-44f8-9c9f-2f05e1feaeb0",
+     "target1_audio_id": "e7cf254e-5743-4a67-8a0b-714141eb4d57",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0599L01U10",
+     "seed_number": 599,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "01476b23-4684-45d7-b9b3-96bc53ccdbf2",
+     "known_text": "of course I would have been happy",
+     "target_text": "certo che sarei stato felice",
+     "known_audio_id": "be2d9ca1-00fd-44f8-9c9f-2f05e1feaeb0",
+     "target1_audio_id": "e7cf254e-5743-4a67-8a0b-714141eb4d57",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0599L01",
+      "S0599L03"
+     ]
+    },
+    "considered": 0,
+    "rewritten": [],
+    "needs_a_person": [],
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01B07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01B06",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01B05",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L01B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L01B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L02U01",
+     "seed_number": 599,
+     "lego_index": 2,
+     "position": 6,
+     "known_text": "I'd have been happy to drive if you'd told me",
+     "target_text": "sarei stato felice di guidare se me l'avessi detto",
+     "word_count": 52,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:12:59.625Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.664Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "e593430a-7480-40ba-a0ce-a033455e13d0",
+     "target1_audio_id": "c94b10b1-e9f6-45b8-bbf6-9f4fd7f16138",
+     "target2_audio_id": "2037ecb5-f3b4-4cb9-b485-949e89cb7df3",
+     "qa_checked": null,
+     "target1_duration_ms": 2960,
+     "target2_duration_ms": 3000,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "sarei",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " stato",
+       "isGhost": true
+      },
+      {
+       "known": "happy to",
+       "legoId": "S0344L01",
+       "target": " felice di",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " guidare",
+       "isGhost": true
+      },
+      {
+       "known": "if you'd told me",
+       "legoId": "S0599L02",
+       "target": " se me l'avessi detto",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 73728,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01U04",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 10,
+     "known_text": "I would have been happy to drive home",
+     "target_text": "sarei stato felice di guidare fino a casa",
+     "word_count": 41,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:12:59.471Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "185b1c7c-30f5-457a-bb0f-7967e2efdc25",
+     "target1_audio_id": "92f6fb81-4ffa-4d07-a76b-12af12956cbc",
+     "target2_audio_id": "dc3c3a1c-cbf0-4aed-8c9b-f4f9d5756b62",
+     "qa_checked": null,
+     "target1_duration_ms": 2560,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 65536,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03U05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01U01",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 7,
+     "known_text": "I would have been happy to drive with you",
+     "target_text": "sarei stato felice di guidare con te",
+     "word_count": 36,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:12:59.471Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "04fa43b3-3ea2-401b-874c-17dffb50d166",
+     "target1_audio_id": "1436c726-764a-423f-af33-2eb888ab5e5c",
+     "target2_audio_id": "e23c6449-e461-41d2-ae9a-776c15051127",
+     "qa_checked": null,
+     "target1_duration_ms": 2160,
+     "target2_duration_ms": 2112,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 65536,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03U04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01U03",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 9,
+     "known_text": "I would have been happy to drive on Saturday",
+     "target_text": "sarei stato felice di guidare sabato",
+     "word_count": 36,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:12:59.471Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "4bba0885-8926-4b05-af27-b338ed75a5f9",
+     "target1_audio_id": "7edc52e9-d4fb-44be-abfc-1129764db491",
+     "target2_audio_id": "4d494c6b-004f-431f-844c-58c48e51120b",
+     "qa_checked": null,
+     "target1_duration_ms": 2400,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134283264,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03U03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01U02",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 8,
+     "known_text": "I think I would have been happy to drive",
+     "target_text": "penso che sarei stato felice di guidare",
+     "word_count": 39,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:12:59.471Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "44cd00bc-92fd-4e8a-918d-6d8f2a523355",
+     "target1_audio_id": "4e952134-460b-4fb7-b966-395e0be50ecd",
+     "target2_audio_id": "89640c0f-85b9-49a7-b8ad-15148df9ac60",
+     "qa_checked": null,
+     "target1_duration_ms": 2240,
+     "target2_duration_ms": 2280,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 65792,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03U02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01U05",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 11,
+     "known_text": "I would have been happy to drive, but I was too tired",
+     "target_text": "sarei stato felice di guidare, ma ero troppo stanco",
+     "word_count": 39,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:12:59.471Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "71c68ae3-c830-423a-9834-c7f170de4a72",
+     "target1_audio_id": "b7149c2e-ae85-44c2-b538-82b5f4ce044f",
+     "target2_audio_id": "d462948b-0624-439e-a941-90278bf4dfdf",
+     "qa_checked": null,
+     "target1_duration_ms": 2400,
+     "target2_duration_ms": 2424,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03U01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01B01",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "word_count": 29,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "lego"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "target1_audio_id": "c9c8caca-8348-474a-9436-888090497aa6",
+     "target2_audio_id": "0d5c770d-9111-4d48-acd4-34b8d02296f3",
+     "qa_checked": null,
+     "target1_duration_ms": 1840,
+     "target2_duration_ms": 1872,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 65536,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01B03",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 6,
+     "known_text": "I would have been happy to drive again",
+     "target_text": "sarei stato felice di guidare di nuovo",
+     "word_count": 38,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "34b1f418-2bf9-4cf7-81f6-a70eb702853b",
+     "target1_audio_id": "c4adccfb-ed5c-42e2-a37d-67263d915385",
+     "target2_audio_id": "5ebf58ae-44bf-406e-8ff4-ed18ee03e425",
+     "qa_checked": null,
+     "target1_duration_ms": 2400,
+     "target2_duration_ms": 2424,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134283264,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03B02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01B02",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 5,
+     "known_text": "I would have been happy to drive today",
+     "target_text": "sarei stato felice di guidare oggi",
+     "word_count": 34,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "613f9fa3-4ea4-4bd1-b321-55238eb01ee5",
+     "target1_audio_id": "d878cb4b-27b4-42da-9f9d-fc9f07243065",
+     "target2_audio_id": "b0a5e041-73fd-4e61-95ba-d1a543900756",
+     "qa_checked": null,
+     "target1_duration_ms": 2320,
+     "target2_duration_ms": 2184,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134283264,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0599L03B01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0599L03B01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01C02",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "happy",
+     "target_text": "felice",
+     "word_count": 6,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "47f87401-67a4-4802-9217-0fae795eccef",
+     "target1_audio_id": "9e1daabb-1e75-464e-9a5a-1a855017b6ff",
+     "target2_audio_id": "32d1d83c-3e45-4fca-8f37-b15e4a81afdd",
+     "qa_checked": null,
+     "target1_duration_ms": 1132,
+     "target2_duration_ms": 960,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "a9c0c865-f844-46ab-a683-a19c3f1e19b8",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "felice",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01C03",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 3,
+     "known_text": "to drive",
+     "target_text": "di guidare",
+     "word_count": 10,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 2
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-09-28T17:22:20.156Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "5c6b93c5-6ed1-410f-a9ac-a7e2aebf0426",
+     "target1_audio_id": "f3435a77-939e-480e-bf80-17d983b9cdb5",
+     "target2_audio_id": "6bd5cb9d-0c4a-41c5-a181-81e46573f53d",
+     "qa_checked": null,
+     "target1_duration_ms": 1040,
+     "target2_duration_ms": 800,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0599L01C01",
+     "seed_number": 599,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "I would have been",
+     "target_text": "sarei stato",
+     "word_count": 11,
+     "lego_count": 2,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:12:59.514Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "fc7724f8-d67f-41bf-a18e-2fd214268f9a",
+     "target1_audio_id": "aee8d0fa-2ec2-4783-b48a-c7db4c3f741a",
+     "target2_audio_id": "25adf016-0295-4312-8fe1-3a9bd9448c07",
+     "qa_checked": null,
+     "target1_duration_ms": 1120,
+     "target2_duration_ms": 1040,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "156a48df-a93d-4ef8-8ab9-2e4ba4499f4b"
+   },
+   {
+    "op": "lego.update",
+    "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "a341698a-dcc5-40ba-9b6e-3a9f36c40c1c",
+    "set": {
+     "type": "M",
+     "known_text": "I would have been happy to drive",
+     "target_text": "sarei stato felice di guidare",
+     "components": [
+      {
+       "known": "I would have been",
+       "target": "sarei stato"
+      },
+      {
+       "known": "happy",
+       "target": "felice"
+      },
+      {
+       "known": "to drive",
+       "target": "di guidare"
+      }
+     ],
+     "known_audio_id": "ac603439-af3b-46ce-a0ab-8d772173ec44",
+     "target1_audio_id": "c9c8caca-8348-474a-9436-888090497aa6",
+     "target2_audio_id": "0d5c770d-9111-4d48-acd4-34b8d02296f3",
+     "presentation_audio_id": "e2d8d7ff-0c78-4781-a9fd-cc349faf6d48"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T16-24-03-094Z-e848831d-6a44-4940-a3a1-ccf7f9930e92.json"
+ }
+}
