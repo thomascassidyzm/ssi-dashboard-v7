@@ -242,6 +242,27 @@ async function genderRows(texts, real) {
   return d.status === 200;
 }
 
+
+/** Kai's hard rule (2 Dec): at most 3 jobs write to the SSi DB at once, and a writer pauses while the load gate is red.
+ *  Popty keeps no registry of writers, so "other writers" is counted conservatively as the active systemd user units
+ *  (other than this job's) whose names mark an apply/render/re-record/fill/band run; the load signal is the governor's
+ *  own recorder reading (services/shared/db-load-governor.cjs: red = no reading, ≥2 learner backends waiting, ≥3 slow). */
+function otherWriters() {
+  let out = ''; try { out = execFileSync('systemctl', ['--user', 'list-units', '--state=active', '--no-legend', '--plain', 'cs-long-*'], { encoding: 'utf8' }); } catch {}
+  return out.split('\n').map((l) => l.trim().split(/\s+/)[0]).filter((u) => u && /\.service$/.test(u) && !/894/.test(u) && /apply|render|rerec|re-rec|fill|band|night-run|writer|changeset/i.test(u));
+}
+function loadRed() {
+  try { const g = require(path.join(ROOT, 'services/shared/db-load-governor.cjs')).fromRecorder(); return !g || !g.ok || g.learnerWaiting >= 2 || g.learnerSlow >= 3 ? (g ? JSON.stringify(g) : 'no reading') : null; } catch (e) { return 'no reading: ' + e.message; }
+}
+async function waitTurn(what) {
+  for (let i = 0; ; i++) {
+    const w = otherWriters(), red = loadRed();
+    if (w.length < 3 && !red) { if (i) console.log(`  gate open for ${what} after ${i} min`); return; }
+    if (i % 10 === 0) console.log(`  waiting (${what}): ${w.length} other writers [${w.join(' ')}]${red ? '; load RED ' + red : ''}`);
+    await new Promise((r) => setTimeout(r, 60000));
+  }
+}
+
 function signedBatch(body) {
   const f = path.join(process.env.CS_SCRATCH || '/tmp', `batch-${Date.now()}.json`); fs.writeFileSync(f, JSON.stringify(body));
   let out; try { out = execFileSync('node', [path.join(ROOT, 'tools/agent-admin/call.cjs'), '--key', 'kai', '--agent', AGENT, 'POST', `/api/admin/course-edit/${COURSE}/edit-batch`, '--body-file', f], { encoding: 'utf8', maxBuffer: 64 << 20 }); } catch (e) { out = String(e.stdout || '{}'); }
@@ -255,6 +276,7 @@ async function run(id, { render, apply }) {
   let b = build(id, D, {});
   if (b.holds.length) { console.log('HOLD', id, b.holds); return { id, held: b.holds }; }
   console.log(b.log.join('\n'));
+  await waitTurn(`${id} renders`);
   const tgtTexts = b.need.filter((n) => n.role === 'target1').map((n) => n.text);
   if (!(await genderRows(tgtTexts, render))) return;
   const r = await renderNeeds(id, b.need, render);
@@ -268,6 +290,7 @@ async function run(id, { render, apply }) {
   if (!apply) return { id, dry: dry.status, chars: r.chars };
   if (missing.length) { console.log('NOT APPLYING, no clip for', missing); return { id, held: ['no clip: ' + missing.join('; ')] }; }
   if (dry.status !== 200) return { id, held: [`dry run ${dry.status} ${dry.body.code || dry.body.error}`] };
+  await waitTurn(`${id} apply`);
   const res = signedBatch({ ops: b.ops, apply: true, reason: PURPOSE });
   fs.writeFileSync(path.join(OUT, `${id}-applied.json`), JSON.stringify({ log: b.log, ops: b.ops, response: res }, null, 1));
   console.log(`  APPLIED ok=${res.ok} event=${res.event_id || res.eventId} ${res.error || ''} ${res.code || ''}`);

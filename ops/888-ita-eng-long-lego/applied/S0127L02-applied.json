@@ -1,0 +1,1603 @@
+{
+ "log": [
+  "S0127L02 → \"that isn't why | non è per questo che\" (new, keeps its 13 rows); S0127L03 inserted not-new \"I wanted | volevo\" = S0030L01",
+  "  delete component S0127L02C02 I wanted | volevo",
+  "  delete component S0127L02C01 that isn't why | non è per questo che",
+  "  new S0127L02B04 build (bare LEGO): that isn't why | non è per questo che"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0127L02",
+   "set": {
+    "known_text": "that isn't why",
+    "target_text": "non è per questo che",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "that isn't why I wanted",
+    "target_text": "non è per questo che volevo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0127L02",
+   "slot": "known",
+   "audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0127L02",
+   "slot": "target1",
+   "audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0127L02",
+   "slot": "target2",
+   "audio_id": "50ab046c-a0f6-4132-a78b-91473bebcd76"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0127L02",
+   "slot": "presentation",
+   "audio_id": "9d24b181-344a-4f08-857b-cf7c83ea0b37"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 127,
+    "lego_index": 3,
+    "known_text": "I wanted",
+    "target_text": "volevo",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0127L03",
+   "slot": "known",
+   "audio_id": "756186d4-6a86-4e98-9ba5-f8991673a6cc"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0127L03",
+   "slot": "target1",
+   "audio_id": "ed659338-a959-491d-b107-96e03c3eef4d"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0127L03",
+   "slot": "target2",
+   "audio_id": "9bc72c2c-8c19-494b-acb0-097d02b4961c"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0127L02C02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0127L02C01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0127L02B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "that isn't why",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 20,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 127,
+    "target_text": "non è per questo che",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0127L02B04",
+   "slot": "known",
+   "audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0127L02B04",
+   "slot": "target1",
+   "audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0127L02B04",
+   "slot": "target2",
+   "audio_id": "50ab046c-a0f6-4132-a78b-91473bebcd76"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "fb571fc2-e2a5-49af-a466-55b3d09002f7",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0127L02"
+    },
+    "before": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "known_text": "that isn't why I wanted",
+     "target_text": "non è per questo che volevo",
+     "type": "M",
+     "components": [
+      {
+       "known": "that isn't why",
+       "target": "non è per questo che"
+      },
+      {
+       "known": "I wanted",
+       "target": "volevo"
+      }
+     ],
+     "known_audio_id": "9d315afd-d03f-452d-954f-955f5c34ff8f",
+     "target1_audio_id": "92f650d7-fd84-4d9a-afc5-431c22e37b73",
+     "target2_audio_id": "2eb153b6-c6a6-41da-bdd1-16135b6b1226",
+     "presentation_audio_id": "918d6f09-b867-4cec-b9da-79859e354ae9"
+    },
+    "after": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0127L02"
+    },
+    "before": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "known_audio_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0127L02"
+    },
+    "before": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "target1_audio_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0127L02"
+    },
+    "before": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "target2_audio_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "target2_audio_id": "50ab046c-a0f6-4132-a78b-91473bebcd76",
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0127L02"
+    },
+    "before": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "presentation_audio_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "target2_audio_id": "50ab046c-a0f6-4132-a78b-91473bebcd76"
+    },
+    "after": {
+     "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": "S0127L02",
+     "presentation_audio_id": "9d24b181-344a-4f08-857b-cf7c83ea0b37",
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "target2_audio_id": "50ab046c-a0f6-4132-a78b-91473bebcd76"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 127,
+     "lego_index": 3
+    },
+    "before": null,
+    "after": {
+     "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+     "seed_number": 127,
+     "lego_index": 3,
+     "lego_id": "S0127L03",
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0127L03"
+    },
+    "before": {
+     "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+     "seed_number": 127,
+     "lego_index": 3,
+     "lego_id": "S0127L03",
+     "known_audio_id": null,
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+     "seed_number": 127,
+     "lego_index": 3,
+     "lego_id": "S0127L03",
+     "known_audio_id": "756186d4-6a86-4e98-9ba5-f8991673a6cc",
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0127L03"
+    },
+    "before": {
+     "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+     "seed_number": 127,
+     "lego_index": 3,
+     "lego_id": "S0127L03",
+     "target1_audio_id": null,
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "known_audio_id": "756186d4-6a86-4e98-9ba5-f8991673a6cc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+     "seed_number": 127,
+     "lego_index": 3,
+     "lego_id": "S0127L03",
+     "target1_audio_id": "ed659338-a959-491d-b107-96e03c3eef4d",
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "known_audio_id": "756186d4-6a86-4e98-9ba5-f8991673a6cc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0127L03"
+    },
+    "before": {
+     "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+     "seed_number": 127,
+     "lego_index": 3,
+     "lego_id": "S0127L03",
+     "target2_audio_id": null,
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "known_audio_id": "756186d4-6a86-4e98-9ba5-f8991673a6cc",
+     "target1_audio_id": "ed659338-a959-491d-b107-96e03c3eef4d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+     "seed_number": 127,
+     "lego_index": 3,
+     "lego_id": "S0127L03",
+     "target2_audio_id": "9bc72c2c-8c19-494b-acb0-097d02b4961c",
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "known_audio_id": "756186d4-6a86-4e98-9ba5-f8991673a6cc",
+     "target1_audio_id": "ed659338-a959-491d-b107-96e03c3eef4d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0127L02C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0127L02C02",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "known_audio_id": "756186d4-6a86-4e98-9ba5-f8991673a6cc",
+     "target1_audio_id": "ed659338-a959-491d-b107-96e03c3eef4d",
+     "target2_audio_id": "9bc72c2c-8c19-494b-acb0-097d02b4961c",
+     "presentation_audio_id": "173e4a84-df62-4971-bf4f-223e42cb3112"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0127L02C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0127L02C01",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "target2_audio_id": "50ab046c-a0f6-4132-a78b-91473bebcd76",
+     "presentation_audio_id": "0fae3c0c-6cd1-4347-939c-2dbfbc6c4b12"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0127L02B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0127L02B04",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0127L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0127L02B04",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0127L02B04",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0127L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0127L02B04",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0127L02B04",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0127L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0127L02B04",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0127L02B04",
+     "seed_number": 127,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "50ab046c-a0f6-4132-a78b-91473bebcd76",
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0127L02",
+      "S0127L03"
+     ]
+    },
+    "considered": 10,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0127L02U04",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to make",
+        "legoId": "S0046L02",
+        "target": " fare",
+        "isGhost": false
+       },
+       {
+        "known": "this",
+        "legoId": "S0126L01",
+        "target": " questo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0046L02",
+        "target": " fare",
+        "known": "to make",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0126L01",
+        "target": " questo",
+        "known": "this",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02U08",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to see you",
+        "legoId": "S0127L01",
+        "target": " vederti",
+        "isGhost": false
+       },
+       {
+        "known": "tonight",
+        "legoId": "S0031L02",
+        "target": " stasera",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0127L01",
+        "target": " vederti",
+        "known": "to see you",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0031L02",
+        "target": " stasera",
+        "known": "tonight",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02U07",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to try",
+        "legoId": "S0007L01",
+        "target": " provare",
+        "isGhost": false
+       },
+       {
+        "known": "yet",
+        "legoId": "S0060L02",
+        "target": " ancora",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0007L01",
+        "target": " provare",
+        "known": "to try",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0060L02",
+        "target": " ancora",
+        "known": "yet",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02U02",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to speak",
+        "legoId": "S0001L02",
+        "target": " parlare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0030L02",
+        "target": " chiederti",
+        "known": "to ask you",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0004L01",
+        "target": " qualcosa",
+        "known": "something",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02U03",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to learn",
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "known": "Italian",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L04",
+        "target": " con te",
+        "known": "with you",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02B01",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02B03",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to do it",
+        "legoId": "S0092L02",
+        "target": " farlo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0092L02",
+        "target": " farlo",
+        "known": "to do it",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02U05",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to say",
+        "legoId": "S0004L02",
+        "target": " dire",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " quello",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0004L02",
+        "target": " dire",
+        "known": "to say",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " quello",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02U06",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " stare",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " a",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " casa",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " stare",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " a",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " casa",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0127L02U01",
+      "before": [
+       {
+        "known": "that isn't why I wanted",
+        "legoId": "S0127L02",
+        "target": "non è per questo che volevo",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to go",
+        "legoId": "S0025L03",
+        "target": " andare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0127L02",
+        "target": "non è per questo che",
+        "known": "that isn't why",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0030L01",
+        "target": " volevo",
+        "known": "I wanted",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0025L03",
+        "target": " andare",
+        "known": "to go",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to go",
+       "legoId": "S0025L03",
+       "target": " andare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " stare",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " a",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " casa",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to say",
+       "legoId": "S0004L02",
+       "target": " dire",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " quello",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2066
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to learn",
+       "legoId": "S0002L02",
+       "target": " imparare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to speak",
+       "legoId": "S0001L02",
+       "target": " parlare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to try",
+       "legoId": "S0007L01",
+       "target": " provare",
+       "isGhost": false
+      },
+      {
+       "known": "yet",
+       "legoId": "S0060L02",
+       "target": " ancora",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to see you",
+       "legoId": "S0127L01",
+       "target": " vederti",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0031L02",
+       "target": " stasera",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that isn't why I wanted",
+       "legoId": "S0127L02",
+       "target": "non è per questo che volevo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0127L02B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0127L02B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0127L02C01",
+     "seed_number": 127,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "that isn't why",
+     "target_text": "non è per questo che",
+     "word_count": 20,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:02:14.333Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "0ce767e8-eb23-41ee-b7d6-964fbaf59e1a",
+     "target1_audio_id": "ba48e2c1-2b4c-4d80-97be-c57b7dd39fda",
+     "target2_audio_id": "50ab046c-a0f6-4132-a78b-91473bebcd76",
+     "qa_checked": null,
+     "target1_duration_ms": 1520,
+     "target2_duration_ms": 1360,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "0fae3c0c-6cd1-4347-939c-2dbfbc6c4b12",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " per",
+       "isGhost": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0127L02C02",
+     "seed_number": 127,
+     "lego_index": 2,
+     "position": 2,
+     "known_text": "I wanted",
+     "target_text": "volevo",
+     "word_count": 6,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:02:14.333Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "756186d4-6a86-4e98-9ba5-f8991673a6cc",
+     "target1_audio_id": "ed659338-a959-491d-b107-96e03c3eef4d",
+     "target2_audio_id": "9bc72c2c-8c19-494b-acb0-097d02b4961c",
+     "qa_checked": null,
+     "target1_duration_ms": 1067,
+     "target2_duration_ms": 800,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "173e4a84-df62-4971-bf4f-223e42cb3112",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I wanted",
+       "legoId": "S0030L01",
+       "target": "volevo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "36a4ec4a-4574-4cb4-ba42-4518a59987b5"
+   },
+   {
+    "op": "lego.update",
+    "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "93a12583-dd07-4da4-817d-694c28a78bbc",
+    "set": {
+     "type": "M",
+     "known_text": "that isn't why I wanted",
+     "target_text": "non è per questo che volevo",
+     "components": [
+      {
+       "known": "that isn't why",
+       "target": "non è per questo che"
+      },
+      {
+       "known": "I wanted",
+       "target": "volevo"
+      }
+     ],
+     "known_audio_id": "9d315afd-d03f-452d-954f-955f5c34ff8f",
+     "target1_audio_id": "92f650d7-fd84-4d9a-afc5-431c22e37b73",
+     "target2_audio_id": "2eb153b6-c6a6-41da-bdd1-16135b6b1226",
+     "presentation_audio_id": "918d6f09-b867-4cec-b9da-79859e354ae9"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T13-18-54-851Z-fb571fc2-e2a5-49af-a466-55b3d09002f7.json"
+ }
+}

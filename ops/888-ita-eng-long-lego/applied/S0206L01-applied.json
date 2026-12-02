@@ -1,0 +1,1458 @@
+{
+ "log": [
+  "S0206L01 → \"I enjoy the chance to | mi piace l'occasione di\" (new, keeps its 11 rows); S0206L02 inserted not-new \"to practise speaking | fare pratica parlando\" = S0005L02",
+  "  delete component S0206L01C01 I enjoy the chance | mi piace l'occasione",
+  "  delete component S0206L01C02 to practise speaking | di fare pratica parlando",
+  "  new S0206L01B04 build (bare LEGO): I enjoy the chance to | mi piace l'occasione di"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0206L01",
+   "set": {
+    "known_text": "I enjoy the chance to",
+    "target_text": "mi piace l'occasione di",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "I enjoy the chance to practise speaking",
+    "target_text": "mi piace l'occasione di fare pratica parlando"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0206L01",
+   "slot": "known",
+   "audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0206L01",
+   "slot": "target1",
+   "audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0206L01",
+   "slot": "target2",
+   "audio_id": "a88f7697-2cc6-4cb0-abda-ef09f307e740"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0206L01",
+   "slot": "presentation",
+   "audio_id": "a024ed0f-36af-4aaf-89ba-de546101d629"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 206,
+    "lego_index": 2,
+    "known_text": "to practise speaking",
+    "target_text": "fare pratica parlando",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0206L02",
+   "slot": "known",
+   "audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0206L02",
+   "slot": "target1",
+   "audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0206L02",
+   "slot": "target2",
+   "audio_id": "cabf1c3c-8037-4ff5-bd8c-10219329ac35"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0206L01C01"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0206L01C02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0206L01B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I enjoy the chance to",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 23,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 206,
+    "target_text": "mi piace l'occasione di",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0206L01B04",
+   "slot": "known",
+   "audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0206L01B04",
+   "slot": "target1",
+   "audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0206L01B04",
+   "slot": "target2",
+   "audio_id": "a88f7697-2cc6-4cb0-abda-ef09f307e740"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "ca374291-9c1b-4046-bfec-570700742a96",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0206L01"
+    },
+    "before": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "known_text": "I enjoy the chance to practise speaking",
+     "target_text": "mi piace l'occasione di fare pratica parlando",
+     "type": "M",
+     "components": [
+      {
+       "known": "I enjoy the chance",
+       "target": "mi piace l'occasione"
+      },
+      {
+       "known": "to practise speaking",
+       "target": "di fare pratica parlando"
+      }
+     ],
+     "known_audio_id": "25c83c20-00ee-4675-8988-b6fb245179fb",
+     "target1_audio_id": "b7adbb47-42eb-47d1-9827-9ade8835441a",
+     "target2_audio_id": "36335c0f-ac62-413d-849a-02c0d23ad80d",
+     "presentation_audio_id": "c283fd2d-528d-4492-b5ac-925fb13e3d37"
+    },
+    "after": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0206L01"
+    },
+    "before": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "known_audio_id": null,
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0206L01"
+    },
+    "before": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "target1_audio_id": null,
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "target1_audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381",
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0206L01"
+    },
+    "before": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "target2_audio_id": null,
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target1_audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "target2_audio_id": "a88f7697-2cc6-4cb0-abda-ef09f307e740",
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target1_audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0206L01"
+    },
+    "before": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "presentation_audio_id": null,
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target1_audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381",
+     "target2_audio_id": "a88f7697-2cc6-4cb0-abda-ef09f307e740"
+    },
+    "after": {
+     "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": "S0206L01",
+     "presentation_audio_id": "a024ed0f-36af-4aaf-89ba-de546101d629",
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target1_audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381",
+     "target2_audio_id": "a88f7697-2cc6-4cb0-abda-ef09f307e740"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 206,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+     "seed_number": 206,
+     "lego_index": 2,
+     "lego_id": "S0206L02",
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0206L02"
+    },
+    "before": {
+     "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+     "seed_number": 206,
+     "lego_index": 2,
+     "lego_id": "S0206L02",
+     "known_audio_id": null,
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+     "seed_number": 206,
+     "lego_index": 2,
+     "lego_id": "S0206L02",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0206L02"
+    },
+    "before": {
+     "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+     "seed_number": 206,
+     "lego_index": 2,
+     "lego_id": "S0206L02",
+     "target1_audio_id": null,
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+     "seed_number": 206,
+     "lego_index": 2,
+     "lego_id": "S0206L02",
+     "target1_audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454",
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0206L02"
+    },
+    "before": {
+     "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+     "seed_number": 206,
+     "lego_index": 2,
+     "lego_id": "S0206L02",
+     "target2_audio_id": null,
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target1_audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+     "seed_number": 206,
+     "lego_index": 2,
+     "lego_id": "S0206L02",
+     "target2_audio_id": "cabf1c3c-8037-4ff5-bd8c-10219329ac35",
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target1_audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0206L01C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0206L01C01",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I enjoy the chance",
+     "target_text": "mi piace l'occasione",
+     "known_audio_id": "753410b9-c19b-48c0-9298-41d20d5bda7e",
+     "target1_audio_id": "45c2ad80-8a64-447a-91c2-a7ea6ed14b4f",
+     "target2_audio_id": "b1fa867e-b410-41f3-86d6-6f10d23a07f2",
+     "presentation_audio_id": "80b0cc9a-9a22-478a-a4b3-87621e26207c"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0206L01C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0206L01C02",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "to practise speaking",
+     "target_text": "di fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target1_audio_id": "0710c201-27ea-4210-be5b-1643186e9a22",
+     "target2_audio_id": "b3c9d8fe-ebae-4d37-a790-8aae0062cece",
+     "presentation_audio_id": "147f65b5-d7ed-4439-9183-9c484e583d2d"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0206L01B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0206L01B04",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0206L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0206L01B04",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0206L01B04",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0206L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0206L01B04",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0206L01B04",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381",
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0206L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0206L01B04",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target1_audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0206L01B04",
+     "seed_number": 206,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "a88f7697-2cc6-4cb0-abda-ef09f307e740",
+     "known_text": "I enjoy the chance to",
+     "target_text": "mi piace l'occasione di",
+     "known_audio_id": "a71e90a3-e291-4b61-85a3-cb5595eeae44",
+     "target1_audio_id": "2fe8abd5-d666-4215-87a6-a569c1888381",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0206L01",
+      "S0206L02"
+     ]
+    },
+    "considered": 9,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0206L01B01",
+      "before": [
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0206L01U03",
+      "before": [
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "today",
+        "legoId": "S0007L03",
+        "target": " oggi",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0021L01",
+        "target": " perché",
+        "known": "why",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0028L01",
+        "target": " è utile",
+        "known": "it's useful",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0206L01U08",
+      "before": [
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "tomorrow",
+        "legoId": "S0012L04",
+        "target": " domani",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0034L03",
+        "target": " quando",
+        "known": "when",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0034L04",
+        "target": " ci sono altre persone",
+        "known": "other people are here",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0206L01U06",
+      "before": [
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "with my friends",
+        "legoId": "S0051L03",
+        "target": " con i miei amici",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0051L03",
+        "target": " con i miei amici",
+        "known": "with my friends",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0206L01B03",
+      "before": [
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0206L01U07",
+      "before": [
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " a",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " casa",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " a",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " casa",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0206L01U01",
+      "before": [
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "with you",
+        "legoId": "S0001L04",
+        "target": " con te",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L04",
+        "target": " con te",
+        "known": "with you",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0206L01U05",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "so",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": " mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "Italian",
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "so",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " che",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0206L01",
+        "target": " mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "known": "Italian",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0206L01U02",
+      "before": [
+       {
+        "known": "I enjoy the chance to practise speaking",
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "Italian",
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0206L01",
+        "target": "mi piace l'occasione di",
+        "known": "I enjoy the chance to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "known": "Italian",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": "mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "Italian",
+       "legoId": "S0001L03",
+       "target": " italiano",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "so",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": " mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "Italian",
+       "legoId": "S0001L03",
+       "target": " italiano",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": "mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "with you",
+       "legoId": "S0001L04",
+       "target": " con te",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": "mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " a",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " casa",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": "mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": "mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "with my friends",
+       "legoId": "S0051L03",
+       "target": " con i miei amici",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": "mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "tomorrow",
+       "legoId": "S0012L04",
+       "target": " domani",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": "mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "today",
+       "legoId": "S0007L03",
+       "target": " oggi",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I enjoy the chance to practise speaking",
+       "legoId": "S0206L01",
+       "target": "mi piace l'occasione di fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0206L01B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0206L01B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0206L01C02",
+     "seed_number": 206,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "to practise speaking",
+     "target_text": "di fare pratica parlando",
+     "word_count": 24,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:03:46.453Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target1_audio_id": "0710c201-27ea-4210-be5b-1643186e9a22",
+     "target2_audio_id": "b3c9d8fe-ebae-4d37-a790-8aae0062cece",
+     "qa_checked": null,
+     "target1_duration_ms": 2080,
+     "target2_duration_ms": 1840,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "147f65b5-d7ed-4439-9183-9c484e583d2d",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "than",
+       "legoId": "S0042L02",
+       "target": "di",
+       "isGhost": false
+      },
+      {
+       "known": "to practise speaking",
+       "legoId": "S0005L02",
+       "target": " fare pratica parlando",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0206L01C01",
+     "seed_number": 206,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "I enjoy the chance",
+     "target_text": "mi piace l'occasione",
+     "word_count": 20,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:03:46.453Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "753410b9-c19b-48c0-9298-41d20d5bda7e",
+     "target1_audio_id": "45c2ad80-8a64-447a-91c2-a7ea6ed14b4f",
+     "target2_audio_id": "b1fa867e-b410-41f3-86d6-6f10d23a07f2",
+     "qa_checked": null,
+     "target1_duration_ms": 1600,
+     "target2_duration_ms": 1280,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "80b0cc9a-9a22-478a-a4b3-87621e26207c",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I like",
+       "legoId": "S0026L01",
+       "target": "mi piace",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " l'occasione",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "60c4608c-d1b8-4ae9-8095-ef9b7dc2fb48"
+   },
+   {
+    "op": "lego.update",
+    "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "10ced5ca-2048-4e7a-aec8-5ff7cef79e9d",
+    "set": {
+     "type": "M",
+     "known_text": "I enjoy the chance to practise speaking",
+     "target_text": "mi piace l'occasione di fare pratica parlando",
+     "components": [
+      {
+       "known": "I enjoy the chance",
+       "target": "mi piace l'occasione"
+      },
+      {
+       "known": "to practise speaking",
+       "target": "di fare pratica parlando"
+      }
+     ],
+     "known_audio_id": "25c83c20-00ee-4675-8988-b6fb245179fb",
+     "target1_audio_id": "b7adbb47-42eb-47d1-9827-9ade8835441a",
+     "target2_audio_id": "36335c0f-ac62-413d-849a-02c0d23ad80d",
+     "presentation_audio_id": "c283fd2d-528d-4492-b5ac-925fb13e3d37"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T13-21-41-984Z-ca374291-9c1b-4046-bfec-570700742a96.json"
+ }
+}
