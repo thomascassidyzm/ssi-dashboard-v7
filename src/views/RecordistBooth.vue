@@ -17,7 +17,7 @@
     </nav>
     <!-- Each voice is its own booth, kept alive when you leave its tab: the batch you were in, the
          line you were on and the ticks on its cards are all still there when you come back. -->
-    <KeepAlive :max="6">
+    <KeepAlive v-if="keyReady" :max="6">
       <RecordistRoom :key="active" :voice-id="active" @phase="(p) => { phases[active] = p }" />
     </KeepAlive>
   </div>
@@ -41,7 +41,8 @@
 import { ref, reactive, computed, watch, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import RecordistRoom from './RecordistRoom.vue'
-import { recordingApiBase as apiBase, withBoothKey, rememberBoothKey } from '@/services/recordingApi'
+import { recordingApiBase as apiBase, withBoothKey, rememberBoothKey, boothKey } from '@/services/recordingApi'
+import { supabase } from '@/services/supabase'
 import { boothMicLive } from '@/nav/boothMic'
 import { tabLabel, heldKeysHeader, loadTabsSnapshot, saveTabsSnapshot } from './recordist/booth-tabs.js'
 
@@ -62,6 +63,23 @@ watch(recording, (on) => { boothMicLive.value = on }, { immediate: true })
 onUnmounted(() => { boothMicLive.value = false })
 /** voiceId → the query it was last on, so a tab comes back where you left it. */
 const placeOf = {}
+
+// THE KEY BEFORE THE FIRST CLIP (cs #809). A take plays through an <audio src>, which cannot carry
+// the sign-in header, so it needs ?k=. A signed-in God admin or artist with no key on this device
+// gets it from /tabs (booth-tabs.cjs); until that answer lands the booth is not shown, so no clip
+// src is ever built without the key. Bounded: a slow /tabs never holds the booth past KEY_WAIT_MS.
+// A visitor already holding a key (?k= or remembered), or not signed in, is shown it at once.
+const KEY_WAIT_MS = 5000
+const keyReady = ref(!!boothKey(props.voiceId))
+async function signedIn() {
+  try { return !!(supabase && (await supabase.auth.getSession()).data?.session) } catch { return false }
+}
+async function openBooth(voiceId) {
+  const tabsLoad = loadTabs(voiceId)
+  if (boothKey(voiceId) || !(await signedIn())) { keyReady.value = true; return }
+  await Promise.race([tabsLoad, new Promise((r) => setTimeout(r, KEY_WAIT_MS))])
+  keyReady.value = true
+}
 
 async function loadTabs(voiceId) {
   try {
@@ -93,7 +111,7 @@ function switchTo(voiceId) {
 watch(() => props.voiceId, (v, was) => {
   if (was && tabs.value.some((t) => t.voiceId === v)) return
   tabs.value = loadTabsSnapshot(v) || []
-  loadTabs(v)
+  openBooth(v)
 }, { immediate: true })
 </script>
 
