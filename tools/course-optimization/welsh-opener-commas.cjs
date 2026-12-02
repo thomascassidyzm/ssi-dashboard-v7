@@ -1,0 +1,254 @@
+#!/usr/bin/env node
+'use strict';
+// welsh-opener-commas.cjs — Aran's ruling, 2026-12-02 (raised by Deborah, proofreader; cs #834/#838).
+//
+// When a practice phrase opens with a short standalone opener and then carries on, there is ALWAYS a
+// comma after the opener, in BOTH the Welsh and the English: "diolch yn fawr, ond pam?" / "thank you,
+// but why?". No comma where the opener is part of the clause: "diolch am …" / "thank you for …",
+// "mae'n ddrwg gen i bod …" / "sorry that …", "does dim ots gen i" / "I don't mind", "dim problem efo …".
+//
+// TEXT-ONLY, TAKES STAY LINKED (Aran's standing rule: audio is re-queued only when the SPOKEN WORDS
+// change; capitals and punctuation keep their clip). A bare row edit would let the
+// null_*_audio_on_text_change trigger unlink every clip (a mid-phrase comma is part of the clip key),
+// so this reuses the #504 planner exactly as #947/#952 did: each linked clip is relabelled to the new
+// text FIRST, then the row. The phrase decomposition carries the punctuation as a ghost "," segment, so
+// it is updated in the same op.
+//
+// A whole course is ~1,100 ops, over the edit door's 100-op cap (cs #835: bulk writes go through
+// tools/changeset/apply-changeset.cjs, 25 ops a transaction, at night). The applier cuts batches by
+// count and sets a drifted op aside, so a row's relabels and its update can land in different
+// transactions. Two guards make that safe: ops are ordered row by row (relabels, then the row), and
+// every phrase.update also SETS its own current clip ids — the door writes text before audio columns
+// in two statements, so the row keeps its clips even if a relabel never landed (cs #834·AN dry run).
+//
+//   node welsh-opener-commas.cjs <course> --out <dir> [--only <id,…>]   plan: <course>.plan.json + .changeset.jsonl
+//   node welsh-opener-commas.cjs <course> --out <dir> --sample <n>       dry-run the first n ops (≤100) on live
+//   node welsh-opener-commas.cjs <course> --out <dir> --verify           live text + clip links of every planned row
+//
+// Reads GET /api/production/:course/seeds; writes only through Popty's edit door. No database code here.
+
+const fs = require('fs');
+const path = require('path');
+const { buildOps, clipRefs, probeClips, linksKept } = require('./welsh-question-marks-apply.cjs');
+
+const BASE = process.env.POPTY_URL || 'http://localhost:3470';
+const AGENT = 'deborah-838-welsh-opener-commas';
+const COURSES = ['cym_nv2_for_eng', 'cym_sv2_for_eng'];
+
+// Each opener: the Welsh and English forms, and the next words that make it part of the clause
+// (no comma). `ask` next-words make the row an edge case for Aran instead.
+const OPENERS = [
+  { kind: 'thanks',
+    cy: /^diolch(?: yn fawr(?: iawn)?)?(?: (?:i chi|i ti))?/,
+    en: /^(?:thank you|thanks)(?: (?:very|so) much| a lot)?/,
+    cyNoComma: ['am'], cyAsk: ['i'], enNoComma: ['for'], enAsk: ['to'] },
+  { kind: 'of course',
+    cy: /^wrth gwrs/, en: /^of course/,
+    cyNoComma: [], cyAsk: ['bod', 'fod', 'bo\'', 'nad', 'mai', 'ddim', 'na', 'y', 'yr'], enNoComma: [], enAsk: ['not'] },
+  { kind: 'no problem',
+    cy: /^dim problem/, en: /^no problem/,
+    cyNoComma: ['efo', 'gyda', 'i', 'o', 'hefo', 'gen', '\'da', 'yn', 'yma', 'fan', 'rŵan', 'rwan', 'nawr'], cyAsk: ['hyd', 'achos', 'er'],
+    enNoComma: ['with', 'for', 'at', 'here', 'there'], enAsk: ['because', 'although', 'though'] },
+  { kind: 'sorry',
+    cy: /^(?:sori|mae'n ddrwg (?:gen i|gynna i|gyda fi|'da fi)|mae'n flin (?:gen i|gyda fi|'da fi))/,
+    en: /^(?:i'm |i am )?(?:so |very |really |terribly )?sorry/,
+    cyNoComma: ['bod', 'fod', 'bo\'', 'nad', 'na', 'nag', 'am', 'glywed', 'clywed', 'i', 'os', 'mai', 'dros', 'drosot', 'drostoch'],
+    cyAsk: [], enNoComma: ['to', 'that', 'for', 'about'], enAsk: [] },
+  { kind: 'does not matter',
+    cy: /^(?:does dim ots|sdim ots|so dim ots)/, en: /^(?:it )?(?:doesn't|does not) matter|^never mind/,
+    cyNoComma: ['gen', 'gyda', '\'da', 'gynno', 'gynni', 'gynnon', 'gynnoch', 'gynnyn', 'be\'', 'beth', 'pwy', 'os', 'faint', 'pa', 'lle', 'sut',
+      'bo\'', 'bod', 'fod', 'i', 'i\'r', 'nag', 'rhwng', 'efo', 'am', 'pryd', 'oni', 'ta', 'p\'un', 'pam', 'hefo', 'o', 'rŵan', 'rwan', 'nawr'],
+    cyAsk: ['achos', 'ond'],
+    enNoComma: ['what', 'who', 'if', 'how', 'where', 'when', 'whether', 'to', 'about', 'which', 'whose', 'why', 'that'], enAsk: ['because'] },
+  // Answer words: the Welsh is an answer only when the English opens with yes / no.
+  { kind: 'yes',
+    cy: /^(?:ia|ie|do|ydw|ydy|ydyn|ydan|ydach|ydych|oes|ydi)(?=[\s,])/, en: /^(?:yes|yeah)(?=[\s,])/,
+    cyNoComma: [], cyAsk: [], enNoComma: [], enAsk: [], needEn: true },
+  { kind: 'no',
+    cy: /^(?:na|naddo|nage|nac ydw|nac oes|nac ydy|na'dw)(?=[\s,])/, en: /^no(?=[\s,])/,
+    cyNoComma: [], cyAsk: [], enNoComma: ['one', 'problem', 'longer', 'more', 'matter', 'idea', 'need', 'doubt', 'way', 'thanks', 'thank'], enAsk: [], needEn: true },
+];
+
+const norm = (s) => String(s || '').toLowerCase().replace(/[’‘]/g, '\'');
+const firstWord = (s) => (s.trim().split(/\s+/)[0] || '').replace(/[.,!?;:]+$/, '');
+
+/** Where the opener ends in `text` (same index in the original), or null. */
+function openerEnd(text, rx) {
+  const m = rx.exec(norm(text));
+  if (!m) return null;
+  const rest = text.slice(m[0].length);
+  // A standalone opener ends at a word boundary and the phrase carries on after it.
+  if (rest && /^[\p{L}\p{N}'’]/u.test(rest)) return null;
+  const after = rest.replace(/^,/, '');
+  if (!after.trim() || /^\s*[?!.:;]/.test(rest)) return null;
+  return { end: m[0].length, hasComma: rest.startsWith(','), next: norm(firstWord(after)) };
+}
+
+function withComma(text, at) { return text.slice(0, at.end) + ',' + text.slice(at.end); }
+
+/**
+ * Sort one phrase: { verdict: 'change' | 'none' | 'edge', newKnown, newTarget, kind, why }.
+ * 'none' covers both "already right" and "the opener is part of the clause".
+ */
+function classify(known, target) {
+  for (const o of OPENERS) {
+    const cy = openerEnd(target, o.cy);
+    if (!cy) continue;
+    if (o.cyNoComma.includes(cy.next)) return { verdict: 'none', kind: o.kind, why: `Welsh "${cy.next}" follows: part of the clause` };
+    const en = openerEnd(known, o.en);
+    if (!en) {
+      if (o.needEn) return { verdict: 'none', kind: o.kind, why: 'English is not an answer word' };
+      if (cy.hasComma) return { verdict: 'none', kind: o.kind, why: 'Welsh has its comma; English has no matching opener' };
+      return { verdict: 'edge', kind: o.kind, why: 'the English does not open with the matching opener' };
+    }
+    if (o.enNoComma.includes(en.next)) {
+      if (o.needEn) return { verdict: 'none', kind: o.kind, why: `English "no ${en.next}" is not an answer` };
+      return cy.hasComma || en.hasComma
+        ? { verdict: 'edge', kind: o.kind, why: `English "${en.next}" binds the opener into the clause, but one side has a comma` }
+        : { verdict: 'edge', kind: o.kind, why: `English "${en.next}" binds the opener into the clause, the Welsh does not` };
+    }
+    if (o.cyAsk.includes(cy.next)) return cy.hasComma && en.hasComma ? { verdict: 'none', kind: o.kind, why: 'both have commas' }
+      : { verdict: 'edge', kind: o.kind, why: `Welsh "${cy.next}" follows: standalone or part of the clause?` };
+    if (o.enAsk.includes(en.next)) return cy.hasComma && en.hasComma ? { verdict: 'none', kind: o.kind, why: 'both have commas' }
+      : { verdict: 'edge', kind: o.kind, why: `English "${en.next}" follows: standalone or part of the clause?` };
+    const newTarget = cy.hasComma ? null : withComma(target, cy);
+    const newKnown = en.hasComma ? null : withComma(known, en);
+    if (!newTarget && !newKnown) return { verdict: 'none', kind: o.kind, why: 'both have commas' };
+    return { verdict: 'change', kind: o.kind, newKnown, newTarget, cyEnd: cy.end };
+  }
+  return { verdict: 'none', kind: null };
+}
+
+/**
+ * The decomposition's segments spell the Welsh, punctuation as ghost segments. Put a ghost ","
+ * where the opener ends; null when the segments do not spell the old text or the end falls inside
+ * a segment (then the decomposition is left as it is).
+ */
+function decompositionWithComma(dec, oldTarget, end) {
+  if (!Array.isArray(dec) || !dec.length) return null;
+  if (dec.map((x) => x.target || '').join('') !== oldTarget) return null;
+  let at = 0;
+  for (let i = 0; i < dec.length; i++) {
+    at += (dec[i].target || '').length;
+    if (at === end) {
+      const out = JSON.parse(JSON.stringify(dec));
+      out.splice(i + 1, 0, { known: '', legoId: null, target: ',', isGhost: true });
+      return out;
+    }
+    if (at > end) return null;
+  }
+  return null;
+}
+
+module.exports = { classify, decompositionWithComma, OPENERS };
+
+/** Row by row: each row's relabels, then the row (carrying its own clip ids), then its re-links. */
+function groupByRow(ops) {
+  const relabel = new Map(ops.filter((o) => o.op === 'audio.update').map((o) => [o.audio_id, o]));
+  const links = ops.filter((o) => o.op === 'audio.link');
+  const out = [], sent = new Set();
+  for (const o of ops) {
+    if (o.op !== 'phrase.update') continue;
+    for (const slot of ['known', 'target1', 'target2']) {
+      const a = o.expect[`${slot}_audio_id`];
+      if (a && relabel.has(a) && !sent.has(a)) { out.push(relabel.get(a)); sent.add(a); }
+    }
+    for (const slot of ['known', 'target1', 'target2']) o.set[`${slot}_audio_id`] = o.expect[`${slot}_audio_id`];
+    out.push(o);
+    out.push(...links.filter((l) => l.phrase_id === o.phrase_id));
+  }
+  const stray = ops.filter((o) => !out.includes(o));
+  if (stray.length) throw new Error(`${stray.length} op(s) belong to no phrase row: ${JSON.stringify(stray[0]).slice(0, 200)}`);
+  return out;
+}
+
+module.exports = { classify, decompositionWithComma, groupByRow, OPENERS };
+
+if (require.main === module) {
+  const argv = process.argv.slice(2);
+  const course = argv[0];
+  const arg = (n) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : null; };
+  const out = arg('--out');
+  const only = arg('--only') ? new Set(arg('--only').split(',')) : null;
+  if (!COURSES.includes(course) || !out) { console.error('usage: welsh-opener-commas.cjs <cym_nv2_for_eng|cym_sv2_for_eng> --out <dir> [--only ids] [--sample n] [--verify]'); process.exit(64); }
+  const get = async (c) => (await fetch(`${BASE}/api/production/${c}/seeds?status=all`, { headers: { 'x-agent-id': AGENT } })).json();
+  const post = async (c, body) => (await fetch(`${BASE}/api/production/${c}/edit-batch`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-agent-id': AGENT }, body: JSON.stringify(body) })).json();
+  const audio = (r) => ({ known: r.known_audio_id || null, target1: r.target1_audio_id || null, target2: r.target2_audio_id || null });
+  const planFile = path.join(out, `${course}.plan.json`);
+  (async () => {
+    fs.mkdirSync(out, { recursive: true });
+    if (argv.includes('--verify')) {
+      const { chg } = JSON.parse(fs.readFileSync(planFile, 'utf8'));
+      const live = new Map();
+      for (const s of (await get(course)).seeds) for (const l of s.legos || []) for (const p of l.basket_phrases || []) live.set(p.id, p);
+      const rows = [];
+      let linkedBefore = 0, linkedAfter = 0;
+      for (const c of chg) {
+        const p = live.get(c.id);
+        const want = { known: c.newKnown || c.known, target: c.newTarget || c.target };
+        const before = Object.values(c.audio).filter(Boolean).length;
+        const after = p ? ['known', 'target1', 'target2'].filter((s) => p[`${s}_audio_id`] && p[`${s}_audio_id`] === c.audio[s]).length : 0;
+        linkedBefore += before; linkedAfter += after;
+        rows.push({ id: c.id, text: !!p && p.known_text === want.known && p.target_text === want.target, before, after });
+      }
+      const bad = rows.filter((r) => !r.text || r.after !== r.before);
+      fs.writeFileSync(path.join(out, `${course}.verify.json`), JSON.stringify({ rows, bad }, null, 1));
+      console.log(JSON.stringify({ course, rows: rows.length, textApplied: rows.filter((r) => r.text).length, clipsLinkedBefore: linkedBefore, sameClipsLinkedNow: linkedAfter, rowsNotRight: bad.length }));
+      process.exit(bad.length ? 2 : 0);
+    }
+    if (arg('--sample')) {
+      const n = Math.min(100, Number(arg('--sample')));
+      const lines = fs.readFileSync(path.join(out, `${course}.changeset.jsonl`), 'utf8').trim().split('\n').slice(1).map((l) => JSON.parse(l));
+      let cut = Math.min(n, lines.length);
+      while (cut < lines.length && lines[cut].op !== 'audio.update' && lines[cut].op !== 'phrase.update') cut++; // keep a row's re-links with it
+      const res = await post(course, { ops: lines.slice(0, cut), apply: false });
+      if (!res.ok) { console.error('REFUSED', JSON.stringify(res).slice(0, 800)); process.exit(1); }
+      const lost = linksKept(res.results);
+      console.log(JSON.stringify({ course, sampleOps: cut, ok: res.ok, applied: res.applied, linksLost: lost.length }));
+      process.exit(lost.length ? 2 : 0);
+    }
+    const datas = {};
+    for (const c of COURSES) datas[c] = await get(c);
+    const data = datas[course];
+    const chg = [], edges = [], decomp = new Map(), phraseById = new Map();
+    for (const s of data.seeds) for (const l of s.legos || []) for (const p of l.basket_phrases || []) {
+      phraseById.set(p.id, p);
+      const v = classify(p.known_text, p.target_text);
+      if (v.verdict === 'edge') edges.push({ id: p.id, known: p.known_text, target: p.target_text, kind: v.kind, why: v.why, status: p.status });
+      if (v.verdict !== 'change' || (only && !only.has(p.id))) continue;
+      chg.push({ kind: 'phrase', id: p.id, known: p.known_text, target: p.target_text, newKnown: v.newKnown, newTarget: v.newTarget, audio: audio(p), opener: v.kind, status: p.status });
+      if (v.newTarget) decomp.set(p.id, decompositionWithComma(p.decomposition, p.target_text, v.cyEnd));
+    }
+    const ids = new Set();
+    for (const c of chg) {
+      if (c.newKnown && c.audio.known) ids.add(c.audio.known);
+      if (c.newTarget) for (const s of ['target1', 'target2']) if (c.audio[s]) ids.add(c.audio[s]);
+    }
+    // Clip owner + label, probed by rolled-back audio.update dry runs, ≤100 a request (the door's cap).
+    const other = COURSES.filter((c) => c !== course);
+    const found = new Map(), unknown = [];
+    const idList = [...ids];
+    for (let i = 0; i < idList.length; i += 100) {
+      const r = await probeClips(idList.slice(i, i + 100), [course, ...other]);
+      for (const [k, v] of r.found) found.set(k, v);
+      unknown.push(...r.unknown);
+    }
+    const plan = buildOps(course, data, chg, found, clipRefs(COURSES.map((c) => datas[c])));
+    let decompUpdated = 0;
+    for (const op of plan.ops) if (op.op === 'phrase.update' && decomp.get(op.phrase_id)) {
+      op.set.decomposition = decomp.get(op.phrase_id);
+      op.expect.decomposition = phraseById.get(op.phrase_id).decomposition;
+      decompUpdated++;
+    }
+    const ops = groupByRow(plan.ops);
+    const held = new Set(plan.holds.map((h) => h.id));
+    const planned = chg.filter((c) => !held.has(c.id));
+    fs.writeFileSync(planFile, JSON.stringify({ chg: planned, holds: plan.holds, edges, unknownClips: unknown, relabel: plan.relabelCount, relink: plan.relinkCount }, null, 1));
+    const changeset = require('../../services/shared/changeset.cjs');
+    changeset.write(path.join(out, `${course}.changeset.jsonl`), { course, id: `${course}-opener-commas-838`, job: '#838·AN',
+      why: 'Aran 2026-12-02: comma after a standalone opener, Welsh and English; clips relabelled and kept (punctuation is no re-record)', source: 'live Popty read (GET /seeds) 2026-12-02' }, ops);
+    console.log(JSON.stringify({ course, rows: planned.length, welsh: planned.filter((c) => c.newTarget).length, english: planned.filter((c) => c.newKnown).length,
+      relabel: plan.relabelCount, relink: plan.relinkCount, holds: plan.holds.length, edges: edges.length, decompUpdated, unknownClips: unknown.length, ops: ops.length }));
+    if (unknown.length) { console.error('clips found in neither course', unknown.slice(0, 5)); process.exit(3); }
+  })().catch((e) => { console.error(e); process.exit(1); });
+}
