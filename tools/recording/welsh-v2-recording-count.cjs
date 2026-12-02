@@ -35,9 +35,11 @@
  *   - PRACTICE-PHRASE BATCHES are the booth's own cut (phrase-queue.cjs planCourse, BATCH_LINES 200, pass 1
  *     then pass 2), built with the booth's own holderOf/isMine/standInOf, so "North batch 3" here is the batch
  *     Catrin and Aran see. A phrase slot held by another voice's clip is not booth work and is counted apart.
- *   - PUBLISHABLE: pass-1 batch k is ready when, for BOTH Welsh voices, every phrase line of batches 1..k is
- *     HUMAN and every served seed and LEGO up to that batch's last running-order position has a HUMAN take by
- *     the cast voice; counted from batch 1 with no gaps. The English (known) side is reported, not gated:
+ *   - PUBLISHABLE (two readings): pass-1 batch k is READY when, on BOTH Welsh sides, no served seed, LEGO or pass-1
+ *     phrase slot up to batch k's last running-order position is silent or synthetic (a human take by another voice
+ *     passes: the booth never asks the cast voice to read over it). READY-CAST-ONLY is stricter: every booth line of
+ *     batches 1..k, and every seed and LEGO up to there, is the cast voice's own take. Counted from batch 1, no gaps.
+ *     The English (known) side is reported, not gated:
  *     Aran's clone stands in there by his own ruling (job #557).
  */
 'use strict'
@@ -241,8 +243,6 @@ async function main() {
       }
 
       // Played phrase slots the booth does not list (held by some other voice's clip), so nothing is hidden.
-      const playedIds = new Set()
-      for (const lines of Object.values(plan.linesByRole)) for (const l of lines) for (const cp of l.copies) playedIds.add(cp.phraseId)
       const ordered = phraseQueue.orderCoursePhrases({ positions, legos, phrases }).units
       c.phraseSlots = {}
       for (const role of ROLES) {
@@ -250,20 +250,52 @@ async function main() {
         c.phraseSlots[role] = { playedPhrases: ordered.length, ...tally(ordered.map((u) => stateOf(u.phrase, role))) }
       }
 
-      // PUBLISHABLE pass-1 batches: both Welsh voices, phrases fully human, seeds + LEGOs human up to the batch's end.
-      let ready = 0
+      // PUBLISHABLE pass-1 batches, two readings:
+      //   ready          — nothing a learner would hear in batches 1..k is SILENT or SYNTHETIC on either Welsh side: every
+      //                    served seed, LEGO and pass-1 phrase slot up to the batch's last position holds a HUMAN take
+      //                    (the cast voice's, or another human's — a slot held by another human is never booth work,
+      //                    fill-only, so the cast voice will never be asked to read it).
+      //   readyCastOnly  — stricter: every one of those lines is the CAST voice's own take.
+      const humanAny = (s) => s === 'human' || s === 'human_other_voice'
+      const gaps = []
+      for (const role of WELSH_ROLES) {
+        if (!cast[role]) continue
+        for (const s of served) { const st = stateOf(s, role); if (!humanAny(st)) gaps.push({ role, position: s.__position, kind: 'seed', seed: s.seed_number, state: st, text: s.target_text }) }
+        for (const l of servedLegos) { const st = stateOf(l, role); if (!humanAny(st)) gaps.push({ role, position: l.__position, kind: 'lego', seed: l.seed_number, lego: l.lego_index, state: st, text: l.target_text }) }
+        for (const u of ordered) { if (u.pass !== 1) continue; const st = stateOf(u.phrase, role); if (!humanAny(st)) gaps.push({ role, position: u.position, kind: 'phrase', seed: u.phrase.seed_number, state: st, text: u.phrase.target_text }) }
+      }
+      gaps.sort((a, b) => a.position - b.position)
       const nBatches = plan.batches[1] || 0
+      const batchEnd = (b) => Math.max(...WELSH_ROLES.filter((r) => cast[r]).map((r) => (((batchRows[r] || {})[1] || {})[b] || {}).lastPosition || 0))
+      let ready = 0
+      let readyCastOnly = 0
+      let castOnlyOpen = true
       for (let b = 1; b <= nBatches; b += 1) {
-        const ok = WELSH_ROLES.filter((r) => cast[r]).every((role) => {
+        const end = batchEnd(b)
+        if (castOnlyOpen && WELSH_ROLES.filter((r) => cast[r]).every((role) => {
           const row = ((batchRows[role] || {})[1] || {})[b]
-          if (!row) return true
-          return (row.human || 0) === row.lines && firstGapPosition[role] > row.lastPosition
-        })
-        if (!ok) break
+          return (!row || (row.human || 0) === row.lines) && firstGapPosition[role] > end
+        })) readyCastOnly = b; else castOnlyOpen = false
+        if (gaps.length && gaps[0].position <= end) break
         ready = b
       }
-      c.pass1BatchesReadyToPublish = { ready, of: nBatches }
-      c.pass1BatchRanges = Object.fromEntries(Object.entries((batchRows.target1 || {})[1] || {}).map(([b, r]) => [b, { fromPosition: r.firstPosition, toPosition: r.lastPosition }]))
+      c.pass1BatchesReadyToPublish = { ready, readyCastOnly, of: nBatches, firstBlockers: gaps.slice(0, 8),
+        silentOrSyntheticWelshSlots: tally(gaps.map((g) => `${g.role}:${g.kind}:${g.state}`)) }
+      c.pass1BatchRanges = Object.fromEntries(Array.from({ length: nBatches }, (_, i) => [i + 1, { toPosition: batchEnd(i + 1) }]))
+
+      // WHO holds the slots that are not the cast voice's take, so "another human" and "synthetic" can be checked by name.
+      c.otherHolders = {}
+      for (const role of ROLES) {
+        if (!cast[role]) continue
+        const t = {}
+        for (const r of [...served, ...servedLegos, ...ordered.map((u) => u.phrase)]) {
+          const st = stateOf(r, role)
+          if (st === 'human' || st === 'nothing') continue
+          const v = (clips.get(r[`${role}_audio_id`]) || {}).voice_id || '(unreadable)'
+          t[`${st} ${v}`] = (t[`${st} ${v}`] || 0) + 1
+        }
+        c.otherHolders[role] = Object.fromEntries(Object.entries(t).sort((a, b) => b[1] - a[1]).slice(0, 8))
+      }
     }
   } finally {
     await pg.end()
@@ -284,7 +316,9 @@ async function main() {
       if (v.phrases) console.log(`    phrases ${JSON.stringify(v.phrases)}  batches fully human: pass1 ${JSON.stringify(v.phraseBatchesFullyHuman[1])} pass2 ${JSON.stringify(v.phraseBatchesFullyHuman[2])}`)
     }
     if (c.phraseSlots) for (const [role, s] of Object.entries(c.phraseSlots)) console.log(`  phrase slots ${role}: ${JSON.stringify(s)}`)
-    if (c.pass1BatchesReadyToPublish) console.log(`  pass-1 batches ready to publish: ${c.pass1BatchesReadyToPublish.ready} of ${c.pass1BatchesReadyToPublish.of}  (phrase stats ${JSON.stringify(c.phraseStats)})`)
+    if (c.pass1BatchesReadyToPublish) console.log(`  pass-1 batches ready to publish: ${c.pass1BatchesReadyToPublish.ready} (cast voices only: ${c.pass1BatchesReadyToPublish.readyCastOnly}) of ${c.pass1BatchesReadyToPublish.of}  (phrase stats ${JSON.stringify(c.phraseStats)})`)
+    if (c.pass1BatchesReadyToPublish) console.log(`  silent/synthetic Welsh slots: ${JSON.stringify(c.pass1BatchesReadyToPublish.silentOrSyntheticWelshSlots)}\n  first blockers: ${JSON.stringify(c.pass1BatchesReadyToPublish.firstBlockers.slice(0, 4))}`)
+    if (c.otherHolders) for (const [role, h] of Object.entries(c.otherHolders)) console.log(`  not-the-cast-voice ${role}: ${JSON.stringify(h)}`)
   }
 }
 
