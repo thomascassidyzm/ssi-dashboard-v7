@@ -181,8 +181,8 @@ const MEASURE_VERSION = 3
 
 const SETUP_HINTS = Object.freeze({
   clipping: 'Your voice is clipping: speak a touch quieter or move back slightly.',
-  noise: 'A bit too much background noise: try a quieter room.',
-  far: 'Quite far from the mic: try a little closer.',
+  noise: 'Too much room noise: move to a quieter room, get closer to the mic, and set it to cardioid (the heart symbol), not omni.',
+  far: 'Quite far from the mic: get closer (about a hand\'s width) and set it to cardioid (the heart symbol), not omni.',
 })
 
 const FLOOR_WINDOW = 320 // 20 ms at 16 kHz

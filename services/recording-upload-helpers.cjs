@@ -424,8 +424,10 @@ function takeGateText(metadata = {}, podContext = null) {
 // refused-takes.js) reads that phrase as the grey "only background noise heard" note, which means
 // the mic heard no voice at all. This refusal is a voice in a bad room, and says so.
 const ROOM_MESSAGES = Object.freeze({
-  noise: "This take didn't save: the room is too noisy for the course. Try a quieter room, or get closer to the mic.",
-  far: "This take didn't save: your voice is too far from the mic. Move a little closer.",
+  // What to change, in the order it helps (Tom, 2 Dec, cs #916): the room, the distance, the mic's pattern.
+  // A Snowball-style mic on its omni setting hears the whole room; cardioid hears the voice in front of it.
+  noise: "This take didn't save: the room is too noisy for the course. Move to a quieter room, get closer to the mic (about a hand's width), and set the mic to its cardioid setting (the heart symbol), not omni.",
+  far: "This take didn't save: your voice is too far from the mic. Get closer (about a hand's width), speak into the front of the mic, and set it to its cardioid setting (the heart symbol), not omni.",
   clipping: "This take didn't save: your voice is clipping. Speak a touch quieter or move back slightly.",
 })
 
