@@ -1,0 +1,5574 @@
+{
+ "course": "ita_for_jpn",
+ "job": "#852",
+ "at": "2026-12-02T12:01:02.798Z",
+ "live": "/home/tomcassidy/.cs-scratch/cs-580d143b-db31-44a6-ac16-7376597d64fa/live.json",
+ "A": {
+  "ops": [
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0017L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 17,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "彼女は答えが何か知りたいです。",
+     "target_text": "Lei vuole scoprire qual è la risposta.",
+     "position": 13,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 38,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 17,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0017L01U06"
+     },
+     "known_audio_id": "4aeec354-1fa2-4bb7-aa30-abf12af4970a",
+     "target1_audio_id": "6e1df9d0-9441-4d65-9dea-59c84b6031d4",
+     "target2_audio_id": "ea637471-ae14-4a28-b036-3554d2cac55f",
+     "decomposition": [
+      {
+       "legoId": "S0017L01",
+       "target": "Lei",
+       "known": "彼女",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0016L02",
+       "target": " vuole",
+       "known": "彼がしたい",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0017L02",
+       "target": " scoprire",
+       "known": "知る",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0017L03",
+       "target": " qual è la risposta",
+       "known": "答えが何であるか",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0017L01U06",
+    "expect": {
+     "known_text": "彼女は答えが何か知りたいです。",
+     "target_text": "Lei vuole scoprire qual è la risposta.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0017L03U01",
+    "expect": {
+     "known_text": "彼女は答えが何であるか知りたい",
+     "target_text": "lei vuole scoprire qual è la risposta"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0019L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 19,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "でも話すのをやめたくありません。",
+     "target_text": "Ma non voglio smettere di parlare.",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 34,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 19,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0019L01U06"
+     },
+     "known_audio_id": "294dc522-b063-4818-ad26-514cf95ed902",
+     "target1_audio_id": "90029c08-0a11-4311-afe5-8d6a29436645",
+     "target2_audio_id": "5a5686d7-0e0a-4e17-9183-d049f1712028",
+     "decomposition": [
+      {
+       "legoId": "S0019L01",
+       "target": "Ma",
+       "known": "でも",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0007L01",
+       "target": " voglio",
+       "known": "したい",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0019L02",
+       "target": " smettere di",
+       "known": "やめる",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " parlare.",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0019L01U06",
+    "expect": {
+     "known_text": "でも話すのをやめたくありません。",
+     "target_text": "Ma non voglio smettere di parlare.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0021L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 21,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "なぜ彼女の名前を覚えていますか？",
+     "target_text": "Perché stai imparando il suo nome?",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 34,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 21,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0021L01U06"
+     },
+     "known_audio_id": "dbb5ba8c-e1e1-4922-b0e4-369a83bc0fa5",
+     "target1_audio_id": "1a0960ea-5790-451c-bad7-8a0acfa61237",
+     "target2_audio_id": "90625db0-b288-4a91-83e1-2d881120a5f7",
+     "decomposition": [
+      {
+       "legoId": "S0021L01",
+       "target": "Perché",
+       "known": "なぜ",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0021L02",
+       "target": " stai imparando",
+       "known": "あなたが学んでいる",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0020L02",
+       "target": " il suo nome",
+       "known": "彼の名前",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0021L01U06",
+    "expect": {
+     "known_text": "なぜ彼女の名前を覚えていますか？",
+     "target_text": "Perché stai imparando il suo nome?",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0021L02U01",
+    "expect": {
+     "known_text": "なぜ彼の名前を学んでいる？",
+     "target_text": "perché stai imparando il suo nome?"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0030L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 30,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "昨日あなたに何か聞きたかったです。",
+     "target_text": "Ieri volevo chiederti qualcosa.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 31,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 30,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0030L02U06"
+     },
+     "known_audio_id": "2d05fe30-2db1-41ea-90d3-cce42ddb1164",
+     "target1_audio_id": "efe440a0-7250-458c-ae5e-b63bc9810698",
+     "target2_audio_id": "b6d0ce7b-6a6f-474d-87b6-e932beeae7a3",
+     "decomposition": [
+      {
+       "legoId": "S0030L02",
+       "target": "Ieri",
+       "known": "昨日",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0030L01",
+       "target": " volevo",
+       "known": "〜したかった",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0030L03",
+       "target": " chiederti",
+       "known": "聞く",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0004L02",
+       "target": " qualcosa",
+       "known": "何か",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0030L02U06",
+    "expect": {
+     "known_text": "昨日あなたに何か聞きたかったです。",
+     "target_text": "Ieri volevo chiederti qualcosa.",
+     "lego_index": 2
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0030L03B02",
+    "expect": {
+     "known_text": "昨日何か聞きたかったです",
+     "target_text": "ieri volevo chiederti qualcosa"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0039L04U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 39,
+     "lego_index": 4,
+     "phrase_role": "use",
+     "known_text": "でも今朝は少し疲れています。",
+     "target_text": "Ma stamattina sono un po' stanco.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 33,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 39,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0039L01U06"
+     },
+     "known_audio_id": "b136b3fc-0197-4c8c-b141-16da51f32bb6",
+     "target1_audio_id": "94be214e-63dd-4e08-8820-330776688697",
+     "target2_audio_id": "9d25a311-6c02-456c-a159-676e6e18b933",
+     "decomposition": [
+      {
+       "legoId": "S0019L01",
+       "target": "Ma",
+       "known": "でも",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0039L01",
+       "target": " stamattina",
+       "known": "今朝",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0039L02",
+       "target": " sono",
+       "known": "私は〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0039L03",
+       "target": " un po'",
+       "known": "ちょっと",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0039L04",
+       "target": " stanco",
+       "known": "疲れている",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0039L01U06",
+    "expect": {
+     "known_text": "でも今朝は少し疲れています。",
+     "target_text": "Ma stamattina sono un po' stanco.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0039L04U01",
+    "expect": {
+     "known_text": "でも今朝はちょっと疲れています。",
+     "target_text": "ma stamattina sono un po' stanco"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0041L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 41,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "大丈夫ですが、疲れ始めています。",
+     "target_text": "Mi sento bene, ma sto iniziando a sentirmi stanco.",
+     "position": 13,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 50,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 41,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0041L02U06"
+     },
+     "known_audio_id": "479cb845-951b-4c5a-9576-322668e070ac",
+     "target1_audio_id": "773e77be-5ee9-4acc-bcc9-97f249972bc6",
+     "target2_audio_id": "1b624150-bb5b-40da-b34c-98b0d429e56b",
+     "decomposition": [
+      {
+       "legoId": "S0041L01",
+       "target": "Mi sento",
+       "known": "私が感じる・気分がする",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0041L02",
+       "target": " bene",
+       "known": "大丈夫",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0019L01",
+       "target": " ma",
+       "known": "でも",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0041L03",
+       "target": " sto iniziando a",
+       "known": "〜し始めている",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0026L02",
+       "target": " sentirmi",
+       "known": "感じる",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0039L04",
+       "target": " stanco",
+       "known": "疲れている",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0041L02U06",
+    "expect": {
+     "known_text": "大丈夫ですが、疲れ始めています。",
+     "target_text": "Mi sento bene, ma sto iniziando a sentirmi stanco.",
+     "lego_index": 2
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0044L03U05",
+     "course_code": "ita_for_jpn",
+     "seed_number": 44,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "または改善する必要があるかどうか。",
+     "target_text": "O se ho bisogno di migliorare.",
+     "position": 8,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 30,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 44,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0044L01U06"
+     },
+     "known_audio_id": "d310ec07-359e-45f3-802f-b9b259e3f5dc",
+     "target1_audio_id": "427417e5-7f36-4be7-96d7-ae27ab572699",
+     "target2_audio_id": "fc987ca4-efd6-4c8d-8b21-5116c7fc337e",
+     "decomposition": [
+      {
+       "legoId": "S0044L01",
+       "target": "O",
+       "known": "または",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0010L02",
+       "target": " se",
+       "known": "かどうか",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0044L02",
+       "target": " ho bisogno di",
+       "known": "〜する必要がある",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0044L03",
+       "target": " migliorare",
+       "known": "上達する",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0044L01U06",
+    "expect": {
+     "known_text": "または改善する必要があるかどうか。",
+     "target_text": "O se ho bisogno di migliorare.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0049L05U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 49,
+     "lego_index": 5,
+     "phrase_role": "use",
+     "known_text": "こんな感じです、私が言いたいことがわかれば。",
+     "target_text": "È così, se capisci cosa intendo.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 32,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 49,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0049L02U06"
+     },
+     "known_audio_id": "e16af5ec-45a2-4519-8330-810bb5197e46",
+     "target1_audio_id": "3f1c88f5-bcbd-48a2-80ed-d57fa24a8182",
+     "target2_audio_id": "ad7752c9-5855-4e53-8228-3a75724c090e",
+     "decomposition": [
+      {
+       "legoId": "S0049L01",
+       "target": "È",
+       "known": "それは〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0049L02",
+       "target": " così",
+       "known": "こんな感じ",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0010L02",
+       "target": " se",
+       "known": "かどうか",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0049L03",
+       "target": " capisci",
+       "known": "君がわかる",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0049L04",
+       "target": " cosa",
+       "known": "何を",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0049L05",
+       "target": " intendo",
+       "known": "〜と言いたい",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0049L02U06",
+    "expect": {
+     "known_text": "こんな感じです、私が言いたいことがわかれば。",
+     "target_text": "È così, se capisci cosa intendo.",
+     "lego_index": 2
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0049L05U01",
+    "expect": {
+     "known_text": "こんな感じです、言いたいことがわかれば。",
+     "target_text": "È così, se capisci cosa intendo"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0051L02U07",
+     "course_code": "ita_for_jpn",
+     "seed_number": 51,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "友達と面白いことをするのを楽しんでいます。",
+     "target_text": "Mi piace fare cose interessanti con i miei amici.",
+     "position": 13,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 49,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 51,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0051L01U06"
+     },
+     "known_audio_id": "6e1e4f1f-5a74-48c0-a81d-5c02b7dd0200",
+     "target1_audio_id": "eaf6e87f-2b6c-4856-a314-f85c591253f5",
+     "target2_audio_id": "468b461e-a211-4e0f-8baa-ba42f8d00f5e",
+     "decomposition": [
+      {
+       "legoId": "S0026L01",
+       "target": "Mi piace",
+       "known": "好きです",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0046L02",
+       "target": " fare",
+       "known": "する",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0051L01",
+       "target": " cose interessanti",
+       "known": "面白いこと",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " con",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0051L02",
+       "target": " i miei amici",
+       "known": "私の友達",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0051L01U06",
+    "expect": {
+     "known_text": "友達と面白いことをするのを楽しんでいます。",
+     "target_text": "Mi piace fare cose interessanti con i miei amici.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0051L02U01",
+    "expect": {
+     "known_text": "友達と面白いことをするのが好きです。",
+     "target_text": "mi piace fare cose interessanti con i miei amici"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0053L04U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 53,
+     "lego_index": 4,
+     "phrase_role": "use",
+     "known_text": "彼女は彼の手紙を自分のかばんに入れたかったです。",
+     "target_text": "Lei voleva mettere la sua lettera nella sua borsa.",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 50,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 53,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0053L03U06"
+     },
+     "known_audio_id": "8cf64bd5-df8d-474a-9d5c-3001302f2de5",
+     "target1_audio_id": "2184e636-de37-45f9-ab74-97178e0367c5",
+     "target2_audio_id": "51c8994b-709d-4892-92b8-eb0d95bc1127",
+     "decomposition": [
+      {
+       "legoId": "S0017L01",
+       "target": "Lei",
+       "known": "彼女",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0052L01",
+       "target": " voleva",
+       "known": "彼が〜したかった",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0053L02",
+       "target": " mettere",
+       "known": "入れる",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0053L03",
+       "target": " la sua lettera",
+       "known": "彼の",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0053L04",
+       "target": " nella sua borsa",
+       "known": "彼女のかばんの中に",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0053L03U06",
+    "expect": {
+     "known_text": "彼女は彼の手紙を自分のかばんに入れたかったです。",
+     "target_text": "Lei voleva mettere la sua lettera nella sua borsa.",
+     "lego_index": 3
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0055L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 55,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "よく眠れなかった時に起きるのは楽しくありません。",
+     "target_text": "Non mi piace svegliarmi quando non ho dormito molto bene.",
+     "position": 11,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 57,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 55,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0055L01U06"
+     },
+     "known_audio_id": "b32bfb34-821a-4d60-921a-157435dec57e",
+     "target1_audio_id": "1c221b5d-f3d7-45f3-a187-40e75e3920ed",
+     "target2_audio_id": "3476db1a-e42f-476e-b330-a5c7eb7f2c57",
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0026L01",
+       "target": " mi piace",
+       "known": "好きです",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0055L01",
+       "target": " svegliarmi",
+       "known": "起きる",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0034L01",
+       "target": " quando",
+       "known": "〜の時に",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0055L02",
+       "target": " ho dormito",
+       "known": "眠った",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0013L03",
+       "target": " molto bene",
+       "known": "とても上手",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0055L01U06",
+    "expect": {
+     "known_text": "よく眠れなかった時に起きるのは楽しくありません。",
+     "target_text": "Non mi piace svegliarmi quando non ho dormito molto bene.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0065L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 65,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "自分をテストする時間を取ることは大切です。",
+     "target_text": "È importante prendersi il tempo di mettersi alla prova.",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 55,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 65,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0065L02U06"
+     },
+     "known_audio_id": "cef7c236-613a-4d41-82ca-2fc052164569",
+     "target1_audio_id": "475260da-9b5f-4fa2-8f86-9cb696fc97d4",
+     "target2_audio_id": "fa1c3800-1d4a-424e-bdf3-0cdf72efb89e",
+     "decomposition": [
+      {
+       "legoId": "S0049L01",
+       "target": "È",
+       "known": "それは〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0065L01",
+       "target": " importante",
+       "known": "大切な",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0065L02",
+       "target": " prendersi",
+       "known": "取る",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " il",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0054L03",
+       "target": " tempo",
+       "known": "時間",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0042L02",
+       "target": " di",
+       "known": "〜より",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0065L03",
+       "target": " mettersi alla prova",
+       "known": "試す",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0065L02U06",
+    "expect": {
+     "known_text": "自分をテストする時間を取ることは大切です。",
+     "target_text": "È importante prendersi il tempo di mettersi alla prova.",
+     "lego_index": 2
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0065L03U04",
+    "expect": {
+     "known_text": "自分を試す時間を取ることが大切です。",
+     "target_text": "È importante prendersi il tempo di mettersi alla prova"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0097L02U05",
+     "course_code": "ita_for_jpn",
+     "seed_number": 97,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "はい、あなたが望む時にすぐ行く準備ができています。",
+     "target_text": "Sì, sono pronto ad andare appena vuoi.",
+     "position": 8,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 38,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 97,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0097L01U06"
+     },
+     "known_audio_id": "e3dd244e-04e1-4d5b-b925-5f9925b8975b",
+     "target1_audio_id": "305caa83-2541-4bf9-adcd-9c09695f05f2",
+     "target2_audio_id": "42d27558-8d93-4522-a22b-c13d058cd733",
+     "decomposition": [
+      {
+       "legoId": "S0097L01",
+       "target": "Sì",
+       "known": "はい",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0039L02",
+       "target": " sono",
+       "known": "私は〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0080L03",
+       "target": " pronto",
+       "known": "準備ができている",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " ad",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " andare",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0097L02",
+       "target": " appena",
+       "known": "すぐに",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0020L01",
+       "target": " vuoi",
+       "known": "あなたが〜したい",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0097L01U06",
+    "expect": {
+     "known_text": "はい、あなたが望む時にすぐ行く準備ができています。",
+     "target_text": "Sì, sono pronto ad andare appena vuoi.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0105L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 105,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "だから彼は答えを知りませんでした。",
+     "target_text": "Ecco perché lui non conosceva la risposta.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 42,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 105,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0105L01U06"
+     },
+     "known_audio_id": "730d0a12-a46c-45df-b730-89943451f7d3",
+     "target1_audio_id": "71f1ef7b-dfd7-476b-9121-51fab7b486ca",
+     "target2_audio_id": "f47101ef-b76d-4436-b91c-0760408db2d9",
+     "decomposition": [
+      {
+       "legoId": "S0105L01",
+       "target": "Ecco perché",
+       "known": "だから",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " lui",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0105L02",
+       "target": " conosceva",
+       "known": "その人は知っていた",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0066L03",
+       "target": " la risposta",
+       "known": "答え",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0105L01U06",
+    "expect": {
+     "known_text": "だから彼は答えを知りませんでした。",
+     "target_text": "Ecco perché lui non conosceva la risposta.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0105L02U01",
+    "expect": {
+     "known_text": "だから彼は答えを知らなかった",
+     "target_text": "ecco perché lui non conosceva la risposta"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0121L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 121,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "車を使うのが好きじゃないのは珍しいですね。",
+     "target_text": "È insolito che non ti piaccia usare la tua macchina.",
+     "position": 11,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 52,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 121,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0121L02U06"
+     },
+     "known_audio_id": "f9b0f293-bcf9-45b4-89cd-8938b0961427",
+     "target1_audio_id": "d8538001-ed8a-4553-8250-c31ce1e27025",
+     "target2_audio_id": "1d39d652-deeb-443f-ae93-ec631483787e",
+     "decomposition": [
+      {
+       "legoId": "S0049L01",
+       "target": "È",
+       "known": "それは〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0121L01",
+       "target": " insolito",
+       "known": "珍しい",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0120L01",
+       "target": " ti piaccia",
+       "known": "あなたが〜が好きです",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0121L02",
+       "target": " usare",
+       "known": "使う",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0121L03",
+       "target": " la tua macchina",
+       "known": "あなたの車",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0121L02U06",
+    "expect": {
+     "known_text": "車を使うのが好きじゃないのは珍しいですね。",
+     "target_text": "È insolito che non ti piaccia usare la tua macchina.",
+     "lego_index": 2
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0121L03U01",
+    "expect": {
+     "known_text": "車を使うのが好きじゃないのは珍しい",
+     "target_text": "è insolito che non ti piaccia usare la tua macchina"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0126L04U03",
+     "course_code": "ita_for_jpn",
+     "seed_number": 126,
+     "lego_index": 4,
+     "phrase_role": "use",
+     "known_text": "この仕事が脳の形を変えています。",
+     "target_text": "Questo lavoro sta cambiando la forma del mio cervello.",
+     "position": 8,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 54,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 126,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0126L01U05"
+     },
+     "known_audio_id": "c9c2e759-564d-4f78-92c4-b8563b8dde16",
+     "target1_audio_id": "440209fc-127a-4037-964a-d6ab8edec7b8",
+     "target2_audio_id": "c91e9fe9-22e2-4488-8c15-53a14c7e89e3",
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Questo",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0126L01",
+       "target": " lavoro",
+       "known": "仕事",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " sta",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0126L02",
+       "target": " cambiando",
+       "known": "変えている",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " la",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0126L03",
+       "target": " forma",
+       "known": "形・形式",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0126L04",
+       "target": " del mio cervello",
+       "known": "私の脳",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0126L01U05",
+    "expect": {
+     "known_text": "この仕事が脳の形を変えています。",
+     "target_text": "Questo lavoro sta cambiando la forma del mio cervello.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0126L04U01",
+    "expect": {
+     "known_text": "この仕事が私の脳の形を変えている",
+     "target_text": "questo lavoro sta cambiando la forma del mio cervello"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0131L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 131,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "頭の中にたくさんの考えがぐるぐる回っています。",
+     "target_text": "Ci sono troppe idee che girano nella mia testa.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 47,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 131,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0131L02U06"
+     },
+     "known_audio_id": "d0a35943-56de-4bad-81f5-1cbe7ecde73d",
+     "target1_audio_id": "f7101aa8-7d4d-4704-aa0c-c4860bf23e0d",
+     "target2_audio_id": "21c25a77-eadc-4d78-84d2-719848dcf033",
+     "decomposition": [
+      {
+       "legoId": "S0034L03",
+       "target": "Ci sono",
+       "known": "〜がいる",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0131L02",
+       "target": " troppe idee",
+       "known": "たくさんの考え",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0131L03",
+       "target": " girano",
+       "known": "回っている",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0131L01",
+       "target": " nella mia testa",
+       "known": "頭の中に",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0131L02U06",
+    "expect": {
+     "known_text": "頭の中にたくさんの考えがぐるぐる回っています。",
+     "target_text": "Ci sono troppe idee che girano nella mia testa.",
+     "lego_index": 2
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0131L03U01",
+    "expect": {
+     "known_text": "頭の中でたくさんの考えが回っている",
+     "target_text": "ci sono troppe idee che girano nella mia testa"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0134L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 134,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "彼らと難しいことに取り組んでも問題ありません。",
+     "target_text": "Non è un problema quando lavori con loro su qualcosa di difficile.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 66,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 134,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0134L01U06"
+     },
+     "known_audio_id": "1e12d789-b195-47c6-af3a-45d782d56ba4",
+     "target1_audio_id": "ca967804-fccc-43bf-80c4-bd2c3e940358",
+     "target2_audio_id": "1a021162-b277-4f7b-ac3e-0c35b0389288",
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0049L01",
+       "target": " è",
+       "known": "それは〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0134L02",
+       "target": " un problema",
+       "known": "一つの問題",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0034L01",
+       "target": " quando",
+       "known": "〜の時に",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0134L03",
+       "target": " lavori",
+       "known": "取り組む",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " con",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0134L01",
+       "target": " loro",
+       "known": "彼ら",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " su",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0004L02",
+       "target": " qualcosa",
+       "known": "何か",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0042L02",
+       "target": " di",
+       "known": "〜より",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0066L01",
+       "target": " difficile",
+       "known": "難しい",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0134L01U06",
+    "expect": {
+     "known_text": "彼らと難しいことに取り組んでも問題ありません。",
+     "target_text": "Non è un problema quando lavori con loro su qualcosa di difficile.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0136L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 136,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "もちろん彼女に聞いてもいいです、彼女は私の友達だからです。",
+     "target_text": "Certo che puoi chiederle perché è la mia amica.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 47,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 136,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0136L01U06"
+     },
+     "known_audio_id": "9280cefd-c347-4c36-a886-3afcd9923b54",
+     "target1_audio_id": "72a1a3a5-597d-45c8-b66c-33e038b450c1",
+     "target2_audio_id": "1ac490d9-7c1f-4082-9fa0-433369bc1e49",
+     "decomposition": [
+      {
+       "legoId": "S0136L01",
+       "target": "Certo",
+       "known": "もちろん",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0136L02",
+       "target": " puoi chiederle",
+       "known": "彼女に聞ける",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0021L01",
+       "target": " perché",
+       "known": "なぜ",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0049L01",
+       "target": " è",
+       "known": "それは〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " la",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " mia",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0136L03",
+       "target": " amica",
+       "known": "女友達",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0136L01U06",
+    "expect": {
+     "known_text": "もちろん彼女に聞いてもいいです、彼女は私の友達だからです。",
+     "target_text": "Certo che puoi chiederle perché è la mia amica.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0136L03U01",
+    "expect": {
+     "known_text": "もちろん聞ける、彼女は私の友達だから",
+     "target_text": "certo che puoi chiederle perché è la mia amica"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0142L04U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 142,
+     "lego_index": 4,
+     "phrase_role": "use",
+     "known_text": "とても親切ですね、手伝ってくれて感謝しています。",
+     "target_text": "È molto gentile da parte tua e ti sono grato per l'aiuto.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 57,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 142,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0142L03U06"
+     },
+     "known_audio_id": "7ab8c603-bc49-4976-9d9e-3b5a967d7fde",
+     "target1_audio_id": "4f0a3b4d-ddb3-496d-98f2-fb6a91a6db22",
+     "target2_audio_id": "0be536e0-ba94-4d5c-a4f5-8220e2806283",
+     "decomposition": [
+      {
+       "legoId": "S0049L01",
+       "target": "È",
+       "known": "それは〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0013L02",
+       "target": " molto",
+       "known": "たくさん",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0142L01",
+       "target": " gentile",
+       "known": "親切",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0142L02",
+       "target": " da parte tua",
+       "known": "あなたの方から",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0015L01",
+       "target": " e",
+       "known": "そして",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " ti",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0142L03",
+       "target": " sono grato",
+       "known": "感謝しています",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " per",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0142L04",
+       "target": " l'aiuto",
+       "known": "手伝い",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0142L03U06",
+    "expect": {
+     "known_text": "とても親切ですね、手伝ってくれて感謝しています。",
+     "target_text": "È molto gentile da parte tua e ti sono grato per l'aiuto.",
+     "lego_index": 3
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0142L04U01",
+    "expect": {
+     "known_text": "とても親切ですね、手伝いに感謝しています",
+     "target_text": "è molto gentile da parte tua e ti sono grato per l'aiuto"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0144L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 144,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "今朝起きたかった時間より早く起きました。",
+     "target_text": "Stamattina mi sono svegliato prima di quanto volessi.",
+     "position": 13,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 53,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 144,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0144L01U06"
+     },
+     "known_audio_id": "a99caa82-0d67-41cc-8bdd-95fe48353f0a",
+     "target1_audio_id": "4d735a1a-9fa5-45cc-bd01-ad2a9068a7d3",
+     "target2_audio_id": "d0bcf369-605b-438b-8c9a-2b0cf629c7fd",
+     "decomposition": [
+      {
+       "legoId": "S0039L01",
+       "target": "Stamattina",
+       "known": "今朝",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0144L01",
+       "target": " mi sono svegliato",
+       "known": "起きた",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0144L02",
+       "target": " prima di quanto volessi",
+       "known": "思ったより早く",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0144L01U06",
+    "expect": {
+     "known_text": "今朝起きたかった時間より早く起きました。",
+     "target_text": "Stamattina mi sono svegliato prima di quanto volessi.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0144L02U01",
+    "expect": {
+     "known_text": "今朝思ったより早く起きた",
+     "target_text": "stamattina mi sono svegliato prima di quanto volessi"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0147L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 147,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "私が緊張しているのを見た時、彼女はとても親切でした。",
+     "target_text": "Lei era molto gentile quando mi ha visto nervoso.",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 49,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 147,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0147L01U06"
+     },
+     "known_audio_id": "147b0929-1821-454b-a0e4-f70fd5bd5b4a",
+     "target1_audio_id": "91a806a8-6686-4b6a-acdc-2bd6c294da5c",
+     "target2_audio_id": "095c30af-5ad9-466f-b359-c1b09a96d812",
+     "decomposition": [
+      {
+       "legoId": "S0017L01",
+       "target": "Lei",
+       "known": "彼女",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0112L01",
+       "target": " era",
+       "known": "〜だった",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0013L02",
+       "target": " molto",
+       "known": "たくさん",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0142L01",
+       "target": " gentile",
+       "known": "親切",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0034L01",
+       "target": " quando",
+       "known": "〜の時に",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0147L02",
+       "target": " mi ha visto",
+       "known": "私を見た",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0147L01",
+       "target": " nervoso",
+       "known": "緊張している",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0147L01U06",
+    "expect": {
+     "known_text": "私が緊張しているのを見た時、彼女はとても親切でした。",
+     "target_text": "Lei era molto gentile quando mi ha visto nervoso.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0147L02U01",
+    "expect": {
+     "known_text": "緊張している私を見たとき彼女はとても親切だった",
+     "target_text": "lei era molto gentile quando mi ha visto nervoso"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0150L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 150,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "お名前を教えていただけますか？",
+     "target_text": "Puoi dirmi come ti chiami?",
+     "position": 11,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 26,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 150,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0150L01U06"
+     },
+     "known_audio_id": "02028599-cfe7-4341-bfa8-5ba7a61bfe4a",
+     "target1_audio_id": "cb8552e6-a2a0-4b89-9a64-c9028be752f2",
+     "target2_audio_id": "4f2e7be5-9ff3-4db6-9d37-cf49791bee5d",
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Puoi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0070L01",
+       "target": " dirmi",
+       "known": "私に教える",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0150L02",
+       "target": " come ti chiami",
+       "known": "名前は何と言いますか",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0150L01U06",
+    "expect": {
+     "known_text": "お名前を教えていただけますか？",
+     "target_text": "Puoi dirmi come ti chiami?",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0150L02B02",
+    "expect": {
+     "known_text": "名前は何と言うか教えてくれますか？",
+     "target_text": "puoi dirmi come ti chiami?"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0171L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 171,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "探すのを手伝ってほしいですか？",
+     "target_text": "Vuoi che ti aiuti a cercarlo?",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 29,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 171,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0171L01U06"
+     },
+     "known_audio_id": "678de43e-69b5-4204-ba32-23ce45202251",
+     "target1_audio_id": "c3fd9f7a-a102-4dd2-9b30-092077022835",
+     "target2_audio_id": "094dee65-ec97-4de4-b71c-6041e5651f41",
+     "decomposition": [
+      {
+       "legoId": "S0020L01",
+       "target": "Vuoi",
+       "known": "あなたが〜したい",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0171L01",
+       "target": " che ti aiuti",
+       "known": "手伝ってほしい",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " a",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0171L02",
+       "target": " cercarlo",
+       "known": "それを探す",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0171L01U06",
+    "expect": {
+     "known_text": "探すのを手伝ってほしいですか？",
+     "target_text": "Vuoi che ti aiuti a cercarlo?",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0171L02U02",
+    "expect": {
+     "known_text": "それを探すのを手伝ってほしいですか",
+     "target_text": "vuoi che ti aiuti a cercarlo?"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0211L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 211,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "彼らは説明したくないと言いました。",
+     "target_text": "Ci hanno detto che non volevano spiegare.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 41,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 211,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0211L01U06"
+     },
+     "known_audio_id": "fec35487-1264-4d9b-8f82-4677ac1aff7e",
+     "target1_audio_id": "4ad6a626-9d25-43dc-bf63-72622bc67605",
+     "target2_audio_id": "b8c38257-9849-460c-95df-234306f9d759",
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Ci",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0211L01",
+       "target": " hanno detto",
+       "known": "言いました",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0211L02",
+       "target": " volevano",
+       "known": "彼らが〜したかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0008L01",
+       "target": " spiegare",
+       "known": "説明する",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0211L01U06",
+    "expect": {
+     "known_text": "彼らは説明したくないと言いました。",
+     "target_text": "Ci hanno detto che non volevano spiegare.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0211L02U02",
+    "expect": {
+     "known_text": "説明したくないと言いました。",
+     "target_text": "ci hanno detto che non volevano spiegare"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0212L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 212,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "彼らは助けを求めたかったです。",
+     "target_text": "Volevano chiedere aiuto.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 24,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 212,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0212L01U06"
+     },
+     "known_audio_id": "b587989e-ffbb-4474-a18c-314a5883ccdc",
+     "target1_audio_id": "8d2bd1fb-4d7d-4df6-a6fb-4d1f8204e545",
+     "target2_audio_id": "0c88a5d9-c561-4146-86b0-9a65603dc383",
+     "decomposition": [
+      {
+       "legoId": "S0211L02",
+       "target": "Volevano",
+       "known": "彼らが〜したかった",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0212L02",
+       "target": " chiedere",
+       "known": "聞く・頼む・求める",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0212L01",
+       "target": " aiuto",
+       "known": "助け",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0212L01U06",
+    "expect": {
+     "known_text": "彼らは助けを求めたかったです。",
+     "target_text": "Volevano chiedere aiuto.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0212L02B01",
+    "expect": {
+     "known_text": "助けを求めたかったのです。",
+     "target_text": "volevano chiedere aiuto"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0276L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 276,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "いいえ、ここにもう少し長くいられます。",
+     "target_text": "No, posso restare qui ancora un po'.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 36,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 276,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0276L01U06"
+     },
+     "known_audio_id": "b7bafc83-92c7-4a43-9332-60acd1100b3d",
+     "target1_audio_id": "2525cd8c-8524-454d-bf36-8781254c7e5d",
+     "target2_audio_id": "18a2f793-43cc-4db6-b35f-ecd3d6142b54",
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "No,",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0119L01",
+       "target": " posso",
+       "known": "〜してもいいですか",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0276L02",
+       "target": " restare",
+       "known": "留まる",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0276L01",
+       "target": " qui",
+       "known": "ここに",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0060L01",
+       "target": " ancora",
+       "known": "まだ",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0039L03",
+       "target": " un po'",
+       "known": "ちょっと",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0276L01U06",
+    "expect": {
+     "known_text": "いいえ、ここにもう少し長くいられます。",
+     "target_text": "No, posso restare qui ancora un po'.",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0281L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 281,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "コーヒー飲み終わるまで待っていい？",
+     "target_text": "Ti dispiace se finisco il mio caffè prima che tu inizi?",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 55,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 281,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0281L01U06"
+     },
+     "known_audio_id": "ef935b5b-c99d-4e78-b9c2-1583b2aaab15",
+     "target1_audio_id": "a6d306c0-87a2-4897-a65c-be47c64a0e98",
+     "target2_audio_id": "34af915b-029d-4859-8916-8f428132986c",
+     "decomposition": [
+      {
+       "legoId": "S0190L01",
+       "target": "Ti dispiace se",
+       "known": "〜しても構いませんか",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0281L02",
+       "target": " finisco",
+       "known": "終わらせる",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " il",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " mio",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0281L01",
+       "target": " caffè",
+       "known": "コーヒー",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0072L01",
+       "target": " tu",
+       "known": "君は",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0281L03",
+       "target": " inizi",
+       "known": "君が始める",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0281L01U06",
+    "expect": {
+     "known_text": "コーヒー飲み終わるまで待っていい？",
+     "target_text": "Ti dispiace se finisco il mio caffè prima che tu inizi?",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0281L03U04",
+    "expect": {
+     "known_text": "コーヒーを飲み終わるまで待っていいですか？",
+     "target_text": "ti dispiace se finisco il mio caffè prima che tu inizi?"
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0287L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 287,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "テレビ見るのが好きな人、何人知ってる？",
+     "target_text": "Quante persone conosci che amano guardare la televisione?",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 57,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 287,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0287L01U04"
+     },
+     "known_audio_id": "0a6228e7-746a-4b68-a9bf-7dde54b969ae",
+     "target1_audio_id": "45c31c4d-7d56-462a-9e46-cbb9bec09c8b",
+     "target2_audio_id": "330c0986-a246-47e4-8778-c10b9a08d9e3",
+     "decomposition": [
+      {
+       "legoId": "S0287L01",
+       "target": "Quante",
+       "known": "何人",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " persone",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0284L01",
+       "target": " conosci",
+       "known": "君が知っている",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0286L01",
+       "target": " amano",
+       "known": "人々が愛している",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0287L02",
+       "target": " guardare",
+       "known": "テレビを観る",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " la",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0220L02",
+       "target": " televisione",
+       "known": "テレビ",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0287L01U04",
+    "expect": {
+     "known_text": "テレビ見るのが好きな人、何人知ってる？",
+     "target_text": "Quante persone conosci che amano guardare la televisione?",
+     "lego_index": 1
+    }
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0289L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 289,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "今日の午後、来るか気になる。",
+     "target_text": "Mi chiedo se lei sarà lì questo pomeriggio.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "word_count": 43,
+     "lego_count": 1,
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs717-item12-seed-sentence",
+      "seed_sentence_of": 289,
+      "moved_by": "cs852-family-A",
+      "moved_from": "S0289L01U06"
+     },
+     "known_audio_id": "ea2d6c88-9793-4d38-aed9-0fb24bc015bc",
+     "target1_audio_id": "f1fbe60a-8063-4122-a1b6-2eebbbb4751a",
+     "target2_audio_id": "6abbb0ff-34df-46ce-85bf-81bc9d9b92f1",
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Mi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0289L01",
+       "target": " chiedo",
+       "known": "気になる",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0010L02",
+       "target": " se",
+       "known": "かどうか",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0017L01",
+       "target": " lei",
+       "known": "彼女",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0289L02",
+       "target": " sarà",
+       "known": "〜だろう",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0157L01",
+       "target": " lì",
+       "known": "そこに",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0035L03",
+       "target": " questo pomeriggio",
+       "known": "今日の午後",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_jpn:S0289L01U06",
+    "expect": {
+     "known_text": "今日の午後、来るか気になる。",
+     "target_text": "Mi chiedo se lei sarà lì questo pomeriggio.",
+     "lego_index": 1
+    }
+   }
+  ],
+  "notes": [
+   {
+    "id": "S0017L01U06",
+    "action": "moved",
+    "newId": "S0017L03U06",
+    "to": "S0017L03",
+    "known": "彼女は答えが何か知りたいです。",
+    "target": "Lei vuole scoprire qual è la risposta.",
+    "clips": {
+     "known": "4aeec354-1fa2-4bb7-aa30-abf12af4970a",
+     "target1": "6e1df9d0-9441-4d65-9dea-59c84b6031d4",
+     "target2": "ea637471-ae14-4a28-b036-3554d2cac55f"
+    },
+    "retired": {
+     "id": "S0017L03U01",
+     "role": "use",
+     "known": "彼女は答えが何であるか知りたい",
+     "target": "lei vuole scoprire qual è la risposta"
+    }
+   },
+   {
+    "id": "S0019L01U06",
+    "action": "moved",
+    "newId": "S0019L02U06",
+    "to": "S0019L02",
+    "known": "でも話すのをやめたくありません。",
+    "target": "Ma non voglio smettere di parlare.",
+    "clips": {
+     "known": "294dc522-b063-4818-ad26-514cf95ed902",
+     "target1": "90029c08-0a11-4311-afe5-8d6a29436645",
+     "target2": "5a5686d7-0e0a-4e17-9183-d049f1712028"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0021L01U06",
+    "action": "moved",
+    "newId": "S0021L02U06",
+    "to": "S0021L02",
+    "known": "なぜ彼女の名前を覚えていますか？",
+    "target": "Perché stai imparando il suo nome?",
+    "clips": {
+     "known": "dbb5ba8c-e1e1-4922-b0e4-369a83bc0fa5",
+     "target1": "1a0960ea-5790-451c-bad7-8a0acfa61237",
+     "target2": "90625db0-b288-4a91-83e1-2d881120a5f7"
+    },
+    "retired": {
+     "id": "S0021L02U01",
+     "role": "use",
+     "known": "なぜ彼の名前を学んでいる？",
+     "target": "perché stai imparando il suo nome?"
+    }
+   },
+   {
+    "id": "S0030L02U06",
+    "action": "moved",
+    "newId": "S0030L03U06",
+    "to": "S0030L03",
+    "known": "昨日あなたに何か聞きたかったです。",
+    "target": "Ieri volevo chiederti qualcosa.",
+    "clips": {
+     "known": "2d05fe30-2db1-41ea-90d3-cce42ddb1164",
+     "target1": "efe440a0-7250-458c-ae5e-b63bc9810698",
+     "target2": "b6d0ce7b-6a6f-474d-87b6-e932beeae7a3"
+    },
+    "retired": {
+     "id": "S0030L03B02",
+     "role": "build",
+     "known": "昨日何か聞きたかったです",
+     "target": "ieri volevo chiederti qualcosa"
+    }
+   },
+   {
+    "id": "S0039L01U06",
+    "action": "moved",
+    "newId": "S0039L04U06",
+    "to": "S0039L04",
+    "known": "でも今朝は少し疲れています。",
+    "target": "Ma stamattina sono un po' stanco.",
+    "clips": {
+     "known": "b136b3fc-0197-4c8c-b141-16da51f32bb6",
+     "target1": "94be214e-63dd-4e08-8820-330776688697",
+     "target2": "9d25a311-6c02-456c-a159-676e6e18b933"
+    },
+    "retired": {
+     "id": "S0039L04U01",
+     "role": "use",
+     "known": "でも今朝はちょっと疲れています。",
+     "target": "ma stamattina sono un po' stanco"
+    }
+   },
+   {
+    "id": "S0041L02U06",
+    "action": "moved",
+    "newId": "S0041L03U06",
+    "to": "S0041L03",
+    "known": "大丈夫ですが、疲れ始めています。",
+    "target": "Mi sento bene, ma sto iniziando a sentirmi stanco.",
+    "clips": {
+     "known": "479cb845-951b-4c5a-9576-322668e070ac",
+     "target1": "773e77be-5ee9-4acc-bcc9-97f249972bc6",
+     "target2": "1b624150-bb5b-40da-b34c-98b0d429e56b"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0044L01U06",
+    "action": "moved",
+    "newId": "S0044L03U05",
+    "to": "S0044L03",
+    "known": "または改善する必要があるかどうか。",
+    "target": "O se ho bisogno di migliorare.",
+    "clips": {
+     "known": "d310ec07-359e-45f3-802f-b9b259e3f5dc",
+     "target1": "427417e5-7f36-4be7-96d7-ae27ab572699",
+     "target2": "fc987ca4-efd6-4c8d-8b21-5116c7fc337e"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0049L02U06",
+    "action": "moved",
+    "newId": "S0049L05U06",
+    "to": "S0049L05",
+    "known": "こんな感じです、私が言いたいことがわかれば。",
+    "target": "È così, se capisci cosa intendo.",
+    "clips": {
+     "known": "e16af5ec-45a2-4519-8330-810bb5197e46",
+     "target1": "3f1c88f5-bcbd-48a2-80ed-d57fa24a8182",
+     "target2": "ad7752c9-5855-4e53-8228-3a75724c090e"
+    },
+    "retired": {
+     "id": "S0049L05U01",
+     "role": "use",
+     "known": "こんな感じです、言いたいことがわかれば。",
+     "target": "È così, se capisci cosa intendo"
+    }
+   },
+   {
+    "id": "S0051L01U06",
+    "action": "moved",
+    "newId": "S0051L02U07",
+    "to": "S0051L02",
+    "known": "友達と面白いことをするのを楽しんでいます。",
+    "target": "Mi piace fare cose interessanti con i miei amici.",
+    "clips": {
+     "known": "6e1e4f1f-5a74-48c0-a81d-5c02b7dd0200",
+     "target1": "eaf6e87f-2b6c-4856-a314-f85c591253f5",
+     "target2": "468b461e-a211-4e0f-8baa-ba42f8d00f5e"
+    },
+    "retired": {
+     "id": "S0051L02U01",
+     "role": "use",
+     "known": "友達と面白いことをするのが好きです。",
+     "target": "mi piace fare cose interessanti con i miei amici"
+    }
+   },
+   {
+    "id": "S0053L03U06",
+    "action": "moved",
+    "newId": "S0053L04U06",
+    "to": "S0053L04",
+    "known": "彼女は彼の手紙を自分のかばんに入れたかったです。",
+    "target": "Lei voleva mettere la sua lettera nella sua borsa.",
+    "clips": {
+     "known": "8cf64bd5-df8d-474a-9d5c-3001302f2de5",
+     "target1": "2184e636-de37-45f9-ab74-97178e0367c5",
+     "target2": "51c8994b-709d-4892-92b8-eb0d95bc1127"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0055L01U06",
+    "action": "moved",
+    "newId": "S0055L02U06",
+    "to": "S0055L02",
+    "known": "よく眠れなかった時に起きるのは楽しくありません。",
+    "target": "Non mi piace svegliarmi quando non ho dormito molto bene.",
+    "clips": {
+     "known": "b32bfb34-821a-4d60-921a-157435dec57e",
+     "target1": "1c221b5d-f3d7-45f3-a187-40e75e3920ed",
+     "target2": "3476db1a-e42f-476e-b330-a5c7eb7f2c57"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0065L02U06",
+    "action": "moved",
+    "newId": "S0065L03U06",
+    "to": "S0065L03",
+    "known": "自分をテストする時間を取ることは大切です。",
+    "target": "È importante prendersi il tempo di mettersi alla prova.",
+    "clips": {
+     "known": "cef7c236-613a-4d41-82ca-2fc052164569",
+     "target1": "475260da-9b5f-4fa2-8f86-9cb696fc97d4",
+     "target2": "fa1c3800-1d4a-424e-bdf3-0cdf72efb89e"
+    },
+    "retired": {
+     "id": "S0065L03U04",
+     "role": "use",
+     "known": "自分を試す時間を取ることが大切です。",
+     "target": "È importante prendersi il tempo di mettersi alla prova"
+    }
+   },
+   {
+    "id": "S0097L01U06",
+    "action": "moved",
+    "newId": "S0097L02U05",
+    "to": "S0097L02",
+    "known": "はい、あなたが望む時にすぐ行く準備ができています。",
+    "target": "Sì, sono pronto ad andare appena vuoi.",
+    "clips": {
+     "known": "e3dd244e-04e1-4d5b-b925-5f9925b8975b",
+     "target1": "305caa83-2541-4bf9-adcd-9c09695f05f2",
+     "target2": "42d27558-8d93-4522-a22b-c13d058cd733"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0105L01U06",
+    "action": "moved",
+    "newId": "S0105L02U06",
+    "to": "S0105L02",
+    "known": "だから彼は答えを知りませんでした。",
+    "target": "Ecco perché lui non conosceva la risposta.",
+    "clips": {
+     "known": "730d0a12-a46c-45df-b730-89943451f7d3",
+     "target1": "71f1ef7b-dfd7-476b-9121-51fab7b486ca",
+     "target2": "f47101ef-b76d-4436-b91c-0760408db2d9"
+    },
+    "retired": {
+     "id": "S0105L02U01",
+     "role": "use",
+     "known": "だから彼は答えを知らなかった",
+     "target": "ecco perché lui non conosceva la risposta"
+    }
+   },
+   {
+    "id": "S0121L02U06",
+    "action": "moved",
+    "newId": "S0121L03U06",
+    "to": "S0121L03",
+    "known": "車を使うのが好きじゃないのは珍しいですね。",
+    "target": "È insolito che non ti piaccia usare la tua macchina.",
+    "clips": {
+     "known": "f9b0f293-bcf9-45b4-89cd-8938b0961427",
+     "target1": "d8538001-ed8a-4553-8250-c31ce1e27025",
+     "target2": "1d39d652-deeb-443f-ae93-ec631483787e"
+    },
+    "retired": {
+     "id": "S0121L03U01",
+     "role": "use",
+     "known": "車を使うのが好きじゃないのは珍しい",
+     "target": "è insolito che non ti piaccia usare la tua macchina"
+    }
+   },
+   {
+    "id": "S0126L01U05",
+    "action": "moved",
+    "newId": "S0126L04U03",
+    "to": "S0126L04",
+    "known": "この仕事が脳の形を変えています。",
+    "target": "Questo lavoro sta cambiando la forma del mio cervello.",
+    "clips": {
+     "known": "c9c2e759-564d-4f78-92c4-b8563b8dde16",
+     "target1": "440209fc-127a-4037-964a-d6ab8edec7b8",
+     "target2": "c91e9fe9-22e2-4488-8c15-53a14c7e89e3"
+    },
+    "retired": {
+     "id": "S0126L04U01",
+     "role": "use",
+     "known": "この仕事が私の脳の形を変えている",
+     "target": "questo lavoro sta cambiando la forma del mio cervello"
+    }
+   },
+   {
+    "id": "S0131L02U06",
+    "action": "moved",
+    "newId": "S0131L03U06",
+    "to": "S0131L03",
+    "known": "頭の中にたくさんの考えがぐるぐる回っています。",
+    "target": "Ci sono troppe idee che girano nella mia testa.",
+    "clips": {
+     "known": "d0a35943-56de-4bad-81f5-1cbe7ecde73d",
+     "target1": "f7101aa8-7d4d-4704-aa0c-c4860bf23e0d",
+     "target2": "21c25a77-eadc-4d78-84d2-719848dcf033"
+    },
+    "retired": {
+     "id": "S0131L03U01",
+     "role": "use",
+     "known": "頭の中でたくさんの考えが回っている",
+     "target": "ci sono troppe idee che girano nella mia testa"
+    }
+   },
+   {
+    "id": "S0134L01U06",
+    "action": "moved",
+    "newId": "S0134L03U06",
+    "to": "S0134L03",
+    "known": "彼らと難しいことに取り組んでも問題ありません。",
+    "target": "Non è un problema quando lavori con loro su qualcosa di difficile.",
+    "clips": {
+     "known": "1e12d789-b195-47c6-af3a-45d782d56ba4",
+     "target1": "ca967804-fccc-43bf-80c4-bd2c3e940358",
+     "target2": "1a021162-b277-4f7b-ac3e-0c35b0389288"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0136L01U06",
+    "action": "moved",
+    "newId": "S0136L03U06",
+    "to": "S0136L03",
+    "known": "もちろん彼女に聞いてもいいです、彼女は私の友達だからです。",
+    "target": "Certo che puoi chiederle perché è la mia amica.",
+    "clips": {
+     "known": "9280cefd-c347-4c36-a886-3afcd9923b54",
+     "target1": "72a1a3a5-597d-45c8-b66c-33e038b450c1",
+     "target2": "1ac490d9-7c1f-4082-9fa0-433369bc1e49"
+    },
+    "retired": {
+     "id": "S0136L03U01",
+     "role": "use",
+     "known": "もちろん聞ける、彼女は私の友達だから",
+     "target": "certo che puoi chiederle perché è la mia amica"
+    }
+   },
+   {
+    "id": "S0142L03U06",
+    "action": "moved",
+    "newId": "S0142L04U06",
+    "to": "S0142L04",
+    "known": "とても親切ですね、手伝ってくれて感謝しています。",
+    "target": "È molto gentile da parte tua e ti sono grato per l'aiuto.",
+    "clips": {
+     "known": "7ab8c603-bc49-4976-9d9e-3b5a967d7fde",
+     "target1": "4f0a3b4d-ddb3-496d-98f2-fb6a91a6db22",
+     "target2": "0be536e0-ba94-4d5c-a4f5-8220e2806283"
+    },
+    "retired": {
+     "id": "S0142L04U01",
+     "role": "use",
+     "known": "とても親切ですね、手伝いに感謝しています",
+     "target": "è molto gentile da parte tua e ti sono grato per l'aiuto"
+    }
+   },
+   {
+    "id": "S0144L01U06",
+    "action": "moved",
+    "newId": "S0144L02U06",
+    "to": "S0144L02",
+    "known": "今朝起きたかった時間より早く起きました。",
+    "target": "Stamattina mi sono svegliato prima di quanto volessi.",
+    "clips": {
+     "known": "a99caa82-0d67-41cc-8bdd-95fe48353f0a",
+     "target1": "4d735a1a-9fa5-45cc-bd01-ad2a9068a7d3",
+     "target2": "d0bcf369-605b-438b-8c9a-2b0cf629c7fd"
+    },
+    "retired": {
+     "id": "S0144L02U01",
+     "role": "use",
+     "known": "今朝思ったより早く起きた",
+     "target": "stamattina mi sono svegliato prima di quanto volessi"
+    }
+   },
+   {
+    "id": "S0147L01U06",
+    "action": "moved",
+    "newId": "S0147L02U06",
+    "to": "S0147L02",
+    "known": "私が緊張しているのを見た時、彼女はとても親切でした。",
+    "target": "Lei era molto gentile quando mi ha visto nervoso.",
+    "clips": {
+     "known": "147b0929-1821-454b-a0e4-f70fd5bd5b4a",
+     "target1": "91a806a8-6686-4b6a-acdc-2bd6c294da5c",
+     "target2": "095c30af-5ad9-466f-b359-c1b09a96d812"
+    },
+    "retired": {
+     "id": "S0147L02U01",
+     "role": "use",
+     "known": "緊張している私を見たとき彼女はとても親切だった",
+     "target": "lei era molto gentile quando mi ha visto nervoso"
+    }
+   },
+   {
+    "id": "S0150L01U06",
+    "action": "moved",
+    "newId": "S0150L02U06",
+    "to": "S0150L02",
+    "known": "お名前を教えていただけますか？",
+    "target": "Puoi dirmi come ti chiami?",
+    "clips": {
+     "known": "02028599-cfe7-4341-bfa8-5ba7a61bfe4a",
+     "target1": "cb8552e6-a2a0-4b89-9a64-c9028be752f2",
+     "target2": "4f2e7be5-9ff3-4db6-9d37-cf49791bee5d"
+    },
+    "retired": {
+     "id": "S0150L02B02",
+     "role": "build",
+     "known": "名前は何と言うか教えてくれますか？",
+     "target": "puoi dirmi come ti chiami?"
+    }
+   },
+   {
+    "id": "S0171L01U06",
+    "action": "moved",
+    "newId": "S0171L02U06",
+    "to": "S0171L02",
+    "known": "探すのを手伝ってほしいですか？",
+    "target": "Vuoi che ti aiuti a cercarlo?",
+    "clips": {
+     "known": "678de43e-69b5-4204-ba32-23ce45202251",
+     "target1": "c3fd9f7a-a102-4dd2-9b30-092077022835",
+     "target2": "094dee65-ec97-4de4-b71c-6041e5651f41"
+    },
+    "retired": {
+     "id": "S0171L02U02",
+     "role": "use",
+     "known": "それを探すのを手伝ってほしいですか",
+     "target": "vuoi che ti aiuti a cercarlo?"
+    }
+   },
+   {
+    "id": "S0211L01U06",
+    "action": "moved",
+    "newId": "S0211L02U06",
+    "to": "S0211L02",
+    "known": "彼らは説明したくないと言いました。",
+    "target": "Ci hanno detto che non volevano spiegare.",
+    "clips": {
+     "known": "fec35487-1264-4d9b-8f82-4677ac1aff7e",
+     "target1": "4ad6a626-9d25-43dc-bf63-72622bc67605",
+     "target2": "b8c38257-9849-460c-95df-234306f9d759"
+    },
+    "retired": {
+     "id": "S0211L02U02",
+     "role": "use",
+     "known": "説明したくないと言いました。",
+     "target": "ci hanno detto che non volevano spiegare"
+    }
+   },
+   {
+    "id": "S0212L01U06",
+    "action": "moved",
+    "newId": "S0212L02U06",
+    "to": "S0212L02",
+    "known": "彼らは助けを求めたかったです。",
+    "target": "Volevano chiedere aiuto.",
+    "clips": {
+     "known": "b587989e-ffbb-4474-a18c-314a5883ccdc",
+     "target1": "8d2bd1fb-4d7d-4df6-a6fb-4d1f8204e545",
+     "target2": "0c88a5d9-c561-4146-86b0-9a65603dc383"
+    },
+    "retired": {
+     "id": "S0212L02B01",
+     "role": "build",
+     "known": "助けを求めたかったのです。",
+     "target": "volevano chiedere aiuto"
+    }
+   },
+   {
+    "id": "S0276L01U06",
+    "action": "moved",
+    "newId": "S0276L02U06",
+    "to": "S0276L02",
+    "known": "いいえ、ここにもう少し長くいられます。",
+    "target": "No, posso restare qui ancora un po'.",
+    "clips": {
+     "known": "b7bafc83-92c7-4a43-9332-60acd1100b3d",
+     "target1": "2525cd8c-8524-454d-bf36-8781254c7e5d",
+     "target2": "18a2f793-43cc-4db6-b35f-ecd3d6142b54"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0281L01U06",
+    "action": "moved",
+    "newId": "S0281L03U06",
+    "to": "S0281L03",
+    "known": "コーヒー飲み終わるまで待っていい？",
+    "target": "Ti dispiace se finisco il mio caffè prima che tu inizi?",
+    "clips": {
+     "known": "ef935b5b-c99d-4e78-b9c2-1583b2aaab15",
+     "target1": "a6d306c0-87a2-4897-a65c-be47c64a0e98",
+     "target2": "34af915b-029d-4859-8916-8f428132986c"
+    },
+    "retired": {
+     "id": "S0281L03U04",
+     "role": "use",
+     "known": "コーヒーを飲み終わるまで待っていいですか？",
+     "target": "ti dispiace se finisco il mio caffè prima che tu inizi?"
+    }
+   },
+   {
+    "id": "S0287L01U04",
+    "action": "moved",
+    "newId": "S0287L02U06",
+    "to": "S0287L02",
+    "known": "テレビ見るのが好きな人、何人知ってる？",
+    "target": "Quante persone conosci che amano guardare la televisione?",
+    "clips": {
+     "known": "0a6228e7-746a-4b68-a9bf-7dde54b969ae",
+     "target1": "45c31c4d-7d56-462a-9e46-cbb9bec09c8b",
+     "target2": "330c0986-a246-47e4-8778-c10b9a08d9e3"
+    },
+    "retired": null
+   },
+   {
+    "id": "S0289L01U06",
+    "action": "moved",
+    "newId": "S0289L02U06",
+    "to": "S0289L02",
+    "known": "今日の午後、来るか気になる。",
+    "target": "Mi chiedo se lei sarà lì questo pomeriggio.",
+    "clips": {
+     "known": "ea2d6c88-9793-4d38-aed9-0fb24bc015bc",
+     "target1": "f1fbe60a-8063-4122-a1b6-2eebbbb4751a",
+     "target2": "6abbb0ff-34df-46ce-85bf-81bc9d9b92f1"
+    },
+    "retired": null
+   }
+  ]
+ },
+ "B": {
+  "ops": [
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0031L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 31,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "今夜私と話したかったですね。",
+     "target_text": "Volevi parlare con me stasera.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 31
+     },
+     "decomposition": [
+      {
+       "legoId": "S0031L01",
+       "target": "Volevi",
+       "known": "あなたが〜したかった",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " parlare",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0015L03",
+       "target": " con me",
+       "known": "私と",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0018L04",
+       "target": " stasera",
+       "known": "今晩",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0031L01U06",
+    "slot": "known",
+    "audio_id": "d8816f06-7569-432e-8a55-baa9542a9b0d"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0031L01U06",
+    "slot": "target1",
+    "audio_id": "2f14d9f8-f602-4207-937a-0c4bbf2c1bf2"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0031L01U06",
+    "slot": "target2",
+    "audio_id": "ea18ad27-207c-4740-a797-f85a58a6d091"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0043L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 43,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "答え方について考えていませんでした。",
+     "target_text": "Non stavo pensando a come rispondere.",
+     "position": 13,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 43
+     },
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0043L01",
+       "target": " stavo pensando a",
+       "known": "〜について考えていた",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0003L01",
+       "target": " come",
+       "known": "どうやって",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " rispondere.",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0043L01U06",
+    "slot": "known",
+    "audio_id": "68e3d59b-ccd9-4317-bea5-a364eea75e01"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0043L01U06",
+    "slot": "target1",
+    "audio_id": "5bbcbc67-3175-412c-a373-aa4ddfee2fcd"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0043L01U06",
+    "slot": "target2",
+    "audio_id": "307ec135-5a15-43e2-b667-b7b309c496c4"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0072L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 72,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "とても上手にやっていると思います。",
+     "target_text": "Penso che tu stia andando molto bene.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 72
+     },
+     "decomposition": [
+      {
+       "legoId": "S0047L01",
+       "target": "Penso che",
+       "known": "〜と思う",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0072L01",
+       "target": " tu",
+       "known": "君は",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0072L02",
+       "target": " stia",
+       "known": "〜していると",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0072L03",
+       "target": " andando",
+       "known": "〜していく",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0013L03",
+       "target": " molto bene",
+       "known": "とても上手",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0072L03U06",
+    "slot": "known",
+    "audio_id": "a74e70b7-f4d6-4ff4-8478-af1f953dab8e"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0072L03U06",
+    "slot": "target1",
+    "audio_id": "7c48bad2-878c-4b3c-94e5-4ece4bb5c82a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0072L03U06",
+    "slot": "target2",
+    "audio_id": "20b721b1-6e63-4b20-be33-b2624da10a3c"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0107L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 107,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "あなたがやっていることを見たいと思いました。",
+     "target_text": "Speravamo di vedere cosa stavi facendo.",
+     "position": 11,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 107
+     },
+     "decomposition": [
+      {
+       "legoId": "S0107L01",
+       "target": "Speravamo di",
+       "known": "私たちは〜したいと思っていた",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0107L02",
+       "target": " vedere",
+       "known": "見る",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0049L04",
+       "target": " cosa",
+       "known": "何を",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0107L03",
+       "target": " stavi facendo",
+       "known": "あなたがやっていた",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0107L03U06",
+    "slot": "known",
+    "audio_id": "d050d86c-c0b5-4f70-a72e-40885135228d"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0107L03U06",
+    "slot": "target1",
+    "audio_id": "651b7f92-b120-4b0c-80c7-b25f9d8e4f79"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0107L03U06",
+    "slot": "target2",
+    "audio_id": "2ed6c3c6-6ea4-43a9-b576-8d8e5169add9"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0110L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 110,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "私たちは友達です、そして終わったらリラックスしたいです。",
+     "target_text": "Siamo amici, e dopo che finiamo mi piacerebbe rilassarmi.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 110
+     },
+     "decomposition": [
+      {
+       "legoId": "S0110L01",
+       "target": "Siamo",
+       "known": "私たちは〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " amici,",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0015L01",
+       "target": " e",
+       "known": "そして",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " dopo",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0110L02",
+       "target": " finiamo",
+       "known": "私たちが終わる",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0011L01",
+       "target": " mi piacerebbe",
+       "known": "したいです",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0110L03",
+       "target": " rilassarmi",
+       "known": "リラックスする",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0110L03U06",
+    "slot": "known",
+    "audio_id": "fa6f422c-0f8d-42dd-966b-a06e44076a09"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0110L03U06",
+    "slot": "target1",
+    "audio_id": "3ee551b4-96f6-414c-abf2-3360f0873f81"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0110L03U06",
+    "slot": "target2",
+    "audio_id": "76051e3d-639d-4fb4-9837-cfea8c239d46"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0122L05U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 122,
+     "lego_index": 5,
+     "phrase_role": "use",
+     "known_text": "簡単に感じ始めていて、どう進んでいるかにワクワクしています。",
+     "target_text": "Sta iniziando a sembrare più facile e sono entusiasta di come sta andando.",
+     "position": 11,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 122
+     },
+     "decomposition": [
+      {
+       "legoId": "S0122L01",
+       "target": "Sta iniziando a",
+       "known": "彼が〜し始めている",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0122L03",
+       "target": " sembrare",
+       "known": "〜に見える",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0122L04",
+       "target": " più facile",
+       "known": "もっと簡単",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0015L01",
+       "target": " e",
+       "known": "そして",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0122L05",
+       "target": " sono entusiasta",
+       "known": "〜に熱中している",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0042L02",
+       "target": " di",
+       "known": "〜より",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0003L01",
+       "target": " come",
+       "known": "どうやって",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0122L02",
+       "target": " sta andando",
+       "known": "進んでいる・うまくいっている",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0122L05U06",
+    "slot": "known",
+    "audio_id": "5878e3fe-b09c-4f07-ac35-14987b6083ff"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0122L05U06",
+    "slot": "target1",
+    "audio_id": "5aec7226-1c63-4f52-8ff2-d7edd7be5af0"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0122L05U06",
+    "slot": "target2",
+    "audio_id": "ec8acb97-833f-4bf6-8fd0-ac2aefac3043"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0125L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 125,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "あなたの考えはとても良かったと信じています。",
+     "target_text": "Credo che la tua idea fosse molto buona.",
+     "position": 11,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 125
+     },
+     "decomposition": [
+      {
+       "legoId": "S0125L01",
+       "target": "Credo che",
+       "known": "〜だと信じている",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " la",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " tua",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " idea",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0124L01",
+       "target": " fosse",
+       "known": "〜であった",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0013L02",
+       "target": " molto",
+       "known": "たくさん",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " buona.",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0125L01U06",
+    "slot": "known",
+    "audio_id": "312e4bae-d453-4831-8004-a1a1c383409a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0125L01U06",
+    "slot": "target1",
+    "audio_id": "c7f7aa5e-c974-464a-b0d7-921d8e9ff1ce"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0125L01U06",
+    "slot": "target2",
+    "audio_id": "45ea790b-9f88-4247-98f2-d421fa028413"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0165L01U07",
+     "course_code": "ita_for_jpn",
+     "seed_number": 165,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "でも本当かどうかわかりません。",
+     "target_text": "Ma non sono sicuro se sia vero.",
+     "position": 10,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 165
+     },
+     "decomposition": [
+      {
+       "legoId": "S0019L01",
+       "target": "Ma",
+       "known": "でも",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0010L01",
+       "target": " non sono sicuro",
+       "known": "わかりません",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0010L02",
+       "target": " se",
+       "known": "かどうか",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0047L02",
+       "target": " sia",
+       "known": "〜である",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0165L01",
+       "target": " vero",
+       "known": "本当の",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0165L01U07",
+    "slot": "known",
+    "audio_id": "a727d6cd-5880-4a92-91e2-fad7ed9f1664"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0165L01U07",
+    "slot": "target1",
+    "audio_id": "36b7f455-b7c5-4b16-89f1-3c336a857143"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0165L01U07",
+    "slot": "target2",
+    "audio_id": "85d928b1-765e-45a6-aa3e-ec8c32ad801b"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0183L01U05",
+     "course_code": "ita_for_jpn",
+     "seed_number": 183,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "いいえ、残念ながら見ていません。",
+     "target_text": "No, mi dispiace, non le ho viste.",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 183
+     },
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "No,",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " mi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " dispiace,",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0183L01",
+       "target": " le ho viste",
+       "known": "彼女たちを見ました",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0183L01U05",
+    "slot": "known",
+    "audio_id": "76317198-855f-460e-9964-625bbea7d8c5"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0183L01U05",
+    "slot": "target1",
+    "audio_id": "d9294603-f5e1-4d28-8620-bd77ff41a31a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0183L01U05",
+    "slot": "target2",
+    "audio_id": "02f9f647-ced7-4d62-8b55-0c3f94266a96"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0191L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 191,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "いいえ、全然構いません。",
+     "target_text": "No, non mi dispiace per niente.",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 191
+     },
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "No,",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " mi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " dispiace",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0191L01",
+       "target": " per niente",
+       "known": "全然〜ない",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0191L01U06",
+    "slot": "known",
+    "audio_id": "a80bde35-de2e-4249-ace3-1d99f6f5b848"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0191L01U06",
+    "slot": "target1",
+    "audio_id": "9c5b0e75-f3c0-4769-97bc-859421887487"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0191L01U06",
+    "slot": "target2",
+    "audio_id": "8fb0248f-3678-4949-82f6-6e0c90da23b9"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0206L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 206,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "あなたと話す練習をする機会を楽しんでいます。",
+     "target_text": "Mi piace avere la possibilità di esercitarmi a parlare con te.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 206
+     },
+     "decomposition": [
+      {
+       "legoId": "S0026L01",
+       "target": "Mi piace",
+       "known": "好きです",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0063L02",
+       "target": " avere",
+       "known": "持つ",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " la",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0206L01",
+       "target": " possibilità",
+       "known": "機会・可能性",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0042L02",
+       "target": " di",
+       "known": "〜より",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0005L02",
+       "target": " esercitarmi a parlare",
+       "known": "話す練習をする",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0001L03",
+       "target": " con te",
+       "known": "あなたと",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0206L01U06",
+    "slot": "known",
+    "audio_id": "a761efb6-ca30-44a4-a986-98e9d0c6c0ad"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0206L01U06",
+    "slot": "target1",
+    "audio_id": "f15950da-97b3-4a5a-a8d0-d24b573a7bb2"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0206L01U06",
+    "slot": "target2",
+    "audio_id": "1bf79699-302a-467d-81c6-9b53b41e063a"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0215L01U07",
+     "course_code": "ita_for_jpn",
+     "seed_number": 215,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "土曜日の夜に出かけました。",
+     "target_text": "Sono uscito sabato sera.",
+     "position": 10,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 215
+     },
+     "decomposition": [
+      {
+       "legoId": "S0039L02",
+       "target": "Sono",
+       "known": "私は〜です",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0215L01",
+       "target": " uscito",
+       "known": "出かけた",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0154L01",
+       "target": " sabato",
+       "known": "土曜日",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0042L03",
+       "target": " sera",
+       "known": "夜",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0215L01U07",
+    "slot": "known",
+    "audio_id": "7296166e-b78e-4494-b1c1-eeae4a186b2d"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0215L01U07",
+    "slot": "target1",
+    "audio_id": "d73affac-a90c-464b-8d4f-5d6b85f3944f"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0215L01U07",
+    "slot": "target2",
+    "audio_id": "e77371f2-f5af-4cef-94e8-f3b1e6d18e09"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0216L01U07",
+     "course_code": "ita_for_jpn",
+     "seed_number": 216,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "友達に何人か会いました。",
+     "target_text": "Ho visto qualche amico.",
+     "position": 13,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 216
+     },
+     "decomposition": [
+      {
+       "legoId": "S0216L01",
+       "target": "Ho visto",
+       "known": "見ました・会いました",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0056L01",
+       "target": " qualche",
+       "known": "いくつかの",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " amico.",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0216L01U07",
+    "slot": "known",
+    "audio_id": "bc93b0dd-72df-4e22-9a1a-5d197a2813b2"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0216L01U07",
+    "slot": "target1",
+    "audio_id": "0a45e2d2-2063-4147-8057-5628e85cee5c"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0216L01U07",
+    "slot": "target2",
+    "audio_id": "088a5473-54e0-44b7-9b8a-8030f090ceea"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0243L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 243,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "同じ食べ物を頼むつもりです。",
+     "target_text": "Vado a chiedere la stessa cosa da mangiare.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 243
+     },
+     "decomposition": [
+      {
+       "legoId": "S0005L01",
+       "target": "Vado a",
+       "known": "するつもり",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0212L02",
+       "target": " chiedere",
+       "known": "聞く・頼む・求める",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0143L01",
+       "target": " la stessa cosa",
+       "known": "同じこと",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0038L02",
+       "target": " da",
+       "known": "〜から",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0243L01",
+       "target": " mangiare",
+       "known": "食べる",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0243L01U06",
+    "slot": "known",
+    "audio_id": "ea58650a-93dd-40b8-8b8e-1dd9fa8ed008"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0243L01U06",
+    "slot": "target1",
+    "audio_id": "61e25c62-26b7-417c-a17e-8bd5bd07ad11"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0243L01U06",
+    "slot": "target2",
+    "audio_id": "7696d8a6-5523-47d2-881a-92b8dec5ff89"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0248L03U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 248,
+     "lego_index": 3,
+     "phrase_role": "use",
+     "known_text": "その映画は全くひどいと思ったので、お金を返してほしいです。",
+     "target_text": "Pensavo che il film fosse una vera schifezza e voglio i miei soldi indietro.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 248
+     },
+     "decomposition": [
+      {
+       "legoId": "S0124L02",
+       "target": "Pensavo che",
+       "known": "〜だと思っていた",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " il",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0221L02",
+       "target": " film",
+       "known": "映画",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0124L01",
+       "target": " fosse",
+       "known": "〜であった",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " una",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0248L01",
+       "target": " vera",
+       "known": "本物の",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0248L02",
+       "target": " schifezza",
+       "known": "ひどいもの",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0015L01",
+       "target": " e",
+       "known": "そして",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0007L01",
+       "target": " voglio",
+       "known": "したい",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " i",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " miei",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " soldi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0248L03",
+       "target": " indietro",
+       "known": "戻す・返す",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0248L03U06",
+    "slot": "known",
+    "audio_id": "6a3c7331-155c-48ca-adae-c7617a507c10"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0248L03U06",
+    "slot": "target1",
+    "audio_id": "2729477c-edc6-4033-880c-4ded2ec94620"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0248L03U06",
+    "slot": "target2",
+    "audio_id": "38a78491-93cc-4ef4-bf6f-30ec92fc4f43"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0250L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 250,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "答える前に何か他のことを教えてくれますか？",
+     "target_text": "Puoi dirmi qualcos'altro prima che io risponda?",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 250
+     },
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Puoi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0070L01",
+       "target": " dirmi",
+       "known": "私に教える",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0098L03",
+       "target": " qualcos'altro",
+       "known": "何か他のもの",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " prima",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " io",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0250L01",
+       "target": " risponda",
+       "known": "君が答える",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0250L01U06",
+    "slot": "known",
+    "audio_id": "dbc4bbf7-588c-4233-8a18-5844b14f9ee6"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0250L01U06",
+    "slot": "target1",
+    "audio_id": "0a780232-65aa-4046-ab49-3e7e4a25eb9a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0250L01U06",
+    "slot": "target2",
+    "audio_id": "01e8ae82-65cd-4db2-be59-05fb7a184666"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0261L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 261,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "何か大事なことかもしれないと思います。",
+     "target_text": "Penso che potrebbe essere qualcosa di importante.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 261
+     },
+     "decomposition": [
+      {
+       "legoId": "S0047L01",
+       "target": "Penso che",
+       "known": "〜と思う",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0261L01",
+       "target": " potrebbe",
+       "known": "それは〜かもしれない",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " essere",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0004L02",
+       "target": " qualcosa",
+       "known": "何か",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0042L02",
+       "target": " di",
+       "known": "〜より",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0065L01",
+       "target": " importante",
+       "known": "大切な",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0261L01U06",
+    "slot": "known",
+    "audio_id": "66a6ff6c-b4ad-4a81-8495-52dcd2e05c5b"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0261L01U06",
+    "slot": "target1",
+    "audio_id": "57b1d2b0-fe03-40d6-bd92-ff51431be94a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0261L01U06",
+    "slot": "target2",
+    "audio_id": "3e68bd3e-2cd5-4ab4-a860-a39740c1a0f3"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0278L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 278,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "昨夜全部終わらせなければなりませんでしたか？",
+     "target_text": "Hai dovuto finire tutto ieri sera?",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 278
+     },
+     "decomposition": [
+      {
+       "legoId": "S0278L01",
+       "target": "Hai dovuto",
+       "known": "〜しなければなりませんでした",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0050L01",
+       "target": " finire",
+       "known": "終わる",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0045L02",
+       "target": " tutto",
+       "known": "すべて",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0030L02",
+       "target": " ieri",
+       "known": "昨日",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0042L03",
+       "target": " sera",
+       "known": "夜",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0278L01U06",
+    "slot": "known",
+    "audio_id": "8ac6f116-d260-4130-afbf-cd3d4c61f03c"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0278L01U06",
+    "slot": "target1",
+    "audio_id": "b4fbf061-87a1-4458-95e0-3583debcb81c"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0278L01U06",
+    "slot": "target2",
+    "audio_id": "de4cd0b8-a2f2-4ea9-9fbe-db35dc2b6f38"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0279L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 279,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "はい、時間があまり残っていなかったからです。",
+     "target_text": "Sì, perché non c'era molto tempo rimasto.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 279
+     },
+     "decomposition": [
+      {
+       "legoId": "S0097L01",
+       "target": "Sì",
+       "known": "はい",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0021L01",
+       "target": " perché",
+       "known": "なぜ",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0279L01",
+       "target": " c'era",
+       "known": "あった",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0013L02",
+       "target": " molto",
+       "known": "たくさん",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0054L03",
+       "target": " tempo",
+       "known": "時間",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0279L02",
+       "target": " rimasto",
+       "known": "残っている",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0279L02U06",
+    "slot": "known",
+    "audio_id": "e9922185-5c46-447c-a7b8-23aee6697cb5"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0279L02U06",
+    "slot": "target1",
+    "audio_id": "e3426035-987d-4aa1-8b81-265a71add6d9"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0279L02U06",
+    "slot": "target2",
+    "audio_id": "0c870c89-ae06-4db0-92cf-d96bf7b99faa"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0288L02U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 288,
+     "lego_index": 2,
+     "phrase_role": "use",
+     "known_text": "知ってる人のほとんどがテレビ好き。",
+     "target_text": "La maggior parte delle persone che conosco ama guardare la televisione.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 288
+     },
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "La",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0288L02",
+       "target": " maggior",
+       "known": "ほとんどの",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " parte",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0288L01",
+       "target": " delle",
+       "known": "〜たちの",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " persone",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0085L01",
+       "target": " conosco",
+       "known": "私が知る",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0239L01",
+       "target": " ama",
+       "known": "大好き・愛する",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0287L02",
+       "target": " guardare",
+       "known": "テレビを観る",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " la",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0220L02",
+       "target": " televisione",
+       "known": "テレビ",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0288L02U06",
+    "slot": "known",
+    "audio_id": "7758731d-61d7-4060-91f5-3ac250f82abc"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0288L02U06",
+    "slot": "target1",
+    "audio_id": "18a9c462-77a2-438d-bdd7-fab113788d33"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0288L02U06",
+    "slot": "target2",
+    "audio_id": "487581c9-94cb-4be7-bad0-4ba388957c1a"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0294L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 294,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "今夜は電話する時間がない。",
+     "target_text": "Non ho abbastanza tempo per chiamarti stasera.",
+     "position": 12,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 294
+     },
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Non",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ho",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0058L02",
+       "target": " abbastanza",
+       "known": "十分に",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0054L03",
+       "target": " tempo",
+       "known": "時間",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " per",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0294L01",
+       "target": " chiamarti",
+       "known": "あなたに電話する",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0018L04",
+       "target": " stasera",
+       "known": "今晩",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0294L01U06",
+    "slot": "known",
+    "audio_id": "1747a3ba-1f2d-4a4a-a284-3aec720e3489"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0294L01U06",
+    "slot": "target1",
+    "audio_id": "7f984002-3ed8-4a66-a178-4f307620acc4"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0294L01U06",
+    "slot": "target2",
+    "audio_id": "2bf55793-33d0-4f3f-bfb0-c107f10636f0"
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_jpn:S0296L01U06",
+     "course_code": "ita_for_jpn",
+     "seed_number": 296,
+     "lego_index": 1,
+     "phrase_role": "use",
+     "known_text": "もう少し時間が必要って言った。",
+     "target_text": "Ho detto che avevo bisogno di un po' più di tempo.",
+     "position": 9,
+     "introduce": true,
+     "status": "draft",
+     "metadata": {
+      "canon": "P26",
+      "format": "build_use",
+      "pipeline": "cs852-family-B-seed-sentence",
+      "seed_sentence_of": 296
+     },
+     "decomposition": [
+      {
+       "legoId": null,
+       "target": "Ho",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0078L02",
+       "target": " detto",
+       "known": "言った",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " che",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0296L01",
+       "target": " avevo",
+       "known": "持っていた",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " bisogno",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0042L02",
+       "target": " di",
+       "known": "〜より",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0096L01",
+       "target": " un po' più di tempo",
+       "known": "もう少し時間",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ".",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0296L01U06",
+    "slot": "known",
+    "audio_id": "3eaddb80-688d-4c50-a65a-c3d74e3803e7"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0296L01U06",
+    "slot": "target1",
+    "audio_id": "d825a17e-82c0-4b16-a546-63c41045c55c"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_jpn:S0296L01U06",
+    "slot": "target2",
+    "audio_id": "b0acc5f3-cfe0-4b72-8407-4930e5ad55fb"
+   }
+  ],
+  "notes": [
+   {
+    "seed": 31,
+    "newId": "S0031L01U06",
+    "to": "S0031L01",
+    "known": "今夜私と話したかったですね。",
+    "target": "Volevi parlare con me stasera.",
+    "clips": {
+     "known": "d8816f06-7569-432e-8a55-baa9542a9b0d",
+     "target1": "2f14d9f8-f602-4207-937a-0c4bbf2c1bf2",
+     "target2": "ea18ad27-207c-4740-a797-f85a58a6d091"
+    }
+   },
+   {
+    "seed": 43,
+    "newId": "S0043L01U06",
+    "to": "S0043L01",
+    "known": "答え方について考えていませんでした。",
+    "target": "Non stavo pensando a come rispondere.",
+    "clips": {
+     "known": "68e3d59b-ccd9-4317-bea5-a364eea75e01",
+     "target1": "5bbcbc67-3175-412c-a373-aa4ddfee2fcd",
+     "target2": "307ec135-5a15-43e2-b667-b7b309c496c4"
+    }
+   },
+   {
+    "seed": 72,
+    "newId": "S0072L03U06",
+    "to": "S0072L03",
+    "known": "とても上手にやっていると思います。",
+    "target": "Penso che tu stia andando molto bene.",
+    "clips": {
+     "known": "a74e70b7-f4d6-4ff4-8478-af1f953dab8e",
+     "target1": "7c48bad2-878c-4b3c-94e5-4ece4bb5c82a",
+     "target2": "20b721b1-6e63-4b20-be33-b2624da10a3c"
+    }
+   },
+   {
+    "seed": 107,
+    "newId": "S0107L03U06",
+    "to": "S0107L03",
+    "known": "あなたがやっていることを見たいと思いました。",
+    "target": "Speravamo di vedere cosa stavi facendo.",
+    "clips": {
+     "known": "d050d86c-c0b5-4f70-a72e-40885135228d",
+     "target1": "651b7f92-b120-4b0c-80c7-b25f9d8e4f79",
+     "target2": "2ed6c3c6-6ea4-43a9-b576-8d8e5169add9"
+    }
+   },
+   {
+    "seed": 110,
+    "newId": "S0110L03U06",
+    "to": "S0110L03",
+    "known": "私たちは友達です、そして終わったらリラックスしたいです。",
+    "target": "Siamo amici, e dopo che finiamo mi piacerebbe rilassarmi.",
+    "clips": {
+     "known": "fa6f422c-0f8d-42dd-966b-a06e44076a09",
+     "target1": "3ee551b4-96f6-414c-abf2-3360f0873f81",
+     "target2": "76051e3d-639d-4fb4-9837-cfea8c239d46"
+    }
+   },
+   {
+    "seed": 122,
+    "newId": "S0122L05U06",
+    "to": "S0122L05",
+    "known": "簡単に感じ始めていて、どう進んでいるかにワクワクしています。",
+    "target": "Sta iniziando a sembrare più facile e sono entusiasta di come sta andando.",
+    "clips": {
+     "known": "5878e3fe-b09c-4f07-ac35-14987b6083ff",
+     "target1": "5aec7226-1c63-4f52-8ff2-d7edd7be5af0",
+     "target2": "ec8acb97-833f-4bf6-8fd0-ac2aefac3043"
+    }
+   },
+   {
+    "seed": 125,
+    "newId": "S0125L01U06",
+    "to": "S0125L01",
+    "known": "あなたの考えはとても良かったと信じています。",
+    "target": "Credo che la tua idea fosse molto buona.",
+    "clips": {
+     "known": "312e4bae-d453-4831-8004-a1a1c383409a",
+     "target1": "c7f7aa5e-c974-464a-b0d7-921d8e9ff1ce",
+     "target2": "45ea790b-9f88-4247-98f2-d421fa028413"
+    }
+   },
+   {
+    "seed": 165,
+    "newId": "S0165L01U07",
+    "to": "S0165L01",
+    "known": "でも本当かどうかわかりません。",
+    "target": "Ma non sono sicuro se sia vero.",
+    "clips": {
+     "known": "a727d6cd-5880-4a92-91e2-fad7ed9f1664",
+     "target1": "36b7f455-b7c5-4b16-89f1-3c336a857143",
+     "target2": "85d928b1-765e-45a6-aa3e-ec8c32ad801b"
+    }
+   },
+   {
+    "seed": 183,
+    "newId": "S0183L01U05",
+    "to": "S0183L01",
+    "known": "いいえ、残念ながら見ていません。",
+    "target": "No, mi dispiace, non le ho viste.",
+    "clips": {
+     "known": "76317198-855f-460e-9964-625bbea7d8c5",
+     "target1": "d9294603-f5e1-4d28-8620-bd77ff41a31a",
+     "target2": "02f9f647-ced7-4d62-8b55-0c3f94266a96"
+    }
+   },
+   {
+    "seed": 191,
+    "newId": "S0191L01U06",
+    "to": "S0191L01",
+    "known": "いいえ、全然構いません。",
+    "target": "No, non mi dispiace per niente.",
+    "clips": {
+     "known": "a80bde35-de2e-4249-ace3-1d99f6f5b848",
+     "target1": "9c5b0e75-f3c0-4769-97bc-859421887487",
+     "target2": "8fb0248f-3678-4949-82f6-6e0c90da23b9"
+    }
+   },
+   {
+    "seed": 206,
+    "newId": "S0206L01U06",
+    "to": "S0206L01",
+    "known": "あなたと話す練習をする機会を楽しんでいます。",
+    "target": "Mi piace avere la possibilità di esercitarmi a parlare con te.",
+    "clips": {
+     "known": "a761efb6-ca30-44a4-a986-98e9d0c6c0ad",
+     "target1": "f15950da-97b3-4a5a-a8d0-d24b573a7bb2",
+     "target2": "1bf79699-302a-467d-81c6-9b53b41e063a"
+    }
+   },
+   {
+    "seed": 215,
+    "newId": "S0215L01U07",
+    "to": "S0215L01",
+    "known": "土曜日の夜に出かけました。",
+    "target": "Sono uscito sabato sera.",
+    "clips": {
+     "known": "7296166e-b78e-4494-b1c1-eeae4a186b2d",
+     "target1": "d73affac-a90c-464b-8d4f-5d6b85f3944f",
+     "target2": "e77371f2-f5af-4cef-94e8-f3b1e6d18e09"
+    }
+   },
+   {
+    "seed": 216,
+    "newId": "S0216L01U07",
+    "to": "S0216L01",
+    "known": "友達に何人か会いました。",
+    "target": "Ho visto qualche amico.",
+    "clips": {
+     "known": "bc93b0dd-72df-4e22-9a1a-5d197a2813b2",
+     "target1": "0a45e2d2-2063-4147-8057-5628e85cee5c",
+     "target2": "088a5473-54e0-44b7-9b8a-8030f090ceea"
+    }
+   },
+   {
+    "seed": 243,
+    "newId": "S0243L01U06",
+    "to": "S0243L01",
+    "known": "同じ食べ物を頼むつもりです。",
+    "target": "Vado a chiedere la stessa cosa da mangiare.",
+    "clips": {
+     "known": "ea58650a-93dd-40b8-8b8e-1dd9fa8ed008",
+     "target1": "61e25c62-26b7-417c-a17e-8bd5bd07ad11",
+     "target2": "7696d8a6-5523-47d2-881a-92b8dec5ff89"
+    }
+   },
+   {
+    "seed": 248,
+    "newId": "S0248L03U06",
+    "to": "S0248L03",
+    "known": "その映画は全くひどいと思ったので、お金を返してほしいです。",
+    "target": "Pensavo che il film fosse una vera schifezza e voglio i miei soldi indietro.",
+    "clips": {
+     "known": "6a3c7331-155c-48ca-adae-c7617a507c10",
+     "target1": "2729477c-edc6-4033-880c-4ded2ec94620",
+     "target2": "38a78491-93cc-4ef4-bf6f-30ec92fc4f43"
+    }
+   },
+   {
+    "seed": 250,
+    "newId": "S0250L01U06",
+    "to": "S0250L01",
+    "known": "答える前に何か他のことを教えてくれますか？",
+    "target": "Puoi dirmi qualcos'altro prima che io risponda?",
+    "clips": {
+     "known": "dbc4bbf7-588c-4233-8a18-5844b14f9ee6",
+     "target1": "0a780232-65aa-4046-ab49-3e7e4a25eb9a",
+     "target2": "01e8ae82-65cd-4db2-be59-05fb7a184666"
+    }
+   },
+   {
+    "seed": 261,
+    "newId": "S0261L01U06",
+    "to": "S0261L01",
+    "known": "何か大事なことかもしれないと思います。",
+    "target": "Penso che potrebbe essere qualcosa di importante.",
+    "clips": {
+     "known": "66a6ff6c-b4ad-4a81-8495-52dcd2e05c5b",
+     "target1": "57b1d2b0-fe03-40d6-bd92-ff51431be94a",
+     "target2": "3e68bd3e-2cd5-4ab4-a860-a39740c1a0f3"
+    }
+   },
+   {
+    "seed": 278,
+    "newId": "S0278L01U06",
+    "to": "S0278L01",
+    "known": "昨夜全部終わらせなければなりませんでしたか？",
+    "target": "Hai dovuto finire tutto ieri sera?",
+    "clips": {
+     "known": "8ac6f116-d260-4130-afbf-cd3d4c61f03c",
+     "target1": "b4fbf061-87a1-4458-95e0-3583debcb81c",
+     "target2": "de4cd0b8-a2f2-4ea9-9fbe-db35dc2b6f38"
+    }
+   },
+   {
+    "seed": 279,
+    "newId": "S0279L02U06",
+    "to": "S0279L02",
+    "known": "はい、時間があまり残っていなかったからです。",
+    "target": "Sì, perché non c'era molto tempo rimasto.",
+    "clips": {
+     "known": "e9922185-5c46-447c-a7b8-23aee6697cb5",
+     "target1": "e3426035-987d-4aa1-8b81-265a71add6d9",
+     "target2": "0c870c89-ae06-4db0-92cf-d96bf7b99faa"
+    }
+   },
+   {
+    "seed": 288,
+    "newId": "S0288L02U06",
+    "to": "S0288L02",
+    "known": "知ってる人のほとんどがテレビ好き。",
+    "target": "La maggior parte delle persone che conosco ama guardare la televisione.",
+    "clips": {
+     "known": "7758731d-61d7-4060-91f5-3ac250f82abc",
+     "target1": "18a9c462-77a2-438d-bdd7-fab113788d33",
+     "target2": "487581c9-94cb-4be7-bad0-4ba388957c1a"
+    }
+   },
+   {
+    "seed": 294,
+    "newId": "S0294L01U06",
+    "to": "S0294L01",
+    "known": "今夜は電話する時間がない。",
+    "target": "Non ho abbastanza tempo per chiamarti stasera.",
+    "clips": {
+     "known": "1747a3ba-1f2d-4a4a-a284-3aec720e3489",
+     "target1": "7f984002-3ed8-4a66-a178-4f307620acc4",
+     "target2": "2bf55793-33d0-4f3f-bfb0-c107f10636f0"
+    }
+   },
+   {
+    "seed": 296,
+    "newId": "S0296L01U06",
+    "to": "S0296L01",
+    "known": "もう少し時間が必要って言った。",
+    "target": "Ho detto che avevo bisogno di un po' più di tempo.",
+    "clips": {
+     "known": "3eaddb80-688d-4c50-a65a-c3d74e3803e7",
+     "target1": "d825a17e-82c0-4b16-a546-63c41045c55c",
+     "target2": "b0acc5f3-cfe0-4b72-8407-4930e5ad55fb"
+    }
+   }
+  ]
+ },
+ "abbia": {
+  "rows": [
+   {
+    "id": "S0047L01B02",
+    "phrase_id": "ita_for_jpn:S0047L01B02",
+    "lego": "S0047L01",
+    "from": [
+     "〜が必要だと思います",
+     "penso che abbia bisogno di"
+    ],
+    "to": [
+     "あなたは上手に話すと思います",
+     "penso che tu parli bene"
+    ],
+    "decomposition": [
+     {
+      "legoId": "S0047L01",
+      "target": "penso che",
+      "known": "〜と思う",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " tu",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0013L01",
+      "target": " parli",
+      "known": "あなたが話す",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0041L02",
+      "target": " bene",
+      "known": "大丈夫",
+      "isGhost": false
+     }
+    ]
+   },
+   {
+    "id": "S0047L01U01",
+    "phrase_id": "ita_for_jpn:S0047L01U01",
+    "lego": "S0047L01",
+    "from": [
+     "上達する必要があると思います。",
+     "penso che abbia bisogno di migliorare l'italiano"
+    ],
+    "to": [
+     "明日何かが起こると思います。",
+     "penso che domani succederà qualcosa"
+    ],
+    "decomposition": [
+     {
+      "legoId": "S0047L01",
+      "target": "penso che",
+      "known": "〜と思う",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0012L03",
+      "target": " domani",
+      "known": "明日",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " succederà",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0004L02",
+      "target": " qualcosa",
+      "known": "何か",
+      "isGhost": false
+     }
+    ]
+   },
+   {
+    "id": "S0047L01U02",
+    "phrase_id": "ita_for_jpn:S0047L01U02",
+    "lego": "S0047L01",
+    "from": [
+     "すべてを分かる必要はないと思います。",
+     "non penso che abbia bisogno di sapere tutto"
+    ],
+    "to": [
+     "あなたがすべてを分からなければならないとは思いません。",
+     "non penso che tu debba sapere tutto"
+    ],
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "non",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0047L01",
+      "target": " penso che",
+      "known": "〜と思う",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " tu",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " debba",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0045L01",
+      "target": " sapere",
+      "known": "分かる",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0045L02",
+      "target": " tutto",
+      "known": "すべて",
+      "isGhost": false
+     }
+    ]
+   }
+  ]
+ },
+ "held": [
+  {
+   "fam": "B",
+   "seed": 9,
+   "why": "ZUT: same Japanese, other Italian — S0009L02U01 \"今少しイタリア語を話します | parlo un po' di italiano adesso\"; adding the seed would give one prompt two answers (the #458 trap)"
+  },
+  {
+   "fam": "B",
+   "seed": 272,
+   "why": "ZUT: same Japanese, other Italian — S0189L01U06 \"はい、それはいい考えですね。 | Sì, è una buona idea.\"; adding the seed would give one prompt two answers (the #458 trap)"
+  },
+  {
+   "fam": "B",
+   "seed": 286,
+   "why": "the seed's Japanese reads \"Italianを話すのが好きな人。\" — an English word inside the Japanese prompt; seed text fix first"
+  }
+ ],
+ "listed": [
+  {
+   "fam": "B",
+   "seed": 257,
+   "why": "S0257L01 \"blu\" is not new, so its basket (with the seed sentence \"Mi piace quella cosa blu.\") is never played (P25). Listed only, per Kai's ruling."
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0047L01U03",
+   "why": "not a parked seed sentence; uses stia@S72L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "うまく学んでいると思います。 | penso che stia imparando bene"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0047L01U04",
+   "why": "not a parked seed sentence; uses senta@never — outside Kai's row-2 fix (move + abbia)",
+   "text": "昨夜より良く感じていると思います。 | penso che mi senta meglio di ieri sera"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0047L01U05",
+   "why": "not a parked seed sentence; uses voglia@never — outside Kai's row-2 fix (move + abbia)",
+   "text": "話を中断したくないと思います。 | non penso che voglia interrompere la storia"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0128L01B01",
+   "why": "not a parked seed sentence; uses qualcuno@S128L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "知っていた人 | conoscevo qualcuno"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0128L01B02",
+   "why": "not a parked seed sentence; uses qualcuno@S128L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "あなたのような人を知っていた | conoscevo qualcuno come te"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0128L01U01",
+   "why": "not a parked seed sentence; uses qualcuno@S128L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "イタリア語を学びたい人を知っていた | conoscevo qualcuno che voleva imparare l'italiano"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0128L01U02",
+   "why": "not a parked seed sentence; uses qualcuno@S128L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "そんな人を知っていたかどうかわからない | non so se conoscevo qualcuno così"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0200L01B02",
+   "why": "not a parked seed sentence; uses vogliono@S200L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "彼らは来たいと言っています。 | Dicono che vogliono venire"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0200L01U01",
+   "why": "not a parked seed sentence; uses vogliono@S200L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "彼らは全部終わらせたいと言っています。 | Dicono che vogliono fare tutto"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0200L01U03",
+   "why": "not a parked seed sentence; uses vogliono@S200L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "彼らは明日来ると言っています。 | Dicono che vogliono venire domani"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0200L01U04",
+   "why": "not a parked seed sentence; uses vogliono@S200L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "彼らは一緒に働きたいと言っています。 | Dicono che vogliono lavorare insieme"
+  },
+  {
+   "fam": "A-rest",
+   "id": "S0200L01U05",
+   "why": "not a parked seed sentence; uses vogliono@S200L2 — outside Kai's row-2 fix (move + abbia)",
+   "text": "彼らはイタリア語を学びたいと言っています。 | Dicono che vogliono imparare italiano"
+  }
+ ]
+}
