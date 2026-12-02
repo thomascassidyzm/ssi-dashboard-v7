@@ -85,6 +85,11 @@ export function refusedRows({ takes, lines, tracks = [] }) {
 // processing fault) and MESSAGES in services/recording-speech-gate.cjs, plus the booth's own
 // client-side silent check in RecordistRoom.vue.
 const REASONS = [
+  // The room gate (cs #916, recording-upload-helpers.cjs ROOM_MESSAGES): a voice in a bad room, not an
+  // empty one. Above the background-noise line so it is never read as "only background noise heard".
+  [/room is too noisy/i, 'too noisy: quieter room, closer to the mic, mic on cardioid'],
+  [/too far from the mic/i, 'too far from the mic: get closer, mic on cardioid'],
+  [/your voice is clipping/i, 'your voice is clipping: speak a touch quieter'],
   [/no audible speech|didn't capture any speech|came out silent/i, 'no speech heard'],
   [/background noise|steady noise/i, 'only background noise heard'],
   [/caught the room|far longer than the line/i, 'it caught the room, not your voice'],

@@ -403,12 +403,72 @@ function takeGateText(metadata = {}, podContext = null) {
   return metadata.spokenText || metadata.text || (podContext && podContext.text) || null
 }
 
+// THE ROOM GATE (cs #916, Tom 2 Dec 2026). Aran's Miliwn a Mwy takes (1 Dec, 18:21-18:23Z) came
+// out of a room whose noise floor sat ~18 dB above his 6 Nov Richard Parks takes at the same input
+// gain (raw floor about -63 against -82 dBFS). The booth's sample gate MEASURED it, told him (the
+// setup check's "noise" verdict) and he approved past it in seconds; the gate is advisory and off the
+// chain by design (r-2026-10-31), so the takes filed and went to pod playback. Tom: "a take that fails
+// the quality check never reaches learners or pod playback until it is re-recorded or explicitly
+// accepted by a named reviewer (not the recorder clicking past)."
+//
+// So the SAME check, judged on THIS take alone, now refuses it — measured on the RAW bytes, which is
+// what the setup-check thresholds were calibrated on (recordist-setup-check.cjs SETUP_VERDICT; one
+// constant there moves the line for the booth's advice and this refusal together). It runs last,
+// after the speech / steady-noise / boundary gates, and has their three outcomes: refuse BEFORE the
+// S3 PUT with the raw already archived (so nothing said is lost and the response carries rawKey);
+// an UNMEASURABLE take is logged and let through. The only way past a refusal is a named reviewer's
+// acceptance through the in-tray (POST /api/audio/add-recording with rawKey + acceptRoomQuality),
+// which the booth can never send.
+//
+// The words avoid "background noise": the booth's short-reason table (src/views/recordist/
+// refused-takes.js) reads that phrase as the grey "only background noise heard" note, which means
+// the mic heard no voice at all. This refusal is a voice in a bad room, and says so.
+const ROOM_MESSAGES = Object.freeze({
+  // What to change, in the order it helps (Tom, 2 Dec, cs #916): the room, the distance, the mic's pattern.
+  // A Snowball-style mic on its omni setting hears the whole room; cardioid hears the voice in front of it.
+  noise: "This take didn't save: the room is too noisy for the course. Move to a quieter room, get closer to the mic (about a hand's width), and set the mic to its cardioid setting (the heart symbol), not omni.",
+  far: "This take didn't save: your voice is too far from the mic. Get closer (about a hand's width), speak into the front of the mic, and set it to its cardioid setting (the heart symbol), not omni.",
+  clipping: "This take didn't save: your voice is clipping. Speak a touch quieter or move back slightly.",
+})
+
+/** The room verdict on one take's measures (recordist-setup-check measureTake). Pure. */
+function roomVerdict(measures, setupCheck) {
+  if (!measures || !Number.isFinite(measures.speechDb) || !Number.isFinite(measures.floorDb)) return { checked: false, flags: [] }
+  const judged = setupCheck.judgeSetupCheck([{ id: 'take', ...measures }])
+  const flags = (judged.perTake[0] && judged.perTake[0].flags) || []
+  return { checked: true, flags, pass: flags.length === 0 }
+}
+
+async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, logger = console, setupCheck = require('./voice-engine/recordist-setup-check.cjs') }) {
+  if (!rawBuffer || !rawBuffer.length) {
+    logger.warn(`[Upload] Room gate NOT RUN for ${audioId}: no raw bytes — saved UNCHECKED for room quality.`)
+    return null
+  }
+  const measures = await setupCheck.measureTake(rawBuffer, mimeType).catch(() => null)
+  const verdict = roomVerdict(measures, setupCheck)
+  if (!verdict.checked) {
+    logger.warn(`[Upload] Room gate NOT RUN for ${audioId}: take could not be measured — saved UNCHECKED for room quality.`)
+    return null
+  }
+  if (verdict.pass) return null
+  const detail = { flags: verdict.flags, floorDb: measures.floorDb, speechDb: measures.speechDb, cleanSnrDb: measures.cleanSnrDb, clipFracPct: measures.clipFracPct, thresholds: setupCheck.SETUP_VERDICT }
+  logger.error(`[Upload] REFUSED room-quality take ${audioId} (raw ${rawKey || 'not retained'}): ${verdict.flags.join(',')} ${JSON.stringify(detail)}`)
+  return { status: 422, body: {
+    error: ROOM_MESSAGES[verdict.flags[0]] || ROOM_MESSAGES.noise,
+    processed: true,
+    roomQuality: true,
+    reason: `room_${verdict.flags[0]}`,
+    detail,
+    rawKey: rawKey || null,
+  } }
+}
+
 /**
- * The three refusal gates on a PROCESSED take, in order: speech content, steady noise,
- * boundaries. Returns { status, body } for the first that refuses, or null to carry on.
- * `speechGate` is the caller's recording-speech-gate.cjs module.
+ * The four refusal gates on a take, in order: speech content, steady noise, boundaries (all on the
+ * PROCESSED bytes), then room quality (on the RAW bytes, cs #916). Returns { status, body } for the
+ * first that refuses, or null to carry on. `speechGate` is the caller's recording-speech-gate.cjs module.
  */
-async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind, audioId, rawKey, logger = console }) {
+async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind, audioId, rawKey, rawBuffer = null, mimeType = null, logger = console }) {
   // SPEECH-CONTENT GATE. Every check above this line is a LEVEL check, and a
   // level check cannot see the 2026-08-23 defect: three of Catrin's four
   // cym_n pod takes were 31-97 seconds of an empty room, recorded through
@@ -495,7 +555,7 @@ async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gat
       rawKey: rawKey || null,
     } }
   }
-  return null
+  return refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, logger })
 }
 
 module.exports = {
@@ -510,5 +570,8 @@ module.exports = {
   MIN_TAKE_MS,
   readStyleForTake,
   takeGateText,
-  refuseProcessedTake
+  refuseProcessedTake,
+  refuseRoomQuality,
+  roomVerdict,
+  ROOM_MESSAGES
 }

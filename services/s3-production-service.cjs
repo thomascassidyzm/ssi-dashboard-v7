@@ -350,6 +350,22 @@ async function getJsonObject(key) {
   }
 }
 
+// The bytes of one retained raw take (raw/<UUID>.<ext>), or null when there is none. Only a raw/ key:
+// this is how a take the room gate refused is filed after a named reviewer accepts it (cs #916), and
+// it must never become a general way to read any object in the bucket.
+async function getRawTakeBuffer(rawKey) {
+  if (!RAW_KEY_SHAPE.test(String(rawKey || ''))) return null
+  try {
+    const response = await s3Client.send(new GetObjectCommand({ Bucket: BUCKET, Key: rawKey }))
+    const chunks = []
+    for await (const chunk of response.Body) chunks.push(chunk)
+    return { buffer: Buffer.concat(chunks), mimeType: response.ContentType || 'audio/webm' }
+  } catch (error) {
+    if (error.name === 'NoSuchKey') return null
+    throw error
+  }
+}
+
 async function putJsonObject(key, value) {
   await s3Client.send(new PutObjectCommand({ Bucket: BUCKET, Key: key, Body: JSON.stringify(value, null, 2), ContentType: 'application/json' }))
   return value
@@ -368,6 +384,7 @@ module.exports = {
   getAudioSignedUrl,
   resolveRawKey,
   getRawSignedUrl,
+  getRawTakeBuffer,
   audioFileExists,
   uploadRecording,
   uploadRawTake,

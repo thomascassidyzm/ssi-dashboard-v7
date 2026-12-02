@@ -5958,13 +5958,21 @@ async function handleRecordingUpload(req, res) {
     // covers them. Same order, same outcomes: refuse BEFORE the S3 PUT, raw already archived,
     // an UNCHECKED result logged and let through.
     const gateText = takeGateText(metadata, podContext)
-    let gateRefusal = await refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, logger })
+    let gateRefusal = await refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, rawBuffer, mimeType, logger })
     // A CUT-OFF SOMEBODY HAS ALREADY HEARD AND ACCEPTED (cs #207·AI, Kai 16 Nov on the June angry-eyes
     // takes: "They mostly cut off at the end. I think you can use them for now"). Only the in-tray
     // (add-recording) can set req.acceptBoundaryCut, in-process, with a named person and basis; the
     // booth cannot. It waives the BOUNDARY verdict alone: speech and steady-noise run first and still refuse.
     if (gateRefusal && gateRefusal.body && gateRefusal.body.truncated && req.acceptBoundaryCut) {
       logger.warn(`[Upload] boundary refusal WAIVED for ${audioId} (${gateRefusal.body.reason}) by ${req.acceptBoundaryCut.by}: ${req.acceptBoundaryCut.basis} ${JSON.stringify(gateRefusal.body.detail)}`)
+      gateRefusal = null
+    }
+    // A ROOM A NAMED REVIEWER HAS HEARD AND ACCEPTED (cs #916, Tom 2 Dec: "explicitly accepted by a named
+    // reviewer (not the recorder clicking past)"). Same shape as the boundary waiver: only the in-tray
+    // (add-recording) sets req.acceptRoomQuality, in-process, with { by, basis }; the booth cannot, so the
+    // recorder can never accept their own room. It waives the ROOM verdict alone, which runs last.
+    if (gateRefusal && gateRefusal.body && gateRefusal.body.roomQuality && req.acceptRoomQuality) {
+      logger.warn(`[Upload] room-quality refusal WAIVED for ${audioId} (${gateRefusal.body.reason}) by ${req.acceptRoomQuality.by}: ${req.acceptRoomQuality.basis} ${JSON.stringify(gateRefusal.body.detail)}`)
       gateRefusal = null
     }
     if (gateRefusal) {
@@ -7033,7 +7041,21 @@ app.post('/api/audio/add-recording', async (req, res) => {
     const boundaryCut = cut && typeof cut.by === 'string' && cut.by.trim() && typeof cut.basis === 'string' && cut.basis.trim()
       ? { by: `${cut.by.trim()} (via ${who})`, basis: cut.basis.trim() } : null
     if (cut && !boundaryCut) return res.status(400).json({ ok: false, code: 'BOUNDARY_CUT_UNNAMED', error: 'acceptBoundaryCut needs { by: who heard it, basis: what they said }' })
-    const out = await intake.addRecording({ ...(req.body || {}), requestedBy: who }, {
+    // A TAKE THE ROOM GATE REFUSED, ACCEPTED BY A NAMED REVIEWER (cs #916). The refusal kept the raw
+    // original and answered its rawKey; the reviewer's call names that key instead of carrying bytes
+    // (no caller holds the bucket's keys), and Popty reads it itself. The reviewer is never the artist.
+    const room = req.body && req.body.acceptRoomQuality
+    const roomAccept = room && typeof room.by === 'string' && room.by.trim() && typeof room.basis === 'string' && room.basis.trim()
+      ? { by: `${room.by.trim()} (via ${who})`, basis: room.basis.trim(), reviewer: room.by.trim() } : null
+    if (room && !roomAccept) return res.status(400).json({ ok: false, code: 'ROOM_ACCEPT_UNNAMED', error: 'acceptRoomQuality needs { by: the reviewer who heard it, basis: what they said }' })
+    const body = { ...(req.body || {}) }
+    if (body.rawKey && !body.audio) {
+      const raw = await s3Service.getRawTakeBuffer(String(body.rawKey))
+      if (!raw) return res.status(404).json({ ok: false, code: 'RAW_NOT_FOUND', error: `no retained raw take at ${body.rawKey}` })
+      body.audio = raw.buffer.toString('base64')
+      body.mimeType = body.mimeType || raw.mimeType
+    }
+    const out = await intake.addRecording({ ...body, requestedBy: who }, {
       findArtist: async q => {
         const all = await humanVoices(), k = q.toLowerCase()
         const byId = all.filter(v => v.voice_id.toLowerCase() === k)
@@ -7073,12 +7095,21 @@ app.post('/api/audio/add-recording', async (req, res) => {
         return hit ? { audioId: hit.id } : null
       },
       store: async ({ courseCode, role, text, voiceId, artist, audio, mimeType, requestedBy }) => {
+        if (roomAccept) {
+          const r = roomAccept.reviewer.toLowerCase()
+          const own = [artist.voice_id, artist.human_name, artist.display_name].filter(Boolean).map(x => String(x).toLowerCase())
+          if (own.some(n => n === r || r.split(/\s+/)[0] === n.split(/\s+/)[0])) {
+            throw new intake.IntakeError(`acceptRoomQuality must name a reviewer other than the artist (${artist.human_name || artist.voice_id})`, 403, 'ROOM_ACCEPT_BY_RECORDER')
+          }
+        }
         const captured = await new Promise(resolve => {
           const fakeRes = { code: 200, status(c) { this.code = c; return this }, json(b) { resolve({ status: this.code, body: b }) } }
           handleRecordingUpload({
             params: { courseCode }, headers: {}, libraryArtistVoiceId: voiceId,
             // body.acceptBoundaryCut: { by, basis } — the person who heard the cut-off and accepted it (see the waiver in handleRecordingUpload)
             acceptBoundaryCut: boundaryCut,
+            // body.acceptRoomQuality: { by, basis } — the named reviewer who heard the room and accepted it (cs #916)
+            acceptRoomQuality: roomAccept,
             body: { audioData: audio, mimeType,
               metadata: { mode: 'script', role, text, cadence: 'natural', voiceId, recordedBy: requestedBy, kind: role },
               provenance: { recorded_by: requestedBy, speaker_dialect: artist.dialect || null } },
