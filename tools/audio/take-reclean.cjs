@@ -27,6 +27,11 @@
  *  4 · GOVERNED. Every live statement goes through Popty's db-load-gate; DB reads use the agent login
  *      (5 s cap). Resumable via --checkpoint.
  *
+ * @db-live-write: swaps built-in-mic take clips to their cleaned bytes (Tom 2 Dec: gentle), versioned, governed, small slices
+ *
+ * REST reads are capped per process by the worker guard, so run it in slices: --limit applies AFTER the
+ * checkpoint, so repeating the same command with --limit=400 walks the list.
+ *
  * USAGE (from a Popty checkout with .env/.env.psql)
  *   node tools/audio/take-reclean.cjs --takes=ops/builtin-mic-cleanup/catrin-2026-11-24-takes.tsv \
  *     [--limit=N] [--keep=<dir>]                               # dry run: plan + render, no writes
@@ -115,7 +120,8 @@ async function main () {
   const s3 = new S3Client({ region: process.env.AWS_REGION || 'eu-west-1' })
   const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SERVICE_KEY)
 
-  let takes = parseTakes(fs.readFileSync(takesFile, 'utf8'))
+  const done = loadCheckpoint(checkpointFile)
+  let takes = parseTakes(fs.readFileSync(takesFile, 'utf8')).filter((t) => !done.has(t.uuid))
   if (limit) takes = takes.slice(0, limit)
 
   // ── READ: each take's own provenance (its mastered key and course), then the clip rows on those keys.
@@ -145,8 +151,7 @@ async function main () {
     for (const t of takes) t.slots = liveSlotsFor(t, rowsByKey.get(t.s3Key) || [])
   } finally { await pg.end() }
 
-  const done = loadCheckpoint(checkpointFile)
-  const todo = takes.filter((t) => !done.has(t.uuid))
+  const todo = takes
   const plan = { takes: takes.length, withLiveSlot: takes.filter((t) => t.slots.length).length,
     noProvenance: takes.filter((t) => !t.s3Key).length, noRaw: takes.filter((t) => !t.raw).length,
     slowCadence: takes.filter((t) => t.cadence === 'slow').length }
