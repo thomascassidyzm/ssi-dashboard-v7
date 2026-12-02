@@ -21,6 +21,7 @@
 'use strict'
 
 const { isPhraseQueueCourse, PHRASE_QUEUE_COURSES } = require('./phrase-queue.cjs')
+const { healthSectionOf, HEALTH_TRACK } = require('./health-card.cjs')
 
 /**
  * ONE PHRASE CARD PER COURSE AND PASS (Aran, 2026-10-27, job #179). A reader of BOTH relaunch
@@ -80,6 +81,9 @@ function batchSizeOf(key) {
 /** Which card a wire line belongs to. URL-safe: course codes and pod slugs are [a-z0-9_-]. */
 function trackKeyOf(line) {
   const kind = line.kind || 'pod'
+  // ONE HEALTH CARD PER VOICE (Aran, 2026-12-02, cs #851): the health pod's lines, whatever their kind, and every health
+  // scene's lines are one card, 'health', whose batches are its sections (health-card.cjs healthSectionOf).
+  if (healthSectionOf(line)) return HEALTH_TRACK
   if (kind === 'phrase') return line.phraseTrack || `phrase.${line.phrasePass || 1}`
   if (kind === 'seed') return `seed.${line.courseCode || 'all'}`
   // A Take G line is the same pod line read with gaps, queued straight after it, so it is part
@@ -101,6 +105,16 @@ function trackKeyOf(line) {
 
 /** A track's lines cut into batches. Sentence and LEGO tracks are cut; a script is read whole. */
 function chunkTrack(key, lines) {
+  // The Health card is cut by SECTION, not by size: the pod first, then each scene in number order (cs #851).
+  if (key === HEALTH_TRACK) {
+    const bySection = new Map()
+    for (const l of lines) {
+      const n = (healthSectionOf(l) || { n: 99 }).n
+      if (!bySection.has(n)) bySection.set(n, [])
+      bySection.get(n).push(l)
+    }
+    return [...bySection.keys()].sort((a, b) => a - b).map((n) => bySection.get(n))
+  }
   const size = batchSizeOf(key)
   if (!size || lines.length <= size) return [lines]
   const out = []
@@ -152,11 +166,20 @@ function buildHomeTracks(lines, phrases = null, phraseBatches = null) {
       at += b.length
       const out = { n: i + 1, from, to: at, total: b.length, recorded: countRecorded(b) }
       if (key.startsWith('pod.')) out.firstLeft = firstLeftOf(b)
+      // A Health card batch is a section, and says which: {key: 'pod'|'scene-1', title: 'Health pod'|'Scene 1'}.
+      if (key === HEALTH_TRACK) {
+        const sec = healthSectionOf(b[0]) || {}
+        out.section = { key: sec.key || null, title: sec.title || null }
+        out.firstLeft = firstLeftOf(b)
+      }
       return out
     })
     tracks.push({
       key,
-      kind: key.startsWith('pod.') ? 'pod' : first.kind || 'pod',
+      kind: key.startsWith('pod.') ? 'pod' : key === HEALTH_TRACK ? 'health' : first.kind || 'pod',
+      // A Health card holding a voice's Welsh pod SCRIPT (pod lines) is still a pod for "a started pod comes first"
+      // (booth-home.js isStartedPod): Dan's and Eleri's controlled queues pin it exactly as they pinned 'Health pod'.
+      ...(key === HEALTH_TRACK ? { scriptPod: trackLines.some((l) => (l.kind || 'pod') === 'pod') } : {}),
       courseCode: first.courseCode || null,
       podSlug: first.podSlug || null,
       podTitle: first.podTitle || null,

@@ -8586,11 +8586,14 @@ const pageAll = (build) => readAllPages(build, { pageSize: 1000 })
 // shape refused every Welsh dialect course (lanes review of 3fb3cbf). The route's
 // own course lookup still refuses a code that does not exist.
 const ADMIN_COURSE_CODE = /^[a-z]{2,4}(?:_[a-z0-9]+)*_for_[a-z]{2,4}$/
+const FORCE_RECOMPUTE_MAX = 50
 
 // POST /api/admin/recompute-decompositions
-//   {courseCode, phrase_ids?: [..], seeds?: [..], apply?: bool}
+//   {courseCode, phrase_ids?: [..], seeds?: [..], apply?: bool, force?: bool}
 // Word-tile decomposition recomputed CONTENT-keyed (stored gloss vs the LEGO's
 // current known_text) for the listed phrases, or every phrase of the listed seeds.
+// "force": true (phrase_ids only, at most FORCE_RECOMPUTE_MAX) recomputes the named
+// phrases even when no gloss has drifted, including phrases with no tiles at all.
 // Sets decomposition + decomposition_course_version only. Port of
 // tools/course-optimization/refresh-stale-phrase-decompositions.cjs.
 app.post('/api/admin/recompute-decompositions', async (req, res) => {
@@ -8604,6 +8607,20 @@ app.post('/api/admin/recompute-decompositions', async (req, res) => {
   try { seeds = body.seeds === undefined ? [] : require('./shared/seed-approval.cjs').parseSeedList(body.seeds) } catch (e) { return refuse(400, e.message) }
   if (!phraseIds.length && !seeds.length) return refuse(400, 'give "phrase_ids" and/or "seeds": this door never sweeps a whole course')
   if (phraseIds.some(id => !id.startsWith(courseCode + ':'))) return refuse(400, `every phrase id must start "${courseCode}:"`)
+  // FORCE (cs #861, following #858·AN): a phrase with NO tiles, or with the tiles of a DIFFERENT
+  // sentence whose glosses still match their LEGOs, looks "fresh" to the content-keyed staleness
+  // test, and a phrase with no decomposition is never even considered — so no door could repair
+  // either. Force recomputes exactly the NAMED phrases (planRecompute's forceIds, the same path
+  // refreshTilesForSlots uses). It is refused with seeds, or with no phrase_ids, so it can never
+  // sweep a seed or a course; capped so a long list is a deliberate second call. The dry-run
+  // default, the planner's SKIP statuses and the before-state `expect` (null for an untiled row)
+  // are unchanged. Without "force" this door behaves exactly as before.
+  const force = body.force === true
+  if (force) {
+    if (seeds.length) return refuse(400, '"force" recomputes named phrases only: give "phrase_ids", never "seeds"')
+    if (!phraseIds.length) return refuse(400, '"force" needs "phrase_ids"')
+    if (phraseIds.length > FORCE_RECOMPUTE_MAX) return refuse(400, `"force" takes at most ${FORCE_RECOMPUTE_MAX} phrase_ids per call (got ${phraseIds.length})`)
+  }
   try {
     const sb = supabaseClient.getClient()
     const { data: course, error: cErr } = await sb.from('courses').select('version').eq('course_code', courseCode).maybeSingle()
@@ -8620,7 +8637,8 @@ app.post('/api/admin/recompute-decompositions', async (req, res) => {
     const missing = phraseIds.filter(id => !phrases.has(id))
     const legos = await pageAll(() => sb.from('course_legos').select('seed_number, lego_index, target_text, known_text').eq('course_code', courseCode))
     const plan = require('./shared/decomposition-refresh.cjs').planRecompute({
-      courseCode, legos, phrases: [...phrases.values()].filter(p => p.decomposition), courseVersion: course.version ?? null,
+      courseCode, legos, phrases: [...phrases.values()].filter(p => force || p.decomposition), courseVersion: course.version ?? null,
+      ...(force ? { forceIds: new Set(phraseIds) } : {}),
     })
     const extra = { summary: plan.summary, rows: plan.rows, missing_phrase_ids: missing }
     if (!plan.ops.length) {

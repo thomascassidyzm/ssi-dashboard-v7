@@ -19,6 +19,10 @@
  *      (pod-declared-cast.cjs), because no cast was ever saved for it.
  *      MOVED, Aran 2026-12-01 16:46Z (job #360·AN): health now sits AFTER the New Welsh
  *      (cym_sv2_for_eng) steps and before the 206 cym_s_for_eng seeds, on both booths.
+ *      ONE 'Health' CARD (Aran, 2026-12-02, cs #851): the step is titled 'Health' and its booth card is the voice's
+ *      Health card (health-card.cjs), whose first section is this pod. Same mechanism as the North cards (pod lines on
+ *      a pod step), so it moved with them; the step key 'health' and its lines are unchanged, so no take moved. South
+ *      has no scene content yet, so its card is the 'Health pod' section alone until a South scene is approved.
  *
  * Eleri (cym_s_for_eng, human_eleri_cym_s), Kai 2026-10-21 (Aran's change of plan, job #467):
  * Pod 1 (finished), then the NEW content, cym_sv2_for_eng, in its natural order — seed
@@ -59,7 +63,7 @@ const ACTOR_QUEUES = {
     { key: 'sv2-phrases', title: 'New course: practice phrases', courseCode: 'cym_sv2_for_eng', kind: 'phrase' },
     // The South health pod, his men's lines (d15, job #348·AN), AFTER the New Welsh (cym_sv2) steps and
     // before the 206 old seeds (Aran, 2026-12-01 16:46Z, job #360·AN).
-    { key: 'health', title: 'Health pod', courseCode: 'cym_s_for_eng', pod: 'health' },
+    { key: 'health', title: 'Health', courseCode: 'cym_s_for_eng', pod: 'health' },
     { key: 'seeds', title: 'Seed sentences', courseCode: 'cym_s_for_eng', kind: 'seed', role: 'target1' },
   ],
   // Pod 1, then cym_sv2 in its natural order, then the 206 cym_s seeds (job #467).
@@ -70,7 +74,7 @@ const ACTOR_QUEUES = {
     { key: 'sv2-phrases', title: 'New course: practice phrases', courseCode: 'cym_sv2_for_eng', kind: 'phrase' },
     // The South health pod, her women's lines (d15, job #348·AN), AFTER the New Welsh (cym_sv2) steps and
     // before the 206 old seeds (Aran, 2026-12-01 16:46Z, job #360·AN).
-    { key: 'health', title: 'Health pod', courseCode: 'cym_s_for_eng', pod: 'health' },
+    { key: 'health', title: 'Health', courseCode: 'cym_s_for_eng', pod: 'health' },
     { key: 'seeds', title: 'Seed sentences', courseCode: 'cym_s_for_eng', kind: 'seed', role: 'target2' },
   ],
 }

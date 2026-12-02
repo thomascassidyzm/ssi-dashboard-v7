@@ -119,6 +119,8 @@ const { isReplaceableStandIn, isCloneStandInCourse, isReplaceablePodStandIn } = 
 const introPieces = require('./intro-piece-lines.cjs')
 const englishLegos = require('./english-lego-lines.cjs')
 const videoVoiceovers = require('./video-voiceover-lines.cjs')
+// The Health card's scenes (cs #851, health-card.cjs): Scene 1's intros and Welsh pieces, read by the pod line's own reader.
+const healthCard = require('./health-card.cjs')
 const podEnglish = require('./pod-english-lines.cjs')
 const podSplitCuts = require('./pod-english-split-cuts.cjs')
 const { linkClips } = require('../shared/link-clip.cjs')
@@ -3743,7 +3745,11 @@ async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSee
   // The Encouragements card (job #104·AL, encouragement-lines.cjs): the learner app's spoken encouragements, owed takes.
   const encouragementRows = await fetchEncouragementRows(db, recordist)
   const encouragementCardLines = encouragementLines.encouragementLinesFor(recordist, encouragementRows || [])
-  const mine = [...introPieces.introPieceLinesFor(recordist), ...videoVoiceovers.voiceoverLinesFor(recordist), ...encouragementCardLines, ...wantedLines, ...podSwapLines, ...linesForVoice(language, recordist), ...englishLegoLines, ...podEnglishLines, ...introSentenceLines]
+  const podLinesOfVoice = linesForVoice(language, recordist)
+  // HEALTH SCENES (cs #851): Aran's intros on his English booth; each Welsh piece on the booth of whoever reads its pod line.
+  // Last in the queue, so the Health card keeps the place its pod lines gave it (booth-home: first appearance).
+  const healthSceneLines = healthCard.healthSceneLinesFor(recordist, { podLines: podLinesOfVoice })
+  const mine = [...introPieces.introPieceLinesFor(recordist), ...videoVoiceovers.voiceoverLinesFor(recordist), ...encouragementCardLines, ...wantedLines, ...podSwapLines, ...podLinesOfVoice, ...englishLegoLines, ...podEnglishLines, ...introSentenceLines, ...healthSceneLines]
   // MASKED BY DEFAULT, because the only caller in production is the artist's own
   // page and the failure that matters is showing them a verdict on their work.
   // A caller that wants the whole truth has to say so.
@@ -3883,6 +3889,8 @@ async function finishQueue(db, recordist, mine, language, { includeRecorded = fa
         coursePlace: line.kind === introSentences.INTRO_SENTENCE_KIND ? (line.coursePlace || null) : null,
         // A video voiceover line (job #572): which step of which video, and how long the take may run. Null elsewhere.
         voiceover: line.kind === 'voiceover' ? (line.voiceover || null) : null,
+        // A Health scene line (cs #851): {scene, part: intro|piece|chain|build, build, en}. Null elsewhere.
+        healthScene: line.kind === healthCard.HEALTH_SCENE_KIND ? (line.healthScene || null) : null,
         // An Encouragements line (job #104·AL): {set: 'In order'|'Random', n, why, was}. Null elsewhere.
         encouragement: line.kind === encouragementLines.ENCOURAGEMENT_KIND ? (line.encouragement || null) : null,
         // THE SEAMS THIS TAKE G MUST CARRY, in order — {target, known} per unit,

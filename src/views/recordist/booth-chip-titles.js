@@ -31,7 +31,7 @@ export const BOOTH_POD_TITLES = {
   'cym_s_for_eng/pod-1': { title: 'Pod 1', dialect: 'South' },
   // The South health pod on Dan's and Eleri's booths (Aran, 2026-12-01, d15, job #348·AN): 'Health pod',
   // the same words as the North English card's 'Health pod English' (#330·AN). The North health pod keeps
-  // 'Health (scripts)' below.
+  // 'Health pod' below (cs #851).
   'cym_s_for_eng/health': { title: 'Health pod', dialect: 'South' },
   // Pod 2 North on Aran's and Catrin's Welsh booths (job #387·AN).
   'cym_n_for_eng/pod-2': { title: 'Pod 2', dialect: 'North' },
@@ -40,7 +40,8 @@ export const BOOTH_POD_TITLES = {
 // Pods named by slug alone, whichever course holds them (no dialect to add).
 // Aran, 2026-10-13: display only — the pod rows and ids are untouched.
 export const BOOTH_POD_SLUG_TITLES = {
-  health: 'Health (scripts)',
+  // 'Health pod' since cs #851 (Aran, 2026-12-02): the health pod is the first SECTION of each voice's one Health card.
+  health: 'Health pod',
   'health-ladder-pilot': 'Health (test)',
 }
 
