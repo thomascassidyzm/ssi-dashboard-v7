@@ -10,7 +10,7 @@ done = set()
 if os.path.exists(out) and not dry:
     for l in open(out):
         r = json.loads(l)
-        if r.get('ok') and r.get('audioId'): done.add((r['role'], r['text']))
+        if (r.get('ok') and r.get('audioId')) or r.get('linkExisting'): done.add((r['role'], r['text']))
 if dry and os.path.exists(out): os.remove(out)
 plan = json.load(open(os.path.join(HERE, 'plan.json'))); total = 0
 for r in plan['renders']:
@@ -25,9 +25,14 @@ for r in plan['renders']:
            's3Key': a.get('s3Key'), 'charsSpent': a.get('charsSpent', 0), 'chars': len(r['text']), 'code': a.get('code'),
            'wouldSpend': a.get('wouldSpendChars', 0), 'exit': p.returncode,
            'error': None if a.get('ok') else (a.get('error') or a.get('message') or a.get('code'))}
+    # EXISTS_IN_LANGUAGE is an answer, not a failure: the words are already recorded in English in another voice. The route
+    # names the clips and says to link one; nothing is rendered. Own-course clip first, then another course's known clip.
+    if a.get('code') == 'EXISTS_IN_LANGUAGE' and a.get('existing'):
+        ex = sorted(a['existing'], key=lambda e: (e.get('courseCode') != 'ita_for_eng', e.get('side') != 'known', 'Sonia' not in (e.get('voiceId') or '')))
+        rec['existing'] = a['existing']; rec['linkExisting'] = ex[0].get('audioId')
     if dry: rec['raw'] = {k: v for k, v in a.items() if k not in ('ok',)}
     open(out, 'a').write(json.dumps(rec, ensure_ascii=False) + '\n')
     total += rec['charsSpent'] or 0
     print(('DRY ' if dry else '') + f"{r['role']} \"{r['text']}\" -> {a.get('source') if a.get('ok') else 'REFUSED ' + str(a.get('code'))} {a.get('audioId') or ''} {rec['error'] or ''}", flush=True)
-    if not a.get('ok') and not dry: print('refusal is the answer: stopping'); break
+    if not a.get('ok') and not dry and not rec.get('linkExisting'): print('refusal is the answer: stopping'); break
 print(f'chars spent this run: {total}')

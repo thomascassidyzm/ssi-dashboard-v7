@@ -12,6 +12,7 @@ if len(sys.argv) > 2 and os.path.exists(sys.argv[2]):
     for line in open(sys.argv[2]):
         r = json.loads(line)
         if r.get('ok') and r.get('audioId'): clips[(r['role'], r['text'])] = r['audioId']
+        elif r.get('linkExisting'): clips[(r['role'], r['text'])] = r['linkExisting']  # EXISTS_IN_LANGUAGE: the clip the route named
 
 S = {s['seed_id']: s for s in live['seeds']}
 L = {l['lego_id']: l for s in live['seeds'] for l in s['legos']}
