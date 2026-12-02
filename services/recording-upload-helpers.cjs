@@ -455,13 +455,18 @@ function roomVerdict(measures, setupCheck) {
   return { checked: true, flags, pass: flags.length === 0 }
 }
 
-async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device = null, logger = console, setupCheck = require('./voice-engine/recordist-setup-check.cjs') }) {
+async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device = null, logger = console, setupCheck = require('./voice-engine/recordist-setup-check.cjs'), onMeasured = null }) {
   if (!rawBuffer || !rawBuffer.length) {
     logger.warn(`[Upload] Room gate NOT RUN for ${audioId}: no raw bytes — saved UNCHECKED for room quality.`)
     return null
   }
   const measures = await setupCheck.measureTake(rawBuffer, mimeType).catch(() => null)
   const verdict = roomVerdict(measures, setupCheck)
+  // The measures of a take that PASSES go to the caller too: the per-speaker comparison (cs #13·AO,
+  // voice-engine/take-quality-drift.cjs) reads the room gate's own numbers rather than measuring again.
+  if (verdict.checked && verdict.pass && typeof onMeasured === 'function') {
+    try { onMeasured(measures) } catch { /* a warning's bookkeeping never costs a take */ }
+  }
   if (!verdict.checked) {
     logger.warn(`[Upload] Room gate NOT RUN for ${audioId}: take could not be measured — saved UNCHECKED for room quality.`)
     return null
@@ -484,7 +489,7 @@ async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device 
  * PROCESSED bytes), then room quality (on the RAW bytes, cs #916). Returns { status, body } for the
  * first that refuses, or null to carry on. `speechGate` is the caller's recording-speech-gate.cjs module.
  */
-async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind, audioId, rawKey, rawBuffer = null, mimeType = null, device = null, logger = console }) {
+async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind, audioId, rawKey, rawBuffer = null, mimeType = null, device = null, logger = console, onMeasured = null }) {
   // SPEECH-CONTENT GATE. Every check above this line is a LEVEL check, and a
   // level check cannot see the 2026-08-23 defect: three of Catrin's four
   // cym_n pod takes were 31-97 seconds of an empty room, recorded through
@@ -571,7 +576,7 @@ async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gat
       rawKey: rawKey || null,
     } }
   }
-  return refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device, logger })
+  return refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device, logger, onMeasured })
 }
 
 module.exports = {

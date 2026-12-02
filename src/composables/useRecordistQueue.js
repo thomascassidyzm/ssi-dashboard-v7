@@ -102,6 +102,8 @@ export function useRecordistQueue(options = {}) {
   const storageNote = ref(null)
   const uploadingLine = ref(null)
   const lastError = ref(null)
+  // The latest take the server flagged as far below this speaker's usual quality (cs #13·AO), or null.
+  const qualityDrop = ref(null)
 
   let store = null
   let storePromise = null
@@ -373,6 +375,9 @@ export function useRecordistQueue(options = {}) {
       await s.confirm(rec.id)
       if (!(await isSuperseded(s, rec))) {
         saved.set(rec.lineId, { audioId: result?.audioId || null, clipUrl: result?.clipUrl || null })
+        // The server's comparison of this take with the speaker's own usual takes (cs #13·AO). Saved,
+        // but a lot noisier than usual: said on screen at once, until the artist dismisses it.
+        if (result && result.qualityDrop && result.qualityDrop.message) qualityDrop.value = { ...result.qualityDrop, lineId: rec.lineId }
         savedCount.value = saved.size
         failed.delete(rec.lineId)
       }
@@ -521,6 +526,8 @@ export function useRecordistQueue(options = {}) {
     releaseLock()
   }
 
+  function dismissQualityDrop() { qualityDrop.value = null }
+
   function isUnsent(lineId) { return unsentLines.has(lineId) }
   /** The bytes of a take still waiting on this device, so the booth can play it before it is up. */
   async function unsentBlob(lineId) {
@@ -545,7 +552,7 @@ export function useRecordistQueue(options = {}) {
 
   return {
     attach, queueTake, markFailed, discardRefused, refusedBlob, reset, teardown, drain, reconcile,
-    isUnsent, unsentBlob,
+    isUnsent, unsentBlob, qualityDrop, dismissQualityDrop,
     pendingCount, savedCount, carriedOverCount, refusedCount, refusedTakes, staleCount,
     persistent, storageNote, uploadingLine, lastError,
     saved, failed, unsentLines,
