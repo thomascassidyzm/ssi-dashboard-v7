@@ -288,6 +288,14 @@ function HEALTH_RECAST_WORDING() {
     sw("cym_n_for_eng:health:SC13-F04-S05", CATRIN_CYM_N, // Doctor
       "Mi awn ni drwyddo fo'n ara bach 'ta — ni'n tair. Rŵan — be sy wedi dod â chi i mewn?",
       "Mi awn ni drwyddo fo'n ara bach 'ta — ni'n tri. Rŵan — be sy wedi dod â chi i mewn?"),
+    // Aran's standing rule (2026-10-27): Welsh 'jesd', not 'jyst'. Added by cs #917's addendum; the North take is Catrin's
+    // from the old cast, so Aran owes this Nyrs Rhys line anyway and the swap asks for nothing extra.
+    sw("cym_n_for_eng:health:SC02-F01-S05", ARAN_CYM, // Nyrs Rhys
+      "Gynta, dw i jyst angen tsiecio'ch manylion chi. Fedrwch chi ddeud eich dyddiad geni wrtha i?",
+      "Gynta, dw i jesd angen tsiecio'ch manylion chi. Fedrwch chi ddeud eich dyddiad geni wrtha i?"),
+    sw("cym_s_for_eng:health:SC02-F01-S05", DAN_CYM_S, // Nyrs Rhys
+      "Gynta, dw i jyst angen tsieco'ch manylion chi. Allwch chi ddweud eich dyddiad geni wrtha i?",
+      "Gynta, dw i jesd angen tsieco'ch manylion chi. Allwch chi ddweud eich dyddiad geni wrtha i?"),
   ].map((s) => Object.freeze({ ...s, ruling: HEALTH_RECAST_RULING }))
 }
 
