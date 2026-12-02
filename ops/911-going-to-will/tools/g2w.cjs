@@ -88,7 +88,8 @@ function render(dry) {
     total += dry ? (a.source === 'library' ? 0 : r.text.length) : rec.charsSpent
     console.log(`${dry ? 'DRY ' : ''}${r.role} "${r.text}" → ${a.ok ? a.source : 'REFUSED ' + (a.code || '')} ${a.audioId || ''} ${rec.error || ''}`)
     if (!dry) fs.appendFileSync(F.renders, JSON.stringify(rec) + '\n')
-    if (!a.ok && !dry) { console.log('refusal is the answer: stopping'); break }
+    // EXISTS_IN_LANGUAGE names the clip to link instead (one row's answer); any other refusal stops the run.
+    if (!a.ok && !dry && a.code !== 'EXISTS_IN_LANGUAGE' && !/EXISTS_IN_LANGUAGE/.test(rec.error || '')) { console.log('refusal is the answer: stopping'); break }
   }
   console.log(`render${dry ? ' (dry, est.)' : ''}: ${total} chars; library ${lib}, new ${fresh}`)
 }
@@ -152,7 +153,23 @@ function listen() {
   fs.writeFileSync(F.listen, JSON.stringify(clips, null, 1) + '\n'); console.log(`listen: ${clips.length} clips → ${F.listen}`)
 }
 
+// EXISTS_IN_LANGUAGE: the words are already recorded in English. Link that clip (the refusal names it) rather than
+// asking for a second performance. Preference: a clip this course already owns, then a Cartesia voice, then the first named.
+function existing() {
+  const all = jl(F.renders); const have = new Set(all.filter((x) => x.ok).map((x) => `${x.role}|${x.text}`)); let n = 0
+  for (const x of all) {
+    if (x.ok || have.has(`${x.role}|${x.text}`) || !/EXISTS_IN_LANGUAGE/.test(x.error || '')) continue
+    const named = [...String(x.error).matchAll(/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}) \(voice ([^,]+), ([a-z_]+) (\w+)\)/g)].map((m) => ({ id: m[1], voice: m[2], course: m[3], role: m[4] }))
+    const pick = named.find((c) => c.course === COURSE) || named.find((c) => /^cartesia/.test(c.voice)) || named[0]
+    if (!pick) { console.log('no clip named for', x.text); continue }
+    const rec = { role: x.role, text: x.text, ok: true, source: `existing (${pick.course}, ${pick.voice})`, audioId: pick.id, charsSpent: 0, chars: x.text.length }
+    fs.appendFileSync(F.renders, JSON.stringify(rec) + '\n'); have.add(`${x.role}|${x.text}`); n++
+    console.log(`existing: "${x.text}" → ${pick.id} ${pick.voice} ${pick.course}`)
+  }
+  console.log(`existing: ${n} linked from the library of other recordings`)
+}
+
 const [cmd, flag] = process.argv.slice(2)
-const run = { plan, render: () => render(flag === '--dry'), batch: () => batch(flag === '--apply'), readback, listen }[cmd]
+const run = { plan, existing, render: () => render(flag === '--dry'), batch: () => batch(flag === '--apply'), readback, listen }[cmd]
 if (!run) { console.error('usage: g2w.cjs plan|render [--dry]|batch [--apply]|readback|listen'); process.exit(64) }
 Promise.resolve(run()).catch((e) => { console.error(e); process.exit(1) })
