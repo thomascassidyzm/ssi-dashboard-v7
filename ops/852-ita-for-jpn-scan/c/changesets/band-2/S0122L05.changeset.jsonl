@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-2-S0122L05","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0122L05 into a different frame, new clips linked","computed_from":"plans/band-2.plan.json + renders/band-2.jsonl","created_at":"2026-12-02T13:02:10.691Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0122L05U02","set":{"known_text":"あなたとイタリア語を話すことに熱中している","target_text":"sono entusiasta di parlare italiano con te"},"expect":{"known_text":"話すことに熱中している","target_text":"sono entusiasta di parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0122L05U02","slot":"known","audio_id":"e07dfae9-e268-4fd1-998f-2c22aa6fa043"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0122L05U02","slot":"target1","audio_id":"0685aae6-10b8-4320-a531-5fdc0bd1dfd7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0122L05U02","slot":"target2","audio_id":"ced68008-c03a-4e8f-be4b-5baed79bd1dd"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0122L05U05","set":{"known_text":"学んでいることに熱中している","target_text":"sono entusiasta di quello che sto imparando"},"expect":{"known_text":"始めることに熱中している","target_text":"sono entusiasta di iniziare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0122L05U05","slot":"known","audio_id":"be01eefa-abc5-438b-95a9-180065c77ea2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0122L05U05","slot":"target1","audio_id":"c28dfc87-9d19-463f-9c6c-61d88c3f1a6c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0122L05U05","slot":"target2","audio_id":"5626e3cd-48fd-4bdd-a2a6-25ba6fccfc2e"}

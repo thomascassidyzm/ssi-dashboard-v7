@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-2-S0124L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0124L02 into a different frame, new clips linked","computed_from":"plans/band-2.plan.json + renders/band-2.jsonl","created_at":"2026-12-02T13:02:10.692Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0124L02U02","set":{"known_text":"イタリア語を学ぶのは難しいと思っていた","target_text":"pensavo che fosse difficile imparare l'italiano"},"expect":{"known_text":"可能だと思っていた","target_text":"pensavo che fosse possibile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U02","slot":"known","audio_id":"8d0148eb-13bc-4790-9024-0f91c0c4735b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U02","slot":"target1","audio_id":"9557e370-1909-45c9-b61d-217ba0c68e36"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U02","slot":"target2","audio_id":"93b1c9a2-93cb-4614-b199-afac104736f2"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0124L02U03","set":{"known_text":"あなたと話すのは大事だと思っていた","target_text":"pensavo che fosse importante parlare con te"},"expect":{"known_text":"簡単だと思っていた","target_text":"pensavo che fosse facile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U03","slot":"known","audio_id":"31f4adda-f9e5-4fa9-8c1f-86d602312d6c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U03","slot":"target1","audio_id":"de638ceb-31d6-41a9-bb5c-5d4d231fcade"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U03","slot":"target2","audio_id":"0a4a23d2-c5a3-44f4-9c0a-c87850e769f7"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0124L02U04","set":{"known_text":"それが彼の名前だと思っていた","target_text":"pensavo che fosse il suo nome"},"expect":{"known_text":"面白いと思っていた","target_text":"pensavo che fosse interessante"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U04","slot":"known","audio_id":"654e7a24-e29b-465c-9e18-a372e8cda948"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U04","slot":"target1","audio_id":"8876da99-3dd1-4e00-8095-58ce20a277c2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0124L02U04","slot":"target2","audio_id":"73b500c9-6d19-4528-8a69-2f59b601b91d"}
