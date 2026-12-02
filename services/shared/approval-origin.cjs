@@ -31,12 +31,13 @@
  * exception list (adopt-exception.cjs, r-2026-10-28 deu_at Tamara) and the voice rules (resolve-voice.cjs) never read `approval`
  * and pass exactly as before. A request WITHOUT `approval` is untouched.
  */
-const { approverOf } = require('./human-take-guard.cjs')
+// aran: (Tom 2026-12-02) is verified the same way — the conversation must be on Aran's seat; where it counts is aran-pod-grant.cjs.
+const { renderApproverOf: approverOf, SHAPE } = require('./aran-pod-grant.cjs')
 
 const SURFACE = process.env.CS_SURFACE_URL || 'http://127.0.0.1:4317'
 const CONV_TOKEN = /^c1\.[0-9a-f-]{36}\.[A-Za-z0-9_-]{20,}$/
 const HOW = 'Send the approval from a Command Surface conversation on the seat it names, with header x-cs-conv set to that conversation\'s own token '
-  + '(tools pick it up from env CS_CONV_TOKEN). Kai\'s seat signs kai:…, Tom\'s seat signs tom:…. Do not retry or route around this.'
+  + '(tools pick it up from env CS_CONV_TOKEN). Kai\'s seat signs kai:…, Tom\'s seat signs tom:…, Aran\'s seat signs aran:…. Do not retry or route around this.'
 
 const RETRY_AFTER_SEC = 60
 
@@ -55,7 +56,7 @@ class ApprovalCheckUnavailable extends Error {
 /** Pure decision: does the seat the surface answered speak for this approval? → null (yes) or the reason it does not. */
 function originMismatch(approval, seat) {
   const who = approverOf(approval)
-  if (!who) return 'approval must look like kai:YYYY-MM-DD:<reason> (or tom:YYYY-MM-DD:<reason>)'
+  if (!who) return SHAPE
   if (!seat) return 'the Command Surface named no seat for the x-cs-conv token'
   if (seat !== who) return `the approval says ${who}: but the sending conversation is on ${seat}'s seat`
   return null
@@ -66,7 +67,7 @@ function originMismatch(approval, seat) {
  * Call only when an approval is present.
  */
 async function verifyApprovalOrigin(approval, convToken, { fetchImpl = fetch, surface = SURFACE } = {}) {
-  if (!approverOf(approval)) throw new ApprovalUnverified('approval must look like kai:YYYY-MM-DD:<reason> (or tom:YYYY-MM-DD:<reason>)')
+  if (!approverOf(approval)) throw new ApprovalUnverified(SHAPE)
   const tok = typeof convToken === 'string' ? convToken.trim() : ''
   if (!tok) throw new ApprovalUnverified('the request carries no x-cs-conv header, so nothing shows which seat issued the approval')
   if (!CONV_TOKEN.test(tok)) throw new ApprovalUnverified('the x-cs-conv header is not a Command Surface conversation token')
