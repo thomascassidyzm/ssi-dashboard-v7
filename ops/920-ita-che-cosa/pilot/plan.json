@@ -1,0 +1,4619 @@
+{
+ "changes": [
+  {
+   "kind": "seed",
+   "id": "seed 12",
+   "key": 12,
+   "seed": 12,
+   "known": "I wouldn't like to guess what's going to happen tomorrow",
+   "from": "non mi piacerebbe indovinare cosa succederà domani",
+   "clips": {
+    "target1": "9c543c52-2507-4f38-8167-08526944d596",
+    "target2": "56e5dd30-8ce8-4d56-bac0-e1730ec77325"
+   },
+   "rowId": "bf9170c0-f8b3-4bcf-8ac1-1775857d4d62",
+   "to": "non mi piacerebbe indovinare che cosa succederà domani",
+   "partHolds": []
+  },
+  {
+   "kind": "lego",
+   "id": "S0012L03",
+   "key": "S0012L03",
+   "seed": 12,
+   "known": "what's going to happen",
+   "from": "cosa succederà",
+   "clips": {
+    "target1": "095a8980-df9e-4ba2-be9d-713926ea2a9e",
+    "target2": "5e7861e0-456c-4eb8-9238-13ac879be795"
+   },
+   "components": [
+    {
+     "known": "what",
+     "target": "cosa"
+    },
+    {
+     "known": "is going to happen",
+     "target": "succederà"
+    }
+   ],
+   "rowId": "41976c1a-12c0-4494-bff9-761bb1d034f3",
+   "to": "che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03B01",
+   "key": "ita_for_eng:S0012L03B01",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "what's going to happen",
+   "from": "cosa succederà",
+   "clips": {
+    "target1": "095a8980-df9e-4ba2-be9d-713926ea2a9e",
+    "target2": "5e7861e0-456c-4eb8-9238-13ac879be795"
+   },
+   "rowId": "ita_for_eng:S0012L03B01",
+   "to": "che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03B03",
+   "key": "ita_for_eng:S0012L03B03",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "to try to guess what's going to happen",
+   "from": "provare a indovinare cosa succederà",
+   "clips": {
+    "target1": "58cba516-a08e-419c-b933-454ec85ed07d",
+    "target2": "f851e97b-6275-4875-b623-c2a9eb6e8b0b"
+   },
+   "rowId": "ita_for_eng:S0012L03B03",
+   "to": "provare a indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03B02",
+   "key": "ita_for_eng:S0012L03B02",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "to guess what's going to happen",
+   "from": "indovinare cosa succederà",
+   "clips": {
+    "target1": "da5a0331-c43e-4ad5-8e66-6f270681e9cb",
+    "target2": "672aee4a-b144-499d-acb5-78b7ffac418a"
+   },
+   "rowId": "ita_for_eng:S0012L03B02",
+   "to": "indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03C01",
+   "key": "ita_for_eng:S0012L03C01",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "what",
+   "from": "cosa",
+   "clips": {
+    "target1": "daf9a201-e73f-4a5f-bebb-03fc688d5127",
+    "target2": "2e2355be-1d35-4610-9803-bfddab31270e"
+   },
+   "rowId": "ita_for_eng:S0012L03C01",
+   "to": "che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U01",
+   "key": "ita_for_eng:S0012L03U01",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I'm trying to guess what's going to happen",
+   "from": "sto provando a indovinare cosa succederà",
+   "clips": {
+    "target1": "26213da4-9862-45d9-bdd6-f3d8f8e48beb",
+    "target2": "d6d7d059-0aa7-417f-8cdf-409b2ec2c0d8"
+   },
+   "rowId": "ita_for_eng:S0012L03U01",
+   "to": "sto provando a indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U05",
+   "key": "ita_for_eng:S0012L03U05",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I want to guess what's going to happen",
+   "from": "voglio indovinare cosa succederà",
+   "clips": {
+    "target1": "f23ef58b-87b9-49be-a37f-fd679c4477c8",
+    "target2": "cb1ba782-f51d-4d88-ad64-babaf515e77b"
+   },
+   "rowId": "ita_for_eng:S0012L03U05",
+   "to": "voglio indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U02",
+   "key": "ita_for_eng:S0012L03U02",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I wouldn't like to guess what's going to happen",
+   "from": "non mi piacerebbe indovinare cosa succederà",
+   "clips": {
+    "target1": "7f1890a4-6a16-4226-b5c7-234c10097163",
+    "target2": "eb61b42d-4bc9-46f1-a0af-a09d499a8b1f"
+   },
+   "rowId": "ita_for_eng:S0012L03U02",
+   "to": "non mi piacerebbe indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U06",
+   "key": "ita_for_eng:S0012L03U06",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I can try to guess what's going to happen",
+   "from": "posso provare a indovinare cosa succederà",
+   "clips": {
+    "target1": "7ebc1499-edf2-49ce-8510-34f687888cd1",
+    "target2": "c4b20306-ec5d-423e-b5d1-b35e649be026"
+   },
+   "rowId": "ita_for_eng:S0012L03U06",
+   "to": "posso provare a indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U04",
+   "key": "ita_for_eng:S0012L03U04",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I'm going to try to guess what's going to happen",
+   "from": "sto per provare a indovinare cosa succederà",
+   "clips": {
+    "target1": "9bad20ab-28b0-4f86-9fb5-7a19055b523a",
+    "target2": "49112bfd-8898-406a-8277-933080e4b259"
+   },
+   "rowId": "ita_for_eng:S0012L03U04",
+   "to": "sto per provare a indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L04U05",
+   "key": "ita_for_eng:S0012L04U05",
+   "seed": 12,
+   "lego": "S0012L04",
+   "known": "I wouldn't like to guess what's going to happen tomorrow",
+   "from": "non mi piacerebbe indovinare cosa succederà domani",
+   "clips": {
+    "target1": "9c543c52-2507-4f38-8167-08526944d596",
+    "target2": "56e5dd30-8ce8-4d56-bac0-e1730ec77325"
+   },
+   "rowId": "ita_for_eng:S0012L04U05",
+   "to": "non mi piacerebbe indovinare che cosa succederà domani",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0049L02U04",
+   "key": "ita_for_eng:S0049L02U04",
+   "seed": 49,
+   "lego": "S0049L02",
+   "known": "do you understand what's going to happen?",
+   "from": "capisci cosa succederà?",
+   "clips": {
+    "target1": "353a6616-8462-432b-8487-191931ba49fc",
+    "target2": "783b3c6a-c87c-4c3b-ba9a-84b97c3116c4"
+   },
+   "rowId": "ita_for_eng:S0049L02U04",
+   "to": "capisci che cosa succederà?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0068L01U07",
+   "key": "ita_for_eng:S0068L01U07",
+   "seed": 68,
+   "lego": "S0068L01",
+   "known": "I don't know what you're looking for",
+   "from": "non so cosa stai cercando",
+   "clips": {
+    "target1": "b3b8d87d-60fa-44ab-9329-3f0986f721ef",
+    "target2": "04a2c344-f51d-4325-be50-4f8065567322"
+   },
+   "rowId": "ita_for_eng:S0068L01U07",
+   "to": "non so che cosa stai cercando",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0083L02U06",
+   "key": "ita_for_eng:S0083L02U06",
+   "seed": 83,
+   "lego": "S0083L02",
+   "known": "what do you want to say about your friend now?",
+   "from": "cosa vuoi dire del tuo amico adesso?",
+   "clips": {
+    "target1": "eac048f1-e818-4cba-bfe9-9730baf073ed",
+    "target2": "9daea200-6a5e-44a8-9614-ba8ec9890cbc"
+   },
+   "rowId": "ita_for_eng:S0083L02U06",
+   "to": "che cosa vuoi dire del tuo amico adesso?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0084L02U07",
+   "key": "ita_for_eng:S0084L02U07",
+   "seed": 84,
+   "lego": "S0084L02",
+   "known": "what do you want to say about my friend now?",
+   "from": "cosa vuoi dire del mio amico adesso?",
+   "clips": {
+    "target1": "97ed5569-d248-453c-b6ec-79a184db607d",
+    "target2": "70ee3c61-a6d1-43d5-9bda-a73d806c0154"
+   },
+   "rowId": "ita_for_eng:S0084L02U07",
+   "to": "che cosa vuoi dire del mio amico adesso?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0099L02U03",
+   "key": "ita_for_eng:S0099L02U03",
+   "seed": 99,
+   "lego": "S0099L02",
+   "known": "you should ask yourself what to do",
+   "from": "dovresti chiederti cosa fare",
+   "clips": {
+    "target1": "8d1da91f-23ff-4f6f-ac8e-e69f73b02f15",
+    "target2": "d7455449-f983-48c5-bf72-b5dbde69c98f"
+   },
+   "rowId": "ita_for_eng:S0099L02U03",
+   "to": "dovresti chiederti che cosa fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U07",
+   "key": "ita_for_eng:S0101L01U07",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what you want",
+   "from": "mi piace scoprire cosa vuoi",
+   "clips": {
+    "target1": "ed81e142-efe4-4a59-aaf3-40146dffe2cb",
+    "target2": "2fde9c0b-4be0-48c8-9ddd-044abb1a087d"
+   },
+   "rowId": "ita_for_eng:S0101L01U07",
+   "to": "mi piace scoprire che cosa vuoi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U03",
+   "key": "ita_for_eng:S0101L01U03",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what it means",
+   "from": "mi piace scoprire cosa vuole dire",
+   "clips": {
+    "target1": "96842610-9be4-4ded-9e4d-ecf027903336",
+    "target2": "d0124bbc-3d49-40ec-a98e-93b280bafdf2"
+   },
+   "rowId": "ita_for_eng:S0101L01U03",
+   "to": "mi piace scoprire che cosa vuole dire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U01",
+   "key": "ita_for_eng:S0101L01U01",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what's going to happen",
+   "from": "mi piace scoprire cosa succederà",
+   "clips": {
+    "target1": "fff85906-f058-43da-929a-d8dada40327b",
+    "target2": "bcfbb729-929a-47d0-b74b-4de1ffd8f6f5"
+   },
+   "rowId": "ita_for_eng:S0101L01U01",
+   "to": "mi piace scoprire che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0102L01U03",
+   "key": "ita_for_eng:S0102L01U03",
+   "seed": 102,
+   "lego": "S0102L01",
+   "known": "we're trying to say what we want",
+   "from": "stiamo provando a dire cosa vogliamo",
+   "clips": {
+    "target1": "f35449b7-3970-4697-9abd-e67179afc771",
+    "target2": "f050c1b3-be2e-43ab-9794-e8e399905328"
+   },
+   "rowId": "ita_for_eng:S0102L01U03",
+   "to": "stiamo provando a dire che cosa vogliamo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0103L01U05",
+   "key": "ita_for_eng:S0103L01U05",
+   "seed": 103,
+   "lego": "S0103L01",
+   "known": "we're not trying to hear what I think",
+   "from": "non stiamo provando a sentire cosa penso",
+   "clips": {
+    "target1": "27f85cda-536a-4913-a4fc-03d57e34b246",
+    "target2": "a376d436-e468-4b71-9ec7-a23a625cb326"
+   },
+   "rowId": "ita_for_eng:S0103L01U05",
+   "to": "non stiamo provando a sentire che cosa penso",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0107L01U04",
+   "key": "ita_for_eng:S0107L01U04",
+   "seed": 107,
+   "lego": "S0107L01",
+   "known": "we hoped to see what you want",
+   "from": "speravamo di vedere cosa vuoi",
+   "clips": {
+    "target1": "86c36a47-c8ff-4783-b0b3-52fcd6f74742",
+    "target2": "ed936d86-77c1-4b9b-9c11-031314df55bd"
+   },
+   "rowId": "ita_for_eng:S0107L01U04",
+   "to": "speravamo di vedere che cosa vuoi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0108L02U04",
+   "key": "ita_for_eng:S0108L02U04",
+   "seed": 108,
+   "lego": "S0108L02",
+   "known": "that is what I think in the middle of the night",
+   "from": "ecco cosa penso nel mezzo della notte",
+   "clips": {
+    "target1": "d6593b78-ada1-4e7d-98c4-a55cece7a97b",
+    "target2": "bdf49d6b-e1d6-40c4-8bb9-e813b7fa3fce"
+   },
+   "rowId": "ita_for_eng:S0108L02U04",
+   "to": "ecco che cosa penso nel mezzo della notte",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0110L02U05",
+   "key": "ita_for_eng:S0110L02U05",
+   "seed": 110,
+   "lego": "S0110L02",
+   "known": "that is what I want after we finish",
+   "from": "ecco cosa voglio dopo che finiamo",
+   "clips": {
+    "target1": "0217568b-3f2a-42bd-8258-75cf9ad14f52",
+    "target2": "761874d0-0529-4cc8-89b3-d2a63092a4c6"
+   },
+   "rowId": "ita_for_eng:S0110L02U05",
+   "to": "ecco che cosa voglio dopo che finiamo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0110L02U08",
+   "key": "ita_for_eng:S0110L02U08",
+   "seed": 110,
+   "lego": "S0110L02",
+   "known": "I'm trying to understand what I want after we finish",
+   "from": "sto provando a capire cosa voglio dopo che finiamo",
+   "clips": {
+    "target1": "22ff317d-dd5d-48bb-81f6-def1237b56cf",
+    "target2": "99989b26-9715-4acc-a8c0-57e7efba4f3c"
+   },
+   "rowId": "ita_for_eng:S0110L02U08",
+   "to": "sto provando a capire che cosa voglio dopo che finiamo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0126L03U03",
+   "key": "ita_for_eng:S0126L03U03",
+   "seed": 126,
+   "lego": "S0126L03",
+   "known": "something is changing, but I don't know what it is",
+   "from": "qualcosa sta cambiando, ma non so cosa sia",
+   "clips": {
+    "target1": "2f605721-0a99-4d56-b864-667ba52c4a62",
+    "target2": "66a0d122-f8bf-413d-a922-72d36c8ca1a0"
+   },
+   "rowId": "ita_for_eng:S0126L03U03",
+   "to": "qualcosa sta cambiando, ma non so che cosa sia",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0146L02U07",
+   "key": "ita_for_eng:S0146L02U07",
+   "seed": 146,
+   "lego": "S0146L02",
+   "known": "I don't know what to do since we tried to fix it",
+   "from": "non so cosa fare da quando abbiamo provato a sistemarlo",
+   "clips": {
+    "target1": "302b1d9d-a444-4e97-999b-da977a6e766c",
+    "target2": "30643d93-77b6-4f7b-91fe-062efbc56691"
+   },
+   "rowId": "ita_for_eng:S0146L02U07",
+   "to": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01B04",
+   "key": "ita_for_eng:S0150L01B04",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what",
+   "from": "puoi dirmi cosa",
+   "clips": {
+    "target1": "a24804b8-6fc1-4769-a2df-3716d1d048a7",
+    "target2": "4431b9d9-30e2-40d5-8e82-e4e0f6bf8b93"
+   },
+   "rowId": "ita_for_eng:S0150L01B04",
+   "to": "puoi dirmi che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01U06",
+   "key": "ita_for_eng:S0150L01U06",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what that is?",
+   "from": "puoi dirmi cosa è questo?",
+   "clips": {
+    "target1": "526a5ee7-a36a-4fec-b976-39105a9d3cfb",
+    "target2": "13c218ca-92d3-4b46-86e1-046a9c87ce53"
+   },
+   "rowId": "ita_for_eng:S0150L01U06",
+   "to": "puoi dirmi che cosa è questo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01U02",
+   "key": "ita_for_eng:S0150L01U02",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what you want?",
+   "from": "puoi dirmi cosa vuoi?",
+   "clips": {
+    "target1": "38d6c6fe-13ab-456d-9d0c-bfdb56a45f7d",
+    "target2": "2ecb956b-1607-493d-baee-c1ca0b3a74f3"
+   },
+   "rowId": "ita_for_eng:S0150L01U02",
+   "to": "puoi dirmi che cosa vuoi?",
+   "partHolds": []
+  },
+  {
+   "kind": "seed",
+   "id": "seed 152",
+   "key": 152,
+   "seed": 152,
+   "known": "I would have done it differently if I had known what you wanted",
+   "from": "l'avrei fatto diversamente se avessi saputo cosa volevi",
+   "clips": {
+    "target1": "a04b500e-19a3-4562-a2eb-533f5e80730b",
+    "target2": "0ca002ed-0312-42f4-aae3-fdf20caa8d36"
+   },
+   "rowId": "bf528054-f97e-4dd4-b691-3f6858d2b3e8",
+   "to": "l'avrei fatto diversamente se avessi saputo che cosa volevi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0152L03U07",
+   "key": "ita_for_eng:S0152L03U07",
+   "seed": 152,
+   "lego": "S0152L03",
+   "known": "if I had known what you wanted, I would have done that",
+   "from": "se avessi saputo cosa volevi, avrei fatto quello",
+   "clips": {
+    "target1": "87f434ea-e5b4-4a91-a0f3-598739028f8c",
+    "target2": "6a5f3625-36cb-4eea-b1de-d633404ee268"
+   },
+   "rowId": "ita_for_eng:S0152L03U07",
+   "to": "se avessi saputo che cosa volevi, avrei fatto quello",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0152L03U09",
+   "key": "ita_for_eng:S0152L03U09",
+   "seed": 152,
+   "lego": "S0152L03",
+   "known": "I would have done it differently if I had known what you wanted",
+   "from": "l'avrei fatto diversamente se avessi saputo cosa volevi",
+   "clips": {
+    "target1": "a04b500e-19a3-4562-a2eb-533f5e80730b",
+    "target2": "0ca002ed-0312-42f4-aae3-fdf20caa8d36"
+   },
+   "rowId": "ita_for_eng:S0152L03U09",
+   "to": "l'avrei fatto diversamente se avessi saputo che cosa volevi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0155L04U05",
+   "key": "ita_for_eng:S0155L04U05",
+   "seed": 155,
+   "lego": "S0155L04",
+   "known": "what are you doing tomorrow morning?",
+   "from": "cosa stai facendo domani mattina?",
+   "clips": {
+    "target1": "219e94c6-c8e2-4f5f-8be0-b265de2d2f9c",
+    "target2": "13aac8c7-55a0-4f29-b54e-90bc653b9c70"
+   },
+   "rowId": "ita_for_eng:S0155L04U05",
+   "to": "che cosa stai facendo domani mattina?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L01B03",
+   "key": "ita_for_eng:S0170L01B03",
+   "seed": 170,
+   "lego": "S0170L01",
+   "known": "I'd like you to tell me what",
+   "from": "vorrei che mi dicessi cosa",
+   "clips": {
+    "target1": "0f7d4745-15b9-48e3-a61b-b676518f9288",
+    "target2": "b7c28dcb-ca78-48f6-85ee-8e85d737cdbc"
+   },
+   "rowId": "ita_for_eng:S0170L01B03",
+   "to": "vorrei che mi dicessi che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L01U02",
+   "key": "ita_for_eng:S0170L01U02",
+   "seed": 170,
+   "lego": "S0170L01",
+   "known": "I'd like you to tell me what to do",
+   "from": "vorrei che mi dicessi cosa fare",
+   "clips": {
+    "target1": "989b850b-37e6-4430-b31c-272f42bce8d9",
+    "target2": "4a72d797-b2d5-4a51-98b5-797a3c919e9b"
+   },
+   "rowId": "ita_for_eng:S0170L01U02",
+   "to": "vorrei che mi dicessi che cosa fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0195L03U03",
+   "key": "ita_for_eng:S0195L03U03",
+   "seed": 195,
+   "lego": "S0195L03",
+   "known": "I don't know what's on the table",
+   "from": "non so cosa c'è sul tavolo",
+   "clips": {
+    "target1": "b68ddd8d-cdd1-4cf8-88f2-ef8b2e31aa8f",
+    "target2": "0a2d9b40-f765-45aa-8eca-d70cc8de90c3"
+   },
+   "rowId": "ita_for_eng:S0195L03U03",
+   "to": "non so che cosa c'è sul tavolo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U07",
+   "key": "ita_for_eng:S0196L01U07",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I was trying to say?",
+   "from": "hai sentito cosa stavo provando a dire?",
+   "clips": {
+    "target1": "d955e1ae-8e7c-4431-94cd-b19c768eea48",
+    "target2": "c917447c-6e4d-42b2-9e33-02cbb9d48366"
+   },
+   "rowId": "ita_for_eng:S0196L01U07",
+   "to": "hai sentito che cosa stavo provando a dire?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U06",
+   "key": "ita_for_eng:S0196L01U06",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I wanted to say?",
+   "from": "hai sentito cosa volevo dire?",
+   "clips": {
+    "target1": "ea650406-82d2-45e9-9cfa-2eaba5ae9aaf",
+    "target2": "ddfe5877-24b0-413a-8306-af89d487c10d"
+   },
+   "rowId": "ita_for_eng:S0196L01U06",
+   "to": "hai sentito che cosa volevo dire?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U05",
+   "key": "ita_for_eng:S0196L01U05",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I said?",
+   "from": "hai sentito cosa ho detto?",
+   "clips": {
+    "target1": "21daf184-303d-438e-8998-73a74a7674f3",
+    "target2": "3a98247b-faa5-43f8-87f1-f316e6560db4"
+   },
+   "rowId": "ita_for_eng:S0196L01U05",
+   "to": "hai sentito che cosa ho detto?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L02U04",
+   "key": "ita_for_eng:S0200L02U04",
+   "seed": 200,
+   "lego": "S0200L02",
+   "known": "I don't know what they want",
+   "from": "non so cosa vogliono",
+   "clips": {
+    "target1": "9d346d51-6182-4a5e-b655-20b39035cfd5",
+    "target2": "d6c1ad79-98c4-4fe8-b2dd-1bf9f3fec251"
+   },
+   "rowId": "ita_for_eng:S0200L02U04",
+   "to": "non so che cosa vogliono",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L01U02",
+   "key": "ita_for_eng:S0200L01U02",
+   "seed": 200,
+   "lego": "S0200L01",
+   "known": "I don't know what they say",
+   "from": "non so cosa dicono",
+   "clips": {
+    "target1": "2eb90b01-7f01-4bd3-85c8-4bc0364aa8ec",
+    "target2": "64aad53c-d281-4daf-be68-42a1ba959220"
+   },
+   "rowId": "ita_for_eng:S0200L01U02",
+   "to": "non so che cosa dicono",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L01U04",
+   "key": "ita_for_eng:S0200L01U04",
+   "seed": 200,
+   "lego": "S0200L01",
+   "known": "I heard what they say about it",
+   "from": "ho sentito cosa ne dicono",
+   "clips": {
+    "target1": "2d9af1d9-c300-4621-aa1a-e090ca7cf451",
+    "target2": "f6033e49-c82b-49ee-8b66-d798b6bde01a"
+   },
+   "rowId": "ita_for_eng:S0200L01U04",
+   "to": "ho sentito che cosa ne dicono",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0205L01U04",
+   "key": "ita_for_eng:S0205L01U04",
+   "seed": 205,
+   "lego": "S0205L01",
+   "known": "I've forgotten what I was saying",
+   "from": "ho dimenticato cosa stavo dicendo",
+   "clips": {
+    "target1": "895d3014-b862-4af2-b811-9d0cf0ffedb7",
+    "target2": "abf069d5-87ca-419b-b31e-39f14a6f0108"
+   },
+   "rowId": "ita_for_eng:S0205L01U04",
+   "to": "ho dimenticato che cosa stavo dicendo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0205L02U05",
+   "key": "ita_for_eng:S0205L02U05",
+   "seed": 205,
+   "lego": "S0205L02",
+   "known": "I was trying to find out what's going to happen tomorrow",
+   "from": "stavo provando a scoprire cosa succederà domani",
+   "clips": {
+    "target1": "ae5e5672-a503-4536-97cf-f949ef766d4c",
+    "target2": "deea96a8-60c4-4d8f-906d-5f2aeeb5189c"
+   },
+   "rowId": "ita_for_eng:S0205L02U05",
+   "to": "stavo provando a scoprire che cosa succederà domani",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0213L01U03",
+   "key": "ita_for_eng:S0213L01U03",
+   "seed": 213,
+   "lego": "S0213L01",
+   "known": "we don't know what to do",
+   "from": "non sappiamo cosa fare",
+   "clips": {
+    "target1": "333e215b-eb97-4f88-99e6-b50ff227fbf8",
+    "target2": "dc36c166-f8bc-446e-b7bc-0c462ccb9f7f"
+   },
+   "rowId": "ita_for_eng:S0213L01U03",
+   "to": "non sappiamo che cosa fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0214L02U03",
+   "key": "ita_for_eng:S0214L02U03",
+   "seed": 214,
+   "lego": "S0214L02",
+   "known": "what did you do at the weekend?",
+   "from": "cosa hai fatto nel fine settimana?",
+   "clips": {
+    "target1": "904d5d5a-e5ca-448a-9a85-cb5220449694",
+    "target2": "18c7b528-ea3e-434f-bba4-cd0f665a1d2c"
+   },
+   "rowId": "ita_for_eng:S0214L02U03",
+   "to": "che cosa hai fatto nel fine settimana?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0263L02U03",
+   "key": "ita_for_eng:S0263L02U03",
+   "seed": 263,
+   "lego": "S0263L02",
+   "known": "I'm sorry, I don't understand what you mean",
+   "from": "mi dispiace, non capisco cosa intendi",
+   "clips": {
+    "target1": "baed33fa-8839-4996-9159-618f2d284109",
+    "target2": "e329577b-2733-400b-8273-599975e0ad45"
+   },
+   "rowId": "ita_for_eng:S0263L02U03",
+   "to": "mi dispiace, non capisco che cosa intendi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0263L02U07",
+   "key": "ita_for_eng:S0263L02U07",
+   "seed": 263,
+   "lego": "S0263L02",
+   "known": "what do you mean when you talk about that?",
+   "from": "cosa intendi quando parli di quello?",
+   "clips": {
+    "target1": "16894363-656f-46ca-b9d4-ca23c66f1337",
+    "target2": "c05ddb21-37ad-4665-9a75-0ba14ae9fc24"
+   },
+   "rowId": "ita_for_eng:S0263L02U07",
+   "to": "che cosa intendi quando parli di quello?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0268L01U05",
+   "key": "ita_for_eng:S0268L01U05",
+   "seed": 268,
+   "lego": "S0268L01",
+   "known": "she sent me something, but I don't know what it was",
+   "from": "mi ha mandato qualcosa, ma non so cosa era",
+   "clips": {
+    "target1": "bb64c23e-354d-45ad-958a-bf9a696c1c35",
+    "target2": "a16ea138-79ed-4cdf-8c22-f7dc8ec2b918"
+   },
+   "rowId": "ita_for_eng:S0268L01U05",
+   "to": "mi ha mandato qualcosa, ma non so che cosa era",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0291L01U04",
+   "key": "ita_for_eng:S0291L01U04",
+   "seed": 291,
+   "lego": "S0291L01",
+   "known": "I hope to understand what you're trying to say to me",
+   "from": "spero di capire cosa stai cercando di dirmi",
+   "clips": {
+    "target1": "edb796e3-15ca-4883-b0ab-8b9e50054a8e",
+    "target2": "60f73fb6-fb7f-49a1-afdd-e0f0f4002703"
+   },
+   "rowId": "ita_for_eng:S0291L01U04",
+   "to": "spero di capire che cosa stai cercando di dirmi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0292L02U02",
+   "key": "ita_for_eng:S0292L02U02",
+   "seed": 292,
+   "lego": "S0292L02",
+   "known": "I hope you'll be able to understand what I'm trying to say",
+   "from": "spero che tu possa capire cosa sto cercando di dire",
+   "clips": {
+    "target1": "aff424cb-e4c3-46e7-833f-ff9798a2a565",
+    "target2": "64112ba4-a4b1-4260-a5ef-7f7f158a2c27"
+   },
+   "rowId": "ita_for_eng:S0292L02U02",
+   "to": "spero che tu possa capire che cosa sto cercando di dire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03B03",
+   "key": "ita_for_eng:S0380L03B03",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "I asked what to include",
+   "from": "ho chiesto cosa includere",
+   "clips": {
+    "target1": "4ce5651d-7ef1-43d9-9623-f79566fbcbac",
+    "target2": "d56c77fc-278a-4f1a-a96c-1a9aa8cd377e"
+   },
+   "rowId": "ita_for_eng:S0380L03B03",
+   "to": "ho chiesto che cosa includere",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03B01",
+   "key": "ita_for_eng:S0380L03B01",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "what she wanted to include",
+   "from": "cosa voleva includere",
+   "clips": {
+    "target1": "f458af38-f4b8-4e0d-a4ec-2e6db94007fb",
+    "target2": "2efeee08-a5f1-4d4c-b8fd-81fc347e19e6"
+   },
+   "rowId": "ita_for_eng:S0380L03B01",
+   "to": "che cosa voleva includere",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03U02",
+   "key": "ita_for_eng:S0380L03U02",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "I asked what she wanted to include",
+   "from": "ho chiesto cosa voleva includere",
+   "clips": {
+    "target1": "43e021f6-120d-46e2-b6bf-ea5afbe5874e",
+    "target2": "b581c9c0-61bd-414a-bdba-61c238eb66d4"
+   },
+   "rowId": "ita_for_eng:S0380L03U02",
+   "to": "ho chiesto che cosa voleva includere",
+   "partHolds": []
+  },
+  {
+   "kind": "lego",
+   "id": "S0380L02",
+   "key": "S0380L02",
+   "seed": 380,
+   "known": "what she wanted to",
+   "from": "cosa voleva",
+   "clips": {
+    "target1": "3ddd89f2-4a11-43b3-b6e0-6a65bbb3c307",
+    "target2": "3bf94515-95b0-4ce7-bae0-e2756c31e06e"
+   },
+   "components": [
+    {
+     "known": "what",
+     "target": "cosa"
+    },
+    {
+     "known": "she wanted to",
+     "target": "voleva"
+    }
+   ],
+   "rowId": "52d9b0e2-d1c6-4e5a-b5e8-33d5435678b7",
+   "to": "che cosa voleva",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B01",
+   "key": "ita_for_eng:S0380L02B01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what she wanted to",
+   "from": "cosa voleva",
+   "clips": {
+    "target1": "3ddd89f2-4a11-43b3-b6e0-6a65bbb3c307",
+    "target2": "3bf94515-95b0-4ce7-bae0-e2756c31e06e"
+   },
+   "rowId": "ita_for_eng:S0380L02B01",
+   "to": "che cosa voleva",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B02",
+   "key": "ita_for_eng:S0380L02B02",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I asked what she wanted",
+   "from": "ho chiesto cosa voleva",
+   "clips": {
+    "target1": "6f603ed8-f9df-4cf6-b7c5-4cf8ee4a9140",
+    "target2": "5ca0a96b-210a-4bfa-aa48-d1be4c12ae80"
+   },
+   "rowId": "ita_for_eng:S0380L02B02",
+   "to": "ho chiesto che cosa voleva",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B03",
+   "key": "ita_for_eng:S0380L02B03",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what she wanted to say",
+   "from": "cosa voleva dire",
+   "clips": {
+    "target1": "7db8c7fb-ef8d-46ac-96a8-9322e185b5c8",
+    "target2": "b502ca3d-6e6d-4c5a-99ee-3d93e453d945"
+   },
+   "rowId": "ita_for_eng:S0380L02B03",
+   "to": "che cosa voleva dire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02C01",
+   "key": "ita_for_eng:S0380L02C01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what",
+   "from": "cosa",
+   "clips": {
+    "target1": "daf9a201-e73f-4a5f-bebb-03fc688d5127",
+    "target2": "2e2355be-1d35-4610-9803-bfddab31270e"
+   },
+   "rowId": "ita_for_eng:S0380L02C01",
+   "to": "che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U02",
+   "key": "ita_for_eng:S0380L02U02",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "she didn't tell me what she wanted to learn",
+   "from": "non mi ha detto cosa voleva imparare",
+   "clips": {
+    "target1": "2e1ce147-5131-41fa-84a6-f0f6fa768bec",
+    "target2": "06caef97-9fbb-47e8-95cb-45512ed8b3f9"
+   },
+   "rowId": "ita_for_eng:S0380L02U02",
+   "to": "non mi ha detto che cosa voleva imparare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U03",
+   "key": "ita_for_eng:S0380L02U03",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I wonder what she wanted to say",
+   "from": "mi chiedo cosa voleva dire",
+   "clips": {
+    "target1": "37178be0-89c0-4e6e-a16a-c361fd4fbc7d",
+    "target2": "801db267-5b65-4c33-8e00-16c4206a6279"
+   },
+   "rowId": "ita_for_eng:S0380L02U03",
+   "to": "mi chiedo che cosa voleva dire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U04",
+   "key": "ita_for_eng:S0380L02U04",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "can you tell me what she wanted to do last night?",
+   "from": "puoi dirmi cosa voleva fare ieri sera?",
+   "clips": {
+    "target1": "11adb22d-ced7-4692-b707-14b69c9e463c",
+    "target2": "08d5a28e-20dd-4477-906a-7e568118b9b6"
+   },
+   "rowId": "ita_for_eng:S0380L02U04",
+   "to": "puoi dirmi che cosa voleva fare ieri sera?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U05",
+   "key": "ita_for_eng:S0380L02U05",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I was trying to understand what she wanted to tell me",
+   "from": "stavo provando a capire cosa voleva dirmi",
+   "clips": {
+    "target1": "00cf9f21-c304-4608-901d-1919b2fef7d2",
+    "target2": "97a3f8a3-6e92-45a1-86d5-b1f07192d73d"
+   },
+   "rowId": "ita_for_eng:S0380L02U05",
+   "to": "stavo provando a capire che cosa voleva dirmi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U01",
+   "key": "ita_for_eng:S0380L02U01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I asked what she wanted to do",
+   "from": "ho chiesto cosa voleva fare",
+   "clips": {
+    "target1": "7669dbb1-f3d6-41db-b8cf-24a47d6587f8",
+    "target2": "8612c3d7-2b77-4626-bb11-660534059be2"
+   },
+   "rowId": "ita_for_eng:S0380L02U01",
+   "to": "ho chiesto che cosa voleva fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L01B02",
+   "key": "ita_for_eng:S0380L01B02",
+   "seed": 380,
+   "lego": "S0380L01",
+   "known": "I asked what",
+   "from": "ho chiesto cosa",
+   "clips": {
+    "target1": "b6240c7b-0fbd-4273-9315-4e29dc5e247d",
+    "target2": "d098d7f0-b860-4363-97b7-d39675978ff2"
+   },
+   "rowId": "ita_for_eng:S0380L01B02",
+   "to": "ho chiesto che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L01U02",
+   "key": "ita_for_eng:S0380L01U02",
+   "seed": 380,
+   "lego": "S0380L01",
+   "known": "I asked what to do",
+   "from": "ho chiesto cosa fare",
+   "clips": {
+    "target1": "267f6f35-dc38-416a-873e-283305330081",
+    "target2": "7eefae48-ef22-400f-882a-babd32df3f69"
+   },
+   "rowId": "ita_for_eng:S0380L01U02",
+   "to": "ho chiesto che cosa fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L01B02",
+   "key": "ita_for_eng:S0381L01B02",
+   "seed": 381,
+   "lego": "S0381L01",
+   "known": "I didn't ask what",
+   "from": "non ho chiesto cosa",
+   "clips": {
+    "target1": "51a487a8-7e4b-47dd-97a8-d8717b7296b6",
+    "target2": "aa7c26c0-b4ef-44df-8f43-df5cbbed35fe"
+   },
+   "rowId": "ita_for_eng:S0381L01B02",
+   "to": "non ho chiesto che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L01U01",
+   "key": "ita_for_eng:S0381L01U01",
+   "seed": 381,
+   "lego": "S0381L01",
+   "known": "I didn't ask what she wanted",
+   "from": "non ho chiesto cosa voleva",
+   "clips": {
+    "target1": "7cc03b77-db04-4e74-a8e9-1e43bb2eb676",
+    "target2": "8951a2fd-3017-4241-a6f9-b959c15e7150"
+   },
+   "rowId": "ita_for_eng:S0381L01U01",
+   "to": "non ho chiesto che cosa voleva",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L03U06",
+   "key": "ita_for_eng:S0381L03U06",
+   "seed": 381,
+   "lego": "S0381L03",
+   "known": "what she wanted to follow",
+   "from": "cosa voleva seguire",
+   "clips": {
+    "target1": "ea906d05-fc32-46b8-82a6-10e7ba77b585",
+    "target2": "2cb27593-cf1f-4a38-a793-3bcc45b32c03"
+   },
+   "rowId": "ita_for_eng:S0381L03U06",
+   "to": "che cosa voleva seguire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0382L01B02",
+   "key": "ita_for_eng:S0382L01B02",
+   "seed": 382,
+   "lego": "S0382L01",
+   "known": "did you ask what",
+   "from": "hai chiesto cosa",
+   "clips": {
+    "target1": "508e6fa6-ae3a-48b1-8111-1ce02e906af7",
+    "target2": "4180ff77-e874-447a-807a-e0168162121f"
+   },
+   "rowId": "ita_for_eng:S0382L01B02",
+   "to": "hai chiesto che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0382L01U01",
+   "key": "ita_for_eng:S0382L01U01",
+   "seed": 382,
+   "lego": "S0382L01",
+   "known": "did you ask what she wanted?",
+   "from": "hai chiesto cosa voleva?",
+   "clips": {
+    "target1": "344167e6-41f9-42a8-8187-c187df073e14",
+    "target2": "935eb0f2-52e3-4d0e-9ddc-e7296331416d"
+   },
+   "rowId": "ita_for_eng:S0382L01U01",
+   "to": "hai chiesto che cosa voleva?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0383L02U07",
+   "key": "ita_for_eng:S0383L02U07",
+   "seed": 383,
+   "lego": "S0383L02",
+   "known": "what's going to happen in the garden",
+   "from": "cosa succederà in giardino",
+   "clips": {
+    "target1": "e63150d9-3b19-4448-8bc8-62836bbbc02f",
+    "target2": "82fcacfe-dbb8-4f9b-9103-afed2a19256a"
+   },
+   "rowId": "ita_for_eng:S0383L02U07",
+   "to": "che cosa succederà in giardino",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0400L01U04",
+   "key": "ita_for_eng:S0400L01U04",
+   "seed": 400,
+   "lego": "S0400L01",
+   "known": "I asked what to eat",
+   "from": "ho chiesto cosa mangiare",
+   "clips": {
+    "target1": "b8b6b024-8c99-4b8f-9cfb-23210928facf",
+    "target2": "5d7c801a-2279-4417-849a-4f9ef858daf2"
+   },
+   "rowId": "ita_for_eng:S0400L01U04",
+   "to": "ho chiesto che cosa mangiare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0433L01U01",
+   "key": "ita_for_eng:S0433L01U01",
+   "seed": 433,
+   "lego": "S0433L01",
+   "known": "they couldn't find out what",
+   "from": "non sono riusciti a scoprire cosa",
+   "clips": {
+    "target1": "f2c5bedc-f237-4ae1-906c-b063c2b931bb",
+    "target2": "ffe4e62e-a658-404f-ae31-6dc036f5ad00"
+   },
+   "rowId": "ita_for_eng:S0433L01U01",
+   "to": "non sono riusciti a scoprire che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0434L01U05",
+   "key": "ita_for_eng:S0434L01U05",
+   "seed": 434,
+   "lego": "S0434L01",
+   "known": "what could they reduce?",
+   "from": "cosa potrebbero ridurre?",
+   "clips": {
+    "target1": "c5f76b5f-c584-4b52-afdd-68ea2519ed9a",
+    "target2": "c4738976-4a9a-4b54-b7e4-6b39e0751030"
+   },
+   "rowId": "ita_for_eng:S0434L01U05",
+   "to": "che cosa potrebbero ridurre?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0452L01B02",
+   "key": "ita_for_eng:S0452L01B02",
+   "seed": 452,
+   "lego": "S0452L01",
+   "known": "they didn't say what",
+   "from": "non hanno detto cosa",
+   "clips": {
+    "target1": "238908cd-1455-4775-866b-50bfc237938f",
+    "target2": "2322dec0-2a02-476e-9442-d92b297694eb"
+   },
+   "rowId": "ita_for_eng:S0452L01B02",
+   "to": "non hanno detto che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01B03",
+   "key": "ita_for_eng:S0490L01B03",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then what",
+   "from": "allora cosa",
+   "clips": {
+    "target1": "c9d077b6-6657-4fb2-a079-e953315581d4",
+    "target2": "413e5603-3c25-4b37-b527-b7d9c9f3b42b"
+   },
+   "rowId": "ita_for_eng:S0490L01B03",
+   "to": "allora che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01U05",
+   "key": "ita_for_eng:S0490L01U05",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then what happened?",
+   "from": "allora cosa è successo?",
+   "clips": {
+    "target1": "aaba49b3-9607-4966-9094-832b7d67d322",
+    "target2": "9a332d6e-a693-41f9-b2cf-666a677ff6e7"
+   },
+   "rowId": "ita_for_eng:S0490L01U05",
+   "to": "allora che cosa è successo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01U01",
+   "key": "ita_for_eng:S0490L01U01",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then what do you want to do?",
+   "from": "allora cosa vuoi fare?",
+   "clips": {
+    "target1": "43b6d2ac-f3c1-4233-995b-b6bb32c5e5bf",
+    "target2": "368819ab-adec-474f-b44f-50d098bea9f5"
+   },
+   "rowId": "ita_for_eng:S0490L01U01",
+   "to": "allora che cosa vuoi fare?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01B02",
+   "key": "ita_for_eng:S0493L01B02",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what next",
+   "from": "cosa dopo",
+   "clips": {
+    "target1": "2290d21a-e749-4d7b-9f2b-fde6c58af22b",
+    "target2": "e0c80632-fe46-4653-ac67-f8da32097181"
+   },
+   "rowId": "ita_for_eng:S0493L01B02",
+   "to": "che cosa dopo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01U01",
+   "key": "ita_for_eng:S0493L01U01",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what will happen next?",
+   "from": "cosa succederà dopo?",
+   "clips": {
+    "target1": "c069f932-0c68-4a27-9866-59d3d31eb1c7",
+    "target2": "3a76cf12-09f5-4cd9-b2fb-d38d35fad725"
+   },
+   "rowId": "ita_for_eng:S0493L01U01",
+   "to": "che cosa succederà dopo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01U02",
+   "key": "ita_for_eng:S0493L01U02",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what do we do next?",
+   "from": "cosa facciamo dopo?",
+   "clips": {
+    "target1": "b956fef7-fc11-4c7c-b689-294e280ed149",
+    "target2": "a44af598-48e3-4a47-a91f-3f234d023060"
+   },
+   "rowId": "ita_for_eng:S0493L01U02",
+   "to": "che cosa facciamo dopo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0527L01B03",
+   "key": "ita_for_eng:S0527L01B03",
+   "seed": 527,
+   "lego": "S0527L01",
+   "known": "guess what happened",
+   "from": "indovina cosa è successo",
+   "clips": {
+    "target1": "61fc3852-79f3-4cb2-b94c-7e67e0a51a10",
+    "target2": "e712d804-daec-422c-9fab-6b7611d21018"
+   },
+   "rowId": "ita_for_eng:S0527L01B03",
+   "to": "indovina che cosa è successo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0527L01U03",
+   "key": "ita_for_eng:S0527L01U03",
+   "seed": 527,
+   "lego": "S0527L01",
+   "known": "guess what I said",
+   "from": "indovina cosa ho detto",
+   "clips": {
+    "target1": "37cc81ba-39b6-4ecb-a323-1dc962459fc6",
+    "target2": "85258ee8-2b48-4814-a24b-99cd327eb48f"
+   },
+   "rowId": "ita_for_eng:S0527L01U03",
+   "to": "indovina che cosa ho detto",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0528L03U05",
+   "key": "ita_for_eng:S0528L03U05",
+   "seed": 528,
+   "lego": "S0528L03",
+   "known": "guess what those things are",
+   "from": "indovina cosa sono quelle cose",
+   "clips": {
+    "target1": "e31ba17b-3b52-47af-aebb-20c43ec63466",
+    "target2": "6afabc3e-360c-42d3-adbf-709e4dd081dc"
+   },
+   "rowId": "ita_for_eng:S0528L03U05",
+   "to": "indovina che cosa sono quelle cose",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0528L04U05",
+   "key": "ita_for_eng:S0528L04U05",
+   "seed": 528,
+   "lego": "S0528L04",
+   "known": "what happened in another room?",
+   "from": "cosa è successo in un'altra stanza?",
+   "clips": {
+    "target1": "204c6f41-69d0-409b-a967-eaf737311722",
+    "target2": "3912215c-579e-4c6e-96ec-8e84e9b1c428"
+   },
+   "rowId": "ita_for_eng:S0528L04U05",
+   "to": "che cosa è successo in un'altra stanza?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0569L01U01",
+   "key": "ita_for_eng:S0569L01U01",
+   "seed": 569,
+   "lego": "S0569L01",
+   "known": "have you decided what to do?",
+   "from": "hai deciso cosa fare?",
+   "clips": {
+    "target1": "943048e3-41ad-479a-96e2-4d26274f46bf",
+    "target2": "fd14abaf-e0e5-4f19-b235-919fd735673c"
+   },
+   "rowId": "ita_for_eng:S0569L01U01",
+   "to": "hai deciso che cosa fare?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0572L01U01",
+   "key": "ita_for_eng:S0572L01U01",
+   "seed": 572,
+   "lego": "S0572L01",
+   "known": "have you forgotten what to do?",
+   "from": "hai dimenticato cosa fare?",
+   "clips": {
+    "target1": "7f330d7a-afde-4b1a-857b-a4e4d9ec1714",
+    "target2": "30dea1ce-6a39-4bcc-a839-d09ab342975a"
+   },
+   "rowId": "ita_for_eng:S0572L01U01",
+   "to": "hai dimenticato che cosa fare?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0602L02U03",
+   "key": "ita_for_eng:S0602L02U03",
+   "seed": 602,
+   "lego": "S0602L02",
+   "known": "what did you want in the first place?",
+   "from": "cosa volevi in primo luogo?",
+   "clips": {
+    "target1": "3a986900-a87e-40fa-afa4-ad862ae0f762",
+    "target2": "4594e8d7-058a-45e9-b46b-94ba22f360e7"
+   },
+   "rowId": "ita_for_eng:S0602L02U03",
+   "to": "che cosa volevi in primo luogo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0606L01B03",
+   "key": "ita_for_eng:S0606L01B03",
+   "seed": 606,
+   "lego": "S0606L01",
+   "known": "if I'd known then what to do",
+   "from": "se avessi saputo allora cosa fare",
+   "clips": {
+    "target1": "2d33369f-71e8-4bf2-b1d0-c039284c7bfd",
+    "target2": "cdf9d25e-ed53-4048-920a-00d5784708c8"
+   },
+   "rowId": "ita_for_eng:S0606L01B03",
+   "to": "se avessi saputo allora che cosa fare",
+   "partHolds": []
+  }
+ ],
+ "held": [
+  {
+   "kind": "seed",
+   "id": "seed 47",
+   "key": 47,
+   "seed": 47,
+   "known": "because I think that it's a good thing to make mistakes",
+   "from": "perché penso che sia una buona cosa fare errori",
+   "clips": {
+    "target1": "14ce6b1a-ca68-4bdd-9eb9-bdcc25dfde2b",
+    "target2": "ab4d89ff-7cc3-47d0-96f7-5074cf904445"
+   },
+   "rowId": "4f513472-44bf-4144-9e13-dfb0ad725ab3",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0047L02",
+   "key": "S0047L02",
+   "seed": 47,
+   "known": "that it's a good thing",
+   "from": "che sia una buona cosa",
+   "clips": {
+    "target1": "a701ea20-c4cb-4037-8b79-63fe7c7ca7c2",
+    "target2": "27c07c13-aa29-4d27-9fda-e18669560616"
+   },
+   "components": [
+    {
+     "known": "that it is",
+     "target": "che sia"
+    },
+    {
+     "known": "a good thing",
+     "target": "una buona cosa"
+    }
+   ],
+   "rowId": "69df2200-b347-4044-ae9f-df1ebd3e3ff4",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02B02",
+   "key": "ita_for_eng:S0047L02B02",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "I think that it's a good thing",
+   "from": "penso che sia una buona cosa",
+   "clips": {
+    "target1": "47b26e65-2000-40ad-b4c9-a4d334e14ee2",
+    "target2": "a501af4d-006f-4e3c-bc23-36e97c4d511c"
+   },
+   "rowId": "ita_for_eng:S0047L02B02",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02B03",
+   "key": "ita_for_eng:S0047L02B03",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "that it's a good thing to speak",
+   "from": "che sia una buona cosa parlare",
+   "clips": {
+    "target1": "85c227bb-50df-4f9e-9de9-9cebd7733cb9",
+    "target2": "b7af0bd6-379c-43d3-9025-a26e695f176d"
+   },
+   "rowId": "ita_for_eng:S0047L02B03",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02B01",
+   "key": "ita_for_eng:S0047L02B01",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "that it's a good thing",
+   "from": "che sia una buona cosa",
+   "clips": {
+    "target1": "a701ea20-c4cb-4037-8b79-63fe7c7ca7c2",
+    "target2": "27c07c13-aa29-4d27-9fda-e18669560616"
+   },
+   "rowId": "ita_for_eng:S0047L02B01",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02C02",
+   "key": "ita_for_eng:S0047L02C02",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "a good thing",
+   "from": "una buona cosa",
+   "clips": {
+    "target1": "9841f5f0-747b-4e12-bfc1-78df879ad089",
+    "target2": "26be7089-14b1-44b1-b4d6-e73850bff8cb"
+   },
+   "rowId": "ita_for_eng:S0047L02C02",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02U04",
+   "key": "ita_for_eng:S0047L02U04",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "I'm not sure that it's a good thing to speak with someone else",
+   "from": "non sono sicuro che sia una buona cosa parlare con qualcun altro",
+   "clips": {
+    "target1": "c25a8c18-af10-4f80-9127-90477c39a311",
+    "target2": "62e08fa7-d959-4891-bf82-15d74872609f"
+   },
+   "rowId": "ita_for_eng:S0047L02U04",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02U01",
+   "key": "ita_for_eng:S0047L02U01",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "I think that it's a good thing to learn",
+   "from": "penso che sia una buona cosa imparare",
+   "clips": {
+    "target1": "eb26eb40-5ed8-4a6a-82bd-f2ad8af18507",
+    "target2": "1b101c87-d15d-4d67-aeb4-522f59e86be9"
+   },
+   "rowId": "ita_for_eng:S0047L02U01",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02U03",
+   "key": "ita_for_eng:S0047L02U03",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "because I think that it's a good thing to speak Italian",
+   "from": "perché penso che sia una buona cosa parlare italiano",
+   "clips": {
+    "target1": "fe978081-0e97-416b-9c33-3eeb4680f643",
+    "target2": "87b353de-586e-4941-9984-bfdc3d619806"
+   },
+   "rowId": "ita_for_eng:S0047L02U03",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02U02",
+   "key": "ita_for_eng:S0047L02U02",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "I think that it's a good thing to start talking more",
+   "from": "penso che sia una buona cosa cominciare a parlare di più",
+   "clips": {
+    "target1": "8afad602-266d-466f-aa22-c16af1f67f71",
+    "target2": "be45b2a7-4f18-4010-9527-16285e4117d4"
+   },
+   "rowId": "ita_for_eng:S0047L02U02",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0047L02U05",
+   "key": "ita_for_eng:S0047L02U05",
+   "seed": 47,
+   "lego": "S0047L02",
+   "known": "because I think that it's a good thing to make mistakes",
+   "from": "perché penso che sia una buona cosa fare errori",
+   "clips": {
+    "target1": "14ce6b1a-ca68-4bdd-9eb9-bdcc25dfde2b",
+    "target2": "ab4d89ff-7cc3-47d0-96f7-5074cf904445"
+   },
+   "rowId": "ita_for_eng:S0047L02U05",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0077L01U08",
+   "key": "ita_for_eng:S0077L01U08",
+   "seed": 77,
+   "lego": "S0077L01",
+   "known": "I'm surprised at it, but I think that it's a good thing",
+   "from": "sono sorpreso di quello, ma penso che sia una buona cosa",
+   "clips": {
+    "target1": "5cac28ca-f090-4f2d-83c5-34a85cb4d7b2",
+    "target2": "d78a8e86-a042-471e-ba0a-043cadd4bf02"
+   },
+   "rowId": "ita_for_eng:S0077L01U08",
+   "why": "noun (buona cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0091L01U04",
+   "key": "ita_for_eng:S0091L01U04",
+   "seed": 91,
+   "lego": "S0091L01",
+   "known": "I'm trying to think about what to say",
+   "from": "sto provando a pensare a cosa dire",
+   "clips": {
+    "target1": "6c5419a2-9d83-4082-af7a-c2ca4d590be3",
+    "target2": "aca47a5d-3ce9-4880-be6f-e05ed3eff98b"
+   },
+   "rowId": "ita_for_eng:S0091L01U04",
+   "why": "Q9 (a cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0126L04U01",
+   "key": "ita_for_eng:S0126L04U01",
+   "seed": 126,
+   "lego": "S0126L04",
+   "known": "I like the shape of this thing",
+   "from": "mi piace la forma di questa cosa",
+   "clips": {
+    "target1": "d6282961-3769-451f-8950-cb2aa512abf4",
+    "target2": "cee1920b-50bf-44a7-b520-f194106d6882"
+   },
+   "rowId": "ita_for_eng:S0126L04U01",
+   "why": "noun (questa cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 143",
+   "key": 143,
+   "seed": 143,
+   "known": "it's the same thing as we were talking about earlier",
+   "from": "è la stessa cosa di cui parlavamo prima",
+   "clips": {
+    "target1": "00c7d26c-d723-4c04-9dfd-b7bf0c7f668f",
+    "target2": "7553c0c7-d902-4572-838d-df86b62aaa57"
+   },
+   "rowId": "b2ff59b5-6f26-40c5-99ba-c5cc2262c3b9",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L04B03",
+   "key": "ita_for_eng:S0143L04B03",
+   "seed": 143,
+   "lego": "S0143L04",
+   "known": "the same thing earlier",
+   "from": "la stessa cosa prima",
+   "clips": {
+    "target1": "a7c6ad18-a14c-45ae-a14c-965f9c49eb2b",
+    "target2": "635ab4d4-ca8e-4d8f-bcd5-02a28ae919d5"
+   },
+   "rowId": "ita_for_eng:S0143L04B03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L04U03",
+   "key": "ita_for_eng:S0143L04U03",
+   "seed": 143,
+   "lego": "S0143L04",
+   "known": "I think it's the same thing we talked about earlier",
+   "from": "penso che sia la stessa cosa di cui parlavamo prima",
+   "clips": {
+    "target1": "651b0e9b-9889-4994-bad3-771be0a5a65a",
+    "target2": "ae828755-6ecb-4978-aee3-f18cc16f3d52"
+   },
+   "rowId": "ita_for_eng:S0143L04U03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L04U01",
+   "key": "ita_for_eng:S0143L04U01",
+   "seed": 143,
+   "lego": "S0143L04",
+   "known": "it's the same thing as we were talking about earlier",
+   "from": "è la stessa cosa di cui parlavamo prima",
+   "clips": {
+    "target1": "00c7d26c-d723-4c04-9dfd-b7bf0c7f668f",
+    "target2": "7553c0c7-d902-4572-838d-df86b62aaa57"
+   },
+   "rowId": "ita_for_eng:S0143L04U01",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0143L01",
+   "key": "S0143L01",
+   "seed": 143,
+   "known": "the same thing",
+   "from": "la stessa cosa",
+   "clips": {
+    "target1": "1d89b52d-2cbb-4397-979e-a231fceeb699",
+    "target2": "6a5684fd-3faf-46ca-9797-9237506e1486"
+   },
+   "components": [
+    {
+     "known": "the same",
+     "target": "la stessa"
+    },
+    {
+     "known": "thing",
+     "target": "cosa",
+     "introduce": false
+    }
+   ],
+   "rowId": "2b5c6f3c-0f3e-4891-bacf-e7263a2718ac",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01B03",
+   "key": "ita_for_eng:S0143L01B03",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "to say the same thing",
+   "from": "dire la stessa cosa",
+   "clips": {
+    "target1": "b265714a-4f33-4f54-9d1e-6596fd4a67d7",
+    "target2": "ae432927-7453-4c64-9f4e-1086cf478bdf"
+   },
+   "rowId": "ita_for_eng:S0143L01B03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01B02",
+   "key": "ita_for_eng:S0143L01B02",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "it's the same thing",
+   "from": "è la stessa cosa",
+   "clips": {
+    "target1": "19a52f9f-03eb-4551-9a22-18d048129038",
+    "target2": "3e540621-cfea-47a1-9fcd-a0e80b97d141"
+   },
+   "rowId": "ita_for_eng:S0143L01B02",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01B01",
+   "key": "ita_for_eng:S0143L01B01",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "the same thing",
+   "from": "la stessa cosa",
+   "clips": {
+    "target1": "1d89b52d-2cbb-4397-979e-a231fceeb699",
+    "target2": "6a5684fd-3faf-46ca-9797-9237506e1486"
+   },
+   "rowId": "ita_for_eng:S0143L01B01",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01C02",
+   "key": "ita_for_eng:S0143L01C02",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "thing",
+   "from": "cosa",
+   "clips": {
+    "target1": "daf9a201-e73f-4a5f-bebb-03fc688d5127",
+    "target2": "2e2355be-1d35-4610-9803-bfddab31270e"
+   },
+   "rowId": "ita_for_eng:S0143L01C02",
+   "why": "noun (— cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01U05",
+   "key": "ita_for_eng:S0143L01U05",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "it's not the same thing when you speak slowly",
+   "from": "non è la stessa cosa quando parli lentamente",
+   "clips": {
+    "target1": "2559a3d1-9449-48be-93a0-663e56679bb4",
+    "target2": "a59e2907-63bc-4921-87ca-76c34d3c264f"
+   },
+   "rowId": "ita_for_eng:S0143L01U05",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01U03",
+   "key": "ita_for_eng:S0143L01U03",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "I'm trying to say the same thing",
+   "from": "sto provando a dire la stessa cosa",
+   "clips": {
+    "target1": "0e02a6f7-0fc0-4b78-919e-c8381d6dc20b",
+    "target2": "faef383e-1b4c-470c-9298-cf5a20449868"
+   },
+   "rowId": "ita_for_eng:S0143L01U03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01U04",
+   "key": "ita_for_eng:S0143L01U04",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "I think it's the same thing",
+   "from": "penso che sia la stessa cosa",
+   "clips": {
+    "target1": "7387efda-c53a-47f0-b1e1-bf5de4b4907c",
+    "target2": "fe8e5fb2-cf20-43e7-8df2-c45b1a702e84"
+   },
+   "rowId": "ita_for_eng:S0143L01U04",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01U02",
+   "key": "ita_for_eng:S0143L01U02",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "it's the same thing in Italian",
+   "from": "è la stessa cosa in italiano",
+   "clips": {
+    "target1": "6ed185c2-eed0-4155-8199-2abe17d44df2",
+    "target2": "c41229f2-6e60-4a27-883f-6825aecac4a4"
+   },
+   "rowId": "ita_for_eng:S0143L01U02",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01U06",
+   "key": "ita_for_eng:S0143L01U06",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "it wasn't the same thing",
+   "from": "non era la stessa cosa",
+   "clips": {
+    "target1": "7825df67-af67-45b0-b90c-7356e56509a2",
+    "target2": "534ebefc-10e2-47e7-aa4d-956de12c58f2"
+   },
+   "rowId": "ita_for_eng:S0143L01U06",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L01U01",
+   "key": "ita_for_eng:S0143L01U01",
+   "seed": 143,
+   "lego": "S0143L01",
+   "known": "I want to say the same thing",
+   "from": "voglio dire la stessa cosa",
+   "clips": {
+    "target1": "650d5de1-0132-41be-8b5d-245f502eb025",
+    "target2": "85953dc9-824f-4866-bf44-303042ee95a4"
+   },
+   "rowId": "ita_for_eng:S0143L01U01",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L03B03",
+   "key": "ita_for_eng:S0143L03B03",
+   "seed": 143,
+   "lego": "S0143L03",
+   "known": "the same thing about which",
+   "from": "la stessa cosa di cui",
+   "clips": {
+    "target1": "9f4e8d11-e0d7-4063-9eaa-17c933e61550",
+    "target2": "8de3e3a5-44c9-4b11-a435-7ecbbd883f2c"
+   },
+   "rowId": "ita_for_eng:S0143L03B03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L03U03",
+   "key": "ita_for_eng:S0143L03U03",
+   "seed": 143,
+   "lego": "S0143L03",
+   "known": "it's the same thing that we were talking about here",
+   "from": "è la stessa cosa di cui parlavamo qui",
+   "clips": {
+    "target1": "d9a5d7ce-894c-4eaf-8b57-c7b77e957084",
+    "target2": "64cd0103-7fbd-4f66-a9a6-86cebea144f8"
+   },
+   "rowId": "ita_for_eng:S0143L03U03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L03U05",
+   "key": "ita_for_eng:S0143L03U05",
+   "seed": 143,
+   "lego": "S0143L03",
+   "known": "it's the same thing that we were talking about with my friend",
+   "from": "è la stessa cosa di cui parlavamo con il mio amico",
+   "clips": {
+    "target1": "dbbe1411-ee7d-472a-bb9d-79eef452e711",
+    "target2": "516f059c-5fb6-4cce-9f79-ded0e5d03150"
+   },
+   "rowId": "ita_for_eng:S0143L03U05",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L03U01",
+   "key": "ita_for_eng:S0143L03U01",
+   "seed": 143,
+   "lego": "S0143L03",
+   "known": "it's the same thing that we were talking about",
+   "from": "è la stessa cosa di cui parlavamo",
+   "clips": {
+    "target1": "99acd31d-1355-46a7-b29f-120d4787d0d9",
+    "target2": "efd1696f-2796-48dc-aded-40b0a9067abf"
+   },
+   "rowId": "ita_for_eng:S0143L03U01",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L03U02",
+   "key": "ita_for_eng:S0143L03U02",
+   "seed": 143,
+   "lego": "S0143L03",
+   "known": "it's the same thing that we were talking about in Italian",
+   "from": "è la stessa cosa di cui parlavamo in italiano",
+   "clips": {
+    "target1": "5c8ac993-56e4-405e-8cdf-f085967745e5",
+    "target2": "78642f12-1810-4a41-9723-d985932213d4"
+   },
+   "rowId": "ita_for_eng:S0143L03U02",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0143L03U04",
+   "key": "ita_for_eng:S0143L03U04",
+   "seed": 143,
+   "lego": "S0143L03",
+   "known": "I think it's the same thing that we were talking about",
+   "from": "penso che sia la stessa cosa di cui parlavamo",
+   "clips": {
+    "target1": "069e6e96-7f52-4960-b82e-8be6428afe85",
+    "target2": "a1c5cbc0-8952-45fc-a08c-50a5f14d642f"
+   },
+   "rowId": "ita_for_eng:S0143L03U04",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0153L02U02",
+   "key": "ita_for_eng:S0153L02U02",
+   "seed": 153,
+   "lego": "S0153L02",
+   "known": "it's exactly the same thing",
+   "from": "è esattamente la stessa cosa",
+   "clips": {
+    "target1": "bbbe9a3c-6183-4915-bbea-78dcf532a4be",
+    "target2": "8b358d10-49aa-429e-a0e7-12b8338da726"
+   },
+   "rowId": "ita_for_eng:S0153L02U02",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0159L01U01",
+   "key": "ita_for_eng:S0159L01U01",
+   "seed": 159,
+   "lego": "S0159L01",
+   "known": "that isn't the same thing",
+   "from": "non è la stessa cosa",
+   "clips": {
+    "target1": "74e0cb7e-cd8f-4baf-ab97-dd0c6bb2a230",
+    "target2": "6891cd43-9655-4ba3-81a4-d697e2116a60"
+   },
+   "rowId": "ita_for_eng:S0159L01U01",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0168L01U01",
+   "key": "ita_for_eng:S0168L01U01",
+   "seed": 168,
+   "lego": "S0168L01",
+   "known": "and then I need to think about what to do",
+   "from": "e poi devo pensare a cosa fare",
+   "clips": {
+    "target1": "88607402-80e2-4886-9cac-d2e0d8d48f23",
+    "target2": "944f4fc5-9c75-448e-b61f-cec0b6cb364e"
+   },
+   "rowId": "ita_for_eng:S0168L01U01",
+   "why": "Q9 (a cosa)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 170",
+   "key": 170,
+   "seed": 170,
+   "known": "I'd like you to tell me what you need",
+   "from": "vorrei che mi dicessi di cosa hai bisogno",
+   "clips": {
+    "target1": "afe78b1c-126a-4094-9997-4460353214ff",
+    "target2": "7691630e-57a3-41ad-b3a8-7197c004c4b0"
+   },
+   "rowId": "530469ef-13a8-4bc5-875e-967e4d149061",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0170L02",
+   "key": "S0170L02",
+   "seed": 170,
+   "known": "what you need",
+   "from": "di cosa hai bisogno",
+   "clips": {
+    "target1": "80b30f00-70f6-437b-a777-53eff13a1da7",
+    "target2": "569208f3-caa9-44e7-a0a8-12acfcbb90c3"
+   },
+   "components": [
+    {
+     "known": "what you need",
+     "target": "di cosa hai bisogno"
+    }
+   ],
+   "rowId": "2152fd59-a44e-4f8a-ad15-3850266d5e09",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02B04",
+   "key": "ita_for_eng:S0170L02B04",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "what you need now",
+   "from": "di cosa hai bisogno adesso",
+   "clips": {
+    "target1": "ecc4b3de-c919-4a17-b1d1-7335d15fbb29",
+    "target2": "500f0522-1b91-40dc-8d36-c6b52f90ce12"
+   },
+   "rowId": "ita_for_eng:S0170L02B04",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02B01",
+   "key": "ita_for_eng:S0170L02B01",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "what you need",
+   "from": "di cosa hai bisogno",
+   "clips": {
+    "target1": "80b30f00-70f6-437b-a777-53eff13a1da7",
+    "target2": "569208f3-caa9-44e7-a0a8-12acfcbb90c3"
+   },
+   "rowId": "ita_for_eng:S0170L02B01",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02B03",
+   "key": "ita_for_eng:S0170L02B03",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "to tell me what you need",
+   "from": "dirmi di cosa hai bisogno",
+   "clips": {
+    "target1": "24b99b91-d36e-4a73-a527-f70ffd907cb8",
+    "target2": "ac1ff483-187b-433b-b234-03fc260ce463"
+   },
+   "rowId": "ita_for_eng:S0170L02B03",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U03",
+   "key": "ita_for_eng:S0170L02U03",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "I want to help you, but I'm not sure what you need",
+   "from": "voglio aiutarti, ma non sono sicuro di cosa hai bisogno",
+   "clips": {
+    "target1": "596595da-ff1f-4138-997e-6d0cec17eec6",
+    "target2": "9ff9904b-dd77-40d8-ab96-f3716cb8698b"
+   },
+   "rowId": "ita_for_eng:S0170L02U03",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U06",
+   "key": "ita_for_eng:S0170L02U06",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "I still don't know what you need",
+   "from": "non so ancora di cosa hai bisogno",
+   "clips": {
+    "target1": "4dddf4f2-96cf-4fff-b1b9-6f7eda8fd5d7",
+    "target2": "f2920f0f-ee4b-4033-8ea3-bc3018c64872"
+   },
+   "rowId": "ita_for_eng:S0170L02U06",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U08",
+   "key": "ita_for_eng:S0170L02U08",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "I'm trying to understand what you need",
+   "from": "sto provando a capire di cosa hai bisogno",
+   "clips": {
+    "target1": "7bcc6df6-9e99-47bf-95a3-9d6048594e4a",
+    "target2": "59ef580c-bede-4c99-9495-a6fe53da9085"
+   },
+   "rowId": "ita_for_eng:S0170L02U08",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U05",
+   "key": "ita_for_eng:S0170L02U05",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "I want to know what you need",
+   "from": "voglio sapere di cosa hai bisogno",
+   "clips": {
+    "target1": "a118b618-9303-4e4f-9e04-ff656bfb6098",
+    "target2": "fa1e017e-3cc5-40d5-bd2f-a8c948592ad1"
+   },
+   "rowId": "ita_for_eng:S0170L02U05",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U04",
+   "key": "ita_for_eng:S0170L02U04",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "he told me what you need",
+   "from": "mi ha detto di cosa hai bisogno",
+   "clips": {
+    "target1": "2d01f7b3-7158-4c86-8770-6eb9d74a7f22",
+    "target2": "845f4666-da03-4941-99ed-ee761aa815b3"
+   },
+   "rowId": "ita_for_eng:S0170L02U04",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U01",
+   "key": "ita_for_eng:S0170L02U01",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "I don't know what you need",
+   "from": "non so di cosa hai bisogno",
+   "clips": {
+    "target1": "374ecc09-6c58-4d3a-b163-844dbf98b9e3",
+    "target2": "12eb5833-ba34-40ed-bf66-fea8ee596d5c"
+   },
+   "rowId": "ita_for_eng:S0170L02U01",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U07",
+   "key": "ita_for_eng:S0170L02U07",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "I think I know what you need",
+   "from": "penso di sapere di cosa hai bisogno",
+   "clips": {
+    "target1": "f4c243f9-6aab-4201-b733-2d489be707a1",
+    "target2": "6fcb79c5-a637-4e5d-a4ce-c79283dd4c76"
+   },
+   "rowId": "ita_for_eng:S0170L02U07",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U02",
+   "key": "ita_for_eng:S0170L02U02",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "can you tell me what you need?",
+   "from": "puoi dirmi di cosa hai bisogno?",
+   "clips": {
+    "target1": "3f9b985f-6ff7-47c8-b723-b54614bfd960",
+    "target2": "961872c6-dabb-42d6-a6bc-bca7a3179f93"
+   },
+   "rowId": "ita_for_eng:S0170L02U02",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L02U09",
+   "key": "ita_for_eng:S0170L02U09",
+   "seed": 170,
+   "lego": "S0170L02",
+   "known": "I'd like you to tell me what you need",
+   "from": "vorrei che mi dicessi di cosa hai bisogno",
+   "clips": {
+    "target1": "afe78b1c-126a-4094-9997-4460353214ff",
+    "target2": "7691630e-57a3-41ad-b3a8-7197c004c4b0"
+   },
+   "rowId": "ita_for_eng:S0170L02U09",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0172L01U06",
+   "key": "ita_for_eng:S0172L01U06",
+   "seed": 172,
+   "lego": "S0172L01",
+   "known": "that would be the best thing",
+   "from": "sarebbe la cosa migliore",
+   "clips": {
+    "target1": "7790766a-4a93-4565-8333-a732d5012e9d",
+    "target2": "db9009c9-430c-4283-99fe-91144f669ad4"
+   },
+   "rowId": "ita_for_eng:S0172L01U06",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0213L03U07",
+   "key": "ita_for_eng:S0213L03U07",
+   "seed": 213,
+   "lego": "S0213L03",
+   "known": "we're trying to achieve the same thing",
+   "from": "stiamo provando a ottenere la stessa cosa",
+   "clips": {
+    "target1": "dea38665-8ac7-4410-b858-c7cc778dcb19",
+    "target2": "af6b5258-723e-4ea1-9e8b-4e22eb38d4a8"
+   },
+   "rowId": "ita_for_eng:S0213L03U07",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 243",
+   "key": 243,
+   "seed": 243,
+   "known": "I'm going to ask for the same thing to eat",
+   "from": "sto per chiedere la stessa cosa da mangiare",
+   "clips": {
+    "target1": "4ed73a87-ce14-496f-b36c-b385647c220a",
+    "target2": "c5c06384-a950-4a2b-8c2e-c493d19cc6e2"
+   },
+   "rowId": "ea557a27-61d9-4f41-85c1-8462381ea502",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0243L01",
+   "key": "S0243L01",
+   "seed": 243,
+   "known": "the same thing",
+   "from": "la stessa cosa",
+   "clips": {
+    "target1": "1d89b52d-2cbb-4397-979e-a231fceeb699",
+    "target2": "6a5684fd-3faf-46ca-9797-9237506e1486"
+   },
+   "components": [
+    {
+     "known": "same thing",
+     "target": "stessa cosa"
+    }
+   ],
+   "rowId": "c4b3b0fa-ae46-4be6-a289-59b2b0d15423",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L01C01",
+   "key": "ita_for_eng:S0243L01C01",
+   "seed": 243,
+   "lego": "S0243L01",
+   "known": "same thing",
+   "from": "stessa cosa",
+   "clips": {
+    "target1": "d9a6f0c5-9266-45c6-855f-0728ec84a82f",
+    "target2": "f628eca6-92b2-4729-9c0a-cf1e94e4854d"
+   },
+   "rowId": "ita_for_eng:S0243L01C01",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0243L02",
+   "key": "S0243L02",
+   "seed": 243,
+   "known": "thing to eat",
+   "from": "cosa da mangiare",
+   "clips": {
+    "target1": "cf225217-3351-46da-a72f-991ca57a47fe",
+    "target2": "28b5ce98-d36b-4f79-970e-5f47791b6df4"
+   },
+   "components": [
+    {
+     "known": "thing",
+     "target": "cosa"
+    },
+    {
+     "known": "to eat",
+     "target": "da mangiare"
+    }
+   ],
+   "rowId": "f602a8fd-5ceb-4132-b5ef-73ba97740e79",
+   "why": "noun (— cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02B02",
+   "key": "ita_for_eng:S0243L02B02",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "a thing to eat",
+   "from": "una cosa da mangiare",
+   "clips": {
+    "target1": "9694c08b-f39a-49ca-903a-1b29b495717d",
+    "target2": "c6406699-d9e6-4e41-9e7e-420514ca3d44"
+   },
+   "rowId": "ita_for_eng:S0243L02B02",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02B03",
+   "key": "ita_for_eng:S0243L02B03",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "this thing to eat",
+   "from": "questa cosa da mangiare",
+   "clips": {
+    "target1": "ddc09f14-206d-493e-8e17-5f366aa137af",
+    "target2": "63c1438d-25ee-4dd2-bffe-fbed151885ec"
+   },
+   "rowId": "ita_for_eng:S0243L02B03",
+   "why": "noun (questa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02B04",
+   "key": "ita_for_eng:S0243L02B04",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "do you have the same thing to eat?",
+   "from": "hai la stessa cosa da mangiare?",
+   "clips": {
+    "target1": "e05479c6-0772-4259-884b-29d7b7675ccd",
+    "target2": "7891a5ac-6ba5-43e6-9d24-7eca3aba30e1"
+   },
+   "rowId": "ita_for_eng:S0243L02B04",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02U04",
+   "key": "ita_for_eng:S0243L02U04",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "can you give me the same thing to eat?",
+   "from": "puoi darmi la stessa cosa da mangiare?",
+   "clips": {
+    "target1": "b7c4b9af-e222-469d-bf2f-0977400140fc",
+    "target2": "b677a4f1-358e-4dbd-a865-99fa7716088a"
+   },
+   "rowId": "ita_for_eng:S0243L02U04",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02U03",
+   "key": "ita_for_eng:S0243L02U03",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "it's not easy to find the same thing to eat here",
+   "from": "non è facile trovare la stessa cosa da mangiare qui",
+   "clips": {
+    "target1": "429932f9-542f-4eba-966d-50e446d67d65",
+    "target2": "7e0dd111-2f4f-4456-ae27-6d69bbb54773"
+   },
+   "rowId": "ita_for_eng:S0243L02U03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02U01",
+   "key": "ita_for_eng:S0243L02U01",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "the same thing to eat",
+   "from": "la stessa cosa da mangiare",
+   "clips": {
+    "target1": "5c2d700c-6bce-47bf-b391-94ce7c9d2de5",
+    "target2": "6b21f89e-8994-4b71-95a1-8325e5f791a8"
+   },
+   "rowId": "ita_for_eng:S0243L02U01",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02U09",
+   "key": "ita_for_eng:S0243L02U09",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "I'm going to ask for the same thing to eat",
+   "from": "sto per chiedere la stessa cosa da mangiare",
+   "clips": {
+    "target1": "4ed73a87-ce14-496f-b36c-b385647c220a",
+    "target2": "c5c06384-a950-4a2b-8c2e-c493d19cc6e2"
+   },
+   "rowId": "ita_for_eng:S0243L02U09",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02U02",
+   "key": "ita_for_eng:S0243L02U02",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "I want the same thing to eat",
+   "from": "voglio la stessa cosa da mangiare",
+   "clips": {
+    "target1": "f5fa2d42-fb97-4286-9a1e-95cfb465a010",
+    "target2": "bb7b59ab-257c-480e-9f0a-eab6729a91e6"
+   },
+   "rowId": "ita_for_eng:S0243L02U02",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02U07",
+   "key": "ita_for_eng:S0243L02U07",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "I'm going to get the same thing to eat",
+   "from": "sto per prendere la stessa cosa da mangiare",
+   "clips": {
+    "target1": "dde243b8-4334-4db6-bf33-8c8ae6bccb74",
+    "target2": "8b31a8e7-9c62-4c38-ac3a-9c6431b46cf7"
+   },
+   "rowId": "ita_for_eng:S0243L02U07",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02U06",
+   "key": "ita_for_eng:S0243L02U06",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "I need to find the same thing to eat",
+   "from": "devo trovare la stessa cosa da mangiare",
+   "clips": {
+    "target1": "fd25fb0d-3ae3-4330-81c3-a7110765b32b",
+    "target2": "40b37434-8cbb-4c63-ad9a-93d792b08117"
+   },
+   "rowId": "ita_for_eng:S0243L02U06",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0243L02U05",
+   "key": "ita_for_eng:S0243L02U05",
+   "seed": 243,
+   "lego": "S0243L02",
+   "known": "I have the same thing to eat at home",
+   "from": "ho la stessa cosa da mangiare a casa",
+   "clips": {
+    "target1": "8aede451-7f0e-4fa1-854e-bb6b83d96d53",
+    "target2": "0fda10ed-69a4-4425-8fa5-ff824572d0b3"
+   },
+   "rowId": "ita_for_eng:S0243L02U05",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0244L01U07",
+   "key": "ita_for_eng:S0244L01U07",
+   "seed": 244,
+   "lego": "S0244L01",
+   "known": "I've already tried that thing",
+   "from": "ho già provato quella cosa",
+   "clips": {
+    "target1": "e6952f2a-449c-4e98-b497-1b6c20a2206c",
+    "target2": "363a5373-ffca-4494-9078-156c4ebc8cbe"
+   },
+   "rowId": "ita_for_eng:S0244L01U07",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 257",
+   "key": 257,
+   "seed": 257,
+   "known": "I like that blue thing",
+   "from": "mi piace quella cosa blu",
+   "clips": {
+    "target1": "a99c14f9-d44d-450a-b76b-9cf51b322d39",
+    "target2": "14b13cef-f28b-4acd-b8cf-2976579c4efe"
+   },
+   "rowId": "dfe1d517-c17d-4b0d-8331-e381d207ca9b",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0257L01B03",
+   "key": "ita_for_eng:S0257L01B03",
+   "seed": 257,
+   "lego": "S0257L01",
+   "known": "that blue thing",
+   "from": "quella cosa blu",
+   "clips": {
+    "target1": "ee2d4271-271e-4616-9408-9c0b70e670d8",
+    "target2": "b69cfcd3-eb7e-439e-b32d-7fbcd10b2e5a"
+   },
+   "rowId": "ita_for_eng:S0257L01B03",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0257L01U02",
+   "key": "ita_for_eng:S0257L01U02",
+   "seed": 257,
+   "lego": "S0257L01",
+   "known": "where is that blue thing I left on the table?",
+   "from": "dove è quella cosa blu che ho lasciato sul tavolo?",
+   "clips": {
+    "target1": "202f34d2-c20b-40da-93b4-3b7ad51b3145",
+    "target2": "be31ca7b-6cfe-44c3-ac9c-6133f7f356af"
+   },
+   "rowId": "ita_for_eng:S0257L01U02",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0257L01U08",
+   "key": "ita_for_eng:S0257L01U08",
+   "seed": 257,
+   "lego": "S0257L01",
+   "known": "I need that blue thing",
+   "from": "ho bisogno di quella cosa blu",
+   "clips": {
+    "target1": "4b279ae5-592c-4ca4-baa3-9f31d0e3eda1",
+    "target2": "e98645f8-459e-47b2-9e9d-050722006f43"
+   },
+   "rowId": "ita_for_eng:S0257L01U08",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0257L01U07",
+   "key": "ita_for_eng:S0257L01U07",
+   "seed": 257,
+   "lego": "S0257L01",
+   "known": "I don't like that blue thing",
+   "from": "non mi piace quella cosa blu",
+   "clips": {
+    "target1": "b0a4dc57-1b4b-41bb-b7a1-585982abadc0",
+    "target2": "edceca6a-9c39-4884-96ba-4b4ea142a816"
+   },
+   "rowId": "ita_for_eng:S0257L01U07",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0257L01U05",
+   "key": "ita_for_eng:S0257L01U05",
+   "seed": 257,
+   "lego": "S0257L01",
+   "known": "that blue thing is very interesting",
+   "from": "quella cosa blu è molto interessante",
+   "clips": {
+    "target1": "d5f7ae30-981c-4337-b790-0afc4a01886d",
+    "target2": "076a6fe3-9e52-46e0-b484-b1c57abb87ef"
+   },
+   "rowId": "ita_for_eng:S0257L01U05",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0257L01U01",
+   "key": "ita_for_eng:S0257L01U01",
+   "seed": 257,
+   "lego": "S0257L01",
+   "known": "I want that blue thing",
+   "from": "voglio quella cosa blu",
+   "clips": {
+    "target1": "ef644ec6-4ce9-44c4-b63d-5d2c37bf4687",
+    "target2": "37e3feba-0f11-492e-ace5-e11b4ce83a7e"
+   },
+   "rowId": "ita_for_eng:S0257L01U01",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0257L01U04",
+   "key": "ita_for_eng:S0257L01U04",
+   "seed": 257,
+   "lego": "S0257L01",
+   "known": "I like that blue thing",
+   "from": "mi piace quella cosa blu",
+   "clips": {
+    "target1": "a99c14f9-d44d-450a-b76b-9cf51b322d39",
+    "target2": "14b13cef-f28b-4acd-b8cf-2976579c4efe"
+   },
+   "rowId": "ita_for_eng:S0257L01U04",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0257L01U06",
+   "key": "ita_for_eng:S0257L01U06",
+   "seed": 257,
+   "lego": "S0257L01",
+   "known": "do you like that blue thing?",
+   "from": "ti piace quella cosa blu?",
+   "clips": {
+    "target1": "f3ba3047-a440-4b74-9df9-2790f69bfc78",
+    "target2": "fe69ea63-193a-495d-b40e-b5cb08787a6e"
+   },
+   "rowId": "ita_for_eng:S0257L01U06",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 258",
+   "key": 258,
+   "seed": 258,
+   "known": "what's that blue thing over there?",
+   "from": "che cos'è quella cosa blu laggiù?",
+   "clips": {
+    "target1": "c0ae941a-e990-4c0b-a2c9-592a8e6efadc",
+    "target2": "24acd8da-3027-4566-9be1-af9b202588db"
+   },
+   "rowId": "139b283e-4811-49c0-a9fb-ec2848d2bdf1",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0258L02U04",
+   "key": "ita_for_eng:S0258L02U04",
+   "seed": 258,
+   "lego": "S0258L02",
+   "known": "that thing over there",
+   "from": "quella cosa laggiù",
+   "clips": {
+    "target1": "6b39aaea-7a5d-4a62-a555-f0cbedb9267a",
+    "target2": "a2157d39-7fb0-4210-af9c-ab5fa5c07a60"
+   },
+   "rowId": "ita_for_eng:S0258L02U04",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0258L02U07",
+   "key": "ita_for_eng:S0258L02U07",
+   "seed": 258,
+   "lego": "S0258L02",
+   "known": "I want that blue thing over there",
+   "from": "voglio quella cosa blu laggiù",
+   "clips": {
+    "target1": "2df25925-705d-4099-8b80-3a15d328a9d9",
+    "target2": "c60032fd-3a90-4443-b319-caee3bfbbd52"
+   },
+   "rowId": "ita_for_eng:S0258L02U07",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0258L02U08",
+   "key": "ita_for_eng:S0258L02U08",
+   "seed": 258,
+   "lego": "S0258L02",
+   "known": "what's that blue thing over there?",
+   "from": "che cos'è quella cosa blu laggiù?",
+   "clips": {
+    "target1": "c0ae941a-e990-4c0b-a2c9-592a8e6efadc",
+    "target2": "24acd8da-3027-4566-9be1-af9b202588db"
+   },
+   "rowId": "ita_for_eng:S0258L02U08",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0258L01U09",
+   "key": "ita_for_eng:S0258L01U09",
+   "seed": 258,
+   "lego": "S0258L01",
+   "known": "can you tell me what's that blue thing?",
+   "from": "puoi dirmi che cos'è quella cosa blu?",
+   "clips": {
+    "target1": "92ab9b45-816b-4a31-ab34-2ebf2e74242a",
+    "target2": "60e3f751-a01a-4618-ac84-a65ae868d6b3"
+   },
+   "rowId": "ita_for_eng:S0258L01U09",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0258L01U04",
+   "key": "ita_for_eng:S0258L01U04",
+   "seed": 258,
+   "lego": "S0258L01",
+   "known": "what's the thing you wanted to show me?",
+   "from": "che cos'è la cosa che volevi mostrarmi?",
+   "clips": {
+    "target1": "38f28992-ba89-4039-9809-ca573da02b15",
+    "target2": "61a5c896-7335-4de9-8666-c4739696c133"
+   },
+   "rowId": "ita_for_eng:S0258L01U04",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0258L01U02",
+   "key": "ita_for_eng:S0258L01U02",
+   "seed": 258,
+   "lego": "S0258L01",
+   "known": "what's that thing?",
+   "from": "che cos'è quella cosa?",
+   "clips": {
+    "target1": "a5506441-c5b9-46bd-bc1f-a6300c1e02f7",
+    "target2": "d47c7043-8ebc-4c1d-90f4-a55ac1dc742d"
+   },
+   "rowId": "ita_for_eng:S0258L01U02",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0258L01U05",
+   "key": "ita_for_eng:S0258L01U05",
+   "seed": 258,
+   "lego": "S0258L01",
+   "known": "what's that blue thing?",
+   "from": "che cos'è quella cosa blu?",
+   "clips": {
+    "target1": "1cac0a6a-b8fc-439f-8450-a1b712c09556",
+    "target2": "20d77208-49e6-4046-be9e-ea75fd144edf"
+   },
+   "rowId": "ita_for_eng:S0258L01U05",
+   "why": "noun (quella cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0272L01U04",
+   "key": "ita_for_eng:S0272L01U04",
+   "seed": 272,
+   "lego": "S0272L01",
+   "known": "sounds like a really good thing to me",
+   "from": "sembra una cosa molto buona per me",
+   "clips": {
+    "target1": "6524b07a-c08a-4b5b-bff9-5dc39b584f42",
+    "target2": "61142b21-f333-4067-aeed-9706c2072bed"
+   },
+   "rowId": "ita_for_eng:S0272L01U04",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0280L02B03",
+   "key": "ita_for_eng:S0280L02B03",
+   "seed": 280,
+   "lego": "S0280L02",
+   "known": "most important thing",
+   "from": "cosa più importante",
+   "clips": {
+    "target1": "2527a09b-7476-4b0e-a604-66bd3d75148a",
+    "target2": "69781225-9777-4b79-82bb-0159dbc16fa5"
+   },
+   "rowId": "ita_for_eng:S0280L02B03",
+   "why": "noun (— cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0280L02U03",
+   "key": "ita_for_eng:S0280L02U03",
+   "seed": 280,
+   "lego": "S0280L02",
+   "known": "I think that's the most important thing to do",
+   "from": "penso che sia la cosa più importante da fare",
+   "clips": {
+    "target1": "5de2ce06-ca6b-4689-ac26-323a58042b16",
+    "target2": "d8013112-ac19-4acb-9f74-57f936b44546"
+   },
+   "rowId": "ita_for_eng:S0280L02U03",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0280L02U05",
+   "key": "ita_for_eng:S0280L02U05",
+   "seed": 280,
+   "lego": "S0280L02",
+   "known": "I was hoping to finish the most important thing today",
+   "from": "speravo di finire la cosa più importante oggi",
+   "clips": {
+    "target1": "ec1377f7-5a32-42ce-b58c-c7bcdf10fab4",
+    "target2": "4b9d4ae0-5285-4d78-83e9-7e4a67769a0b"
+   },
+   "rowId": "ita_for_eng:S0280L02U05",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0410L01U02",
+   "key": "ita_for_eng:S0410L01U02",
+   "seed": 410,
+   "lego": "S0410L01",
+   "known": "why do they continue to ask the same thing?",
+   "from": "perché continuano a chiedere la stessa cosa?",
+   "clips": {
+    "target1": "c475c79a-1d99-4eb4-b9b0-25c3238278d7",
+    "target2": "9436e007-2ce7-4ec7-b204-3375a605c34d"
+   },
+   "rowId": "ita_for_eng:S0410L01U02",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 480",
+   "key": 480,
+   "seed": 480,
+   "known": "whatever he says it's not far ahead now",
+   "from": "qualunque cosa dica, ormai non è lontano",
+   "clips": {
+    "target1": "c6c2e7bb-204e-4163-a94b-ad84b11cf52e",
+    "target2": "b64968b7-9347-447e-a141-31689952fb58"
+   },
+   "rowId": "81f89d29-a4d3-4066-8470-18addfed3f6d",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L03U08",
+   "key": "ita_for_eng:S0480L03U08",
+   "seed": 480,
+   "lego": "S0480L03",
+   "known": "whatever he says it's not far ahead now",
+   "from": "qualunque cosa dica, ormai non è lontano",
+   "clips": {
+    "target1": "c6c2e7bb-204e-4163-a94b-ad84b11cf52e",
+    "target2": "b64968b7-9347-447e-a141-31689952fb58"
+   },
+   "rowId": "ita_for_eng:S0480L03U08",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L03U01",
+   "key": "ita_for_eng:S0480L03U01",
+   "seed": 480,
+   "lego": "S0480L03",
+   "known": "whatever he says it's not far now",
+   "from": "qualunque cosa dica ormai non è lontano",
+   "clips": {
+    "target1": "f576924e-c796-42a2-8f00-f4bcb4b976ce",
+    "target2": "8f70e1df-9fec-455f-b2e2-025f648205c2"
+   },
+   "rowId": "ita_for_eng:S0480L03U01",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L03U03",
+   "key": "ita_for_eng:S0480L03U03",
+   "seed": 480,
+   "lego": "S0480L03",
+   "known": "whatever she says it's not far",
+   "from": "qualunque cosa dica non è lontano",
+   "clips": {
+    "target1": "98a71058-a1b8-4027-89a8-b800a620ae9f",
+    "target2": "cdb38bd8-c640-4f90-9008-5f919979d44d"
+   },
+   "rowId": "ita_for_eng:S0480L03U03",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0480L01",
+   "key": "S0480L01",
+   "seed": 480,
+   "known": "whatever he says",
+   "from": "qualunque cosa dica",
+   "clips": {
+    "target1": "3e323e04-a88a-4e3a-86b0-248fb39fbec6",
+    "target2": "f8e7bbda-2cab-4743-899f-470f29018cde"
+   },
+   "components": [
+    {
+     "known": "whatever",
+     "target": "qualunque cosa"
+    },
+    {
+     "known": "he says",
+     "target": "dica"
+    }
+   ],
+   "rowId": "9c5995b4-2f64-4df8-a567-e7fe00c42a88",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01B01",
+   "key": "ita_for_eng:S0480L01B01",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever he says",
+   "from": "qualunque cosa dica",
+   "clips": {
+    "target1": "3e323e04-a88a-4e3a-86b0-248fb39fbec6",
+    "target2": "f8e7bbda-2cab-4743-899f-470f29018cde"
+   },
+   "rowId": "ita_for_eng:S0480L01B01",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01B03",
+   "key": "ita_for_eng:S0480L01B03",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever he says now",
+   "from": "qualunque cosa dica adesso",
+   "clips": {
+    "target1": "a3798de6-c61c-440a-aa17-cdf6a561af3e",
+    "target2": "e22d7b7d-b63a-4b3f-a666-02e24a661891"
+   },
+   "rowId": "ita_for_eng:S0480L01B03",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01B02",
+   "key": "ita_for_eng:S0480L01B02",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever she says",
+   "from": "qualunque cosa dica lei",
+   "clips": {
+    "target1": "fa2507ac-2f9d-43cb-ab9a-ff45295fff95",
+    "target2": "fcea1a5d-8c1f-4ba4-a27c-4c50bf90bf23"
+   },
+   "rowId": "ita_for_eng:S0480L01B02",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01C01",
+   "key": "ita_for_eng:S0480L01C01",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever",
+   "from": "qualunque cosa",
+   "clips": {
+    "target1": "b826abdf-0314-4e4c-a6f9-c9e7b62a8665",
+    "target2": "7cdd6b46-79ae-46d0-8260-e691087f2483"
+   },
+   "rowId": "ita_for_eng:S0480L01C01",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01U01",
+   "key": "ita_for_eng:S0480L01U01",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever he says I don't want it",
+   "from": "qualunque cosa dica non lo voglio",
+   "clips": {
+    "target1": "78d97286-f0d9-4301-a731-ed9c721c5bca",
+    "target2": "8cd7c0be-e50c-4670-9272-a81ef9c434ce"
+   },
+   "rowId": "ita_for_eng:S0480L01U01",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01U04",
+   "key": "ita_for_eng:S0480L01U04",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever he says it's a big world",
+   "from": "qualunque cosa dica è un mondo grande",
+   "clips": {
+    "target1": "47d879fd-2d00-4744-8cc6-fab70d9760a6",
+    "target2": "797a893c-859a-4b6a-b5f6-ae5baff899a0"
+   },
+   "rowId": "ita_for_eng:S0480L01U04",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01U03",
+   "key": "ita_for_eng:S0480L01U03",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever he says she has a kind heart",
+   "from": "qualunque cosa dica ha un cuore gentile",
+   "clips": {
+    "target1": "000a5ec4-c1d8-4421-a317-a7d657c84142",
+    "target2": "f3572110-8b2b-4805-9efe-2b97566e8298"
+   },
+   "rowId": "ita_for_eng:S0480L01U03",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01U02",
+   "key": "ita_for_eng:S0480L01U02",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever he says it's the least I can do",
+   "from": "qualunque cosa dica è il minimo che posso fare",
+   "clips": {
+    "target1": "3f40553b-49e1-4439-a226-67cbdff2af66",
+    "target2": "ebb8124d-aed0-4b38-a57f-c251f8f952b7"
+   },
+   "rowId": "ita_for_eng:S0480L01U02",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0480L01U05",
+   "key": "ita_for_eng:S0480L01U05",
+   "seed": 480,
+   "lego": "S0480L01",
+   "known": "whatever he says we can't change it",
+   "from": "qualunque cosa dica non possiamo cambiarlo",
+   "clips": {
+    "target1": "b2fe8c81-64d1-4d2b-9a49-08dd0df9de90",
+    "target2": "754f1b7e-1ecf-4d82-96e6-c4f06fd0c745"
+   },
+   "rowId": "ita_for_eng:S0480L01U05",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0481L03U02",
+   "key": "ita_for_eng:S0481L03U02",
+   "seed": 481,
+   "lego": "S0481L03",
+   "known": "whatever he says it's the only thing we have left",
+   "from": "qualunque cosa dica è l'unica cosa che ci resta",
+   "clips": {
+    "target1": "ad6d544c-58f2-4e8d-b46c-a8354b043a95",
+    "target2": "53250c7a-6583-45a1-b372-8b1cdc216cfd"
+   },
+   "rowId": "ita_for_eng:S0481L03U02",
+   "why": "whatever (qualunque cosa); noun (l'unica cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0481L02U03",
+   "key": "ita_for_eng:S0481L02U03",
+   "seed": 481,
+   "lego": "S0481L02",
+   "known": "whatever he says hope is there",
+   "from": "qualunque cosa dica la speranza è lì",
+   "clips": {
+    "target1": "4583c957-8426-4d2d-a7d8-12b4cdd837c5",
+    "target2": "26844503-c938-43fa-a36d-7ed744dc4ff5"
+   },
+   "rowId": "ita_for_eng:S0481L02U03",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0481L01B02",
+   "key": "ita_for_eng:S0481L01B02",
+   "seed": 481,
+   "lego": "S0481L01",
+   "known": "the only real thing",
+   "from": "l'unica vera cosa",
+   "clips": {
+    "target1": "83b38f3e-fd8f-4461-831c-1394fbd78159",
+    "target2": "80e493b3-ac28-46a8-bb3c-b48de94fd7ea"
+   },
+   "rowId": "ita_for_eng:S0481L01B02",
+   "why": "noun (vera cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0481L01U03",
+   "key": "ita_for_eng:S0481L01U03",
+   "seed": 481,
+   "lego": "S0481L01",
+   "known": "the only real thing we know",
+   "from": "l'unica vera cosa che sappiamo",
+   "clips": {
+    "target1": "027008fd-652b-4dd5-bab7-a040c6929ab0",
+    "target2": "b76893c9-bdcc-47c5-acf2-072c5b0599af"
+   },
+   "rowId": "ita_for_eng:S0481L01U03",
+   "why": "noun (vera cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0481L01U05",
+   "key": "ita_for_eng:S0481L01U05",
+   "seed": 481,
+   "lego": "S0481L01",
+   "known": "the only real thing in the world",
+   "from": "l'unica vera cosa nel mondo",
+   "clips": {
+    "target1": "0b048a2a-9585-407e-a10f-0a6cffb74fe5",
+    "target2": "058428ce-1163-43d3-ad6f-27447828f291"
+   },
+   "rowId": "ita_for_eng:S0481L01U05",
+   "why": "noun (vera cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0481L01U01",
+   "key": "ita_for_eng:S0481L01U01",
+   "seed": 481,
+   "lego": "S0481L01",
+   "known": "whatever he says it's the only real thing",
+   "from": "qualunque cosa dica è l'unica vera cosa",
+   "clips": {
+    "target1": "c5eece78-fe8e-4b11-a6ba-5412388c9726",
+    "target2": "1bf747de-d222-446a-b970-20f2a00b797d"
+   },
+   "rowId": "ita_for_eng:S0481L01U01",
+   "why": "whatever (qualunque cosa); noun (vera cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0482L01U02",
+   "key": "ita_for_eng:S0482L01U02",
+   "seed": 482,
+   "lego": "S0482L01",
+   "known": "whatever he says they're not serious",
+   "from": "qualunque cosa dica non sono seri",
+   "clips": {
+    "target1": "46645398-4b5f-4939-84f9-d8729e59c0a0",
+    "target2": "4e253b17-cf87-4aed-883e-86864e97353b"
+   },
+   "rowId": "ita_for_eng:S0482L01U02",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0482L02U02",
+   "key": "ita_for_eng:S0482L02U02",
+   "seed": 482,
+   "lego": "S0482L02",
+   "known": "whatever he says the only hope is that they're not serious",
+   "from": "qualunque cosa dica l'unica speranza è che non siano seri",
+   "clips": {
+    "target1": "1bfffc6d-6702-466a-acaf-5f3a135b6203",
+    "target2": "e4356e91-b166-4fc6-bd6a-1f60b65af22b"
+   },
+   "rowId": "ita_for_eng:S0482L02U02",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0482L02U04",
+   "key": "ita_for_eng:S0482L02U04",
+   "seed": 482,
+   "lego": "S0482L02",
+   "known": "the only thing we know is that they're not serious",
+   "from": "l'unica cosa che sappiamo è che non siano seri",
+   "clips": {
+    "target1": "9358ed28-c4e3-43ee-9b63-f914eb1d819f",
+    "target2": "63120c70-da41-4fc0-831d-2572d443c1ca"
+   },
+   "rowId": "ita_for_eng:S0482L02U04",
+   "why": "noun (l'unica cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0483L02U03",
+   "key": "ita_for_eng:S0483L02U03",
+   "seed": 483,
+   "lego": "S0483L02",
+   "known": "whatever he says it's not meant to be easy",
+   "from": "qualunque cosa dica non è fatta per essere facile",
+   "clips": {
+    "target1": "ac9dd4cb-c824-416b-9966-b5780b52bc4a",
+    "target2": "8bd014f5-41e9-4862-9c57-36a00d69d247"
+   },
+   "rowId": "ita_for_eng:S0483L02U03",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0484L01U01",
+   "key": "ita_for_eng:S0484L01U01",
+   "seed": 484,
+   "lego": "S0484L01",
+   "known": "whatever he says it's meant to be easy",
+   "from": "qualunque cosa dica è fatta per essere facile",
+   "clips": {
+    "target1": "6f1e9a03-7501-4893-ad9c-87e73e83c2f1",
+    "target2": "91f9abde-76ed-4709-a8d7-ceb03168aa2f"
+   },
+   "rowId": "ita_for_eng:S0484L01U01",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0485L02U04",
+   "key": "ita_for_eng:S0485L02U04",
+   "seed": 485,
+   "lego": "S0485L02",
+   "known": "whatever he says I want to get away",
+   "from": "qualunque cosa dica voglio andarmene",
+   "clips": {
+    "target1": "fb2e2cb7-d3b5-46df-818e-917325fbf7a4",
+    "target2": "72a5d25c-32cf-4360-b2a1-9b326112b48a"
+   },
+   "rowId": "ita_for_eng:S0485L02U04",
+   "why": "whatever (qualunque cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01U03",
+   "key": "ita_for_eng:S0490L01U03",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then I'm not sure what to do",
+   "from": "allora non sono sicuro di cosa fare",
+   "clips": {
+    "target1": "fb8cfcb7-c2a9-4516-82fe-749beb4a9c32",
+    "target2": "db8a9346-71c8-4015-8793-42a292b139db"
+   },
+   "rowId": "ita_for_eng:S0490L01U03",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01U04",
+   "key": "ita_for_eng:S0493L01U04",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "I'm not sure what to do next",
+   "from": "non sono sicuro di cosa fare dopo",
+   "clips": {
+    "target1": "6d1f5786-a195-435f-8bdf-6609d6373e90",
+    "target2": "ba149d9d-a0fc-4930-b949-8f9d996fdcb8"
+   },
+   "rowId": "ita_for_eng:S0493L01U04",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0516L01U02",
+   "key": "ita_for_eng:S0516L01U02",
+   "seed": 516,
+   "lego": "S0516L01",
+   "known": "they both said the same thing",
+   "from": "entrambi hanno detto la stessa cosa",
+   "clips": {
+    "target1": "9af12adf-714f-4b80-8023-3f59c8055df8",
+    "target2": "3e6284c9-e643-42fc-96a4-a9370144823e"
+   },
+   "rowId": "ita_for_eng:S0516L01U02",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0525L02U05",
+   "key": "ita_for_eng:S0525L02U05",
+   "seed": 525,
+   "lego": "S0525L02",
+   "known": "have you been able to finish the whole thing?",
+   "from": "sei riuscito a finire tutta la cosa?",
+   "clips": {
+    "target1": "51519d7b-8442-4168-9b2b-ea0a30334dae",
+    "target2": "8d1e1784-df9e-4691-87f9-d5224fd422ec"
+   },
+   "rowId": "ita_for_eng:S0525L02U05",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0528L02U04",
+   "key": "ita_for_eng:S0528L02U04",
+   "seed": 528,
+   "lego": "S0528L02",
+   "known": "I'm supposed to keep the whole thing",
+   "from": "dovrei tenere tutta la cosa",
+   "clips": {
+    "target1": "27dbc61c-9289-41f3-bc6d-696f59a92c08",
+    "target2": "319a70d6-2a40-465d-aaa3-788016282d9e"
+   },
+   "rowId": "ita_for_eng:S0528L02U04",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 536",
+   "key": 536,
+   "seed": 536,
+   "known": "I used to think that being crazy was bad",
+   "from": "pensavo che essere pazzi fosse una cosa negativa",
+   "clips": {
+    "target1": "69794d49-327a-4afc-a715-11b25a57cd8b",
+    "target2": "d6942b32-17ce-4c3b-91f1-6e8262c71ea4"
+   },
+   "rowId": "35099ebc-22d5-4c09-a029-0f822954d61a",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L03B02",
+   "key": "ita_for_eng:S0536L03B02",
+   "seed": 536,
+   "lego": "S0536L03",
+   "known": "being crazy is a bad thing",
+   "from": "essere pazzi è una cosa negativa",
+   "clips": {
+    "target1": "74b22fe1-9bda-402b-8545-8f1c65671a83",
+    "target2": "4055ee81-5d98-46ef-b230-176c9ee239c6"
+   },
+   "rowId": "ita_for_eng:S0536L03B02",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L03B03",
+   "key": "ita_for_eng:S0536L03B03",
+   "seed": 536,
+   "lego": "S0536L03",
+   "known": "I used to think being crazy was bad",
+   "from": "pensavo che essere pazzi fosse una cosa negativa",
+   "clips": {
+    "target1": "69794d49-327a-4afc-a715-11b25a57cd8b",
+    "target2": "d6942b32-17ce-4c3b-91f1-6e8262c71ea4"
+   },
+   "rowId": "ita_for_eng:S0536L03B03",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L03U03",
+   "key": "ita_for_eng:S0536L03U03",
+   "seed": 536,
+   "lego": "S0536L03",
+   "known": "is being crazy really a bad thing?",
+   "from": "essere pazzi è davvero una cosa negativa?",
+   "clips": {
+    "target1": "00905dfa-7181-4392-a5c4-9912c4ed89f1",
+    "target2": "74f68f8d-e41f-4299-a7b6-b40e13cdfd03"
+   },
+   "rowId": "ita_for_eng:S0536L03U03",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L03U04",
+   "key": "ita_for_eng:S0536L03U04",
+   "seed": 536,
+   "lego": "S0536L03",
+   "known": "being crazy is probably not a bad thing",
+   "from": "essere pazzi non è probabilmente una cosa negativa",
+   "clips": {
+    "target1": "04126918-0ccc-4fbd-b244-99096ee82c28",
+    "target2": "ba18e4b4-ae47-4f46-9bdf-6b7344903b50"
+   },
+   "rowId": "ita_for_eng:S0536L03U04",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L03U06",
+   "key": "ita_for_eng:S0536L03U06",
+   "seed": 536,
+   "lego": "S0536L03",
+   "known": "I used to think that being crazy was bad",
+   "from": "pensavo che essere pazzi fosse una cosa negativa",
+   "clips": {
+    "target1": "69794d49-327a-4afc-a715-11b25a57cd8b",
+    "target2": "d6942b32-17ce-4c3b-91f1-6e8262c71ea4"
+   },
+   "rowId": "ita_for_eng:S0536L03U06",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L03U05",
+   "key": "ita_for_eng:S0536L03U05",
+   "seed": 536,
+   "lego": "S0536L03",
+   "known": "it's probably not bad to be crazy",
+   "from": "probabilmente non è una cosa negativa essere pazzi",
+   "clips": {
+    "target1": "1854b29e-2109-480a-8ce3-6ef80fc2b812",
+    "target2": "b214dce4-94f1-4d0d-a8de-803a48e6fe66"
+   },
+   "rowId": "ita_for_eng:S0536L03U05",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0536L02",
+   "key": "S0536L02",
+   "seed": 536,
+   "known": "a bad thing",
+   "from": "una cosa negativa",
+   "clips": {
+    "target1": "acd5919b-a926-4ea1-8045-f060884c84bb",
+    "target2": "d856d1ed-a140-47b1-ab97-b36436c923b6"
+   },
+   "components": [
+    {
+     "known": "a thing",
+     "target": "una cosa"
+    },
+    {
+     "known": "bad",
+     "target": "negativa"
+    }
+   ],
+   "rowId": "87aa87e2-62b9-4509-8fdf-63c7c19aec72",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02B02",
+   "key": "ita_for_eng:S0536L02B02",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "that was a bad thing",
+   "from": "quella era una cosa negativa",
+   "clips": {
+    "target1": "96656980-b69a-48cb-bdb7-a1aab1197887",
+    "target2": "c21293aa-63f1-4352-b236-0bc1aeaec01d"
+   },
+   "rowId": "ita_for_eng:S0536L02B02",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02B03",
+   "key": "ita_for_eng:S0536L02B03",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "it was a bad thing",
+   "from": "era una cosa negativa",
+   "clips": {
+    "target1": "2703de3e-cb17-4bf6-b02a-5e1151ae71ad",
+    "target2": "09baf390-4379-476c-be48-91ac5ffa7c45"
+   },
+   "rowId": "ita_for_eng:S0536L02B03",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02B01",
+   "key": "ita_for_eng:S0536L02B01",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "a bad thing",
+   "from": "una cosa negativa",
+   "clips": {
+    "target1": "acd5919b-a926-4ea1-8045-f060884c84bb",
+    "target2": "d856d1ed-a140-47b1-ab97-b36436c923b6"
+   },
+   "rowId": "ita_for_eng:S0536L02B01",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02C01",
+   "key": "ita_for_eng:S0536L02C01",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "a thing",
+   "from": "una cosa",
+   "clips": {
+    "target1": "838cde76-96b4-4845-8fa4-849f6f43fc23",
+    "target2": "3b1e5a4b-8b39-49ca-983b-3342a9970a46"
+   },
+   "rowId": "ita_for_eng:S0536L02C01",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02U02",
+   "key": "ita_for_eng:S0536L02U02",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "it's not true that it's a bad thing",
+   "from": "non è vero che sia una cosa negativa",
+   "clips": {
+    "target1": "4b717feb-ad53-40d4-9b12-7f38549da468",
+    "target2": "b56a098b-fc4e-4fed-b038-f4d0ac7000ec"
+   },
+   "rowId": "ita_for_eng:S0536L02U02",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02U01",
+   "key": "ita_for_eng:S0536L02U01",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "is it really a bad thing?",
+   "from": "è davvero una cosa negativa?",
+   "clips": {
+    "target1": "d2bed43c-4c83-4ace-a9da-96c1f87cd68a",
+    "target2": "dff797dc-3d8c-46b4-80ee-2cde0b0f38a8"
+   },
+   "rowId": "ita_for_eng:S0536L02U01",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02U04",
+   "key": "ita_for_eng:S0536L02U04",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "he made a promise it wasn't a bad thing",
+   "from": "ha fatto una promessa che non era una cosa negativa",
+   "clips": {
+    "target1": "f15c7619-96e1-4f85-9cff-c3a20888f275",
+    "target2": "38489b29-b556-4326-a1a1-ac87eaed6eae"
+   },
+   "rowId": "ita_for_eng:S0536L02U04",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02U05",
+   "key": "ita_for_eng:S0536L02U05",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "I used to think it was a bad thing",
+   "from": "pensavo che quella fosse una cosa negativa",
+   "clips": {
+    "target1": "4975b90f-a53d-4be4-aeba-9ed65fbc4179",
+    "target2": "a9b17610-0965-4644-bca9-ec464ead0552"
+   },
+   "rowId": "ita_for_eng:S0536L02U05",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0536L02U03",
+   "key": "ita_for_eng:S0536L02U03",
+   "seed": 536,
+   "lego": "S0536L02",
+   "known": "it's probably not a bad thing",
+   "from": "probabilmente non è una cosa negativa",
+   "clips": {
+    "target1": "561fce20-0d62-4931-97d4-b3b2d83f69cc",
+    "target2": "de24253f-503e-4b35-969b-15885dce5246"
+   },
+   "rowId": "ita_for_eng:S0536L02U03",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0544L03U03",
+   "key": "ita_for_eng:S0544L03U03",
+   "seed": 544,
+   "lego": "S0544L03",
+   "known": "that's absolutely a bad thing",
+   "from": "è assolutamente una cosa negativa",
+   "clips": {
+    "target1": "76b27cd9-5c0f-4d28-9957-bc6007082742",
+    "target2": "3a180737-be1d-4915-ae39-4af6b2bd8608"
+   },
+   "rowId": "ita_for_eng:S0544L03U03",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0544L01U02",
+   "key": "ita_for_eng:S0544L01U02",
+   "seed": 544,
+   "lego": "S0544L01",
+   "known": "whoever said it was a bad thing was right",
+   "from": "chiunque abbia detto che era una cosa negativa aveva ragione",
+   "clips": {
+    "target1": "be55dc08-bdc2-45d3-9924-0bb17c30b591",
+    "target2": "976943a6-a10b-4202-96e1-e2da34e70d5a"
+   },
+   "rowId": "ita_for_eng:S0544L01U02",
+   "why": "noun (una cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0548L02U05",
+   "key": "ita_for_eng:S0548L02U05",
+   "seed": 548,
+   "lego": "S0548L02",
+   "known": "I'm feeling sad about the whole thing",
+   "from": "mi sento triste per tutta la cosa",
+   "clips": {
+    "target1": "840099a4-3ba7-4d96-ae06-555aa9b8b663",
+    "target2": "08ebde75-78da-4b2f-85bf-34af3c630520"
+   },
+   "rowId": "ita_for_eng:S0548L02U05",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 573",
+   "key": 573,
+   "seed": 573,
+   "known": "it's the kind of thing that makes the holidays very special",
+   "from": "è il tipo di cosa che rende le vacanze molto speciali",
+   "clips": {
+    "target1": "68724f1b-2416-4f69-a3aa-15037373248b",
+    "target2": "d6d13844-089f-48b3-9bd8-1c7079e75624"
+   },
+   "rowId": "88bba125-96f9-4b77-8d3e-0ba7aa875fcd",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0573L04",
+   "key": "S0573L04",
+   "seed": 573,
+   "known": "the kind of thing that",
+   "from": "il tipo di cosa che",
+   "clips": {
+    "target1": "9a175fb7-d66f-4063-84f7-6f66b6ae2ea0",
+    "target2": "758a325c-ba6a-42a3-aa75-e5d303ad3ed0"
+   },
+   "components": [
+    {
+     "known": "the kind",
+     "target": "il tipo"
+    },
+    {
+     "known": "of thing that",
+     "target": "di cosa che"
+    }
+   ],
+   "rowId": "e1cdbe0d-b7bb-4e4c-8f30-45901e8093ff",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04B02",
+   "key": "ita_for_eng:S0573L04B02",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "it's the kind of thing that makes",
+   "from": "è il tipo di cosa che rende",
+   "clips": {
+    "target1": "96bfd12f-6976-464e-9d49-6629c8e98628",
+    "target2": "f802bc2c-fbe4-4fae-85b1-d46992d1aad8"
+   },
+   "rowId": "ita_for_eng:S0573L04B02",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04B03",
+   "key": "ita_for_eng:S0573L04B03",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "the kind of thing that makes the holidays special",
+   "from": "il tipo di cosa che rende le vacanze speciali",
+   "clips": {
+    "target1": "22842b6a-5205-421c-a162-3940e51dcda5",
+    "target2": "6ae7a6ba-85a9-4543-99ec-4b7a41aba60b"
+   },
+   "rowId": "ita_for_eng:S0573L04B03",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04B01",
+   "key": "ita_for_eng:S0573L04B01",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "the kind of thing that",
+   "from": "il tipo di cosa che",
+   "clips": {
+    "target1": "9a175fb7-d66f-4063-84f7-6f66b6ae2ea0",
+    "target2": "758a325c-ba6a-42a3-aa75-e5d303ad3ed0"
+   },
+   "rowId": "ita_for_eng:S0573L04B01",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04C02",
+   "key": "ita_for_eng:S0573L04C02",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "of thing that",
+   "from": "di cosa che",
+   "clips": {
+    "target1": "1b64c7a8-2cac-4d31-aff2-a90379e3a383",
+    "target2": "5e84535f-4aab-441b-8a05-aa99b4cf133f"
+   },
+   "rowId": "ita_for_eng:S0573L04C02",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04U05",
+   "key": "ita_for_eng:S0573L04U05",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "it's the kind of thing that makes the holidays special for everyone",
+   "from": "è il tipo di cosa che rende le vacanze speciali per tutti",
+   "clips": {
+    "target1": "dee28bae-f4a5-49b9-a33c-466b31ee9302",
+    "target2": "3c7d1ea2-33a1-48f9-91cc-c85143b5bb5b"
+   },
+   "rowId": "ita_for_eng:S0573L04U05",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04U03",
+   "key": "ita_for_eng:S0573L04U03",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "it's the kind of thing that I love",
+   "from": "è il tipo di cosa che amo",
+   "clips": {
+    "target1": "5a4ac2bb-24ae-45e2-b6d1-986a050a0e5e",
+    "target2": "52de35d5-00bb-4e9f-9a70-a936b38420ca"
+   },
+   "rowId": "ita_for_eng:S0573L04U03",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04U01",
+   "key": "ita_for_eng:S0573L04U01",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "it's the kind of thing that makes the holidays very special",
+   "from": "è il tipo di cosa che rende le vacanze molto speciali",
+   "clips": {
+    "target1": "68724f1b-2416-4f69-a3aa-15037373248b",
+    "target2": "d6d13844-089f-48b3-9bd8-1c7079e75624"
+   },
+   "rowId": "ita_for_eng:S0573L04U01",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04U02",
+   "key": "ita_for_eng:S0573L04U02",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "it's the kind of thing that matters",
+   "from": "è il tipo di cosa che conta",
+   "clips": {
+    "target1": "4223b178-3de6-4f23-9fd9-80d9b97a1439",
+    "target2": "25afb25c-a4b7-45c5-8d86-4093ed9ea4c4"
+   },
+   "rowId": "ita_for_eng:S0573L04U02",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0573L04U04",
+   "key": "ita_for_eng:S0573L04U04",
+   "seed": 573,
+   "lego": "S0573L04",
+   "known": "it's the kind of thing that makes things better",
+   "from": "è il tipo di cosa che rende le cose meglio",
+   "clips": {
+    "target1": "4b3cebd9-ef2d-453f-a5bb-e1a9522342fc",
+    "target2": "9c72a2c8-e9e5-4f08-813f-c98770b7611b"
+   },
+   "rowId": "ita_for_eng:S0573L04U04",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0592L01B03",
+   "key": "ita_for_eng:S0592L01B03",
+   "seed": 592,
+   "lego": "S0592L01",
+   "known": "the main thing",
+   "from": "la cosa principale",
+   "clips": {
+    "target1": "2347f21e-b934-49fa-88aa-a64c19a969e9",
+    "target2": "eb2138b8-3e67-4bc2-9e1a-7283828ac096"
+   },
+   "rowId": "ita_for_eng:S0592L01B03",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0592L01U01",
+   "key": "ita_for_eng:S0592L01U01",
+   "seed": 592,
+   "lego": "S0592L01",
+   "known": "the main thing is important",
+   "from": "la cosa principale è importante",
+   "clips": {
+    "target1": "69d44d64-ddff-4bcb-b783-c10d66a7de4f",
+    "target2": "40451c45-06ba-4906-b3dd-ca1487c6b6bc"
+   },
+   "rowId": "ita_for_eng:S0592L01U01",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0601L01U02",
+   "key": "ita_for_eng:S0601L01U02",
+   "seed": 601,
+   "lego": "S0601L01",
+   "known": "we were talking about what to do",
+   "from": "stavamo parlando di cosa fare",
+   "clips": {
+    "target1": "d4561819-ed85-48f8-8dae-04998c4eac4a",
+    "target2": "47b34a3f-c3fa-4fe1-af63-75bf81bdf170"
+   },
+   "rowId": "ita_for_eng:S0601L01U02",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0607L02B03",
+   "key": "ita_for_eng:S0607L02B03",
+   "seed": 607,
+   "lego": "S0607L02",
+   "known": "I would have done the same thing",
+   "from": "avrei fatto la stessa cosa",
+   "clips": {
+    "target1": "4bcdf4cf-4166-41dd-8b89-022c08e7adfd",
+    "target2": "194da7bb-4db0-4c97-a55f-2e5b479900ef"
+   },
+   "rowId": "ita_for_eng:S0607L02B03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0607L02U01",
+   "key": "ita_for_eng:S0607L02U01",
+   "seed": 607,
+   "lego": "S0607L02",
+   "known": "I would have done the same thing for you",
+   "from": "avrei fatto la stessa cosa per te",
+   "clips": {
+    "target1": "04f687f8-3af5-47b1-b0a8-8eb4f9dba38c",
+    "target2": "845e1ab3-a57e-49e9-80cf-bc95d3a3eda0"
+   },
+   "rowId": "ita_for_eng:S0607L02U01",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0607L02U03",
+   "key": "ita_for_eng:S0607L02U03",
+   "seed": 607,
+   "lego": "S0607L02",
+   "known": "if I had known, I would have done the same thing",
+   "from": "se avessi saputo, avrei fatto la stessa cosa",
+   "clips": {
+    "target1": "56d894a2-5ab7-4b86-8b0d-f230a7351fe8",
+    "target2": "bdffa194-6127-41d6-89d1-b88ec7b356ef"
+   },
+   "rowId": "ita_for_eng:S0607L02U03",
+   "why": "noun (stessa cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 608",
+   "key": 608,
+   "seed": 608,
+   "known": "it would have been the sensible thing to do",
+   "from": "sarebbe stata la cosa sensata da fare",
+   "clips": {
+    "target1": "971a0529-d4e1-4a0c-92f2-1f5f4686e9f6",
+    "target2": "e4a9a8eb-3668-4482-8c4b-3630546e1bde"
+   },
+   "rowId": "256671ae-5295-409b-b339-d7d337cb0db0",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L02U04",
+   "key": "ita_for_eng:S0608L02U04",
+   "seed": 608,
+   "lego": "S0608L02",
+   "known": "it would have been the most sensible thing",
+   "from": "sarebbe stata la cosa più sensata",
+   "clips": {
+    "target1": "42e641a5-63ae-4ef0-80c2-9a8bef6a7fdc",
+    "target2": "e75ba76a-4255-4434-9b80-3386b3eccfea"
+   },
+   "rowId": "ita_for_eng:S0608L02U04",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0608L03",
+   "key": "S0608L03",
+   "seed": 608,
+   "known": "the thing to do",
+   "from": "la cosa da fare",
+   "clips": {
+    "target1": "dcae27a4-5984-446c-8561-81fe45288540",
+    "target2": "b774cd21-c874-40e0-969e-a57df7706755"
+   },
+   "components": [
+    {
+     "known": "the thing",
+     "target": "la cosa"
+    },
+    {
+     "known": "to do",
+     "target": "da fare"
+    }
+   ],
+   "rowId": "56ead3fd-5e14-4db5-8235-1725da25a21f",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03B01",
+   "key": "ita_for_eng:S0608L03B01",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "the thing to do",
+   "from": "la cosa da fare",
+   "clips": {
+    "target1": "dcae27a4-5984-446c-8561-81fe45288540",
+    "target2": "b774cd21-c874-40e0-969e-a57df7706755"
+   },
+   "rowId": "ita_for_eng:S0608L03B01",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03B03",
+   "key": "ita_for_eng:S0608L03B03",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "the most sensible thing to do",
+   "from": "la cosa più sensata da fare",
+   "clips": {
+    "target1": "40c1a510-b82a-4cd2-9106-95566a066ced",
+    "target2": "3f11d921-0869-41d3-816e-b7ff6f313466"
+   },
+   "rowId": "ita_for_eng:S0608L03B03",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03B02",
+   "key": "ita_for_eng:S0608L03B02",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "the sensible thing to do",
+   "from": "la cosa sensata da fare",
+   "clips": {
+    "target1": "db937984-1ef6-4d58-8b57-011c0ef10f71",
+    "target2": "8e321561-21cd-4bfc-8ceb-9d3f2ba3eef6"
+   },
+   "rowId": "ita_for_eng:S0608L03B02",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03C01",
+   "key": "ita_for_eng:S0608L03C01",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "the thing",
+   "from": "la cosa",
+   "clips": {
+    "target1": "08f5e430-a556-4e6f-9be4-74a2daed77b4",
+    "target2": "6493c5d7-9068-48b4-8c0f-4ddd31c62295"
+   },
+   "rowId": "ita_for_eng:S0608L03C01",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03U01",
+   "key": "ita_for_eng:S0608L03U01",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "it would have been the most sensible thing to do",
+   "from": "sarebbe stata la cosa più sensata da fare",
+   "clips": {
+    "target1": "148cf834-279b-43f3-82ac-eccf0c5b8be1",
+    "target2": "cc0f0303-7b5d-4a5b-b306-7a62e9caf77b"
+   },
+   "rowId": "ita_for_eng:S0608L03U01",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03U06",
+   "key": "ita_for_eng:S0608L03U06",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "it would have been the sensible thing to do",
+   "from": "sarebbe stata la cosa sensata da fare",
+   "clips": {
+    "target1": "971a0529-d4e1-4a0c-92f2-1f5f4686e9f6",
+    "target2": "e4a9a8eb-3668-4482-8c4b-3630546e1bde"
+   },
+   "rowId": "ita_for_eng:S0608L03U06",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03U02",
+   "key": "ita_for_eng:S0608L03U02",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "it wasn't the sensible thing to do",
+   "from": "non era la cosa sensata da fare",
+   "clips": {
+    "target1": "9f8a4dc8-3ced-43b4-b1db-f0fb953b9f7a",
+    "target2": "c56fe76c-6ffb-4c2e-bea8-7df65d816948"
+   },
+   "rowId": "ita_for_eng:S0608L03U02",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03U05",
+   "key": "ita_for_eng:S0608L03U05",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "the most sensible thing to do is wait",
+   "from": "la cosa più sensata da fare è aspettare",
+   "clips": {
+    "target1": "5b472d8b-bca0-4b61-aaa8-a346e53406a9",
+    "target2": "e9886dee-3d07-49a5-88bc-3202285842dc"
+   },
+   "rowId": "ita_for_eng:S0608L03U05",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03U03",
+   "key": "ita_for_eng:S0608L03U03",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "she did the sensible thing to do",
+   "from": "ha fatto la cosa sensata da fare",
+   "clips": {
+    "target1": "208073e9-8417-4f67-b336-32b0e709f110",
+    "target2": "dce383db-d666-4617-ae7f-1e91a514598d"
+   },
+   "rowId": "ita_for_eng:S0608L03U03",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L03U04",
+   "key": "ita_for_eng:S0608L03U04",
+   "seed": 608,
+   "lego": "S0608L03",
+   "known": "this is the thing to do",
+   "from": "questa è la cosa da fare",
+   "clips": {
+    "target1": "e2b07786-3550-412c-bf7a-bdcab6d0de9f",
+    "target2": "b3388731-c5ce-4aea-8dfd-1e7e2b92a7a1"
+   },
+   "rowId": "ita_for_eng:S0608L03U04",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L01B02",
+   "key": "ita_for_eng:S0608L01B02",
+   "seed": 608,
+   "lego": "S0608L01",
+   "known": "the sensible thing",
+   "from": "la cosa sensata",
+   "clips": {
+    "target1": "65747be0-ba79-41fc-bf54-1d043a83e826",
+    "target2": "57dac676-431b-4e12-86e7-a29fc222aa39"
+   },
+   "rowId": "ita_for_eng:S0608L01B02",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L01B03",
+   "key": "ita_for_eng:S0608L01B03",
+   "seed": 608,
+   "lego": "S0608L01",
+   "known": "the most sensible thing",
+   "from": "la cosa più sensata",
+   "clips": {
+    "target1": "d35ec8a7-0c39-4b21-818b-2a5db42cd621",
+    "target2": "b141d755-684a-47fb-9a9b-be940bce9ced"
+   },
+   "rowId": "ita_for_eng:S0608L01B03",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L01U03",
+   "key": "ita_for_eng:S0608L01U03",
+   "seed": 608,
+   "lego": "S0608L01",
+   "known": "she did the most sensible thing",
+   "from": "ha fatto la cosa più sensata",
+   "clips": {
+    "target1": "9cb18630-2833-4a8f-ab99-73ab9d2cdad1",
+    "target2": "bc4164bf-aa34-4838-8997-df833150025f"
+   },
+   "rowId": "ita_for_eng:S0608L01U03",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L01U02",
+   "key": "ita_for_eng:S0608L01U02",
+   "seed": 608,
+   "lego": "S0608L01",
+   "known": "that's the most sensible thing to say",
+   "from": "è la cosa più sensata da dire",
+   "clips": {
+    "target1": "573228d1-071a-45e1-9513-f0ecc88573e7",
+    "target2": "8a3a02ab-c935-4954-a469-2a5b813fac09"
+   },
+   "rowId": "ita_for_eng:S0608L01U02",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L01U01",
+   "key": "ita_for_eng:S0608L01U01",
+   "seed": 608,
+   "lego": "S0608L01",
+   "known": "that's the most sensible thing",
+   "from": "è la cosa più sensata",
+   "clips": {
+    "target1": "43dd5d64-e84b-4ada-800a-15ad5c361fa2",
+    "target2": "ea1bef25-f025-4dc8-bf5d-0ba52d3a2d0f"
+   },
+   "rowId": "ita_for_eng:S0608L01U01",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0608L01U04",
+   "key": "ita_for_eng:S0608L01U04",
+   "seed": 608,
+   "lego": "S0608L01",
+   "known": "it was the most sensible thing",
+   "from": "era la cosa più sensata",
+   "clips": {
+    "target1": "1b744897-e2a2-4035-bc91-b2f73e51cf7b",
+    "target2": "81461575-9d63-474f-a21b-36673a8365b4"
+   },
+   "rowId": "ita_for_eng:S0608L01U04",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 609",
+   "key": 609,
+   "seed": 609,
+   "known": "the sensible thing to do would have been to ask",
+   "from": "la cosa sensata da fare sarebbe stata chiedere",
+   "clips": {
+    "target1": "f9b7e906-db04-42c8-a0e7-3461f817ec07",
+    "target2": "a70bd456-8561-4f87-8e66-a5d720b835db"
+   },
+   "rowId": "5b1ccd10-05b8-47a6-a146-3ee37ca43bb7",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L01U06",
+   "key": "ita_for_eng:S0609L01U06",
+   "seed": 609,
+   "lego": "S0609L01",
+   "known": "the most sensible thing would have been to ask",
+   "from": "la cosa più sensata sarebbe stata chiedere",
+   "clips": {
+    "target1": "98dd88cd-1b44-478b-a60e-de537f90049a",
+    "target2": "89f5a7f2-00f4-44e8-930d-9198bf0472d5"
+   },
+   "rowId": "ita_for_eng:S0609L01U06",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L01U10",
+   "key": "ita_for_eng:S0609L01U10",
+   "seed": 609,
+   "lego": "S0609L01",
+   "known": "I think the sensible thing to do would have been to ask",
+   "from": "penso che la cosa sensata da fare sarebbe stata chiedere",
+   "clips": {
+    "target1": "e45c5b21-69bf-483d-b844-20a7f5d67b83",
+    "target2": "403143a1-a1d7-42fc-bc67-175301097177"
+   },
+   "rowId": "ita_for_eng:S0609L01U10",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L01U08",
+   "key": "ita_for_eng:S0609L01U08",
+   "seed": 609,
+   "lego": "S0609L01",
+   "known": "the sensible thing to do would have been to ask",
+   "from": "la cosa sensata da fare sarebbe stata chiedere",
+   "clips": {
+    "target1": "f9b7e906-db04-42c8-a0e7-3461f817ec07",
+    "target2": "a70bd456-8561-4f87-8e66-a5d720b835db"
+   },
+   "rowId": "ita_for_eng:S0609L01U08",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L01U12",
+   "key": "ita_for_eng:S0609L01U12",
+   "seed": 609,
+   "lego": "S0609L01",
+   "known": "the sensible thing to do would have been to ask his friend",
+   "from": "la cosa sensata da fare sarebbe stata chiedere al suo amico",
+   "clips": {
+    "target1": "bbe15736-e23a-448f-9f9d-5a529c6a90cb",
+    "target2": "e56f28e5-702a-4c78-aaf4-a17630f0ab86"
+   },
+   "rowId": "ita_for_eng:S0609L01U12",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L01U13",
+   "key": "ita_for_eng:S0609L01U13",
+   "seed": 609,
+   "lego": "S0609L01",
+   "known": "at the time the sensible thing to do would have been to ask",
+   "from": "in quel periodo la cosa sensata da fare sarebbe stata chiedere",
+   "clips": {
+    "target1": "824533e7-c1a8-4382-b39c-0b7f96372402",
+    "target2": "8e62057e-b099-4b94-aa4a-27bd343e7ae8"
+   },
+   "rowId": "ita_for_eng:S0609L01U13",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L01U11",
+   "key": "ita_for_eng:S0609L01U11",
+   "seed": 609,
+   "lego": "S0609L01",
+   "known": "the sensible thing to do would have been to ask my mother",
+   "from": "la cosa sensata da fare sarebbe stata chiedere a mia madre",
+   "clips": {
+    "target1": "49f95e09-0869-4173-bc71-1562a71657c9",
+    "target2": "ce86361b-6678-48eb-ab9d-91b4c852ef05"
+   },
+   "rowId": "ita_for_eng:S0609L01U11",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0609L02",
+   "key": "S0609L02",
+   "seed": 609,
+   "known": "the sensible thing to do",
+   "from": "la cosa sensata da fare",
+   "clips": {
+    "target1": "db937984-1ef6-4d58-8b57-011c0ef10f71",
+    "target2": "8e321561-21cd-4bfc-8ceb-9d3f2ba3eef6"
+   },
+   "components": [
+    {
+     "known": "the sensible thing",
+     "target": "la cosa sensata"
+    },
+    {
+     "known": "to do",
+     "target": "da fare"
+    }
+   ],
+   "rowId": "cc6bcaa6-ca96-4268-aab1-93346096b502",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L02B01",
+   "key": "ita_for_eng:S0609L02B01",
+   "seed": 609,
+   "lego": "S0609L02",
+   "known": "the sensible thing to do",
+   "from": "la cosa sensata da fare",
+   "clips": {
+    "target1": "db937984-1ef6-4d58-8b57-011c0ef10f71",
+    "target2": "8e321561-21cd-4bfc-8ceb-9d3f2ba3eef6"
+   },
+   "rowId": "ita_for_eng:S0609L02B01",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L02B03",
+   "key": "ita_for_eng:S0609L02B03",
+   "seed": 609,
+   "lego": "S0609L02",
+   "known": "the sensible thing to do would have been to wait",
+   "from": "la cosa sensata da fare sarebbe stata aspettare",
+   "clips": {
+    "target1": "172c854d-db31-493e-a4e6-5bb239c7b9e5",
+    "target2": "a33be39f-665b-4ec5-981e-a24089d31f40"
+   },
+   "rowId": "ita_for_eng:S0609L02B03",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L02C01",
+   "key": "ita_for_eng:S0609L02C01",
+   "seed": 609,
+   "lego": "S0609L02",
+   "known": "the sensible thing",
+   "from": "la cosa sensata",
+   "clips": {
+    "target1": "65747be0-ba79-41fc-bf54-1d043a83e826",
+    "target2": "57dac676-431b-4e12-86e7-a29fc222aa39"
+   },
+   "rowId": "ita_for_eng:S0609L02C01",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0609L02U01",
+   "key": "ita_for_eng:S0609L02U01",
+   "seed": 609,
+   "lego": "S0609L02",
+   "known": "the sensible thing to do would have been to ask",
+   "from": "la cosa sensata da fare sarebbe stata chiedere",
+   "clips": {
+    "target1": "f9b7e906-db04-42c8-a0e7-3461f817ec07",
+    "target2": "a70bd456-8561-4f87-8e66-a5d720b835db"
+   },
+   "rowId": "ita_for_eng:S0609L02U01",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0618L01B03",
+   "key": "ita_for_eng:S0618L01B03",
+   "seed": 618,
+   "lego": "S0618L01",
+   "known": "it doesn't feel like the thing to do",
+   "from": "non sembra la cosa da fare",
+   "clips": {
+    "target1": "60b97e17-3739-4ac6-88f1-f5974ca1acde",
+    "target2": "d6b57f46-9557-4f62-b3c0-70a98b36b4bd"
+   },
+   "rowId": "ita_for_eng:S0618L01B03",
+   "why": "noun (la cosa = thing)"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 652",
+   "key": 652,
+   "seed": 652,
+   "known": "what do you need sir?",
+   "from": "di cosa ha bisogno, signore?",
+   "clips": {
+    "target1": "8011b909-d446-4fa2-aa3a-bd85896a69f2",
+    "target2": "6dde4e58-079c-4c95-9f2d-3a4bf3317b29"
+   },
+   "rowId": "5ef1132a-2d2d-4461-89d8-383efb5b48ca",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "lego",
+   "id": "S0652L01",
+   "key": "S0652L01",
+   "seed": 652,
+   "known": "what do you need",
+   "from": "di cosa ha bisogno",
+   "clips": {
+    "target1": "5ac29dae-1a1d-4a98-a777-1c22603baef8",
+    "target2": "5e730a74-8e67-4dfa-875d-b46bf1e4a50f"
+   },
+   "components": [
+    {
+     "known": "of what",
+     "target": "di cosa"
+    },
+    {
+     "known": "you have need",
+     "target": "ha bisogno"
+    }
+   ],
+   "rowId": "9e7f005d-371f-4915-8813-05a6e97ae2a8",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01B02",
+   "key": "ita_for_eng:S0652L01B02",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "what do you need right now?",
+   "from": "di cosa ha bisogno adesso?",
+   "clips": {
+    "target1": "f12b1047-780d-439f-bbd6-706bec721a12",
+    "target2": "4ba7f629-8377-40d4-8848-fd5d6a368d3c"
+   },
+   "rowId": "ita_for_eng:S0652L01B02",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01B03",
+   "key": "ita_for_eng:S0652L01B03",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "what do you need today?",
+   "from": "di cosa ha bisogno oggi?",
+   "clips": {
+    "target1": "0be1dc2a-00ba-4cb5-8b13-a512722df568",
+    "target2": "c55ee693-5d9e-45b8-a569-8687a0e7f6fa"
+   },
+   "rowId": "ita_for_eng:S0652L01B03",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01B01",
+   "key": "ita_for_eng:S0652L01B01",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "what do you need?",
+   "from": "di cosa ha bisogno?",
+   "clips": {
+    "target1": "5ac29dae-1a1d-4a98-a777-1c22603baef8",
+    "target2": "5e730a74-8e67-4dfa-875d-b46bf1e4a50f"
+   },
+   "rowId": "ita_for_eng:S0652L01B01",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01C01",
+   "key": "ita_for_eng:S0652L01C01",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "of what",
+   "from": "di cosa",
+   "clips": {
+    "target1": "6c30ad8d-1a03-4cef-8507-8f46a9cd4a98",
+    "target2": "96aae416-c2ab-4f7a-a795-effa56e478b1"
+   },
+   "rowId": "ita_for_eng:S0652L01C01",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01U02",
+   "key": "ita_for_eng:S0652L01U02",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "what do you need right now sir?",
+   "from": "di cosa ha bisogno adesso, signore?",
+   "clips": {
+    "target1": "467b45db-3847-4ba1-b7d0-8b1ccafdf630",
+    "target2": "58828e07-370e-4706-b18a-b7839f6ee74c"
+   },
+   "rowId": "ita_for_eng:S0652L01U02",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01U05",
+   "key": "ita_for_eng:S0652L01U05",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "I know what you need sir",
+   "from": "so di cosa ha bisogno, signore",
+   "clips": {
+    "target1": "b667abfc-403f-4642-9095-f8885ab86875",
+    "target2": "cdf03610-c839-45b6-b3c2-7c16f74a5b1e"
+   },
+   "rowId": "ita_for_eng:S0652L01U05",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01U04",
+   "key": "ita_for_eng:S0652L01U04",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "what do you need today sir?",
+   "from": "di cosa ha bisogno oggi, signore?",
+   "clips": {
+    "target1": "f23bceeb-b5fe-42e0-8538-31df4cceebcc",
+    "target2": "3a155bb8-97be-4b96-9598-0fedaeae0e15"
+   },
+   "rowId": "ita_for_eng:S0652L01U04",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01U01",
+   "key": "ita_for_eng:S0652L01U01",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "what do you need sir?",
+   "from": "di cosa ha bisogno, signore?",
+   "clips": {
+    "target1": "8011b909-d446-4fa2-aa3a-bd85896a69f2",
+    "target2": "6dde4e58-079c-4c95-9f2d-3a4bf3317b29"
+   },
+   "rowId": "ita_for_eng:S0652L01U01",
+   "why": "Q9 (di cosa)"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0652L01U03",
+   "key": "ita_for_eng:S0652L01U03",
+   "seed": 652,
+   "lego": "S0652L01",
+   "known": "tell me what you need sir",
+   "from": "mi dica di cosa ha bisogno, signore",
+   "clips": {
+    "target1": "fb2a673d-5fd6-4e66-a715-52244158c2f2",
+    "target2": "80250fbf-7101-4af2-be03-e0917a19dce2"
+   },
+   "rowId": "ita_for_eng:S0652L01U03",
+   "why": "Q9 (di cosa)"
+  }
+ ]
+}

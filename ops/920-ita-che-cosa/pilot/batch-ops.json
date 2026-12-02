@@ -1,0 +1,274 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0049L02U04",
+  "set": {
+   "target_text": "capisci che cosa succederà?",
+   "decomposition": [
+    {
+     "legoId": "S0049L02",
+     "target": "capisci",
+     "known": "you understand",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0012L03",
+     "target": " cosa succederà",
+     "known": "what's going to happen",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": "?",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "target_text": "capisci cosa succederà?",
+   "known_text": "do you understand what's going to happen?"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0049L02U04",
+  "slot": "target1",
+  "audio_id": "e9740e30-a77e-40e8-ac69-5253fb6d5523"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0049L02U04",
+  "slot": "target2",
+  "audio_id": "2d1333c2-3495-4ca1-9358-7510244c9e0e"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0068L01U07",
+  "set": {
+   "target_text": "non so che cosa stai cercando",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "non",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " so",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " cosa",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0068L01",
+     "target": " stai cercando",
+     "known": "you're looking for",
+     "isGhost": false,
+     "isSalient": true
+    }
+   ]
+  },
+  "expect": {
+   "target_text": "non so cosa stai cercando",
+   "known_text": "I don't know what you're looking for"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0068L01U07",
+  "slot": "target1",
+  "audio_id": "d37395e5-534c-4953-ae93-b950d864221a"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0068L01U07",
+  "slot": "target2",
+  "audio_id": "21a5f6cd-2f4f-4325-babf-40e64a18bddb"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0099L02U03",
+  "set": {
+   "target_text": "dovresti chiederti che cosa fare",
+   "decomposition": [
+    {
+     "legoId": "S0099L01",
+     "target": "dovresti",
+     "known": "you should",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0099L02",
+     "target": " chiederti",
+     "known": "to ask yourself",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " cosa",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0046L02",
+     "target": " fare",
+     "known": "to make",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "target_text": "dovresti chiederti cosa fare",
+   "known_text": "you should ask yourself what to do"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0099L02U03",
+  "slot": "target1",
+  "audio_id": "88ecf534-0d45-4551-be40-4231d9c19bcf"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0099L02U03",
+  "slot": "target2",
+  "audio_id": "bb0ae19b-e97f-49e1-a25a-cb7c1931d71b"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0213L01U03",
+  "set": {
+   "target_text": "non sappiamo che cosa fare",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "non",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0213L01",
+     "target": " sappiamo",
+     "known": "we know",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " cosa",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0046L02",
+     "target": " fare",
+     "known": "to make",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "target_text": "non sappiamo cosa fare",
+   "known_text": "we don't know what to do"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0213L01U03",
+  "slot": "target1",
+  "audio_id": "01ef44b5-ebf3-4ef1-af7c-60a0cdafcef8"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0213L01U03",
+  "slot": "target2",
+  "audio_id": "be650c87-2c54-4a2e-a1c8-3c1d8194dcfe"
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0490L01B03",
+  "set": {
+   "target_text": "allora che cosa",
+   "decomposition": [
+    {
+     "legoId": "S0490L01",
+     "target": "allora",
+     "known": "then",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " che",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " cosa",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "target_text": "allora cosa",
+   "known_text": "then what"
+  }
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0490L01B03",
+  "slot": "target1",
+  "audio_id": "dfe9e8cd-8c4d-4583-90ba-0bbe4cf3fedb"
+ },
+ {
+  "op": "audio.link",
+  "target": "phrase",
+  "phrase_id": "ita_for_eng:S0490L01B03",
+  "slot": "target2",
+  "audio_id": "c381c5a8-f1b2-4fac-87e2-704ae60656f9"
+ }
+]

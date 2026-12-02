@@ -1,0 +1,995 @@
+{
+ "status": 200,
+ "changes": [
+  {
+   "kind": "phrase",
+   "id": "S0049L02U04",
+   "key": "ita_for_eng:S0049L02U04",
+   "seed": 49,
+   "lego": "S0049L02",
+   "known": "do you understand what's going to happen?",
+   "from": "capisci cosa succederà?",
+   "clips": {
+    "target1": "353a6616-8462-432b-8487-191931ba49fc",
+    "target2": "783b3c6a-c87c-4c3b-ba9a-84b97c3116c4"
+   },
+   "rowId": "ita_for_eng:S0049L02U04",
+   "to": "capisci che cosa succederà?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0068L01U07",
+   "key": "ita_for_eng:S0068L01U07",
+   "seed": 68,
+   "lego": "S0068L01",
+   "known": "I don't know what you're looking for",
+   "from": "non so cosa stai cercando",
+   "clips": {
+    "target1": "b3b8d87d-60fa-44ab-9329-3f0986f721ef",
+    "target2": "04a2c344-f51d-4325-be50-4f8065567322"
+   },
+   "rowId": "ita_for_eng:S0068L01U07",
+   "to": "non so che cosa stai cercando",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0099L02U03",
+   "key": "ita_for_eng:S0099L02U03",
+   "seed": 99,
+   "lego": "S0099L02",
+   "known": "you should ask yourself what to do",
+   "from": "dovresti chiederti cosa fare",
+   "clips": {
+    "target1": "8d1da91f-23ff-4f6f-ac8e-e69f73b02f15",
+    "target2": "d7455449-f983-48c5-bf72-b5dbde69c98f"
+   },
+   "rowId": "ita_for_eng:S0099L02U03",
+   "to": "dovresti chiederti che cosa fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0213L01U03",
+   "key": "ita_for_eng:S0213L01U03",
+   "seed": 213,
+   "lego": "S0213L01",
+   "known": "we don't know what to do",
+   "from": "non sappiamo cosa fare",
+   "clips": {
+    "target1": "333e215b-eb97-4f88-99e6-b50ff227fbf8",
+    "target2": "dc36c166-f8bc-446e-b7bc-0c462ccb9f7f"
+   },
+   "rowId": "ita_for_eng:S0213L01U03",
+   "to": "non sappiamo che cosa fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01B03",
+   "key": "ita_for_eng:S0490L01B03",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then what",
+   "from": "allora cosa",
+   "clips": {
+    "target1": "c9d077b6-6657-4fb2-a079-e953315581d4",
+    "target2": "413e5603-3c25-4b37-b527-b7d9c9f3b42b"
+   },
+   "rowId": "ita_for_eng:S0490L01B03",
+   "to": "allora che cosa",
+   "partHolds": []
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "8895b189-a1d2-4030-a105-1e3fefaee3d4",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0049L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0049L02U04",
+     "seed_number": 49,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "capisci cosa succederà?",
+     "decomposition": null,
+     "known_text": "do you understand what's going to happen?",
+     "known_audio_id": "9382e64c-aa5d-44f1-af9d-43f414695865",
+     "target1_audio_id": "353a6616-8462-432b-8487-191931ba49fc",
+     "target2_audio_id": "783b3c6a-c87c-4c3b-ba9a-84b97c3116c4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0049L02U04",
+     "seed_number": 49,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "capisci che cosa succederà?",
+     "decomposition": [
+      {
+       "known": "you understand",
+       "legoId": "S0049L02",
+       "target": "capisci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "what's going to happen",
+       "legoId": "S0012L03",
+       "target": " cosa succederà",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "known_text": "do you understand what's going to happen?",
+     "known_audio_id": "9382e64c-aa5d-44f1-af9d-43f414695865",
+     "target1_audio_id": "e9740e30-a77e-40e8-ac69-5253fb6d5523",
+     "target2_audio_id": "2d1333c2-3495-4ca1-9358-7510244c9e0e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0049L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0049L02U04",
+     "seed_number": 49,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "e9740e30-a77e-40e8-ac69-5253fb6d5523",
+     "known_text": "do you understand what's going to happen?",
+     "target_text": "capisci che cosa succederà?",
+     "known_audio_id": "9382e64c-aa5d-44f1-af9d-43f414695865",
+     "target2_audio_id": "2d1333c2-3495-4ca1-9358-7510244c9e0e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0049L02U04",
+     "seed_number": 49,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "e9740e30-a77e-40e8-ac69-5253fb6d5523",
+     "known_text": "do you understand what's going to happen?",
+     "target_text": "capisci che cosa succederà?",
+     "known_audio_id": "9382e64c-aa5d-44f1-af9d-43f414695865",
+     "target2_audio_id": "2d1333c2-3495-4ca1-9358-7510244c9e0e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0049L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0049L02U04",
+     "seed_number": 49,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "2d1333c2-3495-4ca1-9358-7510244c9e0e",
+     "known_text": "do you understand what's going to happen?",
+     "target_text": "capisci che cosa succederà?",
+     "known_audio_id": "9382e64c-aa5d-44f1-af9d-43f414695865",
+     "target1_audio_id": "e9740e30-a77e-40e8-ac69-5253fb6d5523",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0049L02U04",
+     "seed_number": 49,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "2d1333c2-3495-4ca1-9358-7510244c9e0e",
+     "known_text": "do you understand what's going to happen?",
+     "target_text": "capisci che cosa succederà?",
+     "known_audio_id": "9382e64c-aa5d-44f1-af9d-43f414695865",
+     "target1_audio_id": "e9740e30-a77e-40e8-ac69-5253fb6d5523",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0068L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0068L01U07",
+     "seed_number": 68,
+     "lego_index": 1,
+     "lego_id": null,
+     "target_text": "non so cosa stai cercando",
+     "decomposition": [
+      {
+       "known": "you're looking for",
+       "legoId": "S0068L01",
+       "target": "stai cercando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "something",
+       "legoId": "S0004L01",
+       "target": " qualcosa",
+       "isGhost": false
+      },
+      {
+       "known": "than",
+       "legoId": "S0042L02",
+       "target": " di",
+       "isGhost": false
+      },
+      {
+       "known": "easy",
+       "legoId": "S0064L01",
+       "target": " facile",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "known_text": "I don't know what you're looking for",
+     "known_audio_id": "c244be35-7ce5-45b4-8f75-8c8e6b81c9af",
+     "target1_audio_id": "b3b8d87d-60fa-44ab-9329-3f0986f721ef",
+     "target2_audio_id": "04a2c344-f51d-4325-be50-4f8065567322",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0068L01U07",
+     "seed_number": 68,
+     "lego_index": 1,
+     "lego_id": null,
+     "target_text": "non so che cosa stai cercando",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " so",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "you're looking for",
+       "legoId": "S0068L01",
+       "target": " stai cercando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "known_text": "I don't know what you're looking for",
+     "known_audio_id": "c244be35-7ce5-45b4-8f75-8c8e6b81c9af",
+     "target1_audio_id": "d37395e5-534c-4953-ae93-b950d864221a",
+     "target2_audio_id": "21a5f6cd-2f4f-4325-babf-40e64a18bddb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0068L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0068L01U07",
+     "seed_number": 68,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "d37395e5-534c-4953-ae93-b950d864221a",
+     "known_text": "I don't know what you're looking for",
+     "target_text": "non so che cosa stai cercando",
+     "known_audio_id": "c244be35-7ce5-45b4-8f75-8c8e6b81c9af",
+     "target2_audio_id": "21a5f6cd-2f4f-4325-babf-40e64a18bddb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0068L01U07",
+     "seed_number": 68,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "d37395e5-534c-4953-ae93-b950d864221a",
+     "known_text": "I don't know what you're looking for",
+     "target_text": "non so che cosa stai cercando",
+     "known_audio_id": "c244be35-7ce5-45b4-8f75-8c8e6b81c9af",
+     "target2_audio_id": "21a5f6cd-2f4f-4325-babf-40e64a18bddb",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0068L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0068L01U07",
+     "seed_number": 68,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "21a5f6cd-2f4f-4325-babf-40e64a18bddb",
+     "known_text": "I don't know what you're looking for",
+     "target_text": "non so che cosa stai cercando",
+     "known_audio_id": "c244be35-7ce5-45b4-8f75-8c8e6b81c9af",
+     "target1_audio_id": "d37395e5-534c-4953-ae93-b950d864221a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0068L01U07",
+     "seed_number": 68,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "21a5f6cd-2f4f-4325-babf-40e64a18bddb",
+     "known_text": "I don't know what you're looking for",
+     "target_text": "non so che cosa stai cercando",
+     "known_audio_id": "c244be35-7ce5-45b4-8f75-8c8e6b81c9af",
+     "target1_audio_id": "d37395e5-534c-4953-ae93-b950d864221a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0099L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0099L02U03",
+     "seed_number": 99,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "dovresti chiederti cosa fare",
+     "decomposition": [
+      {
+       "known": "you should",
+       "legoId": "S0099L01",
+       "target": "dovresti",
+       "isGhost": false
+      },
+      {
+       "known": "to ask yourself",
+       "legoId": "S0099L02",
+       "target": " chiederti",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      }
+     ],
+     "known_text": "you should ask yourself what to do",
+     "known_audio_id": "cff63755-43a8-4db2-bc97-fb851acc55a5",
+     "target1_audio_id": "8d1da91f-23ff-4f6f-ac8e-e69f73b02f15",
+     "target2_audio_id": "d7455449-f983-48c5-bf72-b5dbde69c98f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0099L02U03",
+     "seed_number": 99,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "dovresti chiederti che cosa fare",
+     "decomposition": [
+      {
+       "known": "you should",
+       "legoId": "S0099L01",
+       "target": "dovresti",
+       "isGhost": false
+      },
+      {
+       "known": "to ask yourself",
+       "legoId": "S0099L02",
+       "target": " chiederti",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      }
+     ],
+     "known_text": "you should ask yourself what to do",
+     "known_audio_id": "cff63755-43a8-4db2-bc97-fb851acc55a5",
+     "target1_audio_id": "88ecf534-0d45-4551-be40-4231d9c19bcf",
+     "target2_audio_id": "bb0ae19b-e97f-49e1-a25a-cb7c1931d71b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0099L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0099L02U03",
+     "seed_number": 99,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "88ecf534-0d45-4551-be40-4231d9c19bcf",
+     "known_text": "you should ask yourself what to do",
+     "target_text": "dovresti chiederti che cosa fare",
+     "known_audio_id": "cff63755-43a8-4db2-bc97-fb851acc55a5",
+     "target2_audio_id": "bb0ae19b-e97f-49e1-a25a-cb7c1931d71b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0099L02U03",
+     "seed_number": 99,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "88ecf534-0d45-4551-be40-4231d9c19bcf",
+     "known_text": "you should ask yourself what to do",
+     "target_text": "dovresti chiederti che cosa fare",
+     "known_audio_id": "cff63755-43a8-4db2-bc97-fb851acc55a5",
+     "target2_audio_id": "bb0ae19b-e97f-49e1-a25a-cb7c1931d71b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0099L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0099L02U03",
+     "seed_number": 99,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "bb0ae19b-e97f-49e1-a25a-cb7c1931d71b",
+     "known_text": "you should ask yourself what to do",
+     "target_text": "dovresti chiederti che cosa fare",
+     "known_audio_id": "cff63755-43a8-4db2-bc97-fb851acc55a5",
+     "target1_audio_id": "88ecf534-0d45-4551-be40-4231d9c19bcf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0099L02U03",
+     "seed_number": 99,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "bb0ae19b-e97f-49e1-a25a-cb7c1931d71b",
+     "known_text": "you should ask yourself what to do",
+     "target_text": "dovresti chiederti che cosa fare",
+     "known_audio_id": "cff63755-43a8-4db2-bc97-fb851acc55a5",
+     "target1_audio_id": "88ecf534-0d45-4551-be40-4231d9c19bcf",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 9,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0213L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0213L01U03",
+     "seed_number": 213,
+     "lego_index": 1,
+     "lego_id": null,
+     "target_text": "non sappiamo cosa fare",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "we know",
+       "legoId": "S0213L01",
+       "target": " sappiamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      }
+     ],
+     "known_text": "we don't know what to do",
+     "known_audio_id": "72bf1359-c959-4515-9c15-15be2bac249c",
+     "target1_audio_id": "333e215b-eb97-4f88-99e6-b50ff227fbf8",
+     "target2_audio_id": "dc36c166-f8bc-446e-b7bc-0c462ccb9f7f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0213L01U03",
+     "seed_number": 213,
+     "lego_index": 1,
+     "lego_id": null,
+     "target_text": "non sappiamo che cosa fare",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "we know",
+       "legoId": "S0213L01",
+       "target": " sappiamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      }
+     ],
+     "known_text": "we don't know what to do",
+     "known_audio_id": "72bf1359-c959-4515-9c15-15be2bac249c",
+     "target1_audio_id": "01ef44b5-ebf3-4ef1-af7c-60a0cdafcef8",
+     "target2_audio_id": "be650c87-2c54-4a2e-a1c8-3c1d8194dcfe",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0213L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0213L01U03",
+     "seed_number": 213,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "01ef44b5-ebf3-4ef1-af7c-60a0cdafcef8",
+     "known_text": "we don't know what to do",
+     "target_text": "non sappiamo che cosa fare",
+     "known_audio_id": "72bf1359-c959-4515-9c15-15be2bac249c",
+     "target2_audio_id": "be650c87-2c54-4a2e-a1c8-3c1d8194dcfe",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0213L01U03",
+     "seed_number": 213,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "01ef44b5-ebf3-4ef1-af7c-60a0cdafcef8",
+     "known_text": "we don't know what to do",
+     "target_text": "non sappiamo che cosa fare",
+     "known_audio_id": "72bf1359-c959-4515-9c15-15be2bac249c",
+     "target2_audio_id": "be650c87-2c54-4a2e-a1c8-3c1d8194dcfe",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0213L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0213L01U03",
+     "seed_number": 213,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "be650c87-2c54-4a2e-a1c8-3c1d8194dcfe",
+     "known_text": "we don't know what to do",
+     "target_text": "non sappiamo che cosa fare",
+     "known_audio_id": "72bf1359-c959-4515-9c15-15be2bac249c",
+     "target1_audio_id": "01ef44b5-ebf3-4ef1-af7c-60a0cdafcef8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0213L01U03",
+     "seed_number": 213,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "be650c87-2c54-4a2e-a1c8-3c1d8194dcfe",
+     "known_text": "we don't know what to do",
+     "target_text": "non sappiamo che cosa fare",
+     "known_audio_id": "72bf1359-c959-4515-9c15-15be2bac249c",
+     "target1_audio_id": "01ef44b5-ebf3-4ef1-af7c-60a0cdafcef8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0490L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0490L01B03",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "target_text": "allora cosa",
+     "decomposition": [
+      {
+       "known": "then",
+       "legoId": "S0490L01",
+       "target": "allora",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      }
+     ],
+     "known_text": "then what",
+     "known_audio_id": "da60fd62-c22e-49c7-a7be-2e61f84ffbb3",
+     "target1_audio_id": "c9d077b6-6657-4fb2-a079-e953315581d4",
+     "target2_audio_id": "413e5603-3c25-4b37-b527-b7d9c9f3b42b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0490L01B03",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "target_text": "allora che cosa",
+     "decomposition": [
+      {
+       "known": "then",
+       "legoId": "S0490L01",
+       "target": "allora",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      }
+     ],
+     "known_text": "then what",
+     "known_audio_id": "da60fd62-c22e-49c7-a7be-2e61f84ffbb3",
+     "target1_audio_id": "dfe9e8cd-8c4d-4583-90ba-0bbe4cf3fedb",
+     "target2_audio_id": "c381c5a8-f1b2-4fac-87e2-704ae60656f9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0490L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0490L01B03",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "dfe9e8cd-8c4d-4583-90ba-0bbe4cf3fedb",
+     "known_text": "then what",
+     "target_text": "allora che cosa",
+     "known_audio_id": "da60fd62-c22e-49c7-a7be-2e61f84ffbb3",
+     "target2_audio_id": "c381c5a8-f1b2-4fac-87e2-704ae60656f9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0490L01B03",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "dfe9e8cd-8c4d-4583-90ba-0bbe4cf3fedb",
+     "known_text": "then what",
+     "target_text": "allora che cosa",
+     "known_audio_id": "da60fd62-c22e-49c7-a7be-2e61f84ffbb3",
+     "target2_audio_id": "c381c5a8-f1b2-4fac-87e2-704ae60656f9",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0490L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0490L01B03",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "c381c5a8-f1b2-4fac-87e2-704ae60656f9",
+     "known_text": "then what",
+     "target_text": "allora che cosa",
+     "known_audio_id": "da60fd62-c22e-49c7-a7be-2e61f84ffbb3",
+     "target1_audio_id": "dfe9e8cd-8c4d-4583-90ba-0bbe4cf3fedb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0490L01B03",
+     "seed_number": 490,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "c381c5a8-f1b2-4fac-87e2-704ae60656f9",
+     "known_text": "then what",
+     "target_text": "allora che cosa",
+     "known_audio_id": "da60fd62-c22e-49c7-a7be-2e61f84ffbb3",
+     "target1_audio_id": "dfe9e8cd-8c4d-4583-90ba-0bbe4cf3fedb",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0490L01B03",
+    "set": {
+     "target_text": "allora cosa",
+     "target1_audio_id": "c9d077b6-6657-4fb2-a079-e953315581d4",
+     "target2_audio_id": "413e5603-3c25-4b37-b527-b7d9c9f3b42b",
+     "decomposition": [
+      {
+       "known": "then",
+       "legoId": "S0490L01",
+       "target": "allora",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0213L01U03",
+    "set": {
+     "target_text": "non sappiamo cosa fare",
+     "target1_audio_id": "333e215b-eb97-4f88-99e6-b50ff227fbf8",
+     "target2_audio_id": "dc36c166-f8bc-446e-b7bc-0c462ccb9f7f",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "we know",
+       "legoId": "S0213L01",
+       "target": " sappiamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0099L02U03",
+    "set": {
+     "target_text": "dovresti chiederti cosa fare",
+     "target1_audio_id": "8d1da91f-23ff-4f6f-ac8e-e69f73b02f15",
+     "target2_audio_id": "d7455449-f983-48c5-bf72-b5dbde69c98f",
+     "decomposition": [
+      {
+       "known": "you should",
+       "legoId": "S0099L01",
+       "target": "dovresti",
+       "isGhost": false
+      },
+      {
+       "known": "to ask yourself",
+       "legoId": "S0099L02",
+       "target": " chiederti",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " cosa",
+       "isGhost": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0068L01U07",
+    "set": {
+     "target_text": "non so cosa stai cercando",
+     "target1_audio_id": "b3b8d87d-60fa-44ab-9329-3f0986f721ef",
+     "target2_audio_id": "04a2c344-f51d-4325-be50-4f8065567322",
+     "decomposition": [
+      {
+       "known": "you're looking for",
+       "legoId": "S0068L01",
+       "target": "stai cercando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "something",
+       "legoId": "S0004L01",
+       "target": " qualcosa",
+       "isGhost": false
+      },
+      {
+       "known": "than",
+       "legoId": "S0042L02",
+       "target": " di",
+       "isGhost": false
+      },
+      {
+       "known": "easy",
+       "legoId": "S0064L01",
+       "target": " facile",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0049L02U04",
+    "set": {
+     "target_text": "capisci cosa succederà?",
+     "target1_audio_id": "353a6616-8462-432b-8487-191931ba49fc",
+     "target2_audio_id": "783b3c6a-c87c-4c3b-ba9a-84b97c3116c4",
+     "decomposition": null
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T13-21-19-598Z-8895b189-a1d2-4030-a105-1e3fefaee3d4.json"
+ }
+}
