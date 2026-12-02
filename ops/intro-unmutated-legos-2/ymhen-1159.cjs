@@ -10,7 +10,7 @@
 // LEGO in seed 318, outside the running order) from a seed that IS in the running order. Every tile for the word
 // is pointed at S1524L04 and NEVER at S0318L04 (Aran). Not touched, and listed: 'fy mhen', 'yn fy mhen',
 // 'ar fy mhen fy hunan', 'ym mhen arall' (other words), seeds (seed 1524 says 'mhen' too: not in Aran's scope),
-// and seeds 318-320 (outside the course).
+// and seeds 318-320 (outside the course). Seed 1524's sentence IS in (Aran, 2026-12-02 15:24Z): same method, clip kept.
 //
 //   node ymhen-1159.cjs            dry run (with tile preview), writes ymhen-1159.dryrun.json
 //   node ymhen-1159.cjs --apply    after #838's night run: applies, writes ymhen-1159.applied.json
@@ -63,7 +63,7 @@ const audio = (r) => ({ known: r.known_audio_id || null, target1: r.target1_audi
     const bad = [];
     if (lego.target_text !== 'ymhen') bad.push(`LEGO ${LEGO} says ${lego.target_text}`);
     for (const r of plan.rows) {
-      const row = r.kind === 'lego' ? lego : live.get(r.id);
+      const row = r.kind === 'lego' ? lego : r.kind === 'seed' ? data.seeds.find((s) => s.seed_number === r.id) : live.get(r.id);
       if (row.target_text !== r.newTarget) bad.push(`${r.id} text ${row.target_text}`);
       for (const [k, v] of Object.entries(r.audio)) if ((row[`${k}_audio_id`] || null) !== v) bad.push(`${r.id} ${k} clip ${row[`${k}_audio_id`]} (was ${v})`);
       if (r.kind === 'phrase') for (const t of row.decomposition || []) if (/ymhen|mhen/i.test(t.target || '') && !/fy\s|ym\s/.test(t.target) && t.legoId !== LEGO) bad.push(`${r.id} tile '${t.target}' -> ${t.legoId}`);
@@ -74,6 +74,10 @@ const audio = (r) => ({ known: r.known_audio_id || null, target1: r.target1_audi
   }
 
   const chg = [{ kind: 'lego', id: LEGO, known: lego.known_text, target: lego.target_text, newKnown: null, newTarget: spell(lego.target_text), audio: audio(lego) }];
+  const seed1524 = data.seeds.find((s) => s.seed_number === 1524);
+  if (seed1524 && spell(seed1524.target_text) !== seed1524.target_text) {
+    chg.push({ kind: 'seed', id: 1524, known: seed1524.known_text, target: seed1524.target_text, newKnown: null, newTarget: spell(seed1524.target_text), audio: audio(seed1524) });
+  }
   const decomp = new Map(), untouched = [];
   for (const { seed, p } of phrases) {
     const tiles = p.decomposition || [];
@@ -93,7 +97,7 @@ const audio = (r) => ({ known: r.known_audio_id || null, target1: r.target1_audi
   // Each row also SETS its own current clip ids (#838's guard: text is written before audio columns, so the row
   // keeps its clips even if a relabel were refused), and its decomposition with the tile on S1524L04.
   for (const op of plan.ops) {
-    if (!/^(lego|phrase)\.update$/.test(op.op)) continue;
+    if (!/^(seed|lego|phrase)\.update$/.test(op.op)) continue;
     for (const k of ['known', 'target1', 'target2']) op.set[`${k}_audio_id`] = op.expect[`${k}_audio_id`];
     const d = decomp.get(op.phrase_id);
     if (d) { op.set.decomposition = d.after; op.expect.decomposition = d.before; }
