@@ -99,19 +99,26 @@ async function batch(apply) {
   const clip = new Map(jl(F.renders).filter((x) => x.ok && x.audioId).map((x) => [`${x.role}|${x.text}`, x.audioId]))
   const groups = new Map()
   const g = (n) => { if (!groups.has(n)) groups.set(n, []); return groups.get(n) }
+  // A row whose new English has no clip is HELD whole (text and slot), so no slot speaks words its row no longer says.
+  const noClip = (c) => apply && !(c.kind === 'phrase' && c.role === 'component' && !c.ka) && !clip.get(`known|${c.to}`)
+  const heldAudio = p.changes.filter(noClip); if (heldAudio.length) console.log('held (no clip):', heldAudio.map((c) => c.id))
+  fs.writeFileSync(path.join(HERE, 'held-audio.json'), JSON.stringify(heldAudio.map((c) => ({ id: c.id, to: c.to, target: c.target })), null, 1) + '\n')
+  const skip = new Set(heldAudio.map((c) => c.to))
   for (const c of p.changes) {
+    if (noClip(c)) continue
     if (c.kind === 'seed') g(c.n).push({ op: 'seed.update', seed_number: c.n, set: { known_text: c.to, approved_at: null }, expect: { known_text: c.known } })
     else if (c.kind === 'lego') g(c.n).push({ op: 'lego.update', lego_id: c.id, set: { known_text: c.to }, expect: { known_text: c.known } })
     else g(c.n).push({ op: 'phrase.update', phrase_id: c.id, set: { known_text: c.to }, expect: { known_text: c.known } })
   }
   const missing = []
   for (const r of p.renders) for (const s of r.slots) {
+    if (r.role === 'known' && skip.has(r.text)) continue
     const a = clip.get(`${r.role}|${r.text}`); if (!a) { missing.push(`${r.role}|${r.text}`); continue }
     const n = s.seed_number || parseInt((s.lego_id || s.phrase_id.split(':')[1]).slice(1, 5), 10)
     const { slot = 'known', ...key } = s
     g(n).push({ op: 'audio.link', ...key, slot, audio_id: a })
   }
-  if (apply && missing.length) { console.log('not applying: no clip yet for', missing); process.exit(1) }
+  if (missing.length) console.log('no clip (left on the old clip / intro):', missing)
   // pack seed groups into requests of < 100 ops
   const reqs = []; let cur = []
   for (const [, ops] of [...groups].sort((a, b) => a[0] - b[0])) { if (cur.length + ops.length > 95) { reqs.push(cur); cur = [] } cur.push(...ops) }
@@ -153,23 +160,27 @@ function listen() {
   fs.writeFileSync(F.listen, JSON.stringify(clips, null, 1) + '\n'); console.log(`listen: ${clips.length} clips → ${F.listen}`)
 }
 
-// EXISTS_IN_LANGUAGE: the words are already recorded in English. Link that clip (the refusal names it) rather than
-// asking for a second performance. Preference: a clip this course already owns, then a Cartesia voice, then the first named.
-function existing() {
-  const all = jl(F.renders); const have = new Set(all.filter((x) => x.ok).map((x) => `${x.role}|${x.text}`)); let n = 0
+// EXISTS_IN_LANGUAGE (Kai's room, 2 Dec): never link another voice's clip (Azure, another course's voice). Re-record the
+// line ONCE in the course voice under Kai's YES (--approval kai:…); a refusal of that is the answer and the line is held.
+const GRANT = 'kai:2026-12-02:ita_for_eng going to -> will, re-record in the course English voice (Kai YES 2 Dec, cs #911)'
+function grant() {
+  const all = jl(F.renders); const have = new Set(all.filter((x) => x.ok).map((x) => `${x.role}|${x.text}`)); const tried = new Set(all.filter((x) => x.granted).map((x) => `${x.role}|${x.text}`))
+  let spent = 0
   for (const x of all) {
-    if (x.ok || have.has(`${x.role}|${x.text}`) || !/EXISTS_IN_LANGUAGE/.test(x.error || '')) continue
-    const named = [...String(x.error).matchAll(/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}) \(voice ([^,]+), ([a-z_]+) (\w+)\)/g)].map((m) => ({ id: m[1], voice: m[2], course: m[3], role: m[4] }))
-    const pick = named.find((c) => c.course === COURSE) || named.find((c) => /^cartesia/.test(c.voice)) || named[0]
-    if (!pick) { console.log('no clip named for', x.text); continue }
-    const rec = { role: x.role, text: x.text, ok: true, source: `existing (${pick.course}, ${pick.voice})`, audioId: pick.id, charsSpent: 0, chars: x.text.length }
-    fs.appendFileSync(F.renders, JSON.stringify(rec) + '\n'); have.add(`${x.role}|${x.text}`); n++
-    console.log(`existing: "${x.text}" → ${pick.id} ${pick.voice} ${pick.course}`)
+    const k = `${x.role}|${x.text}`
+    if (x.ok || have.has(k) || tried.has(k) || !/EXISTS_IN_LANGUAGE/.test(x.error || '')) continue
+    tried.add(k)
+    const args = [path.join(ROOT, 'tools/audio/render.cjs'), '--course', COURSE, '--role', x.role, '--text', x.text, '--purpose', PURPOSE, '--approval', GRANT]
+    let a; try { a = JSON.parse(execFileSync('node', args, { env: { ...process.env, AGENT_ID: AGENT }, encoding: 'utf8', timeout: 180000 })) } catch (e) { a = { ok: false, error: String(e.stdout || e.message).slice(0, 800) } }
+    const rec = { role: x.role, text: x.text, granted: true, ok: !!a.ok, source: a.source, audioId: a.audioId, s3Key: a.s3Key, charsSpent: a.charsSpent || 0, chars: x.text.length, code: a.code, error: a.ok ? undefined : (a.error || a.message || a.code) }
+    fs.appendFileSync(F.renders, JSON.stringify(rec) + '\n'); spent += rec.charsSpent
+    console.log(`grant ${x.role} "${x.text}" → ${a.ok ? a.source + ' ' + a.audioId : 'REFUSED ' + String(rec.error).slice(0, 300)}`)
+    if (!a.ok && /DAILY_TOTAL_CAP|402|NOT_IN_CHAIN|REPEAT/.test(String(rec.error) + (a.code || ''))) { console.log('spend refusal: stopping'); break }
   }
-  console.log(`existing: ${n} linked from the library of other recordings`)
+  console.log(`grant: ${spent} chars`)
 }
 
 const [cmd, flag] = process.argv.slice(2)
-const run = { plan, existing, render: () => render(flag === '--dry'), batch: () => batch(flag === '--apply'), readback, listen }[cmd]
+const run = { plan, grant, render: () => render(flag === '--dry'), batch: () => batch(flag === '--apply'), readback, listen }[cmd]
 if (!run) { console.error('usage: g2w.cjs plan|render [--dry]|batch [--apply]|readback|listen'); process.exit(64) }
 Promise.resolve(run()).catch((e) => { console.error(e); process.exit(1) })
