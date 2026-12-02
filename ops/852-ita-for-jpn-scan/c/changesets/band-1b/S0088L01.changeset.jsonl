@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1b-S0088L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0088L01 into a different frame, new clips linked","computed_from":"plans/band-1b.plan.json + renders/band-1b.jsonl","created_at":"2026-12-02T13:59:39.069Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0088L01U03","set":{"known_text":"まだ準備ができていません、もっと時間が必要です","target_text":"non sono ancora pronto, ho bisogno di più tempo"},"expect":{"known_text":"まだ答える準備ができていません","target_text":"non sono ancora pronto a rispondere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0088L01U03","slot":"known","audio_id":"280d7b0e-4b4e-4a58-93ce-3e5b1fb8f190"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0088L01U03","slot":"target1","audio_id":"893c6dcc-77ed-4b9e-a2c3-9ae41f4c3c75"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0088L01U03","slot":"target2","audio_id":"0bb907bc-e334-494e-85ba-3be338835cec"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0088L01U05","set":{"known_text":"でもまだ学ぶのをやめる準備ができていません","target_text":"ma non sono ancora pronto a smettere di imparare"},"expect":{"known_text":"まだ説明する準備ができていません","target_text":"non sono ancora pronto a spiegare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0088L01U05","slot":"known","audio_id":"e744808b-562f-42eb-9410-67e04223606b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0088L01U05","slot":"target1","audio_id":"81d84bf0-ec39-4c08-84e7-5c8f1391b651"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0088L01U05","slot":"target2","audio_id":"bcc29e1d-50a7-44e7-9eb6-e47412473b77"}
