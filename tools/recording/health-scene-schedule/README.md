@@ -20,3 +20,6 @@ Health second helix, phase 2 (text only): scene 1 of the North health pod
   `scene2-pod-lines.json`. The rendered page is not committed; it is published.
 - `scene2-pod-lines.json` — scene 2's 18 lines (read 2026-12-02), used only for
   the placeholder scene 2 builds and its first pairs.
+- `plain-intros.cjs` — Aran's 2026-12-02 intro ruling applied to
+  `scene1-approved.json`: plain "The Welsh for X is Y. Y." intros, short gloss
+  only for the exceptions it lists. Idempotent.
