@@ -1650,7 +1650,8 @@ module.exports = function createRecordistRouter({
    * A VIDEO VOICEOVER LINE (job #572, video-voiceover-lines.cjs): one step of a video's narration in this voice. Filed
    * as an English known take through the same seam, credited to THIS voice whatever the filing course casts on its
    * known slot (libraryArtistVoiceId), with metadata kind 'known' so the speech gate and script check hear English.
-   * No afterFiled: a voiceover take fills no learner slot, ever.
+   * It fills no learner slot, ever; its afterFiled only retires a re-queue grant this take has answered (cs #14·AO,
+   * recordist-queue applyVoiceoverGrants): the take swapped into the granted clip's own row, so the grant is cleared.
    */
   async function recordVoiceoverTake({ req, res, recordist, parsed, text, audioBase64, mimeType, device }) {
     const resolved = videoVoiceovers.resolveVoiceoverLine(parsed, recordist)
@@ -1658,7 +1659,8 @@ module.exports = function createRecordistRouter({
     // A target-side script (job #67) files a target1 take; metaKind 'voiceover' makes the speech gate hear the target
     // language (recording-speech-gate languageForTake), where 'known' makes it hear English.
     const target = resolved.role === 'target1'
-    return fileKnownWordsTake({ req, res, recordist, raw: parsed.raw, resolved, kind: 'voiceover', metaKind: target ? 'voiceover' : 'known', role: target ? 'target1' : 'known', text, audioBase64, mimeType, device })
+    const afterFiled = async (audioId) => { await retireRequeueGrants({ db: db(), recordist, text: resolved.text, audioId, logger }); return null }
+    return fileKnownWordsTake({ req, res, recordist, raw: parsed.raw, resolved, kind: 'voiceover', metaKind: target ? 'voiceover' : 'known', role: target ? 'target1' : 'known', text, audioBase64, mimeType, device, afterFiled })
   }
 
   /**

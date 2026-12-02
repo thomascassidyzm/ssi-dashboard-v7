@@ -3758,8 +3758,14 @@ async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSee
     const sw = podTextSwaps.parsePodSwapLineId(l.id)
     if (sw) { swappedIds.add(sw.sentenceId); for (const d of l.duplicateOf || []) swappedIds.add(d.sentenceId) }
   }
-  const podLinesShown = swappedIds.size ? podLinesOfVoice.filter((l) => !((l.kind || 'pod') === 'pod' && swappedIds.has(l.id))) : podLinesOfVoice
-  const mine = [...introPieces.introPieceLinesFor(recordist), ...videoVoiceovers.voiceoverLinesFor(recordist), ...encouragementCardLines, ...wantedLines, ...podSwapLines, ...podLinesShown, ...englishLegoLines, ...podEnglishLines, ...introSentenceLines, ...healthSceneLines]
+  // A VOICEOVER LINE TAKES A RE-QUEUE GRANT on this voice's clip of its words (cs #14·AO; applyVoiceoverGrants), and
+  // that clip's stand-alone 're-record' line is dropped so the line is asked for once, on its own card.
+  const voiceoverLines = videoVoiceovers.voiceoverLinesFor(recordist)
+  const voiceoverClaimed = applyVoiceoverGrants(voiceoverLines, await voiceoverGrantedClips(db, recordist, voiceoverLines), recordist)
+  const podLinesShown = (swappedIds.size || voiceoverClaimed.size)
+    ? podLinesOfVoice.filter((l) => !((l.kind || 'pod') === 'pod' && swappedIds.has(l.id)) && !(l.kind === 'rerecord' && voiceoverClaimed.has(l.id)))
+    : podLinesOfVoice
+  const mine = [...introPieces.introPieceLinesFor(recordist), ...voiceoverLines, ...encouragementCardLines, ...wantedLines, ...podSwapLines, ...podLinesShown, ...englishLegoLines, ...podEnglishLines, ...introSentenceLines, ...healthSceneLines]
   // MASKED BY DEFAULT, because the only caller in production is the artist's own
   // page and the failure that matters is showing them a verdict on their work.
   // A caller that wants the whole truth has to say so.
@@ -3768,6 +3774,61 @@ async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSee
   // The Encouragements read failed: say so, so the home screen keeps the card listed (booth-home partialKinds).
   if (encouragementRows === null) queue.encouragementsUnavailable = true
   return withPhraseBatch(db, recordist, queue, { includeRecorded, recordedKeys })
+}
+
+/**
+ * VOICEOVER LINES HONOUR A NAMED RE-QUEUE GRANT (cs #14·AO, Aran 2 Dec 2026: twelve of his 1 Dec takes on the
+ * 'Miliwn a Mwy Pod' cards went through the laptop's built-in mic; Tom ruled them unusable by ear, and they go back on
+ * the cards they came from to be read again on the Snowball).
+ *
+ * A voiceover line (video-voiceover-lines.cjs) is recorded by its WORDS, not by a slot, so a grant on a clip could not
+ * reach it: the clip only ever surfaced as a stand-alone 're-record' line, off its card. Here the grant on THIS voice's
+ * clip of the line's words, filed under the line's own course and role, re-opens the line on its own card
+ * (finishQueue's requeued test), and the clip ids it claims are returned so the stand-alone line is dropped.
+ * Nothing is unlinked: the old take keeps serving (the learner app's private pod plays the voice's newest take of the
+ * words) until the new take swaps into the same course_audio row (script-take-filing swapClipInPlace), and
+ * recordVoiceoverTake then retires the grant (retireRequeueGrants). A grant carrying new words (seed-text-grant) is
+ * not a plain grant and never applies here (requeueGrant).
+ */
+async function voiceoverGrantedClips(db, recordist, lines) {
+  const keys = [...new Set((lines || []).flatMap((l) => audioKeyCandidates(String(l.text || '').trim())).filter(Boolean))]
+  if (!keys.length) return []
+  try {
+    const { data, error } = await db.from('course_audio')
+      .select('id, course_code, role, text, rerecord_wanted')
+      .eq('language', recordist.language)
+      .in('voice_id', recordist.spellings || [recordist.voiceId])
+      .in('text_normalized', keys)
+      .not('rerecord_wanted', 'is', null)
+    if (error) throw new Error(error.message)
+    return data || []
+  } catch (err) {
+    console.warn(`[Recordist] voiceover re-queue grants unavailable for ${recordist.voiceId}: ${err.message}`)
+    return []
+  }
+}
+
+/** Pure: mark each voiceover line whose clip carries a grant for this reader; returns the claimed clip ids. */
+function applyVoiceoverGrants(lines, clips, recordist) {
+  const claimed = new Set()
+  const spellings = (recordist && (recordist.spellings || [recordist.voiceId])) || []
+  const byKey = new Map()
+  for (const c of clips || []) {
+    const g = requeueGrant(c.rerecord_wanted)
+    if (!g || !spellings.includes(g.voiceId)) continue
+    const k = `${c.course_code}|${c.role}|${spokenWordsKey(c.text)}`
+    if (!byKey.has(k)) byKey.set(k, [])
+    byKey.get(k).push({ id: c.id, g })
+  }
+  for (const l of lines || []) {
+    if (l.kind !== 'voiceover') continue
+    const hits = byKey.get(`${l.courseCode}|${l.role}|${spokenWordsKey(l.text)}`)
+    if (!hits || !hits.length) continue
+    l.requeueFor = hits[0].g.voiceId
+    l.requeueBy = hits[0].g.by
+    for (const h of hits) claimed.add(h.id)
+  }
+  return claimed
 }
 
 /**
@@ -4846,6 +4907,7 @@ async function clearRerecordWants({ db, recordist, text, sentenceId = null, keep
 
 module.exports = {
   requeueGrant,
+  applyVoiceoverGrants,
   // Exported for the wire-shape test (recordist-queue-scene-wire.test.cjs).
   finishQueue,
   peekPhrasePlan,
