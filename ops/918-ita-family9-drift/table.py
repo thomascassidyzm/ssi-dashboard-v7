@@ -22,6 +22,8 @@ out = ['# ita_for_eng family 9: seed and LEGO put back in step (cs #921)', '',
        f"{len(D.SEED)} seed sentences re-worded in English, {len(D.PHRASE)+len(D.SEEDROW)} practice rows re-worded in English, "
        f"{len(D.DELETE)} rows deleted (twins and wrong breakdown pieces), 4 LEGOs re-glossed, 3 breakdowns made whole. No Italian was re-recorded.", '']
 if os.path.exists(rj): out += [f"Audio: {spent} characters of English ({made} new clips, {lib} from the library)." + (f" Read-back: {rb['rows']} rows, {rb['silent']} silent slots, {rb['mismatch']} text mismatches." if rb else ''), '']
+out += ['Voice: every English clip is in the course\'s own English voice. Six texts already existed only as older Sonia (Azure) or other-course clips; those were re-recorded in the course voice under Kai\'s family-9 YES, never linked.', '',
+        'Seed approval: these edits changed no seed\'s approval. 16 of the 44 edited seeds were approved before and still are; the other 28 were already unapproved before this job (374 of the course\'s 668 seeds are) and were left that way.', '']
 out += ['Which side moved: in 9 seeds the basket held two rows with the seed\'s Italian, one in the LEGO\'s English and one in the old seed English. '
         'That is the drift Kai described: the LEGO and its phrases were fixed and the seed sentence was left behind.', '']
 for v, title in (('A', 'Seed changed to match the LEGO'), ('B', 'LEGO changed back to the seed'), ('C', 'Both re-cut'), ('P', 'Breakdown pieces fixed (part B)'), ('HOLD', 'Held'), ('LEAVE', 'Left as they are')):
@@ -34,5 +36,5 @@ for v, title in (('A', 'Seed changed to match the LEGO'), ('B', 'LEGO changed ba
 out += ['## Every row changed', '', '| Row | Was | Now |', '|---|---|---|']
 for r in plan['rows']:
     out.append(f"| {r['id']} ({r['kind']}) | {r['old'].replace('|', '/')} | {r['new'].replace('|', '/')}{' — ' + r['why'] if r.get('why') else ''} |")
-out += ['', 'Undo: the two edit-batch files in ops/918-ita-family9-drift/ on Popty main each carry the undo to post back.']
+out += ['', 'Undo: the four edit-batch-apply files in ops/918-ita-family9-drift/ on Popty main each carry the undo to post back.']
 open(os.path.join(HERE, 'table.md'), 'w').write('\n'.join(out) + '\n'); print(len(out), 'lines')

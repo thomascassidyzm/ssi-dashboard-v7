@@ -4,6 +4,12 @@
 
 **Changed: 49. Held: 13. Left as they are: 9.** 44 seed sentences re-worded in English, 94 practice rows re-worded in English, 17 rows deleted (twins and wrong breakdown pieces), 4 LEGOs re-glossed, 3 breakdowns made whole. No Italian was re-recorded.
 
+Audio: 3122 characters of English (80 new clips, 28 from the library). Read-back: 145 rows, 0 silent slots, 0 text mismatches.
+
+Voice: every English clip is in the course's own English voice. Six texts already existed only as older Sonia (Azure) or other-course clips; those were re-recorded in the course voice under Kai's family-9 YES, never linked.
+
+Seed approval: these edits changed no seed's approval. 16 of the 44 edited seeds were approved before and still are; the other 28 were already unapproved before this job (374 of the course's 668 seeds are) and were left that way.
+
 Which side moved: in 9 seeds the basket held two rows with the seed's Italian, one in the LEGO's English and one in the old seed English. That is the drift Kai described: the LEGO and its phrases were fixed and the seed sentence was left behind.
 
 ## Seed changed to match the LEGO (42)
@@ -274,4 +280,4 @@ Which side moved: in 9 seeds the basket held two rows with the seed's Italian, o
 | S0518L04C01 (delete) | I wasn't able to / non riuscivo | (deleted) — piece 'I wasn't able to | non riuscivo' would give the LEGO's English a second Italian |
 | S0518L04C02 (delete) | to imagine / a | (deleted) — piece 'to imagine | a' is wrong |
 
-Undo: the two edit-batch files in ops/918-ita-family9-drift/ on Popty main each carry the undo to post back.
+Undo: the four edit-batch-apply files in ops/918-ita-family9-drift/ on Popty main each carry the undo to post back.
