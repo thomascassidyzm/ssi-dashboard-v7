@@ -1,0 +1,1146 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L02U01",
+   "set": {
+    "known_text": "I know what I have to do"
+   },
+   "expect": {
+    "known_text": "I know what I need to do",
+    "target_text": "so quello che devo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L02U01",
+   "slot": "known",
+   "audio_id": "0005dc4b-6905-4a0b-8617-46865d9109f8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L02U02",
+   "set": {
+    "known_text": "I can do what I have to do"
+   },
+   "expect": {
+    "known_text": "I can do what I need to do",
+    "target_text": "posso fare quello che devo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L02U02",
+   "slot": "known",
+   "audio_id": "77147685-abba-41f4-bcc7-0fb54202004e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L02U03",
+   "set": {
+    "known_text": "I wanted to do what I have to do"
+   },
+   "expect": {
+    "known_text": "I wanted to do what I need to do",
+    "target_text": "volevo fare quello che devo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L02U03",
+   "slot": "known",
+   "audio_id": "59f03f4e-d12f-4996-a990-8ec8a221ba88"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L02U04",
+   "set": {
+    "known_text": "I know how to do what I have to do"
+   },
+   "expect": {
+    "known_text": "I know how to do what I need to do",
+    "target_text": "so come fare quello che devo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L02U04",
+   "slot": "known",
+   "audio_id": "db4cc415-0093-4db3-baae-5d85343ea679"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L02U05",
+   "set": {
+    "known_text": "I'm not sure what I have to do today"
+   },
+   "expect": {
+    "known_text": "I'm not sure what I need to do today",
+    "target_text": "non sono sicuro di quello che devo fare oggi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L02U05",
+   "slot": "known",
+   "audio_id": "3c84c223-1a58-4a72-af79-74015dfec2f2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L02U06",
+   "set": {
+    "known_text": "I like to do what I have to do"
+   },
+   "expect": {
+    "known_text": "I like to do what I need to do",
+    "target_text": "mi piace fare quello che devo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L02U06",
+   "slot": "known",
+   "audio_id": "66141ab3-03d4-4c61-aed2-e2cb1d05b0fc"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L02U07",
+   "set": {
+    "known_text": "I need to remember what I have to do"
+   },
+   "expect": {
+    "known_text": "I need to remember what I need to do",
+    "target_text": "ho bisogno di ricordare quello che devo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L02U07",
+   "slot": "known",
+   "audio_id": "f590c0f3-3f05-4868-9749-bf9d890ac68e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L02U08",
+   "set": {
+    "known_text": "I can't remember what I have to do"
+   },
+   "expect": {
+    "known_text": "I can't remember what I need to do",
+    "target_text": "non riesco a ricordare quello che devo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L02U08",
+   "slot": "known",
+   "audio_id": "2a6b715c-b1f6-45df-ab8c-3894507f4f4a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L03B04",
+   "set": {
+    "known_text": "what I have to do next week"
+   },
+   "expect": {
+    "known_text": "what I need to do next week",
+    "target_text": "quello che devo fare la settimana prossima"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L03B04",
+   "slot": "known",
+   "audio_id": "18736543-1e4e-45f8-ad8a-cab70ae9cf74"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0059L03U04",
+   "set": {
+    "known_text": "I know what I have to do next week"
+   },
+   "expect": {
+    "known_text": "I know what I need to do next week",
+    "target_text": "so quello che devo fare la settimana prossima"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0059L03U04",
+   "slot": "known",
+   "audio_id": "43c8045b-9b26-43c5-9b41-5e09b0840dfc"
+  }
+ ],
+ "notes": [
+  {
+   "id": "intro:S0059L02",
+   "kind": "intro",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "The Italian for: 'what I need to do', is:",
+   "after": "The Italian for: 'what I have to do', is:",
+   "italian": "quello che devo fare",
+   "old_clip": "58e7cf7c-816b-4676-9122-203debadc80e",
+   "clip": "49cedf86-e832-4c18-8c37-c86968467a5e",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0059L02U01",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "I know what I need to do",
+   "after": "I know what I have to do",
+   "italian": "so quello che devo fare",
+   "old_clip": "ed875044-8420-44a9-b5fe-868b9a7e2e25",
+   "clip": "0005dc4b-6905-4a0b-8617-46865d9109f8",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0059L02U02",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "I can do what I need to do",
+   "after": "I can do what I have to do",
+   "italian": "posso fare quello che devo fare",
+   "old_clip": "1cc9ae65-fd7b-4570-89c0-4659d0d2c924",
+   "clip": "77147685-abba-41f4-bcc7-0fb54202004e",
+   "source": "rendered",
+   "chars": 26,
+   "would": 26,
+   "rederived": false
+  },
+  {
+   "id": "S0059L02U03",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "I wanted to do what I need to do",
+   "after": "I wanted to do what I have to do",
+   "italian": "volevo fare quello che devo fare",
+   "old_clip": "d5a3a030-985a-4fb5-b631-1701e592ac01",
+   "clip": "59f03f4e-d12f-4996-a990-8ec8a221ba88",
+   "source": "rendered",
+   "chars": 32,
+   "would": 32,
+   "rederived": false
+  },
+  {
+   "id": "S0059L02U04",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "I know how to do what I need to do",
+   "after": "I know how to do what I have to do",
+   "italian": "so come fare quello che devo fare",
+   "old_clip": "9c6a2434-84a7-4733-a328-b0c37732f741",
+   "clip": "db4cc415-0093-4db3-baae-5d85343ea679",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "S0059L02U05",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "I'm not sure what I need to do today",
+   "after": "I'm not sure what I have to do today",
+   "italian": "non sono sicuro di quello che devo fare oggi",
+   "old_clip": "ace55ef5-3ad4-4cb3-ba76-94a9a733f62d",
+   "clip": "3c84c223-1a58-4a72-af79-74015dfec2f2",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": true
+  },
+  {
+   "id": "S0059L02U06",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "I like to do what I need to do",
+   "after": "I like to do what I have to do",
+   "italian": "mi piace fare quello che devo fare",
+   "old_clip": "f1b62b34-9b8c-4800-bb88-cbc3efaf63be",
+   "clip": "66141ab3-03d4-4c61-aed2-e2cb1d05b0fc",
+   "source": "rendered",
+   "chars": 30,
+   "would": 30,
+   "rederived": false
+  },
+  {
+   "id": "S0059L02U07",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "I need to remember what I need to do",
+   "after": "I need to remember what I have to do",
+   "italian": "ho bisogno di ricordare quello che devo fare",
+   "old_clip": "fbb2b97f-92fd-4908-8911-07d6e56736fb",
+   "clip": "f590c0f3-3f05-4868-9749-bf9d890ac68e",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false
+  },
+  {
+   "id": "S0059L02U08",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L02",
+   "before": "I can't remember what I need to do",
+   "after": "I can't remember what I have to do",
+   "italian": "non riesco a ricordare quello che devo fare",
+   "old_clip": "56c7814e-3021-4ff1-91ec-353af50955d2",
+   "clip": "2a6b715c-b1f6-45df-ab8c-3894507f4f4a",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "S0059L03B04",
+   "kind": "build",
+   "seed": 59,
+   "lego": "S0059L03",
+   "before": "what I need to do next week",
+   "after": "what I have to do next week",
+   "italian": "quello che devo fare la settimana prossima",
+   "old_clip": "76ad193a-55a7-47d3-93d7-eef1b8888dbc",
+   "clip": "18736543-1e4e-45f8-ad8a-cab70ae9cf74",
+   "source": "rendered",
+   "chars": 27,
+   "would": 27,
+   "rederived": false
+  },
+  {
+   "id": "S0059L03U04",
+   "kind": "use",
+   "seed": 59,
+   "lego": "S0059L03",
+   "before": "I know what I need to do next week",
+   "after": "I know what I have to do next week",
+   "italian": "so quello che devo fare la settimana prossima",
+   "old_clip": "292eaea4-0360-4a24-8eb8-cd8b8e00c941",
+   "clip": "43c8045b-9b26-43c5-9b41-5e09b0840dfc",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  }
+ ],
+ "held": [
+  {
+   "id": "S0059L02",
+   "kind": "lego",
+   "live_known": "what I need to do",
+   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"what I have to do\" is already recorded in eng — 2 clip(s): 254ef09b-a08b-488e-99bb-73de33e67cc0 (voice azure_en-GB-SoniaNeural, deu_at_for_eng known); 628bdbc1-e63f-4544-ba5e-e4bfc1409029 (voice xai_eve, deu_at_for_eng known). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+  },
+  {
+   "id": "S0059L02B01",
+   "kind": "build",
+   "live_known": "what I need to do",
+   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"what I have to do\" is already recorded in eng — 2 clip(s): 254ef09b-a08b-488e-99bb-73de33e67cc0 (voice azure_en-GB-SoniaNeural, deu_at_for_eng known); 628bdbc1-e63f-4544-ba5e-e4bfc1409029 (voice xai_eve, deu_at_for_eng known). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+  },
+  {
+   "id": "S0059L03U01",
+   "kind": "use",
+   "live_known": "I need to do it next week",
+   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"I have to do it next week\" is already recorded in eng — 1 clip(s): 2e9633cf-c936-463c-9abc-622cd549e605 (voice azure_en-GB-SoniaNeural, deu_at_for_eng known). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+  },
+  {
+   "id": "S0059L03U07",
+   "kind": "use",
+   "live_known": "I know how to do what I need to do next week",
+   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"I know how to do what I have to do next week\" is already recorded in eng — 2 clip(s): abcec24e-b998-4de2-9de2-822c16415dbf (voice azure_en-GB-RyanNeural, eng_for_kor target2); 42a47269-da06-4710-9543-9b6fe9dca7a0 (voice en-GB-SoniaNeural, eng_for_kor target1). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+  },
+  {
+   "id": "seed59",
+   "kind": "seed",
+   "live_known": "I know how to do what I need to do next week",
+   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"I know how to do what I have to do next week\" is already recorded in eng — 2 clip(s): abcec24e-b998-4de2-9de2-822c16415dbf (voice azure_en-GB-RyanNeural, eng_for_kor target2); 42a47269-da06-4710-9543-9b6fe9dca7a0 (voice en-GB-SoniaNeural, eng_for_kor target1). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "57bbfd84-a771-4e45-b00c-34738dd466d8",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U01",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know what I need to do",
+     "target_text": "so quello che devo fare",
+     "known_audio_id": "ed875044-8420-44a9-b5fe-868b9a7e2e25",
+     "target1_audio_id": "4c135a38-8156-4d38-bc5e-6879c9ca01c1",
+     "target2_audio_id": "00c24d47-1d8b-4464-b7ec-3ff0c85fcfae",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U01",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know what I have to do",
+     "target_text": "so quello che devo fare",
+     "known_audio_id": "0005dc4b-6905-4a0b-8617-46865d9109f8",
+     "target1_audio_id": "4c135a38-8156-4d38-bc5e-6879c9ca01c1",
+     "target2_audio_id": "00c24d47-1d8b-4464-b7ec-3ff0c85fcfae",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U01",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0005dc4b-6905-4a0b-8617-46865d9109f8",
+     "known_text": "I know what I have to do",
+     "target_text": "so quello che devo fare",
+     "target1_audio_id": "4c135a38-8156-4d38-bc5e-6879c9ca01c1",
+     "target2_audio_id": "00c24d47-1d8b-4464-b7ec-3ff0c85fcfae",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U01",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0005dc4b-6905-4a0b-8617-46865d9109f8",
+     "known_text": "I know what I have to do",
+     "target_text": "so quello che devo fare",
+     "target1_audio_id": "4c135a38-8156-4d38-bc5e-6879c9ca01c1",
+     "target2_audio_id": "00c24d47-1d8b-4464-b7ec-3ff0c85fcfae",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U02",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I can do what I need to do",
+     "target_text": "posso fare quello che devo fare",
+     "known_audio_id": "1cc9ae65-fd7b-4570-89c0-4659d0d2c924",
+     "target1_audio_id": "bd45f8fc-fbbb-4a9c-9b12-d0af69c56f1d",
+     "target2_audio_id": "18242cc3-a08a-468e-abe6-b901b138dde8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U02",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I can do what I have to do",
+     "target_text": "posso fare quello che devo fare",
+     "known_audio_id": "77147685-abba-41f4-bcc7-0fb54202004e",
+     "target1_audio_id": "bd45f8fc-fbbb-4a9c-9b12-d0af69c56f1d",
+     "target2_audio_id": "18242cc3-a08a-468e-abe6-b901b138dde8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U02",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "77147685-abba-41f4-bcc7-0fb54202004e",
+     "known_text": "I can do what I have to do",
+     "target_text": "posso fare quello che devo fare",
+     "target1_audio_id": "bd45f8fc-fbbb-4a9c-9b12-d0af69c56f1d",
+     "target2_audio_id": "18242cc3-a08a-468e-abe6-b901b138dde8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U02",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "77147685-abba-41f4-bcc7-0fb54202004e",
+     "known_text": "I can do what I have to do",
+     "target_text": "posso fare quello che devo fare",
+     "target1_audio_id": "bd45f8fc-fbbb-4a9c-9b12-d0af69c56f1d",
+     "target2_audio_id": "18242cc3-a08a-468e-abe6-b901b138dde8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U03",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I wanted to do what I need to do",
+     "target_text": "volevo fare quello che devo fare",
+     "known_audio_id": "d5a3a030-985a-4fb5-b631-1701e592ac01",
+     "target1_audio_id": "028fbff8-de1b-44bb-b44e-467538b6f889",
+     "target2_audio_id": "f48526f3-5b8f-4a91-88b9-630e8d517363",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U03",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I wanted to do what I have to do",
+     "target_text": "volevo fare quello che devo fare",
+     "known_audio_id": "59f03f4e-d12f-4996-a990-8ec8a221ba88",
+     "target1_audio_id": "028fbff8-de1b-44bb-b44e-467538b6f889",
+     "target2_audio_id": "f48526f3-5b8f-4a91-88b9-630e8d517363",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U03",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "59f03f4e-d12f-4996-a990-8ec8a221ba88",
+     "known_text": "I wanted to do what I have to do",
+     "target_text": "volevo fare quello che devo fare",
+     "target1_audio_id": "028fbff8-de1b-44bb-b44e-467538b6f889",
+     "target2_audio_id": "f48526f3-5b8f-4a91-88b9-630e8d517363",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U03",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "59f03f4e-d12f-4996-a990-8ec8a221ba88",
+     "known_text": "I wanted to do what I have to do",
+     "target_text": "volevo fare quello che devo fare",
+     "target1_audio_id": "028fbff8-de1b-44bb-b44e-467538b6f889",
+     "target2_audio_id": "f48526f3-5b8f-4a91-88b9-630e8d517363",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U04",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know how to do what I need to do",
+     "target_text": "so come fare quello che devo fare",
+     "known_audio_id": "9c6a2434-84a7-4733-a328-b0c37732f741",
+     "target1_audio_id": "a4615743-9ffe-4cdb-ab07-01345441ac41",
+     "target2_audio_id": "ec31a2e5-2b2b-4973-8d47-4884175481b4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U04",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know how to do what I have to do",
+     "target_text": "so come fare quello che devo fare",
+     "known_audio_id": "db4cc415-0093-4db3-baae-5d85343ea679",
+     "target1_audio_id": "a4615743-9ffe-4cdb-ab07-01345441ac41",
+     "target2_audio_id": "ec31a2e5-2b2b-4973-8d47-4884175481b4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U04",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "db4cc415-0093-4db3-baae-5d85343ea679",
+     "known_text": "I know how to do what I have to do",
+     "target_text": "so come fare quello che devo fare",
+     "target1_audio_id": "a4615743-9ffe-4cdb-ab07-01345441ac41",
+     "target2_audio_id": "ec31a2e5-2b2b-4973-8d47-4884175481b4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U04",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "db4cc415-0093-4db3-baae-5d85343ea679",
+     "known_text": "I know how to do what I have to do",
+     "target_text": "so come fare quello che devo fare",
+     "target1_audio_id": "a4615743-9ffe-4cdb-ab07-01345441ac41",
+     "target2_audio_id": "ec31a2e5-2b2b-4973-8d47-4884175481b4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U05",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm not sure what I need to do today",
+     "target_text": "non sono sicuro di quello che devo fare oggi",
+     "known_audio_id": "ace55ef5-3ad4-4cb3-ba76-94a9a733f62d",
+     "target1_audio_id": "aab37cfd-bbf7-40f7-ad26-c2d42d381634",
+     "target2_audio_id": "c847fd05-e737-4c0b-8348-729142fd4bf4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U05",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm not sure what I have to do today",
+     "target_text": "non sono sicuro di quello che devo fare oggi",
+     "known_audio_id": "3c84c223-1a58-4a72-af79-74015dfec2f2",
+     "target1_audio_id": "aab37cfd-bbf7-40f7-ad26-c2d42d381634",
+     "target2_audio_id": "c847fd05-e737-4c0b-8348-729142fd4bf4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U05",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3c84c223-1a58-4a72-af79-74015dfec2f2",
+     "known_text": "I'm not sure what I have to do today",
+     "target_text": "non sono sicuro di quello che devo fare oggi",
+     "target1_audio_id": "aab37cfd-bbf7-40f7-ad26-c2d42d381634",
+     "target2_audio_id": "c847fd05-e737-4c0b-8348-729142fd4bf4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U05",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3c84c223-1a58-4a72-af79-74015dfec2f2",
+     "known_text": "I'm not sure what I have to do today",
+     "target_text": "non sono sicuro di quello che devo fare oggi",
+     "target1_audio_id": "aab37cfd-bbf7-40f7-ad26-c2d42d381634",
+     "target2_audio_id": "c847fd05-e737-4c0b-8348-729142fd4bf4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U06",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I like to do what I need to do",
+     "target_text": "mi piace fare quello che devo fare",
+     "known_audio_id": "f1b62b34-9b8c-4800-bb88-cbc3efaf63be",
+     "target1_audio_id": "9322e682-102c-414c-9496-b63d23fdb4a6",
+     "target2_audio_id": "fab79f0e-eeaf-472a-b060-a9cf3aed4695",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U06",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I like to do what I have to do",
+     "target_text": "mi piace fare quello che devo fare",
+     "known_audio_id": "66141ab3-03d4-4c61-aed2-e2cb1d05b0fc",
+     "target1_audio_id": "9322e682-102c-414c-9496-b63d23fdb4a6",
+     "target2_audio_id": "fab79f0e-eeaf-472a-b060-a9cf3aed4695",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U06",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "66141ab3-03d4-4c61-aed2-e2cb1d05b0fc",
+     "known_text": "I like to do what I have to do",
+     "target_text": "mi piace fare quello che devo fare",
+     "target1_audio_id": "9322e682-102c-414c-9496-b63d23fdb4a6",
+     "target2_audio_id": "fab79f0e-eeaf-472a-b060-a9cf3aed4695",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U06",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "66141ab3-03d4-4c61-aed2-e2cb1d05b0fc",
+     "known_text": "I like to do what I have to do",
+     "target_text": "mi piace fare quello che devo fare",
+     "target1_audio_id": "9322e682-102c-414c-9496-b63d23fdb4a6",
+     "target2_audio_id": "fab79f0e-eeaf-472a-b060-a9cf3aed4695",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U07",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to remember what I need to do",
+     "target_text": "ho bisogno di ricordare quello che devo fare",
+     "known_audio_id": "fbb2b97f-92fd-4908-8911-07d6e56736fb",
+     "target1_audio_id": "46713f17-2fb5-4c33-b37f-ebb648fa966e",
+     "target2_audio_id": "125c371c-e8b5-4ed0-9559-6f673db7aaeb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U07",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to remember what I have to do",
+     "target_text": "ho bisogno di ricordare quello che devo fare",
+     "known_audio_id": "f590c0f3-3f05-4868-9749-bf9d890ac68e",
+     "target1_audio_id": "46713f17-2fb5-4c33-b37f-ebb648fa966e",
+     "target2_audio_id": "125c371c-e8b5-4ed0-9559-6f673db7aaeb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U07",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f590c0f3-3f05-4868-9749-bf9d890ac68e",
+     "known_text": "I need to remember what I have to do",
+     "target_text": "ho bisogno di ricordare quello che devo fare",
+     "target1_audio_id": "46713f17-2fb5-4c33-b37f-ebb648fa966e",
+     "target2_audio_id": "125c371c-e8b5-4ed0-9559-6f673db7aaeb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U07",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f590c0f3-3f05-4868-9749-bf9d890ac68e",
+     "known_text": "I need to remember what I have to do",
+     "target_text": "ho bisogno di ricordare quello che devo fare",
+     "target1_audio_id": "46713f17-2fb5-4c33-b37f-ebb648fa966e",
+     "target2_audio_id": "125c371c-e8b5-4ed0-9559-6f673db7aaeb",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U08",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I can't remember what I need to do",
+     "target_text": "non riesco a ricordare quello che devo fare",
+     "known_audio_id": "56c7814e-3021-4ff1-91ec-353af50955d2",
+     "target1_audio_id": "2a562f59-6ef8-4800-b2b9-f87a782e602b",
+     "target2_audio_id": "e9a42f26-0503-43cc-b44c-e115946cfcfe",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U08",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I can't remember what I have to do",
+     "target_text": "non riesco a ricordare quello che devo fare",
+     "known_audio_id": "2a6b715c-b1f6-45df-ab8c-3894507f4f4a",
+     "target1_audio_id": "2a562f59-6ef8-4800-b2b9-f87a782e602b",
+     "target2_audio_id": "e9a42f26-0503-43cc-b44c-e115946cfcfe",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L02U08",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "2a6b715c-b1f6-45df-ab8c-3894507f4f4a",
+     "known_text": "I can't remember what I have to do",
+     "target_text": "non riesco a ricordare quello che devo fare",
+     "target1_audio_id": "2a562f59-6ef8-4800-b2b9-f87a782e602b",
+     "target2_audio_id": "e9a42f26-0503-43cc-b44c-e115946cfcfe",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L02U08",
+     "seed_number": 59,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "2a6b715c-b1f6-45df-ab8c-3894507f4f4a",
+     "known_text": "I can't remember what I have to do",
+     "target_text": "non riesco a ricordare quello che devo fare",
+     "target1_audio_id": "2a562f59-6ef8-4800-b2b9-f87a782e602b",
+     "target2_audio_id": "e9a42f26-0503-43cc-b44c-e115946cfcfe",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L03B04",
+     "seed_number": 59,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "what I need to do next week",
+     "target_text": "quello che devo fare la settimana prossima",
+     "known_audio_id": "76ad193a-55a7-47d3-93d7-eef1b8888dbc",
+     "target1_audio_id": "328d0997-ae8f-4cc5-8b91-e9ee3a9fc29f",
+     "target2_audio_id": "e44b3117-82ce-478d-8e3f-b232de1ec08f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L03B04",
+     "seed_number": 59,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "what I have to do next week",
+     "target_text": "quello che devo fare la settimana prossima",
+     "known_audio_id": "18736543-1e4e-45f8-ad8a-cab70ae9cf74",
+     "target1_audio_id": "328d0997-ae8f-4cc5-8b91-e9ee3a9fc29f",
+     "target2_audio_id": "e44b3117-82ce-478d-8e3f-b232de1ec08f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L03B04",
+     "seed_number": 59,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "18736543-1e4e-45f8-ad8a-cab70ae9cf74",
+     "known_text": "what I have to do next week",
+     "target_text": "quello che devo fare la settimana prossima",
+     "target1_audio_id": "328d0997-ae8f-4cc5-8b91-e9ee3a9fc29f",
+     "target2_audio_id": "e44b3117-82ce-478d-8e3f-b232de1ec08f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L03B04",
+     "seed_number": 59,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "18736543-1e4e-45f8-ad8a-cab70ae9cf74",
+     "known_text": "what I have to do next week",
+     "target_text": "quello che devo fare la settimana prossima",
+     "target1_audio_id": "328d0997-ae8f-4cc5-8b91-e9ee3a9fc29f",
+     "target2_audio_id": "e44b3117-82ce-478d-8e3f-b232de1ec08f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L03U04",
+     "seed_number": 59,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I know what I need to do next week",
+     "target_text": "so quello che devo fare la settimana prossima",
+     "known_audio_id": "292eaea4-0360-4a24-8eb8-cd8b8e00c941",
+     "target1_audio_id": "6cc94cd6-2755-4a09-8d60-b590ebbb009e",
+     "target2_audio_id": "2a2775da-5808-4ada-8107-9cec24b184fa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L03U04",
+     "seed_number": 59,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I know what I have to do next week",
+     "target_text": "so quello che devo fare la settimana prossima",
+     "known_audio_id": "43c8045b-9b26-43c5-9b41-5e09b0840dfc",
+     "target1_audio_id": "6cc94cd6-2755-4a09-8d60-b590ebbb009e",
+     "target2_audio_id": "2a2775da-5808-4ada-8107-9cec24b184fa",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0059L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0059L03U04",
+     "seed_number": 59,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "43c8045b-9b26-43c5-9b41-5e09b0840dfc",
+     "known_text": "I know what I have to do next week",
+     "target_text": "so quello che devo fare la settimana prossima",
+     "target1_audio_id": "6cc94cd6-2755-4a09-8d60-b590ebbb009e",
+     "target2_audio_id": "2a2775da-5808-4ada-8107-9cec24b184fa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0059L03U04",
+     "seed_number": 59,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "43c8045b-9b26-43c5-9b41-5e09b0840dfc",
+     "known_text": "I know what I have to do next week",
+     "target_text": "so quello che devo fare la settimana prossima",
+     "target1_audio_id": "6cc94cd6-2755-4a09-8d60-b590ebbb009e",
+     "target2_audio_id": "2a2775da-5808-4ada-8107-9cec24b184fa",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L03U04",
+    "set": {
+     "known_text": "I know what I need to do next week",
+     "known_audio_id": "292eaea4-0360-4a24-8eb8-cd8b8e00c941"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L03B04",
+    "set": {
+     "known_text": "what I need to do next week",
+     "known_audio_id": "76ad193a-55a7-47d3-93d7-eef1b8888dbc"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L02U08",
+    "set": {
+     "known_text": "I can't remember what I need to do",
+     "known_audio_id": "56c7814e-3021-4ff1-91ec-353af50955d2"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L02U07",
+    "set": {
+     "known_text": "I need to remember what I need to do",
+     "known_audio_id": "fbb2b97f-92fd-4908-8911-07d6e56736fb"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L02U06",
+    "set": {
+     "known_text": "I like to do what I need to do",
+     "known_audio_id": "f1b62b34-9b8c-4800-bb88-cbc3efaf63be"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L02U05",
+    "set": {
+     "known_text": "I'm not sure what I need to do today",
+     "known_audio_id": "ace55ef5-3ad4-4cb3-ba76-94a9a733f62d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L02U04",
+    "set": {
+     "known_text": "I know how to do what I need to do",
+     "known_audio_id": "9c6a2434-84a7-4733-a328-b0c37732f741"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L02U03",
+    "set": {
+     "known_text": "I wanted to do what I need to do",
+     "known_audio_id": "d5a3a030-985a-4fb5-b631-1701e592ac01"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L02U02",
+    "set": {
+     "known_text": "I can do what I need to do",
+     "known_audio_id": "1cc9ae65-fd7b-4570-89c0-4659d0d2c924"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0059L02U01",
+    "set": {
+     "known_text": "I know what I need to do",
+     "known_audio_id": "ed875044-8420-44a9-b5fe-868b9a7e2e25"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T12-48-10-570Z-57bbfd84-a771-4e45-b00c-34738dd466d8.json"
+ }
+}

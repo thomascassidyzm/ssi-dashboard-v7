@@ -18,10 +18,14 @@
  *   - 1st person singular → the change stands. 2nd/3rd person → reverted. A participle on avere/avoir/haber/ter
  *     → reverted (it does not agree with the subject). "we" → reverted: a mixed or unknown group takes the
  *     masculine plural (the brief's default; #933 re-recorded "non siamo perfetti" masculine).
- *   - nothing found in the target (a bare fragment like "tranquillo", "coraggioso a dirlo") → ask the KNOWN
- *     text(s) the target is paired with: pure first-person singular ("I'm sure") → stands; any other person
- *     ("brave to say it", "did you have a good time") → reverted. Still unknown → reverted AND FLAGGED. Never guessed:
- *     the masculine/default is what the text already says, so the unflagged worst case is the pre-prep audio.
+ *   - TWO STAGES (Kai, cs #983). Stage 1 is all of the above, and a person it finds is final. What it cannot decide
+ *     it MARKS: a bare fragment ("tranquillo"), an I/he or I/you form ("se fossi", "estaba"), a walk that stopped at
+ *     a word it does not know. Stage 2, for marked words only: find THAT word's English gloss in the known text(s)
+ *     and read who it is said of ("as if I were ready" → I; "you seem tired to me", "I think you're tired" → you).
+ *     A gloss with no person ("tired", "ready to go") is unclear, except a bare fragment whose known side is purely
+ *     "I" (#974's rule). A word with no gloss falls back to #974's sentence-level rule for fragments and I/he forms.
+ *     Still unknown → reverted AND FLAGGED. Never guessed: the masculine/default is what the text already says, so
+ *     the unflagged worst case is the pre-prep audio.
  *
  * Only the word-level change is undone, so "sono stanca ma sei pronto" keeps stanca and loses pronta.
  * Languages with a lexicon here: ita, spa, por, fra, cat. Others (Slavic, Indo-Aryan, Semitic, Greek, Baltic,
@@ -75,7 +79,8 @@ const LEX = {
     opener: S('que se quando porque mas e ou enquanto como'),
   },
   fra: {
-    p1s: S('je moi me suis serai serais fus'),
+    // chu / chus / j'suis: spoken Québec French for "je suis" (fra_ca_for_eng; cs #983 hold-out — #974 dropped them all)
+    p1s: S('je moi me suis serai serais fus chu chus'),
     p1p: S('nous sommes serons serions étions'),
     p2: S('tu toi te vous es seras êtes serez seriez étiez'),
     p3: S('il elle ils elles lui eux se est sera serait était sont seront seraient étaient ce'),
@@ -107,7 +112,7 @@ const GUARDED_LANGUAGES = Object.keys(LEX)
 
 // Object/reflexive clitics directly in front of a verb the lexicon does not know: "me sentía cansado", "rien ne me
 // rendrait plus heureux", "tu ne me fais pas heureux", "ella me vio nervioso" — the word agrees with the clitic's person.
-// Known risk, accepted: "me pareces cansado" (you seem tired to me) would read as 1s. Calibrated on #142/#241.
+// Calibrated on #142/#241. "me pareces cansado" (you seem tired to me) is NOT this shape: see EXPERIENCER below.
 const CLITIC = {
   ita: { mi: '1s', ti: '2', si: '3', ci: '1p', vi: '2' },
   spa: { me: '1s', te: '2', se: '3', nos: '1p', os: '2' },
@@ -115,8 +120,21 @@ const CLITIC = {
   fra: { me: '1s', te: '2', se: '3', nous: '1p', vous: '2' },
   cat: { em: '1s', et: '2', es: '3', ens: '1p', us: '2' },
 }
+// "seem" verbs take the clitic as a DATIVE experiencer ("me pareces cansado" = you seem tired TO ME, "mi sembri
+// stanco", "tu me sembles fatigué"): the adjective agrees with the verb's own subject, so the verb form decides,
+// not the clitic (cs #983, Kai's "me pareces cansado" row; before it the clitic rule read it as "I").
+const EXPERIENCER = {
+  spa: { 2: S('pareces parecías parecerás parecerías'), 3: S('parece parecía parecerá parecería parecen parecían') },
+  por: { 2: S('pareces parecias'), 3: S('parece parecia parecem pareciam') },
+  ita: { 2: S('sembri sembravi sembrerai sembreresti pari'), 3: S('sembra sembrava sembrerà sembrerebbe sembrano sembravano pare paiono') },
+  fra: { 2: S('sembles semblais sembleras parais paraissais'), 3: S('semble semblait semblera semblerait semblent paraît paraissait paraissent') },
+  cat: { 2: S('sembles semblaves'), 3: S('sembla semblava semblen') },
+}
+// -mente / -ment adverbs never change who a word agrees with ("mi sento assolutamente sbagliato").
+const ADVERB_SUFFIX = { ita: /.{3,}mente$/, spa: /.{3,}mente$/, por: /.{3,}mente$/, cat: /.{3,}ment$/, fra: /.{2,}(?:e|é|am|em)ment$/ }
 const INF_CLITIC = {
-  spa: { re: /(?:ar|er|ir|ír)(me|te|se|nos)$/, person: { me: '1s', te: '2', se: '3', nos: '1p' } },
+  // infinitive or gerund with its clitic: "sentirme", "sintiéndome" ("me vio sintiéndome nervioso")
+  spa: { re: /(?:ar|er|ir|ír|ando|ándo|iendo|iéndo|yendo|yéndo)(me|te|se|nos)$/, person: { me: '1s', te: '2', se: '3', nos: '1p' } },
   ita: { re: /(?:ar|er|ir)(mi|ti|si|ci)$/, person: { mi: '1s', ti: '2', si: '3', ci: '1p' } },
 }
 // Portuguese enclisis: sinto-me, sente-se, sentes-te.
@@ -187,13 +205,15 @@ function referentInTarget(tokens, i, changed, lang) {
     if (inf) return { person: INF_CLITIC[lang].person[inf[1]], via: c }
     const cue = cueOf(c, L, mode === 'controller' || mode === 'copula-perfect' ? 'controller' : 'direct', agreeing, lang)
     if (cue && cue.person) return cue
+    const exp = EXPERIENCER[lang] && (EXPERIENCER[lang][2].has(c) ? '2' : EXPERIENCER[lang][3].has(c) ? '3' : null)
+    if (exp) return { person: exp, via: c }
     if (cue && cue.copInf) { mode = 'controller' }
-    else if (L.skip.has(c)) { /* transparent */ }
+    else if (L.skip.has(c) || ADVERB_SUFFIX[lang].test(c)) { /* transparent */ }
     else if (CLITIC[lang] && j > 0 && CLITIC[lang][core(tokens[j - 1])] && !L.opener.has(c)) {
       return { person: CLITIC[lang][core(tokens[j - 1])], via: `${core(tokens[j - 1])} ${c}` }
     }
     else if (mode === 'controller' && !L.opener.has(c)) { /* look past the governing verb's complements */ }
-    else return { person: null, why: `stopped at "${c}"` }
+    else return { person: null, why: `stopped at "${c}"`, stopped: true }
     if (/^[¿¡]/.test(tok)) break
   }
   return { person: null, why: 'no person cue in the clause', bare: true }
@@ -216,6 +236,119 @@ function referentInKnown(knownTexts) {
   }
   if (verdicts.size !== 1) return null
   return [...verdicts][0]
+}
+
+// STAGE 2 — the known side, asked about ONE WORD (cs #983; Kai: "If you can tell who the sentence refers to why
+// can't the check?"). English glosses of the words gender prep feminises, keyed by the masculine target form: the
+// guard finds THAT word's meaning in the known text and reads who it is said of, instead of asking whether the
+// sentence mentions "I" anywhere ("me pareces cansado" = "you seem tired to me" mentions "me"; "I think you're
+// tired" mentions "I" — in both, "tired" is said of "you"). A word with no gloss here cannot be tied to the known side.
+const G = (glosses, ...forms) => forms.map(f => [f, glosses])
+const GLOSS = Object.fromEntries([
+  ...G(['tired', 'exhausted', 'weary'], 'stanco', 'cansado', 'fatigué', 'cansat', 'esausto', 'agotado', 'épuisé', 'exausto'),
+  ...G(['ready', 'prepared'], 'pronto', 'listo', 'preparado', 'prêt', 'préparé', 'preparato', 'preparat', 'llest'),
+  ...G(['willing', 'ready', 'prepared'], 'disposto', 'dispuesto', 'disposé', 'disposat'),
+  ...G(['happy', 'glad', 'pleased', 'delighted', 'content'], 'contento', 'content', 'heureux', 'encantado', 'ravi', 'satisfeito', 'satisfecho', 'soddisfatto', 'satisfait', 'feliç'),
+  ...G(['sure', 'certain', 'confident'], 'sicuro', 'seguro', 'sûr', 'segur', 'certo', 'convinto', 'convencido', 'convaincu'),
+  ...G(['busy'], 'occupato', 'ocupado', 'occupé', 'ocupat'),
+  ...G(['nervous', 'anxious'], 'nervoso', 'nervioso', 'nerveux', 'nerviós', 'ansioso', 'anxieux'),
+  ...G(['alone', 'on my own', 'by myself', 'lonely'], 'solo', 'sozinho', 'só', 'seul', 'sol'),
+  ...G(['excited', 'thrilled'], 'emozionato', 'emocionado', 'entusiasta'),
+  ...G(['surprised', 'amazed'], 'sorpreso', 'sorprendido', 'surpreendido', 'surpris', 'sorprès', 'stupito'),
+  ...G(['worried', 'concerned'], 'preoccupato', 'preocupado', 'inquiet', 'preocupat'),
+  ...G(['sorry'], 'désolé', 'dispiaciuto'),
+  ...G(['wrong'], 'sbagliato', 'equivocado', 'errado'),
+  ...G(['quiet', 'silent'], 'silenzioso', 'zitto', 'callado', 'silencioso', 'calado', 'silencieux', 'callat'),
+  ...G(['patient'], 'patient'),
+  ...G(['lost'], 'perso', 'perdido', 'perdu', 'perdut'),
+  ...G(['bored'], 'annoiato', 'aburrido', 'entediado', 'ennuyé', 'avorrit'),
+  ...G(['angry', 'cross', 'annoyed'], 'arrabbiato', 'enojado', 'enfadado', 'zangado', 'fâché', 'enfadat'),
+  ...G(['married'], 'sposato', 'casado', 'marié', 'casat'),
+  ...G(['interested'], 'interessato', 'interesado', 'interessado', 'intéressé', 'interessat'),
+  ...G(['grateful', 'thankful'], 'grato', 'agradecido', 'reconnaissant', 'agraït'),
+  ...G(['confused'], 'confuso', 'confundido', 'confus'),
+  ...G(['scared', 'afraid', 'frightened'], 'spaventato', 'asustado', 'assustado', 'effrayé'),
+])
+const ALONE = new Set(['alone', 'lonely'])
+const OWN_1S = /\b(on my own|by myself)\b/i
+const OWN_OTHER = /\b(on (your|his|her|its|our|their) own|by (yourself|yourselves|himself|herself|itself|ourselves|themselves))\b/i
+const EN_1S = new Set(["i", "i'm", "i'd", "i've", "i'll", "me", "myself"])
+const EN_OTHER = new Set(["you", "you're", "you'd", "you've", "you'll", "yourself", "he", "he's", "he'd", "she", "she's", "she'd", "it", "it's",
+  "they", "they're", "they'd", "we", "we're", "we'd", "we've", "him", "her", "them", "us", "one", "someone", "everyone", "nobody", "people"])
+// Between a pronoun and the word it is said of, only these may stand: adverbs, copulas and auxiliaries, "to"/"as if",
+// and subject-control verbs ("I want to be ready"). Anything else (a noun, a lexical verb) breaks the tie → unclear.
+const EN_SKIP = new Set(("very too so really not n't never always still already just quite rather a little bit more most less " +
+  "completely totally absolutely almost nearly fully even all pretty enough extremely incredibly also now yet " +
+  "am is are was were be been being 'm 's 're feel feels felt feeling seem seems seemed look looks looked get gets got getting " +
+  "become became stay stayed remain remained will would 'll 'd shall should could can might must may have has had 've " +
+  "do does did don't doesn't didn't won't wouldn't can't cannot couldn't shouldn't isn't aren't wasn't weren't haven't hasn't hadn't " +
+  "to as if like though want wants wanted need needs needed try tries tried trying hope hoped hoping expect expected going gonna wanna and or").split(' '))
+// "alone" follows the action ("I can't do it alone", "so that I don't stay here alone"): allow the verb and its object.
+const EN_SKIP_ALONE = new Set('do doing did done stay staying stayed say saying live living go going travel work it this that here there home'.split(' '))
+const EN_BOUNDARY = new Set('because but so when since while although though until before after that which who if'.split(' '))
+const GLOSS_WORDS = new Set([].concat(...Object.values(GLOSS)).filter(g => !g.includes(' ')))
+
+function enTokens(k) {
+  const raw = k.replace(/[’‘]/g, "'").replace(/([.,;:!?…"()\[\]—–]|-{2,})/g, ' | ').split(/\s+/).filter(Boolean)
+  const t = raw.map(w => w.toLowerCase())
+  t.raw = raw
+  return t
+}
+
+/** "you and I are", "my wife and I", "Tom and I" = we. "…time and I should be ready" = a new clause, still "I". */
+function isCoordinatedI(t, j) {
+  if (t[j] !== 'i' && t[j] !== 'me') return false
+  if (t[j - 1] !== 'and' && t[j - 1] !== 'or') return false
+  if (/^(are|were|'re|have|'ve)$/.test(t[j + 1] || '')) return true
+  const before = t[j - 2]
+  if (!before) return false
+  if (EN_OTHER.has(before) || EN_1S.has(before)) return true
+  if (/^(my|your|his|her|our|their)$/.test(t[j - 3] || '')) return true // "my wife and I"
+  return j - 2 > 0 && /^[A-Z]/.test(t.raw[j - 2]) // a name, not the sentence's first word
+}
+
+/** Who ONE occurrence of a gloss (at index g) is said of: '1s' | 'other' | null. */
+function enReferentAt(t, g, alone) {
+  for (let j = g - 1; j >= 0; j--) {
+    const w = t[j]
+    if (w === '|') return null
+    if (EN_1S.has(w)) return isCoordinatedI(t, j) ? 'other' : '1s'
+    if (EN_OTHER.has(w)) {
+      // "do it alone": an "it/this/that" right after a verb is its object, not the subject.
+      if (alone && /^(it|this|that)$/.test(w) && j > 0 && !EN_BOUNDARY.has(t[j - 1]) && t[j - 1] !== '|') continue
+      return 'other'
+    }
+    if (EN_SKIP.has(w) || GLOSS_WORDS.has(w)) continue // GLOSS_WORDS: "I'm happy and surprised"
+    if (alone && EN_SKIP_ALONE.has(w)) continue
+    return null
+  }
+  return null
+}
+
+/**
+ * Stage 2: who the known side says THIS word is about. Returns { person: '1s' | 'other' | null, why } or null when
+ * the word has no gloss or no known text contains it (the caller then cannot tie the word to the known side at all).
+ */
+function wordReferentInKnown(word, nextWord, knownTexts) {
+  const glosses = GLOSS[word] || (word === 'tout' || word === 'tutto' ? GLOSS[nextWord] : null) // "tout seul"
+    || GLOSS[word.replace(/s$/, '')] || GLOSS[word.replace(/i$/, 'o')] || GLOSS[word.replace(/x$/, '')]
+  if (!glosses) return null
+  const verdicts = []
+  for (const k of knownTexts || []) {
+    if (!k || typeof k !== 'string') continue
+    if (glosses.includes('on my own')) {
+      if (OWN_1S.test(k)) verdicts.push('1s')
+      if (OWN_OTHER.test(k)) verdicts.push('other')
+    }
+    const t = enTokens(k)
+    t.forEach((w, g) => { if (glosses.includes(w)) verdicts.push(enReferentAt(t, g, ALONE.has(w))) })
+  }
+  if (!verdicts.length) return null
+  const definite = new Set(verdicts.filter(Boolean))
+  // One known text may be a bare "tired" (unclear) and another "I'm tired": the definite one decides. Known texts
+  // that disagree ("I'm ready" and "are you ready") leave it unclear.
+  if (definite.size === 1) return { person: [...definite][0], why: `known side: "${glosses[0]}" is said of ${[...definite][0] === '1s' ? 'the speaker' : 'someone else'}` }
+  return { person: null, why: definite.size ? 'known side: the word is said of the speaker in one place and of someone else in another' : `known side: "${glosses[0]}" is not tied to a person` }
 }
 
 /** Same word, gender morphology only? (stanco/stanca, prêt/prête, heureux/heureuse, contento/contenta) */
@@ -253,16 +386,29 @@ function guardSpeakerForm({ language, original, variant, knownTexts = [] }) {
   for (const i of changed) {
     const change = `${core(a[i])}→${core(b[i])}`
     if (!looksLikeGenderPair(a[i], b[i])) { out.reverted.push({ change, why: 'not-a-gender-change' }); out.flags.push({ change, why: 'not-a-gender-change' }); continue }
+    // STAGE 1 — the target grammar (Kai's shape, cs #983 amendment). A person it finds (I / you / he / we / an
+    // avere-participle) is FINAL: the known side never overrides it. What it cannot decide it MARKS: a bare fragment,
+    // an I/he-or-I/you form ("se fossi", "estaba"), or a walk that stopped at a word it does not know.
     let ref = referentInTarget(a, i, changed, language)
     let source = 'target'
-    // The known side decides only a bare fragment (nothing in its clause but adverbs) or an I/he-ambiguous verb.
-    // A walk that stopped at a word it does not know ("hablando lo suficientemente rápido") is NOT handed to the
-    // known side: "I" there says who speaks, not what the word agrees with.
-    const adverbToo = ADVERB_TOO[language] && ADVERB_TOO[language].has(core(a[i]))
-    // "solo" after an object ("hacer esto solo") is "alone" only when the known side says it of "me".
-    if (adverbToo && !ref.person && (knownTexts || []).some(k => /\b(on my own|by myself)\b/i.test(k || ''))) ref = { person: '1s', via: 'known: on my own' }
-    if (((!ref.person && ref.bare) || ref.person === 'amb') && !adverbToo) {
-      if (known) { ref = { person: known === '1s' ? '1s' : 'other' }; source = 'known' }
+    const marked = (!ref.person && (ref.bare || ref.stopped)) || ref.person === 'amb'
+    // STAGE 2 — only a marked word is looked up in the known side, and only a known side that ties THAT word to
+    // "I" keeps the feminine: "I'm tired", "I was ready", "as if I were ready", "I can't do it alone". "you seem
+    // tired to me" and "I think you're tired" tie it to "you" → masculine. A known text that names the word but not
+    // who it is said of ("tired", "ready to go") stays unclear → masculine + flag, never guessed feminine.
+    if (marked) {
+      const w = wordReferentInKnown(core(a[i]), a[i + 1] ? core(a[i + 1]) : '', knownTexts)
+      const adverbToo = ADVERB_TOO[language] && ADVERB_TOO[language].has(core(a[i]))
+      if (w && w.person) { ref = { person: w.person, via: w.why }; source = 'known' }
+      // The word is in the known text but not tied to a person ("happy with how much I've learnt"): a bare fragment
+      // whose known side is purely "I" (no you/he/she/we/it anywhere) keeps #974's reading; otherwise unclear.
+      else if (w && ref.bare && known === '1s') { ref = { person: '1s', via: 'known side: purely first person' }; source = 'known' }
+      else if (w) { ref = { person: null, why: w.why } }
+      // No gloss for the word (or no known text contains it): #974's sentence-level rule, for a bare fragment or an
+      // I/he verb only — a known text that is purely "I" ("I'm sure") keeps it, any other person reverts. Never for
+      // a walk that stopped ("hablando lo suficientemente rápido": "I" there says who speaks, not what the word
+      // agrees with), and never for a word that is also an adverb ("solo" = just).
+      else if (!ref.stopped && !adverbToo && known) { ref = { person: known === '1s' ? '1s' : 'other' }; source = 'known' }
     }
     if (ref.person === '1s') { result[i] = b[i]; out.kept.push({ change, via: ref.via || source }); continue }
     if (ref.person === '1p') { out.reverted.push({ change, why: 'we: mixed/unknown group takes the masculine plural' }); continue }
@@ -282,4 +428,4 @@ function guardSpeakerForm({ language, original, variant, knownTexts = [] }) {
   return out
 }
 
-module.exports = { guardSpeakerForm, referentInTarget, referentInKnown, GUARDED_LANGUAGES }
+module.exports = { guardSpeakerForm, referentInTarget, referentInKnown, wordReferentInKnown, GUARDED_LANGUAGES }

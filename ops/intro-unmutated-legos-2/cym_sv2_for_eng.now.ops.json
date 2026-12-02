@@ -1,0 +1,56 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S1528L03",
+   "set": {
+    "target_text": "cadw’r pethau ’na",
+    "components": [
+     {
+      "known": "to keep",
+      "target": "cadw"
+     },
+     {
+      "known": "those things",
+      "target": "’r pethau ’na"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "gadw’r pethau ’na",
+    "components": [
+     {
+      "known": "to keep",
+      "target": "gadw"
+     },
+     {
+      "known": "those things",
+      "target": "’r pethau ’na"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1529L02",
+   "set": {
+    "target_text": "rhoi eich dwylo lan",
+    "components": [
+     {
+      "known": "put your hands up",
+      "target": "rhoi eich dwylo lan"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "roi eich dwylo lan",
+    "components": [
+     {
+      "known": "put your hands up",
+      "target": "roi eich dwylo lan"
+     }
+    ]
+   }
+  }
+ ]
+}

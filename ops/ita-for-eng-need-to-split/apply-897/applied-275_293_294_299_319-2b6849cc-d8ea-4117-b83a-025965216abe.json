@@ -1,0 +1,778 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0275L01U08",
+   "set": {
+    "known_text": "I think we have to work longer on this"
+   },
+   "expect": {
+    "known_text": "I think we need to work longer on this",
+    "target_text": "penso che dobbiamo lavorare più a lungo su questo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0275L01U08",
+   "slot": "known",
+   "audio_id": "ce2993a1-f204-4fe4-abb1-1b95351e28f3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0293L01U01",
+   "set": {
+    "known_text": "I have to find out where he's going to be"
+   },
+   "expect": {
+    "known_text": "I need to find out where he's going to be",
+    "target_text": "devo scoprire dove ha intenzione di stare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0293L01U01",
+   "slot": "known",
+   "audio_id": "8834de89-967f-4cc8-bb7f-a59fa708ba98"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0294L01U03",
+   "set": {
+    "known_text": "I have to call you before the meeting"
+   },
+   "expect": {
+    "known_text": "I need to call you before the meeting",
+    "target_text": "devo chiamarti prima della riunione"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0294L01U03",
+   "slot": "known",
+   "audio_id": "b7b73d78-80db-4705-a002-a84946c62714"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0299L01U06",
+   "set": {
+    "known_text": "I have to pay before I can leave"
+   },
+   "expect": {
+    "known_text": "I need to pay before I can leave",
+    "target_text": "devo pagare prima di poter partire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0299L01U06",
+   "slot": "known",
+   "audio_id": "5910813a-8e82-4bae-be92-5f4a667df0f6"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0319L02U05",
+   "set": {
+    "known_text": "she said she has to move soon"
+   },
+   "expect": {
+    "known_text": "she said she needs to move soon",
+    "target_text": "ha detto che deve trasferirsi presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0319L02U05",
+   "slot": "known",
+   "audio_id": "f5eebcd5-a248-4564-928d-500a8de4c0eb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0319L03U07",
+   "set": {
+    "known_text": "she has to move to a different country"
+   },
+   "expect": {
+    "known_text": "she needs to move to a different country",
+    "target_text": "deve trasferirsi in un paese diverso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0319L03U07",
+   "slot": "known",
+   "audio_id": "da628b86-488d-4aa8-9571-f8a799ad23ab"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 319,
+   "set": {
+    "known_text": "she has to move to a different country"
+   },
+   "expect": {
+    "known_text": "she needs to move to a different country",
+    "target_text": "deve trasferirsi in un paese diverso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 319,
+   "slot": "known",
+   "audio_id": "da628b86-488d-4aa8-9571-f8a799ad23ab"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0275L01U08",
+   "kind": "use",
+   "seed": 275,
+   "lego": "S0275L01",
+   "before": "I think we need to work longer on this",
+   "after": "I think we have to work longer on this",
+   "italian": "penso che dobbiamo lavorare più a lungo su questo",
+   "old_clip": "e6f04ecc-ace4-42dc-bc83-4aaf78bebc77",
+   "clip": "ce2993a1-f204-4fe4-abb1-1b95351e28f3",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0293L01U01",
+   "kind": "use",
+   "seed": 293,
+   "lego": "S0293L01",
+   "before": "I need to find out where he's going to be",
+   "after": "I have to find out where he's going to be",
+   "italian": "devo scoprire dove ha intenzione di stare",
+   "old_clip": "e24fa526-e47e-488d-96b1-ede2f9ba4b5b",
+   "clip": "8834de89-967f-4cc8-bb7f-a59fa708ba98",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false
+  },
+  {
+   "id": "S0294L01U03",
+   "kind": "use",
+   "seed": 294,
+   "lego": "S0294L01",
+   "before": "I need to call you before the meeting",
+   "after": "I have to call you before the meeting",
+   "italian": "devo chiamarti prima della riunione",
+   "old_clip": "d7a46fd7-6242-4ffb-a791-9a2e2556012e",
+   "clip": "b7b73d78-80db-4705-a002-a84946c62714",
+   "source": "rendered",
+   "chars": 37,
+   "would": 37,
+   "rederived": false
+  },
+  {
+   "id": "S0299L01U06",
+   "kind": "use",
+   "seed": 299,
+   "lego": "S0299L01",
+   "before": "I need to pay before I can leave",
+   "after": "I have to pay before I can leave",
+   "italian": "devo pagare prima di poter partire",
+   "old_clip": "95581376-d472-4780-af53-c9d4cb5c3fe3",
+   "clip": "5910813a-8e82-4bae-be92-5f4a667df0f6",
+   "source": "rendered",
+   "chars": 32,
+   "would": 32,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0319L02",
+   "kind": "intro",
+   "seed": 319,
+   "lego": "S0319L02",
+   "before": "The Italian for: 'to move', as in — 'she said she needs to move soon', is:",
+   "after": "The Italian for: 'to move', as in — 'she said she has to move soon', is:",
+   "italian": "trasferirsi",
+   "old_clip": "a1d6d1eb-c262-442f-8978-a49c36fbf84b",
+   "clip": "c7d5f467-b250-43d6-abad-1d8b4f072295",
+   "source": "rendered",
+   "chars": 72,
+   "would": 72,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0319L02U05",
+   "kind": "use",
+   "seed": 319,
+   "lego": "S0319L02",
+   "before": "she said she needs to move soon",
+   "after": "she said she has to move soon",
+   "italian": "ha detto che deve trasferirsi presto",
+   "old_clip": "82b251f1-ca49-442d-96b1-6503878013bc",
+   "clip": "f5eebcd5-a248-4564-928d-500a8de4c0eb",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
+  },
+  {
+   "id": "S0319L03U07",
+   "kind": "use",
+   "seed": 319,
+   "lego": "S0319L03",
+   "before": "she needs to move to a different country",
+   "after": "she has to move to a different country",
+   "italian": "deve trasferirsi in un paese diverso",
+   "old_clip": "cecde518-dad1-4112-9257-f626d652ae41",
+   "clip": "da628b86-488d-4aa8-9571-f8a799ad23ab",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "seed319",
+   "kind": "seed",
+   "seed": 319,
+   "lego": "",
+   "before": "she needs to move to a different country",
+   "after": "she has to move to a different country",
+   "italian": "deve trasferirsi in un paese diverso",
+   "old_clip": "cecde518-dad1-4112-9257-f626d652ae41",
+   "clip": "da628b86-488d-4aa8-9571-f8a799ad23ab",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "2b6849cc-d8ea-4117-b83a-025965216abe",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0275L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0275L01U08",
+     "seed_number": 275,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think we need to work longer on this",
+     "target_text": "penso che dobbiamo lavorare più a lungo su questo",
+     "known_audio_id": "e6f04ecc-ace4-42dc-bc83-4aaf78bebc77",
+     "target1_audio_id": "e4bbc9a3-1731-4d75-8905-562ba7551b68",
+     "target2_audio_id": "d3ade034-099b-42dd-ad56-30874d041348",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0275L01U08",
+     "seed_number": 275,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think we have to work longer on this",
+     "target_text": "penso che dobbiamo lavorare più a lungo su questo",
+     "known_audio_id": "ce2993a1-f204-4fe4-abb1-1b95351e28f3",
+     "target1_audio_id": "e4bbc9a3-1731-4d75-8905-562ba7551b68",
+     "target2_audio_id": "d3ade034-099b-42dd-ad56-30874d041348",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0275L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0275L01U08",
+     "seed_number": 275,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "ce2993a1-f204-4fe4-abb1-1b95351e28f3",
+     "known_text": "I think we have to work longer on this",
+     "target_text": "penso che dobbiamo lavorare più a lungo su questo",
+     "target1_audio_id": "e4bbc9a3-1731-4d75-8905-562ba7551b68",
+     "target2_audio_id": "d3ade034-099b-42dd-ad56-30874d041348",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0275L01U08",
+     "seed_number": 275,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "ce2993a1-f204-4fe4-abb1-1b95351e28f3",
+     "known_text": "I think we have to work longer on this",
+     "target_text": "penso che dobbiamo lavorare più a lungo su questo",
+     "target1_audio_id": "e4bbc9a3-1731-4d75-8905-562ba7551b68",
+     "target2_audio_id": "d3ade034-099b-42dd-ad56-30874d041348",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0293L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0293L01U01",
+     "seed_number": 293,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to find out where he's going to be",
+     "target_text": "devo scoprire dove ha intenzione di stare",
+     "known_audio_id": "e24fa526-e47e-488d-96b1-ede2f9ba4b5b",
+     "target1_audio_id": "757156fe-ef43-44bc-8f8d-f9743993a7ed",
+     "target2_audio_id": "aa6a0271-e7dd-4e86-a85c-fd9d8c1e6eb4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0293L01U01",
+     "seed_number": 293,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to find out where he's going to be",
+     "target_text": "devo scoprire dove ha intenzione di stare",
+     "known_audio_id": "8834de89-967f-4cc8-bb7f-a59fa708ba98",
+     "target1_audio_id": "757156fe-ef43-44bc-8f8d-f9743993a7ed",
+     "target2_audio_id": "aa6a0271-e7dd-4e86-a85c-fd9d8c1e6eb4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0293L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0293L01U01",
+     "seed_number": 293,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8834de89-967f-4cc8-bb7f-a59fa708ba98",
+     "known_text": "I have to find out where he's going to be",
+     "target_text": "devo scoprire dove ha intenzione di stare",
+     "target1_audio_id": "757156fe-ef43-44bc-8f8d-f9743993a7ed",
+     "target2_audio_id": "aa6a0271-e7dd-4e86-a85c-fd9d8c1e6eb4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0293L01U01",
+     "seed_number": 293,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8834de89-967f-4cc8-bb7f-a59fa708ba98",
+     "known_text": "I have to find out where he's going to be",
+     "target_text": "devo scoprire dove ha intenzione di stare",
+     "target1_audio_id": "757156fe-ef43-44bc-8f8d-f9743993a7ed",
+     "target2_audio_id": "aa6a0271-e7dd-4e86-a85c-fd9d8c1e6eb4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0294L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0294L01U03",
+     "seed_number": 294,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to call you before the meeting",
+     "target_text": "devo chiamarti prima della riunione",
+     "known_audio_id": "d7a46fd7-6242-4ffb-a791-9a2e2556012e",
+     "target1_audio_id": "714b62ba-8d10-4200-a85b-13b7a5af8ee5",
+     "target2_audio_id": "de96197b-14fa-4881-a590-805110008d4d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0294L01U03",
+     "seed_number": 294,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to call you before the meeting",
+     "target_text": "devo chiamarti prima della riunione",
+     "known_audio_id": "b7b73d78-80db-4705-a002-a84946c62714",
+     "target1_audio_id": "714b62ba-8d10-4200-a85b-13b7a5af8ee5",
+     "target2_audio_id": "de96197b-14fa-4881-a590-805110008d4d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0294L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0294L01U03",
+     "seed_number": 294,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b7b73d78-80db-4705-a002-a84946c62714",
+     "known_text": "I have to call you before the meeting",
+     "target_text": "devo chiamarti prima della riunione",
+     "target1_audio_id": "714b62ba-8d10-4200-a85b-13b7a5af8ee5",
+     "target2_audio_id": "de96197b-14fa-4881-a590-805110008d4d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0294L01U03",
+     "seed_number": 294,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b7b73d78-80db-4705-a002-a84946c62714",
+     "known_text": "I have to call you before the meeting",
+     "target_text": "devo chiamarti prima della riunione",
+     "target1_audio_id": "714b62ba-8d10-4200-a85b-13b7a5af8ee5",
+     "target2_audio_id": "de96197b-14fa-4881-a590-805110008d4d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0299L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0299L01U06",
+     "seed_number": 299,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to pay before I can leave",
+     "target_text": "devo pagare prima di poter partire",
+     "known_audio_id": "95581376-d472-4780-af53-c9d4cb5c3fe3",
+     "target1_audio_id": "8802e038-629d-4315-befb-dfa302a68c72",
+     "target2_audio_id": "85fae704-f9eb-44ae-90d0-b42f16f08224",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0299L01U06",
+     "seed_number": 299,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to pay before I can leave",
+     "target_text": "devo pagare prima di poter partire",
+     "known_audio_id": "5910813a-8e82-4bae-be92-5f4a667df0f6",
+     "target1_audio_id": "8802e038-629d-4315-befb-dfa302a68c72",
+     "target2_audio_id": "85fae704-f9eb-44ae-90d0-b42f16f08224",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0299L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0299L01U06",
+     "seed_number": 299,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5910813a-8e82-4bae-be92-5f4a667df0f6",
+     "known_text": "I have to pay before I can leave",
+     "target_text": "devo pagare prima di poter partire",
+     "target1_audio_id": "8802e038-629d-4315-befb-dfa302a68c72",
+     "target2_audio_id": "85fae704-f9eb-44ae-90d0-b42f16f08224",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0299L01U06",
+     "seed_number": 299,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5910813a-8e82-4bae-be92-5f4a667df0f6",
+     "known_text": "I have to pay before I can leave",
+     "target_text": "devo pagare prima di poter partire",
+     "target1_audio_id": "8802e038-629d-4315-befb-dfa302a68c72",
+     "target2_audio_id": "85fae704-f9eb-44ae-90d0-b42f16f08224",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0319L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0319L02U05",
+     "seed_number": 319,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she said she needs to move soon",
+     "target_text": "ha detto che deve trasferirsi presto",
+     "known_audio_id": "82b251f1-ca49-442d-96b1-6503878013bc",
+     "target1_audio_id": "f7293446-d3c1-4cab-b9d4-f2b80212959c",
+     "target2_audio_id": "b44e79ca-1b92-4463-b5e3-dcb9c967035b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0319L02U05",
+     "seed_number": 319,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she said she has to move soon",
+     "target_text": "ha detto che deve trasferirsi presto",
+     "known_audio_id": "f5eebcd5-a248-4564-928d-500a8de4c0eb",
+     "target1_audio_id": "f7293446-d3c1-4cab-b9d4-f2b80212959c",
+     "target2_audio_id": "b44e79ca-1b92-4463-b5e3-dcb9c967035b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0319L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0319L02U05",
+     "seed_number": 319,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f5eebcd5-a248-4564-928d-500a8de4c0eb",
+     "known_text": "she said she has to move soon",
+     "target_text": "ha detto che deve trasferirsi presto",
+     "target1_audio_id": "f7293446-d3c1-4cab-b9d4-f2b80212959c",
+     "target2_audio_id": "b44e79ca-1b92-4463-b5e3-dcb9c967035b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0319L02U05",
+     "seed_number": 319,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f5eebcd5-a248-4564-928d-500a8de4c0eb",
+     "known_text": "she said she has to move soon",
+     "target_text": "ha detto che deve trasferirsi presto",
+     "target1_audio_id": "f7293446-d3c1-4cab-b9d4-f2b80212959c",
+     "target2_audio_id": "b44e79ca-1b92-4463-b5e3-dcb9c967035b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0319L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0319L03U07",
+     "seed_number": 319,
+     "lego_index": 3,
+     "lego_id": "S0319L03",
+     "known_text": "she needs to move to a different country",
+     "target_text": "deve trasferirsi in un paese diverso",
+     "known_audio_id": "cecde518-dad1-4112-9257-f626d652ae41",
+     "target1_audio_id": "0c1cb30d-a918-49e7-baf9-0bf87c284e1b",
+     "target2_audio_id": "70b5a1aa-5541-4239-aa2e-43aabcb29bcd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0319L03U07",
+     "seed_number": 319,
+     "lego_index": 3,
+     "lego_id": "S0319L03",
+     "known_text": "she has to move to a different country",
+     "target_text": "deve trasferirsi in un paese diverso",
+     "known_audio_id": "da628b86-488d-4aa8-9571-f8a799ad23ab",
+     "target1_audio_id": "0c1cb30d-a918-49e7-baf9-0bf87c284e1b",
+     "target2_audio_id": "70b5a1aa-5541-4239-aa2e-43aabcb29bcd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0319L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0319L03U07",
+     "seed_number": 319,
+     "lego_index": 3,
+     "lego_id": "S0319L03",
+     "known_audio_id": "da628b86-488d-4aa8-9571-f8a799ad23ab",
+     "known_text": "she has to move to a different country",
+     "target_text": "deve trasferirsi in un paese diverso",
+     "target1_audio_id": "0c1cb30d-a918-49e7-baf9-0bf87c284e1b",
+     "target2_audio_id": "70b5a1aa-5541-4239-aa2e-43aabcb29bcd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0319L03U07",
+     "seed_number": 319,
+     "lego_index": 3,
+     "lego_id": "S0319L03",
+     "known_audio_id": "da628b86-488d-4aa8-9571-f8a799ad23ab",
+     "known_text": "she has to move to a different country",
+     "target_text": "deve trasferirsi in un paese diverso",
+     "target1_audio_id": "0c1cb30d-a918-49e7-baf9-0bf87c284e1b",
+     "target2_audio_id": "70b5a1aa-5541-4239-aa2e-43aabcb29bcd",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 319
+    },
+    "before": {
+     "id": "66285f9c-f829-4f50-b64e-3e74c4b9925f",
+     "seed_number": 319,
+     "known_text": "she needs to move to a different country",
+     "target_text": "deve trasferirsi in un paese diverso",
+     "known_audio_id": "cecde518-dad1-4112-9257-f626d652ae41",
+     "target1_audio_id": "0c1cb30d-a918-49e7-baf9-0bf87c284e1b",
+     "target2_audio_id": "70b5a1aa-5541-4239-aa2e-43aabcb29bcd"
+    },
+    "after": {
+     "id": "66285f9c-f829-4f50-b64e-3e74c4b9925f",
+     "seed_number": 319,
+     "known_text": "she has to move to a different country",
+     "target_text": "deve trasferirsi in un paese diverso",
+     "known_audio_id": "da628b86-488d-4aa8-9571-f8a799ad23ab",
+     "target1_audio_id": "0c1cb30d-a918-49e7-baf9-0bf87c284e1b",
+     "target2_audio_id": "70b5a1aa-5541-4239-aa2e-43aabcb29bcd"
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 319
+    },
+    "before": {
+     "id": "66285f9c-f829-4f50-b64e-3e74c4b9925f",
+     "seed_number": 319,
+     "known_audio_id": "da628b86-488d-4aa8-9571-f8a799ad23ab",
+     "known_text": "she has to move to a different country",
+     "target_text": "deve trasferirsi in un paese diverso",
+     "target1_audio_id": "0c1cb30d-a918-49e7-baf9-0bf87c284e1b",
+     "target2_audio_id": "70b5a1aa-5541-4239-aa2e-43aabcb29bcd"
+    },
+    "after": {
+     "id": "66285f9c-f829-4f50-b64e-3e74c4b9925f",
+     "seed_number": 319,
+     "known_audio_id": "da628b86-488d-4aa8-9571-f8a799ad23ab",
+     "known_text": "she has to move to a different country",
+     "target_text": "deve trasferirsi in un paese diverso",
+     "target1_audio_id": "0c1cb30d-a918-49e7-baf9-0bf87c284e1b",
+     "target2_audio_id": "70b5a1aa-5541-4239-aa2e-43aabcb29bcd"
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 319,
+    "set": {
+     "known_text": "she needs to move to a different country",
+     "known_audio_id": "cecde518-dad1-4112-9257-f626d652ae41"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0319L03U07",
+    "set": {
+     "known_text": "she needs to move to a different country",
+     "known_audio_id": "cecde518-dad1-4112-9257-f626d652ae41"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0319L02U05",
+    "set": {
+     "known_text": "she said she needs to move soon",
+     "known_audio_id": "82b251f1-ca49-442d-96b1-6503878013bc"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0299L01U06",
+    "set": {
+     "known_text": "I need to pay before I can leave",
+     "known_audio_id": "95581376-d472-4780-af53-c9d4cb5c3fe3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0294L01U03",
+    "set": {
+     "known_text": "I need to call you before the meeting",
+     "known_audio_id": "d7a46fd7-6242-4ffb-a791-9a2e2556012e"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0293L01U01",
+    "set": {
+     "known_text": "I need to find out where he's going to be",
+     "known_audio_id": "e24fa526-e47e-488d-96b1-ede2f9ba4b5b"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0275L01U08",
+    "set": {
+     "known_text": "I think we need to work longer on this",
+     "known_audio_id": "e6f04ecc-ace4-42dc-bc83-4aaf78bebc77"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T14-21-27-785Z-2b6849cc-d8ea-4117-b83a-025965216abe.json"
+ }
+}

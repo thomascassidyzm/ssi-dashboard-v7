@@ -1,0 +1,749 @@
+{
+ "ok": true,
+ "dryRun": true,
+ "applied": false,
+ "event_id": null,
+ "results": [
+  {
+   "index": 0,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1046L04"
+   },
+   "before": {
+    "id": "7b5708d7-f648-4d9e-9c44-b55e291e3f48",
+    "seed_number": 1046,
+    "lego_index": 4,
+    "lego_id": "S1046L04",
+    "target_text": "wneud camgymeriadau",
+    "components": [
+     {
+      "known": "making",
+      "target": "wneud"
+     },
+     {
+      "known": "mistakes",
+      "target": "camgymeriadau"
+     }
+    ],
+    "known_text": "making mistakes",
+    "known_audio_id": null,
+    "target1_audio_id": "adad2546-329a-45df-8a40-36b40fbb32fe",
+    "target2_audio_id": "4236a9f4-8fdc-4612-8cab-f6d55776112f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "7b5708d7-f648-4d9e-9c44-b55e291e3f48",
+    "seed_number": 1046,
+    "lego_index": 4,
+    "lego_id": "S1046L04",
+    "target_text": "gwneud camgymeriadau",
+    "components": [
+     {
+      "known": "making",
+      "target": "gwneud"
+     },
+     {
+      "known": "mistakes",
+      "target": "camgymeriadau"
+     }
+    ],
+    "known_text": "making mistakes",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1065L03"
+   },
+   "before": {
+    "id": "d2a870ef-559a-4cc3-a7ec-47ed56eb5474",
+    "seed_number": 1065,
+    "lego_index": 3,
+    "lego_id": "S1065L03",
+    "target_text": "brofi dy hun",
+    "components": [
+     {
+      "known": "to test",
+      "target": "brofi"
+     },
+     {
+      "known": "yourself",
+      "target": "dy hun"
+     }
+    ],
+    "known_text": "to test yourself",
+    "known_audio_id": null,
+    "target1_audio_id": "92755ab5-4f57-4a13-94c5-0ad0786aa0c6",
+    "target2_audio_id": "6e2a7e7a-aa9e-4657-97c3-8870cad48827",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "d2a870ef-559a-4cc3-a7ec-47ed56eb5474",
+    "seed_number": 1065,
+    "lego_index": 3,
+    "lego_id": "S1065L03",
+    "target_text": "profi dy hun",
+    "components": [
+     {
+      "known": "to test",
+      "target": "profi"
+     },
+     {
+      "known": "yourself",
+      "target": "dy hun"
+     }
+    ],
+    "known_text": "to test yourself",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1095L02"
+   },
+   "before": {
+    "id": "cb513c4c-de79-4e64-b369-0acb20cb114e",
+    "seed_number": 1095,
+    "lego_index": 2,
+    "lego_id": "S1095L02",
+    "target_text": "fynd adre",
+    "components": [
+     {
+      "known": "to go",
+      "target": "fynd"
+     },
+     {
+      "known": "home",
+      "target": "adre"
+     }
+    ],
+    "known_text": "to go home",
+    "known_audio_id": null,
+    "target1_audio_id": "b0e6bc58-9077-4e38-9bd7-386894ae710a",
+    "target2_audio_id": "e7660f8f-ed22-4410-b39c-450a019ee7ab",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cb513c4c-de79-4e64-b369-0acb20cb114e",
+    "seed_number": 1095,
+    "lego_index": 2,
+    "lego_id": "S1095L02",
+    "target_text": "mynd adre",
+    "components": [
+     {
+      "known": "to go",
+      "target": "mynd"
+     },
+     {
+      "known": "home",
+      "target": "adre"
+     }
+    ],
+    "known_text": "to go home",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1142L01"
+   },
+   "before": {
+    "id": "66ebdafa-e969-4ca5-8e9b-ff93b2e95f9f",
+    "seed_number": 1142,
+    "lego_index": 1,
+    "lego_id": "S1142L01",
+    "target_text": "garedig iawn ohonot ti",
+    "components": [
+     {
+      "known": "kind",
+      "target": "garedig"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     },
+     {
+      "known": "of you",
+      "target": "ohonot ti"
+     }
+    ],
+    "known_text": "very kind of you",
+    "known_audio_id": null,
+    "target1_audio_id": "42e24a9a-cd36-44df-b8e4-e57470f206e4",
+    "target2_audio_id": "68dcdc4b-b9bc-4bc3-8c6c-5b6381810c70",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "66ebdafa-e969-4ca5-8e9b-ff93b2e95f9f",
+    "seed_number": 1142,
+    "lego_index": 1,
+    "lego_id": "S1142L01",
+    "target_text": "caredig iawn ohonot ti",
+    "components": [
+     {
+      "known": "kind",
+      "target": "caredig"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     },
+     {
+      "known": "of you",
+      "target": "ohonot ti"
+     }
+    ],
+    "known_text": "very kind of you",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1204L03"
+   },
+   "before": {
+    "id": "c31c94a3-bf51-4aa1-a793-d5e04c6ee3d7",
+    "seed_number": 1204,
+    "lego_index": 3,
+    "lego_id": "S1204L03",
+    "target_text": "ddelio",
+    "components": null,
+    "known_text": "to deal",
+    "known_audio_id": null,
+    "target1_audio_id": "cc672d2d-e52c-49d4-bac6-f37de1a79d1c",
+    "target2_audio_id": "5d104e87-f86f-4fab-aef5-6fc5d7bdf2dc",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "c31c94a3-bf51-4aa1-a793-d5e04c6ee3d7",
+    "seed_number": 1204,
+    "lego_index": 3,
+    "lego_id": "S1204L03",
+    "target_text": "delio",
+    "components": null,
+    "known_text": "to deal",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1273L03"
+   },
+   "before": {
+    "id": "2451c830-9b1a-4bd6-bfb9-57bc66ca84ac",
+    "seed_number": 1273,
+    "lego_index": 3,
+    "lego_id": "S1273L03",
+    "target_text": "ormod o waith",
+    "components": [
+     {
+      "known": "too much",
+      "target": "ormod"
+     },
+     {
+      "known": "of work",
+      "target": "o waith"
+     }
+    ],
+    "known_text": "too much work",
+    "known_audio_id": null,
+    "target1_audio_id": "1c808a16-da44-4dfb-bfbe-cfad621b4810",
+    "target2_audio_id": "c6e0feb7-6710-40fc-b26b-36970fd17285",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "2451c830-9b1a-4bd6-bfb9-57bc66ca84ac",
+    "seed_number": 1273,
+    "lego_index": 3,
+    "lego_id": "S1273L03",
+    "target_text": "gormod o waith",
+    "components": [
+     {
+      "known": "too much",
+      "target": "gormod"
+     },
+     {
+      "known": "of work",
+      "target": "o waith"
+     }
+    ],
+    "known_text": "too much work",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1277L02"
+   },
+   "before": {
+    "id": "78dafd86-41e6-491b-a28e-e875e96c794a",
+    "seed_number": 1277,
+    "lego_index": 2,
+    "lego_id": "S1277L02",
+    "target_text": "gyfarfod pwysig",
+    "components": [
+     {
+      "known": "meeting",
+      "target": "gyfarfod"
+     },
+     {
+      "known": "important",
+      "target": "pwysig"
+     }
+    ],
+    "known_text": "an important meeting",
+    "known_audio_id": null,
+    "target1_audio_id": "35345459-2790-43f6-80e2-51fbe3139668",
+    "target2_audio_id": "82fb0aaf-038c-4496-8a28-cd1482a03f30",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "78dafd86-41e6-491b-a28e-e875e96c794a",
+    "seed_number": 1277,
+    "lego_index": 2,
+    "lego_id": "S1277L02",
+    "target_text": "cyfarfod pwysig",
+    "components": [
+     {
+      "known": "meeting",
+      "target": "cyfarfod"
+     },
+     {
+      "known": "important",
+      "target": "pwysig"
+     }
+    ],
+    "known_text": "an important meeting",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1414L02"
+   },
+   "before": {
+    "id": "ad50ca20-5390-42a0-9e85-53f06ecf6d03",
+    "seed_number": 1414,
+    "lego_index": 2,
+    "lego_id": "S1414L02",
+    "target_text": "botel o win coch",
+    "components": [
+     {
+      "known": "a bottle",
+      "target": "botel"
+     },
+     {
+      "known": "of wine",
+      "target": "o win"
+     },
+     {
+      "known": "red",
+      "target": "coch"
+     }
+    ],
+    "known_text": "a bottle of red wine",
+    "known_audio_id": null,
+    "target1_audio_id": "17fa4b9e-1f30-47f1-8eaf-27fa2f12652b",
+    "target2_audio_id": "cef5bbb8-f971-4d8e-8599-5fec28a26755",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "ad50ca20-5390-42a0-9e85-53f06ecf6d03",
+    "seed_number": 1414,
+    "lego_index": 2,
+    "lego_id": "S1414L02",
+    "target_text": "potel o win coch",
+    "components": [
+     {
+      "known": "a bottle",
+      "target": "potel"
+     },
+     {
+      "known": "of wine",
+      "target": "o win"
+     },
+     {
+      "known": "red",
+      "target": "coch"
+     }
+    ],
+    "known_text": "a bottle of red wine",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1444L02"
+   },
+   "before": {
+    "id": "d44b5d7b-70e4-4360-83e8-96c8dcab462d",
+    "seed_number": 1444,
+    "lego_index": 2,
+    "lego_id": "S1444L02",
+    "target_text": "fwy effeithlon",
+    "components": [
+     {
+      "known": "more",
+      "target": "fwy"
+     },
+     {
+      "known": "efficient",
+      "target": "effeithlon"
+     }
+    ],
+    "known_text": "more efficiently",
+    "known_audio_id": null,
+    "target1_audio_id": "bf454f02-120e-4778-b798-a7d8c92889e7",
+    "target2_audio_id": "7ff4fd9b-f24e-4ec1-ae07-d4d9dca74a98",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "d44b5d7b-70e4-4360-83e8-96c8dcab462d",
+    "seed_number": 1444,
+    "lego_index": 2,
+    "lego_id": "S1444L02",
+    "target_text": "mwy effeithlon",
+    "components": [
+     {
+      "known": "more",
+      "target": "mwy"
+     },
+     {
+      "known": "efficient",
+      "target": "effeithlon"
+     }
+    ],
+    "known_text": "more efficiently",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_nv2_for_eng",
+    "lego_id": "S1456L03"
+   },
+   "before": {
+    "id": "4505ea60-c3b7-4cc6-9c4a-3d15dc242537",
+    "seed_number": 1456,
+    "lego_index": 3,
+    "lego_id": "S1456L03",
+    "target_text": "debygol iawn",
+    "components": [
+     {
+      "known": "likely",
+      "target": "debygol"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     }
+    ],
+    "known_text": "very likely",
+    "known_audio_id": null,
+    "target1_audio_id": "365a64f0-a08e-4fbe-93ca-4682ca4dcd70",
+    "target2_audio_id": "14d02fce-19a2-4206-b259-a99c537851d1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "4505ea60-c3b7-4cc6-9c4a-3d15dc242537",
+    "seed_number": 1456,
+    "lego_index": 3,
+    "lego_id": "S1456L03",
+    "target_text": "tebygol iawn",
+    "components": [
+     {
+      "known": "likely",
+      "target": "tebygol"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     }
+    ],
+    "known_text": "very likely",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": null,
+   "op": "tiles.refresh",
+   "key": {
+    "lego_ids": [
+     "S1046L04",
+     "S1065L03",
+     "S1095L02",
+     "S1142L01",
+     "S1204L03",
+     "S1273L03",
+     "S1277L02",
+     "S1414L02",
+     "S1444L02",
+     "S1456L03"
+    ]
+   },
+   "skipped": true,
+   "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+   "changed": false
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "lego.update",
+   "id": "4505ea60-c3b7-4cc6-9c4a-3d15dc242537",
+   "set": {
+    "target_text": "debygol iawn",
+    "components": [
+     {
+      "known": "likely",
+      "target": "debygol"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     }
+    ],
+    "target1_audio_id": "365a64f0-a08e-4fbe-93ca-4682ca4dcd70",
+    "target2_audio_id": "14d02fce-19a2-4206-b259-a99c537851d1"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "d44b5d7b-70e4-4360-83e8-96c8dcab462d",
+   "set": {
+    "target_text": "fwy effeithlon",
+    "components": [
+     {
+      "known": "more",
+      "target": "fwy"
+     },
+     {
+      "known": "efficient",
+      "target": "effeithlon"
+     }
+    ],
+    "target1_audio_id": "bf454f02-120e-4778-b798-a7d8c92889e7",
+    "target2_audio_id": "7ff4fd9b-f24e-4ec1-ae07-d4d9dca74a98"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "ad50ca20-5390-42a0-9e85-53f06ecf6d03",
+   "set": {
+    "target_text": "botel o win coch",
+    "components": [
+     {
+      "known": "a bottle",
+      "target": "botel"
+     },
+     {
+      "known": "of wine",
+      "target": "o win"
+     },
+     {
+      "known": "red",
+      "target": "coch"
+     }
+    ],
+    "target1_audio_id": "17fa4b9e-1f30-47f1-8eaf-27fa2f12652b",
+    "target2_audio_id": "cef5bbb8-f971-4d8e-8599-5fec28a26755"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "78dafd86-41e6-491b-a28e-e875e96c794a",
+   "set": {
+    "target_text": "gyfarfod pwysig",
+    "components": [
+     {
+      "known": "meeting",
+      "target": "gyfarfod"
+     },
+     {
+      "known": "important",
+      "target": "pwysig"
+     }
+    ],
+    "target1_audio_id": "35345459-2790-43f6-80e2-51fbe3139668",
+    "target2_audio_id": "82fb0aaf-038c-4496-8a28-cd1482a03f30"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "2451c830-9b1a-4bd6-bfb9-57bc66ca84ac",
+   "set": {
+    "target_text": "ormod o waith",
+    "components": [
+     {
+      "known": "too much",
+      "target": "ormod"
+     },
+     {
+      "known": "of work",
+      "target": "o waith"
+     }
+    ],
+    "target1_audio_id": "1c808a16-da44-4dfb-bfbe-cfad621b4810",
+    "target2_audio_id": "c6e0feb7-6710-40fc-b26b-36970fd17285"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "c31c94a3-bf51-4aa1-a793-d5e04c6ee3d7",
+   "set": {
+    "target_text": "ddelio",
+    "target1_audio_id": "cc672d2d-e52c-49d4-bac6-f37de1a79d1c",
+    "target2_audio_id": "5d104e87-f86f-4fab-aef5-6fc5d7bdf2dc"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "66ebdafa-e969-4ca5-8e9b-ff93b2e95f9f",
+   "set": {
+    "target_text": "garedig iawn ohonot ti",
+    "components": [
+     {
+      "known": "kind",
+      "target": "garedig"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     },
+     {
+      "known": "of you",
+      "target": "ohonot ti"
+     }
+    ],
+    "target1_audio_id": "42e24a9a-cd36-44df-b8e4-e57470f206e4",
+    "target2_audio_id": "68dcdc4b-b9bc-4bc3-8c6c-5b6381810c70"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "cb513c4c-de79-4e64-b369-0acb20cb114e",
+   "set": {
+    "target_text": "fynd adre",
+    "components": [
+     {
+      "known": "to go",
+      "target": "fynd"
+     },
+     {
+      "known": "home",
+      "target": "adre"
+     }
+    ],
+    "target1_audio_id": "b0e6bc58-9077-4e38-9bd7-386894ae710a",
+    "target2_audio_id": "e7660f8f-ed22-4410-b39c-450a019ee7ab"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "d2a870ef-559a-4cc3-a7ec-47ed56eb5474",
+   "set": {
+    "target_text": "brofi dy hun",
+    "components": [
+     {
+      "known": "to test",
+      "target": "brofi"
+     },
+     {
+      "known": "yourself",
+      "target": "dy hun"
+     }
+    ],
+    "target1_audio_id": "92755ab5-4f57-4a13-94c5-0ad0786aa0c6",
+    "target2_audio_id": "6e2a7e7a-aa9e-4657-97c3-8870cad48827"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "7b5708d7-f648-4d9e-9c44-b55e291e3f48",
+   "set": {
+    "target_text": "wneud camgymeriadau",
+    "components": [
+     {
+      "known": "making",
+      "target": "wneud"
+     },
+     {
+      "known": "mistakes",
+      "target": "camgymeriadau"
+     }
+    ],
+    "target1_audio_id": "adad2546-329a-45df-8a40-36b40fbb32fe",
+    "target2_audio_id": "4236a9f4-8fdc-4612-8cab-f6d55776112f"
+   }
+  }
+ ],
+ "undo_file": null,
+ "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+}

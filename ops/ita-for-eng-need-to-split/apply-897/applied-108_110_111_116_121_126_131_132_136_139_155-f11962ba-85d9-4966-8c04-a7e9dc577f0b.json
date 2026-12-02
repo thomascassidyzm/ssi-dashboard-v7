@@ -1,0 +1,2188 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0108L02U06",
+   "set": {
+    "known_text": "we have to work hard in the middle of the night"
+   },
+   "expect": {
+    "known_text": "we need to work hard in the middle of the night",
+    "target_text": "dobbiamo lavorare sodo nel mezzo della notte"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0108L02U06",
+   "slot": "known",
+   "audio_id": "667cd50e-3a2f-47b5-9468-5c51f3ab0967"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0110L02U03",
+   "set": {
+    "known_text": "after we finish we have to talk"
+   },
+   "expect": {
+    "known_text": "after we finish we need to talk",
+    "target_text": "dopo che finiamo dobbiamo parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0110L02U03",
+   "slot": "known",
+   "audio_id": "548ba83e-4df8-47c7-bb61-a743d93c71a0"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0110L03U08",
+   "set": {
+    "known_text": "I don't have to work hard I'd like to relax"
+   },
+   "expect": {
+    "known_text": "I don't need to work hard I'd like to relax",
+    "target_text": "non devo lavorare sodo mi piacerebbe rilassarmi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0110L03U08",
+   "slot": "known",
+   "audio_id": "4331f2d0-e92f-4cf1-ae78-18c492b14a83"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0111L02U08",
+   "set": {
+    "known_text": "I have to do something new today"
+   },
+   "expect": {
+    "known_text": "I need to do something new today",
+    "target_text": "devo fare qualcosa di nuovo oggi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0111L02U08",
+   "slot": "known",
+   "audio_id": "05e92d42-38ff-4d4f-91e6-13fbe9877551"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0116L01U04",
+   "set": {
+    "known_text": "I have to make a choice"
+   },
+   "expect": {
+    "known_text": "I need to make a choice",
+    "target_text": "devo fare una scelta"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0116L01U04",
+   "slot": "known",
+   "audio_id": "0665dd6a-5216-4bd5-91b2-c7ccd2105bbb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0121L01U05",
+   "set": {
+    "known_text": "I have to use this tomorrow"
+   },
+   "expect": {
+    "known_text": "I need to use this tomorrow",
+    "target_text": "devo usare questo domani"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0121L01U05",
+   "slot": "known",
+   "audio_id": "e66b0057-86a1-4acb-a64c-5ae2a3d12df2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0126L01U04",
+   "set": {
+    "known_text": "this is something I have to think about"
+   },
+   "expect": {
+    "known_text": "this is something I need to think about",
+    "target_text": "questo è qualcosa a cui devo pensare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0126L01U04",
+   "slot": "known",
+   "audio_id": "688503c0-f8b2-4724-b0d6-d03f791221d2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0126L02U02",
+   "set": {
+    "known_text": "I have to finish this work before tomorrow"
+   },
+   "expect": {
+    "known_text": "I need to finish this work before tomorrow",
+    "target_text": "devo finire questo lavoro prima di domani"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0126L02U02",
+   "slot": "known",
+   "audio_id": "f03c49c9-db3d-4dfb-98b3-4e4a92ecdf0e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0131L01U06",
+   "set": {
+    "known_text": "we have to think about some different ideas"
+   },
+   "expect": {
+    "known_text": "we need to think about some different ideas",
+    "target_text": "dobbiamo pensare ad alcune idee diverse"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0131L01U06",
+   "slot": "known",
+   "audio_id": "0d7b8f29-5331-444a-abf7-81c3f72cde85"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0131L03U07",
+   "set": {
+    "known_text": "I have to write this because I have too many ideas in my head"
+   },
+   "expect": {
+    "known_text": "I need to write this because I have too many ideas in my head",
+    "target_text": "devo scrivere questo perché ho troppe idee in testa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0131L03U07",
+   "slot": "known",
+   "audio_id": "140832ce-3cb4-4bc3-a5f3-2be9dc62372b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0131L04U06",
+   "set": {
+    "known_text": "I have to stop because too many ideas are going around in my head"
+   },
+   "expect": {
+    "known_text": "I need to stop because too many ideas are going around in my head",
+    "target_text": "devo smettere perché troppe idee mi girano in testa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0131L04U06",
+   "slot": "known",
+   "audio_id": "82394970-a7e5-4cb6-bc8c-92dcc294828e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0132L01U07",
+   "set": {
+    "known_text": "that's less important than what I have to do"
+   },
+   "expect": {
+    "known_text": "that's less important than what I need to do",
+    "target_text": "è meno importante di quello che devo fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0132L01U07",
+   "slot": "known",
+   "audio_id": "cf174200-da04-489c-a648-36266cf9d439"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0136L02U05",
+   "set": {
+    "known_text": "I was thinking that I have to ask her"
+   },
+   "expect": {
+    "known_text": "I was thinking that I need to ask her",
+    "target_text": "stavo pensando che devo chiederlo a lei"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0136L02U05",
+   "slot": "known",
+   "audio_id": "1c97c968-202a-457a-af1d-b47ca041f116"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0139L01U01",
+   "set": {
+    "known_text": "I have to leave so early"
+   },
+   "expect": {
+    "known_text": "I need to leave so early",
+    "target_text": "devo andare via così presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0139L01U01",
+   "slot": "known",
+   "audio_id": "6ca9a845-3e7e-4d89-b62d-3c37b8e17b60"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0139L01U04",
+   "set": {
+    "known_text": "I don't know why I have to leave so early"
+   },
+   "expect": {
+    "known_text": "I don't know why I need to leave so early",
+    "target_text": "non so perché devo andare via così presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0139L01U04",
+   "slot": "known",
+   "audio_id": "8a74023f-3c66-4a49-8f0f-30ba28da0539"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0139L01U06",
+   "set": {
+    "known_text": "it's a problem that I have to leave so early"
+   },
+   "expect": {
+    "known_text": "it's a problem that I need to leave so early",
+    "target_text": "è un problema che devo andare via così presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0139L01U06",
+   "slot": "known",
+   "audio_id": "c5c94733-fc5a-426b-ba30-b2228de877ba"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0139L01U07",
+   "set": {
+    "known_text": "of course I'm sorry that I have to leave so early"
+   },
+   "expect": {
+    "known_text": "of course I'm sorry that I need to leave so early",
+    "target_text": "certo che mi dispiace che devo andare via così presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0139L01U07",
+   "slot": "known",
+   "audio_id": "31fa29aa-19c8-4526-bf7c-08bb42aa0a3b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0139L01U08",
+   "set": {
+    "known_text": "I'm sorry that I have to leave so early"
+   },
+   "expect": {
+    "known_text": "I'm sorry that I need to leave so early",
+    "target_text": "mi dispiace che devo andare via così presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0139L01U08",
+   "slot": "known",
+   "audio_id": "bcbd3825-badc-421a-b65d-7c78866cca08"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 139,
+   "set": {
+    "known_text": "I'm sorry that I have to leave so early"
+   },
+   "expect": {
+    "known_text": "I'm sorry that I need to leave so early",
+    "target_text": "mi dispiace che devo andare via così presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 139,
+   "slot": "known",
+   "audio_id": "bcbd3825-badc-421a-b65d-7c78866cca08"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0155L04U06",
+   "set": {
+    "known_text": "I have to do it tomorrow morning, I think"
+   },
+   "expect": {
+    "known_text": "I need to do it tomorrow morning, I think",
+    "target_text": "devo farlo domani mattina, penso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0155L04U06",
+   "slot": "known",
+   "audio_id": "c7e7ded8-c15d-4cd4-bdfb-99ba6395ba23"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0108L02U06",
+   "kind": "use",
+   "seed": 108,
+   "lego": "S0108L02",
+   "before": "we need to work hard in the middle of the night",
+   "after": "we have to work hard in the middle of the night",
+   "italian": "dobbiamo lavorare sodo nel mezzo della notte",
+   "old_clip": "5b40c4ad-29a5-40f0-91ab-da47fed9cc18",
+   "clip": "667cd50e-3a2f-47b5-9468-5c51f3ab0967",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0110L02U03",
+   "kind": "use",
+   "seed": 110,
+   "lego": "S0110L02",
+   "before": "after we finish we need to talk",
+   "after": "after we finish we have to talk",
+   "italian": "dopo che finiamo dobbiamo parlare",
+   "old_clip": "0f688b57-3509-41c0-83b0-3d8b30b1a2aa",
+   "clip": "548ba83e-4df8-47c7-bb61-a743d93c71a0",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0110L03U08",
+   "kind": "use",
+   "seed": 110,
+   "lego": "S0110L03",
+   "before": "I don't need to work hard I'd like to relax",
+   "after": "I don't have to work hard I'd like to relax",
+   "italian": "non devo lavorare sodo mi piacerebbe rilassarmi",
+   "old_clip": "dc8b7bac-b7ad-4ddd-84ff-f91e623531e5",
+   "clip": "4331f2d0-e92f-4cf1-ae78-18c492b14a83",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0111L02U08",
+   "kind": "use",
+   "seed": 111,
+   "lego": "S0111L02",
+   "before": "I need to do something new today",
+   "after": "I have to do something new today",
+   "italian": "devo fare qualcosa di nuovo oggi",
+   "old_clip": "50060185-b4bc-4ce5-82d0-844137563634",
+   "clip": "05e92d42-38ff-4d4f-91e6-13fbe9877551",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0116L01",
+   "kind": "intro",
+   "status": "already",
+   "after": "The Italian for: 'choice', as in — 'I have to make a choice', is:"
+  },
+  {
+   "id": "S0116L01U04",
+   "kind": "use",
+   "seed": 116,
+   "lego": "S0116L01",
+   "before": "I need to make a choice",
+   "after": "I have to make a choice",
+   "italian": "devo fare una scelta",
+   "old_clip": "e920613b-5f05-453c-8247-7a4ef89621f1",
+   "clip": "0665dd6a-5216-4bd5-91b2-c7ccd2105bbb",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0121L01U05",
+   "kind": "use",
+   "seed": 121,
+   "lego": "S0121L01",
+   "before": "I need to use this tomorrow",
+   "after": "I have to use this tomorrow",
+   "italian": "devo usare questo domani",
+   "old_clip": "aed1f3d3-9df7-4c08-b72a-57588d803ec7",
+   "clip": "e66b0057-86a1-4acb-a64c-5ae2a3d12df2",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0126L01U04",
+   "kind": "use",
+   "seed": 126,
+   "lego": "S0126L01",
+   "before": "this is something I need to think about",
+   "after": "this is something I have to think about",
+   "italian": "questo è qualcosa a cui devo pensare",
+   "old_clip": "e747ff31-c93f-4101-9265-3b78aae31418",
+   "clip": "688503c0-f8b2-4724-b0d6-d03f791221d2",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0126L02U02",
+   "kind": "use",
+   "seed": 126,
+   "lego": "S0126L02",
+   "before": "I need to finish this work before tomorrow",
+   "after": "I have to finish this work before tomorrow",
+   "italian": "devo finire questo lavoro prima di domani",
+   "old_clip": "b42dac1a-dac7-477a-9edb-3e4bf799d571",
+   "clip": "f03c49c9-db3d-4dfb-98b3-4e4a92ecdf0e",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0131L01U06",
+   "kind": "use",
+   "seed": 131,
+   "lego": "S0131L01",
+   "before": "we need to think about some different ideas",
+   "after": "we have to think about some different ideas",
+   "italian": "dobbiamo pensare ad alcune idee diverse",
+   "old_clip": "7e623145-4f09-45cc-ba18-c2c33c10bbda",
+   "clip": "0d7b8f29-5331-444a-abf7-81c3f72cde85",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0131L03U07",
+   "kind": "use",
+   "seed": 131,
+   "lego": "S0131L03",
+   "before": "I need to write this because I have too many ideas in my head",
+   "after": "I have to write this because I have too many ideas in my head",
+   "italian": "devo scrivere questo perché ho troppe idee in testa",
+   "old_clip": "85021106-e349-438f-bb46-c41680145bfb",
+   "clip": "140832ce-3cb4-4bc3-a5f3-2be9dc62372b",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0131L04U06",
+   "kind": "use",
+   "seed": 131,
+   "lego": "S0131L04",
+   "before": "I need to stop because too many ideas are going around in my head",
+   "after": "I have to stop because too many ideas are going around in my head",
+   "italian": "devo smettere perché troppe idee mi girano in testa",
+   "old_clip": "dfaa4dd6-bd5e-48a7-b2a3-851852c0e953",
+   "clip": "82394970-a7e5-4cb6-bc8c-92dcc294828e",
+   "source": "rendered",
+   "chars": 65,
+   "would": 65,
+   "rederived": false
+  },
+  {
+   "id": "S0132L01U07",
+   "kind": "use",
+   "seed": 132,
+   "lego": "S0132L01",
+   "before": "that's less important than what I need to do",
+   "after": "that's less important than what I have to do",
+   "italian": "è meno importante di quello che devo fare",
+   "old_clip": "27b76974-1bc8-4dbe-9dda-5410234ef5dd",
+   "clip": "cf174200-da04-489c-a648-36266cf9d439",
+   "source": "rendered",
+   "chars": 44,
+   "would": 44,
+   "rederived": false
+  },
+  {
+   "id": "S0136L02U05",
+   "kind": "use",
+   "seed": 136,
+   "lego": "S0136L02",
+   "before": "I was thinking that I need to ask her",
+   "after": "I was thinking that I have to ask her",
+   "italian": "stavo pensando che devo chiederlo a lei",
+   "old_clip": "9cf6848e-a8ad-49d3-b3d8-14b6ac6a89cf",
+   "clip": "1c97c968-202a-457a-af1d-b47ca041f116",
+   "source": "rendered",
+   "chars": 37,
+   "would": 37,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0139L01",
+   "kind": "intro",
+   "seed": 139,
+   "lego": "S0139L01",
+   "before": "The Italian for: 'so early', as in — 'it's a problem that I need to leave so early', is:",
+   "after": "The Italian for: 'so early', as in — 'it's a problem that I have to leave so early', is:",
+   "italian": "così presto",
+   "old_clip": "7a199ae2-a87d-4969-a74c-4979826e4908",
+   "clip": "12b037b1-4b07-4ce5-93ff-5a846c694f2f",
+   "source": "rendered",
+   "chars": 88,
+   "would": 88,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0139L01U01",
+   "kind": "use",
+   "seed": 139,
+   "lego": "S0139L01",
+   "before": "I need to leave so early",
+   "after": "I have to leave so early",
+   "italian": "devo andare via così presto",
+   "old_clip": "1b61bdc9-ba50-4d69-9297-55975dfa2515",
+   "clip": "6ca9a845-3e7e-4d89-b62d-3c37b8e17b60",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0139L01U04",
+   "kind": "use",
+   "seed": 139,
+   "lego": "S0139L01",
+   "before": "I don't know why I need to leave so early",
+   "after": "I don't know why I have to leave so early",
+   "italian": "non so perché devo andare via così presto",
+   "old_clip": "cf7863e9-9d23-45ca-85c3-579b6e7495f5",
+   "clip": "8a74023f-3c66-4a49-8f0f-30ba28da0539",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false
+  },
+  {
+   "id": "S0139L01U06",
+   "kind": "use",
+   "seed": 139,
+   "lego": "S0139L01",
+   "before": "it's a problem that I need to leave so early",
+   "after": "it's a problem that I have to leave so early",
+   "italian": "è un problema che devo andare via così presto",
+   "old_clip": "a7be89e9-aff2-4a67-a913-c5c083673b01",
+   "clip": "c5c94733-fc5a-426b-ba30-b2228de877ba",
+   "source": "rendered",
+   "chars": 44,
+   "would": 44,
+   "rederived": false
+  },
+  {
+   "id": "S0139L01U07",
+   "kind": "use",
+   "seed": 139,
+   "lego": "S0139L01",
+   "before": "of course I'm sorry that I need to leave so early",
+   "after": "of course I'm sorry that I have to leave so early",
+   "italian": "certo che mi dispiace che devo andare via così presto",
+   "old_clip": "edbef470-f8c5-4329-bbd2-83448c9e2eb6",
+   "clip": "31fa29aa-19c8-4526-bf7c-08bb42aa0a3b",
+   "source": "rendered",
+   "chars": 49,
+   "would": 49,
+   "rederived": false
+  },
+  {
+   "id": "S0139L01U08",
+   "kind": "use",
+   "seed": 139,
+   "lego": "S0139L01",
+   "before": "I'm sorry that I need to leave so early",
+   "after": "I'm sorry that I have to leave so early",
+   "italian": "mi dispiace che devo andare via così presto",
+   "old_clip": "ea0d0461-f96d-414a-af44-50b6f46dcca1",
+   "clip": "bcbd3825-badc-421a-b65d-7c78866cca08",
+   "source": "rendered",
+   "chars": 39,
+   "would": 39,
+   "rederived": false
+  },
+  {
+   "id": "seed139",
+   "kind": "seed",
+   "seed": 139,
+   "lego": "",
+   "before": "I'm sorry that I need to leave so early",
+   "after": "I'm sorry that I have to leave so early",
+   "italian": "mi dispiace che devo andare via così presto",
+   "old_clip": "ea0d0461-f96d-414a-af44-50b6f46dcca1",
+   "clip": "bcbd3825-badc-421a-b65d-7c78866cca08",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0155L04U06",
+   "kind": "use",
+   "seed": 155,
+   "lego": "S0155L04",
+   "before": "I need to do it tomorrow morning, I think",
+   "after": "I have to do it tomorrow morning, I think",
+   "italian": "devo farlo domani mattina, penso",
+   "old_clip": "21bd9ee0-8213-48c4-a42f-01da1820b2ab",
+   "clip": "c7e7ded8-c15d-4cd4-bdfb-99ba6395ba23",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "f11962ba-85d9-4966-8c04-a7e9dc577f0b",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0108L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0108L02U06",
+     "seed_number": 108,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to work hard in the middle of the night",
+     "target_text": "dobbiamo lavorare sodo nel mezzo della notte",
+     "known_audio_id": "5b40c4ad-29a5-40f0-91ab-da47fed9cc18",
+     "target1_audio_id": "c1d2a37d-1175-4d07-812a-6df1bc5386b3",
+     "target2_audio_id": "dfbd309c-b720-411d-8f35-f8b9548263aa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0108L02U06",
+     "seed_number": 108,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to work hard in the middle of the night",
+     "target_text": "dobbiamo lavorare sodo nel mezzo della notte",
+     "known_audio_id": "667cd50e-3a2f-47b5-9468-5c51f3ab0967",
+     "target1_audio_id": "c1d2a37d-1175-4d07-812a-6df1bc5386b3",
+     "target2_audio_id": "dfbd309c-b720-411d-8f35-f8b9548263aa",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0108L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0108L02U06",
+     "seed_number": 108,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "667cd50e-3a2f-47b5-9468-5c51f3ab0967",
+     "known_text": "we have to work hard in the middle of the night",
+     "target_text": "dobbiamo lavorare sodo nel mezzo della notte",
+     "target1_audio_id": "c1d2a37d-1175-4d07-812a-6df1bc5386b3",
+     "target2_audio_id": "dfbd309c-b720-411d-8f35-f8b9548263aa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0108L02U06",
+     "seed_number": 108,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "667cd50e-3a2f-47b5-9468-5c51f3ab0967",
+     "known_text": "we have to work hard in the middle of the night",
+     "target_text": "dobbiamo lavorare sodo nel mezzo della notte",
+     "target1_audio_id": "c1d2a37d-1175-4d07-812a-6df1bc5386b3",
+     "target2_audio_id": "dfbd309c-b720-411d-8f35-f8b9548263aa",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0110L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0110L02U03",
+     "seed_number": 110,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "after we finish we need to talk",
+     "target_text": "dopo che finiamo dobbiamo parlare",
+     "known_audio_id": "0f688b57-3509-41c0-83b0-3d8b30b1a2aa",
+     "target1_audio_id": "2229e4f5-8ae1-467f-b6d1-7eb772d45922",
+     "target2_audio_id": "c617a2be-8c62-4351-999a-556e954a2234",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0110L02U03",
+     "seed_number": 110,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "after we finish we have to talk",
+     "target_text": "dopo che finiamo dobbiamo parlare",
+     "known_audio_id": "548ba83e-4df8-47c7-bb61-a743d93c71a0",
+     "target1_audio_id": "2229e4f5-8ae1-467f-b6d1-7eb772d45922",
+     "target2_audio_id": "c617a2be-8c62-4351-999a-556e954a2234",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0110L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0110L02U03",
+     "seed_number": 110,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "548ba83e-4df8-47c7-bb61-a743d93c71a0",
+     "known_text": "after we finish we have to talk",
+     "target_text": "dopo che finiamo dobbiamo parlare",
+     "target1_audio_id": "2229e4f5-8ae1-467f-b6d1-7eb772d45922",
+     "target2_audio_id": "c617a2be-8c62-4351-999a-556e954a2234",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0110L02U03",
+     "seed_number": 110,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "548ba83e-4df8-47c7-bb61-a743d93c71a0",
+     "known_text": "after we finish we have to talk",
+     "target_text": "dopo che finiamo dobbiamo parlare",
+     "target1_audio_id": "2229e4f5-8ae1-467f-b6d1-7eb772d45922",
+     "target2_audio_id": "c617a2be-8c62-4351-999a-556e954a2234",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0110L03U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0110L03U08",
+     "seed_number": 110,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I don't need to work hard I'd like to relax",
+     "target_text": "non devo lavorare sodo mi piacerebbe rilassarmi",
+     "known_audio_id": "dc8b7bac-b7ad-4ddd-84ff-f91e623531e5",
+     "target1_audio_id": "03e15a91-1e58-4668-b213-21e281526a46",
+     "target2_audio_id": "ec8ebb82-e14b-435f-b75a-222235b4d376",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0110L03U08",
+     "seed_number": 110,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I don't have to work hard I'd like to relax",
+     "target_text": "non devo lavorare sodo mi piacerebbe rilassarmi",
+     "known_audio_id": "4331f2d0-e92f-4cf1-ae78-18c492b14a83",
+     "target1_audio_id": "03e15a91-1e58-4668-b213-21e281526a46",
+     "target2_audio_id": "ec8ebb82-e14b-435f-b75a-222235b4d376",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0110L03U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0110L03U08",
+     "seed_number": 110,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "4331f2d0-e92f-4cf1-ae78-18c492b14a83",
+     "known_text": "I don't have to work hard I'd like to relax",
+     "target_text": "non devo lavorare sodo mi piacerebbe rilassarmi",
+     "target1_audio_id": "03e15a91-1e58-4668-b213-21e281526a46",
+     "target2_audio_id": "ec8ebb82-e14b-435f-b75a-222235b4d376",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0110L03U08",
+     "seed_number": 110,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "4331f2d0-e92f-4cf1-ae78-18c492b14a83",
+     "known_text": "I don't have to work hard I'd like to relax",
+     "target_text": "non devo lavorare sodo mi piacerebbe rilassarmi",
+     "target1_audio_id": "03e15a91-1e58-4668-b213-21e281526a46",
+     "target2_audio_id": "ec8ebb82-e14b-435f-b75a-222235b4d376",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0111L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0111L02U08",
+     "seed_number": 111,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to do something new today",
+     "target_text": "devo fare qualcosa di nuovo oggi",
+     "known_audio_id": "50060185-b4bc-4ce5-82d0-844137563634",
+     "target1_audio_id": "8cc4d2cf-f497-46fb-9b62-fa54aec32ad2",
+     "target2_audio_id": "da81b64c-5e3c-4af8-98e0-f7eda78a25b7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0111L02U08",
+     "seed_number": 111,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to do something new today",
+     "target_text": "devo fare qualcosa di nuovo oggi",
+     "known_audio_id": "05e92d42-38ff-4d4f-91e6-13fbe9877551",
+     "target1_audio_id": "8cc4d2cf-f497-46fb-9b62-fa54aec32ad2",
+     "target2_audio_id": "da81b64c-5e3c-4af8-98e0-f7eda78a25b7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0111L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0111L02U08",
+     "seed_number": 111,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "05e92d42-38ff-4d4f-91e6-13fbe9877551",
+     "known_text": "I have to do something new today",
+     "target_text": "devo fare qualcosa di nuovo oggi",
+     "target1_audio_id": "8cc4d2cf-f497-46fb-9b62-fa54aec32ad2",
+     "target2_audio_id": "da81b64c-5e3c-4af8-98e0-f7eda78a25b7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0111L02U08",
+     "seed_number": 111,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "05e92d42-38ff-4d4f-91e6-13fbe9877551",
+     "known_text": "I have to do something new today",
+     "target_text": "devo fare qualcosa di nuovo oggi",
+     "target1_audio_id": "8cc4d2cf-f497-46fb-9b62-fa54aec32ad2",
+     "target2_audio_id": "da81b64c-5e3c-4af8-98e0-f7eda78a25b7",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0116L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0116L01U04",
+     "seed_number": 116,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to make a choice",
+     "target_text": "devo fare una scelta",
+     "known_audio_id": "e920613b-5f05-453c-8247-7a4ef89621f1",
+     "target1_audio_id": "5e21c1c0-e5a7-4d43-9b4e-0ba95f16eb62",
+     "target2_audio_id": "5ede64fd-8364-4c44-84b0-72be96dd5282",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0116L01U04",
+     "seed_number": 116,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to make a choice",
+     "target_text": "devo fare una scelta",
+     "known_audio_id": "0665dd6a-5216-4bd5-91b2-c7ccd2105bbb",
+     "target1_audio_id": "5e21c1c0-e5a7-4d43-9b4e-0ba95f16eb62",
+     "target2_audio_id": "5ede64fd-8364-4c44-84b0-72be96dd5282",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0116L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0116L01U04",
+     "seed_number": 116,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0665dd6a-5216-4bd5-91b2-c7ccd2105bbb",
+     "known_text": "I have to make a choice",
+     "target_text": "devo fare una scelta",
+     "target1_audio_id": "5e21c1c0-e5a7-4d43-9b4e-0ba95f16eb62",
+     "target2_audio_id": "5ede64fd-8364-4c44-84b0-72be96dd5282",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0116L01U04",
+     "seed_number": 116,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0665dd6a-5216-4bd5-91b2-c7ccd2105bbb",
+     "known_text": "I have to make a choice",
+     "target_text": "devo fare una scelta",
+     "target1_audio_id": "5e21c1c0-e5a7-4d43-9b4e-0ba95f16eb62",
+     "target2_audio_id": "5ede64fd-8364-4c44-84b0-72be96dd5282",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0121L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0121L01U05",
+     "seed_number": 121,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to use this tomorrow",
+     "target_text": "devo usare questo domani",
+     "known_audio_id": "aed1f3d3-9df7-4c08-b72a-57588d803ec7",
+     "target1_audio_id": "c2fa664f-1b09-46f9-835e-42f7e3409809",
+     "target2_audio_id": "bf7ddcd5-0a15-428a-8433-7b2355a94b6d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0121L01U05",
+     "seed_number": 121,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to use this tomorrow",
+     "target_text": "devo usare questo domani",
+     "known_audio_id": "e66b0057-86a1-4acb-a64c-5ae2a3d12df2",
+     "target1_audio_id": "c2fa664f-1b09-46f9-835e-42f7e3409809",
+     "target2_audio_id": "bf7ddcd5-0a15-428a-8433-7b2355a94b6d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0121L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0121L01U05",
+     "seed_number": 121,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e66b0057-86a1-4acb-a64c-5ae2a3d12df2",
+     "known_text": "I have to use this tomorrow",
+     "target_text": "devo usare questo domani",
+     "target1_audio_id": "c2fa664f-1b09-46f9-835e-42f7e3409809",
+     "target2_audio_id": "bf7ddcd5-0a15-428a-8433-7b2355a94b6d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0121L01U05",
+     "seed_number": 121,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e66b0057-86a1-4acb-a64c-5ae2a3d12df2",
+     "known_text": "I have to use this tomorrow",
+     "target_text": "devo usare questo domani",
+     "target1_audio_id": "c2fa664f-1b09-46f9-835e-42f7e3409809",
+     "target2_audio_id": "bf7ddcd5-0a15-428a-8433-7b2355a94b6d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0126L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0126L01U04",
+     "seed_number": 126,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "this is something I need to think about",
+     "target_text": "questo è qualcosa a cui devo pensare",
+     "known_audio_id": "e747ff31-c93f-4101-9265-3b78aae31418",
+     "target1_audio_id": "a7925d76-e743-46df-a026-b78e70c7a397",
+     "target2_audio_id": "ec87b090-f8c3-4f72-83fe-07a665ef6e73",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0126L01U04",
+     "seed_number": 126,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "this is something I have to think about",
+     "target_text": "questo è qualcosa a cui devo pensare",
+     "known_audio_id": "688503c0-f8b2-4724-b0d6-d03f791221d2",
+     "target1_audio_id": "a7925d76-e743-46df-a026-b78e70c7a397",
+     "target2_audio_id": "ec87b090-f8c3-4f72-83fe-07a665ef6e73",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0126L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0126L01U04",
+     "seed_number": 126,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "688503c0-f8b2-4724-b0d6-d03f791221d2",
+     "known_text": "this is something I have to think about",
+     "target_text": "questo è qualcosa a cui devo pensare",
+     "target1_audio_id": "a7925d76-e743-46df-a026-b78e70c7a397",
+     "target2_audio_id": "ec87b090-f8c3-4f72-83fe-07a665ef6e73",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0126L01U04",
+     "seed_number": 126,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "688503c0-f8b2-4724-b0d6-d03f791221d2",
+     "known_text": "this is something I have to think about",
+     "target_text": "questo è qualcosa a cui devo pensare",
+     "target1_audio_id": "a7925d76-e743-46df-a026-b78e70c7a397",
+     "target2_audio_id": "ec87b090-f8c3-4f72-83fe-07a665ef6e73",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0126L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0126L02U02",
+     "seed_number": 126,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to finish this work before tomorrow",
+     "target_text": "devo finire questo lavoro prima di domani",
+     "known_audio_id": "b42dac1a-dac7-477a-9edb-3e4bf799d571",
+     "target1_audio_id": "37df7f6d-656c-4518-9a0d-3af339bd377c",
+     "target2_audio_id": "935df27c-4c67-4630-a2d4-52369fc096b6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0126L02U02",
+     "seed_number": 126,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to finish this work before tomorrow",
+     "target_text": "devo finire questo lavoro prima di domani",
+     "known_audio_id": "f03c49c9-db3d-4dfb-98b3-4e4a92ecdf0e",
+     "target1_audio_id": "37df7f6d-656c-4518-9a0d-3af339bd377c",
+     "target2_audio_id": "935df27c-4c67-4630-a2d4-52369fc096b6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0126L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0126L02U02",
+     "seed_number": 126,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f03c49c9-db3d-4dfb-98b3-4e4a92ecdf0e",
+     "known_text": "I have to finish this work before tomorrow",
+     "target_text": "devo finire questo lavoro prima di domani",
+     "target1_audio_id": "37df7f6d-656c-4518-9a0d-3af339bd377c",
+     "target2_audio_id": "935df27c-4c67-4630-a2d4-52369fc096b6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0126L02U02",
+     "seed_number": 126,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f03c49c9-db3d-4dfb-98b3-4e4a92ecdf0e",
+     "known_text": "I have to finish this work before tomorrow",
+     "target_text": "devo finire questo lavoro prima di domani",
+     "target1_audio_id": "37df7f6d-656c-4518-9a0d-3af339bd377c",
+     "target2_audio_id": "935df27c-4c67-4630-a2d4-52369fc096b6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0131L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0131L01U06",
+     "seed_number": 131,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to think about some different ideas",
+     "target_text": "dobbiamo pensare ad alcune idee diverse",
+     "known_audio_id": "7e623145-4f09-45cc-ba18-c2c33c10bbda",
+     "target1_audio_id": "fa29e011-9265-448e-bf13-99b08ddfc02d",
+     "target2_audio_id": "cc8dee7a-b03c-45f5-9162-cdb55c800f1d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0131L01U06",
+     "seed_number": 131,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to think about some different ideas",
+     "target_text": "dobbiamo pensare ad alcune idee diverse",
+     "known_audio_id": "0d7b8f29-5331-444a-abf7-81c3f72cde85",
+     "target1_audio_id": "fa29e011-9265-448e-bf13-99b08ddfc02d",
+     "target2_audio_id": "cc8dee7a-b03c-45f5-9162-cdb55c800f1d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0131L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0131L01U06",
+     "seed_number": 131,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0d7b8f29-5331-444a-abf7-81c3f72cde85",
+     "known_text": "we have to think about some different ideas",
+     "target_text": "dobbiamo pensare ad alcune idee diverse",
+     "target1_audio_id": "fa29e011-9265-448e-bf13-99b08ddfc02d",
+     "target2_audio_id": "cc8dee7a-b03c-45f5-9162-cdb55c800f1d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0131L01U06",
+     "seed_number": 131,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0d7b8f29-5331-444a-abf7-81c3f72cde85",
+     "known_text": "we have to think about some different ideas",
+     "target_text": "dobbiamo pensare ad alcune idee diverse",
+     "target1_audio_id": "fa29e011-9265-448e-bf13-99b08ddfc02d",
+     "target2_audio_id": "cc8dee7a-b03c-45f5-9162-cdb55c800f1d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0131L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0131L03U07",
+     "seed_number": 131,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I need to write this because I have too many ideas in my head",
+     "target_text": "devo scrivere questo perché ho troppe idee in testa",
+     "known_audio_id": "85021106-e349-438f-bb46-c41680145bfb",
+     "target1_audio_id": "0eb3d71a-2e37-45b6-96b6-d83a5609bb2f",
+     "target2_audio_id": "ff6517d4-ef19-483c-a7b1-f134455a08d3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0131L03U07",
+     "seed_number": 131,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I have to write this because I have too many ideas in my head",
+     "target_text": "devo scrivere questo perché ho troppe idee in testa",
+     "known_audio_id": "140832ce-3cb4-4bc3-a5f3-2be9dc62372b",
+     "target1_audio_id": "0eb3d71a-2e37-45b6-96b6-d83a5609bb2f",
+     "target2_audio_id": "ff6517d4-ef19-483c-a7b1-f134455a08d3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0131L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0131L03U07",
+     "seed_number": 131,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "140832ce-3cb4-4bc3-a5f3-2be9dc62372b",
+     "known_text": "I have to write this because I have too many ideas in my head",
+     "target_text": "devo scrivere questo perché ho troppe idee in testa",
+     "target1_audio_id": "0eb3d71a-2e37-45b6-96b6-d83a5609bb2f",
+     "target2_audio_id": "ff6517d4-ef19-483c-a7b1-f134455a08d3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0131L03U07",
+     "seed_number": 131,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "140832ce-3cb4-4bc3-a5f3-2be9dc62372b",
+     "known_text": "I have to write this because I have too many ideas in my head",
+     "target_text": "devo scrivere questo perché ho troppe idee in testa",
+     "target1_audio_id": "0eb3d71a-2e37-45b6-96b6-d83a5609bb2f",
+     "target2_audio_id": "ff6517d4-ef19-483c-a7b1-f134455a08d3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0131L04U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0131L04U06",
+     "seed_number": 131,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I need to stop because too many ideas are going around in my head",
+     "target_text": "devo smettere perché troppe idee mi girano in testa",
+     "known_audio_id": "dfaa4dd6-bd5e-48a7-b2a3-851852c0e953",
+     "target1_audio_id": "2fe555ac-b4db-4476-87f4-663209dddeb3",
+     "target2_audio_id": "7ecc0a3a-eb2a-4f38-aa06-2a5bcce1a519",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0131L04U06",
+     "seed_number": 131,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I have to stop because too many ideas are going around in my head",
+     "target_text": "devo smettere perché troppe idee mi girano in testa",
+     "known_audio_id": "82394970-a7e5-4cb6-bc8c-92dcc294828e",
+     "target1_audio_id": "2fe555ac-b4db-4476-87f4-663209dddeb3",
+     "target2_audio_id": "7ecc0a3a-eb2a-4f38-aa06-2a5bcce1a519",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0131L04U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0131L04U06",
+     "seed_number": 131,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "82394970-a7e5-4cb6-bc8c-92dcc294828e",
+     "known_text": "I have to stop because too many ideas are going around in my head",
+     "target_text": "devo smettere perché troppe idee mi girano in testa",
+     "target1_audio_id": "2fe555ac-b4db-4476-87f4-663209dddeb3",
+     "target2_audio_id": "7ecc0a3a-eb2a-4f38-aa06-2a5bcce1a519",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0131L04U06",
+     "seed_number": 131,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "82394970-a7e5-4cb6-bc8c-92dcc294828e",
+     "known_text": "I have to stop because too many ideas are going around in my head",
+     "target_text": "devo smettere perché troppe idee mi girano in testa",
+     "target1_audio_id": "2fe555ac-b4db-4476-87f4-663209dddeb3",
+     "target2_audio_id": "7ecc0a3a-eb2a-4f38-aa06-2a5bcce1a519",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0132L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0132L01U07",
+     "seed_number": 132,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "that's less important than what I need to do",
+     "target_text": "è meno importante di quello che devo fare",
+     "known_audio_id": "27b76974-1bc8-4dbe-9dda-5410234ef5dd",
+     "target1_audio_id": "8eaa80ef-079a-417d-b303-a6851f4ad60b",
+     "target2_audio_id": "27d7b24c-f14e-42ae-9bbd-a57c4aef70c2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0132L01U07",
+     "seed_number": 132,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "that's less important than what I have to do",
+     "target_text": "è meno importante di quello che devo fare",
+     "known_audio_id": "cf174200-da04-489c-a648-36266cf9d439",
+     "target1_audio_id": "8eaa80ef-079a-417d-b303-a6851f4ad60b",
+     "target2_audio_id": "27d7b24c-f14e-42ae-9bbd-a57c4aef70c2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0132L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0132L01U07",
+     "seed_number": 132,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "cf174200-da04-489c-a648-36266cf9d439",
+     "known_text": "that's less important than what I have to do",
+     "target_text": "è meno importante di quello che devo fare",
+     "target1_audio_id": "8eaa80ef-079a-417d-b303-a6851f4ad60b",
+     "target2_audio_id": "27d7b24c-f14e-42ae-9bbd-a57c4aef70c2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0132L01U07",
+     "seed_number": 132,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "cf174200-da04-489c-a648-36266cf9d439",
+     "known_text": "that's less important than what I have to do",
+     "target_text": "è meno importante di quello che devo fare",
+     "target1_audio_id": "8eaa80ef-079a-417d-b303-a6851f4ad60b",
+     "target2_audio_id": "27d7b24c-f14e-42ae-9bbd-a57c4aef70c2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0136L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0136L02U05",
+     "seed_number": 136,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I was thinking that I need to ask her",
+     "target_text": "stavo pensando che devo chiederlo a lei",
+     "known_audio_id": "9cf6848e-a8ad-49d3-b3d8-14b6ac6a89cf",
+     "target1_audio_id": "059d39d2-1c49-4612-b806-ee15f71e2688",
+     "target2_audio_id": "0ffce705-75ff-4c12-9cfc-4fe383ba2f30",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0136L02U05",
+     "seed_number": 136,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I was thinking that I have to ask her",
+     "target_text": "stavo pensando che devo chiederlo a lei",
+     "known_audio_id": "1c97c968-202a-457a-af1d-b47ca041f116",
+     "target1_audio_id": "059d39d2-1c49-4612-b806-ee15f71e2688",
+     "target2_audio_id": "0ffce705-75ff-4c12-9cfc-4fe383ba2f30",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0136L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0136L02U05",
+     "seed_number": 136,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1c97c968-202a-457a-af1d-b47ca041f116",
+     "known_text": "I was thinking that I have to ask her",
+     "target_text": "stavo pensando che devo chiederlo a lei",
+     "target1_audio_id": "059d39d2-1c49-4612-b806-ee15f71e2688",
+     "target2_audio_id": "0ffce705-75ff-4c12-9cfc-4fe383ba2f30",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0136L02U05",
+     "seed_number": 136,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1c97c968-202a-457a-af1d-b47ca041f116",
+     "known_text": "I was thinking that I have to ask her",
+     "target_text": "stavo pensando che devo chiederlo a lei",
+     "target1_audio_id": "059d39d2-1c49-4612-b806-ee15f71e2688",
+     "target2_audio_id": "0ffce705-75ff-4c12-9cfc-4fe383ba2f30",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U01",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to leave so early",
+     "target_text": "devo andare via così presto",
+     "known_audio_id": "1b61bdc9-ba50-4d69-9297-55975dfa2515",
+     "target1_audio_id": "edf8738d-942f-4c7e-9729-e9e5c9efd6a4",
+     "target2_audio_id": "39961bf3-2c63-41da-81d0-00bcfa244c27",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U01",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to leave so early",
+     "target_text": "devo andare via così presto",
+     "known_audio_id": "6ca9a845-3e7e-4d89-b62d-3c37b8e17b60",
+     "target1_audio_id": "edf8738d-942f-4c7e-9729-e9e5c9efd6a4",
+     "target2_audio_id": "39961bf3-2c63-41da-81d0-00bcfa244c27",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U01",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6ca9a845-3e7e-4d89-b62d-3c37b8e17b60",
+     "known_text": "I have to leave so early",
+     "target_text": "devo andare via così presto",
+     "target1_audio_id": "edf8738d-942f-4c7e-9729-e9e5c9efd6a4",
+     "target2_audio_id": "39961bf3-2c63-41da-81d0-00bcfa244c27",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U01",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6ca9a845-3e7e-4d89-b62d-3c37b8e17b60",
+     "known_text": "I have to leave so early",
+     "target_text": "devo andare via così presto",
+     "target1_audio_id": "edf8738d-942f-4c7e-9729-e9e5c9efd6a4",
+     "target2_audio_id": "39961bf3-2c63-41da-81d0-00bcfa244c27",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U04",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't know why I need to leave so early",
+     "target_text": "non so perché devo andare via così presto",
+     "known_audio_id": "cf7863e9-9d23-45ca-85c3-579b6e7495f5",
+     "target1_audio_id": "a6dca871-597e-4b65-98df-48a73d59e09a",
+     "target2_audio_id": "18ed34e4-ca3a-4aba-9863-be4f61c06631",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U04",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't know why I have to leave so early",
+     "target_text": "non so perché devo andare via così presto",
+     "known_audio_id": "8a74023f-3c66-4a49-8f0f-30ba28da0539",
+     "target1_audio_id": "a6dca871-597e-4b65-98df-48a73d59e09a",
+     "target2_audio_id": "18ed34e4-ca3a-4aba-9863-be4f61c06631",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U04",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8a74023f-3c66-4a49-8f0f-30ba28da0539",
+     "known_text": "I don't know why I have to leave so early",
+     "target_text": "non so perché devo andare via così presto",
+     "target1_audio_id": "a6dca871-597e-4b65-98df-48a73d59e09a",
+     "target2_audio_id": "18ed34e4-ca3a-4aba-9863-be4f61c06631",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U04",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8a74023f-3c66-4a49-8f0f-30ba28da0539",
+     "known_text": "I don't know why I have to leave so early",
+     "target_text": "non so perché devo andare via così presto",
+     "target1_audio_id": "a6dca871-597e-4b65-98df-48a73d59e09a",
+     "target2_audio_id": "18ed34e4-ca3a-4aba-9863-be4f61c06631",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U06",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "it's a problem that I need to leave so early",
+     "target_text": "è un problema che devo andare via così presto",
+     "known_audio_id": "a7be89e9-aff2-4a67-a913-c5c083673b01",
+     "target1_audio_id": "52dd0d4b-414d-4869-8f06-5d75338ae16d",
+     "target2_audio_id": "2a251e88-421a-47c5-87db-246a24951fe1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U06",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "it's a problem that I have to leave so early",
+     "target_text": "è un problema che devo andare via così presto",
+     "known_audio_id": "c5c94733-fc5a-426b-ba30-b2228de877ba",
+     "target1_audio_id": "52dd0d4b-414d-4869-8f06-5d75338ae16d",
+     "target2_audio_id": "2a251e88-421a-47c5-87db-246a24951fe1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U06",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c5c94733-fc5a-426b-ba30-b2228de877ba",
+     "known_text": "it's a problem that I have to leave so early",
+     "target_text": "è un problema che devo andare via così presto",
+     "target1_audio_id": "52dd0d4b-414d-4869-8f06-5d75338ae16d",
+     "target2_audio_id": "2a251e88-421a-47c5-87db-246a24951fe1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U06",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c5c94733-fc5a-426b-ba30-b2228de877ba",
+     "known_text": "it's a problem that I have to leave so early",
+     "target_text": "è un problema che devo andare via così presto",
+     "target1_audio_id": "52dd0d4b-414d-4869-8f06-5d75338ae16d",
+     "target2_audio_id": "2a251e88-421a-47c5-87db-246a24951fe1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U07",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "of course I'm sorry that I need to leave so early",
+     "target_text": "certo che mi dispiace che devo andare via così presto",
+     "known_audio_id": "edbef470-f8c5-4329-bbd2-83448c9e2eb6",
+     "target1_audio_id": "81e6f003-c736-4719-9961-6f6afacd2b7a",
+     "target2_audio_id": "d7bc21df-5bff-489b-8532-96fc2101cd2b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U07",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "of course I'm sorry that I have to leave so early",
+     "target_text": "certo che mi dispiace che devo andare via così presto",
+     "known_audio_id": "31fa29aa-19c8-4526-bf7c-08bb42aa0a3b",
+     "target1_audio_id": "81e6f003-c736-4719-9961-6f6afacd2b7a",
+     "target2_audio_id": "d7bc21df-5bff-489b-8532-96fc2101cd2b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U07",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "31fa29aa-19c8-4526-bf7c-08bb42aa0a3b",
+     "known_text": "of course I'm sorry that I have to leave so early",
+     "target_text": "certo che mi dispiace che devo andare via così presto",
+     "target1_audio_id": "81e6f003-c736-4719-9961-6f6afacd2b7a",
+     "target2_audio_id": "d7bc21df-5bff-489b-8532-96fc2101cd2b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U07",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "31fa29aa-19c8-4526-bf7c-08bb42aa0a3b",
+     "known_text": "of course I'm sorry that I have to leave so early",
+     "target_text": "certo che mi dispiace che devo andare via così presto",
+     "target1_audio_id": "81e6f003-c736-4719-9961-6f6afacd2b7a",
+     "target2_audio_id": "d7bc21df-5bff-489b-8532-96fc2101cd2b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U08",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": "S0139L01",
+     "known_text": "I'm sorry that I need to leave so early",
+     "target_text": "mi dispiace che devo andare via così presto",
+     "known_audio_id": "ea0d0461-f96d-414a-af44-50b6f46dcca1",
+     "target1_audio_id": "04d9aa17-5d35-485c-a3b8-1933bd0d1e7c",
+     "target2_audio_id": "babdc2cc-80f0-473d-90b8-ee6589655e6b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U08",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": "S0139L01",
+     "known_text": "I'm sorry that I have to leave so early",
+     "target_text": "mi dispiace che devo andare via così presto",
+     "known_audio_id": "bcbd3825-badc-421a-b65d-7c78866cca08",
+     "target1_audio_id": "04d9aa17-5d35-485c-a3b8-1933bd0d1e7c",
+     "target2_audio_id": "babdc2cc-80f0-473d-90b8-ee6589655e6b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0139L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0139L01U08",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": "S0139L01",
+     "known_audio_id": "bcbd3825-badc-421a-b65d-7c78866cca08",
+     "known_text": "I'm sorry that I have to leave so early",
+     "target_text": "mi dispiace che devo andare via così presto",
+     "target1_audio_id": "04d9aa17-5d35-485c-a3b8-1933bd0d1e7c",
+     "target2_audio_id": "babdc2cc-80f0-473d-90b8-ee6589655e6b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0139L01U08",
+     "seed_number": 139,
+     "lego_index": 1,
+     "lego_id": "S0139L01",
+     "known_audio_id": "bcbd3825-badc-421a-b65d-7c78866cca08",
+     "known_text": "I'm sorry that I have to leave so early",
+     "target_text": "mi dispiace che devo andare via così presto",
+     "target1_audio_id": "04d9aa17-5d35-485c-a3b8-1933bd0d1e7c",
+     "target2_audio_id": "babdc2cc-80f0-473d-90b8-ee6589655e6b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 36,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 139
+    },
+    "before": {
+     "id": "38ce5001-d3c5-4fd7-8a28-da844c56d6db",
+     "seed_number": 139,
+     "known_text": "I'm sorry that I need to leave so early",
+     "target_text": "mi dispiace che devo andare via così presto",
+     "known_audio_id": "ea0d0461-f96d-414a-af44-50b6f46dcca1",
+     "target1_audio_id": "04d9aa17-5d35-485c-a3b8-1933bd0d1e7c",
+     "target2_audio_id": "babdc2cc-80f0-473d-90b8-ee6589655e6b"
+    },
+    "after": {
+     "id": "38ce5001-d3c5-4fd7-8a28-da844c56d6db",
+     "seed_number": 139,
+     "known_text": "I'm sorry that I have to leave so early",
+     "target_text": "mi dispiace che devo andare via così presto",
+     "known_audio_id": "bcbd3825-badc-421a-b65d-7c78866cca08",
+     "target1_audio_id": "04d9aa17-5d35-485c-a3b8-1933bd0d1e7c",
+     "target2_audio_id": "babdc2cc-80f0-473d-90b8-ee6589655e6b"
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 139
+    },
+    "before": {
+     "id": "38ce5001-d3c5-4fd7-8a28-da844c56d6db",
+     "seed_number": 139,
+     "known_audio_id": "bcbd3825-badc-421a-b65d-7c78866cca08",
+     "known_text": "I'm sorry that I have to leave so early",
+     "target_text": "mi dispiace che devo andare via così presto",
+     "target1_audio_id": "04d9aa17-5d35-485c-a3b8-1933bd0d1e7c",
+     "target2_audio_id": "babdc2cc-80f0-473d-90b8-ee6589655e6b"
+    },
+    "after": {
+     "id": "38ce5001-d3c5-4fd7-8a28-da844c56d6db",
+     "seed_number": 139,
+     "known_audio_id": "bcbd3825-badc-421a-b65d-7c78866cca08",
+     "known_text": "I'm sorry that I have to leave so early",
+     "target_text": "mi dispiace che devo andare via così presto",
+     "target1_audio_id": "04d9aa17-5d35-485c-a3b8-1933bd0d1e7c",
+     "target2_audio_id": "babdc2cc-80f0-473d-90b8-ee6589655e6b"
+    },
+    "changed": false
+   },
+   {
+    "index": 38,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0155L04U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0155L04U06",
+     "seed_number": 155,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I need to do it tomorrow morning, I think",
+     "target_text": "devo farlo domani mattina, penso",
+     "known_audio_id": "21bd9ee0-8213-48c4-a42f-01da1820b2ab",
+     "target1_audio_id": "938fe570-33f9-4f96-8c1e-59effd4f2770",
+     "target2_audio_id": "c9dd4265-1a93-406c-9e18-acda76c4b355",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0155L04U06",
+     "seed_number": 155,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "I have to do it tomorrow morning, I think",
+     "target_text": "devo farlo domani mattina, penso",
+     "known_audio_id": "c7e7ded8-c15d-4cd4-bdfb-99ba6395ba23",
+     "target1_audio_id": "938fe570-33f9-4f96-8c1e-59effd4f2770",
+     "target2_audio_id": "c9dd4265-1a93-406c-9e18-acda76c4b355",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0155L04U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0155L04U06",
+     "seed_number": 155,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "c7e7ded8-c15d-4cd4-bdfb-99ba6395ba23",
+     "known_text": "I have to do it tomorrow morning, I think",
+     "target_text": "devo farlo domani mattina, penso",
+     "target1_audio_id": "938fe570-33f9-4f96-8c1e-59effd4f2770",
+     "target2_audio_id": "c9dd4265-1a93-406c-9e18-acda76c4b355",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0155L04U06",
+     "seed_number": 155,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "c7e7ded8-c15d-4cd4-bdfb-99ba6395ba23",
+     "known_text": "I have to do it tomorrow morning, I think",
+     "target_text": "devo farlo domani mattina, penso",
+     "target1_audio_id": "938fe570-33f9-4f96-8c1e-59effd4f2770",
+     "target2_audio_id": "c9dd4265-1a93-406c-9e18-acda76c4b355",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0155L04U06",
+    "set": {
+     "known_text": "I need to do it tomorrow morning, I think",
+     "known_audio_id": "21bd9ee0-8213-48c4-a42f-01da1820b2ab"
+    },
+    "restore": true
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 139,
+    "set": {
+     "known_text": "I'm sorry that I need to leave so early",
+     "known_audio_id": "ea0d0461-f96d-414a-af44-50b6f46dcca1"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0139L01U08",
+    "set": {
+     "known_text": "I'm sorry that I need to leave so early",
+     "known_audio_id": "ea0d0461-f96d-414a-af44-50b6f46dcca1"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0139L01U07",
+    "set": {
+     "known_text": "of course I'm sorry that I need to leave so early",
+     "known_audio_id": "edbef470-f8c5-4329-bbd2-83448c9e2eb6"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0139L01U06",
+    "set": {
+     "known_text": "it's a problem that I need to leave so early",
+     "known_audio_id": "a7be89e9-aff2-4a67-a913-c5c083673b01"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0139L01U04",
+    "set": {
+     "known_text": "I don't know why I need to leave so early",
+     "known_audio_id": "cf7863e9-9d23-45ca-85c3-579b6e7495f5"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0139L01U01",
+    "set": {
+     "known_text": "I need to leave so early",
+     "known_audio_id": "1b61bdc9-ba50-4d69-9297-55975dfa2515"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0136L02U05",
+    "set": {
+     "known_text": "I was thinking that I need to ask her",
+     "known_audio_id": "9cf6848e-a8ad-49d3-b3d8-14b6ac6a89cf"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0132L01U07",
+    "set": {
+     "known_text": "that's less important than what I need to do",
+     "known_audio_id": "27b76974-1bc8-4dbe-9dda-5410234ef5dd"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0131L04U06",
+    "set": {
+     "known_text": "I need to stop because too many ideas are going around in my head",
+     "known_audio_id": "dfaa4dd6-bd5e-48a7-b2a3-851852c0e953"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0131L03U07",
+    "set": {
+     "known_text": "I need to write this because I have too many ideas in my head",
+     "known_audio_id": "85021106-e349-438f-bb46-c41680145bfb"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0131L01U06",
+    "set": {
+     "known_text": "we need to think about some different ideas",
+     "known_audio_id": "7e623145-4f09-45cc-ba18-c2c33c10bbda"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0126L02U02",
+    "set": {
+     "known_text": "I need to finish this work before tomorrow",
+     "known_audio_id": "b42dac1a-dac7-477a-9edb-3e4bf799d571"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0126L01U04",
+    "set": {
+     "known_text": "this is something I need to think about",
+     "known_audio_id": "e747ff31-c93f-4101-9265-3b78aae31418"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0121L01U05",
+    "set": {
+     "known_text": "I need to use this tomorrow",
+     "known_audio_id": "aed1f3d3-9df7-4c08-b72a-57588d803ec7"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0116L01U04",
+    "set": {
+     "known_text": "I need to make a choice",
+     "known_audio_id": "e920613b-5f05-453c-8247-7a4ef89621f1"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0111L02U08",
+    "set": {
+     "known_text": "I need to do something new today",
+     "known_audio_id": "50060185-b4bc-4ce5-82d0-844137563634"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0110L03U08",
+    "set": {
+     "known_text": "I don't need to work hard I'd like to relax",
+     "known_audio_id": "dc8b7bac-b7ad-4ddd-84ff-f91e623531e5"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0110L02U03",
+    "set": {
+     "known_text": "after we finish we need to talk",
+     "known_audio_id": "0f688b57-3509-41c0-83b0-3d8b30b1a2aa"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0108L02U06",
+    "set": {
+     "known_text": "we need to work hard in the middle of the night",
+     "known_audio_id": "5b40c4ad-29a5-40f0-91ab-da47fed9cc18"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T13-10-32-617Z-f11962ba-85d9-4966-8c04-a7e9dc577f0b.json"
+ }
+}

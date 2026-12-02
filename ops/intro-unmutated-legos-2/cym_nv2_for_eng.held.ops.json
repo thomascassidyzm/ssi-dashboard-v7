@@ -1,0 +1,302 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S1046L04",
+   "set": {
+    "target_text": "gwneud camgymeriadau",
+    "components": [
+     {
+      "known": "making",
+      "target": "gwneud"
+     },
+     {
+      "known": "mistakes",
+      "target": "camgymeriadau"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "wneud camgymeriadau",
+    "components": [
+     {
+      "known": "making",
+      "target": "wneud"
+     },
+     {
+      "known": "mistakes",
+      "target": "camgymeriadau"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1065L03",
+   "set": {
+    "target_text": "profi dy hun",
+    "components": [
+     {
+      "known": "to test",
+      "target": "profi"
+     },
+     {
+      "known": "yourself",
+      "target": "dy hun"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "brofi dy hun",
+    "components": [
+     {
+      "known": "to test",
+      "target": "brofi"
+     },
+     {
+      "known": "yourself",
+      "target": "dy hun"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1095L02",
+   "set": {
+    "target_text": "mynd adre",
+    "components": [
+     {
+      "known": "to go",
+      "target": "mynd"
+     },
+     {
+      "known": "home",
+      "target": "adre"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "fynd adre",
+    "components": [
+     {
+      "known": "to go",
+      "target": "fynd"
+     },
+     {
+      "known": "home",
+      "target": "adre"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1142L01",
+   "set": {
+    "target_text": "caredig iawn ohonot ti",
+    "components": [
+     {
+      "known": "kind",
+      "target": "caredig"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     },
+     {
+      "known": "of you",
+      "target": "ohonot ti"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "garedig iawn ohonot ti",
+    "components": [
+     {
+      "known": "kind",
+      "target": "garedig"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     },
+     {
+      "known": "of you",
+      "target": "ohonot ti"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1204L03",
+   "set": {
+    "target_text": "delio",
+    "components": null
+   },
+   "expect": {
+    "target_text": "ddelio",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1273L03",
+   "set": {
+    "target_text": "gormod o waith",
+    "components": [
+     {
+      "known": "too much",
+      "target": "gormod"
+     },
+     {
+      "known": "of work",
+      "target": "o waith"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ormod o waith",
+    "components": [
+     {
+      "known": "too much",
+      "target": "ormod"
+     },
+     {
+      "known": "of work",
+      "target": "o waith"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1277L02",
+   "set": {
+    "target_text": "cyfarfod pwysig",
+    "components": [
+     {
+      "known": "meeting",
+      "target": "cyfarfod"
+     },
+     {
+      "known": "important",
+      "target": "pwysig"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "gyfarfod pwysig",
+    "components": [
+     {
+      "known": "meeting",
+      "target": "gyfarfod"
+     },
+     {
+      "known": "important",
+      "target": "pwysig"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1414L02",
+   "set": {
+    "target_text": "potel o win coch",
+    "components": [
+     {
+      "known": "a bottle",
+      "target": "potel"
+     },
+     {
+      "known": "of wine",
+      "target": "o win"
+     },
+     {
+      "known": "red",
+      "target": "coch"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "botel o win coch",
+    "components": [
+     {
+      "known": "a bottle",
+      "target": "botel"
+     },
+     {
+      "known": "of wine",
+      "target": "o win"
+     },
+     {
+      "known": "red",
+      "target": "coch"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1444L02",
+   "set": {
+    "target_text": "mwy effeithlon",
+    "components": [
+     {
+      "known": "more",
+      "target": "mwy"
+     },
+     {
+      "known": "efficient",
+      "target": "effeithlon"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "fwy effeithlon",
+    "components": [
+     {
+      "known": "more",
+      "target": "fwy"
+     },
+     {
+      "known": "efficient",
+      "target": "effeithlon"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1456L03",
+   "set": {
+    "target_text": "tebygol iawn",
+    "components": [
+     {
+      "known": "likely",
+      "target": "tebygol"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "debygol iawn",
+    "components": [
+     {
+      "known": "likely",
+      "target": "debygol"
+     },
+     {
+      "known": "very",
+      "target": "iawn"
+     }
+    ]
+   }
+  }
+ ]
+}

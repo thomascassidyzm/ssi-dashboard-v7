@@ -1,0 +1,346 @@
+{
+ "status": 200,
+ "request": {
+  "ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0323L02U03",
+    "set": {
+     "target_text": "non ha bisogno di andare da nessuna parte a piedi questa volta"
+    },
+    "expect": {
+     "known_text": "she doesn't need to go anywhere on foot this time",
+     "target_text": "non ha bisogno di andare da qualche parte a piedi questa volta"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0314L01U06",
+    "set": {
+     "known_text": "she said she couldn't put it anywhere",
+     "target_text": "ha detto che non poteva metterlo da nessuna parte"
+    },
+    "expect": {
+     "known_text": "she said she couldn't put it anywhere useful",
+     "target_text": "ha detto che non poteva metterlo da qualche parte utile"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0220L02U01",
+    "set": {
+     "known_text": "I want a bit of time",
+     "target_text": "voglio un po' di tempo"
+    },
+    "expect": {
+     "known_text": "I want a bit of water",
+     "target_text": "voglio un po' di acqua"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0414L01U01",
+    "set": {
+     "known_text": "could we have a bottle of wine?",
+     "target_text": "potremmo avere una bottiglia di vino?"
+    },
+    "expect": {
+     "known_text": "could we have a bottle of water?",
+     "target_text": "potremmo avere una bottiglia di acqua?"
+    }
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0220L02U04",
+    "expect": {
+     "known_text": "I drank a bit of water",
+     "target_text": "ho bevuto un po' di acqua"
+    }
+   }
+  ],
+  "apply": false,
+  "reason": "kai: ita_for_eng Q26 anywhere negatives + di acqua rows (cs #986, Kai YES 2 Dec 13:53Z)"
+ },
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0323L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0323L02U03",
+     "seed_number": 323,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "non ha bisogno di andare da qualche parte a piedi questa volta",
+     "known_text": "she doesn't need to go anywhere on foot this time",
+     "known_audio_id": "e31bfd8e-f30e-498d-bcf0-e552a7498948",
+     "target1_audio_id": "9dca8835-3085-4262-bde6-590eb083d99a",
+     "target2_audio_id": "6e45393c-b347-4482-a5d4-09b9a905130d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0323L02U03",
+     "seed_number": 323,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "non ha bisogno di andare da nessuna parte a piedi questa volta",
+     "known_text": "she doesn't need to go anywhere on foot this time",
+     "known_audio_id": "e31bfd8e-f30e-498d-bcf0-e552a7498948",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0314L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0314L01U06",
+     "seed_number": 314,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she said she couldn't put it anywhere useful",
+     "target_text": "ha detto che non poteva metterlo da qualche parte utile",
+     "known_audio_id": "d0e8de12-78fb-46de-8979-e659c64fdd30",
+     "target1_audio_id": "ada5d527-f7b1-4a80-b448-98c22c2fff02",
+     "target2_audio_id": "5cb0a690-cbc3-48c9-922a-8c5981c5811e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0314L01U06",
+     "seed_number": 314,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she said she couldn't put it anywhere",
+     "target_text": "ha detto che non poteva metterlo da nessuna parte",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0220L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0220L02U01",
+     "seed_number": 220,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want a bit of water",
+     "target_text": "voglio un po' di acqua",
+     "known_audio_id": "0709ec81-8e02-47dc-8120-284eb304ae64",
+     "target1_audio_id": "a965137b-5103-4a2a-b065-ad85748a15ad",
+     "target2_audio_id": "d997d603-b1d1-4a2c-9493-639959b28101",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0220L02U01",
+     "seed_number": 220,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want a bit of time",
+     "target_text": "voglio un po' di tempo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0414L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0414L01U01",
+     "seed_number": 414,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "could we have a bottle of water?",
+     "target_text": "potremmo avere una bottiglia di acqua?",
+     "known_audio_id": "2a80a01f-5c25-4146-aad6-e50f78a8de12",
+     "target1_audio_id": "f8be924d-09d6-4cf4-a16d-d5e638977015",
+     "target2_audio_id": "027ff8df-eb8f-4564-8be5-e6dc471a30fa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0414L01U01",
+     "seed_number": 414,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "could we have a bottle of wine?",
+     "target_text": "potremmo avere una bottiglia di vino?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0220L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0220L02U04",
+     "seed_number": 220,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I drank a bit of water",
+     "target_text": "ho bevuto un po' di acqua",
+     "known_audio_id": "1b9d6a08-9f00-421a-86a2-446e5bb7993f",
+     "target1_audio_id": "a5b125ea-d1df-402e-841e-a717a174ddb9",
+     "target2_audio_id": "81dca017-8e47-47b9-b67a-008fe4ecbef0",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0220L02U04",
+     "seed_number": 220,
+     "lego_index": 2,
+     "position": 10,
+     "known_text": "I drank a bit of water",
+     "target_text": "ho bevuto un po' di acqua",
+     "word_count": 26,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 6,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:42.817Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:42.861Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "1b9d6a08-9f00-421a-86a2-446e5bb7993f",
+     "target1_audio_id": "a5b125ea-d1df-402e-841e-a717a174ddb9",
+     "target2_audio_id": "81dca017-8e47-47b9-b67a-008fe4ecbef0",
+     "qa_checked": "2026-02-11T02:38:23.852Z",
+     "target1_duration_ms": 1632,
+     "target2_duration_ms": 1464,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I had",
+       "legoId": "S0217L03",
+       "target": "ho bevuto",
+       "isGhost": false
+      },
+      {
+       "known": "a bit of",
+       "legoId": "S0220L02",
+       "target": " un po' di",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " acqua",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2066,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0414L01U01",
+    "set": {
+     "known_text": "could we have a bottle of water?",
+     "target_text": "potremmo avere una bottiglia di acqua?",
+     "known_audio_id": "2a80a01f-5c25-4146-aad6-e50f78a8de12",
+     "target1_audio_id": "f8be924d-09d6-4cf4-a16d-d5e638977015",
+     "target2_audio_id": "027ff8df-eb8f-4564-8be5-e6dc471a30fa"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0220L02U01",
+    "set": {
+     "known_text": "I want a bit of water",
+     "target_text": "voglio un po' di acqua",
+     "known_audio_id": "0709ec81-8e02-47dc-8120-284eb304ae64",
+     "target1_audio_id": "a965137b-5103-4a2a-b065-ad85748a15ad",
+     "target2_audio_id": "d997d603-b1d1-4a2c-9493-639959b28101"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0314L01U06",
+    "set": {
+     "known_text": "she said she couldn't put it anywhere useful",
+     "target_text": "ha detto che non poteva metterlo da qualche parte utile",
+     "known_audio_id": "d0e8de12-78fb-46de-8979-e659c64fdd30",
+     "target1_audio_id": "ada5d527-f7b1-4a80-b448-98c22c2fff02",
+     "target2_audio_id": "5cb0a690-cbc3-48c9-922a-8c5981c5811e"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0323L02U03",
+    "set": {
+     "target_text": "non ha bisogno di andare da qualche parte a piedi questa volta",
+     "target1_audio_id": "9dca8835-3085-4262-bde6-590eb083d99a",
+     "target2_audio_id": "6e45393c-b347-4482-a5d4-09b9a905130d"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
