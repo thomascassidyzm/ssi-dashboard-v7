@@ -1,14 +1,14 @@
 {
  "course": "ita_for_eng",
  "job": "#911",
- "at": "2026-12-02T13:07:50.917Z",
+ "at": "2026-12-02T13:57:23.909Z",
  "source": "Popty GET /seeds + /presentation/:id",
  "counts": {
-  "candidates": 235,
-  "change": 79,
-  "seeds": 11,
+  "candidates": 233,
+  "change": 77,
+  "seeds": 10,
   "legos": 5,
-  "phrases": 63,
+  "phrases": 62,
   "stare_per": 85,
   "k33": 35,
   "motion": 7,
@@ -188,7 +188,7 @@
    "n": 49,
    "lego": "S0049L02",
    "known": "do you understand what's going to happen?",
-   "target": "capisci cosa succederà?",
+   "target": "capisci che cosa succederà?",
    "ka": "9382e64c-aa5d-44f1-af9d-43f414695865",
    "to": "do you understand what will happen?",
    "why": "Italian future"
@@ -523,30 +523,6 @@
    "target": "quell'uomo mi dirà qualcosa di nuovo",
    "ka": "f527f1f1-d976-45f6-8d68-82416c084f8e",
    "to": "that man will tell me something new",
-   "why": "Italian future"
-  },
-  {
-   "kind": "seed",
-   "id": "S0270",
-   "n": 270,
-   "known": "because I'm worried that I'm going to be late",
-   "target": "perché sono preoccupato che arriverò in ritardo",
-   "ka": "67ec4c22-5bbc-421e-b0a7-258c28b7c23d",
-   "approved_at": null,
-   "status": "released",
-   "to": "because I'm worried that I'll be late",
-   "why": "Italian future"
-  },
-  {
-   "kind": "phrase",
-   "id": "ita_for_eng:S0270L03U01",
-   "role": "use",
-   "n": 270,
-   "lego": "S0270L03",
-   "known": "because I'm worried that I'm going to be late",
-   "target": "perché sono preoccupato che arriverò in ritardo",
-   "ka": "67ec4c22-5bbc-421e-b0a7-258c28b7c23d",
-   "to": "because I'm worried that I'll be late",
    "why": "Italian future"
   },
   {
@@ -1704,7 +1680,7 @@
    },
    {
     "id": "ita_for_eng:S0505L02U02",
-    "known": "I'm going to run so that I don't get left behind",
+    "known": "I'm going to run so that I don't remain behind",
     "target": "sto per correre così non rimango indietro"
    },
    {
@@ -1911,7 +1887,7 @@
    },
    {
     "id": "ita_for_eng:S0518L04U02",
-    "known": "I couldn't imagine what was going to happen",
+    "known": "I wasn't able to imagine what was going to happen",
     "target": "non riuscivo a immaginarmi quello che sarebbe successo"
    }
   ],
@@ -2372,20 +2348,6 @@
     {
      "target": "phrase",
      "phrase_id": "ita_for_eng:S0227L02U01"
-    }
-   ]
-  },
-  {
-   "role": "known",
-   "text": "because I'm worried that I'll be late",
-   "slots": [
-    {
-     "target": "seed",
-     "seed_number": 270
-    },
-    {
-     "target": "phrase",
-     "phrase_id": "ita_for_eng:S0270L03U01"
     }
    ]
   },

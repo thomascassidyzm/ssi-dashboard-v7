@@ -1,0 +1,808 @@
+{
+ "request": {
+  "ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 12,
+    "set": {
+     "known_text": "I wouldn't like to guess what will happen tomorrow",
+     "approved_at": null
+    },
+    "expect": {
+     "known_text": "I wouldn't like to guess what's going to happen tomorrow"
+    }
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0012L03",
+    "set": {
+     "known_text": "what will happen"
+    },
+    "expect": {
+     "known_text": "what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03B01",
+    "set": {
+     "known_text": "what will happen"
+    },
+    "expect": {
+     "known_text": "what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03B03",
+    "set": {
+     "known_text": "to try to guess what will happen"
+    },
+    "expect": {
+     "known_text": "to try to guess what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03B02",
+    "set": {
+     "known_text": "to guess what will happen"
+    },
+    "expect": {
+     "known_text": "to guess what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03C02",
+    "set": {
+     "known_text": "will happen"
+    },
+    "expect": {
+     "known_text": "is going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03U01",
+    "set": {
+     "known_text": "I'm trying to guess what will happen"
+    },
+    "expect": {
+     "known_text": "I'm trying to guess what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03U05",
+    "set": {
+     "known_text": "I want to guess what will happen"
+    },
+    "expect": {
+     "known_text": "I want to guess what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03U02",
+    "set": {
+     "known_text": "I wouldn't like to guess what will happen"
+    },
+    "expect": {
+     "known_text": "I wouldn't like to guess what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03U06",
+    "set": {
+     "known_text": "I can try to guess what will happen"
+    },
+    "expect": {
+     "known_text": "I can try to guess what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L03U04",
+    "set": {
+     "known_text": "I'm going to try to guess what will happen"
+    },
+    "expect": {
+     "known_text": "I'm going to try to guess what's going to happen"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0012L04U05",
+    "set": {
+     "known_text": "I wouldn't like to guess what will happen tomorrow"
+    },
+    "expect": {
+     "known_text": "I wouldn't like to guess what's going to happen tomorrow"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "seed",
+    "seed_number": 12,
+    "slot": "known",
+    "audio_id": "27b0ad96-96c1-4aef-9c32-be21f7d51629"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L04U05",
+    "slot": "known",
+    "audio_id": "27b0ad96-96c1-4aef-9c32-be21f7d51629"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0012L03",
+    "slot": "known",
+    "audio_id": "fcb31c4a-e0bd-4852-ba98-2a7619b22bb0"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03B01",
+    "slot": "known",
+    "audio_id": "fcb31c4a-e0bd-4852-ba98-2a7619b22bb0"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0012L03",
+    "slot": "presentation",
+    "audio_id": "bf3e8873-8e2b-4ea4-bbb2-75f3e62a9543"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03B03",
+    "slot": "known",
+    "audio_id": "e4434bfa-d233-480b-b640-30f9b1ce6889"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03B02",
+    "slot": "known",
+    "audio_id": "542169a2-758b-49ae-bb24-354ec05c3ec1"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03C02",
+    "slot": "known",
+    "audio_id": "a17aa262-9c8d-4dd1-9d70-c15121cb192a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03U01",
+    "slot": "known",
+    "audio_id": "dddf3075-04e9-42f3-94e0-dd1b298f3b49"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03U05",
+    "slot": "known",
+    "audio_id": "fd5c49d8-20ee-4726-b6f6-1b95000ca50d"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03U02",
+    "slot": "known",
+    "audio_id": "aec21a7e-6fed-43c6-9f13-1e1e96554db4"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03U06",
+    "slot": "known",
+    "audio_id": "7530624d-69cf-4921-a999-12cd4a76beed"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0012L03U04",
+    "slot": "known",
+    "audio_id": "775902d3-54bf-43aa-9bb2-3a0c1d6d6123"
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 24,
+    "set": {
+     "known_text": "I won't be able to remember easily",
+     "approved_at": null
+    },
+    "expect": {
+     "known_text": "I'm not going to be able to remember easily"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0024L02U05",
+    "set": {
+     "known_text": "I won't be able to remember easily"
+    },
+    "expect": {
+     "known_text": "I'm not going to be able to remember easily"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "seed",
+    "seed_number": 24,
+    "slot": "known",
+    "audio_id": "96c3d09d-b0ee-4b14-a99a-aa3a44213e1c"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0024L02U05",
+    "slot": "known",
+    "audio_id": "96c3d09d-b0ee-4b14-a99a-aa3a44213e1c"
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0049L02U04",
+    "set": {
+     "known_text": "do you understand what will happen?"
+    },
+    "expect": {
+     "known_text": "do you understand what's going to happen?"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0049L02U04",
+    "slot": "known",
+    "audio_id": "8103fbf2-a2a2-4165-9133-275bced0c2c5"
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0101L01U01",
+    "set": {
+     "known_text": "I'm enjoying finding out what will happen"
+    },
+    "expect": {
+     "known_text": "I'm enjoying finding out what's going to happen"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0101L01U01",
+    "slot": "known",
+    "audio_id": "e891decd-69bb-4c4c-ad4d-492738983462"
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 179,
+    "set": {
+     "known_text": "what will you do on Sunday afternoon?",
+     "approved_at": null
+    },
+    "expect": {
+     "known_text": "what are you going to do on Sunday afternoon?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L02U05",
+    "set": {
+     "known_text": "what will you do on Sunday afternoon?"
+    },
+    "expect": {
+     "known_text": "what are you going to do on Sunday afternoon?"
+    }
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0179L01",
+    "set": {
+     "known_text": "what will you do"
+    },
+    "expect": {
+     "known_text": "what are you going to do"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01B01",
+    "set": {
+     "known_text": "what will you do?"
+    },
+    "expect": {
+     "known_text": "what are you going to do?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01B04",
+    "set": {
+     "known_text": "what will you do today?"
+    },
+    "expect": {
+     "known_text": "what are you going to do today?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01U01",
+    "set": {
+     "known_text": "what will you do here?"
+    },
+    "expect": {
+     "known_text": "what are you going to do here?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01U02",
+    "set": {
+     "known_text": "what will you do after you finish?"
+    },
+    "expect": {
+     "known_text": "what are you going to do after you finish?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01U03",
+    "set": {
+     "known_text": "what will you do if he doesn't want to come?"
+    },
+    "expect": {
+     "known_text": "what are you going to do if he doesn't want to come?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01U04",
+    "set": {
+     "known_text": "I want to know what you will do tomorrow"
+    },
+    "expect": {
+     "known_text": "I want to know what you're going to do tomorrow"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01U07",
+    "set": {
+     "known_text": "what will you do next year?"
+    },
+    "expect": {
+     "known_text": "what are you going to do next year?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01U06",
+    "set": {
+     "known_text": "what will you do with that?"
+    },
+    "expect": {
+     "known_text": "what are you going to do with that?"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L01U08",
+    "set": {
+     "known_text": "what will you do this afternoon?"
+    },
+    "expect": {
+     "known_text": "what are you going to do this afternoon?"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "seed",
+    "seed_number": 179,
+    "slot": "known",
+    "audio_id": "53efb00b-a3f7-49e5-820c-45861b566064"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L02U05",
+    "slot": "known",
+    "audio_id": "53efb00b-a3f7-49e5-820c-45861b566064"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0179L01",
+    "slot": "known",
+    "audio_id": "b456ccab-fc9c-4379-8e43-7bf712defd58"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0179L01",
+    "slot": "presentation",
+    "audio_id": "8ba00a19-5700-46bb-a83b-bac47b75dd91"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01B01",
+    "slot": "known",
+    "audio_id": "e27dae6c-467c-434b-8965-02d8eddc3eac"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01B04",
+    "slot": "known",
+    "audio_id": "feefeccd-5dcf-4b40-8098-bd76e7b1be33"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01U01",
+    "slot": "known",
+    "audio_id": "ffd9c230-0558-4d13-9102-d604985939f7"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01U02",
+    "slot": "known",
+    "audio_id": "3dea5c10-ddb3-4ce8-88f0-99c9f8ac516e"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01U03",
+    "slot": "known",
+    "audio_id": "907d0228-b941-4cac-b892-e2d891cd4511"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01U04",
+    "slot": "known",
+    "audio_id": "083ab88b-1b5d-4396-a033-da6933e06915"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01U07",
+    "slot": "known",
+    "audio_id": "cbe7f048-ade6-44a1-9d4e-ed42c68b14a4"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01U06",
+    "slot": "known",
+    "audio_id": "0d9044bd-ec97-4157-8d45-805f9cdc2b74"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0179L01U08",
+    "slot": "known",
+    "audio_id": "8303f418-24e1-4429-8dc9-66f471eafad4"
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0192L01U04",
+    "set": {
+     "known_text": "I'll be busy tomorrow"
+    },
+    "expect": {
+     "known_text": "I'm going to be busy tomorrow"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0192L01U04",
+    "slot": "known",
+    "audio_id": "3a46c557-48bc-4012-a57a-9d0d8e410005"
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0205L02U05",
+    "set": {
+     "known_text": "I was trying to find out what will happen tomorrow"
+    },
+    "expect": {
+     "known_text": "I was trying to find out what's going to happen tomorrow"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0205L02U05",
+    "slot": "known",
+    "audio_id": "063d2509-3054-43bf-8a51-8b7b8fd9608b"
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 223,
+    "set": {
+     "known_text": "he will ask you tomorrow",
+     "approved_at": null
+    },
+    "expect": {
+     "known_text": "he's going to ask you tomorrow"
+    }
+   },
+   {
+    "op": "lego.update",
+    "lego_id": "S0223L01",
+    "set": {
+     "known_text": "he will ask you"
+    },
+    "expect": {
+     "known_text": "he's going to ask you"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01B03",
+    "set": {
+     "known_text": "I know he will ask you"
+    },
+    "expect": {
+     "known_text": "I know he's going to ask you"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01B01",
+    "set": {
+     "known_text": "he will ask you"
+    },
+    "expect": {
+     "known_text": "he's going to ask you"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01B02",
+    "set": {
+     "known_text": "he will ask you tomorrow"
+    },
+    "expect": {
+     "known_text": "he's going to ask you tomorrow"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01U02",
+    "set": {
+     "known_text": "he will ask you something"
+    },
+    "expect": {
+     "known_text": "he's going to ask you something"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01U05",
+    "set": {
+     "known_text": "he will ask you something tomorrow"
+    },
+    "expect": {
+     "known_text": "he's going to ask you something tomorrow"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01U06",
+    "set": {
+     "known_text": "he will ask you tomorrow morning"
+    },
+    "expect": {
+     "known_text": "he's going to ask you tomorrow morning"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01U04",
+    "set": {
+     "known_text": "he will ask you about that"
+    },
+    "expect": {
+     "known_text": "he's going to ask you about that"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01U07",
+    "set": {
+     "known_text": "I know he will ask you something"
+    },
+    "expect": {
+     "known_text": "I know he's going to ask you something"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0223L01U01",
+    "set": {
+     "known_text": "he will ask you this evening"
+    },
+    "expect": {
+     "known_text": "he's going to ask you this evening"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "seed",
+    "seed_number": 223,
+    "slot": "known",
+    "audio_id": "c0d8eeb8-663f-40ca-a19f-44ff038893e0"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01B02",
+    "slot": "known",
+    "audio_id": "c0d8eeb8-663f-40ca-a19f-44ff038893e0"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0223L01",
+    "slot": "known",
+    "audio_id": "09597132-0086-4439-80f3-2ee9787f6b00"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01B01",
+    "slot": "known",
+    "audio_id": "09597132-0086-4439-80f3-2ee9787f6b00"
+   },
+   {
+    "op": "audio.link",
+    "target": "lego",
+    "lego_id": "S0223L01",
+    "slot": "presentation",
+    "audio_id": "f95e5dd3-e3c3-49d0-9384-dad0cad8a752"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01B03",
+    "slot": "known",
+    "audio_id": "dfc09aba-c73e-49e2-85fc-839c3d92e1e4"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01U02",
+    "slot": "known",
+    "audio_id": "c1e6bc27-9f49-4a34-869e-872b31e6e51c"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01U05",
+    "slot": "known",
+    "audio_id": "8a9d6049-4d9b-4b9a-a775-08161dfb67dc"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01U06",
+    "slot": "known",
+    "audio_id": "ab87a8ae-0a20-4e17-bc08-33f048279437"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01U04",
+    "slot": "known",
+    "audio_id": "cd0215f5-59c6-473c-91ea-67b6113d8d4a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01U07",
+    "slot": "known",
+    "audio_id": "87bc9b41-a9c3-48fa-a0aa-6822b6d6f77f"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0223L01U01",
+    "slot": "known",
+    "audio_id": "f951f268-8e61-41c1-a8b1-1124aac6d887"
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 227,
+    "set": {
+     "known_text": "that man will tell me something new",
+     "approved_at": null
+    },
+    "expect": {
+     "known_text": "that man is going to tell me something new"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0227L02U01",
+    "set": {
+     "known_text": "that man will tell me something new"
+    },
+    "expect": {
+     "known_text": "that man is going to tell me something new"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "seed",
+    "seed_number": 227,
+    "slot": "known",
+    "audio_id": "c69fe9b2-2bb5-4485-b179-8af886ac87c8"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0227L02U01",
+    "slot": "known",
+    "audio_id": "c69fe9b2-2bb5-4485-b179-8af886ac87c8"
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 270,
+    "set": {
+     "known_text": "because I'm worried that I'll be late",
+     "approved_at": null
+    },
+    "expect": {
+     "known_text": "because I'm worried that I'm going to be late"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0270L03U01",
+    "set": {
+     "known_text": "because I'm worried that I'll be late"
+    },
+    "expect": {
+     "known_text": "because I'm worried that I'm going to be late"
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "seed",
+    "seed_number": 270,
+    "slot": "known",
+    "audio_id": "97aff8ab-69d3-4f45-81ac-8774c040972f"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "ita_for_eng:S0270L03U01",
+    "slot": "known",
+    "audio_id": "97aff8ab-69d3-4f45-81ac-8774c040972f"
+   }
+  ],
+  "apply": true
+ },
+ "response": {
+  "status": 409,
+  "body": {
+   "error": "op 89: before-state drift on known_text (expected \"because I'm worried that I'm going to be late\", found \"because I'm worried that I'll arrive late\")",
+   "code": "DRIFT",
+   "index": 89,
+   "applied": false
+  }
+ }
+}
