@@ -22,12 +22,40 @@ done={}
 if os.path.exists('renders-dry.jsonl'):
   for l in open('renders-dry.jsonl'):
     x=json.loads(l); done[(x['role'],x['text'])]=x['r']
+import subprocess,time
+DEADLINE=time.time()+3*3600
+def wait_slot():
+  while True:
+    r=subprocess.run(['python3','slot.py'],capture_output=True,text=True)
+    if r.returncode==0: return True
+    if time.time()>DEADLINE: print('SLOT TIMEOUT',r.stdout.strip()[:200],flush=True); return False
+    time.sleep(90)
+APPROVAL="kai:2026-12-02:Q8 YES 12:36Z audit d/db923b9c 'Seeds 424, 188 and 296 as recommended? Y' covers the seed 424 re-record in ita_for_eng's own voices"
+def call424(role,text,why,dry):
+  a=['node','../../tools/audio/render.cjs','--course','ita_for_eng','--role',role,'--text',text,'--purpose',why,'--approval',APPROVAL]
+  if dry: a.append('--dry-run')
+  r=subprocess.run(a,capture_output=True,text=True,env={**os.environ,'AGENT_ID':'kai-926'})
+  try: o=r.stdout; return json.loads(o[o.index('{'):]) if '{' in o else {'raw':r.stderr[-300:]}
+  except Exception: return {'raw':(r.stdout+r.stderr)[-400:]}
 def call(body):
+  if not wait_slot(): raise SystemExit(3)
   req=urllib.request.Request('http://localhost:3470/api/audio/render',data=json.dumps(body).encode(),headers={'Content-Type':'application/json','x-agent-id':'kai-926'})
   try: return json.load(urllib.request.urlopen(req,timeout=300))
   except urllib.error.HTTPError as e: return {'http':e.code,'body':e.read().decode()[:400]}
+applied=set()
+if os.path.exists('renders-apply.jsonl'):
+  for l in open('renders-apply.jsonl'):
+    x=json.loads(l)
+    if x['r'].get('ok'): applied.add((x['role'],x['text']))
 for role,text,why in items:
-  if 'sprecando' in text: continue
+  if 'sprecando' in text:
+    if not wait_slot(): raise SystemExit(3)
+    dr=call424(role,text,why,True); open('renders-dry.jsonl','a').write(json.dumps({'role':role,'text':text,'r':dr},ensure_ascii=False)+'\n')
+    if not dr.get('ok'): print('HOLD',role,text,json.dumps(dr)[:300],flush=True); continue
+    if not wait_slot(): raise SystemExit(3)
+    r=call424(role,text,why,False); open('renders-apply.jsonl','a').write(json.dumps({'role':role,'text':text,'r':r},ensure_ascii=False)+'\n'); print(role,text,json.dumps(r)[:200],flush=True)
+    continue
+  if (role,text) in applied: continue
   body={"courseCode":"ita_for_eng","role":role,"text":text,"purpose":why,"dryRun":True}
   dr=done.get((role,text))
   if not dr or not dr.get('ok'):
