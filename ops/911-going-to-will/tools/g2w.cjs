@@ -41,6 +41,17 @@ async function waitTurn(what) {
   throw new Error(`no write turn after ~3.3 h (${what})`)
 }
 
+// POPTY_RESTARTING / POPTY_UNAVAILABLE = "nothing was rendered, applied or spent: send this same call again" — the
+// refusal's own instruction, so the call is re-sent after the drain (≤6 times). Every other refusal is the answer.
+async function renderCall(args) {
+  for (let i = 0; ; i++) {
+    let a; try { a = JSON.parse(execFileSync('node', args, { env: { ...process.env, AGENT_ID: AGENT }, encoding: 'utf8', timeout: 180000 })) } catch (e) { a = { ok: false, error: String(e.stdout || e.message).slice(0, 800) } }
+    const again = /POPTY_RESTARTING|POPTY_UNAVAILABLE/.test(String(a.code || '') + String(a.error || ''))
+    if (!again || i >= 5) return a
+    console.log('Popty restarting: resending in 130 s'); await new Promise((ok) => setTimeout(ok, 130000))
+  }
+}
+
 async function plan() {
   const live = await get(`/api/production/${COURSE}/seeds`)
   fs.writeFileSync(path.join(EV, `seeds-live-${Date.now()}.json`), JSON.stringify(live))
@@ -102,7 +113,7 @@ async function render(dry) {
     if (!dry) await waitTurn(`render "${r.text}"`)
     const args = [path.join(ROOT, 'tools/audio/render.cjs'), '--course', COURSE, '--role', r.role, '--text', r.text, '--purpose', PURPOSE]
     if (dry) args.push('--dry-run')
-    let a; try { a = JSON.parse(execFileSync('node', args, { env: { ...process.env, AGENT_ID: AGENT }, encoding: 'utf8', timeout: 180000 })) } catch (e) { a = { ok: false, error: String(e.stdout || e.message).slice(0, 600) } }
+    const a = dry ? await renderCall(args) : await renderCall(args)
     const rec = { role: r.role, text: r.text, ok: !!a.ok, source: a.source, audioId: a.audioId, s3Key: a.s3Key, charsSpent: a.charsSpent || 0, chars: r.text.length, code: a.code, error: a.ok ? undefined : (a.error || a.message || a.code) }
     if (a.source === 'library') lib++; else fresh++
     total += dry ? (a.source === 'library' ? 0 : r.text.length) : rec.charsSpent
@@ -185,7 +196,7 @@ function listen() {
 // line ONCE in the course voice under Kai's YES (--approval kai:…); a refusal of that is the answer and the line is held.
 const GRANT = 'kai:2026-12-02:ita_for_eng going to -> will, re-record in the course English voice (Kai YES 2 Dec, cs #911)'
 async function grant() {
-  const all = jl(F.renders); const have = new Set(all.filter((x) => x.ok).map((x) => `${x.role}|${x.text}`)); const tried = new Set(all.filter((x) => x.granted).map((x) => `${x.role}|${x.text}`))
+  const all = jl(F.renders); const have = new Set(all.filter((x) => x.ok).map((x) => `${x.role}|${x.text}`)); const tried = new Set(all.filter((x) => x.granted && !/POPTY_RESTARTING|POPTY_UNAVAILABLE/.test(x.error || '')).map((x) => `${x.role}|${x.text}`))
   let spent = 0
   for (const x of all) {
     const k = `${x.role}|${x.text}`
@@ -193,7 +204,7 @@ async function grant() {
     tried.add(k)
     await waitTurn(`re-record "${x.text}"`)
     const args = [path.join(ROOT, 'tools/audio/render.cjs'), '--course', COURSE, '--role', x.role, '--text', x.text, '--purpose', PURPOSE, '--approval', GRANT]
-    let a; try { a = JSON.parse(execFileSync('node', args, { env: { ...process.env, AGENT_ID: AGENT }, encoding: 'utf8', timeout: 180000 })) } catch (e) { a = { ok: false, error: String(e.stdout || e.message).slice(0, 800) } }
+    const a = await renderCall(args)
     const rec = { role: x.role, text: x.text, granted: true, ok: !!a.ok, source: a.source, audioId: a.audioId, s3Key: a.s3Key, charsSpent: a.charsSpent || 0, chars: x.text.length, code: a.code, error: a.ok ? undefined : (a.error || a.message || a.code) }
     fs.appendFileSync(F.renders, JSON.stringify(rec) + '\n'); spent += rec.charsSpent
     console.log(`grant ${x.role} "${x.text}" → ${a.ok ? a.source + ' ' + a.audioId : 'REFUSED ' + String(rec.error).slice(0, 300)}`)
