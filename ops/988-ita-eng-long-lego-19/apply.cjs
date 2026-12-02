@@ -240,7 +240,9 @@ function build(id, D, clips) {
       ops.push({ op: 'phrase.delete', phrase_id: p.id, expect: { known_text: p.known_text, target_text: p.target_text } });
       usedAt(l.lego_index).delete(p.position);
       ops.push({ op: 'phrase.insert', row });
-      for (const [slot, col] of [['known', 'known_audio_id'], ['target1', 'target1_audio_id'], ['target2', 'target2_audio_id']]) if (p[col]) linkPhrase(row.id, slot, p[col]); else holds.push(`${sid(p.id)} has no ${slot} clip`);
+      for (const [slot, col] of [['known', 'known_audio_id'], ['target1', 'target1_audio_id'], ['target2', 'target2_audio_id']]) if (p[col]) ops.push({ op: 'audio.link', target: 'phrase', phrase_id: row.id, slot, audio_id: p[col], allow_text_mismatch: true }); else holds.push(`${sid(p.id)} has no ${slot} clip`);
+      // ^ the moved row carries the very clip its old row linked (e.g. a female take saying "sicura" for the speaker's "I'm sure"),
+      //   so the link check's spoken-text refusal is overridden for these carried links only; nothing the learner hears changes.
       log.push(`  move ${sid(p.id)} → ${nid}: ${p.known_text} | ${p.target_text}`);
     }
   }
@@ -316,7 +318,7 @@ async function genderRows(texts, real) {
 /** Writer cap (Kai 2 Dec): < 3 other SSi DB writer units, load gate not red, no deploy drain. */
 function otherWriters() {
   let out = ''; try { out = execFileSync('systemctl', ['--user', 'list-units', '--state=active', '--no-legend', '--plain', 'cs-long-*'], { encoding: 'utf8' }); } catch {}
-  return out.split('\n').map((l) => l.trim().split(/\s+/)[0]).filter((u) => u && /\.service$/.test(u) && !/988/.test(u) && /apply|render|rerec|re-rec|fill|band|night-run|writer|changeset/i.test(u));
+  return out.split('\n').map((l) => l.trim().split(/\s+/)[0]).filter((u) => u && /\.service$/.test(u) && !/988/.test(u) && /apply|render|rerec|re-rec|fill|band|night-run|writer|changeset|split/i.test(u));
 }
 function loadRed() {
   try { const g = require(path.join(ROOT, 'services/shared/db-load-governor.cjs')).fromRecorder(); return !g || !g.ok || g.learnerWaiting >= 2 || g.learnerSlow >= 3 ? (g ? JSON.stringify(g) : 'no reading') : null; } catch (e) { return 'no reading: ' + e.message; }

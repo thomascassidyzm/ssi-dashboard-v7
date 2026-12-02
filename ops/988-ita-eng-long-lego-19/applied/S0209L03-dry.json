@@ -1,0 +1,57 @@
+{
+ "log": [
+  "  reword S0209L03B03: as a group | incontrandosi come gruppo  →  to learn by meeting as a group | imparare incontrandosi come gruppo",
+  "  reword S0209L03B04: meeting together | incontrandosi come gruppo  →  to work by meeting as a group | lavorare incontrandosi come gruppo",
+  "  reword S0209L03U05: I'd like to continue learning by meeting as a group | mi piacerebbe continuare a imparare incontrandosi come gruppo  →  they want to continue learning by meeting as a group | vogliono continuare a imparare incontrandosi come gruppo"
+ ],
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0209L03B03",
+   "set": {
+    "known_text": "to learn by meeting as a group",
+    "target_text": "imparare incontrandosi come gruppo",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "as a group",
+    "target_text": "incontrandosi come gruppo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0209L03B04",
+   "set": {
+    "known_text": "to work by meeting as a group",
+    "target_text": "lavorare incontrandosi come gruppo",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "meeting together",
+    "target_text": "incontrandosi come gruppo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0209L03U05",
+   "set": {
+    "known_text": "they want to continue learning by meeting as a group",
+    "target_text": "vogliono continuare a imparare incontrandosi come gruppo",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "I'd like to continue learning by meeting as a group",
+    "target_text": "mi piacerebbe continuare a imparare incontrandosi come gruppo"
+   }
+  }
+ ],
+ "response": {
+  "ok": true
+ }
+}

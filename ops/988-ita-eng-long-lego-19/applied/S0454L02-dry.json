@@ -1,0 +1,971 @@
+{
+ "log": [
+  "S0454L02 → \"at about six | verso le sei\" (new basket); S0454L03 inserted new \"they came round | sono venuti\" (takes the old rows)",
+  "  delete component S0454L02C02 towards | verso",
+  "  delete component S0454L02C03 the six | le sei",
+  "  delete component S0454L02C01 came | sono venuti",
+  "  move S0454L02B02 → S0454L03B01: she said they came round at about six | ha detto che sono venuti verso le sei",
+  "  move S0454L02B01 → S0454L03B02: they came round at about six | sono venuti verso le sei",
+  "  move S0454L02B03 → S0454L03B03: I asked if they came round at about six | ho chiesto se sono venuti verso le sei",
+  "  move S0454L02U04 → S0454L03U01: I'm sure they came round at about six | sono sicuro che sono venuti verso le sei",
+  "  move S0454L02U01 → S0454L03U02: our friends came round at about six o'clock | i nostri amici sono venuti verso le sei",
+  "  move S0454L02U03 → S0454L03U03: she asked if they came round at about six | ha chiesto se sono venuti verso le sei",
+  "  move S0454L02U05 → S0454L03U04: I didn't know when they came round at about six | non sapevo quando sono venuti verso le sei",
+  "  move S0454L02U02 → S0454L03U05: they didn't say if they came round at about six | non hanno detto se sono venuti verso le sei",
+  "  new S0454L02B04 build (bare LEGO): at about six | verso le sei",
+  "  new S0454L03B04 build (bare LEGO): they came round | sono venuti",
+  "  new S0454L02B05 build: I can come at about six | posso venire verso le sei",
+  "  new S0454L02B06 build: I want to come back at about six | voglio tornare verso le sei",
+  "  new S0454L02U06 use: he wants to come back at about six | vuole tornare verso le sei",
+  "  new S0454L02U07 use: I need to finish at about six | devo finire verso le sei",
+  "  new S0454L02U08 use: can you come at about six? | puoi venire verso le sei?",
+  "  new S0454L02U09 use: I think I can come at about six | penso di poter venire verso le sei",
+  "  new S0454L02U10 use: she said she wants to leave at about six | ha detto che vuole partire verso le sei"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0454L02",
+   "set": {
+    "known_text": "at about six",
+    "target_text": "verso le sei",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "they came round at about six",
+    "target_text": "sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 454,
+    "lego_index": 3,
+    "known_text": "they came round",
+    "target_text": "sono venuti",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02C02",
+   "expect": {
+    "known_text": "towards",
+    "target_text": "verso"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02C03",
+   "expect": {
+    "known_text": "the six",
+    "target_text": "le sei"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02C01",
+   "expect": {
+    "known_text": "came",
+    "target_text": "sono venuti"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02B02",
+   "expect": {
+    "known_text": "she said they came round at about six",
+    "target_text": "ha detto che sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0454L02B02",
+     "moved_by": "cs #988"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134219776,
+    "hand_order": null,
+    "known_text": "she said they came round at about six",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 37,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 454,
+    "target_text": "ha detto che sono venuti verso le sei",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B01",
+   "slot": "known",
+   "audio_id": "f2727e58-00c7-43c5-bfa3-40469137fc35",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B01",
+   "slot": "target1",
+   "audio_id": "94ef9c5f-77f5-4f4c-bdf8-70c9bf79d748",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B01",
+   "slot": "target2",
+   "audio_id": "0d772174-8c24-465b-9f7d-1759080c35dc",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02B01",
+   "expect": {
+    "known_text": "they came round at about six",
+    "target_text": "sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0454L02B01",
+     "moved_by": "cs #988"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134217728,
+    "hand_order": null,
+    "known_text": "they came round at about six",
+    "lego_count": 1,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 24,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 454,
+    "target_text": "sono venuti verso le sei",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B02",
+   "slot": "known",
+   "audio_id": "a26f2a80-5bae-4a72-8dfd-0711456d7cd9",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B02",
+   "slot": "target1",
+   "audio_id": "12c11cfd-31a0-436f-9b31-51c13c0dd03f",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B02",
+   "slot": "target2",
+   "audio_id": "638fc04f-3345-406d-b9a2-8041e9283c5d",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02B03",
+   "expect": {
+    "known_text": "I asked if they came round at about six",
+    "target_text": "ho chiesto se sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0454L02B03",
+     "moved_by": "cs #988"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 136314880,
+    "hand_order": null,
+    "known_text": "I asked if they came round at about six",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 38,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 454,
+    "target_text": "ho chiesto se sono venuti verso le sei",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B03",
+   "slot": "known",
+   "audio_id": "1d0aa28a-533e-4fc1-90b0-6ea2e63e214b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B03",
+   "slot": "target1",
+   "audio_id": "bd0b8549-1c74-41ed-ad3a-58f58f7e7b5c",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03B03",
+   "slot": "target2",
+   "audio_id": "30d33d9d-b772-439e-a9aa-5b63b1f60c87",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02U04",
+   "expect": {
+    "known_text": "I'm sure they came round at about six",
+    "target_text": "sono sicuro che sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-29T14:37:39.270Z",
+     "moved_from": "S0454L02U04",
+     "moved_by": "cs #988"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134218240,
+    "hand_order": null,
+    "known_text": "I'm sure they came round at about six",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 40,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "sono sicuro che sono venuti verso le sei",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U01",
+   "slot": "known",
+   "audio_id": "72dc74d9-bdae-47f8-8504-b8175c5120a9",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U01",
+   "slot": "target1",
+   "audio_id": "e4290b27-f88d-4b4c-a50e-9cef09401b8e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U01",
+   "slot": "target2",
+   "audio_id": "fcb2f8ce-8c3f-438b-b26a-725c34414ca1",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02U01",
+   "expect": {
+    "known_text": "our friends came round at about six o'clock",
+    "target_text": "i nostri amici sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-05-29T14:37:39.270Z",
+     "moved_from": "S0454L02U01",
+     "moved_by": "cs #988"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134217728,
+    "hand_order": null,
+    "known_text": "our friends came round at about six o'clock",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 39,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "i nostri amici sono venuti verso le sei",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U02",
+   "slot": "known",
+   "audio_id": "c9bc317e-5526-4d8c-99bf-9e650dc23119",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U02",
+   "slot": "target1",
+   "audio_id": "03f03ada-3a87-4f0d-9a4e-163a4c9532e0",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U02",
+   "slot": "target2",
+   "audio_id": "63363f03-1fa6-45aa-9f3b-d6bb335847bb",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02U03",
+   "expect": {
+    "known_text": "she asked if they came round at about six",
+    "target_text": "ha chiesto se sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 6,
+     "format": "build_use",
+     "scored_at": "2026-05-29T14:37:39.270Z",
+     "moved_from": "S0454L02U03",
+     "moved_by": "cs #988"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 136314880,
+    "hand_order": null,
+    "known_text": "she asked if they came round at about six",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 38,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "ha chiesto se sono venuti verso le sei",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U03",
+   "slot": "known",
+   "audio_id": "1a28c0cf-ebba-4547-8b55-9bd88f17bdb9",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U03",
+   "slot": "target1",
+   "audio_id": "d5be1738-1b77-4ba5-aad6-1732cfc62e58",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U03",
+   "slot": "target2",
+   "audio_id": "07ae97e6-b05b-4d58-bfde-5901ec7b1ad4",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02U05",
+   "expect": {
+    "known_text": "I didn't know when they came round at about six",
+    "target_text": "non sapevo quando sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-29T14:37:39.270Z",
+     "moved_from": "S0454L02U05",
+     "moved_by": "cs #988"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 140509696,
+    "hand_order": null,
+    "known_text": "I didn't know when they came round at about six",
+    "lego_count": 10,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 42,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "non sapevo quando sono venuti verso le sei",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U04",
+   "slot": "known",
+   "audio_id": "362047e9-c918-4039-bbf6-70a7643c9df4",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U04",
+   "slot": "target1",
+   "audio_id": "0ae75847-7c07-4151-8907-a8e43be69513",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U04",
+   "slot": "target2",
+   "audio_id": "865e4e9c-f245-44fa-ba78-f98bc2a49de6",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0454L02U02",
+   "expect": {
+    "known_text": "they didn't say if they came round at about six",
+    "target_text": "non hanno detto se sono venuti verso le sei"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T14:37:39.270Z",
+     "moved_from": "S0454L02U02",
+     "moved_by": "cs #988"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 140511232,
+    "hand_order": null,
+    "known_text": "they didn't say if they came round at about six",
+    "lego_count": 10,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "non hanno detto se sono venuti verso le sei",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U05",
+   "slot": "known",
+   "audio_id": "8d4949a4-e7e6-469c-aec8-92c01ff50b10",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U05",
+   "slot": "target1",
+   "audio_id": "a30ceeb7-2bbd-4935-b384-307af4264539",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0454L03U05",
+   "slot": "target2",
+   "audio_id": "4c19e8e2-5f95-4ffd-8381-e14b6e033c09",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L02B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "at about six",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 12,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 454,
+    "target_text": "verso le sei",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L03B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "they came round",
+    "lego_count": 1,
+    "lego_index": 3,
+    "word_count": 11,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 454,
+    "target_text": "sono venuti",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L02B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I can come at about six",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 25,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 454,
+    "target_text": "posso venire verso le sei",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L02B06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I want to come back at about six",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 27,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 454,
+    "target_text": "voglio tornare verso le sei",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L02U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "he wants to come back at about six",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 26,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "vuole tornare verso le sei",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L02U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I need to finish at about six",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 24,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "devo finire verso le sei",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L02U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "can you come at about six?",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 25,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "puoi venire verso le sei?",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L02U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I think I can come at about six",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 34,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "penso di poter venire verso le sei",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0454L02U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "she said she wants to leave at about six",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 39,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 454,
+    "target_text": "ha detto che vuole partire verso le sei",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  }
+ ],
+ "response": {
+  "ok": true
+ }
+}

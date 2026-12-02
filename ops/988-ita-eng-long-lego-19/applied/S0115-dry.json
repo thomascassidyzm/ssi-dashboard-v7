@@ -1,0 +1,119 @@
+{
+ "log": [
+  "S0115L01 → \"as if I were ready to | come se fossi pronto a\" (clips: known,target1,target2,presentation)",
+  "S0115L02 → \"to have a conversation | fare una conversazione\" (clips: target1,target2)",
+  "  reword S0115L01B01: as if I were ready | come se fossi pronto  →  as if I were ready to | come se fossi pronto a",
+  "  reword S0115L01B03: I feel as if I were ready | mi sento come se fossi pronto  →  I feel as if I were ready to try | mi sento come se fossi pronto a provare",
+  "  reword S0115L01U11: I don't feel as if I were ready now | non mi sento come se fossi pronto adesso  →  I don't feel as if I were ready to speak now | non mi sento come se fossi pronto a parlare adesso",
+  "  reword S0115L02B01: to have a conversation | a fare una conversazione  →  to have a conversation | fare una conversazione"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0115L01",
+   "set": {
+    "known_text": "as if I were ready to",
+    "target_text": "come se fossi pronto a",
+    "components": [
+     {
+      "known": "as if",
+      "target": "come se"
+     },
+     {
+      "known": "I were ready to",
+      "target": "fossi pronto a"
+     }
+    ],
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "as if I were ready",
+    "target_text": "come se fossi pronto"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0115L02",
+   "set": {
+    "target_text": "fare una conversazione",
+    "components": [
+     {
+      "known": "to have a conversation",
+      "target": "fare una conversazione"
+     }
+    ],
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "to have a conversation",
+    "target_text": "a fare una conversazione"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0115L01B01",
+   "set": {
+    "known_text": "as if I were ready to",
+    "target_text": "come se fossi pronto a",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "as if I were ready",
+    "target_text": "come se fossi pronto"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0115L01B03",
+   "set": {
+    "known_text": "I feel as if I were ready to try",
+    "target_text": "mi sento come se fossi pronto a provare",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "I feel as if I were ready",
+    "target_text": "mi sento come se fossi pronto"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0115L01U11",
+   "set": {
+    "known_text": "I don't feel as if I were ready to speak now",
+    "target_text": "non mi sento come se fossi pronto a parlare adesso",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "I don't feel as if I were ready now",
+    "target_text": "non mi sento come se fossi pronto adesso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0115L02B01",
+   "set": {
+    "known_text": "to have a conversation",
+    "target_text": "fare una conversazione",
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "to have a conversation",
+    "target_text": "a fare una conversazione"
+   }
+  }
+ ],
+ "response": {
+  "ok": true
+ }
+}

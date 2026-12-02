@@ -1,0 +1,117 @@
+{
+ "log": [
+  "S0614L01 → \"your family live | vive la tua famiglia\" (new, keeps its rows); S0614L02 inserted not-new \"where | dove\" = S0070L02",
+  "  delete component S0614L01C02 your family live | vive la tua famiglia",
+  "  delete component S0614L01C01 where | dove",
+  "  new S0614L01B04 build (bare LEGO): your family live | vive la tua famiglia"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0614L01",
+   "set": {
+    "known_text": "your family live",
+    "target_text": "vive la tua famiglia",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "where your family live",
+    "target_text": "dove vive la tua famiglia"
+   }
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 614,
+    "lego_index": 2,
+    "known_text": "where",
+    "target_text": "dove",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L02",
+   "slot": "known",
+   "audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L02",
+   "slot": "target1",
+   "audio_id": "875fc967-db90-40c6-8555-86ff38d13d74"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L02",
+   "slot": "target2",
+   "audio_id": "8bd1db64-290f-4312-91d6-8d75f45ab193"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0614L01C02",
+   "expect": {
+    "known_text": "your family live",
+    "target_text": "vive la tua famiglia"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0614L01C01",
+   "expect": {
+    "known_text": "where",
+    "target_text": "dove"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0614L01B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "your family live",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 20,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 614,
+    "target_text": "vive la tua famiglia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  }
+ ],
+ "response": {
+  "ok": true
+ }
+}
