@@ -42,3 +42,11 @@ that side's questions open with one, and the first letter cased as 80% of that s
 spa_for_eng is mixed, so its survivors keep their own casing). Live pre-check: dry-run every night2 batch through the edit
 door, then `night-run.sh ops/273-question-twins/night2` at 22:35 behind the same gate. Rehearsed on the 1 Dec copy: 27 ops
 in 10 courses (6 survivors re-spelled, 3 twins deleted, 18 slots given the survivor's words and clips), all dry-run clean.
+
+NIGHT 1 VERIFIED, 2 Dec (2 Dec 03:30Z copy, snapshots of the 21 courses): census = exactly 26 groups — the 5 unclear, the
+2 French groups Kai holds (S0150L02, S0160L01: space before "?"), and the 19 night-2 groups. NIGHT 2 built on that copy:
+27 ops in 10 courses (6 re-spelled, 3 deleted, 18 slots), `--check` OK, and every batch dry-run clean on live through
+/api/production/<course>/edit-batch with apply false (rolled back). The shared agent key is refused (403, no admin:all) even
+for `--dry-run`, so night 2 is Kai's to run, French first, 22:00-07:00 UK:
+`node tools/changeset/apply-changeset.cjs ops/273-question-twins/night2/<course>.changeset.jsonl --key kai --agent kai-273`.
+Residue to expect after it: 7 (the 5 unclear + the 2 French held).
