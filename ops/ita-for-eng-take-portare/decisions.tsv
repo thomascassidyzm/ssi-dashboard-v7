@@ -1,16 +1,16 @@
 seed	kind	id	role	known	target	action	after	reason
 181	lego	S0181L02	lego	to take	portare	keep		the LEGO 'to take' itself; its intro now says as in 'to take this somewhere' (Kai's wording)
 181	phrase	S0181L02B01	build	to take	portare	keep		the LEGO 'to take' itself; its intro now says as in 'to take this somewhere' (Kai's wording)
-181	phrase	S0181L02B03	build	can you take this?	puoi portare questo?	reword	can you take this to work? | puoi portare questo al lavoro?	plain 'take this'; destination 'al lavoro' as in sibling U07 (lavoro S0126L02)
-181	phrase	S0181L02B02	build	I want to take	voglio portare	reword	I want to take this with me | voglio portare questo con me	bare 'I want to take' is plain take; 'with me' (S0015L03) makes it taking along
+181	phrase	S0181L02B02	build	I want to take this with me	voglio portare questo con me	reword	I want to take this with me | voglio portare questo con me	bare 'I want to take' is plain take; 'with me' (S0015L03) makes it taking along
+181	phrase	S0181L02B03	build	can you take this to work?	puoi portare questo al lavoro?	reword	can you take this to work? | puoi portare questo al lavoro?	plain 'take this'; destination 'al lavoro' as in sibling U07 (lavoro S0126L02)
 181	phrase	S0181L02U03	use	I have to take my dog	devo portare il mio cane	keep		taking a person/animal = escorting them somewhere (my dog); judgement, see report
 181	phrase	S0181L02U07	use	I want to take my book to work	voglio portare il mio libro al lavoro	keep		clearly about taking somewhere: to work
 181	phrase	S0181L02U01	use	I have to take my mother	devo portare mia madre	keep		taking a person/animal = escorting them somewhere (my mother); judgement, see report
 181	phrase	S0181L02U09	use	I need to take this with me tomorrow	ho bisogno di portare questo con me domani	keep		clearly about taking somewhere: with me
-181	phrase	S0181L02U02	use	should I take something?	dovrei portare qualcosa?	reword	should I take something with me? | dovrei portare qualcosa con me?	plain take; 'with me' makes it taking along
 181	phrase	S0181L02U06	use	I don't want to take anything with me	non voglio portare niente con me	keep		clearly about taking somewhere: with me
 181	phrase	S0181L02U05	use	do you want to take this with you?	vuoi portare questo con te?	keep		clearly about taking somewhere: with you
-181	phrase	S0181L02U08	use	I think you should take your bag	penso che dovresti portare la tua borsa	reword	I think you should take your bag to work | penso che dovresti portare la tua borsa al lavoro	plain take; destination 'al lavoro' as in sibling U07
+181	phrase	S0181L02U02	use	should I take something with me?	dovrei portare qualcosa con me?	reword	should I take something with me? | dovrei portare qualcosa con me?	plain take; 'with me' makes it taking along
+181	phrase	S0181L02U08	use	I think you should take your bag to work	penso che dovresti portare la tua borsa al lavoro	reword	I think you should take your bag to work | penso che dovresti portare la tua borsa al lavoro	plain take; destination 'al lavoro' as in sibling U07
 181	phrase	S0181L03U04	use	but I have to take my mother to the doctor	ma devo portare mia madre dal medico	keep		clearly about taking somewhere: to the doctor
 293	phrase	S0293L01U03	use	could you help me find out where he's going to take my mother?	potresti aiutarmi a scoprire dove ha intenzione di portare mia madre?	keep		clearly about taking somewhere: where
 447	phrase	S0447L01B03	build	she will be able to take us home	sarà in grado di portarci a casa	keep		clearly about taking somewhere: home
@@ -23,7 +23,7 @@ seed	kind	id	role	known	target	action	after	reason
 448	phrase	S0448L01U05	use	they'll be happy to take us home	saranno felici di portarci a casa	keep		clearly about taking somewhere: home
 545	phrase	S0545L02B02	build	to take the clean clothes	portare i vestiti puliti	hold		seed build-up fragment of 'it's your turn to take the clean clothes upstairs'; the destination is L03, taught after L02, so it cannot be added here; delete would thin the seed's own build-up — Kai's call
 545	phrase	S0545L02B03	build	it's your turn to take the clean clothes	tocca a te portare i vestiti puliti	hold		same as S0545L02B02
-545	phrase	S0545L02U02	use	take the clean clothes slowly	portare i vestiti puliti lentamente	reword	I want to take the clean clothes with me | voglio portare i vestiti puliti con me	no destination, and the English read an Italian infinitive as an imperative
+545	phrase	S0545L02U02	use	I want to take the clean clothes with me	voglio portare i vestiti puliti con me	reword	I want to take the clean clothes with me | voglio portare i vestiti puliti con me	no destination, and the English read an Italian infinitive as an imperative
 545	phrase	S0545L03U01	use	it's your turn to take the clean clothes upstairs	tocca a te portare i vestiti puliti di sopra	keep		clearly about taking somewhere: upstairs
 580	lego	S0580L02	lego	to take the children	portare i bambini	keep		taking a person/animal = escorting them somewhere (the children); judgement, see report
 580	phrase	S0580L02B02	build	we want to take the children	vogliamo portare i bambini	keep		taking a person/animal = escorting them somewhere (the children); judgement, see report

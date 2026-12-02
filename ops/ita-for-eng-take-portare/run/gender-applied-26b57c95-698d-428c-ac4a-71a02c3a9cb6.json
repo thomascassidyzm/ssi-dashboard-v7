@@ -1,0 +1,180 @@
+{
+ "ops": [
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "voglio portare questo con me",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:34:14.810Z"
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "puoi portare questo al lavoro?",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:34:20.224Z"
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "dovrei portare qualcosa con me?",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:34:34.125Z"
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "penso che dovresti portare la tua borsa al lavoro",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:34:41.957Z"
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "voglio portare i vestiti puliti con me",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:34:47.443Z"
+   }
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "26b57c95-698d-428c-ac4a-71a02c3a9cb6",
+  "results": [
+   {
+    "index": 0,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "74d18bb4-ccf9-4a6f-ba65-8f8b152aefc6",
+     "course_code": "ita_for_eng",
+     "original_text": "voglio portare questo con me",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:34:14.810Z",
+     "text_side": "target"
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "e95c09bf-ca94-4146-bc5f-f6ad48308d2a",
+     "course_code": "ita_for_eng",
+     "original_text": "puoi portare questo al lavoro?",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:34:20.224Z",
+     "text_side": "target"
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "2ceb307d-822b-4659-b6f0-a10baa737371",
+     "course_code": "ita_for_eng",
+     "original_text": "dovrei portare qualcosa con me?",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:34:34.125Z",
+     "text_side": "target"
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "791025a1-6369-454c-bcb9-36644e6c20f7",
+     "course_code": "ita_for_eng",
+     "original_text": "penso che dovresti portare la tua borsa al lavoro",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:34:41.957Z",
+     "text_side": "target"
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "5575bbd3-9f1f-4c70-a0cd-5838d61d979d",
+     "course_code": "ita_for_eng",
+     "original_text": "voglio portare i vestiti puliti con me",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:34:47.443Z",
+     "text_side": "target"
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "gender.delete",
+    "id": "5575bbd3-9f1f-4c70-a0cd-5838d61d979d"
+   },
+   {
+    "op": "gender.delete",
+    "id": "791025a1-6369-454c-bcb9-36644e6c20f7"
+   },
+   {
+    "op": "gender.delete",
+    "id": "2ceb307d-822b-4659-b6f0-a10baa737371"
+   },
+   {
+    "op": "gender.delete",
+    "id": "e95c09bf-ca94-4146-bc5f-f6ad48308d2a"
+   },
+   {
+    "op": "gender.delete",
+    "id": "74d18bb4-ccf9-4a6f-ba65-8f8b152aefc6"
+   }
+  ],
+  "undo_file": "2026-12-02T13-35-16-433Z-26b57c95-698d-428c-ac4a-71a02c3a9cb6.json"
+ }
+}

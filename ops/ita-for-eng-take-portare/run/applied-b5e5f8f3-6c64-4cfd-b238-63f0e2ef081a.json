@@ -1,0 +1,1278 @@
+{
+ "status": 200,
+ "notes": [
+  {
+   "id": "S0181L02B02",
+   "action": "reworded",
+   "lego": "S0181L02",
+   "from": [
+    "I want to take",
+    "voglio portare"
+   ],
+   "known": "I want to take this with me",
+   "target": "voglio portare questo con me",
+   "clips": {
+    "known": "c9ccc9a9-f2fa-419d-a69b-ee6a6dd723a1",
+    "target1": "456bc3db-ee54-4702-8822-5946786b0c87",
+    "target2": "980060d3-390e-44e1-ab5b-e705e5114def"
+   }
+  },
+  {
+   "id": "S0181L02B03",
+   "action": "reworded",
+   "lego": "S0181L02",
+   "from": [
+    "can you take this?",
+    "puoi portare questo?"
+   ],
+   "known": "can you take this to work?",
+   "target": "puoi portare questo al lavoro?",
+   "clips": {
+    "known": "44f2f6fd-19b7-4e47-842c-6f8d14049f89",
+    "target1": "1e778925-b830-4098-9b01-bac7f2070e31",
+    "target2": "28bc2a94-2289-4529-83de-987ff8d683b7"
+   }
+  },
+  {
+   "id": "S0181L02U02",
+   "action": "reworded",
+   "lego": "S0181L02",
+   "from": [
+    "should I take something?",
+    "dovrei portare qualcosa?"
+   ],
+   "known": "should I take something with me?",
+   "target": "dovrei portare qualcosa con me?",
+   "clips": {
+    "known": "31c74925-e051-4090-be22-37e58fe0c268",
+    "target1": "fedc25b8-0e56-4242-8862-59265551c880",
+    "target2": "0dacc9e2-37f7-4e8d-aeaa-d4b32e364d43"
+   }
+  },
+  {
+   "id": "S0181L02U08",
+   "action": "reworded",
+   "lego": "S0181L02",
+   "from": [
+    "I think you should take your bag",
+    "penso che dovresti portare la tua borsa"
+   ],
+   "known": "I think you should take your bag to work",
+   "target": "penso che dovresti portare la tua borsa al lavoro",
+   "clips": {
+    "known": "7ce7f1f3-b5bb-40d6-bd82-eb67fbc248f8",
+    "target1": "5c02b5b2-e8f2-4bd9-8a1b-d93d7dc9d5aa",
+    "target2": "ea7b6206-322c-4aac-b283-ca2ed2f93e1d"
+   }
+  },
+  {
+   "id": "S0545L02U02",
+   "action": "reworded",
+   "lego": "S0545L02",
+   "from": [
+    "take the clean clothes slowly",
+    "portare i vestiti puliti lentamente"
+   ],
+   "known": "I want to take the clean clothes with me",
+   "target": "voglio portare i vestiti puliti con me",
+   "clips": {
+    "known": "98da9f6e-f924-4f81-9d38-930528b7941f",
+    "target1": "782aa16a-434b-48ca-8723-22891a5bccab",
+    "target2": "f0d51032-cde1-49c1-8a84-e668705108d6"
+   }
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "b5e5f8f3-6c64-4cfd-b238-63f0e2ef081a",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02B02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want to take",
+     "target_text": "voglio portare",
+     "word_count": 14,
+     "lego_position": "end",
+     "decomposition": [
+      {
+       "known": "I want",
+       "legoId": "S0001L01",
+       "target": "voglio",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "known_audio_id": "98c726cb-5c24-4806-bdfc-a20b43ac579e",
+     "target1_audio_id": "9cbb7554-4cd5-4c22-bb53-6a0ee1b27097",
+     "target2_audio_id": "1152dce2-84be-4c34-a50e-d2de260f3aad",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02B02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want to take this with me",
+     "target_text": "voglio portare questo con me",
+     "word_count": 28,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "I want",
+       "legoId": "S0001L01",
+       "target": "voglio",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      },
+      {
+       "known": "with me",
+       "legoId": "S0015L03",
+       "target": " con me",
+       "isGhost": false
+      }
+     ],
+     "known_audio_id": "c9ccc9a9-f2fa-419d-a69b-ee6a6dd723a1",
+     "target1_audio_id": "456bc3db-ee54-4702-8822-5946786b0c87",
+     "target2_audio_id": "980060d3-390e-44e1-ab5b-e705e5114def",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02B02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "456bc3db-ee54-4702-8822-5946786b0c87",
+     "known_text": "I want to take this with me",
+     "target_text": "voglio portare questo con me",
+     "known_audio_id": "c9ccc9a9-f2fa-419d-a69b-ee6a6dd723a1",
+     "target2_audio_id": "980060d3-390e-44e1-ab5b-e705e5114def",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02B02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "456bc3db-ee54-4702-8822-5946786b0c87",
+     "known_text": "I want to take this with me",
+     "target_text": "voglio portare questo con me",
+     "known_audio_id": "c9ccc9a9-f2fa-419d-a69b-ee6a6dd723a1",
+     "target2_audio_id": "980060d3-390e-44e1-ab5b-e705e5114def",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02B02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "980060d3-390e-44e1-ab5b-e705e5114def",
+     "known_text": "I want to take this with me",
+     "target_text": "voglio portare questo con me",
+     "known_audio_id": "c9ccc9a9-f2fa-419d-a69b-ee6a6dd723a1",
+     "target1_audio_id": "456bc3db-ee54-4702-8822-5946786b0c87",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02B02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "980060d3-390e-44e1-ab5b-e705e5114def",
+     "known_text": "I want to take this with me",
+     "target_text": "voglio portare questo con me",
+     "known_audio_id": "c9ccc9a9-f2fa-419d-a69b-ee6a6dd723a1",
+     "target1_audio_id": "456bc3db-ee54-4702-8822-5946786b0c87",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02B02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c9ccc9a9-f2fa-419d-a69b-ee6a6dd723a1",
+     "known_text": "I want to take this with me",
+     "target_text": "voglio portare questo con me",
+     "target1_audio_id": "456bc3db-ee54-4702-8822-5946786b0c87",
+     "target2_audio_id": "980060d3-390e-44e1-ab5b-e705e5114def",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02B02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c9ccc9a9-f2fa-419d-a69b-ee6a6dd723a1",
+     "known_text": "I want to take this with me",
+     "target_text": "voglio portare questo con me",
+     "target1_audio_id": "456bc3db-ee54-4702-8822-5946786b0c87",
+     "target2_audio_id": "980060d3-390e-44e1-ab5b-e705e5114def",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02B03",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "can you take this?",
+     "target_text": "puoi portare questo?",
+     "word_count": 20,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "puoi",
+       "isGhost": true
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "known_audio_id": "240cde88-3bf0-47f3-81ec-98c6e1ef13e3",
+     "target1_audio_id": "29b6882c-f596-4e0d-8ddc-1f0309ba124c",
+     "target2_audio_id": "a231ba64-a9f1-4ce6-b8dc-5acbe1ec7fcc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02B03",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "can you take this to work?",
+     "target_text": "puoi portare questo al lavoro?",
+     "word_count": 30,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "puoi",
+       "isGhost": true
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " al",
+       "isGhost": true
+      },
+      {
+       "known": "work",
+       "legoId": "S0126L02",
+       "target": " lavoro",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "known_audio_id": "44f2f6fd-19b7-4e47-842c-6f8d14049f89",
+     "target1_audio_id": "1e778925-b830-4098-9b01-bac7f2070e31",
+     "target2_audio_id": "28bc2a94-2289-4529-83de-987ff8d683b7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02B03",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "1e778925-b830-4098-9b01-bac7f2070e31",
+     "known_text": "can you take this to work?",
+     "target_text": "puoi portare questo al lavoro?",
+     "known_audio_id": "44f2f6fd-19b7-4e47-842c-6f8d14049f89",
+     "target2_audio_id": "28bc2a94-2289-4529-83de-987ff8d683b7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02B03",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "1e778925-b830-4098-9b01-bac7f2070e31",
+     "known_text": "can you take this to work?",
+     "target_text": "puoi portare questo al lavoro?",
+     "known_audio_id": "44f2f6fd-19b7-4e47-842c-6f8d14049f89",
+     "target2_audio_id": "28bc2a94-2289-4529-83de-987ff8d683b7",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02B03",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "28bc2a94-2289-4529-83de-987ff8d683b7",
+     "known_text": "can you take this to work?",
+     "target_text": "puoi portare questo al lavoro?",
+     "known_audio_id": "44f2f6fd-19b7-4e47-842c-6f8d14049f89",
+     "target1_audio_id": "1e778925-b830-4098-9b01-bac7f2070e31",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02B03",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "28bc2a94-2289-4529-83de-987ff8d683b7",
+     "known_text": "can you take this to work?",
+     "target_text": "puoi portare questo al lavoro?",
+     "known_audio_id": "44f2f6fd-19b7-4e47-842c-6f8d14049f89",
+     "target1_audio_id": "1e778925-b830-4098-9b01-bac7f2070e31",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02B03",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "44f2f6fd-19b7-4e47-842c-6f8d14049f89",
+     "known_text": "can you take this to work?",
+     "target_text": "puoi portare questo al lavoro?",
+     "target1_audio_id": "1e778925-b830-4098-9b01-bac7f2070e31",
+     "target2_audio_id": "28bc2a94-2289-4529-83de-987ff8d683b7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02B03",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "44f2f6fd-19b7-4e47-842c-6f8d14049f89",
+     "known_text": "can you take this to work?",
+     "target_text": "puoi portare questo al lavoro?",
+     "target1_audio_id": "1e778925-b830-4098-9b01-bac7f2070e31",
+     "target2_audio_id": "28bc2a94-2289-4529-83de-987ff8d683b7",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02U02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "should I take something?",
+     "target_text": "dovrei portare qualcosa?",
+     "word_count": 24,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "I should",
+       "legoId": "S0098L01",
+       "target": "dovrei",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "something",
+       "legoId": "S0004L01",
+       "target": " qualcosa",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "known_audio_id": "60747c83-aceb-440c-8d71-53514d558df9",
+     "target1_audio_id": "2ee5c912-6983-48d6-a744-e372db6bc19e",
+     "target2_audio_id": "2162a032-37dd-45bc-80e4-09369e8cf054",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02U02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "should I take something with me?",
+     "target_text": "dovrei portare qualcosa con me?",
+     "word_count": 31,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "I should",
+       "legoId": "S0098L01",
+       "target": "dovrei",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "something",
+       "legoId": "S0004L01",
+       "target": " qualcosa",
+       "isGhost": false
+      },
+      {
+       "known": "with me",
+       "legoId": "S0015L03",
+       "target": " con me",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "known_audio_id": "31c74925-e051-4090-be22-37e58fe0c268",
+     "target1_audio_id": "fedc25b8-0e56-4242-8862-59265551c880",
+     "target2_audio_id": "0dacc9e2-37f7-4e8d-aeaa-d4b32e364d43",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02U02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "fedc25b8-0e56-4242-8862-59265551c880",
+     "known_text": "should I take something with me?",
+     "target_text": "dovrei portare qualcosa con me?",
+     "known_audio_id": "31c74925-e051-4090-be22-37e58fe0c268",
+     "target2_audio_id": "0dacc9e2-37f7-4e8d-aeaa-d4b32e364d43",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02U02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "fedc25b8-0e56-4242-8862-59265551c880",
+     "known_text": "should I take something with me?",
+     "target_text": "dovrei portare qualcosa con me?",
+     "known_audio_id": "31c74925-e051-4090-be22-37e58fe0c268",
+     "target2_audio_id": "0dacc9e2-37f7-4e8d-aeaa-d4b32e364d43",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02U02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "0dacc9e2-37f7-4e8d-aeaa-d4b32e364d43",
+     "known_text": "should I take something with me?",
+     "target_text": "dovrei portare qualcosa con me?",
+     "known_audio_id": "31c74925-e051-4090-be22-37e58fe0c268",
+     "target1_audio_id": "fedc25b8-0e56-4242-8862-59265551c880",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02U02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "0dacc9e2-37f7-4e8d-aeaa-d4b32e364d43",
+     "known_text": "should I take something with me?",
+     "target_text": "dovrei portare qualcosa con me?",
+     "known_audio_id": "31c74925-e051-4090-be22-37e58fe0c268",
+     "target1_audio_id": "fedc25b8-0e56-4242-8862-59265551c880",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02U02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "31c74925-e051-4090-be22-37e58fe0c268",
+     "known_text": "should I take something with me?",
+     "target_text": "dovrei portare qualcosa con me?",
+     "target1_audio_id": "fedc25b8-0e56-4242-8862-59265551c880",
+     "target2_audio_id": "0dacc9e2-37f7-4e8d-aeaa-d4b32e364d43",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02U02",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "31c74925-e051-4090-be22-37e58fe0c268",
+     "known_text": "should I take something with me?",
+     "target_text": "dovrei portare qualcosa con me?",
+     "target1_audio_id": "fedc25b8-0e56-4242-8862-59265551c880",
+     "target2_audio_id": "0dacc9e2-37f7-4e8d-aeaa-d4b32e364d43",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02U08",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think you should take your bag",
+     "target_text": "penso che dovresti portare la tua borsa",
+     "word_count": 40,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "I think that",
+       "legoId": "S0072L01",
+       "target": "penso che",
+       "isGhost": false
+      },
+      {
+       "known": "you should",
+       "legoId": "S0099L01",
+       "target": " dovresti",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "your",
+       "legoId": "S0121L02",
+       "target": " tua",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " borsa",
+       "isGhost": true
+      }
+     ],
+     "known_audio_id": "8b4785eb-9ca2-4cbe-8f20-0de0a27e01c4",
+     "target1_audio_id": "e56f8908-de5b-4f37-b07c-c7bf55c8e9bd",
+     "target2_audio_id": "e3741bee-6b03-4f19-b4a8-b3f9c69960c1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02U08",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think you should take your bag to work",
+     "target_text": "penso che dovresti portare la tua borsa al lavoro",
+     "word_count": 49,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "I think that",
+       "legoId": "S0072L01",
+       "target": "penso che",
+       "isGhost": false
+      },
+      {
+       "known": "you should",
+       "legoId": "S0099L01",
+       "target": " dovresti",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "your",
+       "legoId": "S0121L02",
+       "target": " tua",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " borsa",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " al",
+       "isGhost": true
+      },
+      {
+       "known": "work",
+       "legoId": "S0126L02",
+       "target": " lavoro",
+       "isGhost": false
+      }
+     ],
+     "known_audio_id": "7ce7f1f3-b5bb-40d6-bd82-eb67fbc248f8",
+     "target1_audio_id": "5c02b5b2-e8f2-4bd9-8a1b-d93d7dc9d5aa",
+     "target2_audio_id": "ea7b6206-322c-4aac-b283-ca2ed2f93e1d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02U08",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "5c02b5b2-e8f2-4bd9-8a1b-d93d7dc9d5aa",
+     "known_text": "I think you should take your bag to work",
+     "target_text": "penso che dovresti portare la tua borsa al lavoro",
+     "known_audio_id": "7ce7f1f3-b5bb-40d6-bd82-eb67fbc248f8",
+     "target2_audio_id": "ea7b6206-322c-4aac-b283-ca2ed2f93e1d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02U08",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "5c02b5b2-e8f2-4bd9-8a1b-d93d7dc9d5aa",
+     "known_text": "I think you should take your bag to work",
+     "target_text": "penso che dovresti portare la tua borsa al lavoro",
+     "known_audio_id": "7ce7f1f3-b5bb-40d6-bd82-eb67fbc248f8",
+     "target2_audio_id": "ea7b6206-322c-4aac-b283-ca2ed2f93e1d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02U08",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "ea7b6206-322c-4aac-b283-ca2ed2f93e1d",
+     "known_text": "I think you should take your bag to work",
+     "target_text": "penso che dovresti portare la tua borsa al lavoro",
+     "known_audio_id": "7ce7f1f3-b5bb-40d6-bd82-eb67fbc248f8",
+     "target1_audio_id": "5c02b5b2-e8f2-4bd9-8a1b-d93d7dc9d5aa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02U08",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "ea7b6206-322c-4aac-b283-ca2ed2f93e1d",
+     "known_text": "I think you should take your bag to work",
+     "target_text": "penso che dovresti portare la tua borsa al lavoro",
+     "known_audio_id": "7ce7f1f3-b5bb-40d6-bd82-eb67fbc248f8",
+     "target1_audio_id": "5c02b5b2-e8f2-4bd9-8a1b-d93d7dc9d5aa",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L02U08",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7ce7f1f3-b5bb-40d6-bd82-eb67fbc248f8",
+     "known_text": "I think you should take your bag to work",
+     "target_text": "penso che dovresti portare la tua borsa al lavoro",
+     "target1_audio_id": "5c02b5b2-e8f2-4bd9-8a1b-d93d7dc9d5aa",
+     "target2_audio_id": "ea7b6206-322c-4aac-b283-ca2ed2f93e1d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L02U08",
+     "seed_number": 181,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7ce7f1f3-b5bb-40d6-bd82-eb67fbc248f8",
+     "known_text": "I think you should take your bag to work",
+     "target_text": "penso che dovresti portare la tua borsa al lavoro",
+     "target1_audio_id": "5c02b5b2-e8f2-4bd9-8a1b-d93d7dc9d5aa",
+     "target2_audio_id": "ea7b6206-322c-4aac-b283-ca2ed2f93e1d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0545L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0545L02U02",
+     "seed_number": 545,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "take the clean clothes slowly",
+     "target_text": "portare i vestiti puliti lentamente",
+     "word_count": 35,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "to carry",
+       "legoId": "S0445L02",
+       "target": "portare",
+       "isGhost": false
+      },
+      {
+       "known": "the clean clothes",
+       "legoId": "S0545L02",
+       "target": " i vestiti puliti",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "slowly",
+       "legoId": "S0541L02",
+       "target": " lentamente",
+       "isGhost": false
+      }
+     ],
+     "known_audio_id": "cdd41330-59da-4c9a-86eb-a1ccd0189b63",
+     "target1_audio_id": "729a96c4-0147-4e36-aeb6-9112e1a73c14",
+     "target2_audio_id": "a1275165-34a9-4646-9c30-1d11d5817978",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0545L02U02",
+     "seed_number": 545,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want to take the clean clothes with me",
+     "target_text": "voglio portare i vestiti puliti con me",
+     "word_count": 38,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "I want",
+       "legoId": "S0001L01",
+       "target": "voglio",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false
+      },
+      {
+       "known": "the clean clothes",
+       "legoId": "S0545L02",
+       "target": " i vestiti puliti",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "with me",
+       "legoId": "S0015L03",
+       "target": " con me",
+       "isGhost": false
+      }
+     ],
+     "known_audio_id": "98da9f6e-f924-4f81-9d38-930528b7941f",
+     "target1_audio_id": "782aa16a-434b-48ca-8723-22891a5bccab",
+     "target2_audio_id": "f0d51032-cde1-49c1-8a84-e668705108d6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0545L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0545L02U02",
+     "seed_number": 545,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "782aa16a-434b-48ca-8723-22891a5bccab",
+     "known_text": "I want to take the clean clothes with me",
+     "target_text": "voglio portare i vestiti puliti con me",
+     "known_audio_id": "98da9f6e-f924-4f81-9d38-930528b7941f",
+     "target2_audio_id": "f0d51032-cde1-49c1-8a84-e668705108d6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0545L02U02",
+     "seed_number": 545,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "782aa16a-434b-48ca-8723-22891a5bccab",
+     "known_text": "I want to take the clean clothes with me",
+     "target_text": "voglio portare i vestiti puliti con me",
+     "known_audio_id": "98da9f6e-f924-4f81-9d38-930528b7941f",
+     "target2_audio_id": "f0d51032-cde1-49c1-8a84-e668705108d6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0545L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0545L02U02",
+     "seed_number": 545,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "f0d51032-cde1-49c1-8a84-e668705108d6",
+     "known_text": "I want to take the clean clothes with me",
+     "target_text": "voglio portare i vestiti puliti con me",
+     "known_audio_id": "98da9f6e-f924-4f81-9d38-930528b7941f",
+     "target1_audio_id": "782aa16a-434b-48ca-8723-22891a5bccab",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0545L02U02",
+     "seed_number": 545,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "f0d51032-cde1-49c1-8a84-e668705108d6",
+     "known_text": "I want to take the clean clothes with me",
+     "target_text": "voglio portare i vestiti puliti con me",
+     "known_audio_id": "98da9f6e-f924-4f81-9d38-930528b7941f",
+     "target1_audio_id": "782aa16a-434b-48ca-8723-22891a5bccab",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0545L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0545L02U02",
+     "seed_number": 545,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "98da9f6e-f924-4f81-9d38-930528b7941f",
+     "known_text": "I want to take the clean clothes with me",
+     "target_text": "voglio portare i vestiti puliti con me",
+     "target1_audio_id": "782aa16a-434b-48ca-8723-22891a5bccab",
+     "target2_audio_id": "f0d51032-cde1-49c1-8a84-e668705108d6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0545L02U02",
+     "seed_number": 545,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "98da9f6e-f924-4f81-9d38-930528b7941f",
+     "known_text": "I want to take the clean clothes with me",
+     "target_text": "voglio portare i vestiti puliti con me",
+     "target1_audio_id": "782aa16a-434b-48ca-8723-22891a5bccab",
+     "target2_audio_id": "f0d51032-cde1-49c1-8a84-e668705108d6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0545L02U02",
+    "set": {
+     "known_text": "take the clean clothes slowly",
+     "target_text": "portare i vestiti puliti lentamente",
+     "word_count": 35,
+     "known_audio_id": "cdd41330-59da-4c9a-86eb-a1ccd0189b63",
+     "target1_audio_id": "729a96c4-0147-4e36-aeb6-9112e1a73c14",
+     "target2_audio_id": "a1275165-34a9-4646-9c30-1d11d5817978",
+     "decomposition": [
+      {
+       "known": "to carry",
+       "legoId": "S0445L02",
+       "target": "portare",
+       "isGhost": false
+      },
+      {
+       "known": "the clean clothes",
+       "legoId": "S0545L02",
+       "target": " i vestiti puliti",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "slowly",
+       "legoId": "S0541L02",
+       "target": " lentamente",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0181L02U08",
+    "set": {
+     "known_text": "I think you should take your bag",
+     "target_text": "penso che dovresti portare la tua borsa",
+     "word_count": 40,
+     "known_audio_id": "8b4785eb-9ca2-4cbe-8f20-0de0a27e01c4",
+     "target1_audio_id": "e56f8908-de5b-4f37-b07c-c7bf55c8e9bd",
+     "target2_audio_id": "e3741bee-6b03-4f19-b4a8-b3f9c69960c1",
+     "decomposition": [
+      {
+       "known": "I think that",
+       "legoId": "S0072L01",
+       "target": "penso che",
+       "isGhost": false
+      },
+      {
+       "known": "you should",
+       "legoId": "S0099L01",
+       "target": " dovresti",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "your",
+       "legoId": "S0121L02",
+       "target": " tua",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " borsa",
+       "isGhost": true
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0181L02U02",
+    "set": {
+     "known_text": "should I take something?",
+     "target_text": "dovrei portare qualcosa?",
+     "word_count": 24,
+     "known_audio_id": "60747c83-aceb-440c-8d71-53514d558df9",
+     "target1_audio_id": "2ee5c912-6983-48d6-a744-e372db6bc19e",
+     "target2_audio_id": "2162a032-37dd-45bc-80e4-09369e8cf054",
+     "decomposition": [
+      {
+       "known": "I should",
+       "legoId": "S0098L01",
+       "target": "dovrei",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "something",
+       "legoId": "S0004L01",
+       "target": " qualcosa",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0181L02B03",
+    "set": {
+     "known_text": "can you take this?",
+     "target_text": "puoi portare questo?",
+     "word_count": 20,
+     "known_audio_id": "240cde88-3bf0-47f3-81ec-98c6e1ef13e3",
+     "target1_audio_id": "29b6882c-f596-4e0d-8ddc-1f0309ba124c",
+     "target2_audio_id": "a231ba64-a9f1-4ce6-b8dc-5acbe1ec7fcc",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "puoi",
+       "isGhost": true
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0181L02B02",
+    "set": {
+     "known_text": "I want to take",
+     "target_text": "voglio portare",
+     "word_count": 14,
+     "lego_position": "end",
+     "known_audio_id": "98c726cb-5c24-4806-bdfc-a20b43ac579e",
+     "target1_audio_id": "9cbb7554-4cd5-4c22-bb53-6a0ee1b27097",
+     "target2_audio_id": "1152dce2-84be-4c34-a50e-d2de260f3aad",
+     "decomposition": [
+      {
+       "known": "I want",
+       "legoId": "S0001L01",
+       "target": "voglio",
+       "isGhost": false
+      },
+      {
+       "known": "to take",
+       "legoId": "S0181L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T13-39-29-414Z-b5e5f8f3-6c64-4cfd-b238-63f0e2ef081a.json"
+ }
+}
