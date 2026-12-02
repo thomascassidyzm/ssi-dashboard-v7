@@ -179,6 +179,126 @@ function CYM_S_LOCAL_FORMS() {
   ].map((s) => Object.freeze({ ...s, waitForSwitch: true, ruling: LOCAL_FORMS_RULING }))
 }
 
+const CATRIN_CYM_N = 'human_catrinlliar_cym_n' // North health pod's women's Welsh (Gwen Hughes, the Doctor)
+const HEALTH_RECAST_RULING = "Aran 2026-12-02 (cs #864's review, one Y for all 62; applied by cs #917): the health pods' gendered wording after the recast to Nyrs Rhys (m) and Gwen Hughes (f)"
+
+/**
+ * THE HEALTH PODS' RECAST WORDING (cs #917). Job #864 recast North and South health (cym_n/cym_s_for_eng:health): the
+ * nurse is now Nyrs Rhys (m), the patient Gwen Hughes (f). Aran approved all 62 wording items on #864's review page; the
+ * 31 WELSH lines are here, each assigned to the voice the pods' declared cast now gives its speaker (Nyrs Rhys and the GP
+ * Patient: Aran North, Dan South; Gwen Hughes and the Doctor: Catrin North, Eleri South). The words are #864's proposals
+ * exactly. North's lines keep the old take (the old cast's voice) playing until the new take is filed; South's have no
+ * clip yet, so the booth simply asks for the new words. Not held for a switch: both pods are held, so a filed take
+ * applies its swap at once. SC13-F04-S05 ("ni'n tair" → "ni'n tri") predates the recast and was approved with it.
+ * The English side of these lines (28 items) is NOT here: it is re-voiced by Kai's grant (ops/health-pod-english-revoice).
+ */
+function HEALTH_RECAST_WORDING() {
+  const sw = (sentenceId, voiceId, from, to) => ({ sentenceId, side: 'target', voiceId, from, to })
+  return [
+    sw("cym_n_for_eng:health:SC01-F06-S05", ARAN_CYM, // Nyrs Rhys
+      "Dyna i be mae teulu. Reit — efo chi'ch dau yma, dewch i ni ddechra.",
+      "Dyna i be mae teulu. Reit — efo chi'ch dwy yma, dewch i ni ddechra."),
+    sw("cym_s_for_eng:health:SC01-F06-S05", DAN_CYM_S, // Nyrs Rhys
+      "Dyna i beth mae teulu'n dda. Reit — gyda chi'ch dau yma, gadewch i ni ddechrau.",
+      "Dyna i beth mae teulu'n dda. Reit — gyda chi'ch dwy yma, gadewch i ni ddechrau."),
+    sw("cym_n_for_eng:health:SC02-F01-S01", ARAN_CYM, // Nyrs Rhys
+      "Helô — Siân dw i, un o'r nyrsys sy'n edrych ar eich ôl chi heddiw. Be ydy'ch enw chi, a be liciech chi i mi'ch galw chi?",
+      "Helô — Rhys dw i, un o'r nyrsys sy'n edrych ar eich ôl chi heddiw. Be ydy'ch enw chi, a be liciech chi i mi'ch galw chi?"),
+    sw("cym_s_for_eng:health:SC02-F01-S01", DAN_CYM_S, // Nyrs Rhys
+      "Helô — Siân dw i, un o'r nyrsys sy'n dishgwl ar eich ôl chi heddi. Beth yw'ch enw chi, a beth hoffech chi i fi'ch galw chi?",
+      "Helô — Rhys dw i, un o'r nyrsys sy'n dishgwl ar eich ôl chi heddi. Beth yw'ch enw chi, a beth hoffech chi i fi'ch galw chi?"),
+    sw("cym_n_for_eng:health:SC02-F01-S02", CATRIN_CYM_N, // Gwen Hughes
+      "William. Ond Wil mae pawb yn fy ngalw i.",
+      "Gwenllian. Ond Gwen mae pawb yn fy ngalw i."),
+    sw("cym_s_for_eng:health:SC02-F01-S02", ELERI_CYM_S, // Gwen Hughes
+      "William. Ond Wil mae pawb yn fy ngalw i.",
+      "Gwenllian. Ond Gwen mae pawb yn fy ngalw i."),
+    sw("cym_n_for_eng:health:SC02-F01-S03", ARAN_CYM, // Nyrs Rhys
+      "Braf eich cyfarfod chi, Wil. Mae gen i chydig o jobsys bach i'w gneud efo chi bore 'ma, os ydy hynny'n iawn.",
+      "Braf eich cyfarfod chi, Gwen. Mae gen i chydig o jobsys bach i'w gneud efo chi bore 'ma, os ydy hynny'n iawn."),
+    sw("cym_s_for_eng:health:SC02-F01-S03", DAN_CYM_S, // Nyrs Rhys
+      "Braf cwrdd â chi, Wil. Mae cwpl o jobs bach 'da fi i'w gwneud gyda chi bore 'ma, os yw hynny'n iawn.",
+      "Braf cwrdd â chi, Gwen. Mae cwpl o jobs bach 'da fi i'w gwneud gyda chi bore 'ma, os yw hynny'n iawn."),
+    sw("cym_n_for_eng:health:SC02-F02-S01", ARAN_CYM, // Nyrs Rhys
+      "Helô — Siân dw i, un o'r nyrsys sy 'mlaen heddiw. A chithau?",
+      "Helô — Rhys dw i, un o'r nyrsys sy 'mlaen heddiw. A chithau?"),
+    sw("cym_s_for_eng:health:SC02-F02-S01", DAN_CYM_S, // Nyrs Rhys
+      "Helô — Siân dw i, un o'r nyrsys sy 'mlaen heddi. A chi?",
+      "Helô — Rhys dw i, un o'r nyrsys sy 'mlaen heddi. A chi?"),
+    sw("cym_n_for_eng:health:SC02-F02-S03", ARAN_CYM, // Nyrs Rhys
+      "Siân. Mae o ar fy mathodyn i, ylwch. Peidiwch â phoeni — mae 'na lot ohonan ni i'w cofio.",
+      "Rhys. Mae o ar fy mathodyn i, ylwch. Peidiwch â phoeni — mae 'na lot ohonan ni i'w cofio."),
+    sw("cym_s_for_eng:health:SC02-F02-S03", DAN_CYM_S, // Nyrs Rhys
+      "Siân. Mae e ar fy mathodyn i, chi'n gweld. Peidiwch â becso — mae lot ohonon ni i'w cofio.",
+      "Rhys. Mae e ar fy mathodyn i, chi'n gweld. Peidiwch â becso — mae lot ohonon ni i'w cofio."),
+    sw("cym_n_for_eng:health:SC02-F02-S04", CATRIN_CYM_N, // Gwen Hughes
+      "Siân. Dyna ni — mae o gen i rŵan. Mae fy wyres i'n Siân, fel mae'n digwydd.",
+      "Rhys. Dyna ni — mae o gen i rŵan. Mae fy ŵyr i'n Rhys, fel mae'n digwydd."),
+    sw("cym_s_for_eng:health:SC02-F02-S04", ELERI_CYM_S, // Gwen Hughes
+      "Siân. Dyna ni — ma' fe 'da fi nawr. Mae 'n wyres i'n Siân, fel mae'n digwydd.",
+      "Rhys. Dyna ni — ma' fe 'da fi nawr. Mae 'n ŵyr i'n Rhys, fel mae'n digwydd."),
+    sw("cym_n_for_eng:health:SC02-F03-S01", ARAN_CYM, // Nyrs Rhys
+      "Helô — Siân dw i, a fi sy'n edrych ar eich ôl chi heddiw. Be liciech chi i mi'ch galw chi?",
+      "Helô — Rhys dw i, a fi sy'n edrych ar eich ôl chi heddiw. Be liciech chi i mi'ch galw chi?"),
+    sw("cym_s_for_eng:health:SC02-F03-S01", DAN_CYM_S, // Nyrs Rhys
+      "Helô — Siân dw i, a fi sy'n dishgwl ar eich ôl chi heddi. Beth hoffech chi i fi'ch galw chi?",
+      "Helô — Rhys dw i, a fi sy'n dishgwl ar eich ôl chi heddi. Beth hoffech chi i fi'ch galw chi?"),
+    sw("cym_n_for_eng:health:SC03-F02-S02", CATRIN_CYM_N, // Gwen Hughes
+      "Faint o'r gloch ydy'r oriau ymweld? Mae fy ngwraig i isio dod heno.",
+      "Faint o'r gloch ydy'r oriau ymweld? Mae fy ngŵr i isio dod heno."),
+    sw("cym_s_for_eng:health:SC03-F02-S02", ELERI_CYM_S, // Gwen Hughes
+      "Faint o'r gloch yw'r oriau ymweld? Mae 'n ngwraig i'n moyn dod heno.",
+      "Faint o'r gloch yw'r oriau ymweld? Mae 'n ngŵr i'n moyn dod heno."),
+    sw("cym_n_for_eng:health:SC03-F02-S04", CATRIN_CYM_N, // Gwen Hughes
+      "Dau tan wyth — mi ddeuda i wrthi hi. Mae hi'n gorffen gwaith am bump, felly mae hynna'n berffaith.",
+      "Dau tan wyth — mi ddeuda i wrtho fo. Mae o'n gorffen gwaith am bump, felly mae hynna'n berffaith."),
+    sw("cym_s_for_eng:health:SC03-F02-S04", ELERI_CYM_S, // Gwen Hughes
+      "Dau tan wyth — weda i wrthi. Mae hi'n cwpla gwaith am bump, felly mae hynny'n berffaith.",
+      "Dau tan wyth — weda i wrtho fe. Mae e'n cwpla gwaith am bump, felly mae hynny'n berffaith."),
+    sw("cym_n_for_eng:health:SC06-F03-S04", CATRIN_CYM_N, // Gwen Hughes
+      "William Hughes, y trydydd o Fawrth, pedwar deg un. Y tabledi dw i ddim yn eu nabod, wyddoch chi.",
+      "Gwenllian Hughes, y trydydd o Fawrth, pedwar deg un. Y tabledi dw i ddim yn eu nabod, wyddoch chi."),
+    sw("cym_s_for_eng:health:SC06-F03-S04", ELERI_CYM_S, // Gwen Hughes
+      "William Hughes, y trydydd o Fawrth, pedwar deg un. Y tabledi sa i'n eu nabod, ch'mod?",
+      "Gwenllian Hughes, y trydydd o Fawrth, pedwar deg un. Y tabledi sa i'n eu nabod, ch'mod?"),
+    sw("cym_n_for_eng:health:SC08-F01-S03", ARAN_CYM, // Nyrs Rhys
+      "Cyw iâr amdani. A wna i roi'ch enw chi i lawr am y sbwnj a'r cwstard? Dach chi'n edrych fel dyn pwdin i mi.",
+      "Cyw iâr amdani. A wna i roi'ch enw chi i lawr am y sbwnj a'r cwstard? Dach chi'n edrych fel dynes bwdin i mi."),
+    sw("cym_s_for_eng:health:SC08-F01-S03", DAN_CYM_S, // Nyrs Rhys
+      "Cyw iâr amdani. A wna i roi'ch enw chi lawr am y sbwnj a'r cwstard? Chi'n dishgwl fel dyn pwdin i fi.",
+      "Cyw iâr amdani. A wna i roi'ch enw chi lawr am y sbwnj a'r cwstard? Chi'n dishgwl fel menyw bwdin i fi."),
+    sw("cym_n_for_eng:health:SC10-F03-S06", CATRIN_CYM_N, // Gwen Hughes
+      "Dach chi'n hogan glên. Diolch.",
+      "Dach chi'n hogyn clên. Diolch."),
+    sw("cym_s_for_eng:health:SC10-F03-S06", ELERI_CYM_S, // Gwen Hughes
+      "Merch garedig ŷch chi. Diolch.",
+      "Crwt caredig ŷch chi. Diolch."),
+    sw("cym_n_for_eng:health:SC12-F01-S05", ARAN_CYM, // Nyrs Rhys
+      "Reit 'ta, Mr Hughes — cymrwch ofal ohonoch chi'ch hun. A dim cario dim byd trwm am bythefnos.",
+      "Reit 'ta, Mrs Hughes — cymrwch ofal ohonoch chi'ch hun. A dim cario dim byd trwm am bythefnos."),
+    sw("cym_s_for_eng:health:SC12-F01-S05", DAN_CYM_S, // Nyrs Rhys
+      "Reit 'te, Mr Hughes — cymerwch ofal ohonoch chi'ch hunan. A dim cario dim byd trwm am bythefnos.",
+      "Reit 'te, Mrs Hughes — cymerwch ofal ohonoch chi'ch hunan. A dim cario dim byd trwm am bythefnos."),
+    sw("cym_n_for_eng:health:SC12-F03-S04", CATRIN_CYM_N, // Gwen Hughes
+      "999, dim oedi. Mi fydd fy ngwraig i'n cofio hynna hyd yn oed os na fydda i.",
+      "999, dim oedi. Mi fydd fy ngŵr i'n cofio hynna hyd yn oed os na fydda i."),
+    sw("cym_s_for_eng:health:SC12-F03-S04", ELERI_CYM_S, // Gwen Hughes
+      "999, dim oedi. Bydd fy ngwraig i'n cofio hynny hyd yn oed os na fydda i.",
+      "999, dim oedi. Bydd fy ngŵr i'n cofio hynny hyd yn oed os na fydda i."),
+    sw("cym_n_for_eng:health:SC13-F04-S05", CATRIN_CYM_N, // Doctor
+      "Mi awn ni drwyddo fo'n ara bach 'ta — ni'n tair. Rŵan — be sy wedi dod â chi i mewn?",
+      "Mi awn ni drwyddo fo'n ara bach 'ta — ni'n tri. Rŵan — be sy wedi dod â chi i mewn?"),
+    // Aran's standing rule (2026-10-27): Welsh 'jesd', not 'jyst'. Added by cs #917's addendum; the North take is Catrin's
+    // from the old cast, so Aran owes this Nyrs Rhys line anyway and the swap asks for nothing extra.
+    sw("cym_n_for_eng:health:SC02-F01-S05", ARAN_CYM, // Nyrs Rhys
+      "Gynta, dw i jyst angen tsiecio'ch manylion chi. Fedrwch chi ddeud eich dyddiad geni wrtha i?",
+      "Gynta, dw i jesd angen tsiecio'ch manylion chi. Fedrwch chi ddeud eich dyddiad geni wrtha i?"),
+    sw("cym_s_for_eng:health:SC02-F01-S05", DAN_CYM_S, // Nyrs Rhys
+      "Gynta, dw i jyst angen tsieco'ch manylion chi. Allwch chi ddweud eich dyddiad geni wrtha i?",
+      "Gynta, dw i jesd angen tsieco'ch manylion chi. Allwch chi ddweud eich dyddiad geni wrtha i?"),
+  ].map((s) => Object.freeze({ ...s, ruling: HEALTH_RECAST_RULING }))
+}
+
 /**
  * The swaps. North (cym_n_for_eng:pod-1, LIVE) says Sarah on both sides; South (cym_s_for_eng:pod-1, HELD) says Siân
  * in English already and Sarah in Welsh. Each pod keeps its own pause-marker form ("…" in North's English).
@@ -190,7 +310,7 @@ const POD_TEXT_SWAPS = Object.freeze([
   { sentenceId: 'cym_n_for_eng:pod-1:SC05-S001', side: 'target', voiceId: ARAN_CYM, from: 'Noswaith dda, Sarah. Gest ti ddiwrnod hir?', to: 'Noswaith dda, Siân. Gest ti ddiwrnod hir?' },
   { sentenceId: 'cym_s_for_eng:pod-1:SC05-S001', side: 'target', voiceId: DAN_CYM_S, from: 'Noswaith dda, Sarah. Gest ti ddiwrnod hir?', to: 'Noswaith dda, Siân. Gest ti ddiwrnod hir?' },
   { sentenceId: 'cym_n_for_eng:pod-1:SC05-S001', side: 'known', voiceId: ARAN_ENG, from: 'Good evening, Sarah. … Did you have a long day?', to: 'Good evening, Siân. … Did you have a long day?' },
-].map((s) => Object.freeze({ ...s, ruling: SIAN_RULING })).concat(CYM_S_LOCAL_FORMS()))
+].map((s) => Object.freeze({ ...s, ruling: SIAN_RULING })).concat(CYM_S_LOCAL_FORMS(), HEALTH_RECAST_WORDING()))
 
 const courseOfSentence = (sentenceId) => String(sentenceId).split(':')[0]
 const podOfSentence = (sentenceId) => String(sentenceId).split(':').slice(0, 2).join(':')

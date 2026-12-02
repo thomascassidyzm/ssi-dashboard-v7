@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0241L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0241L01 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.648Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0241L01U02","set":{"known_text":"後で彼にそれをあげてもいいですか？","target_text":"posso darglielo più tardi?"},"expect":{"known_text":"彼にそれをあげたいです。","target_text":"voglio darglielo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0241L01U02","slot":"known","audio_id":"8a93c546-2017-4d66-9eaa-2b0a874859f2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0241L01U02","slot":"target1","audio_id":"cb921791-8a81-4543-aae2-c270d5202d6d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0241L01U02","slot":"target2","audio_id":"03e78897-52d1-4f61-b48d-6ede100f40b2"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0241L01U03","set":{"known_text":"彼にそれをあげるのを忘れました。","target_text":"ho dimenticato di darglielo"},"expect":{"known_text":"彼にそれをあげる必要はありません。","target_text":"non devi darglielo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0241L01U03","slot":"known","audio_id":"09962bf2-3243-46b0-b660-b6d890ebf658"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0241L01U03","slot":"target1","audio_id":"98dcc24c-06cf-4298-954a-cc7515d137db"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0241L01U03","slot":"target2","audio_id":"fd38a0ff-a6d0-4faa-bd8b-5fdb67b93aba"}
