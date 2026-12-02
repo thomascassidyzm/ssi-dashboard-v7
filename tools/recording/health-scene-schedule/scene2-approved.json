@@ -1,0 +1,71 @@
+{
+ "scene": 2,
+ "podId": "cym_n_for_eng:health",
+ "status": "partial",
+ "ruling": "partial: intros + recast only. Everything else stays proposed in scene2-proposed.json; #889 finalises the rest (Aran approved it 12:29Z).",
+ "by": "Aran",
+ "date": "2026-12-02",
+ "introRuling": "Aran worded sy 'mlaen, ylwch, 'ta and mi fedar himself (review /d/7a6febf9); he accepted the proposed gloss for mai chi. Spoken verbatim; same strings as EXACT_INTROS in author-scene2.cjs.",
+ "notes": [
+  "sy 'mlaen: Aran typed the quote before is on duty without its opening mark; restored as 'is on duty'. His intro says is on while the piece English stays who's on (data unchanged, flagged for Aran).",
+  "recast #864: nurse is Nyrs Rhys; Siân dw i -> Rhys dw i in X.sianDwI, helloBuild, t01, t07, t14."
+ ],
+ "approvedIntros": {
+  "who's on|sy 'mlaen": {
+   "intro": "The Welsh for is on, as in 'is on duty', is sydd ymlaen, which you'll often hear as sy 'mlaen. Sy 'mlaen. If you hear this in the middle of a sentence, it works like the English 'who's on'.",
+   "builds": [
+    "t07b"
+   ]
+  },
+  "look|ylwch": {
+   "intro": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch.",
+   "builds": [
+    "t09"
+   ]
+  },
+  "then|'ta": {
+   "intro": "The Welsh for then, if you're just tagging it on the end of a sentence as a casual throwaway, as in well then, is 'ta. 'Ta.",
+   "builds": [
+    "t11"
+   ]
+  },
+  "can|mi fedar": {
+   "intro": "The Welsh for can, as in someone can, is mi fedar. Mi fedar.",
+   "builds": [
+    "t17b"
+   ]
+  },
+  "that it's you|mai chi": {
+   "intro": "The Welsh for that it's you, when you're putting 'you' first to stress it, is mai chi. Mai chi.",
+   "builds": [
+    "t19b"
+   ]
+  }
+ },
+ "recastBuilds": [
+  {
+   "build": "t01a",
+   "cy": "Helô — Rhys dw i",
+   "en": "Hello, I'm Rhys",
+   "chains": [
+    "hello, I'm Rhys"
+   ]
+  },
+  {
+   "build": "t07a",
+   "cy": "Helô — Rhys dw i",
+   "en": "Hello, I'm Rhys",
+   "chains": [
+    "hello, I'm Rhys"
+   ]
+  },
+  {
+   "build": "t14a",
+   "cy": "Helô — Rhys dw i",
+   "en": "Hello, I'm Rhys",
+   "chains": [
+    "hello, I'm Rhys"
+   ]
+  }
+ ]
+}

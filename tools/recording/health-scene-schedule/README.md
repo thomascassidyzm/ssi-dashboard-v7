@@ -31,3 +31,4 @@ Health second helix, phase 2 (text only): scene 1 of the North health pod
 - `review-items-scene2.cjs` — scene 2 proposal -> review-page items (accept = keep),
   with the new-vs-scene-1 recording count, counted as the booth counts
   (`health-card.cjs` `sceneLinesOf`).
+- `scene2-approved.json` — PARTIAL (#915): only Aran's exact intros (sy 'mlaen, ylwch, 'ta, mi fedar; mai chi accepted as proposed) and the Siân -> Rhys recast. Not the final approval; the rest stays in `scene2-proposed.json` until #889 finalises it. Exact intros live in `author-scene2.cjs` (EXACT_INTROS).

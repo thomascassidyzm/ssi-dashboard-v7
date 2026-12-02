@@ -1,21 +1,21 @@
 {
  "scene": 2,
  "podId": "cym_n_for_eng:health",
- "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-02 (re-read by #869·AN at 12:10Z; recast #864·AN not yet landed: speakers still Nurse Siân / Wil Hughes)",
- "practisedSpeaker": "Nurse Siân",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, re-read 2026-12-02 by #915 after recast #864 landed: speakers are now Nyrs Rhys / Gwen Hughes, but the line TEXT still says Siân / Wil (the gendered-wording pass #893 had not applied yet); author-scene2.cjs maps the nurse Siân -> Rhys itself",
+ "practisedSpeaker": "Nyrs Rhys",
  "status": "proposed",
  "sentences": [
   {
    "id": "t01",
    "line": "SC02-F01-S01",
-   "speaker": "Nurse Siân",
-   "cy": "Helô — Siân dw i, un o'r nyrsys sy'n edrych ar eich ôl chi heddiw.",
-   "en": "Hello, I'm Siân, one of the nurses looking after you today.",
+   "speaker": "Nyrs Rhys",
+   "cy": "Helô — Rhys dw i, un o'r nyrsys sy'n edrych ar eich ôl chi heddiw.",
+   "en": "Hello, I'm Rhys, one of the nurses looking after you today.",
    "builds": [
     {
      "id": "t01a",
-     "cy": "Helô — Siân dw i",
-     "en": "Hello, I'm Siân",
+     "cy": "Helô — Rhys dw i",
+     "en": "Hello, I'm Rhys",
      "pieces": [
       {
        "cy": "helô",
@@ -23,14 +23,14 @@
        "intro": "The Welsh for hello is helô. Helô."
       },
       {
-       "cy": "Siân dw i",
-       "en": "I'm Siân",
-       "note": "name: becomes 'Rhys dw i' once the recast (#864) changes the nurse to Nyrs Rhys",
-       "intro": "The Welsh for I'm Siân is Siân dw i. Siân dw i."
+       "cy": "Rhys dw i",
+       "en": "I'm Rhys",
+       "note": "recast #864: the nurse is Nyrs Rhys",
+       "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
       }
      ],
      "chains": [
-      "hello, I'm Siân"
+      "hello, I'm Rhys"
      ]
     },
     {
@@ -70,13 +70,13 @@
    "notes": [
     "2 builds, split at the comma.",
     "Chain English says 'who's looking' for 'sy'n edrych', like scene 1's 'sy'n siarad' = 'who speaks'; the full build drops 'who's' as natural English.",
-    "RECAST: 'Siân dw i' will read 'Rhys dw i' once #864 lands (nurse now Nyrs Rhys). Only that piece and this build's first chain change."
+    "RECAST (#864): 'Siân dw i' is now 'Rhys dw i' (nurse is Nyrs Rhys). Only that piece and this build's first chain change."
    ]
   },
   {
    "id": "t02",
    "line": "SC02-F01-S01",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Be ydy'ch enw chi, a be liciech chi i mi'ch galw chi?",
    "en": "What's your name, and what would you like me to call you?",
    "builds": [
@@ -129,7 +129,7 @@
   {
    "id": "t03",
    "line": "SC02-F01-S03",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Braf eich cyfarfod chi, Wil.",
    "en": "Lovely to meet you, Wil.",
    "builds": [
@@ -155,7 +155,7 @@
   {
    "id": "t04",
    "line": "SC02-F01-S03",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Mae gen i chydig o jobsys bach i'w gneud efo chi bore 'ma, os ydy hynny'n iawn.",
    "en": "I've got a few little jobs to do with you this morning, if that's okay.",
    "builds": [
@@ -235,7 +235,7 @@
   {
    "id": "t05",
    "line": "SC02-F01-S05",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Gynta, dw i jyst angen tsiecio'ch manylion chi.",
    "en": "First, I just need to check your details.",
    "builds": [
@@ -292,7 +292,7 @@
   {
    "id": "t06",
    "line": "SC02-F01-S05",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Fedrwch chi ddeud eich dyddiad geni wrtha i?",
    "en": "Can you tell me your date of birth?",
    "builds": [
@@ -347,14 +347,14 @@
   {
    "id": "t07",
    "line": "SC02-F02-S01",
-   "speaker": "Nurse Siân",
-   "cy": "Helô — Siân dw i, un o'r nyrsys sy 'mlaen heddiw.",
-   "en": "Hello, I'm Siân, one of the nurses on today.",
+   "speaker": "Nyrs Rhys",
+   "cy": "Helô — Rhys dw i, un o'r nyrsys sy 'mlaen heddiw.",
+   "en": "Hello, I'm Rhys, one of the nurses on today.",
    "builds": [
     {
      "id": "t07a",
-     "cy": "Helô — Siân dw i",
-     "en": "Hello, I'm Siân",
+     "cy": "Helô — Rhys dw i",
+     "en": "Hello, I'm Rhys",
      "pieces": [
       {
        "cy": "helô",
@@ -362,14 +362,14 @@
        "intro": "The Welsh for hello is helô. Helô."
       },
       {
-       "cy": "Siân dw i",
-       "en": "I'm Siân",
-       "note": "name: becomes 'Rhys dw i' once the recast (#864) changes the nurse to Nyrs Rhys",
-       "intro": "The Welsh for I'm Siân is Siân dw i. Siân dw i."
+       "cy": "Rhys dw i",
+       "en": "I'm Rhys",
+       "note": "recast #864: the nurse is Nyrs Rhys",
+       "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
       }
      ],
      "chains": [
-      "hello, I'm Siân"
+      "hello, I'm Rhys"
      ],
      "duplicateOf": "t01a"
     },
@@ -386,10 +386,12 @@
       {
        "cy": "sy 'mlaen",
        "en": "who's on",
-       "intro": "The Welsh for who's on, as in on duty, on shift, is sy 'mlaen. Sy 'mlaen.",
+       "intro": "The Welsh for is on, as in 'is on duty', is sydd ymlaen, which you'll often hear as sy 'mlaen. Sy 'mlaen. If you hear this in the middle of a sentence, it works like the English 'who's on'.",
+       "exactIntro": true,
        "glossCall": {
-        "proposed": "The Welsh for who's on, as in on duty, on shift, is sy 'mlaen. Sy 'mlaen.",
-        "why": "'who's on' alone could mean anything; here it is being at work today"
+        "proposed": "as in on duty, on shift",
+        "why": "'who's on' alone could mean anything; here it is being at work today",
+        "superseded": "Aran's exact intro"
        }
       },
       {
@@ -411,7 +413,7 @@
   {
    "id": "t08",
    "line": "SC02-F02-S01",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "A chithau?",
    "en": "And you?",
    "builds": [
@@ -437,7 +439,7 @@
   {
    "id": "t09",
    "line": "SC02-F02-S03",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Mae o ar fy mathodyn i, ylwch.",
    "en": "It's on my badge, look.",
    "builds": [
@@ -465,11 +467,12 @@
       {
        "cy": "ylwch",
        "en": "look",
-       "intro": "The Welsh for look is ylwch. Ylwch.",
+       "intro": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch.",
+       "exactIntro": true,
        "glossCall": {
-        "proposed": "The Welsh for look is ylwch. Ylwch.",
+        "proposed": null,
         "why": "borderline: 'look' as in 'see?', pointing at something. Left plain; gloss offered",
-        "offered": "The Welsh for look, as in see? when you're pointing something out, is ylwch. Ylwch."
+        "superseded": "Aran's exact intro"
        }
       }
      ],
@@ -481,13 +484,13 @@
     }
    ],
    "notes": [
-    "The pod line starts with the name on its own ('Siân.'); a name alone is not built. It becomes 'Rhys.' with the recast."
+    "The pod line starts with the name on its own ('Siân.'); a name alone is not built. It reads 'Rhys.' with the recast."
    ]
   },
   {
    "id": "t10",
    "line": "SC02-F02-S03",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Peidiwch â phoeni — mae 'na lot ohonan ni i'w cofio.",
    "en": "Don't worry, there's a lot of us to remember.",
    "builds": [
@@ -554,7 +557,7 @@
   {
    "id": "t11",
    "line": "SC02-F02-S05",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Enw da i'w gofio, 'ta.",
    "en": "A good name to remember, then.",
    "builds": [
@@ -584,11 +587,12 @@
       {
        "cy": "'ta",
        "en": "then",
-       "intro": "The Welsh for then is 'ta. 'ta.",
+       "intro": "The Welsh for then, if you're just tagging it on the end of a sentence as a casual throwaway, as in well then, is 'ta. 'Ta.",
+       "exactIntro": true,
        "glossCall": {
-        "proposed": "The Welsh for then is 'ta. 'ta.",
+        "proposed": null,
         "why": "borderline: 'then' as in 'well then', not 'after that'. Left plain; gloss offered",
-        "offered": "The Welsh for then, tagged on the end, as in well then, is 'ta. 'ta."
+        "superseded": "Aran's exact intro"
        }
       }
      ],
@@ -606,7 +610,7 @@
   {
    "id": "t12",
    "line": "SC02-F02-S05",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Cyn i ni ddechra — oes 'na rywbeth dach chi angen?",
    "en": "Before we start, is there something you need?",
    "builds": [
@@ -670,7 +674,7 @@
   {
    "id": "t13",
    "line": "SC02-F02-S05",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Dŵr, clustog arall?",
    "en": "Water, another pillow?",
    "builds": [
@@ -708,14 +712,14 @@
   {
    "id": "t14",
    "line": "SC02-F03-S01",
-   "speaker": "Nurse Siân",
-   "cy": "Helô — Siân dw i, a fi sy'n edrych ar eich ôl chi heddiw.",
-   "en": "Hello, I'm Siân, and I'm the one looking after you today.",
+   "speaker": "Nyrs Rhys",
+   "cy": "Helô — Rhys dw i, a fi sy'n edrych ar eich ôl chi heddiw.",
+   "en": "Hello, I'm Rhys, and I'm the one looking after you today.",
    "builds": [
     {
      "id": "t14a",
-     "cy": "Helô — Siân dw i",
-     "en": "Hello, I'm Siân",
+     "cy": "Helô — Rhys dw i",
+     "en": "Hello, I'm Rhys",
      "pieces": [
       {
        "cy": "helô",
@@ -723,14 +727,14 @@
        "intro": "The Welsh for hello is helô. Helô."
       },
       {
-       "cy": "Siân dw i",
-       "en": "I'm Siân",
-       "note": "name: becomes 'Rhys dw i' once the recast (#864) changes the nurse to Nyrs Rhys",
-       "intro": "The Welsh for I'm Siân is Siân dw i. Siân dw i."
+       "cy": "Rhys dw i",
+       "en": "I'm Rhys",
+       "note": "recast #864: the nurse is Nyrs Rhys",
+       "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
       }
      ],
      "chains": [
-      "hello, I'm Siân"
+      "hello, I'm Rhys"
      ],
      "duplicateOf": "t01a"
     },
@@ -776,7 +780,7 @@
   {
    "id": "t15",
    "line": "SC02-F03-S01",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Be liciech chi i mi'ch galw chi?",
    "en": "What would you like me to call you?",
    "builds": [
@@ -814,7 +818,7 @@
   {
    "id": "t16",
    "line": "SC02-F03-S03",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Dw i yma tan wyth heno, felly dach chi'n sownd efo fi.",
    "en": "I'm here till eight tonight, so you're stuck with me.",
    "builds": [
@@ -901,7 +905,7 @@
   {
    "id": "t17",
    "line": "SC02-F03-S03",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Ac os dydw i ddim o gwmpas, mi fedar unrhyw un o'r tîm eich helpu chi.",
    "en": "And if I'm not around, any of the team can help you.",
    "builds": [
@@ -940,10 +944,12 @@
       {
        "cy": "mi fedar",
        "en": "can",
-       "intro": "The Welsh for can, when you're saying someone else can, is mi fedar. Mi fedar.",
+       "intro": "The Welsh for can, as in someone can, is mi fedar. Mi fedar.",
+       "exactIntro": true,
        "glossCall": {
-        "proposed": "The Welsh for can, when you're saying someone else can, is mi fedar. Mi fedar.",
-        "why": "'can' alone could be heard as 'I can' (mi fedra i) or 'can you' (fedrwch chi); this is the form for anyone else"
+        "proposed": "when you're saying someone else can",
+        "why": "'can' alone could be heard as 'I can' (mi fedra i) or 'can you' (fedrwch chi); this is the form for anyone else",
+        "superseded": "Aran's exact intro"
        }
       },
       {
@@ -979,7 +985,7 @@
   {
    "id": "t18",
    "line": "SC02-F03-S05",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "A, mae o'n hedfan.",
    "en": "Ah, it's flying by.",
    "builds": [
@@ -1012,7 +1018,7 @@
   {
    "id": "t19",
    "line": "SC02-F03-S05",
-   "speaker": "Nurse Siân",
+   "speaker": "Nyrs Rhys",
    "cy": "Reit — fedrwch chi ddeud eich dyddiad geni wrtha i, i mi fod yn siŵr mai chi ydy'r person iawn?",
    "en": "Right, can you tell me your date of birth, so I can be sure you're the right person?",
    "builds": [

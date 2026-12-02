@@ -19,7 +19,10 @@ const { plainIntro } = require("./plain-intros.cjs");
 const here = (f) => path.join(__dirname, f);
 const scene1 = JSON.parse(fs.readFileSync(here("scene1-approved.json"), "utf8"));
 const lines2 = JSON.parse(fs.readFileSync(here("scene2-pod-lines.json"), "utf8"));
-const lineText = Object.fromEntries(lines2.lines.map((l) => [l.id.split(":").pop(), l]));
+// RECAST (#864, Aran Y): the nurse is now Nyrs Rhys, but the live line text still says Siân until #893's wording pass
+// applies. The nurse's lines are therefore read through recast(): her name Siân -> Rhys (patient lines are not practised).
+const recast = (t) => t.replace(/Siân/g, "Rhys");
+const lineText = Object.fromEntries(lines2.lines.map((l) => [l.id.split(":").pop(), { ...l, target_text: recast(l.target_text) }]));
 
 const welshOf = (p) => p.introCy || p.cy;
 const keyOf = (p) => `${p.en}|${welshOf(p)}`;
@@ -57,10 +60,21 @@ const GLOSS = {
 };
 const glossOffer = { "look|ylwch": "as in see? when you're pointing something out", "then|'ta": "tagged on the end, as in well then" };
 
+// Aran's own spoken intros for four of the GLOSS pieces (review /d/7a6febf9, 2026-12-02), verbatim, spoken for every
+// occurrence of the piece. Same mechanism as plain-intros.cjs EXACT_INTROS (scene 1). "that it's you|mai chi" is NOT here:
+// Aran accepted the proposed gloss, so it keeps GLOSS's output. sy 'mlaen: his typed text lacked the opening quote before
+// "is on duty"; restored here (commission #915). His intro says "is on" while the piece's English stays "who's on".
+const EXACT_INTROS = {
+  "who's on|sy 'mlaen": "The Welsh for is on, as in 'is on duty', is sydd ymlaen, which you'll often hear as sy 'mlaen. Sy 'mlaen. If you hear this in the middle of a sentence, it works like the English 'who's on'.",
+  "look|ylwch": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch.",
+  "then|'ta": "The Welsh for then, if you're just tagging it on the end of a sentence as a casual throwaway, as in well then, is 'ta. 'Ta.",
+  "can|mi fedar": "The Welsh for can, as in someone can, is mi fedar. Mi fedar.",
+};
+
 // shared scene 2 pieces (ZUT: reuse the same object everywhere)
 const X = {
   helo: P("helô", "hello"),
-  sianDwI: P("Siân dw i", "I'm Siân", null, "name: becomes 'Rhys dw i' once the recast (#864) changes the nurse to Nyrs Rhys"),
+  sianDwI: P("Rhys dw i", "I'm Rhys", null, "recast #864: the nurse is Nyrs Rhys"),
   unONyrsys: P("un o'r nyrsys", "one of the nurses"),
   syEdrych: P("sy'n edrych", "who's looking"),
   arEichOl: P("ar eich ôl chi", "after you", null, "Welsh wraps you round it, eich before and chi after, like 'eich pwysau gwaed chi'"),
@@ -77,7 +91,7 @@ const X = {
   iwCofio: P("i'w cofio", "to remember"),
   dachChiAngen: P("dach chi angen", "you need"),
 };
-const helloBuild = () => B(null, "Helô — Siân dw i", "Hello, I'm Siân", [X.helo, X.sianDwI], ["hello, I'm Siân"]);
+const helloBuild = () => B(null, "Helô — Rhys dw i", "Hello, I'm Rhys", [X.helo, X.sianDwI], ["hello, I'm Rhys"]);
 const dobBuild = () => B(null, "Fedrwch chi ddeud eich dyddiad geni wrtha i?", "Can you tell me your date of birth?",
   [S1("can you"), X.ddeud, S1("your"), X.dyddiadGeni, X.wrthaI],
   ["can you say", "can you say your", "can you say your date of birth", "can you tell me your date of birth?"]);
@@ -89,13 +103,13 @@ const add = (id, line, cy, en, builds, notes = []) => {
   S.push({ id, line, speaker: live.speaker, cy, en, builds: builds.map((b, i) => ({ ...b, id: b.id || (builds.length > 1 ? id + "abcdefg"[i] : id) })), notes });
 };
 
-add("t01", "SC02-F01-S01", "Helô — Siân dw i, un o'r nyrsys sy'n edrych ar eich ôl chi heddiw.", "Hello, I'm Siân, one of the nurses looking after you today.",
+add("t01", "SC02-F01-S01", "Helô — Rhys dw i, un o'r nyrsys sy'n edrych ar eich ôl chi heddiw.", "Hello, I'm Rhys, one of the nurses looking after you today.",
   [helloBuild(),
    B(null, "un o'r nyrsys sy'n edrych ar eich ôl chi heddiw", "one of the nurses looking after you today",
      [X.unONyrsys, X.syEdrych, X.arEichOl, X.heddiw],
      ["one of the nurses who's looking", "one of the nurses who's looking after you", "one of the nurses looking after you today"])],
   ["2 builds, split at the comma.", "Chain English says 'who's looking' for 'sy'n edrych', like scene 1's 'sy'n siarad' = 'who speaks'; the full build drops 'who's' as natural English.",
-   "RECAST: 'Siân dw i' will read 'Rhys dw i' once #864 lands (nurse now Nyrs Rhys). Only that piece and this build's first chain change."]);
+   "RECAST (#864): 'Siân dw i' is now 'Rhys dw i' (nurse is Nyrs Rhys). Only that piece and this build's first chain change."]);
 
 add("t02", "SC02-F01-S01", "Be ydy'ch enw chi, a be liciech chi i mi'ch galw chi?", "What's your name, and what would you like me to call you?",
   [B(null, "Be ydy'ch enw chi?", "What's your name?", [P("be ydy'ch enw chi", "what's your name")], []),
@@ -130,7 +144,7 @@ add("t06", "SC02-F01-S05", "Fedrwch chi ddeud eich dyddiad geni wrtha i?", "Can 
   ["Welsh says 'say your date of birth to me', so the chain says 'can you say …' and the last step is 'can you tell me your date of birth?'.",
    "'deud' (say) is new as a piece of its own; scene 1 met it only inside 'dw i'n deud', 'deudwch wrtha i' and 'ac mi ddeuda i'."]);
 
-add("t07", "SC02-F02-S01", "Helô — Siân dw i, un o'r nyrsys sy 'mlaen heddiw.", "Hello, I'm Siân, one of the nurses on today.",
+add("t07", "SC02-F02-S01", "Helô — Rhys dw i, un o'r nyrsys sy 'mlaen heddiw.", "Hello, I'm Rhys, one of the nurses on today.",
   [dupe(helloBuild(), "t01a"),
    B(null, "un o'r nyrsys sy 'mlaen heddiw", "one of the nurses on today",
      [X.unONyrsys, P("sy 'mlaen", "who's on"), X.heddiw], ["one of the nurses who's on", "one of the nurses on today"])],
@@ -144,7 +158,7 @@ add("t09", "SC02-F02-S03", "Mae o ar fy mathodyn i, ylwch.", "It's on my badge, 
   [B(null, "Mae o ar fy mathodyn i, ylwch", "It's on my badge, look",
      [X.maeO, P("ar", "on"), P("fy mathodyn i", "my badge", null, "contains its trigger: 'fy' nasalises bathodyn to mathodyn inside the piece"), P("ylwch", "look")],
      ["it's on", "it's on my badge", "it's on my badge, look"])],
-  ["The pod line starts with the name on its own ('Siân.'); a name alone is not built. It becomes 'Rhys.' with the recast."]);
+  ["The pod line starts with the name on its own ('Siân.'); a name alone is not built. It reads 'Rhys.' with the recast."]);
 
 add("t10", "SC02-F02-S03", "Peidiwch â phoeni — mae 'na lot ohonan ni i'w cofio.", "Don't worry, there's a lot of us to remember.",
   [B(null, "Peidiwch â phoeni", "Don't worry",
@@ -171,7 +185,7 @@ add("t13", "SC02-F02-S05", "Dŵr, clustog arall?", "Water, another pillow?",
   [B(null, "Dŵr, clustog arall?", "Water, another pillow?", [P("dŵr", "water"), P("clustog", "pillow"), P("arall", "another")], ["water, a pillow", "water, another pillow?"])],
   ["Welsh puts 'arall' after 'clustog', so C2 is 'a pillow' and C3 'another pillow'."]);
 
-add("t14", "SC02-F03-S01", "Helô — Siân dw i, a fi sy'n edrych ar eich ôl chi heddiw.", "Hello, I'm Siân, and I'm the one looking after you today.",
+add("t14", "SC02-F03-S01", "Helô — Rhys dw i, a fi sy'n edrych ar eich ôl chi heddiw.", "Hello, I'm Rhys, and I'm the one looking after you today.",
   [dupe(helloBuild(), "t01a"),
    B(null, "a fi sy'n edrych ar eich ôl chi heddiw", "and it's me who's looking after you today",
      [P("a fi", "and it's me"), X.syEdrych, X.arEichOl, X.heddiw],
@@ -233,6 +247,7 @@ for (const s of S) for (const b of s.builds) for (const p of b.pieces) addZ(p, b
 for (const [k, v] of zut) if (v.size > 1) errs.push(`ZUT '${k}' -> ${[...v].map(([w, at]) => `${w} (${at})`).join(" / ")}`);
 // a new scene 2 piece whose English is already a scene 1 piece must be a revisit (no repeat intros)
 for (const s of S) for (const b of s.builds) for (const p of b.pieces) if (!p.revisitOf && s1ByEn.has(p.en)) errs.push(`REPEAT-INTRO ${b.id} '${p.en}' is scene 1's: use S1()`);
+for (const k of Object.keys(EXACT_INTROS)) if (!S.some((s) => s.builds.some((b) => b.pieces.some((p) => keyOf(p) === k)))) errs.push(`EXACT ${k} matches no piece`);
 for (const k of Object.keys(GLOSS)) if (!S.some((s) => s.builds.some((b) => b.pieces.some((p) => keyOf(p) === k)))) errs.push(`GLOSS ${k} matches no piece`);
 if (errs.length) { console.error(errs.join("\n")); process.exit(1); }
 
@@ -242,6 +257,7 @@ const cap = (x) => x.replace(/^./, (c) => c.toUpperCase());
 for (const s of S) for (const b of s.builds) for (const p of b.pieces) {
   if (p.revisitOf) continue;
   const g = GLOSS[keyOf(p)];
+  if (EXACT_INTROS[keyOf(p)]) { p.intro = EXACT_INTROS[keyOf(p)]; p.exactIntro = true; if (g) p.glossCall = { proposed: g[0], why: g[1], superseded: "Aran's exact intro" }; continue; }
   p.intro = g && g[0] ? `The Welsh for ${p.en}, ${g[0]}, is ${welshOf(p)}. ${cap(welshOf(p))}.` : plainIntro(p);
   if (g) { p.glossCall = { proposed: p.intro, why: g[1], ...(g[0] ? {} : { offered: `The Welsh for ${p.en}, ${glossOffer[keyOf(p)]}, is ${welshOf(p)}. ${cap(welshOf(p))}.` }) }; }
 }
