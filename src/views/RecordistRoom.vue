@@ -88,9 +88,10 @@
               </li>
             </ol>
             <span v-if="sampleUploading" class="setup-note">Still uploading — you can listen and decide now.</span>
+            <p v-if="sampleBlock" class="note error" data-test="sample-blocked">{{ sampleBlock }}</p>
             <div class="sample-actions">
               <button class="btn-ghost" type="button" data-test="sample-redo" :disabled="sampleApproving || busy" @click="redoSample">Redo these</button>
-              <button class="btn-begin" type="button" data-test="sample-approve" :disabled="sampleApproving || busy" @click="approveSample">{{ sampleApproving ? 'Saving…' : 'Sounds right — carry on' }}</button>
+              <button v-if="!sampleBlock" class="btn-begin" type="button" data-test="sample-approve" :disabled="sampleApproving || busy" @click="approveSample">{{ sampleApproving ? 'Saving…' : 'Sounds right — carry on' }}</button>
             </div>
           </div>
           <p v-if="sampleNote" class="note" data-test="sample-note">{{ sampleNote }}</p>
@@ -655,7 +656,7 @@
                 <span><strong>Phone?</strong>
                   <small>Hold at comfortable reading distance so you can clearly see the phone screen. About the distance you hold the phone when texting. iPhone 16 or later for best results.</small></span>
               </label>
-              <label class="toggle-row">
+              <label v-if="!forcedProfile" class="toggle-row">
                 <input type="radio" name="setup" value="pro" v-model="captureProfile" />
                 <span><strong>Recording with a professional plugged-in mic</strong></span>
               </label>
@@ -779,7 +780,7 @@ import { useTapRecorder, resolveCaptureProfile } from '@/composables/useTapRecor
 import { autoAdvanceDue, takeIsSilent, fileTakeOnAdvance, fileTakeOnStop } from '@/composables/boothTakePolicy'
 import { againReopensFiledLine } from '@/composables/boothAgainTarget'
 import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice } from './recordist/booth-settings.js'
-import { realMics, classifyMic, isIOSDevice } from './recordist/mic-guard.js'
+import { realMics, classifyMic, isIOSDevice, currentDeviceClass, forcedProfileFor } from './recordist/mic-guard.js'
 import { useRecordistQueue, DURABLE_TAKES_FEATURE } from '@/composables/useRecordistQueue'
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
@@ -812,7 +813,7 @@ import { loadFailureMessage } from './recordist/load-failure-message.js'
 import { shouldRefreshQueue } from './recordist/queue-refresh.js'
 import { stripBreakdownMarkers } from '@/utils/breakdownMarkers'
 import { fitRail } from './recordist/rail-fit.js'
-import { readSampleGate, approveSampleGate, approveSampleGateOnUnload, releaseWhenSettled, measureSampleTake, SAMPLE_SIZE } from './recordist/sample-gate.js'
+import { readSampleGate, approveSampleGate, approveSampleGateOnUnload, releaseWhenSettled, measureSampleTake, sampleBlockReason, SAMPLE_SIZE } from './recordist/sample-gate.js'
 
 const props = defineProps({ voiceId: { type: String, required: true } })
 // The page around a booth with language tabs (RecordistBooth.vue) holds the other tabs still mid-take.
@@ -896,7 +897,15 @@ const selectedDeviceId = ref(null)
 // is in recordist/booth-settings.js. That stale key is cleared on sight so no
 // browser is still carrying one.
 const recommendedProfile = resolveCaptureProfile()
-const captureProfile = ref(recommendedProfile)
+// A PHONE KEEPS ITS VOICE PROCESSING ON (cs #21·AO, Tom 2 Dec: "some people are recording on iPhones,
+// which do need the voice processing to be reasonable"). On a phone the setup is always 'phone' (on
+// WebKit echoCancellation is what selects the voice audio unit): no remembered 'pro' and no radio
+// can put a phone on the raw tap. A laptop or desktop keeps the artist's choice, and #13·AO's guard
+// still makes a plug-in mic win there. boothClass also keys the server's quality baseline.
+const boothClass = currentDeviceClass()
+const forcedProfile = forcedProfileFor(boothClass)
+const captureProfile = ref(forcedProfile || recommendedProfile)
+watch(captureProfile, (p) => { if (forcedProfile && p !== forcedProfile) captureProfile.value = forcedProfile })
 try { localStorage.removeItem('recordist.captureProfile') } catch { /* private mode */ }
 // The mic this take was read into, and how it was asked for — the take's
 // provenance row. The profile belongs in it: two takes of the same line under
@@ -919,7 +928,9 @@ function micLabel() {
   const got = a
     ? `got:ec${a.echoCancellation ? 1 : 0}ns${a.noiseSuppression ? 1 : 0}agc${a.autoGainControl ? 1 : 0}@${Math.round((a.sampleRate || 0) / 1000)}k`
     : null
-  return [mic, `capture:${captureProfile.value}`, got].filter(Boolean).join(' · ')
+  // class:<phone|plugged_in> keys the take to this speaker's own baseline for that kind of device
+  // (services/voice-engine/take-quality-drift.cjs, cs #21·AO). Before the UA, so the 300-char cap never cuts it.
+  return [mic, `capture:${captureProfile.value}`, got, `class:${boothClass}`].filter(Boolean).join(' · ')
 }
 // Which menu entries the guard rules out: with a plug-in mic connected, only plug-in mics (cs #13·AO).
 const pluggedMicPresent = computed(() => realMics(recorder.devices.value, { isIOS: isIOSDevice() }).some(m => m.kind === 'wired'))
@@ -4019,10 +4030,12 @@ watch(sampleHeld, async (held) => {
     if (sampleChecks.value[id]) continue
     sampleChecks.value = { ...sampleChecks.value, [id]: { measuring: true } }
     const url = localTakeUrls.get(id) || storedUrlFor(id)
-    const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, withKey: withBoothKey })
+    const r = await measureSampleTake({ base: apiBase(), voiceId: props.voiceId, url, deviceClass: boothClass, withKey: withBoothKey })
     sampleChecks.value = { ...sampleChecks.value, [id]: r ? { measured: !!r.measured, hints: r.hints || [] } : { measured: false, hints: [] } }
   }
 })
+// Measured, not only heard (cs #21·AO): enough flagged takes and the series does not start.
+const sampleBlock = computed(() => sampleBlockReason(sampleChecks.value, sampleIds.value.length))
 function sampleCheckWords(id) {
   const c = sampleChecks.value[id]
   if (!c || c.measuring) return 'checking…'
@@ -4033,7 +4046,7 @@ function sampleCheckWords(id) {
 // the bulk. If the store is down the booth carries on anyway (never stranded); this tab remembers
 // the pass, so a reload here does not ask again (sample-gate.js approveSampleGate).
 async function approveSample() {
-  if (sampleApproving.value) return
+  if (sampleApproving.value || sampleBlock.value) return
   sampleApproving.value = true
   stopPlayback()
   // Reopen the mic while the review still holds reloads. If permission fails, leave the
@@ -4072,7 +4085,8 @@ function acknowledgeSample() {
 // A reload or a closed tab under the check is carrying on as well (job #574): pagehide is the
 // last event a closing page is sure to get, and the send is one the browser finishes without us.
 function onSamplePageHide() {
-  if (!sampleHeld.value) return
+  // A preview the numbers held back is never approved by walking away from it (cs #21·AO).
+  if (!sampleHeld.value || sampleBlock.value) return
   approveSampleGateOnUnload({ base: apiBase(), voiceId: props.voiceId, withKey: withBoothKey })
 }
 window.addEventListener('pagehide', onSamplePageHide)
@@ -4082,7 +4096,7 @@ window.addEventListener('pagehide', onSamplePageHide)
 watch(sampleHeld, (on) => { if (on) holdReload(sampleReloadKey, true) })
 onBeforeUnmount(() => {
   window.removeEventListener('pagehide', onSamplePageHide)
-  if (sampleHeld.value) acknowledgeSample()
+  if (sampleHeld.value && !sampleBlock.value) acknowledgeSample()
   else holdReload(sampleReloadKey, false)
 })
 // Redo: the same lines again, from the first. Each new take replaces its earlier one exactly as

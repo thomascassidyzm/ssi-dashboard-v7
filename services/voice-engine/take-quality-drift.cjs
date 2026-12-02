@@ -25,6 +25,19 @@
  * Only takes on a plug-in mic that were not themselves flagged join it, so a bad week cannot drag
  * the baseline down to meet it.
  *
+ * PER SPEAKER AND PER KIND OF DEVICE (cs #21·AO, Tom 2 Dec: "some people are recording on iPhones,
+ * which do need the voice processing to be reasonable - but anytime we're recording on a laptop with a
+ * plugged-in mic, we should have no problems at all"). The baseline key is (speaker, deviceClass):
+ *   plugged_in — a laptop or desktop. Judged against the speaker's own PLUG-IN-mic takes, and only those
+ *                join it, so a built-in-mic take on a laptop (Catrin's 24 Nov) is still caught.
+ *   phone      — an iPhone, iPad or Android. Judged against the speaker's own earlier PHONE takes, which
+ *                is what join it; a phone is never held to a Snowball's numbers, nor a Snowball let off
+ *                by a phone's. No seed: a phone baseline builds itself from MIN_BASELINE takes.
+ * The class is the booth's `class:<name>` token in the device string (RecordistRoom micLabel); an older
+ * booth without it is classed from the user agent the queue appends to the same string.
+ * Store shape: { byClass: { plugged_in: [...], phone: [...] } }; a record from before this change keeps
+ * its `takes` and they are read as plugged_in (every one of them joined on a plug-in mic).
+ *
  * SEEDED for the two speakers this happened to, from the setup check's calibration of their own
  * accepted Snowball takes (recordist-setup-check.cjs, 2026-10-08: Aran median floor -83 / clean SNR
  * 67 over 13 takes, Catrin -87 / 74 over 18), so the check is live for them from the first take
@@ -67,6 +80,35 @@ function isPluggedDevice(device) {
   return !!label && !NOT_PLUGGED.test(label)
 }
 
+const DEVICE_CLASSES = Object.freeze(['plugged_in', 'phone'])
+const PHONE_UA = /\b(iPhone|iPad|iPod|Android|Mobile)\b/
+const WIRELESS = /\b(airpods|bluetooth|hands-?free)\b/i
+
+/** 'phone' | 'plugged_in' for one take's device string. Pure. */
+function deviceClassOf(device) {
+  const d = String(device || '')
+  const token = /\bclass:(phone|plugged_in)\b/.exec(d)
+  if (token) return token[1]
+  return PHONE_UA.test(d) ? 'phone' : 'plugged_in'
+}
+
+/** May a take that was not flagged join its class's baseline? Pure. */
+function joinsBaseline(device, deviceClass) {
+  if (deviceClass === 'phone') {
+    const label = String(device || '').split(' · ')[0]
+    return !WIRELESS.test(label)
+  }
+  return isPluggedDevice(device)
+}
+
+/** The stored takes for one class, reading a pre-class record's `takes` as plugged_in. Pure. */
+function takesFor(record, deviceClass) {
+  if (!record) return []
+  if (record.byClass && Array.isArray(record.byClass[deviceClass])) return record.byClass[deviceClass]
+  if (deviceClass === 'plugged_in' && Array.isArray(record.takes)) return record.takes
+  return []
+}
+
 const median = (xs) => {
   const s = xs.filter(Number.isFinite).sort((a, b) => a - b)
   if (!s.length) return null
@@ -74,13 +116,14 @@ const median = (xs) => {
   return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2
 }
 
-/** The speaker's baseline from their stored takes (and seed), or null when there is not enough yet. Pure. */
-function baselineFrom(record, speaker) {
-  const takes = (record && Array.isArray(record.takes)) ? record.takes : []
+/** The speaker's baseline for one class of device, or null when there is not enough yet. Pure. */
+function baselineFrom(record, speaker, deviceClass = 'plugged_in') {
+  const takes = takesFor(record, deviceClass)
   if (takes.length >= MIN_BASELINE) {
-    return { floorDb: median(takes.map(t => t.floorDb)), cleanSnrDb: median(takes.map(t => t.cleanSnrDb)), n: takes.length, basis: 'own recent plug-in-mic takes' }
+    return { floorDb: median(takes.map(t => t.floorDb)), cleanSnrDb: median(takes.map(t => t.cleanSnrDb)), n: takes.length, basis: deviceClass === 'phone' ? 'own recent phone takes' : 'own recent plug-in-mic takes', deviceClass }
   }
-  return SEED_BASELINES[speaker] || null
+  // The seeds are Snowball calibrations: plug-in only, never a phone's yardstick.
+  return deviceClass === 'plugged_in' && SEED_BASELINES[speaker] ? { ...SEED_BASELINES[speaker], deviceClass } : null
 }
 
 /**
@@ -95,8 +138,9 @@ function judgeTake(measures, baseline, dropDb = DROP_DB) {
   return { flagged: snrDropDb > dropDb || floorRiseDb > dropDb, snrDropDb, floorRiseDb }
 }
 
-function speakerMessage(verdict, device) {
+function speakerMessage(verdict, device, deviceClass = 'plugged_in') {
   const worse = Math.round(Math.max(verdict.snrDropDb, verdict.floorRiseDb))
+  if (deviceClass === 'phone') return `That take saved, but it sounds about ${worse} dB noisier than your usual recordings on your phone. Move somewhere quieter and hold the phone at reading distance.`
   const lead = `That take saved, but it sounds about ${worse} dB noisier than your usual recordings.`
   if (device && !isPluggedDevice(device)) return `${lead} It came through this device's own mic: if you have your plug-in mic, plug it in and the booth will switch to it.`
   return `${lead} Check your plug-in mic is connected and close to you, and that the room is quiet.`
@@ -118,7 +162,10 @@ function createTakeQualityDrift({ s3, notify = defaultNotify, now = () => Date.n
     if (cache.has(speaker)) return cache.get(speaker)
     let rec = null
     try { rec = s3 && typeof s3.getJsonObject === 'function' ? await s3.getJsonObject(keyFor(speaker)) : null } catch (e) { logger.warn(`[TakeQuality] could not read ${speaker}: ${e.message}`) }
-    rec = rec && Array.isArray(rec.takes) ? rec : { takes: [] }
+    // One shape in memory: byClass. A pre-class record's takes were all plug-in takes.
+    const byClass = {}
+    for (const c of DEVICE_CLASSES) byClass[c] = takesFor(rec, c).slice()
+    rec = { byClass }
     cache.set(speaker, rec)
     return rec
   }
@@ -137,21 +184,22 @@ function createTakeQualityDrift({ s3, notify = defaultNotify, now = () => Date.n
   function checkTake({ voiceId, measures, device = null, rawKey = null, audioId = null }) {
     if (!voiceId || !measures) return Promise.resolve(null)
     const speaker = speakerKeyFor(voiceId)
+    const deviceClass = deviceClassOf(device)
     return serial(speaker, async () => {
       const rec = await load(speaker)
-      const baseline = baselineFrom(rec, speaker)
+      const baseline = baselineFrom(rec, speaker, deviceClass)
       const verdict = judgeTake(measures, baseline)
-      const plugged = isPluggedDevice(device)
-      if (plugged && !(verdict && verdict.flagged)) {
-        rec.takes = [{ at: new Date(now()).toISOString(), floorDb: measures.floorDb, cleanSnrDb: measures.cleanSnrDb, device: String(device).split(' · ')[0] }, ...rec.takes].slice(0, BASELINE_KEEP)
+      if (joinsBaseline(device, deviceClass) && !(verdict && verdict.flagged)) {
+        rec.byClass[deviceClass] = [{ at: new Date(now()).toISOString(), floorDb: measures.floorDb, cleanSnrDb: measures.cleanSnrDb, device: String(device).split(' · ')[0] }, ...rec.byClass[deviceClass]].slice(0, BASELINE_KEEP)
         try { if (s3 && typeof s3.putJsonObject === 'function') await s3.putJsonObject(keyFor(speaker), rec) } catch (e) { logger.warn(`[TakeQuality] could not save ${speaker}: ${e.message}`) }
       }
       if (!verdict || !verdict.flagged) return null
       const qualityDrop = {
-        message: speakerMessage(verdict, device),
+        message: speakerMessage(verdict, device, deviceClass),
+        deviceClass,
         snrDropDb: verdict.snrDropDb,
         floorRiseDb: verdict.floorRiseDb,
-        baseline: { floorDb: baseline.floorDb, cleanSnrDb: baseline.cleanSnrDb, n: baseline.n, basis: baseline.basis },
+        baseline: { floorDb: baseline.floorDb, cleanSnrDb: baseline.cleanSnrDb, n: baseline.n, basis: baseline.basis, deviceClass },
         take: { floorDb: measures.floorDb, cleanSnrDb: measures.cleanSnrDb },
       }
       logger.warn(`[TakeQuality] FLAGGED ${voiceId} take ${audioId || rawKey || '?'}: clean SNR ${measures.cleanSnrDb} vs usual ${baseline.cleanSnrDb}, floor ${measures.floorDb} vs ${baseline.floorDb}, device ${device || 'unknown'}`)
@@ -172,13 +220,34 @@ function createTakeQualityDrift({ s3, notify = defaultNotify, now = () => Date.n
     }).catch((e) => { logger.warn(`[TakeQuality] check failed for ${voiceId}: ${e && e.message}`); return null })
   }
 
+  /**
+   * THE 5-TAKE PREVIEW, MEASURED (cs #21·AO). Judge one sample take against the same (speaker, class)
+   * baseline, read-only: nothing joins the baseline and nobody is notified from here (the take's own
+   * upload already did both). Returns { checked, flagged, snrDropDb, floorRiseDb, baseline } or
+   * { checked: false }. Never throws.
+   */
+  async function judgeSample({ voiceId, measures, deviceClass }) {
+    if (!voiceId || !measures || !DEVICE_CLASSES.includes(deviceClass)) return { checked: false }
+    try {
+      const speaker = speakerKeyFor(voiceId)
+      const rec = await load(speaker)
+      const baseline = baselineFrom(rec, speaker, deviceClass)
+      const verdict = judgeTake(measures, baseline)
+      if (!verdict) return { checked: false }
+      return { checked: true, ...verdict, baseline: { floorDb: baseline.floorDb, cleanSnrDb: baseline.cleanSnrDb, n: baseline.n, basis: baseline.basis, deviceClass } }
+    } catch (e) {
+      logger.warn(`[TakeQuality] sample judge failed for ${voiceId}: ${e && e.message}`)
+      return { checked: false }
+    }
+  }
+
   /** The flag a take's upload raised, by its raw key, for the booth route to put on its answer. */
   function flagFor(rawKey) {
     const f = rawKey ? flags.get(rawKey) : null
     return f ? f.qualityDrop : null
   }
 
-  return { checkTake, flagFor }
+  return { checkTake, judgeSample, flagFor }
 }
 
 /** A notice into the owner's own Watson room, with the cron fleet's identity (the tts-spend-guard tellPerson shape). Fail-soft. */
@@ -199,7 +268,7 @@ function sharedTakeQualityDrift(opts = {}) {
 }
 
 module.exports = {
-  DROP_DB, BASELINE_KEEP, MIN_BASELINE, SEED_BASELINES,
-  speakerKeyFor, isPluggedDevice, baselineFrom, judgeTake, ownerFor,
+  DROP_DB, BASELINE_KEEP, MIN_BASELINE, SEED_BASELINES, DEVICE_CLASSES,
+  speakerKeyFor, isPluggedDevice, deviceClassOf, joinsBaseline, takesFor, baselineFrom, judgeTake, speakerMessage, ownerFor,
   createTakeQualityDrift, sharedTakeQualityDrift,
 }

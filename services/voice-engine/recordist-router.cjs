@@ -3558,7 +3558,18 @@ module.exports = function createRecordistRouter({
       if (!measures) return res.json({ measured: false, flags: [], hints: [] })
       const judged = setupCheck.judgeSetupCheck([{ id: 'take', ...measures }])
       const flags = (judged.perTake[0] && judged.perTake[0].flags) || []
-      res.json({ measured: true, measures, flags, hints: flags.map((f) => setupCheck.SETUP_HINTS[f]).filter(Boolean) })
+      const hints = flags.map((f) => setupCheck.SETUP_HINTS[f]).filter(Boolean)
+      // THE PREVIEW IS HELD TO THE SPEAKER'S OWN SOUND ON THIS KIND OF DEVICE TOO (cs #21·AO). Catrin
+      // passed her five because "they sounded ok on her speakers"; these numbers would not have.
+      const deviceClass = parsed.fields.deviceClass === 'phone' || parsed.fields.deviceClass === 'plugged_in' ? parsed.fields.deviceClass : null
+      const own = deviceClass ? await takeQualityDrift.judgeSample({ voiceId: req.params.voiceId, measures, deviceClass }) : { checked: false }
+      if (own.checked && own.flagged) {
+        flags.push('below_usual')
+        hints.push(deviceClass === 'phone'
+          ? 'Much noisier than your usual phone recordings: move somewhere quieter and hold the phone at reading distance.'
+          : "Much noisier than your usual recordings: check your plug-in mic is connected and chosen, and you're close to it.")
+      }
+      res.json({ measured: true, measures, flags, hints, ownBaseline: own })
     } catch (err) {
       logger.error(`[Recordist] sample-gate measure: ${err.message}`)
       res.status(err.status || 500).json({ error: err.message })
