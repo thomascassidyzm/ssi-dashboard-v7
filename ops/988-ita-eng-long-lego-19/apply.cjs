@@ -22,7 +22,8 @@ const COURSE = 'ita_for_eng';
 const AGENT = 'kai-988-ita-eng-long-lego-19';
 const POPTY = 'http://localhost:3470';
 const OUT = path.join(__dirname, 'applied');
-fs.mkdirSync(OUT, { recursive: true });
+const WORK = path.join(__dirname, '.work'); // temp files live in the worktree: $CS_SCRATCH is swept when a turn ends (it took the first run's batch file)
+fs.mkdirSync(OUT, { recursive: true }); fs.mkdirSync(WORK, { recursive: true });
 const PURPOSE = 'cs #988 ita_for_eng 19 missed long LEGOs (Kai YES 2 Dec 13:56Z, cs #899 plan)';
 const APPROVAL = 'kai:2026-12-02:Kai YES 2 Dec 13:56Z, cs #899 plan - re-record in the ita_for_eng course voice (cs #988)';
 
@@ -108,7 +109,7 @@ async function post(p, body) {
   return { status: r.status, body: await r.json().catch(() => ({})) };
 }
 async function loadApi(fresh) {
-  const f = path.join(process.env.CS_SCRATCH || '/tmp', 'seeds-988.json');
+  const f = path.join(WORK, 'seeds-988.json');
   if (fresh || !fs.existsSync(f)) fs.writeFileSync(f, JSON.stringify(await get(`/api/production/${COURSE}/seeds`)));
   const API = JSON.parse(fs.readFileSync(f, 'utf8'));
   const L = new Map(), P = new Map(), S = new Map();
@@ -333,7 +334,7 @@ async function waitTurn(what) {
   }
 }
 function signedBatch(body) {
-  const f = path.join(process.env.CS_SCRATCH || '/tmp', `batch-988-${Date.now()}.json`); fs.writeFileSync(f, JSON.stringify(body));
+  const f = path.join(WORK, `batch-988-${Date.now()}.json`); fs.writeFileSync(f, JSON.stringify(body));
   let out; try { out = execFileSync('node', [path.join(ROOT, 'tools/agent-admin/call.cjs'), '--key', 'kai', '--agent', AGENT, 'POST', `/api/admin/course-edit/${COURSE}/edit-batch`, '--body-file', f], { encoding: 'utf8', maxBuffer: 64 << 20 }); } catch (e) { out = String(e.stdout || '{}'); }
   return JSON.parse(out.slice(out.indexOf('{')));
 }
