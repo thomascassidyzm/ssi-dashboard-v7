@@ -72,6 +72,312 @@
    "phrase_id": "ita_for_eng:S0167L01B03",
    "slot": "known",
    "audio_id": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01U01",
+   "set": {
+    "known_text": "what do you have to do?"
+   },
+   "expect": {
+    "known_text": "what do you need to do?",
+    "target_text": "che cosa devi fare?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01U01",
+   "slot": "known",
+   "audio_id": "81deaac4-110c-4aef-a9c5-af5432c48f23"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01U02",
+   "set": {
+    "known_text": "you have to speak Italian"
+   },
+   "expect": {
+    "known_text": "you need to speak Italian",
+    "target_text": "devi parlare italiano"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01U02",
+   "slot": "known",
+   "audio_id": "a9a666ba-3bd3-4ca5-a2be-519793b440b5"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01U03",
+   "set": {
+    "known_text": "you have to practise more"
+   },
+   "expect": {
+    "known_text": "you need to practise more",
+    "target_text": "devi fare pratica di più"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01U03",
+   "slot": "known",
+   "audio_id": "7a762e59-69d6-4092-9a1d-d7c2049a3aa3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01U04",
+   "set": {
+    "known_text": "what do you have to do today?"
+   },
+   "expect": {
+    "known_text": "what do you need to do today?",
+    "target_text": "che cosa devi fare oggi?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01U04",
+   "slot": "known",
+   "audio_id": "e4314ec7-acaf-418a-b4fb-b5dca280e868"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01U05",
+   "set": {
+    "known_text": "you have to speak with me"
+   },
+   "expect": {
+    "known_text": "you need to speak with me",
+    "target_text": "devi parlare con me"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01U05",
+   "slot": "known",
+   "audio_id": "d34ab50c-eed4-4583-933c-0f94aef5b570"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L02U01",
+   "set": {
+    "known_text": "what do you have to do tomorrow afternoon?"
+   },
+   "expect": {
+    "known_text": "what do you need to do tomorrow afternoon?",
+    "target_text": "che cosa devi fare domani pomeriggio?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L02U01",
+   "slot": "known",
+   "audio_id": "03be7b85-722f-4d4d-bb20-fef6292a3159"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L02U02",
+   "set": {
+    "known_text": "you have to speak Italian tomorrow afternoon"
+   },
+   "expect": {
+    "known_text": "you need to speak Italian tomorrow afternoon",
+    "target_text": "devi parlare italiano domani pomeriggio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L02U02",
+   "slot": "known",
+   "audio_id": "3afb870a-2782-4b8a-a8bf-2204b9cc7c61"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 167,
+   "set": {
+    "known_text": "what do you have to do tomorrow afternoon?"
+   },
+   "expect": {
+    "known_text": "what do you need to do tomorrow afternoon?",
+    "target_text": "che cosa devi fare domani pomeriggio?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 167,
+   "slot": "known",
+   "audio_id": "03be7b85-722f-4d4d-bb20-fef6292a3159"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0168L01U01",
+   "set": {
+    "known_text": "and then I have to think about what to do"
+   },
+   "expect": {
+    "known_text": "and then I need to think about what to do",
+    "target_text": "e poi devo pensare a cosa fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0168L01U01",
+   "slot": "known",
+   "audio_id": "af9053ef-b54e-4820-bb25-3cc8c854d246"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0171L03B03",
+   "set": {
+    "known_text": "I have to look for it"
+   },
+   "expect": {
+    "known_text": "I need to look for it",
+    "target_text": "devo cercarlo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0171L03B03",
+   "slot": "known",
+   "audio_id": "8d73c44d-4685-4bef-8b71-c73631109150"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0171L03U07",
+   "set": {
+    "known_text": "we have to look for it together"
+   },
+   "expect": {
+    "known_text": "we need to look for it together",
+    "target_text": "dobbiamo cercarlo insieme"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0171L03U07",
+   "slot": "known",
+   "audio_id": "ef223dc3-cfa8-4cb6-8f97-f42003c059dd"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0173L01B03",
+   "set": {
+    "known_text": "I have to manage on my own"
+   },
+   "expect": {
+    "known_text": "I need to manage on my own",
+    "target_text": "devo cavarmela da solo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0173L01B03",
+   "slot": "known",
+   "audio_id": "85a1c4d0-3424-487e-818b-4871810d52b5"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0175L02U01",
+   "set": {
+    "known_text": "I have to do it on Sunday morning"
+   },
+   "expect": {
+    "known_text": "I need to do it on Sunday morning",
+    "target_text": "devo farlo domenica mattina"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0175L02U01",
+   "slot": "known",
+   "audio_id": "f2d2cba2-08dd-4f0f-a4ce-952c16b64237"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0179L02U02",
+   "set": {
+    "known_text": "I have to do it on Sunday afternoon"
+   },
+   "expect": {
+    "known_text": "I need to do it on Sunday afternoon",
+    "target_text": "devo farlo domenica pomeriggio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0179L02U02",
+   "slot": "known",
+   "audio_id": "78fc733e-e8f1-4641-a96f-c17d1e6b0258"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0180L01U02",
+   "set": {
+    "known_text": "I have to read my book"
+   },
+   "expect": {
+    "known_text": "I need to read my book",
+    "target_text": "devo leggere il mio libro"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0180L01U02",
+   "slot": "known",
+   "audio_id": "7b05d01c-3e0a-4337-9bb1-7f95d1dd0e37"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0180L02U01",
+   "set": {
+    "known_text": "I have to stay for a while"
+   },
+   "expect": {
+    "known_text": "I need to stay for a while",
+    "target_text": "devo stare per un po'"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0180L02U01",
+   "slot": "known",
+   "audio_id": "ed3fadba-0c98-4ba1-868f-f4077e32a432"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0181L03U07",
+   "set": {
+    "known_text": "my friend said I have to go to the doctor"
+   },
+   "expect": {
+    "known_text": "my friend said I need to go to the doctor",
+    "target_text": "il mio amico ha detto che devo andare dal medico"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0181L03U07",
+   "slot": "known",
+   "audio_id": "d632580d-9b2f-4755-9431-b4601eedd656"
   }
  ],
  "notes": [
@@ -85,26 +391,16 @@
    "italian": "devi",
    "old_clip": "96cfb44f-76a0-44c0-929f-afb5e39dfd79",
    "clip": "e36ee77a-63ba-46ea-a7db-64c47cc204af",
-   "source": "rendered",
-   "chars": 11,
-   "would": 11,
+   "source": "library",
+   "chars": 0,
+   "would": 0,
    "rederived": false
   },
   {
    "id": "intro:S0167L01",
    "kind": "intro",
-   "seed": 167,
-   "lego": "S0167L01",
-   "before": "The Italian for: 'you need to', as in — 'if you need to work tomorrow, I can wait', is:",
-   "after": "The Italian for: 'you have to', as in — 'if you have to work tomorrow, I can wait', is:",
-   "italian": "devi",
-   "old_clip": "5608de16-19ed-460c-a680-a066bac2c7b8",
-   "clip": "4bce2816-01be-4c51-9844-3664c6a9a77c",
-   "source": "rendered",
-   "chars": 87,
-   "would": 87,
-   "rederived": false,
-   "status": "applied"
+   "status": "already",
+   "after": "The Italian for: 'you have to', as in — 'if you have to work tomorrow, I can wait', is:"
   },
   {
    "id": "S0167L01B01",
@@ -116,9 +412,9 @@
    "italian": "devi parlare",
    "old_clip": "e2930eef-5509-4e85-8904-482229b64f96",
    "clip": "3b4767b3-b5a0-4065-b48c-f7634e34430b",
-   "source": "rendered",
-   "chars": 17,
-   "would": 17,
+   "source": "library",
+   "chars": 0,
+   "would": 0,
    "rederived": false
   },
   {
@@ -131,9 +427,9 @@
    "italian": "devi fare",
    "old_clip": "46ff9157-6f4b-4887-ad93-5c9cb403911d",
    "clip": "14944fc1-cf7c-4d9d-ace3-96a06a70c2b9",
-   "source": "rendered",
-   "chars": 14,
-   "would": 14,
+   "source": "library",
+   "chars": 0,
+   "would": 0,
    "rederived": false
   },
   {
@@ -146,116 +442,268 @@
    "italian": "devi fare pratica",
    "old_clip": "8b5644d4-e004-4431-97a4-cf2ba2478892",
    "clip": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e",
-   "source": "rendered",
-   "chars": 20,
-   "would": 20,
+   "source": "library",
+   "chars": 0,
+   "would": 0,
    "rederived": false
-  }
- ],
- "held": [
+  },
   {
    "id": "S0167L01U01",
    "kind": "use",
-   "live_known": "what do you need to do?",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "what do you need to do?",
+   "after": "what do you have to do?",
+   "italian": "che cosa devi fare?",
+   "old_clip": "65f96040-eb60-41e0-a862-a34df77c2d0f",
+   "clip": "81deaac4-110c-4aef-a9c5-af5432c48f23",
+   "source": "rendered",
+   "chars": 23,
+   "would": 23,
+   "rederived": false
   },
   {
    "id": "S0167L01U02",
    "kind": "use",
-   "live_known": "you need to speak Italian",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to speak Italian",
+   "after": "you have to speak Italian",
+   "italian": "devi parlare italiano",
+   "old_clip": "09a53a5d-a4cb-42db-b7f3-ae1a12736099",
+   "clip": "a9a666ba-3bd3-4ca5-a2be-519793b440b5",
+   "source": "rendered",
+   "chars": 25,
+   "would": 25,
+   "rederived": false
   },
   {
    "id": "S0167L01U03",
    "kind": "use",
-   "live_known": "you need to practise more",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to practise more",
+   "after": "you have to practise more",
+   "italian": "devi fare pratica di più",
+   "old_clip": "ed1f436e-4e3e-402f-96fb-80a5eeb4956e",
+   "clip": "7a762e59-69d6-4092-9a1d-d7c2049a3aa3",
+   "source": "rendered",
+   "chars": 25,
+   "would": 25,
+   "rederived": false
   },
   {
    "id": "S0167L01U04",
    "kind": "use",
-   "live_known": "what do you need to do today?",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "what do you need to do today?",
+   "after": "what do you have to do today?",
+   "italian": "che cosa devi fare oggi?",
+   "old_clip": "ac08c6b6-41e9-41b8-bd95-590824e7089f",
+   "clip": "e4314ec7-acaf-418a-b4fb-b5dca280e868",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
   },
   {
    "id": "S0167L01U05",
    "kind": "use",
-   "live_known": "you need to speak with me",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to speak with me",
+   "after": "you have to speak with me",
+   "italian": "devi parlare con me",
+   "old_clip": "957906c7-9176-41af-84b1-0cb5b0128a80",
+   "clip": "d34ab50c-eed4-4583-933c-0f94aef5b570",
+   "source": "rendered",
+   "chars": 25,
+   "would": 25,
+   "rederived": false
   },
   {
    "id": "S0167L02U01",
    "kind": "use",
-   "live_known": "what do you need to do tomorrow afternoon?",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 167,
+   "lego": "S0167L02",
+   "before": "what do you need to do tomorrow afternoon?",
+   "after": "what do you have to do tomorrow afternoon?",
+   "italian": "che cosa devi fare domani pomeriggio?",
+   "old_clip": "24f3fca4-3630-43dc-acf7-844fb48b4012",
+   "clip": "03be7b85-722f-4d4d-bb20-fef6292a3159",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": false
   },
   {
    "id": "S0167L02U02",
    "kind": "use",
-   "live_known": "you need to speak Italian tomorrow afternoon",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 167,
+   "lego": "S0167L02",
+   "before": "you need to speak Italian tomorrow afternoon",
+   "after": "you have to speak Italian tomorrow afternoon",
+   "italian": "devi parlare italiano domani pomeriggio",
+   "old_clip": "00684747-a298-452d-a23c-19f6cf8f5c0f",
+   "clip": "3afb870a-2782-4b8a-a8bf-2204b9cc7c61",
+   "source": "rendered",
+   "chars": 44,
+   "would": 44,
+   "rederived": false
   },
   {
    "id": "seed167",
    "kind": "seed",
-   "live_known": "what do you need to do tomorrow afternoon?",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 167,
+   "lego": "",
+   "before": "what do you need to do tomorrow afternoon?",
+   "after": "what do you have to do tomorrow afternoon?",
+   "italian": "che cosa devi fare domani pomeriggio?",
+   "old_clip": "24f3fca4-3630-43dc-acf7-844fb48b4012",
+   "clip": "03be7b85-722f-4d4d-bb20-fef6292a3159",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
   },
   {
    "id": "S0168L01U01",
    "kind": "use",
-   "live_known": "and then I need to think about what to do",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 168,
+   "lego": "S0168L01",
+   "before": "and then I need to think about what to do",
+   "after": "and then I have to think about what to do",
+   "italian": "e poi devo pensare a cosa fare",
+   "old_clip": "3342f467-280b-474f-9d63-ea0563cc5b93",
+   "clip": "af9053ef-b54e-4820-bb25-3cc8c854d246",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false
   },
   {
    "id": "S0171L03B03",
    "kind": "build",
-   "live_known": "I need to look for it",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 171,
+   "lego": "S0171L03",
+   "before": "I need to look for it",
+   "after": "I have to look for it",
+   "italian": "devo cercarlo",
+   "old_clip": "8d5eb355-6f12-4336-aeca-1c923cab0d4d",
+   "clip": "8d73c44d-4685-4bef-8b71-c73631109150",
+   "source": "rendered",
+   "chars": 21,
+   "would": 21,
+   "rederived": false
   },
   {
    "id": "S0171L03U07",
    "kind": "use",
-   "live_known": "we need to look for it together",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 171,
+   "lego": "S0171L03",
+   "before": "we need to look for it together",
+   "after": "we have to look for it together",
+   "italian": "dobbiamo cercarlo insieme",
+   "old_clip": "82dfa38b-f77f-43d7-a630-08d0059de3fd",
+   "clip": "ef223dc3-cfa8-4cb6-8f97-f42003c059dd",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
   },
   {
    "id": "S0173L01B03",
    "kind": "build",
-   "live_known": "I need to manage on my own",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 173,
+   "lego": "S0173L01",
+   "before": "I need to manage on my own",
+   "after": "I have to manage on my own",
+   "italian": "devo cavarmela da solo",
+   "old_clip": "fc77474a-7094-4905-b3ec-c82437635dec",
+   "clip": "85a1c4d0-3424-487e-818b-4871810d52b5",
+   "source": "rendered",
+   "chars": 26,
+   "would": 26,
+   "rederived": false
   },
   {
    "id": "S0175L02U01",
    "kind": "use",
-   "live_known": "I need to do it on Sunday morning",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 175,
+   "lego": "S0175L02",
+   "before": "I need to do it on Sunday morning",
+   "after": "I have to do it on Sunday morning",
+   "italian": "devo farlo domenica mattina",
+   "old_clip": "a8cdde11-aef6-495f-bc70-6e49e115c4f8",
+   "clip": "f2d2cba2-08dd-4f0f-a4ce-952c16b64237",
+   "source": "rendered",
+   "chars": 33,
+   "would": 33,
+   "rederived": false
   },
   {
    "id": "S0179L02U02",
    "kind": "use",
-   "live_known": "I need to do it on Sunday afternoon",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 179,
+   "lego": "S0179L02",
+   "before": "I need to do it on Sunday afternoon",
+   "after": "I have to do it on Sunday afternoon",
+   "italian": "devo farlo domenica pomeriggio",
+   "old_clip": "d75e3bd4-562d-49f4-a750-057a43eb4348",
+   "clip": "78fc733e-e8f1-4641-a96f-c17d1e6b0258",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
   },
   {
    "id": "S0180L01U02",
    "kind": "use",
-   "live_known": "I need to read my book",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 180,
+   "lego": "S0180L01",
+   "before": "I need to read my book",
+   "after": "I have to read my book",
+   "italian": "devo leggere il mio libro",
+   "old_clip": "72f634a7-328c-4b80-b3c7-a49f669e0a9f",
+   "clip": "7b05d01c-3e0a-4337-9bb1-7f95d1dd0e37",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false
   },
   {
    "id": "S0180L02U01",
    "kind": "use",
-   "live_known": "I need to stay for a while",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 180,
+   "lego": "S0180L02",
+   "before": "I need to stay for a while",
+   "after": "I have to stay for a while",
+   "italian": "devo stare per un po'",
+   "old_clip": "a80a5d14-32b4-406b-8b25-b1be6b9cfa66",
+   "clip": "ed3fadba-0c98-4ba1-868f-f4077e32a432",
+   "source": "rendered",
+   "chars": 26,
+   "would": 26,
+   "rederived": false
   },
   {
    "id": "S0181L03U07",
    "kind": "use",
-   "live_known": "my friend said I need to go to the doctor",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "seed": 181,
+   "lego": "S0181L03",
+   "before": "my friend said I need to go to the doctor",
+   "after": "my friend said I have to go to the doctor",
+   "italian": "il mio amico ha detto che devo andare dal medico",
+   "old_clip": "7a2c4ed0-cc09-43ff-a1f8-0c9c3aa4ea74",
+   "clip": "d632580d-9b2f-4755-9431-b4601eedd656",
+   "source": "rendered",
+   "chars": 41,
+   "would": 41,
+   "rederived": false
   }
  ],
+ "held": [],
  "response": {
   "ok": true,
   "dryRun": true,
@@ -527,6 +975,1116 @@
     "changed": false
    },
    {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U01",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what do you need to do?",
+     "target_text": "che cosa devi fare?",
+     "known_audio_id": "65f96040-eb60-41e0-a862-a34df77c2d0f",
+     "target1_audio_id": "36bb3bad-5a27-44bf-8d4f-a739b3ff9997",
+     "target2_audio_id": "26cb0ab2-0136-4a37-89d1-ce09c0079b9a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U01",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what do you have to do?",
+     "target_text": "che cosa devi fare?",
+     "known_audio_id": "81deaac4-110c-4aef-a9c5-af5432c48f23",
+     "target1_audio_id": "36bb3bad-5a27-44bf-8d4f-a739b3ff9997",
+     "target2_audio_id": "26cb0ab2-0136-4a37-89d1-ce09c0079b9a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U01",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "81deaac4-110c-4aef-a9c5-af5432c48f23",
+     "known_text": "what do you have to do?",
+     "target_text": "che cosa devi fare?",
+     "target1_audio_id": "36bb3bad-5a27-44bf-8d4f-a739b3ff9997",
+     "target2_audio_id": "26cb0ab2-0136-4a37-89d1-ce09c0079b9a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U01",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "81deaac4-110c-4aef-a9c5-af5432c48f23",
+     "known_text": "what do you have to do?",
+     "target_text": "che cosa devi fare?",
+     "target1_audio_id": "36bb3bad-5a27-44bf-8d4f-a739b3ff9997",
+     "target2_audio_id": "26cb0ab2-0136-4a37-89d1-ce09c0079b9a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U02",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you need to speak Italian",
+     "target_text": "devi parlare italiano",
+     "known_audio_id": "09a53a5d-a4cb-42db-b7f3-ae1a12736099",
+     "target1_audio_id": "60aadf50-70af-4211-ab6e-3d661e441bbd",
+     "target2_audio_id": "6ddd7991-d72b-4303-89a4-520b1e67d793",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U02",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you have to speak Italian",
+     "target_text": "devi parlare italiano",
+     "known_audio_id": "a9a666ba-3bd3-4ca5-a2be-519793b440b5",
+     "target1_audio_id": "60aadf50-70af-4211-ab6e-3d661e441bbd",
+     "target2_audio_id": "6ddd7991-d72b-4303-89a4-520b1e67d793",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U02",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a9a666ba-3bd3-4ca5-a2be-519793b440b5",
+     "known_text": "you have to speak Italian",
+     "target_text": "devi parlare italiano",
+     "target1_audio_id": "60aadf50-70af-4211-ab6e-3d661e441bbd",
+     "target2_audio_id": "6ddd7991-d72b-4303-89a4-520b1e67d793",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U02",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a9a666ba-3bd3-4ca5-a2be-519793b440b5",
+     "known_text": "you have to speak Italian",
+     "target_text": "devi parlare italiano",
+     "target1_audio_id": "60aadf50-70af-4211-ab6e-3d661e441bbd",
+     "target2_audio_id": "6ddd7991-d72b-4303-89a4-520b1e67d793",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U03",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you need to practise more",
+     "target_text": "devi fare pratica di più",
+     "known_audio_id": "ed1f436e-4e3e-402f-96fb-80a5eeb4956e",
+     "target1_audio_id": "d5284c27-781e-41c8-aea8-2548d6a01f3d",
+     "target2_audio_id": "13a1e1f2-43d2-46ac-9d78-58792a71297f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U03",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you have to practise more",
+     "target_text": "devi fare pratica di più",
+     "known_audio_id": "7a762e59-69d6-4092-9a1d-d7c2049a3aa3",
+     "target1_audio_id": "d5284c27-781e-41c8-aea8-2548d6a01f3d",
+     "target2_audio_id": "13a1e1f2-43d2-46ac-9d78-58792a71297f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U03",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7a762e59-69d6-4092-9a1d-d7c2049a3aa3",
+     "known_text": "you have to practise more",
+     "target_text": "devi fare pratica di più",
+     "target1_audio_id": "d5284c27-781e-41c8-aea8-2548d6a01f3d",
+     "target2_audio_id": "13a1e1f2-43d2-46ac-9d78-58792a71297f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U03",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7a762e59-69d6-4092-9a1d-d7c2049a3aa3",
+     "known_text": "you have to practise more",
+     "target_text": "devi fare pratica di più",
+     "target1_audio_id": "d5284c27-781e-41c8-aea8-2548d6a01f3d",
+     "target2_audio_id": "13a1e1f2-43d2-46ac-9d78-58792a71297f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U04",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what do you need to do today?",
+     "target_text": "che cosa devi fare oggi?",
+     "known_audio_id": "ac08c6b6-41e9-41b8-bd95-590824e7089f",
+     "target1_audio_id": "afb4f1ca-a649-43ce-a9ff-73895b3d4a72",
+     "target2_audio_id": "ff9e7ecf-dec5-4fa7-941b-5690a011dae6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U04",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "what do you have to do today?",
+     "target_text": "che cosa devi fare oggi?",
+     "known_audio_id": "e4314ec7-acaf-418a-b4fb-b5dca280e868",
+     "target1_audio_id": "afb4f1ca-a649-43ce-a9ff-73895b3d4a72",
+     "target2_audio_id": "ff9e7ecf-dec5-4fa7-941b-5690a011dae6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U04",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e4314ec7-acaf-418a-b4fb-b5dca280e868",
+     "known_text": "what do you have to do today?",
+     "target_text": "che cosa devi fare oggi?",
+     "target1_audio_id": "afb4f1ca-a649-43ce-a9ff-73895b3d4a72",
+     "target2_audio_id": "ff9e7ecf-dec5-4fa7-941b-5690a011dae6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U04",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e4314ec7-acaf-418a-b4fb-b5dca280e868",
+     "known_text": "what do you have to do today?",
+     "target_text": "che cosa devi fare oggi?",
+     "target1_audio_id": "afb4f1ca-a649-43ce-a9ff-73895b3d4a72",
+     "target2_audio_id": "ff9e7ecf-dec5-4fa7-941b-5690a011dae6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U05",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you need to speak with me",
+     "target_text": "devi parlare con me",
+     "known_audio_id": "957906c7-9176-41af-84b1-0cb5b0128a80",
+     "target1_audio_id": "d4a86a31-1d0e-40bd-ae76-07e2966642ba",
+     "target2_audio_id": "d5abbf8f-c989-4d96-a2e3-6a8809d42ddf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U05",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you have to speak with me",
+     "target_text": "devi parlare con me",
+     "known_audio_id": "d34ab50c-eed4-4583-933c-0f94aef5b570",
+     "target1_audio_id": "d4a86a31-1d0e-40bd-ae76-07e2966642ba",
+     "target2_audio_id": "d5abbf8f-c989-4d96-a2e3-6a8809d42ddf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01U05",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d34ab50c-eed4-4583-933c-0f94aef5b570",
+     "known_text": "you have to speak with me",
+     "target_text": "devi parlare con me",
+     "target1_audio_id": "d4a86a31-1d0e-40bd-ae76-07e2966642ba",
+     "target2_audio_id": "d5abbf8f-c989-4d96-a2e3-6a8809d42ddf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01U05",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d34ab50c-eed4-4583-933c-0f94aef5b570",
+     "known_text": "you have to speak with me",
+     "target_text": "devi parlare con me",
+     "target1_audio_id": "d4a86a31-1d0e-40bd-ae76-07e2966642ba",
+     "target2_audio_id": "d5abbf8f-c989-4d96-a2e3-6a8809d42ddf",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L02U01",
+     "seed_number": 167,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "what do you need to do tomorrow afternoon?",
+     "target_text": "che cosa devi fare domani pomeriggio?",
+     "known_audio_id": "24f3fca4-3630-43dc-acf7-844fb48b4012",
+     "target1_audio_id": "91811147-d6ce-4f36-9f68-88aac0943556",
+     "target2_audio_id": "b822ccae-8804-41b3-ad32-8e4c1e5bf268",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L02U01",
+     "seed_number": 167,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "what do you have to do tomorrow afternoon?",
+     "target_text": "che cosa devi fare domani pomeriggio?",
+     "known_audio_id": "03be7b85-722f-4d4d-bb20-fef6292a3159",
+     "target1_audio_id": "91811147-d6ce-4f36-9f68-88aac0943556",
+     "target2_audio_id": "b822ccae-8804-41b3-ad32-8e4c1e5bf268",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L02U01",
+     "seed_number": 167,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "03be7b85-722f-4d4d-bb20-fef6292a3159",
+     "known_text": "what do you have to do tomorrow afternoon?",
+     "target_text": "che cosa devi fare domani pomeriggio?",
+     "target1_audio_id": "91811147-d6ce-4f36-9f68-88aac0943556",
+     "target2_audio_id": "b822ccae-8804-41b3-ad32-8e4c1e5bf268",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L02U01",
+     "seed_number": 167,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "03be7b85-722f-4d4d-bb20-fef6292a3159",
+     "known_text": "what do you have to do tomorrow afternoon?",
+     "target_text": "che cosa devi fare domani pomeriggio?",
+     "target1_audio_id": "91811147-d6ce-4f36-9f68-88aac0943556",
+     "target2_audio_id": "b822ccae-8804-41b3-ad32-8e4c1e5bf268",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L02U02",
+     "seed_number": 167,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you need to speak Italian tomorrow afternoon",
+     "target_text": "devi parlare italiano domani pomeriggio",
+     "known_audio_id": "00684747-a298-452d-a23c-19f6cf8f5c0f",
+     "target1_audio_id": "6bcef6e9-298d-451d-8d76-d4f334b350f2",
+     "target2_audio_id": "e55c7965-6700-4517-babb-58b5c300fecc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L02U02",
+     "seed_number": 167,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you have to speak Italian tomorrow afternoon",
+     "target_text": "devi parlare italiano domani pomeriggio",
+     "known_audio_id": "3afb870a-2782-4b8a-a8bf-2204b9cc7c61",
+     "target1_audio_id": "6bcef6e9-298d-451d-8d76-d4f334b350f2",
+     "target2_audio_id": "e55c7965-6700-4517-babb-58b5c300fecc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L02U02",
+     "seed_number": 167,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3afb870a-2782-4b8a-a8bf-2204b9cc7c61",
+     "known_text": "you have to speak Italian tomorrow afternoon",
+     "target_text": "devi parlare italiano domani pomeriggio",
+     "target1_audio_id": "6bcef6e9-298d-451d-8d76-d4f334b350f2",
+     "target2_audio_id": "e55c7965-6700-4517-babb-58b5c300fecc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L02U02",
+     "seed_number": 167,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3afb870a-2782-4b8a-a8bf-2204b9cc7c61",
+     "known_text": "you have to speak Italian tomorrow afternoon",
+     "target_text": "devi parlare italiano domani pomeriggio",
+     "target1_audio_id": "6bcef6e9-298d-451d-8d76-d4f334b350f2",
+     "target2_audio_id": "e55c7965-6700-4517-babb-58b5c300fecc",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 167
+    },
+    "before": {
+     "id": "520101f2-2d1d-4446-ab3e-481f8cfa16f2",
+     "seed_number": 167,
+     "known_text": "what do you need to do tomorrow afternoon?",
+     "target_text": "che cosa devi fare domani pomeriggio?",
+     "known_audio_id": "24f3fca4-3630-43dc-acf7-844fb48b4012",
+     "target1_audio_id": "91811147-d6ce-4f36-9f68-88aac0943556",
+     "target2_audio_id": "b822ccae-8804-41b3-ad32-8e4c1e5bf268"
+    },
+    "after": {
+     "id": "520101f2-2d1d-4446-ab3e-481f8cfa16f2",
+     "seed_number": 167,
+     "known_text": "what do you have to do tomorrow afternoon?",
+     "target_text": "che cosa devi fare domani pomeriggio?",
+     "known_audio_id": "03be7b85-722f-4d4d-bb20-fef6292a3159",
+     "target1_audio_id": "91811147-d6ce-4f36-9f68-88aac0943556",
+     "target2_audio_id": "b822ccae-8804-41b3-ad32-8e4c1e5bf268"
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 167
+    },
+    "before": {
+     "id": "520101f2-2d1d-4446-ab3e-481f8cfa16f2",
+     "seed_number": 167,
+     "known_audio_id": "03be7b85-722f-4d4d-bb20-fef6292a3159",
+     "known_text": "what do you have to do tomorrow afternoon?",
+     "target_text": "che cosa devi fare domani pomeriggio?",
+     "target1_audio_id": "91811147-d6ce-4f36-9f68-88aac0943556",
+     "target2_audio_id": "b822ccae-8804-41b3-ad32-8e4c1e5bf268"
+    },
+    "after": {
+     "id": "520101f2-2d1d-4446-ab3e-481f8cfa16f2",
+     "seed_number": 167,
+     "known_audio_id": "03be7b85-722f-4d4d-bb20-fef6292a3159",
+     "known_text": "what do you have to do tomorrow afternoon?",
+     "target_text": "che cosa devi fare domani pomeriggio?",
+     "target1_audio_id": "91811147-d6ce-4f36-9f68-88aac0943556",
+     "target2_audio_id": "b822ccae-8804-41b3-ad32-8e4c1e5bf268"
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0168L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0168L01U01",
+     "seed_number": 168,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "and then I need to think about what to do",
+     "target_text": "e poi devo pensare a cosa fare",
+     "known_audio_id": "3342f467-280b-474f-9d63-ea0563cc5b93",
+     "target1_audio_id": "88607402-80e2-4886-9cac-d2e0d8d48f23",
+     "target2_audio_id": "944f4fc5-9c75-448e-b61f-cec0b6cb364e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0168L01U01",
+     "seed_number": 168,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "and then I have to think about what to do",
+     "target_text": "e poi devo pensare a cosa fare",
+     "known_audio_id": "af9053ef-b54e-4820-bb25-3cc8c854d246",
+     "target1_audio_id": "88607402-80e2-4886-9cac-d2e0d8d48f23",
+     "target2_audio_id": "944f4fc5-9c75-448e-b61f-cec0b6cb364e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0168L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0168L01U01",
+     "seed_number": 168,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "af9053ef-b54e-4820-bb25-3cc8c854d246",
+     "known_text": "and then I have to think about what to do",
+     "target_text": "e poi devo pensare a cosa fare",
+     "target1_audio_id": "88607402-80e2-4886-9cac-d2e0d8d48f23",
+     "target2_audio_id": "944f4fc5-9c75-448e-b61f-cec0b6cb364e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0168L01U01",
+     "seed_number": 168,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "af9053ef-b54e-4820-bb25-3cc8c854d246",
+     "known_text": "and then I have to think about what to do",
+     "target_text": "e poi devo pensare a cosa fare",
+     "target1_audio_id": "88607402-80e2-4886-9cac-d2e0d8d48f23",
+     "target2_audio_id": "944f4fc5-9c75-448e-b61f-cec0b6cb364e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0171L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0171L03B03",
+     "seed_number": 171,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I need to look for it",
+     "target_text": "devo cercarlo",
+     "known_audio_id": "8d5eb355-6f12-4336-aeca-1c923cab0d4d",
+     "target1_audio_id": "5e685800-7679-41be-b097-b899592193a3",
+     "target2_audio_id": "20dff86f-1309-4009-b444-545d4d33ca46",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0171L03B03",
+     "seed_number": 171,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I have to look for it",
+     "target_text": "devo cercarlo",
+     "known_audio_id": "8d73c44d-4685-4bef-8b71-c73631109150",
+     "target1_audio_id": "5e685800-7679-41be-b097-b899592193a3",
+     "target2_audio_id": "20dff86f-1309-4009-b444-545d4d33ca46",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0171L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0171L03B03",
+     "seed_number": 171,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "8d73c44d-4685-4bef-8b71-c73631109150",
+     "known_text": "I have to look for it",
+     "target_text": "devo cercarlo",
+     "target1_audio_id": "5e685800-7679-41be-b097-b899592193a3",
+     "target2_audio_id": "20dff86f-1309-4009-b444-545d4d33ca46",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0171L03B03",
+     "seed_number": 171,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "8d73c44d-4685-4bef-8b71-c73631109150",
+     "known_text": "I have to look for it",
+     "target_text": "devo cercarlo",
+     "target1_audio_id": "5e685800-7679-41be-b097-b899592193a3",
+     "target2_audio_id": "20dff86f-1309-4009-b444-545d4d33ca46",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0171L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0171L03U07",
+     "seed_number": 171,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we need to look for it together",
+     "target_text": "dobbiamo cercarlo insieme",
+     "known_audio_id": "82dfa38b-f77f-43d7-a630-08d0059de3fd",
+     "target1_audio_id": "ee6ba323-0982-4e33-ae09-81a86bc1901d",
+     "target2_audio_id": "26fb7ba7-5202-40fd-b3e7-c37c948007f9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0171L03U07",
+     "seed_number": 171,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we have to look for it together",
+     "target_text": "dobbiamo cercarlo insieme",
+     "known_audio_id": "ef223dc3-cfa8-4cb6-8f97-f42003c059dd",
+     "target1_audio_id": "ee6ba323-0982-4e33-ae09-81a86bc1901d",
+     "target2_audio_id": "26fb7ba7-5202-40fd-b3e7-c37c948007f9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0171L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0171L03U07",
+     "seed_number": 171,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "ef223dc3-cfa8-4cb6-8f97-f42003c059dd",
+     "known_text": "we have to look for it together",
+     "target_text": "dobbiamo cercarlo insieme",
+     "target1_audio_id": "ee6ba323-0982-4e33-ae09-81a86bc1901d",
+     "target2_audio_id": "26fb7ba7-5202-40fd-b3e7-c37c948007f9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0171L03U07",
+     "seed_number": 171,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "ef223dc3-cfa8-4cb6-8f97-f42003c059dd",
+     "known_text": "we have to look for it together",
+     "target_text": "dobbiamo cercarlo insieme",
+     "target1_audio_id": "ee6ba323-0982-4e33-ae09-81a86bc1901d",
+     "target2_audio_id": "26fb7ba7-5202-40fd-b3e7-c37c948007f9",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0173L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0173L01B03",
+     "seed_number": 173,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to manage on my own",
+     "target_text": "devo cavarmela da solo",
+     "known_audio_id": "fc77474a-7094-4905-b3ec-c82437635dec",
+     "target1_audio_id": "9c97e16f-3e05-4ca9-a74f-33c5fcef4b31",
+     "target2_audio_id": "0b722296-f252-4a05-a743-990ec47d4e87",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0173L01B03",
+     "seed_number": 173,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to manage on my own",
+     "target_text": "devo cavarmela da solo",
+     "known_audio_id": "85a1c4d0-3424-487e-818b-4871810d52b5",
+     "target1_audio_id": "9c97e16f-3e05-4ca9-a74f-33c5fcef4b31",
+     "target2_audio_id": "0b722296-f252-4a05-a743-990ec47d4e87",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0173L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0173L01B03",
+     "seed_number": 173,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "85a1c4d0-3424-487e-818b-4871810d52b5",
+     "known_text": "I have to manage on my own",
+     "target_text": "devo cavarmela da solo",
+     "target1_audio_id": "9c97e16f-3e05-4ca9-a74f-33c5fcef4b31",
+     "target2_audio_id": "0b722296-f252-4a05-a743-990ec47d4e87",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0173L01B03",
+     "seed_number": 173,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "85a1c4d0-3424-487e-818b-4871810d52b5",
+     "known_text": "I have to manage on my own",
+     "target_text": "devo cavarmela da solo",
+     "target1_audio_id": "9c97e16f-3e05-4ca9-a74f-33c5fcef4b31",
+     "target2_audio_id": "0b722296-f252-4a05-a743-990ec47d4e87",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0175L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0175L02U01",
+     "seed_number": 175,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to do it on Sunday morning",
+     "target_text": "devo farlo domenica mattina",
+     "known_audio_id": "a8cdde11-aef6-495f-bc70-6e49e115c4f8",
+     "target1_audio_id": "c2cdb580-5675-4418-ac91-52c3b6958bb4",
+     "target2_audio_id": "16ea3ea4-6ba1-4cf5-b3ab-4905bea292ec",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0175L02U01",
+     "seed_number": 175,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to do it on Sunday morning",
+     "target_text": "devo farlo domenica mattina",
+     "known_audio_id": "f2d2cba2-08dd-4f0f-a4ce-952c16b64237",
+     "target1_audio_id": "c2cdb580-5675-4418-ac91-52c3b6958bb4",
+     "target2_audio_id": "16ea3ea4-6ba1-4cf5-b3ab-4905bea292ec",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0175L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0175L02U01",
+     "seed_number": 175,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f2d2cba2-08dd-4f0f-a4ce-952c16b64237",
+     "known_text": "I have to do it on Sunday morning",
+     "target_text": "devo farlo domenica mattina",
+     "target1_audio_id": "c2cdb580-5675-4418-ac91-52c3b6958bb4",
+     "target2_audio_id": "16ea3ea4-6ba1-4cf5-b3ab-4905bea292ec",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0175L02U01",
+     "seed_number": 175,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f2d2cba2-08dd-4f0f-a4ce-952c16b64237",
+     "known_text": "I have to do it on Sunday morning",
+     "target_text": "devo farlo domenica mattina",
+     "target1_audio_id": "c2cdb580-5675-4418-ac91-52c3b6958bb4",
+     "target2_audio_id": "16ea3ea4-6ba1-4cf5-b3ab-4905bea292ec",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0179L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0179L02U02",
+     "seed_number": 179,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to do it on Sunday afternoon",
+     "target_text": "devo farlo domenica pomeriggio",
+     "known_audio_id": "d75e3bd4-562d-49f4-a750-057a43eb4348",
+     "target1_audio_id": "4b12f0b3-f14c-48c8-adc5-eae68035f5d4",
+     "target2_audio_id": "2b2b2689-8548-4183-9515-e63829923527",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0179L02U02",
+     "seed_number": 179,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to do it on Sunday afternoon",
+     "target_text": "devo farlo domenica pomeriggio",
+     "known_audio_id": "78fc733e-e8f1-4641-a96f-c17d1e6b0258",
+     "target1_audio_id": "4b12f0b3-f14c-48c8-adc5-eae68035f5d4",
+     "target2_audio_id": "2b2b2689-8548-4183-9515-e63829923527",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0179L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0179L02U02",
+     "seed_number": 179,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "78fc733e-e8f1-4641-a96f-c17d1e6b0258",
+     "known_text": "I have to do it on Sunday afternoon",
+     "target_text": "devo farlo domenica pomeriggio",
+     "target1_audio_id": "4b12f0b3-f14c-48c8-adc5-eae68035f5d4",
+     "target2_audio_id": "2b2b2689-8548-4183-9515-e63829923527",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0179L02U02",
+     "seed_number": 179,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "78fc733e-e8f1-4641-a96f-c17d1e6b0258",
+     "known_text": "I have to do it on Sunday afternoon",
+     "target_text": "devo farlo domenica pomeriggio",
+     "target1_audio_id": "4b12f0b3-f14c-48c8-adc5-eae68035f5d4",
+     "target2_audio_id": "2b2b2689-8548-4183-9515-e63829923527",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 36,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0180L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0180L01U02",
+     "seed_number": 180,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to read my book",
+     "target_text": "devo leggere il mio libro",
+     "known_audio_id": "72f634a7-328c-4b80-b3c7-a49f669e0a9f",
+     "target1_audio_id": "1e048e05-547f-443a-9922-4f1cfd50250d",
+     "target2_audio_id": "baa81016-df8a-416a-bf3b-858a61d0621d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0180L01U02",
+     "seed_number": 180,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to read my book",
+     "target_text": "devo leggere il mio libro",
+     "known_audio_id": "7b05d01c-3e0a-4337-9bb1-7f95d1dd0e37",
+     "target1_audio_id": "1e048e05-547f-443a-9922-4f1cfd50250d",
+     "target2_audio_id": "baa81016-df8a-416a-bf3b-858a61d0621d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0180L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0180L01U02",
+     "seed_number": 180,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7b05d01c-3e0a-4337-9bb1-7f95d1dd0e37",
+     "known_text": "I have to read my book",
+     "target_text": "devo leggere il mio libro",
+     "target1_audio_id": "1e048e05-547f-443a-9922-4f1cfd50250d",
+     "target2_audio_id": "baa81016-df8a-416a-bf3b-858a61d0621d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0180L01U02",
+     "seed_number": 180,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7b05d01c-3e0a-4337-9bb1-7f95d1dd0e37",
+     "known_text": "I have to read my book",
+     "target_text": "devo leggere il mio libro",
+     "target1_audio_id": "1e048e05-547f-443a-9922-4f1cfd50250d",
+     "target2_audio_id": "baa81016-df8a-416a-bf3b-858a61d0621d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 38,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0180L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0180L02U01",
+     "seed_number": 180,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I need to stay for a while",
+     "target_text": "devo stare per un po'",
+     "known_audio_id": "a80a5d14-32b4-406b-8b25-b1be6b9cfa66",
+     "target1_audio_id": "0fc884aa-6712-4de8-bec7-4e94b8ee13f5",
+     "target2_audio_id": "3b5f235a-aedb-4ce1-b887-3780b7eba0d4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0180L02U01",
+     "seed_number": 180,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I have to stay for a while",
+     "target_text": "devo stare per un po'",
+     "known_audio_id": "ed3fadba-0c98-4ba1-868f-f4077e32a432",
+     "target1_audio_id": "0fc884aa-6712-4de8-bec7-4e94b8ee13f5",
+     "target2_audio_id": "3b5f235a-aedb-4ce1-b887-3780b7eba0d4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0180L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0180L02U01",
+     "seed_number": 180,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "ed3fadba-0c98-4ba1-868f-f4077e32a432",
+     "known_text": "I have to stay for a while",
+     "target_text": "devo stare per un po'",
+     "target1_audio_id": "0fc884aa-6712-4de8-bec7-4e94b8ee13f5",
+     "target2_audio_id": "3b5f235a-aedb-4ce1-b887-3780b7eba0d4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0180L02U01",
+     "seed_number": 180,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "ed3fadba-0c98-4ba1-868f-f4077e32a432",
+     "known_text": "I have to stay for a while",
+     "target_text": "devo stare per un po'",
+     "target1_audio_id": "0fc884aa-6712-4de8-bec7-4e94b8ee13f5",
+     "target2_audio_id": "3b5f235a-aedb-4ce1-b887-3780b7eba0d4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 40,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L03U07",
+     "seed_number": 181,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "my friend said I need to go to the doctor",
+     "target_text": "il mio amico ha detto che devo andare dal medico",
+     "known_audio_id": "7a2c4ed0-cc09-43ff-a1f8-0c9c3aa4ea74",
+     "target1_audio_id": "12034205-60eb-4bac-8535-0228bf0762d7",
+     "target2_audio_id": "645fbb50-1b83-4e69-ac03-8f9db9867dc9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L03U07",
+     "seed_number": 181,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "my friend said I have to go to the doctor",
+     "target_text": "il mio amico ha detto che devo andare dal medico",
+     "known_audio_id": "d632580d-9b2f-4755-9431-b4601eedd656",
+     "target1_audio_id": "12034205-60eb-4bac-8535-0228bf0762d7",
+     "target2_audio_id": "645fbb50-1b83-4e69-ac03-8f9db9867dc9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0181L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0181L03U07",
+     "seed_number": 181,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "d632580d-9b2f-4755-9431-b4601eedd656",
+     "known_text": "my friend said I have to go to the doctor",
+     "target_text": "il mio amico ha detto che devo andare dal medico",
+     "target1_audio_id": "12034205-60eb-4bac-8535-0228bf0762d7",
+     "target2_audio_id": "645fbb50-1b83-4e69-ac03-8f9db9867dc9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0181L03U07",
+     "seed_number": 181,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "d632580d-9b2f-4755-9431-b4601eedd656",
+     "known_text": "my friend said I have to go to the doctor",
+     "target_text": "il mio amico ha detto che devo andare dal medico",
+     "target1_audio_id": "12034205-60eb-4bac-8535-0228bf0762d7",
+     "target2_audio_id": "645fbb50-1b83-4e69-ac03-8f9db9867dc9",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
     "index": null,
     "op": "tiles.refresh",
     "key": {
@@ -540,6 +2098,158 @@
    }
   ],
   "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0181L03U07",
+    "set": {
+     "known_text": "my friend said I need to go to the doctor",
+     "known_audio_id": "7a2c4ed0-cc09-43ff-a1f8-0c9c3aa4ea74"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0180L02U01",
+    "set": {
+     "known_text": "I need to stay for a while",
+     "known_audio_id": "a80a5d14-32b4-406b-8b25-b1be6b9cfa66"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0180L01U02",
+    "set": {
+     "known_text": "I need to read my book",
+     "known_audio_id": "72f634a7-328c-4b80-b3c7-a49f669e0a9f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0179L02U02",
+    "set": {
+     "known_text": "I need to do it on Sunday afternoon",
+     "known_audio_id": "d75e3bd4-562d-49f4-a750-057a43eb4348"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0175L02U01",
+    "set": {
+     "known_text": "I need to do it on Sunday morning",
+     "known_audio_id": "a8cdde11-aef6-495f-bc70-6e49e115c4f8"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0173L01B03",
+    "set": {
+     "known_text": "I need to manage on my own",
+     "known_audio_id": "fc77474a-7094-4905-b3ec-c82437635dec"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0171L03U07",
+    "set": {
+     "known_text": "we need to look for it together",
+     "known_audio_id": "82dfa38b-f77f-43d7-a630-08d0059de3fd"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0171L03B03",
+    "set": {
+     "known_text": "I need to look for it",
+     "known_audio_id": "8d5eb355-6f12-4336-aeca-1c923cab0d4d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0168L01U01",
+    "set": {
+     "known_text": "and then I need to think about what to do",
+     "known_audio_id": "3342f467-280b-474f-9d63-ea0563cc5b93"
+    },
+    "restore": true
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 167,
+    "set": {
+     "known_text": "what do you need to do tomorrow afternoon?",
+     "known_audio_id": "24f3fca4-3630-43dc-acf7-844fb48b4012"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L02U02",
+    "set": {
+     "known_text": "you need to speak Italian tomorrow afternoon",
+     "known_audio_id": "00684747-a298-452d-a23c-19f6cf8f5c0f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L02U01",
+    "set": {
+     "known_text": "what do you need to do tomorrow afternoon?",
+     "known_audio_id": "24f3fca4-3630-43dc-acf7-844fb48b4012"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L01U05",
+    "set": {
+     "known_text": "you need to speak with me",
+     "known_audio_id": "957906c7-9176-41af-84b1-0cb5b0128a80"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L01U04",
+    "set": {
+     "known_text": "what do you need to do today?",
+     "known_audio_id": "ac08c6b6-41e9-41b8-bd95-590824e7089f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L01U03",
+    "set": {
+     "known_text": "you need to practise more",
+     "known_audio_id": "ed1f436e-4e3e-402f-96fb-80a5eeb4956e"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L01U02",
+    "set": {
+     "known_text": "you need to speak Italian",
+     "known_audio_id": "09a53a5d-a4cb-42db-b7f3-ae1a12736099"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L01U01",
+    "set": {
+     "known_text": "what do you need to do?",
+     "known_audio_id": "65f96040-eb60-41e0-a862-a34df77c2d0f"
+    },
+    "restore": true
+   },
    {
     "op": "phrase.update",
     "phrase_id": "ita_for_eng:S0167L01B03",
