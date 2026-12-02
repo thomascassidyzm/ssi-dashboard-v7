@@ -35,6 +35,12 @@ const BASE = process.env.POPTY_URL || 'http://localhost:3470';
 const AGENT = 'deborah-838-welsh-opener-commas';
 const COURSES = ['cym_nv2_for_eng', 'cym_sv2_for_eng'];
 
+// Aran 2026-12-02: North S1189L01B01 and S1272L03U01 share their English clip with their seed sentence, so
+// the seed's English takes the comma too. Seed 1189's English clip is also South seed 1189's, so that seed
+// follows (same words, same clip). Punctuation only; each row carries its own clip ids.
+const SEED_FOLLOWS = { cym_nv2_for_eng: { seeds: [1189, 1272], phrases: ['cym_nv2_for_eng:S1189L01B01', 'cym_nv2_for_eng:S1272L03U01'] },
+  cym_sv2_for_eng: { seeds: [1189], phrases: [] } };
+
 // Each opener: the Welsh and English forms, and the next words that make it part of the clause
 // (no comma). `ask` next-words make the row an edge case for Aran instead.
 const OPENERS = [
@@ -44,11 +50,13 @@ const OPENERS = [
     cyNoComma: ['am'], cyAsk: ['i'], enNoComma: ['for'], enAsk: ['to'] },
   { kind: 'of course',
     cy: /^wrth gwrs/, en: /^of course/,
-    cyNoComma: [], cyAsk: ['bod', 'fod', 'bo\'', 'nad', 'mai', 'ddim', 'na', 'y', 'yr'], enNoComma: [], enAsk: ['not'] },
+    // Aran 2026-12-02: "wrth gwrs y …" runs straight on.
+    cyNoComma: ['y', 'yr'], cyAsk: ['bod', 'fod', 'bo\'', 'nad', 'mai', 'ddim', 'na'], enNoComma: [], enAsk: ['not'] },
   { kind: 'no problem',
     cy: /^dim problem/, en: /^no problem/,
-    cyNoComma: ['efo', 'gyda', 'i', 'o', 'hefo', 'gen', '\'da', 'yn', 'yma', 'fan', 'rŵan', 'rwan', 'nawr'], cyAsk: ['hyd', 'achos', 'er'],
-    enNoComma: ['with', 'for', 'at', 'here', 'there'], enAsk: ['because', 'although', 'though'] },
+    cyNoComma: ['efo', 'gyda', 'i', 'o', 'hefo', 'gen', '\'da', 'yn', 'yma', 'fan', 'rŵan', 'rwan', 'nawr',
+      'hyd', 'achos', 'er'], cyAsk: [], // Aran 2026-12-02: "dim problem achos / er / hyd yn hyn" run straight on
+    enNoComma: ['with', 'for', 'at', 'here', 'there', 'because', 'although', 'though', 'so'], enAsk: [] },
   { kind: 'sorry',
     cy: /^(?:sori|mae'n ddrwg (?:gen i|gynna i|gyda fi|'da fi)|mae'n flin (?:gen i|gyda fi|'da fi))/,
     en: /^(?:i'm |i am )?(?:so |very |really |terribly )?sorry/,
@@ -57,9 +65,14 @@ const OPENERS = [
   { kind: 'does not matter',
     cy: /^(?:does dim ots|sdim ots|so dim ots)/, en: /^(?:it )?(?:doesn't|does not) matter|^never mind/,
     cyNoComma: ['gen', 'gyda', '\'da', 'gynno', 'gynni', 'gynnon', 'gynnoch', 'gynnyn', 'be\'', 'beth', 'pwy', 'os', 'faint', 'pa', 'lle', 'sut',
-      'bo\'', 'bod', 'fod', 'i', 'i\'r', 'nag', 'rhwng', 'efo', 'am', 'pryd', 'oni', 'ta', 'p\'un', 'pam', 'hefo', 'o', 'rŵan', 'rwan', 'nawr'],
-    cyAsk: ['achos', 'ond'],
-    enNoComma: ['what', 'who', 'if', 'how', 'where', 'when', 'whether', 'to', 'about', 'which', 'whose', 'why', 'that'], enAsk: ['because'] },
+      'bo\'', 'bod', 'fod', 'i', 'i\'r', 'nag', 'rhwng', 'efo', 'am', 'pryd', 'oni', 'ta', 'p\'un', 'pam', 'hefo', 'o', 'rŵan', 'rwan', 'nawr', 'achos', 'ond'],
+    cyAsk: [], // Aran 2026-12-02: "sdim ots achos / ond …" run straight on
+    enNoComma: ['what', 'who', 'if', 'how', 'where', 'when', 'whether', 'to', 'about', 'which', 'whose', 'why', 'that', 'because', 'but'], enAsk: [] },
+  // Aran 2026-12-02: "yn anffodus" / "unfortunately", and "beth bynnag" / "ta beth" when they mean "anyway".
+  // When the English says "whatever …" they open a clause ("beth bynnag ti isio" = "whatever you want"): no comma.
+  // Aran also ruled "felly" / "so" is NOT an opener: it is not listed.
+  { kind: 'unfortunately', cy: /^yn anffodus/, en: /^unfortunately/, cyNoComma: [], cyAsk: [], enNoComma: [], enAsk: [] },
+  { kind: 'anyway', cy: /^(?:beth bynnag|ta beth)/, en: /^anyway/, cyNoComma: [], cyAsk: [], enNoComma: [], enAsk: [], needEn: true },
   // Answer words: the Welsh is an answer only when the English opens with yes / no.
   { kind: 'yes',
     cy: /^(?:ia|ie|do|ydw|ydy|ydyn|ydan|ydach|ydych|oes|ydi)(?=[\s,])/, en: /^(?:yes|yeah)(?=[\s,])/,
@@ -171,8 +184,8 @@ if (require.main === module) {
   const out = arg('--out');
   const only = arg('--only') ? new Set(arg('--only').split(',')) : null;
   if (!COURSES.includes(course) || !out) { console.error('usage: welsh-opener-commas.cjs <cym_nv2_for_eng|cym_sv2_for_eng> --out <dir> [--only ids] [--sample n] [--verify]'); process.exit(64); }
-  const get = async (c) => (await fetch(`${BASE}/api/production/${c}/seeds?status=all`, { headers: { 'x-agent-id': AGENT } })).json();
-  const post = async (c, body) => (await fetch(`${BASE}/api/production/${c}/edit-batch`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-agent-id': AGENT }, body: JSON.stringify(body) })).json();
+  const get = async (c) => (await fetch(`${BASE}/api/production/${c}/seeds?status=all`, { headers: { 'x-agent-id': AGENT }, signal: AbortSignal.timeout(300000) })).json();
+  const post = async (c, body) => (await fetch(`${BASE}/api/production/${c}/edit-batch`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-agent-id': AGENT }, body: JSON.stringify(body), signal: AbortSignal.timeout(180000) })).json();
   const audio = (r) => ({ known: r.known_audio_id || null, target1: r.target1_audio_id || null, target2: r.target2_audio_id || null });
   const planFile = path.join(out, `${course}.plan.json`);
   (async () => {
@@ -180,7 +193,7 @@ if (require.main === module) {
     if (argv.includes('--verify')) {
       const { chg } = JSON.parse(fs.readFileSync(planFile, 'utf8'));
       const live = new Map();
-      for (const s of (await get(course)).seeds) for (const l of s.legos || []) for (const p of l.basket_phrases || []) live.set(p.id, p);
+      for (const s of (await get(course)).seeds) { live.set(`seed ${s.seed_number}`, s); for (const l of s.legos || []) for (const p of l.basket_phrases || []) live.set(p.id, p); }
       const rows = [];
       let linkedBefore = 0, linkedAfter = 0;
       for (const c of chg) {
@@ -199,12 +212,13 @@ if (require.main === module) {
     if (arg('--sample')) {
       const n = Math.min(100, Number(arg('--sample')));
       const lines = fs.readFileSync(path.join(out, `${course}.changeset.jsonl`), 'utf8').trim().split('\n').slice(1).map((l) => JSON.parse(l));
-      let cut = Math.min(n, lines.length);
+      const from = Number(arg('--offset') || 0);
+      let cut = Math.min(from + n, lines.length);
       while (cut < lines.length && lines[cut].op !== 'audio.update' && lines[cut].op !== 'phrase.update') cut++; // keep a row's re-links with it
-      const res = await post(course, { ops: lines.slice(0, cut), apply: false });
+      const res = await post(course, { ops: lines.slice(from, cut), apply: false });
       if (!res.ok) { console.error('REFUSED', JSON.stringify(res).slice(0, 800)); process.exit(1); }
       const lost = linksKept(res.results);
-      console.log(JSON.stringify({ course, sampleOps: cut, ok: res.ok, applied: res.applied, linksLost: lost.length }));
+      console.log(JSON.stringify({ course, sampleOps: cut - from, from, ok: res.ok, applied: res.applied, linksLost: lost.length }));
       process.exit(lost.length ? 2 : 0);
     }
     const datas = {};
@@ -233,6 +247,9 @@ if (require.main === module) {
       for (const [k, v] of r.found) found.set(k, v);
       unknown.push(...r.unknown);
     }
+    // A clip owned by neither Welsh v2 course (a legacy course's recording the v2 build reuses) is that course's to
+    // label: it is never relabelled here; the row keeps it by carrying its id, plus an audio.link re-link (#504's RELINK).
+    for (const id of unknown) found.set(id, { id, course_code: '(another course)', text: '' });
     const plan = buildOps(course, data, chg, found, clipRefs(COURSES.map((c) => datas[c])));
     let decompUpdated = 0;
     for (const op of plan.ops) if (op.op === 'phrase.update' && decomp.get(op.phrase_id)) {
@@ -241,14 +258,44 @@ if (require.main === module) {
       decompUpdated++;
     }
     const ops = groupByRow(plan.ops);
+    // The seed-follow rows: relabel the shared English clip (in the course that owns it), then each row with its clip ids.
+    const sf = SEED_FOLLOWS[course];
+    const extra = [], extraRows = [];
+    const sfRows = [...sf.seeds.map((n) => ({ kind: 'seed', id: n, row: data.seeds.find((s) => s.seed_number === n) })),
+      ...sf.phrases.map((id) => ({ kind: 'phrase', id, row: phraseById.get(id) }))];
+    const sfClips = new Set();
+    for (const r of sfRows) {
+      const v = /^(yes)(?=\s)/i.exec(r.row.known_text);
+      if (!v) continue; // already has its comma
+      const newKnown = r.row.known_text.replace(/^(yes)(?=\s)/i, '$1,');
+      const a = audio(r.row);
+      if (a.known) sfClips.add(a.known);
+      const set = { known_text: newKnown }, expect = { known_text: r.row.known_text };
+      for (const s of ['known', 'target1', 'target2']) { set[`${s}_audio_id`] = a[s]; expect[`${s}_audio_id`] = a[s]; }
+      extra.push(r.kind === 'seed' ? { op: 'seed.update', seed_number: r.id, set, expect } : { op: 'phrase.update', phrase_id: r.id, set, expect });
+      extraRows.push({ kind: r.kind, id: r.kind === 'seed' ? `seed ${r.id}` : r.id, known: r.row.known_text, target: r.row.target_text, newKnown, newTarget: null, audio: a, opener: 'seed follow' });
+    }
+    const relabelFirst = [];
+    if (sfClips.size) {
+      const r = await probeClips([...sfClips], [course, ...other]);
+      for (const [id, clip] of r.found) {
+        if (clip.course_code !== course) continue; // relabelled in its own course's changeset
+        const want = clip.text.replace(/^(yes)(?=\s)/i, '$1,');
+        if (want !== clip.text) relabelFirst.push({ op: 'audio.update', audio_id: id, set: { text: want }, expect: { text: clip.text } });
+      }
+    }
+    // A clip owned here but linked only from the other course's seed (none today) would be missed; say so if seen.
+    ops.unshift(...relabelFirst, ...extra);
+    const extraIds = new Set(sf.phrases);
+    plan.holds = plan.holds.filter((h) => !extraIds.has(h.id));
     const held = new Set(plan.holds.map((h) => h.id));
-    const planned = chg.filter((c) => !held.has(c.id));
-    fs.writeFileSync(planFile, JSON.stringify({ chg: planned, holds: plan.holds, edges, unknownClips: unknown, relabel: plan.relabelCount, relink: plan.relinkCount }, null, 1));
+    const planned = chg.filter((c) => !held.has(c.id) && !extraIds.has(c.id));
+    fs.writeFileSync(planFile, JSON.stringify({ chg: [...extraRows, ...planned], holds: plan.holds, edges, unknownClips: unknown, relabel: plan.relabelCount, relink: plan.relinkCount }, null, 1));
     const changeset = require('../../services/shared/changeset.cjs');
     changeset.write(path.join(out, `${course}.changeset.jsonl`), { course, id: `${course}-opener-commas-838`, job: '#838·AN',
       why: 'Aran 2026-12-02: comma after a standalone opener, Welsh and English; clips relabelled and kept (punctuation is no re-record)', source: 'live Popty read (GET /seeds) 2026-12-02' }, ops);
-    console.log(JSON.stringify({ course, rows: planned.length, welsh: planned.filter((c) => c.newTarget).length, english: planned.filter((c) => c.newKnown).length,
+    console.log(JSON.stringify({ course, seedFollowRows: extraRows.length, seedFollowRelabels: relabelFirst.length, rows: planned.length, welsh: planned.filter((c) => c.newTarget).length, english: planned.filter((c) => c.newKnown).length,
       relabel: plan.relabelCount, relink: plan.relinkCount, holds: plan.holds.length, edges: edges.length, decompUpdated, unknownClips: unknown.length, ops: ops.length }));
-    if (unknown.length) { console.error('clips found in neither course', unknown.slice(0, 5)); process.exit(3); }
+
   })().catch((e) => { console.error(e); process.exit(1); });
 }

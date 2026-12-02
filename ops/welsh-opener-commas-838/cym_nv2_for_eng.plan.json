@@ -1,6 +1,62 @@
 {
  "chg": [
   {
+   "kind": "seed",
+   "id": "seed 1189",
+   "known": "yes that's a good idea",
+   "target": "ia, mae hynna’n syniad da",
+   "newKnown": "yes, that's a good idea",
+   "newTarget": null,
+   "audio": {
+    "known": "f63b4da3-72c0-4d58-9fe0-e11cef2e24f6",
+    "target1": "83a05c16-b87d-4d18-a92a-2b35a9222295",
+    "target2": "594e393e-5d02-4de6-8406-ae2022ecdb6d"
+   },
+   "opener": "seed follow"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 1272",
+   "known": "yes that sounds like a great idea",
+   "target": "byddwn, mae hynna’n swnio fel syniad gwych",
+   "newKnown": "yes, that sounds like a great idea",
+   "newTarget": null,
+   "audio": {
+    "known": "96023103-1edd-4dd3-a208-6bf8b37f3e07",
+    "target1": "6925201a-56fc-4922-bee7-fac05a7b8038",
+    "target2": "7b5eef6b-6237-42d3-a20f-38b10cd98c12"
+   },
+   "opener": "seed follow"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1189L01B01",
+   "known": "yes that’s a good idea",
+   "target": "ia, mae hynna’n syniad da",
+   "newKnown": "yes, that’s a good idea",
+   "newTarget": null,
+   "audio": {
+    "known": "f63b4da3-72c0-4d58-9fe0-e11cef2e24f6",
+    "target1": "83a05c16-b87d-4d18-a92a-2b35a9222295",
+    "target2": "594e393e-5d02-4de6-8406-ae2022ecdb6d"
+   },
+   "opener": "seed follow"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1272L03U01",
+   "known": "yes that sounds like a great idea",
+   "target": "ia, mae hynna’n swnio fel syniad gwych",
+   "newKnown": "yes, that sounds like a great idea",
+   "newTarget": null,
+   "audio": {
+    "known": "96023103-1edd-4dd3-a208-6bf8b37f3e07",
+    "target1": "ec924fa6-11e9-4e80-ab84-4a3a68faf5f6",
+    "target2": "18872226-46ce-434e-92b1-be73e239d2b4"
+   },
+   "opener": "seed follow"
+  },
+  {
    "kind": "phrase",
    "id": "cym_nv2_for_eng:S0076L03U01",
    "known": "I’m sorry but he wanted me to tell you",
@@ -1022,6 +1078,21 @@
   },
   {
    "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1086L02B01",
+   "known": "unfortunately I can’t",
+   "target": "yn anffodus fedra i ddim",
+   "newKnown": "unfortunately, I can’t",
+   "newTarget": "yn anffodus, fedra i ddim",
+   "audio": {
+    "known": "ca71d98f-c5b3-4f23-b261-7ed33da192ea",
+    "target1": "e8ad0f18-6759-43f6-80e8-0f735cc2e8cc",
+    "target2": "e374c103-57d6-4368-9129-ea857f89f047"
+   },
+   "opener": "unfortunately",
+   "status": "draft"
+  },
+  {
+   "kind": "phrase",
    "id": "cym_nv2_for_eng:S1086L02U02",
    "known": "thank you but unfortunately I’m tired",
    "target": "diolch yn fawr ond yn anffodus dw i wedi blino",
@@ -1033,6 +1104,51 @@
     "target2": "f1050ed0-3239-4704-a476-ff8957a5e498"
    },
    "opener": "thanks",
+   "status": "draft"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1086L02U05",
+   "known": "unfortunately I didn’t hear what you said",
+   "target": "yn anffodus chlywes i ddim be’ ddudest ti",
+   "newKnown": "unfortunately, I didn’t hear what you said",
+   "newTarget": "yn anffodus, chlywes i ddim be’ ddudest ti",
+   "audio": {
+    "known": "a6c213c6-2a28-4d30-b1e2-711ad2c32a8c",
+    "target1": "d61e0327-1b08-470a-b341-0083f08ebcd8",
+    "target2": "c8ae2f35-4ec5-4393-ba85-624af6a2d54c"
+   },
+   "opener": "unfortunately",
+   "status": "draft"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1086L02U07",
+   "known": "unfortunately I still need to improve",
+   "target": "yn anffodus dw i dal angen gwella",
+   "newKnown": "unfortunately, I still need to improve",
+   "newTarget": "yn anffodus, dw i dal angen gwella",
+   "audio": {
+    "known": "19210df0-9a65-4d6d-9906-7e18586f2708",
+    "target1": "1069ba6c-9ab5-4ec6-85d7-249b5c020c75",
+    "target2": "4bb8d761-1368-4120-a301-cadbacff7310"
+   },
+   "opener": "unfortunately",
+   "status": "draft"
+  },
+  {
+   "kind": "phrase",
+   "id": "cym_nv2_for_eng:S1086L02U01",
+   "known": "unfortunately I can’t remember his name",
+   "target": "yn anffodus fedra i ddim cofio ei enw fo",
+   "newKnown": "unfortunately, I can’t remember his name",
+   "newTarget": "yn anffodus, fedra i ddim cofio ei enw fo",
+   "audio": {
+    "known": "c9a60db6-986c-4be1-9995-41090efc62d0",
+    "target1": "bec5a731-bcad-4db3-a0b7-91e6e9c47b1c",
+    "target2": "01ea1cfb-2bdd-4338-85e9-53f632899acf"
+   },
+   "opener": "unfortunately",
    "status": "draft"
   },
   {
@@ -8836,73 +8952,9 @@
    "status": "draft"
   }
  ],
- "holds": [
-  {
-   "id": "cym_nv2_for_eng:S1189L01B01",
-   "kind": "phrase",
-   "known": "yes that’s a good idea",
-   "target": "ia, mae hynna’n syniad da",
-   "why": "clip f63b4da3-72c0-4d58-9fe0-e11cef2e24f6 (known) is shared with cym_nv2_for_eng seed 1189, cym_sv2_for_eng seed 1189, which is not changing the same way"
-  },
-  {
-   "id": "cym_nv2_for_eng:S1272L03U01",
-   "kind": "phrase",
-   "known": "yes that sounds like a great idea",
-   "target": "ia, mae hynna’n swnio fel syniad gwych",
-   "why": "clip 96023103-1edd-4dd3-a208-6bf8b37f3e07 (known) is shared with cym_nv2_for_eng seed 1272, which is not changing the same way"
-  }
- ],
- "edges": [
-  {
-   "id": "cym_nv2_for_eng:S1415L01U05",
-   "known": "it doesn’t matter because that wouldn’t be a problem next week",
-   "target": "does dim ots achos fyddai hynna ddim yn broblem wythnos nesa’",
-   "kind": "does not matter",
-   "why": "Welsh \"achos\" follows: standalone or part of the clause?",
-   "status": "draft"
-  },
-  {
-   "id": "cym_nv2_for_eng:S1448L01U04",
-   "known": "it doesn’t matter because they’ll be happy to help",
-   "target": "does dim ots achos byddan nhw’n hapus i helpu",
-   "kind": "does not matter",
-   "why": "Welsh \"achos\" follows: standalone or part of the clause?",
-   "status": "draft"
-  },
-  {
-   "id": "cym_nv2_for_eng:S1491L01U06",
-   "known": "it doesn’t matter because I love the way they want to serve the community",
-   "target": "does dim ots achos dw i’n caru’r ffordd maen nhw isio gwasanaethu’r gymuned",
-   "kind": "does not matter",
-   "why": "Welsh \"achos\" follows: standalone or part of the clause?",
-   "status": "draft"
-  },
-  {
-   "id": "cym_nv2_for_eng:S1510L01U06",
-   "known": "it doesn’t matter because she’s gone to wait for your father",
-   "target": "does dim ots achos mae hi wedi mynd i aros am dy dad",
-   "kind": "does not matter",
-   "why": "Welsh \"achos\" follows: standalone or part of the clause?",
-   "status": "draft"
-  },
-  {
-   "id": "cym_nv2_for_eng:S1579L01U01",
-   "known": "it doesn’t matter because we’ve often tried",
-   "target": "does dim ots achos dan ni wedi trio’n aml",
-   "kind": "does not matter",
-   "why": "Welsh \"achos\" follows: standalone or part of the clause?",
-   "status": "draft"
-  },
-  {
-   "id": "cym_nv2_for_eng:S1614L01U01",
-   "known": "it doesn’t matter because it’s near where it all started",
-   "target": "does dim ots achos mae o’n agos at le wnaeth y cwbl ddechrau",
-   "kind": "does not matter",
-   "why": "Welsh \"achos\" follows: standalone or part of the clause?",
-   "status": "draft"
-  }
- ],
+ "holds": [],
+ "edges": [],
  "unknownClips": [],
- "relabel": 1413,
+ "relabel": 1425,
  "relink": 0
 }
