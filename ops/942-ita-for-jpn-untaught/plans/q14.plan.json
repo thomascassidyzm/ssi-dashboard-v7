@@ -1,0 +1,668 @@
+{
+ "course": "ita_for_jpn",
+ "job": "#947 (kai-942)",
+ "at": "2026-12-02T13:16:50.153Z",
+ "live": "/home/tomcassidy/.cs-scratch/cs-2c0b3bd1-8dcd-4d30-b3aa-0b8e4f7d109a/live.json",
+ "moves": [
+  {
+   "id": "S0200L01B02",
+   "newId": "S0200L02U06",
+   "phrase_id": "ita_for_jpn:S0200L01B02",
+   "from": [
+    "彼らは来たいと言っています。",
+    "Dicono che vogliono venire"
+   ],
+   "known": "彼らは来たいと言っています。",
+   "needKnownClip": false,
+   "row": {
+    "id": "ita_for_jpn:S0200L02U06",
+    "course_code": "ita_for_jpn",
+    "seed_number": 200,
+    "lego_index": 2,
+    "phrase_role": "use",
+    "known_text": "彼らは来たいと言っています。",
+    "target_text": "Dicono che vogliono venire",
+    "position": 9,
+    "introduce": true,
+    "status": "draft",
+    "word_count": 23,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "moved_by": "cs947-q14",
+     "moved_from": "S0200L01B02"
+    },
+    "known_audio_id": "ba069128-c20a-4567-9426-965e0c8b3ae7",
+    "target1_audio_id": "8407a58b-bdf9-4032-b579-b12576fc7eac",
+    "target2_audio_id": "ef3e15eb-d7e7-4d4e-b5ac-8f7156a9c0f2",
+    "decomposition": [
+     {
+      "legoId": "S0200L01",
+      "target": "Dicono",
+      "known": "彼らは言っている",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0200L02",
+      "target": " vogliono",
+      "known": "彼らは〜したい",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0168L03",
+      "target": " venire",
+      "known": "来る",
+      "isGhost": false
+     }
+    ]
+   },
+   "clips": {
+    "known": "ba069128-c20a-4567-9426-965e0c8b3ae7",
+    "target1": "8407a58b-bdf9-4032-b579-b12576fc7eac",
+    "target2": "ef3e15eb-d7e7-4d4e-b5ac-8f7156a9c0f2"
+   }
+  },
+  {
+   "id": "S0200L01U01",
+   "newId": "S0200L02U07",
+   "phrase_id": "ita_for_jpn:S0200L01U01",
+   "from": [
+    "彼らは全部終わらせたいと言っています。",
+    "Dicono che vogliono fare tutto"
+   ],
+   "known": "彼らは全部終わらせたいと言っています。",
+   "needKnownClip": false,
+   "row": {
+    "id": "ita_for_jpn:S0200L02U07",
+    "course_code": "ita_for_jpn",
+    "seed_number": 200,
+    "lego_index": 2,
+    "phrase_role": "use",
+    "known_text": "彼らは全部終わらせたいと言っています。",
+    "target_text": "Dicono che vogliono fare tutto",
+    "position": 10,
+    "introduce": true,
+    "status": "draft",
+    "word_count": 27,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "scored_at": "2026-03-26T14:48:26.336Z",
+     "moved_by": "cs947-q14",
+     "moved_from": "S0200L01U01"
+    },
+    "known_audio_id": "71027b47-1c6e-4e4e-836d-9d4c93fdda33",
+    "target1_audio_id": "2703fc38-f73c-486f-9984-d2dc3b04658f",
+    "target2_audio_id": "16901d77-683b-49b0-8cce-7ffef9b69b5c",
+    "decomposition": [
+     {
+      "legoId": "S0200L01",
+      "target": "Dicono",
+      "known": "彼らは言っている",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0200L02",
+      "target": " vogliono",
+      "known": "彼らは〜したい",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0046L02",
+      "target": " fare",
+      "known": "する",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0045L02",
+      "target": " tutto",
+      "known": "すべて",
+      "isGhost": false
+     }
+    ]
+   },
+   "clips": {
+    "known": "71027b47-1c6e-4e4e-836d-9d4c93fdda33",
+    "target1": "2703fc38-f73c-486f-9984-d2dc3b04658f",
+    "target2": "16901d77-683b-49b0-8cce-7ffef9b69b5c"
+   }
+  },
+  {
+   "id": "S0200L01U03",
+   "newId": "S0200L02U08",
+   "phrase_id": "ita_for_jpn:S0200L01U03",
+   "from": [
+    "彼らは明日来ると言っています。",
+    "Dicono che vogliono venire domani"
+   ],
+   "known": "彼らは明日来たいと言っています。",
+   "needKnownClip": true,
+   "row": {
+    "id": "ita_for_jpn:S0200L02U08",
+    "course_code": "ita_for_jpn",
+    "seed_number": 200,
+    "lego_index": 2,
+    "phrase_role": "use",
+    "known_text": "彼らは明日来たいと言っています。",
+    "target_text": "Dicono che vogliono venire domani",
+    "position": 11,
+    "introduce": true,
+    "status": "draft",
+    "word_count": 30,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "scored_at": "2026-03-26T14:48:26.336Z",
+     "moved_by": "cs947-q14",
+     "moved_from": "S0200L01U03",
+     "known_fixed_from": "彼らは明日来ると言っています。"
+    },
+    "known_audio_id": null,
+    "target1_audio_id": "a9e0dca0-464c-4a6d-b206-3a0104242738",
+    "target2_audio_id": "a02e93c2-6c64-4165-90b6-655e6a2d8e32",
+    "decomposition": [
+     {
+      "legoId": "S0200L01",
+      "target": "Dicono",
+      "known": "彼らは言っている",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0200L02",
+      "target": " vogliono",
+      "known": "彼らは〜したい",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0168L03",
+      "target": " venire",
+      "known": "来る",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0012L03",
+      "target": " domani",
+      "known": "明日",
+      "isGhost": false
+     }
+    ]
+   },
+   "clips": {
+    "known": null,
+    "target1": "a9e0dca0-464c-4a6d-b206-3a0104242738",
+    "target2": "a02e93c2-6c64-4165-90b6-655e6a2d8e32"
+   }
+  },
+  {
+   "id": "S0200L01U04",
+   "newId": "S0200L02U09",
+   "phrase_id": "ita_for_jpn:S0200L01U04",
+   "from": [
+    "彼らは一緒に働きたいと言っています。",
+    "Dicono che vogliono lavorare insieme"
+   ],
+   "known": "彼らは一緒に働きたいと言っています。",
+   "needKnownClip": false,
+   "row": {
+    "id": "ita_for_jpn:S0200L02U09",
+    "course_code": "ita_for_jpn",
+    "seed_number": 200,
+    "lego_index": 2,
+    "phrase_role": "use",
+    "known_text": "彼らは一緒に働きたいと言っています。",
+    "target_text": "Dicono che vogliono lavorare insieme",
+    "position": 12,
+    "introduce": true,
+    "status": "draft",
+    "word_count": 33,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "scored_at": "2026-03-26T14:48:26.336Z",
+     "moved_by": "cs947-q14",
+     "moved_from": "S0200L01U04"
+    },
+    "known_audio_id": "88649146-bfa5-43e2-bb07-212eb61ba223",
+    "target1_audio_id": "598298a9-c34a-42e5-9eda-e03aed3100e9",
+    "target2_audio_id": "3f9f6ceb-3ff1-4f5d-9012-1565b3ad4eba",
+    "decomposition": [
+     {
+      "legoId": "S0200L01",
+      "target": "Dicono",
+      "known": "彼らは言っている",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0200L02",
+      "target": " vogliono",
+      "known": "彼らは〜したい",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " lavorare",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0133L02",
+      "target": " insieme",
+      "known": "一緒に",
+      "isGhost": false
+     }
+    ]
+   },
+   "clips": {
+    "known": "88649146-bfa5-43e2-bb07-212eb61ba223",
+    "target1": "598298a9-c34a-42e5-9eda-e03aed3100e9",
+    "target2": "3f9f6ceb-3ff1-4f5d-9012-1565b3ad4eba"
+   }
+  },
+  {
+   "id": "S0200L01U05",
+   "newId": "S0200L02U10",
+   "phrase_id": "ita_for_jpn:S0200L01U05",
+   "from": [
+    "彼らはイタリア語を学びたいと言っています。",
+    "Dicono che vogliono imparare italiano"
+   ],
+   "known": "彼らはイタリア語を学びたいと言っています。",
+   "needKnownClip": false,
+   "row": {
+    "id": "ita_for_jpn:S0200L02U10",
+    "course_code": "ita_for_jpn",
+    "seed_number": 200,
+    "lego_index": 2,
+    "phrase_role": "use",
+    "known_text": "彼らはイタリア語を学びたいと言っています。",
+    "target_text": "Dicono che vogliono imparare italiano",
+    "position": 13,
+    "introduce": true,
+    "status": "draft",
+    "word_count": 34,
+    "lego_count": 1,
+    "metadata": {
+     "format": "build_use",
+     "scored_at": "2026-03-26T14:48:26.336Z",
+     "moved_by": "cs947-q14",
+     "moved_from": "S0200L01U05"
+    },
+    "known_audio_id": "8bdc69b8-94b5-4e60-95f8-0c2ab8331df2",
+    "target1_audio_id": "e0c4526a-c78e-4cde-a087-5f42a47c71cd",
+    "target2_audio_id": "4953fcef-775d-4ac8-82fe-5bbd3285fd30",
+    "decomposition": [
+     {
+      "legoId": "S0200L01",
+      "target": "Dicono",
+      "known": "彼らは言っている",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0200L02",
+      "target": " vogliono",
+      "known": "彼らは〜したい",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0002L01",
+      "target": " imparare",
+      "known": "学ぶ",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " italiano",
+      "known": "イタリア語",
+      "isGhost": false
+     }
+    ]
+   },
+   "clips": {
+    "known": "8bdc69b8-94b5-4e60-95f8-0c2ab8331df2",
+    "target1": "e0c4526a-c78e-4cde-a087-5f42a47c71cd",
+    "target2": "4953fcef-775d-4ac8-82fe-5bbd3285fd30"
+   }
+  }
+ ],
+ "rewords": [
+  {
+   "id": "S0047L01U03",
+   "phrase_id": "ita_for_jpn:S0047L01U03",
+   "lego": "S0047L01",
+   "from": [
+    "うまく学んでいると思います。",
+    "penso che stia imparando bene"
+   ],
+   "to": [
+    "あなたはイタリア語を学ばなければならないと思います。",
+    "penso che tu debba imparare l'italiano"
+   ],
+   "slots": [
+    "known",
+    "target1",
+    "target2"
+   ],
+   "old": {
+    "known": "8cd98294-88f1-451a-b44a-9694914f5bfa",
+    "target1": "152773e5-e043-4cf9-b3be-db7b24e2f43a",
+    "target2": "5bab2efe-1a00-41ab-ab23-2f85d56c0771"
+   },
+   "decomposition": [
+    {
+     "legoId": "S0047L01",
+     "target": "penso che",
+     "known": "〜と思う",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " tu",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " debba",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0002L01",
+     "target": " imparare",
+     "known": "学ぶ",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0033L02",
+     "target": " l'italiano",
+     "known": "イタリア語を",
+     "isGhost": false
+    }
+   ]
+  },
+  {
+   "id": "S0047L01U04",
+   "phrase_id": "ita_for_jpn:S0047L01U04",
+   "lego": "S0047L01",
+   "from": [
+    "昨夜より良く感じていると思います。",
+    "penso che mi senta meglio di ieri sera"
+   ],
+   "to": [
+    "あなたは昨夜より上手に話していると思います。",
+    "penso che tu parli meglio di ieri sera"
+   ],
+   "slots": [
+    "known",
+    "target1",
+    "target2"
+   ],
+   "old": {
+    "known": "a0b0113f-b1a3-4545-88b9-693db413ffe5",
+    "target1": "73d61850-9b97-4d68-92f3-9de402aace4c",
+    "target2": "63d8fd7a-0307-43e9-8fc6-aea5d4e8f96a"
+   },
+   "decomposition": [
+    {
+     "legoId": "S0047L01",
+     "target": "penso che",
+     "known": "〜と思う",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " tu",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0013L01",
+     "target": " parli",
+     "known": "あなたが話す",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0029L02",
+     "target": " meglio",
+     "known": "もっと上手に",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0042L02",
+     "target": " di",
+     "known": "〜より",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0030L02",
+     "target": " ieri",
+     "known": "昨日",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0042L03",
+     "target": " sera",
+     "known": "夜",
+     "isGhost": false
+    }
+   ]
+  },
+  {
+   "id": "S0047L01U05",
+   "phrase_id": "ita_for_jpn:S0047L01U05",
+   "lego": "S0047L01",
+   "from": [
+    "話を中断したくないと思います。",
+    "non penso che voglia interrompere la storia"
+   ],
+   "to": [
+    "あなたが話を中断しなければならないとは思いません。",
+    "non penso che tu debba interrompere la storia"
+   ],
+   "slots": [
+    "known",
+    "target1",
+    "target2"
+   ],
+   "old": {
+    "known": "d23fca39-5a9b-4d83-9e44-c5f72eb2db6d",
+    "target1": "dd6b6e37-2f26-4108-899d-a56b1fcbba58",
+    "target2": "ae7d186f-d8bc-4718-a419-081b5b2c091f"
+   },
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "non",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0047L01",
+     "target": " penso che",
+     "known": "〜と思う",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " tu",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " debba",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0036L01",
+     "target": " interrompere",
+     "known": "中断する",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0036L02",
+     "target": " la storia",
+     "known": "話",
+     "isGhost": false
+    }
+   ]
+  },
+  {
+   "id": "S0128L01B01",
+   "phrase_id": "ita_for_jpn:S0128L01B01",
+   "lego": "S0128L01",
+   "from": [
+    "知っていた人",
+    "conoscevo qualcuno"
+   ],
+   "to": [
+    "誰かを知っていた",
+    "conoscevo qualcuno"
+   ],
+   "slots": [
+    "known"
+   ],
+   "old": {
+    "known": "0066647a-6c0b-4155-959b-35f2035070bc",
+    "target1": "7f24b525-915d-4e04-9f07-fd426aefa85b",
+    "target2": "04da6274-21af-4186-b7b0-f33583beb9f2"
+   }
+  },
+  {
+   "id": "S0032L01U04",
+   "phrase_id": "ita_for_jpn:S0032L01U04",
+   "lego": "S0032L01",
+   "from": [
+    "イタリア語をもっと上手に話す方法を見せてほしいです。",
+    "volevi mostrarmi come parlare italiano meglio?"
+   ],
+   "to": [
+    "イタリア語をもっと上手に話す方法を見せたかったですか？",
+    "volevi mostrarmi come parlare italiano meglio?"
+   ],
+   "slots": [
+    "known"
+   ],
+   "old": {
+    "known": "d8b4cd69-b636-4b81-a6dc-026e848b7e95",
+    "target1": "62a47fe2-7ae4-4dc8-bcd0-650567f9fe0c",
+    "target2": "9f9e3c39-8424-4df6-8a79-7d6feb8b8098"
+   }
+  },
+  {
+   "id": "S0182L03B04",
+   "phrase_id": "ita_for_jpn:S0182L03B04",
+   "lego": "S0182L03",
+   "from": [
+    "どこかに行くつもりですか",
+    "cosa vai a fare da qualche parte?"
+   ],
+   "to": [
+    "どこかに行くつもりですか",
+    "vai da qualche parte?"
+   ],
+   "slots": [
+    "target1",
+    "target2"
+   ],
+   "old": {
+    "known": "90fff261-c183-4970-a605-506fef63948a",
+    "target1": "71fb1c05-99ac-4fd4-a0d1-3a8170e78e3e",
+    "target2": "46e40fdb-7aa9-4f95-a803-96c22234a94b"
+   },
+   "decomposition": [
+    {
+     "legoId": "S0025L01",
+     "target": "vai",
+     "known": "行って",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0182L03",
+     "target": " da qualche parte",
+     "known": "どこかで",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": "?",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  }
+ ],
+ "unchanged": [
+  {
+   "id": "S0128L01B02",
+   "live": "あなたのような人を知っていた | conoscevo qualcuno come te",
+   "matches": true,
+   "why": "qualcuno is a component tile of S0005L03 (con qualcun altro) — K29: available bare from seed 5; the scan counted LEGO surfaces only",
+   "qualcuno_first": [
+    5,
+    3
+   ]
+  },
+  {
+   "id": "S0128L01U01",
+   "live": "イタリア語を学びたい人を知っていた | conoscevo qualcuno che voleva imparare l'italiano",
+   "matches": true,
+   "why": "qualcuno is a component tile of S0005L03 (con qualcun altro) — K29: available bare from seed 5; the scan counted LEGO surfaces only",
+   "qualcuno_first": [
+    5,
+    3
+   ]
+  },
+  {
+   "id": "S0128L01U02",
+   "live": "そんな人を知っていたかどうかわからない | non so se conoscevo qualcuno così",
+   "matches": true,
+   "why": "qualcuno is a component tile of S0005L03 (con qualcun altro) — K29: available bare from seed 5; the scan counted LEGO surfaces only",
+   "qualcuno_first": [
+    5,
+    3
+   ]
+  }
+ ],
+ "held": []
+}
