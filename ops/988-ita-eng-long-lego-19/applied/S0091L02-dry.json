@@ -25,6 +25,34 @@
    }
   },
   {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L02",
+   "slot": "known",
+   "audio_id": "a0034217-3465-4bf9-9c8f-491c50fc70bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L02",
+   "slot": "target1",
+   "audio_id": "41595bb3-93eb-4e01-a0fc-5ab54d1785b5"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L02",
+   "slot": "target2",
+   "audio_id": "f90d7732-e684-4224-aa9e-f8bb853a5162"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0091L02",
+   "slot": "presentation",
+   "audio_id": "a248fbb2-ee56-4b7d-8c98-59fa0807c30b"
+  },
+  {
    "op": "lego.insert",
    "row": {
     "seed_number": 91,
@@ -95,6 +123,27 @@
    }
   },
   {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02B05",
+   "slot": "known",
+   "audio_id": "a0034217-3465-4bf9-9c8f-491c50fc70bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02B05",
+   "slot": "target1",
+   "audio_id": "41595bb3-93eb-4e01-a0fc-5ab54d1785b5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02B05",
+   "slot": "target2",
+   "audio_id": "f90d7732-e684-4224-aa9e-f8bb853a5162"
+  },
+  {
    "op": "phrase.insert",
    "row": {
     "id": "ita_for_eng:S0091L02U09",
@@ -130,6 +179,27 @@
    }
   },
   {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U09",
+   "slot": "known",
+   "audio_id": "ba7cb49e-6314-4d16-8145-d7c51e03df5d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U09",
+   "slot": "target1",
+   "audio_id": "27dc16dc-024e-4787-8d6b-a435a7df9a9a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U09",
+   "slot": "target2",
+   "audio_id": "19a0220e-e199-4c93-acb1-30ffa255bbac"
+  },
+  {
    "op": "phrase.insert",
    "row": {
     "id": "ita_for_eng:S0091L02U10",
@@ -163,6 +233,27 @@
     "known_gloss_segments": null,
     "target_syllable_count": null
    }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U10",
+   "slot": "known",
+   "audio_id": "ccdc2a18-e031-4565-bee5-8873a3a4fa1f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U10",
+   "slot": "target1",
+   "audio_id": "19da8dce-9028-4721-a21b-fd80e5395bfe"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0091L02U10",
+   "slot": "target2",
+   "audio_id": "83cf157b-9c18-4962-877d-a08b366e23dc"
   }
  ],
  "response": {
