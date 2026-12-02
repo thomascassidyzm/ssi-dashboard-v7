@@ -54,8 +54,6 @@ const NO_CHANGE = { // scan false positive (K29), named so the row is not lost
   S0128L01U01: ['イタリア語を学びたい人を知っていた', "conoscevo qualcuno che voleva imparare l'italiano"],
   S0128L01U02: ['そんな人を知っていたかどうかわからない', 'non so se conoscevo qualcuno così'],
 }
-// S0200L01B02 is in MOVES too: Kai's settled example ("Dicono che vogliono venire" moves one LEGO later).
-MOVES.S0200L01B02.role = 'use'
 
 function index(api) {
   const L = new Map(), P = new Map(), all = [], first = {}
@@ -238,7 +236,34 @@ function readback(liveFile) {
   console.log(`readback: ${out.rows.length} rows, ${out.silent.length} silent, ${out.wrong.length} wrong`, out.silent, out.wrong)
 }
 
+// listening page: every NEW clip of this job, fetched from the audio bucket, published through clip-page.cjs
+async function listen() {
+  const os = require('os'), { execFileSync } = require('child_process')
+  const P = load(path.join(DIR, 'plans', 'q14.plan.json')), C = load(path.join(DIR, 'applied', 'clips.json'))
+  const tmp = path.join(process.env.CS_SCRATCH || os.tmpdir(), 'q14-listen'); fs.mkdirSync(tmp, { recursive: true })
+  const clips = []
+  for (const x of renderList(P)) {
+    const c = C[x.key] || {}, key = c[x.slot + '_s3']; if (!key) continue
+    const f = path.join(tmp, `${x.key}-${x.slot}.mp3`)
+    if (!fs.existsSync(f)) { const res = await fetch(`https://ssi-audio-stage.s3.eu-west-1.amazonaws.com/${key}`); if (!res.ok) { console.log(`listen: ${key} HTTP ${res.status}`); continue } fs.writeFileSync(f, Buffer.from(await res.arrayBuffer())) }
+    clips.push({ label: `${x.key} ${x.slot} — ${x.text} (${c[x.slot]})`, file: f })
+  }
+  const spec = path.join(tmp, 'spec.json')
+  fs.writeFileSync(spec, JSON.stringify({ title: 'ita_for_jpn Q14 (cs #947): new clips — UNHEARD', intro: 'Every clip this job made: the Japanese prompts that changed and the reworded Italian. Each is now served on its row (clip id in brackets). Nobody has listened to them yet.', clips }))
+  console.log(execFileSync('node', [path.join(os.homedir(), 'command-surface/tools/clip-page.cjs'), spec], { encoding: 'utf8' }))
+}
+// results table (markdown) for publishing
+function table(liveFile) {
+  const P = load(path.join(DIR, 'plans', 'q14.plan.json')), R = load(path.join(DIR, 'readback', 'q14.json')), C = load(path.join(DIR, 'applied', 'clips.json'))
+  const ch = (k) => Object.entries(C[k] || {}).filter(([a]) => a.endsWith('_chars')).reduce((t, [, v]) => t + v, 0)
+  const L = ['| row | action | before | after | chars |', '|---|---|---|---|---|']
+  for (const m of P.moves) L.push(`| ${m.id} → ${m.newId} | moved to S0200L02 (vogliono)${m.needKnownClip ? ' + Japanese fixed' : ''} | ${m.from.join(' / ')} | ${m.known} / ${m.from[1]} | ${ch(m.newId)} |`)
+  for (const r of P.rewords) L.push(`| ${r.id} | ${r.slots.includes('target1') ? (r.slots.includes('known') ? 'reworded (both sides)' : 'Italian fixed') : 'Japanese fixed'} | ${r.from.join(' / ')} | ${r.to.join(' / ')} | ${ch(r.id)} |`)
+  for (const u of P.unchanged) L.push(`| ${u.id} | no change — qualcuno already taught (component of S0005L03, K29) | ${u.live.replace(' | ', ' / ')} | unchanged | 0 |`)
+  process.stdout.write(L.join('\n') + `\n\nRead back live ${R.at}: ${R.rows.length} changed rows served, ${R.silent.length} silent slots, ${R.wrong.length} wrong.\n`)
+}
+
 const [cmd, a1] = process.argv.slice(2)
-const run = { plan: () => plan(a1), clips: () => clips(a1 === '--real'), apply: () => apply(a1 === '--apply'), readback: () => readback(a1) }[cmd]
+const run = { plan: () => plan(a1), clips: () => clips(a1 === '--real'), apply: () => apply(a1 === '--apply'), readback: () => readback(a1), listen: () => listen(), table: () => table() }[cmd]
 if (!run) { console.error('usage: q14.cjs plan <live.json> | clips [--real] | apply [--apply] | readback <live.json>'); process.exit(64) }
 Promise.resolve(run()).catch((e) => { console.error(e.stack || e.message); process.exit(1) })
