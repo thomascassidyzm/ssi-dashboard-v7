@@ -6,3 +6,6 @@
 - `run.py dry N` → `dryrun.jsonl`; `run.py real --conv <id>` is the night run (render once + link-clip replace/expectCurrent).
   Its log is ~/ssi-evidence/ssi-dashboard-v7/ops/ita-for-zho-intros-392/run.jsonl; a copy is committed here after the run.
   Undo = each link row's `before` linked back with audioId/expectCurrent swapped. No Azure clip is deleted.
+- RESULT (2 Dec 00:00-00:25 UK): 564/564 slots link-clip'd to f9a4b3a6 clips, 0 skipped, 0 refused; 13,342 chars logged (+~28 for the
+  S0149L01 render that timed out but was stored, linked free from the library). `run.jsonl` = the night log (copy),
+  `listening-sample.json` = the 20 clips on listening page d/36d601ac (UNHEARD). Results doc d/c27605f8.
