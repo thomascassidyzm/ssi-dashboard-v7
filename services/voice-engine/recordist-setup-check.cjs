@@ -163,8 +163,11 @@ const round1 = (n) => (Number.isFinite(n) ? Math.round(n * 10) / 10 : null)
 const SETUP_VERDICT = Object.freeze({
   /** Floor louder than this = a noisy room. Worst accepted: -80. */
   NOISE_FLOOR_MAX_DB: -60,
-  /** Speech less than this far above the floor = noisy or far. Worst accepted: 61. */
-  CLEAN_SNR_MIN_DB: 45,
+  /** Speech less than this far above the floor = noisy or far. Worst accepted: 61.
+   *  49 (cs #916, 2 Dec): between the two things Tom's ear has ruled on — Catrin's health-pod takes, heard
+   *  without complaint (noisiest 50.8 as served; raw reads the same or higher), and Aran's 1 Dec Miliwn a
+   *  Mwy takes, flagged (cleanest 45.4 served, at most ~48 raw). The room gate refuses on this line too. */
+  CLEAN_SNR_MIN_DB: 49,
   /** Loudest half-second quieter than this = too far from the mic. Worst accepted: -23. */
   SPEECH_MIN_DB: -32,
   /** More than this % of samples at full scale = audible clipping. Worst accepted: 0.021. */
@@ -178,8 +181,8 @@ const MEASURE_VERSION = 3
 
 const SETUP_HINTS = Object.freeze({
   clipping: 'Your voice is clipping: speak a touch quieter or move back slightly.',
-  noise: 'A bit too much background noise: try a quieter room.',
-  far: 'Quite far from the mic: try a little closer.',
+  noise: 'Too much room noise: move to a quieter room, get closer to the mic, and set it to cardioid (the heart symbol), not omni.',
+  far: 'Quite far from the mic: get closer (about a hand\'s width) and set it to cardioid (the heart symbol), not omni.',
 })
 
 const FLOOR_WINDOW = 320 // 20 ms at 16 kHz

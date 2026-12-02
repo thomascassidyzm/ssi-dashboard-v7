@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0003L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0003L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.290Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0003L02U05","set":{"known_text":"できるだけ頻繁にあなたとイタリア語を学ぼうとしている","target_text":"sto cercando di imparare italiano con te il più spesso possibile"},"expect":{"known_text":"できるだけ頻繁に学ぼうとしている","target_text":"sto cercando di imparare il più spesso possibile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0003L02U05","slot":"known","audio_id":"4faf97bc-820f-448c-a08c-5e9c3e4adb71"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0003L02U05","slot":"target1","audio_id":"fadf90e1-5ae3-4cc0-b834-6aae9307004a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0003L02U05","slot":"target2","audio_id":"d59966b7-914e-41df-82c0-10b5d0a221c7"}

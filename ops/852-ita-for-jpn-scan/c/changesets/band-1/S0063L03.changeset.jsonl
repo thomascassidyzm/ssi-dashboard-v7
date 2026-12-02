@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0063L03","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0063L03 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.292Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0063L03U05","set":{"known_text":"イタリア語を話すのに問題はありません。","target_text":"non ho problemi a parlare italiano"},"expect":{"known_text":"問題を持ってはいけません。","target_text":"non devo avere problemi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0063L03U05","slot":"known","audio_id":"db0b28cd-0d7b-4eb0-9c9c-c88d71b0bae0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0063L03U05","slot":"target1","audio_id":"58fe8985-4735-4629-b1a5-54308dbb6e24"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0063L03U05","slot":"target2","audio_id":"4e31f286-c0dc-43ee-a739-c07cfbe5c1e2"}

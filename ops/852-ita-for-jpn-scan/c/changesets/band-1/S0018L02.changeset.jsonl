@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0018L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0018L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.291Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0018L02U04","set":{"known_text":"私たちは皆と一緒に会いたい","target_text":"vogliamo incontrarci con tutti gli altri"},"expect":{"known_text":"私たちは今日会いたい","target_text":"vogliamo incontrarci oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0018L02U04","slot":"known","audio_id":"60b4db57-06fe-498d-b4a7-91702f43db71"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0018L02U04","slot":"target1","audio_id":"b6bdd62d-13ac-4a5c-94f2-41e91fe0b878"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0018L02U04","slot":"target2","audio_id":"c93ccfba-5adf-4266-90e4-975d82c5354e"}

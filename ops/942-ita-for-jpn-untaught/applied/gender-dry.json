@@ -1,0 +1,148 @@
+{
+ "ops": [
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_jpn",
+    "original_text": "penso che tu debba imparare l'italiano",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:17:02.021Z"
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_jpn",
+    "original_text": "penso che tu parli meglio di ieri sera",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:17:07.073Z"
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_jpn",
+    "original_text": "non penso che tu debba interrompere la storia",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:17:13.661Z"
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_jpn",
+    "original_text": "vai da qualche parte?",
+    "language": "ita",
+    "expanded_f": null,
+    "expanded_m": null,
+    "text_side": "target",
+    "processed_at": "2026-12-02T13:17:35.626Z"
+   }
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "3831d339-0c3c-460f-98de-6fb2a0445907",
+     "course_code": "ita_for_jpn",
+     "original_text": "penso che tu debba imparare l'italiano",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:17:02.021Z",
+     "text_side": "target"
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "3968bf06-39eb-4b4d-b24a-8d23cf9c28cc",
+     "course_code": "ita_for_jpn",
+     "original_text": "penso che tu parli meglio di ieri sera",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:17:07.073Z",
+     "text_side": "target"
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "770fb3a5-b394-4333-b077-ec745c2547ec",
+     "course_code": "ita_for_jpn",
+     "original_text": "non penso che tu debba interrompere la storia",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:17:13.661Z",
+     "text_side": "target"
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "gender.insert",
+    "key": null,
+    "before": null,
+    "after": {
+     "id": "d10fe57c-d053-40a4-bda3-b6709502bc7f",
+     "course_code": "ita_for_jpn",
+     "original_text": "vai da qualche parte?",
+     "language": "ita",
+     "expanded_f": null,
+     "expanded_m": null,
+     "processed_at": "2026-12-02T13:17:35.626Z",
+     "text_side": "target"
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "gender.delete",
+    "id": "d10fe57c-d053-40a4-bda3-b6709502bc7f"
+   },
+   {
+    "op": "gender.delete",
+    "id": "770fb3a5-b394-4333-b077-ec745c2547ec"
+   },
+   {
+    "op": "gender.delete",
+    "id": "3968bf06-39eb-4b4d-b24a-8d23cf9c28cc"
+   },
+   {
+    "op": "gender.delete",
+    "id": "3831d339-0c3c-460f-98de-6fb2a0445907"
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

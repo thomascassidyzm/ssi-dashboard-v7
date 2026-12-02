@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-2-S0177L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0177L01 into a different frame, new clips linked","computed_from":"plans/band-2.plan.json + renders/band-2.jsonl","created_at":"2026-12-02T13:02:10.693Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0177L01U03","set":{"known_text":"私と一緒に来たいか彼女に聞いてみます","target_text":"le chiederò se vuole venire con me"},"expect":{"known_text":"今晩何をしたいか彼女に聞いてみます","target_text":"le chiederò cosa vuole fare stasera"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0177L01U03","slot":"known","audio_id":"ea7c8a42-bf78-4603-859b-98f70e6bf256"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0177L01U03","slot":"target1","audio_id":"97b4924f-104d-4fbc-a8f5-9ff77f1e2485"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0177L01U03","slot":"target2","audio_id":"cbaeae6d-128a-464f-a1b3-b32c2516d8db"}

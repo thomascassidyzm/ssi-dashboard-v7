@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0015L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0015L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.291Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0015L02U05","set":{"known_text":"明日他の人と話してほしい","target_text":"voglio che tu parli con qualcun altro domani"},"expect":{"known_text":"今イタリア語を話してほしい","target_text":"voglio che tu parli italiano adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0015L02U05","slot":"known","audio_id":"1b3e13e7-e7f8-4905-bfb2-a1566b15e0cc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0015L02U05","slot":"target1","audio_id":"f8b907e5-3c72-4982-a0a0-cbe26c862950"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0015L02U05","slot":"target2","audio_id":"6c21c574-1671-4ed1-9988-c43998a2facc"}

@@ -1,0 +1,184 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 9,
+   "set": {
+    "target_text": "Parlo un po' di italiano adesso."
+   },
+   "expect": {
+    "target_text": "Adesso parlo un po' di italiano.",
+    "known_text": "今少しイタリア語を話します。"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "slot": "target1",
+   "audio_id": "429b286d-1449-4774-b6bb-76fea74ccfb7",
+   "seed_number": 9
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "slot": "target2",
+   "audio_id": "fd13846b-dd91-4c9e-ad98-d28c2a6d17ce",
+   "seed_number": 9
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 286,
+   "set": {
+    "known_text": "イタリア語を話すのが好きな人。"
+   },
+   "expect": {
+    "known_text": "Italianを話すのが好きな人。",
+    "target_text": "Persone che amano parlare italiano."
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "slot": "known",
+   "audio_id": "e6650b47-30b5-4245-8f3b-5e44453d9187",
+   "seed_number": 286
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 283,
+   "set": {
+    "known_text": "イタリア語を話す友だち、誰がいる？"
+   },
+   "expect": {
+    "known_text": "Italianを話す友だち、誰がいる？",
+    "target_text": "Quali dei tuoi amici parlano italiano?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "slot": "known",
+   "audio_id": "40274204-edbc-454e-9a3c-ef4c18a82d3c",
+   "seed_number": 283
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 285,
+   "set": {
+    "known_text": "彼女、イタリア語話せる。"
+   },
+   "expect": {
+    "known_text": "彼女、Italian話せる。",
+    "target_text": "Lei parla italiano."
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "slot": "known",
+   "audio_id": "f82638fb-ace7-4ece-9056-82d0c7eb5aaa",
+   "seed_number": 285
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 297,
+   "set": {
+    "known_text": "イタリア語話せる人、あまり知らない。"
+   },
+   "expect": {
+    "known_text": "Italian話せる人、あまり知らない。",
+    "target_text": "Non conosco molte persone che parlano italiano."
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "slot": "known",
+   "audio_id": "d9623b78-e1e1-4cec-b1fc-36181377dc28",
+   "seed_number": 297
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_jpn:S0286L01U06",
+    "course_code": "ita_for_jpn",
+    "seed_number": 286,
+    "lego_index": 1,
+    "phrase_role": "use",
+    "known_text": "イタリア語を話すのが好きな人。",
+    "target_text": "Persone che amano parlare italiano.",
+    "position": 9,
+    "introduce": true,
+    "status": "draft",
+    "word_count": 35,
+    "lego_count": 2,
+    "metadata": {
+     "canon": "P26",
+     "format": "build_use",
+     "pipeline": "cs946-q13-seed-sentence",
+     "seed_sentence_of": 286
+    },
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "Persone",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0286L01",
+      "target": " amano",
+      "known": "人々が愛している",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " parlare",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0001L02",
+      "target": " italiano",
+      "known": "イタリア語",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": ".",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0286L01U06",
+   "slot": "known",
+   "audio_id": "e6650b47-30b5-4245-8f3b-5e44453d9187"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0286L01U06",
+   "slot": "target1",
+   "audio_id": "248827a4-b9c6-45a6-a308-0565979651a7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0286L01U06",
+   "slot": "target2",
+   "audio_id": "9b6b5287-d4c2-4618-aef0-3a812f9f6083"
+  }
+ ]
+}
