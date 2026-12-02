@@ -167,7 +167,7 @@ function build(id, D, clips) {
     Object.assign(row, { id: `${COURSE}:${nid}`, lego_index: toIdx, metadata: md, position: takePos(toIdx, p.position) });
     ops.push({ op: 'phrase.insert', row });
     usedAt(p.lego_index).delete(p.position); // freed once the old row is deleted (its delete precedes every later insert)
-    for (const [slot, col] of [['known', 'known_audio_id'], ['target1', 'target1_audio_id'], ['target2', 'target2_audio_id']]) if (p[col]) linkPhrase(row.id, slot, p[col]); else holds.push(`${sid(p.id)} has no ${slot} clip`);
+    for (const [slot, col] of [['known', 'known_audio_id'], ['target1', 'target1_audio_id'], ['target2', 'target2_audio_id']]) if (p[col]) ops.push({ op: 'audio.link', target: 'phrase', phrase_id: row.id, slot, audio_id: p[col], allow_text_mismatch: true }); else holds.push(`${sid(p.id)} has no ${slot} clip`); // the same clip the row played (a female take may say 'occupata')
     ops.push({ op: 'phrase.delete', phrase_id: p.id });
     log.push(`  move ${sid(p.id)} → ${nid} (${why}): ${p.known_text} | ${p.target_text}`);
   };
@@ -298,7 +298,11 @@ async function run(id, { render, apply }) {
   b = build(id, D, r.clips);
   const missing = [...new Set(b.need.filter((n) => !r.clips[`${n.role}|${n.text}`]).map((n) => `${n.role}|${n.text}`))];
   // Popty refuses >100 ops a request (BULK_EDIT): the split itself goes in one atomic batch, the first half's new rows in a second.
-  const parts = b.ops.length <= 100 ? [b.ops] : [b.ops.slice(0, b.splitAt), b.ops.slice(b.splitAt)];
+  // Batch 1 must carry at least one practice row beyond the bare LEGO (Popty DEBUT_WITHOUT_PRACTICE), so it is cut at the
+  // last new-row boundary that fits in 100 ops.
+  let cut = b.splitAt;
+  for (let i = b.splitAt + 1; i <= Math.min(100, b.ops.length); i++) if (i === b.ops.length || b.ops[i].op === 'phrase.insert') cut = i;
+  const parts = b.ops.length <= 100 ? [b.ops] : [b.ops.slice(0, cut), b.ops.slice(cut)];
   if (parts.some((x) => x.length > 100)) return { id, held: [`a batch would still exceed 100 ops (${parts.map((x) => x.length)})`] };
   const drys = [];
   for (const part of parts) {

@@ -1,0 +1,945 @@
+{
+ "log": [
+  "S0234L02 → \"who works | che lavora\" (new basket); S0234L03 inserted new \"with your brother | con tuo fratello\" (gets the old rows)",
+  "  move S0234L02B03 → S0234L03B01 (holds the whole old LEGO): a man who works with your brother | un uomo che lavora con tuo fratello",
+  "  move S0234L02B04 → S0234L03B02 (holds the whole old LEGO): someone who works with your brother | qualcuno che lavora con tuo fratello",
+  "  move S0234L02B01 → S0234L03B03 (holds the whole old LEGO): who works with your brother | che lavora con tuo fratello",
+  "  move S0234L02U02 → S0234L03U01 (holds the whole old LEGO): I know the man who works with your brother | conosco l'uomo che lavora con tuo fratello",
+  "  move S0234L02U03 → S0234L03U02 (holds the whole old LEGO): I know someone who works with your brother | conosco qualcuno che lavora con tuo fratello",
+  "  move S0234L02U08 → S0234L03U03 (holds the whole old LEGO): I met someone last night who works with your brother | ho incontrato qualcuno ieri sera che lavora con tuo fratello",
+  "  move S0234L02U04 → S0234L03U04 (holds the whole old LEGO): do you know someone who works with your brother? | conosci qualcuno che lavora con tuo fratello?",
+  "  move S0234L02U06 → S0234L03U05 (holds the whole old LEGO): my friend who works with your brother is here | il mio amico che lavora con tuo fratello è qui",
+  "  move S0234L02U07 → S0234L03U06 (holds the whole old LEGO): the woman who works with your brother was very kind | la donna che lavora con tuo fratello era molto gentile",
+  "  move S0234L02U01 → S0234L03U07 (holds the whole old LEGO): there was a man who works with your brother | c'era un uomo che lavora con tuo fratello",
+  "  move S0234L02U05 → S0234L03U08 (holds the whole old LEGO): I saw a woman who works with your brother | ho visto una donna che lavora con tuo fratello",
+  "  new S0234L02B05 build (bare LEGO): who works | che lavora",
+  "  new S0234L03B04 build (bare LEGO): with your brother | con tuo fratello",
+  "  new S0234L02B06 build: someone who works | qualcuno che lavora",
+  "  new S0234L02B07 build: a man who works here | un uomo che lavora qui",
+  "  new S0234L02B08 build: who works with me | che lavora con me",
+  "  new S0234L02U09 use: I know someone who works in the office | conosco qualcuno che lavora in ufficio",
+  "  new S0234L02U10 use: do you know someone who works here? | conosci qualcuno che lavora qui?",
+  "  new S0234L02U11 use: I met someone who works with my friends | ho incontrato qualcuno che lavora con i miei amici",
+  "  new S0234L02U12 use: the woman who works here wants to speak with you | la donna che lavora qui vuole parlare con te",
+  "  new S0234L02U13 use: a young man who works with me wants to learn Italian | un giovane uomo che lavora con me vuole imparare italiano",
+  "  new S0234L02U14 use: I want to speak with someone who works with you | voglio parlare con qualcuno che lavora con te"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0234L02",
+   "set": {
+    "known_text": "who works",
+    "target_text": "che lavora",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "who works with your brother",
+    "target_text": "che lavora con tuo fratello"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0234L02",
+   "slot": "known",
+   "audio_id": "22bb5c2a-d6d6-4bf5-b36e-3c17b4ba1c79"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0234L02",
+   "slot": "target1",
+   "audio_id": "a01e21ed-72c9-4ab4-a5f3-8a238dae059a"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0234L02",
+   "slot": "target2",
+   "audio_id": "98567b0b-af12-4dde-a99e-0287807c22f1"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0234L02",
+   "slot": "presentation",
+   "audio_id": "bb97758e-708b-4f2b-b7d8-8dc91eba4931"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 234,
+    "lego_index": 3,
+    "known_text": "with your brother",
+    "target_text": "con tuo fratello",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0234L03",
+   "slot": "known",
+   "audio_id": "94e77105-b786-479e-a6ef-fbb9162e349e"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0234L03",
+   "slot": "target1",
+   "audio_id": "05687135-409a-41f4-ba00-3ed07f7eb065"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0234L03",
+   "slot": "target2",
+   "audio_id": "44482e27-03fd-4edb-8b78-caaf94a8902a"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0234L03",
+   "slot": "presentation",
+   "audio_id": "a7c429be-d942-40e7-992f-47f98d2303e0"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0234L02B03",
+     "moved_by": "cs #894"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32768,
+    "hand_order": null,
+    "known_text": "a man who works with your brother",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 35,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 234,
+    "target_text": "un uomo che lavora con tuo fratello",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B01",
+   "slot": "known",
+   "audio_id": "8cad6c01-76b2-4017-9240-23f7e3f65920"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B01",
+   "slot": "target1",
+   "audio_id": "153336c0-f743-4ea9-b108-b3897a3e2060"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B01",
+   "slot": "target2",
+   "audio_id": "ebee0ba7-56b8-490f-817d-8b6a4f1e4a7f"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02B03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0234L02B04",
+     "moved_by": "cs #894"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32768,
+    "hand_order": null,
+    "known_text": "someone who works with your brother",
+    "lego_count": 6,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 234,
+    "target_text": "qualcuno che lavora con tuo fratello",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B02",
+   "slot": "known",
+   "audio_id": "46077809-6f7d-4d4b-8446-3c7afa27d608"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B02",
+   "slot": "target1",
+   "audio_id": "1bc04918-4b95-4797-aefb-dc9cfb24343b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B02",
+   "slot": "target2",
+   "audio_id": "90134994-87c5-4c63-a4b2-b9596365a968"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02B04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0234L02B01",
+     "moved_by": "cs #894"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 1572864,
+    "hand_order": null,
+    "known_text": "who works with your brother",
+    "lego_count": 1,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 27,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 234,
+    "target_text": "che lavora con tuo fratello",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B03",
+   "slot": "known",
+   "audio_id": "02a2744c-b3e1-417b-9956-24227e5bad21"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B03",
+   "slot": "target1",
+   "audio_id": "d41d6c59-10f1-47ad-bb04-68432a545daa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B03",
+   "slot": "target2",
+   "audio_id": "2d273982-7fd5-4699-8948-8e2195fb02e3"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.558Z",
+     "moved_from": "S0234L02U02",
+     "moved_by": "cs #894"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32768,
+    "hand_order": null,
+    "known_text": "I know the man who works with your brother",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 43,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 234,
+    "target_text": "conosco l'uomo che lavora con tuo fratello",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U01",
+   "slot": "known",
+   "audio_id": "279122be-3610-46ac-93d1-48c8d36985de"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U01",
+   "slot": "target1",
+   "audio_id": "1a2b94a4-823f-4deb-ae4c-2073780a2936"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U01",
+   "slot": "target2",
+   "audio_id": "4920f301-13e8-4587-8c00-e8412c0432b7"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02U02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.558Z",
+     "moved_from": "S0234L02U03",
+     "moved_by": "cs #894"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32768,
+    "hand_order": null,
+    "known_text": "I know someone who works with your brother",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 45,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 234,
+    "target_text": "conosco qualcuno che lavora con tuo fratello",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U02",
+   "slot": "known",
+   "audio_id": "4347671b-15a9-475e-9615-1d8810004b90"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U02",
+   "slot": "target1",
+   "audio_id": "de7d60d4-6685-4f41-9030-e60163f5363b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U02",
+   "slot": "target2",
+   "audio_id": "b6554368-5bc0-48d4-8e6a-b2e367a8c523"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03U03",
+    "status": "draft",
+    "lego_id": "S0234L02",
+    "metadata": {
+     "job": "#635·I",
+     "why": "own last new LEGO",
+     "format": "build_use",
+     "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+     "seed_sentence_of": 234,
+     "moved_from": "S0234L02U08",
+     "moved_by": "cs #894"
+    },
+    "position": 14,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134250496,
+    "hand_order": null,
+    "known_text": "I met someone last night who works with your brother",
+    "lego_count": 10,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 60,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 234,
+    "target_text": "ho incontrato qualcuno ieri sera che lavora con tuo fratello",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U03",
+   "slot": "known",
+   "audio_id": "19ad3519-0688-4591-9d8f-d5032562b18e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U03",
+   "slot": "target1",
+   "audio_id": "581af2cc-ba3f-44b7-b23e-60b7581db8a8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U03",
+   "slot": "target2",
+   "audio_id": "13258f09-dfd8-48fa-b0b9-2b806007b7f1"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02U08"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.558Z",
+     "moved_from": "S0234L02U04",
+     "moved_by": "cs #894"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 557056,
+    "hand_order": null,
+    "known_text": "do you know someone who works with your brother?",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 45,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 234,
+    "target_text": "conosci qualcuno che lavora con tuo fratello?",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U04",
+   "slot": "known",
+   "audio_id": "99149749-3ad3-47aa-b533-46208ce0fc61"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U04",
+   "slot": "target1",
+   "audio_id": "9258d314-fc1e-4442-b44c-b4f25177d6af"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U04",
+   "slot": "target2",
+   "audio_id": "7bfb20f0-566a-4e69-8c20-46657dfa7cc6"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02U04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.558Z",
+     "moved_from": "S0234L02U06",
+     "moved_by": "cs #894"
+    },
+    "position": 12,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32768,
+    "hand_order": null,
+    "known_text": "my friend who works with your brother is here",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 234,
+    "target_text": "il mio amico che lavora con tuo fratello è qui",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U05",
+   "slot": "known",
+   "audio_id": "27d63319-a960-44ca-97ca-e3a2d69bb917"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U05",
+   "slot": "target1",
+   "audio_id": "6ed4c245-1b82-49b7-9d50-9b49ac660d41"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U05",
+   "slot": "target2",
+   "audio_id": "72821016-b1b9-4bcc-b907-9de7e67333ed"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02U06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.558Z",
+     "moved_from": "S0234L02U07",
+     "moved_by": "cs #894"
+    },
+    "position": 13,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32768,
+    "hand_order": null,
+    "known_text": "the woman who works with your brother was very kind",
+    "lego_count": 10,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 55,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 234,
+    "target_text": "la donna che lavora con tuo fratello era molto gentile",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U06",
+   "slot": "known",
+   "audio_id": "b01f6db7-d826-4359-a44d-835b11b6a199"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U06",
+   "slot": "target1",
+   "audio_id": "c8aa1be4-982e-4fea-b528-009d0fe60b30"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U06",
+   "slot": "target2",
+   "audio_id": "f8bc5fca-3986-4c26-ad30-77aff1f4e39d"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02U07"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.558Z",
+     "moved_from": "S0234L02U01",
+     "moved_by": "cs #894"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 294912,
+    "hand_order": null,
+    "known_text": "there was a man who works with your brother",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 42,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 234,
+    "target_text": "c'era un uomo che lavora con tuo fratello",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U07",
+   "slot": "known",
+   "audio_id": "5bfa20af-f902-4c8c-9212-ee4ba6d1a89d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U07",
+   "slot": "target1",
+   "audio_id": "8b31c455-792b-4728-af82-970825e195b7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U07",
+   "slot": "target2",
+   "audio_id": "46ec42fc-57d7-43d5-97ee-399c41d21d59"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02U01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.558Z",
+     "moved_from": "S0234L02U05",
+     "moved_by": "cs #894"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32768,
+    "hand_order": null,
+    "known_text": "I saw a woman who works with your brother",
+    "lego_count": 9,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 234,
+    "target_text": "ho visto una donna che lavora con tuo fratello",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U08",
+   "slot": "known",
+   "audio_id": "c4bc4a8e-bb29-450c-b81d-50599211b936"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U08",
+   "slot": "target1",
+   "audio_id": "59cee46a-c2f4-412d-9d28-9a7450d43013"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03U08",
+   "slot": "target2",
+   "audio_id": "7ab3c1bf-f51c-4634-9ba7-c5acdfe5e19e"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0234L02U05"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L02B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "who works",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 10,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 234,
+    "target_text": "che lavora",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L02B05",
+   "slot": "known",
+   "audio_id": "22bb5c2a-d6d6-4bf5-b36e-3c17b4ba1c79"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L02B05",
+   "slot": "target1",
+   "audio_id": "a01e21ed-72c9-4ab4-a5f3-8a238dae059a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L02B05",
+   "slot": "target2",
+   "audio_id": "98567b0b-af12-4dde-a99e-0287807c22f1"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0234L03B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "with your brother",
+    "lego_count": 1,
+    "lego_index": 3,
+    "word_count": 16,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 234,
+    "target_text": "con tuo fratello",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B04",
+   "slot": "known",
+   "audio_id": "94e77105-b786-479e-a6ef-fbb9162e349e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B04",
+   "slot": "target1",
+   "audio_id": "05687135-409a-41f4-ba00-3ed07f7eb065"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0234L03B04",
+   "slot": "target2",
+   "audio_id": "44482e27-03fd-4edb-8b78-caaf94a8902a"
+  }
+ ],
+ "response": {
+  "error": "DEBUT_WITHOUT_PRACTICE: ita_for_eng S0234L02 \"who works\" → \"che lavora\" would be left with no practice phrase (LEGO target rewritten so its phrases no longer practise it)",
+  "code": "23514",
+  "applied": false
+ }
+}

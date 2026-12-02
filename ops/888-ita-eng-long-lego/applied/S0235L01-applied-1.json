@@ -1,0 +1,946 @@
+{
+ "log": [
+  "S0235L01 → \"who said that | che ha detto che\" (new basket); S0235L02 inserted new \"he wanted to tell you | voleva dirti\" (gets the old rows)",
+  "  move S0235L01B03 → S0235L02B01 (holds the whole old LEGO): someone who said that he wanted to tell you | qualcuno che ha detto che voleva dirti",
+  "  move S0235L01B01 → S0235L02B02 (holds the whole old LEGO): who said that he wanted to tell you | che ha detto che voleva dirti",
+  "  move S0235L01B04 → S0235L02B03 (holds the whole old LEGO): there was a man who said that he wanted to tell you | c'era un uomo che ha detto che voleva dirti",
+  "  move S0235L01U07 → S0235L02U01 (holds the whole old LEGO): where is the man who said that he wanted to tell you something? | dove è l'uomo che ha detto che voleva dirti qualcosa?",
+  "  move S0235L01U09 → S0235L02U02 (holds the whole old LEGO): I met someone who said that he wanted to tell you something | ho incontrato qualcuno che ha detto che voleva dirti qualcosa",
+  "  move S0235L01U06 → S0235L02U03 (holds the whole old LEGO): my friend who said that he wanted to tell you is here | il mio amico che ha detto che voleva dirti è qui",
+  "  move S0235L01U03 → S0235L02U04 (holds the whole old LEGO): I know someone who said that he wanted to tell you | conosco qualcuno che ha detto che voleva dirti",
+  "  move S0235L01U04 → S0235L02U05 (holds the whole old LEGO): do you know someone who said that he wanted to tell you? | conosci qualcuno che ha detto che voleva dirti?",
+  "  move S0235L01U08 → S0235L02U06 (holds the whole old LEGO): I think someone who said that he wanted to tell you was here yesterday | penso che qualcuno che ha detto che voleva dirti fosse qui ieri",
+  "  move S0235L01U05 → S0235L02U07 (holds the whole old LEGO): the man who said that he wanted to tell you was happy | l'uomo che ha detto che voleva dirti era felice",
+  "  move S0235L01U01 → S0235L02U08 (holds the whole old LEGO): I know the man who said that he wanted to tell you | conosco l'uomo che ha detto che voleva dirti",
+  "  new S0235L01B05 build (bare LEGO): who said that | che ha detto che",
+  "  new S0235L02B04 build (bare LEGO): he wanted to tell you | voleva dirti",
+  "  new S0235L01B06 build: someone who said that it's difficult | qualcuno che ha detto che è difficile",
+  "  new S0235L01B07 build: a man who said that he can | un uomo che ha detto che può",
+  "  new S0235L01B08 build: who said that he was here | che ha detto che era qui",
+  "  new S0235L01U10 use: I know someone who said that it was easy | conosco qualcuno che ha detto che era facile",
+  "  new S0235L01U11 use: I saw a woman who said that she wanted to help | ho visto una donna che ha detto che voleva aiutare",
+  "  new S0235L01U12 use: do you know the man who said that he works here? | conosci l'uomo che ha detto che lavora qui?",
+  "  new S0235L01U13 use: I met someone who said that he knows you | ho incontrato qualcuno che ha detto che ti conosce",
+  "  new S0235L01U14 use: the young man who said that he wanted to work is here | il giovane uomo che ha detto che voleva lavorare è qui",
+  "  new S0235L01U15 use: the man who said that he was busy wants to see you | l'uomo che ha detto che era occupato vuole vederti",
+  "  new S0235L01U16 use: I met someone who said that it was a good idea | ho incontrato qualcuno che ha detto che era una buona idea"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0235L01",
+   "set": {
+    "known_text": "who said that",
+    "target_text": "che ha detto che",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "who said that he wanted to tell you",
+    "target_text": "che ha detto che voleva dirti"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0235L01",
+   "slot": "known",
+   "audio_id": "033fb6f4-7c69-47ad-999d-679366b0e9e2"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0235L01",
+   "slot": "target1",
+   "audio_id": "fe3e10e6-0bd8-4d29-993a-bec82d1cfc5c"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0235L01",
+   "slot": "target2",
+   "audio_id": "19fa2194-72f5-4be9-93db-8cc9e9ba4857"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0235L01",
+   "slot": "presentation",
+   "audio_id": "23fcd5e8-9f4d-49a0-a58e-ea34bc7ffc69"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 235,
+    "lego_index": 2,
+    "known_text": "he wanted to tell you",
+    "target_text": "voleva dirti",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0235L02",
+   "slot": "known",
+   "audio_id": "f94d91a6-2602-481c-ad58-0fb062f1949c"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0235L02",
+   "slot": "target1",
+   "audio_id": "fc4971aa-27d9-43a2-ad0e-5fc530a4e0fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0235L02",
+   "slot": "target2",
+   "audio_id": "b983154f-3f84-42dd-99a5-a786ed6a1e78"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0235L02",
+   "slot": "presentation",
+   "audio_id": "11659c5e-357b-49c8-807a-df74816ac235"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0235L01B03",
+     "moved_by": "cs #894"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 34817,
+    "hand_order": null,
+    "known_text": "someone who said that he wanted to tell you",
+    "lego_count": 9,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 38,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 235,
+    "target_text": "qualcuno che ha detto che voleva dirti",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B01",
+   "slot": "known",
+   "audio_id": "0d1edf85-003e-4479-9509-192b73b5d50a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B01",
+   "slot": "target1",
+   "audio_id": "251b651a-67a7-4215-8adf-cba4de48b6b8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B01",
+   "slot": "target2",
+   "audio_id": "841437a7-de69-4bd5-9443-08e5014056b5"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01B03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0235L01B01",
+     "moved_by": "cs #894"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 34817,
+    "hand_order": null,
+    "known_text": "who said that he wanted to tell you",
+    "lego_count": 1,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 29,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 235,
+    "target_text": "che ha detto che voleva dirti",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B02",
+   "slot": "known",
+   "audio_id": "fc8dc675-e74c-4f26-a625-c7d6fb3cb857"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B02",
+   "slot": "target1",
+   "audio_id": "22b46508-9488-4a28-9d59-71073c26850b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B02",
+   "slot": "target2",
+   "audio_id": "c044df8a-d588-4cfd-8dd5-c4060adee4fc"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0235L01B04",
+     "moved_by": "cs #894"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 296961,
+    "hand_order": null,
+    "known_text": "there was a man who said that he wanted to tell you",
+    "lego_count": 12,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 44,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 235,
+    "target_text": "c'era un uomo che ha detto che voleva dirti",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B03",
+   "slot": "known",
+   "audio_id": "3ffe2af9-947c-4a57-8b2d-6b25fc0b45b9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B03",
+   "slot": "target1",
+   "audio_id": "2244f956-a897-45b8-b914-dc4b3586033c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B03",
+   "slot": "target2",
+   "audio_id": "a9b8cdff-c82f-418b-b3be-4aa2281077c2"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01B04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.695Z",
+     "moved_from": "S0235L01U07",
+     "moved_by": "cs #894"
+    },
+    "position": 13,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "where is the man who said that he wanted to tell you something?",
+    "lego_count": 12,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 57,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 235,
+    "target_text": "dove è l'uomo che ha detto che voleva dirti qualcosa?",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U01",
+   "slot": "known",
+   "audio_id": "8b963997-283c-4ff2-b3d9-7d150b12ceea"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U01",
+   "slot": "target1",
+   "audio_id": "2ae2a84f-105c-4b0b-93c8-d1e5e79616ad"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U01",
+   "slot": "target2",
+   "audio_id": "8c47d0e5-81b8-4d2f-928e-e7075ecafbfb"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01U07"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02U02",
+    "status": "draft",
+    "lego_id": "S0235L01",
+    "metadata": {
+     "job": "#635·I",
+     "why": "own last new LEGO",
+     "format": "build_use",
+     "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+     "seed_sentence_of": 235,
+     "moved_from": "S0235L01U09",
+     "moved_by": "cs #894"
+    },
+    "position": 15,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 34817,
+    "hand_order": null,
+    "known_text": "I met someone who said that he wanted to tell you something",
+    "lego_count": 10,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 61,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 235,
+    "target_text": "ho incontrato qualcuno che ha detto che voleva dirti qualcosa",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U02",
+   "slot": "known",
+   "audio_id": "04591d84-3f5b-4255-bf56-cb7d0fa3e60e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U02",
+   "slot": "target1",
+   "audio_id": "03fcc255-a0aa-4ebe-b840-a2d033143fca"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U02",
+   "slot": "target2",
+   "audio_id": "d161a9da-9a54-41a1-a105-e24fcacb9e6f"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01U09"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.695Z",
+     "moved_from": "S0235L01U06",
+     "moved_by": "cs #894"
+    },
+    "position": 12,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 34817,
+    "hand_order": null,
+    "known_text": "my friend who said that he wanted to tell you is here",
+    "lego_count": 12,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 49,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 235,
+    "target_text": "il mio amico che ha detto che voleva dirti è qui",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U03",
+   "slot": "known",
+   "audio_id": "52f04e6b-e61d-47d0-8f24-41835d95559c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U03",
+   "slot": "target1",
+   "audio_id": "1638a49c-72ae-44da-b0db-1dbd541d3a2f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U03",
+   "slot": "target2",
+   "audio_id": "feecc4f2-0502-43fb-8f9d-fc3a9ec04e97"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01U06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.695Z",
+     "moved_from": "S0235L01U03",
+     "moved_by": "cs #894"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 34817,
+    "hand_order": null,
+    "known_text": "I know someone who said that he wanted to tell you",
+    "lego_count": 11,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 235,
+    "target_text": "conosco qualcuno che ha detto che voleva dirti",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U04",
+   "slot": "known",
+   "audio_id": "22e68336-34dd-4bfd-9a89-a838188101c0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U04",
+   "slot": "target1",
+   "audio_id": "e859ce52-dcca-4d6a-80bf-cb8999c68d68"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U04",
+   "slot": "target2",
+   "audio_id": "982343f7-3205-4a46-9cb8-abcb783749b9"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.695Z",
+     "moved_from": "S0235L01U04",
+     "moved_by": "cs #894"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 559105,
+    "hand_order": null,
+    "known_text": "do you know someone who said that he wanted to tell you?",
+    "lego_count": 12,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 235,
+    "target_text": "conosci qualcuno che ha detto che voleva dirti?",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U05",
+   "slot": "known",
+   "audio_id": "6f83db8f-0ad4-49e8-9948-1182cdd5ff3d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U05",
+   "slot": "target1",
+   "audio_id": "ebca34a0-0592-435f-a3d4-d049b6be9fab"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U05",
+   "slot": "target2",
+   "audio_id": "973dc039-e432-4f23-91eb-fa9ab892f6d6"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01U04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.695Z",
+     "moved_from": "S0235L01U08",
+     "moved_by": "cs #894"
+    },
+    "position": 14,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134252801,
+    "hand_order": null,
+    "known_text": "I think someone who said that he wanted to tell you was here yesterday",
+    "lego_count": 14,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 62,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 235,
+    "target_text": "penso che qualcuno che ha detto che voleva dirti fosse qui ieri",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U06",
+   "slot": "known",
+   "audio_id": "398efbf7-081e-4507-951f-62c275838d96"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U06",
+   "slot": "target1",
+   "audio_id": "094a5439-5a29-4648-a4f9-2b614a7ae765"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U06",
+   "slot": "target2",
+   "audio_id": "4e7bca8c-bd40-455b-ab4c-f488a1750398"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01U08"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.695Z",
+     "moved_from": "S0235L01U05",
+     "moved_by": "cs #894"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 34817,
+    "hand_order": null,
+    "known_text": "the man who said that he wanted to tell you was happy",
+    "lego_count": 12,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 48,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 235,
+    "target_text": "l'uomo che ha detto che voleva dirti era felice",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U07",
+   "slot": "known",
+   "audio_id": "1e791bfd-2744-41aa-9a65-1dbfea120255"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U07",
+   "slot": "target1",
+   "audio_id": "1b14a150-6f8e-48bb-aa30-7dd6134607af"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U07",
+   "slot": "target2",
+   "audio_id": "01af6cd6-6d54-4ebb-8054-8ec6ae673a98"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01U05"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:45.695Z",
+     "moved_from": "S0235L01U01",
+     "moved_by": "cs #894"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 34817,
+    "hand_order": null,
+    "known_text": "I know the man who said that he wanted to tell you",
+    "lego_count": 12,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:38:02.056+00:00",
+    "word_count": 45,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 235,
+    "target_text": "conosco l'uomo che ha detto che voleva dirti",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U08",
+   "slot": "known",
+   "audio_id": "ccc798aa-6916-4385-a4d2-4d6ed6619e11"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U08",
+   "slot": "target1",
+   "audio_id": "572ac080-f778-4490-a1f1-3411532f8b36"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02U08",
+   "slot": "target2",
+   "audio_id": "7b9a01aa-3833-4da2-87b7-57df9f49b17e"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0235L01U01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "who said that",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 16,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 235,
+    "target_text": "che ha detto che",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L01B05",
+   "slot": "known",
+   "audio_id": "033fb6f4-7c69-47ad-999d-679366b0e9e2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L01B05",
+   "slot": "target1",
+   "audio_id": "fe3e10e6-0bd8-4d29-993a-bec82d1cfc5c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L01B05",
+   "slot": "target2",
+   "audio_id": "19fa2194-72f5-4be9-93db-8cc9e9ba4857"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0235L02B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "he wanted to tell you",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 12,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 235,
+    "target_text": "voleva dirti",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B04",
+   "slot": "known",
+   "audio_id": "f94d91a6-2602-481c-ad58-0fb062f1949c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B04",
+   "slot": "target1",
+   "audio_id": "fc4971aa-27d9-43a2-ad0e-5fc530a4e0fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0235L02B04",
+   "slot": "target2",
+   "audio_id": "b983154f-3f84-42dd-99a5-a786ed6a1e78"
+  }
+ ],
+ "response": {
+  "error": "DEBUT_WITHOUT_PRACTICE: ita_for_eng S0235L01 \"who said that\" → \"che ha detto che\" would be left with no practice phrase (LEGO target rewritten so its phrases no longer practise it)",
+  "code": "23514",
+  "applied": false
+ }
+}

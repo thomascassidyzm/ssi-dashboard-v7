@@ -1,0 +1,1085 @@
+{
+ "log": [
+  "S0103L01 → \"we're not trying to | non stiamo provando a\" (new basket); S0103L03 inserted new \"to hear | sentire\" (gets the old rows)",
+  "  delete component S0103L01C02 to hear | a sentire",
+  "  delete component S0103L01C01 we're not trying | non stiamo provando",
+  "  move S0103L01B04 → S0103L03B01 (holds the whole old LEGO): we're not trying to hear more | non stiamo provando a sentire di più",
+  "  move S0103L01B01 → S0103L03B02 (holds the whole old LEGO): we're not trying to hear | non stiamo provando a sentire",
+  "  move S0103L01B03 → S0103L03B03 (holds the whole old LEGO): we're not trying to hear that | non stiamo provando a sentire quello",
+  "  move S0103L01B02 → S0103L03B04 (holds the whole old LEGO): we're not trying to hear this | non stiamo provando a sentire questo",
+  "  move S0103L01U08 → S0103L03U01 (holds the whole old LEGO): we're not trying to hear more words | non stiamo provando a sentire più parole",
+  "  move S0103L01U04 → S0103L03U02 (holds the whole old LEGO): we're not trying to hear anything | non stiamo provando a sentire niente",
+  "  move S0103L01U02 → S0103L03U03 (holds the whole old LEGO): we're not trying to hear what you want | non stiamo provando a sentire quello che vuoi",
+  "  move S0103L01U07 → S0103L03U04 (holds the whole old LEGO): we're not trying to hear the answer | non stiamo provando a sentire la risposta",
+  "  move S0103L01U06 → S0103L03U05 (holds the whole old LEGO): we're not trying to hear about it | non stiamo provando a sentire di questo",
+  "  move S0103L01U03 → S0103L03U06 (holds the whole old LEGO): we're not trying to hear that now | non stiamo provando a sentire quello adesso",
+  "  move S0103L01U05 → S0103L03U07 (holds the whole old LEGO): we're not trying to hear what I think | non stiamo provando a sentire che cosa penso",
+  "  move S0103L02U03 → S0103L03U08 (S0103L02 row reaches forward to \"sentire\"): we want to hear many more words | vogliamo sentire molte più parole",
+  "  move S0103L02U08 → S0103L03U09 (S0103L02 row reaches forward to \"sentire\"): we're not trying to hear many more words | non stiamo provando a sentire molte più parole",
+  "  new S0103L01B05 build (bare LEGO): we're not trying to | non stiamo provando a",
+  "  new S0103L03B05 build (bare LEGO): to hear | sentire",
+  "  new S0103L01B06 build: we're not trying to speak | non stiamo provando a parlare",
+  "  new S0103L01B07 build: we're not trying to learn | non stiamo provando a imparare",
+  "  new S0103L01B08 build: we're not trying to finish | non stiamo provando a finire",
+  "  new S0103L01U09 use: we're not trying to learn everything today | non stiamo provando a imparare tutto oggi",
+  "  new S0103L01U10 use: we're not trying to speak Italian with you now | non stiamo provando a parlare italiano con te adesso",
+  "  new S0103L01U11 use: we're not trying to finish as quickly as possible | non stiamo provando a finire il più velocemente possibile",
+  "  new S0103L01U12 use: I know we're not trying to finish today | so che non stiamo provando a finire oggi",
+  "  new S0103L01U13 use: we're not trying to finish, we want to learn | non stiamo provando a finire, vogliamo imparare",
+  "  new S0103L01U14 use: we're not trying to practise speaking now | non stiamo provando a fare pratica parlando adesso"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0103L01",
+   "set": {
+    "known_text": "we're not trying to",
+    "target_text": "non stiamo provando a",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "we're not trying to hear",
+    "target_text": "non stiamo provando a sentire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0103L01",
+   "slot": "known",
+   "audio_id": "fd650146-cfd4-4180-863f-a8b30d95c4c9"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0103L01",
+   "slot": "target1",
+   "audio_id": "1348f16f-e838-4101-914c-c28e23363fca"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0103L01",
+   "slot": "target2",
+   "audio_id": "54c8d976-506d-4e74-a719-0b11607c4a37"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0103L01",
+   "slot": "presentation",
+   "audio_id": "b82cac87-ef3f-4f78-9637-0b254e14fd9f"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 103,
+    "lego_index": 3,
+    "known_text": "to hear",
+    "target_text": "sentire",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0103L03",
+   "slot": "known",
+   "audio_id": "3bdb6689-3d77-4ba1-abea-94bb74805c0b"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0103L03",
+   "slot": "target1",
+   "audio_id": "fc1745df-1458-4898-a60c-8a92a8499b1e"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0103L03",
+   "slot": "target2",
+   "audio_id": "f03bdf21-6919-43ff-9cfb-e953907fd1db"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0103L03",
+   "slot": "presentation",
+   "audio_id": "4201a877-83e2-4b72-b2c4-212d0371094e"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01C02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01C01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0103L01B04",
+     "moved_by": "cs #894"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 12582916,
+    "hand_order": null,
+    "known_text": "we're not trying to hear more",
+    "lego_count": 6,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire di più",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B01",
+   "slot": "known",
+   "audio_id": "d9d801b4-6146-48af-b4e0-aeffe6184d88"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B01",
+   "slot": "target1",
+   "audio_id": "2d9c2177-7b75-42c5-9b08-6a0295041e9c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B01",
+   "slot": "target2",
+   "audio_id": "11b7e03e-9766-4daa-a648-45fe64af581c"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01B04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0103L01B01",
+     "moved_by": "cs #894"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "we're not trying to hear",
+    "lego_count": 1,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 29,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B02",
+   "slot": "known",
+   "audio_id": "9797e961-3cae-4341-a85a-17a6f435195e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B02",
+   "slot": "target1",
+   "audio_id": "07a45ffd-af41-4ebb-8d33-c89910da1f12"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B02",
+   "slot": "target2",
+   "audio_id": "fc4aee4e-d09f-49d3-9d1c-b894ad17ff3b"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0103L01B03",
+     "moved_by": "cs #894"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "we're not trying to hear that",
+    "lego_count": 6,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire quello",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B03",
+   "slot": "known",
+   "audio_id": "d512aeaf-586b-443b-9007-5a26e592be71"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B03",
+   "slot": "target1",
+   "audio_id": "2c0ed593-7c76-4721-82b6-5c2bab606504"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B03",
+   "slot": "target2",
+   "audio_id": "ddfb5f49-f9c5-497e-ad71-7e02062456ad"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01B03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0103L01B02",
+     "moved_by": "cs #894"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "we're not trying to hear this",
+    "lego_count": 6,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire questo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B04",
+   "slot": "known",
+   "audio_id": "85b02dd4-fd8f-409e-afb8-c7f254d15dce"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B04",
+   "slot": "target1",
+   "audio_id": "0d371622-1647-4b57-9f3d-1a753bcd9f35"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B04",
+   "slot": "target2",
+   "audio_id": "53b1dbef-77e5-4738-a17e-95192baafdde"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01B02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:13.761Z",
+     "moved_from": "S0103L01U08",
+     "moved_by": "cs #894"
+    },
+    "position": 14,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 12582916,
+    "hand_order": null,
+    "known_text": "we're not trying to hear more words",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 40,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire più parole",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U01",
+   "slot": "known",
+   "audio_id": "28ac5c21-496a-40e7-8d46-004285f708fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U01",
+   "slot": "target1",
+   "audio_id": "ccee240f-9080-407d-ae0b-64d67c8f24db"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U01",
+   "slot": "target2",
+   "audio_id": "2086045d-f156-42f8-93e5-9f4401a148b1"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01U08"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:13.761Z",
+     "moved_from": "S0103L01U04",
+     "moved_by": "cs #894"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "we're not trying to hear anything",
+    "lego_count": 6,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire niente",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U02",
+   "slot": "known",
+   "audio_id": "601d9046-0474-4644-ba1f-db294218e876"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U02",
+   "slot": "target1",
+   "audio_id": "f2224c15-2f76-4d83-8e0f-29bb6236e04f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U02",
+   "slot": "target2",
+   "audio_id": "6ba405cd-ead2-491c-ab1e-2a21052c0cd8"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01U04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:13.761Z",
+     "moved_from": "S0103L01U02",
+     "moved_by": "cs #894"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "we're not trying to hear what you want",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 45,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire quello che vuoi",
+    "lego_position": "start",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U03",
+   "slot": "known",
+   "audio_id": "9d16d55c-2aac-44cf-95b4-8df1aa790490"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U03",
+   "slot": "target1",
+   "audio_id": "dbec7b92-7169-493d-bba1-215342b9c358"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U03",
+   "slot": "target2",
+   "audio_id": "56c8f22a-9ee8-4f58-a4c0-c9b250eb4ee4"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01U02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:13.761Z",
+     "moved_from": "S0103L01U07",
+     "moved_by": "cs #894"
+    },
+    "position": 13,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "we're not trying to hear the answer",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 41,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire la risposta",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U04",
+   "slot": "known",
+   "audio_id": "88e62f81-4484-4c48-820f-0298289bf2ae"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U04",
+   "slot": "target1",
+   "audio_id": "925d652e-22f2-4cb7-ae7a-6fda54f4018a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U04",
+   "slot": "target2",
+   "audio_id": "34c26059-acef-439f-9e48-ef1a96631a19"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01U07"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:13.761Z",
+     "moved_from": "S0103L01U06",
+     "moved_by": "cs #894"
+    },
+    "position": 12,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "we're not trying to hear about it",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 39,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire di questo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U05",
+   "slot": "known",
+   "audio_id": "943f36e4-7522-49bb-87f2-f6b497e8715e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U05",
+   "slot": "target1",
+   "audio_id": "f01c5fdc-f0fe-42b9-80fd-38855e11f018"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U05",
+   "slot": "target2",
+   "audio_id": "17235a51-dbc6-4b7e-90ea-32cfd1729fb6"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01U06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:13.761Z",
+     "moved_from": "S0103L01U03",
+     "moved_by": "cs #894"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 138412036,
+    "hand_order": null,
+    "known_text": "we're not trying to hear that now",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 43,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire quello adesso",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U06",
+   "slot": "known",
+   "audio_id": "76b033ea-663f-4320-96d7-0026adb1830b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U06",
+   "slot": "target1",
+   "audio_id": "b1ecbce7-be58-4a84-b465-51e457ec3510"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U06",
+   "slot": "target2",
+   "audio_id": "cae15e52-c01a-4234-b64f-51c96c0db7e2"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:13.761Z",
+     "moved_from": "S0103L01U05",
+     "moved_by": "cs #894"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "we're not trying to hear what I think",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 40,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire che cosa penso",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U07",
+   "slot": "known",
+   "audio_id": "84a23758-1b96-4010-ad8f-b4d1ef12a535"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U07",
+   "slot": "target1",
+   "audio_id": "299237e1-023c-4264-a742-cce525bf0fdb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U07",
+   "slot": "target2",
+   "audio_id": "a7477de1-c203-4934-86ae-8e5f4a38265a"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L01U05"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:13.860Z",
+     "moved_from": "S0103L02U03",
+     "moved_by": "cs #894"
+    },
+    "position": 15,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 8388609,
+    "hand_order": null,
+    "known_text": "we want to hear many more words",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": "2026-02-11T02:38:09.946+00:00",
+    "word_count": 33,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "vogliamo sentire molte più parole",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U08",
+   "slot": "known",
+   "audio_id": "abdaae35-1741-4e02-8aa2-7a859cdc657b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U08",
+   "slot": "target1",
+   "audio_id": "d0bd2d21-8945-4269-8094-7515621c9236"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U08",
+   "slot": "target2",
+   "audio_id": "1a6ddfb7-1059-47bd-8157-2333f0a10cf2"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L02U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03U09",
+    "status": "draft",
+    "lego_id": "S0103L02",
+    "metadata": {
+     "job": "#635·I",
+     "why": "own last new LEGO",
+     "format": "build_use",
+     "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+     "seed_sentence_of": 103,
+     "moved_from": "S0103L02U08",
+     "moved_by": "cs #894"
+    },
+    "position": 16,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 12582916,
+    "hand_order": null,
+    "known_text": "we're not trying to hear many more words",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 46,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a sentire molte più parole",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U09",
+   "slot": "known",
+   "audio_id": "fcf3e0c1-71c2-47de-85ad-c653586ad3bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U09",
+   "slot": "target1",
+   "audio_id": "e1e1d1d1-6181-4f79-b3b5-01d440cbc157"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03U09",
+   "slot": "target2",
+   "audio_id": "a59608bf-2555-487f-a955-5a7497803a80"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0103L02U08"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "we're not trying to",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 21,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 103,
+    "target_text": "non stiamo provando a",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L01B05",
+   "slot": "known",
+   "audio_id": "fd650146-cfd4-4180-863f-a8b30d95c4c9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L01B05",
+   "slot": "target1",
+   "audio_id": "1348f16f-e838-4101-914c-c28e23363fca"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L01B05",
+   "slot": "target2",
+   "audio_id": "54c8d976-506d-4e74-a719-0b11607c4a37"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0103L03B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "to hear",
+    "lego_count": 1,
+    "lego_index": 3,
+    "word_count": 7,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 103,
+    "target_text": "sentire",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B05",
+   "slot": "known",
+   "audio_id": "3bdb6689-3d77-4ba1-abea-94bb74805c0b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B05",
+   "slot": "target1",
+   "audio_id": "fc1745df-1458-4898-a60c-8a92a8499b1e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0103L03B05",
+   "slot": "target2",
+   "audio_id": "f03bdf21-6919-43ff-9cfb-e953907fd1db"
+  }
+ ],
+ "response": {
+  "error": "DEBUT_WITHOUT_PRACTICE: ita_for_eng S0103L01 \"we're not trying to\" → \"non stiamo provando a\" would be left with no practice phrase (LEGO target rewritten so its phrases no longer practise it)",
+  "code": "23514",
+  "applied": false
+ }
+}

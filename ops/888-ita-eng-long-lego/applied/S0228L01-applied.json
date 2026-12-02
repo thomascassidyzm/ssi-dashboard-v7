@@ -1,0 +1,1772 @@
+{
+ "log": [
+  "S0228L01 → \"started to | cominciato a\" (new, keeps its 13 rows); S0228L02 inserted not-new \"to practise speaking | fare pratica parlando\" = S0005L02",
+  "  delete component S0228L01C02 practise speaking | fare pratica parlando",
+  "  delete component S0228L01C01 started to | cominciato a",
+  "  new S0228L01B05 build (bare LEGO): started to | cominciato a"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0228L01",
+   "set": {
+    "known_text": "started to",
+    "target_text": "cominciato a",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "started to practise speaking",
+    "target_text": "cominciato a fare pratica parlando"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0228L01",
+   "slot": "known",
+   "audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0228L01",
+   "slot": "target1",
+   "audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0228L01",
+   "slot": "target2",
+   "audio_id": "f42a4809-7eeb-4107-b5d5-881786f50c45"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0228L01",
+   "slot": "presentation",
+   "audio_id": "54e5384f-39e4-4b3c-8c02-84f43e69c28d"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 228,
+    "lego_index": 2,
+    "known_text": "to practise speaking",
+    "target_text": "fare pratica parlando",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0228L02",
+   "slot": "known",
+   "audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0228L02",
+   "slot": "target1",
+   "audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0228L02",
+   "slot": "target2",
+   "audio_id": "cabf1c3c-8037-4ff5-bd8c-10219329ac35"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0228L01C02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0228L01C01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0228L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "started to",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 12,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 228,
+    "target_text": "cominciato a",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0228L01B05",
+   "slot": "known",
+   "audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0228L01B05",
+   "slot": "target1",
+   "audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0228L01B05",
+   "slot": "target2",
+   "audio_id": "f42a4809-7eeb-4107-b5d5-881786f50c45"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "500bf231-cc22-46b8-a620-7ec62db9808c",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0228L01"
+    },
+    "before": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "known_text": "started to practise speaking",
+     "target_text": "cominciato a fare pratica parlando",
+     "type": "M",
+     "components": [
+      {
+       "known": "started to",
+       "target": "cominciato a"
+      },
+      {
+       "known": "practise speaking",
+       "target": "fare pratica parlando"
+      }
+     ],
+     "known_audio_id": "eac287c2-8530-4628-8147-af3c5289ac28",
+     "target1_audio_id": "6e7b4780-e4fb-4b9c-b365-86cd19998e93",
+     "target2_audio_id": "a7281dab-b53f-4c68-9fae-520237688cf8",
+     "presentation_audio_id": "ef5ea377-68e4-4e27-b906-852b86b1d48e"
+    },
+    "after": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0228L01"
+    },
+    "before": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "known_audio_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0228L01"
+    },
+    "before": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "target1_audio_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0228L01"
+    },
+    "before": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "target2_audio_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "target2_audio_id": "f42a4809-7eeb-4107-b5d5-881786f50c45",
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0228L01"
+    },
+    "before": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "presentation_audio_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "target2_audio_id": "f42a4809-7eeb-4107-b5d5-881786f50c45"
+    },
+    "after": {
+     "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": "S0228L01",
+     "presentation_audio_id": "54e5384f-39e4-4b3c-8c02-84f43e69c28d",
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "target2_audio_id": "f42a4809-7eeb-4107-b5d5-881786f50c45"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 228,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+     "seed_number": 228,
+     "lego_index": 2,
+     "lego_id": "S0228L02",
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0228L02"
+    },
+    "before": {
+     "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+     "seed_number": 228,
+     "lego_index": 2,
+     "lego_id": "S0228L02",
+     "known_audio_id": null,
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+     "seed_number": 228,
+     "lego_index": 2,
+     "lego_id": "S0228L02",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0228L02"
+    },
+    "before": {
+     "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+     "seed_number": 228,
+     "lego_index": 2,
+     "lego_id": "S0228L02",
+     "target1_audio_id": null,
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+     "seed_number": 228,
+     "lego_index": 2,
+     "lego_id": "S0228L02",
+     "target1_audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454",
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0228L02"
+    },
+    "before": {
+     "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+     "seed_number": 228,
+     "lego_index": 2,
+     "lego_id": "S0228L02",
+     "target2_audio_id": null,
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target1_audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+     "seed_number": 228,
+     "lego_index": 2,
+     "lego_id": "S0228L02",
+     "target2_audio_id": "cabf1c3c-8037-4ff5-bd8c-10219329ac35",
+     "known_text": "to practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "4a86b252-e74d-4614-9f34-bad00fa0d6cc",
+     "target1_audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0228L01C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0228L01C02",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "practise speaking",
+     "target_text": "fare pratica parlando",
+     "known_audio_id": "ced28b93-5b56-4889-91d8-4a0b84cb80d3",
+     "target1_audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454",
+     "target2_audio_id": "cabf1c3c-8037-4ff5-bd8c-10219329ac35",
+     "presentation_audio_id": "286e019a-6554-41a6-a2ba-b006f2627eee"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0228L01C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0228L01C01",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "4a95898b-fac0-4e51-ac3b-4c9ce1277c05",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "target2_audio_id": "f42a4809-7eeb-4107-b5d5-881786f50c45",
+     "presentation_audio_id": "1e41ccef-bc20-4d2d-a0d8-86bb200fcfdd"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0228L01B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0228L01B05",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0228L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0228L01B05",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0228L01B05",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0228L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0228L01B05",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0228L01B05",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0228L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0228L01B05",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0228L01B05",
+     "seed_number": 228,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "f42a4809-7eeb-4107-b5d5-881786f50c45",
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "known_audio_id": "cff2c009-9161-4ec2-9140-75d28a37e948",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0228L01",
+      "S0228L02"
+     ]
+    },
+    "considered": 11,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0228L01U03",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ho",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "ho",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01B04",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01B03",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ha",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "ha",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01B01",
+      "before": [
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": "cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0228L01",
+        "target": "cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01U05",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "so",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " ha",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "so",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " che",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " ha",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01U02",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ha",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "ha",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01U08",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ha",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "Italian",
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "ha",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "known": "Italian",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01U06",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ho",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "with you",
+        "legoId": "S0001L04",
+        "target": " con te",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "ho",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L04",
+        "target": " con te",
+        "known": "with you",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01U07",
+      "before": [
+       {
+        "known": "I think that",
+        "legoId": "S0072L01",
+        "target": "penso che",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " abbia",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0072L01",
+        "target": "penso che",
+        "known": "I think that",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " abbia",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01U04",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "ha",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "ha",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0228L01U01",
+      "before": [
+       {
+        "known": "that man",
+        "legoId": "S0227L01",
+        "target": "quell'uomo",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " ha",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " appena",
+        "isGhost": true
+       },
+       {
+        "known": "started to practise speaking",
+        "legoId": "S0228L01",
+        "target": " cominciato a fare pratica parlando",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0227L01",
+        "target": "quell'uomo",
+        "known": "that man",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " ha",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " appena",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0228L01",
+        "target": " cominciato a",
+        "known": "started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0005L02",
+        "target": " fare pratica parlando",
+        "known": "to practise speaking",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that man",
+       "legoId": "S0227L01",
+       "target": "quell'uomo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ha",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ha",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I think that",
+       "legoId": "S0072L01",
+       "target": "penso che",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " abbia",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ho",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "with you",
+       "legoId": "S0001L04",
+       "target": " con te",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ha",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "Italian",
+       "legoId": "S0001L03",
+       "target": " italiano",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ha",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "so",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ha",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": "cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ha",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01B04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ho",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " appena",
+       "isGhost": true
+      },
+      {
+       "known": "started to practise speaking",
+       "legoId": "S0228L01",
+       "target": " cominciato a fare pratica parlando",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0228L01B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0228L01B05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0228L01C01",
+     "seed_number": 228,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "started to",
+     "target_text": "cominciato a",
+     "word_count": 12,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:03:49.497Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "4a95898b-fac0-4e51-ac3b-4c9ce1277c05",
+     "target1_audio_id": "dd537be0-f498-4b15-90b6-8c4783b410a5",
+     "target2_audio_id": "f42a4809-7eeb-4107-b5d5-881786f50c45",
+     "qa_checked": null,
+     "target1_duration_ms": 1360,
+     "target2_duration_ms": 1120,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "1e41ccef-bc20-4d2d-a0d8-86bb200fcfdd",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "cominciato",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " a",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0228L01C02",
+     "seed_number": 228,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "practise speaking",
+     "target_text": "fare pratica parlando",
+     "word_count": 21,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:03:49.497Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "ced28b93-5b56-4889-91d8-4a0b84cb80d3",
+     "target1_audio_id": "b459ca18-fdd9-462d-b9d1-5e7b9ce46454",
+     "target2_audio_id": "cabf1c3c-8037-4ff5-bd8c-10219329ac35",
+     "qa_checked": null,
+     "target1_duration_ms": 1992,
+     "target2_duration_ms": 1752,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "286e019a-6554-41a6-a2ba-b006f2627eee",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "to practise speaking",
+       "legoId": "S0005L02",
+       "target": "fare pratica parlando",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "cf2f58bf-e1eb-42ff-91a0-8c451825e81d"
+   },
+   {
+    "op": "lego.update",
+    "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "35161dea-1746-4a66-8bdd-ddf8dce1c093",
+    "set": {
+     "type": "M",
+     "known_text": "started to practise speaking",
+     "target_text": "cominciato a fare pratica parlando",
+     "components": [
+      {
+       "known": "started to",
+       "target": "cominciato a"
+      },
+      {
+       "known": "practise speaking",
+       "target": "fare pratica parlando"
+      }
+     ],
+     "known_audio_id": "eac287c2-8530-4628-8147-af3c5289ac28",
+     "target1_audio_id": "6e7b4780-e4fb-4b9c-b365-86cd19998e93",
+     "target2_audio_id": "a7281dab-b53f-4c68-9fae-520237688cf8",
+     "presentation_audio_id": "ef5ea377-68e4-4e27-b906-852b86b1d48e"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T15-27-26-035Z-500bf231-cc22-46b8-a620-7ec62db9808c.json"
+ }
+}
