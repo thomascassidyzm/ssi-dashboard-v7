@@ -10,7 +10,7 @@ def slot():
     if time.time()>DEADLINE: print('SLOT TIMEOUT',r.stdout.strip()[:200],flush=True); sys.exit(3)
     time.sleep(90)
 def post(f):
-  r=subprocess.run(['node','../../tools/agent-admin/call.cjs','--key','kai','--agent','kai-926','POST','/api/production/ita_for_eng/edit-batch','--body-file',f],capture_output=True,text=True)
+  r=subprocess.run(['node','../../tools/agent-admin/call.cjs','--key','kai','--agent','kai-926','POST','/api/admin/course-edit/ita_for_eng/edit-batch','--body-file',f],capture_output=True,text=True)
   try: return json.loads(r.stdout)
   except Exception: return {'error':(r.stdout+r.stderr)[-300:]}
 for k in sys.argv[1:]:
