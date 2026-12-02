@@ -29,6 +29,7 @@ const OUT = path.join(__dirname, 'applied');
 const EV = path.join(process.env.HOME, 'ssi-evidence/ssi-dashboard-v7/ops/888-ita-eng-long-lego');
 fs.mkdirSync(OUT, { recursive: true }); fs.mkdirSync(EV, { recursive: true });
 const PURPOSE = 'cs #894 ita_for_eng family-5 long-LEGO split (Kai YES 2 Dec)';
+const APPROVAL = 'kai:2026-12-02:YES to the 20 ita_for_eng long-LEGO splits covers re-recording their lines in the course voice (off Azure, his 1 Dec direction) - cs #894';
 
 const sid = (id) => String(id).split(':').pop();
 const norm = (s) => String(s || '').toLowerCase().replace(/’/g, "'").replace(/[.,!?;:"«»¿¡]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -191,17 +192,25 @@ async function renderNeeds(id, need, real) {
   let chars = 0; const refused = []; const seen = new Set();
   for (const n of need) {
     const key = `${n.role}|${n.text}`; if (clips[key] || seen.has(key)) continue; seen.add(key);
-    const res = await post('/api/audio/render', { courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id}`, dryRun: !real });
-    const b = res.body || {};
+    let res = await post('/api/audio/render', { courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id}`, dryRun: !real });
+    let b = res.body || {};
     if (b.code === 'EXISTS_IN_LANGUAGE') {
-      // the route's own answer: this exact text is already recorded in the language → link an existing clip (no render, 0 chars).
-      // Prefer a Cartesia take (Kai 1 Dec: retire Azure where Cartesia exists; a mix is OK meanwhile), else one in the same role.
+      // Kai's room, 2 Dec: link an existing clip ONLY when it is in this course's own voice for the slot (the voice the refusal
+      // names for "a second performance"); never pull an Azure/xAI take from another course into ita_for_eng. Otherwise re-record
+      // in the course voice under Kai's approval (his YES to the splits; his 1 Dec direction off Azure), as #897·AN does.
+      const own = (String(b.error).match(/second performance in (\S+)/) || [])[1];
       const cands = [...String(b.error).matchAll(/([0-9a-f]{8}-[0-9a-f-]{27}) \(voice ([^,]+), (\S+) (\w+)\)/g)].map((m) => ({ id: m[1], voice: m[2], course: m[3], role: m[4] }));
-      const pick = cands.find((c) => c.voice.startsWith('cartesia')) || cands.find((c) => c.role === n.role) || cands[0];
+      const pick = own && cands.find((c) => c.voice === own);
       if (pick) {
         if (real) { clips[key] = pick.id; fs.writeFileSync(f, JSON.stringify(clips, null, 1)); fs.appendFileSync(path.join(OUT, 'renders.jsonl'), JSON.stringify({ id, role: n.role, text: n.text, audioId: pick.id, source: `exists-in-language:${pick.voice}:${pick.course}`, charsSpent: 0 }) + '\n'); }
-        console.log(`  ${real ? '' : 'DRY '}${n.role} "${n.text}" → EXISTS_IN_LANGUAGE, link ${pick.id} (${pick.voice}, ${pick.course} ${pick.role})`);
+        console.log(`  ${real ? '' : 'DRY '}${n.role} "${n.text}" → EXISTS_IN_LANGUAGE in the course voice, link ${pick.id} (${pick.course} ${pick.role})`);
         continue;
+      }
+      if (real && process.env.CS_CONV_TOKEN) {
+        const r2 = await fetch(POPTY + '/api/audio/render', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT, 'x-cs-conv': process.env.CS_CONV_TOKEN },
+          body: JSON.stringify({ courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id} (re-record in the course voice)`, approval: APPROVAL }) });
+        res = { status: r2.status, body: await r2.json().catch(() => ({})) }; b = res.body || {};
+        console.log(`  ${n.role} "${n.text}" → EXISTS_IN_LANGUAGE (only other voices: ${cands.map((c) => c.voice).join(', ')}); re-record with Kai approval → ${res.status} ${b.source || b.code || ''}`);
       }
     }
     if (res.status !== 200 || !b.ok) { refused.push({ key, status: res.status, code: b.code, error: b.error }); if (real) break; continue; }
@@ -291,6 +300,19 @@ if (require.main === module) (async () => {
     for (const id of rest.length ? rest : Object.keys(PLAN.legos).filter((k) => PLAN.legos[k].status === 'plan')) { const c = check(id, D, Z); console.log(`## ${id}${c.hold.length ? ' HOLD ' + c.hold : ''}\n  ${c.flags.join('\n  ')}`); }
   } else if (cmd === 'build') { const D = await loadApi(false); const b = build(rest[0], D, {}); console.log(b.log.join('\n'), b.holds, b.ops.length, 'ops'); }
   else if (cmd === 'run') console.log(JSON.stringify(await run(rest[0], { render: rest.includes('--render'), apply: rest.includes('--apply') })));
+  else if (cmd === 'relink-known') {
+    // relink-known ID "<text>" lego:<id>… phrase:<id>… — make-before-break: record <text> in the course's English voice (Kai approval past
+    // EXISTS_IN_LANGUAGE), then point the named known slots at it in one batch (expect = the clip they hold now).
+    const [id, text, ...slots] = rest; const f = path.join(OUT, `${id}.clips.json`);
+    const c = fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : {}; delete c[`known|${text}`]; fs.writeFileSync(f, JSON.stringify(c, null, 1));
+    const r = await renderNeeds(id, [{ role: 'known', text }], true); const a = r.clips[`known|${text}`];
+    if (!a) { console.log('HELD: no course-voice clip', JSON.stringify(r.refused)); return; }
+    const ops = slots.map((x) => { const [t, k] = x.split(':'); return t === 'lego' ? { op: 'audio.link', target: 'lego', lego_id: k, slot: 'known', audio_id: a } : { op: 'audio.link', target: 'phrase', phrase_id: `${COURSE}:${k}`, slot: 'known', audio_id: a }; });
+    const d = await post(`/api/production/${COURSE}/edit-batch`, { ops, reason: PURPOSE }); console.log('dry', d.status, d.body.error || '');
+    if (d.status !== 200) return;
+    const ap = await post(`/api/production/${COURSE}/edit-batch`, { ops, apply: true, reason: `${PURPOSE}: course-voice English replaces a cross-course Azure clip (Kai room 2 Dec)` });
+    fs.writeFileSync(path.join(OUT, `${id}-relink-known.json`), JSON.stringify({ ops, response: ap.body }, null, 1)); console.log('APPLIED', ap.status, ap.body.event_id || ap.body.error);
+  }
   else if (cmd === 'readback') await readback(rest[0]);
   else console.log('usage: split.cjs check|build|run|readback');
 })().catch((e) => { console.error(e.stack || e.message); process.exit(1); });

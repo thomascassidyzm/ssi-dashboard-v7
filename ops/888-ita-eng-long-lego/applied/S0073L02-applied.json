@@ -1,0 +1,1341 @@
+{
+ "log": [
+  "S0073L02 → \"I've got more to | ho ancora di più da\" (new, keeps its 8 rows); S0073L03 inserted not-new \"to learn | imparare\" = S0002L02",
+  "  delete component S0073L02C01 I've got | ho",
+  "  delete component S0073L02C02 more to learn | ancora di più da imparare",
+  "  new S0073L02B02 build (bare LEGO): I've got more to | ho ancora di più da"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0073L02",
+   "set": {
+    "known_text": "I've got more to",
+    "target_text": "ho ancora di più da",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "I've got more to learn",
+    "target_text": "ho ancora di più da imparare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0073L02",
+   "slot": "known",
+   "audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0073L02",
+   "slot": "target1",
+   "audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0073L02",
+   "slot": "target2",
+   "audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0073L02",
+   "slot": "presentation",
+   "audio_id": "25998af5-0ccc-409f-b213-a1545e9b3f76"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 73,
+    "lego_index": 3,
+    "known_text": "to learn",
+    "target_text": "imparare",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0073L03",
+   "slot": "known",
+   "audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0073L03",
+   "slot": "target1",
+   "audio_id": "e537ee68-89c4-4b29-96b4-99bbe585fdb8"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0073L03",
+   "slot": "target2",
+   "audio_id": "c7d63210-caed-48c9-afa9-53208aaef14f"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0073L02C01"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0073L02C02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0073L02B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I've got more to",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 19,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 73,
+    "target_text": "ho ancora di più da",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0073L02B02",
+   "slot": "known",
+   "audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0073L02B02",
+   "slot": "target1",
+   "audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0073L02B02",
+   "slot": "target2",
+   "audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "c1a26dc3-c991-4be3-8167-4d9a3e5595d0",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L02"
+    },
+    "before": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "known_text": "I've got more to learn",
+     "target_text": "ho ancora di più da imparare",
+     "type": "M",
+     "components": [
+      {
+       "known": "I've got",
+       "target": "ho"
+      },
+      {
+       "known": "more to learn",
+       "target": "ancora di più da imparare"
+      }
+     ],
+     "known_audio_id": "d227410b-b039-447b-a42f-b7e200cea0c6",
+     "target1_audio_id": "bd4bd223-1bc1-4aaa-910e-14b609000ea0",
+     "target2_audio_id": "cb7e3c43-4159-4a9d-afb3-f523871d6037",
+     "presentation_audio_id": "ab3d908b-f26f-460f-a9ca-6c6d9b8ef6a3"
+    },
+    "after": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L02"
+    },
+    "before": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "known_audio_id": null,
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L02"
+    },
+    "before": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "target1_audio_id": null,
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L02"
+    },
+    "before": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "target2_audio_id": null,
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "target2_audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L02"
+    },
+    "before": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "presentation_audio_id": null,
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "target2_audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01"
+    },
+    "after": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "presentation_audio_id": "25998af5-0ccc-409f-b213-a1545e9b3f76",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "target2_audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 73,
+     "lego_index": 3
+    },
+    "before": null,
+    "after": {
+     "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+     "seed_number": 73,
+     "lego_index": 3,
+     "lego_id": "S0073L03",
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L03"
+    },
+    "before": {
+     "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+     "seed_number": 73,
+     "lego_index": 3,
+     "lego_id": "S0073L03",
+     "known_audio_id": null,
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+     "seed_number": 73,
+     "lego_index": 3,
+     "lego_id": "S0073L03",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L03"
+    },
+    "before": {
+     "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+     "seed_number": 73,
+     "lego_index": 3,
+     "lego_id": "S0073L03",
+     "target1_audio_id": null,
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+     "seed_number": 73,
+     "lego_index": 3,
+     "lego_id": "S0073L03",
+     "target1_audio_id": "e537ee68-89c4-4b29-96b4-99bbe585fdb8",
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L03"
+    },
+    "before": {
+     "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+     "seed_number": 73,
+     "lego_index": 3,
+     "lego_id": "S0073L03",
+     "target2_audio_id": null,
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "target1_audio_id": "e537ee68-89c4-4b29-96b4-99bbe585fdb8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+     "seed_number": 73,
+     "lego_index": 3,
+     "lego_id": "S0073L03",
+     "target2_audio_id": "c7d63210-caed-48c9-afa9-53208aaef14f",
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "target1_audio_id": "e537ee68-89c4-4b29-96b4-99bbe585fdb8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0073L02C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0073L02C01",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I've got",
+     "target_text": "ho",
+     "known_audio_id": "bbf18437-f481-49a7-922d-024b5c1a9ae3",
+     "target1_audio_id": "e671737e-ef39-485a-9fba-064d9dec53c8",
+     "target2_audio_id": "75fbcd84-e99c-4df9-993c-972b2b05a634",
+     "presentation_audio_id": "a4f68080-91a2-4a52-8140-0ec3ac3a21ab"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0073L02C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0073L02C02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "more to learn",
+     "target_text": "ancora di più da imparare",
+     "known_audio_id": "33c91187-3dcf-4283-b565-e270e9927bf3",
+     "target1_audio_id": "2ac4d22f-b761-40c4-9bff-c0fcc91fa06d",
+     "target2_audio_id": "a5ff9579-bb9d-4887-9820-4dda3993a18b",
+     "presentation_audio_id": "8bfecc02-83dc-4205-961a-3b0a441b9f97"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0073L02B02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0073L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0073L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0073L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0073L02",
+      "S0073L03"
+     ]
+    },
+    "considered": 6,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0073L02U05",
+      "before": [
+       {
+        "known": "I've got more to learn",
+        "legoId": "S0073L02",
+        "target": "ho ancora di più da imparare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "now",
+        "legoId": "S0001L05",
+        "target": " adesso",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0009L01",
+        "target": "parlo",
+        "known": "I speak",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0009L02",
+        "target": " un po' di",
+        "known": "a little",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "known": "Italian",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0019L01",
+        "target": " ma",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0073L02",
+        "target": " ho ancora di più da",
+        "known": "I've got more to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0073L02U06",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "so",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "I've got more to learn",
+        "legoId": "S0073L02",
+        "target": " ho ancora di più da imparare",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "so",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " che",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0073L02",
+        "target": " ho ancora di più da",
+        "known": "I've got more to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0073L02U03",
+      "before": [
+       {
+        "known": "I've got more to learn",
+        "legoId": "S0073L02",
+        "target": "ho ancora di più da imparare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "today",
+        "legoId": "S0007L03",
+        "target": " oggi",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0073L02",
+        "target": "ho ancora di più da",
+        "known": "I've got more to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0007L03",
+        "target": " oggi",
+        "known": "today",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0073L02B01",
+      "before": [
+       {
+        "known": "I've got more to learn",
+        "legoId": "S0073L02",
+        "target": "ho ancora di più da imparare",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0073L02",
+        "target": "ho ancora di più da",
+        "known": "I've got more to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0073L02U07",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "sto",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " provando",
+        "isGhost": true
+       },
+       {
+        "known": "why",
+        "legoId": "S0021L01",
+        "target": " perché",
+        "isGhost": false
+       },
+       {
+        "known": "I've got more to learn",
+        "legoId": "S0073L02",
+        "target": " ho ancora di più da imparare",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "sto",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " provando",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0021L01",
+        "target": " perché",
+        "known": "why",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0073L02",
+        "target": " ho ancora di più da",
+        "known": "I've got more to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0073L02U02",
+      "before": [
+       {
+        "known": "thank you very much",
+        "legoId": "S0073L01",
+        "target": "grazie mille",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": ",",
+        "isGhost": true
+       },
+       {
+        "known": "but",
+        "legoId": "S0019L01",
+        "target": " ma",
+        "isGhost": false
+       },
+       {
+        "known": "I've got more to learn",
+        "legoId": "S0073L02",
+        "target": " ho ancora di più da imparare",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0073L01",
+        "target": "grazie mille",
+        "known": "thank you very much",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0019L01",
+        "target": " ma",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0073L02",
+        "target": " ho ancora di più da",
+        "known": "I've got more to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "thank you very much",
+       "legoId": "S0073L01",
+       "target": "grazie mille",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0019L01",
+       "target": " ma",
+       "isGhost": false
+      },
+      {
+       "known": "I've got more to learn",
+       "legoId": "S0073L02",
+       "target": " ho ancora di più da imparare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "sto",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " provando",
+       "isGhost": true
+      },
+      {
+       "known": "why",
+       "legoId": "S0021L01",
+       "target": " perché",
+       "isGhost": false
+      },
+      {
+       "known": "I've got more to learn",
+       "legoId": "S0073L02",
+       "target": " ho ancora di più da imparare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I've got more to learn",
+       "legoId": "S0073L02",
+       "target": "ho ancora di più da imparare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I've got more to learn",
+       "legoId": "S0073L02",
+       "target": "ho ancora di più da imparare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "today",
+       "legoId": "S0007L03",
+       "target": " oggi",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "so",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "I've got more to learn",
+       "legoId": "S0073L02",
+       "target": " ho ancora di più da imparare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I've got more to learn",
+       "legoId": "S0073L02",
+       "target": "ho ancora di più da imparare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "now",
+       "legoId": "S0001L05",
+       "target": " adesso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02B02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02B02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0073L02B02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0073L02C02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "position": 2,
+     "known_text": "more to learn",
+     "target_text": "ancora di più da imparare",
+     "word_count": 25,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:01:20.622Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "33c91187-3dcf-4283-b565-e270e9927bf3",
+     "target1_audio_id": "2ac4d22f-b761-40c4-9bff-c0fcc91fa06d",
+     "target2_audio_id": "a5ff9579-bb9d-4887-9820-4dda3993a18b",
+     "qa_checked": null,
+     "target1_duration_ms": 1760,
+     "target2_duration_ms": 1600,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "8bfecc02-83dc-4205-961a-3b0a441b9f97",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "yet",
+       "legoId": "S0060L02",
+       "target": "ancora",
+       "isGhost": false
+      },
+      {
+       "known": "more",
+       "legoId": "S0023L02",
+       "target": " di più",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " da",
+       "isGhost": true
+      },
+      {
+       "known": "to learn",
+       "legoId": "S0002L02",
+       "target": " imparare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0073L02C01",
+     "seed_number": 73,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "I've got",
+     "target_text": "ho",
+     "word_count": 2,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:01:20.622Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "bbf18437-f481-49a7-922d-024b5c1a9ae3",
+     "target1_audio_id": "e671737e-ef39-485a-9fba-064d9dec53c8",
+     "target2_audio_id": "75fbcd84-e99c-4df9-993c-972b2b05a634",
+     "qa_checked": null,
+     "target1_duration_ms": 640,
+     "target2_duration_ms": 560,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "a4f68080-91a2-4a52-8140-0ec3ac3a21ab",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ho",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "0804c27b-2e60-4729-a99f-18d50382f9b3",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "0804c27b-2e60-4729-a99f-18d50382f9b3"
+   },
+   {
+    "op": "lego.update",
+    "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+    "set": {
+     "type": "M",
+     "known_text": "I've got more to learn",
+     "target_text": "ho ancora di più da imparare",
+     "components": [
+      {
+       "known": "I've got",
+       "target": "ho"
+      },
+      {
+       "known": "more to learn",
+       "target": "ancora di più da imparare"
+      }
+     ],
+     "known_audio_id": "d227410b-b039-447b-a42f-b7e200cea0c6",
+     "target1_audio_id": "bd4bd223-1bc1-4aaa-910e-14b609000ea0",
+     "target2_audio_id": "cb7e3c43-4159-4a9d-afb3-f523871d6037",
+     "presentation_audio_id": "ab3d908b-f26f-460f-a9ca-6c6d9b8ef6a3"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T13-16-18-522Z-c1a26dc3-c991-4be3-8167-4d9a3e5595d0.json"
+ }
+}

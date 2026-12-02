@@ -1,0 +1,110 @@
+{
+ "ops": [
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0073L02",
+   "slot": "known",
+   "audio_id": "51de7233-97a5-46e2-832b-9cc2a123f76b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0073L02B02",
+   "slot": "known",
+   "audio_id": "51de7233-97a5-46e2-832b-9cc2a123f76b"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "6e20ef70-a38b-4aa3-9920-f3aad20921e5",
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0073L02"
+    },
+    "before": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "target2_audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01",
+     "presentation_audio_id": "25998af5-0ccc-409f-b213-a1545e9b3f76"
+    },
+    "after": {
+     "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": "S0073L02",
+     "known_audio_id": "51de7233-97a5-46e2-832b-9cc2a123f76b",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "target2_audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01",
+     "presentation_audio_id": "25998af5-0ccc-409f-b213-a1545e9b3f76"
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0073L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "target2_audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0073L02B02",
+     "seed_number": 73,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "51de7233-97a5-46e2-832b-9cc2a123f76b",
+     "known_text": "I've got more to",
+     "target_text": "ho ancora di più da",
+     "target1_audio_id": "7f4e4b55-ecb1-4652-b6cc-7d36c5eddbc7",
+     "target2_audio_id": "71ee6ba0-b026-4dc0-aed8-7e764154dc01",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0073L02B02",
+    "set": {
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "4a57a066-1c52-4f4d-9225-a2727bc5e5ee",
+    "set": {
+     "known_audio_id": "1e5b44e5-1e69-4f65-9fd4-fa97bf7f95ba"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T13-17-37-445Z-6e20ef70-a38b-4aa3-9920-f3aad20921e5.json"
+ }
+}
