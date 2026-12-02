@@ -29,7 +29,7 @@
  */
 const chain = require('./chain-context.cjs')
 const spokenWords = require('./clip-spoken-words.cjs')
-const { approverOf } = require('./human-take-guard.cjs')
+const { renderApproverOf, SHAPE: APPROVAL_SHAPE } = require('./aran-pod-grant.cjs')
 const adoptException = require('./adopt-exception.cjs')
 const trialMode = require('./audio-trial-mode.cjs')
 const drillCut = require('./drill-cut-guard.cjs')
@@ -137,7 +137,7 @@ function validate(input) {
     seedPosition: input.seedPosition == null ? null : Number(input.seedPosition),
   }
   if (out.seedPosition != null && !(Number.isInteger(out.seedPosition) && out.seedPosition > 0)) throw new RenderRequestError('seedPosition is the line\'s seed number, a positive integer', 400, 'BAD_SEED_POSITION')
-  if (out.approval && !approverOf(out.approval)) throw new RenderRequestError('approval must look like kai:YYYY-MM-DD:<reason> (or tom:YYYY-MM-DD:<reason>)', 400, 'BAD_APPROVAL')
+  if (out.approval && !renderApproverOf(out.approval)) throw new RenderRequestError(APPROVAL_SHAPE, 400, 'BAD_APPROVAL')
   if (out.sequence != null && (out.role !== 'instruction' || !Number.isInteger(out.sequence) || out.sequence < 0)) throw new RenderRequestError('sequence is a non-negative integer, for an instruction only', 400, 'BAD_SEQUENCE')
   if (out.text == null && (out.trial || out.adoptS3Key || out.replaceAudioId)) throw new RenderRequestError('trial, adoptS3Key and replaceAudioId name the words — send text', 400, 'TEXT_REQUIRED')
   if (isSharedRole(out.role) && (out.trial || out.legoId)) throw new RenderRequestError(`a ${out.role} is no LEGO's and no trial's — legoId and trial do not apply`, 400, 'SHARED_ROLE_ALONE')
@@ -303,7 +303,7 @@ async function renderClip(input, deps) {
       const found = await deps.clipsInLanguage({ language: r.language, text: req.text, courseCode: req.courseCode })
       const refusal = existsInLanguage.existsInLanguageRefusal(found, { voiceId: r.voiceId, courseCode: req.courseCode, role: req.role, language: r.language, text: req.text })
       if (refusal) {
-        const grant = deps.rerecordGranted ? await deps.rerecordGranted({ courseCode: req.courseCode, role: req.role, approval: req.approval }) : null
+        const grant = deps.rerecordGranted ? await deps.rerecordGranted({ courseCode: req.courseCode, role: req.role, approval: req.approval, podLine: !!req.podSentenceId }) : null
         if (!grant) throw Object.assign(new RenderRequestError(refusal.message, refusal.status, refusal.code), { existing: refusal.existing })
       }
     }
@@ -559,7 +559,7 @@ async function approvedCastMove(req, row, deps, refusal) {
   if (!req.approval || !deps.verifiedApproval || deps.verifiedApproval !== req.approval) throw refusal
   if (req.voiceId) throw refusal
   if (!deps.castVoice || !deps.rerecordGranted) throw refusal
-  const grant = await deps.rerecordGranted({ courseCode: req.courseCode, role: req.role, approval: req.approval })
+  const grant = await deps.rerecordGranted({ courseCode: req.courseCode, role: req.role, approval: req.approval, podLine: !!req.podSentenceId })
   if (!grant) throw refusal
   const role = voiceSlotFor(req.role)
   const cast = await deps.castVoice({ courseCode: req.courseCode, role, language: row.language })

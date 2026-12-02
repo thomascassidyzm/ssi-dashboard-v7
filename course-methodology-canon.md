@@ -348,6 +348,34 @@ A **LEGO** is a chunk the learner is taught as one unit and can then recombine. 
 
 **L3 — A LEGO's target is capped at 8 syllables, and this cap runs even under skip_validation.** · **HARD** · `language-config.cjs:61` (`MAX_LEGO_SYLLABLES = 8`) · Rejection; pedagogically, an oversized LEGO exceeds what the learner can hold as one chunk · **Automatic, always-on. This is the one size limit that genuinely rejects.**
 
+**L3-X — Named exceptions to L3: `ita_for_eng` LEGOs Kai ruled stay whole over 8 syllables.** · **HARD for these LEGOs only; L3 stays HARD for everything else** · **Kai, 2026-12-02** · Cutting any of them breaks something worse than the size cap protects · **A scan that flags one of these ids as over 8 syllables is reporting a ruled exception, not a defect: do not re-raise it.** A *new* long LEGO, or one of these re-cut to different text, is not covered and is judged under L3 as normal.
+
+Kai was asked "Keep these 5 (plus voleva che te lo dicessi) as exceptions to the 8-syllable rule? Y/N" and answered:
+
+> "Yes, keep them. Of there are any elements that can be taught first (and weren't already taught) that lightens the load of the long lego" — Kai, 2026-12-02
+
+| LEGO | Target | Known | Why it stays whole |
+|---|---|---|---|
+| S0237L01 | voleva che te lo dicessi | he wanted me to tell you | any cut separates the subjunctive *dicessi* from its trigger *voleva che* (K40) |
+| S0238L01 | voleva che tu me lo dicessi | he wanted you to tell me | the same: *dicessi* needs *voleva che* (K40) |
+| S0247L02 | pensavo che quel libro fosse | I thought that book was | *fosse* needs *pensavo che* (K40) |
+| S0387L02 | non pensavo che avesse ragione | I didn't think she was right | *avesse* needs *non pensavo che* (K40) |
+| S0506L02 | prima che ci trasferissimo | before we moved | *trasferissimo* needs *prima che* (K40) |
+| S0646L01 | sta facendo qualcosa, signore | you're doing something sir | *signore* / "sir" is the only thing marking the formal "you" (L20 step 4) |
+
+He was then asked "Leave these 3 as they are? Y/N" about three more held long LEGOs, and answered "Y" (Kai, 2026-12-02, 12:30Z). Two of them come under the same exception; for both, any cut creates a prompt the course already answers differently, which is a ZUT clash:
+
+| LEGO | Target | Known | Why it stays whole |
+|---|---|---|---|
+| S0108L01 | non ci aspettavamo di svegliarci | we didn't expect to wake up | a cut leaves "to wake up" alone, which the course already teaches as *svegliarmi* (S0055L01): one prompt, two answers (ZUT) |
+| S0277L02 | all'inizio della prossima settimana | early next week | a cut creates "next week", already taught as *la settimana prossima* (S0059L03): the same ZUT clash |
+
+The third, S0246L02 *volevo che lei ti aiutasse*, is **not** on this list: it is `is_new:false`, so its basket never plays and it needs nothing.
+
+**What the code does about it, as of 2026-12-02:** nothing. The cap has **no exception mechanism**: `checkLegoSyllables` in `services/course-builder/lib/language-config.cjs` compares an estimate (letters ÷ 3.0 for Italian) with `MAX_LEGO_SYLLABLES = 8` for every LEGO, and `POST /api/seed/complete` (`routes/seed-complete.cjs`, block 1b) rejects on it even under `skip_validation`. By that estimate S0237L01 is 8 and passes; the other seven are 9–11, so **re-submitting any of their seeds through `/api/seed/complete` would be refused `lego_too_large`**. Edits through Popty's edit routes (`course-edit-ops.cjs`) do not run the cap. The rechunk-short-legos tool (`tools/course-optimization/rechunk-short-legos/lib.cjs`) checks the cap too. Building an exception mechanism into the code is a separate decision, not taken.
+
+**The second half of Kai's answer — teach the untaught parts first — was checked against the live course on 2026-12-02 (job #892·AN).** Every part is already taught earlier except *te lo* (S0237L01), *avesse* and *ragione* (S0387L02), *ci aspettavamo* (S0108L01) and *all'inizio* (S0277L02). None of them has a clean earlier home: no earlier seed says *te lo*, *ragione*, *aspettarsi* or *inizio* (L26), and *avesse* on its own is a bare subjunctive (K40). They were left as they are and listed for Kai.
+
 **L4 — A-LEGO is a single meaningful word; M-LEGO is a multi-word chunk. Type is author-declared, never computed.** · **HARD (structural)** · `ralph-methodology.md:94–116` · An M with no components[] is rejected; a mistyped LEGO passes silently and misleads every later reader · Automatic type/components check.
 
 **L5 — When an atom fails ZUT, chunk it up with the context that resolves the ambiguity.** · **HARD** · `calibrate.md:39–48` · The learner hesitates between je/moi/me and confidence collapses · Automatic only after the fact; choosing the chunk size up front is judgement.

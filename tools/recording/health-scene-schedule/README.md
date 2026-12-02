@@ -31,3 +31,10 @@ Health second helix, phase 2 (text only): scene 1 of the North health pod
 - `review-items-scene2.cjs` — scene 2 proposal -> review-page items (accept = keep),
   with the new-vs-scene-1 recording count, counted as the booth counts
   (`health-card.cjs` `sceneLinesOf`).
+- `finalise-scene2.cjs` — Aran's 2026-12-02 12:29Z approval of the rest of scene 2 applied to the
+  authored proposal (#914): `node finalise-scene2.cjs` writes `scene2-approved.json`. It requires
+  `author-scene2.cjs`, so that script's tiling / ZUT / no-repeat-intro stop-checks run first; Aran's four
+  exact intros and the Rhys recast live in `author-scene2.cjs` (EXACT_INTROS) and arrive through it.
+- `scene2-approved.json` — scene 2 as approved (status approved; supersedes #915's partial file).
+  `schedule.cjs` reads it when present and renders scenes 1 and 2; `--scene1-only` gives the old
+  scene 1 page byte for byte.
