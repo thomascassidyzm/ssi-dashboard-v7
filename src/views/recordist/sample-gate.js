@@ -110,15 +110,35 @@ export function approveSampleGateOnUnload({ base, voiceId, build = RECORDER_BUIL
  * The advisory sound check on ONE saved take (the bytes already on this device). Null when it
  * cannot say — an unmeasured take is shown unmeasured, never failed, and never blocks anything.
  */
-export async function measureSampleTake({ base, voiceId, url, withKey = (u) => u, fetchImpl = fetch }) {
+export async function measureSampleTake({ base, voiceId, url, deviceClass = null, withKey = (u) => u, fetchImpl = fetch }) {
   if (!url) return null
   try {
     const blob = await (await fetchImpl(url)).blob()
     const form = new FormData()
     form.append('mimeType', blob.type || 'audio/webm')
+    // The speaker's own baseline is kept per kind of device (cs #21·AO): say which this is.
+    if (deviceClass) form.append('deviceClass', deviceClass)
     form.append('audio', blob, 'take')
     const res = await fetchImpl(withKey(`${base}/api/recording/voice/${encodeURIComponent(voiceId)}/sample-gate/measure`, voiceId), { method: 'POST', body: form })
     if (!res.ok) return null
     return await res.json()
   } catch { return null }
+}
+
+// THE SERIES WAITS ON THE NUMBERS, NOT ONLY THE EAR (cs #21·AO, Tom 2 Dec). Catrin passed her five
+// because "they sounded ok on her speakers"; the measured check said otherwise and was only advice.
+// So when this many of the measured sample takes are flagged (by the setup check's own lines, or by
+// the speaker's own sound on this kind of device), "carry on" is not offered: only Redo. Two, not
+// one, so a single cough or a door never holds a session (the setup check's RECURS_MIN_TAKES).
+export const SAMPLE_BLOCK_MIN_FLAGGED = 2
+
+/** Why the series may not start, in plain words, or null. Pure. checks: { [id]: { measured, hints } } */
+export function sampleBlockReason(checks, total) {
+  const measured = Object.values(checks || {}).filter((c) => c && c.measured)
+  const flagged = measured.filter((c) => Array.isArray(c.hints) && c.hints.length)
+  if (flagged.length < SAMPLE_BLOCK_MIN_FLAGGED) return null
+  const counts = new Map()
+  for (const c of flagged) for (const h of c.hints) counts.set(h, (counts.get(h) || 0) + 1)
+  const top = [...counts.entries()].sort((a, b) => b[1] - a[1])[0][0]
+  return `${flagged.length} of your ${total || measured.length} takes don't sound right yet, so the rest of the session waits. ${top} Then tap Redo these.`
 }

@@ -107,3 +107,25 @@ export function isIOSDevice() {
   const ua = navigator.userAgent || ''
   return /iPhone|iPad|iPod/.test(ua) || (ua.includes('Macintosh') && (navigator.maxTouchPoints || 0) > 1)
 }
+
+// THE KIND OF DEVICE (cs #21·AO, Tom 2 Dec: "some people are recording on iPhones, which do need the
+// voice processing to be reasonable"). A phone (iPhone, iPad, Android) records with the voice chain on,
+// always, and is judged against its speaker's own phone takes; anything else is a laptop or desktop,
+// judged against the speaker's own plug-in-mic takes (services/voice-engine/take-quality-drift.cjs).
+/** 'phone' | 'plugged_in' from a user agent and touch-point count. Pure. */
+export function deviceClassOf({ userAgent = '', maxTouchPoints = 0 } = {}) {
+  const ua = String(userAgent || '')
+  if (/iPhone|iPad|iPod|Android|Mobile/.test(ua)) return 'phone'
+  if (ua.includes('Macintosh') && Number(maxTouchPoints) > 1) return 'phone' // iPadOS asks for the desktop site
+  return 'plugged_in'
+}
+
+export function currentDeviceClass() {
+  if (typeof navigator === 'undefined') return 'plugged_in'
+  return deviceClassOf({ userAgent: navigator.userAgent, maxTouchPoints: navigator.maxTouchPoints })
+}
+
+/** The capture profile a device class must use, or null when the artist's choice stands. Pure. */
+export function forcedProfileFor(deviceClass) {
+  return deviceClass === 'phone' ? 'phone' : null
+}
