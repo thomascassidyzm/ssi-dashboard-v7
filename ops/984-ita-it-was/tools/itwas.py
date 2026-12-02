@@ -72,7 +72,7 @@ def slots(row):
     return {k: row.get(f'{k}_audio_id') for k in ('known', 'target1', 'target2')}
 
 
-# Seed 130's English was already fixed ("that was a surrpise" -> "it was a surprise") by edit event 3782e496 at
+# Seed 130's English was already fixed ("that was a surrpise" -> "it was a surprise") by #921 (family 9, table d/0aed36d2; edit event 3782e496, known clip 665cae90) at
 # 2 Dec 13:53:34Z, after #979 read the course. That drift is the very typo fix this ruling asked for, and this job
 # only changes the Italian there, with expect = the live (fixed) English — so the newer fix is kept, never overwritten.
 KNOWN_DRIFT_OK = {('S0130', "it was a surprise, because he's my friend"),
