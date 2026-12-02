@@ -40,9 +40,17 @@ const sexOfHumanVoice = (v) => HUMAN_VOICE_SEX[String(v || '').trim().toLowerCas
  *   lineWelshVoice   the Welsh (target) clip voice of the line being voiced
  *   characterWelshVoices   the Welsh clip voices of every line of that speaker in the pod
  *   castGender   the pod cast map's gender for the speaker ('f' | 'm' | null)
- * → { sex: 'f'|'m'|null, split: boolean, source: 'welsh-voice'|'line-welsh-voice'|'cast-map'|null }
+ *   recastGender the sex declared for the character in pod-declared-cast.cjs ('f' | 'm' | null); wins when given
+ * → { sex: 'f'|'m'|null, split: boolean, source: 'declared-cast'|'welsh-voice'|'line-welsh-voice'|'cast-map'|null }
  */
-function characterSex({ lineWelshVoice = null, characterWelshVoices = [], castGender = null } = {}) {
+function characterSex({ lineWelshVoice = null, characterWelshVoices = [], castGender = null, recastGender = null } = {}) {
+  // A CHARACTER RECAST AFTER ITS WELSH WAS RECORDED (cs #864·AN). The health pods' nurse became a man (Nyrs Rhys) and the
+  // ward patient a woman (Gwen Hughes) on Aran's ruling of 2026-12-02, while every North Welsh line still carries the old
+  // reader's take (Catrin's on the nurse, Aran's on the patient) until the new reader records it. Read by the Welsh voices,
+  // the nurse would stay a woman and his English would be rendered in Catrin's clone. So a sex a person DECLARED for the
+  // character (voice-engine/pod-declared-cast.cjs, passed in as recastGender) answers first; the Welsh voices answer only
+  // where nobody declared one.
+  if (recastGender === 'f' || recastGender === 'm') return { sex: recastGender, split: false, source: 'declared-cast' }
   const sexes = new Set(characterWelshVoices.map(sexOfHumanVoice).filter(Boolean))
   if (sexes.size === 1) return { sex: [...sexes][0], split: false, source: 'welsh-voice' }
   if (sexes.size > 1) {
