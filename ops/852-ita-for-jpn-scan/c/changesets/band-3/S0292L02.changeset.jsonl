@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0292L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0292L02 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.650Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0292L02U05","set":{"known_text":"あなたが間に合うように終わらせられることが大切です。","target_text":"è importante che tu riesca a finire in tempo"},"expect":{"known_text":"彼が話せるようになれるといいです。","target_text":"spero che lui riesca a parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0292L02U05","slot":"known","audio_id":"5f8257d6-9c1a-44ab-9929-cef0e7ee97b4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0292L02U05","slot":"target1","audio_id":"e2651372-9dde-4ac3-a104-d08e1ff1bbe3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0292L02U05","slot":"target2","audio_id":"a7c404ea-63d0-49e4-9ca2-d01f72057802"}

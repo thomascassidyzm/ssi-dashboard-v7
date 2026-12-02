@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-2-S0133L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0133L02 into a different frame, new clips linked","computed_from":"plans/band-2.plan.json + renders/band-2.jsonl","created_at":"2026-12-02T13:02:10.692Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0133L02U03","set":{"known_text":"私たちは一緒に答えを見つけなければならない","target_text":"dobbiamo trovare la risposta insieme"},"expect":{"known_text":"一緒にいるのが好きだ","target_text":"mi piace stare insieme"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0133L02U03","slot":"known","audio_id":"a84483a4-c66b-4e95-bf4c-23a912747355"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0133L02U03","slot":"target1","audio_id":"84a85a79-ab15-47a5-9906-747ff9622aba"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0133L02U03","slot":"target2","audio_id":"6b3eb4cc-557c-4f85-babc-a482be047deb"}

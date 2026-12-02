@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0292L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0292L01 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0292L01U05","set":{"known_text":"パーティーは土曜日です。","target_text":"la festa è sabato"},"expect":{"known_text":"パーティーに行きませんか？","target_text":"ti piacerebbe andare alla festa?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0292L01U05","slot":"known","audio_id":"26f52302-558f-459e-be18-cbf8fd07f681"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0292L01U05","slot":"target1","audio_id":"9e33ac02-3d1c-4680-9d5b-d06cd130b54f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0292L01U05","slot":"target2","audio_id":"ba1f5d7b-946f-46cd-b6f3-88c6ecc31c1b"}

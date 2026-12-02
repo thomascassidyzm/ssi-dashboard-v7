@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-2-S0205L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0205L02 into a different frame, new clips linked","computed_from":"plans/band-2.plan.json + renders/band-2.jsonl","created_at":"2026-12-02T13:02:10.693Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0205L02U05","set":{"known_text":"あなたを手伝おうとしていました。","target_text":"stavo cercando di aiutarti"},"expect":{"known_text":"何を書こうとしていたか思い出せませんでした。","target_text":"non riuscivo a ricordare quello che stavo cercando di scrivere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0205L02U05","slot":"known","audio_id":"fd19dbba-1f27-49bc-b430-87a749237f30"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0205L02U05","slot":"target1","audio_id":"fb4a468b-7f6d-4264-8d61-70f81b02335e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0205L02U05","slot":"target2","audio_id":"38b2fb20-d4cf-41b1-83d3-ec1b1114fd1f"}

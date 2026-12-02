@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-2-S0146L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0146L01 into a different frame, new clips linked","computed_from":"plans/band-2.plan.json + renders/band-2.jsonl","created_at":"2026-12-02T13:02:10.692Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0146L01U05","set":{"known_text":"私のアイデアはうまくいくようだ","target_text":"la mia idea sembra funzionare"},"expect":{"known_text":"今日はうまくいかないようだ","target_text":"non sembra funzionare oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0146L01U05","slot":"known","audio_id":"0a6ba191-7d83-4c50-96f3-ae99a0c36f8f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0146L01U05","slot":"target1","audio_id":"28294016-8a82-441a-9989-b3b507c30446"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0146L01U05","slot":"target2","audio_id":"b2672e81-6aa9-4d39-bb8d-a598057074c5"}

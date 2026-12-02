@@ -1,0 +1,155 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0023L01",
+   "expect": {
+    "known_text": "始める",
+    "target_text": "iniziare a",
+    "known_audio_id": "7a777ca2-a4d6-4507-970c-3a8be6e530b3",
+    "presentation_audio_id": "c8072e64-6916-4025-9a2f-bb9f8d8bd783"
+   },
+   "set": {
+    "known_text": "〜し始める"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0023L01",
+   "slot": "known",
+   "audio_id": "4a9a28bd-a4ab-4829-8d26-cdbf8ce3c549"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0023L01",
+   "slot": "presentation",
+   "audio_id": "6020e670-9ca1-45ae-86d5-91ef739fcd4e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_jpn:S0023L01B01",
+   "expect": {
+    "known_text": "始める",
+    "target_text": "iniziare a",
+    "known_audio_id": "7a777ca2-a4d6-4507-970c-3a8be6e530b3"
+   },
+   "set": {
+    "known_text": "〜し始める"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0023L01B01",
+   "slot": "known",
+   "audio_id": "4a9a28bd-a4ab-4829-8d26-cdbf8ce3c549"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0081L01",
+   "expect": {
+    "known_text": "始める",
+    "target_text": "iniziare",
+    "presentation_audio_id": null
+   },
+   "set": {
+    "presentation_audio_id": "c8072e64-6916-4025-9a2f-bb9f8d8bd783"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_jpn:S0028L02U02",
+   "expect": {
+    "known_text": "できるだけ早くイタリア語を学びたいです。",
+    "target_text": "voglio imparare italiano il prima possibile",
+    "known_audio_id": "e204cf70-20d1-4433-83e7-e29815ac49f1",
+    "target1_audio_id": "9bd0da70-ad45-4d63-a024-e078037fd269",
+    "target2_audio_id": "8fa6b49b-2c43-4886-8ccd-d382382879aa"
+   },
+   "set": {
+    "known_text": "できるだけ早くイタリア語を話したいです。",
+    "target_text": "voglio parlare italiano il prima possibile"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0028L02U02",
+   "slot": "known",
+   "audio_id": "408748fc-75e4-45cf-b6a3-22c454c8c4b3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0028L02U02",
+   "slot": "target1",
+   "audio_id": "08be71ab-85d4-4835-9641-6fb202c89586"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0028L02U02",
+   "slot": "target2",
+   "audio_id": "aa1a2dfc-f14f-49ec-80e5-1e979e35d1c8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_jpn:S0063L02U01",
+   "expect": {
+    "known_text": "もっと時間が必要です。",
+    "target_text": "ho bisogno di avere più tempo",
+    "known_audio_id": "45d61ad6-fbf6-4f1e-b3da-ef31a47176b4"
+   },
+   "set": {
+    "known_text": "もっと時間を持つ必要があります。"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0063L02U01",
+   "slot": "known",
+   "audio_id": "540e8d9c-3f09-4608-84f3-ae249bd1ea29"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_jpn:S0191L01U04",
+   "expect": {
+    "known_text": "全然心配していません。",
+    "target_text": "non mi preoccupo per niente",
+    "known_audio_id": "48ec4162-8fc5-48b5-b32b-f84c6d51fff9"
+   },
+   "set": {
+    "known_text": "全然心配しません。"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0191L01U04",
+   "slot": "known",
+   "audio_id": "6f27b240-73c9-42db-b6a8-fd3ab4e3a6ec"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_jpn:S0270L02U04",
+   "expect": {
+    "known_text": "全然心配していません。",
+    "target_text": "non sono per niente preoccupato",
+    "known_audio_id": "48ec4162-8fc5-48b5-b32b-f84c6d51fff9"
+   },
+   "set": {
+    "known_text": "全然心配ではありません。"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0270L02U04",
+   "slot": "known",
+   "audio_id": "f87feb37-ead5-443d-a7b2-3a8d597afb37"
+  }
+ ]
+}

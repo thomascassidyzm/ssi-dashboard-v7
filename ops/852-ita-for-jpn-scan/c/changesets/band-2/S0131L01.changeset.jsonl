@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-2-S0131L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0131L01 into a different frame, new clips linked","computed_from":"plans/band-2.plan.json + renders/band-2.jsonl","created_at":"2026-12-02T13:02:10.692Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0131L01U05","set":{"known_text":"答えは頭の中にある","target_text":"la risposta è nella mia testa"},"expect":{"known_text":"頭の中にたくさんの言葉がある","target_text":"ho molte parole nella mia testa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0131L01U05","slot":"known","audio_id":"12e3aab4-f794-4224-87eb-d793d222c143"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0131L01U05","slot":"target1","audio_id":"f7e64254-4be6-4965-9600-a127f2570532"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0131L01U05","slot":"target2","audio_id":"b2c94d35-dbb9-426a-9713-2201c114eef9"}
