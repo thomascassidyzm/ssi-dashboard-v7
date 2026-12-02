@@ -1,0 +1,400 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0205L02U05",
+   "set": {
+    "target_text": "stavo provando a scoprire che cosa succederà domani",
+    "decomposition": [
+     {
+      "legoId": "S0205L02",
+      "target": "stavo provando a",
+      "known": "I was trying to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0017L01",
+      "target": " scoprire",
+      "known": "to find out",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0012L03",
+      "target": " che cosa succederà",
+      "known": "what will happen",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0012L04",
+      "target": " domani",
+      "known": "tomorrow",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "stavo provando a scoprire cosa succederà domani",
+    "known_text": "I was trying to find out what will happen tomorrow"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0205L02U05",
+   "slot": "target1",
+   "audio_id": "b3555ce3-248f-4d09-a335-e68db298e822"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0205L02U05",
+   "slot": "target2",
+   "audio_id": "a2c0160e-948f-40cc-8399-46079dc95393"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0383L02U07",
+   "set": {
+    "target_text": "che cosa succederà in giardino",
+    "decomposition": [
+     {
+      "legoId": "S0012L03",
+      "target": "che cosa succederà",
+      "known": "what will happen",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0383L02",
+      "target": " in giardino",
+      "known": "in the garden",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "cosa succederà in giardino",
+    "known_text": "what will happen in the garden"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0383L02U07",
+   "slot": "target1",
+   "audio_id": "dfd17ae4-455c-44b2-a1b9-db1faa0cf1fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0383L02U07",
+   "slot": "target2",
+   "audio_id": "2aeaffc5-73f8-498e-93bc-208a47daf3fa"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "b14c7f9b-64e9-49c6-bff1-747ca2ecfff8",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0205L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0205L02U05",
+     "seed_number": 205,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "stavo provando a scoprire cosa succederà domani",
+     "decomposition": [
+      {
+       "known": "I was trying to",
+       "legoId": "S0205L02",
+       "target": "stavo provando a",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      }
+     ],
+     "known_text": "I was trying to find out what will happen tomorrow",
+     "known_audio_id": "063d2509-3054-43bf-8a51-8b7b8fd9608b",
+     "target1_audio_id": "ae5e5672-a503-4536-97cf-f949ef766d4c",
+     "target2_audio_id": "deea96a8-60c4-4d8f-906d-5f2aeeb5189c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0205L02U05",
+     "seed_number": 205,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "stavo provando a scoprire che cosa succederà domani",
+     "decomposition": [
+      {
+       "known": "I was trying to",
+       "legoId": "S0205L02",
+       "target": "stavo provando a",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to find out",
+       "legoId": "S0017L01",
+       "target": " scoprire",
+       "isGhost": false
+      },
+      {
+       "known": "what will happen",
+       "legoId": "S0012L03",
+       "target": " che cosa succederà",
+       "isGhost": false
+      },
+      {
+       "known": "tomorrow",
+       "legoId": "S0012L04",
+       "target": " domani",
+       "isGhost": false
+      }
+     ],
+     "known_text": "I was trying to find out what will happen tomorrow",
+     "known_audio_id": "063d2509-3054-43bf-8a51-8b7b8fd9608b",
+     "target1_audio_id": "b3555ce3-248f-4d09-a335-e68db298e822",
+     "target2_audio_id": "a2c0160e-948f-40cc-8399-46079dc95393",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0205L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0205L02U05",
+     "seed_number": 205,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "b3555ce3-248f-4d09-a335-e68db298e822",
+     "known_text": "I was trying to find out what will happen tomorrow",
+     "target_text": "stavo provando a scoprire che cosa succederà domani",
+     "known_audio_id": "063d2509-3054-43bf-8a51-8b7b8fd9608b",
+     "target2_audio_id": "a2c0160e-948f-40cc-8399-46079dc95393",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0205L02U05",
+     "seed_number": 205,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "b3555ce3-248f-4d09-a335-e68db298e822",
+     "known_text": "I was trying to find out what will happen tomorrow",
+     "target_text": "stavo provando a scoprire che cosa succederà domani",
+     "known_audio_id": "063d2509-3054-43bf-8a51-8b7b8fd9608b",
+     "target2_audio_id": "a2c0160e-948f-40cc-8399-46079dc95393",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0205L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0205L02U05",
+     "seed_number": 205,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "a2c0160e-948f-40cc-8399-46079dc95393",
+     "known_text": "I was trying to find out what will happen tomorrow",
+     "target_text": "stavo provando a scoprire che cosa succederà domani",
+     "known_audio_id": "063d2509-3054-43bf-8a51-8b7b8fd9608b",
+     "target1_audio_id": "b3555ce3-248f-4d09-a335-e68db298e822",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0205L02U05",
+     "seed_number": 205,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "a2c0160e-948f-40cc-8399-46079dc95393",
+     "known_text": "I was trying to find out what will happen tomorrow",
+     "target_text": "stavo provando a scoprire che cosa succederà domani",
+     "known_audio_id": "063d2509-3054-43bf-8a51-8b7b8fd9608b",
+     "target1_audio_id": "b3555ce3-248f-4d09-a335-e68db298e822",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0383L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0383L02U07",
+     "seed_number": 383,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "cosa succederà in giardino",
+     "decomposition": null,
+     "known_text": "what will happen in the garden",
+     "known_audio_id": "2f8b5dde-1294-454d-9684-0b59ce947c98",
+     "target1_audio_id": "e63150d9-3b19-4448-8bc8-62836bbbc02f",
+     "target2_audio_id": "82fcacfe-dbb8-4f9b-9103-afed2a19256a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0383L02U07",
+     "seed_number": 383,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "che cosa succederà in giardino",
+     "decomposition": [
+      {
+       "known": "what will happen",
+       "legoId": "S0012L03",
+       "target": "che cosa succederà",
+       "isGhost": false
+      },
+      {
+       "known": "in the garden",
+       "legoId": "S0383L02",
+       "target": " in giardino",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "known_text": "what will happen in the garden",
+     "known_audio_id": "2f8b5dde-1294-454d-9684-0b59ce947c98",
+     "target1_audio_id": "dfd17ae4-455c-44b2-a1b9-db1faa0cf1fb",
+     "target2_audio_id": "2aeaffc5-73f8-498e-93bc-208a47daf3fa",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0383L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0383L02U07",
+     "seed_number": 383,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "dfd17ae4-455c-44b2-a1b9-db1faa0cf1fb",
+     "known_text": "what will happen in the garden",
+     "target_text": "che cosa succederà in giardino",
+     "known_audio_id": "2f8b5dde-1294-454d-9684-0b59ce947c98",
+     "target2_audio_id": "2aeaffc5-73f8-498e-93bc-208a47daf3fa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0383L02U07",
+     "seed_number": 383,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "dfd17ae4-455c-44b2-a1b9-db1faa0cf1fb",
+     "known_text": "what will happen in the garden",
+     "target_text": "che cosa succederà in giardino",
+     "known_audio_id": "2f8b5dde-1294-454d-9684-0b59ce947c98",
+     "target2_audio_id": "2aeaffc5-73f8-498e-93bc-208a47daf3fa",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0383L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0383L02U07",
+     "seed_number": 383,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "2aeaffc5-73f8-498e-93bc-208a47daf3fa",
+     "known_text": "what will happen in the garden",
+     "target_text": "che cosa succederà in giardino",
+     "known_audio_id": "2f8b5dde-1294-454d-9684-0b59ce947c98",
+     "target1_audio_id": "dfd17ae4-455c-44b2-a1b9-db1faa0cf1fb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0383L02U07",
+     "seed_number": 383,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "2aeaffc5-73f8-498e-93bc-208a47daf3fa",
+     "known_text": "what will happen in the garden",
+     "target_text": "che cosa succederà in giardino",
+     "known_audio_id": "2f8b5dde-1294-454d-9684-0b59ce947c98",
+     "target1_audio_id": "dfd17ae4-455c-44b2-a1b9-db1faa0cf1fb",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0383L02U07",
+    "set": {
+     "target_text": "cosa succederà in giardino",
+     "target1_audio_id": "e63150d9-3b19-4448-8bc8-62836bbbc02f",
+     "target2_audio_id": "82fcacfe-dbb8-4f9b-9103-afed2a19256a",
+     "decomposition": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0205L02U05",
+    "set": {
+     "target_text": "stavo provando a scoprire cosa succederà domani",
+     "target1_audio_id": "ae5e5672-a503-4536-97cf-f949ef766d4c",
+     "target2_audio_id": "deea96a8-60c4-4d8f-906d-5f2aeeb5189c",
+     "decomposition": [
+      {
+       "known": "I was trying to",
+       "legoId": "S0205L02",
+       "target": "stavo provando a",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T14-20-03-358Z-b14c7f9b-64e9-49c6-bff1-747ca2ecfff8.json"
+ }
+}

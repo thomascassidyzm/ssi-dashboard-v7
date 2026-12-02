@@ -7,5 +7,5 @@
 | `full/clips.json` | clip id per row/slot for the other 87 rows | no (re-run asks the library) |
 | `full/applied-*.json` | each applied chunk: ops + Popty answer incl. undo | no |
 
-Result: 90 applied, 2 held as mismatch (S0205L02U05, S0383L02U07: English changed by another job mid-run; their clips were rendered, not linked), 203 held/kept (Q9 preposition = ruled keep; qualunque cosa; cosa = thing). 5,650 chars rendered.
-Table: https://watson.saysomethingin.app/k/1xgE8TZ4NHR90fZkx_fI0G/d/3588ea09 · listening (UNHEARD): https://watson.saysomethingin.app/k/g3ISpaII4nS5D2X42U2OHe/d/0535492d
+Result: 92 applied (S0205L02U05 + S0383L02U07 first held as mismatch while #911 changed their English, applied after, ev b14c7f9b), 203 held/kept (Q9 preposition = ruled keep; qualunque cosa; cosa = thing). 5,650 chars rendered.
+Table v2: https://watson.saysomethingin.app/k/PPPLSe9UIGaTEREWP92Vgr/d/b9807b09 · listening (UNHEARD): https://watson.saysomethingin.app/k/g3ISpaII4nS5D2X42U2OHe/d/0535492d + last 2 rows https://watson.saysomethingin.app/k/toYfnr8hTPQ9sFYJdw2Tvu/d/d6243160
