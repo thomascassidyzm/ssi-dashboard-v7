@@ -1,0 +1,37 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-953-adesso-now","course":"ita_for_eng","job":"#953 (Kai YES 2 Dec 13:06Z, audit d/db923b9c Q19)","why":"adesso rows: English \"right now\" -> \"now\" (adesso = now, seed 1; subito = right now, seed 489); new known clips linked","computed_from":"rows.json + renders.jsonl","created_at":"2026-12-02T13:35:44.532Z","ops":36}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0121L04U04","set":{"known_text":"the car isn't working now"},"expect":{"known_text":"the car isn't working right now","target_text":"la macchina non funziona adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0121L04U04","slot":"known","audio_id":"1b506254-cee5-4583-b8aa-cbde6fd32a70"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0192L01U03","set":{"known_text":"I'm busy now"},"expect":{"known_text":"I'm busy right now","target_text":"sono occupato adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0192L01U03","slot":"known","audio_id":"0330b169-c676-4247-bf4e-922bfc1936da"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0192L01U07","set":{"known_text":"I'm too busy to talk now"},"expect":{"known_text":"I'm too busy to talk right now","target_text":"sono troppo occupato per parlare adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0192L01U07","slot":"known","audio_id":"1958283d-6fea-445f-a9bd-13a42dc8ee7e"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0193L01B04","set":{"known_text":"I'm sorry but I'm too busy now"},"expect":{"known_text":"I'm sorry but I'm too busy right now","target_text":"mi dispiace, ma sono troppo occupato adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0193L01B04","slot":"known","audio_id":"778af3dc-0b00-4798-ba35-a5253ba34e78"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0302L02U04","set":{"known_text":"I don't want to live in a city now"},"expect":{"known_text":"I don't want to live in a city right now","target_text":"non voglio vivere in una città adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0302L02U04","slot":"known","audio_id":"7de7a3eb-c862-431c-b1ae-ec210a246b21"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0306L03U06","set":{"known_text":"your friend said that he doesn't want to sit down now"},"expect":{"known_text":"your friend said that he doesn't want to sit down right now","target_text":"il tuo amico ha detto che non vuole sedersi adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0306L03U06","slot":"known","audio_id":"d5824fe1-2a21-41b5-9524-f964f47e5e6a"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0320L01U04","set":{"known_text":"he doesn't need to speak Italian now"},"expect":{"known_text":"he doesn't need to speak Italian right now","target_text":"non ha bisogno di parlare italiano adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0320L01U04","slot":"known","audio_id":"3ec5d165-8152-4aa3-847a-f38261a326d8"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0424L02U03","set":{"known_text":"they're still wasting everybody's time now"},"expect":{"known_text":"they're still wasting everybody's time right now","target_text":"stanno ancora sprecando il tempo di tutti adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0424L02U03","slot":"known","audio_id":"085866eb-4da8-4aa3-8f41-5f7891715cd6"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0496L03U03","set":{"known_text":"I'm not planning to leave now"},"expect":{"known_text":"I'm not planning to leave right now","target_text":"non ho intenzione di andare via adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0496L03U03","slot":"known","audio_id":"7ce65f69-3e17-4433-b60c-8f52701ace38"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0595L01U05","set":{"known_text":"I need to lie down now"},"expect":{"known_text":"I need to lie down right now","target_text":"ho bisogno di sdraiarmi adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0595L01U05","slot":"known","audio_id":"d87b372f-1efe-439d-bac2-088879173ed1"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0626L01U02","set":{"known_text":"I'm thirsty now"},"expect":{"known_text":"I'm thirsty right now","target_text":"ho sete adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0626L01U02","slot":"known","audio_id":"825976ba-4bdc-46df-b7c4-6de292b6f72d"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0631L01B04","set":{"known_text":"what would you like now?"},"expect":{"known_text":"what would you like right now?","target_text":"che cosa vuoi adesso?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0631L01B04","slot":"known","audio_id":"cb73160f-0de6-4f69-90eb-c6dad9f07678"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0634L02B03","set":{"known_text":"I'd like one of those now"},"expect":{"known_text":"I'd like one of those right now","target_text":"ne vorrei uno di quelli adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0634L02B03","slot":"known","audio_id":"ac61f66b-f5ad-43de-addc-b7785c65d94e"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0637L01U03","set":{"known_text":"where is she now?"},"expect":{"known_text":"where is she right now?","target_text":"dov'è lei adesso?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0637L01U03","slot":"known","audio_id":"2835ae46-5a64-4d14-bd82-ed2b0fc2ad53"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0642L02B03","set":{"known_text":"how do you feel now?"},"expect":{"known_text":"how do you feel right now?","target_text":"come si sente adesso?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0642L02B03","slot":"known","audio_id":"f20c1e02-6243-4eec-a81f-2e0bb9824549"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0642L02U03","set":{"known_text":"how do you feel now madam?"},"expect":{"known_text":"how do you feel right now madam?","target_text":"come si sente adesso, signora?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0642L02U03","slot":"known","audio_id":"73f544fb-d5ed-41a0-a62b-290413d8a896"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0657L01U04","set":{"known_text":"how do you all feel now?"},"expect":{"known_text":"how do you all feel right now?","target_text":"come vi sentite adesso?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0657L01U04","slot":"known","audio_id":"eed40a4f-f087-442d-a7ba-93d1c3f0cd66"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0667L01B03","set":{"known_text":"do you all mind now?"},"expect":{"known_text":"do you all mind right now?","target_text":"vi dispiace adesso?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0667L01B03","slot":"known","audio_id":"989ff167-5434-43f0-a9fd-5cfaa1619649"}

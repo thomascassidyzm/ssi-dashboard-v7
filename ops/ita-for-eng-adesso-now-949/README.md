@@ -8,3 +8,10 @@ Data-only apply record. English side only; Italian and its clips untouched.
 - `audio-dry-run.jsonl`: 18 known lines, 331 chars planned (7 from the library).
 - `renders.jsonl`: clips made (library or rendered).
 - `changeset.jsonl` + `.applied.jsonl`: the edit (phrase.update with expect = live text, plus audio.link of the known slot), and its undo file name.
+
+## Applied 2 Dec 13:37Z
+- 18 rows, one batch: content event `3993e0ea-dc36-4e5f-bc7f-7fa291ecebec`, undo file `2026-12-02T13-37-14-327Z-3993e0ea-dc36-4e5f-bc7f-7fa291ecebec.json`
+  (POST :3470/api/admin/course-edit/ita_for_eng/edit-batch {"undo_file":…,"apply":true}). 0 drift, 0 refused.
+- `readback.json`: every row read back live (new English, unchanged Italian, new known clip id): 18/18 OK.
+- Audio: 331 Cartesia chars (11 rendered, 7 from the library). Italian clips untouched (only the known slot linked).
+- Listening page: `listen-page.url` (UNHEARD).
