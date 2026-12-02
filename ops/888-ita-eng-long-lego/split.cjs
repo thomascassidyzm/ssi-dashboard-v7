@@ -193,6 +193,17 @@ async function renderNeeds(id, need, real) {
     const key = `${n.role}|${n.text}`; if (clips[key] || seen.has(key)) continue; seen.add(key);
     const res = await post('/api/audio/render', { courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id}`, dryRun: !real });
     const b = res.body || {};
+    if (b.code === 'EXISTS_IN_LANGUAGE') {
+      // the route's own answer: this exact text is already recorded in the language → link an existing clip (no render, 0 chars).
+      // Prefer a Cartesia take (Kai 1 Dec: retire Azure where Cartesia exists; a mix is OK meanwhile), else one in the same role.
+      const cands = [...String(b.error).matchAll(/([0-9a-f]{8}-[0-9a-f-]{27}) \(voice ([^,]+), (\S+) (\w+)\)/g)].map((m) => ({ id: m[1], voice: m[2], course: m[3], role: m[4] }));
+      const pick = cands.find((c) => c.voice.startsWith('cartesia')) || cands.find((c) => c.role === n.role) || cands[0];
+      if (pick) {
+        if (real) { clips[key] = pick.id; fs.writeFileSync(f, JSON.stringify(clips, null, 1)); fs.appendFileSync(path.join(OUT, 'renders.jsonl'), JSON.stringify({ id, role: n.role, text: n.text, audioId: pick.id, source: `exists-in-language:${pick.voice}:${pick.course}`, charsSpent: 0 }) + '\n'); }
+        console.log(`  ${real ? '' : 'DRY '}${n.role} "${n.text}" → EXISTS_IN_LANGUAGE, link ${pick.id} (${pick.voice}, ${pick.course} ${pick.role})`);
+        continue;
+      }
+    }
     if (res.status !== 200 || !b.ok) { refused.push({ key, status: res.status, code: b.code, error: b.error }); if (real) break; continue; }
     const spent = real ? (b.charsSpent || 0) : (b.wouldSpendChars ?? (b.source === 'library' ? 0 : n.text.length));
     chars += spent;
@@ -224,7 +235,7 @@ async function genderRows(texts, real) {
 
 function signedBatch(body) {
   const f = path.join(process.env.CS_SCRATCH || '/tmp', `batch-${Date.now()}.json`); fs.writeFileSync(f, JSON.stringify(body));
-  const out = execFileSync('node', [path.join(ROOT, 'tools/agent-admin/call.cjs'), '--key', 'kai', '--agent', AGENT, 'POST', `/api/production/${COURSE}/edit-batch`, '--body-file', f], { encoding: 'utf8', maxBuffer: 64 << 20 });
+  let out; try { out = execFileSync('node', [path.join(ROOT, 'tools/agent-admin/call.cjs'), '--key', 'kai', '--agent', AGENT, 'POST', `/api/admin/course-edit/${COURSE}/edit-batch`, '--body-file', f], { encoding: 'utf8', maxBuffer: 64 << 20 }); } catch (e) { out = String(e.stdout || '{}'); }
   return JSON.parse(out.slice(out.indexOf('{')));
 }
 

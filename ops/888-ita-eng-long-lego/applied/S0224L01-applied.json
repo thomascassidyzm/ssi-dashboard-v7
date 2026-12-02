@@ -1,0 +1,1218 @@
+{
+ "log": [
+  "S0224L01 → \"he's just started to | ha appena cominciato a\" (new, keeps its 8 rows); S0224L02 inserted not-new \"to learn | imparare\" = S0002L02",
+  "  new S0224L01B04 build (bare LEGO): he's just started to | ha appena cominciato a"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0224L01",
+   "set": {
+    "known_text": "he's just started to",
+    "target_text": "ha appena cominciato a",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "he's just started to learn",
+    "target_text": "ha appena cominciato a imparare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0224L01",
+   "slot": "known",
+   "audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0224L01",
+   "slot": "target1",
+   "audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0224L01",
+   "slot": "target2",
+   "audio_id": "f99bf3af-c537-4b2f-b567-e7fe1c08efb3"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0224L01",
+   "slot": "presentation",
+   "audio_id": "e1d5f127-da17-4f91-b1d6-aaa154e765d9"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 224,
+    "lego_index": 2,
+    "known_text": "to learn",
+    "target_text": "imparare",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0224L02",
+   "slot": "known",
+   "audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0224L02",
+   "slot": "target1",
+   "audio_id": "e537ee68-89c4-4b29-96b4-99bbe585fdb8"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0224L02",
+   "slot": "target2",
+   "audio_id": "c7d63210-caed-48c9-afa9-53208aaef14f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0224L01B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "he's just started to",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 22,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 224,
+    "target_text": "ha appena cominciato a",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0224L01B04",
+   "slot": "known",
+   "audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0224L01B04",
+   "slot": "target1",
+   "audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0224L01B04",
+   "slot": "target2",
+   "audio_id": "f99bf3af-c537-4b2f-b567-e7fe1c08efb3"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "d5537f41-e4a5-49d4-a249-d5f6b06d48ec",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0224L01"
+    },
+    "before": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "known_text": "he's just started to learn",
+     "target_text": "ha appena cominciato a imparare",
+     "type": "M",
+     "components": null,
+     "known_audio_id": "8f627525-457d-463f-a47d-2a2a4bd396ed",
+     "target1_audio_id": "e36e9cc6-306c-4956-b662-b372660d632a",
+     "target2_audio_id": "0f92e5f9-9ae5-4d6e-b7b7-b9795aced881",
+     "presentation_audio_id": "8a7afc7c-eb18-4d20-9b41-18409ba26e26"
+    },
+    "after": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0224L01"
+    },
+    "before": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "known_audio_id": null,
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0224L01"
+    },
+    "before": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "target1_audio_id": null,
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "target1_audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f",
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0224L01"
+    },
+    "before": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "target2_audio_id": null,
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target1_audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "target2_audio_id": "f99bf3af-c537-4b2f-b567-e7fe1c08efb3",
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target1_audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0224L01"
+    },
+    "before": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "presentation_audio_id": null,
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target1_audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f",
+     "target2_audio_id": "f99bf3af-c537-4b2f-b567-e7fe1c08efb3"
+    },
+    "after": {
+     "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": "S0224L01",
+     "presentation_audio_id": "e1d5f127-da17-4f91-b1d6-aaa154e765d9",
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target1_audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f",
+     "target2_audio_id": "f99bf3af-c537-4b2f-b567-e7fe1c08efb3"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 224,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+     "seed_number": 224,
+     "lego_index": 2,
+     "lego_id": "S0224L02",
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0224L02"
+    },
+    "before": {
+     "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+     "seed_number": 224,
+     "lego_index": 2,
+     "lego_id": "S0224L02",
+     "known_audio_id": null,
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+     "seed_number": 224,
+     "lego_index": 2,
+     "lego_id": "S0224L02",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0224L02"
+    },
+    "before": {
+     "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+     "seed_number": 224,
+     "lego_index": 2,
+     "lego_id": "S0224L02",
+     "target1_audio_id": null,
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+     "seed_number": 224,
+     "lego_index": 2,
+     "lego_id": "S0224L02",
+     "target1_audio_id": "e537ee68-89c4-4b29-96b4-99bbe585fdb8",
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0224L02"
+    },
+    "before": {
+     "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+     "seed_number": 224,
+     "lego_index": 2,
+     "lego_id": "S0224L02",
+     "target2_audio_id": null,
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "target1_audio_id": "e537ee68-89c4-4b29-96b4-99bbe585fdb8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+     "seed_number": 224,
+     "lego_index": 2,
+     "lego_id": "S0224L02",
+     "target2_audio_id": "c7d63210-caed-48c9-afa9-53208aaef14f",
+     "known_text": "to learn",
+     "target_text": "imparare",
+     "known_audio_id": "e16215b2-a5c2-4ecd-bd1f-8fd9b081b5fa",
+     "target1_audio_id": "e537ee68-89c4-4b29-96b4-99bbe585fdb8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0224L01B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0224L01B04",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0224L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0224L01B04",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0224L01B04",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0224L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0224L01B04",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0224L01B04",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f",
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0224L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0224L01B04",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target1_audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0224L01B04",
+     "seed_number": 224,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "f99bf3af-c537-4b2f-b567-e7fe1c08efb3",
+     "known_text": "he's just started to",
+     "target_text": "ha appena cominciato a",
+     "known_audio_id": "f2efe4c6-9f7b-4f29-8e68-c2b4d55b19e7",
+     "target1_audio_id": "389bdc32-fa6e-4775-945f-cc6dbccce95f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0224L01",
+      "S0224L02"
+     ]
+    },
+    "considered": 8,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0224L01U04",
+      "before": [
+       {
+        "known": "he's just started to learn",
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a imparare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " la",
+        "isGhost": true
+       },
+       {
+        "known": "language",
+        "legoId": "S0101L03",
+        "target": " lingua",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a",
+        "known": "he's just started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " la",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0101L03",
+        "target": " lingua",
+        "known": "language",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0224L01U05",
+      "before": [
+       {
+        "known": "he's just started to learn",
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a imparare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "this morning",
+        "legoId": "S0039L04",
+        "target": " stamattina",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a",
+        "known": "he's just started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0039L04",
+        "target": " stamattina",
+        "known": "this morning",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0224L01B03",
+      "before": [
+       {
+        "known": "he's just started to learn",
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a imparare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "with me",
+        "legoId": "S0015L03",
+        "target": " con me",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a",
+        "known": "he's just started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0015L03",
+        "target": " con me",
+        "known": "with me",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0224L01U08",
+      "before": [
+       {
+        "known": "he's just started to learn",
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a imparare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "something new",
+        "legoId": "S0111L02",
+        "target": " qualcosa di nuovo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a",
+        "known": "he's just started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0111L02",
+        "target": " qualcosa di nuovo",
+        "known": "something new",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0224L01B01",
+      "before": [
+       {
+        "known": "he's just started to learn",
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a imparare",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a",
+        "known": "he's just started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0224L01B02",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "so",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "he's just started to learn",
+        "legoId": "S0224L01",
+        "target": " ha appena cominciato a imparare",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "so",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " che",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0224L01",
+        "target": " ha appena cominciato a",
+        "known": "he's just started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0224L01U06",
+      "before": [
+       {
+        "known": "",
+        "legoId": null,
+        "target": "so",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "he's just started to learn",
+        "legoId": "S0224L01",
+        "target": " ha appena cominciato a imparare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "Italian",
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": null,
+        "target": "so",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " che",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0224L01",
+        "target": " ha appena cominciato a",
+        "known": "he's just started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "known": "Italian",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0224L01U01",
+      "before": [
+       {
+        "known": "he's just started to learn",
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a imparare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "Italian",
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0224L01",
+        "target": "ha appena cominciato a",
+        "known": "he's just started to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L03",
+        "target": " italiano",
+        "known": "Italian",
+        "isGhost": false
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "he's just started to learn",
+       "legoId": "S0224L01",
+       "target": "ha appena cominciato a imparare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "Italian",
+       "legoId": "S0001L03",
+       "target": " italiano",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "so",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "he's just started to learn",
+       "legoId": "S0224L01",
+       "target": " ha appena cominciato a imparare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "Italian",
+       "legoId": "S0001L03",
+       "target": " italiano",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01B02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "so",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "he's just started to learn",
+       "legoId": "S0224L01",
+       "target": " ha appena cominciato a imparare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "he's just started to learn",
+       "legoId": "S0224L01",
+       "target": "ha appena cominciato a imparare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "he's just started to learn",
+       "legoId": "S0224L01",
+       "target": "ha appena cominciato a imparare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "something new",
+       "legoId": "S0111L02",
+       "target": " qualcosa di nuovo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "he's just started to learn",
+       "legoId": "S0224L01",
+       "target": "ha appena cominciato a imparare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "with me",
+       "legoId": "S0015L03",
+       "target": " con me",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "he's just started to learn",
+       "legoId": "S0224L01",
+       "target": "ha appena cominciato a imparare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "this morning",
+       "legoId": "S0039L04",
+       "target": " stamattina",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "he's just started to learn",
+       "legoId": "S0224L01",
+       "target": "ha appena cominciato a imparare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " la",
+       "isGhost": true
+      },
+      {
+       "known": "language",
+       "legoId": "S0101L03",
+       "target": " lingua",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0224L01B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0224L01B04",
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "6855a938-17d6-4381-bc92-7207bd3b5606",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "6855a938-17d6-4381-bc92-7207bd3b5606"
+   },
+   {
+    "op": "lego.update",
+    "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "402cfc53-28b9-46db-8992-a0e766a4dd10",
+    "set": {
+     "type": "M",
+     "known_text": "he's just started to learn",
+     "target_text": "ha appena cominciato a imparare",
+     "known_audio_id": "8f627525-457d-463f-a47d-2a2a4bd396ed",
+     "target1_audio_id": "e36e9cc6-306c-4956-b662-b372660d632a",
+     "target2_audio_id": "0f92e5f9-9ae5-4d6e-b7b7-b9795aced881",
+     "presentation_audio_id": "8a7afc7c-eb18-4d20-9b41-18409ba26e26"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T13-05-29-957Z-d5537f41-e4a5-49d4-a249-d5f6b06d48ec.json"
+ }
+}
