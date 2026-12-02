@@ -22,7 +22,9 @@
  *      and only then does `swapClipInPlace` repoint the row, bump audio_revision (so learners holding the
  *      old bytes get the new ones) and write the course_audio_revisions rollback ledger. The raw take and
  *      the old mastered object are untouched.
- *  3 · GOVERNED. Every live statement goes through Popty's db-load-gate; DB reads use the agent login
+ *  3 · THE TAKE'S OWN RECORD FOLLOWS. recording_provenance.quality_notes.s3_key is repointed to the cleaned
+ *      bytes (old key kept as pre_clean_s3_key), so a later voice-engine filing run cannot revert the swap.
+ *  4 · GOVERNED. Every live statement goes through Popty's db-load-gate; DB reads use the agent login
  *      (5 s cap). Resumable via --checkpoint.
  *
  * USAGE (from a Popty checkout with .env/.env.psql)
@@ -203,6 +205,18 @@ async function main () {
           verifyObject: async (k) => { try { await s3.send(new HeadObjectCommand({ Bucket: bucket, Key: k })); return true } catch { return false } },
         })
         stats.swapped++; out.push({ id: slot.id, action: 'swapped', revision: sw.revision })
+      }
+      // Keep the take's own record on the cleaned bytes too: the voice engine re-files natural takes from
+      // provenance s3_key (voice-engine/db.cjs upsertHumanCourseAudio), so without this a later synthesis
+      // run would quietly put the uncleaned bytes back. Additive: the old key is kept as pre_clean_s3_key.
+      if (out.some((o) => o.action === 'swapped')) {
+        const { data: pv } = await supabase.from('recording_provenance').select('audio_uuid, quality_notes').eq('audio_uuid', t.uuid).single()
+        let q = null; try { q = JSON.parse(pv && pv.quality_notes) } catch {}
+        if (q && q.s3_key === t.s3Key) {
+          const nq = { ...q, s3_key: newKey, pre_clean_s3_key: t.s3Key, cleaned_by: source }
+          const { error } = await supabase.from('recording_provenance').update({ quality_notes: JSON.stringify(nq) }).eq('audio_uuid', t.uuid)
+          rec.provenance = error ? `failed: ${error.message}` : 'repointed'
+        } else rec.provenance = 'left (s3_key moved)'
       }
       append(logFile, { ...rec, newS3Key: newKey, slots: out })
       append(checkpointFile, { id: t.uuid, action: 'done' })
