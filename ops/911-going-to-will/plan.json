@@ -1,0 +1,2719 @@
+{
+ "course": "ita_for_eng",
+ "job": "#911",
+ "at": "2026-12-02T13:07:50.917Z",
+ "source": "Popty GET /seeds + /presentation/:id",
+ "counts": {
+  "candidates": 235,
+  "change": 79,
+  "seeds": 11,
+  "legos": 5,
+  "phrases": 63,
+  "stare_per": 85,
+  "k33": 35,
+  "motion": 7,
+  "held": 29
+ },
+ "changes": [
+  {
+   "kind": "seed",
+   "id": "S0012",
+   "n": 12,
+   "known": "I wouldn't like to guess what's going to happen tomorrow",
+   "target": "non mi piacerebbe indovinare cosa succederà domani",
+   "ka": "847f63fd-673d-4dd7-9394-496fcb223f2f",
+   "approved_at": null,
+   "status": "released",
+   "to": "I wouldn't like to guess what will happen tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "lego",
+   "id": "S0012L03",
+   "n": 12,
+   "known": "what's going to happen",
+   "target": "cosa succederà",
+   "ka": "b5117357-ac70-4a71-b064-0e21d81862e6",
+   "to": "what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03B01",
+   "role": "build",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "what's going to happen",
+   "target": "cosa succederà",
+   "ka": "b5117357-ac70-4a71-b064-0e21d81862e6",
+   "to": "what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03B03",
+   "role": "build",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "to try to guess what's going to happen",
+   "target": "provare a indovinare cosa succederà",
+   "ka": "80861012-c0bb-4caf-8a35-9221860e302f",
+   "to": "to try to guess what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03B02",
+   "role": "build",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "to guess what's going to happen",
+   "target": "indovinare cosa succederà",
+   "ka": "17146dde-c835-4ab9-9462-c0c5c9d316c1",
+   "to": "to guess what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03C02",
+   "role": "component",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "is going to happen",
+   "target": "succederà",
+   "ka": "18f8eacc-b00a-4074-89a8-1ce19c5ca9aa",
+   "to": "will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03U01",
+   "role": "use",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "I'm trying to guess what's going to happen",
+   "target": "sto provando a indovinare cosa succederà",
+   "ka": "1c4d0c1e-d604-41cf-93a5-0bf4c3637d01",
+   "to": "I'm trying to guess what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03U05",
+   "role": "use",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "I want to guess what's going to happen",
+   "target": "voglio indovinare cosa succederà",
+   "ka": "2bba75a8-7537-48d1-980a-846fa3f3991d",
+   "to": "I want to guess what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03U02",
+   "role": "use",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "I wouldn't like to guess what's going to happen",
+   "target": "non mi piacerebbe indovinare cosa succederà",
+   "ka": "00ab3b00-0012-4a0d-90c0-9dd3a295120f",
+   "to": "I wouldn't like to guess what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03U06",
+   "role": "use",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "I can try to guess what's going to happen",
+   "target": "posso provare a indovinare cosa succederà",
+   "ka": "1b95f8fe-b016-41b5-9564-66c52223452b",
+   "to": "I can try to guess what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L03U04",
+   "role": "use",
+   "n": 12,
+   "lego": "S0012L03",
+   "known": "I'm going to try to guess what's going to happen",
+   "target": "sto per provare a indovinare cosa succederà",
+   "ka": "6d79bdf2-af7b-4089-ba91-5eed8f393a9e",
+   "to": "I'm going to try to guess what will happen",
+   "why": "future part only; sto per part keeps going to"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0012L04U05",
+   "role": "use",
+   "n": 12,
+   "lego": "S0012L04",
+   "known": "I wouldn't like to guess what's going to happen tomorrow",
+   "target": "non mi piacerebbe indovinare cosa succederà domani",
+   "ka": "847f63fd-673d-4dd7-9394-496fcb223f2f",
+   "to": "I wouldn't like to guess what will happen tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0024",
+   "n": 24,
+   "known": "I'm not going to be able to remember easily",
+   "target": "non potrò ricordare facilmente",
+   "ka": "eeb4b7c2-35a1-4a2b-ae82-ab2965f3c30f",
+   "approved_at": "2026-06-17T22:05:13.585+00:00",
+   "status": "released",
+   "to": "I won't be able to remember easily",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0024L02U05",
+   "role": "use",
+   "n": 24,
+   "lego": "S0024L02",
+   "known": "I'm not going to be able to remember easily",
+   "target": "non potrò ricordare facilmente",
+   "ka": "eeb4b7c2-35a1-4a2b-ae82-ab2965f3c30f",
+   "to": "I won't be able to remember easily",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0049L02U04",
+   "role": "use",
+   "n": 49,
+   "lego": "S0049L02",
+   "known": "do you understand what's going to happen?",
+   "target": "capisci cosa succederà?",
+   "ka": "9382e64c-aa5d-44f1-af9d-43f414695865",
+   "to": "do you understand what will happen?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0101L01U01",
+   "role": "use",
+   "n": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what's going to happen",
+   "target": "mi piace scoprire cosa succederà",
+   "ka": "47a8f4f8-7808-46e5-967a-344a038ea7aa",
+   "to": "I'm enjoying finding out what will happen",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0179",
+   "n": 179,
+   "known": "what are you going to do on Sunday afternoon?",
+   "target": "che cosa farai domenica pomeriggio?",
+   "ka": "c60bafc7-135c-4f88-add7-efd7e94f3907",
+   "approved_at": null,
+   "status": "released",
+   "to": "what will you do on Sunday afternoon?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L02U05",
+   "role": "use",
+   "n": 179,
+   "lego": "S0179L02",
+   "known": "what are you going to do on Sunday afternoon?",
+   "target": "che cosa farai domenica pomeriggio?",
+   "ka": "c60bafc7-135c-4f88-add7-efd7e94f3907",
+   "to": "what will you do on Sunday afternoon?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "lego",
+   "id": "S0179L01",
+   "n": 179,
+   "known": "what are you going to do",
+   "target": "che cosa farai",
+   "ka": "307b677d-4020-430f-838e-691f17509976",
+   "to": "what will you do",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01B01",
+   "role": "build",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "what are you going to do?",
+   "target": "che cosa farai?",
+   "ka": "307b677d-4020-430f-838e-691f17509976",
+   "to": "what will you do?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01B04",
+   "role": "build",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "what are you going to do today?",
+   "target": "che cosa farai oggi?",
+   "ka": "ec2a4864-ecbf-4cc4-91c9-81a63f72023e",
+   "to": "what will you do today?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01U01",
+   "role": "use",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "what are you going to do here?",
+   "target": "che cosa farai qui?",
+   "ka": "7a9281d5-73d4-4403-919d-286dbeaee28a",
+   "to": "what will you do here?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01U02",
+   "role": "use",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "what are you going to do after you finish?",
+   "target": "che cosa farai dopo che finisci?",
+   "ka": "c52479c8-05df-4e43-9d70-4aab636f35b8",
+   "to": "what will you do after you finish?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01U03",
+   "role": "use",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "what are you going to do if he doesn't want to come?",
+   "target": "che cosa farai se non vuole venire?",
+   "ka": "5c5a7fbc-abd6-453f-a2a1-6926dd1e1b4b",
+   "to": "what will you do if he doesn't want to come?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01U04",
+   "role": "use",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "I want to know what you're going to do tomorrow",
+   "target": "voglio sapere che cosa farai domani",
+   "ka": "fafaecb1-cabf-4d9e-ad90-c64f513df1b7",
+   "to": "I want to know what you will do tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01U07",
+   "role": "use",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "what are you going to do next year?",
+   "target": "che cosa farai l'anno prossimo?",
+   "ka": "23a39a74-5f11-450d-be6e-57bc532c661f",
+   "to": "what will you do next year?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01U06",
+   "role": "use",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "what are you going to do with that?",
+   "target": "che cosa farai con quello?",
+   "ka": "d3a36c15-8e8e-4417-ac12-48da35cc1285",
+   "to": "what will you do with that?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0179L01U08",
+   "role": "use",
+   "n": 179,
+   "lego": "S0179L01",
+   "known": "what are you going to do this afternoon?",
+   "target": "che cosa farai questo pomeriggio?",
+   "ka": "bd08da66-c28e-481f-a565-6bd5264112bf",
+   "to": "what will you do this afternoon?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0192L01U04",
+   "role": "use",
+   "n": 192,
+   "lego": "S0192L01",
+   "known": "I'm going to be busy tomorrow",
+   "target": "sarò occupato domani",
+   "ka": "cc25e19e-f6ca-4ef4-945a-13abd6a25b92",
+   "to": "I'll be busy tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0205L02U05",
+   "role": "use",
+   "n": 205,
+   "lego": "S0205L02",
+   "known": "I was trying to find out what's going to happen tomorrow",
+   "target": "stavo provando a scoprire cosa succederà domani",
+   "ka": "97dbe96a-68e3-491b-a03b-9c5846ecae5f",
+   "to": "I was trying to find out what will happen tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0223",
+   "n": 223,
+   "known": "he's going to ask you tomorrow",
+   "target": "ti chiederà domani",
+   "ka": "e4fb87d5-e3c2-4741-a801-7f8bb04d9938",
+   "approved_at": null,
+   "status": "released",
+   "to": "he will ask you tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "lego",
+   "id": "S0223L01",
+   "n": 223,
+   "known": "he's going to ask you",
+   "target": "ti chiederà",
+   "ka": "ea51f3f9-a16f-45b4-a291-9018937a7f79",
+   "to": "he will ask you",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01B03",
+   "role": "build",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "I know he's going to ask you",
+   "target": "so che ti chiederà",
+   "ka": "38bab993-7aec-40c6-a184-02755ad0f956",
+   "to": "I know he will ask you",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01B01",
+   "role": "build",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "he's going to ask you",
+   "target": "ti chiederà",
+   "ka": "ea51f3f9-a16f-45b4-a291-9018937a7f79",
+   "to": "he will ask you",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01B02",
+   "role": "build",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "he's going to ask you tomorrow",
+   "target": "ti chiederà domani",
+   "ka": "e4fb87d5-e3c2-4741-a801-7f8bb04d9938",
+   "to": "he will ask you tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01U02",
+   "role": "use",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "he's going to ask you something",
+   "target": "ti chiederà qualcosa",
+   "ka": "fb773af1-8a95-4661-8efb-649ee4bdaace",
+   "to": "he will ask you something",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01U05",
+   "role": "use",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "he's going to ask you something tomorrow",
+   "target": "ti chiederà qualcosa domani",
+   "ka": "06528bca-d5df-4924-a8ab-021aec56c4e4",
+   "to": "he will ask you something tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01U06",
+   "role": "use",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "he's going to ask you tomorrow morning",
+   "target": "ti chiederà domani mattina",
+   "ka": "fe746584-213e-4677-a250-4aab2f5aab28",
+   "to": "he will ask you tomorrow morning",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01U04",
+   "role": "use",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "he's going to ask you about that",
+   "target": "ti chiederà di quello",
+   "ka": "a52df139-733f-4d42-ae37-6c25dcc2fb86",
+   "to": "he will ask you about that",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01U07",
+   "role": "use",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "I know he's going to ask you something",
+   "target": "so che ti chiederà qualcosa",
+   "ka": "73c78ce5-23f5-4bc2-85dc-e0d4954f4b51",
+   "to": "I know he will ask you something",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0223L01U01",
+   "role": "use",
+   "n": 223,
+   "lego": "S0223L01",
+   "known": "he's going to ask you this evening",
+   "target": "ti chiederà stasera",
+   "ka": "0be1a7be-8b72-44a4-ac35-e60fba2df5ac",
+   "to": "he will ask you this evening",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0227",
+   "n": 227,
+   "known": "that man is going to tell me something new",
+   "target": "quell'uomo mi dirà qualcosa di nuovo",
+   "ka": "f527f1f1-d976-45f6-8d68-82416c084f8e",
+   "approved_at": null,
+   "status": "released",
+   "to": "that man will tell me something new",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0227L02U01",
+   "role": "use",
+   "n": 227,
+   "lego": "S0227L02",
+   "known": "that man is going to tell me something new",
+   "target": "quell'uomo mi dirà qualcosa di nuovo",
+   "ka": "f527f1f1-d976-45f6-8d68-82416c084f8e",
+   "to": "that man will tell me something new",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0270",
+   "n": 270,
+   "known": "because I'm worried that I'm going to be late",
+   "target": "perché sono preoccupato che arriverò in ritardo",
+   "ka": "67ec4c22-5bbc-421e-b0a7-258c28b7c23d",
+   "approved_at": null,
+   "status": "released",
+   "to": "because I'm worried that I'll be late",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0270L03U01",
+   "role": "use",
+   "n": 270,
+   "lego": "S0270L03",
+   "known": "because I'm worried that I'm going to be late",
+   "target": "perché sono preoccupato che arriverò in ritardo",
+   "ka": "67ec4c22-5bbc-421e-b0a7-258c28b7c23d",
+   "to": "because I'm worried that I'll be late",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0289",
+   "n": 289,
+   "known": "I wonder if she's going to be there this afternoon",
+   "target": "mi chiedo se sarà lì questo pomeriggio",
+   "ka": "075bbef5-3f34-4b73-bc3d-fa3e931707d3",
+   "approved_at": null,
+   "status": "released",
+   "to": "I wonder if she'll be there this afternoon",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0289L03U09",
+   "role": "use",
+   "n": 289,
+   "lego": "S0289L03",
+   "known": "I wonder if she's going to be there this afternoon",
+   "target": "mi chiedo se sarà lì questo pomeriggio",
+   "ka": "075bbef5-3f34-4b73-bc3d-fa3e931707d3",
+   "to": "I wonder if she'll be there this afternoon",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0340",
+   "n": 340,
+   "known": "yes I'm sure he's going to be okay",
+   "target": "sì, sono sicuro che starà bene",
+   "ka": "6cd048a4-8adf-40ca-9eb2-aa2e0038f3ee",
+   "approved_at": null,
+   "status": "released",
+   "to": "yes I'm sure he will be okay",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0340L02U07",
+   "role": "use",
+   "n": 340,
+   "lego": "S0340L02",
+   "known": "yes I'm sure he's going to be okay",
+   "target": "sì, sono sicuro che starà bene",
+   "ka": "6cd048a4-8adf-40ca-9eb2-aa2e0038f3ee",
+   "to": "yes I'm sure he will be okay",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0381L04U06",
+   "role": "use",
+   "n": 381,
+   "lego": "S0381L04",
+   "known": "he's going to ask you to follow us",
+   "target": "ti chiederà di seguirci",
+   "ka": "6d514b4c-6ee6-47ea-870d-5f4c91d65964",
+   "to": "he will ask you to follow us",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0383L02U07",
+   "role": "use",
+   "n": 383,
+   "lego": "S0383L02",
+   "known": "what's going to happen in the garden",
+   "target": "cosa succederà in giardino",
+   "ka": "d64ecb2e-fc29-465f-b7c5-0ac00f1da449",
+   "to": "what will happen in the garden",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0385L01B04",
+   "role": "build",
+   "n": 385,
+   "lego": "S0385L01",
+   "known": "what are you going to do with her",
+   "target": "che cosa farai con lei",
+   "ka": "8dd62891-3dfc-4aca-b93b-49c970f552e0",
+   "to": "what will you do with her",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0398L01U06",
+   "role": "use",
+   "n": 398,
+   "lego": "S0398L01",
+   "known": "what are you going to do with our children?",
+   "target": "che cosa farai con i nostri figli?",
+   "ka": "a2136fc8-a73d-409f-8d72-43d7b0933552",
+   "to": "what will you do with our children?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0493",
+   "n": 493,
+   "known": "what's going to come next?",
+   "target": "che cosa succederà dopo?",
+   "ka": "942ec3d1-c0ed-4b03-a9f2-0564e1dc0e6d",
+   "approved_at": "2026-06-17T22:05:13.585+00:00",
+   "status": "released",
+   "to": "what will come next?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "lego",
+   "id": "S0493L02",
+   "n": 493,
+   "known": "what's going to come",
+   "target": "che cosa succederà",
+   "ka": "d77ee3fa-e119-440e-9a92-6871836e74b7",
+   "to": "what will come",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02B01",
+   "role": "build",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "what's going to come?",
+   "target": "che cosa succederà?",
+   "ka": "d77ee3fa-e119-440e-9a92-6871836e74b7",
+   "to": "what will come?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02B03",
+   "role": "build",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "I want to know what's going to come",
+   "target": "voglio sapere che cosa succederà",
+   "ka": "92969793-2175-422e-add6-c43e99763a64",
+   "to": "I want to know what will come",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02B02",
+   "role": "build",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "what's going to happen now?",
+   "target": "che cosa succederà adesso?",
+   "ka": "3f2e96bc-b41f-4c39-8104-d2d212efffdf",
+   "to": "what will happen now?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02C01",
+   "role": "component",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "what's going to",
+   "target": "che cosa",
+   "ka": "70b4c518-6336-459c-bb41-b1510968162e",
+   "to": "what will",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02U01",
+   "role": "use",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "what's going to come next?",
+   "target": "che cosa succederà dopo?",
+   "ka": "942ec3d1-c0ed-4b03-a9f2-0564e1dc0e6d",
+   "to": "what will come next?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02U03",
+   "role": "use",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "I'm not sure what's going to come next",
+   "target": "non sono sicuro di che cosa succederà dopo",
+   "ka": "efd30848-71f0-4c51-861b-e4a27daaf349",
+   "to": "I'm not sure what will come next",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02U04",
+   "role": "use",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "what's going to come next in this story?",
+   "target": "che cosa succederà dopo in questa storia?",
+   "ka": "07e5844d-b293-414c-b7c4-5dea7258aa6a",
+   "to": "what will come next in this story?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02U05",
+   "role": "use",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "do you think you know what's going to come next?",
+   "target": "pensi di sapere che cosa succederà dopo?",
+   "ka": "0c1726d0-b57a-49b4-b529-55945f05ab37",
+   "to": "do you think you know what will come next?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0493L02U02",
+   "role": "use",
+   "n": 493,
+   "lego": "S0493L02",
+   "known": "she wants to know what's going to come next",
+   "target": "vuole sapere che cosa succederà dopo",
+   "ka": "700d3c12-9121-4964-8c3a-aaf7f99a4d91",
+   "to": "she wants to know what will come next",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0508",
+   "n": 508,
+   "known": "there's no point worrying about how you're going to pay",
+   "target": "non ha senso preoccuparsi di come pagherai",
+   "ka": "e6cffc6f-7bf1-4683-8790-257bf5467c64",
+   "approved_at": null,
+   "status": "released",
+   "to": "there's no point worrying about how you'll pay",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0508L02U01",
+   "role": "use",
+   "n": 508,
+   "lego": "S0508L02",
+   "known": "there's no point worrying about how you're going to pay",
+   "target": "non ha senso preoccuparsi di come pagherai",
+   "ka": "e6cffc6f-7bf1-4683-8790-257bf5467c64",
+   "to": "there's no point worrying about how you'll pay",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0508L01U01",
+   "role": "use",
+   "n": 508,
+   "lego": "S0508L01",
+   "known": "how are you going to pay?",
+   "target": "come pagherai?",
+   "ka": "1f6e270a-e7a2-49fd-9ff2-5ebc651d3f7b",
+   "to": "how will you pay?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0508L01U03",
+   "role": "use",
+   "n": 508,
+   "lego": "S0508L01",
+   "known": "how are you going to pay for this?",
+   "target": "come pagherai questo?",
+   "ka": "fd841c0c-286b-468b-9be8-70f189242f44",
+   "to": "how will you pay for this?",
+   "why": "Italian future"
+  },
+  {
+   "kind": "seed",
+   "id": "S0509",
+   "n": 509,
+   "known": "I heard that you're going to pay for a new bed",
+   "target": "ho sentito che pagherai per un nuovo letto",
+   "ka": "9b8dab1c-e818-4bda-91c8-ca015fb4014d",
+   "approved_at": null,
+   "status": "released",
+   "to": "I heard that you'll pay for a new bed",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L01U02",
+   "role": "use",
+   "n": 509,
+   "lego": "S0509L01",
+   "known": "you're going to pay for a new bed",
+   "target": "pagherai per un nuovo letto",
+   "ka": "94255126-5d79-46dc-810a-0bc24e0724fe",
+   "to": "you'll pay for a new bed",
+   "why": "Italian future"
+  },
+  {
+   "kind": "lego",
+   "id": "S0509L02",
+   "n": 509,
+   "known": "I heard that you're going to pay",
+   "target": "ho sentito che pagherai",
+   "ka": "a28bd69d-68fe-4f8c-a4e1-175f65a35536",
+   "to": "I heard that you'll pay",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L02B03",
+   "role": "build",
+   "n": 509,
+   "lego": "S0509L02",
+   "known": "I heard that you're going to pay now",
+   "target": "ho sentito che pagherai adesso",
+   "ka": "a7b7715c-bbb2-4968-9863-704790a1b521",
+   "to": "I heard that you'll pay now",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L02B02",
+   "role": "build",
+   "n": 509,
+   "lego": "S0509L02",
+   "known": "I heard that you're going to pay for",
+   "target": "ho sentito che pagherai per",
+   "ka": "32c349d2-3991-4955-bdb8-a5a0af6fd754",
+   "to": "I heard that you'll pay for",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L02B01",
+   "role": "build",
+   "n": 509,
+   "lego": "S0509L02",
+   "known": "I heard that you're going to pay",
+   "target": "ho sentito che pagherai",
+   "ka": "a28bd69d-68fe-4f8c-a4e1-175f65a35536",
+   "to": "I heard that you'll pay",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L02U04",
+   "role": "use",
+   "n": 509,
+   "lego": "S0509L02",
+   "known": "I heard that you're going to pay tomorrow",
+   "target": "ho sentito che pagherai domani",
+   "ka": "899010a7-fec5-4279-8db7-16839c44ed73",
+   "to": "I heard that you'll pay tomorrow",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L02U02",
+   "role": "use",
+   "n": 509,
+   "lego": "S0509L02",
+   "known": "I heard that you're going to pay for this",
+   "target": "ho sentito che pagherai per questo",
+   "ka": "4e639467-2fe9-4c4c-a755-945b625b247e",
+   "to": "I heard that you'll pay for this",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L02U01",
+   "role": "use",
+   "n": 509,
+   "lego": "S0509L02",
+   "known": "I heard that you're going to pay for a new bed",
+   "target": "ho sentito che pagherai per un nuovo letto",
+   "ka": "9b8dab1c-e818-4bda-91c8-ca015fb4014d",
+   "to": "I heard that you'll pay for a new bed",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L02U03",
+   "role": "use",
+   "n": 509,
+   "lego": "S0509L02",
+   "known": "I heard that you're going to pay a lot",
+   "target": "ho sentito che pagherai molto",
+   "ka": "b263bedf-218f-4b11-b117-087edeb49ec6",
+   "to": "I heard that you'll pay a lot",
+   "why": "Italian future"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0509L02U05",
+   "role": "use",
+   "n": 509,
+   "lego": "S0509L02",
+   "known": "I heard that you're going to pay for the new problem",
+   "target": "ho sentito che pagherai per il nuovo problema",
+   "ka": "5e086a98-8703-4a6d-a525-192a96b7c9a6",
+   "to": "I heard that you'll pay for the new problem",
+   "why": "Italian future"
+  }
+ ],
+ "intros": [
+  {
+   "lego": "S0012L03",
+   "old": "The Italian for: 'what's going to happen', as in — 'I wouldn't like to guess what's going to happen tomorrow', is:",
+   "oldAudio": "9a3c7a1e-44e5-42c6-b818-ce5bfa5a8555",
+   "handAuthored": true,
+   "text": "The Italian for: 'what will happen', as in — 'I wouldn't like to guess what will happen tomorrow', is:"
+  },
+  {
+   "lego": "S0179L01",
+   "old": "The Italian for: 'what are you going to do', is:",
+   "oldAudio": "fa7dee79-40da-40c0-8dd0-67acd60590bd",
+   "handAuthored": false,
+   "text": "The Italian for: 'what will you do', is:"
+  },
+  {
+   "lego": "S0223L01",
+   "old": "The Italian for: 'he's going to ask you', is:",
+   "oldAudio": "d80f647a-32f7-4731-879b-0f1b99e5d71e",
+   "handAuthored": false,
+   "text": "The Italian for: 'he will ask you', is:"
+  },
+  {
+   "lego": "S0493L02",
+   "old": "The Italian for: 'what's going to come', as in — 'do you think you know what's going to come next?', is:",
+   "oldAudio": "e3e50148-f4de-4e7e-ac0c-c6c2bfcd850b",
+   "handAuthored": true,
+   "text": "The Italian for: 'what will come', as in — 'do you think you know what will come next?', is:"
+  },
+  {
+   "lego": "S0509L02",
+   "old": "The Italian for: 'I heard that you're going to pay', is:",
+   "oldAudio": "5e069278-e8e2-4c1f-993a-f0407ee224a9",
+   "handAuthored": false,
+   "text": "The Italian for: 'I heard that you'll pay', is:"
+  }
+ ],
+ "held": [
+  {
+   "kind": "seed",
+   "id": "S0082",
+   "n": 82,
+   "known": "I'm not going to wait for you. Why not?",
+   "target": "non ti aspetto. Perché no?",
+   "ka": "199fc8fc-87b1-43f3-8002-8c8948711cfc",
+   "approved_at": "2026-06-17T22:05:13.585+00:00",
+   "status": "released",
+   "why": "Italian is the present (non ti aspetto), not a future and not stare per: \"won't wait\" or keep is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0082L02B03",
+   "role": "build",
+   "n": 82,
+   "lego": "S0082L02",
+   "known": "I'm not going to wait for you. why not?",
+   "target": "non ti aspetto. perché no?",
+   "ka": "199fc8fc-87b1-43f3-8002-8c8948711cfc",
+   "why": "Italian is the present (non ti aspetto), not a future and not stare per: \"won't wait\" or keep is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0082L01B04",
+   "role": "build",
+   "n": 82,
+   "lego": "S0082L01",
+   "known": "I'm not going to wait for you",
+   "target": "non ti aspetto",
+   "ka": "3c30daaf-1018-493b-ba80-634a429fcf61",
+   "why": "Italian is the present (non ti aspetto), not a future and not stare per: \"won't wait\" or keep is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0082L01U08",
+   "role": "use",
+   "n": 82,
+   "lego": "S0082L01",
+   "known": "I know I'm going to wait for you",
+   "target": "so che ti aspetto",
+   "ka": "4ec1cdd6-cb3c-4607-8b59-91cd1f0aeea0",
+   "why": "Italian is the present (non ti aspetto), not a future and not stare per: \"won't wait\" or keep is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0082L01U06",
+   "role": "use",
+   "n": 82,
+   "lego": "S0082L01",
+   "known": "I'm not going to wait for you very long",
+   "target": "non ti aspetto molto tempo",
+   "ka": "0fa5a12f-9a34-4168-ab50-ca609420b857",
+   "why": "Italian is the present (non ti aspetto), not a future and not stare per: \"won't wait\" or keep is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0082L01U03",
+   "role": "use",
+   "n": 82,
+   "lego": "S0082L01",
+   "known": "I'm going to wait for you after",
+   "target": "ti aspetto dopo",
+   "ka": "291ba948-4e08-4fa7-be96-66ccd7b34c51",
+   "why": "Italian is the present (non ti aspetto), not a future and not stare per: \"won't wait\" or keep is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0155L04B04",
+   "role": "build",
+   "n": 155,
+   "lego": "S0155L04",
+   "known": "I'm going to see you tomorrow morning",
+   "target": "ti vedo domani mattina",
+   "ka": "6b916f63-2851-44be-bd52-e0e900744047",
+   "why": "Italian is the present (ti vedo), not a future and not stare per"
+  },
+  {
+   "kind": "seed",
+   "id": "S0293",
+   "n": 293,
+   "known": "I have to find out where he's going to meet me",
+   "target": "devo scoprire dove ha intenzione di incontrarmi",
+   "ka": "a8c1d26d-ef78-4882-b6ec-9355c1fcd20e",
+   "approved_at": null,
+   "status": "released",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L02B04",
+   "role": "build",
+   "n": 293,
+   "lego": "S0293L02",
+   "known": "he's going to meet me",
+   "target": "ha intenzione di incontrarmi",
+   "ka": "dabdd638-873f-4285-b0f7-8d4d4b422ed8",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L02U07",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L02",
+   "known": "she said she's going to meet me at the restaurant",
+   "target": "ha detto che ha intenzione di incontrarmi al ristorante",
+   "ka": "df25f5ad-a50b-48ca-8735-d96227df9c97",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L02U05",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L02",
+   "known": "he's going to meet me at the restaurant tomorrow",
+   "target": "ha intenzione di incontrarmi al ristorante domani",
+   "ka": "47a16287-9ed0-4edc-a217-7053454f2aeb",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L02U03",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L02",
+   "known": "he's going to meet me here tomorrow night",
+   "target": "ha intenzione di incontrarmi qui domani sera",
+   "ka": "aae062df-15bb-461b-9009-818783aacb1d",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L02U09",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L02",
+   "known": "I have to find out where he's going to meet me",
+   "target": "devo scoprire dove ha intenzione di incontrarmi",
+   "ka": "a8c1d26d-ef78-4882-b6ec-9355c1fcd20e",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "lego",
+   "id": "S0293L01",
+   "n": 293,
+   "known": "to find out where he's going to",
+   "target": "scoprire dove ha intenzione di",
+   "ka": "73f941e0-74f5-43dc-86d4-8ffa078c9d41",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01B01",
+   "role": "build",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "to find out where he's going to",
+   "target": "scoprire dove ha intenzione di",
+   "ka": "73f941e0-74f5-43dc-86d4-8ffa078c9d41",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01B03",
+   "role": "build",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "I have to find out where he's going to",
+   "target": "devo scoprire dove ha intenzione di",
+   "ka": "2c9f6d70-f75d-4b77-b5d9-13a4c5a8bd48",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01B04",
+   "role": "build",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "I want to find out where he's going to",
+   "target": "voglio scoprire dove ha intenzione di",
+   "ka": "d932c34e-2209-4a94-a805-1125ba16fcc3",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01C02",
+   "role": "component",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "he's going to",
+   "target": "ha intenzione di",
+   "ka": "32408759-8990-4cf7-bbf4-23cba7df2ed5",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01U03",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "could you help me find out where he's going to take my mother?",
+   "target": "potresti aiutarmi a scoprire dove ha intenzione di portare mia madre?",
+   "ka": "fa1f51e3-703a-4bd1-84ba-52c41aea38d0",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01U04",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "it's difficult to find out where he's going to go",
+   "target": "è difficile scoprire dove ha intenzione di andare",
+   "ka": "da15f9c0-9867-4bca-bf70-b1b53db19905",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01U07",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "I'm trying to find out where he's going to stay tonight",
+   "target": "sto provando a scoprire dove ha intenzione di restare stasera",
+   "ka": "5a96fa9f-7ecf-47a2-9d79-f6a5c521acf1",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01U01",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "I need to find out where he's going to be",
+   "target": "devo scoprire dove ha intenzione di stare",
+   "ka": "e24fa526-e47e-488d-96b1-ede2f9ba4b5b",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01U02",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "I want to find out where he's going to work",
+   "target": "voglio scoprire dove ha intenzione di lavorare",
+   "ka": "87711ab0-f1b0-4624-9f51-3a43cc223be7",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01U08",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "I have to find out where he's going to work tomorrow",
+   "target": "devo scoprire dove ha intenzione di lavorare domani",
+   "ka": "6280a4c9-435e-44c7-8221-f2a03161b729",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01U05",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "I'm trying to find out where he's going to be tomorrow",
+   "target": "sto cercando di scoprire dove ha intenzione di stare domani",
+   "ka": "124d5d1d-0214-4e4b-920f-bc82fee31f84",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0293L01U06",
+   "role": "use",
+   "n": 293,
+   "lego": "S0293L01",
+   "known": "I have to find out where he's going to be tomorrow morning",
+   "target": "devo scoprire dove ha intenzione di stare domani mattina",
+   "ka": "630b189d-1f6e-4558-a386-635b7d44fbd8",
+   "why": "\"ha intenzione di\" (intends to) is neither a future nor stare per: a gloss for it is Kai's call"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0294L01U07",
+   "role": "use",
+   "n": 294,
+   "lego": "S0294L01",
+   "known": "I'm going to call you when I finish work",
+   "target": "ho intenzione di chiamarti quando finisco di lavorare",
+   "ka": "200f23ab-fc06-49fd-a1ae-fa959b2c77ee",
+   "why": "\"ho intenzione di\" (intend to) is neither a future nor stare per"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0294L01U09",
+   "role": "use",
+   "n": 294,
+   "lego": "S0294L01",
+   "known": "I said I was going to call you tonight but I don't have enough time",
+   "target": "ho detto che volevo chiamarti stasera ma non ho abbastanza tempo",
+   "ka": "fe9cd8b3-c781-45a3-a7a9-c29dc1801a9a",
+   "why": "\"was going to\" over volevo (imperfect of volere): neither conditional nor stavo per — listed for Kai (K33 note)"
+  },
+  {
+   "kind": "phrase",
+   "id": "ita_for_eng:S0660L01B03",
+   "role": "build",
+   "n": 660,
+   "lego": "S0660L01",
+   "known": "going to help you all",
+   "target": "per aiutarvi",
+   "ka": "69ca5f74-24af-4359-aea3-ba116f5c5b86",
+   "why": "\"going to help you all | per aiutarvi\": the English has no verb for per; not a future"
+  }
+ ],
+ "kept": {
+  "stare_per": [
+   {
+    "id": "S0005",
+    "known": "I'm going to practise speaking with someone else",
+    "target": "sto per fare pratica parlando con qualcun altro"
+   },
+   {
+    "id": "ita_for_eng:S0005L02B04",
+    "known": "I'm going to practise speaking",
+    "target": "sto per fare pratica parlando"
+   },
+   {
+    "id": "ita_for_eng:S0005L02U02",
+    "known": "I'm going to practise speaking in Italian",
+    "target": "sto per fare pratica parlando in italiano"
+   },
+   {
+    "id": "ita_for_eng:S0005L03U05",
+    "known": "I'm going to practise speaking with someone else",
+    "target": "sto per fare pratica parlando con qualcun altro"
+   },
+   {
+    "id": "ita_for_eng:S0005L03U03",
+    "known": "I'm going to practise speaking with someone else now",
+    "target": "sto per fare pratica parlando con qualcun altro adesso"
+   },
+   {
+    "id": "S0005L01",
+    "known": "I'm going to",
+    "target": "sto per"
+   },
+   {
+    "id": "ita_for_eng:S0005L01B03",
+    "known": "I'm going to say something",
+    "target": "sto per dire qualcosa"
+   },
+   {
+    "id": "ita_for_eng:S0005L01B04",
+    "known": "I'm going to learn",
+    "target": "sto per imparare"
+   },
+   {
+    "id": "ita_for_eng:S0005L01B01",
+    "known": "I'm going to",
+    "target": "sto per"
+   },
+   {
+    "id": "ita_for_eng:S0005L01B02",
+    "known": "I'm going to speak",
+    "target": "sto per parlare"
+   },
+   {
+    "id": "ita_for_eng:S0005L01U05",
+    "known": "I'm going to speak Italian now",
+    "target": "sto per parlare italiano adesso"
+   },
+   {
+    "id": "ita_for_eng:S0005L01U06",
+    "known": "I'm going to learn how to say something in Italian",
+    "target": "sto per imparare come dire qualcosa in italiano"
+   },
+   {
+    "id": "ita_for_eng:S0005L01U03",
+    "known": "I'm going to learn how to speak Italian with you",
+    "target": "sto per imparare come parlare italiano con te"
+   },
+   {
+    "id": "ita_for_eng:S0005L01U01",
+    "known": "I'm going to speak Italian",
+    "target": "sto per parlare italiano"
+   },
+   {
+    "id": "ita_for_eng:S0005L01U02",
+    "known": "I'm going to say something in Italian",
+    "target": "sto per dire qualcosa in italiano"
+   },
+   {
+    "id": "ita_for_eng:S0006L01B04",
+    "known": "I'm going to remember",
+    "target": "sto per ricordare"
+   },
+   {
+    "id": "ita_for_eng:S0006L01U03",
+    "known": "I'm going to remember how to say something in Italian",
+    "target": "sto per ricordare come dire qualcosa in italiano"
+   },
+   {
+    "id": "ita_for_eng:S0006L02U03",
+    "known": "I'm going to learn how to say a word in Italian",
+    "target": "sto per imparare come dire una parola in italiano"
+   },
+   {
+    "id": "ita_for_eng:S0007L02U04",
+    "known": "I'm going to try as much as possible",
+    "target": "sto per provare il più possibile"
+   },
+   {
+    "id": "ita_for_eng:S0007L03U04",
+    "known": "I'm going to speak with someone else today",
+    "target": "sto per parlare con qualcun altro oggi"
+   },
+   {
+    "id": "ita_for_eng:S0007L03U02",
+    "known": "I'm going to practise speaking today",
+    "target": "sto per fare pratica parlando oggi"
+   },
+   {
+    "id": "ita_for_eng:S0007L01B02",
+    "known": "I'm going to try",
+    "target": "sto per provare"
+   },
+   {
+    "id": "ita_for_eng:S0007L01U07",
+    "known": "I'm going to try something with you",
+    "target": "sto per provare qualcosa con te"
+   },
+   {
+    "id": "S0008",
+    "known": "I'm going to try to explain what I mean",
+    "target": "sto per provare a spiegare quello che intendo"
+   },
+   {
+    "id": "ita_for_eng:S0008L01U06",
+    "known": "I'm going to try to learn something",
+    "target": "sto per provare a imparare qualcosa"
+   },
+   {
+    "id": "ita_for_eng:S0008L01U02",
+    "known": "I'm going to try to say something in Italian",
+    "target": "sto per provare a dire qualcosa in italiano"
+   },
+   {
+    "id": "ita_for_eng:S0008L03U04",
+    "known": "I'm going to say what I mean in Italian now",
+    "target": "sto per dire quello che intendo in italiano adesso"
+   },
+   {
+    "id": "ita_for_eng:S0008L03U05",
+    "known": "I'm going to try to explain what I mean",
+    "target": "sto per provare a spiegare quello che intendo"
+   },
+   {
+    "id": "ita_for_eng:S0009L02U04",
+    "known": "I'm going to learn a little Italian",
+    "target": "sto per imparare un po' di italiano"
+   },
+   {
+    "id": "ita_for_eng:S0010L02U06",
+    "known": "I'm not sure, I'm going to try",
+    "target": "non sono sicuro, sto per provare"
+   },
+   {
+    "id": "ita_for_eng:S0010L04U01",
+    "known": "I'm going to try to explain the whole sentence",
+    "target": "sto per provare a spiegare tutta la frase"
+   },
+   {
+    "id": "ita_for_eng:S0016L04U04",
+    "known": "I'm going to come back with everyone else",
+    "target": "sto per tornare con tutti gli altri"
+   },
+   {
+    "id": "ita_for_eng:S0016L02B03",
+    "known": "I'm going to come back",
+    "target": "sto per tornare"
+   },
+   {
+    "id": "ita_for_eng:S0016L02U03",
+    "known": "I'm going to come back with you now",
+    "target": "sto per tornare con te adesso"
+   },
+   {
+    "id": "ita_for_eng:S0016L03U02",
+    "known": "I'm going to come back later on",
+    "target": "sto per tornare più tardi"
+   },
+   {
+    "id": "ita_for_eng:S0022L01U03",
+    "known": "I'm going to meet someone else this evening",
+    "target": "sto per incontrare qualcun altro questa sera"
+   },
+   {
+    "id": "S0023",
+    "known": "I'm going to start talking more soon",
+    "target": "sto per cominciare a parlare di più presto"
+   },
+   {
+    "id": "ita_for_eng:S0023L01U03",
+    "known": "I'm going to start practising speaking",
+    "target": "sto per cominciare a fare pratica parlando"
+   },
+   {
+    "id": "ita_for_eng:S0023L03U05",
+    "known": "I'm going to start talking more soon",
+    "target": "sto per cominciare a parlare di più presto"
+   },
+   {
+    "id": "ita_for_eng:S0025L02U03",
+    "known": "I'm going to learn something before speaking",
+    "target": "sto per imparare qualcosa prima di parlare"
+   },
+   {
+    "id": "ita_for_eng:S0030L02B03",
+    "known": "I'm going to ask you",
+    "target": "sto per chiederti"
+   },
+   {
+    "id": "ita_for_eng:S0054L05B03",
+    "known": "I'm going to give you a little more time",
+    "target": "sto per darti un po' più di tempo"
+   },
+   {
+    "id": "ita_for_eng:S0054L03U06",
+    "known": "I'm going to take too much time",
+    "target": "sto per prendere troppo tempo"
+   },
+   {
+    "id": "ita_for_eng:S0054L02B04",
+    "known": "I'm going to give you",
+    "target": "sto per darti"
+   },
+   {
+    "id": "ita_for_eng:S0062L02U05",
+    "known": "I'm going to speak at the same time",
+    "target": "sto per parlare allo stesso tempo"
+   },
+   {
+    "id": "ita_for_eng:S0063L02U06",
+    "known": "I'm going to help myself",
+    "target": "sto per aiutarmi"
+   },
+   {
+    "id": "ita_for_eng:S0069L01U08",
+    "known": "I'm going to find the dog",
+    "target": "sto per trovare il cane"
+   },
+   {
+    "id": "ita_for_eng:S0069L03U08",
+    "known": "I'm going to look after the young dog",
+    "target": "sto per badare al cane giovane"
+   },
+   {
+    "id": "ita_for_eng:S0069L02U06",
+    "known": "I'm going to look after the dog",
+    "target": "sto per badare al cane"
+   },
+   {
+    "id": "ita_for_eng:S0213L03U02",
+    "known": "I'm going to achieve this",
+    "target": "sto per ottenere questo"
+   },
+   {
+    "id": "ita_for_eng:S0214L02U06",
+    "known": "I'm going to see you at the weekend",
+    "target": "sto per vederti nel fine settimana"
+   },
+   {
+    "id": "ita_for_eng:S0214L02U08",
+    "known": "we're going to meet at the weekend",
+    "target": "stiamo per incontrarci nel fine settimana"
+   },
+   {
+    "id": "S0236",
+    "known": "I know someone who said that she was going to try to help",
+    "target": "conosco qualcuno che ha detto che stava per provare ad aiutare"
+   },
+   {
+    "id": "S0236L01",
+    "known": "who said that she was going to try to",
+    "target": "che ha detto che stava per provare ad"
+   },
+   {
+    "id": "ita_for_eng:S0236L01B01",
+    "known": "who said that she was going to try to",
+    "target": "che ha detto che stava per provare ad"
+   },
+   {
+    "id": "ita_for_eng:S0236L01B02",
+    "known": "who said that she was going to try to help",
+    "target": "che ha detto che stava per provare ad aiutare"
+   },
+   {
+    "id": "ita_for_eng:S0236L01B03",
+    "known": "someone who said that she was going to try to help",
+    "target": "qualcuno che ha detto che stava per provare ad aiutare"
+   },
+   {
+    "id": "ita_for_eng:S0236L01B04",
+    "known": "a woman who said that she was going to try to help",
+    "target": "una donna che ha detto che stava per provare ad aiutare"
+   },
+   {
+    "id": "ita_for_eng:S0236L01U06",
+    "known": "my friend who said that she was going to try to help is here",
+    "target": "la mia amica che ha detto che stava per provare ad aiutare è qui"
+   },
+   {
+    "id": "ita_for_eng:S0236L01U05",
+    "known": "I saw someone who said that she was going to try to help",
+    "target": "ho visto qualcuno che ha detto che stava per provare ad aiutare"
+   },
+   {
+    "id": "ita_for_eng:S0236L01U03",
+    "known": "do you know someone who said that she was going to try to help?",
+    "target": "conosci qualcuno che ha detto che stava per provare ad aiutare?"
+   },
+   {
+    "id": "ita_for_eng:S0236L01U08",
+    "known": "I think someone who said that she was going to try to help was here",
+    "target": "penso che qualcuno che ha detto che stava per provare ad aiutare fosse qui"
+   },
+   {
+    "id": "ita_for_eng:S0236L01U07",
+    "known": "the woman who said that she was going to try to help was happy",
+    "target": "la donna che ha detto che stava per provare ad aiutare era felice"
+   },
+   {
+    "id": "ita_for_eng:S0236L01U02",
+    "known": "I know someone who said that she was going to try to help",
+    "target": "conosco qualcuno che ha detto che stava per provare ad aiutare"
+   },
+   {
+    "id": "ita_for_eng:S0236L01U04",
+    "known": "I know the woman who said that she was going to try to help",
+    "target": "conosco la donna che ha detto che stava per provare ad aiutare"
+   },
+   {
+    "id": "ita_for_eng:S0236L01U01",
+    "known": "there was a woman who said that she was going to try to help",
+    "target": "c'era una donna che ha detto che stava per provare ad aiutare"
+   },
+   {
+    "id": "ita_for_eng:S0241L01U06",
+    "known": "I'm going to give it to him after work",
+    "target": "sto per darglielo dopo il lavoro"
+   },
+   {
+    "id": "ita_for_eng:S0241L01U05",
+    "known": "we're going to give it to him in the morning",
+    "target": "stiamo per darglielo la mattina"
+   },
+   {
+    "id": "S0243",
+    "known": "I'm going to ask for the same thing to eat",
+    "target": "sto per chiedere la stessa cosa da mangiare"
+   },
+   {
+    "id": "ita_for_eng:S0243L02U09",
+    "known": "I'm going to ask for the same thing to eat",
+    "target": "sto per chiedere la stessa cosa da mangiare"
+   },
+   {
+    "id": "ita_for_eng:S0243L02U07",
+    "known": "I'm going to get the same thing to eat",
+    "target": "sto per prendere la stessa cosa da mangiare"
+   },
+   {
+    "id": "ita_for_eng:S0248L02U05",
+    "known": "I'm going to ask for my money back",
+    "target": "sto per chiedere indietro i miei soldi"
+   },
+   {
+    "id": "ita_for_eng:S0379L03U04",
+    "known": "I'm going to travel today",
+    "target": "sto per viaggiare oggi"
+   },
+   {
+    "id": "ita_for_eng:S0380L03U05",
+    "known": "I'm going to include that",
+    "target": "sto per includere quello"
+   },
+   {
+    "id": "ita_for_eng:S0401L02U05",
+    "known": "I'm going to go straight",
+    "target": "sto per andare direttamente"
+   },
+   {
+    "id": "S0504",
+    "known": "I'm going to run across the grass",
+    "target": "sto per correre sull'erba"
+   },
+   {
+    "id": "ita_for_eng:S0504L02U06",
+    "known": "I'm going to run across the grass",
+    "target": "sto per correre sull'erba"
+   },
+   {
+    "id": "ita_for_eng:S0504L02U01",
+    "known": "I'm going to run across the grass right now",
+    "target": "sto per correre sull'erba subito"
+   },
+   {
+    "id": "ita_for_eng:S0505L02U02",
+    "known": "I'm going to run so that I don't get left behind",
+    "target": "sto per correre così non rimango indietro"
+   },
+   {
+    "id": "ita_for_eng:S0510L02U05",
+    "known": "I'm going to look for somewhere to park",
+    "target": "sto per cercare dove parcheggiare"
+   },
+   {
+    "id": "ita_for_eng:S0639L02U04",
+    "known": "I'm going to stay with you sir",
+    "target": "sto per restare con lei, signore"
+   },
+   {
+    "id": "ita_for_eng:S0642L01U04",
+    "known": "I'm going to help madam",
+    "target": "sto per aiutare, signora"
+   },
+   {
+    "id": "ita_for_eng:S0656L02U03",
+    "known": "I'm going to be with you all",
+    "target": "sto per stare con voi tutti"
+   },
+   {
+    "id": "ita_for_eng:S0660L01U03",
+    "known": "I'm going to help you all",
+    "target": "sto per aiutarvi"
+   },
+   {
+    "id": "ita_for_eng:S0663L01U07",
+    "known": "I'm going to try to remember what you all said",
+    "target": "sto per provare a ricordare quello che avete detto"
+   }
+  ],
+  "k33": [
+   {
+    "id": "S0201",
+    "known": "we wanted to know what was going to happen",
+    "target": "volevamo sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "S0201L03",
+    "known": "what was going to happen",
+    "target": "che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03B02",
+    "known": "to know what was going to happen",
+    "target": "sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03B01",
+    "known": "what was going to happen",
+    "target": "che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03B03",
+    "known": "we wanted to know what was going to happen",
+    "target": "volevamo sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03C02",
+    "known": "was going to",
+    "target": "sarebbe"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U05",
+    "known": "it was difficult to guess what was going to happen",
+    "target": "era difficile indovinare che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U06",
+    "known": "we talked about what was going to happen",
+    "target": "abbiamo parlato di che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U13",
+    "known": "I didn't want to think about what was going to happen",
+    "target": "non volevo pensare a che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U14",
+    "known": "we didn't want to wait to find out what was going to happen",
+    "target": "non volevamo aspettare per scoprire che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U01",
+    "known": "I wanted to know what was going to happen next",
+    "target": "volevo sapere che cosa sarebbe successo dopo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U10",
+    "known": "I think it wasn't easy to know what was going to happen",
+    "target": "penso che non fosse facile sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U11",
+    "known": "he didn't want to know what was going to happen",
+    "target": "non voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U17",
+    "known": "she didn't want to know what was going to happen",
+    "target": "non voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U12",
+    "known": "she didn't want to know what was going to happen next",
+    "target": "non voleva sapere che cosa sarebbe successo dopo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U07",
+    "known": "it wasn't easy to understand what was going to happen",
+    "target": "non era facile capire che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U04",
+    "known": "I wanted to know what was going to happen",
+    "target": "volevo sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U02",
+    "known": "we wanted to see what was going to happen",
+    "target": "volevamo vedere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U16",
+    "known": "he told me he didn't want to know what was going to happen",
+    "target": "mi ha detto che non voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U03",
+    "known": "she wanted to see what was going to happen that day",
+    "target": "voleva vedere che cosa sarebbe successo quel giorno"
+   },
+   {
+    "id": "ita_for_eng:S0201L03U15",
+    "known": "she said she didn't want to know what was going to happen",
+    "target": "ha detto che non voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0260L01U04",
+    "known": "I didn't have the faintest idea what was going to happen",
+    "target": "non avevo la minima idea di che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0340L01U07",
+    "known": "I'm sure that she didn't want to know what was going to happen",
+    "target": "sono sicuro che non voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "S0348",
+    "known": "she didn't want to know what was going to happen",
+    "target": "non voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "S0348L01",
+    "known": "what was going to happen",
+    "target": "che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0348L01B02",
+    "known": "to know what was going to happen",
+    "target": "sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0348L01B03",
+    "known": "she didn't want to know what was going to happen",
+    "target": "non voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0348L01B01",
+    "known": "what was going to happen",
+    "target": "che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0348L01C02",
+    "known": "was going to",
+    "target": "sarebbe"
+   },
+   {
+    "id": "ita_for_eng:S0348L01U02",
+    "known": "he wanted to know what was going to happen",
+    "target": "voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0348L01U05",
+    "known": "she said she wanted to know what was going to happen",
+    "target": "ha detto che voleva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0348L01U03",
+    "known": "I liked knowing what was going to happen",
+    "target": "mi piaceva sapere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0348L01U04",
+    "known": "I'm sure she knew what was going to happen",
+    "target": "sono sicuro che sapeva che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0350L01U06",
+    "known": "I'm sure she wanted to see what was going to happen",
+    "target": "sono sicuro che voleva vedere che cosa sarebbe successo"
+   },
+   {
+    "id": "ita_for_eng:S0518L04U02",
+    "known": "I couldn't imagine what was going to happen",
+    "target": "non riuscivo a immaginarmi quello che sarebbe successo"
+   }
+  ],
+  "motion": [
+   {
+    "id": "ita_for_eng:S0181L03B03",
+    "known": "I'm going to the doctor",
+    "target": "sto andando dal medico"
+   },
+   {
+    "id": "ita_for_eng:S0181L03U02",
+    "known": "I was going to the doctor yesterday",
+    "target": "stavo andando dal medico ieri"
+   },
+   {
+    "id": "ita_for_eng:S0181L03U06",
+    "known": "she's going to the doctor this afternoon",
+    "target": "sta andando dal medico questo pomeriggio"
+   },
+   {
+    "id": "ita_for_eng:S0184L01U07",
+    "known": "I'm going to the office tomorrow",
+    "target": "sto andando in ufficio domani"
+   },
+   {
+    "id": "ita_for_eng:S0364L03U02",
+    "known": "he liked going to that place",
+    "target": "gli piaceva andare a quel posto"
+   },
+   {
+    "id": "ita_for_eng:S0364L03U03",
+    "known": "he felt like going to that place",
+    "target": "aveva voglia di andare a quel posto"
+   },
+   {
+    "id": "ita_for_eng:S0591L01B03",
+    "known": "going to the shops",
+    "target": "andare fino ai negozi"
+   }
+  ]
+ },
+ "renders": [
+  {
+   "role": "known",
+   "text": "I wouldn't like to guess what will happen tomorrow",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 12
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L04U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will happen",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0012L03"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03B01"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'what will happen', as in — 'I wouldn't like to guess what will happen tomorrow', is:",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0012L03",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "to try to guess what will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "to guess what will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03C02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'm trying to guess what will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I want to guess what will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wouldn't like to guess what will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I can try to guess what will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'm going to try to guess what will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0012L03U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I won't be able to remember easily",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 24
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0024L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "do you understand what will happen?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0049L02U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'm enjoying finding out what will happen",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0101L01U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do on Sunday afternoon?",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 179
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0179L01"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'what will you do', is:",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0179L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01B01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do today?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01B04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do here?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do after you finish?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do if he doesn't want to come?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I want to know what you will do tomorrow",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do next year?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do with that?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do this afternoon?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0179L01U08"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'll be busy tomorrow",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0192L01U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I was trying to find out what will happen tomorrow",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0205L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he will ask you tomorrow",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 223
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he will ask you",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0223L01"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01B01"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'he will ask you', is:",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0223L01",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I know he will ask you",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he will ask you something",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he will ask you something tomorrow",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he will ask you tomorrow morning",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he will ask you about that",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I know he will ask you something",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he will ask you this evening",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0223L01U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "that man will tell me something new",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 227
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0227L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "because I'm worried that I'll be late",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 270
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0270L03U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wonder if she'll be there this afternoon",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 289
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0289L03U09"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "yes I'm sure he will be okay",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 340
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0340L02U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he will ask you to follow us",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0381L04U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will happen in the garden",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0383L02U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do with her",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0385L01B04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will you do with our children?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0398L01U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will come next?",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 493
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will come",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0493L02"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'what will come', as in — 'do you think you know what will come next?', is:",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0493L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will come?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02B01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I want to know what will come",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will happen now?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02C01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'm not sure what will come next",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what will come next in this story?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "do you think you know what will come next?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she wants to know what will come next",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0493L02U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "there's no point worrying about how you'll pay",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 508
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0508L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "how will you pay?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0508L01U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "how will you pay for this?",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0508L01U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I heard that you'll pay for a new bed",
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 509
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "you'll pay for a new bed",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L01U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I heard that you'll pay",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0509L02"
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L02B01"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'I heard that you'll pay', is:",
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0509L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I heard that you'll pay now",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L02B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I heard that you'll pay for",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L02B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I heard that you'll pay tomorrow",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L02U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I heard that you'll pay for this",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L02U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I heard that you'll pay a lot",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L02U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I heard that you'll pay for the new problem",
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0509L02U05"
+    }
+   ]
+  }
+ ]
+}
