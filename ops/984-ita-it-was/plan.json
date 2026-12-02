@@ -1,0 +1,910 @@
+{
+ "course": "ita_for_eng",
+ "job": "cs #987",
+ "at": "2026-12-02T14:56:19Z",
+ "source": "live GET /seeds vs #979 table (096da597)",
+ "rows": [
+  {
+   "id": "S0130",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa, perché è un mio amico",
+   "kind": "seed",
+   "from": {
+    "known_text": "it was a surprise, because he's my friend",
+    "target_text": "è stata una sorpresa, perché è un mio amico"
+   },
+   "before_audio": {
+    "known": "665cae90-0232-49e6-9e42-ac64a8b713ce",
+    "target1": "f5ada1cb-9a5d-4d4c-a4e7-6968274492da",
+    "target2": "d2ffff59-8854-4956-98e6-d88c52648e47"
+   },
+   "known_drift_kept": true
+  },
+  {
+   "id": "S0130L01",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché",
+   "kind": "lego",
+   "from": {
+    "known_text": "it was a surprise because",
+    "target_text": "è stata una sorpresa perché",
+    "components": [
+     {
+      "known": "it was a surprise",
+      "target": "è stata una sorpresa"
+     },
+     {
+      "known": "because",
+      "target": "perché"
+     }
+    ]
+   },
+   "before_audio": {
+    "known": "a0bf48ff-f8a1-4ecd-91d2-78a11342f6a0",
+    "target1": "d6695cb9-ad98-4311-b6c7-ec7253c9d0e1",
+    "target2": "59a507a2-4fd7-43aa-b305-d77f8234ecca",
+    "presentation": "4d0be2a0-f739-4653-970f-6e33b7133557"
+   },
+   "known_drift_kept": false
+  },
+  {
+   "id": "ita_for_eng:S0130L01C01",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise",
+    "target_text": "è stata una sorpresa"
+   },
+   "before_audio": {
+    "known": "7dce284d-9a93-4895-bc38-a415460a0960",
+    "target1": "b4c11ce1-95d2-47cc-86c6-23d90c96a17e",
+    "target2": "6169fa4a-b1cf-4c08-98b7-fc05a28abd7d"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "component"
+  },
+  {
+   "id": "ita_for_eng:S0130L01B01",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because",
+    "target_text": "è stata una sorpresa perché"
+   },
+   "before_audio": {
+    "known": "a0bf48ff-f8a1-4ecd-91d2-78a11342f6a0",
+    "target1": "d6695cb9-ad98-4311-b6c7-ec7253c9d0e1",
+    "target2": "59a507a2-4fd7-43aa-b305-d77f8234ecca"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0130L01B03",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché è",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because he",
+    "target_text": "è stata una sorpresa perché è"
+   },
+   "before_audio": {
+    "known": "e7959ca2-187f-47b1-89d6-67d23eadbd71",
+    "target1": "6360c30d-8dfe-4954-a59b-b46a889f0b26",
+    "target2": "ed2c1a2e-212a-4b9b-af0c-83a0feb822eb"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0130L01B04",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché non",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because not",
+    "target_text": "è stata una sorpresa perché non"
+   },
+   "before_audio": {
+    "known": "508471ec-7f81-40d5-979a-5a55da114d84",
+    "target1": "5cc5c12e-c7bb-448c-a344-7f2eb9c714c4",
+    "target2": "8a5b426f-c220-4526-8225-32c8fbd76bdd"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0130L01U01",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché non lo pensavo",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because I didn't think so",
+    "target_text": "è stata una sorpresa perché non lo pensavo"
+   },
+   "before_audio": {
+    "known": "7bd48514-4895-4eab-a0de-80797f702ada",
+    "target1": "1af6eac6-b219-4dee-af64-9456656b561d",
+    "target2": "a4e16576-9a2b-413a-bdd3-36225b655f44"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0130L01U02",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché mi ha detto",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because he told me",
+    "target_text": "è stata una sorpresa perché mi ha detto"
+   },
+   "before_audio": {
+    "known": "84c160df-2f09-4766-ac95-07a7b14bd5df",
+    "target1": "df045fcd-527e-456c-a4ab-4a3e5c20b89a",
+    "target2": "45403d41-08cd-4ab2-a6fd-24a3cfe42d87"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0130L01U03",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché voleva farlo",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because he wanted to do it",
+    "target_text": "è stata una sorpresa perché voleva farlo"
+   },
+   "before_audio": {
+    "known": "9fcea74e-b42b-45f6-83c3-ea7715c71feb",
+    "target1": "4aece4c5-0eaf-477b-8d59-f40b8604f109",
+    "target2": "01d74188-56e9-442c-a3d1-9b319a5ca857"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0130L01U04",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché non era facile",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because it wasn't easy",
+    "target_text": "è stata una sorpresa perché non era facile"
+   },
+   "before_audio": {
+    "known": "12515b8d-8a18-4dd9-b8ac-a38f32fe86f4",
+    "target1": "b9458abb-a0c6-4a8d-b433-94ea3c93abf2",
+    "target2": "266b5258-ebbb-4d72-92a5-df294e773e41"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0130L01U05",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché nessuno mi ha detto niente",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because nobody told me anything",
+    "target_text": "è stata una sorpresa perché nessuno mi ha detto niente"
+   },
+   "before_audio": {
+    "known": "a34b4dab-d55f-4332-9fac-13bd132b103a",
+    "target1": "281366a0-6cfc-4205-b2b2-7e3b663d7dd2",
+    "target2": "334a925a-e638-4b19-8656-196d707760f4"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0130L01U06",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché stavo pensando ad altro",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because I was thinking about something else",
+    "target_text": "è stata una sorpresa perché stavo pensando ad altro"
+   },
+   "before_audio": {
+    "known": "4a412ddb-7c43-4a64-ba6a-0751730db772",
+    "target1": "ccbdb5c5-677e-464b-8fc9-1e1ce1ca4ac8",
+    "target2": "d30afc13-48b5-49c6-91a1-1e8b14bc2699"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0130L01U07",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché pensavo che fosse difficile",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because I thought it was difficult",
+    "target_text": "è stata una sorpresa perché pensavo che fosse difficile"
+   },
+   "before_audio": {
+    "known": "ac983de6-66c6-46c5-8b85-d0cbeec3e3e8",
+    "target1": "eef512fe-e141-48d8-ad7c-744829143b70",
+    "target2": "07edfe6b-fbca-4b5c-98b7-01455754153d"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0130L01U08",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa perché non stavo pensando a questo",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise because I wasn't thinking about it",
+    "target_text": "è stata una sorpresa perché non stavo pensando a questo"
+   },
+   "before_audio": {
+    "known": "29d6e8ac-099f-413a-9ade-f257a565562c",
+    "target1": "c0d15c67-759d-41d2-aedf-2c3b7dab215e",
+    "target2": "422b1253-9919-465e-bd87-8d1a4d0d6e58"
+   },
+   "known_drift_kept": false,
+   "lego": "S0130L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0130L02U09",
+   "action": "era",
+   "known": null,
+   "target": "era una sorpresa, perché è un mio amico",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was a surprise, because he's my friend",
+    "target_text": "è stata una sorpresa, perché è un mio amico"
+   },
+   "before_audio": {
+    "known": "665cae90-0232-49e6-9e42-ac64a8b713ce",
+    "target1": "f5ada1cb-9a5d-4d4c-a4e7-6968274492da",
+    "target2": "d2ffff59-8854-4956-98e6-d88c52648e47"
+   },
+   "known_drift_kept": true,
+   "lego": "S0130L02",
+   "role": "use"
+  },
+  {
+   "id": "S0522",
+   "action": "era",
+   "known": null,
+   "target": "mettiamoci d'accordo che era stupido dire la verità",
+   "kind": "seed",
+   "from": {
+    "known_text": "let's agree that it was stupid to tell the truth",
+    "target_text": "mettiamoci d'accordo che è stato stupido dire la verità"
+   },
+   "before_audio": {
+    "known": "e9eddd94-1935-49da-830a-db88f48350be",
+    "target1": "cb5f4010-0b65-4178-ba78-290a38d34270",
+    "target2": "57beae4f-6cad-4ae7-b6c4-5e2f03b34c0e"
+   },
+   "known_drift_kept": false
+  },
+  {
+   "id": "ita_for_eng:S0522L01B03",
+   "action": "era",
+   "known": null,
+   "target": "mettiamoci d'accordo che era un problema",
+   "kind": "phrase",
+   "from": {
+    "known_text": "let's agree that it was a problem",
+    "target_text": "mettiamoci d'accordo che è stato un problema"
+   },
+   "before_audio": {
+    "known": "42d09bbb-aa8d-4fed-952d-313d7acfe47f",
+    "target1": "c0772fe5-9501-47bb-84fc-160124e0a6dc",
+    "target2": "ed897788-4c0f-45d0-90a2-f233db6534f3"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L01",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0522L01U03",
+   "action": "era",
+   "known": null,
+   "target": "mettiamoci d'accordo che era molto difficile",
+   "kind": "phrase",
+   "from": {
+    "known_text": "let's agree that it was very difficult",
+    "target_text": "mettiamoci d'accordo che è stato molto difficile"
+   },
+   "before_audio": {
+    "known": "dffe99bb-d3d6-4ab8-8ee1-18757365aa3b",
+    "target1": "1790213f-6b87-4523-98cc-025f3103eabd",
+    "target2": "1e39919f-92bd-4374-ade2-c6e743f0f107"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0522L02B02",
+   "action": "era",
+   "known": null,
+   "target": "era stupido",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was stupid",
+    "target_text": "è stato stupido"
+   },
+   "before_audio": {
+    "known": "8278fe43-4086-4142-941f-f3821a4d51ab",
+    "target1": "c5aa2d1f-832d-4c22-bffb-4f094c662f66",
+    "target2": "d8138057-cf0a-48e8-9a2a-d96291e0826b"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L02",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0522L02B03",
+   "action": "era",
+   "known": null,
+   "target": "quello era stupido",
+   "kind": "phrase",
+   "from": {
+    "known_text": "that was stupid",
+    "target_text": "quello è stato stupido"
+   },
+   "before_audio": {
+    "known": "ca66f229-cf91-4091-a1f9-954e2b0222ec",
+    "target1": "3f935ede-a9de-433d-9880-da127cc2956e",
+    "target2": "9623c0d4-7487-42b0-8aa5-a42f309935b9"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L02",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0522L02U01",
+   "action": "era",
+   "known": null,
+   "target": "era stupido restare",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was stupid to stay",
+    "target_text": "è stato stupido restare"
+   },
+   "before_audio": {
+    "known": "9f1d8548-6598-4b7a-b364-77cd59778837",
+    "target1": "8aa941ab-5ead-4617-bacf-1a79710f6354",
+    "target2": "470c640e-31bf-453e-b169-c697cce5dd46"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0522L02U02",
+   "action": "era",
+   "known": null,
+   "target": "era stupido tornare",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was stupid to come back",
+    "target_text": "è stato stupido tornare"
+   },
+   "before_audio": {
+    "known": "ce8f7614-df72-4600-8a6b-a429b3ee2f03",
+    "target1": "bbbd7a17-3b7d-4f21-a0f1-05acaf09a0ec",
+    "target2": "6c73c76b-5462-4816-a72b-9a512e93d8ff"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0522L02U03",
+   "action": "era",
+   "known": null,
+   "target": "mettiamoci d'accordo che era stupido",
+   "kind": "phrase",
+   "from": {
+    "known_text": "let's agree that it was stupid",
+    "target_text": "mettiamoci d'accordo che è stato stupido"
+   },
+   "before_audio": {
+    "known": "7384db6f-75ca-4c7d-a60e-6641dbc5f1a6",
+    "target1": "52242877-3aff-46cd-a0df-0984954b81af",
+    "target2": "7dbe6d01-ce14-493c-a834-adf456929f7d"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0522L02U04",
+   "action": "era",
+   "known": null,
+   "target": "so che era stupido, ma volevo provare",
+   "kind": "phrase",
+   "from": {
+    "known_text": "I know it was stupid, but I wanted to try",
+    "target_text": "so che è stato stupido, ma volevo provare"
+   },
+   "before_audio": {
+    "known": "db28d220-2b16-456e-95ac-17e8e40abd3a",
+    "target1": "ee321dfe-26d5-4133-be61-a5ba1dd2ddc1",
+    "target2": "ef70a41d-a75a-49b6-996f-f730b4d19998"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0522L02U05",
+   "action": "era",
+   "known": null,
+   "target": "quello era molto stupido",
+   "kind": "phrase",
+   "from": {
+    "known_text": "that was very stupid",
+    "target_text": "quello è stato molto stupido"
+   },
+   "before_audio": {
+    "known": "ad8857e4-f5ac-4077-a12f-94393251a4b1",
+    "target1": "874df76a-014e-4ff9-93d7-34eda81e9547",
+    "target2": "80751521-5ab3-44d3-b3cd-dfe37746c143"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0522L02U06",
+   "action": "era",
+   "known": null,
+   "target": "mettiamoci d'accordo che era stupido dire la verità",
+   "kind": "phrase",
+   "from": {
+    "known_text": "let's agree that it was stupid to tell the truth",
+    "target_text": "mettiamoci d'accordo che è stato stupido dire la verità"
+   },
+   "before_audio": {
+    "known": "e9eddd94-1935-49da-830a-db88f48350be",
+    "target1": "cb5f4010-0b65-4178-ba78-290a38d34270",
+    "target2": "57beae4f-6cad-4ae7-b6c4-5e2f03b34c0e"
+   },
+   "known_drift_kept": false,
+   "lego": "S0522L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0523L01U01",
+   "action": "era",
+   "known": null,
+   "target": "invece di restare qui era stupido",
+   "kind": "phrase",
+   "from": {
+    "known_text": "instead of staying here it was stupid",
+    "target_text": "invece di restare qui è stato stupido"
+   },
+   "before_audio": {
+    "known": "cb9d5253-f109-4f8d-8c4e-2b4ad5357b47",
+    "target1": "beb8a356-d1c3-40be-984f-39a213d31117",
+    "target2": "9cece08e-adf6-49a4-8baa-1ff876156957"
+   },
+   "known_drift_kept": false,
+   "lego": "S0523L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0523L02B03",
+   "action": "era",
+   "known": null,
+   "target": "dare una scusa era stupido",
+   "kind": "phrase",
+   "from": {
+    "known_text": "giving an excuse was stupid",
+    "target_text": "dare una scusa è stato stupido"
+   },
+   "before_audio": {
+    "known": "909a9c6a-1540-4570-9f42-c1acbd64a250",
+    "target1": "e42ef203-40b3-479c-94c8-fa1364c46f63",
+    "target2": "9db5a861-5509-4a6a-a743-b4942dfb920b"
+   },
+   "known_drift_kept": false,
+   "lego": "S0523L02",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0523L02U02",
+   "action": "era",
+   "known": null,
+   "target": "era stupido dare una scusa",
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was stupid to give an excuse",
+    "target_text": "è stato stupido dare una scusa"
+   },
+   "before_audio": {
+    "known": "709a133e-27f4-47f6-b1b8-aaf64f0bbe2b",
+    "target1": "ff510522-59d5-440d-ae6b-ab8314fd8a57",
+    "target2": "6201c6ab-c307-4ec4-ab67-7f7aacd31e9b"
+   },
+   "known_drift_kept": false,
+   "lego": "S0523L02",
+   "role": "use"
+  },
+  {
+   "id": "S0219",
+   "action": "been",
+   "known": "it's been nice to relax for a while",
+   "target": null,
+   "kind": "seed",
+   "from": {
+    "known_text": "it was nice to relax for a while",
+    "target_text": "è stato bello rilassarsi per un po'"
+   },
+   "before_audio": {
+    "known": "62006f13-99ec-4bfc-acef-1f97b3a48ace",
+    "target1": "78327e4c-fdf9-40ce-9e1a-55ccf05744ec",
+    "target2": "c50f90a8-2f85-48a1-9f52-d42ec1100d6f"
+   },
+   "known_drift_kept": false
+  },
+  {
+   "id": "S0219L01",
+   "action": "been",
+   "known": "it's been",
+   "target": null,
+   "kind": "lego",
+   "from": {
+    "known_text": "it was",
+    "target_text": "è stato",
+    "components": [
+     {
+      "known": "it was",
+      "target": "è stato"
+     }
+    ]
+   },
+   "before_audio": {
+    "known": "10909638-6ed6-4abf-ba84-a86bc0604708",
+    "target1": "2c790630-7196-42d0-ac3a-cd5edc467a2b",
+    "target2": "96a5408c-a7b7-4218-81c0-17fbf6f83cc7",
+    "presentation": "50a2cf10-e3b1-43b8-a8cc-ae965ecb39b3"
+   },
+   "known_drift_kept": false
+  },
+  {
+   "id": "ita_for_eng:S0219L01B01",
+   "action": "been",
+   "known": "it's been",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was",
+    "target_text": "è stato"
+   },
+   "before_audio": {
+    "known": "10909638-6ed6-4abf-ba84-a86bc0604708",
+    "target1": "2c790630-7196-42d0-ac3a-cd5edc467a2b",
+    "target2": "96a5408c-a7b7-4218-81c0-17fbf6f83cc7"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L01",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0219L01B03",
+   "action": "been",
+   "known": "it's been nice",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was nice",
+    "target_text": "è stato bello"
+   },
+   "before_audio": {
+    "known": "a71774aa-770d-4c15-be86-db81edf770b2",
+    "target1": "26c8714a-3392-4f3b-b872-d52b64eabe76",
+    "target2": "eb89632b-6a6c-418e-9ce4-89c57028bfbe"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L01",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0219L01B04",
+   "action": "been",
+   "known": "it's been nice here",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was nice here",
+    "target_text": "è stato bello qui"
+   },
+   "before_audio": {
+    "known": "7e5ff7ac-83f7-4c8b-80b0-2bac2f251134",
+    "target1": "99f6c03f-cbb9-446d-8459-5679a2aa9f03",
+    "target2": "45abd2a1-0f35-4ae4-88e1-5937df271544"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L01",
+   "role": "build"
+  },
+  {
+   "id": "ita_for_eng:S0219L01U01",
+   "action": "been",
+   "known": "it's been nice to see you",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was nice to see you",
+    "target_text": "è stato bello vederti"
+   },
+   "before_audio": {
+    "known": "a94ff81c-5291-4617-9ad4-dc30c923a6c9",
+    "target1": "be4ad2fb-36c9-47a4-86de-a96640f4e86c",
+    "target2": "bb7a4006-182c-4dfe-bc5f-4698a3808ae1"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0219L01U06",
+   "action": "been",
+   "known": "it's been important to do it",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was important to do it",
+    "target_text": "è stato importante farlo"
+   },
+   "before_audio": {
+    "known": "cdd6db82-476b-4af8-b142-98987977c6c8",
+    "target1": "2a331de4-b51a-48b0-a38d-b161ae858f42",
+    "target2": "7b47dd5f-a2f8-4bbf-af6c-18c3a1d8ca0a"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0219L01U07",
+   "action": "been",
+   "known": "it's been fun to learn Italian with you",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was fun to learn Italian with you",
+    "target_text": "è stato divertente imparare l'italiano con te"
+   },
+   "before_audio": {
+    "known": "c3569c79-46a1-4bfa-90c6-673e7a26fddd",
+    "target1": "3ce8c8a2-959a-40df-86ca-08cd9e9cd117",
+    "target2": "71e5ae98-3bd5-4cf6-a7a6-d321c93eb893"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0219L01U08",
+   "action": "been",
+   "known": "it's been nice to speak with you",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was nice to speak with you",
+    "target_text": "è stato bello parlare con te"
+   },
+   "before_audio": {
+    "known": "4a62eed5-b06e-44a6-ad15-c09c4ca78be5",
+    "target1": "137cac08-8d8e-47f7-9cff-cf7923ee7dd9",
+    "target2": "8417e754-466f-4d79-bf7c-d8280cf13501"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0219L02U03",
+   "action": "been",
+   "known": "it's been nice to relax",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was nice to relax",
+    "target_text": "è stato bello rilassarsi"
+   },
+   "before_audio": {
+    "known": "b7d97414-cb73-4e9d-8599-4b13e2fcce95",
+    "target1": "28a9ae19-89e3-4d29-b0b2-14f47ebbc232",
+    "target2": "6f712e49-76d8-4285-9f94-34968c43728d"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0219L02U07",
+   "action": "been",
+   "known": "it's been nice to relax for a while",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was nice to relax for a while",
+    "target_text": "è stato bello rilassarsi per un po'"
+   },
+   "before_audio": {
+    "known": "62006f13-99ec-4bfc-acef-1f97b3a48ace",
+    "target1": "78327e4c-fdf9-40ce-9e1a-55ccf05744ec",
+    "target2": "c50f90a8-2f85-48a1-9f52-d42ec1100d6f"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0520L02U05",
+   "action": "been",
+   "known": "it's been difficult for the whole family",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was difficult for the whole family",
+    "target_text": "è stato difficile per tutta la famiglia"
+   },
+   "before_audio": {
+    "known": "4e0c3f95-d8e0-4c12-8723-fcbb8b15b079",
+    "target1": "b0a4d062-0f84-4c0f-8b62-fcb0a7bf459f",
+    "target2": "01074d66-885d-4111-b392-4a01c62c83de"
+   },
+   "known_drift_kept": false,
+   "lego": "S0520L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0577L02U05",
+   "action": "been",
+   "known": "it's been upsetting waiting for the news from the hospital",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was upsetting waiting for the news from the hospital",
+    "target_text": "è stato sconvolgente aspettare notizie dall'ospedale"
+   },
+   "before_audio": {
+    "known": "e342a1a0-3e05-4bc7-ad68-7a4d2568a07f",
+    "target1": "ebe4cd37-4934-40c4-8eab-0fde9b7dfe13",
+    "target2": "f14cf1ca-a182-49ec-b136-1b9274a50fcb"
+   },
+   "known_drift_kept": false,
+   "lego": "S0577L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0639L02U01",
+   "action": "been",
+   "known": "thank you very much, it's been nice to speak with you sir",
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "thank you very much, it was nice to speak with you sir",
+    "target_text": "grazie mille, è stato bello parlare con lei, signore"
+   },
+   "before_audio": {
+    "known": "d13b16e1-f64d-4909-bd92-8fc9616676d0",
+    "target1": "f882c56d-b649-401b-b3ed-17bd753d385b",
+    "target2": "584bfaf5-07c0-4545-99de-e082390229e8"
+   },
+   "known_drift_kept": false,
+   "lego": "S0639L02",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0219L01U04",
+   "action": "delete",
+   "known": null,
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was difficult yesterday",
+    "target_text": "è stato difficile ieri"
+   },
+   "before_audio": {
+    "known": "75817576-e0e4-4872-b994-c3ec8572cc69",
+    "target1": "bf35a0f6-b44f-487c-96a4-b2826631ced8",
+    "target2": "382763df-856e-4587-87ea-ec35986c89d2"
+   },
+   "known_drift_kept": false,
+   "lego": "S0219L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0543L01U05",
+   "action": "delete",
+   "known": null,
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "she was right that it was stupid",
+    "target_text": "aveva ragione che è stato stupido"
+   },
+   "before_audio": {
+    "known": "92f350a7-8fab-434a-9fa6-3cf46df90471",
+    "target1": "c2fdb1f3-2796-45c4-9e6b-4f89ad7e5f33",
+    "target2": "f511d70c-d6fe-4469-8ef7-b5e978f27b3f"
+   },
+   "known_drift_kept": false,
+   "lego": "S0543L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0619L01U04",
+   "action": "delete",
+   "known": null,
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "the last time we saw each other it was good",
+    "target_text": "l'ultima volta che ci siamo visti è stato bello"
+   },
+   "before_audio": {
+    "known": "4ea46bbc-3b29-4838-900a-ead9625dac0f",
+    "target1": "a225bac9-3238-4b51-afb1-d7b0cb0b0dec",
+    "target2": "8cabf24c-058c-4217-8e51-afd66c64b25e"
+   },
+   "known_drift_kept": false,
+   "lego": "S0619L01",
+   "role": "use"
+  },
+  {
+   "id": "ita_for_eng:S0373L01U03",
+   "action": "delete",
+   "known": null,
+   "target": null,
+   "kind": "phrase",
+   "from": {
+    "known_text": "it was beautiful",
+    "target_text": "è stato bellissimo"
+   },
+   "before_audio": {
+    "known": "c0460cd3-03d7-4cfa-9fb7-2ac3fcec1d3c",
+    "target1": "c32d8285-b83e-4ebd-b95c-47724f6da2af",
+    "target2": "5e1855d0-d371-4483-9c4d-46f23bf696b8"
+   },
+   "known_drift_kept": false,
+   "lego": "S0373L01",
+   "role": "use"
+  }
+ ],
+ "held": []
+}

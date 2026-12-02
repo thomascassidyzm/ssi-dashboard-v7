@@ -1,0 +1,292 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 219,
+   "set": {
+    "known_text": "it's been nice to relax for a while"
+   },
+   "expect": {
+    "known_text": "it was nice to relax for a while",
+    "target_text": "è stato bello rilassarsi per un po'"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 219,
+   "slot": "known",
+   "audio_id": "f8d72b5e-4686-49c6-bf6e-b9a25f232908"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0219L01",
+   "set": {
+    "known_text": "it's been",
+    "components": [
+     {
+      "known": "it's been",
+      "target": "è stato"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "it was",
+    "target_text": "è stato",
+    "components": [
+     {
+      "known": "it was",
+      "target": "è stato"
+     }
+    ]
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0219L01",
+   "slot": "known",
+   "audio_id": "15b028e5-1b30-4fdb-90fb-1d7c8877f206"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0219L01",
+   "slot": "presentation",
+   "audio_id": "270951c3-4f8f-49da-ba4d-fc693a5d1522"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L01B01",
+   "set": {
+    "known_text": "it's been"
+   },
+   "expect": {
+    "known_text": "it was",
+    "target_text": "è stato"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L01B01",
+   "slot": "known",
+   "audio_id": "15b028e5-1b30-4fdb-90fb-1d7c8877f206"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L01B03",
+   "set": {
+    "known_text": "it's been nice"
+   },
+   "expect": {
+    "known_text": "it was nice",
+    "target_text": "è stato bello"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L01B03",
+   "slot": "known",
+   "audio_id": "67df5759-a8e1-43ee-a4cf-5f977a774012"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L01B04",
+   "set": {
+    "known_text": "it's been nice here"
+   },
+   "expect": {
+    "known_text": "it was nice here",
+    "target_text": "è stato bello qui"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L01B04",
+   "slot": "known",
+   "audio_id": "b05dc48e-4ab0-428a-aa57-6e3460baa885"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L01U01",
+   "set": {
+    "known_text": "it's been nice to see you"
+   },
+   "expect": {
+    "known_text": "it was nice to see you",
+    "target_text": "è stato bello vederti"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L01U01",
+   "slot": "known",
+   "audio_id": "b9f9c632-d956-4659-98b0-a14cfa1d9281"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L01U06",
+   "set": {
+    "known_text": "it's been important to do it"
+   },
+   "expect": {
+    "known_text": "it was important to do it",
+    "target_text": "è stato importante farlo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L01U06",
+   "slot": "known",
+   "audio_id": "c2df8da8-78fd-461d-a489-dda0e1d44afb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L01U07",
+   "set": {
+    "known_text": "it's been fun to learn Italian with you"
+   },
+   "expect": {
+    "known_text": "it was fun to learn Italian with you",
+    "target_text": "è stato divertente imparare l'italiano con te"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L01U07",
+   "slot": "known",
+   "audio_id": "a1e77ef9-794f-45ac-982c-10efe28dc995"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L01U08",
+   "set": {
+    "known_text": "it's been nice to speak with you"
+   },
+   "expect": {
+    "known_text": "it was nice to speak with you",
+    "target_text": "è stato bello parlare con te"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L01U08",
+   "slot": "known",
+   "audio_id": "65432809-44dc-4272-a510-da0d9ec34d61"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L02U03",
+   "set": {
+    "known_text": "it's been nice to relax"
+   },
+   "expect": {
+    "known_text": "it was nice to relax",
+    "target_text": "è stato bello rilassarsi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L02U03",
+   "slot": "known",
+   "audio_id": "0df7ba89-2ef2-4932-9322-1b778a00eb12"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0219L02U07",
+   "set": {
+    "known_text": "it's been nice to relax for a while"
+   },
+   "expect": {
+    "known_text": "it was nice to relax for a while",
+    "target_text": "è stato bello rilassarsi per un po'"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0219L02U07",
+   "slot": "known",
+   "audio_id": "f8d72b5e-4686-49c6-bf6e-b9a25f232908"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0520L02U05",
+   "set": {
+    "known_text": "it's been difficult for the whole family"
+   },
+   "expect": {
+    "known_text": "it was difficult for the whole family",
+    "target_text": "è stato difficile per tutta la famiglia"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0520L02U05",
+   "slot": "known",
+   "audio_id": "5f44224d-1f4e-402d-9d90-c0df326bac5e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0577L02U05",
+   "set": {
+    "known_text": "it's been upsetting waiting for the news from the hospital"
+   },
+   "expect": {
+    "known_text": "it was upsetting waiting for the news from the hospital",
+    "target_text": "è stato sconvolgente aspettare notizie dall'ospedale"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0577L02U05",
+   "slot": "known",
+   "audio_id": "36f7f46e-0b3c-4d25-98eb-0a716c491945"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0639L02U01",
+   "set": {
+    "known_text": "thank you very much, it's been nice to speak with you sir"
+   },
+   "expect": {
+    "known_text": "thank you very much, it was nice to speak with you sir",
+    "target_text": "grazie mille, è stato bello parlare con lei, signore"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0639L02U01",
+   "slot": "known",
+   "audio_id": "19460a1c-4b59-46f7-8bef-7019bc14cabb"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0219L01U04"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0543L01U05"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0619L01U04"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0373L01U03"
+  }
+ ],
+ "reason": "cs #987: ita_for_eng it-was fix — seeds 130/522/523 è stato -> era; è stato elsewhere \"it's been\"; drop S0219L01U04/S0543L01U05/S0619L01U04; delete S0373L01U03 (Kai YES 2 Dec 13:53Z) [part B: it's been + drops]"
+}

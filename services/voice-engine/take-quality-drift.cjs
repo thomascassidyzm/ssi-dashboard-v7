@@ -1,0 +1,205 @@
+/**
+ * A TAKE THAT SOUNDS WORSE THAN THIS SPEAKER'S USUAL, SAID AT ONCE (cs #13·AO, 2 Dec 2026).
+ *
+ * Tom: "It's a real shame we didn't spot the poor quality of Catrin's recordings. Was there not a
+ * warning sent?" There was not. Catrin's 1,754 takes of 24 Nov came off the laptop's own mic ~20 dB
+ * noisier than her Blue Snowball sessions, and nothing compared a take with her own earlier ones:
+ * the room gate (recording-upload-helpers refuseRoomQuality, cs #916) judges a take against ONE
+ * estate-wide line (clean SNR 49 dB), set low enough to pass a plain phone mic (r-2026-10-31). Her
+ * takes sat around 51 dB, above that line and ~23 dB under her own usual 74.
+ *
+ * So every take the room gate measures is ALSO compared with this speaker's own recent takes on a
+ * plug-in mic: the median clean SNR (speech over floor) and the median floor of the last BASELINE_KEEP
+ * such takes. A take more than DROP_DB worse on either is FLAGGED: it still saves (the room gate is
+ * the refusal; this is a warning, never a second gate), the booth says so on that take's answer, and
+ * the owner's Watson is told once per speaker per ALERT_EVERY_MS.
+ *
+ * Measures are the room gate's own (recordist-setup-check measureTake on the RAW bytes), so nothing
+ * new is measured and nothing is added to the take's audio path.
+ *
+ * THE SPEAKER, not the voice: human_catrinlliar_cym_n and human_catrinlliar_cym_s are one person on
+ * one mic, so they share one baseline (speakerKeyFor).
+ *
+ * THE STORE is one small JSON object per speaker in S3, beside the sample gate's (no schema change):
+ *   booth-take-quality/<speaker>.json  { takes: [{ at, floorDb, cleanSnrDb, device }] }
+ * Only takes on a plug-in mic that were not themselves flagged join it, so a bad week cannot drag
+ * the baseline down to meet it.
+ *
+ * SEEDED for the two speakers this happened to, from the setup check's calibration of their own
+ * accepted Snowball takes (recordist-setup-check.cjs, 2026-10-08: Aran median floor -83 / clean SNR
+ * 67 over 13 takes, Catrin -87 / 74 over 18), so the check is live for them from the first take
+ * rather than after five fresh ones. Every other speaker's baseline builds itself from their own
+ * plug-in-mic takes and is used from the MIN_BASELINE-th.
+ */
+
+'use strict'
+
+const DROP_DB = 8
+const BASELINE_KEEP = 30
+const MIN_BASELINE = 5
+const ALERT_EVERY_MS = 30 * 60 * 1000
+const FLAG_KEEP_MS = 10 * 60 * 1000
+
+// The same words the server's room gate uses for a laptop's own mic (recording-upload-helpers BUILT_IN_MIC),
+// plus phones' own mics: a take on one of these is compared, never learned from.
+const NOT_PLUGGED = /\b(internal mic|internal|built-in|builtin|macbook|imac|iphone microphone|microphone array|airpods|bluetooth|hands-?free)\b/i
+
+const SEED_BASELINES = Object.freeze({
+  aran: Object.freeze({ floorDb: -83, cleanSnrDb: 67, n: 13, basis: 'recordist-setup-check calibration 2026-10-08, Blue Snowball USB' }),
+  catrinlliar: Object.freeze({ floorDb: -87, cleanSnrDb: 74, n: 18, basis: 'recordist-setup-check calibration 2026-10-08' }),
+})
+
+// Who is told: the person who runs that language's recordings. Welsh is Aran's; anything else Tom's.
+function ownerFor(voiceId) {
+  return /_cym(_|$)/.test(String(voiceId || '')) ? 'aran' : 'tom'
+}
+
+/** human_catrinlliar_cym_n -> catrinlliar. A voice id of any other shape is its own speaker. Pure. */
+function speakerKeyFor(voiceId) {
+  const m = /^human_([a-z0-9]+)_/i.exec(String(voiceId || ''))
+  return m ? m[1].toLowerCase() : String(voiceId || '')
+}
+
+function isPluggedDevice(device) {
+  const d = String(device || '')
+  // The provenance string is "<mic label> · capture:… · got:…"; only the label decides.
+  const label = d.split(' · ')[0].replace(/^\s*(default|communications)\s*-\s*/i, '').trim()
+  return !!label && !NOT_PLUGGED.test(label)
+}
+
+const median = (xs) => {
+  const s = xs.filter(Number.isFinite).sort((a, b) => a - b)
+  if (!s.length) return null
+  const mid = Math.floor(s.length / 2)
+  return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2
+}
+
+/** The speaker's baseline from their stored takes (and seed), or null when there is not enough yet. Pure. */
+function baselineFrom(record, speaker) {
+  const takes = (record && Array.isArray(record.takes)) ? record.takes : []
+  if (takes.length >= MIN_BASELINE) {
+    return { floorDb: median(takes.map(t => t.floorDb)), cleanSnrDb: median(takes.map(t => t.cleanSnrDb)), n: takes.length, basis: 'own recent plug-in-mic takes' }
+  }
+  return SEED_BASELINES[speaker] || null
+}
+
+/**
+ * Judge one take against a baseline. Pure.
+ * Returns { flagged, snrDropDb, floorRiseDb } (numbers rounded to 0.1 dB), or null if it cannot be judged.
+ */
+function judgeTake(measures, baseline, dropDb = DROP_DB) {
+  if (!measures || !baseline || !Number.isFinite(measures.cleanSnrDb) || !Number.isFinite(measures.floorDb)) return null
+  const r1 = (n) => Math.round(n * 10) / 10
+  const snrDropDb = r1(baseline.cleanSnrDb - measures.cleanSnrDb)
+  const floorRiseDb = r1(measures.floorDb - baseline.floorDb)
+  return { flagged: snrDropDb > dropDb || floorRiseDb > dropDb, snrDropDb, floorRiseDb }
+}
+
+function speakerMessage(verdict, device) {
+  const worse = Math.round(Math.max(verdict.snrDropDb, verdict.floorRiseDb))
+  const lead = `That take saved, but it sounds about ${worse} dB noisier than your usual recordings.`
+  if (device && !isPluggedDevice(device)) return `${lead} It came through this device's own mic: if you have your plug-in mic, plug it in and the booth will switch to it.`
+  return `${lead} Check your plug-in mic is connected and close to you, and that the room is quiet.`
+}
+
+const keyFor = (speaker) => `booth-take-quality/${encodeURIComponent(speaker)}.json`
+
+/**
+ * The checker. One per process: it keeps each speaker's record in memory and writes through to S3,
+ * one write at a time per speaker, so two takes uploading together cannot drop each other's entry.
+ */
+function createTakeQualityDrift({ s3, notify = defaultNotify, now = () => Date.now(), logger = console } = {}) {
+  const cache = new Map()
+  const chains = new Map()
+  const lastAlert = new Map()
+  const flags = new Map() // rawKey -> { qualityDrop, at }
+
+  async function load(speaker) {
+    if (cache.has(speaker)) return cache.get(speaker)
+    let rec = null
+    try { rec = s3 && typeof s3.getJsonObject === 'function' ? await s3.getJsonObject(keyFor(speaker)) : null } catch (e) { logger.warn(`[TakeQuality] could not read ${speaker}: ${e.message}`) }
+    rec = rec && Array.isArray(rec.takes) ? rec : { takes: [] }
+    cache.set(speaker, rec)
+    return rec
+  }
+
+  function serial(speaker, fn) {
+    const prev = chains.get(speaker) || Promise.resolve()
+    const next = prev.then(fn, fn)
+    chains.set(speaker, next.catch(() => {}))
+    return next
+  }
+
+  /**
+   * Check one measured take. Never throws, never refuses. Returns the qualityDrop body for the booth
+   * ({ message, snrDropDb, floorRiseDb, baseline }) or null.
+   */
+  function checkTake({ voiceId, measures, device = null, rawKey = null, audioId = null }) {
+    if (!voiceId || !measures) return Promise.resolve(null)
+    const speaker = speakerKeyFor(voiceId)
+    return serial(speaker, async () => {
+      const rec = await load(speaker)
+      const baseline = baselineFrom(rec, speaker)
+      const verdict = judgeTake(measures, baseline)
+      const plugged = isPluggedDevice(device)
+      if (plugged && !(verdict && verdict.flagged)) {
+        rec.takes = [{ at: new Date(now()).toISOString(), floorDb: measures.floorDb, cleanSnrDb: measures.cleanSnrDb, device: String(device).split(' · ')[0] }, ...rec.takes].slice(0, BASELINE_KEEP)
+        try { if (s3 && typeof s3.putJsonObject === 'function') await s3.putJsonObject(keyFor(speaker), rec) } catch (e) { logger.warn(`[TakeQuality] could not save ${speaker}: ${e.message}`) }
+      }
+      if (!verdict || !verdict.flagged) return null
+      const qualityDrop = {
+        message: speakerMessage(verdict, device),
+        snrDropDb: verdict.snrDropDb,
+        floorRiseDb: verdict.floorRiseDb,
+        baseline: { floorDb: baseline.floorDb, cleanSnrDb: baseline.cleanSnrDb, n: baseline.n, basis: baseline.basis },
+        take: { floorDb: measures.floorDb, cleanSnrDb: measures.cleanSnrDb },
+      }
+      logger.warn(`[TakeQuality] FLAGGED ${voiceId} take ${audioId || rawKey || '?'}: clean SNR ${measures.cleanSnrDb} vs usual ${baseline.cleanSnrDb}, floor ${measures.floorDb} vs ${baseline.floorDb}, device ${device || 'unknown'}`)
+      if (rawKey) {
+        flags.set(rawKey, { qualityDrop, at: now() })
+        for (const [k, v] of flags) if (now() - v.at > FLAG_KEEP_MS) flags.delete(k)
+      }
+      const last = lastAlert.get(speaker) || { at: -Infinity, count: 0 }
+      last.count += 1
+      if (now() - last.at >= ALERT_EVERY_MS) {
+        const text = `Popty booth: ${voiceId}'s takes sound much worse than their usual (latest: clean SNR ${measures.cleanSnrDb} dB against their usual ${baseline.cleanSnrDb}, floor ${measures.floorDb} against ${baseline.floorDb} dBFS; ${last.count} flagged take${last.count === 1 ? '' : 's'} since the last notice). Mic: ${String(device || 'not recorded').split(' · ')[0]}. The takes saved; the speaker was told on screen. Worth a word with them before the session goes on.`
+        lastAlert.set(speaker, { at: now(), count: 0 })
+        Promise.resolve().then(() => notify({ toPerson: ownerFor(voiceId), text, relay: 'booth-take-quality' })).catch((e) => logger.warn(`[TakeQuality] notice not sent: ${e && e.message}`))
+      } else {
+        lastAlert.set(speaker, last)
+      }
+      return qualityDrop
+    }).catch((e) => { logger.warn(`[TakeQuality] check failed for ${voiceId}: ${e && e.message}`); return null })
+  }
+
+  /** The flag a take's upload raised, by its raw key, for the booth route to put on its answer. */
+  function flagFor(rawKey) {
+    const f = rawKey ? flags.get(rawKey) : null
+    return f ? f.qualityDrop : null
+  }
+
+  return { checkTake, flagFor }
+}
+
+/** A notice into the owner's own Watson room, with the cron fleet's identity (the tts-spend-guard tellPerson shape). Fail-soft. */
+async function defaultNotify({ toPerson, text, relay }) {
+  if (process.env.VITEST || process.env.TAKE_QUALITY_ALERTS === '0') return
+  const surface = process.env.CS_SURFACE || 'http://localhost:4317'
+  let headers = { 'Content-Type': 'application/json' }
+  try { headers = { ...headers, ...require('/home/tomcassidy/command-surface/ops/cs-cron-identity.js').identityHeaders(surface) } } catch { /* fail-soft */ }
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 5000)
+  try { await fetch(`${surface}/api/surface-notice`, { method: 'POST', headers, body: JSON.stringify({ toPerson, text, relay }), signal: ctl.signal }) } finally { clearTimeout(t) }
+}
+
+let shared = null
+/** The process's one checker (production-api and the booth route share it). */
+function sharedTakeQualityDrift(opts = {}) {
+  if (!shared) shared = createTakeQualityDrift(opts)
+  return shared
+}
+
+module.exports = {
+  DROP_DB, BASELINE_KEEP, MIN_BASELINE, SEED_BASELINES,
+  speakerKeyFor, isPluggedDevice, baselineFrom, judgeTake, ownerFor,
+  createTakeQualityDrift, sharedTakeQualityDrift,
+}
