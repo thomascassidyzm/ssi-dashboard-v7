@@ -29,3 +29,4 @@ Applied: nothing. Audio: 0 characters.
 
 Found on the way, not changed (pre-existing, K40 says a component may not hold a subjunctive without its trigger):
 S0387L02 component `avesse ragione`, S0506L02 component `ci trasferissimo`, S0204L02 component `aiutasse`.
+S0246L02 (volevo che lei ti aiutasse, is_new false) is not touched and not on the canon list (Kai room amendment, 2 Dec).

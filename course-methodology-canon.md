@@ -363,15 +363,16 @@ Kai was asked "Keep these 5 (plus voleva che te lo dicessi) as exceptions to the
 | S0506L02 | prima che ci trasferissimo | before we moved | *trasferissimo* needs *prima che* (K40) |
 | S0646L01 | sta facendo qualcosa, signore | you're doing something sir | *signore* / "sir" is the only thing marking the formal "you" (L20 step 4) |
 
-He was then asked "Leave these 3 as they are? Y/N" about three more held long LEGOs, and answered "Y" (Kai, 2026-12-02), so they are under the same exception:
+He was then asked "Leave these 3 as they are? Y/N" about three more held long LEGOs, and answered "Y" (Kai, 2026-12-02, 12:30Z). Two of them come under the same exception; for both, any cut creates a prompt the course already answers differently, which is a ZUT clash:
 
 | LEGO | Target | Known | Why it stays whole |
 |---|---|---|---|
 | S0108L01 | non ci aspettavamo di svegliarci | we didn't expect to wake up | a cut leaves "to wake up" alone, which the course already teaches as *svegliarmi* (S0055L01): one prompt, two answers (ZUT) |
 | S0277L02 | all'inizio della prossima settimana | early next week | a cut creates "next week", already taught as *la settimana prossima* (S0059L03): the same ZUT clash |
-| S0246L02 | volevo che lei ti aiutasse | I wanted her to help you | *aiutasse* needs *volevo che* (K40); the LEGO is `is_new:false`, so its basket never plays |
 
-**What the code does about it, as of 2026-12-02:** nothing. The cap has **no exception mechanism**: `checkLegoSyllables` in `services/course-builder/lib/language-config.cjs` compares an estimate (letters ÷ 3.0 for Italian) with `MAX_LEGO_SYLLABLES = 8` for every LEGO, and `POST /api/seed/complete` (`routes/seed-complete.cjs`, block 1b) rejects on it even under `skip_validation`. By that estimate S0237L01 is 8 and passes; the other eight are 9–11, so **re-submitting any of their seeds through `/api/seed/complete` would be refused `lego_too_large`**. Edits through Popty's edit routes (`course-edit-ops.cjs`) do not run the cap. The rechunk-short-legos tool (`tools/course-optimization/rechunk-short-legos/lib.cjs`) checks the cap too. Building an exception mechanism into the code is a separate decision, not taken.
+The third, S0246L02 *volevo che lei ti aiutasse*, is **not** on this list: it is `is_new:false`, so its basket never plays and it needs nothing.
+
+**What the code does about it, as of 2026-12-02:** nothing. The cap has **no exception mechanism**: `checkLegoSyllables` in `services/course-builder/lib/language-config.cjs` compares an estimate (letters ÷ 3.0 for Italian) with `MAX_LEGO_SYLLABLES = 8` for every LEGO, and `POST /api/seed/complete` (`routes/seed-complete.cjs`, block 1b) rejects on it even under `skip_validation`. By that estimate S0237L01 is 8 and passes; the other seven are 9–11, so **re-submitting any of their seeds through `/api/seed/complete` would be refused `lego_too_large`**. Edits through Popty's edit routes (`course-edit-ops.cjs`) do not run the cap. The rechunk-short-legos tool (`tools/course-optimization/rechunk-short-legos/lib.cjs`) checks the cap too. Building an exception mechanism into the code is a separate decision, not taken.
 
 **The second half of Kai's answer — teach the untaught parts first — was checked against the live course on 2026-12-02 (job #892·AN).** Every part is already taught earlier except *te lo* (S0237L01), *avesse* and *ragione* (S0387L02), *ci aspettavamo* (S0108L01) and *all'inizio* (S0277L02). None of them has a clean earlier home: no earlier seed says *te lo*, *ragione*, *aspettarsi* or *inizio* (L26), and *avesse* on its own is a bare subjunctive (K40). They were left as they are and listed for Kai.
 
