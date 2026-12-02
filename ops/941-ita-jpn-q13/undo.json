@@ -1,0 +1,102 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_jpn:S0286L01U06",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_jpn:S0286L01U06",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_jpn:S0286L01U06",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_jpn:S0286L01U06",
+   "restore": true
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 297,
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 297,
+   "set": {
+    "known_text": "Italian話せる人、あまり知らない。",
+    "known_audio_id": "a7071251-4e71-4812-9773-893696832a02"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 285,
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 285,
+   "set": {
+    "known_text": "彼女、Italian話せる。",
+    "known_audio_id": "3fd7b384-d4b7-4926-a0d5-04491c9d4ef9"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 283,
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 283,
+   "set": {
+    "known_text": "Italianを話す友だち、誰がいる？",
+    "known_audio_id": "37dc466b-b493-46ff-b61b-fda77723ca4a"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 286,
+   "set": {
+    "known_audio_id": null
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 286,
+   "set": {
+    "known_text": "Italianを話すのが好きな人。",
+    "known_audio_id": "92867ce4-8f3d-4864-8888-dbdd1e297d1b"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 9,
+   "set": {
+    "target_text": "Adesso parlo un po' di italiano.",
+    "target1_audio_id": "b41eae52-5c58-49c1-b618-0abcb4903125",
+    "target2_audio_id": "73ed1c19-1041-4d73-9079-21c45ff1e0b3"
+   }
+  }
+ ]
+}

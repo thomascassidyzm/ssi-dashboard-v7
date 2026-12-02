@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0075L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0075L01 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.292Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0075L01U03","set":{"known_text":"今日の午後時間がありますか？","target_text":"hai tempo questo pomeriggio?"},"expect":{"known_text":"まだやることがたくさんありますか？","target_text":"hai ancora molto da fare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0075L01U03","slot":"known","audio_id":"0864951c-d829-45d0-b35e-69e3cc2c719f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0075L01U03","slot":"target1","audio_id":"f2ac25e8-b8f7-4d28-8dae-65cd24a85fed"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0075L01U03","slot":"target2","audio_id":"490539b3-a2cc-427e-aa5f-f321f332a1ec"}

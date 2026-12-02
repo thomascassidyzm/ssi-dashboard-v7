@@ -21,6 +21,7 @@ const fs = require('fs')
 const path = require('path')
 const { HAIKU_MODEL } = require('./shared/claude-cli.cjs')
 const { claudeEnv, claudeConfigExport } = require('./shared/claude-config.cjs')
+const { guardSpeakerForm } = require('./shared/speaker-agreement-guard.cjs')
 require('dotenv').config({ path: path.resolve(__dirname, '..', '.env') })
 
 // Terminal spawning mode - set via env or default to headless
@@ -75,7 +76,7 @@ const supabase = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SER
 
 // ─── Build the Haiku brief ───────────────────────────────────────────
 
-function buildBrief(langName, langCode, texts) {
+function buildBrief(langName, langCode, texts, knownFor = () => []) {
   // Language-specific gender-agreement rules. Default ("Romance") covers
   // adjective/participle agreement with the 1st-person speaker. Add a
   // tailored block when a language's gender system differs significantly.
@@ -123,16 +124,28 @@ function buildBrief(langName, langCode, texts) {
 - Do NOT change verbs themselves, articles, 3rd-person references`
   } else {
     // Default: Romance + general
-    genderRules = `- Adjectives/participles describing "I" (the speaker): stanco→stanca, content→contente, prêt→prête
-- Past participles where subject is the speaker (être/essere verbs): allé→allée, andato→andata
-- Fragments where speaker is implied: "stanco"→"stanca" (female), "stanco" stays (male)
-- Do NOT change: verbs, nouns, prepositions, articles, 3rd person references, 2nd person forms
+    genderRules = `- Adjectives/participles describing "I" (the speaker): sono stanco→stanca, je suis content→contente, estoy listo→lista
+- Past participles where subject is "I" (être/essere/estar verbs): je suis allé→allée, sono andato→andata
+- A fragment with no subject ("stanco") ONLY when its [meaning] says it is about "I" ("I'm tired"); otherwise leave it
+- Do NOT change 2nd person (the person spoken TO): "sei pronto?", "ti sei divertito", "sarai pronto", "¿estás seguro?", "tu es prêt" stay as written
+- Do NOT change "we": "non siamo perfetti", "ci siamo trasferiti", "nous sommes prêts" stay masculine plural (mixed/unknown group)
+- Do NOT change 3rd person: "è troppo stanco", "non sono perfetti" (= they), "era sicuro", "il est parti"
+- Do NOT change: verbs, nouns, prepositions, articles, adverbs that look like adjectives ("solo quiero" = I just want)
 - Do NOT change past participles with avoir/avere (they don't agree with speaker)
 - Do NOT change meaning, word order, or "fix" anything — only adjust gender agreement`
   }
 
+  // Every language (cs #974, Kai's rule): only the speaker. The Romance block spells it out; the others get it here.
+  genderRules += `
+- ONLY words about "I" change. Words about "you" (the addressee), about "we" (mixed/unknown group: masculine plural), or about anyone or anything else stay exactly as written
+- A fragment with no subject changes ONLY when its [meaning] says it is about "I". If you cannot tell who a word is about, leave the text unchanged`
+
   // Inline the texts directly in the brief (no file reading needed)
-  const textList = texts.map((t, i) => `${i + 1}. ${t}`).join('\n')
+  // Each text carries its known-side meaning (cs #974): a bare "pronto" cannot say whether it is about "I" or "you".
+  const textList = texts.map((t, i) => {
+    const k = knownFor(t)
+    return `${i + 1}. ${t}${k.length ? `   [meaning: ${k.slice(0, 3).join(' | ')}]` : ''}`
+  }).join('\n')
 
   return `You are a ${langName} linguistics expert.
 
@@ -371,12 +384,16 @@ async function main() {
 
   // 2. Collect all unique target texts
   const textSet = new Set()
-  const { data: phrases } = await supabase.from('course_practice_phrases').select('target_text').eq('course_code', courseCode)
-  if (phrases) phrases.forEach(p => { if (p.target_text) textSet.add(p.target_text) })
-  const { data: legos } = await supabase.from('course_legos').select('target_text').eq('course_code', courseCode)
-  if (legos) legos.forEach(l => { if (l.target_text) textSet.add(l.target_text) })
-  const { data: seeds } = await supabase.from('course_seeds').select('target_text').eq('course_code', courseCode)
-  if (seeds) seeds.forEach(s => { if (s.target_text) textSet.add(s.target_text) })
+  const knownOf = new Map() // target text -> known texts (context for the model and the speaker-agreement guard, cs #974)
+  for (const table of ['course_practice_phrases', 'course_legos', 'course_seeds']) {
+    const { data } = await supabase.from(table).select('target_text, known_text').eq('course_code', courseCode)
+    for (const r of data || []) {
+      if (!r.target_text) continue
+      textSet.add(r.target_text)
+      if (r.known_text) { const k = knownOf.get(r.target_text) || new Set(); k.add(r.known_text); knownOf.set(r.target_text, k) }
+    }
+  }
+  const knownFor = (t) => [...(knownOf.get(t) || [])].slice(0, 10)
 
   // Filter out invalid texts before gender analysis
   const allTexts = [...textSet]
@@ -414,7 +431,7 @@ async function main() {
   // 5. Build tasks
   let batchesCompleted = 0
   const tasks = batches.map((batchTexts, b) => async () => {
-    const brief = buildBrief(langName, course.target_lang, batchTexts)
+    const brief = buildBrief(langName, course.target_lang, batchTexts, knownFor)
     const result = await runHaikuBatch(brief, b + 1, batches.length)
     batchesCompleted++
     await updateJob({ last_heartbeat: new Date().toISOString(), seeds_completed: batchesCompleted })
@@ -426,8 +443,26 @@ async function main() {
   const batchResults = await runWithConcurrency(tasks, CONCURRENCY)
 
   // 7. Collect all results
-  const allResults = batchResults.flat().filter(r => r && r.original)
+  // THE SPEAKER-ONLY CHECK (cs #974, shared/speaker-agreement-guard.cjs), the same one ensureExpansionForText runs:
+  // each reading keeps only changes that agree with "I"; you / he / she / we revert to the text, and what cannot be
+  // placed is reverted and listed below — never guessed. A text left with no reading gets no row.
+  const guardFlags = []
+  const allResults = batchResults.flat().filter(r => r && r.original).map(r => {
+    const out = { ...r }
+    for (const side of ['expanded_f', 'expanded_m']) {
+      const g = guardSpeakerForm({ language: course.target_lang, original: r.original, variant: r[side], knownTexts: knownFor(r.original) })
+      out[side] = g.form
+      if (g.flags.length) guardFlags.push({ original: r.original, side, model: r[side], flags: g.flags })
+    }
+    // a male reading identical to the female one is the model's error, never a reading (gender-haiku-service.maleReading)
+    if (out.expanded_m && out.expanded_m === out.expanded_f) out.expanded_m = null
+    return out
+  }).filter(r => r.expanded_f || r.expanded_m)
   console.log(`\nTotal variants found: ${allResults.length}`)
+  if (guardFlags.length) {
+    console.log(`Speaker-agreement guard could not place ${guardFlags.length} change(s); left as written:`)
+    for (const f of guardFlags) console.log(`  [flag] ${f.side} "${f.original}" (model: "${f.model}") — ${f.flags.map(x => x.change ? `${x.change}: ${x.why}` : x.why).join('; ')}`)
+  }
 
   // 8. Insert into DB
   // Dedupe by (original_text, text_side) BEFORE upsert. Multiple Haiku batches

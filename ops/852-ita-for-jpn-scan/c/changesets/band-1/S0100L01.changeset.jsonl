@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0100L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0100L01 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.293Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0100L01U03","set":{"known_text":"イタリア語を話す時に心配しなくていい","target_text":"non dovresti preoccuparti quando parli italiano"},"expect":{"known_text":"始めることを心配しなくていい","target_text":"non dovresti preoccuparti di iniziare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U03","slot":"known","audio_id":"7ae5d128-b1ed-4cf8-bcab-9998deb7c022"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U03","slot":"target1","audio_id":"dc8e9b48-56c3-45d0-8328-6ec8e1e8ed54"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U03","slot":"target2","audio_id":"b1b5ce0a-5519-43ee-b061-48fdeb676f48"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0100L01U04","set":{"known_text":"彼が言ったことを心配しなくていい","target_text":"non dovresti preoccuparti di quello che ha detto"},"expect":{"known_text":"何か他のことをすることを心配しなくていい","target_text":"non dovresti preoccuparti di fare qualcos'altro"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U04","slot":"known","audio_id":"f821aa98-1a64-4b53-8f5d-6138a3b39b52"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U04","slot":"target1","audio_id":"3a35fdb2-9634-4de4-8914-09000085d8dc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U04","slot":"target2","audio_id":"afc1b6b0-4e96-41cb-9bec-8002c4806e86"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0100L01U05","set":{"known_text":"心配し続けるのは役に立たない","target_text":"non è utile continuare a preoccuparti"},"expect":{"known_text":"続けることを心配しなくていい","target_text":"non dovresti preoccuparti di continuare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U05","slot":"known","audio_id":"0e6bbaa9-82e2-400f-93eb-a39e523f6b25"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U05","slot":"target1","audio_id":"ecb4b2f3-9d90-4572-87ef-e88d73a0a13d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L01U05","slot":"target2","audio_id":"121f6d3a-4fb2-4f15-80f8-bd0bbe489c18"}

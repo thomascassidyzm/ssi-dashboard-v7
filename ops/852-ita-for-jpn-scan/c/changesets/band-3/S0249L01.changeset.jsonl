@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0249L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0249L01 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.648Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0249L01U03","set":{"known_text":"仕事を手伝ってくれるといいです。","target_text":"spero che tu mi aiuti con il lavoro"},"expect":{"known_text":"出発する前に手伝ってほしいです。","target_text":"voglio che tu mi aiuti prima di partire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U03","slot":"known","audio_id":"a8d36fe0-0842-4e7c-8c4c-c240c10a67fe"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U03","slot":"target1","audio_id":"f4f12530-20e0-43a4-ad42-cf914514e697"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U03","slot":"target2","audio_id":"d965ef09-7391-48c3-94a9-40665b86cdcd"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0249L01U04","set":{"known_text":"明日手伝ってくれることが大切です。","target_text":"è importante che tu mi aiuti domani"},"expect":{"known_text":"食べる前に手伝ってほしいです。","target_text":"voglio che tu mi aiuti prima di mangiare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U04","slot":"known","audio_id":"0e930da3-e4da-4137-8900-92ba650bf7d5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U04","slot":"target1","audio_id":"bbed3d6f-733d-47f8-8dc3-a9e305d24b93"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U04","slot":"target2","audio_id":"837d97f9-4406-4ea3-8e45-e807589ac9d5"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0249L01U05","set":{"known_text":"母はあなたに手伝ってほしいです。","target_text":"mia madre vuole che tu la aiuti"},"expect":{"known_text":"始める前に手伝ってほしいです。","target_text":"voglio che tu mi aiuti prima di iniziare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U05","slot":"known","audio_id":"64da6335-1306-4d34-9190-bc25ed03cc66"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U05","slot":"target1","audio_id":"96a91562-fe89-40e9-955d-83c50f151863"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0249L01U05","slot":"target2","audio_id":"7570aac5-f0a1-4e7d-8c76-afa5e6fef55e"}

@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0089L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0089L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.292Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0089L02U01","set":{"known_text":"短い時間でたくさん学びました","target_text":"ho imparato molto in poco tempo"},"expect":{"known_text":"短い時間でうまくやったと思います","target_text":"penso di aver fatto bene in poco tempo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0089L02U01","slot":"known","audio_id":"8d745306-767e-45fe-b754-d04f6fedc7ff"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0089L02U01","slot":"target1","audio_id":"f2d5a3fc-001e-4a68-9ed3-3545ce294002"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0089L02U01","slot":"target2","audio_id":"3ba9ef51-9e8c-4149-8515-27b0dd9f19b9"}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0089L02U05","set":{"known_text":"短い時間で文全体を終わらせるのは簡単ではありません","target_text":"non è facile finire tutta la frase in poco tempo"},"expect":{"known_text":"短い時間で始めるのは難しい","target_text":"è difficile iniziare in poco tempo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0089L02U05","slot":"known","audio_id":"6c8fa91b-9e36-4057-8e06-a8c596e794bf"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0089L02U05","slot":"target1","audio_id":"ec4f9830-3c2a-44fa-a5a4-8fe481b1468b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0089L02U05","slot":"target2","audio_id":"3e954fa3-ce0d-4727-9bc0-1990ce059443"}

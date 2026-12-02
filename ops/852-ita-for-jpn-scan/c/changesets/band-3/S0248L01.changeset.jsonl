@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0248L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0248L01 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.648Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0248L01U03","set":{"known_text":"それは本当に驚きでした。","target_text":"è stata una vera sorpresa"},"expect":{"known_text":"それは本当に良い答えでした。","target_text":"era una vera buona risposta"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0248L01U03","slot":"known","audio_id":"7b57e23b-6483-4ac2-85f8-3c14f8f69d87"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0248L01U03","slot":"target1","audio_id":"ecc8af4a-264c-40ac-a900-e146f8515814"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0248L01U03","slot":"target2","audio_id":"35f931cb-95f5-47bb-98ef-2cabb29a5e3a"}

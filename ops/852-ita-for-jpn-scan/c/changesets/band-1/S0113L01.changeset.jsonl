@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0113L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0113L01 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.293Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0113L01U05","set":{"known_text":"他の人がいる時になぜリラックスできないの？","target_text":"perché non riesco a rilassarmi quando ci sono altre persone?"},"expect":{"known_text":"なぜリラックスできないの？","target_text":"perché non riesco a rilassarmi?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0113L01U05","slot":"known","audio_id":"5c510ca8-2d9a-4bb3-a82d-4534ef892d6e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0113L01U05","slot":"target1","audio_id":"d1cbe098-fe09-49f5-a774-7673bbaab0d1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0113L01U05","slot":"target2","audio_id":"9f2f383a-5022-433e-94c9-562e1ef4c565"}

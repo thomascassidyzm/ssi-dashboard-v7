@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0256L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0256L01 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0256L01U02","set":{"known_text":"その本を一時間以内に終わらせました。","target_text":"ho finito il libro in meno di un'ora"},"expect":{"known_text":"一時間以内にそこに着くと思います。","target_text":"penso che sarò lì in meno di un'ora"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0256L01U02","slot":"known","audio_id":"34740c18-4314-4b35-8f85-ee76d1a5f5f2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0256L01U02","slot":"target1","audio_id":"e0e30e80-295c-45ca-82b0-6ed1e4c0a8e7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0256L01U02","slot":"target2","audio_id":"ebfffa6b-d5ec-45dd-a207-29159e39235c"}
