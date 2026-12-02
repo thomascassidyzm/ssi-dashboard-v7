@@ -1,0 +1,210 @@
+{
+ "ops": [
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 188,
+    "lego_index": 2,
+    "known_text": "to change",
+    "target_text": "cambiare",
+    "type": "A",
+    "is_new": true,
+    "status": "draft",
+    "known_audio_id": "0b5b4269-2808-4928-88c8-cbf509664800",
+    "target1_audio_id": "d28c6637-86b5-489e-84c1-5da62f82c3eb",
+    "target2_audio_id": "af04ed39-4ec9-4b64-991e-850217a73f74",
+    "presentation_audio_id": "268bf896-3e87-472a-84c3-b18b08dd8423"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0188L02B01",
+    "course_code": "ita_for_eng",
+    "seed_number": 188,
+    "lego_index": 2,
+    "position": 1,
+    "known_text": "to change",
+    "target_text": "cambiare",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 8,
+    "lego_count": 1,
+    "known_audio_id": "0b5b4269-2808-4928-88c8-cbf509664800",
+    "target1_audio_id": "d28c6637-86b5-489e-84c1-5da62f82c3eb",
+    "target2_audio_id": "af04ed39-4ec9-4b64-991e-850217a73f74"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0188L02B02",
+    "course_code": "ita_for_eng",
+    "seed_number": 188,
+    "lego_index": 2,
+    "position": 2,
+    "known_text": "I want to change",
+    "target_text": "voglio cambiare",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO to change"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "word_count": 15,
+    "lego_count": 2,
+    "known_audio_id": "53a4d314-e27f-404d-b5d8-3f1c87fa3072",
+    "target1_audio_id": "ba2e4862-3c83-4f50-a2d4-c52085f47da2",
+    "target2_audio_id": "89d164f2-9c01-430b-903f-384f24f7f1f1"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0188L02B03",
+    "course_code": "ita_for_eng",
+    "seed_number": 188,
+    "lego_index": 2,
+    "position": 3,
+    "known_text": "I don't need to change",
+    "target_text": "non ho bisogno di cambiare",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO to change"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "word_count": 26,
+    "lego_count": 2,
+    "known_audio_id": "2d6c51b1-6f3d-4492-b5ba-de8660e80f8b",
+    "target1_audio_id": "e5c8545c-72be-4d77-80dc-3c33c5a2a085",
+    "target2_audio_id": "c1c4802c-1f4f-4342-8702-71754274475d"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0188L02U01",
+    "course_code": "ita_for_eng",
+    "seed_number": 188,
+    "lego_index": 2,
+    "position": 4,
+    "known_text": "I want to change something",
+    "target_text": "voglio cambiare qualcosa",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO to change"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 24,
+    "lego_count": 2,
+    "known_audio_id": "f2240f74-2321-4d26-8fa4-204fb8a8b79d",
+    "target1_audio_id": "58dd55b9-559e-49b2-bb9e-eeef0fb9092d",
+    "target2_audio_id": "fcd7b19f-aeb9-46f7-9e2f-55888a3e8b3c"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0188L02U02",
+    "course_code": "ita_for_eng",
+    "seed_number": 188,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "I can change that",
+    "target_text": "posso cambiare quello",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO to change"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 21,
+    "lego_count": 2,
+    "known_audio_id": "a9dd84e6-2291-4a53-b03c-9d597dea58b5",
+    "target1_audio_id": "e07bb2b9-ae50-4d48-a6a6-e2147eb58cce",
+    "target2_audio_id": "d02dfb9f-75ea-4677-a1b2-edb91f3de4df"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0188L02U03",
+    "course_code": "ita_for_eng",
+    "seed_number": 188,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "I don't want to change anything",
+    "target_text": "non voglio cambiare niente",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO to change"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 26,
+    "lego_count": 2,
+    "known_audio_id": "015fa820-4f69-44f2-9bcc-5c283e0c482c",
+    "target1_audio_id": "503f746e-fdb2-415e-9df6-ac5fbe3377f6",
+    "target2_audio_id": "62d87c60-cfa5-4248-a647-79c0e8788d8d"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0188L02U04",
+    "course_code": "ita_for_eng",
+    "seed_number": 188,
+    "lego_index": 2,
+    "position": 7,
+    "known_text": "so I don't need to change",
+    "target_text": "quindi non ho bisogno di cambiare",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO to change"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "word_count": 33,
+    "lego_count": 3,
+    "known_audio_id": "3056d971-f935-492f-8456-2acf31685afa",
+    "target1_audio_id": "573228dc-3ac1-45f6-8858-f5e1f439090f",
+    "target2_audio_id": "3c9f868d-2ca9-4bad-b0c1-1d77b546387a"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "268bf896-3e87-472a-84c3-b18b08dd8423",
+   "set": {
+    "lego_id": "S0188L02"
+   }
+  }
+ ],
+ "kai_go": "Kai 2 Dec 12:36Z audit d/db923b9c Q8: 'Seeds 424, 188 and 296 as recommended? Y'",
+ "reason": "cs #926: Kai 2 Dec 12:36Z audit d/db923b9c Q8: 'Seeds 424, 188 and 296 as recommended? Y'"
+}
