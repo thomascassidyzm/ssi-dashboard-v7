@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0213L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0213L03 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.396Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0213L03U03","set":{"known_text":"I don't know how to achieve this","target_text":"non so come ottenere questo"},"expect":{"known_text":"I want to achieve something","target_text":"voglio ottenere qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L03U03","slot":"known","audio_id":"91d6d3d0-61a3-4b53-a9f6-b9c6a0e30302"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L03U03","slot":"target1","audio_id":"e38935f2-2d92-4ce4-8f6d-426e1f621651"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0213L03U03","slot":"target2","audio_id":"63c669b2-b0b1-4a1b-aac0-0c67fc3f5a1a"}

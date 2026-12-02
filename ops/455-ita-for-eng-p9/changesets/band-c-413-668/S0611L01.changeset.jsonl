@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0611L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0611L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0611L01U03","set":{"known_text":"I would have been ready if you'd told me","target_text":"sarei stato pronto se me l'avessi detto"},"expect":{"known_text":"I would have been ready to share","target_text":"sarei stato pronto a condividere"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0611L01U03","slot":"known","audio_id":"f57313ed-aa09-4612-a667-79f412054810"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0611L01U03","slot":"target1","audio_id":"6393b913-b435-4643-af15-7e060fcc5462"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0611L01U03","slot":"target2","audio_id":"4f56b973-cd95-4508-a03f-c7c557d63467"}

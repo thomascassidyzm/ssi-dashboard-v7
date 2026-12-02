@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0047L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0047L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0047L02U04","set":{"known_text":"I'm not sure that it's a good thing to speak with someone else","target_text":"non sono sicuro che sia una buona cosa parlare con qualcun altro"},"expect":{"known_text":"I think that it's a good thing to try","target_text":"penso che sia una buona cosa provare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0047L02U04","slot":"known","audio_id":"82912d2d-9fa9-4377-8915-559452a13aa5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0047L02U04","slot":"target1","audio_id":"c25a8c18-af10-4f80-9127-90477c39a311"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0047L02U04","slot":"target2","audio_id":"62e08fa7-d959-4891-bf82-15d74872609f"}

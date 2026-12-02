@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0434L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0434L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0434L01U03","set":{"known_text":"do you think they could reduce the time a bit?","target_text":"pensi che potrebbero ridurre un po' il tempo?"},"expect":{"known_text":"could they reduce this?","target_text":"potrebbero ridurre questo?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0434L01U03","slot":"known","audio_id":"50158f6e-9cbd-4c35-9f51-c5adf36ad5d8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0434L01U03","slot":"target1","audio_id":"c5258bb3-7228-4b6a-aec0-27ffd37035d6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0434L01U03","slot":"target2","audio_id":"259d9814-6b05-4a18-9fee-d0a1a20b3d6d"}

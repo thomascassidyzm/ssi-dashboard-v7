@@ -1,0 +1,396 @@
+{
+ "fix": 1,
+ "event_id": "605b5894-5263-4bd8-a7c2-364e5fb4df32",
+ "undo_file_on_popty": "2026-12-01T18-39-11-056Z-605b5894-5263-4bd8-a7c2-364e5fb4df32.json",
+ "how_to_undo": "POST /api/production/fry_for_eng/edit-batch {\"ops\": <undo_ops>, \"apply\": true}",
+ "rows": [
+  {
+   "key": "LEGO:S0016L04",
+   "fix": 1,
+   "old": [
+    "with everyone else",
+    "mei eltsenien oars"
+   ],
+   "new": [
+    "with everyone",
+    "mei eltsenien"
+   ],
+   "target1_before": "87ce4058-22d9-4bfb-b17c-dd006b80d6cc",
+   "target1_after": "6aeeb80a-fef3-4c4b-82e4-364ebf16f90d",
+   "known_before": "2ed56462-96f6-4b7c-af20-ac5688c9cfc1",
+   "presentation_before": "ee29b79e-4d53-442f-87a3-cc6dd9ec431a"
+  },
+  {
+   "key": "S0016L04B01",
+   "fix": 1,
+   "old": [
+    "to speak with everyone else",
+    "mei eltsenien oars prate"
+   ],
+   "new": [
+    "to speak with everyone",
+    "mei eltsenien prate"
+   ],
+   "target1_before": "0482b30c-44b0-4ec4-8d9e-d215df81fa14",
+   "target1_after": "a871f6a3-6805-4286-8c8d-2972078cb941",
+   "known_before": "750a980f-a49b-4af0-876b-000e7d422e51",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04B02",
+   "fix": 1,
+   "old": [
+    "to practise with everyone else today",
+    "hjoed mei eltsenien oars oefenje"
+   ],
+   "new": [
+    "to practise with everyone today",
+    "hjoed mei eltsenien oefenje"
+   ],
+   "target1_before": "263aeb1f-d39c-4fcb-969e-ad06f1ecfef9",
+   "target1_after": "89488cab-4247-4a7f-a978-723fbdc26547",
+   "known_before": "505b6899-afe8-4350-8697-e3c426a28b4e",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04B03",
+   "fix": 1,
+   "old": [
+    "I'm going to speak with everyone else",
+    "ik sil mei eltsenien oars prate"
+   ],
+   "new": [
+    "I'm going to speak with everyone",
+    "ik sil mei eltsenien prate"
+   ],
+   "target1_before": "5575cbe0-9390-4788-bb18-fe0e5c200a9e",
+   "target1_after": "f5c6665b-40e6-434b-8c0b-f164afb1e79e",
+   "known_before": "a902c3b1-fda0-47ca-b495-78427b3fbb43",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04B04",
+   "fix": 1,
+   "old": [
+    "I can practise with everyone else",
+    "ik kin mei eltsenien oars oefenje"
+   ],
+   "new": [
+    "I can practise with everyone",
+    "ik kin mei eltsenien oefenje"
+   ],
+   "target1_before": "78c9fef8-bd6e-4814-b5f2-098676f33a1e",
+   "target1_after": "56695b3b-70ca-4173-8f69-7946361b9c80",
+   "known_before": "59879bf2-4236-4203-a1a3-a22d203eb15b",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04C02",
+   "fix": 1,
+   "old": [
+    "everyone else",
+    "eltsenien oars"
+   ],
+   "new": [
+    "everyone",
+    "eltsenien"
+   ],
+   "target1_before": null,
+   "target1_after": null,
+   "known_before": "98821926-1719-4f70-bd4a-cbabe29e60e0",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04U01",
+   "fix": 1,
+   "old": [
+    "I want to speak Frisian with everyone else",
+    "ik wol mei eltsenien oars Frysk prate"
+   ],
+   "new": [
+    "I want to speak Frisian with everyone",
+    "ik wol mei eltsenien Frysk prate"
+   ],
+   "target1_before": "a3b581d4-e713-456b-ab1e-c75238db72f8",
+   "target1_after": "5c6f4004-fb00-4eea-ae93-d470a9e2d4a4",
+   "known_before": "ae154397-8f00-4d8b-8f65-5143f417ad57",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04U02",
+   "fix": 1,
+   "old": [
+    "do you speak Frisian with everyone else?",
+    "praatstû Frysk mei eltsenien oars?"
+   ],
+   "new": [
+    "do you speak Frisian with everyone?",
+    "praatstû Frysk mei eltsenien?"
+   ],
+   "target1_before": "871f8745-8602-4060-9e5b-e84b1cf2c679",
+   "target1_after": "9d6b7e01-d6b8-439b-88db-9fed535d4f95",
+   "known_before": "25b4c956-efd3-408c-b674-983f8833aebe",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04U03",
+   "fix": 1,
+   "old": [
+    "I'm not sure if I can speak with everyone else",
+    "ik bin der net wis fan oft ik mei eltsenien oars prate kin"
+   ],
+   "new": [
+    "I'm not sure if I can speak with everyone",
+    "ik bin der net wis fan oft ik mei eltsenien prate kin"
+   ],
+   "target1_before": "5be68650-c9c7-4e7a-b7b2-fcadd29d05c0",
+   "target1_after": "03f23f3a-f987-4c46-8ce1-57024420c3fa",
+   "known_before": "5872b6fd-ca9f-4697-8039-6f9eb500990f",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04U04",
+   "fix": 1,
+   "old": [
+    "I wouldn't like to speak with everyone else",
+    "ik soe net graach mei eltsenien oars prate wolle"
+   ],
+   "new": [
+    "I wouldn't like to speak with everyone",
+    "ik soe net graach mei eltsenien prate wolle"
+   ],
+   "target1_before": "b27dc0c0-07a1-4577-9219-71d9a0b4f620",
+   "target1_after": "07e40975-9bed-4565-9fd0-f74c124f7712",
+   "known_before": "c707a55e-e5f2-4ced-a934-41709f6ca961",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04U05",
+   "fix": 1,
+   "old": [
+    "I'd like to speak with everyone else after you finish talking",
+    "ik wol graach mei eltsenien oars prate nei'tstû útpraat bist"
+   ],
+   "new": [
+    "I'd like to speak with everyone after you finish talking",
+    "ik wol graach mei eltsenien prate nei'tstû útpraat bist"
+   ],
+   "target1_before": "80c011f0-8743-46e2-b5b0-89a9872a9119",
+   "target1_after": null,
+   "known_before": "55b3cfe4-035a-4915-9612-613bc301c2e3",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04U06",
+   "fix": 1,
+   "old": [
+    "I want to practise with everyone else as much as possible",
+    "ik wol safolle mooglik mei eltsenien oars oefenje"
+   ],
+   "new": [
+    "I want to practise with everyone as much as possible",
+    "ik wol safolle mooglik mei eltsenien oefenje"
+   ],
+   "target1_before": "48a9ed7a-131a-4022-bef6-45536d2aa648",
+   "target1_after": "df20f059-125b-4e2d-8746-05266c4c2bd4",
+   "known_before": "cf94553b-6633-4fb7-aa0a-02aadaadf1fb",
+   "presentation_before": null
+  },
+  {
+   "key": "S0016L04U07",
+   "fix": 1,
+   "old": [
+    "I speak Frisian with everyone else all day",
+    "ik praat de hiele dei mei eltsenien oars Frysk"
+   ],
+   "new": [
+    "I speak Frisian with everyone all day",
+    "ik praat de hiele dei mei eltsenien Frysk"
+   ],
+   "target1_before": "daf89d39-4289-40a6-aa98-5a94ad7b58c8",
+   "target1_after": "6c4ec1ec-3abd-40e0-a4a2-26c7da8b0ca7",
+   "known_before": "5e0b18dc-223e-4cc8-9b10-d59818e93916",
+   "presentation_before": null
+  },
+  {
+   "key": "SEED16",
+   "fix": 1,
+   "old": [
+    "He wants to come back with everyone else later on.",
+    "Hy wol letter mei eltsenien oars weromkomme."
+   ],
+   "new": [
+    "He wants to come back with everyone later on.",
+    "Hy wol letter mei eltsenien weromkomme."
+   ],
+   "target1_before": "de1c5b25-2d91-45be-a5dc-ae95e5b223d7",
+   "target1_after": "e18b64d4-cbc4-4f0d-ae79-92d42899433b",
+   "known_before": "4d96efa1-e8a2-4487-bd39-246f886a0abe",
+   "presentation_before": null
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 16,
+   "set": {
+    "known_text": "He wants to come back with everyone else later on.",
+    "target_text": "Hy wol letter mei eltsenien oars weromkomme.",
+    "known_audio_id": "4d96efa1-e8a2-4487-bd39-246f886a0abe",
+    "target1_audio_id": "de1c5b25-2d91-45be-a5dc-ae95e5b223d7"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U07",
+   "set": {
+    "known_text": "I speak Frisian with everyone else all day",
+    "target_text": "ik praat de hiele dei mei eltsenien oars Frysk",
+    "known_audio_id": "5e0b18dc-223e-4cc8-9b10-d59818e93916",
+    "target1_audio_id": "daf89d39-4289-40a6-aa98-5a94ad7b58c8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U06",
+   "set": {
+    "known_text": "I want to practise with everyone else as much as possible",
+    "target_text": "ik wol safolle mooglik mei eltsenien oars oefenje",
+    "known_audio_id": "cf94553b-6633-4fb7-aa0a-02aadaadf1fb",
+    "target1_audio_id": "48a9ed7a-131a-4022-bef6-45536d2aa648"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U05",
+   "set": {
+    "known_text": "I'd like to speak with everyone else after you finish talking",
+    "target_text": "ik wol graach mei eltsenien oars prate nei'tstû útpraat bist",
+    "known_audio_id": "55b3cfe4-035a-4915-9612-613bc301c2e3",
+    "target1_audio_id": "80c011f0-8743-46e2-b5b0-89a9872a9119"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U04",
+   "set": {
+    "known_text": "I wouldn't like to speak with everyone else",
+    "target_text": "ik soe net graach mei eltsenien oars prate wolle",
+    "known_audio_id": "c707a55e-e5f2-4ced-a934-41709f6ca961",
+    "target1_audio_id": "b27dc0c0-07a1-4577-9219-71d9a0b4f620"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U03",
+   "set": {
+    "known_text": "I'm not sure if I can speak with everyone else",
+    "target_text": "ik bin der net wis fan oft ik mei eltsenien oars prate kin",
+    "known_audio_id": "5872b6fd-ca9f-4697-8039-6f9eb500990f",
+    "target1_audio_id": "5be68650-c9c7-4e7a-b7b2-fcadd29d05c0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U02",
+   "set": {
+    "known_text": "do you speak Frisian with everyone else?",
+    "target_text": "praatstû Frysk mei eltsenien oars?",
+    "known_audio_id": "25b4c956-efd3-408c-b674-983f8833aebe",
+    "target1_audio_id": "871f8745-8602-4060-9e5b-e84b1cf2c679"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04U01",
+   "set": {
+    "known_text": "I want to speak Frisian with everyone else",
+    "target_text": "ik wol mei eltsenien oars Frysk prate",
+    "known_audio_id": "ae154397-8f00-4d8b-8f65-5143f417ad57",
+    "target1_audio_id": "a3b581d4-e713-456b-ab1e-c75238db72f8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04C02",
+   "set": {
+    "known_text": "everyone else",
+    "target_text": "eltsenien oars",
+    "known_audio_id": "98821926-1719-4f70-bd4a-cbabe29e60e0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04B04",
+   "set": {
+    "known_text": "I can practise with everyone else",
+    "target_text": "ik kin mei eltsenien oars oefenje",
+    "known_audio_id": "59879bf2-4236-4203-a1a3-a22d203eb15b",
+    "target1_audio_id": "78c9fef8-bd6e-4814-b5f2-098676f33a1e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04B03",
+   "set": {
+    "known_text": "I'm going to speak with everyone else",
+    "target_text": "ik sil mei eltsenien oars prate",
+    "known_audio_id": "a902c3b1-fda0-47ca-b495-78427b3fbb43",
+    "target1_audio_id": "5575cbe0-9390-4788-bb18-fe0e5c200a9e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04B02",
+   "set": {
+    "known_text": "to practise with everyone else today",
+    "target_text": "hjoed mei eltsenien oars oefenje",
+    "known_audio_id": "505b6899-afe8-4350-8697-e3c426a28b4e",
+    "target1_audio_id": "263aeb1f-d39c-4fcb-969e-ad06f1ecfef9"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fry_for_eng:S0016L04B01",
+   "set": {
+    "known_text": "to speak with everyone else",
+    "target_text": "mei eltsenien oars prate",
+    "known_audio_id": "750a980f-a49b-4af0-876b-000e7d422e51",
+    "target1_audio_id": "0482b30c-44b0-4ec4-8d9e-d215df81fa14"
+   },
+   "restore": true
+  },
+  {
+   "op": "lego.update",
+   "id": "cb3ac045-57f2-4223-aa3a-5a2ae3818954",
+   "set": {
+    "known_text": "with everyone else",
+    "target_text": "mei eltsenien oars",
+    "components": [
+     {
+      "known": "with",
+      "target": "mei"
+     },
+     {
+      "known": "everyone else",
+      "target": "eltsenien oars"
+     }
+    ],
+    "known_audio_id": "2ed56462-96f6-4b7c-af20-ac5688c9cfc1",
+    "target1_audio_id": "87ce4058-22d9-4bfb-b17c-dd006b80d6cc",
+    "presentation_audio_id": "ee29b79e-4d53-442f-87a3-cc6dd9ec431a"
+   }
+  }
+ ]
+}

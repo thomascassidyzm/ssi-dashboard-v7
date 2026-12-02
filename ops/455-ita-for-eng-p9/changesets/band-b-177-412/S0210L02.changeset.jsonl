@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0210L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0210L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.396Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0210L02U03","set":{"known_text":"we need to understand why it's not working","target_text":"dobbiamo capire perché non funziona"},"expect":{"known_text":"we need to understand","target_text":"dobbiamo capire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0210L02U03","slot":"known","audio_id":"7499a65f-cec7-455f-8b67-9e9e58f9e973"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0210L02U03","slot":"target1","audio_id":"b69eb184-d7c4-424a-9a9b-5794b1fb6a94"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0210L02U03","slot":"target2","audio_id":"854471af-5829-4d63-b983-8ee45bd3a663"}

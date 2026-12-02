@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0485L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0485L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0485L01U02","set":{"known_text":"nothing would make me happier than to see you again","target_text":"niente mi renderebbe più felice che vederti di nuovo"},"expect":{"known_text":"nothing would make me happier than to stop","target_text":"niente mi renderebbe più felice che fermarti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0485L01U02","slot":"known","audio_id":"e8968147-6519-4f6e-871c-947b9a2c97d6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0485L01U02","slot":"target1","audio_id":"ebc68510-fca9-4b30-bed7-57e2a8d7b77d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0485L01U02","slot":"target2","audio_id":"9a9d134e-7400-480c-a36a-f20aa1bd8f94"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0485L01U04","set":{"known_text":"nothing would make me happier than to travel with you","target_text":"niente mi renderebbe più felice che viaggiare con te"},"expect":{"known_text":"nothing would make me happier than to climb","target_text":"niente mi renderebbe più felice che salire"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0485L01U04","slot":"known","audio_id":"9694fa33-76d8-4ea9-86f7-3006c58e0487"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0485L01U04","slot":"target1","audio_id":"865b34b8-3d55-4d46-8120-4d186c6c16cd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0485L01U04","slot":"target2","audio_id":"54c2be0f-4d97-446d-9f24-01dfa0033a9b"}

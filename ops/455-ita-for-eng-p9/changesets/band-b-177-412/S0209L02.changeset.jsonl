@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0209L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0209L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.395Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0209L02U02","set":{"known_text":"I'd like to spend more time with my friends","target_text":"mi piacerebbe passare più tempo con i miei amici"},"expect":{"known_text":"they want to spend more time","target_text":"vogliono passare più tempo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0209L02U02","slot":"known","audio_id":"da93678e-4821-42bf-adea-631c4ed3d4d9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0209L02U02","slot":"target1","audio_id":"bd2f6b89-8b4c-4ffb-9edf-579a516a406d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0209L02U02","slot":"target2","audio_id":"bfd09c1c-e498-4c3a-a824-9ea9748424cc"}

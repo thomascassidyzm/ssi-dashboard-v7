@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0413L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0413L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0413L03U05","set":{"known_text":"it doesn't matter if we go today","target_text":"non importa se andiamo oggi"},"expect":{"known_text":"we could eat if we go","target_text":"potremmo mangiare se andiamo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0413L03U05","slot":"known","audio_id":"5940b4bb-7edb-41ba-af46-6fa766257063"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0413L03U05","slot":"target1","audio_id":"00a79398-68a3-46bb-b691-625c0c432428"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0413L03U05","slot":"target2","audio_id":"fa10023d-7431-4c45-aa41-ac3a09a35d31"}

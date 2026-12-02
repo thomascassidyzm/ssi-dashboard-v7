@@ -1,0 +1,500 @@
+{
+ "ops": [
+  {
+   "op": "pod.cast.set",
+   "pod_slug": "pod-1-231",
+   "speakers": {
+    "Neighbour": {
+     "gender": "m",
+     "variants": [
+      "Neighbour",
+      "Neighbour (10:30 pm)",
+      "Neighbour (8 am)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Sarah": {
+     "gender": "f",
+     "variants": [
+      "Sarah"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Passenger": {
+     "gender": "m",
+     "variants": [
+      "Passenger"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Barista": {
+     "gender": "m",
+     "variants": [
+      "Barista",
+      "Barista (3 pm)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Friend": {
+     "gender": "m",
+     "variants": [
+      "Friend",
+      "Friend (7 pm)"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "James": {
+     "gender": "m",
+     "variants": [
+      "James"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Anna": {
+     "gender": "f",
+     "variants": [
+      "Anna"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Narrator": {
+     "gender": "m",
+     "variants": [
+      "Narrator"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Barista": {
+     "gender": "f",
+     "variants": [
+      "Cafe Barista"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Customer 1": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Customer 2": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Cafe Customer 3": {
+     "gender": "m",
+     "variants": [
+      "Cafe Customer 3"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Bartender": {
+     "gender": "m",
+     "variants": [
+      "Bartender"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Bar Customer 1": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Bar Customer 2": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Bar Customer 3": {
+     "gender": "f",
+     "variants": [
+      "Bar Customer 3"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Diner 1": {
+     "gender": "f",
+     "variants": [
+      "Diner 1"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Waiter": {
+     "gender": "m",
+     "variants": [
+      "Waiter"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Diner 2": {
+     "gender": "f",
+     "variants": [
+      "Diner 2"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Customer": {
+     "gender": "f",
+     "variants": [
+      "Customer"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Assistant": {
+     "gender": "m",
+     "variants": [
+      "Assistant"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Guest": {
+     "gender": "m",
+     "variants": [
+      "Guest"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Receptionist": {
+     "gender": "f",
+     "variants": [
+      "Receptionist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Pharmacist": {
+     "gender": "m",
+     "variants": [
+      "Pharmacist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Tourist": {
+     "gender": "f",
+     "variants": [
+      "Tourist"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Local": {
+     "gender": "m",
+     "variants": [
+      "Local"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9"
+     },
+     "known": {
+      "voice_id": "b1d18488-4aaa-47e7-9e4b-483c90a67968",
+      "name": "Matias",
+      "provider": "cartesia"
+     }
+    },
+    "Driver": {
+     "gender": "f",
+     "variants": [
+      "Driver"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Learner": {
+     "gender": "f",
+     "variants": [
+      "Learner"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Staff": {
+     "gender": "f",
+     "variants": [
+      "Staff"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    },
+    "Interlocutor": {
+     "gender": "f",
+     "variants": [
+      "Interlocutor"
+     ],
+     "target": {
+      "locale": "eng",
+      "provider": "cartesia",
+      "voice_id": "cartesia_71a7ad14-091c-4e8e-a314-022ece01c121"
+     },
+     "known": {
+      "voice_id": "d9300964-8269-4ca8-9e8e-4ae714fcdc09",
+      "name": "Mariana",
+      "provider": "cartesia"
+     }
+    }
+   },
+   "relabels": [],
+   "expect_current": {
+    "speakers": "44136fa355b3678a",
+    "lines": "2367dba3d5df6e82",
+    "pod_cast": "74234e98afe7498f"
+   }
+  }
+ ]
+}

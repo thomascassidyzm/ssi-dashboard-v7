@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0053L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0053L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.650Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0053L03U04","set":{"known_text":"I'd like to read his letter with you this afternoon","target_text":"mi piacerebbe leggere la sua lettera con te questo pomeriggio"},"expect":{"known_text":"she wanted to read his letter","target_text":"voleva leggere la sua lettera"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0053L03U04","slot":"known","audio_id":"b4084022-8a90-44cf-8f78-255f2ce39e33"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0053L03U04","slot":"target1","audio_id":"64da5d43-85b9-48cc-9c41-c3af92f3c4e9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0053L03U04","slot":"target2","audio_id":"d57edca7-5c11-48f4-8dc4-3e063cafc1c4"}

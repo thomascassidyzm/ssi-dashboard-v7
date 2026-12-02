@@ -98,7 +98,7 @@
 'use strict'
 
 const { canonicalSpeakerName } = require('../pod-voice-colour-n.cjs')
-const { buildExchangeWeights, norm } = require('./pod1-percall-recast.cjs')
+const { buildExchangeWeights, norm, isTwoVoiceAccepted, NAMED_CHARACTERS } = require('./pod-exchange-graph.cjs') // the same definition pod1-percall-recast.cjs re-exports
 
 /**
  * A voice id appears both bare and provider-prefixed, in the SAME course and
@@ -346,15 +346,21 @@ function checkPodCast ({ rows, speakers, track = 'target', clips = null, course 
     scenesByPair.get(key).add(cur.scene_number)
   }
 
+  // THE GATE IS NO STRICTER THAN THE RULE (Tom, 2026-12-01 17:39Z, via his Watson): Pod 1 stays TWO voices, and every
+  // pod shares one script that already shipped on two voices, so the same-voice exchanges that script forces on a
+  // two-voice cast are accepted — the enumerated TWO_VOICE_ACCEPTED list in pod-exchange-graph.cjs, each one an
+  // exchange live Pod 1 pods already serve (census tools/pods/pod-language-share-census.cjs, 1 Dec). Accepted ONLY
+  // when this track uses at most two voices; any other same-voice exchange still fails.
+  const twoVoiceCast = voicesInUse.length <= 2
   const sameVoicePairs = []
+  const acceptedSameVoicePairs = []
   for (const [key, turns] of weights) {
     const [a, b] = key.split('|')
     const va = voiceOf(a), vb = voiceOf(b)
     if (va && vb && va === vb) {
-      sameVoicePairs.push({
-        course, a, b, voice: va, turns,
-        scenes: [...(scenesByPair.get(key) || [])].sort((x, y) => x - y),
-      })
+      const p = { course, a, b, voice: va, turns, scenes: [...(scenesByPair.get(key) || [])].sort((x, y) => x - y) }
+      if (twoVoiceCast && p.scenes.length && p.scenes.every(s => isTwoVoiceAccepted(s, a, b))) acceptedSameVoicePairs.push(p)
+      else sameVoicePairs.push(p)
     }
   }
 
@@ -363,6 +369,19 @@ function checkPodCast ({ rows, speakers, track = 'target', clips = null, course 
   if (uncast.length) {
     failures.push(`${uncast.length} speaking character(s) have no ${track} voice in the pod cast: ${uncast.join(', ')}`)
   }
+  // KAI'S POD VOICE RULE (1 Dec): a named character keeps one voice for the whole pod; the learner and unnamed
+  // characters may change voice BETWEEN scenes, never within one. The cast is keyed by label, so a voice can only
+  // vary through a scene-unique label "Scene N <label>" — which must never name a named character, and must only
+  // speak in scene N.
+  const sceneLabel = /^Scene (\d+) (.+)$/
+  const sceneLabelFaults = []
+  for (const r of cRows) {
+    const m = sceneLabel.exec(nameOf(r) || '')
+    if (!m) continue
+    if (NAMED_CHARACTERS.has(m[2])) sceneLabelFaults.push(`${nameOf(r)} (a named character changes voice by scene)`)
+    else if (Number(m[1]) !== Number(r.scene_number)) sceneLabelFaults.push(`${nameOf(r)} speaks in scene ${r.scene_number}`)
+  }
+  if (sceneLabelFaults.length) failures.push(`Kai's pod voice rule broken: ${[...new Set(sceneLabelFaults)].join('; ')}`)
   // No voice-count failure: the "exactly two voices, one male one female" rule
   // was retired by Tom on 2026-09-12 ("Yes. Retire"). A cast is any number of
   // named voices; `voicesInUse` below is reporting only.
@@ -384,6 +403,7 @@ function checkPodCast ({ rows, speakers, track = 'target', clips = null, course 
     voicesInUse,
     uncast,
     sameVoicePairs,
+    acceptedSameVoicePairs,
     exchangePairs: weights.size,
     castKeys: Object.keys(cast).sort(),
     ...clipReport,

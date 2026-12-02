@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0157L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0157L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0157L01U03","set":{"known_text":"I'd like to be there, but I won't be able to","target_text":"mi piacerebbe esserci, ma non potrò"},"expect":{"known_text":"I want to be there today","target_text":"voglio esserci oggi"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0157L01U03","slot":"known","audio_id":"7a929cfd-3db2-4363-bf6f-318aad6fbd1f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0157L01U03","slot":"target1","audio_id":"4493a0e5-461e-40b2-b220-18f3d9eb2262"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0157L01U03","slot":"target2","audio_id":"d02b9b37-d6b4-4a24-961a-e3b791789606"}

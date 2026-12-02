@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0012L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0012L01 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.185Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0012L01U05","set":{"known_text":"I wouldn't like to say the whole sentence in Italian","target_text":"non mi piacerebbe dire tutta la frase in italiano"},"expect":{"known_text":"I wouldn't like to learn with someone else","target_text":"non mi piacerebbe imparare con qualcun altro"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0012L01U05","slot":"known","audio_id":"c1480fa7-8e2c-4f80-b6f2-75f0d956d59f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0012L01U05","slot":"target1","audio_id":"f3a5d890-724f-4b73-a647-3d1b4a00a5c8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0012L01U05","slot":"target2","audio_id":"dd8826bb-a5d8-43a3-bf28-22cb75c4a42f"}

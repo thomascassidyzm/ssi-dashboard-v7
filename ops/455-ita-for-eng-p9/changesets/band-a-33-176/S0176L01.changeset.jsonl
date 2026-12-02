@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0176L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0176L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0176L01U02","set":{"known_text":"I'll ask him why he doesn't want to come","target_text":"gli chiederò perché non vuole venire"},"expect":{"known_text":"I'll ask him now","target_text":"gli chiederò adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U02","slot":"known","audio_id":"f2fb2f51-662a-46d6-b38c-db86d08de8f9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U02","slot":"target1","audio_id":"832f495a-348b-497b-80d1-4fcb12a8ffe6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U02","slot":"target2","audio_id":"2f8a177e-5a4c-4581-8663-be447780f3a2"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0176L01U03","set":{"known_text":"I'll ask him if he's ready to go","target_text":"gli chiederò se è pronto ad andare"},"expect":{"known_text":"I'll ask him that","target_text":"gli chiederò quello"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U03","slot":"known","audio_id":"cc4ea943-f41e-4172-b22c-37a4540b7664"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U03","slot":"target1","audio_id":"607b0ece-21f7-4934-af57-cf6e82195015"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U03","slot":"target2","audio_id":"1639fe09-3b25-474b-a28b-05214186bd17"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0176L01U05","set":{"known_text":"I'll ask you tomorrow if you're ready","target_text":"ti chiederò domani se sei pronto"},"expect":{"known_text":"I'll ask him something","target_text":"gli chiederò qualcosa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U05","slot":"known","audio_id":"b7b6fc69-1bc3-4d1c-97ea-a89ab336129c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U05","slot":"target1","audio_id":"db58a894-f37b-4c84-99b7-884f5d387c0c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L01U05","slot":"target2","audio_id":"0788886f-b9cc-4808-990c-47d8c7332066"}

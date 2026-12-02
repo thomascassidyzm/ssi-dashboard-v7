@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0204L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0204L03 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.394Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0204L03U03","set":{"known_text":"you need to start to deal with this today","target_text":"devi cominciare a occuparti di questo oggi"},"expect":{"known_text":"I want to help you deal with that","target_text":"voglio aiutarti a occuparti di quello"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0204L03U03","slot":"known","audio_id":"02a2ff94-7887-49b9-906f-17c8a757efa2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0204L03U03","slot":"target1","audio_id":"4f540da8-fc49-49b3-8143-fb6703b1127e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0204L03U03","slot":"target2","audio_id":"fcea1cc1-d1e2-4a6f-b184-d636b569924e"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0270L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0270L03 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.399Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0270L03U05","set":{"known_text":"I'll arrive late, but I'll be there","target_text":"arriverò in ritardo, ma ci sarò"},"expect":{"known_text":"I'll be late tomorrow","target_text":"arriverò in ritardo domani"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0270L03U05","slot":"known","audio_id":"b83ce25a-82f3-4186-b965-b2fd8973653f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0270L03U05","slot":"target1","audio_id":"9caca954-d37d-451f-8503-92d39edbb2dc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0270L03U05","slot":"target2","audio_id":"58c14b53-db9d-4fae-9422-66ef5c505e85"}

@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0504L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0504L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.631Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0504L02U03","set":{"known_text":"it would be nice to run across the grass","target_text":"sarebbe bello correre sull'erba"},"expect":{"known_text":"I want to run across the grass","target_text":"voglio correre sull'erba"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0504L02U03","slot":"known","audio_id":"590efcc7-5af5-47f6-8c14-065f113cc653"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0504L02U03","slot":"target1","audio_id":"4430d39a-876d-4aeb-8208-b21e4fd2c656"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0504L02U03","slot":"target2","audio_id":"c6334eb8-ca4e-4852-ab1e-90b5795c3fdf"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0504L02U05","set":{"known_text":"I like running across the grass with my friends","target_text":"mi piace correre sull'erba con i miei amici"},"expect":{"known_text":"he's going to run across the grass","target_text":"sta per correre sull'erba"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0504L02U05","slot":"known","audio_id":"a677837a-f2d1-47c1-a33f-6ac324111204"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0504L02U05","slot":"target1","audio_id":"015e7732-c525-4137-9747-1200a2509991"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0504L02U05","slot":"target2","audio_id":"695f281b-c572-42f5-a75a-2c8cb851b609"}

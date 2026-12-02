@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-pilot-S0023L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0023L03 into a different frame, new clips linked","computed_from":"plans/pilot.plan.json + renders/pilot.jsonl","created_at":"2026-12-01T19:10:12.186Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0023L03U03","set":{"known_text":"I'm not sure if I can come back soon","target_text":"non sono sicuro se posso tornare presto"},"expect":{"known_text":"he wants to come back soon","target_text":"vuole tornare presto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0023L03U03","slot":"known","audio_id":"06a0ecc5-1f9c-4540-a91f-af95dfe44353"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0023L03U03","slot":"target1","audio_id":"838a06be-bff7-4cb7-9215-059b67fe9174"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0023L03U03","slot":"target2","audio_id":"2d34437a-55f2-48bd-ad75-b939376aac01"}

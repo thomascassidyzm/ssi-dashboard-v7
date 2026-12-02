@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0077L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0077L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.652Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0077L02U07","set":{"known_text":"I'm surprised at how quickly you speak","target_text":"sono sorpreso di quanto velocemente parli"},"expect":{"known_text":"I'm surprised at how quickly I'm starting","target_text":"sono sorpreso di quanto velocemente sto cominciando"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0077L02U07","slot":"known","audio_id":"cc547134-d757-4e22-8a0a-1e9765e63ab4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0077L02U07","slot":"target1","audio_id":"ac00f62e-6edc-458f-82fe-a05729f93a95"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0077L02U07","slot":"target2","audio_id":"b0943aae-1e53-4935-a79a-41d11fb9989a"}

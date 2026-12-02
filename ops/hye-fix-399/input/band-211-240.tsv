@@ -1,0 +1,574 @@
+S	S0211	They told us that they didn't want to explain.	Նրանք մենք ասեյին վոր չուզում են բացատրել։
+L	S0211L01	told	ասեյին	A	CLIP=ասեին
+L	S0211L02	they don't want	չուզում են	M comps=not wanting:չուզում;they are:են
+L	S0211L03	to explain	բացատրել	A repeat
+P	hye_for_eng:S0211L01B01	told	ասեին	tiles=211L01:ասեյին
+P	hye_for_eng:S0211L02B02	they don't want to do	չուզում են անել	tiles=211L02:չուզում են|116L04:անել
+P	hye_for_eng:S0211L02B03	they don't want to speak	չուզում են խոսել	tiles=211L02:չուզում են|1L03:խոսել
+P	hye_for_eng:S0211L02B01	they don't want	չուզում են	tiles=211L02:չուզում են
+P	hye_for_eng:S0211L02C02	they are	են	component tiles=null:են
+P	hye_for_eng:S0211L02C01	not wanting	չուզում	component tiles=208L01:չուզում
+P	hye_for_eng:S0211L02U04	they told us they don't want	նրանք մենք ասեին որ չուզում են	use tiles=87L01:նրանք|111L01:մենք|211L01:ասեյին|138L01:վոր|211L02:չուզում են
+P	hye_for_eng:S0211L02U01	they don't want to speak	նրանք չուզում են խոսել	use tiles=87L01:նրանք|211L02:չուզում են|1L03:խոսել
+P	hye_for_eng:S0211L02U03	they don't want to speak Armenian	նրանք չուզում են խոսել Հայերեն	use tiles=87L01:նրանք|211L02:չուզում են|1L03:խոսել|1L04:Հայերեն
+P	hye_for_eng:S0211L02U05	they told us they don't want to speak	նրանք մենք ասեին որ չուզում են խոսել	use tiles=87L01:նրանք|111L01:մենք|211L01:ասեյին|138L01:վոր|211L02:չուզում են|1L03:խոսել
+S	S0212	They wanted to ask for help.	Նրանք ուզում եին ոգնուտյուն խայնարկել։
+L	S0212L01	ognutyun	ոգնուտյուն	A
+L	S0212L02	to ask for	խայնարկել	A
+L	S0212L03	wanted	ուզում եին	M comps=wanting:ուզում;they were:եին	CLIP=ուզում էին
+P	hye_for_eng:S0212L01B03	she wants help	նա ուզում է օգնություն	tiles=16L01:նա ուզում ե|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L01B01	want help	ուզում եմ օգնություն	tiles=1L02:ուզում եմ|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L01U04	they want help	նրանք ուզում են օգնություն	use tiles=87L01:նրանք|127L01:ուզում|null:են|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L01U01	I want help	ես ուզում եմ օգնություն	use tiles=2L01:ես|1L02:ուզում եմ|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L01U05	she's sure she wants help	նա հաստատ է որ ուզում է օգնություն	use tiles=52L01:նա|202L02:հաստատ|142L01:ե|138L01:վոր|127L01:ուզում|142L01:ե|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L01U03	nobody wants help	ոչ ոք ուզում է օգնություն	use tiles=202L01:վոչ վոկ|127L01:ուզում|142L01:ե|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L02B02	how to ask for	ինչպես խայնարկել	tiles=3L01:ինչպես|212L02:խայնարկել
+P	hye_for_eng:S0212L02B01	to ask for help	խայնարկել օգնություն	tiles=212L02:խայնարկել|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L02U05	it's difficult to ask for help	դժվար է խայնարկել օգնություն	use tiles=149L01:դժվար|142L01:ե|212L02:խայնարկել|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L02U01	I want to ask for help	ես ուզում եմ խայնարկել օգնություն	use tiles=2L01:ես|1L02:ուզում եմ|212L02:խայնարկել|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L02U04	she wanted to ask for help	նա ուզում էր խայնարկել օգնություն	use tiles=52L01:նա|127L01:ուզում|52L02:եր|212L02:խայնարկել|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L02U03	nobody wants to ask for help	ոչ ոք ուզում է խայնարկել օգնություն	use tiles=202L01:վոչ վոկ|127L01:ուզում|142L01:ե|212L02:խայնարկել|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L03B04	they wanted to help	նրանք ուզում էին օգնել	tiles=87L01:նրանք|212L03:ուզում եին|62L01:ոգնել
+P	hye_for_eng:S0212L03B01	wanted	ուզում էին	tiles=212L03:ուզում եին
+P	hye_for_eng:S0212L03B02	they wanted	նրանք ուզում էին	tiles=87L01:նրանք|212L03:ուզում եին
+P	hye_for_eng:S0212L03C01	wanting	ուզում	component tiles=127L01:ուզում
+P	hye_for_eng:S0212L03C02	they were	էին	component tiles=null:եին
+P	hye_for_eng:S0212L03U02	they wanted to go yesterday	նրանք ուզում էին գնալ երեկ	use tiles=87L01:նրանք|212L03:ուզում եին|25L01:գնալ|30L01:երեկ
+P	hye_for_eng:S0212L03U05	they wanted to know how to ask for help	նրանք ուզում էին գիտել ինչպես խայնարկել օգնություն	use tiles=87L01:նրանք|212L03:ուզում եին|45L02:գիտել|3L01:ինչպես|212L02:խայնարկել|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L03U04	I'm sure they wanted help	ես հաստատ եմ որ նրանք ուզում էին օգնություն	use tiles=2L01:ես|202L02:հաստատ|129L01:եմ|138L01:վոր|87L01:նրանք|212L03:ուզում եին|212L01:ոգնուտյուն
+P	hye_for_eng:S0212L03U01	they wanted to ask for help	նրանք ուզում էին խայնարկել օգնություն	use tiles=87L01:նրանք|212L03:ուզում եին|212L02:խայնարկել|212L01:ոգնուտյուն
+S	S0213	We don't know what they're trying to achieve.	Մենք չգիտենք ինչ նրանք փորձում են հասնել։
+L	S0213L01	we don't know	չգիտենք	A
+L	S0213L02	to achieve	հասնել	A
+P	hye_for_eng:S0213L01B02	not we don't know	չի չգիտենք	tiles=43L02:չի|213L01:չգիտենք
+P	hye_for_eng:S0213L01B01	we don't know	չգիտենք	tiles=213L01:չգիտենք
+P	hye_for_eng:S0213L01U05	we don't know why	չգիտենք ինչու	use tiles=213L01:չգիտենք|145L01:ինչու
+P	hye_for_eng:S0213L01U03	yes we don't know	այո չգիտենք	use tiles=97L01:այո|213L01:չգիտենք
+P	hye_for_eng:S0213L01U04	why we don't know	ինչու չգիտենք	use tiles=145L01:ինչու|213L01:չգիտենք
+P	hye_for_eng:S0213L01U01	we don't know what	չգիտենք ինչ	use tiles=213L01:չգիտենք|132L02:ինչ
+P	hye_for_eng:S0213L01U02	we don't know that	չգիտենք որ	use tiles=213L01:չգիտենք|138L01:վոր
+P	hye_for_eng:S0213L02B03	yes to achieve	այո հասնել	tiles=97L01:այո|213L02:հասնել
+P	hye_for_eng:S0213L02B02	not to achieve	չի հասնել	tiles=43L02:չի|213L02:հասնել
+P	hye_for_eng:S0213L02B01	to achieve	հասնել	tiles=213L02:հասնել
+P	hye_for_eng:S0213L02U04	what they're trying to achieve	ինչ նրանք փորձում են հասնել	use tiles=132L02:ինչ|87L01:նրանք|159L01:փորձում|null:են|213L02:հասնել
+P	hye_for_eng:S0213L02U05	we don't know what they're trying to achieve	Մենք չգիտենք ինչ նրանք փորձում են հասնել	use tiles=111L01:Մենք|213L01:չգիտենք|132L02:ինչ|87L01:նրանք|159L01:փորձում|null:են|213L02:հասնել
+P	hye_for_eng:S0213L02U03	trying to achieve	փորձում են հասնել	use tiles=159L01:փորձում|null:են|213L02:հասնել
+P	hye_for_eng:S0213L02U01	why to achieve	ինչու հասնել	use tiles=145L01:ինչու|213L02:հասնել
+P	hye_for_eng:S0213L02U02	she wants to achieve	Նա ուզում հասնել	use tiles=52L01:Նա|127L01:ուզում|213L02:հասնել
+S	S0214	Did you have a good time at the weekend?	Լավ անծկածեծ շաբատ՝կիրակի?
+L	S0214L01	did you spend	անծկածեծ	A
+L	S0214L02	weekend	շաբատ՝կիրակի	A
+P	hye_for_eng:S0214L01B02	not did have	չի անծկածեծ	tiles=43L02:չի|214L01:անծկածեծ
+P	hye_for_eng:S0214L01B01	did you have	անծկածեծ	tiles=214L01:անծկածեծ
+P	hye_for_eng:S0214L01B03	good time	լավ անծկածեծ	tiles=29L02:լավ|214L01:անծկածեծ
+P	hye_for_eng:S0214L01U04	I had good	Ես լավ անծկածեծ	use tiles=2L01:Ես|29L02:լավ|214L01:անծկածեծ
+P	hye_for_eng:S0214L01U01	yes did have	այո անծկածեծ	use tiles=97L01:այո|214L01:անծկածեծ
+P	hye_for_eng:S0214L01U02	why did have	ինչու անծկածեծ	use tiles=145L01:ինչու|214L01:անծկածեծ
+P	hye_for_eng:S0214L01U03	she had good	Նա լավ անծկածեծ	use tiles=52L01:Նա|29L02:լավ|214L01:անծկածեծ
+P	hye_for_eng:S0214L01U05	we had good	մենք լավ անծկածեծ	use tiles=111L01:մենք|29L02:լավ|214L01:անծկածեծ
+P	hye_for_eng:S0214L02B02	not weekend	չի շաբատ՝կիրակի	tiles=43L02:չի|214L02:շաբատ՝կիրակի
+P	hye_for_eng:S0214L02B03	good weekend	լավ շաբատ՝կիրակի	tiles=29L02:լավ|214L02:շաբատ՝կիրակի
+P	hye_for_eng:S0214L02B01	weekend	շաբատ՝կիրակի	tiles=214L02:շաբատ՝կիրակի
+P	hye_for_eng:S0214L02U02	why weekend	ինչու շաբատ՝կիրակի	use tiles=145L01:ինչու|214L02:շաբատ՝կիրակի
+P	hye_for_eng:S0214L02U05	she had good weekend	Նա լավ անծկածեծ շաբատ՝կիրակի	use tiles=52L01:Նա|29L02:լավ|214L01:անծկածեծ|214L02:շաբատ՝կիրակի
+P	hye_for_eng:S0214L02U01	yes weekend	այո շաբատ՝կիրակի	use tiles=97L01:այո|214L02:շաբատ՝կիրակի
+P	hye_for_eng:S0214L02U04	good time at weekend	լավ անծկածեծ շաբատ՝կիրակի	use tiles=29L02:լավ|214L01:անծկածեծ|214L02:շաբատ՝կիրակի	CLIP=Լավ անծկածեծ շաբատ՝կիրակի?
+S	S0215	I went out on Saturday night.	Ես դուրս գերծի շաբատ գիշեր։
+L	S0215L01	out	դուրս	A
+L	S0215L02	went	գերծի	A
+L	S0215L03	saturday	շաբաթ	A
+P	hye_for_eng:S0215L01B03	she went out	Նա դուրս	tiles=52L01:Նա|215L01:դուրս
+P	hye_for_eng:S0215L01B02	not out	չի դուրս	tiles=43L02:չի|215L01:դուրս
+P	hye_for_eng:S0215L01B01	out	դուրս	tiles=215L01:դուրս
+P	hye_for_eng:S0215L01U04	why out	ինչու դուրս	use tiles=145L01:ինչու|215L01:դուրս
+P	hye_for_eng:S0215L01U06	I want to go out	ուզում եմ դուրս գնալ	use tiles=1L02:ուզում եմ|215L01:դուրս|25L01:գնալ
+P	hye_for_eng:S0215L01U02	yes out	այո դուրս	use tiles=97L01:այո|215L01:դուրս
+P	hye_for_eng:S0215L01U05	out at night	դուրս գիշեր	use tiles=215L01:դուրս|154L03:գիշեր
+P	hye_for_eng:S0215L02B01	went	գերծի	tiles=215L02:գերծի
+P	hye_for_eng:S0215L02B02	not went	չի գերծի	tiles=43L02:չի|215L02:գերծի
+P	hye_for_eng:S0215L02B03	yes went	այո գերծի	tiles=97L01:այո|215L02:գերծի
+P	hye_for_eng:S0215L02U04	she went out	Նա դուրս գերծի	use tiles=52L01:Նա|215L01:դուրս|215L02:գերծի
+P	hye_for_eng:S0215L02U02	why went	ինչու գերծի	use tiles=145L01:ինչու|215L02:գերծի
+P	hye_for_eng:S0215L02U01	good went	լավ գերծի	use tiles=29L02:լավ|215L02:գերծի
+P	hye_for_eng:S0215L02U03	I went out	Ես դուրս գերծի	use tiles=2L01:Ես|215L01:դուրս|215L02:գերծի
+P	hye_for_eng:S0215L02U05	I went out at night	Ես դուրս գերծի գիշեր	use tiles=2L01:Ես|215L01:դուրս|215L02:գերծի|154L03:գիշեր
+P	hye_for_eng:S0215L03B03	yes Saturday	այո շաբատ	tiles=97L01:այո|null:շաբատ
+P	hye_for_eng:S0215L03B01	saturday	շաբատ	tiles=null:շաբատ
+P	hye_for_eng:S0215L03B02	not Saturday	չի շաբատ	tiles=43L02:չի|null:շաբատ
+P	hye_for_eng:S0215L03U04	went out Saturday	դուրս գերծի շաբատ	use tiles=215L01:դուրս|215L02:գերծի|null:շաբատ
+P	hye_for_eng:S0215L03U01	good Saturday	լավ շաբատ	use tiles=29L02:լավ|null:շաբատ
+P	hye_for_eng:S0215L03U05	I went out Saturday night	Ես դուրս գերծի շաբատ գիշեր	use tiles=2L01:Ես|215L01:դուրս|215L02:գերծի|null:շաբատ|154L03:գիշեր
+P	hye_for_eng:S0215L03U02	why Saturday	ինչու շաբատ	use tiles=145L01:ինչու|null:շաբատ
+P	hye_for_eng:S0215L03U03	saturday night	շաբատ գիշեր	use tiles=null:շաբատ|154L03:գիշեր
+S	S0216	I saw a few friends.	Ես մի քանի յնկերների տեսայ։
+L	S0216L01	a few friends	յնկերների	A	CLIP=ընկերների
+L	S0216L02	I saw	տեսա	A
+P	hye_for_eng:S0216L01B02	not friends	չի ընկերների	tiles=43L02:չի|216L01:յնկերների
+P	hye_for_eng:S0216L01B03	she has friends	Նա ընկերների	tiles=52L01:Նա|216L01:յնկերների
+P	hye_for_eng:S0216L01B01	friends	ընկերների	tiles=216L01:յնկերների
+P	hye_for_eng:S0216L01U03	we have friends	մենք ընկերների	use tiles=111L01:մենք|216L01:յնկերների
+P	hye_for_eng:S0216L01U05	a few friends	մի քանի ընկերների	use tiles=null:մի|155L02:քանի|216L01:յնկերների
+P	hye_for_eng:S0216L01U01	yes friends	այո ընկերների	use tiles=97L01:այո|216L01:յնկերների
+P	hye_for_eng:S0216L01U04	why friends	ինչու ընկերների	use tiles=145L01:ինչու|216L01:յնկերների
+P	hye_for_eng:S0216L01U02	saw friends	տեսա ընկերների	use tiles=216L02:տեսա|216L01:յնկերների
+P	hye_for_eng:S0216L02B01	I saw	տեսայ	tiles=null:տեսայ
+P	hye_for_eng:S0216L02B03	yes I saw	այո տեսայ	tiles=97L01:այո|null:տեսայ
+P	hye_for_eng:S0216L02B02	not I saw	չի տեսայ	tiles=43L02:չի|null:տեսայ
+P	hye_for_eng:S0216L02U02	I saw on Saturday	տեսայ շաբատ	use tiles=null:տեսայ|null:շաբատ
+P	hye_for_eng:S0216L02U04	I saw friends	տեսայ ընկերների	use tiles=null:տեսայ|216L01:յնկերների
+P	hye_for_eng:S0216L02U01	why I saw	ինչու տեսայ	use tiles=145L01:ինչու|null:տեսայ
+P	hye_for_eng:S0216L02U03	I saw at night	տեսայ գիշեր	use tiles=null:տեսայ|154L03:գիշեր
+P	hye_for_eng:S0216L02U05	I saw a few friends	Ես մի քանի ընկերների տեսայ	use tiles=2L01:Ես|null:մի|155L02:քանի|216L01:յնկերների|null:տեսայ
+S	S0217	I had a glass or two of water.	Ես մեկ կամ երկու բաջան դջուր ունեյի։
+L	S0217L01	one	մեկ	A
+L	S0217L02	two	երկու	A
+L	S0217L03	glass	բաջան	A
+L	S0217L04	water	դջուր	A
+L	S0217L05	had	ունեյի	A
+P	hye_for_eng:S0217L01B02	not one	չի մեկ	tiles=43L02:չի|217L01:մեկ
+P	hye_for_eng:S0217L01B03	she is one	Նա մեկ	tiles=52L01:Նա|217L01:մեկ
+P	hye_for_eng:S0217L01B01	one	մեկ	tiles=217L01:մեկ
+P	hye_for_eng:S0217L01U03	yes one	այո մեկ	use tiles=97L01:այո|217L01:մեկ
+P	hye_for_eng:S0217L01U02	one or	մեկ կամ	use tiles=217L01:մեկ|44L01:կամ
+P	hye_for_eng:S0217L01U05	I want one	ուզում եմ մեկ	use tiles=1L02:ուզում եմ|217L01:մեկ
+P	hye_for_eng:S0217L01U04	why one	ինչու մեկ	use tiles=145L01:ինչու|217L01:մեկ
+P	hye_for_eng:S0217L02B02	not two	չի երկու	tiles=43L02:չի|217L02:երկու
+P	hye_for_eng:S0217L02B01	two	երկու	tiles=217L02:երկու
+P	hye_for_eng:S0217L02B03	she has two	Նա երկու	tiles=52L01:Նա|217L02:երկու
+P	hye_for_eng:S0217L02U01	yes two	այո երկու	use tiles=97L01:այո|217L02:երկու
+P	hye_for_eng:S0217L02U05	I want two	ուզում եմ երկու	use tiles=1L02:ուզում եմ|217L02:երկու
+P	hye_for_eng:S0217L02U04	two or one	երկու կամ մեկ	use tiles=217L02:երկու|44L01:կամ|217L01:մեկ
+P	hye_for_eng:S0217L02U02	why two	ինչու երկու	use tiles=145L01:ինչու|217L02:երկու
+P	hye_for_eng:S0217L02U03	one or two	մեկ կամ երկու	use tiles=217L01:մեկ|44L01:կամ|217L02:երկու
+P	hye_for_eng:S0217L03B03	one glass	մեկ բաջան	tiles=217L01:մեկ|217L03:բաջան
+P	hye_for_eng:S0217L03B01	glass	բաջան	tiles=217L03:բաջան
+P	hye_for_eng:S0217L03B02	not glass	չի բաջան	tiles=43L02:չի|217L03:բաջան
+P	hye_for_eng:S0217L03U02	why glass	ինչու բաջան	use tiles=145L01:ինչու|217L03:բաջան
+P	hye_for_eng:S0217L03U04	she wants a glass	Նա ուզում բաջան	use tiles=52L01:Նա|127L01:ուզում|217L03:բաջան
+P	hye_for_eng:S0217L03U01	yes glass	այո բաջան	use tiles=97L01:այո|217L03:բաջան
+P	hye_for_eng:S0217L03U05	one or two glasses	մեկ կամ երկու բաջան	use tiles=217L01:մեկ|44L01:կամ|217L02:երկու|217L03:բաջան
+P	hye_for_eng:S0217L03U03	two glasses	երկու բաջան	use tiles=217L02:երկու|217L03:բաջան
+P	hye_for_eng:S0217L04B02	not water	չի դջուր	tiles=43L02:չի|217L04:դջուր
+P	hye_for_eng:S0217L04B01	water	դջուր	tiles=217L04:դջուր
+P	hye_for_eng:S0217L04B03	yes water	այո դջուր	tiles=97L01:այո|217L04:դջուր
+P	hye_for_eng:S0217L04U03	one glass of water	մեկ բաջան դջուր	use tiles=217L01:մեկ|217L03:բաջան|217L04:դջուր
+P	hye_for_eng:S0217L04U01	why water	ինչու դջուր	use tiles=145L01:ինչու|217L04:դջուր
+P	hye_for_eng:S0217L04U05	one or two glasses of water	մեկ կամ երկու բաջան դջուր	use tiles=217L01:մեկ|44L01:կամ|217L02:երկու|217L03:բաջան|217L04:դջուր
+P	hye_for_eng:S0217L04U04	she wants water	Նա ուզում դջուր	use tiles=52L01:Նա|127L01:ուզում|217L04:դջուր
+P	hye_for_eng:S0217L04U02	glass of water	բաջան դջուր	use tiles=217L03:բաջան|217L04:դջուր
+P	hye_for_eng:S0217L05B02	not had	չի ունեյի	tiles=43L02:չի|217L05:ունեյի
+P	hye_for_eng:S0217L05B03	yes had	այո ունեյի	tiles=97L01:այո|217L05:ունեյի
+P	hye_for_eng:S0217L05B01	had	ունեյի	tiles=217L05:ունեյի
+P	hye_for_eng:S0217L05U03	she had water	Նա դջուր ունեյի	use tiles=52L01:Նա|217L04:դջուր|217L05:ունեյի
+P	hye_for_eng:S0217L05U01	why had	ինչու ունեյի	use tiles=145L01:ինչու|217L05:ունեյի
+P	hye_for_eng:S0217L05U05	I had one or two glasses of water	Ես մեկ կամ երկու բաջան դջուր ունեյի	use tiles=2L01:Ես|217L01:մեկ|44L01:կամ|217L02:երկու|217L03:բաջան|217L04:դջուր|217L05:ունեյի
+P	hye_for_eng:S0217L05U02	I had water	Ես դջուր ունեյի	use tiles=2L01:Ես|217L04:դջուր|217L05:ունեյի
+P	hye_for_eng:S0217L05U04	I had a glass of water	Ես մեկ բաջան դջուր ունեյի	use tiles=2L01:Ես|217L01:մեկ|217L03:բաջան|217L04:դջուր|217L05:ունեյի
+S	S0218	I didn't do much on Sunday.	Ես շադ բան չարի կիրակի։
+L	S0218L01	much	շատ	A
+L	S0218L02	didn't do	չարի	A
+P	hye_for_eng:S0218L01B01	much	շատ	tiles=null:շադ
+P	hye_for_eng:S0218L01B02	not much	չի շատ	tiles=43L02:չի|null:շադ
+P	hye_for_eng:S0218L01B03	she has much	Նա շատ	tiles=52L01:Նա|null:շադ
+P	hye_for_eng:S0218L01U02	yes much	այո շատ	use tiles=97L01:այո|null:շադ
+P	hye_for_eng:S0218L01U05	I want much	ուզում եմ շատ	use tiles=1L02:ուզում եմ|null:շադ
+P	hye_for_eng:S0218L01U04	much on Sunday	շատ կիրակի	use tiles=null:շադ|161L02:կիրակի
+P	hye_for_eng:S0218L01U03	why much	ինչու շատ	use tiles=145L01:ինչու|null:շադ
+P	hye_for_eng:S0218L02B02	not didn't do	չի չարի	tiles=43L02:չի|218L02:չարի
+P	hye_for_eng:S0218L02B03	yes didn't do	այո չարի	tiles=97L01:այո|218L02:չարի
+P	hye_for_eng:S0218L02B01	didn't do	չարի	tiles=218L02:չարի
+P	hye_for_eng:S0218L02U05	I didn't do much on Sunday	Ես շատ բան չարի կիրակի	use tiles=2L01:Ես|null:շադ|111L02:բան|218L02:չարի|161L02:կիրակի
+P	hye_for_eng:S0218L02U01	why didn't do	ինչու չարի	use tiles=145L01:ինչու|218L02:չարի
+P	hye_for_eng:S0218L02U02	she didn't do much	Նա շատ չարի	use tiles=52L01:Նա|null:շադ|218L02:չարի
+P	hye_for_eng:S0218L02U03	I didn't do much	Ես շատ բան չարի	use tiles=2L01:Ես|null:շադ|111L02:բան|218L02:չարի
+S	S0219	It was nice to relax for a while.	Լավ եիտ մի ժամանակ հանգրանալու։
+L	S0219L01	to relax	հանգրանալու	A
+P	hye_for_eng:S0219L01B02	not to relax	չի հանգրանալու	tiles=43L02:չի|219L01:հանգրանալու
+P	hye_for_eng:S0219L01B01	to relax	հանգրանալու	tiles=219L01:հանգրանալու
+P	hye_for_eng:S0219L01B03	why to relax	ինչու հանգրանալու	tiles=145L01:ինչու|219L01:հանգրանալու
+P	hye_for_eng:S0219L01U05	it was nice to relax	Լավ էր մի ժամանակ հանգրանալու	use tiles=29L02:Լավ|207L03:եիտ|null:մի|27L03:ժամանակ|219L01:հանգրանալու
+P	hye_for_eng:S0219L01U03	I want to relax	ուզում եմ հանգրանալու	use tiles=1L02:ուզում եմ|219L01:հանգրանալու
+P	hye_for_eng:S0219L01U01	nice to relax	լավ էր հանգրանալու	use tiles=29L02:լավ|207L03:եիտ|219L01:հանգրանալու
+P	hye_for_eng:S0219L01U02	she enjoys relaxing	Նա սիրում հանգրանալու	use tiles=52L01:Նա|206L01:սիրում|219L01:հանգրանալու
+P	hye_for_eng:S0219L01U04	for a while to relax	մի ժամանակ հանգրանալու	use tiles=null:մի|27L03:ժամանակ|219L01:հանգրանալու
+S	S0220	Did you watch a bit of television?	Մի քիչ տելեվիսիոն նաեցիր?
+L	S0220L01	television	տելեվիսիոն	A
+L	S0220L02	did you watch	նաեցիր	A
+P	hye_for_eng:S0220L01B01	television	տելեվիսիոն	tiles=220L01:տելեվիսիոն
+P	hye_for_eng:S0220L01B02	not television	չի տելեվիսիոն	tiles=43L02:չի|220L01:տելեվիսիոն
+P	hye_for_eng:S0220L01B03	yes television	այո տելեվիսիոն	tiles=97L01:այո|220L01:տելեվիսիոն
+P	hye_for_eng:S0220L01U03	a bit of television	մի քիչ տելեվիսիոն	use tiles=null:մի|180L02:քիչ|220L01:տելեվիսիոն
+P	hye_for_eng:S0220L01U04	she likes television	Նա սիրում տելեվիսիոն	use tiles=52L01:Նա|206L01:սիրում|220L01:տելեվիսիոն
+P	hye_for_eng:S0220L01U02	why television	ինչու տելեվիսիոն	use tiles=145L01:ինչու|220L01:տելեվիսիոն
+P	hye_for_eng:S0220L01U05	I like television	սիրում եմ տելեվիսիոն	use tiles=51L03:սիրում եմ|220L01:տելեվիսիոն
+P	hye_for_eng:S0220L02B02	not did you watch	չի նաեցիր	tiles=43L02:չի|220L02:նաեցիր
+P	hye_for_eng:S0220L02B01	did you watch	նաեցիր	tiles=220L02:նաեցիր
+P	hye_for_eng:S0220L02B03	yes did you watch	այո նաեցիր	tiles=97L01:այո|220L02:նաեցիր
+P	hye_for_eng:S0220L02U02	did you watch a bit	մի քիչ նաեցիր	use tiles=null:մի|180L02:քիչ|220L02:նաեցիր
+P	hye_for_eng:S0220L02U03	did you watch television	նաեցիր տելեվիսիոն	use tiles=220L02:նաեցիր|220L01:տելեվիսիոն
+P	hye_for_eng:S0220L02U01	why did you watch	ինչու նաեցիր	use tiles=145L01:ինչու|220L02:նաեցիր
+P	hye_for_eng:S0220L02U05	did you watch a bit of television	Մի քիչ տելեվիսիոն նաեցիր	use tiles=null:Մի|180L02:քիչ|220L01:տելեվիսիոն|220L02:նաեցիր	CLIP=Մի քիչ տելեվիսիոն նաեցիր?
+S	S0221	I watched the football and then I watched a film.	Ես ֆուտբոլյ նաեցա եվ ապատ ֆիլմ նաեցա։
+L	S0221L01	football	ֆուտբոլյ	A
+L	S0221L02	I watched	նաեցա	A
+L	S0221L03	and	և	A
+L	S0221L04	then	ապատ	A
+L	S0221L05	film	ֆիլմ	A
+P	hye_for_eng:S0221L01B02	not football	չի ֆուտբոլյ	tiles=43L02:չի|221L01:ֆուտբոլյ
+P	hye_for_eng:S0221L01B03	I watched football	Ես ֆուտբոլյ	tiles=2L01:Ես|221L01:ֆուտբոլյ
+P	hye_for_eng:S0221L01B01	football	ֆուտբոլյ	tiles=221L01:ֆուտբոլյ
+P	hye_for_eng:S0221L01U04	why football	ինչու ֆուտբոլյ	use tiles=145L01:ինչու|221L01:ֆուտբոլյ
+P	hye_for_eng:S0221L01U02	yes football	այո ֆուտբոլյ	use tiles=97L01:այո|221L01:ֆուտբոլյ
+P	hye_for_eng:S0221L01U05	football on Saturday	ֆուտբոլյ շաբատ	use tiles=221L01:ֆուտբոլյ|null:շաբատ
+P	hye_for_eng:S0221L02B01	I watched	նաեցա	tiles=221L02:նաեցա
+P	hye_for_eng:S0221L02B02	not I watched	չի նաեցա	tiles=43L02:չի|221L02:նաեցա
+P	hye_for_eng:S0221L02U02	why I watched	ինչու նաեցա	use tiles=145L01:ինչու|221L02:նաեցա
+P	hye_for_eng:S0221L02U01	yes I watched	այո նաեցա	use tiles=97L01:այո|221L02:նաեցա
+P	hye_for_eng:S0221L02U05	I watched television	Ես տելեվիսիոն նաեցա	use tiles=2L01:Ես|220L01:տելեվիսիոն|221L02:նաեցա
+P	hye_for_eng:S0221L02U04	I watched football	Ես ֆուտբոլյ նաեցա	use tiles=2L01:Ես|221L01:ֆուտբոլյ|221L02:նաեցա
+P	hye_for_eng:S0221L02U03	I watched on Saturday	Ես նաեցա շաբատ	use tiles=2L01:Ես|221L02:նաեցա|null:շաբատ
+P	hye_for_eng:S0221L03B03	she and	Նա և	tiles=52L01:Նա|null:եվ
+P	hye_for_eng:S0221L03B02	not and	չի և	tiles=43L02:չի|null:եվ
+P	hye_for_eng:S0221L03B01	and	և	tiles=null:եվ
+P	hye_for_eng:S0221L03U03	I watched and	նաեցա և	use tiles=221L02:նաեցա|null:եվ
+P	hye_for_eng:S0221L03U04	football and	ֆուտբոլյ և	use tiles=221L01:ֆուտբոլյ|null:եվ
+P	hye_for_eng:S0221L03U01	yes and	այո և	use tiles=97L01:այո|null:եվ
+P	hye_for_eng:S0221L03U02	why and	ինչու և	use tiles=145L01:ինչու|null:եվ
+P	hye_for_eng:S0221L04B03	and then	և ապատ	tiles=null:եվ|221L04:ապատ
+P	hye_for_eng:S0221L04B01	then	ապատ	tiles=221L04:ապատ
+P	hye_for_eng:S0221L04B02	not then	չի ապատ	tiles=43L02:չի|221L04:ապատ
+P	hye_for_eng:S0221L04U01	yes then	այո ապատ	use tiles=97L01:այո|221L04:ապատ
+P	hye_for_eng:S0221L04U03	she and then	Նա և ապատ	use tiles=52L01:Նա|null:եվ|221L04:ապատ
+P	hye_for_eng:S0221L04U02	why then	ինչու ապատ	use tiles=145L01:ինչու|221L04:ապատ
+P	hye_for_eng:S0221L04U05	then I watched football	ապատ Ես ֆուտբոլյ նաեցա	use tiles=221L04:ապատ|2L01:Ես|221L01:ֆուտբոլյ|221L02:նաեցա
+P	hye_for_eng:S0221L04U04	I watched and then	Ես նաեցա և ապատ	use tiles=2L01:Ես|221L02:նաեցա|null:եվ|221L04:ապատ
+P	hye_for_eng:S0221L05B02	not film	չի ֆիլմ	tiles=43L02:չի|221L05:ֆիլմ
+P	hye_for_eng:S0221L05B01	film	ֆիլմ	tiles=221L05:ֆիլմ
+P	hye_for_eng:S0221L05B03	yes film	այո ֆիլմ	tiles=97L01:այո|221L05:ֆիլմ
+P	hye_for_eng:S0221L05U01	why film	ինչու ֆիլմ	use tiles=145L01:ինչու|221L05:ֆիլմ
+P	hye_for_eng:S0221L05U02	I watched a film	Ես ֆիլմ նաեցա	use tiles=2L01:Ես|221L05:ֆիլմ|221L02:նաեցա
+P	hye_for_eng:S0221L05U04	and then I watched a film	և ապատ ֆիլմ նաեցա	use tiles=null:եվ|221L04:ապատ|221L05:ֆիլմ|221L02:նաեցա
+P	hye_for_eng:S0221L05U03	football and film	ֆուտբոլյ և ֆիլմ	use tiles=221L01:ֆուտբոլյ|null:եվ|221L05:ֆիլմ
+P	hye_for_eng:S0221L05U05	I watched the football and then I watched a film	Ես ֆուտբոլյ նաեցա և ապատ ֆիլմ նաեցա	use tiles=2L01:Ես|221L01:ֆուտբոլյ|221L02:նաեցա|null:եվ|221L04:ապատ|221L05:ֆիլմ|221L02:նաեցա
+S	S0222	He's trying to tell me what he wants	Նա փորձում ե ինձ ասել ինչ ուզում ե։
+L	S0222L01	trying	փորձում	A repeat
+S	S0223	He's going to ask you tomorrow.	Նա պիտի քեզ հարծնեե վաղն։
+L	S0223L01	will ask	հարծնեե	A	CLIP=հարցնեե
+L	S0223L02	tomorrow	վաղեն	A
+P	hye_for_eng:S0223L01B01	will ask	հարցնեե	tiles=223L01:հարծնեե
+P	hye_for_eng:S0223L01B03	ask you	քեզ հարցնեե	tiles=null:քեզ|223L01:հարծնեե
+P	hye_for_eng:S0223L01B02	not will ask	չի հարցնեե	tiles=43L02:չի|223L01:հարծնեե
+P	hye_for_eng:S0223L01U01	yes will ask	այո հարցնեե	use tiles=97L01:այո|223L01:հարծնեե
+P	hye_for_eng:S0223L01U04	I will ask	Ես պիտի հարցնեե	use tiles=2L01:Ես|201L01:պիտի|223L01:հարծնեե
+P	hye_for_eng:S0223L01U05	she is going to ask you	Նա պիտի քեզ հարցնեե	use tiles=52L01:Նա|201L01:պիտի|null:քեզ|223L01:հարծնեե
+P	hye_for_eng:S0223L01U02	going to ask	պիտի հարցնեե	use tiles=201L01:պիտի|223L01:հարծնեե
+P	hye_for_eng:S0223L01U03	why will ask	ինչու հարցնեե	use tiles=145L01:ինչու|223L01:հարծնեե
+P	hye_for_eng:S0223L02B03	yes tomorrow	այո վաղը	tiles=97L01:այո|null:վաղն
+P	hye_for_eng:S0223L02B02	not tomorrow	չի վաղը	tiles=43L02:չի|null:վաղն
+P	hye_for_eng:S0223L02B01	tomorrow	վաղը	tiles=null:վաղն
+P	hye_for_eng:S0223L02U05	she is going to ask you tomorrow	Նա պիտի քեզ հարցնեե վաղը	use tiles=52L01:Նա|201L01:պիտի|null:քեզ|223L01:հարծնեե|null:վաղն
+P	hye_for_eng:S0223L02U02	tomorrow will be	վաղը պիտի լինի	use tiles=null:վաղն|201L01:պիտի|201L02:լինի
+P	hye_for_eng:S0223L02U01	why tomorrow	ինչու վաղը	use tiles=145L01:ինչու|null:վաղն
+P	hye_for_eng:S0223L02U04	I will ask tomorrow	Ես պիտի հարցնեե վաղը	use tiles=2L01:Ես|201L01:պիտի|223L01:հարծնեե|null:վաղն
+P	hye_for_eng:S0223L02U03	ask you tomorrow	քեզ հարցնեե վաղը	use tiles=null:քեզ|223L01:հարծնեե|null:վաղն
+S	S0224	He's just started to learn.	Նա նորու սկսավ սովորել։
+L	S0224L01	just	նորու	A
+L	S0224L02	started	սկսավ	A
+L	S0224L03	to learn	սովորել	A
+P	hye_for_eng:S0224L01B02	not just	չի նորու	tiles=43L02:չի|224L01:նորու
+P	hye_for_eng:S0224L01B01	just	նորու	tiles=224L01:նորու
+P	hye_for_eng:S0224L01B03	she just	Նա նորու	tiles=52L01:Նա|224L01:նորու
+P	hye_for_eng:S0224L01U05	why just	ինչու նորու	use tiles=145L01:ինչու|224L01:նորու
+P	hye_for_eng:S0224L01U04	we just	մենք նորու	use tiles=111L01:մենք|224L01:նորու
+P	hye_for_eng:S0224L01U03	you just	դու նորու	use tiles=207L01:դու|224L01:նորու
+P	hye_for_eng:S0224L01U02	yes just	այո նորու	use tiles=97L01:այո|224L01:նորու
+P	hye_for_eng:S0224L01U01	I just	Ես նորու	use tiles=2L01:Ես|224L01:նորու
+P	hye_for_eng:S0224L02B03	yes started	այո սկսավ	tiles=97L01:այո|224L02:սկսավ
+P	hye_for_eng:S0224L02B02	not started	չի սկսավ	tiles=43L02:չի|224L02:սկսավ
+P	hye_for_eng:S0224L02B01	started	սկսավ	tiles=224L02:սկսավ
+P	hye_for_eng:S0224L02U01	why started	ինչու սկսավ	use tiles=145L01:ինչու|224L02:սկսավ
+P	hye_for_eng:S0224L02U03	she just started	Նա նորու սկսավ	use tiles=52L01:Նա|224L01:նորու|224L02:սկսավ
+P	hye_for_eng:S0224L02U02	just started	նորու սկսավ	use tiles=224L01:նորու|224L02:սկսավ
+P	hye_for_eng:S0224L03B03	yes to learn	այո սովորել	tiles=97L01:այո|224L03:սովորել
+P	hye_for_eng:S0224L03B01	to learn	սովորել	tiles=224L03:սովորել
+P	hye_for_eng:S0224L03B02	not to learn	չի սովորել	tiles=43L02:չի|224L03:սովորել
+P	hye_for_eng:S0224L03U05	she just started to learn	Նա նորու սկսավ սովորել	use tiles=52L01:Նա|224L01:նորու|224L02:սկսավ|224L03:սովորել
+P	hye_for_eng:S0224L03U01	why to learn	ինչու սովորել	use tiles=145L01:ինչու|224L03:սովորել
+P	hye_for_eng:S0224L03U02	started to learn	սկսավ սովորել	use tiles=224L02:սկսավ|224L03:սովորել
+P	hye_for_eng:S0224L03U03	want to learn	ուզում եմ սովորել	use tiles=1L02:ուզում եմ|224L03:սովորել
+S	S0225	He would give you an answer if he could.	Նա քեզ պատասխան տարի ետե կարող լինեյ։
+L	S0225L01	answer	պատասխան	A
+L	S0225L02	would give	տարի	A
+L	S0225L03	could	կարող	A
+L	S0225L04	could be	լինեյ	A
+P	hye_for_eng:S0225L01B03	yes answer	այո պատասխան	tiles=97L01:այո|225L01:պատասխան
+P	hye_for_eng:S0225L01B02	not answer	չի պատասխան	tiles=43L02:չի|225L01:պատասխան
+P	hye_for_eng:S0225L01B01	answer	պատասխան	tiles=225L01:պատասխան
+P	hye_for_eng:S0225L01U01	what answer	ինչ պատասխան	use tiles=132L02:ինչ|225L01:պատասխան
+P	hye_for_eng:S0225L01U04	I want an answer	ուզում եմ պատասխան	use tiles=1L02:ուզում եմ|225L01:պատասխան
+P	hye_for_eng:S0225L01U03	why answer	ինչու պատասխան	use tiles=145L01:ինչու|225L01:պատասխան
+P	hye_for_eng:S0225L02B02	not would give	չի տարի	tiles=43L02:չի|225L02:տարի
+P	hye_for_eng:S0225L02B01	would give	տարի	tiles=225L02:տարի
+P	hye_for_eng:S0225L02U01	if would give	եթե տարի	use tiles=203L02:ետե|225L02:տարի
+P	hye_for_eng:S0225L02U03	why would give	ինչու տարի	use tiles=145L01:ինչու|225L02:տարի
+P	hye_for_eng:S0225L02U05	she would give an answer	Նա քեզ պատասխան տարի	use tiles=52L01:Նա|null:քեզ|225L01:պատասխան|225L02:տարի
+P	hye_for_eng:S0225L02U02	yes would give	այո տարի	use tiles=97L01:այո|225L02:տարի
+P	hye_for_eng:S0225L02U04	give you an answer	քեզ պատասխան տարի	use tiles=null:քեզ|225L01:պատասխան|225L02:տարի
+P	hye_for_eng:S0225L03B01	could	կարող	tiles=225L03:կարող
+P	hye_for_eng:S0225L03B02	not could	չի կարող	tiles=43L02:չի|225L03:կարող
+P	hye_for_eng:S0225L03B03	she could	Նա կարող	tiles=52L01:Նա|225L03:կարող
+P	hye_for_eng:S0225L03U04	why could	ինչու կարող	use tiles=145L01:ինչու|225L03:կարող
+P	hye_for_eng:S0225L03U03	yes could	այո կարող	use tiles=97L01:այո|225L03:կարող
+P	hye_for_eng:S0225L03U02	if could	եթե կարող	use tiles=203L02:ետե|225L03:կարող
+P	hye_for_eng:S0225L03U05	would give if could	տարի եթե կարող	use tiles=225L02:տարի|203L02:ետե|225L03:կարող
+P	hye_for_eng:S0225L03U01	I could	Ես կարող	use tiles=2L01:Ես|225L03:կարող
+P	hye_for_eng:S0225L04B03	yes could be	այո լինեյ	tiles=97L01:այո|225L04:լինեյ
+P	hye_for_eng:S0225L04B01	could be	լինեյ	tiles=225L04:լինեյ
+P	hye_for_eng:S0225L04B02	not could be	չի լինեյ	tiles=43L02:չի|225L04:լինեյ
+P	hye_for_eng:S0225L04U02	she could be	Նա կարող լինեյ	use tiles=52L01:Նա|225L03:կարող|225L04:լինեյ
+P	hye_for_eng:S0225L04U01	why could be	ինչու լինեյ	use tiles=145L01:ինչու|225L04:լինեյ
+P	hye_for_eng:S0225L04U04	could be if	կարող լինեյ եթե	use tiles=225L03:կարող|225L04:լինեյ|203L02:ետե
+P	hye_for_eng:S0225L04U03	if could be	եթե կարող լինեյ	use tiles=203L02:ետե|225L03:կարող|225L04:լինեյ
+S	S0226	The man is trying to help me.	Մարդյ փորձում ե ինձ ոգնել։
+L	S0226L01	the man	մարդյ	A	CLIP=մարդը
+P	hye_for_eng:S0226L01B03	yes the man	այո մարդը	tiles=97L01:այո|226L01:մարդյ
+P	hye_for_eng:S0226L01B02	not the man	չի մարդը	tiles=43L02:չի|226L01:մարդյ
+P	hye_for_eng:S0226L01B01	the man	մարդը	tiles=226L01:մարդյ
+P	hye_for_eng:S0226L01U01	why the man	ինչու մարդը	use tiles=145L01:ինչու|226L01:մարդյ
+P	hye_for_eng:S0226L01U05	the man is trying to help me	Մարդյ փորձում է ինձ օգնել	use tiles=226L01:Մարդյ|159L01:փորձում|142L01:ե|140L02:ինձ|62L01:ոգնել
+P	hye_for_eng:S0226L01U04	the man wants to help	մարդը ուզում օգնել	use tiles=226L01:մարդյ|127L01:ուզում|62L01:ոգնել
+P	hye_for_eng:S0226L01U02	the man is trying	մարդը փորձում է	use tiles=226L01:մարդյ|159L01:փորձում|142L01:ե
+S	S0227	That man is going to tell me something new.	Այն մարդյ պիտի ինձ մի նոր բան ասե։
+L	S0227L01	will say	ասե	A
+P	hye_for_eng:S0227L01B01	say	ասե	tiles=227L01:ասե
+P	hye_for_eng:S0227L01B03	tell me	ինձ ասե	tiles=140L02:ինձ|227L01:ասե
+P	hye_for_eng:S0227L01B02	not will say	չի ասե	tiles=43L02:չի|227L01:ասե
+P	hye_for_eng:S0227L01U03	why will say	ինչու ասե	use tiles=145L01:ինչու|227L01:ասե
+P	hye_for_eng:S0227L01U02	going to say	պիտի ասե	use tiles=201L01:պիտի|227L01:ասե
+P	hye_for_eng:S0227L01U04	she is going to tell me	Նա պիտի ինձ ասե	use tiles=52L01:Նա|201L01:պիտի|140L02:ինձ|227L01:ասե
+P	hye_for_eng:S0227L01U01	yes will say	այո ասե	use tiles=97L01:այո|227L01:ասե
+P	hye_for_eng:S0227L01U05	that man going to tell me	այն մարդը պիտի ինձ ասե	use tiles=61L02:այն|226L01:մարդյ|201L01:պիտի|140L02:ինձ|227L01:ասե
+S	S0228	That man has just started to practise speaking.	Այն մարդյ նորու սկսավ խոսել փորձածել։
+L	S0228L01	just	նորու	A repeat
+S	S0229	That woman would help you if she could.	Այն կինյ քեզ ոգրեյի ետե կարող լինեյ։
+L	S0229L01	the woman	կինյ	A	CLIP=կինը
+L	S0229L02	would help	ոգրեյի	A
+P	hye_for_eng:S0229L01B02	not woman	չի կինը	tiles=43L02:չի|229L01:կինյ
+P	hye_for_eng:S0229L01B01	woman	կինը	tiles=229L01:կինյ
+P	hye_for_eng:S0229L01U01	that woman	այն կինը	use tiles=61L02:այն|229L01:կինյ
+P	hye_for_eng:S0229L01U03	the woman if	կինը եթե	use tiles=229L01:կինյ|203L02:ետե
+P	hye_for_eng:S0229L01U04	why woman	ինչու կինը	use tiles=145L01:ինչու|229L01:կինյ
+P	hye_for_eng:S0229L01U02	yes woman	այո կինը	use tiles=97L01:այո|229L01:կինյ
+P	hye_for_eng:S0229L01U05	that woman wants	այն կինը ուզում	use tiles=61L02:այն|229L01:կինյ|127L01:ուզում
+P	hye_for_eng:S0229L02B02	not would help	չի ոգրեյի	tiles=43L02:չի|229L02:ոգրեյի
+P	hye_for_eng:S0229L02B01	would help	ոգրեյի	tiles=229L02:ոգրեյի
+P	hye_for_eng:S0229L02B03	would help you	քեզ ոգրեյի	tiles=null:քեզ|229L02:ոգրեյի
+P	hye_for_eng:S0229L02U01	yes would help	այո ոգրեյի	use tiles=97L01:այո|229L02:ոգրեյի
+P	hye_for_eng:S0229L02U03	why would help	ինչու ոգրեյի	use tiles=145L01:ինչու|229L02:ոգրեյի
+P	hye_for_eng:S0229L02U04	that woman would help you	այն կինը քեզ ոգրեյի	use tiles=61L02:այն|229L01:կինյ|null:քեզ|229L02:ոգրեյի
+P	hye_for_eng:S0229L02U02	if would help	եթե ոգրեյի	use tiles=203L02:ետե|229L02:ոգրեյի
+P	hye_for_eng:S0229L02U05	that woman would help if she could	այն կինը քեզ ոգրեյի եթե կարող լինեյ	use tiles=61L02:այն|229L01:կինյ|null:քեզ|229L02:ոգրեյի|203L02:ետե|225L03:կարող|225L04:լինեյ
+S	S0230	I know a young man who wants to work with you.	Ես գիտեմ մի երիտեսի մարդ վոր ուզում ե քեզնով աշխատել։
+L	S0230L01	young	երիտեսի	A
+L	S0230L02	man	մարդ	A
+L	S0230L03	to work	աշխատել	A
+P	hye_for_eng:S0230L01B03	she is young	Նա երիտասարդ	tiles=52L01:Նա|230L01:երիտեսի
+P	hye_for_eng:S0230L01B02	not young	չի երիտասարդ	tiles=43L02:չի|230L01:երիտեսի
+P	hye_for_eng:S0230L01B01	young	երիտասարդ	tiles=230L01:երիտեսի
+P	hye_for_eng:S0230L01U01	I am young	Ես երիտասարդ	use tiles=2L01:Ես|230L01:երիտեսի
+P	hye_for_eng:S0230L01U04	why young	ինչու երիտասարդ	use tiles=145L01:ինչու|230L01:երիտեսի
+P	hye_for_eng:S0230L01U02	yes young	այո երիտասարդ	use tiles=97L01:այո|230L01:երիտեսի
+P	hye_for_eng:S0230L01U05	young man	երիտասարդ մարդը	use tiles=230L01:երիտեսի|226L01:մարդյ
+P	hye_for_eng:S0230L01U03	young woman	երիտասարդ կինը	use tiles=230L01:երիտեսի|229L01:կինյ
+P	hye_for_eng:S0230L02B02	not man	չի մարդ	tiles=43L02:չի|230L02:մարդ
+P	hye_for_eng:S0230L02B01	man	մարդ	tiles=230L02:մարդ
+P	hye_for_eng:S0230L02U02	why man	ինչու մարդ	use tiles=145L01:ինչու|230L02:մարդ
+P	hye_for_eng:S0230L02U03	young man	երիտասարդ մարդ	use tiles=230L01:երիտեսի|230L02:մարդ
+P	hye_for_eng:S0230L02U04	I know a man	գիտեմ մի մարդ	use tiles=59L01:գիտեմ|null:մի|230L02:մարդ
+P	hye_for_eng:S0230L02U01	yes man	այո մարդ	use tiles=97L01:այո|230L02:մարդ
+P	hye_for_eng:S0230L02U05	a young man	մի երիտասարդ մարդ	use tiles=null:մի|230L01:երիտեսի|230L02:մարդ
+P	hye_for_eng:S0230L03B01	to work	աշխատել	tiles=230L03:աշխատել
+P	hye_for_eng:S0230L03B02	not to work	չի աշխատել	tiles=43L02:չի|230L03:աշխատել
+P	hye_for_eng:S0230L03B03	yes to work	այո աշխատել	tiles=97L01:այո|230L03:աշխատել
+P	hye_for_eng:S0230L03U03	wants to work with you	ուզում է քեզնով աշխատել	use tiles=127L01:ուզում|142L01:ե|206L04:քեզնով|230L03:աշխատել
+P	hye_for_eng:S0230L03U05	I know a young man who wants to work	գիտեմ մի երիտասարդ մարդ որ ուզում է աշխատել	use tiles=59L01:գիտեմ|null:մի|230L01:երիտեսի|230L02:մարդ|138L01:վոր|127L01:ուզում|142L01:ե|230L03:աշխատել
+P	hye_for_eng:S0230L03U02	want to work	ուզում եմ աշխատել	use tiles=1L02:ուզում եմ|230L03:աշխատել
+P	hye_for_eng:S0230L03U01	why to work	ինչու աշխատել	use tiles=145L01:ինչու|230L03:աշխատել
+P	hye_for_eng:S0230L03U04	young man who wants to work	երիտասարդ մարդ որ ուզում է աշխատել	use tiles=230L01:երիտեսի|230L02:մարդ|138L01:վոր|127L01:ուզում|142L01:ե|230L03:աշխատել
+S	S0231	I know an old man who wanted to ask for help.	Ես գիտեմ մի ծերի մարդ վոր ուզում եիտ ոգնուտյուն խայնարկել։
+L	S0231L01	old	ծերի	A
+P	hye_for_eng:S0231L01B03	she is old	Նա ծերի	tiles=52L01:Նա|231L01:ծերի
+P	hye_for_eng:S0231L01B01	old	ծերի	tiles=231L01:ծերի
+P	hye_for_eng:S0231L01B02	not old	չի ծերի	tiles=43L02:չի|231L01:ծերի
+P	hye_for_eng:S0231L01U03	why old	ինչու ծերի	use tiles=145L01:ինչու|231L01:ծերի
+P	hye_for_eng:S0231L01U01	yes old	այո ծերի	use tiles=97L01:այո|231L01:ծերի
+P	hye_for_eng:S0231L01U04	an old man	մի ծերի մարդ	use tiles=null:մի|231L01:ծերի|230L02:մարդ
+P	hye_for_eng:S0231L01U05	I know an old man	գիտեմ մի ծերի մարդ	use tiles=59L01:գիտեմ|null:մի|231L01:ծերի|230L02:մարդ
+P	hye_for_eng:S0231L01U02	old man	ծերի մարդ	use tiles=231L01:ծերի|230L02:մարդ
+S	S0232	I know an old woman who can remember the answer.	Ես գիտեմ մի ծերի կին վոր կարող ե հիշել պատասխանե։
+L	S0232L01	woman	կին	A
+L	S0232L02	to remember	հիշել	A
+L	S0232L03	answer	պատասխանե	A repeat	CLIP=պատասխանը
+P	hye_for_eng:S0232L01B03	she is a woman	Նա կին	tiles=52L01:Նա|232L01:կին
+P	hye_for_eng:S0232L01B02	not woman	չի կին	tiles=43L02:չի|232L01:կին
+P	hye_for_eng:S0232L01B01	woman	կին	tiles=232L01:կին
+P	hye_for_eng:S0232L01U01	yes woman	այո կին	use tiles=97L01:այո|232L01:կին
+P	hye_for_eng:S0232L01U03	why woman	ինչու կին	use tiles=145L01:ինչու|232L01:կին
+P	hye_for_eng:S0232L01U05	I know an old woman	գիտեմ մի ծերի կին	use tiles=59L01:գիտեմ|null:մի|231L01:ծերի|232L01:կին
+P	hye_for_eng:S0232L01U04	an old woman	մի ծերի կին	use tiles=null:մի|231L01:ծերի|232L01:կին
+P	hye_for_eng:S0232L01U02	old woman	ծերի կին	use tiles=231L01:ծերի|232L01:կին
+P	hye_for_eng:S0232L02B02	not remember	չի հիշել	tiles=43L02:չի|232L02:հիշել
+P	hye_for_eng:S0232L02B03	yes remember	այո հիշել	tiles=97L01:այո|232L02:հիշել
+P	hye_for_eng:S0232L02B01	to remember	հիշել	tiles=232L02:հիշել
+P	hye_for_eng:S0232L02U01	why remember	ինչու հիշել	use tiles=145L01:ինչու|232L02:հիշել
+P	hye_for_eng:S0232L02U03	want to remember	ուզում եմ հիշել	use tiles=1L02:ուզում եմ|232L02:հիշել
+P	hye_for_eng:S0232L02U04	she can remember	Նա կարող է հիշել	use tiles=52L01:Նա|225L03:կարող|142L01:ե|232L02:հիշել
+P	hye_for_eng:S0232L02U05	old woman can remember	ծերի կին կարող է հիշել	use tiles=231L01:ծերի|232L01:կին|225L03:կարող|142L01:ե|232L02:հիշել
+P	hye_for_eng:S0232L02U02	can remember	կարող է հիշել	use tiles=225L03:կարող|142L01:ե|232L02:հիշել
+P	hye_for_eng:S0232L03B03	yes answer	այո պատասխանը	tiles=97L01:այո|232L03:պատասխանե
+P	hye_for_eng:S0232L03B01	answer	պատասխանը	tiles=232L03:պատասխանե
+P	hye_for_eng:S0232L03B02	not answer	չի պատասխանը	tiles=43L02:չի|232L03:պատասխանե
+P	hye_for_eng:S0232L03U04	she can remember the answer	Նա կարող է հիշել պատասխանը	use tiles=52L01:Նա|225L03:կարող|142L01:ե|232L02:հիշել|232L03:պատասխանե
+P	hye_for_eng:S0232L03U05	old woman can remember the answer	ծերի կին կարող է հիշել պատասխանը	use tiles=231L01:ծերի|232L01:կին|225L03:կարող|142L01:ե|232L02:հիշել|232L03:պատասխանե
+P	hye_for_eng:S0232L03U01	why answer	ինչու պատասխանը	use tiles=145L01:ինչու|232L03:պատասխանե
+P	hye_for_eng:S0232L03U02	remember the answer	հիշել պատասխանը	use tiles=232L02:հիշել|232L03:պատասխանե
+P	hye_for_eng:S0232L03U03	can remember the answer	կարող է հիշել պատասխանը	use tiles=225L03:կարող|142L01:ե|232L02:հիշել|232L03:պատասխանե
+S	S0233	I know a young woman who knows your sister.	Ես գիտեմ մի երիտեսի կին վոր գիտե կո կոոյրե։
+L	S0233L01	knows	գիտե	A	CLIP=գիտի
+L	S0233L02	sister	կոոյրե	A
+P	hye_for_eng:S0233L01B01	knows	գիտի	tiles=233L01:գիտե
+P	hye_for_eng:S0233L01B03	she knows	Նա գիտի	tiles=52L01:Նա|233L01:գիտե
+P	hye_for_eng:S0233L01B02	not knows	չի գիտի	tiles=43L02:չի|233L01:գիտե
+P	hye_for_eng:S0233L01U01	yes knows	այո գիտի	use tiles=97L01:այո|233L01:գիտե
+P	hye_for_eng:S0233L01U04	young woman knows	երիտասարդ կին գիտի	use tiles=230L01:երիտեսի|232L01:կին|233L01:գիտե
+P	hye_for_eng:S0233L01U05	I know she knows	գիտեմ որ Նա գիտի	use tiles=59L01:գիտեմ|138L01:վոր|52L01:Նա|233L01:գիտե
+P	hye_for_eng:S0233L01U02	why knows	ինչու գիտի	use tiles=145L01:ինչու|233L01:գիտե
+P	hye_for_eng:S0233L02B01	sister	կոոյրե	tiles=233L02:կոոյրե
+P	hye_for_eng:S0233L02B02	not sister	չի կոոյրե	tiles=43L02:չի|233L02:կոոյրե
+P	hye_for_eng:S0233L02B03	your sister	քո կոոյրե	tiles=119L04:կո|233L02:կոոյրե
+P	hye_for_eng:S0233L02U01	yes sister	այո կոոյրե	use tiles=97L01:այո|233L02:կոոյրե
+P	hye_for_eng:S0233L02U02	why sister	ինչու կոոյրե	use tiles=145L01:ինչու|233L02:կոոյրե
+P	hye_for_eng:S0233L02U04	she knows your sister	Նա գիտի քո կոոյրե	use tiles=52L01:Նա|233L01:գիտե|119L04:կո|233L02:կոոյրե
+P	hye_for_eng:S0233L02U03	knows your sister	գիտի քո կոոյրե	use tiles=233L01:գիտե|119L04:կո|233L02:կոոյրե
+P	hye_for_eng:S0233L02U05	young woman who knows your sister	երիտասարդ կին որ գիտի քո կոոյրե	use tiles=230L01:երիտեսի|232L01:կին|138L01:վոր|233L01:գիտե|119L04:կո|233L02:կոոյրե
+S	S0234	I met someone last night who works with your brother.	Ես երեկի գիշեր հանդիպեծի մեկնին վոր աշխատում ե կո եղբայրով։
+L	S0234L01	of last night	երեկի	A
+L	S0234L02	someone	մեկնին	A
+L	S0234L03	with brother	եղբայրով	A
+L	S0234L04	gisher	հանդիպեծի	A
+P	hye_for_eng:S0234L01B03	she wanted to help last night	երեկի գիշեր նա ուզում էր օգնել	tiles=234L01:երեկի|154L03:գիշեր|52L01:նա|127L01:ուզում|52L02:եր|62L01:ոգնել
+P	hye_for_eng:S0234L01B01	last night	երեկի գիշեր	tiles=234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0234L01U05	she wanted to ask for help last night	նա ուզում էր խայնարկել օգնություն երեկի գիշեր	use tiles=52L01:նա|127L01:ուզում|52L02:եր|212L02:խայնարկել|212L01:ոգնուտյուն|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0234L01U02	they wanted to go last night	նրանք ուզում էին գնալ երեկի գիշեր	use tiles=87L01:նրանք|212L03:ուզում եին|25L01:գնալ|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0234L01U01	she wanted to go last night	նա ուզում էր գնալ երեկի գիշեր	use tiles=52L01:նա|127L01:ուզում|52L02:եր|25L01:գնալ|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0234L01U03	I'm sure she wanted to help last night	ես հաստատ եմ որ նա ուզում էր օգնել երեկի գիշեր	use tiles=2L01:ես|202L02:հաստատ|129L01:եմ|138L01:վոր|52L01:նա|127L01:ուզում|52L02:եր|62L01:ոգնել|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0234L02B03	she wants to meet someone	նա ուզում է հանդիպել մեկին	tiles=16L01:նա ուզում ե|18L04:հանդիպել|234L02:մեկնին
+P	hye_for_eng:S0234L02B01	to meet someone	հանդիպել մեկին	tiles=18L04:հանդիպել|234L02:մեկնին
+P	hye_for_eng:S0234L02U01	I want to meet someone	ես ուզում եմ հանդիպել մեկին	use tiles=2L01:ես|1L02:ուզում եմ|18L04:հանդիպել|234L02:մեկնին
+P	hye_for_eng:S0234L02U04	they wanted to meet someone	նրանք ուզում էին հանդիպել մեկին	use tiles=87L01:նրանք|212L03:ուզում եին|18L04:հանդիպել|234L02:մեկնին
+P	hye_for_eng:S0234L02U03	nobody wants to meet someone	ոչ ոք ուզում է հանդիպել մեկին	use tiles=202L01:վոչ վոկ|127L01:ուզում|142L01:ե|18L04:հանդիպել|234L02:մեկնին
+P	hye_for_eng:S0234L02U05	I'm sure she wants to meet someone	ես հաստատ եմ որ նա ուզում է հանդիպել մեկին	use tiles=2L01:ես|202L02:հաստատ|129L01:եմ|138L01:վոր|16L01:նա ուզում ե|18L04:հանդիպել|234L02:մեկնին
+P	hye_for_eng:S0234L03B02	she works with brother	նա աշխատում է եղբայրով	tiles=52L01:նա|133L03:աշխատում|142L01:ե|234L03:եղբայրով
+P	hye_for_eng:S0234L03B01	with your brother	քո եղբայրով	tiles=119L04:կո|234L03:եղբայրով
+P	hye_for_eng:S0234L03B03	I want to work with your brother	ես ուզում եմ աշխատել քո եղբայրով	tiles=2L01:ես|1L02:ուզում եմ|230L03:աշխատել|119L04:կո|234L03:եղբայրով
+P	hye_for_eng:S0234L03U06	she wanted to meet your brother	նա ուզում էր հանդիպել քո եղբայրով	use tiles=52L01:նա|127L01:ուզում|52L02:եր|18L04:հանդիպել|119L04:կո|234L03:եղբայրով
+P	hye_for_eng:S0234L03U05	they wanted to work with your brother	նրանք ուզում էին աշխատել քո եղբայրով	use tiles=87L01:նրանք|212L03:ուզում եին|230L03:աշխատել|119L04:կո|234L03:եղբայրով
+P	hye_for_eng:S0234L03U01	she works with your brother	նա աշխատում է քո եղբայրով	use tiles=52L01:նա|133L03:աշխատում|142L01:ե|119L04:կո|234L03:եղբայրով
+P	hye_for_eng:S0234L03U07	nobody wanted to work with your brother	ոչ ոք ուզում էր աշխատել քո եղբայրով	use tiles=202L01:վոչ վոկ|127L01:ուզում|52L02:եր|230L03:աշխատել|119L04:կո|234L03:եղբայրով
+P	hye_for_eng:S0234L04B01	I met someone	հանդիպեցի մեկին	tiles=234L04:հանդիպեծի|234L02:մեկնին
+P	hye_for_eng:S0234L04B03	I met someone last night	հանդիպեցի մեկին երեկի գիշեր	tiles=234L04:հանդիպեծի|234L02:մեկնին|234L01:երեկի|154L03:գիշեր
+P	hye_for_eng:S0234L04U04	last night I met someone who wanted to go	երեկի գիշեր հանդիպեցի մեկին որ ուզում էր գնալ	use tiles=234L01:երեկի|154L03:գիշեր|234L04:հանդիպեծի|234L02:մեկնին|138L01:վոր|127L01:ուզում|52L02:եր|25L01:գնալ
+P	hye_for_eng:S0234L04U02	I met someone who wanted to ask for help	ես հանդիպեցի մեկին որ ուզում էր խայնարկել օգնություն	use tiles=2L01:ես|234L04:հանդիպեծի|234L02:մեկնին|138L01:վոր|127L01:ուզում|52L02:եր|212L02:խայնարկել|212L01:ոգնուտյուն
+P	hye_for_eng:S0234L04U01	I met someone last night who works with your brother	ես հանդիպեցի մեկին երեկի գիշեր որ աշխատում է քո եղբայրով	use tiles=2L01:ես|234L04:հանդիպեծի|234L02:մեկնին|234L01:երեկի|154L03:գիշեր|138L01:վոր|133L03:աշխատում|142L01:ե|119L04:կո|234L03:եղբայրով
+S	S0235	I met someone who said that he wanted to tell you something.	Ես հանդիպեծի մեկնին վոր ասեր վոր ուզում ե քեզ մի բան ասել։
+L	S0235L01	said	ասար	A
+P	hye_for_eng:S0235L01B02	not said	չի ասեր	tiles=43L02:չի|null:ասեր
+P	hye_for_eng:S0235L01B03	he said	Նա ասեր	tiles=52L01:Նա|null:ասեր
+P	hye_for_eng:S0235L01B01	said	ասեր	tiles=null:ասեր
+P	hye_for_eng:S0235L01U01	yes said	այո ասեր	use tiles=97L01:այո|null:ասեր
+P	hye_for_eng:S0235L01U03	he said that	Նա ասեր որ	use tiles=52L01:Նա|null:ասեր|138L01:վոր
+P	hye_for_eng:S0235L01U02	why said	ինչու ասեր	use tiles=145L01:ինչու|null:ասեր
+P	hye_for_eng:S0235L01U05	someone said he wanted to tell you	մեկին ասեր որ ուզում է քեզ ասել	use tiles=234L02:մեկնին|null:ասեր|138L01:վոր|127L01:ուզում|142L01:ե|null:քեզ|150L02:ասել
+S	S0236	I know someone who said that she was going to try to help.	Ես գիտեմ մեկնին վոր ասեր վոր պիտի փորձատել ոգնել։
+L	S0236L01	to try	փորձել	A
+P	hye_for_eng:S0236L01B03	yes try	այո փորձել	tiles=97L01:այո|null:փորձատել
+P	hye_for_eng:S0236L01B02	not try	չի փորձել	tiles=43L02:չի|null:փորձատել
+P	hye_for_eng:S0236L01B01	to try	փորձել	tiles=null:փորձատել
+P	hye_for_eng:S0236L01U04	going to try to help	պիտի փորձել օգնել	use tiles=201L01:պիտի|null:փորձատել|62L01:ոգնել
+P	hye_for_eng:S0236L01U01	going to try	պիտի փորձել	use tiles=201L01:պիտի|null:փորձատել
+P	hye_for_eng:S0236L01U02	why try	ինչու փորձել	use tiles=145L01:ինչու|null:փորձատել
+P	hye_for_eng:S0236L01U05	she was going to try to help	Նա պիտի փորձել օգնել	use tiles=52L01:Նա|201L01:պիտի|null:փորձատել|62L01:ոգնել
+P	hye_for_eng:S0236L01U03	try to help	փորձել օգնել	use tiles=null:փորձատել|62L01:ոգնել
+S	S0237	He wanted me to tell you before the weekend.	Նա ուզում եիտ վոր ես քեզ ասեյի մինչեվ շաբատ՝կիրակի։
+L	S0237L01	I would tell	ասեյի	A
+L	S0237L02	before the weekend	մինչեվ	A	CLIP=մինչև
+L	S0237L03	the weekend	շաբատ՝կիրակի	A
+P	hye_for_eng:S0237L01B02	not tell	չի ասեի	tiles=43L02:չի|237L01:ասեյի
+P	hye_for_eng:S0237L01B03	tell you	քեզ ասեի	tiles=null:քեզ|237L01:ասեյի
+P	hye_for_eng:S0237L01B01	tell	ասեի	tiles=237L01:ասեյի
+P	hye_for_eng:S0237L01U03	why tell	ինչու ասեի	use tiles=145L01:ինչու|237L01:ասեյի
+P	hye_for_eng:S0237L01U01	yes tell	այո ասեի	use tiles=97L01:այո|237L01:ասեյի
+P	hye_for_eng:S0237L01U02	going to tell	պիտի ասեի	use tiles=201L01:պիտի|237L01:ասեյի
+P	hye_for_eng:S0237L01U05	he wanted me to tell you	Նա ուզում էր որ ես քեզ ասեի	use tiles=52L01:Նա|127L01:ուզում|207L03:եիտ|138L01:վոր|2L01:ես|null:քեզ|237L01:ասեյի
+P	hye_for_eng:S0237L02B03	yes before	այո մինչև	tiles=97L01:այո|237L02:մինչեվ
+P	hye_for_eng:S0237L02B01	before	մինչև	tiles=237L02:մինչեվ
+P	hye_for_eng:S0237L02B02	not before	չի մինչև	tiles=43L02:չի|237L02:մինչեվ
+P	hye_for_eng:S0237L02U02	tell you before	քեզ ասեի մինչև	use tiles=null:քեզ|237L01:ասեյի|237L02:մինչեվ
+P	hye_for_eng:S0237L02U05	he wanted to say before	Նա ուզում էր ասել մինչև	use tiles=52L01:Նա|127L01:ուզում|207L03:եիտ|150L02:ասել|237L02:մինչեվ
+P	hye_for_eng:S0237L02U04	I would tell you before	ես քեզ ասեի մինչև	use tiles=2L01:ես|null:քեզ|237L01:ասեյի|237L02:մինչեվ
+P	hye_for_eng:S0237L02U03	going to tell before	պիտի ասել մինչև	use tiles=201L01:պիտի|150L02:ասել|237L02:մինչեվ
+P	hye_for_eng:S0237L02U01	why before	ինչու մինչև	use tiles=145L01:ինչու|237L02:մինչեվ
+P	hye_for_eng:S0237L03B01	the weekend	շաբատ՝կիրակի	tiles=237L03:շաբատ՝կիրակի
+P	hye_for_eng:S0237L03B03	yes the weekend	այո շաբատ՝կիրակի	tiles=97L01:այո|237L03:շաբատ՝կիրակի
+P	hye_for_eng:S0237L03B02	not the weekend	չի շաբատ՝կիրակի	tiles=43L02:չի|237L03:շաբատ՝կիրակի
+P	hye_for_eng:S0237L03U01	why the weekend	ինչու շաբատ՝կիրակի	use tiles=145L01:ինչու|237L03:շաբատ՝կիրակի
+P	hye_for_eng:S0237L03U03	tell before the weekend	ասեի մինչև շաբատ՝կիրակի	use tiles=237L01:ասեյի|237L02:մինչեվ|237L03:շաբատ՝կիրակի
+P	hye_for_eng:S0237L03U04	tell you before the weekend	քեզ ասեի մինչև շաբատ՝կիրակի	use tiles=null:քեզ|237L01:ասեյի|237L02:մինչեվ|237L03:շաբատ՝կիրակի
+P	hye_for_eng:S0237L03U02	before the weekend	մինչև շաբատ՝կիրակի	use tiles=237L02:մինչեվ|237L03:շաբատ՝կիրակի
+P	hye_for_eng:S0237L03U05	he wanted me to tell you before the weekend	Նա ուզում էր որ ես քեզ ասեի մինչև շաբատ՝կիրակի	use tiles=52L01:Նա|127L01:ուզում|207L03:եիտ|138L01:վոր|2L01:ես|null:քեզ|237L01:ասեյի|237L02:մինչեվ|237L03:շաբատ՝կիրակի
+S	S0238	He wanted you to tell me yesterday.	Նա ուզում եիտ վոր դու ինձ ասեիս երեկ։
+L	S0238L01	you would tell	ասեիս	A
+P	hye_for_eng:S0238L01B01	you tell	ասեիս	tiles=238L01:ասեիս
+P	hye_for_eng:S0238L01B03	you tell me	ինձ ասեիս	tiles=140L02:ինձ|238L01:ասեիս
+P	hye_for_eng:S0238L01B02	not you tell	չի ասեիս	tiles=43L02:չի|238L01:ասեիս
+P	hye_for_eng:S0238L01U02	why you tell	ինչու ասեիս	use tiles=145L01:ինչու|238L01:ասեիս
+P	hye_for_eng:S0238L01U04	you would tell me yesterday	ինձ ասեիս երեկ	use tiles=140L02:ինձ|238L01:ասեիս|30L01:երեկ
+P	hye_for_eng:S0238L01U03	you would tell me	դու ինձ ասեիս	use tiles=207L01:դու|140L02:ինձ|238L01:ասեիս
+P	hye_for_eng:S0238L01U01	yes you tell	այո ասեիս	use tiles=97L01:այո|238L01:ասեիս
+P	hye_for_eng:S0238L01U05	he wanted you to tell me	Նա ուզում էր որ դու ինձ ասեիս	use tiles=52L01:Նա|127L01:ուզում|207L03:եիտ|138L01:վոր|207L01:դու|140L02:ինձ|238L01:ասեիս
+S	S0239	My mother likes to read.	Իմ մայրս սիրում ե կարդալ։
+L	S0239L01	my mother likes	մայրս	A
+P	hye_for_eng:S0239L01B01	my mother	մայրս	tiles=239L01:մայրս
+P	hye_for_eng:S0239L01B03	yes my mother	այո մայրս	tiles=97L01:այո|239L01:մայրս
+P	hye_for_eng:S0239L01B02	not my mother	չի մայրս	tiles=43L02:չի|239L01:մայրս
+P	hye_for_eng:S0239L01U02	my mother likes	մայրս սիրում	use tiles=239L01:մայրս|206L01:սիրում
+P	hye_for_eng:S0239L01U01	why my mother	ինչու մայրս	use tiles=145L01:ինչու|239L01:մայրս
+P	hye_for_eng:S0239L01U05	my mother wants to read	մայրս ուզում է կարդալ	use tiles=239L01:մայրս|127L01:ուզում|142L01:ե|35L03:կարդալ
+P	hye_for_eng:S0239L01U04	my mother likes to read	մայրս սիրում է կարդալ	use tiles=239L01:մայրս|206L01:սիրում|142L01:ե|35L03:կարդալ
+S	S0240	My father doesn't like to stop talking.	Իմ հայրս չի սիրում խոսելք ավարտածնել։
+L	S0240L01	my father	հայրս	A
+L	S0240L02	talking	խոսելք	A
+L	S0240L03	finish talking	ավարտածնել	A
+P	hye_for_eng:S0240L01B03	yes my father	այո հայրս	tiles=97L01:այո|240L01:հայրս
+P	hye_for_eng:S0240L01B01	my father	հայրս	tiles=240L01:հայրս
+P	hye_for_eng:S0240L01B02	not my father	չի հայրս	tiles=43L02:չի|240L01:հայրս
+P	hye_for_eng:S0240L01U02	my father likes	հայրս սիրում	use tiles=240L01:հայրս|206L01:սիրում
+P	hye_for_eng:S0240L01U04	I like my father	Ես սիրում եմ հայրս	use tiles=2L01:Ես|51L03:սիրում եմ|240L01:հայրս
+P	hye_for_eng:S0240L01U01	why my father	ինչու հայրս	use tiles=145L01:ինչու|240L01:հայրս
+P	hye_for_eng:S0240L01U05	my father wants to speak	հայրս ուզում է խոսել	use tiles=240L01:հայրս|127L01:ուզում|142L01:ե|1L03:խոսել
+P	hye_for_eng:S0240L01U03	my father doesn't like	հայրս չի սիրում	use tiles=240L01:հայրս|43L02:չի|206L01:սիրում
+P	hye_for_eng:S0240L02B02	not talking	չի խոսելք	tiles=43L02:չի|240L02:խոսելք
+P	hye_for_eng:S0240L02B03	yes talking	այո խոսելք	tiles=97L01:այո|240L02:խոսելք
+P	hye_for_eng:S0240L02B01	talking	խոսելք	tiles=240L02:խոսելք
+P	hye_for_eng:S0240L02U05	my father doesn't like talking	հայրս չի սիրում խոսելք	use tiles=240L01:հայրս|43L02:չի|206L01:սիրում|240L02:խոսելք
+P	hye_for_eng:S0240L02U02	like talking	սիրում խոսելք	use tiles=206L01:սիրում|240L02:խոսելք
+P	hye_for_eng:S0240L02U03	doesn't like talking	չի սիրում խոսելք	use tiles=43L02:չի|206L01:սիրում|240L02:խոսելք
+P	hye_for_eng:S0240L02U01	why talking	ինչու խոսելք	use tiles=145L01:ինչու|240L02:խոսելք
+P	hye_for_eng:S0240L03B03	yes stop	այո ավարտել	tiles=97L01:այո|240L03:ավարտածնել
+P	hye_for_eng:S0240L03B02	not stop	չի ավարտել	tiles=43L02:չի|240L03:ավարտածնել
+P	hye_for_eng:S0240L03B01	to stop	ավարտել	tiles=240L03:ավարտածնել
+P	hye_for_eng:S0240L03U03	like to stop talking	սիրում խոսելք ավարտել	use tiles=206L01:սիրում|240L02:խոսելք|240L03:ավարտածնել
+P	hye_for_eng:S0240L03U04	doesn't like to stop talking	չի սիրում խոսելք ավարտել	use tiles=43L02:չի|206L01:սիրում|240L02:խոսելք|240L03:ավարտածնել
+P	hye_for_eng:S0240L03U05	my father doesn't like to stop talking	հայրս չի սիրում խոսելք ավարտել	use tiles=240L01:հայրս|43L02:չի|206L01:սիրում|240L02:խոսելք|240L03:ավարտածնել
+P	hye_for_eng:S0240L03U01	why stop	ինչու ավարտել	use tiles=145L01:ինչու|240L03:ավարտածնել
+P	hye_for_eng:S0240L03U02	stop talking	խոսելք ավարտել	use tiles=240L02:խոսելք|240L03:ավարտածնել

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0434L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0434L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0434L02U05","set":{"known_text":"the number of students is very important","target_text":"il numero di studenti è molto importante"},"expect":{"known_text":"they need to reduce the number of students","target_text":"devono ridurre il numero di studenti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0434L02U05","slot":"known","audio_id":"fd985a4a-aa06-43a1-9fba-f9c9dcc0aa42"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0434L02U05","slot":"target1","audio_id":"a8917d50-ac3b-4ee1-b654-7b64b96a7586"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0434L02U05","slot":"target2","audio_id":"b824ec87-edf7-427f-aec6-e1924febc056"}

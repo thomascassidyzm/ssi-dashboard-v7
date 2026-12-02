@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0112L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0112L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0112L01U05","set":{"known_text":"it was very interesting to speak with you","target_text":"era molto interessante parlare con te"},"expect":{"known_text":"it was important to me","target_text":"era importante per me"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0112L01U05","slot":"known","audio_id":"cb3dd45e-ad70-429d-8663-db23168cd3f6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0112L01U05","slot":"target1","audio_id":"722e259f-b086-47ff-baf6-5c40f4634137"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0112L01U05","slot":"target2","audio_id":"b289ed20-c44a-4f5e-9bb4-5664a6697acb"}

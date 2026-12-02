@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0432L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0432L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0432L03U05","set":{"known_text":"what could they mean?","target_text":"che cosa potrebbero voler dire?"},"expect":{"known_text":"they could mean that they want to speak","target_text":"potrebbero voler dire che vogliono parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L03U05","slot":"known","audio_id":"16a96fea-71b1-449c-b80b-b6b973b6daa2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L03U05","slot":"target1","audio_id":"0da48729-8cd0-4b79-9eea-d09edb0d1394"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0432L03U05","slot":"target2","audio_id":"8e140876-54dd-4d50-b836-5179b596dc20"}

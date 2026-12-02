@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0594L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0594L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0594L03U05","set":{"known_text":"where are my toys?","target_text":"dove sono i miei giocattoli?"},"expect":{"known_text":"I had to share my toys with you","target_text":"dovevo condividere i miei giocattoli con te"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0594L03U05","slot":"known","audio_id":"41c1bbae-67cc-4b4e-9f28-ab807060306f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0594L03U05","slot":"target1","audio_id":"17b587e9-888a-4b4e-b32e-03aaaf7c75ff"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0594L03U05","slot":"target2","audio_id":"837d431e-6ca0-4255-a1dc-46cb82fe6ffd"}
