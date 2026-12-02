@@ -98,10 +98,10 @@ add("t01", "SC02-F01-S01", "Helô — Siân dw i, un o'r nyrsys sy'n edrych ar e
    "RECAST: 'Siân dw i' will read 'Rhys dw i' once #864 lands (nurse now Nyrs Rhys). Only that piece and this build's first chain change."]);
 
 add("t02", "SC02-F01-S01", "Be ydy'ch enw chi, a be liciech chi i mi'ch galw chi?", "What's your name, and what would you like me to call you?",
-  [B(null, "Be ydy'ch enw chi", "What's your name", [X.be, P("ydy'ch enw chi", "is your name")], ["what's your name"]),
+  [B(null, "Be ydy'ch enw chi?", "What's your name?", [P("be ydy'ch enw chi", "what's your name")], []),
    B(null, "a be liciech chi i mi'ch galw chi?", "and what would you like me to call you?",
      [P("a be", "and what"), X.liciechChi, X.iMichGalw], ["and what would you like", "and what would you like me to call you?"])],
-  ["2 builds at the comma.", "'galw' (call) was introduced in scene 1; here it sits inside 'i mi'ch galw chi', which is kept whole because the 'ch (your) and chi wrap round it."]);
+  ["2 builds at the comma.", "'be ydy'ch enw chi' is kept whole: cut up, 'ydy'ch enw chi' would need the intro 'The Welsh for is your name …'.", "'galw' (call) was introduced in scene 1; here it sits inside 'i mi'ch galw chi', which is kept whole because the 'ch (your) and chi wrap round it."]);
 
 add("t03", "SC02-F01-S03", "Braf eich cyfarfod chi, Wil.", "Lovely to meet you, Wil.",
   [B(null, "Braf eich cyfarfod chi", "Lovely to meet you", [P("braf eich cyfarfod chi", "lovely to meet you")], [])],
@@ -137,7 +137,7 @@ add("t07", "SC02-F02-S01", "Helô — Siân dw i, un o'r nyrsys sy 'mlaen heddiw
   ["t07a is word for word t01a: a revisit of t01a, not a rebuild (your scene 1 rule)."]);
 
 add("t08", "SC02-F02-S01", "A chithau?", "And you?",
-  [B(null, "A chithau?", "And you?", [P("a chithau?", "and you?", null, "contains its trigger: 'a' changes chithau's c to ch")], [])],
+  [B(null, "A chithau?", "And you?", [P("a chithau", "and you", null, "contains its trigger: 'a' changes chithau's c to ch")], [])],
   ["One piece. Pod English 'And you are?'; the build says 'And you?', which is what the Welsh says."]);
 
 add("t09", "SC02-F02-S03", "Mae o ar fy mathodyn i, ylwch.", "It's on my badge, look.",
@@ -180,7 +180,7 @@ add("t14", "SC02-F03-S01", "Helô — Siân dw i, a fi sy'n edrych ar eich ôl c
 
 add("t15", "SC02-F03-S01", "Be liciech chi i mi'ch galw chi?", "What would you like me to call you?",
   [B(null, "Be liciech chi i mi'ch galw chi?", "What would you like me to call you?", [X.be, X.liciechChi, X.iMichGalw], ["what would you like", "what would you like me to call you?"])],
-  ["All three pieces met in t02."]);
+  ["'liciech chi' and 'i mi'ch galw chi' met in t02; 'be' (what) is new here."]);
 
 add("t16", "SC02-F03-S03", "Dw i yma tan wyth heno, felly dach chi'n sownd efo fi.", "I'm here till eight tonight, so you're stuck with me.",
   [B(null, "Dw i yma tan wyth heno", "I'm here till eight tonight",

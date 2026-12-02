@@ -82,23 +82,16 @@
    "builds": [
     {
      "id": "t02a",
-     "cy": "Be ydy'ch enw chi",
-     "en": "What's your name",
+     "cy": "Be ydy'ch enw chi?",
+     "en": "What's your name?",
      "pieces": [
       {
-       "cy": "be",
-       "en": "what",
-       "intro": "The Welsh for what is be. Be."
-      },
-      {
-       "cy": "ydy'ch enw chi",
-       "en": "is your name",
-       "intro": "The Welsh for is your name is ydy'ch enw chi. Ydy'ch enw chi."
+       "cy": "be ydy'ch enw chi",
+       "en": "what's your name",
+       "intro": "The Welsh for what's your name is be ydy'ch enw chi. Be ydy'ch enw chi."
       }
      ],
-     "chains": [
-      "what's your name"
-     ]
+     "chains": []
     },
     {
      "id": "t02b",
@@ -129,6 +122,7 @@
    ],
    "notes": [
     "2 builds at the comma.",
+    "'be ydy'ch enw chi' is kept whole: cut up, 'ydy'ch enw chi' would need the intro 'The Welsh for is your name …'.",
     "'galw' (call) was introduced in scene 1; here it sits inside 'i mi'ch galw chi', which is kept whole because the 'ch (your) and chi wrap round it."
    ]
   },
@@ -427,10 +421,10 @@
      "en": "And you?",
      "pieces": [
       {
-       "cy": "a chithau?",
-       "en": "and you?",
+       "cy": "a chithau",
+       "en": "and you",
        "note": "contains its trigger: 'a' changes chithau's c to ch",
-       "intro": "The Welsh for and you? is a chithau?. A chithau?."
+       "intro": "The Welsh for and you is a chithau. A chithau."
       }
      ],
      "chains": []
@@ -814,7 +808,7 @@
     }
    ],
    "notes": [
-    "All three pieces met in t02."
+    "'liciech chi' and 'i mi'ch galw chi' met in t02; 'be' (what) is new here."
    ]
   },
   {
