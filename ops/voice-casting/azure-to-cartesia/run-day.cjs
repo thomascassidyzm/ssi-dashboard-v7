@@ -339,7 +339,9 @@ async function main() {
   const own = fs.existsSync(LOG) ? fs.readFileSync(LOG, 'utf8').split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l)) : []
   // identity of a logged row: its own key, else (pre-cs #95 rows) the ask at that idx in the committed file order.
   const rowKey = (r) => r.key || (fileAsks[r.idx] ? askKey(fileAsks[r.idx]) : `idx:${r.idx}`)
-  const rendered = new Map(own.filter((r) => r.kind === 'render').map((r) => [rowKey(r), r]))
+  // cs #386·AN: APPROVAL_CHECK_UNAVAILABLE (503) means the surface could not be asked and NOTHING was rendered (approval-origin.cjs),
+  // so such a row is not a sent ask: a relaunch sends it again (2 Dec 23:34Z, a surface restart logged 5 jpn asks this way).
+  const rendered = new Map(own.filter((r) => r.kind === 'render' && r.code !== 'APPROVAL_CHECK_UNAVAILABLE').map((r) => [rowKey(r), r]))
   const linkedKey = new Set(own.filter((r) => r.kind === 'link').map(rowKey))
   const gapKey = new Set(own.filter((r) => r.kind === 'gap').map(rowKey))
   const start = tally()
@@ -405,6 +407,16 @@ async function main() {
     if (r.json && r.json.code === 'APPROVAL_UNVERIFIED' && await surfaceDown(r.json.error)) {
       append({ kind: 'surface-down', idx, at: new Date().toISOString(), error: String(r.json.error || '').slice(0, 300) })
       await sleep(120_000)
+      r = await post(`${BASE}/api/audio/render`, body, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
+    }
+    // SURFACE-RESTART WAIT (cs #386·AN): APPROVAL_CHECK_UNAVAILABLE is an outage, not a verdict (nothing rendered). Wait until the
+    // surface answers again (<= 10 min, 15 s polls) plus the route's own 60 s, then send THAT ask once more; still down: it is logged
+    // with the code (which a relaunch re-sends) and the 5-in-a-row rule stops the run as before.
+    if (r.json && r.json.code === 'APPROVAL_CHECK_UNAVAILABLE') {
+      append({ kind: 'surface-down', idx, key, at: new Date().toISOString(), error: String(r.json.error || '').slice(0, 300) })
+      const end = Date.now() + 600_000
+      while (Date.now() < end && await surfaceDown('')) await sleep(15_000)
+      await sleep(60_000)
       r = await post(`${BASE}/api/audio/render`, body, { 'x-cs-conv': process.env.CS_CONV_TOKEN }, RENDER_TIMEOUT_MS)
     }
     // POPTY-RESTART RULE (header): connection-level failure → wait for green /health (≤10 min) → this ask once more.
