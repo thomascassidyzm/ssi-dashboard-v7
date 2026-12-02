@@ -1,0 +1,5314 @@
+{
+ "log": [
+  "S0230L01 → \"a young man | un giovane uomo\" (new basket); S0230L02 inserted new \"who wants to work | che vuole lavorare\" (gets the old rows)",
+  "  move S0230L01B02 → S0230L02B01 (holds the whole old LEGO): a young man who wants to work with you | un giovane uomo che vuole lavorare con te",
+  "  move S0230L01B01 → S0230L02B02 (holds the whole old LEGO): a young man who wants to work | un giovane uomo che vuole lavorare",
+  "  move S0230L01U03 → S0230L02U01 (holds the whole old LEGO): if you need help, I know a young man who wants to work | se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+  "  move S0230L01U05 → S0230L02U02 (holds the whole old LEGO): it's not easy to find a young man who wants to work | non è facile trovare un giovane uomo che vuole lavorare",
+  "  move S0230L01U06 → S0230L02U03 (holds the whole old LEGO): I'm looking for a young man who wants to work on Sunday | sto cercando un giovane uomo che vuole lavorare domenica",
+  "  move S0230L01U02 → S0230L02U04 (holds the whole old LEGO): I know a young man who wants to work here | conosco un giovane uomo che vuole lavorare qui",
+  "  move S0230L01U04 → S0230L02U05 (holds the whole old LEGO): I know a young man who wants to work with you | conosco un giovane uomo che vuole lavorare con te",
+  "  move S0230L01U01 → S0230L02U06 (holds the whole old LEGO): I know a young man who wants to work | conosco un giovane uomo che vuole lavorare",
+  "  move S0230L01U08 → S0230L02U07 (holds the whole old LEGO): I know a young man who wants to work in the office | conosco un giovane uomo che vuole lavorare in ufficio",
+  "  new S0230L01B03 build (bare LEGO): a young man | un giovane uomo",
+  "  new S0230L02B03 build (bare LEGO): who wants to work | che vuole lavorare",
+  "  new S0230L01B04 build: I know a young man | conosco un giovane uomo",
+  "  new S0230L01B05 build: with a young man | con un giovane uomo",
+  "  new S0230L01B06 build: I saw a young man | ho visto un giovane uomo",
+  "  new S0230L01U09 use: a young man works in the office | un giovane uomo lavora in ufficio",
+  "  new S0230L01U10 use: a young man told me it was difficult | un giovane uomo mi ha detto che era difficile",
+  "  new S0230L01U11 use: I'd like to speak with a young man | mi piacerebbe parlare con un giovane uomo",
+  "  new S0230L01U12 use: a young man told me he wanted to see you | un giovane uomo mi ha detto che voleva vederti",
+  "  new S0230L01U13 use: I saw a young man with my friends | ho visto un giovane uomo con i miei amici"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0230L01",
+   "set": {
+    "known_text": "a young man",
+    "target_text": "un giovane uomo",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "a young man who wants to work",
+    "target_text": "un giovane uomo che vuole lavorare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0230L01",
+   "slot": "known",
+   "audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0230L01",
+   "slot": "target1",
+   "audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0230L01",
+   "slot": "target2",
+   "audio_id": "7836519f-3b23-48ee-88e1-a8afe57943fb"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0230L01",
+   "slot": "presentation",
+   "audio_id": "98122f3a-976c-4238-bc8b-58445b85f8fe"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 230,
+    "lego_index": 2,
+    "known_text": "who wants to work",
+    "target_text": "che vuole lavorare",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0230L02",
+   "slot": "known",
+   "audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0230L02",
+   "slot": "target1",
+   "audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0230L02",
+   "slot": "target2",
+   "audio_id": "104ecf73-aa38-47a9-9995-3bfa59cab262"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0230L02",
+   "slot": "presentation",
+   "audio_id": "54d29449-e7d7-43e8-b0f8-349ec20f7e8f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0230L01B02",
+     "moved_by": "cs #894"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32769,
+    "hand_order": null,
+    "known_text": "a young man who wants to work with you",
+    "lego_count": 9,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 41,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 230,
+    "target_text": "un giovane uomo che vuole lavorare con te",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B01",
+   "slot": "known",
+   "audio_id": "f3bb2940-709d-43ef-91bc-ee05711da2da"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B01",
+   "slot": "target1",
+   "audio_id": "acc0fe28-af18-4928-bcd8-d8c0462eebf0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B01",
+   "slot": "target2",
+   "audio_id": "d3a30aca-94e7-4033-aee0-55916c6566c9"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01B02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0230L01B01",
+     "moved_by": "cs #894"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32769,
+    "hand_order": null,
+    "known_text": "a young man who wants to work",
+    "lego_count": 7,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 34,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 230,
+    "target_text": "un giovane uomo che vuole lavorare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B02",
+   "slot": "known",
+   "audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B02",
+   "slot": "target1",
+   "audio_id": "8fdc9b9c-784b-4c2e-a04b-cb63d92bede5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B02",
+   "slot": "target2",
+   "audio_id": "bb973610-b0c3-43a0-ab60-ea2b77f3801d"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:44.637Z",
+     "moved_from": "S0230L01U03",
+     "moved_by": "cs #894"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "if you need help, I know a young man who wants to work",
+    "lego_count": 10,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U01",
+   "slot": "known",
+   "audio_id": "712c96a4-eaab-4693-ae78-0f1e163e9839"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U01",
+   "slot": "target1",
+   "audio_id": "17197f3c-66e0-4f0b-8382-ac3eb829d6e7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U01",
+   "slot": "target2",
+   "audio_id": "b49d00c3-8874-41aa-b2f6-87f6273592ae"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:44.637Z",
+     "moved_from": "S0230L01U05",
+     "moved_by": "cs #894"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "it's not easy to find a young man who wants to work",
+    "lego_count": 11,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 49,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U02",
+   "slot": "known",
+   "audio_id": "27918c98-8d34-464d-90cb-463e4f894b4b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U02",
+   "slot": "target1",
+   "audio_id": "7c3c9272-b40a-4808-8839-3021aaeedca5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U02",
+   "slot": "target2",
+   "audio_id": "9c33f75c-3b79-4c1f-a0f2-359a4420fe82"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01U05"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:44.637Z",
+     "moved_from": "S0230L01U06",
+     "moved_by": "cs #894"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "I'm looking for a young man who wants to work on Sunday",
+    "lego_count": 10,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 49,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U03",
+   "slot": "known",
+   "audio_id": "458c40b2-c056-454e-9a9b-38534b798b1d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U03",
+   "slot": "target1",
+   "audio_id": "17058d9f-e7d9-4915-a684-339a64c0b31c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U03",
+   "slot": "target2",
+   "audio_id": "0db96ed5-c141-419e-9445-d06596796977"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01U06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:44.637Z",
+     "moved_from": "S0230L01U02",
+     "moved_by": "cs #894"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32769,
+    "hand_order": null,
+    "known_text": "I know a young man who wants to work here",
+    "lego_count": 10,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 46,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "conosco un giovane uomo che vuole lavorare qui",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U04",
+   "slot": "known",
+   "audio_id": "121bb9d5-0333-43f7-abd0-6c2718ad2594"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U04",
+   "slot": "target1",
+   "audio_id": "7ef63ca4-477f-4cbe-9fb7-c8dc915532bc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U04",
+   "slot": "target2",
+   "audio_id": "4260d6fd-8921-4f83-8c03-6fd530459a4d"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01U02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:44.637Z",
+     "moved_from": "S0230L01U04",
+     "moved_by": "cs #894"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32769,
+    "hand_order": null,
+    "known_text": "I know a young man who wants to work with you",
+    "lego_count": 11,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 49,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "conosco un giovane uomo che vuole lavorare con te",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U05",
+   "slot": "known",
+   "audio_id": "195b76ac-ca91-439c-a228-19a57426c75d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U05",
+   "slot": "target1",
+   "audio_id": "c603d457-8e8a-412a-bab1-15978fcd4b96"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U05",
+   "slot": "target2",
+   "audio_id": "9892dd61-1374-4c92-a5fe-5badb1ba33d9"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01U04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:44.637Z",
+     "moved_from": "S0230L01U01",
+     "moved_by": "cs #894"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32769,
+    "hand_order": null,
+    "known_text": "I know a young man who wants to work",
+    "lego_count": 9,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 42,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "conosco un giovane uomo che vuole lavorare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U06",
+   "slot": "known",
+   "audio_id": "14087719-3dd7-4c53-98be-009970d21539"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U06",
+   "slot": "target1",
+   "audio_id": "5634b0c4-8cb5-41c6-b160-a18006703d01"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U06",
+   "slot": "target2",
+   "audio_id": "121fe134-a5b1-4fa2-92d9-42d3f5294d60"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01U01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:44.637Z",
+     "moved_from": "S0230L01U08",
+     "moved_by": "cs #894"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32769,
+    "hand_order": null,
+    "known_text": "I know a young man who wants to work in the office",
+    "lego_count": 12,
+    "lego_index": 2,
+    "qa_checked": "2026-02-11T02:39:04.81+00:00",
+    "word_count": 53,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U07",
+   "slot": "known",
+   "audio_id": "1969eedc-b072-498f-9981-707ce0e62ddf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U07",
+   "slot": "target1",
+   "audio_id": "46c5c8b8-35d4-4adf-bcc8-79de570b06f9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02U07",
+   "slot": "target2",
+   "audio_id": "46b449cd-b585-4c77-83b0-7c577a36f5af"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0230L01U08"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "a young man",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 15,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 230,
+    "target_text": "un giovane uomo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B03",
+   "slot": "known",
+   "audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B03",
+   "slot": "target1",
+   "audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B03",
+   "slot": "target2",
+   "audio_id": "7836519f-3b23-48ee-88e1-a8afe57943fb"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L02B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "who wants to work",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 18,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 230,
+    "target_text": "che vuole lavorare",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B03",
+   "slot": "known",
+   "audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B03",
+   "slot": "target1",
+   "audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L02B03",
+   "slot": "target2",
+   "audio_id": "104ecf73-aa38-47a9-9995-3bfa59cab262"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I know a young man",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 23,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 230,
+    "target_text": "conosco un giovane uomo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B04",
+   "slot": "known",
+   "audio_id": "c98830d9-a2af-445a-99fe-86a59270502f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B04",
+   "slot": "target1",
+   "audio_id": "1d76c568-dc20-4ec6-8ad9-88698f943992"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B04",
+   "slot": "target2",
+   "audio_id": "6470f7a8-ca4b-46b9-8793-78e54b928ab8"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "with a young man",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 19,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 230,
+    "target_text": "con un giovane uomo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B05",
+   "slot": "known",
+   "audio_id": "3d5b3c31-90a4-4768-94a9-7a9668be0405"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B05",
+   "slot": "target1",
+   "audio_id": "ca6584a3-3e6e-44a8-a7e6-eee84aaad43b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B05",
+   "slot": "target2",
+   "audio_id": "8ae40ad3-64d8-4d15-bc50-6dd476304a6f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01B06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I saw a young man",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 24,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 230,
+    "target_text": "ho visto un giovane uomo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B06",
+   "slot": "known",
+   "audio_id": "4c978d49-5214-4de2-9389-d4483c071312"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B06",
+   "slot": "target1",
+   "audio_id": "e627042b-5fb0-4f7b-979b-9f7ada708a49"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01B06",
+   "slot": "target2",
+   "audio_id": "b41dd6a8-1d5c-4d81-a242-58a9f3e1b6c8"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "a young man works in the office",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 33,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "un giovane uomo lavora in ufficio",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U09",
+   "slot": "known",
+   "audio_id": "4a186c04-6275-446d-b5c3-36cac27cb1a1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U09",
+   "slot": "target1",
+   "audio_id": "8a8047af-511d-442f-92d8-ce03591c3303"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U09",
+   "slot": "target2",
+   "audio_id": "012769f7-46df-4c74-924c-5c9995e01611"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "a young man told me it was difficult",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 45,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "un giovane uomo mi ha detto che era difficile",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U10",
+   "slot": "known",
+   "audio_id": "492f61bf-8234-4c19-bdd3-e5b8ee318c8d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U10",
+   "slot": "target1",
+   "audio_id": "afc10d50-73c8-4cde-a953-1816fe3ea6ac"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U10",
+   "slot": "target2",
+   "audio_id": "41e9ed5b-7ecb-49bc-94e3-5543fee05038"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01U11",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'd like to speak with a young man",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 41,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "mi piacerebbe parlare con un giovane uomo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U11",
+   "slot": "known",
+   "audio_id": "4ad7292e-d8cc-45cb-8520-eaa4c66b428b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U11",
+   "slot": "target1",
+   "audio_id": "e454fea9-2491-4684-8e70-b8e0d6285f94"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U11",
+   "slot": "target2",
+   "audio_id": "17ee0d0d-c049-4de6-99b7-f8a563af6522"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01U12",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "a young man told me he wanted to see you",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 46,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "un giovane uomo mi ha detto che voleva vederti",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U12",
+   "slot": "known",
+   "audio_id": "018b3604-1aac-46cd-ba80-d32f85587db6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U12",
+   "slot": "target1",
+   "audio_id": "72c73171-13c7-466d-8966-def19acf427e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U12",
+   "slot": "target2",
+   "audio_id": "484f20fc-242b-4a6f-80bf-6edbf274f4a7"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0230L01U13",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I saw a young man with my friends",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 41,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 230,
+    "target_text": "ho visto un giovane uomo con i miei amici",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U13",
+   "slot": "known",
+   "audio_id": "2b610764-30e6-4b2f-942b-0749bbf11f7f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U13",
+   "slot": "target1",
+   "audio_id": "37f5af50-f792-43e9-b718-3dd1487de807"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0230L01U13",
+   "slot": "target2",
+   "audio_id": "78b301b4-3fbd-440a-a9ed-acf3b0496842"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "28869818-33ff-4389-a2b1-7edf5555cf61",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L01"
+    },
+    "before": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "type": "M",
+     "components": null,
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "target1_audio_id": "8fdc9b9c-784b-4c2e-a04b-cb63d92bede5",
+     "target2_audio_id": "bb973610-b0c3-43a0-ab60-ea2b77f3801d",
+     "presentation_audio_id": "68a9404b-34b5-43f9-8317-1d66c9230a20"
+    },
+    "after": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L01"
+    },
+    "before": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "known_audio_id": null,
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L01"
+    },
+    "before": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "target1_audio_id": null,
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "target1_audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb",
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L01"
+    },
+    "before": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "target2_audio_id": null,
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target1_audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "target2_audio_id": "7836519f-3b23-48ee-88e1-a8afe57943fb",
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target1_audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L01"
+    },
+    "before": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "presentation_audio_id": null,
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target1_audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb",
+     "target2_audio_id": "7836519f-3b23-48ee-88e1-a8afe57943fb"
+    },
+    "after": {
+     "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": "S0230L01",
+     "presentation_audio_id": "98122f3a-976c-4238-bc8b-58445b85f8fe",
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target1_audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb",
+     "target2_audio_id": "7836519f-3b23-48ee-88e1-a8afe57943fb"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 230,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L02"
+    },
+    "before": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "known_audio_id": null,
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L02"
+    },
+    "before": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "target1_audio_id": null,
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "target1_audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54",
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L02"
+    },
+    "before": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "target2_audio_id": null,
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target1_audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "target2_audio_id": "104ecf73-aa38-47a9-9995-3bfa59cab262",
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target1_audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0230L02"
+    },
+    "before": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "presentation_audio_id": null,
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target1_audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54",
+     "target2_audio_id": "104ecf73-aa38-47a9-9995-3bfa59cab262"
+    },
+    "after": {
+     "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": "S0230L02",
+     "presentation_audio_id": "54d29449-e7d7-43e8-b0f8-349ec20f7e8f",
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target1_audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54",
+     "target2_audio_id": "104ecf73-aa38-47a9-9995-3bfa59cab262"
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02B01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02B01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f3bb2940-709d-43ef-91bc-ee05711da2da",
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "f3bb2940-709d-43ef-91bc-ee05711da2da",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "acc0fe28-af18-4928-bcd8-d8c0462eebf0",
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "f3bb2940-709d-43ef-91bc-ee05711da2da",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "f3bb2940-709d-43ef-91bc-ee05711da2da",
+     "target1_audio_id": "acc0fe28-af18-4928-bcd8-d8c0462eebf0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "d3a30aca-94e7-4033-aee0-55916c6566c9",
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "f3bb2940-709d-43ef-91bc-ee05711da2da",
+     "target1_audio_id": "acc0fe28-af18-4928-bcd8-d8c0462eebf0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "f3bb2940-709d-43ef-91bc-ee05711da2da",
+     "target1_audio_id": "acc0fe28-af18-4928-bcd8-d8c0462eebf0",
+     "target2_audio_id": "d3a30aca-94e7-4033-aee0-55916c6566c9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02B02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02B02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "8fdc9b9c-784b-4c2e-a04b-cb63d92bede5",
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "target1_audio_id": "8fdc9b9c-784b-4c2e-a04b-cb63d92bede5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "bb973610-b0c3-43a0-ab60-ea2b77f3801d",
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "target1_audio_id": "8fdc9b9c-784b-4c2e-a04b-cb63d92bede5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "target1_audio_id": "8fdc9b9c-784b-4c2e-a04b-cb63d92bede5",
+     "target2_audio_id": "bb973610-b0c3-43a0-ab60-ea2b77f3801d",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02U01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02U01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "712c96a4-eaab-4693-ae78-0f1e163e9839",
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "712c96a4-eaab-4693-ae78-0f1e163e9839",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "17197f3c-66e0-4f0b-8382-ac3eb829d6e7",
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "712c96a4-eaab-4693-ae78-0f1e163e9839",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "712c96a4-eaab-4693-ae78-0f1e163e9839",
+     "target1_audio_id": "17197f3c-66e0-4f0b-8382-ac3eb829d6e7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U01",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "b49d00c3-8874-41aa-b2f6-87f6273592ae",
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "712c96a4-eaab-4693-ae78-0f1e163e9839",
+     "target1_audio_id": "17197f3c-66e0-4f0b-8382-ac3eb829d6e7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "712c96a4-eaab-4693-ae78-0f1e163e9839",
+     "target1_audio_id": "17197f3c-66e0-4f0b-8382-ac3eb829d6e7",
+     "target2_audio_id": "b49d00c3-8874-41aa-b2f6-87f6273592ae",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02U02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02U02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "27918c98-8d34-464d-90cb-463e4f894b4b",
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "known_audio_id": "27918c98-8d34-464d-90cb-463e4f894b4b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "7c3c9272-b40a-4808-8839-3021aaeedca5",
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "known_audio_id": "27918c98-8d34-464d-90cb-463e4f894b4b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "known_audio_id": "27918c98-8d34-464d-90cb-463e4f894b4b",
+     "target1_audio_id": "7c3c9272-b40a-4808-8839-3021aaeedca5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U02",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "9c33f75c-3b79-4c1f-a0f2-359a4420fe82",
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "known_audio_id": "27918c98-8d34-464d-90cb-463e4f894b4b",
+     "target1_audio_id": "7c3c9272-b40a-4808-8839-3021aaeedca5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "known_audio_id": "27918c98-8d34-464d-90cb-463e4f894b4b",
+     "target1_audio_id": "7c3c9272-b40a-4808-8839-3021aaeedca5",
+     "target2_audio_id": "9c33f75c-3b79-4c1f-a0f2-359a4420fe82",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02U03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02U03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "458c40b2-c056-454e-9a9b-38534b798b1d",
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "known_audio_id": "458c40b2-c056-454e-9a9b-38534b798b1d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "17058d9f-e7d9-4915-a684-339a64c0b31c",
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "known_audio_id": "458c40b2-c056-454e-9a9b-38534b798b1d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "known_audio_id": "458c40b2-c056-454e-9a9b-38534b798b1d",
+     "target1_audio_id": "17058d9f-e7d9-4915-a684-339a64c0b31c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "0db96ed5-c141-419e-9445-d06596796977",
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "known_audio_id": "458c40b2-c056-454e-9a9b-38534b798b1d",
+     "target1_audio_id": "17058d9f-e7d9-4915-a684-339a64c0b31c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "known_audio_id": "458c40b2-c056-454e-9a9b-38534b798b1d",
+     "target1_audio_id": "17058d9f-e7d9-4915-a684-339a64c0b31c",
+     "target2_audio_id": "0db96ed5-c141-419e-9445-d06596796977",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02U04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02U04",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U04",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U04",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "121bb9d5-0333-43f7-abd0-6c2718ad2594",
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U04",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "known_audio_id": "121bb9d5-0333-43f7-abd0-6c2718ad2594",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U04",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "7ef63ca4-477f-4cbe-9fb7-c8dc915532bc",
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "known_audio_id": "121bb9d5-0333-43f7-abd0-6c2718ad2594",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U04",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "known_audio_id": "121bb9d5-0333-43f7-abd0-6c2718ad2594",
+     "target1_audio_id": "7ef63ca4-477f-4cbe-9fb7-c8dc915532bc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U04",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "4260d6fd-8921-4f83-8c03-6fd530459a4d",
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "known_audio_id": "121bb9d5-0333-43f7-abd0-6c2718ad2594",
+     "target1_audio_id": "7ef63ca4-477f-4cbe-9fb7-c8dc915532bc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "known_audio_id": "121bb9d5-0333-43f7-abd0-6c2718ad2594",
+     "target1_audio_id": "7ef63ca4-477f-4cbe-9fb7-c8dc915532bc",
+     "target2_audio_id": "4260d6fd-8921-4f83-8c03-6fd530459a4d",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02U05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02U05",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U05",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U05",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "195b76ac-ca91-439c-a228-19a57426c75d",
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U05",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "195b76ac-ca91-439c-a228-19a57426c75d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U05",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "c603d457-8e8a-412a-bab1-15978fcd4b96",
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "195b76ac-ca91-439c-a228-19a57426c75d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U05",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "195b76ac-ca91-439c-a228-19a57426c75d",
+     "target1_audio_id": "c603d457-8e8a-412a-bab1-15978fcd4b96",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U05",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "9892dd61-1374-4c92-a5fe-5badb1ba33d9",
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "195b76ac-ca91-439c-a228-19a57426c75d",
+     "target1_audio_id": "c603d457-8e8a-412a-bab1-15978fcd4b96",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "known_audio_id": "195b76ac-ca91-439c-a228-19a57426c75d",
+     "target1_audio_id": "c603d457-8e8a-412a-bab1-15978fcd4b96",
+     "target2_audio_id": "9892dd61-1374-4c92-a5fe-5badb1ba33d9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02U06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02U06",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U06",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U06",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "14087719-3dd7-4c53-98be-009970d21539",
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U06",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "14087719-3dd7-4c53-98be-009970d21539",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U06",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "5634b0c4-8cb5-41c6-b160-a18006703d01",
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "14087719-3dd7-4c53-98be-009970d21539",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U06",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "14087719-3dd7-4c53-98be-009970d21539",
+     "target1_audio_id": "5634b0c4-8cb5-41c6-b160-a18006703d01",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U06",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "121fe134-a5b1-4fa2-92d9-42d3f5294d60",
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "14087719-3dd7-4c53-98be-009970d21539",
+     "target1_audio_id": "5634b0c4-8cb5-41c6-b160-a18006703d01",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "known_audio_id": "14087719-3dd7-4c53-98be-009970d21539",
+     "target1_audio_id": "5634b0c4-8cb5-41c6-b160-a18006703d01",
+     "target2_audio_id": "121fe134-a5b1-4fa2-92d9-42d3f5294d60",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02U07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02U07",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U07",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U07",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1969eedc-b072-498f-9981-707ce0e62ddf",
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U07",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "known_audio_id": "1969eedc-b072-498f-9981-707ce0e62ddf",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U07",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "46c5c8b8-35d4-4adf-bcc8-79de570b06f9",
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "known_audio_id": "1969eedc-b072-498f-9981-707ce0e62ddf",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02U07",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "known_audio_id": "1969eedc-b072-498f-9981-707ce0e62ddf",
+     "target1_audio_id": "46c5c8b8-35d4-4adf-bcc8-79de570b06f9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02U07",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "46b449cd-b585-4c77-83b0-7c577a36f5af",
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "known_audio_id": "1969eedc-b072-498f-9981-707ce0e62ddf",
+     "target1_audio_id": "46c5c8b8-35d4-4adf-bcc8-79de570b06f9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U08",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "known_audio_id": "1969eedc-b072-498f-9981-707ce0e62ddf",
+     "target1_audio_id": "46c5c8b8-35d4-4adf-bcc8-79de570b06f9",
+     "target2_audio_id": "46b449cd-b585-4c77-83b0-7c577a36f5af",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01B03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb",
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target1_audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "7836519f-3b23-48ee-88e1-a8afe57943fb",
+     "known_text": "a young man",
+     "target_text": "un giovane uomo",
+     "known_audio_id": "e70c41fb-36a7-47b9-a7b3-8bd04d7168c7",
+     "target1_audio_id": "40e6b66b-a099-4d61-a3bf-07786d92bceb",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L02B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L02B03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54",
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L02B03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target1_audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L02B03",
+     "seed_number": 230,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "104ecf73-aa38-47a9-9995-3bfa59cab262",
+     "known_text": "who wants to work",
+     "target_text": "che vuole lavorare",
+     "known_audio_id": "59fe69f0-510c-4f88-836d-78f988d31d26",
+     "target1_audio_id": "9e42d54d-896d-4055-a061-6a8f83cc8c54",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01B04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I know a young man",
+     "target_text": "conosco un giovane uomo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I know a young man",
+     "target_text": "conosco un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c98830d9-a2af-445a-99fe-86a59270502f",
+     "known_text": "I know a young man",
+     "target_text": "conosco un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I know a young man",
+     "target_text": "conosco un giovane uomo",
+     "known_audio_id": "c98830d9-a2af-445a-99fe-86a59270502f",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "1d76c568-dc20-4ec6-8ad9-88698f943992",
+     "known_text": "I know a young man",
+     "target_text": "conosco un giovane uomo",
+     "known_audio_id": "c98830d9-a2af-445a-99fe-86a59270502f",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I know a young man",
+     "target_text": "conosco un giovane uomo",
+     "known_audio_id": "c98830d9-a2af-445a-99fe-86a59270502f",
+     "target1_audio_id": "1d76c568-dc20-4ec6-8ad9-88698f943992",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "6470f7a8-ca4b-46b9-8793-78e54b928ab8",
+     "known_text": "I know a young man",
+     "target_text": "conosco un giovane uomo",
+     "known_audio_id": "c98830d9-a2af-445a-99fe-86a59270502f",
+     "target1_audio_id": "1d76c568-dc20-4ec6-8ad9-88698f943992",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01B05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "with a young man",
+     "target_text": "con un giovane uomo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "with a young man",
+     "target_text": "con un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3d5b3c31-90a4-4768-94a9-7a9668be0405",
+     "known_text": "with a young man",
+     "target_text": "con un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "with a young man",
+     "target_text": "con un giovane uomo",
+     "known_audio_id": "3d5b3c31-90a4-4768-94a9-7a9668be0405",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "ca6584a3-3e6e-44a8-a7e6-eee84aaad43b",
+     "known_text": "with a young man",
+     "target_text": "con un giovane uomo",
+     "known_audio_id": "3d5b3c31-90a4-4768-94a9-7a9668be0405",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "with a young man",
+     "target_text": "con un giovane uomo",
+     "known_audio_id": "3d5b3c31-90a4-4768-94a9-7a9668be0405",
+     "target1_audio_id": "ca6584a3-3e6e-44a8-a7e6-eee84aaad43b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "8ae40ad3-64d8-4d15-bc50-6dd476304a6f",
+     "known_text": "with a young man",
+     "target_text": "con un giovane uomo",
+     "known_audio_id": "3d5b3c31-90a4-4768-94a9-7a9668be0405",
+     "target1_audio_id": "ca6584a3-3e6e-44a8-a7e6-eee84aaad43b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01B06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01B06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I saw a young man",
+     "target_text": "ho visto un giovane uomo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I saw a young man",
+     "target_text": "ho visto un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4c978d49-5214-4de2-9389-d4483c071312",
+     "known_text": "I saw a young man",
+     "target_text": "ho visto un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I saw a young man",
+     "target_text": "ho visto un giovane uomo",
+     "known_audio_id": "4c978d49-5214-4de2-9389-d4483c071312",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "e627042b-5fb0-4f7b-979b-9f7ada708a49",
+     "known_text": "I saw a young man",
+     "target_text": "ho visto un giovane uomo",
+     "known_audio_id": "4c978d49-5214-4de2-9389-d4483c071312",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01B06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I saw a young man",
+     "target_text": "ho visto un giovane uomo",
+     "known_audio_id": "4c978d49-5214-4de2-9389-d4483c071312",
+     "target1_audio_id": "e627042b-5fb0-4f7b-979b-9f7ada708a49",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01B06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "b41dd6a8-1d5c-4d81-a242-58a9f3e1b6c8",
+     "known_text": "I saw a young man",
+     "target_text": "ho visto un giovane uomo",
+     "known_audio_id": "4c978d49-5214-4de2-9389-d4483c071312",
+     "target1_audio_id": "e627042b-5fb0-4f7b-979b-9f7ada708a49",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01U09",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a young man works in the office",
+     "target_text": "un giovane uomo lavora in ufficio",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U09",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "a young man works in the office",
+     "target_text": "un giovane uomo lavora in ufficio",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U09",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4a186c04-6275-446d-b5c3-36cac27cb1a1",
+     "known_text": "a young man works in the office",
+     "target_text": "un giovane uomo lavora in ufficio",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U09",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "a young man works in the office",
+     "target_text": "un giovane uomo lavora in ufficio",
+     "known_audio_id": "4a186c04-6275-446d-b5c3-36cac27cb1a1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U09",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "8a8047af-511d-442f-92d8-ce03591c3303",
+     "known_text": "a young man works in the office",
+     "target_text": "un giovane uomo lavora in ufficio",
+     "known_audio_id": "4a186c04-6275-446d-b5c3-36cac27cb1a1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U09",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "a young man works in the office",
+     "target_text": "un giovane uomo lavora in ufficio",
+     "known_audio_id": "4a186c04-6275-446d-b5c3-36cac27cb1a1",
+     "target1_audio_id": "8a8047af-511d-442f-92d8-ce03591c3303",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U09",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "012769f7-46df-4c74-924c-5c9995e01611",
+     "known_text": "a young man works in the office",
+     "target_text": "un giovane uomo lavora in ufficio",
+     "known_audio_id": "4a186c04-6275-446d-b5c3-36cac27cb1a1",
+     "target1_audio_id": "8a8047af-511d-442f-92d8-ce03591c3303",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01U10"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01U10",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a young man told me it was difficult",
+     "target_text": "un giovane uomo mi ha detto che era difficile",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U10",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "a young man told me it was difficult",
+     "target_text": "un giovane uomo mi ha detto che era difficile",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U10",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "492f61bf-8234-4c19-bdd3-e5b8ee318c8d",
+     "known_text": "a young man told me it was difficult",
+     "target_text": "un giovane uomo mi ha detto che era difficile",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U10",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "a young man told me it was difficult",
+     "target_text": "un giovane uomo mi ha detto che era difficile",
+     "known_audio_id": "492f61bf-8234-4c19-bdd3-e5b8ee318c8d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U10",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "afc10d50-73c8-4cde-a953-1816fe3ea6ac",
+     "known_text": "a young man told me it was difficult",
+     "target_text": "un giovane uomo mi ha detto che era difficile",
+     "known_audio_id": "492f61bf-8234-4c19-bdd3-e5b8ee318c8d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U10",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "a young man told me it was difficult",
+     "target_text": "un giovane uomo mi ha detto che era difficile",
+     "known_audio_id": "492f61bf-8234-4c19-bdd3-e5b8ee318c8d",
+     "target1_audio_id": "afc10d50-73c8-4cde-a953-1816fe3ea6ac",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U10",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "41e9ed5b-7ecb-49bc-94e3-5543fee05038",
+     "known_text": "a young man told me it was difficult",
+     "target_text": "un giovane uomo mi ha detto che era difficile",
+     "known_audio_id": "492f61bf-8234-4c19-bdd3-e5b8ee318c8d",
+     "target1_audio_id": "afc10d50-73c8-4cde-a953-1816fe3ea6ac",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01U11"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01U11",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'd like to speak with a young man",
+     "target_text": "mi piacerebbe parlare con un giovane uomo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 84,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U11",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'd like to speak with a young man",
+     "target_text": "mi piacerebbe parlare con un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U11",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4ad7292e-d8cc-45cb-8520-eaa4c66b428b",
+     "known_text": "I'd like to speak with a young man",
+     "target_text": "mi piacerebbe parlare con un giovane uomo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 85,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U11",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'd like to speak with a young man",
+     "target_text": "mi piacerebbe parlare con un giovane uomo",
+     "known_audio_id": "4ad7292e-d8cc-45cb-8520-eaa4c66b428b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U11",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "e454fea9-2491-4684-8e70-b8e0d6285f94",
+     "known_text": "I'd like to speak with a young man",
+     "target_text": "mi piacerebbe parlare con un giovane uomo",
+     "known_audio_id": "4ad7292e-d8cc-45cb-8520-eaa4c66b428b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 86,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U11",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'd like to speak with a young man",
+     "target_text": "mi piacerebbe parlare con un giovane uomo",
+     "known_audio_id": "4ad7292e-d8cc-45cb-8520-eaa4c66b428b",
+     "target1_audio_id": "e454fea9-2491-4684-8e70-b8e0d6285f94",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U11",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "17ee0d0d-c049-4de6-99b7-f8a563af6522",
+     "known_text": "I'd like to speak with a young man",
+     "target_text": "mi piacerebbe parlare con un giovane uomo",
+     "known_audio_id": "4ad7292e-d8cc-45cb-8520-eaa4c66b428b",
+     "target1_audio_id": "e454fea9-2491-4684-8e70-b8e0d6285f94",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 87,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01U12"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01U12",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "a young man told me he wanted to see you",
+     "target_text": "un giovane uomo mi ha detto che voleva vederti",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 88,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U12",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "a young man told me he wanted to see you",
+     "target_text": "un giovane uomo mi ha detto che voleva vederti",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U12",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "018b3604-1aac-46cd-ba80-d32f85587db6",
+     "known_text": "a young man told me he wanted to see you",
+     "target_text": "un giovane uomo mi ha detto che voleva vederti",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 89,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U12",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "a young man told me he wanted to see you",
+     "target_text": "un giovane uomo mi ha detto che voleva vederti",
+     "known_audio_id": "018b3604-1aac-46cd-ba80-d32f85587db6",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U12",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "72c73171-13c7-466d-8966-def19acf427e",
+     "known_text": "a young man told me he wanted to see you",
+     "target_text": "un giovane uomo mi ha detto che voleva vederti",
+     "known_audio_id": "018b3604-1aac-46cd-ba80-d32f85587db6",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 90,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U12",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "a young man told me he wanted to see you",
+     "target_text": "un giovane uomo mi ha detto che voleva vederti",
+     "known_audio_id": "018b3604-1aac-46cd-ba80-d32f85587db6",
+     "target1_audio_id": "72c73171-13c7-466d-8966-def19acf427e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U12",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "484f20fc-242b-4a6f-80bf-6edbf274f4a7",
+     "known_text": "a young man told me he wanted to see you",
+     "target_text": "un giovane uomo mi ha detto che voleva vederti",
+     "known_audio_id": "018b3604-1aac-46cd-ba80-d32f85587db6",
+     "target1_audio_id": "72c73171-13c7-466d-8966-def19acf427e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 91,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0230L01U13"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0230L01U13",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I saw a young man with my friends",
+     "target_text": "ho visto un giovane uomo con i miei amici",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 92,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U13"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U13",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I saw a young man with my friends",
+     "target_text": "ho visto un giovane uomo con i miei amici",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U13",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2b610764-30e6-4b2f-942b-0749bbf11f7f",
+     "known_text": "I saw a young man with my friends",
+     "target_text": "ho visto un giovane uomo con i miei amici",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 93,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U13"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U13",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I saw a young man with my friends",
+     "target_text": "ho visto un giovane uomo con i miei amici",
+     "known_audio_id": "2b610764-30e6-4b2f-942b-0749bbf11f7f",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U13",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "37f5af50-f792-43e9-b718-3dd1487de807",
+     "known_text": "I saw a young man with my friends",
+     "target_text": "ho visto un giovane uomo con i miei amici",
+     "known_audio_id": "2b610764-30e6-4b2f-942b-0749bbf11f7f",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 94,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0230L01U13"
+    },
+    "before": {
+     "id": "ita_for_eng:S0230L01U13",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I saw a young man with my friends",
+     "target_text": "ho visto un giovane uomo con i miei amici",
+     "known_audio_id": "2b610764-30e6-4b2f-942b-0749bbf11f7f",
+     "target1_audio_id": "37f5af50-f792-43e9-b718-3dd1487de807",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0230L01U13",
+     "seed_number": 230,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "78b301b4-3fbd-440a-a9ed-acf3b0496842",
+     "known_text": "I saw a young man with my friends",
+     "target_text": "ho visto un giovane uomo con i miei amici",
+     "known_audio_id": "2b610764-30e6-4b2f-942b-0749bbf11f7f",
+     "target1_audio_id": "37f5af50-f792-43e9-b718-3dd1487de807",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0230L01",
+      "S0230L02"
+     ]
+    },
+    "considered": 0,
+    "rewritten": [],
+    "needs_a_person": [],
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U13",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U13",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U13",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01U13",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U12",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U12",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U12",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01U12",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U11",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U11",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U11",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01U11",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01B06",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01B05",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L01B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L01B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01U08",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 11,
+     "known_text": "I know a young man who wants to work in the office",
+     "target_text": "conosco un giovane uomo che vuole lavorare in ufficio",
+     "word_count": 53,
+     "lego_count": 12,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:44.637Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "1969eedc-b072-498f-9981-707ce0e62ddf",
+     "target1_audio_id": "46c5c8b8-35d4-4adf-bcc8-79de570b06f9",
+     "target2_audio_id": "46b449cd-b585-4c77-83b0-7c577a36f5af",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 3720,
+     "target2_duration_ms": 3312,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": " un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " in",
+       "isGhost": true
+      },
+      {
+       "known": "office",
+       "legoId": "S0184L01",
+       "target": " ufficio",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 32769,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01U01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "I know a young man who wants to work",
+     "target_text": "conosco un giovane uomo che vuole lavorare",
+     "word_count": 42,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:44.637Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "14087719-3dd7-4c53-98be-009970d21539",
+     "target1_audio_id": "5634b0c4-8cb5-41c6-b160-a18006703d01",
+     "target2_audio_id": "121fe134-a5b1-4fa2-92d9-42d3f5294d60",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 3000,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": " un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 32769,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01U04",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 7,
+     "known_text": "I know a young man who wants to work with you",
+     "target_text": "conosco un giovane uomo che vuole lavorare con te",
+     "word_count": 49,
+     "lego_count": 11,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:44.637Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "195b76ac-ca91-439c-a228-19a57426c75d",
+     "target1_audio_id": "c603d457-8e8a-412a-bab1-15978fcd4b96",
+     "target2_audio_id": "9892dd61-1374-4c92-a5fe-5badb1ba33d9",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 3312,
+     "target2_duration_ms": 3072,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": " un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "with you",
+       "legoId": "S0001L04",
+       "target": " con te",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 32769,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02U05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01U02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 5,
+     "known_text": "I know a young man who wants to work here",
+     "target_text": "conosco un giovane uomo che vuole lavorare qui",
+     "word_count": 46,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:44.637Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "121bb9d5-0333-43f7-abd0-6c2718ad2594",
+     "target1_audio_id": "7ef63ca4-477f-4cbe-9fb7-c8dc915532bc",
+     "target2_audio_id": "4260d6fd-8921-4f83-8c03-6fd530459a4d",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 3072,
+     "target2_duration_ms": 2904,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": " un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " qui",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 32769,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02U04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01U06",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 9,
+     "known_text": "I'm looking for a young man who wants to work on Sunday",
+     "target_text": "sto cercando un giovane uomo che vuole lavorare domenica",
+     "word_count": 49,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:44.637Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "458c40b2-c056-454e-9a9b-38534b798b1d",
+     "target1_audio_id": "17058d9f-e7d9-4915-a684-339a64c0b31c",
+     "target2_audio_id": "0db96ed5-c141-419e-9445-d06596796977",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 3384,
+     "target2_duration_ms": 3000,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": " un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "tomorrow",
+       "legoId": "S0012L04",
+       "target": " domani",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02U03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01U05",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 8,
+     "known_text": "it's not easy to find a young man who wants to work",
+     "target_text": "non è facile trovare un giovane uomo che vuole lavorare",
+     "word_count": 49,
+     "lego_count": 11,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:44.637Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "27918c98-8d34-464d-90cb-463e4f894b4b",
+     "target1_audio_id": "7c3c9272-b40a-4808-8839-3021aaeedca5",
+     "target2_audio_id": "9c33f75c-3b79-4c1f-a0f2-359a4420fe82",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 3000,
+     "target2_duration_ms": 3000,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": " un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "with me",
+       "legoId": "S0015L03",
+       "target": " con me",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02U02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01U03",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 6,
+     "known_text": "if you need help, I know a young man who wants to work",
+     "target_text": "se hai bisogno di aiuto, conosco un giovane uomo che vuole lavorare",
+     "word_count": 47,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:44.637Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "712c96a4-eaab-4693-ae78-0f1e163e9839",
+     "target1_audio_id": "17197f3c-66e0-4f0b-8382-ac3eb829d6e7",
+     "target2_audio_id": "b49d00c3-8874-41aa-b2f6-87f6273592ae",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 3552,
+     "target2_duration_ms": 3144,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "conosco",
+       "isGhost": true
+      },
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": " un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "today",
+       "legoId": "S0007L03",
+       "target": " oggi",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02U01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01B01",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "word_count": 34,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "target1_audio_id": "8fdc9b9c-784b-4c2e-a04b-cb63d92bede5",
+     "target2_audio_id": "bb973610-b0c3-43a0-ab60-ea2b77f3801d",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 2352,
+     "target2_duration_ms": 2184,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": "un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 32769,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02B02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0230L01B02",
+     "seed_number": 230,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "a young man who wants to work with you",
+     "target_text": "un giovane uomo che vuole lavorare con te",
+     "word_count": 41,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:44.681Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "f3bb2940-709d-43ef-91bc-ee05711da2da",
+     "target1_audio_id": "acc0fe28-af18-4928-bcd8-d8c0462eebf0",
+     "target2_audio_id": "d3a30aca-94e7-4033-aee0-55916c6566c9",
+     "qa_checked": "2026-02-11T02:39:04.810Z",
+     "target1_duration_ms": 2760,
+     "target2_duration_ms": 2520,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "a young man who wants to work",
+       "legoId": "S0230L01",
+       "target": "un giovane uomo che vuole lavorare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "with you",
+       "legoId": "S0001L04",
+       "target": " con te",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 32769,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0230L02B01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0230L02B01",
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "9b407f5d-8dd2-4a22-bb84-e0f961b90b0c"
+   },
+   {
+    "op": "lego.update",
+    "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "8658ef29-ca67-44ce-8ea7-817cfe7f899e",
+    "set": {
+     "type": "M",
+     "known_text": "a young man who wants to work",
+     "target_text": "un giovane uomo che vuole lavorare",
+     "known_audio_id": "929d87ce-b3eb-440a-98e6-6e4b3515f762",
+     "target1_audio_id": "8fdc9b9c-784b-4c2e-a04b-cb63d92bede5",
+     "target2_audio_id": "bb973610-b0c3-43a0-ab60-ea2b77f3801d",
+     "presentation_audio_id": "68a9404b-34b5-43f9-8317-1d66c9230a20"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T15-22-09-469Z-28869818-33ff-4389-a2b1-7edf5555cf61.json"
+ }
+}

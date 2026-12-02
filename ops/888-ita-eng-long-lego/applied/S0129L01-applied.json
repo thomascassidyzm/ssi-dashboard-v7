@@ -1,0 +1,5004 @@
+{
+ "log": [
+  "S0129L01 → \"happy that you're | felice che tu stia\" (new basket); S0129L02 inserted new \"speaking so well | parlando così bene\" (gets the old rows)",
+  "  delete component S0129L01C02 so well | così bene",
+  "  delete component S0129L01C01 happy that you're speaking | felice che tu stia parlando",
+  "  move S0129L01B04 → S0129L02B01 (holds the whole old LEGO): so happy that you're speaking so well | così felice che tu stia parlando così bene",
+  "  move S0129L01B01 → S0129L02B02 (holds the whole old LEGO): happy that you're speaking so well | felice che tu stia parlando così bene",
+  "  move S0129L01U08 → S0129L02U01 (holds the whole old LEGO): I'm so happy that you're speaking so well now | sono così felice che tu stia parlando così bene adesso",
+  "  move S0129L01U06 → S0129L02U02 (holds the whole old LEGO): I'm happy that you're speaking so well today | sono felice che tu stia parlando così bene oggi",
+  "  move S0129L01U01 → S0129L02U03 (holds the whole old LEGO): I think that he's happy that you're speaking so well | penso che sia felice che tu stia parlando così bene",
+  "  move S0129L01U07 → S0129L02U04 (holds the whole old LEGO): he told me he's happy that you're speaking so well | mi ha detto che è felice che tu stia parlando così bene",
+  "  move S0129L01U04 → S0129L02U05 (holds the whole old LEGO): she's happy that you're speaking so well | è felice che tu stia parlando così bene",
+  "  move S0129L01U05 → S0129L02U06 (holds the whole old LEGO): I'm not happy that you're speaking so well | non sono felice che tu stia parlando così bene",
+  "  move S0129L01U02 → S0129L02U07 (holds the whole old LEGO): I'm so happy that you're speaking so well | sono così felice che tu stia parlando così bene",
+  "  move S0129L01U03 → S0129L02U08 (holds the whole old LEGO): he's happy that you're speaking so well | è felice che tu stia parlando così bene",
+  "  new S0129L01B05 build (bare LEGO): happy that you're | felice che tu stia",
+  "  new S0129L02B03 build (bare LEGO): speaking so well | parlando così bene",
+  "  new S0129L01B06 build: happy that you're well | felice che tu stia bene",
+  "  new S0129L01B07 build: I'm happy that you're well | sono felice che tu stia bene",
+  "  new S0129L01B08 build: happy that you're trying | felice che tu stia provando",
+  "  new S0129L01U09 use: I'm so happy that you're well today | sono così felice che tu stia bene oggi",
+  "  new S0129L01U10 use: I'm not happy that you're trying to finish now | non sono felice che tu stia provando a finire adesso"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0129L01",
+   "set": {
+    "known_text": "happy that you're",
+    "target_text": "felice che tu stia",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "happy that you're speaking so well",
+    "target_text": "felice che tu stia parlando così bene"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0129L01",
+   "slot": "known",
+   "audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0129L01",
+   "slot": "target1",
+   "audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0129L01",
+   "slot": "target2",
+   "audio_id": "914ff972-0ec4-461f-a859-d44045b8f130"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0129L01",
+   "slot": "presentation",
+   "audio_id": "617bec60-3578-4f6b-9df4-bd0794a90fcb"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 129,
+    "lego_index": 2,
+    "known_text": "speaking so well",
+    "target_text": "parlando così bene",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0129L02",
+   "slot": "known",
+   "audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0129L02",
+   "slot": "target1",
+   "audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0129L02",
+   "slot": "target2",
+   "audio_id": "e508c6e9-977f-4391-a111-f0ddc6564d75"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0129L02",
+   "slot": "presentation",
+   "audio_id": "8864625f-e410-4054-aa06-9ce4e046fb55"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01C02"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01C01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0129L01B04",
+     "moved_by": "cs #894"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4,
+    "hand_order": null,
+    "known_text": "so happy that you're speaking so well",
+    "lego_count": 8,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 42,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 129,
+    "target_text": "così felice che tu stia parlando così bene",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B01",
+   "slot": "known",
+   "audio_id": "30e45ec5-afa0-478d-8c72-5bf97ee1cefb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B01",
+   "slot": "target1",
+   "audio_id": "27f06cd8-c820-4a2d-845f-15f34e971830"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B01",
+   "slot": "target2",
+   "audio_id": "37b03ce1-fb30-4c5b-a0e2-e1fd66de68a0"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01B04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0129L01B01",
+     "moved_by": "cs #894"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4,
+    "hand_order": null,
+    "known_text": "happy that you're speaking so well",
+    "lego_count": 7,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 37,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 129,
+    "target_text": "felice che tu stia parlando così bene",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B02",
+   "slot": "known",
+   "audio_id": "5bee6671-60de-4f73-a044-f86522859b32"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B02",
+   "slot": "target1",
+   "audio_id": "4bcb3c3e-b1bc-44e7-9bb4-127bfd463d6b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B02",
+   "slot": "target2",
+   "audio_id": "94ebf809-3b16-4b79-ac25-403199ba9624"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01B01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:20.858Z",
+     "moved_from": "S0129L01U08",
+     "moved_by": "cs #894"
+    },
+    "position": 14,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134217732,
+    "hand_order": null,
+    "known_text": "I'm so happy that you're speaking so well now",
+    "lego_count": 10,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 54,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "sono così felice che tu stia parlando così bene adesso",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U01",
+   "slot": "known",
+   "audio_id": "5eac1192-18be-4605-a0f7-87ed9837a0a2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U01",
+   "slot": "target1",
+   "audio_id": "4d275287-9c44-44c5-9cf9-632dbfa66c10"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U01",
+   "slot": "target2",
+   "audio_id": "88b9db16-153b-4aa7-b254-8de24b13c38e"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01U08"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:20.858Z",
+     "moved_from": "S0129L01U06",
+     "moved_by": "cs #894"
+    },
+    "position": 12,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134217732,
+    "hand_order": null,
+    "known_text": "I'm happy that you're speaking so well today",
+    "lego_count": 9,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "sono felice che tu stia parlando così bene oggi",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U02",
+   "slot": "known",
+   "audio_id": "93ecf3fa-0b7c-4a0d-a834-9cae77ea6878"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U02",
+   "slot": "target1",
+   "audio_id": "63721559-c544-495a-9f87-42da4b9cd825"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U02",
+   "slot": "target2",
+   "audio_id": "d1fd90da-3486-4a01-9d97-e22f617b3d67"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01U06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:20.858Z",
+     "moved_from": "S0129L01U01",
+     "moved_by": "cs #894"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": null,
+    "hand_order": null,
+    "known_text": "I think that he's happy that you're speaking so well",
+    "lego_count": 8,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 42,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "penso che sia felice che tu stia parlando così bene",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U03",
+   "slot": "known",
+   "audio_id": "8843a2fa-d91d-410b-8aa7-9324d5772e8c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U03",
+   "slot": "target1",
+   "audio_id": "552a8ab1-c6f5-44b3-a02f-19b879669da0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U03",
+   "slot": "target2",
+   "audio_id": "2c44099d-63ad-486d-b2bf-e986e923e80e"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01U01"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:20.858Z",
+     "moved_from": "S0129L01U07",
+     "moved_by": "cs #894"
+    },
+    "position": 13,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 2052,
+    "hand_order": null,
+    "known_text": "he told me he's happy that you're speaking so well",
+    "lego_count": 12,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 55,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U04",
+   "slot": "known",
+   "audio_id": "3c827ab1-8f1c-451c-b818-1b4e92315c29"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U04",
+   "slot": "target1",
+   "audio_id": "bd4653bd-521b-40b2-835b-ac2ecb98d1ab"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U04",
+   "slot": "target2",
+   "audio_id": "a44564b1-9669-404e-a55b-4bd33cb4c79f"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01U07"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02U05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:20.858Z",
+     "moved_from": "S0129L01U04",
+     "moved_by": "cs #894"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4,
+    "hand_order": null,
+    "known_text": "she's happy that you're speaking so well",
+    "lego_count": 8,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 39,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "è felice che tu stia parlando così bene",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U05",
+   "slot": "known",
+   "audio_id": "5347a7b6-9f7b-41e2-a002-c3102ea6811a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U05",
+   "slot": "target1",
+   "audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U05",
+   "slot": "target2",
+   "audio_id": "79993cd1-5008-4331-8163-12f8562daba9"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01U04"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:20.858Z",
+     "moved_from": "S0129L01U05",
+     "moved_by": "cs #894"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4194308,
+    "hand_order": null,
+    "known_text": "I'm not happy that you're speaking so well",
+    "lego_count": 9,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 46,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "non sono felice che tu stia parlando così bene",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U06",
+   "slot": "known",
+   "audio_id": "7cf10eb2-6934-4b37-8cde-78e544b5fad0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U06",
+   "slot": "target1",
+   "audio_id": "4babe883-3de9-4c59-9972-b43e617d8730"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U06",
+   "slot": "target2",
+   "audio_id": "fb4a2acb-b67b-4f4a-8c24-14375d80a2dc"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01U05"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 9,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:20.858Z",
+     "moved_from": "S0129L01U02",
+     "moved_by": "cs #894"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4,
+    "hand_order": null,
+    "known_text": "I'm so happy that you're speaking so well",
+    "lego_count": 9,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 47,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "sono così felice che tu stia parlando così bene",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U07",
+   "slot": "known",
+   "audio_id": "32e48f22-1c02-42f7-9184-13c63dfa9539"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U07",
+   "slot": "target1",
+   "audio_id": "26287e1c-0f19-428b-aaa1-c8783968cb12"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U07",
+   "slot": "target2",
+   "audio_id": "1ea38368-f926-4f02-bda6-fa673390d49b"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01U02"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-02-11T02:10:20.858Z",
+     "moved_from": "S0129L01U03",
+     "moved_by": "cs #894"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4,
+    "hand_order": null,
+    "known_text": "he's happy that you're speaking so well",
+    "lego_count": 8,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 39,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "è felice che tu stia parlando così bene",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U08",
+   "slot": "known",
+   "audio_id": "391d511b-1dd9-4954-8352-4ed04fdb7ef4"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U08",
+   "slot": "target1",
+   "audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02U08",
+   "slot": "target2",
+   "audio_id": "79993cd1-5008-4331-8163-12f8562daba9"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0129L01U03"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "happy that you're",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 18,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 129,
+    "target_text": "felice che tu stia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B05",
+   "slot": "known",
+   "audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B05",
+   "slot": "target1",
+   "audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B05",
+   "slot": "target2",
+   "audio_id": "914ff972-0ec4-461f-a859-d44045b8f130"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L02B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "speaking so well",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 18,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 129,
+    "target_text": "parlando così bene",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B03",
+   "slot": "known",
+   "audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B03",
+   "slot": "target1",
+   "audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L02B03",
+   "slot": "target2",
+   "audio_id": "e508c6e9-977f-4391-a111-f0ddc6564d75"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L01B06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "happy that you're well",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 23,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 129,
+    "target_text": "felice che tu stia bene",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B06",
+   "slot": "known",
+   "audio_id": "3cd2fe90-a226-4c2a-b2c0-4ddf2cfe6b2e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B06",
+   "slot": "target1",
+   "audio_id": "476827b6-265c-4728-a9b2-72d9180fc723"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B06",
+   "slot": "target2",
+   "audio_id": "85f1811e-eb9c-401e-ae99-a9feac7fd06f"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L01B07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm happy that you're well",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 28,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 129,
+    "target_text": "sono felice che tu stia bene",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B07",
+   "slot": "known",
+   "audio_id": "1dc372df-cef4-4166-aec9-072af32776de"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B07",
+   "slot": "target1",
+   "audio_id": "09c8d858-0584-4998-962c-f008e043a630"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B07",
+   "slot": "target2",
+   "audio_id": "3ea38b12-380a-45c8-b0e7-73e1c6e85f14"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L01B08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "happy that you're trying",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 27,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 129,
+    "target_text": "felice che tu stia provando",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B08",
+   "slot": "known",
+   "audio_id": "5370e3e0-cc31-40ab-a5f9-03f98a43e938"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B08",
+   "slot": "target1",
+   "audio_id": "6d5a2bf5-0be7-4657-8e9d-7b5be915d4b0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01B08",
+   "slot": "target2",
+   "audio_id": "6a93c097-d2ae-403c-aebc-740e6be4f538"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L01U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm so happy that you're well today",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 38,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "sono così felice che tu stia bene oggi",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01U09",
+   "slot": "known",
+   "audio_id": "f73ff27f-91a7-4257-be64-2040597d8507"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01U09",
+   "slot": "target1",
+   "audio_id": "51ca58ec-21fc-4e08-a93a-df8f5ce7b5db"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01U09",
+   "slot": "target2",
+   "audio_id": "7389dd84-7de2-4e8b-9f53-6c6818370776"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0129L01U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #894 family-5 split (plan cs #459, Kai YES 2 Dec)"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I'm not happy that you're trying to finish now",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 52,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 129,
+    "target_text": "non sono felice che tu stia provando a finire adesso",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01U10",
+   "slot": "known",
+   "audio_id": "0a3cbdcc-0d85-4f84-8b40-c5490124fb92"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01U10",
+   "slot": "target1",
+   "audio_id": "c3b0f873-4b50-4552-ad0a-aa73ff8019ee"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0129L01U10",
+   "slot": "target2",
+   "audio_id": "a58ab94e-7601-40b7-8495-639b27f22d1e"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "c4df7619-406a-49ea-acf5-e41b524f4b25",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L01"
+    },
+    "before": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "type": "M",
+     "components": [
+      {
+       "known": "happy that you're speaking",
+       "target": "felice che tu stia parlando"
+      },
+      {
+       "known": "so well",
+       "target": "così bene"
+      }
+     ],
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "target1_audio_id": "4bcb3c3e-b1bc-44e7-9bb4-127bfd463d6b",
+     "target2_audio_id": "94ebf809-3b16-4b79-ac25-403199ba9624",
+     "presentation_audio_id": "b890f02b-3c82-4e3a-a625-27a8c069434a"
+    },
+    "after": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L01"
+    },
+    "before": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "known_audio_id": null,
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L01"
+    },
+    "before": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "target1_audio_id": null,
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "target1_audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575",
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L01"
+    },
+    "before": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "target2_audio_id": null,
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target1_audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "target2_audio_id": "914ff972-0ec4-461f-a859-d44045b8f130",
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target1_audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L01"
+    },
+    "before": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "presentation_audio_id": null,
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target1_audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575",
+     "target2_audio_id": "914ff972-0ec4-461f-a859-d44045b8f130"
+    },
+    "after": {
+     "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": "S0129L01",
+     "presentation_audio_id": "617bec60-3578-4f6b-9df4-bd0794a90fcb",
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target1_audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575",
+     "target2_audio_id": "914ff972-0ec4-461f-a859-d44045b8f130"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 129,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L02"
+    },
+    "before": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "known_audio_id": null,
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L02"
+    },
+    "before": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "target1_audio_id": null,
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "target1_audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76",
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L02"
+    },
+    "before": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "target2_audio_id": null,
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target1_audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "target2_audio_id": "e508c6e9-977f-4391-a111-f0ddc6564d75",
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target1_audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0129L02"
+    },
+    "before": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "presentation_audio_id": null,
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target1_audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76",
+     "target2_audio_id": "e508c6e9-977f-4391-a111-f0ddc6564d75"
+    },
+    "after": {
+     "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": "S0129L02",
+     "presentation_audio_id": "8864625f-e410-4054-aa06-9ce4e046fb55",
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target1_audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76",
+     "target2_audio_id": "e508c6e9-977f-4391-a111-f0ddc6564d75"
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01C02",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "so well",
+     "target_text": "così bene",
+     "known_audio_id": "5d6f870c-3784-4612-8a7c-96087e060c3d",
+     "target1_audio_id": "3f35c75e-3f63-4be0-8aa6-9a9aa0670702",
+     "target2_audio_id": "3aabdc5f-f259-4ce7-b993-bb73f92a07ca",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01C01",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "happy that you're speaking",
+     "target_text": "felice che tu stia parlando",
+     "known_audio_id": "ff2102ce-866c-4b65-8a8e-4e4adfed6e0a",
+     "target1_audio_id": "698fd962-3fab-4bad-bc18-f31c76a913ec",
+     "target2_audio_id": "1fd4e9c6-5d93-4a08-bccb-caeec2942c5c",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02B01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02B01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "30e45ec5-afa0-478d-8c72-5bf97ee1cefb",
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "known_audio_id": "30e45ec5-afa0-478d-8c72-5bf97ee1cefb",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "27f06cd8-c820-4a2d-845f-15f34e971830",
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "known_audio_id": "30e45ec5-afa0-478d-8c72-5bf97ee1cefb",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "known_audio_id": "30e45ec5-afa0-478d-8c72-5bf97ee1cefb",
+     "target1_audio_id": "27f06cd8-c820-4a2d-845f-15f34e971830",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "37b03ce1-fb30-4c5b-a0e2-e1fd66de68a0",
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "known_audio_id": "30e45ec5-afa0-478d-8c72-5bf97ee1cefb",
+     "target1_audio_id": "27f06cd8-c820-4a2d-845f-15f34e971830",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B04",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "known_audio_id": "30e45ec5-afa0-478d-8c72-5bf97ee1cefb",
+     "target1_audio_id": "27f06cd8-c820-4a2d-845f-15f34e971830",
+     "target2_audio_id": "37b03ce1-fb30-4c5b-a0e2-e1fd66de68a0",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02B02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02B02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "4bcb3c3e-b1bc-44e7-9bb4-127bfd463d6b",
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "target1_audio_id": "4bcb3c3e-b1bc-44e7-9bb4-127bfd463d6b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "94ebf809-3b16-4b79-ac25-403199ba9624",
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "target1_audio_id": "4bcb3c3e-b1bc-44e7-9bb4-127bfd463d6b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B01",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "target1_audio_id": "4bcb3c3e-b1bc-44e7-9bb4-127bfd463d6b",
+     "target2_audio_id": "94ebf809-3b16-4b79-ac25-403199ba9624",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02U01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02U01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5eac1192-18be-4605-a0f7-87ed9837a0a2",
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "known_audio_id": "5eac1192-18be-4605-a0f7-87ed9837a0a2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "4d275287-9c44-44c5-9cf9-632dbfa66c10",
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "known_audio_id": "5eac1192-18be-4605-a0f7-87ed9837a0a2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "known_audio_id": "5eac1192-18be-4605-a0f7-87ed9837a0a2",
+     "target1_audio_id": "4d275287-9c44-44c5-9cf9-632dbfa66c10",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U01",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "88b9db16-153b-4aa7-b254-8de24b13c38e",
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "known_audio_id": "5eac1192-18be-4605-a0f7-87ed9837a0a2",
+     "target1_audio_id": "4d275287-9c44-44c5-9cf9-632dbfa66c10",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "known_audio_id": "5eac1192-18be-4605-a0f7-87ed9837a0a2",
+     "target1_audio_id": "4d275287-9c44-44c5-9cf9-632dbfa66c10",
+     "target2_audio_id": "88b9db16-153b-4aa7-b254-8de24b13c38e",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02U02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02U02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "93ecf3fa-0b7c-4a0d-a834-9cae77ea6878",
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "known_audio_id": "93ecf3fa-0b7c-4a0d-a834-9cae77ea6878",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "63721559-c544-495a-9f87-42da4b9cd825",
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "known_audio_id": "93ecf3fa-0b7c-4a0d-a834-9cae77ea6878",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "known_audio_id": "93ecf3fa-0b7c-4a0d-a834-9cae77ea6878",
+     "target1_audio_id": "63721559-c544-495a-9f87-42da4b9cd825",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U02",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "d1fd90da-3486-4a01-9d97-e22f617b3d67",
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "known_audio_id": "93ecf3fa-0b7c-4a0d-a834-9cae77ea6878",
+     "target1_audio_id": "63721559-c544-495a-9f87-42da4b9cd825",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "known_audio_id": "93ecf3fa-0b7c-4a0d-a834-9cae77ea6878",
+     "target1_audio_id": "63721559-c544-495a-9f87-42da4b9cd825",
+     "target2_audio_id": "d1fd90da-3486-4a01-9d97-e22f617b3d67",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02U03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02U03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8843a2fa-d91d-410b-8aa7-9324d5772e8c",
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "known_audio_id": "8843a2fa-d91d-410b-8aa7-9324d5772e8c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "552a8ab1-c6f5-44b3-a02f-19b879669da0",
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "known_audio_id": "8843a2fa-d91d-410b-8aa7-9324d5772e8c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "known_audio_id": "8843a2fa-d91d-410b-8aa7-9324d5772e8c",
+     "target1_audio_id": "552a8ab1-c6f5-44b3-a02f-19b879669da0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "2c44099d-63ad-486d-b2bf-e986e923e80e",
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "known_audio_id": "8843a2fa-d91d-410b-8aa7-9324d5772e8c",
+     "target1_audio_id": "552a8ab1-c6f5-44b3-a02f-19b879669da0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U01",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "known_audio_id": "8843a2fa-d91d-410b-8aa7-9324d5772e8c",
+     "target1_audio_id": "552a8ab1-c6f5-44b3-a02f-19b879669da0",
+     "target2_audio_id": "2c44099d-63ad-486d-b2bf-e986e923e80e",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02U04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02U04",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U04",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U04",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3c827ab1-8f1c-451c-b818-1b4e92315c29",
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U04",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "known_audio_id": "3c827ab1-8f1c-451c-b818-1b4e92315c29",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U04",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "bd4653bd-521b-40b2-835b-ac2ecb98d1ab",
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "known_audio_id": "3c827ab1-8f1c-451c-b818-1b4e92315c29",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U04",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "known_audio_id": "3c827ab1-8f1c-451c-b818-1b4e92315c29",
+     "target1_audio_id": "bd4653bd-521b-40b2-835b-ac2ecb98d1ab",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U04",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "a44564b1-9669-404e-a55b-4bd33cb4c79f",
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "known_audio_id": "3c827ab1-8f1c-451c-b818-1b4e92315c29",
+     "target1_audio_id": "bd4653bd-521b-40b2-835b-ac2ecb98d1ab",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "known_audio_id": "3c827ab1-8f1c-451c-b818-1b4e92315c29",
+     "target1_audio_id": "bd4653bd-521b-40b2-835b-ac2ecb98d1ab",
+     "target2_audio_id": "a44564b1-9669-404e-a55b-4bd33cb4c79f",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02U05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02U05",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U05",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U05",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5347a7b6-9f7b-41e2-a002-c3102ea6811a",
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U05",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "5347a7b6-9f7b-41e2-a002-c3102ea6811a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U05",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "5347a7b6-9f7b-41e2-a002-c3102ea6811a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U05",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "5347a7b6-9f7b-41e2-a002-c3102ea6811a",
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U05",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "79993cd1-5008-4331-8163-12f8562daba9",
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "5347a7b6-9f7b-41e2-a002-c3102ea6811a",
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U04",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "5347a7b6-9f7b-41e2-a002-c3102ea6811a",
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "target2_audio_id": "79993cd1-5008-4331-8163-12f8562daba9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02U06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02U06",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U06",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U06",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7cf10eb2-6934-4b37-8cde-78e544b5fad0",
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U06",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "known_audio_id": "7cf10eb2-6934-4b37-8cde-78e544b5fad0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U06",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "4babe883-3de9-4c59-9972-b43e617d8730",
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "known_audio_id": "7cf10eb2-6934-4b37-8cde-78e544b5fad0",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U06",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "known_audio_id": "7cf10eb2-6934-4b37-8cde-78e544b5fad0",
+     "target1_audio_id": "4babe883-3de9-4c59-9972-b43e617d8730",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U06",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "fb4a2acb-b67b-4f4a-8c24-14375d80a2dc",
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "known_audio_id": "7cf10eb2-6934-4b37-8cde-78e544b5fad0",
+     "target1_audio_id": "4babe883-3de9-4c59-9972-b43e617d8730",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "known_audio_id": "7cf10eb2-6934-4b37-8cde-78e544b5fad0",
+     "target1_audio_id": "4babe883-3de9-4c59-9972-b43e617d8730",
+     "target2_audio_id": "fb4a2acb-b67b-4f4a-8c24-14375d80a2dc",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02U07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02U07",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U07",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U07",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "32e48f22-1c02-42f7-9184-13c63dfa9539",
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U07",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "known_audio_id": "32e48f22-1c02-42f7-9184-13c63dfa9539",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U07",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "26287e1c-0f19-428b-aaa1-c8783968cb12",
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "known_audio_id": "32e48f22-1c02-42f7-9184-13c63dfa9539",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U07",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "known_audio_id": "32e48f22-1c02-42f7-9184-13c63dfa9539",
+     "target1_audio_id": "26287e1c-0f19-428b-aaa1-c8783968cb12",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U07",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "1ea38368-f926-4f02-bda6-fa673390d49b",
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "known_audio_id": "32e48f22-1c02-42f7-9184-13c63dfa9539",
+     "target1_audio_id": "26287e1c-0f19-428b-aaa1-c8783968cb12",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U02",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "known_audio_id": "32e48f22-1c02-42f7-9184-13c63dfa9539",
+     "target1_audio_id": "26287e1c-0f19-428b-aaa1-c8783968cb12",
+     "target2_audio_id": "1ea38368-f926-4f02-bda6-fa673390d49b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02U08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02U08",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U08",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U08",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "391d511b-1dd9-4954-8352-4ed04fdb7ef4",
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U08",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "391d511b-1dd9-4954-8352-4ed04fdb7ef4",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U08",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "391d511b-1dd9-4954-8352-4ed04fdb7ef4",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02U08",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "391d511b-1dd9-4954-8352-4ed04fdb7ef4",
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02U08",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "79993cd1-5008-4331-8163-12f8562daba9",
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "391d511b-1dd9-4954-8352-4ed04fdb7ef4",
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U03",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "known_audio_id": "391d511b-1dd9-4954-8352-4ed04fdb7ef4",
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "target2_audio_id": "79993cd1-5008-4331-8163-12f8562daba9",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L01B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L01B05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575",
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target1_audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "914ff972-0ec4-461f-a859-d44045b8f130",
+     "known_text": "happy that you're",
+     "target_text": "felice che tu stia",
+     "known_audio_id": "40fb020b-606d-41ca-87c4-9c1913fb9bce",
+     "target1_audio_id": "56e2d1f2-fcc2-4797-b759-b701feda8575",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L02B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L02B03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76",
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L02B03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target1_audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L02B03",
+     "seed_number": 129,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "e508c6e9-977f-4391-a111-f0ddc6564d75",
+     "known_text": "speaking so well",
+     "target_text": "parlando così bene",
+     "known_audio_id": "6d041e40-c4d8-4c4f-a131-8514b5f1e904",
+     "target1_audio_id": "ffad6ae7-09b5-4ace-9470-e87faacd9c76",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L01B06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L01B06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "happy that you're well",
+     "target_text": "felice che tu stia bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "happy that you're well",
+     "target_text": "felice che tu stia bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3cd2fe90-a226-4c2a-b2c0-4ddf2cfe6b2e",
+     "known_text": "happy that you're well",
+     "target_text": "felice che tu stia bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "happy that you're well",
+     "target_text": "felice che tu stia bene",
+     "known_audio_id": "3cd2fe90-a226-4c2a-b2c0-4ddf2cfe6b2e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "476827b6-265c-4728-a9b2-72d9180fc723",
+     "known_text": "happy that you're well",
+     "target_text": "felice che tu stia bene",
+     "known_audio_id": "3cd2fe90-a226-4c2a-b2c0-4ddf2cfe6b2e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "happy that you're well",
+     "target_text": "felice che tu stia bene",
+     "known_audio_id": "3cd2fe90-a226-4c2a-b2c0-4ddf2cfe6b2e",
+     "target1_audio_id": "476827b6-265c-4728-a9b2-72d9180fc723",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "85f1811e-eb9c-401e-ae99-a9feac7fd06f",
+     "known_text": "happy that you're well",
+     "target_text": "felice che tu stia bene",
+     "known_audio_id": "3cd2fe90-a226-4c2a-b2c0-4ddf2cfe6b2e",
+     "target1_audio_id": "476827b6-265c-4728-a9b2-72d9180fc723",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L01B07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L01B07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm happy that you're well",
+     "target_text": "sono felice che tu stia bene",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm happy that you're well",
+     "target_text": "sono felice che tu stia bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "1dc372df-cef4-4166-aec9-072af32776de",
+     "known_text": "I'm happy that you're well",
+     "target_text": "sono felice che tu stia bene",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm happy that you're well",
+     "target_text": "sono felice che tu stia bene",
+     "known_audio_id": "1dc372df-cef4-4166-aec9-072af32776de",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "09c8d858-0584-4998-962c-f008e043a630",
+     "known_text": "I'm happy that you're well",
+     "target_text": "sono felice che tu stia bene",
+     "known_audio_id": "1dc372df-cef4-4166-aec9-072af32776de",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm happy that you're well",
+     "target_text": "sono felice che tu stia bene",
+     "known_audio_id": "1dc372df-cef4-4166-aec9-072af32776de",
+     "target1_audio_id": "09c8d858-0584-4998-962c-f008e043a630",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "3ea38b12-380a-45c8-b0e7-73e1c6e85f14",
+     "known_text": "I'm happy that you're well",
+     "target_text": "sono felice che tu stia bene",
+     "known_audio_id": "1dc372df-cef4-4166-aec9-072af32776de",
+     "target1_audio_id": "09c8d858-0584-4998-962c-f008e043a630",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L01B08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L01B08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "happy that you're trying",
+     "target_text": "felice che tu stia provando",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "happy that you're trying",
+     "target_text": "felice che tu stia provando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5370e3e0-cc31-40ab-a5f9-03f98a43e938",
+     "known_text": "happy that you're trying",
+     "target_text": "felice che tu stia provando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "happy that you're trying",
+     "target_text": "felice che tu stia provando",
+     "known_audio_id": "5370e3e0-cc31-40ab-a5f9-03f98a43e938",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "6d5a2bf5-0be7-4657-8e9d-7b5be915d4b0",
+     "known_text": "happy that you're trying",
+     "target_text": "felice che tu stia provando",
+     "known_audio_id": "5370e3e0-cc31-40ab-a5f9-03f98a43e938",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01B08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01B08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "happy that you're trying",
+     "target_text": "felice che tu stia provando",
+     "known_audio_id": "5370e3e0-cc31-40ab-a5f9-03f98a43e938",
+     "target1_audio_id": "6d5a2bf5-0be7-4657-8e9d-7b5be915d4b0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01B08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "6a93c097-d2ae-403c-aebc-740e6be4f538",
+     "known_text": "happy that you're trying",
+     "target_text": "felice che tu stia provando",
+     "known_audio_id": "5370e3e0-cc31-40ab-a5f9-03f98a43e938",
+     "target1_audio_id": "6d5a2bf5-0be7-4657-8e9d-7b5be915d4b0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L01U09",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm so happy that you're well today",
+     "target_text": "sono così felice che tu stia bene oggi",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U09",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm so happy that you're well today",
+     "target_text": "sono così felice che tu stia bene oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01U09",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "f73ff27f-91a7-4257-be64-2040597d8507",
+     "known_text": "I'm so happy that you're well today",
+     "target_text": "sono così felice che tu stia bene oggi",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 84,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U09",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm so happy that you're well today",
+     "target_text": "sono così felice che tu stia bene oggi",
+     "known_audio_id": "f73ff27f-91a7-4257-be64-2040597d8507",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01U09",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "51ca58ec-21fc-4e08-a93a-df8f5ce7b5db",
+     "known_text": "I'm so happy that you're well today",
+     "target_text": "sono così felice che tu stia bene oggi",
+     "known_audio_id": "f73ff27f-91a7-4257-be64-2040597d8507",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 85,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U09",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm so happy that you're well today",
+     "target_text": "sono così felice che tu stia bene oggi",
+     "known_audio_id": "f73ff27f-91a7-4257-be64-2040597d8507",
+     "target1_audio_id": "51ca58ec-21fc-4e08-a93a-df8f5ce7b5db",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01U09",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "7389dd84-7de2-4e8b-9f53-6c6818370776",
+     "known_text": "I'm so happy that you're well today",
+     "target_text": "sono così felice che tu stia bene oggi",
+     "known_audio_id": "f73ff27f-91a7-4257-be64-2040597d8507",
+     "target1_audio_id": "51ca58ec-21fc-4e08-a93a-df8f5ce7b5db",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 86,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0129L01U10"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0129L01U10",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm not happy that you're trying to finish now",
+     "target_text": "non sono felice che tu stia provando a finire adesso",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 87,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U10",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm not happy that you're trying to finish now",
+     "target_text": "non sono felice che tu stia provando a finire adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01U10",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0a3cbdcc-0d85-4f84-8b40-c5490124fb92",
+     "known_text": "I'm not happy that you're trying to finish now",
+     "target_text": "non sono felice che tu stia provando a finire adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 88,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U10",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm not happy that you're trying to finish now",
+     "target_text": "non sono felice che tu stia provando a finire adesso",
+     "known_audio_id": "0a3cbdcc-0d85-4f84-8b40-c5490124fb92",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01U10",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "c3b0f873-4b50-4552-ad0a-aa73ff8019ee",
+     "known_text": "I'm not happy that you're trying to finish now",
+     "target_text": "non sono felice che tu stia provando a finire adesso",
+     "known_audio_id": "0a3cbdcc-0d85-4f84-8b40-c5490124fb92",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 89,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0129L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0129L01U10",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm not happy that you're trying to finish now",
+     "target_text": "non sono felice che tu stia provando a finire adesso",
+     "known_audio_id": "0a3cbdcc-0d85-4f84-8b40-c5490124fb92",
+     "target1_audio_id": "c3b0f873-4b50-4552-ad0a-aa73ff8019ee",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0129L01U10",
+     "seed_number": 129,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "a58ab94e-7601-40b7-8495-639b27f22d1e",
+     "known_text": "I'm not happy that you're trying to finish now",
+     "target_text": "non sono felice che tu stia provando a finire adesso",
+     "known_audio_id": "0a3cbdcc-0d85-4f84-8b40-c5490124fb92",
+     "target1_audio_id": "c3b0f873-4b50-4552-ad0a-aa73ff8019ee",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0129L01",
+      "S0129L02"
+     ]
+    },
+    "considered": 0,
+    "rewritten": [],
+    "needs_a_person": [],
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L01U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L01B08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L01B07",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L01B06",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L01B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L01B05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01U03",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 9,
+     "known_text": "he's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "word_count": 39,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:20.858Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "391d511b-1dd9-4954-8352-4ed04fdb7ef4",
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "target2_audio_id": "79993cd1-5008-4331-8163-12f8562daba9",
+     "qa_checked": null,
+     "target1_duration_ms": 2640,
+     "target2_duration_ms": 2352,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01U02",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 8,
+     "known_text": "I'm so happy that you're speaking so well",
+     "target_text": "sono così felice che tu stia parlando così bene",
+     "word_count": 47,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:20.858Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "32e48f22-1c02-42f7-9184-13c63dfa9539",
+     "target1_audio_id": "26287e1c-0f19-428b-aaa1-c8783968cb12",
+     "target2_audio_id": "1ea38368-f926-4f02-bda6-fa673390d49b",
+     "qa_checked": null,
+     "target1_duration_ms": 3120,
+     "target2_duration_ms": 2904,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01U05",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 11,
+     "known_text": "I'm not happy that you're speaking so well",
+     "target_text": "non sono felice che tu stia parlando così bene",
+     "word_count": 46,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:20.858Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "7cf10eb2-6934-4b37-8cde-78e544b5fad0",
+     "target1_audio_id": "4babe883-3de9-4c59-9972-b43e617d8730",
+     "target2_audio_id": "fb4a2acb-b67b-4f4a-8c24-14375d80a2dc",
+     "qa_checked": null,
+     "target1_duration_ms": 3101,
+     "target2_duration_ms": 2760,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4194308,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01U04",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 10,
+     "known_text": "she's happy that you're speaking so well",
+     "target_text": "è felice che tu stia parlando così bene",
+     "word_count": 39,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:20.858Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "5347a7b6-9f7b-41e2-a002-c3102ea6811a",
+     "target1_audio_id": "819683a7-8d11-48a0-b0e1-15d4ee97f32b",
+     "target2_audio_id": "79993cd1-5008-4331-8163-12f8562daba9",
+     "qa_checked": null,
+     "target1_duration_ms": 2640,
+     "target2_duration_ms": 2352,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02U05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01U07",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 13,
+     "known_text": "he told me he's happy that you're speaking so well",
+     "target_text": "mi ha detto che è felice che tu stia parlando così bene",
+     "word_count": 55,
+     "lego_count": 12,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:20.858Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "3c827ab1-8f1c-451c-b818-1b4e92315c29",
+     "target1_audio_id": "bd4653bd-521b-40b2-835b-ac2ecb98d1ab",
+     "target2_audio_id": "a44564b1-9669-404e-a55b-4bd33cb4c79f",
+     "qa_checked": null,
+     "target1_duration_ms": 3440,
+     "target2_duration_ms": 3072,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 2052,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02U04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01U01",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 7,
+     "known_text": "I think that he's happy that you're speaking so well",
+     "target_text": "penso che sia felice che tu stia parlando così bene",
+     "word_count": 42,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:20.858Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "8843a2fa-d91d-410b-8aa7-9324d5772e8c",
+     "target1_audio_id": "552a8ab1-c6f5-44b3-a02f-19b879669da0",
+     "target2_audio_id": "2c44099d-63ad-486d-b2bf-e986e923e80e",
+     "qa_checked": null,
+     "target1_duration_ms": 2800,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02U03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01U06",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 12,
+     "known_text": "I'm happy that you're speaking so well today",
+     "target_text": "sono felice che tu stia parlando così bene oggi",
+     "word_count": 47,
+     "lego_count": 9,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:20.858Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "93ecf3fa-0b7c-4a0d-a834-9cae77ea6878",
+     "target1_audio_id": "63721559-c544-495a-9f87-42da4b9cd825",
+     "target2_audio_id": "d1fd90da-3486-4a01-9d97-e22f617b3d67",
+     "qa_checked": null,
+     "target1_duration_ms": 3440,
+     "target2_duration_ms": 3000,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134217732,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02U02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01U08",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 14,
+     "known_text": "I'm so happy that you're speaking so well now",
+     "target_text": "sono così felice che tu stia parlando così bene adesso",
+     "word_count": 54,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 9,
+      "format": "build_use",
+      "scored_at": "2026-02-11T02:10:20.858Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "5eac1192-18be-4605-a0f7-87ed9837a0a2",
+     "target1_audio_id": "4d275287-9c44-44c5-9cf9-632dbfa66c10",
+     "target2_audio_id": "88b9db16-153b-4aa7-b254-8de24b13c38e",
+     "qa_checked": null,
+     "target1_duration_ms": 3520,
+     "target2_duration_ms": 3312,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134217732,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02U01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01B01",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 3,
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "word_count": 37,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "lego"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "target1_audio_id": "4bcb3c3e-b1bc-44e7-9bb4-127bfd463d6b",
+     "target2_audio_id": "94ebf809-3b16-4b79-ac25-403199ba9624",
+     "qa_checked": null,
+     "target1_duration_ms": 2640,
+     "target2_duration_ms": 2280,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02B02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01B04",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 6,
+     "known_text": "so happy that you're speaking so well",
+     "target_text": "così felice che tu stia parlando così bene",
+     "word_count": 42,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-11T02:10:20.904Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "30e45ec5-afa0-478d-8c72-5bf97ee1cefb",
+     "target1_audio_id": "27f06cd8-c820-4a2d-845f-15f34e971830",
+     "target2_audio_id": "37b03ce1-fb30-4c5b-a0e2-e1fd66de68a0",
+     "qa_checked": null,
+     "target1_duration_ms": 2720,
+     "target2_duration_ms": 2592,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0129L02B01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0129L02B01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01C01",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "happy that you're speaking",
+     "target_text": "felice che tu stia parlando",
+     "word_count": 27,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:02:15.185Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "ff2102ce-866c-4b65-8a8e-4e4adfed6e0a",
+     "target1_audio_id": "698fd962-3fab-4bad-bc18-f31c76a913ec",
+     "target2_audio_id": "1fd4e9c6-5d93-4a08-bccb-caeec2942c5c",
+     "qa_checked": null,
+     "target1_duration_ms": 1896,
+     "target2_duration_ms": 1600,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0129L01C02",
+     "seed_number": 129,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "so well",
+     "target_text": "così bene",
+     "word_count": 9,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-03-11T19:02:15.185Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "5d6f870c-3784-4612-8a7c-96087e060c3d",
+     "target1_audio_id": "3f35c75e-3f63-4be0-8aa6-9a9aa0670702",
+     "target2_audio_id": "3aabdc5f-f259-4ce7-b993-bb73f92a07ca",
+     "qa_checked": null,
+     "target1_duration_ms": 1040,
+     "target2_duration_ms": 960,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "so",
+       "legoId": "S0056L01",
+       "target": "così",
+       "isGhost": false
+      },
+      {
+       "known": "okay",
+       "legoId": "S0041L02",
+       "target": " bene",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "568c604f-51ae-4b9d-8e55-8485b8a134e3"
+   },
+   {
+    "op": "lego.update",
+    "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "38960d0a-f2c4-4543-bec6-268b175f9014",
+    "set": {
+     "type": "M",
+     "known_text": "happy that you're speaking so well",
+     "target_text": "felice che tu stia parlando così bene",
+     "components": [
+      {
+       "known": "happy that you're speaking",
+       "target": "felice che tu stia parlando"
+      },
+      {
+       "known": "so well",
+       "target": "così bene"
+      }
+     ],
+     "known_audio_id": "5bee6671-60de-4f73-a044-f86522859b32",
+     "target1_audio_id": "4bcb3c3e-b1bc-44e7-9bb4-127bfd463d6b",
+     "target2_audio_id": "94ebf809-3b16-4b79-ac25-403199ba9624",
+     "presentation_audio_id": "b890f02b-3c82-4e3a-a625-27a8c069434a"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T14-47-50-020Z-c4df7619-406a-49ea-acf5-e41b524f4b25.json"
+ }
+}

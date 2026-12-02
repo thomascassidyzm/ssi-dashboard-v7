@@ -21,7 +21,12 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '../..');
 const PLAN = require(path.join(ROOT, 'tools/course-optimization/ita-eng-long-lego-splits-2026-12-01.data.cjs'));
-const { DROP, REWORD, REUSE_AFTER, SPEAKER_GENDER } = require('./decisions.cjs');
+const { DROP, REWORD, REUSE_AFTER, SPEAKER_GENDER, KNOWN_SUB = {} } = require('./decisions.cjs');
+for (const [lid, subs] of Object.entries(KNOWN_SUB)) { // the plan's English follows a later live ruling (decisions.cjs KNOWN_SUB)
+  const v = PLAN.legos[lid]; const sub = (t) => subs.reduce((a, [x, y]) => a.split(x).join(y), t);
+  v.known = sub(v.known); for (const h of v.halves) { h.known = sub(h.known); if (h.intro) h.intro = sub(h.intro); }
+  for (const r of v.row_moves || []) r.known = sub(r.known); for (const r of v.new_rows || []) r.known = sub(r.known);
+}
 const COURSE = 'ita_for_eng';
 const AGENT = 'kai-894-ita-eng-long-lego';
 const POPTY = 'http://localhost:3470';
@@ -182,9 +187,10 @@ function build(id, D, clips) {
   // bare-LEGO build rows (course norm: B01 = the LEGO itself), on the LEGO's own clips
   newRow(id, l.lego_index, 'build', 1, stayHalf.known, stayHalf.target, { ...stayClips, bare: true });
   if (!reuse) newRow(newId, nextIdx, 'build', 1, second.known, second.target, { ...secClips, bare: true });
+  const splitAt = ops.length; // ops before this: the split itself (atomic); after: the first half's new basket (second batch if >100)
   let pos = 2;
   for (const r of newRowsFor(id)) { const under = r.under === 'first' ? [id, l.lego_index] : [newId, nextIdx]; newRow(under[0], under[1], r.role, pos++, r.known, r.target, {}); }
-  return { ops, need, log, holds, newId, shape: s };
+  return { ops, need, log, holds, newId, shape: s, splitAt };
 }
 
 async function renderNeeds(id, need, real) {
@@ -212,6 +218,14 @@ async function renderNeeds(id, need, real) {
         res = { status: r2.status, body: await r2.json().catch(() => ({})) }; b = res.body || {};
         console.log(`  ${n.role} "${n.text}" → EXISTS_IN_LANGUAGE (only other voices: ${cands.map((c) => c.voice).join(', ')}); re-record with Kai approval → ${res.status} ${b.source || b.code || ''}`);
       }
+    }
+    if (b.code === 'RERECORD_NOT_PERMITTED' && real && process.env.CS_CONV_TOKEN) {
+      // a working clip with this text exists in another voice (e.g. a retired xAI intro). Kai's YES covers re-recording in the
+      // course voice; the door's own approval field is tried ONCE. A second refusal is the answer and the LEGO is held.
+      const r2 = await fetch(POPTY + '/api/audio/render', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT, 'x-cs-conv': process.env.CS_CONV_TOKEN },
+        body: JSON.stringify({ courseCode: COURSE, role: n.role, text: n.text, purpose: `${PURPOSE} ${id} (re-record in the course voice)`, approval: APPROVAL }) });
+      res = { status: r2.status, body: await r2.json().catch(() => ({})) }; b = res.body || {};
+      console.log(`  ${n.role} "${n.text}" → RERECORD_NOT_PERMITTED; with Kai approval → ${res.status} ${b.source || b.code || ''}`);
     }
     if (res.status !== 200 || !b.ok) { refused.push({ key, status: res.status, code: b.code, error: b.error }); if (real) break; continue; }
     const spent = real ? (b.charsSpent || 0) : (b.wouldSpendChars ?? (b.source === 'library' ? 0 : n.text.length));
@@ -278,23 +292,36 @@ async function run(id, { render, apply }) {
   console.log(b.log.join('\n'));
   await waitTurn(`${id} renders`);
   const tgtTexts = b.need.filter((n) => n.role === 'target1').map((n) => n.text);
-  if (!(await genderRows(tgtTexts, render))) return;
+  if (!(await genderRows(tgtTexts, render))) return { id, held: ['gender rows refused (see log; a Popty restart drain answers 503)'] };
   const r = await renderNeeds(id, b.need, render);
   console.log(`  clips: ${render ? 'spent' : 'would spend'} ${r.chars} chars, ${r.refused.length} refused ${JSON.stringify(r.refused)}`);
   b = build(id, D, r.clips);
   const missing = [...new Set(b.need.filter((n) => !r.clips[`${n.role}|${n.text}`]).map((n) => `${n.role}|${n.text}`))];
-  const dry = await post(`/api/production/${COURSE}/edit-batch`, { ops: render ? b.ops : b.ops.filter((o) => o.op !== 'audio.link' || o.audio_id), reason: PURPOSE });
-  fs.writeFileSync(path.join(EV, `${id}-dry.json`), JSON.stringify({ ops: b.ops, response: dry.body }, null, 1));
-  console.log(`  edit-batch dry: ${dry.status} ${dry.body.ok} ${dry.body.error || ''} ${dry.body.code || ''} (${b.ops.length} ops)`);
-  if (dry.status !== 200) console.log(JSON.stringify(dry.body).slice(0, 1500));
-  if (!apply) return { id, dry: dry.status, chars: r.chars };
-  if (missing.length) { console.log('NOT APPLYING, no clip for', missing); return { id, held: ['no clip: ' + missing.join('; ')] }; }
-  if (dry.status !== 200) return { id, held: [`dry run ${dry.status} ${dry.body.code || dry.body.error}`] };
-  await waitTurn(`${id} apply`);
-  const res = signedBatch({ ops: b.ops, apply: true, reason: PURPOSE });
-  fs.writeFileSync(path.join(OUT, `${id}-applied.json`), JSON.stringify({ log: b.log, ops: b.ops, response: res }, null, 1));
-  console.log(`  APPLIED ok=${res.ok} event=${res.event_id || res.eventId} ${res.error || ''} ${res.code || ''}`);
-  return { id, applied: res.ok, event: res.event_id || res.eventId, newId: b.newId };
+  // Popty refuses >100 ops a request (BULK_EDIT): the split itself goes in one atomic batch, the first half's new rows in a second.
+  const parts = b.ops.length <= 100 ? [b.ops] : [b.ops.slice(0, b.splitAt), b.ops.slice(b.splitAt)];
+  if (parts.some((x) => x.length > 100)) return { id, held: [`a batch would still exceed 100 ops (${parts.map((x) => x.length)})`] };
+  const drys = [];
+  for (const part of parts) {
+    const dry = await post(`/api/production/${COURSE}/edit-batch`, { ops: render ? part : part.filter((o) => o.op !== 'audio.link' || o.audio_id), reason: PURPOSE });
+    console.log(`  edit-batch dry: ${dry.status} ${dry.body.ok} ${dry.body.error || ''} ${dry.body.code || ''} (${part.length} ops)`);
+    if (dry.status !== 200) console.log(JSON.stringify(dry.body).slice(0, 1500));
+    drys.push(dry);
+    if (dry.status !== 200) break; // the second part depends on the first (new LEGO ids), so its dry run only means something after it
+  }
+  fs.writeFileSync(path.join(EV, `${id}-dry.json`), JSON.stringify({ ops: b.ops, response: drys.map((d) => d.body) }, null, 1));
+  if (!apply) return { id, dry: drys.map((d) => d.status), chars: r.chars };
+  if (missing.length) { console.log('NOT APPLYING, no clip for', missing); return { id, held: ['no clip: ' + missing.join('; ') + ' ' + JSON.stringify(r.refused)] }; }
+  if (drys[0].status !== 200) return { id, held: [`dry run ${drys[0].status} ${drys[0].body.code || drys[0].body.error}`] };
+  const events = [];
+  for (const [i, part] of parts.entries()) {
+    await waitTurn(`${id} apply ${i + 1}/${parts.length}`);
+    const res = signedBatch({ ops: part, apply: true, reason: PURPOSE });
+    fs.writeFileSync(path.join(OUT, `${id}-applied${parts.length > 1 ? '-' + (i + 1) : ''}.json`), JSON.stringify({ log: i ? [] : b.log, ops: part, response: res }, null, 1));
+    console.log(`  APPLIED ${i + 1}/${parts.length} ok=${res.ok} event=${res.event_id || res.eventId} ${res.error || ''} ${res.code || ''}`);
+    if (!res.ok) return { id, applied: i > 0 ? 'partial' : false, events, held: [`apply ${i + 1}/${parts.length}: ${res.code || res.error}`] };
+    events.push(res.event_id || res.eventId);
+  }
+  return { id, applied: true, event: events.join(','), newId: b.newId };
 }
 
 async function readback(id) {

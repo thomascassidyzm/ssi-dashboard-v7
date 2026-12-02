@@ -8,7 +8,7 @@ for id in "$@"; do
   for try in 1 2 3 4 5 6 7 8 9 10; do
     s=$(spent); if [ "$s" -gt 14500 ]; then echo "CAP: $s chars spent, stopping before $id" | tee -a $LOG; exit 3; fi
     out=$(node split.cjs run "$id" --render --apply 2>&1); echo "$out" >> $LOG
-    if echo "$out" | grep -q POPTY_RESTARTING; then echo "$id drain, wait (try $try)" >> $LOG; sleep 150; continue; fi
+    if echo "$out" | grep -qiE "POPTY_RESTARTING|restarting for a deploy|fetch failed"; then echo "$id drain, wait (try $try)" >> $LOG; sleep 150; continue; fi
     break
   done
   res=$(echo "$out" | tail -1); echo "RESULT $id $res" | tee -a $LOG

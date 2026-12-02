@@ -23,8 +23,11 @@ module.exports = {
     "S0050L03|it isn't possible to finish now": "it's not possible to finish now",
     "S0050L03|I'm not trying to finish today if it isn't possible": "I'm not trying to finish today if it's not possible",
   },
+  // English re-worded LIVE since the plan by a later Kai ruling; the plan's known side follows it. S0106: #897·AN applied Kai's
+  // need-to/have-to split (dovere = "have to", avere bisogno di = "need to"), so "dobbiamo solo" is now "we just have to".
+  KNOWN_SUB: { S0106L03: [['need to', 'have to']] },
   // reused half → the LEGO that teaches it, where it is not the plan's reuse_of (filled after S0235 lands)
-  REUSE_AFTER: {},
+  REUSE_AFTER: { S0236L01: 'S0235L01' }, // S0236's first half is S0235's first half once S0235 is split
   // target texts whose gendered word agrees with the SPEAKER (first person): the route's gender prep gives the female voice its form
   SPEAKER_GENDER: new Set([
     'sono troppo occupato', 'mi dispiace, ma non sono sicuro', 'niente mi renderebbe così nervoso', 'sono sicuro che niente mi renderebbe felice lì',
