@@ -1,0 +1,5412 @@
+{
+ "log": [
+  "S0605L01 → \"help | aiuto\" (new basket); S0605L02 inserted new \"we needed | avevamo bisogno di\" (takes the old rows)",
+  "  delete component S0605L01C01 we needed | avevamo bisogno",
+  "  delete component S0605L01C02 help | di aiuto",
+  "  move S0605L01B01 → S0605L02B01: we needed help | avevamo bisogno di aiuto",
+  "  move S0605L01B03 → S0605L02B02: we needed some help | avevamo bisogno di un po' di aiuto",
+  "  move S0605L01B02 → S0605L02B03: we needed someone's help | avevamo bisogno di aiuto da qualcuno",
+  "  move S0605L01U04 → S0605L02U01: she saw that we needed help | ha visto che avevamo bisogno di aiuto",
+  "  move S0605L01U01 → S0605L02U02: we needed help at the time | avevamo bisogno di aiuto in quel periodo",
+  "  move S0605L01U02 → S0605L02U03: we needed help to finish | avevamo bisogno di aiuto per finire",
+  "  move S0605L01U03 → S0605L02U04: that's why we needed help | è per questo che avevamo bisogno di aiuto",
+  "  move S0605L01U06 → S0605L02U05: because we needed help | perché avevamo bisogno di aiuto",
+  "  move S0605L01U05 → S0605L02U06: we told them we needed help | gli abbiamo detto che avevamo bisogno di aiuto",
+  "  new S0605L01B04 build (bare LEGO): help | aiuto",
+  "  new S0605L02B04 build (bare LEGO): we needed | avevamo bisogno di",
+  "  new S0605L01B05 build: without help | senza aiuto",
+  "  new S0605L01B06 build: I need help | ho bisogno di aiuto",
+  "  new S0605L01U08 use: I don't need help | non ho bisogno di aiuto",
+  "  new S0605L01U09 use: he didn't need help | non aveva bisogno di aiuto",
+  "  new S0605L01U10 use: it's difficult to finish without help | è difficile finire senza aiuto",
+  "  new S0605L01U11 use: I need help to finish this | ho bisogno di aiuto per finire questo",
+  "  new S0605L01U12 use: he doesn't need help now | non ha bisogno di aiuto adesso"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0605L01",
+   "set": {
+    "known_text": "help",
+    "target_text": "aiuto",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "we needed help",
+    "target_text": "avevamo bisogno di aiuto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0605L01",
+   "slot": "known",
+   "audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0605L01",
+   "slot": "target1",
+   "audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0605L01",
+   "slot": "target2",
+   "audio_id": "763b3455-a1ad-4063-808f-5fe1f5e1c2b4"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0605L01",
+   "slot": "presentation",
+   "audio_id": "a074cabf-ca12-4ee5-8d07-d69c22b3876e"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 605,
+    "lego_index": 2,
+    "known_text": "we needed",
+    "target_text": "avevamo bisogno di",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0605L02",
+   "slot": "known",
+   "audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0605L02",
+   "slot": "target1",
+   "audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0605L02",
+   "slot": "target2",
+   "audio_id": "f8b53b4e-8711-4461-984f-f4971a1996b7"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0605L02",
+   "slot": "presentation",
+   "audio_id": "57f79644-62fd-4827-9479-d6e59bffb7ce"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01C01",
+   "expect": {
+    "known_text": "we needed",
+    "target_text": "avevamo bisogno"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01C02",
+   "expect": {
+    "known_text": "help",
+    "target_text": "di aiuto"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01B01",
+   "expect": {
+    "known_text": "we needed help",
+    "target_text": "avevamo bisogno di aiuto"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0605L01B01",
+     "moved_by": "cs #988"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "we needed help",
+    "lego_count": 1,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 24,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 605,
+    "target_text": "avevamo bisogno di aiuto",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B01",
+   "slot": "known",
+   "audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B01",
+   "slot": "target1",
+   "audio_id": "beb85bef-409a-4069-ae30-2aaf032c3fa7",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B01",
+   "slot": "target2",
+   "audio_id": "9cb9a986-de32-413a-93a8-21c2edae92f5",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01B03",
+   "expect": {
+    "known_text": "we needed some help",
+    "target_text": "avevamo bisogno di un po' di aiuto"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0605L01B03",
+     "moved_by": "cs #988"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "we needed some help",
+    "lego_count": 4,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 34,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 605,
+    "target_text": "avevamo bisogno di un po' di aiuto",
+    "lego_position": null,
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B02",
+   "slot": "known",
+   "audio_id": "1a80dbc2-41f8-4979-82ec-33cd620bb3df",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B02",
+   "slot": "target1",
+   "audio_id": "4a2f3fa2-42d0-4125-aba9-0e777a7b9c5d",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B02",
+   "slot": "target2",
+   "audio_id": "d7cf3c2e-5a04-4777-946e-d1c739870974",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01B02",
+   "expect": {
+    "known_text": "we needed someone's help",
+    "target_text": "avevamo bisogno di aiuto da qualcuno"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0605L01B02",
+     "moved_by": "cs #988"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "we needed someone's help",
+    "lego_count": 4,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 36,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 605,
+    "target_text": "avevamo bisogno di aiuto da qualcuno",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B03",
+   "slot": "known",
+   "audio_id": "f5ec55e2-d1a6-43be-abc6-8919ee201dee",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B03",
+   "slot": "target1",
+   "audio_id": "d5d0cfd7-4280-4b5b-b965-60bead641459",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B03",
+   "slot": "target2",
+   "audio_id": "301acf8c-fa6a-449a-8c93-57aea61f47e2",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01U04",
+   "expect": {
+    "known_text": "she saw that we needed help",
+    "target_text": "ha visto che avevamo bisogno di aiuto"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:19:53.994Z",
+     "moved_from": "S0605L01U04",
+     "moved_by": "cs #988"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "she saw that we needed help",
+    "lego_count": 6,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 37,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "ha visto che avevamo bisogno di aiuto",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U01",
+   "slot": "known",
+   "audio_id": "2620cba8-c0a5-4f88-88d0-14caa3eec92c",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U01",
+   "slot": "target1",
+   "audio_id": "2a0a603c-060e-4bee-b154-46f32039717e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U01",
+   "slot": "target2",
+   "audio_id": "7c4e7936-a3e0-4faa-b864-b292357c60cd",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01U01",
+   "expect": {
+    "known_text": "we needed help at the time",
+    "target_text": "avevamo bisogno di aiuto in quel periodo"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:19:53.994Z",
+     "moved_from": "S0605L01U01",
+     "moved_by": "cs #988"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 134217728,
+    "hand_order": null,
+    "known_text": "we needed help at the time",
+    "lego_count": 6,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 40,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "avevamo bisogno di aiuto in quel periodo",
+    "lego_position": "start",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U02",
+   "slot": "known",
+   "audio_id": "539ab1f7-eac1-4a0a-9b4a-79073472a773",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U02",
+   "slot": "target1",
+   "audio_id": "4f87e35b-4433-4765-a9f9-9db94eff6c85",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U02",
+   "slot": "target2",
+   "audio_id": "b2ad8ab1-8a00-4e2b-babb-aa49c457692c",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01U02",
+   "expect": {
+    "known_text": "we needed help to finish",
+    "target_text": "avevamo bisogno di aiuto per finire"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:19:53.994Z",
+     "moved_from": "S0605L01U02",
+     "moved_by": "cs #988"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32,
+    "hand_order": null,
+    "known_text": "we needed help to finish",
+    "lego_count": 5,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 35,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "avevamo bisogno di aiuto per finire",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U03",
+   "slot": "known",
+   "audio_id": "3a90482d-f39a-4782-8bde-4a48da55c301",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U03",
+   "slot": "target1",
+   "audio_id": "7867bb7d-7588-4273-89c1-be6efd605109",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U03",
+   "slot": "target2",
+   "audio_id": "463a6c9a-40ea-4fb0-9100-65d598570728",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01U03",
+   "expect": {
+    "known_text": "that's why we needed help",
+    "target_text": "è per questo che avevamo bisogno di aiuto"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:19:53.994Z",
+     "moved_from": "S0605L01U03",
+     "moved_by": "cs #988"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 16384,
+    "hand_order": null,
+    "known_text": "that's why we needed help",
+    "lego_count": 5,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 41,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "è per questo che avevamo bisogno di aiuto",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U04",
+   "slot": "known",
+   "audio_id": "4d2555a0-7c94-4ce9-aa09-f49a69d9f265",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U04",
+   "slot": "target1",
+   "audio_id": "121fc02b-6aed-47f5-8050-35d763ddc4e8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U04",
+   "slot": "target2",
+   "audio_id": "38d70399-a24a-4ac0-a0d8-80e32a35a417",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01U06",
+   "expect": {
+    "known_text": "because we needed help",
+    "target_text": "perché avevamo bisogno di aiuto"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02U05",
+    "status": "draft",
+    "lego_id": "S0605L01",
+    "metadata": {
+     "job": "#635·I",
+     "why": "own last new LEGO",
+     "format": "build_use",
+     "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+     "seed_sentence_of": 605,
+     "moved_from": "S0605L01U06",
+     "moved_by": "cs #988"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 16384,
+    "hand_order": null,
+    "known_text": "because we needed help",
+    "lego_count": 5,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 31,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "perché avevamo bisogno di aiuto",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U05",
+   "slot": "known",
+   "audio_id": "6655050f-75e6-4a96-81ae-5966ab5c4d13",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U05",
+   "slot": "target1",
+   "audio_id": "6b50b260-58e5-49f7-b7b1-256e4991bebf",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U05",
+   "slot": "target2",
+   "audio_id": "b9ff25db-5f04-4ef9-9120-04a06c87862b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0605L01U05",
+   "expect": {
+    "known_text": "we told them we needed help",
+    "target_text": "gli abbiamo detto che avevamo bisogno di aiuto"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T17:19:53.994Z",
+     "moved_from": "S0605L01U05",
+     "moved_by": "cs #988"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 2048,
+    "hand_order": null,
+    "known_text": "we told them we needed help",
+    "lego_count": 6,
+    "lego_index": 2,
+    "qa_checked": null,
+    "word_count": 46,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U06",
+   "slot": "known",
+   "audio_id": "0f570432-3488-4825-8aea-118a49015989",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U06",
+   "slot": "target1",
+   "audio_id": "07c370cc-486b-46a2-848e-25a422a1923d",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02U06",
+   "slot": "target2",
+   "audio_id": "4f5518f1-7cc6-4ed2-90b5-08e426bd7bc8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L01B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "help",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 5,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 605,
+    "target_text": "aiuto",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B04",
+   "slot": "known",
+   "audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B04",
+   "slot": "target1",
+   "audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B04",
+   "slot": "target2",
+   "audio_id": "763b3455-a1ad-4063-808f-5fe1f5e1c2b4"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L02B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "we needed",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 18,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 605,
+    "target_text": "avevamo bisogno di",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B04",
+   "slot": "known",
+   "audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B04",
+   "slot": "target1",
+   "audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L02B04",
+   "slot": "target2",
+   "audio_id": "f8b53b4e-8711-4461-984f-f4971a1996b7"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L01B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "without help",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 11,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 605,
+    "target_text": "senza aiuto",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B05",
+   "slot": "known",
+   "audio_id": "4df78539-ed9a-4945-9cbc-31d4b4d7df9b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B05",
+   "slot": "target1",
+   "audio_id": "fbb6e65c-e79c-4542-9357-2f6a6db2d787"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B05",
+   "slot": "target2",
+   "audio_id": "6a4bd079-7dba-444f-a631-a8ba74819ba7"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L01B06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I need help",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 19,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 605,
+    "target_text": "ho bisogno di aiuto",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B06",
+   "slot": "known",
+   "audio_id": "d14461b7-03f2-4530-9543-6d325f74230b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B06",
+   "slot": "target1",
+   "audio_id": "a69d1289-9781-461a-b135-0a6f3a2a3246"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01B06",
+   "slot": "target2",
+   "audio_id": "5f2e619a-cd91-46cf-9285-d442a728abab"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L01U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I don't need help",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 23,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "non ho bisogno di aiuto",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U08",
+   "slot": "known",
+   "audio_id": "2c1a7deb-bda0-494e-b022-4ccd74d3a8ce"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U08",
+   "slot": "target1",
+   "audio_id": "2be47e45-6568-4bc9-8f3b-436c6da437f8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U08",
+   "slot": "target2",
+   "audio_id": "82ac863c-3437-4f3a-8398-02e20ec1133b"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L01U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "he didn't need help",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 26,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "non aveva bisogno di aiuto",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U09",
+   "slot": "known",
+   "audio_id": "12a888c2-e4b7-4d85-ae69-1df0fd1bd63a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U09",
+   "slot": "target1",
+   "audio_id": "505d00d8-6f37-40db-baed-605b6a2c204b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U09",
+   "slot": "target2",
+   "audio_id": "3378bc68-2f25-408d-a490-26beb2eaf310"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L01U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "it's difficult to finish without help",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 30,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "è difficile finire senza aiuto",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U10",
+   "slot": "known",
+   "audio_id": "f89a5a39-10d6-4516-9de6-85051079ae7d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U10",
+   "slot": "target1",
+   "audio_id": "4448c489-dd35-4cb1-8c33-c4f2e930a607"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U10",
+   "slot": "target2",
+   "audio_id": "244e2f46-6f4f-4089-b736-fe11e05cd488"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L01U11",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I need help to finish this",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 37,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "ho bisogno di aiuto per finire questo",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U11",
+   "slot": "known",
+   "audio_id": "b964eff5-3d8b-4c08-a349-6049a562e5f2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U11",
+   "slot": "target1",
+   "audio_id": "3890bbf8-9d42-4db0-bfbf-f3e81a0a3a21"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U11",
+   "slot": "target2",
+   "audio_id": "2749fea8-8ba1-4b80-b306-a167258cc632"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0605L01U12",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "he doesn't need help now",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 30,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 605,
+    "target_text": "non ha bisogno di aiuto adesso",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U12",
+   "slot": "known",
+   "audio_id": "5c361dad-3cc8-4852-8503-bd620000ecf8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U12",
+   "slot": "target1",
+   "audio_id": "b7f73290-9106-4618-8225-77d6ec79618a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0605L01U12",
+   "slot": "target2",
+   "audio_id": "bd357b6d-7bd5-4ff3-bb6d-0ff55e23215b"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "661468c2-db99-483c-937f-f3d2f6bb1341",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L01"
+    },
+    "before": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "type": "M",
+     "components": [
+      {
+       "known": "we needed",
+       "target": "avevamo bisogno"
+      },
+      {
+       "known": "help",
+       "target": "di aiuto"
+      }
+     ],
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "target1_audio_id": "beb85bef-409a-4069-ae30-2aaf032c3fa7",
+     "target2_audio_id": "9cb9a986-de32-413a-93a8-21c2edae92f5",
+     "presentation_audio_id": "e91d05a6-2cce-4b59-9784-8f9a97233aa2"
+    },
+    "after": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "known_text": "help",
+     "target_text": "aiuto",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L01"
+    },
+    "before": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "known_audio_id": null,
+     "known_text": "help",
+     "target_text": "aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "known_text": "help",
+     "target_text": "aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L01"
+    },
+    "before": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "target1_audio_id": null,
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "target1_audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f",
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L01"
+    },
+    "before": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "target2_audio_id": null,
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target1_audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "target2_audio_id": "763b3455-a1ad-4063-808f-5fe1f5e1c2b4",
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target1_audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L01"
+    },
+    "before": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "presentation_audio_id": null,
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target1_audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f",
+     "target2_audio_id": "763b3455-a1ad-4063-808f-5fe1f5e1c2b4"
+    },
+    "after": {
+     "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "presentation_audio_id": "a074cabf-ca12-4ee5-8d07-d69c22b3876e",
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target1_audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f",
+     "target2_audio_id": "763b3455-a1ad-4063-808f-5fe1f5e1c2b4"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 605,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L02"
+    },
+    "before": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "known_audio_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L02"
+    },
+    "before": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "target1_audio_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "target1_audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce",
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L02"
+    },
+    "before": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "target2_audio_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target1_audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "target2_audio_id": "f8b53b4e-8711-4461-984f-f4971a1996b7",
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target1_audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0605L02"
+    },
+    "before": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "presentation_audio_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target1_audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce",
+     "target2_audio_id": "f8b53b4e-8711-4461-984f-f4971a1996b7"
+    },
+    "after": {
+     "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L02",
+     "presentation_audio_id": "57f79644-62fd-4827-9479-d6e59bffb7ce",
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target1_audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce",
+     "target2_audio_id": "f8b53b4e-8711-4461-984f-f4971a1996b7"
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01C01",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target1_audio_id": "2691c3dc-b184-485b-b4e5-8b16ae7ddd91",
+     "target2_audio_id": "23f19546-e1b8-493a-9bff-ce47cb1b6738",
+     "presentation_audio_id": "4ed63022-fea0-451d-940d-35768d76d76e"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01C02",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "help",
+     "target_text": "di aiuto",
+     "known_audio_id": "4a791ff0-1f31-43fe-93ad-d75d492d841f",
+     "target1_audio_id": "2918ba3d-c51a-49f8-a0b6-d408b11315e0",
+     "target2_audio_id": "514eb7ac-52d5-4c97-a379-1445797aa051",
+     "presentation_audio_id": "e5af6c72-196e-4f1b-aaca-408bc603f562"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B01",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "target1_audio_id": "beb85bef-409a-4069-ae30-2aaf032c3fa7",
+     "target2_audio_id": "9cb9a986-de32-413a-93a8-21c2edae92f5",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02B01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02B01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "beb85bef-409a-4069-ae30-2aaf032c3fa7",
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "target1_audio_id": "beb85bef-409a-4069-ae30-2aaf032c3fa7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "9cb9a986-de32-413a-93a8-21c2edae92f5",
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "target1_audio_id": "beb85bef-409a-4069-ae30-2aaf032c3fa7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B03",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "known_audio_id": "1a80dbc2-41f8-4979-82ec-33cd620bb3df",
+     "target1_audio_id": "4a2f3fa2-42d0-4125-aba9-0e777a7b9c5d",
+     "target2_audio_id": "d7cf3c2e-5a04-4777-946e-d1c739870974",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02B02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02B02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1a80dbc2-41f8-4979-82ec-33cd620bb3df",
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "known_audio_id": "1a80dbc2-41f8-4979-82ec-33cd620bb3df",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "4a2f3fa2-42d0-4125-aba9-0e777a7b9c5d",
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "known_audio_id": "1a80dbc2-41f8-4979-82ec-33cd620bb3df",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "known_audio_id": "1a80dbc2-41f8-4979-82ec-33cd620bb3df",
+     "target1_audio_id": "4a2f3fa2-42d0-4125-aba9-0e777a7b9c5d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "d7cf3c2e-5a04-4777-946e-d1c739870974",
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "known_audio_id": "1a80dbc2-41f8-4979-82ec-33cd620bb3df",
+     "target1_audio_id": "4a2f3fa2-42d0-4125-aba9-0e777a7b9c5d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B02",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "known_audio_id": "f5ec55e2-d1a6-43be-abc6-8919ee201dee",
+     "target1_audio_id": "d5d0cfd7-4280-4b5b-b965-60bead641459",
+     "target2_audio_id": "301acf8c-fa6a-449a-8c93-57aea61f47e2",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02B03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f5ec55e2-d1a6-43be-abc6-8919ee201dee",
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "known_audio_id": "f5ec55e2-d1a6-43be-abc6-8919ee201dee",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "d5d0cfd7-4280-4b5b-b965-60bead641459",
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "known_audio_id": "f5ec55e2-d1a6-43be-abc6-8919ee201dee",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "known_audio_id": "f5ec55e2-d1a6-43be-abc6-8919ee201dee",
+     "target1_audio_id": "d5d0cfd7-4280-4b5b-b965-60bead641459",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "301acf8c-fa6a-449a-8c93-57aea61f47e2",
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "known_audio_id": "f5ec55e2-d1a6-43be-abc6-8919ee201dee",
+     "target1_audio_id": "d5d0cfd7-4280-4b5b-b965-60bead641459",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "known_audio_id": "2620cba8-c0a5-4f88-88d0-14caa3eec92c",
+     "target1_audio_id": "2a0a603c-060e-4bee-b154-46f32039717e",
+     "target2_audio_id": "7c4e7936-a3e0-4faa-b864-b292357c60cd",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02U01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02U01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "2620cba8-c0a5-4f88-88d0-14caa3eec92c",
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "known_audio_id": "2620cba8-c0a5-4f88-88d0-14caa3eec92c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "2a0a603c-060e-4bee-b154-46f32039717e",
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "known_audio_id": "2620cba8-c0a5-4f88-88d0-14caa3eec92c",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "known_audio_id": "2620cba8-c0a5-4f88-88d0-14caa3eec92c",
+     "target1_audio_id": "2a0a603c-060e-4bee-b154-46f32039717e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U01",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "7c4e7936-a3e0-4faa-b864-b292357c60cd",
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "known_audio_id": "2620cba8-c0a5-4f88-88d0-14caa3eec92c",
+     "target1_audio_id": "2a0a603c-060e-4bee-b154-46f32039717e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U01",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "known_audio_id": "539ab1f7-eac1-4a0a-9b4a-79073472a773",
+     "target1_audio_id": "4f87e35b-4433-4765-a9f9-9db94eff6c85",
+     "target2_audio_id": "b2ad8ab1-8a00-4e2b-babb-aa49c457692c",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02U02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02U02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "539ab1f7-eac1-4a0a-9b4a-79073472a773",
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "known_audio_id": "539ab1f7-eac1-4a0a-9b4a-79073472a773",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "4f87e35b-4433-4765-a9f9-9db94eff6c85",
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "known_audio_id": "539ab1f7-eac1-4a0a-9b4a-79073472a773",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "known_audio_id": "539ab1f7-eac1-4a0a-9b4a-79073472a773",
+     "target1_audio_id": "4f87e35b-4433-4765-a9f9-9db94eff6c85",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U02",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "b2ad8ab1-8a00-4e2b-babb-aa49c457692c",
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "known_audio_id": "539ab1f7-eac1-4a0a-9b4a-79073472a773",
+     "target1_audio_id": "4f87e35b-4433-4765-a9f9-9db94eff6c85",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U02",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "known_audio_id": "3a90482d-f39a-4782-8bde-4a48da55c301",
+     "target1_audio_id": "7867bb7d-7588-4273-89c1-be6efd605109",
+     "target2_audio_id": "463a6c9a-40ea-4fb0-9100-65d598570728",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02U03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02U03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3a90482d-f39a-4782-8bde-4a48da55c301",
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "known_audio_id": "3a90482d-f39a-4782-8bde-4a48da55c301",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "7867bb7d-7588-4273-89c1-be6efd605109",
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "known_audio_id": "3a90482d-f39a-4782-8bde-4a48da55c301",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "known_audio_id": "3a90482d-f39a-4782-8bde-4a48da55c301",
+     "target1_audio_id": "7867bb7d-7588-4273-89c1-be6efd605109",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U03",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "463a6c9a-40ea-4fb0-9100-65d598570728",
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "known_audio_id": "3a90482d-f39a-4782-8bde-4a48da55c301",
+     "target1_audio_id": "7867bb7d-7588-4273-89c1-be6efd605109",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U03",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "known_audio_id": "4d2555a0-7c94-4ce9-aa09-f49a69d9f265",
+     "target1_audio_id": "121fc02b-6aed-47f5-8050-35d763ddc4e8",
+     "target2_audio_id": "38d70399-a24a-4ac0-a0d8-80e32a35a417",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02U04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02U04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "4d2555a0-7c94-4ce9-aa09-f49a69d9f265",
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "known_audio_id": "4d2555a0-7c94-4ce9-aa09-f49a69d9f265",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "121fc02b-6aed-47f5-8050-35d763ddc4e8",
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "known_audio_id": "4d2555a0-7c94-4ce9-aa09-f49a69d9f265",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "known_audio_id": "4d2555a0-7c94-4ce9-aa09-f49a69d9f265",
+     "target1_audio_id": "121fc02b-6aed-47f5-8050-35d763ddc4e8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "38d70399-a24a-4ac0-a0d8-80e32a35a417",
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "known_audio_id": "4d2555a0-7c94-4ce9-aa09-f49a69d9f265",
+     "target1_audio_id": "121fc02b-6aed-47f5-8050-35d763ddc4e8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": "S0605L01",
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "known_audio_id": "6655050f-75e6-4a96-81ae-5966ab5c4d13",
+     "target1_audio_id": "6b50b260-58e5-49f7-b7b1-256e4991bebf",
+     "target2_audio_id": "b9ff25db-5f04-4ef9-9120-04a06c87862b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02U05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02U05",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L01",
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U05",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L01",
+     "known_audio_id": null,
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U05",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L01",
+     "known_audio_id": "6655050f-75e6-4a96-81ae-5966ab5c4d13",
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U05",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L01",
+     "target1_audio_id": null,
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "known_audio_id": "6655050f-75e6-4a96-81ae-5966ab5c4d13",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U05",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L01",
+     "target1_audio_id": "6b50b260-58e5-49f7-b7b1-256e4991bebf",
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "known_audio_id": "6655050f-75e6-4a96-81ae-5966ab5c4d13",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U05",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L01",
+     "target2_audio_id": null,
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "known_audio_id": "6655050f-75e6-4a96-81ae-5966ab5c4d13",
+     "target1_audio_id": "6b50b260-58e5-49f7-b7b1-256e4991bebf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U05",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": "S0605L01",
+     "target2_audio_id": "b9ff25db-5f04-4ef9-9120-04a06c87862b",
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "known_audio_id": "6655050f-75e6-4a96-81ae-5966ab5c4d13",
+     "target1_audio_id": "6b50b260-58e5-49f7-b7b1-256e4991bebf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "known_audio_id": "0f570432-3488-4825-8aea-118a49015989",
+     "target1_audio_id": "07c370cc-486b-46a2-848e-25a422a1923d",
+     "target2_audio_id": "4f5518f1-7cc6-4ed2-90b5-08e426bd7bc8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02U06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02U06",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U06",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U06",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0f570432-3488-4825-8aea-118a49015989",
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U06",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "known_audio_id": "0f570432-3488-4825-8aea-118a49015989",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U06",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "07c370cc-486b-46a2-848e-25a422a1923d",
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "known_audio_id": "0f570432-3488-4825-8aea-118a49015989",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02U06",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "known_audio_id": "0f570432-3488-4825-8aea-118a49015989",
+     "target1_audio_id": "07c370cc-486b-46a2-848e-25a422a1923d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02U06",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "4f5518f1-7cc6-4ed2-90b5-08e426bd7bc8",
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "known_audio_id": "0f570432-3488-4825-8aea-118a49015989",
+     "target1_audio_id": "07c370cc-486b-46a2-848e-25a422a1923d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L01B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L01B04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "help",
+     "target_text": "aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "known_text": "help",
+     "target_text": "aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f",
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target1_audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "763b3455-a1ad-4063-808f-5fe1f5e1c2b4",
+     "known_text": "help",
+     "target_text": "aiuto",
+     "known_audio_id": "d4378785-e2ff-406f-a8f3-407310d49df1",
+     "target1_audio_id": "6be7743e-a104-4399-b4e7-7e68d154e99f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L02B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L02B04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce",
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L02B04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target1_audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L02B04",
+     "seed_number": 605,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "f8b53b4e-8711-4461-984f-f4971a1996b7",
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno di",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target1_audio_id": "9850e67f-17e3-492d-9a75-a4338fe12bce",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L01B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L01B05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "without help",
+     "target_text": "senza aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "without help",
+     "target_text": "senza aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4df78539-ed9a-4945-9cbc-31d4b4d7df9b",
+     "known_text": "without help",
+     "target_text": "senza aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "without help",
+     "target_text": "senza aiuto",
+     "known_audio_id": "4df78539-ed9a-4945-9cbc-31d4b4d7df9b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "fbb6e65c-e79c-4542-9357-2f6a6db2d787",
+     "known_text": "without help",
+     "target_text": "senza aiuto",
+     "known_audio_id": "4df78539-ed9a-4945-9cbc-31d4b4d7df9b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "without help",
+     "target_text": "senza aiuto",
+     "known_audio_id": "4df78539-ed9a-4945-9cbc-31d4b4d7df9b",
+     "target1_audio_id": "fbb6e65c-e79c-4542-9357-2f6a6db2d787",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "6a4bd079-7dba-444f-a631-a8ba74819ba7",
+     "known_text": "without help",
+     "target_text": "senza aiuto",
+     "known_audio_id": "4df78539-ed9a-4945-9cbc-31d4b4d7df9b",
+     "target1_audio_id": "fbb6e65c-e79c-4542-9357-2f6a6db2d787",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L01B06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L01B06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need help",
+     "target_text": "ho bisogno di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I need help",
+     "target_text": "ho bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d14461b7-03f2-4530-9543-6d325f74230b",
+     "known_text": "I need help",
+     "target_text": "ho bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I need help",
+     "target_text": "ho bisogno di aiuto",
+     "known_audio_id": "d14461b7-03f2-4530-9543-6d325f74230b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "a69d1289-9781-461a-b135-0a6f3a2a3246",
+     "known_text": "I need help",
+     "target_text": "ho bisogno di aiuto",
+     "known_audio_id": "d14461b7-03f2-4530-9543-6d325f74230b",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01B06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01B06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I need help",
+     "target_text": "ho bisogno di aiuto",
+     "known_audio_id": "d14461b7-03f2-4530-9543-6d325f74230b",
+     "target1_audio_id": "a69d1289-9781-461a-b135-0a6f3a2a3246",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01B06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "5f2e619a-cd91-46cf-9285-d442a728abab",
+     "known_text": "I need help",
+     "target_text": "ho bisogno di aiuto",
+     "known_audio_id": "d14461b7-03f2-4530-9543-6d325f74230b",
+     "target1_audio_id": "a69d1289-9781-461a-b135-0a6f3a2a3246",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L01U08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I don't need help",
+     "target_text": "non ho bisogno di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I don't need help",
+     "target_text": "non ho bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2c1a7deb-bda0-494e-b022-4ccd74d3a8ce",
+     "known_text": "I don't need help",
+     "target_text": "non ho bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I don't need help",
+     "target_text": "non ho bisogno di aiuto",
+     "known_audio_id": "2c1a7deb-bda0-494e-b022-4ccd74d3a8ce",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "2be47e45-6568-4bc9-8f3b-436c6da437f8",
+     "known_text": "I don't need help",
+     "target_text": "non ho bisogno di aiuto",
+     "known_audio_id": "2c1a7deb-bda0-494e-b022-4ccd74d3a8ce",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I don't need help",
+     "target_text": "non ho bisogno di aiuto",
+     "known_audio_id": "2c1a7deb-bda0-494e-b022-4ccd74d3a8ce",
+     "target1_audio_id": "2be47e45-6568-4bc9-8f3b-436c6da437f8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U08",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "82ac863c-3437-4f3a-8398-02e20ec1133b",
+     "known_text": "I don't need help",
+     "target_text": "non ho bisogno di aiuto",
+     "known_audio_id": "2c1a7deb-bda0-494e-b022-4ccd74d3a8ce",
+     "target1_audio_id": "2be47e45-6568-4bc9-8f3b-436c6da437f8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L01U09"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he didn't need help",
+     "target_text": "non aveva bisogno di aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "he didn't need help",
+     "target_text": "non aveva bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "12a888c2-e4b7-4d85-ae69-1df0fd1bd63a",
+     "known_text": "he didn't need help",
+     "target_text": "non aveva bisogno di aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "he didn't need help",
+     "target_text": "non aveva bisogno di aiuto",
+     "known_audio_id": "12a888c2-e4b7-4d85-ae69-1df0fd1bd63a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "505d00d8-6f37-40db-baed-605b6a2c204b",
+     "known_text": "he didn't need help",
+     "target_text": "non aveva bisogno di aiuto",
+     "known_audio_id": "12a888c2-e4b7-4d85-ae69-1df0fd1bd63a",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "he didn't need help",
+     "target_text": "non aveva bisogno di aiuto",
+     "known_audio_id": "12a888c2-e4b7-4d85-ae69-1df0fd1bd63a",
+     "target1_audio_id": "505d00d8-6f37-40db-baed-605b6a2c204b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U09",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "3378bc68-2f25-408d-a490-26beb2eaf310",
+     "known_text": "he didn't need help",
+     "target_text": "non aveva bisogno di aiuto",
+     "known_audio_id": "12a888c2-e4b7-4d85-ae69-1df0fd1bd63a",
+     "target1_audio_id": "505d00d8-6f37-40db-baed-605b6a2c204b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L01U10"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L01U10",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "it's difficult to finish without help",
+     "target_text": "è difficile finire senza aiuto",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U10",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "it's difficult to finish without help",
+     "target_text": "è difficile finire senza aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U10",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "f89a5a39-10d6-4516-9de6-85051079ae7d",
+     "known_text": "it's difficult to finish without help",
+     "target_text": "è difficile finire senza aiuto",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U10",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "it's difficult to finish without help",
+     "target_text": "è difficile finire senza aiuto",
+     "known_audio_id": "f89a5a39-10d6-4516-9de6-85051079ae7d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U10",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "4448c489-dd35-4cb1-8c33-c4f2e930a607",
+     "known_text": "it's difficult to finish without help",
+     "target_text": "è difficile finire senza aiuto",
+     "known_audio_id": "f89a5a39-10d6-4516-9de6-85051079ae7d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 84,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U10",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "it's difficult to finish without help",
+     "target_text": "è difficile finire senza aiuto",
+     "known_audio_id": "f89a5a39-10d6-4516-9de6-85051079ae7d",
+     "target1_audio_id": "4448c489-dd35-4cb1-8c33-c4f2e930a607",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U10",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "244e2f46-6f4f-4089-b736-fe11e05cd488",
+     "known_text": "it's difficult to finish without help",
+     "target_text": "è difficile finire senza aiuto",
+     "known_audio_id": "f89a5a39-10d6-4516-9de6-85051079ae7d",
+     "target1_audio_id": "4448c489-dd35-4cb1-8c33-c4f2e930a607",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 85,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L01U11"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L01U11",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need help to finish this",
+     "target_text": "ho bisogno di aiuto per finire questo",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 86,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U11",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I need help to finish this",
+     "target_text": "ho bisogno di aiuto per finire questo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U11",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b964eff5-3d8b-4c08-a349-6049a562e5f2",
+     "known_text": "I need help to finish this",
+     "target_text": "ho bisogno di aiuto per finire questo",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 87,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U11",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I need help to finish this",
+     "target_text": "ho bisogno di aiuto per finire questo",
+     "known_audio_id": "b964eff5-3d8b-4c08-a349-6049a562e5f2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U11",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "3890bbf8-9d42-4db0-bfbf-f3e81a0a3a21",
+     "known_text": "I need help to finish this",
+     "target_text": "ho bisogno di aiuto per finire questo",
+     "known_audio_id": "b964eff5-3d8b-4c08-a349-6049a562e5f2",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 88,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U11",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I need help to finish this",
+     "target_text": "ho bisogno di aiuto per finire questo",
+     "known_audio_id": "b964eff5-3d8b-4c08-a349-6049a562e5f2",
+     "target1_audio_id": "3890bbf8-9d42-4db0-bfbf-f3e81a0a3a21",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U11",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "2749fea8-8ba1-4b80-b306-a167258cc632",
+     "known_text": "I need help to finish this",
+     "target_text": "ho bisogno di aiuto per finire questo",
+     "known_audio_id": "b964eff5-3d8b-4c08-a349-6049a562e5f2",
+     "target1_audio_id": "3890bbf8-9d42-4db0-bfbf-f3e81a0a3a21",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 89,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0605L01U12"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0605L01U12",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he doesn't need help now",
+     "target_text": "non ha bisogno di aiuto adesso",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 90,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U12",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "he doesn't need help now",
+     "target_text": "non ha bisogno di aiuto adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U12",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5c361dad-3cc8-4852-8503-bd620000ecf8",
+     "known_text": "he doesn't need help now",
+     "target_text": "non ha bisogno di aiuto adesso",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 91,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U12",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "he doesn't need help now",
+     "target_text": "non ha bisogno di aiuto adesso",
+     "known_audio_id": "5c361dad-3cc8-4852-8503-bd620000ecf8",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U12",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "b7f73290-9106-4618-8225-77d6ec79618a",
+     "known_text": "he doesn't need help now",
+     "target_text": "non ha bisogno di aiuto adesso",
+     "known_audio_id": "5c361dad-3cc8-4852-8503-bd620000ecf8",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 92,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0605L01U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0605L01U12",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "he doesn't need help now",
+     "target_text": "non ha bisogno di aiuto adesso",
+     "known_audio_id": "5c361dad-3cc8-4852-8503-bd620000ecf8",
+     "target1_audio_id": "b7f73290-9106-4618-8225-77d6ec79618a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0605L01U12",
+     "seed_number": 605,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "bd357b6d-7bd5-4ff3-bb6d-0ff55e23215b",
+     "known_text": "he doesn't need help now",
+     "target_text": "non ha bisogno di aiuto adesso",
+     "known_audio_id": "5c361dad-3cc8-4852-8503-bd620000ecf8",
+     "target1_audio_id": "b7f73290-9106-4618-8225-77d6ec79618a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0605L01",
+      "S0605L02"
+     ]
+    },
+    "considered": 0,
+    "rewritten": [],
+    "needs_a_person": [],
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U12",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U12",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U12",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L01U12",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U11",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U11",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U11",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L01U11",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L01U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L01U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L01U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L01B06",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L01B05",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L01B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L01B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01U05",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 10,
+     "known_text": "we told them we needed help",
+     "target_text": "gli abbiamo detto che avevamo bisogno di aiuto",
+     "word_count": 46,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:19:53.994Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "0f570432-3488-4825-8aea-118a49015989",
+     "target1_audio_id": "07c370cc-486b-46a2-848e-25a422a1923d",
+     "target2_audio_id": "4f5518f1-7cc6-4ed2-90b5-08e426bd7bc8",
+     "qa_checked": null,
+     "target1_duration_ms": 2760,
+     "target2_duration_ms": 2520,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "gli",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " abbiamo",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " detto",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "we needed help",
+       "legoId": "S0605L01",
+       "target": " avevamo bisogno di aiuto",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 2048,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02U05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01U06",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 11,
+     "known_text": "because we needed help",
+     "target_text": "perché avevamo bisogno di aiuto",
+     "word_count": 31,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "job": "#635·I",
+      "why": "own last new LEGO",
+      "format": "build_use",
+      "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+      "seed_sentence_of": 605
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-09-28T23:01:55.746Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "6655050f-75e6-4a96-81ae-5966ab5c4d13",
+     "target1_audio_id": "6b50b260-58e5-49f7-b7b1-256e4991bebf",
+     "target2_audio_id": "b9ff25db-5f04-4ef9-9120-04a06c87862b",
+     "qa_checked": null,
+     "target1_duration_ms": 2184,
+     "target2_duration_ms": 1944,
+     "lego_id": "S0605L01",
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 16384,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02U04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01U03",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 8,
+     "known_text": "that's why we needed help",
+     "target_text": "è per questo che avevamo bisogno di aiuto",
+     "word_count": 41,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:19:53.994Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "4d2555a0-7c94-4ce9-aa09-f49a69d9f265",
+     "target1_audio_id": "121fc02b-6aed-47f5-8050-35d763ddc4e8",
+     "target2_audio_id": "38d70399-a24a-4ac0-a0d8-80e32a35a417",
+     "qa_checked": null,
+     "target1_duration_ms": 2832,
+     "target2_duration_ms": 2664,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "è",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " per",
+       "isGhost": true
+      },
+      {
+       "known": "this",
+       "legoId": "S0126L01",
+       "target": " questo",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "we needed help",
+       "legoId": "S0605L01",
+       "target": " avevamo bisogno di aiuto",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 16384,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02U03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01U02",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 7,
+     "known_text": "we needed help to finish",
+     "target_text": "avevamo bisogno di aiuto per finire",
+     "word_count": 35,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:19:53.994Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "3a90482d-f39a-4782-8bde-4a48da55c301",
+     "target1_audio_id": "7867bb7d-7588-4273-89c1-be6efd605109",
+     "target2_audio_id": "463a6c9a-40ea-4fb0-9100-65d598570728",
+     "qa_checked": null,
+     "target1_duration_ms": 2592,
+     "target2_duration_ms": 2280,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "we needed help",
+       "legoId": "S0605L01",
+       "target": "avevamo bisogno di aiuto",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " per",
+       "isGhost": true
+      },
+      {
+       "known": "to finish",
+       "legoId": "S0050L02",
+       "target": " finire",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 32,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02U02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01U01",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 6,
+     "known_text": "we needed help at the time",
+     "target_text": "avevamo bisogno di aiuto in quel periodo",
+     "word_count": 40,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:19:53.994Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "539ab1f7-eac1-4a0a-9b4a-79073472a773",
+     "target1_audio_id": "4f87e35b-4433-4765-a9f9-9db94eff6c85",
+     "target2_audio_id": "b2ad8ab1-8a00-4e2b-babb-aa49c457692c",
+     "qa_checked": null,
+     "target1_duration_ms": 2832,
+     "target2_duration_ms": 2352,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "we needed help",
+       "legoId": "S0605L01",
+       "target": "avevamo bisogno di aiuto",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "at the time",
+       "legoId": "S0603L04",
+       "target": " in quel periodo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2310,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 134217728,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02U01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01U04",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 9,
+     "known_text": "she saw that we needed help",
+     "target_text": "ha visto che avevamo bisogno di aiuto",
+     "word_count": 37,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T17:19:53.994Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "2620cba8-c0a5-4f88-88d0-14caa3eec92c",
+     "target1_audio_id": "2a0a603c-060e-4bee-b154-46f32039717e",
+     "target2_audio_id": "7c4e7936-a3e0-4faa-b864-b292357c60cd",
+     "qa_checked": null,
+     "target1_duration_ms": 2520,
+     "target2_duration_ms": 2112,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "ha",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " visto",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "we needed help",
+       "legoId": "S0605L01",
+       "target": " avevamo bisogno di aiuto",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01B02",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 4,
+     "known_text": "we needed someone's help",
+     "target_text": "avevamo bisogno di aiuto da qualcuno",
+     "word_count": 36,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "f5ec55e2-d1a6-43be-abc6-8919ee201dee",
+     "target1_audio_id": "d5d0cfd7-4280-4b5b-b965-60bead641459",
+     "target2_audio_id": "301acf8c-fa6a-449a-8c93-57aea61f47e2",
+     "qa_checked": null,
+     "target1_duration_ms": 2760,
+     "target2_duration_ms": 2352,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "we needed help",
+       "legoId": "S0605L01",
+       "target": "avevamo bisogno di aiuto",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " da",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " qualcuno",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02B02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01B03",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 5,
+     "known_text": "we needed some help",
+     "target_text": "avevamo bisogno di un po' di aiuto",
+     "word_count": 34,
+     "lego_count": 4,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": null,
+     "known_audio_id": "1a80dbc2-41f8-4979-82ec-33cd620bb3df",
+     "target1_audio_id": "4a2f3fa2-42d0-4125-aba9-0e777a7b9c5d",
+     "target2_audio_id": "d7cf3c2e-5a04-4777-946e-d1c739870974",
+     "qa_checked": null,
+     "target1_duration_ms": 2280,
+     "target2_duration_ms": 1944,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "we needed help",
+       "legoId": "S0605L01",
+       "target": "avevamo",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": "S0605L01",
+       "target": " bisogno",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": "S0605L01",
+       "target": " di",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " un",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " po'",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " di",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": "S0605L01",
+       "target": " aiuto",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0605L02B01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0605L02B01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01B01",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 3,
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "word_count": 24,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "lego"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "target1_audio_id": "beb85bef-409a-4069-ae30-2aaf032c3fa7",
+     "target2_audio_id": "9cb9a986-de32-413a-93a8-21c2edae92f5",
+     "qa_checked": null,
+     "target1_duration_ms": 1944,
+     "target2_duration_ms": 1704,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "we needed help",
+       "legoId": "S0605L01",
+       "target": "avevamo bisogno di aiuto",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01C02",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "help",
+     "target_text": "di aiuto",
+     "word_count": 8,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "4a791ff0-1f31-43fe-93ad-d75d492d841f",
+     "target1_audio_id": "2918ba3d-c51a-49f8-a0b6-d408b11315e0",
+     "target2_audio_id": "514eb7ac-52d5-4c97-a379-1445797aa051",
+     "qa_checked": null,
+     "target1_duration_ms": 1107,
+     "target2_duration_ms": 880,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "e5af6c72-196e-4f1b-aaca-408bc603f562",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "than",
+       "legoId": "S0042L02",
+       "target": "di",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " aiuto",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0605L01C01",
+     "seed_number": 605,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "we needed",
+     "target_text": "avevamo bisogno",
+     "word_count": 15,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T17:19:54.030Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "f07a17fd-ed0d-41cf-970c-f7de304d7615",
+     "target1_audio_id": "2691c3dc-b184-485b-b4e5-8b16ae7ddd91",
+     "target2_audio_id": "23f19546-e1b8-493a-9bff-ce47cb1b6738",
+     "qa_checked": null,
+     "target1_duration_ms": 1458,
+     "target2_duration_ms": 1280,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "4ed63022-fea0-451d-940d-35768d76d76e",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "avevamo",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " bisogno",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "6bf8be7b-b449-4b4b-ace2-ed8043c4094e"
+   },
+   {
+    "op": "lego.update",
+    "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "12e7d3c9-3f33-4ab4-a630-0aa978d6557d",
+    "set": {
+     "type": "M",
+     "known_text": "we needed help",
+     "target_text": "avevamo bisogno di aiuto",
+     "components": [
+      {
+       "known": "we needed",
+       "target": "avevamo bisogno"
+      },
+      {
+       "known": "help",
+       "target": "di aiuto"
+      }
+     ],
+     "known_audio_id": "e6a50445-17c2-4902-99d5-8a34b1f8ea39",
+     "target1_audio_id": "beb85bef-409a-4069-ae30-2aaf032c3fa7",
+     "target2_audio_id": "9cb9a986-de32-413a-93a8-21c2edae92f5",
+     "presentation_audio_id": "e91d05a6-2cce-4b59-9784-8f9a97233aa2"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T15-29-06-344Z-661468c2-db99-483c-937f-f3d2f6bb1341.json"
+ }
+}

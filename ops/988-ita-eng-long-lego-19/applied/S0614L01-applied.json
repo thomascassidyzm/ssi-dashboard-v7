@@ -1,0 +1,854 @@
+{
+ "log": [
+  "S0614L01 → \"your family live | vive la tua famiglia\" (new, keeps its rows); S0614L02 inserted not-new \"where | dove\" = S0070L02",
+  "  delete component S0614L01C02 your family live | vive la tua famiglia",
+  "  delete component S0614L01C01 where | dove",
+  "  new S0614L01B04 build (bare LEGO): your family live | vive la tua famiglia"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0614L01",
+   "set": {
+    "known_text": "your family live",
+    "target_text": "vive la tua famiglia",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "where your family live",
+    "target_text": "dove vive la tua famiglia"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L01",
+   "slot": "known",
+   "audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L01",
+   "slot": "target1",
+   "audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L01",
+   "slot": "target2",
+   "audio_id": "4c38805a-170a-4427-aba4-f4a45d8eeead"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L01",
+   "slot": "presentation",
+   "audio_id": "1ce9dcb2-b095-4209-8c9b-d2659bc5f91d"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 614,
+    "lego_index": 2,
+    "known_text": "where",
+    "target_text": "dove",
+    "type": "A",
+    "is_new": false,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L02",
+   "slot": "known",
+   "audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L02",
+   "slot": "target1",
+   "audio_id": "875fc967-db90-40c6-8555-86ff38d13d74"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0614L02",
+   "slot": "target2",
+   "audio_id": "8bd1db64-290f-4312-91d6-8d75f45ab193"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0614L01C02",
+   "expect": {
+    "known_text": "your family live",
+    "target_text": "vive la tua famiglia"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0614L01C01",
+   "expect": {
+    "known_text": "where",
+    "target_text": "dove"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0614L01B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "your family live",
+    "lego_count": 1,
+    "lego_index": 1,
+    "word_count": 20,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 614,
+    "target_text": "vive la tua famiglia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0614L01B04",
+   "slot": "known",
+   "audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0614L01B04",
+   "slot": "target1",
+   "audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0614L01B04",
+   "slot": "target2",
+   "audio_id": "4c38805a-170a-4427-aba4-f4a45d8eeead"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "f7ec411e-fc7a-40fc-9722-41f5b51b1c85",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0614L01"
+    },
+    "before": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "known_text": "where your family live",
+     "target_text": "dove vive la tua famiglia",
+     "type": "M",
+     "components": [
+      {
+       "known": "where",
+       "target": "dove"
+      },
+      {
+       "known": "your family live",
+       "target": "vive la tua famiglia"
+      }
+     ],
+     "known_audio_id": "717f3c40-4b2d-4c25-8756-628e5013f3f7",
+     "target1_audio_id": "f20ed361-7727-443d-95a0-28d5499ef8a8",
+     "target2_audio_id": "7a05c455-70ec-4b10-8f0c-03617fd30dd2",
+     "presentation_audio_id": "2886aeab-1248-4d11-9edf-fd5649dc03f5"
+    },
+    "after": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0614L01"
+    },
+    "before": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "known_audio_id": null,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0614L01"
+    },
+    "before": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "target1_audio_id": null,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "target1_audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0614L01"
+    },
+    "before": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "target2_audio_id": null,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target1_audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "target2_audio_id": "4c38805a-170a-4427-aba4-f4a45d8eeead",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target1_audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0614L01"
+    },
+    "before": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "presentation_audio_id": null,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target1_audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927",
+     "target2_audio_id": "4c38805a-170a-4427-aba4-f4a45d8eeead"
+    },
+    "after": {
+     "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "presentation_audio_id": "1ce9dcb2-b095-4209-8c9b-d2659bc5f91d",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target1_audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927",
+     "target2_audio_id": "4c38805a-170a-4427-aba4-f4a45d8eeead"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 614,
+     "lego_index": 2
+    },
+    "before": null,
+    "after": {
+     "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+     "seed_number": 614,
+     "lego_index": 2,
+     "lego_id": "S0614L02",
+     "known_text": "where",
+     "target_text": "dove",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0614L02"
+    },
+    "before": {
+     "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+     "seed_number": 614,
+     "lego_index": 2,
+     "lego_id": "S0614L02",
+     "known_audio_id": null,
+     "known_text": "where",
+     "target_text": "dove",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+     "seed_number": 614,
+     "lego_index": 2,
+     "lego_id": "S0614L02",
+     "known_audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc",
+     "known_text": "where",
+     "target_text": "dove",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0614L02"
+    },
+    "before": {
+     "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+     "seed_number": 614,
+     "lego_index": 2,
+     "lego_id": "S0614L02",
+     "target1_audio_id": null,
+     "known_text": "where",
+     "target_text": "dove",
+     "known_audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+     "seed_number": 614,
+     "lego_index": 2,
+     "lego_id": "S0614L02",
+     "target1_audio_id": "875fc967-db90-40c6-8555-86ff38d13d74",
+     "known_text": "where",
+     "target_text": "dove",
+     "known_audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0614L02"
+    },
+    "before": {
+     "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+     "seed_number": 614,
+     "lego_index": 2,
+     "lego_id": "S0614L02",
+     "target2_audio_id": null,
+     "known_text": "where",
+     "target_text": "dove",
+     "known_audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc",
+     "target1_audio_id": "875fc967-db90-40c6-8555-86ff38d13d74",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+     "seed_number": 614,
+     "lego_index": 2,
+     "lego_id": "S0614L02",
+     "target2_audio_id": "8bd1db64-290f-4312-91d6-8d75f45ab193",
+     "known_text": "where",
+     "target_text": "dove",
+     "known_audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc",
+     "target1_audio_id": "875fc967-db90-40c6-8555-86ff38d13d74",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0614L01C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0614L01C02",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target1_audio_id": "073af297-b522-42fc-90fb-31bd4f83e08f",
+     "target2_audio_id": "4c38805a-170a-4427-aba4-f4a45d8eeead",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0614L01C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0614L01C01",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": "S0614L01",
+     "known_text": "where",
+     "target_text": "dove",
+     "known_audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc",
+     "target1_audio_id": "875fc967-db90-40c6-8555-86ff38d13d74",
+     "target2_audio_id": "8bd1db64-290f-4312-91d6-8d75f45ab193",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0614L01B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0614L01B04",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0614L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0614L01B04",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0614L01B04",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0614L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0614L01B04",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0614L01B04",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0614L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0614L01B04",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target1_audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0614L01B04",
+     "seed_number": 614,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "4c38805a-170a-4427-aba4-f4a45d8eeead",
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target1_audio_id": "06f19ec8-8453-4620-a1c9-61ea7c63a927",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0614L01",
+      "S0614L02"
+     ]
+    },
+    "considered": 0,
+    "rewritten": [],
+    "needs_a_person": [],
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0614L01B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0614L01B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0614L01B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0614L01B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0614L01C01",
+     "seed_number": 614,
+     "lego_index": 1,
+     "position": 1,
+     "known_text": "where",
+     "target_text": "dove",
+     "word_count": 4,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-09-28T22:48:30.856Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "13745fc8-fff5-4893-97a8-ee36cb4c20dc",
+     "target1_audio_id": "875fc967-db90-40c6-8555-86ff38d13d74",
+     "target2_audio_id": "8bd1db64-290f-4312-91d6-8d75f45ab193",
+     "qa_checked": null,
+     "target1_duration_ms": 880,
+     "target2_duration_ms": 600,
+     "lego_id": "S0614L01",
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0614L01C02",
+     "seed_number": 614,
+     "lego_index": 1,
+     "position": 2,
+     "known_text": "your family live",
+     "target_text": "vive la tua famiglia",
+     "word_count": 20,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-09-28T22:48:30.856Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "3e1a84e2-98d5-48fc-a4c8-eb182a39cb15",
+     "target1_audio_id": "073af297-b522-42fc-90fb-31bd4f83e08f",
+     "target2_audio_id": "4c38805a-170a-4427-aba4-f4a45d8eeead",
+     "qa_checked": null,
+     "target1_duration_ms": 1464,
+     "target2_duration_ms": 1360,
+     "lego_id": "S0614L01",
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "1e7d0b62-413a-4b02-a8d1-f3f89301027d"
+   },
+   {
+    "op": "lego.update",
+    "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "68e83d95-ba34-4f0a-a78d-91d2eae00b66",
+    "set": {
+     "type": "M",
+     "known_text": "where your family live",
+     "target_text": "dove vive la tua famiglia",
+     "components": [
+      {
+       "known": "where",
+       "target": "dove"
+      },
+      {
+       "known": "your family live",
+       "target": "vive la tua famiglia"
+      }
+     ],
+     "known_audio_id": "717f3c40-4b2d-4c25-8756-628e5013f3f7",
+     "target1_audio_id": "f20ed361-7727-443d-95a0-28d5499ef8a8",
+     "target2_audio_id": "7a05c455-70ec-4b10-8f0c-03617fd30dd2",
+     "presentation_audio_id": "2886aeab-1248-4d11-9edf-fd5649dc03f5"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T15-05-20-899Z-f7ec411e-fc7a-40fc-9722-41f5b51b1c85.json"
+ }
+}

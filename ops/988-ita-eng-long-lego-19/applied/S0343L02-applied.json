@@ -1,0 +1,5708 @@
+{
+ "log": [
+  "S0343L02 → \"the economy | l'economia\" (new basket); S0343L03 inserted new \"worried about | preoccupata per\" (takes the old rows)",
+  "  delete component S0343L02C01 the | l'",
+  "  delete component S0343L02C02 economy | economia",
+  "  delete component S0343L02C03 about | per",
+  "  delete component S0343L02C04 worried | preoccupata",
+  "  move S0343L02B01 → S0343L03B01: worried about the economy | preoccupata per l'economia",
+  "  move S0343L02B02 → S0343L03B02: she's worried about the economy | è preoccupata per l'economia",
+  "  move S0343L02U01 → S0343L03U01: she said she's worried about the economy | ha detto che è preoccupata per l'economia",
+  "  move S0343L02U03 → S0343L03U02: I'm sure she's worried about the economy | sono sicuro che è preoccupata per l'economia",
+  "  move S0343L02U05 → S0343L03U03: my mother is worried about the economy | mia madre è preoccupata per l'economia",
+  "  move S0343L02U02 → S0343L03U04: do you think she's worried about the economy? | pensi che sia preoccupata per l'economia?",
+  "  move S0343L02U07 → S0343L03U05: who said that she's worried about the economy | che ha detto che è preoccupata per l'economia",
+  "  move S0343L02U04 → S0343L03U06: that student who said something is worried about the economy | quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+  "  move S0343L02U06 → S0343L03U07: she can't build a new life because she's worried about the economy | non può costruire una nuova vita perché è preoccupata per l'economia",
+  "  new S0343L02B03 build (bare LEGO): the economy | l'economia",
+  "  new S0343L03B03 build (bare LEGO): worried about | preoccupata per",
+  "  new S0343L02B04 build: the economy is important | l'economia è importante",
+  "  new S0343L02B05 build: the economy is changing | l'economia sta cambiando",
+  "  new S0343L02U08 use: I want to understand the economy | voglio capire l'economia",
+  "  new S0343L02U09 use: it's difficult to understand the economy | è difficile capire l'economia",
+  "  new S0343L02U10 use: we need to improve the economy | dobbiamo migliorare l'economia",
+  "  new S0343L02U11 use: I think that the economy is changing | penso che l'economia stia cambiando",
+  "  new S0343L02U12 use: it isn't easy to change the economy | non è facile cambiare l'economia"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0343L02",
+   "set": {
+    "known_text": "the economy",
+    "target_text": "l'economia",
+    "type": "A",
+    "components": null,
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "worried about the economy",
+    "target_text": "preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0343L02",
+   "slot": "known",
+   "audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0343L02",
+   "slot": "target1",
+   "audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0343L02",
+   "slot": "target2",
+   "audio_id": "ec11b64e-d4cf-457b-bb13-4b8b9ada74a1"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0343L02",
+   "slot": "presentation",
+   "audio_id": "5efd47d1-2bef-47d0-976d-8c2120ca98a5"
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 343,
+    "lego_index": 3,
+    "known_text": "worried about",
+    "target_text": "preoccupata per",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0343L03",
+   "slot": "known",
+   "audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0343L03",
+   "slot": "target1",
+   "audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0343L03",
+   "slot": "target2",
+   "audio_id": "4c62426b-aa79-4f63-aecc-6e4bca505b06"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0343L03",
+   "slot": "presentation",
+   "audio_id": "6e384ae9-d8ca-44ef-9dfb-64a9ea9dc2fd"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02C01",
+   "expect": {
+    "known_text": "the",
+    "target_text": "l'"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02C02",
+   "expect": {
+    "known_text": "economy",
+    "target_text": "economia"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02C03",
+   "expect": {
+    "known_text": "about",
+    "target_text": "per"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02C04",
+   "expect": {
+    "known_text": "worried",
+    "target_text": "preoccupata"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02B01",
+   "expect": {
+    "known_text": "worried about the economy",
+    "target_text": "preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03B01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "moved_from": "S0343L02B01",
+     "moved_by": "cs #988"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "worried about the economy",
+    "lego_count": 3,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 26,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 343,
+    "target_text": "preoccupata per l'economia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B01",
+   "slot": "known",
+   "audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B01",
+   "slot": "target1",
+   "audio_id": "4f89c087-4fd7-4cf1-9a1b-f397441e1da2",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B01",
+   "slot": "target2",
+   "audio_id": "eeecdc32-89b3-425a-940e-9b833ee821b8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02B02",
+   "expect": {
+    "known_text": "she's worried about the economy",
+    "target_text": "è preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03B02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "moved_from": "S0343L02B02",
+     "moved_by": "cs #988"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "she's worried about the economy",
+    "lego_count": 5,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 28,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 343,
+    "target_text": "è preoccupata per l'economia",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B02",
+   "slot": "known",
+   "audio_id": "ddedd8a4-0f61-4d31-92f5-d1a9e8a39cef",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B02",
+   "slot": "target1",
+   "audio_id": "698fd0df-d0b8-457a-b417-800230bd7cd4",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B02",
+   "slot": "target2",
+   "audio_id": "81131540-211d-4873-ab0d-915f8449ae5e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02U01",
+   "expect": {
+    "known_text": "she said she's worried about the economy",
+    "target_text": "ha detto che è preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03U01",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T13:20:17.293Z",
+     "moved_from": "S0343L02U01",
+     "moved_by": "cs #988"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 2048,
+    "hand_order": null,
+    "known_text": "she said she's worried about the economy",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 41,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "ha detto che è preoccupata per l'economia",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U01",
+   "slot": "known",
+   "audio_id": "8a65682d-f18b-46d3-afad-e0aa1cef74c3",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U01",
+   "slot": "target1",
+   "audio_id": "09871aef-e6a7-4b2c-80c6-1f5e891b9d22",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U01",
+   "slot": "target2",
+   "audio_id": "63b4709c-a08f-4a3d-9de7-bb9765938828",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02U03",
+   "expect": {
+    "known_text": "I'm sure she's worried about the economy",
+    "target_text": "sono sicuro che è preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03U02",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T13:20:17.293Z",
+     "moved_from": "S0343L02U03",
+     "moved_by": "cs #988"
+    },
+    "position": 9,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 512,
+    "hand_order": null,
+    "known_text": "I'm sure she's worried about the economy",
+    "lego_count": 7,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 44,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "sono sicuro che è preoccupata per l'economia",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U02",
+   "slot": "known",
+   "audio_id": "66c0c234-b310-4f5a-ae59-3342abfa8006",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U02",
+   "slot": "target1",
+   "audio_id": "7a8780e8-baed-4910-a01f-587048bbfbae",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U02",
+   "slot": "target2",
+   "audio_id": "2d1363f3-8115-4b7b-8f17-cce5c20b71cd",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02U05",
+   "expect": {
+    "known_text": "my mother is worried about the economy",
+    "target_text": "mia madre è preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03U03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T13:20:17.293Z",
+     "moved_from": "S0343L02U05",
+     "moved_by": "cs #988"
+    },
+    "position": 11,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 0,
+    "hand_order": null,
+    "known_text": "my mother is worried about the economy",
+    "lego_count": 6,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 38,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "mia madre è preoccupata per l'economia",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U03",
+   "slot": "known",
+   "audio_id": "f675dde4-cdaf-442b-b4a8-64286c4f4898",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U03",
+   "slot": "target1",
+   "audio_id": "a2d18711-0168-4947-a472-8eb2c84cf7f4",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U03",
+   "slot": "target2",
+   "audio_id": "ec57552c-7aa2-42ee-abf8-70255b9bdba8",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02U02",
+   "expect": {
+    "known_text": "do you think she's worried about the economy?",
+    "target_text": "pensi che sia preoccupata per l'economia?"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03U04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T13:20:17.293Z",
+     "moved_from": "S0343L02U02",
+     "moved_by": "cs #988"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 524544,
+    "hand_order": null,
+    "known_text": "do you think she's worried about the economy?",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 41,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "pensi che sia preoccupata per l'economia?",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U04",
+   "slot": "known",
+   "audio_id": "aa50e1a1-6bbf-424d-864c-3f24c44ec63d",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U04",
+   "slot": "target1",
+   "audio_id": "de38d936-820a-44c2-a519-29d5f23c8e60",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U04",
+   "slot": "target2",
+   "audio_id": "7e0ca4ec-f864-414d-b2ec-d89ca4a75e2f",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02U07",
+   "expect": {
+    "known_text": "who said that she's worried about the economy",
+    "target_text": "che ha detto che è preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03U05",
+    "status": "draft",
+    "lego_id": "S0343L02",
+    "metadata": {
+     "job": "#635·I",
+     "why": "own last new LEGO",
+     "format": "build_use",
+     "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+     "seed_sentence_of": 343,
+     "moved_from": "S0343L02U07",
+     "moved_by": "cs #988"
+    },
+    "position": 13,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 2048,
+    "hand_order": null,
+    "known_text": "who said that she's worried about the economy",
+    "lego_count": 8,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 45,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "che ha detto che è preoccupata per l'economia",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U05",
+   "slot": "known",
+   "audio_id": "9d4d3842-ce1e-4613-96d4-ff2f012bb267",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U05",
+   "slot": "target1",
+   "audio_id": "326c2881-b768-4362-8bf9-0c74773302a4",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U05",
+   "slot": "target2",
+   "audio_id": "a4a34830-edbf-4120-9f04-bc6c6702206b",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02U04",
+   "expect": {
+    "known_text": "that student who said something is worried about the economy",
+    "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03U06",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T13:20:17.293Z",
+     "moved_from": "S0343L02U04",
+     "moved_by": "cs #988"
+    },
+    "position": 10,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 32768,
+    "hand_order": null,
+    "known_text": "that student who said something is worried about the economy",
+    "lego_count": 10,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 69,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U06",
+   "slot": "known",
+   "audio_id": "cb2057ce-5905-49e7-8cc4-fd074a3ae099",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U06",
+   "slot": "target1",
+   "audio_id": "022771d3-29c8-477a-9f5a-aea1633e2c86",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U06",
+   "slot": "target2",
+   "audio_id": "1d21f03b-9921-4641-a79f-4572a7e29f1f",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0343L02U06",
+   "expect": {
+    "known_text": "she can't build a new life because she's worried about the economy",
+    "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03U07",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "score": 8,
+     "format": "build_use",
+     "scored_at": "2026-05-29T13:20:17.293Z",
+     "moved_from": "S0343L02U06",
+     "moved_by": "cs #988"
+    },
+    "position": 12,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "frame_mask": 4210696,
+    "hand_order": null,
+    "known_text": "she can't build a new life because she's worried about the economy",
+    "lego_count": 12,
+    "lego_index": 3,
+    "qa_checked": null,
+    "word_count": 68,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+    "lego_position": "end",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U07",
+   "slot": "known",
+   "audio_id": "f5a77529-bd8e-40f6-8450-d47a4782901e",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U07",
+   "slot": "target1",
+   "audio_id": "fa0af1be-43a3-4ce6-bc43-c18239221be1",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03U07",
+   "slot": "target2",
+   "audio_id": "dcc06f9f-28d1-41a7-aff5-05094e9dedcf",
+   "allow_text_mismatch": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L02B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "the economy",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 10,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 343,
+    "target_text": "l'economia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B03",
+   "slot": "known",
+   "audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B03",
+   "slot": "target1",
+   "audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B03",
+   "slot": "target2",
+   "audio_id": "ec11b64e-d4cf-457b-bb13-4b8b9ada74a1"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L03B03",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)",
+     "buildup": "lego"
+    },
+    "position": 1,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "worried about",
+    "lego_count": 1,
+    "lego_index": 3,
+    "word_count": 15,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 343,
+    "target_text": "preoccupata per",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B03",
+   "slot": "known",
+   "audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B03",
+   "slot": "target1",
+   "audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L03B03",
+   "slot": "target2",
+   "audio_id": "4c62426b-aa79-4f63-aecc-6e4bca505b06"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L02B04",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 2,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "the economy is important",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 23,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 343,
+    "target_text": "l'economia è importante",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B04",
+   "slot": "known",
+   "audio_id": "fe1c36f6-7973-4da7-9c89-e6561ec0732e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B04",
+   "slot": "target1",
+   "audio_id": "e30947f5-6d3b-4334-b3f3-285d45c3172d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B04",
+   "slot": "target2",
+   "audio_id": "bda81d0f-376f-4b24-bb97-cc9d3beb9f43"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L02B05",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 3,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "the economy is changing",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 24,
+    "course_code": "ita_for_eng",
+    "phrase_role": "build",
+    "seed_number": 343,
+    "target_text": "l'economia sta cambiando",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B05",
+   "slot": "known",
+   "audio_id": "300deacc-a2e9-40f3-996c-806b3748e6db"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B05",
+   "slot": "target1",
+   "audio_id": "8050aa05-d751-440b-8eeb-e5454a8e633e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02B05",
+   "slot": "target2",
+   "audio_id": "c778e5ce-246a-4df8-9be9-822a5ac58182"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L02U08",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 4,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I want to understand the economy",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 24,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "voglio capire l'economia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U08",
+   "slot": "known",
+   "audio_id": "b56dcc82-d939-4dc9-b7fe-1dd9b2bc4a60"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U08",
+   "slot": "target1",
+   "audio_id": "2f4ccf88-0bc5-4134-ac97-057ccc8c0b8e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U08",
+   "slot": "target2",
+   "audio_id": "52160baa-bf9d-486f-b4c4-cb3fd42a6f34"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L02U09",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 5,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "it's difficult to understand the economy",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 29,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "è difficile capire l'economia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U09",
+   "slot": "known",
+   "audio_id": "7d83a27b-e4a3-4fdd-9a70-b58a395920ae"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U09",
+   "slot": "target1",
+   "audio_id": "51eb4113-6cb1-4139-bf12-88fd3e53ec3d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U09",
+   "slot": "target2",
+   "audio_id": "87a15a65-9308-4d7e-aaad-11d65cc52705"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L02U10",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 6,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "we need to improve the economy",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 30,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "dobbiamo migliorare l'economia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U10",
+   "slot": "known",
+   "audio_id": "285de30d-14e6-48e4-9e40-d221e39be099"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U10",
+   "slot": "target1",
+   "audio_id": "f2a62ea1-2bb0-4cba-8a52-d60196898dc2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U10",
+   "slot": "target2",
+   "audio_id": "2dc1c722-8f94-4ba4-afe1-623ebd6c59fe"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L02U11",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 7,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "I think that the economy is changing",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 35,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "penso che l'economia stia cambiando",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U11",
+   "slot": "known",
+   "audio_id": "d8ac6cc0-006f-49ba-9ac0-554b7e29fb74"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U11",
+   "slot": "target1",
+   "audio_id": "116b753e-49d4-497e-b206-a09b7cc602c8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U11",
+   "slot": "target2",
+   "audio_id": "1318f8ed-358b-4c9e-9901-1f9870ccdc40"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0343L02U12",
+    "status": "draft",
+    "lego_id": null,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #988 long-LEGO split (plan cs #899, Kai YES 2 Dec 13:56Z)"
+    },
+    "position": 8,
+    "register": null,
+    "introduce": true,
+    "difficulty": null,
+    "hand_order": null,
+    "known_text": "it isn't easy to change the economy",
+    "lego_count": 1,
+    "lego_index": 2,
+    "word_count": 32,
+    "course_code": "ita_for_eng",
+    "phrase_role": "use",
+    "seed_number": 343,
+    "target_text": "non è facile cambiare l'economia",
+    "lego_position": "middle",
+    "release_batch": null,
+    "hand_edit_held": null,
+    "hand_edited_at": null,
+    "hand_edited_by": null,
+    "target_phrase_id": null,
+    "target_text_roman": null,
+    "connected_lego_ids": [],
+    "known_gloss_segments": null,
+    "target_syllable_count": null
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U12",
+   "slot": "known",
+   "audio_id": "7f47745d-a21c-4ca0-aab3-bb02e43151c4"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U12",
+   "slot": "target1",
+   "audio_id": "00266b60-ff92-498e-9742-cd4369fb11cf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0343L02U12",
+   "slot": "target2",
+   "audio_id": "95b1d79a-e0ac-42b0-99f8-3a5a0e2e7c73"
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "ba81366f-4c28-4ce3-a1f7-d74f826cfce4",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L02"
+    },
+    "before": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "type": "M",
+     "components": [
+      {
+       "known": "worried",
+       "target": "preoccupata"
+      },
+      {
+       "known": "about",
+       "target": "per"
+      },
+      {
+       "known": "the",
+       "target": "l'"
+      },
+      {
+       "known": "economy",
+       "target": "economia"
+      }
+     ],
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "target1_audio_id": "4f89c087-4fd7-4cf1-9a1b-f397441e1da2",
+     "target2_audio_id": "eeecdc32-89b3-425a-940e-9b833ee821b8",
+     "presentation_audio_id": "6ad64d93-b1ff-4e18-8aab-87a894dbcf2f"
+    },
+    "after": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "type": "A",
+     "components": null,
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L02"
+    },
+    "before": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "known_audio_id": null,
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L02"
+    },
+    "before": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "target1_audio_id": null,
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "target1_audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b",
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L02"
+    },
+    "before": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "target2_audio_id": null,
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target1_audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "target2_audio_id": "ec11b64e-d4cf-457b-bb13-4b8b9ada74a1",
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target1_audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L02"
+    },
+    "before": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "presentation_audio_id": null,
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target1_audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b",
+     "target2_audio_id": "ec11b64e-d4cf-457b-bb13-4b8b9ada74a1"
+    },
+    "after": {
+     "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "presentation_audio_id": "5efd47d1-2bef-47d0-976d-8c2120ca98a5",
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target1_audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b",
+     "target2_audio_id": "ec11b64e-d4cf-457b-bb13-4b8b9ada74a1"
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "lego.insert",
+    "key": {
+     "seed_number": 343,
+     "lego_index": 3
+    },
+    "before": null,
+    "after": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L03"
+    },
+    "before": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "known_audio_id": null,
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L03"
+    },
+    "before": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "target1_audio_id": null,
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "target1_audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9",
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L03"
+    },
+    "before": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "target2_audio_id": null,
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target1_audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "target2_audio_id": "4c62426b-aa79-4f63-aecc-6e4bca505b06",
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target1_audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0343L03"
+    },
+    "before": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "presentation_audio_id": null,
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target1_audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9",
+     "target2_audio_id": "4c62426b-aa79-4f63-aecc-6e4bca505b06"
+    },
+    "after": {
+     "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L03",
+     "presentation_audio_id": "6e384ae9-d8ca-44ef-9dfb-64a9ea9dc2fd",
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target1_audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9",
+     "target2_audio_id": "4c62426b-aa79-4f63-aecc-6e4bca505b06"
+    },
+    "changed": true
+   },
+   {
+    "index": 10,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02C01",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the",
+     "target_text": "l'",
+     "known_audio_id": "9e7551da-9e5b-4412-a11c-5e068f55063c",
+     "target1_audio_id": "9592844c-af7f-493b-a27c-de8edceca75e",
+     "target2_audio_id": "acfc0987-7722-4d0f-9049-7e79f4ace7ab",
+     "presentation_audio_id": "c9357141-5f7e-4b59-8077-51e2b736d2bb"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02C02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02C02",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "economy",
+     "target_text": "economia",
+     "known_audio_id": "803ad6cf-392b-4b3d-ae97-9f27eab950d1",
+     "target1_audio_id": "8db82f2b-019c-480d-a052-7584f857525b",
+     "target2_audio_id": "68ee479f-4b5a-4c75-969e-26402f365d7a",
+     "presentation_audio_id": "15f66f73-974d-4584-9430-5be2806ffe9e"
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 12,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02C03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02C03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "known_text": "about",
+     "target_text": "per",
+     "known_audio_id": "8e96df3d-f53c-47cd-a4dd-c3e5f724d80a",
+     "target1_audio_id": "338c60f3-7604-4383-9301-e0cc66dd785c",
+     "target2_audio_id": "254dee20-7d9b-45b0-8d51-142d6fa0a3e0",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02C04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02C04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "known_text": "worried",
+     "target_text": "preoccupata",
+     "known_audio_id": "8d925083-b9f9-44d7-b678-5f78c0ba8b0a",
+     "target1_audio_id": "368f650e-01bb-4c95-a8ca-2aaccdd7e0ff",
+     "target2_audio_id": "c1f0bc55-7cce-4af0-ae35-8e860814d5d6",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 14,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B01",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "target1_audio_id": "4f89c087-4fd7-4cf1-9a1b-f397441e1da2",
+     "target2_audio_id": "eeecdc32-89b3-425a-940e-9b833ee821b8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03B01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03B01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 16,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "4f89c087-4fd7-4cf1-9a1b-f397441e1da2",
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 18,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "target1_audio_id": "4f89c087-4fd7-4cf1-9a1b-f397441e1da2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "eeecdc32-89b3-425a-940e-9b833ee821b8",
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "target1_audio_id": "4f89c087-4fd7-4cf1-9a1b-f397441e1da2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B02",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "known_audio_id": "ddedd8a4-0f61-4d31-92f5-d1a9e8a39cef",
+     "target1_audio_id": "698fd0df-d0b8-457a-b417-800230bd7cd4",
+     "target2_audio_id": "81131540-211d-4873-ab0d-915f8449ae5e",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 20,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03B02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03B02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "ddedd8a4-0f61-4d31-92f5-d1a9e8a39cef",
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 22,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "known_audio_id": "ddedd8a4-0f61-4d31-92f5-d1a9e8a39cef",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "698fd0df-d0b8-457a-b417-800230bd7cd4",
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "known_audio_id": "ddedd8a4-0f61-4d31-92f5-d1a9e8a39cef",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "known_audio_id": "ddedd8a4-0f61-4d31-92f5-d1a9e8a39cef",
+     "target1_audio_id": "698fd0df-d0b8-457a-b417-800230bd7cd4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "81131540-211d-4873-ab0d-915f8449ae5e",
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "known_audio_id": "ddedd8a4-0f61-4d31-92f5-d1a9e8a39cef",
+     "target1_audio_id": "698fd0df-d0b8-457a-b417-800230bd7cd4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 24,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U01",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "known_audio_id": "8a65682d-f18b-46d3-afad-e0aa1cef74c3",
+     "target1_audio_id": "09871aef-e6a7-4b2c-80c6-1f5e891b9d22",
+     "target2_audio_id": "63b4709c-a08f-4a3d-9de7-bb9765938828",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03U01"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03U01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 26,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "8a65682d-f18b-46d3-afad-e0aa1cef74c3",
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "known_audio_id": "8a65682d-f18b-46d3-afad-e0aa1cef74c3",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "09871aef-e6a7-4b2c-80c6-1f5e891b9d22",
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "known_audio_id": "8a65682d-f18b-46d3-afad-e0aa1cef74c3",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 28,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "known_audio_id": "8a65682d-f18b-46d3-afad-e0aa1cef74c3",
+     "target1_audio_id": "09871aef-e6a7-4b2c-80c6-1f5e891b9d22",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U01",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "63b4709c-a08f-4a3d-9de7-bb9765938828",
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "known_audio_id": "8a65682d-f18b-46d3-afad-e0aa1cef74c3",
+     "target1_audio_id": "09871aef-e6a7-4b2c-80c6-1f5e891b9d22",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "known_audio_id": "66c0c234-b310-4f5a-ae59-3342abfa8006",
+     "target1_audio_id": "7a8780e8-baed-4910-a01f-587048bbfbae",
+     "target2_audio_id": "2d1363f3-8115-4b7b-8f17-cce5c20b71cd",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 30,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03U02"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03U02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "66c0c234-b310-4f5a-ae59-3342abfa8006",
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 32,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "known_audio_id": "66c0c234-b310-4f5a-ae59-3342abfa8006",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "7a8780e8-baed-4910-a01f-587048bbfbae",
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "known_audio_id": "66c0c234-b310-4f5a-ae59-3342abfa8006",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "known_audio_id": "66c0c234-b310-4f5a-ae59-3342abfa8006",
+     "target1_audio_id": "7a8780e8-baed-4910-a01f-587048bbfbae",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U02",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "2d1363f3-8115-4b7b-8f17-cce5c20b71cd",
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "known_audio_id": "66c0c234-b310-4f5a-ae59-3342abfa8006",
+     "target1_audio_id": "7a8780e8-baed-4910-a01f-587048bbfbae",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 34,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "known_audio_id": "f675dde4-cdaf-442b-b4a8-64286c4f4898",
+     "target1_audio_id": "a2d18711-0168-4947-a472-8eb2c84cf7f4",
+     "target2_audio_id": "ec57552c-7aa2-42ee-abf8-70255b9bdba8",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03U03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03U03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 36,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "f675dde4-cdaf-442b-b4a8-64286c4f4898",
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "known_audio_id": "f675dde4-cdaf-442b-b4a8-64286c4f4898",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "a2d18711-0168-4947-a472-8eb2c84cf7f4",
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "known_audio_id": "f675dde4-cdaf-442b-b4a8-64286c4f4898",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 38,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "known_audio_id": "f675dde4-cdaf-442b-b4a8-64286c4f4898",
+     "target1_audio_id": "a2d18711-0168-4947-a472-8eb2c84cf7f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "ec57552c-7aa2-42ee-abf8-70255b9bdba8",
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "known_audio_id": "f675dde4-cdaf-442b-b4a8-64286c4f4898",
+     "target1_audio_id": "a2d18711-0168-4947-a472-8eb2c84cf7f4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U02",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "known_audio_id": "aa50e1a1-6bbf-424d-864c-3f24c44ec63d",
+     "target1_audio_id": "de38d936-820a-44c2-a519-29d5f23c8e60",
+     "target2_audio_id": "7e0ca4ec-f864-414d-b2ec-d89ca4a75e2f",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 40,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03U04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03U04",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U04",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U04",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "aa50e1a1-6bbf-424d-864c-3f24c44ec63d",
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 42,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U04",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "known_audio_id": "aa50e1a1-6bbf-424d-864c-3f24c44ec63d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U04",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "de38d936-820a-44c2-a519-29d5f23c8e60",
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "known_audio_id": "aa50e1a1-6bbf-424d-864c-3f24c44ec63d",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U04",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "known_audio_id": "aa50e1a1-6bbf-424d-864c-3f24c44ec63d",
+     "target1_audio_id": "de38d936-820a-44c2-a519-29d5f23c8e60",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U04",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "7e0ca4ec-f864-414d-b2ec-d89ca4a75e2f",
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "known_audio_id": "aa50e1a1-6bbf-424d-864c-3f24c44ec63d",
+     "target1_audio_id": "de38d936-820a-44c2-a519-29d5f23c8e60",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 44,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U07",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": "S0343L02",
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "known_audio_id": "9d4d3842-ce1e-4613-96d4-ff2f012bb267",
+     "target1_audio_id": "326c2881-b768-4362-8bf9-0c74773302a4",
+     "target2_audio_id": "a4a34830-edbf-4120-9f04-bc6c6702206b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 45,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03U05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03U05",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L02",
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 46,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U05",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L02",
+     "known_audio_id": null,
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U05",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L02",
+     "known_audio_id": "9d4d3842-ce1e-4613-96d4-ff2f012bb267",
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 47,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U05",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L02",
+     "target1_audio_id": null,
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "known_audio_id": "9d4d3842-ce1e-4613-96d4-ff2f012bb267",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U05",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L02",
+     "target1_audio_id": "326c2881-b768-4362-8bf9-0c74773302a4",
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "known_audio_id": "9d4d3842-ce1e-4613-96d4-ff2f012bb267",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 48,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U05",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L02",
+     "target2_audio_id": null,
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "known_audio_id": "9d4d3842-ce1e-4613-96d4-ff2f012bb267",
+     "target1_audio_id": "326c2881-b768-4362-8bf9-0c74773302a4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U05",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": "S0343L02",
+     "target2_audio_id": "a4a34830-edbf-4120-9f04-bc6c6702206b",
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "known_audio_id": "9d4d3842-ce1e-4613-96d4-ff2f012bb267",
+     "target1_audio_id": "326c2881-b768-4362-8bf9-0c74773302a4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 49,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "known_audio_id": "cb2057ce-5905-49e7-8cc4-fd074a3ae099",
+     "target1_audio_id": "022771d3-29c8-477a-9f5a-aea1633e2c86",
+     "target2_audio_id": "1d21f03b-9921-4641-a79f-4572a7e29f1f",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 50,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03U06"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03U06",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 51,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U06",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U06",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "cb2057ce-5905-49e7-8cc4-fd074a3ae099",
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 52,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U06",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "known_audio_id": "cb2057ce-5905-49e7-8cc4-fd074a3ae099",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U06",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "022771d3-29c8-477a-9f5a-aea1633e2c86",
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "known_audio_id": "cb2057ce-5905-49e7-8cc4-fd074a3ae099",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 53,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U06",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "known_audio_id": "cb2057ce-5905-49e7-8cc4-fd074a3ae099",
+     "target1_audio_id": "022771d3-29c8-477a-9f5a-aea1633e2c86",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U06",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "1d21f03b-9921-4641-a79f-4572a7e29f1f",
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "known_audio_id": "cb2057ce-5905-49e7-8cc4-fd074a3ae099",
+     "target1_audio_id": "022771d3-29c8-477a-9f5a-aea1633e2c86",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 54,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U06",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "known_audio_id": "f5a77529-bd8e-40f6-8450-d47a4782901e",
+     "target1_audio_id": "fa0af1be-43a3-4ce6-bc43-c18239221be1",
+     "target2_audio_id": "dcc06f9f-28d1-41a7-aff5-05094e9dedcf",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 55,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03U07"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03U07",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 56,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U07",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U07",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "f5a77529-bd8e-40f6-8450-d47a4782901e",
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 57,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U07",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "known_audio_id": "f5a77529-bd8e-40f6-8450-d47a4782901e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U07",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "fa0af1be-43a3-4ce6-bc43-c18239221be1",
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "known_audio_id": "f5a77529-bd8e-40f6-8450-d47a4782901e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 58,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03U07",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "known_audio_id": "f5a77529-bd8e-40f6-8450-d47a4782901e",
+     "target1_audio_id": "fa0af1be-43a3-4ce6-bc43-c18239221be1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03U07",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "dcc06f9f-28d1-41a7-aff5-05094e9dedcf",
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "known_audio_id": "f5a77529-bd8e-40f6-8450-d47a4782901e",
+     "target1_audio_id": "fa0af1be-43a3-4ce6-bc43-c18239221be1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 59,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L02B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L02B03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 60,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 61,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b",
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 62,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target1_audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "ec11b64e-d4cf-457b-bb13-4b8b9ada74a1",
+     "known_text": "the economy",
+     "target_text": "l'economia",
+     "known_audio_id": "cd601935-63d3-452c-8d28-dc207f64bc54",
+     "target1_audio_id": "fe8cafbe-ad8d-4cfd-ab95-e60ece7a509b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 63,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L03B03"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L03B03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 64,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 65,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9",
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 66,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L03B03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target1_audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L03B03",
+     "seed_number": 343,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "4c62426b-aa79-4f63-aecc-6e4bca505b06",
+     "known_text": "worried about",
+     "target_text": "preoccupata per",
+     "known_audio_id": "d4f178bb-c83f-4c27-9177-8aa37ffa3890",
+     "target1_audio_id": "4dcf9e26-7d01-465c-8eae-19342e8657d9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 67,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L02B04"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L02B04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the economy is important",
+     "target_text": "l'economia è importante",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 68,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "the economy is important",
+     "target_text": "l'economia è importante",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "fe1c36f6-7973-4da7-9c89-e6561ec0732e",
+     "known_text": "the economy is important",
+     "target_text": "l'economia è importante",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 69,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "the economy is important",
+     "target_text": "l'economia è importante",
+     "known_audio_id": "fe1c36f6-7973-4da7-9c89-e6561ec0732e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "e30947f5-6d3b-4334-b3f3-285d45c3172d",
+     "known_text": "the economy is important",
+     "target_text": "l'economia è importante",
+     "known_audio_id": "fe1c36f6-7973-4da7-9c89-e6561ec0732e",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 70,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "the economy is important",
+     "target_text": "l'economia è importante",
+     "known_audio_id": "fe1c36f6-7973-4da7-9c89-e6561ec0732e",
+     "target1_audio_id": "e30947f5-6d3b-4334-b3f3-285d45c3172d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "bda81d0f-376f-4b24-bb97-cc9d3beb9f43",
+     "known_text": "the economy is important",
+     "target_text": "l'economia è importante",
+     "known_audio_id": "fe1c36f6-7973-4da7-9c89-e6561ec0732e",
+     "target1_audio_id": "e30947f5-6d3b-4334-b3f3-285d45c3172d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 71,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L02B05"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L02B05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the economy is changing",
+     "target_text": "l'economia sta cambiando",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 72,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "the economy is changing",
+     "target_text": "l'economia sta cambiando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "300deacc-a2e9-40f3-996c-806b3748e6db",
+     "known_text": "the economy is changing",
+     "target_text": "l'economia sta cambiando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 73,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "the economy is changing",
+     "target_text": "l'economia sta cambiando",
+     "known_audio_id": "300deacc-a2e9-40f3-996c-806b3748e6db",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "8050aa05-d751-440b-8eeb-e5454a8e633e",
+     "known_text": "the economy is changing",
+     "target_text": "l'economia sta cambiando",
+     "known_audio_id": "300deacc-a2e9-40f3-996c-806b3748e6db",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 74,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02B05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02B05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "the economy is changing",
+     "target_text": "l'economia sta cambiando",
+     "known_audio_id": "300deacc-a2e9-40f3-996c-806b3748e6db",
+     "target1_audio_id": "8050aa05-d751-440b-8eeb-e5454a8e633e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02B05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "c778e5ce-246a-4df8-9be9-822a5ac58182",
+     "known_text": "the economy is changing",
+     "target_text": "l'economia sta cambiando",
+     "known_audio_id": "300deacc-a2e9-40f3-996c-806b3748e6db",
+     "target1_audio_id": "8050aa05-d751-440b-8eeb-e5454a8e633e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 75,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L02U08"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L02U08",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I want to understand the economy",
+     "target_text": "voglio capire l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 76,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U08",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I want to understand the economy",
+     "target_text": "voglio capire l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U08",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b56dcc82-d939-4dc9-b7fe-1dd9b2bc4a60",
+     "known_text": "I want to understand the economy",
+     "target_text": "voglio capire l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 77,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U08",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I want to understand the economy",
+     "target_text": "voglio capire l'economia",
+     "known_audio_id": "b56dcc82-d939-4dc9-b7fe-1dd9b2bc4a60",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U08",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "2f4ccf88-0bc5-4134-ac97-057ccc8c0b8e",
+     "known_text": "I want to understand the economy",
+     "target_text": "voglio capire l'economia",
+     "known_audio_id": "b56dcc82-d939-4dc9-b7fe-1dd9b2bc4a60",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 78,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U08",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I want to understand the economy",
+     "target_text": "voglio capire l'economia",
+     "known_audio_id": "b56dcc82-d939-4dc9-b7fe-1dd9b2bc4a60",
+     "target1_audio_id": "2f4ccf88-0bc5-4134-ac97-057ccc8c0b8e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U08",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "52160baa-bf9d-486f-b4c4-cb3fd42a6f34",
+     "known_text": "I want to understand the economy",
+     "target_text": "voglio capire l'economia",
+     "known_audio_id": "b56dcc82-d939-4dc9-b7fe-1dd9b2bc4a60",
+     "target1_audio_id": "2f4ccf88-0bc5-4134-ac97-057ccc8c0b8e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 79,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L02U09"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L02U09",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "it's difficult to understand the economy",
+     "target_text": "è difficile capire l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 80,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U09",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "it's difficult to understand the economy",
+     "target_text": "è difficile capire l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U09",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7d83a27b-e4a3-4fdd-9a70-b58a395920ae",
+     "known_text": "it's difficult to understand the economy",
+     "target_text": "è difficile capire l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U09",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "it's difficult to understand the economy",
+     "target_text": "è difficile capire l'economia",
+     "known_audio_id": "7d83a27b-e4a3-4fdd-9a70-b58a395920ae",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U09",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "51eb4113-6cb1-4139-bf12-88fd3e53ec3d",
+     "known_text": "it's difficult to understand the economy",
+     "target_text": "è difficile capire l'economia",
+     "known_audio_id": "7d83a27b-e4a3-4fdd-9a70-b58a395920ae",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U09"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U09",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "it's difficult to understand the economy",
+     "target_text": "è difficile capire l'economia",
+     "known_audio_id": "7d83a27b-e4a3-4fdd-9a70-b58a395920ae",
+     "target1_audio_id": "51eb4113-6cb1-4139-bf12-88fd3e53ec3d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U09",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "87a15a65-9308-4d7e-aaad-11d65cc52705",
+     "known_text": "it's difficult to understand the economy",
+     "target_text": "è difficile capire l'economia",
+     "known_audio_id": "7d83a27b-e4a3-4fdd-9a70-b58a395920ae",
+     "target1_audio_id": "51eb4113-6cb1-4139-bf12-88fd3e53ec3d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 83,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L02U10"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L02U10",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to improve the economy",
+     "target_text": "dobbiamo migliorare l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 84,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U10",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "we need to improve the economy",
+     "target_text": "dobbiamo migliorare l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U10",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "285de30d-14e6-48e4-9e40-d221e39be099",
+     "known_text": "we need to improve the economy",
+     "target_text": "dobbiamo migliorare l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 85,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U10",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "we need to improve the economy",
+     "target_text": "dobbiamo migliorare l'economia",
+     "known_audio_id": "285de30d-14e6-48e4-9e40-d221e39be099",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U10",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "f2a62ea1-2bb0-4cba-8a52-d60196898dc2",
+     "known_text": "we need to improve the economy",
+     "target_text": "dobbiamo migliorare l'economia",
+     "known_audio_id": "285de30d-14e6-48e4-9e40-d221e39be099",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 86,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U10"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U10",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "we need to improve the economy",
+     "target_text": "dobbiamo migliorare l'economia",
+     "known_audio_id": "285de30d-14e6-48e4-9e40-d221e39be099",
+     "target1_audio_id": "f2a62ea1-2bb0-4cba-8a52-d60196898dc2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U10",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "2dc1c722-8f94-4ba4-afe1-623ebd6c59fe",
+     "known_text": "we need to improve the economy",
+     "target_text": "dobbiamo migliorare l'economia",
+     "known_audio_id": "285de30d-14e6-48e4-9e40-d221e39be099",
+     "target1_audio_id": "f2a62ea1-2bb0-4cba-8a52-d60196898dc2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 87,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L02U11"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L02U11",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think that the economy is changing",
+     "target_text": "penso che l'economia stia cambiando",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 88,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U11",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I think that the economy is changing",
+     "target_text": "penso che l'economia stia cambiando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U11",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d8ac6cc0-006f-49ba-9ac0-554b7e29fb74",
+     "known_text": "I think that the economy is changing",
+     "target_text": "penso che l'economia stia cambiando",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 89,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U11",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "I think that the economy is changing",
+     "target_text": "penso che l'economia stia cambiando",
+     "known_audio_id": "d8ac6cc0-006f-49ba-9ac0-554b7e29fb74",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U11",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "116b753e-49d4-497e-b206-a09b7cc602c8",
+     "known_text": "I think that the economy is changing",
+     "target_text": "penso che l'economia stia cambiando",
+     "known_audio_id": "d8ac6cc0-006f-49ba-9ac0-554b7e29fb74",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 90,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U11",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "I think that the economy is changing",
+     "target_text": "penso che l'economia stia cambiando",
+     "known_audio_id": "d8ac6cc0-006f-49ba-9ac0-554b7e29fb74",
+     "target1_audio_id": "116b753e-49d4-497e-b206-a09b7cc602c8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U11",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "1318f8ed-358b-4c9e-9901-1f9870ccdc40",
+     "known_text": "I think that the economy is changing",
+     "target_text": "penso che l'economia stia cambiando",
+     "known_audio_id": "d8ac6cc0-006f-49ba-9ac0-554b7e29fb74",
+     "target1_audio_id": "116b753e-49d4-497e-b206-a09b7cc602c8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 91,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0343L02U12"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0343L02U12",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "it isn't easy to change the economy",
+     "target_text": "non è facile cambiare l'economia",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 92,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U12",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "it isn't easy to change the economy",
+     "target_text": "non è facile cambiare l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U12",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "7f47745d-a21c-4ca0-aab3-bb02e43151c4",
+     "known_text": "it isn't easy to change the economy",
+     "target_text": "non è facile cambiare l'economia",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 93,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U12",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "it isn't easy to change the economy",
+     "target_text": "non è facile cambiare l'economia",
+     "known_audio_id": "7f47745d-a21c-4ca0-aab3-bb02e43151c4",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U12",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "00266b60-ff92-498e-9742-cd4369fb11cf",
+     "known_text": "it isn't easy to change the economy",
+     "target_text": "non è facile cambiare l'economia",
+     "known_audio_id": "7f47745d-a21c-4ca0-aab3-bb02e43151c4",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 94,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0343L02U12"
+    },
+    "before": {
+     "id": "ita_for_eng:S0343L02U12",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "it isn't easy to change the economy",
+     "target_text": "non è facile cambiare l'economia",
+     "known_audio_id": "7f47745d-a21c-4ca0-aab3-bb02e43151c4",
+     "target1_audio_id": "00266b60-ff92-498e-9742-cd4369fb11cf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0343L02U12",
+     "seed_number": 343,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "95b1d79a-e0ac-42b0-99f8-3a5a0e2e7c73",
+     "known_text": "it isn't easy to change the economy",
+     "target_text": "non è facile cambiare l'economia",
+     "known_audio_id": "7f47745d-a21c-4ca0-aab3-bb02e43151c4",
+     "target1_audio_id": "00266b60-ff92-498e-9742-cd4369fb11cf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0343L02",
+      "S0343L03"
+     ]
+    },
+    "considered": 2,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0362L01U02",
+      "before": [
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": "era",
+        "isGhost": false
+       },
+       {
+        "known": "rather",
+        "legoId": "S0362L01",
+        "target": " piuttosto",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "worried about the economy",
+        "legoId": "S0343L02",
+        "target": " preoccupata per l'economia",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0112L01",
+        "target": "era",
+        "known": "it was",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0362L01",
+        "target": " piuttosto",
+        "known": "rather",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0343L03",
+        "target": " preoccupata per",
+        "known": "worried about",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0343L02",
+        "target": " l'economia",
+        "known": "the economy",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0347L02U03",
+      "before": [
+       {
+        "known": "he said that",
+        "legoId": "S0301L01",
+        "target": "ha detto che",
+        "isGhost": false
+       },
+       {
+        "known": "it was",
+        "legoId": "S0112L01",
+        "target": " era",
+        "isGhost": false
+       },
+       {
+        "known": "worried about the economy",
+        "legoId": "S0343L02",
+        "target": " preoccupata per l'economia",
+        "isGhost": false
+       },
+       {
+        "known": "a week ago",
+        "legoId": "S0347L02",
+        "target": " una settimana fa",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0301L01",
+        "target": "ha detto che",
+        "known": "he said that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0112L01",
+        "target": " era",
+        "known": "it was",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0343L03",
+        "target": " preoccupata per",
+        "known": "worried about",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0343L02",
+        "target": " l'economia",
+        "known": "the economy",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0347L02",
+        "target": " una settimana fa",
+        "known": "a week ago",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0347L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "he said that",
+       "legoId": "S0301L01",
+       "target": "ha detto che",
+       "isGhost": false
+      },
+      {
+       "known": "it was",
+       "legoId": "S0112L01",
+       "target": " era",
+       "isGhost": false
+      },
+      {
+       "known": "worried about the economy",
+       "legoId": "S0343L02",
+       "target": " preoccupata per l'economia",
+       "isGhost": false
+      },
+      {
+       "known": "a week ago",
+       "legoId": "S0347L02",
+       "target": " una settimana fa",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0362L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "it was",
+       "legoId": "S0112L01",
+       "target": "era",
+       "isGhost": false
+      },
+      {
+       "known": "rather",
+       "legoId": "S0362L01",
+       "target": " piuttosto",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "worried about the economy",
+       "legoId": "S0343L02",
+       "target": " preoccupata per l'economia",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U12",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U12",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U12",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L02U12",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U11",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U11",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U11",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L02U11",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U10",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U10",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U10",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L02U10",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U09",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U09",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U09",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L02U09",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U08",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U08",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02U08",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L02U08",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L02B05",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L02B04",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L02B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L02B03",
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U07",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U07",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03U07",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02U06",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 12,
+     "known_text": "she can't build a new life because she's worried about the economy",
+     "target_text": "non può costruire una nuova vita perché è preoccupata per l'economia",
+     "word_count": 68,
+     "lego_count": 12,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T13:20:17.293Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "f5a77529-bd8e-40f6-8450-d47a4782901e",
+     "target1_audio_id": "fa0af1be-43a3-4ce6-bc43-c18239221be1",
+     "target2_audio_id": "dcc06f9f-28d1-41a7-aff5-05094e9dedcf",
+     "qa_checked": null,
+     "target1_duration_ms": 4344,
+     "target2_duration_ms": 4272,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "she can't",
+       "legoId": "S0331L01",
+       "target": "non può",
+       "isGhost": false
+      },
+      {
+       "known": "to build",
+       "legoId": "S0332L01",
+       "target": " costruire",
+       "isGhost": false
+      },
+      {
+       "known": "a new life",
+       "legoId": "S0332L02",
+       "target": " una nuova vita",
+       "isGhost": false
+      },
+      {
+       "known": "why",
+       "legoId": "S0021L01",
+       "target": " perché",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "worried about the economy",
+       "legoId": "S0343L02",
+       "target": " preoccupata per l'economia",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 4210696,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U06",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U06",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U06",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03U06",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02U04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 10,
+     "known_text": "that student who said something is worried about the economy",
+     "target_text": "quella studentessa che ha detto qualcosa è preoccupata per l'economia",
+     "word_count": 69,
+     "lego_count": 10,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T13:20:17.293Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "cb2057ce-5905-49e7-8cc4-fd074a3ae099",
+     "target1_audio_id": "022771d3-29c8-477a-9f5a-aea1633e2c86",
+     "target2_audio_id": "1d21f03b-9921-4641-a79f-4572a7e29f1f",
+     "qa_checked": null,
+     "target1_duration_ms": 4752,
+     "target2_duration_ms": 4032,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "quella",
+       "isGhost": true
+      },
+      {
+       "known": "student",
+       "legoId": "S0324L01",
+       "target": " studentessa",
+       "isGhost": false
+      },
+      {
+       "known": "who said something",
+       "legoId": "S0342L01",
+       "target": " che ha detto qualcosa",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "worried about the economy",
+       "legoId": "S0343L02",
+       "target": " preoccupata per l'economia",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 32768,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U05",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U05",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03U05",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02U07",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 13,
+     "known_text": "who said that she's worried about the economy",
+     "target_text": "che ha detto che è preoccupata per l'economia",
+     "word_count": 45,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "job": "#635·I",
+      "why": "own last new LEGO",
+      "format": "build_use",
+      "source": "ita-seed-sentences-in-played-baskets-2026-09-28",
+      "seed_sentence_of": 343
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-09-28T23:01:55.746Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "9d4d3842-ce1e-4613-96d4-ff2f012bb267",
+     "target1_audio_id": "326c2881-b768-4362-8bf9-0c74773302a4",
+     "target2_audio_id": "a4a34830-edbf-4120-9f04-bc6c6702206b",
+     "qa_checked": null,
+     "target1_duration_ms": 2904,
+     "target2_duration_ms": 2664,
+     "lego_id": "S0343L02",
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 2048,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U04",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U04",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U04",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03U04",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02U02",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 8,
+     "known_text": "do you think she's worried about the economy?",
+     "target_text": "pensi che sia preoccupata per l'economia?",
+     "word_count": 41,
+     "lego_count": 8,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T13:20:17.293Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "aa50e1a1-6bbf-424d-864c-3f24c44ec63d",
+     "target1_audio_id": "de38d936-820a-44c2-a519-29d5f23c8e60",
+     "target2_audio_id": "7e0ca4ec-f864-414d-b2ec-d89ca4a75e2f",
+     "qa_checked": null,
+     "target1_duration_ms": 2832,
+     "target2_duration_ms": 2160,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "you think that",
+       "legoId": "S0135L01",
+       "target": "pensi che",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sia",
+       "isGhost": true
+      },
+      {
+       "known": "worried about the economy",
+       "legoId": "S0343L02",
+       "target": " preoccupata per l'economia",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 524544,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03U03",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02U05",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 11,
+     "known_text": "my mother is worried about the economy",
+     "target_text": "mia madre è preoccupata per l'economia",
+     "word_count": 38,
+     "lego_count": 6,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T13:20:17.293Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "f675dde4-cdaf-442b-b4a8-64286c4f4898",
+     "target1_audio_id": "a2d18711-0168-4947-a472-8eb2c84cf7f4",
+     "target2_audio_id": "ec57552c-7aa2-42ee-abf8-70255b9bdba8",
+     "qa_checked": null,
+     "target1_duration_ms": 2760,
+     "target2_duration_ms": 2520,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03U02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02U03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 9,
+     "known_text": "I'm sure she's worried about the economy",
+     "target_text": "sono sicuro che è preoccupata per l'economia",
+     "word_count": 44,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T13:20:17.293Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "66c0c234-b310-4f5a-ae59-3342abfa8006",
+     "target1_audio_id": "7a8780e8-baed-4910-a01f-587048bbfbae",
+     "target2_audio_id": "2d1363f3-8115-4b7b-8f17-cce5c20b71cd",
+     "qa_checked": null,
+     "target1_duration_ms": 2800,
+     "target2_duration_ms": 2664,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "I'm sure that",
+       "legoId": "S0340L01",
+       "target": "sono sicuro che",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "worried about the economy",
+       "legoId": "S0343L02",
+       "target": " preoccupata per l'economia",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 512,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03U01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02U01",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 7,
+     "known_text": "she said she's worried about the economy",
+     "target_text": "ha detto che è preoccupata per l'economia",
+     "word_count": 41,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 8,
+      "format": "build_use",
+      "scored_at": "2026-05-29T13:20:17.293Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "8a65682d-f18b-46d3-afad-e0aa1cef74c3",
+     "target1_audio_id": "09871aef-e6a7-4b2c-80c6-1f5e891b9d22",
+     "target2_audio_id": "63b4709c-a08f-4a3d-9de7-bb9765938828",
+     "qa_checked": null,
+     "target1_duration_ms": 2832,
+     "target2_duration_ms": 2520,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "he said that",
+       "legoId": "S0301L01",
+       "target": "ha detto che",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " è",
+       "isGhost": true
+      },
+      {
+       "known": "worried about the economy",
+       "legoId": "S0343L02",
+       "target": " preoccupata per l'economia",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 2048,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B02",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B02",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03B02",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02B02",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 5,
+     "known_text": "she's worried about the economy",
+     "target_text": "è preoccupata per l'economia",
+     "word_count": 28,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "ddedd8a4-0f61-4d31-92f5-d1a9e8a39cef",
+     "target1_audio_id": "698fd0df-d0b8-457a-b417-800230bd7cd4",
+     "target2_audio_id": "81131540-211d-4873-ab0d-915f8449ae5e",
+     "qa_checked": null,
+     "target1_duration_ms": 2040,
+     "target2_duration_ms": 1800,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "è",
+       "isGhost": true
+      },
+      {
+       "known": "worried about the economy",
+       "legoId": "S0343L02",
+       "target": " preoccupata per l'economia",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": 2305,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B01",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B01",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0343L03B01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0343L03B01",
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02B01",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 4,
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "word_count": 26,
+     "lego_count": 3,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "lego"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "build",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "target1_audio_id": "4f89c087-4fd7-4cf1-9a1b-f397441e1da2",
+     "target2_audio_id": "eeecdc32-89b3-425a-940e-9b833ee821b8",
+     "qa_checked": null,
+     "target1_duration_ms": 2040,
+     "target2_duration_ms": 1704,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": 0,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02C04",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 0,
+     "known_text": "worried",
+     "target_text": "preoccupata",
+     "word_count": 11,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 0
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-09-28T15:32:54.600Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "8d925083-b9f9-44d7-b678-5f78c0ba8b0a",
+     "target1_audio_id": "368f650e-01bb-4c95-a8ca-2aaccdd7e0ff",
+     "target2_audio_id": "c1f0bc55-7cce-4af0-ae35-8e860814d5d6",
+     "qa_checked": null,
+     "target1_duration_ms": 1200,
+     "target2_duration_ms": 960,
+     "lego_id": "S0343L02",
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02C03",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 1,
+     "known_text": "about",
+     "target_text": "per",
+     "word_count": 3,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 1
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-09-28T15:18:06.162Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "8e96df3d-f53c-47cd-a4dd-c3e5f724d80a",
+     "target1_audio_id": "338c60f3-7604-4383-9301-e0cc66dd785c",
+     "target2_audio_id": "254dee20-7d9b-45b0-8d51-142d6fa0a3e0",
+     "qa_checked": null,
+     "target1_duration_ms": 880,
+     "target2_duration_ms": 744,
+     "lego_id": "S0343L02",
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02C02",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 3,
+     "known_text": "economy",
+     "target_text": "economia",
+     "word_count": 8,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 3
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "803ad6cf-392b-4b3d-ae97-9f27eab950d1",
+     "target1_audio_id": "8db82f2b-019c-480d-a052-7584f857525b",
+     "target2_audio_id": "68ee479f-4b5a-4c75-969e-26402f365d7a",
+     "qa_checked": null,
+     "target1_duration_ms": 1040,
+     "target2_duration_ms": 880,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "15f66f73-974d-4584-9430-5be2806ffe9e",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "economia",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0343L02C01",
+     "seed_number": 343,
+     "lego_index": 2,
+     "position": 2,
+     "known_text": "the",
+     "target_text": "l'",
+     "word_count": 2,
+     "lego_count": 1,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "buildup": "component",
+      "component_index": 2
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-05-29T13:20:17.336Z",
+     "target_syllable_count": null,
+     "phrase_role": "component",
+     "connected_lego_ids": [],
+     "lego_position": "middle",
+     "known_audio_id": "9e7551da-9e5b-4412-a11c-5e068f55063c",
+     "target1_audio_id": "9592844c-af7f-493b-a27c-de8edceca75e",
+     "target2_audio_id": "acfc0987-7722-4d0f-9049-7e79f4ace7ab",
+     "qa_checked": null,
+     "target1_duration_ms": 560,
+     "target2_duration_ms": 880,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": "c9357141-5f7e-4b59-8077-51e2b736d2bb",
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "l'",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.delete",
+    "id": "7633fd62-2283-45fb-8ac4-e395bbfc7360"
+   },
+   {
+    "op": "lego.update",
+    "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+    "set": {
+     "presentation_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+    "set": {
+     "target2_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+    "set": {
+     "target1_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+    "set": {
+     "known_audio_id": null
+    }
+   },
+   {
+    "op": "lego.update",
+    "id": "a1fdc949-63a6-4176-829e-f624141aa517",
+    "set": {
+     "type": "M",
+     "known_text": "worried about the economy",
+     "target_text": "preoccupata per l'economia",
+     "components": [
+      {
+       "known": "worried",
+       "target": "preoccupata"
+      },
+      {
+       "known": "about",
+       "target": "per"
+      },
+      {
+       "known": "the",
+       "target": "l'"
+      },
+      {
+       "known": "economy",
+       "target": "economia"
+      }
+     ],
+     "known_audio_id": "cfbe7ea3-9685-4381-be6d-ab9b592f60c1",
+     "target1_audio_id": "4f89c087-4fd7-4cf1-9a1b-f397441e1da2",
+     "target2_audio_id": "eeecdc32-89b3-425a-940e-9b833ee821b8",
+     "presentation_audio_id": "6ad64d93-b1ff-4e18-8aab-87a894dbcf2f"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T15-08-49-605Z-ba81366f-4c28-4ce3-a1f7-d74f826cfce4.json"
+ }
+}

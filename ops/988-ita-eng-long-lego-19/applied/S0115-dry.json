@@ -1,0 +1,238 @@
+{
+ "log": [
+  "S0115L01 → \"as if I were ready to | come se fossi pronto a\" (clips: known,target1,target2,presentation)",
+  "S0115L02 → \"to have a conversation | fare una conversazione\" (clips: target1,target2)",
+  "  reword S0115L01B01: as if I were ready | come se fossi pronto  →  as if I were ready to | come se fossi pronto a",
+  "  reword S0115L01B03: I feel as if I were ready | mi sento come se fossi pronto  →  I feel as if I were ready to try | mi sento come se fossi pronto a provare",
+  "  reword S0115L01U11: I don't feel as if I were ready now | non mi sento come se fossi pronto adesso  →  I don't feel as if I were ready to speak now | non mi sento come se fossi pronto a parlare adesso",
+  "  reword S0115L02B01: to have a conversation | a fare una conversazione  →  to have a conversation | fare una conversazione"
+ ],
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0115L01",
+   "set": {
+    "known_text": "as if I were ready to",
+    "target_text": "come se fossi pronto a",
+    "components": [
+     {
+      "known": "as if",
+      "target": "come se"
+     },
+     {
+      "known": "I were ready to",
+      "target": "fossi pronto a"
+     }
+    ],
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "expect": {
+    "known_text": "as if I were ready",
+    "target_text": "come se fossi pronto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0115L01",
+   "slot": "known",
+   "audio_id": "48ae7b3a-29eb-457e-b7d0-65ba76f83aee"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0115L01",
+   "slot": "target1",
+   "audio_id": "bcc8202b-2094-43c0-ace6-311e923daf8c"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0115L01",
+   "slot": "target2",
+   "audio_id": "20e1dfd0-a448-4df0-86a0-2bb76874a443"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0115L01",
+   "slot": "presentation",
+   "audio_id": "3edb0b27-0171-4c36-82ec-0eb393ff2aac"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0115L02",
+   "set": {
+    "target_text": "fare una conversazione",
+    "components": [
+     {
+      "known": "to have a conversation",
+      "target": "fare una conversazione"
+     }
+    ],
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "to have a conversation",
+    "target_text": "a fare una conversazione"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0115L02",
+   "slot": "target1",
+   "audio_id": "f8d2badc-1198-4534-9624-46acb1c63c6d"
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0115L02",
+   "slot": "target2",
+   "audio_id": "3f619084-2560-4a6f-92e6-e528efc6525a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0115L01B01",
+   "set": {
+    "known_text": "as if I were ready to",
+    "target_text": "come se fossi pronto a",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "as if I were ready",
+    "target_text": "come se fossi pronto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01B01",
+   "slot": "known",
+   "audio_id": "48ae7b3a-29eb-457e-b7d0-65ba76f83aee"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01B01",
+   "slot": "target1",
+   "audio_id": "bcc8202b-2094-43c0-ace6-311e923daf8c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01B01",
+   "slot": "target2",
+   "audio_id": "20e1dfd0-a448-4df0-86a0-2bb76874a443"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0115L01B03",
+   "set": {
+    "known_text": "I feel as if I were ready to try",
+    "target_text": "mi sento come se fossi pronto a provare",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "I feel as if I were ready",
+    "target_text": "mi sento come se fossi pronto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01B03",
+   "slot": "known",
+   "audio_id": "c39b9bb9-6303-4fc7-ae6d-fcdc1253517d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01B03",
+   "slot": "target1",
+   "audio_id": "4645c4ba-1062-4299-89af-40c7fc735817"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01B03",
+   "slot": "target2",
+   "audio_id": "fae6527d-1a3f-4d52-baca-d62aca24a264"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0115L01U11",
+   "set": {
+    "known_text": "I don't feel as if I were ready to speak now",
+    "target_text": "non mi sento come se fossi pronto a parlare adesso",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "I don't feel as if I were ready now",
+    "target_text": "non mi sento come se fossi pronto adesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01U11",
+   "slot": "known",
+   "audio_id": "e6185f09-e726-48e9-831f-3876cd6d4893"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01U11",
+   "slot": "target1",
+   "audio_id": "1b749844-d3d1-49d9-9ce6-9480e809d10c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L01U11",
+   "slot": "target2",
+   "audio_id": "9b7e727d-ecde-4fc2-987d-7f8962d7c668"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0115L02B01",
+   "set": {
+    "known_text": "to have a conversation",
+    "target_text": "fare una conversazione",
+    "target1_audio_id": null,
+    "target2_audio_id": null
+   },
+   "expect": {
+    "known_text": "to have a conversation",
+    "target_text": "a fare una conversazione"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L02B01",
+   "slot": "target1",
+   "audio_id": "f8d2badc-1198-4534-9624-46acb1c63c6d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0115L02B01",
+   "slot": "target2",
+   "audio_id": "3f619084-2560-4a6f-92e6-e528efc6525a"
+  }
+ ],
+ "response": {
+  "ok": true
+ }
+}
