@@ -36,9 +36,15 @@ COMPONENT_NEW = {  # LEGO components[] known glosses that carry the dovere "need
 }
 
 
+APPROVAL = os.environ.get('APPROVAL')  # kai:YYYY-MM-DD:<reason> — Kai's grant to re-record past EXISTS_IN_LANGUAGE
+
+
 def call(method, path, body=None):
+    h = {'Content-Type': 'application/json', 'x-agent-id': AGENT}
+    if body and body.get('approval'):
+        h['x-cs-conv'] = os.environ['CS_CONV_TOKEN']  # Popty asks the surface which seat signed the approval; never logged
     req = urllib.request.Request(POPTY + path, method=method, data=json.dumps(body).encode() if body is not None else None,
-                                 headers={'Content-Type': 'application/json', 'x-agent-id': AGENT})
+                                 headers=h)
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
             return r.status, json.loads(r.read() or b'{}')
@@ -101,6 +107,9 @@ def main():
         if kind == 'intro':
             body['legoId'] = r['lego']
         st, res = call('POST', '/api/audio/render', body)
+        if st == 409 and res.get('code') == 'EXISTS_IN_LANGUAGE' and APPROVAL and real:
+            body = {**body, 'approval': APPROVAL}
+            st, res = call('POST', '/api/audio/render', body)
         renders.write(json.dumps({'id': rid, 'kind': kind, 'req': body, 'status': st, 'res': res}, ensure_ascii=False) + '\n')
         if st != 200 or not res.get('ok'):
             held.append({'id': rid, 'kind': kind, 'live_known': lk, 'why': f'RENDER REFUSED {st} {res.get("code")} {res.get("error")}'})
