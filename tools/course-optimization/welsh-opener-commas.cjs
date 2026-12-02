@@ -158,8 +158,24 @@ function decompositionWithComma(dec, oldTarget, end) {
 // demonstrative here, not "it doesn't matter that …"). S1528L01U07 "sdim ots mwy na thebyg" stays as it is.
 const ARAN_ADD = new Set(['cym_sv2_for_eng:S1429L01U07']);
 
+// Deborah's capitals fix (she rules on punctuation and capitals herself — Aran, 2026-12-02 — provided every clip
+// is kept): the English starts lower case unless the first word is "I", a name, a day or similar. These North rows
+// started with a capital; the fix rides in the same row edit as any comma, so there is one final text. Case never
+// changes a clip's key, so it needs no relabel; the row still carries its clip ids.
+const LOWER_FIRST = new Set(['S1034L02B04', 'S1046L03U01', 'S1046L04B01', 'S1046L04U03', 'S1053L03U06', 'S1065L03B02',
+  'S1066L02U01', 'S1066L02U06', 'S1066L02U07'].map((id) => `cym_nv2_for_eng:${id}`));
+const lowerFirst = (t) => t.charAt(0).toLowerCase() + t.slice(1);
+
 /** classify(), with Aran's row-by-row rulings on top. */
 function classifyRow(id, known, target) {
+  const v = classifyComma(id, known, target);
+  if (!LOWER_FIRST.has(id)) return v;
+  const base = v.verdict === 'change' ? v : { verdict: 'change', kind: 'capital', newTarget: null, newKnown: null };
+  const nk = lowerFirst(base.newKnown || known);
+  return { ...base, kind: base.kind === 'capital' ? 'capital' : `${base.kind} + capital`, newKnown: nk !== known ? nk : base.newKnown };
+}
+
+function classifyComma(id, known, target) {
   const v = classify(known, target);
   if (!ARAN_ADD.has(id) || v.verdict === 'change') return v;
   for (const o of OPENERS) {
