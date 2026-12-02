@@ -6492,14 +6492,6 @@
    "_id": "S0653L01B01"
   },
   {
-   "op": "phrase.delete",
-   "phrase_id": "eng_for_sin:S0653L01B03",
-   "expect": {
-    "known_text": "කමක් නෑද නෝනා කිව්ව"
-   },
-   "_id": "S0653L01B03"
-  },
-  {
    "op": "seed.update",
    "seed_number": 654,
    "set": {
@@ -8222,14 +8214,6 @@
     "known_text": "ඔයාලා හැමෝටම ... කියලා බලාපොරොත්තු වෙනවා"
    },
    "_id": "S0668L01B01"
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "eng_for_sin:S0668L01B04",
-   "expect": {
-    "known_text": "ඔයාලා හැමෝටම කියලා බලාපොරොත්තු වෙනවා කිව්ව"
-   },
-   "_id": "S0668L01B04"
   },
   {
    "op": "lego.update",
@@ -15769,7 +15753,15 @@
   "L26 S0659L01 \"how would it be if I said that\" = මම ඒක කිව්වොත් කොහොමද  not in seed: ඔයාලාට ඒක කියන්න පුළුවන්ද  (seed EN: Could you all say that)",
   "L26 S0660L01 \"I can help all of you too\" = මට ඔයාලා හැමෝටම උදව් කරන්නත් පුළුවන්  not in seed: මට ඔයාලාට උදව් කරන්න පුළුවන්  (seed EN: I can help you all)",
   "L26 S0663L01 \"what all of you said\" = ඔයාලා හැමෝම කිව්ව දේ  not in seed: ඔයාලා කිව්ව දේ  (seed EN: what you all said)",
-  "L26 S0668L01 \"I hope all of you\" = ඔයාලා හැමෝම කියලා මම බලාපොරොත්තු වෙනවා  not in seed: ඔයාලාට යන්න පුළුවන් වෙයි කියලා මම බලාපොරොත්තු වෙනවා  (seed EN: I hope you'll all be able to go)"
+  "L26 S0668L01 \"I hope all of you\" = ඔයාලා හැමෝම කියලා මම බලාපොරොත්තු වෙනවා  not in seed: ඔයාලාට යන්න පුළුවන් වෙයි කියලා මම බලාපොරොත්තු වෙනවා  (seed EN: I hope you'll all be able to go)",
+  {
+   "id": "S0653L01B03",
+   "held": "delete held: it is S0653L01's only practice phrase beyond the bare LEGO; Popty refuses DEBUT_WITHOUT_PRACTICE (409, night 1 Dec). Needs a real replacement practice phrase (new English target audio) before the template row can go."
+  },
+  {
+   "id": "S0668L01B04",
+   "held": "delete held: S0668L01's only BUILD/USE beyond the bare LEGO (components do not count); Popty DEBUT_WITHOUT_PRACTICE 409, night 1 Dec. Needs a real practice phrase (new English target audio) before the template row can go."
+  }
  ],
  "warns": [
   "S0614L01U03: authored text equals the live text (no-op)",
