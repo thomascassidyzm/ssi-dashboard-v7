@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0116L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0116L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.293Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0116L02U03","set":{"known_text":"明日何か新しいことができるかもしれない","target_text":"potrei fare qualcosa di nuovo domani"},"expect":{"known_text":"これができるかもしれない","target_text":"potrei fare questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0116L02U03","slot":"known","audio_id":"7c41ea29-03d8-4836-919b-9ffd148a1200"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0116L02U03","slot":"target1","audio_id":"d0da9e3a-13eb-42e1-b25b-db5440b0dc09"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0116L02U03","slot":"target2","audio_id":"907e6da1-a194-468b-a209-4353763ad564"}

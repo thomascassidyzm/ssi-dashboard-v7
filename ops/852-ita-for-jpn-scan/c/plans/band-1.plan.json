@@ -1,0 +1,841 @@
+{
+ "course": "ita_for_jpn",
+ "job": "#852",
+ "at": "2026-12-02T12:14:44.528Z",
+ "source": "live script-view vs the post-A/B live dump",
+ "rows": [
+  {
+   "id": "S0002L01U03",
+   "from": {
+    "known_text": "今学びたい",
+    "target_text": "voglio imparare adesso"
+   },
+   "to": {
+    "known_text": "今学びたい、イタリア語を話したい",
+    "target_text": "voglio imparare adesso, voglio parlare italiano"
+   },
+   "before_audio": {
+    "known": "be2017dd-880b-415f-9a5e-0bf109f7acd6",
+    "target1": "cc6a2a24-f905-45e1-a0a5-0e0bc3a8faa5",
+    "target2": "d3f0b70f-f0a8-499e-a252-f45108a4af0c"
+   }
+  },
+  {
+   "id": "S0002L02U04",
+   "from": {
+    "known_text": "今学ぼうとしている",
+    "target_text": "sto cercando di imparare adesso"
+   },
+   "to": {
+    "known_text": "学ぼうとしている、あなたとイタリア語を話したい",
+    "target_text": "sto cercando di imparare, voglio parlare italiano con te"
+   },
+   "before_audio": {
+    "known": "e1bf5854-4bed-4a8a-b022-8c8710f50da6",
+    "target1": "127f4096-f0b0-43bb-be8b-25f1406eb33b",
+    "target2": "8a84fea7-02f8-4acc-ac0b-2a635b58063f"
+   }
+  },
+  {
+   "id": "S0003L02U05",
+   "from": {
+    "known_text": "できるだけ頻繁に学ぼうとしている",
+    "target_text": "sto cercando di imparare il più spesso possibile"
+   },
+   "to": {
+    "known_text": "できるだけ頻繁にあなたとイタリア語を学ぼうとしている",
+    "target_text": "sto cercando di imparare italiano con te il più spesso possibile"
+   },
+   "before_audio": {
+    "known": "5b16df7c-8ae0-412e-a31a-48aca826daa4",
+    "target1": "15aaf90a-ab72-45ba-8942-2be6fb0e4225",
+    "target2": "b28d71c3-39d9-49e3-82f9-8e4a9ee5d2c9"
+   }
+  },
+  {
+   "id": "S0010L04U05",
+   "from": {
+    "known_text": "イタリア語で文全体を言いたい",
+    "target_text": "voglio dire tutta la frase in italiano"
+   },
+   "to": {
+    "known_text": "イタリア語で文全体を言おうとしている",
+    "target_text": "sto cercando di dire tutta la frase in italiano"
+   },
+   "before_audio": {
+    "known": "f2686682-84ef-40e6-bd4b-514bbc087694",
+    "target1": "c9687de8-803e-417d-b17c-d48f014c1199",
+    "target2": "0b472057-0ec3-42c0-a20f-fdec485e48f4"
+   }
+  },
+  {
+   "id": "S0012L02U05",
+   "from": {
+    "known_text": "何が起こるか思い出そうとしている",
+    "target_text": "sto cercando di ricordare cosa succederà"
+   },
+   "to": {
+    "known_text": "何が起こるかイタリア語で説明したいです",
+    "target_text": "mi piacerebbe spiegare cosa succederà in italiano"
+   },
+   "before_audio": {
+    "known": "2e00ec8d-8604-49be-ba43-3edb496090ef",
+    "target1": "291a0ef1-cf34-42eb-b45c-a6cb6c726cba",
+    "target2": "fc23084c-3e60-4e11-ab88-cdd0dfa87af9"
+   }
+  },
+  {
+   "id": "S0013L01U05",
+   "from": {
+    "known_text": "あなたは今日イタリア語を話す",
+    "target_text": "parli italiano oggi"
+   },
+   "to": {
+    "known_text": "イタリア語を話すなら、あなたと話したい",
+    "target_text": "se parli italiano, voglio parlare con te"
+   },
+   "before_audio": {
+    "known": "908c7c78-99fd-4816-98cd-177718ffb970",
+    "target1": "74a6f77b-4f3c-4987-8fff-e883cec547c4",
+    "target2": "50552f8a-9b3b-4e4e-b812-e94bdfb3b394"
+   }
+  },
+  {
+   "id": "S0015L02U05",
+   "from": {
+    "known_text": "今イタリア語を話してほしい",
+    "target_text": "voglio che tu parli italiano adesso"
+   },
+   "to": {
+    "known_text": "明日他の人と話してほしい",
+    "target_text": "voglio che tu parli con qualcun altro domani"
+   },
+   "before_audio": {
+    "known": "eaa50e89-5982-46fc-b075-79b0dcf4d427",
+    "target1": "754bbafa-dc75-4d98-ba4e-b5f1bccaf092",
+    "target2": "982794b3-dbfe-449c-8ccd-8f07fbccd007"
+   }
+  },
+  {
+   "id": "S0018L02U04",
+   "from": {
+    "known_text": "私たちは今日会いたい",
+    "target_text": "vogliamo incontrarci oggi"
+   },
+   "to": {
+    "known_text": "私たちは皆と一緒に会いたい",
+    "target_text": "vogliamo incontrarci con tutti gli altri"
+   },
+   "before_audio": {
+    "known": "20304788-58a3-44d2-8179-e473e79ab350",
+    "target1": "8f19564a-e954-469f-90e1-23fa32652ce8",
+    "target2": "a75e977f-35e2-4d05-b33f-88de1eda9a5e"
+   }
+  },
+  {
+   "id": "S0019L02U05",
+   "from": {
+    "known_text": "私たちはイタリア語を学ぶのをやめたくない",
+    "target_text": "non vogliamo smettere di imparare italiano"
+   },
+   "to": {
+    "known_text": "彼女は頑張るのをやめたくない",
+    "target_text": "lei non vuole smettere di provare"
+   },
+   "before_audio": {
+    "known": "6b9b8741-2e5f-4e3a-8467-82d9a3631ac0",
+    "target1": "60cc3309-a5bd-41f5-80c2-8ff527249e42",
+    "target2": "69d38d36-5b35-40e4-b69b-1df1ba7be16a"
+   }
+  },
+  {
+   "id": "S0025L02U03",
+   "from": {
+    "known_text": "思い出すのを手伝いに行って。",
+    "target_text": "vai ad aiutarmi a ricordare"
+   },
+   "to": {
+    "known_text": "答えが何であるか知るのを手伝いに行って。",
+    "target_text": "vai ad aiutarmi a scoprire qual è la risposta"
+   },
+   "before_audio": {
+    "known": "65abe889-0b33-4caa-a664-75f336e6f43e",
+    "target1": "d4a2aa98-0f5c-49ae-977c-1ec9cff5e4f6",
+    "target2": "4a01493c-6a90-4890-a3d0-1c04fa72097d"
+   }
+  },
+  {
+   "id": "S0026L04U05",
+   "from": {
+    "known_text": "今晩もうすぐ行ける準備ができていると感じたいです。",
+    "target_text": "voglio sentirmi quasi pronto ad andare stasera"
+   },
+   "to": {
+    "known_text": "もうすぐ行ける準備ができていると感じようとしています。",
+    "target_text": "sto cercando di sentirmi quasi pronto ad andare"
+   },
+   "before_audio": {
+    "known": "2c8c2a7f-4f2f-4684-85ea-2ae4daeba74c",
+    "target1": "94ae01dc-388d-47c1-bd26-8fba6a1d9523",
+    "target2": "f3f107ba-59d2-4223-b2e4-bdeefef4ca50"
+   }
+  },
+  {
+   "id": "S0040L01U02",
+   "from": {
+    "known_text": "今朝どんな気分ですか？",
+    "target_text": "come ti senti stamattina?"
+   },
+   "to": {
+    "known_text": "終わったらどんな気分ですか？",
+    "target_text": "come ti senti dopo che hai finito?"
+   },
+   "before_audio": {
+    "known": "6f932830-7860-4c01-90c9-97256c0b5514",
+    "target1": "55f8d056-285d-4ba8-ad62-832cb739a23a",
+    "target2": "429ea3a8-6a6b-47cd-a1de-5cac01a48da2"
+   }
+  },
+  {
+   "id": "S0041L01U03",
+   "from": {
+    "known_text": "今朝疲れを感じています。",
+    "target_text": "mi sento stanco stamattina"
+   },
+   "to": {
+    "known_text": "あなたと話す時にとても気分がいいです。",
+    "target_text": "mi sento molto bene quando parlo con te"
+   },
+   "before_audio": {
+    "known": "b151b3cb-8b22-4896-9881-5e21dc5bf88d",
+    "target1": "24c93d25-3a64-4399-b3fd-396f8169cc6e",
+    "target2": "fbbc48a2-7747-4593-95f7-b33ff1f5421f"
+   }
+  },
+  {
+   "id": "S0042L02U05",
+   "from": {
+    "known_text": "昨日より良く感じ始めていました。",
+    "target_text": "stavo iniziando a sentirmi meglio di ieri"
+   },
+   "to": {
+    "known_text": "あなたは私よりイタリア語を上手に話します。",
+    "target_text": "parli italiano meglio di me"
+   },
+   "before_audio": {
+    "known": "e3a13ae8-1571-45ae-b715-aa610351ab01",
+    "target1": "bd116137-59fe-4947-bfcd-c6a571067569",
+    "target2": "fb2f323d-ab71-41a5-9608-a2f7b5b27950"
+   }
+  },
+  {
+   "id": "S0049L03U04",
+   "from": {
+    "known_text": "わかるなら、こんな感じです。",
+    "target_text": "se capisci, è così"
+   },
+   "to": {
+    "known_text": "私が言いたいことがわかりませんか？",
+    "target_text": "non capisci cosa intendo?"
+   },
+   "before_audio": {
+    "known": "d6e61d5f-c75f-4e4c-8a6b-1d57d14e307b",
+    "target1": "9ef6237c-125c-4f5a-91e7-301242adb403",
+    "target2": "2362fb6f-7061-45e1-8d19-9baefa498855"
+   }
+  },
+  {
+   "id": "S0051L01U05",
+   "from": {
+    "known_text": "面白いことをすることが大切です。",
+    "target_text": "mi importa fare cose interessanti"
+   },
+   "to": {
+    "known_text": "イタリア語で面白いことを学びたいです。",
+    "target_text": "mi piacerebbe imparare cose interessanti in italiano"
+   },
+   "before_audio": {
+    "known": "c8132353-48f1-4ae7-ad75-e0a70d8dafa2",
+    "target1": "43f4e73e-e48f-4198-bde9-f5e7dcbea4ab",
+    "target2": "9ff2407d-6eb8-492d-a7e3-a4e1b4696064"
+   }
+  },
+  {
+   "id": "S0052L01U05",
+   "from": {
+    "known_text": "彼はもっと上手に学びたかったです。",
+    "target_text": "lui voleva imparare meglio"
+   },
+   "to": {
+    "known_text": "彼は答えが何であるか知りたかったです。",
+    "target_text": "lui voleva scoprire qual è la risposta"
+   },
+   "before_audio": {
+    "known": "8eec943a-fc4b-471a-96c0-1843cbd47499",
+    "target1": "64d88137-ff52-4c93-990f-c564ce5984f4",
+    "target2": "62ab043c-290d-4dd6-9613-775b5ab031b0"
+   }
+  },
+  {
+   "id": "S0054L03U05",
+   "from": {
+    "known_text": "もう少し時間をあげたいです。",
+    "target_text": "voglio darti un po' più di tempo"
+   },
+   "to": {
+    "known_text": "あなたはもっと時間がほしかったですか？",
+    "target_text": "volevi più tempo?"
+   },
+   "before_audio": {
+    "known": "1ccb600b-86a0-4609-a96c-adde72d7a2e9",
+    "target1": "4641be8d-207d-4dcc-a9a7-7b08f0652f66",
+    "target2": "51528f51-0d63-40e2-add4-a3c15195d9a0"
+   }
+  },
+  {
+   "id": "S0055L01U03",
+   "from": {
+    "known_text": "今朝起きるのが好きではありません。",
+    "target_text": "non mi piace svegliarmi stamattina"
+   },
+   "to": {
+    "known_text": "明日はもっと遅く起きたいです。",
+    "target_text": "mi piacerebbe svegliarmi più tardi domani"
+   },
+   "before_audio": {
+    "known": "0b605114-db04-40c1-9db1-f14108928aa3",
+    "target1": "05ef7c85-18d8-4144-a2d9-590f6ec6ebfb",
+    "target2": "4c2f768f-8486-4528-90c9-93faba41ed50"
+   }
+  },
+  {
+   "id": "S0061L03U05",
+   "from": {
+    "known_text": "もう一度やらなければなりません。",
+    "target_text": "devo dirlo di nuovo"
+   },
+   "to": {
+    "known_text": "もう一度話を読まなければなりません。",
+    "target_text": "devo leggere la storia di nuovo"
+   },
+   "before_audio": {
+    "known": "30f6912f-73f0-4603-a757-f70e2899802b",
+    "target1": "d15b0f9e-1e40-4b09-b92e-feab40e5fdad",
+    "target2": "47da6f52-6b18-416b-9f9b-afed19df474f"
+   }
+  },
+  {
+   "id": "S0063L03U05",
+   "from": {
+    "known_text": "問題を持ってはいけません。",
+    "target_text": "non devo avere problemi"
+   },
+   "to": {
+    "known_text": "イタリア語を話すのに問題はありません。",
+    "target_text": "non ho problemi a parlare italiano"
+   },
+   "before_audio": {
+    "known": "e455f44c-cad5-4d1c-8d0b-c7d59a8c20c3",
+    "target1": "c6ab01d7-7c7a-4347-b27d-ac09eb84f8d0",
+    "target2": "67bb82da-5227-4511-8bc7-59d78f456d86"
+   }
+  },
+  {
+   "id": "S0068L01U04",
+   "from": {
+    "known_text": "たくさん学んでいますか？",
+    "target_text": "stai imparando molto?"
+   },
+   "to": {
+    "known_text": "今日は何を学んでいますか？",
+    "target_text": "cosa stai imparando oggi?"
+   },
+   "before_audio": {
+    "known": "abad1a0c-1e26-46df-9ad1-a06015a644b6",
+    "target1": "725b9210-27a0-4648-b891-ed29ee7131ab",
+    "target2": "5215f577-cf61-48e3-8363-f19df74da61f"
+   }
+  },
+  {
+   "id": "S0070L01U05",
+   "from": {
+    "known_text": "彼女は何も教えたくなかったです。",
+    "target_text": "lei non voleva dirmi niente"
+   },
+   "to": {
+    "known_text": "なぜ彼の名前を教えたくないのですか？",
+    "target_text": "perché non vuoi dirmi il suo nome?"
+   },
+   "before_audio": {
+    "known": "c395bb79-3757-45ed-97d7-3093da673ac2",
+    "target1": "e1d6b402-7d49-4845-bfbc-759c2b88ad90",
+    "target2": "b819f8b4-5c58-4e3b-9c2d-df1722fa8143"
+   }
+  },
+  {
+   "id": "S0073L01U04",
+   "from": {
+    "known_text": "すべてにどうもありがとう。",
+    "target_text": "grazie mille per tutto"
+   },
+   "to": {
+    "known_text": "どうもありがとう、とても役に立ちます。",
+    "target_text": "grazie mille, è molto utile"
+   },
+   "before_audio": {
+    "known": "09dd7340-a66b-4338-8024-5e33315991ef",
+    "target1": "b566581b-5736-4394-9288-c373ca57e9df",
+    "target2": "3a8edb21-d91b-4285-910c-9c7acfaa2e81"
+   }
+  },
+  {
+   "id": "S0074L01U03",
+   "from": {
+    "known_text": "真実を見つけるのを手伝ってくれてありがとう。",
+    "target_text": "grazie per avermi aiutato a trovare la verità"
+   },
+   "to": {
+    "known_text": "昨日手伝ってくれてどうもありがとう。",
+    "target_text": "grazie mille per avermi aiutato ieri"
+   },
+   "before_audio": {
+    "known": "d2122190-62fa-4375-9c90-d16da67ef2f2",
+    "target1": "74fe28ee-9d16-4d67-9505-9bbc20711819",
+    "target2": "228fa340-bf80-40a5-acb2-aed975628665"
+   }
+  },
+  {
+   "id": "S0075L01U03",
+   "from": {
+    "known_text": "まだやることがたくさんありますか？",
+    "target_text": "hai ancora molto da fare?"
+   },
+   "to": {
+    "known_text": "今日の午後時間がありますか？",
+    "target_text": "hai tempo questo pomeriggio?"
+   },
+   "before_audio": {
+    "known": "99a52e5c-14ae-47fe-a103-75e5a5bee33c",
+    "target1": "771408e1-7740-44f9-a2cf-86f96ee0296a",
+    "target2": "1b0324b1-62f1-4495-bce1-bad2019a969e"
+   }
+  },
+  {
+   "id": "S0079L01U05",
+   "from": {
+    "known_text": "いつ話を始めたいですか？",
+    "target_text": "quando vuoi parlare?"
+   },
+   "to": {
+    "known_text": "いつ手伝ってもらえますか？",
+    "target_text": "quando potresti aiutarmi?"
+   },
+   "before_audio": {
+    "known": "235e4581-5fcb-4443-b91e-44feaaff0006",
+    "target1": "ed470e72-0978-4d8f-94a4-48baf5ebb64f",
+    "target2": "91c8ce6d-cdcc-427b-bc1a-ac15455f647b"
+   }
+  },
+  {
+   "id": "S0080L01U03",
+   "from": {
+    "known_text": "いつ話したいかわかりません。",
+    "target_text": "non sono sicuro di quando voglio parlare"
+   },
+   "to": {
+    "known_text": "彼がいつ会いたいかわかりません。",
+    "target_text": "non sono sicuro di quando lui vuole incontrarci"
+   },
+   "before_audio": {
+    "known": "47cc03e5-a299-4ebd-8103-ec92ad23950a",
+    "target1": "40e32616-f40d-42a2-a60c-900e3defe555",
+    "target2": "b97c564a-7030-45b5-bff9-bd5efae72725"
+   }
+  },
+  {
+   "id": "S0080L01U04",
+   "from": {
+    "known_text": "いつ行きたいかわかりません。",
+    "target_text": "non sono sicuro di quando voglio andare"
+   },
+   "to": {
+    "known_text": "いつ終わらなければならないかわかりません。",
+    "target_text": "non sono sicuro di quando devo finire"
+   },
+   "before_audio": {
+    "known": "b3b6b046-9814-4719-b737-697351a32f6e",
+    "target1": "9fa7fd15-ea2e-49ed-891a-c15edce752a4",
+    "target2": "cd12aaed-eb99-4f57-93dd-898a09a1c362"
+   }
+  },
+  {
+   "id": "S0080L02U04",
+   "from": {
+    "known_text": "もっと驚くでしょう。",
+    "target_text": "sarò molto sorpreso"
+   },
+   "to": {
+    "known_text": "明日はあなたと一緒にいます。",
+    "target_text": "domani sarò con te"
+   },
+   "before_audio": {
+    "known": "f3e4dc41-1624-4e86-a8eb-ab24e9c84a97",
+    "target1": "9da3b131-d780-43e2-85e7-4cd06f8ef668",
+    "target2": "ee68d4f2-3302-4592-9335-7734e8709a8c"
+   }
+  },
+  {
+   "id": "S0083L02U03",
+   "from": {
+    "known_text": "あなたの友達について説明したい",
+    "target_text": "voglio spiegare qualcosa del tuo amico"
+   },
+   "to": {
+    "known_text": "なぜあなたの友達について話したくないのですか？",
+    "target_text": "perché non vuoi parlare del tuo amico?"
+   },
+   "before_audio": {
+    "known": "a3bb1a4a-3d72-4271-a928-f738265cbc2b",
+    "target1": "b8de05e7-e6e6-4f16-ac11-b1728bdc888a",
+    "target2": "24a25b9e-c379-44f3-a4c7-f5a85523cbd9"
+   }
+  },
+  {
+   "id": "S0088L01U03",
+   "from": {
+    "known_text": "まだ答える準備ができていません",
+    "target_text": "non sono ancora pronto a rispondere"
+   },
+   "to": {
+    "known_text": "まだ準備ができていません、もっと時間が必要です",
+    "target_text": "non sono ancora pronto, ho bisogno di più tempo"
+   },
+   "before_audio": {
+    "known": "e6a92f6f-fc32-43c7-ac87-2dcdc6840a32",
+    "target1": "bc74101d-0a11-4240-b281-d4368145759d",
+    "target2": "5275a47b-92f2-4f64-b0db-d35257c85f69"
+   }
+  },
+  {
+   "id": "S0088L01U05",
+   "from": {
+    "known_text": "まだ説明する準備ができていません",
+    "target_text": "non sono ancora pronto a spiegare"
+   },
+   "to": {
+    "known_text": "でもまだ学ぶのをやめる準備ができていません",
+    "target_text": "ma non sono ancora pronto a smettere di imparare"
+   },
+   "before_audio": {
+    "known": "7f01adad-bf75-4402-b65f-9814f6a41bb0",
+    "target1": "e381f618-22c0-495d-8bc7-08f98c05fc33",
+    "target2": "753e3d3f-9c06-4b95-b574-49c3cc29ca62"
+   }
+  },
+  {
+   "id": "S0089L02U01",
+   "from": {
+    "known_text": "短い時間でうまくやったと思います",
+    "target_text": "penso di aver fatto bene in poco tempo"
+   },
+   "to": {
+    "known_text": "短い時間でたくさん学びました",
+    "target_text": "ho imparato molto in poco tempo"
+   },
+   "before_audio": {
+    "known": "6617539e-97c8-4747-acee-b21986962827",
+    "target1": "68f367d8-c972-4149-8cc7-0eb2484e2bec",
+    "target2": "d378b308-a0aa-467b-8995-7639919df8a5"
+   }
+  },
+  {
+   "id": "S0089L02U05",
+   "from": {
+    "known_text": "短い時間で始めるのは難しい",
+    "target_text": "è difficile iniziare in poco tempo"
+   },
+   "to": {
+    "known_text": "短い時間で文全体を終わらせるのは簡単ではありません",
+    "target_text": "non è facile finire tutta la frase in poco tempo"
+   },
+   "before_audio": {
+    "known": "cb755d9a-c2f4-416d-b989-322b2fca9beb",
+    "target1": "efd12ea2-a707-4f7b-8dcb-1a77fd09eeb9",
+    "target2": "6d0a2f56-9f02-4197-aa3b-85198664e69c"
+   }
+  },
+  {
+   "id": "S0092L02U04",
+   "from": {
+    "known_text": "しばらく待ちたい",
+    "target_text": "voglio aspettare per un po'"
+   },
+   "to": {
+    "known_text": "彼はしばらく静かにしたい",
+    "target_text": "lui vuole stare in silenzio per un po'"
+   },
+   "before_audio": {
+    "known": "77bbefdf-0344-4a1c-995c-e89d76b54861",
+    "target1": "422e5fa8-a99c-40f7-b33a-552ee5766413",
+    "target2": "983428e2-5a6d-4ffc-a4b3-df6860d83ff5"
+   }
+  },
+  {
+   "id": "S0093L01U04",
+   "from": {
+    "known_text": "続ける時間です",
+    "target_text": "è ora di continuare"
+   },
+   "to": {
+    "known_text": "彼の友達に手紙を書く時間です",
+    "target_text": "è ora di scrivere una lettera al suo amico"
+   },
+   "before_audio": {
+    "known": "f41adb61-935e-4a8b-bcc3-f53e410df4ed",
+    "target1": "27df83e7-6f78-494d-9a2a-873432409f32",
+    "target2": "60f1b82a-aacf-408c-9531-51ce93c99892"
+   }
+  },
+  {
+   "id": "S0096L01U03",
+   "from": {
+    "known_text": "もう少し時間があれば答えられる",
+    "target_text": "se ho un po' più di tempo riesco a rispondere"
+   },
+   "to": {
+    "known_text": "もう少し時間がほしいですか？",
+    "target_text": "vuoi un po' più di tempo?"
+   },
+   "before_audio": {
+    "known": "229195b2-75f2-45ab-92fb-5837b9371636",
+    "target1": "6e944834-3c18-4923-bf95-06e0f6c10b0e",
+    "target2": "eb18efd1-fed4-4022-b434-4dae48201301"
+   }
+  },
+  {
+   "id": "S0097L01U04",
+   "from": {
+    "known_text": "はい、続けたいです",
+    "target_text": "sì, voglio continuare"
+   },
+   "to": {
+    "known_text": "はい、でも今ではありません",
+    "target_text": "sì, ma non adesso"
+   },
+   "before_audio": {
+    "known": "01c2be5a-8862-4c18-8f8c-7e1c9d941868",
+    "target1": "f0fcb8cd-3cea-42bc-a99e-4872eed7693f",
+    "target2": "aaa4fbed-6f54-45b8-a5a1-e70d71c370c1"
+   }
+  },
+  {
+   "id": "S0098L02U04",
+   "from": {
+    "known_text": "始めることを検討した方がいい",
+    "target_text": "dovrei considerare di iniziare"
+   },
+   "to": {
+    "known_text": "彼の友達に手紙を書くことを検討した方がいい",
+    "target_text": "dovrei considerare di scrivere una lettera al suo amico"
+   },
+   "before_audio": {
+    "known": "21a67062-7a0b-4621-8763-eb689589451c",
+    "target1": "edcfd75f-5331-4899-b548-f28b94f468f5",
+    "target2": "cff0e738-9290-46e9-a394-904c1675551d"
+   }
+  },
+  {
+   "id": "S0100L01U03",
+   "from": {
+    "known_text": "始めることを心配しなくていい",
+    "target_text": "non dovresti preoccuparti di iniziare"
+   },
+   "to": {
+    "known_text": "イタリア語を話す時に心配しなくていい",
+    "target_text": "non dovresti preoccuparti quando parli italiano"
+   },
+   "before_audio": {
+    "known": "2b5f246e-315a-4f65-a47c-8e94f891bb3c",
+    "target1": "d37622d4-f345-4014-b96b-bef86ec4b0e0",
+    "target2": "0d3beea9-6480-4cd5-bc3f-b71858a9198a"
+   }
+  },
+  {
+   "id": "S0100L01U04",
+   "from": {
+    "known_text": "何か他のことをすることを心配しなくていい",
+    "target_text": "non dovresti preoccuparti di fare qualcos'altro"
+   },
+   "to": {
+    "known_text": "彼が言ったことを心配しなくていい",
+    "target_text": "non dovresti preoccuparti di quello che ha detto"
+   },
+   "before_audio": {
+    "known": "4d037825-3784-4adb-b63b-a2c5a7fc5b25",
+    "target1": "b1afafda-c729-4257-bd07-dd9831ee52e0",
+    "target2": "699638b8-3cc2-45cf-9dee-1a8daed3878d"
+   }
+  },
+  {
+   "id": "S0100L01U05",
+   "from": {
+    "known_text": "続けることを心配しなくていい",
+    "target_text": "non dovresti preoccuparti di continuare"
+   },
+   "to": {
+    "known_text": "心配し続けるのは役に立たない",
+    "target_text": "non è utile continuare a preoccuparti"
+   },
+   "before_audio": {
+    "known": "699cf2f3-09f3-43ca-b2d7-17fc34c4cf3e",
+    "target1": "6bd1f6ed-d47c-4eed-a325-85f18b654cf6",
+    "target2": "96d9d4a8-e09b-4494-8438-108a00782cbc"
+   }
+  },
+  {
+   "id": "S0100L02U02",
+   "from": {
+    "known_text": "似たようなことをしたい",
+    "target_text": "voglio fare qualcosa di simile"
+   },
+   "to": {
+    "known_text": "彼は似たようなことを言いたかった",
+    "target_text": "lui voleva dire qualcosa di simile"
+   },
+   "before_audio": {
+    "known": "392124c8-c5e8-4ad6-ac68-965498661929",
+    "target1": "3d75fd97-ab76-435c-bb12-19e24ad88395",
+    "target2": "4db613ab-fd1c-4a39-bc1c-74cf27505563"
+   }
+  },
+  {
+   "id": "S0103L02U04",
+   "from": {
+    "known_text": "もっとたくさんのことを発見したい",
+    "target_text": "voglio scoprire molte più cose"
+   },
+   "to": {
+    "known_text": "今日は昨日よりもっとたくさんの言葉を学びました",
+    "target_text": "oggi ho imparato molte più parole di ieri"
+   },
+   "before_audio": {
+    "known": "aed18c75-2038-44b9-aa79-c52d40bcc0d8",
+    "target1": "c364ab28-0486-43dc-aa20-d953bcc96ce7",
+    "target2": "312dfb00-8d17-46b3-91c5-5024745b00f0"
+   }
+  },
+  {
+   "id": "S0104L01U04",
+   "from": {
+    "known_text": "もっと練習する必要がある",
+    "target_text": "abbiamo bisogno di fare di più"
+   },
+   "to": {
+    "known_text": "私たちは今日答えを見つける必要がある",
+    "target_text": "abbiamo bisogno di trovare la risposta oggi"
+   },
+   "before_audio": {
+    "known": "19cad122-9bec-4f7b-bc73-ba2148eeded5",
+    "target1": "0b6d2667-9342-4af0-9da2-552e86035ded",
+    "target2": "f260d7df-b9a5-46d5-8c95-d07ac6d2cf21"
+   }
+  },
+  {
+   "id": "S0106L03U02",
+   "from": {
+    "known_text": "ただ答える必要がある",
+    "target_text": "dobbiamo solo rispondere"
+   },
+   "to": {
+    "known_text": "ただあなたと話したいだけ",
+    "target_text": "voglio solo parlare con te"
+   },
+   "before_audio": {
+    "known": "3edcb756-c9f0-41ce-b4e8-a36b07e419bd",
+    "target1": "c2da59bb-0329-4d0a-86b2-0b5149902a56",
+    "target2": "4d837477-10cd-4e87-b910-5482b597158b"
+   }
+  },
+  {
+   "id": "S0106L03U03",
+   "from": {
+    "known_text": "ただ変える必要がある",
+    "target_text": "dobbiamo solo cambiare"
+   },
+   "to": {
+    "known_text": "私たちはただ幸せを感じたいだけ",
+    "target_text": "vogliamo solo sentirci felici"
+   },
+   "before_audio": {
+    "known": "6f2f12b1-21eb-4ba3-af01-00808ce9092b",
+    "target1": "9a309cf7-23c8-4f9b-852c-77523177d911",
+    "target2": "f2906c99-488e-40e6-acac-83c6fb4fce0f"
+   }
+  },
+  {
+   "id": "S0106L03U04",
+   "from": {
+    "known_text": "ただ話す必要がある",
+    "target_text": "dobbiamo solo parlare"
+   },
+   "to": {
+    "known_text": "それはただの言葉です",
+    "target_text": "è solo una parola"
+   },
+   "before_audio": {
+    "known": "efea618f-44bd-4844-aaec-24f907566c01",
+    "target1": "912a27fe-16c5-465a-9af5-ffbdfd4edda4",
+    "target2": "98ab6cb6-388f-4557-9121-45bc92f4954d"
+   }
+  },
+  {
+   "id": "S0113L01U05",
+   "from": {
+    "known_text": "なぜリラックスできないの？",
+    "target_text": "perché non riesco a rilassarmi?"
+   },
+   "to": {
+    "known_text": "他の人がいる時になぜリラックスできないの？",
+    "target_text": "perché non riesco a rilassarmi quando ci sono altre persone?"
+   },
+   "before_audio": {
+    "known": "72b92c5f-3c3a-4547-a8c0-33124830abce",
+    "target1": "045406bf-d489-49d5-8e05-80fe3d4329fb",
+    "target2": "15c2c4a7-8850-490a-b056-92e07f61c847"
+   }
+  },
+  {
+   "id": "S0116L02U03",
+   "from": {
+    "known_text": "これができるかもしれない",
+    "target_text": "potrei fare questo"
+   },
+   "to": {
+    "known_text": "明日何か新しいことができるかもしれない",
+    "target_text": "potrei fare qualcosa di nuovo domani"
+   },
+   "before_audio": {
+    "known": "4ecea884-a104-4561-b636-14088963431e",
+    "target1": "fd60df74-1108-42dd-9735-30321d027105",
+    "target2": "0f18f33f-3561-42cc-bda1-cd6e1f2dcfec"
+   }
+  },
+  {
+   "id": "S0118L01U03",
+   "from": {
+    "known_text": "話し始める前より気分がいい",
+    "target_text": "mi sento meglio di come mi sentivo prima"
+   },
+   "to": {
+    "known_text": "今朝は気分が良くなかった",
+    "target_text": "non mi sentivo bene stamattina"
+   },
+   "before_audio": {
+    "known": "ee73d53a-a195-429e-8cf2-0d51a2e8b179",
+    "target1": "f6ffa6a6-ef41-4bf7-a75d-1679652b74b0",
+    "target2": "340c997f-40a1-45a0-908d-ac75c1649695"
+   }
+  }
+ ],
+ "held": []
+}

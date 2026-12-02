@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0098L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0098L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.293Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0098L02U04","set":{"known_text":"彼の友達に手紙を書くことを検討した方がいい","target_text":"dovrei considerare di scrivere una lettera al suo amico"},"expect":{"known_text":"始めることを検討した方がいい","target_text":"dovrei considerare di iniziare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0098L02U04","slot":"known","audio_id":"5260fbe8-6a60-4ba4-bff2-6a8041a3a1a1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0098L02U04","slot":"target1","audio_id":"7170f8e5-6c99-4b3e-8f73-79df8fb357c9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0098L02U04","slot":"target2","audio_id":"4b2f7d1d-d18e-42b6-b6cc-04ca0d92d691"}

@@ -204,7 +204,11 @@ function createBoothKeyGate({ store, identify = null, isGodAdmin, ownsVoice = nu
       // page gets the key itself from /tabs for those (booth-tabs.cjs), so clips carry ?k=.
       if (!keyOk && identify && req.headers && req.headers.authorization) {
         const user = await identify(req).catch(() => null)
-        if (user) privileged = !!(isGodAdmin && isGodAdmin(user)) || !!(ownsVoice && await ownsVoice(user, voiceId).catch(() => false))
+        const owns = !!(user && ownsVoice && await ownsVoice(user, voiceId).catch(() => false))
+        if (user) privileged = !!(isGodAdmin && isGodAdmin(user)) || owns
+        // WHO, not just "signed in" (cs #916): the sample gate logged Aran approving his own takes as
+        // by=reviewer, because a signed-in artist and a signed-in reviewer looked the same here.
+        if (privileged) { req.boothUserEmail = (user && user.email) || null; req.boothOwnsVoice = owns }
       }
       // A signed agent is verified ONCE here (the signature is single-use) and stamped on the
       // request, so the route's own scope check (requireAdminOrAgent) reads the same verdict.

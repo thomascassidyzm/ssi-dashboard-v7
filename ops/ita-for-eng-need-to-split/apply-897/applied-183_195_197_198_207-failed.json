@@ -1,0 +1,304 @@
+{
+ "status": 503,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0183L01U08",
+   "set": {
+    "known_text": "I'm afraid we have to talk about this"
+   },
+   "expect": {
+    "known_text": "I'm afraid we need to talk about this",
+    "target_text": "temo di sì, dobbiamo parlare di questo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0183L01U08",
+   "slot": "known",
+   "audio_id": "4c9e1905-9eab-4ee7-bea5-a4d7e99c6dc3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0195L01U03",
+   "set": {
+    "known_text": "I have to find the money"
+   },
+   "expect": {
+    "known_text": "I need to find the money",
+    "target_text": "devo trovare i soldi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0195L01U03",
+   "slot": "known",
+   "audio_id": "a9b217ae-cfd6-4a7f-ad8b-ce6846ad2d13"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0197L01U06",
+   "set": {
+    "known_text": "I have to talk to my son"
+   },
+   "expect": {
+    "known_text": "I need to talk to my son",
+    "target_text": "devo parlare con mio figlio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0197L01U06",
+   "slot": "known",
+   "audio_id": "682d6309-1947-4eb9-869b-9ed707974ab9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0198L01U06",
+   "set": {
+    "known_text": "I have to talk to my daughter"
+   },
+   "expect": {
+    "known_text": "I need to talk to my daughter",
+    "target_text": "devo parlare con mia figlia"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0198L01U06",
+   "slot": "known",
+   "audio_id": "da0b67fb-5c70-4b1d-bed8-8e089ab1c8e7"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0207L02",
+   "set": {
+    "known_text": "you had to"
+   },
+   "expect": {
+    "known_text": "you needed to",
+    "target_text": "dovevi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0207L02",
+   "slot": "known",
+   "audio_id": "36940623-d0b8-4650-9bfa-725d452ae884"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02B01",
+   "set": {
+    "known_text": "you had to"
+   },
+   "expect": {
+    "known_text": "you needed to",
+    "target_text": "dovevi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02B01",
+   "slot": "known",
+   "audio_id": "36940623-d0b8-4650-9bfa-725d452ae884"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02U01",
+   "set": {
+    "known_text": "you had to do it"
+   },
+   "expect": {
+    "known_text": "you needed to do it",
+    "target_text": "dovevi farlo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02U01",
+   "slot": "known",
+   "audio_id": "b4bfd0d1-5a90-4df9-a1a3-a0b9843d57d3"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0183L01U08",
+   "kind": "use",
+   "seed": 183,
+   "lego": "S0183L01",
+   "before": "I'm afraid we need to talk about this",
+   "after": "I'm afraid we have to talk about this",
+   "italian": "temo di sì, dobbiamo parlare di questo",
+   "old_clip": "db0b0618-4d1c-4458-87af-94d05d02e521",
+   "clip": "4c9e1905-9eab-4ee7-bea5-a4d7e99c6dc3",
+   "source": "rendered",
+   "chars": 37,
+   "would": 37,
+   "rederived": false
+  },
+  {
+   "id": "S0195L01U03",
+   "kind": "use",
+   "seed": 195,
+   "lego": "S0195L01",
+   "before": "I need to find the money",
+   "after": "I have to find the money",
+   "italian": "devo trovare i soldi",
+   "old_clip": "b52cee23-a741-4930-a699-597625fad7b8",
+   "clip": "a9b217ae-cfd6-4a7f-ad8b-ce6846ad2d13",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0197L01U06",
+   "kind": "use",
+   "seed": 197,
+   "lego": "S0197L01",
+   "before": "I need to talk to my son",
+   "after": "I have to talk to my son",
+   "italian": "devo parlare con mio figlio",
+   "old_clip": "870a2593-622e-457a-9201-2cda4e4ba8c5",
+   "clip": "682d6309-1947-4eb9-869b-9ed707974ab9",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0198L01U06",
+   "kind": "use",
+   "seed": 198,
+   "lego": "S0198L01",
+   "before": "I need to talk to my daughter",
+   "after": "I have to talk to my daughter",
+   "italian": "devo parlare con mia figlia",
+   "old_clip": "788f9320-0abc-409e-9244-728aab418d32",
+   "clip": "da0b67fb-5c70-4b1d-bed8-8e089ab1c8e7",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
+  },
+  {
+   "id": "S0207L02",
+   "kind": "lego",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to",
+   "after": "you had to",
+   "italian": "dovevi",
+   "old_clip": "0bcca41b-362d-4143-8d2d-4c912287ac13",
+   "clip": "36940623-d0b8-4650-9bfa-725d452ae884",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0207L02",
+   "kind": "intro",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "The Italian for: 'you needed to', is:",
+   "after": "The Italian for: 'you had to', is:",
+   "italian": "dovevi",
+   "old_clip": "87261197-e68a-4f22-8615-2e9b955215f8",
+   "clip": "b02298fb-4a2b-4b44-ac3b-40226d822480",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0207L02B01",
+   "kind": "build",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to",
+   "after": "you had to",
+   "italian": "dovevi",
+   "old_clip": "0bcca41b-362d-4143-8d2d-4c912287ac13",
+   "clip": "36940623-d0b8-4650-9bfa-725d452ae884",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0207L02U01",
+   "kind": "use",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to do it",
+   "after": "you had to do it",
+   "italian": "dovevi farlo",
+   "old_clip": "11682183-1781-45fa-815d-9102d29b6c97",
+   "clip": "b4bfd0d1-5a90-4df9-a1a3-a0b9843d57d3",
+   "source": "rendered",
+   "chars": 16,
+   "would": 16,
+   "rederived": false
+  }
+ ],
+ "held": [
+  {
+   "id": "S0207L02U02",
+   "kind": "use",
+   "live_known": "you needed to help me, but you didn't want to",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0207L02U03",
+   "kind": "use",
+   "live_known": "you needed to understand",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0207L02U04",
+   "kind": "use",
+   "live_known": "you needed to tell me the truth",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0207L02U06",
+   "kind": "use",
+   "live_known": "you needed to finish the work",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0207L02U07",
+   "kind": "use",
+   "live_known": "you needed to learn Italian",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0207L02U08",
+   "kind": "use",
+   "live_known": "you've done what you needed to do",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "seed207",
+   "kind": "seed",
+   "live_known": "you've done what you needed to do",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  }
+ ],
+ "response": {
+  "ok": false,
+  "code": "POPTY_RESTARTING",
+  "retryAfterS": 120,
+  "error": "Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+ }
+}

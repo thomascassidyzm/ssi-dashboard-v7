@@ -1,0 +1,68 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 272,
+   "set": {
+    "known_text": "はい、すごくいい考えのようですね。"
+   },
+   "expect": {
+    "known_text": "はい、それはいい考えですね。",
+    "target_text": "Sì, sembra una grande idea.",
+    "known_audio_id": "1e803548-a2bd-49b9-beca-f04b89176e23"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 272,
+   "slot": "known",
+   "audio_id": "b6ae2273-713c-4be2-984f-8cd45aec1789"
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_jpn:S0272L01U05",
+    "course_code": "ita_for_jpn",
+    "seed_number": 272,
+    "lego_index": 1,
+    "phrase_role": "use",
+    "known_text": "はい、すごくいい考えのようですね。",
+    "target_text": "Sì, sembra una grande idea.",
+    "position": 8,
+    "introduce": true,
+    "status": "draft",
+    "word_count": 27,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "metadata": {
+     "canon": "P26",
+     "format": "build_use",
+     "pipeline": "cs964-q13-seed-sentence",
+     "seed_sentence_of": 272
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0272L01U05",
+   "slot": "known",
+   "audio_id": "b6ae2273-713c-4be2-984f-8cd45aec1789"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0272L01U05",
+   "slot": "target1",
+   "audio_id": "f655872d-614c-4e9f-b4e2-3be0bd33b35b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_jpn:S0272L01U05",
+   "slot": "target2",
+   "audio_id": "14fac75f-284d-4ca6-94ec-c3d553569f67"
+  }
+ ]
+}

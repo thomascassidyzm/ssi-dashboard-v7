@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0025L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0025L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.291Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0025L02U03","set":{"known_text":"答えが何であるか知るのを手伝いに行って。","target_text":"vai ad aiutarmi a scoprire qual è la risposta"},"expect":{"known_text":"思い出すのを手伝いに行って。","target_text":"vai ad aiutarmi a ricordare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0025L02U03","slot":"known","audio_id":"c00d8c63-1a0e-402a-9186-2414be299dda"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0025L02U03","slot":"target1","audio_id":"a25d9030-9b47-49e0-a87f-10da0de042d8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0025L02U03","slot":"target2","audio_id":"d6704ea0-3262-4470-9e8d-c125fc02dcec"}

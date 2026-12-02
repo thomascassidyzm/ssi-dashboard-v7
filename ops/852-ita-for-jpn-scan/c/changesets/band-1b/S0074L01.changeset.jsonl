@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1b-S0074L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0074L01 into a different frame, new clips linked","computed_from":"plans/band-1b.plan.json + renders/band-1b.jsonl","created_at":"2026-12-02T13:59:39.069Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0074L01U03","set":{"known_text":"昨日手伝ってくれてどうもありがとう。","target_text":"grazie mille per avermi aiutato ieri"},"expect":{"known_text":"真実を見つけるのを手伝ってくれてありがとう。","target_text":"grazie per avermi aiutato a trovare la verità"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0074L01U03","slot":"known","audio_id":"39e1bfd0-b654-48d9-aee8-5a410ea61094"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0074L01U03","slot":"target1","audio_id":"f7ed3905-7339-4c08-9966-be06b0c0b43a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0074L01U03","slot":"target2","audio_id":"ba924adf-ab8a-49ce-861c-2e901b1ea368"}

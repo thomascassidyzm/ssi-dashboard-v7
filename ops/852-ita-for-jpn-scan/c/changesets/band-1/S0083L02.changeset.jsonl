@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0083L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0083L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.292Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0083L02U03","set":{"known_text":"なぜあなたの友達について話したくないのですか？","target_text":"perché non vuoi parlare del tuo amico?"},"expect":{"known_text":"あなたの友達について説明したい","target_text":"voglio spiegare qualcosa del tuo amico"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0083L02U03","slot":"known","audio_id":"c26e9cf1-4327-41fa-bef4-db83775f47dc"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0083L02U03","slot":"target1","audio_id":"34a371d6-5c0d-4bc5-9f7a-3d16828d1856"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0083L02U03","slot":"target2","audio_id":"6f670e24-49eb-4098-acfe-73376848b15d"}

@@ -1,0 +1,110 @@
+{
+ "job": "cs #931 (dir named 929 by the brief)",
+ "course": "ita_for_jpn",
+ "ruling": "Kai 2 Dec ~12:50Z (audit d/db923b9c Q12): a Japanese difference only if it is meaningful in Japanese; otherwise teach with context so the learner can tell when to say which",
+ "source": "the 4 non-subject pairs held by cs #859 (ops/859-ita-jpn-zut/plan.json on cs/859-apply-ita-for-jpn-zut-add-subjec); live pre-read 2 Dec 13:11Z via GET /api/production/ita_for_jpn/lego/:id/basket, all matched",
+ "pairs": [
+  {
+   "pair": "iniziare a (S0023L01) / iniziare (S0081L01), both glossed 始める",
+   "route": "Japanese difference",
+   "why": "Japanese marks 'start to do' with a verb stem + 始める (話し始める), bare 始める is 'start'. The course already glosses the sibling LEGOs that way: S0037L01 〜し始めた = ho iniziato a, S0041L03 〜し始めている = sto iniziando a, S0042L01 〜し始めていた = stavo iniziando a. Every phrase under S0023L01 already carries a stem + 始め, so O12 holds without phrase edits.",
+   "edits": [
+    {
+     "row": "LEGO S0023L01",
+     "col": "known_text",
+     "before": "始める",
+     "after": "〜し始める",
+     "target": "iniziare a (unchanged)"
+    },
+    {
+     "row": "ita_for_jpn:S0023L01B01",
+     "col": "known_text",
+     "before": "始める",
+     "after": "〜し始める",
+     "target": "iniziare a (unchanged)"
+    },
+    {
+     "row": "LEGO S0023L01 intro (O13)",
+     "before": "始める をイタリア語で言うと：",
+     "after": "〜し始める をイタリア語で言うと：",
+     "note": "same template as S0042L01's intro"
+    },
+    {
+     "row": "LEGO S0081L01 intro (O13, found out of step)",
+     "before": "開始する をイタリア語で言うと：",
+     "after": "始める をイタリア語で言うと：",
+     "note": "links the existing library clip c8072e64 (S0023L01's old intro), 0 chars"
+    }
+   ],
+   "unchanged": "S0023L01C01 component 始める = iniziare (matches S0081L01); S0023L01C02 component を = a (odd but introduce:false, not touched)"
+  },
+  {
+   "pair": "できるだけ早くイタリア語を学びたいです: voglio imparare italiano (S0028L02U02) / voglio imparare l'italiano (S0033L02U02)",
+   "route": "context",
+   "why": "Japanese cannot mark an article and the Italian choice is near-free after imparare. The verb is the context Italian itself uses: parlare takes bare italiano (every 話す row in the course), imparare/studiare the article. S0028L02U02 sits under できるだけ早く = il prima possibile at seed 28, before l'italiano is taught (S0033), so it becomes a 話す row; S0033L02U02, under イタリア語を = l'italiano, keeps 学ぶ + l'italiano and is now the only answer to its prompt.",
+   "edits": [
+    {
+     "row": "ita_for_jpn:S0028L02U02",
+     "before": "できるだけ早くイタリア語を学びたいです。 | voglio imparare italiano il prima possibile",
+     "after": "できるだけ早くイタリア語を話したいです。 | voglio parlare italiano il prima possibile"
+    }
+   ]
+  },
+  {
+   "pair": "もっと時間が必要です: ho bisogno di più tempo (S0054L03U04) / ho bisogno di avere più tempo (S0063L02U01)",
+   "route": "Japanese difference (borderline, flagged)",
+   "why": "Japanese separates 'need X' (〜が必要です) from 'need to do X' (〜する必要があります), and the course already pairs them that way (S0044 学ぶ必要があります = ho bisogno di imparare). The row sits under 持つ = avere, so its prompt takes the LEGO: もっと時間を持つ必要があります. 時間を持つ is a little literal; U05 もっと時間を持ちたいです already uses it. Context would not help: any clause added still needs 持つ. Kai's ear decides; alternative if it sounds stiff: もっと時間があると役に立ちます | è utile avere più tempo.",
+   "edits": [
+    {
+     "row": "ita_for_jpn:S0063L02U01",
+     "before": "もっと時間が必要です。",
+     "after": "もっと時間を持つ必要があります。",
+     "target": "ho bisogno di avere più tempo (unchanged)"
+    }
+   ]
+  },
+  {
+   "pair": "全然心配していません: non mi preoccupo per niente (S0191L01U04) / non sono per niente preoccupato (S0270L02U04)",
+   "route": "Japanese difference",
+   "why": "The course already pairs 心配します/しません = mi preoccupo (S0046) and 心配です = sono preoccupato (S0270L02). Both negatives are natural Japanese: 全然心配しません (I don't worry at all) and 全然心配ではありません (I'm not worried at all; same shape as S0191L01B03 全然簡単ではありません). Used instead of the assistant's 心配しない/心配していない, because 心配していない is a state too and sits close to 心配ではない; the course's own pairing is the clearer split.",
+   "edits": [
+    {
+     "row": "ita_for_jpn:S0191L01U04",
+     "before": "全然心配していません。",
+     "after": "全然心配しません。",
+     "target": "non mi preoccupo per niente (unchanged)"
+    },
+    {
+     "row": "ita_for_jpn:S0270L02U04",
+     "before": "全然心配していません。",
+     "after": "全然心配ではありません。",
+     "target": "non sono per niente preoccupato (unchanged)"
+    }
+   ]
+  }
+ ],
+ "overlap": "#852 C bands own only REWRITE-marked rows (ops/852-ita-for-jpn-scan/c/kit on cs/852-apply-ita-for-jpn-scan-families-); none of these. S0191L01U04 sits in band-2's basket as context only; band-2 already rewrote U03 (live 13:11Z), no clash.",
+ "not_fixed_flagged": "imparare italiano vs imparare l'italiano is mixed course-wide (rows in 30 seeds, incl. after seed 33: 79, 95, 164, 171, 173, 176, 197, 198, 200, 231); not a ZUT break, out of scope, raised for Kai.",
+ "outcome": {
+  "applied_at": "2026-12-02T13:19:40Z",
+  "edit_event": "5252262d-eb4b-485a-9a25-c109b0d40ae8",
+  "undo_file": "2026-12-02T13-19-40-641Z-5252262d-eb4b-485a-9a25-c109b0d40ae8.json (Popty course-edit undo dir)",
+  "component_intro_unlink": {
+   "row": "ita_for_jpn:S0023L01C02",
+   "was": "05aedda6-01c5-40db-b7a0-833df70b02de (を、「始める」のように… — historic, never played; canon O13: unlink, never re-render)",
+   "event": "8899a920-b00f-4d59-a5f8-bfd5d334fef7"
+  },
+  "chars": 158,
+  "served_clips": {
+   "LEGO S0023L01 known + S0023L01B01 known": "4a9a28bd-a4ab-4829-8d26-cdbf8ce3c549 (library, Shiori Azure, from fra_for_jpn; EXISTS_IN_LANGUAGE)",
+   "S0023L01 presentation": "6020e670-9ca1-45ae-86d5-91ef739fcd4e (rendered, cartesia_cb21b4af; default Azure presentation voice refused VOICE_NOT_CAST)",
+   "S0081L01 presentation": "c8072e64-6916-4025-9a2f-bb9f8d8bd783 (library)",
+   "S0028L02U02": "known 408748fc-75e4-45cf-b6a3-22c454c8c4b3, t1 08be71ab-85d4-4835-9641-6fb202c89586, t2 aa1a2dfc-f14f-49ec-80e5-1e979e35d1c8",
+   "S0063L02U01 known": "540e8d9c-3f09-4608-84f3-ae249bd1ea29",
+   "S0191L01U04 known": "6f27b240-73c9-42db-b6a8-fd3ab4e3a6ec",
+   "S0270L02U04 known": "f87feb37-ead5-443d-a7b2-3a8d597afb37"
+  },
+  "readback": "2 Dec ~13:21Z via GET lego/:id/basket + presentation/:id: every row carries its new text and clip",
+  "listen": "https://watson.saysomethingin.app/k/XokFHlbd8jVYxevHPilUsD/d/89abb83a (UNHEARD)"
+ }
+}

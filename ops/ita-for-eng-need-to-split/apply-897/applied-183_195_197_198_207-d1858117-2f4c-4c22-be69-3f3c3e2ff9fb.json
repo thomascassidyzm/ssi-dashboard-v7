@@ -1,0 +1,2571 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0183L01U08",
+   "set": {
+    "known_text": "I'm afraid we have to talk about this"
+   },
+   "expect": {
+    "known_text": "I'm afraid we need to talk about this",
+    "target_text": "temo di sì, dobbiamo parlare di questo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0183L01U08",
+   "slot": "known",
+   "audio_id": "4c9e1905-9eab-4ee7-bea5-a4d7e99c6dc3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0195L01U03",
+   "set": {
+    "known_text": "I have to find the money"
+   },
+   "expect": {
+    "known_text": "I need to find the money",
+    "target_text": "devo trovare i soldi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0195L01U03",
+   "slot": "known",
+   "audio_id": "a9b217ae-cfd6-4a7f-ad8b-ce6846ad2d13"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0197L01U06",
+   "set": {
+    "known_text": "I have to talk to my son"
+   },
+   "expect": {
+    "known_text": "I need to talk to my son",
+    "target_text": "devo parlare con mio figlio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0197L01U06",
+   "slot": "known",
+   "audio_id": "682d6309-1947-4eb9-869b-9ed707974ab9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0198L01U06",
+   "set": {
+    "known_text": "I have to talk to my daughter"
+   },
+   "expect": {
+    "known_text": "I need to talk to my daughter",
+    "target_text": "devo parlare con mia figlia"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0198L01U06",
+   "slot": "known",
+   "audio_id": "da0b67fb-5c70-4b1d-bed8-8e089ab1c8e7"
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0207L02",
+   "set": {
+    "known_text": "you had to"
+   },
+   "expect": {
+    "known_text": "you needed to",
+    "target_text": "dovevi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0207L02",
+   "slot": "known",
+   "audio_id": "36940623-d0b8-4650-9bfa-725d452ae884"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02B01",
+   "set": {
+    "known_text": "you had to"
+   },
+   "expect": {
+    "known_text": "you needed to",
+    "target_text": "dovevi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02B01",
+   "slot": "known",
+   "audio_id": "36940623-d0b8-4650-9bfa-725d452ae884"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02U01",
+   "set": {
+    "known_text": "you had to do it"
+   },
+   "expect": {
+    "known_text": "you needed to do it",
+    "target_text": "dovevi farlo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02U01",
+   "slot": "known",
+   "audio_id": "b4bfd0d1-5a90-4df9-a1a3-a0b9843d57d3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02U02",
+   "set": {
+    "known_text": "you had to help me, but you didn't want to"
+   },
+   "expect": {
+    "known_text": "you needed to help me, but you didn't want to",
+    "target_text": "dovevi aiutarmi, ma non volevi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02U02",
+   "slot": "known",
+   "audio_id": "5d987ccc-b70a-402e-8fa5-d45c1332335f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02U03",
+   "set": {
+    "known_text": "you had to understand"
+   },
+   "expect": {
+    "known_text": "you needed to understand",
+    "target_text": "dovevi capire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02U03",
+   "slot": "known",
+   "audio_id": "04d4ce0e-dc94-48fa-8bf3-126320c5e98c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02U04",
+   "set": {
+    "known_text": "you had to tell me the truth"
+   },
+   "expect": {
+    "known_text": "you needed to tell me the truth",
+    "target_text": "dovevi dirmi la verità"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02U04",
+   "slot": "known",
+   "audio_id": "8e02704e-2bf3-4f65-9658-bb4dbae7be53"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02U06",
+   "set": {
+    "known_text": "you had to finish the work"
+   },
+   "expect": {
+    "known_text": "you needed to finish the work",
+    "target_text": "dovevi finire il lavoro"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02U06",
+   "slot": "known",
+   "audio_id": "0d492f64-9402-4f57-a350-e00e3ad1e4ec"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02U07",
+   "set": {
+    "known_text": "you had to learn Italian"
+   },
+   "expect": {
+    "known_text": "you needed to learn Italian",
+    "target_text": "dovevi imparare l'italiano"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02U07",
+   "slot": "known",
+   "audio_id": "f3bc3738-76f6-4cd1-bda7-fa4c3eba6ec3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0207L02U08",
+   "set": {
+    "known_text": "you've done what you had to do"
+   },
+   "expect": {
+    "known_text": "you've done what you needed to do",
+    "target_text": "hai fatto quello che dovevi fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0207L02U08",
+   "slot": "known",
+   "audio_id": "24bd2928-58a4-4902-b826-20bb26c862ee"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 207,
+   "set": {
+    "known_text": "you've done what you had to do"
+   },
+   "expect": {
+    "known_text": "you've done what you needed to do",
+    "target_text": "hai fatto quello che dovevi fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 207,
+   "slot": "known",
+   "audio_id": "24bd2928-58a4-4902-b826-20bb26c862ee"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0183L01U08",
+   "kind": "use",
+   "seed": 183,
+   "lego": "S0183L01",
+   "before": "I'm afraid we need to talk about this",
+   "after": "I'm afraid we have to talk about this",
+   "italian": "temo di sì, dobbiamo parlare di questo",
+   "old_clip": "db0b0618-4d1c-4458-87af-94d05d02e521",
+   "clip": "4c9e1905-9eab-4ee7-bea5-a4d7e99c6dc3",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0195L01U03",
+   "kind": "use",
+   "seed": 195,
+   "lego": "S0195L01",
+   "before": "I need to find the money",
+   "after": "I have to find the money",
+   "italian": "devo trovare i soldi",
+   "old_clip": "b52cee23-a741-4930-a699-597625fad7b8",
+   "clip": "a9b217ae-cfd6-4a7f-ad8b-ce6846ad2d13",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0197L01U06",
+   "kind": "use",
+   "seed": 197,
+   "lego": "S0197L01",
+   "before": "I need to talk to my son",
+   "after": "I have to talk to my son",
+   "italian": "devo parlare con mio figlio",
+   "old_clip": "870a2593-622e-457a-9201-2cda4e4ba8c5",
+   "clip": "682d6309-1947-4eb9-869b-9ed707974ab9",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0198L01U06",
+   "kind": "use",
+   "seed": 198,
+   "lego": "S0198L01",
+   "before": "I need to talk to my daughter",
+   "after": "I have to talk to my daughter",
+   "italian": "devo parlare con mia figlia",
+   "old_clip": "788f9320-0abc-409e-9244-728aab418d32",
+   "clip": "da0b67fb-5c70-4b1d-bed8-8e089ab1c8e7",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0207L02",
+   "kind": "lego",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to",
+   "after": "you had to",
+   "italian": "dovevi",
+   "old_clip": "0bcca41b-362d-4143-8d2d-4c912287ac13",
+   "clip": "36940623-d0b8-4650-9bfa-725d452ae884",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0207L02",
+   "kind": "intro",
+   "status": "already",
+   "after": "The Italian for: 'you had to', is:"
+  },
+  {
+   "id": "S0207L02B01",
+   "kind": "build",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to",
+   "after": "you had to",
+   "italian": "dovevi",
+   "old_clip": "0bcca41b-362d-4143-8d2d-4c912287ac13",
+   "clip": "36940623-d0b8-4650-9bfa-725d452ae884",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0207L02U01",
+   "kind": "use",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to do it",
+   "after": "you had to do it",
+   "italian": "dovevi farlo",
+   "old_clip": "11682183-1781-45fa-815d-9102d29b6c97",
+   "clip": "b4bfd0d1-5a90-4df9-a1a3-a0b9843d57d3",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0207L02U02",
+   "kind": "use",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to help me, but you didn't want to",
+   "after": "you had to help me, but you didn't want to",
+   "italian": "dovevi aiutarmi, ma non volevi",
+   "old_clip": "de9eebee-a09c-49b3-a82a-a4e6147a9459",
+   "clip": "5d987ccc-b70a-402e-8fa5-d45c1332335f",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": true
+  },
+  {
+   "id": "S0207L02U03",
+   "kind": "use",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to understand",
+   "after": "you had to understand",
+   "italian": "dovevi capire",
+   "old_clip": "95c4245a-18e3-411a-b8cf-af2d47fe49e7",
+   "clip": "04d4ce0e-dc94-48fa-8bf3-126320c5e98c",
+   "source": "rendered",
+   "chars": 21,
+   "would": 21,
+   "rederived": false
+  },
+  {
+   "id": "S0207L02U04",
+   "kind": "use",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to tell me the truth",
+   "after": "you had to tell me the truth",
+   "italian": "dovevi dirmi la verità",
+   "old_clip": "f0f1b388-7b3f-43ba-995f-de4d121c99fe",
+   "clip": "8e02704e-2bf3-4f65-9658-bb4dbae7be53",
+   "source": "rendered",
+   "chars": 28,
+   "would": 28,
+   "rederived": true
+  },
+  {
+   "id": "S0207L02U06",
+   "kind": "use",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to finish the work",
+   "after": "you had to finish the work",
+   "italian": "dovevi finire il lavoro",
+   "old_clip": "b44b5882-cfce-458a-a300-8b4bd6767b94",
+   "clip": "0d492f64-9402-4f57-a350-e00e3ad1e4ec",
+   "source": "rendered",
+   "chars": 26,
+   "would": 26,
+   "rederived": false
+  },
+  {
+   "id": "S0207L02U07",
+   "kind": "use",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you needed to learn Italian",
+   "after": "you had to learn Italian",
+   "italian": "dovevi imparare l'italiano",
+   "old_clip": "b9e9f50b-6b00-4c07-ab41-2b741bb48298",
+   "clip": "f3bc3738-76f6-4cd1-bda7-fa4c3eba6ec3",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0207L02U08",
+   "kind": "use",
+   "seed": 207,
+   "lego": "S0207L02",
+   "before": "you've done what you needed to do",
+   "after": "you've done what you had to do",
+   "italian": "hai fatto quello che dovevi fare",
+   "old_clip": "54dc3b90-e43b-4957-b09f-36b854ce3de9",
+   "clip": "24bd2928-58a4-4902-b826-20bb26c862ee",
+   "source": "rendered",
+   "chars": 30,
+   "would": 30,
+   "rederived": false
+  },
+  {
+   "id": "seed207",
+   "kind": "seed",
+   "seed": 207,
+   "lego": "",
+   "before": "you've done what you needed to do",
+   "after": "you've done what you had to do",
+   "italian": "hai fatto quello che dovevi fare",
+   "old_clip": "54dc3b90-e43b-4957-b09f-36b854ce3de9",
+   "clip": "24bd2928-58a4-4902-b826-20bb26c862ee",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "d1858117-2f4c-4c22-be69-3f3c3e2ff9fb",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0183L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0183L01U08",
+     "seed_number": 183,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm afraid we need to talk about this",
+     "target_text": "temo di sì, dobbiamo parlare di questo",
+     "known_audio_id": "db0b0618-4d1c-4458-87af-94d05d02e521",
+     "target1_audio_id": "f1e7b903-552d-424b-a1ee-6e0afbaed278",
+     "target2_audio_id": "197d0cb8-4a33-4bd5-8b0f-de3f849b368b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0183L01U08",
+     "seed_number": 183,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm afraid we have to talk about this",
+     "target_text": "temo di sì, dobbiamo parlare di questo",
+     "known_audio_id": "4c9e1905-9eab-4ee7-bea5-a4d7e99c6dc3",
+     "target1_audio_id": "f1e7b903-552d-424b-a1ee-6e0afbaed278",
+     "target2_audio_id": "197d0cb8-4a33-4bd5-8b0f-de3f849b368b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0183L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0183L01U08",
+     "seed_number": 183,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4c9e1905-9eab-4ee7-bea5-a4d7e99c6dc3",
+     "known_text": "I'm afraid we have to talk about this",
+     "target_text": "temo di sì, dobbiamo parlare di questo",
+     "target1_audio_id": "f1e7b903-552d-424b-a1ee-6e0afbaed278",
+     "target2_audio_id": "197d0cb8-4a33-4bd5-8b0f-de3f849b368b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0183L01U08",
+     "seed_number": 183,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4c9e1905-9eab-4ee7-bea5-a4d7e99c6dc3",
+     "known_text": "I'm afraid we have to talk about this",
+     "target_text": "temo di sì, dobbiamo parlare di questo",
+     "target1_audio_id": "f1e7b903-552d-424b-a1ee-6e0afbaed278",
+     "target2_audio_id": "197d0cb8-4a33-4bd5-8b0f-de3f849b368b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0195L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0195L01U03",
+     "seed_number": 195,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to find the money",
+     "target_text": "devo trovare i soldi",
+     "known_audio_id": "b52cee23-a741-4930-a699-597625fad7b8",
+     "target1_audio_id": "58d1606e-b478-4571-8a8e-639dd7e365a3",
+     "target2_audio_id": "3f2d30b3-fdaf-4147-bb31-a1d6ca2ced7a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0195L01U03",
+     "seed_number": 195,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to find the money",
+     "target_text": "devo trovare i soldi",
+     "known_audio_id": "a9b217ae-cfd6-4a7f-ad8b-ce6846ad2d13",
+     "target1_audio_id": "58d1606e-b478-4571-8a8e-639dd7e365a3",
+     "target2_audio_id": "3f2d30b3-fdaf-4147-bb31-a1d6ca2ced7a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0195L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0195L01U03",
+     "seed_number": 195,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a9b217ae-cfd6-4a7f-ad8b-ce6846ad2d13",
+     "known_text": "I have to find the money",
+     "target_text": "devo trovare i soldi",
+     "target1_audio_id": "58d1606e-b478-4571-8a8e-639dd7e365a3",
+     "target2_audio_id": "3f2d30b3-fdaf-4147-bb31-a1d6ca2ced7a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0195L01U03",
+     "seed_number": 195,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a9b217ae-cfd6-4a7f-ad8b-ce6846ad2d13",
+     "known_text": "I have to find the money",
+     "target_text": "devo trovare i soldi",
+     "target1_audio_id": "58d1606e-b478-4571-8a8e-639dd7e365a3",
+     "target2_audio_id": "3f2d30b3-fdaf-4147-bb31-a1d6ca2ced7a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0197L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0197L01U06",
+     "seed_number": 197,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to talk to my son",
+     "target_text": "devo parlare con mio figlio",
+     "known_audio_id": "870a2593-622e-457a-9201-2cda4e4ba8c5",
+     "target1_audio_id": "6dff4950-53f7-45f6-819e-90af20fbfc5c",
+     "target2_audio_id": "31d14be9-e22f-45b5-9e48-8e04a3f5acc5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0197L01U06",
+     "seed_number": 197,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to talk to my son",
+     "target_text": "devo parlare con mio figlio",
+     "known_audio_id": "682d6309-1947-4eb9-869b-9ed707974ab9",
+     "target1_audio_id": "6dff4950-53f7-45f6-819e-90af20fbfc5c",
+     "target2_audio_id": "31d14be9-e22f-45b5-9e48-8e04a3f5acc5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0197L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0197L01U06",
+     "seed_number": 197,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "682d6309-1947-4eb9-869b-9ed707974ab9",
+     "known_text": "I have to talk to my son",
+     "target_text": "devo parlare con mio figlio",
+     "target1_audio_id": "6dff4950-53f7-45f6-819e-90af20fbfc5c",
+     "target2_audio_id": "31d14be9-e22f-45b5-9e48-8e04a3f5acc5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0197L01U06",
+     "seed_number": 197,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "682d6309-1947-4eb9-869b-9ed707974ab9",
+     "known_text": "I have to talk to my son",
+     "target_text": "devo parlare con mio figlio",
+     "target1_audio_id": "6dff4950-53f7-45f6-819e-90af20fbfc5c",
+     "target2_audio_id": "31d14be9-e22f-45b5-9e48-8e04a3f5acc5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0198L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0198L01U06",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I need to talk to my daughter",
+     "target_text": "devo parlare con mia figlia",
+     "known_audio_id": "788f9320-0abc-409e-9244-728aab418d32",
+     "target1_audio_id": "b0536e9a-b51f-4754-b25f-733ce340c7b4",
+     "target2_audio_id": "83615a60-bdfa-48fc-aab8-972dd9e2a083",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0198L01U06",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I have to talk to my daughter",
+     "target_text": "devo parlare con mia figlia",
+     "known_audio_id": "da0b67fb-5c70-4b1d-bed8-8e089ab1c8e7",
+     "target1_audio_id": "b0536e9a-b51f-4754-b25f-733ce340c7b4",
+     "target2_audio_id": "83615a60-bdfa-48fc-aab8-972dd9e2a083",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0198L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0198L01U06",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "da0b67fb-5c70-4b1d-bed8-8e089ab1c8e7",
+     "known_text": "I have to talk to my daughter",
+     "target_text": "devo parlare con mia figlia",
+     "target1_audio_id": "b0536e9a-b51f-4754-b25f-733ce340c7b4",
+     "target2_audio_id": "83615a60-bdfa-48fc-aab8-972dd9e2a083",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0198L01U06",
+     "seed_number": 198,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "da0b67fb-5c70-4b1d-bed8-8e089ab1c8e7",
+     "known_text": "I have to talk to my daughter",
+     "target_text": "devo parlare con mia figlia",
+     "target1_audio_id": "b0536e9a-b51f-4754-b25f-733ce340c7b4",
+     "target2_audio_id": "83615a60-bdfa-48fc-aab8-972dd9e2a083",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0207L02"
+    },
+    "before": {
+     "id": "08a1446a-6de7-4efe-8df8-ee32b6e3e743",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": "S0207L02",
+     "known_text": "you needed to",
+     "target_text": "dovevi",
+     "known_audio_id": "0bcca41b-362d-4143-8d2d-4c912287ac13",
+     "target1_audio_id": "5bc2e978-0dfa-4f0b-9da2-4c9a8ae53441",
+     "target2_audio_id": "62a07725-b6f2-470f-9b99-9817b6e2aa5a",
+     "presentation_audio_id": "b02298fb-4a2b-4b44-ac3b-40226d822480"
+    },
+    "after": {
+     "id": "08a1446a-6de7-4efe-8df8-ee32b6e3e743",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": "S0207L02",
+     "known_text": "you had to",
+     "target_text": "dovevi",
+     "known_audio_id": "36940623-d0b8-4650-9bfa-725d452ae884",
+     "target1_audio_id": "5bc2e978-0dfa-4f0b-9da2-4c9a8ae53441",
+     "target2_audio_id": "62a07725-b6f2-470f-9b99-9817b6e2aa5a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0207L02"
+    },
+    "before": {
+     "id": "08a1446a-6de7-4efe-8df8-ee32b6e3e743",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": "S0207L02",
+     "known_audio_id": "36940623-d0b8-4650-9bfa-725d452ae884",
+     "known_text": "you had to",
+     "target_text": "dovevi",
+     "target1_audio_id": "5bc2e978-0dfa-4f0b-9da2-4c9a8ae53441",
+     "target2_audio_id": "62a07725-b6f2-470f-9b99-9817b6e2aa5a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "08a1446a-6de7-4efe-8df8-ee32b6e3e743",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": "S0207L02",
+     "known_audio_id": "36940623-d0b8-4650-9bfa-725d452ae884",
+     "known_text": "you had to",
+     "target_text": "dovevi",
+     "target1_audio_id": "5bc2e978-0dfa-4f0b-9da2-4c9a8ae53441",
+     "target2_audio_id": "62a07725-b6f2-470f-9b99-9817b6e2aa5a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02B01",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you needed to",
+     "target_text": "dovevi",
+     "known_audio_id": "0bcca41b-362d-4143-8d2d-4c912287ac13",
+     "target1_audio_id": "5bc2e978-0dfa-4f0b-9da2-4c9a8ae53441",
+     "target2_audio_id": "62a07725-b6f2-470f-9b99-9817b6e2aa5a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02B01",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you had to",
+     "target_text": "dovevi",
+     "known_audio_id": "36940623-d0b8-4650-9bfa-725d452ae884",
+     "target1_audio_id": "5bc2e978-0dfa-4f0b-9da2-4c9a8ae53441",
+     "target2_audio_id": "62a07725-b6f2-470f-9b99-9817b6e2aa5a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02B01",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "36940623-d0b8-4650-9bfa-725d452ae884",
+     "known_text": "you had to",
+     "target_text": "dovevi",
+     "target1_audio_id": "5bc2e978-0dfa-4f0b-9da2-4c9a8ae53441",
+     "target2_audio_id": "62a07725-b6f2-470f-9b99-9817b6e2aa5a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02B01",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "36940623-d0b8-4650-9bfa-725d452ae884",
+     "known_text": "you had to",
+     "target_text": "dovevi",
+     "target1_audio_id": "5bc2e978-0dfa-4f0b-9da2-4c9a8ae53441",
+     "target2_audio_id": "62a07725-b6f2-470f-9b99-9817b6e2aa5a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U01",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you needed to do it",
+     "target_text": "dovevi farlo",
+     "known_audio_id": "11682183-1781-45fa-815d-9102d29b6c97",
+     "target1_audio_id": "9adfdad3-bfcd-4867-a407-7ad8ea5d2295",
+     "target2_audio_id": "2f3c35a1-dc9a-480c-9e1a-197a46abb4db",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U01",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you had to do it",
+     "target_text": "dovevi farlo",
+     "known_audio_id": "b4bfd0d1-5a90-4df9-a1a3-a0b9843d57d3",
+     "target1_audio_id": "9adfdad3-bfcd-4867-a407-7ad8ea5d2295",
+     "target2_audio_id": "2f3c35a1-dc9a-480c-9e1a-197a46abb4db",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U01",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b4bfd0d1-5a90-4df9-a1a3-a0b9843d57d3",
+     "known_text": "you had to do it",
+     "target_text": "dovevi farlo",
+     "target1_audio_id": "9adfdad3-bfcd-4867-a407-7ad8ea5d2295",
+     "target2_audio_id": "2f3c35a1-dc9a-480c-9e1a-197a46abb4db",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U01",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b4bfd0d1-5a90-4df9-a1a3-a0b9843d57d3",
+     "known_text": "you had to do it",
+     "target_text": "dovevi farlo",
+     "target1_audio_id": "9adfdad3-bfcd-4867-a407-7ad8ea5d2295",
+     "target2_audio_id": "2f3c35a1-dc9a-480c-9e1a-197a46abb4db",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U02",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you needed to help me, but you didn't want to",
+     "target_text": "dovevi aiutarmi, ma non volevi",
+     "known_audio_id": "de9eebee-a09c-49b3-a82a-a4e6147a9459",
+     "target1_audio_id": "6ca13f14-dee0-4df1-80d7-a2fe7422619f",
+     "target2_audio_id": "c977876b-11d4-4976-88af-c1736b8e3085",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U02",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you had to help me, but you didn't want to",
+     "target_text": "dovevi aiutarmi, ma non volevi",
+     "known_audio_id": "5d987ccc-b70a-402e-8fa5-d45c1332335f",
+     "target1_audio_id": "6ca13f14-dee0-4df1-80d7-a2fe7422619f",
+     "target2_audio_id": "c977876b-11d4-4976-88af-c1736b8e3085",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U02",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5d987ccc-b70a-402e-8fa5-d45c1332335f",
+     "known_text": "you had to help me, but you didn't want to",
+     "target_text": "dovevi aiutarmi, ma non volevi",
+     "target1_audio_id": "6ca13f14-dee0-4df1-80d7-a2fe7422619f",
+     "target2_audio_id": "c977876b-11d4-4976-88af-c1736b8e3085",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U02",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5d987ccc-b70a-402e-8fa5-d45c1332335f",
+     "known_text": "you had to help me, but you didn't want to",
+     "target_text": "dovevi aiutarmi, ma non volevi",
+     "target1_audio_id": "6ca13f14-dee0-4df1-80d7-a2fe7422619f",
+     "target2_audio_id": "c977876b-11d4-4976-88af-c1736b8e3085",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U03",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you needed to understand",
+     "target_text": "dovevi capire",
+     "known_audio_id": "95c4245a-18e3-411a-b8cf-af2d47fe49e7",
+     "target1_audio_id": "279b37c6-2722-4fb1-9cd0-2f7436616277",
+     "target2_audio_id": "f136736a-5e0a-487c-aa73-02fb7b4f626b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U03",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you had to understand",
+     "target_text": "dovevi capire",
+     "known_audio_id": "04d4ce0e-dc94-48fa-8bf3-126320c5e98c",
+     "target1_audio_id": "279b37c6-2722-4fb1-9cd0-2f7436616277",
+     "target2_audio_id": "f136736a-5e0a-487c-aa73-02fb7b4f626b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U03",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "04d4ce0e-dc94-48fa-8bf3-126320c5e98c",
+     "known_text": "you had to understand",
+     "target_text": "dovevi capire",
+     "target1_audio_id": "279b37c6-2722-4fb1-9cd0-2f7436616277",
+     "target2_audio_id": "f136736a-5e0a-487c-aa73-02fb7b4f626b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U03",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "04d4ce0e-dc94-48fa-8bf3-126320c5e98c",
+     "known_text": "you had to understand",
+     "target_text": "dovevi capire",
+     "target1_audio_id": "279b37c6-2722-4fb1-9cd0-2f7436616277",
+     "target2_audio_id": "f136736a-5e0a-487c-aa73-02fb7b4f626b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U04",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you needed to tell me the truth",
+     "target_text": "dovevi dirmi la verità",
+     "known_audio_id": "f0f1b388-7b3f-43ba-995f-de4d121c99fe",
+     "target1_audio_id": "0684c339-84ce-49b9-8c8b-4a14b5f74f9b",
+     "target2_audio_id": "8feaf014-756f-4ce0-858a-e78b5e082611",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U04",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you had to tell me the truth",
+     "target_text": "dovevi dirmi la verità",
+     "known_audio_id": "8e02704e-2bf3-4f65-9658-bb4dbae7be53",
+     "target1_audio_id": "0684c339-84ce-49b9-8c8b-4a14b5f74f9b",
+     "target2_audio_id": "8feaf014-756f-4ce0-858a-e78b5e082611",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U04",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8e02704e-2bf3-4f65-9658-bb4dbae7be53",
+     "known_text": "you had to tell me the truth",
+     "target_text": "dovevi dirmi la verità",
+     "target1_audio_id": "0684c339-84ce-49b9-8c8b-4a14b5f74f9b",
+     "target2_audio_id": "8feaf014-756f-4ce0-858a-e78b5e082611",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U04",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8e02704e-2bf3-4f65-9658-bb4dbae7be53",
+     "known_text": "you had to tell me the truth",
+     "target_text": "dovevi dirmi la verità",
+     "target1_audio_id": "0684c339-84ce-49b9-8c8b-4a14b5f74f9b",
+     "target2_audio_id": "8feaf014-756f-4ce0-858a-e78b5e082611",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U06",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you needed to finish the work",
+     "target_text": "dovevi finire il lavoro",
+     "known_audio_id": "b44b5882-cfce-458a-a300-8b4bd6767b94",
+     "target1_audio_id": "a6c55e5f-a85d-4651-a255-7525fa928049",
+     "target2_audio_id": "af464a9c-338c-4a28-9cb0-b0e39b8c5b51",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U06",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you had to finish the work",
+     "target_text": "dovevi finire il lavoro",
+     "known_audio_id": "0d492f64-9402-4f57-a350-e00e3ad1e4ec",
+     "target1_audio_id": "a6c55e5f-a85d-4651-a255-7525fa928049",
+     "target2_audio_id": "af464a9c-338c-4a28-9cb0-b0e39b8c5b51",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U06",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0d492f64-9402-4f57-a350-e00e3ad1e4ec",
+     "known_text": "you had to finish the work",
+     "target_text": "dovevi finire il lavoro",
+     "target1_audio_id": "a6c55e5f-a85d-4651-a255-7525fa928049",
+     "target2_audio_id": "af464a9c-338c-4a28-9cb0-b0e39b8c5b51",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U06",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "0d492f64-9402-4f57-a350-e00e3ad1e4ec",
+     "known_text": "you had to finish the work",
+     "target_text": "dovevi finire il lavoro",
+     "target1_audio_id": "a6c55e5f-a85d-4651-a255-7525fa928049",
+     "target2_audio_id": "af464a9c-338c-4a28-9cb0-b0e39b8c5b51",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U07",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you needed to learn Italian",
+     "target_text": "dovevi imparare l'italiano",
+     "known_audio_id": "b9e9f50b-6b00-4c07-ab41-2b741bb48298",
+     "target1_audio_id": "262bb10c-be30-4a5f-b626-5552a4bb6bf8",
+     "target2_audio_id": "83afe755-e4d7-46a8-933c-c8557ed34a7b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U07",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you had to learn Italian",
+     "target_text": "dovevi imparare l'italiano",
+     "known_audio_id": "f3bc3738-76f6-4cd1-bda7-fa4c3eba6ec3",
+     "target1_audio_id": "262bb10c-be30-4a5f-b626-5552a4bb6bf8",
+     "target2_audio_id": "83afe755-e4d7-46a8-933c-c8557ed34a7b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U07",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f3bc3738-76f6-4cd1-bda7-fa4c3eba6ec3",
+     "known_text": "you had to learn Italian",
+     "target_text": "dovevi imparare l'italiano",
+     "target1_audio_id": "262bb10c-be30-4a5f-b626-5552a4bb6bf8",
+     "target2_audio_id": "83afe755-e4d7-46a8-933c-c8557ed34a7b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U07",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f3bc3738-76f6-4cd1-bda7-fa4c3eba6ec3",
+     "known_text": "you had to learn Italian",
+     "target_text": "dovevi imparare l'italiano",
+     "target1_audio_id": "262bb10c-be30-4a5f-b626-5552a4bb6bf8",
+     "target2_audio_id": "83afe755-e4d7-46a8-933c-c8557ed34a7b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U08",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you've done what you needed to do",
+     "target_text": "hai fatto quello che dovevi fare",
+     "known_audio_id": "54dc3b90-e43b-4957-b09f-36b854ce3de9",
+     "target1_audio_id": "03dab568-d823-4d88-bb37-c4528dc79d39",
+     "target2_audio_id": "d9c7f9b1-24e0-4ca0-a6dd-59356cb46619",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U08",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "you've done what you had to do",
+     "target_text": "hai fatto quello che dovevi fare",
+     "known_audio_id": "24bd2928-58a4-4902-b826-20bb26c862ee",
+     "target1_audio_id": "03dab568-d823-4d88-bb37-c4528dc79d39",
+     "target2_audio_id": "d9c7f9b1-24e0-4ca0-a6dd-59356cb46619",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0207L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0207L02U08",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "24bd2928-58a4-4902-b826-20bb26c862ee",
+     "known_text": "you've done what you had to do",
+     "target_text": "hai fatto quello che dovevi fare",
+     "target1_audio_id": "03dab568-d823-4d88-bb37-c4528dc79d39",
+     "target2_audio_id": "d9c7f9b1-24e0-4ca0-a6dd-59356cb46619",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0207L02U08",
+     "seed_number": 207,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "24bd2928-58a4-4902-b826-20bb26c862ee",
+     "known_text": "you've done what you had to do",
+     "target_text": "hai fatto quello che dovevi fare",
+     "target1_audio_id": "03dab568-d823-4d88-bb37-c4528dc79d39",
+     "target2_audio_id": "d9c7f9b1-24e0-4ca0-a6dd-59356cb46619",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 207
+    },
+    "before": {
+     "id": "f484bea4-6130-43ae-995e-d9a4f8cf6f45",
+     "seed_number": 207,
+     "known_text": "you've done what you needed to do",
+     "target_text": "hai fatto quello che dovevi fare",
+     "known_audio_id": "54dc3b90-e43b-4957-b09f-36b854ce3de9",
+     "target1_audio_id": "03dab568-d823-4d88-bb37-c4528dc79d39",
+     "target2_audio_id": "d9c7f9b1-24e0-4ca0-a6dd-59356cb46619"
+    },
+    "after": {
+     "id": "f484bea4-6130-43ae-995e-d9a4f8cf6f45",
+     "seed_number": 207,
+     "known_text": "you've done what you had to do",
+     "target_text": "hai fatto quello che dovevi fare",
+     "known_audio_id": "24bd2928-58a4-4902-b826-20bb26c862ee",
+     "target1_audio_id": "03dab568-d823-4d88-bb37-c4528dc79d39",
+     "target2_audio_id": "d9c7f9b1-24e0-4ca0-a6dd-59356cb46619"
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 207
+    },
+    "before": {
+     "id": "f484bea4-6130-43ae-995e-d9a4f8cf6f45",
+     "seed_number": 207,
+     "known_audio_id": "24bd2928-58a4-4902-b826-20bb26c862ee",
+     "known_text": "you've done what you had to do",
+     "target_text": "hai fatto quello che dovevi fare",
+     "target1_audio_id": "03dab568-d823-4d88-bb37-c4528dc79d39",
+     "target2_audio_id": "d9c7f9b1-24e0-4ca0-a6dd-59356cb46619"
+    },
+    "after": {
+     "id": "f484bea4-6130-43ae-995e-d9a4f8cf6f45",
+     "seed_number": 207,
+     "known_audio_id": "24bd2928-58a4-4902-b826-20bb26c862ee",
+     "known_text": "you've done what you had to do",
+     "target_text": "hai fatto quello che dovevi fare",
+     "target1_audio_id": "03dab568-d823-4d88-bb37-c4528dc79d39",
+     "target2_audio_id": "d9c7f9b1-24e0-4ca0-a6dd-59356cb46619"
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0207L02"
+     ]
+    },
+    "considered": 13,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0276L01U01",
+      "before": [
+       {
+        "known": "he wanted to",
+        "legoId": "S0052L01",
+        "target": "voleva",
+        "isGhost": false
+       },
+       {
+        "known": "to stay",
+        "legoId": "S0276L01",
+        "target": " restare",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "but",
+        "legoId": "S0019L01",
+        "target": " ma",
+        "isGhost": false
+       },
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": " dovevi",
+        "isGhost": false
+       },
+       {
+        "known": "leave",
+        "legoId": "S0255L01",
+        "target": " partire",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0052L01",
+        "target": "voleva",
+        "known": "he wanted to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0276L01",
+        "target": " restare",
+        "known": "to stay",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0019L01",
+        "target": " ma",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0207L02",
+        "target": " dovevi",
+        "known": "you had to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0255L01",
+        "target": " partire",
+        "known": "leave",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0594L01U01",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false
+       },
+       {
+        "known": "to share",
+        "legoId": "S0593L02",
+        "target": " condividere",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " i",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " tuoi",
+        "isGhost": true
+       },
+       {
+        "known": "toys",
+        "legoId": "S0594L01",
+        "target": " giocattoli",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0593L02",
+        "target": " condividere",
+        "known": "to share",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " i",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " tuoi",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0594L01",
+        "target": " giocattoli",
+        "known": "toys",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": "?",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02B03",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0467L01U05",
+      "before": [
+       {
+        "known": "it's next to",
+        "legoId": "S0467L01",
+        "target": "è accanto a",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "where",
+        "legoId": "S0382L02",
+        "target": " dove",
+        "isGhost": false
+       },
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": " dovevi",
+        "isGhost": false
+       },
+       {
+        "known": "to leave",
+        "legoId": "S0345L01",
+        "target": " andare via",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0467L01",
+        "target": "è accanto a",
+        "known": "it's next to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0070L02",
+        "target": " dove",
+        "known": "where",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0207L02",
+        "target": " dovevi",
+        "known": "you had to",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0345L01",
+        "target": " andare via",
+        "known": "to leave",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02U09",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to finish",
+        "legoId": "S0050L02",
+        "target": " finire",
+        "isGhost": false
+       },
+       {
+        "known": "everything",
+        "legoId": "S0045L03",
+        "target": " tutto",
+        "isGhost": false
+       },
+       {
+        "known": "last night",
+        "legoId": "S0042L03",
+        "target": " ieri sera",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": "?",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0050L02",
+        "target": " finire",
+        "known": "to finish",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0045L03",
+        "target": " tutto",
+        "known": "everything",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0042L03",
+        "target": " ieri sera",
+        "known": "last night",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": "?",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02U08",
+      "before": [
+       {
+        "known": "you've done",
+        "legoId": "S0207L01",
+        "target": "hai fatto",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " quello",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " che",
+        "isGhost": true
+       },
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": " dovevi",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to make",
+        "legoId": "S0046L02",
+        "target": " fare",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L01",
+        "target": "hai fatto",
+        "known": "you've done",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " quello",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " che",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0207L02",
+        "target": " dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0046L02",
+        "target": " fare",
+        "known": "to make",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02B01",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02U01",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to do it",
+        "legoId": "S0092L02",
+        "target": " farlo",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0092L02",
+        "target": " farlo",
+        "known": "to do it",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02U02",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "helping me",
+        "legoId": "S0063L02",
+        "target": " aiutarmi",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0063L02",
+        "target": " aiutarmi",
+        "known": "helping me",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": ",",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0019L01",
+        "target": " ma",
+        "known": "but",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " non",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0031L01",
+        "target": " volevi",
+        "known": "you wanted",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02U03",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "understand",
+        "legoId": "S0074L01",
+        "target": " capire",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0074L01",
+        "target": " capire",
+        "known": "understand",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02U04",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to tell me",
+        "legoId": "S0070L01",
+        "target": " dirmi",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0070L01",
+        "target": " dirmi",
+        "known": "to tell me",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0071L02",
+        "target": " la verità",
+        "known": "the truth",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02U06",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to finish",
+        "legoId": "S0050L02",
+        "target": " finire",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " il",
+        "isGhost": true
+       },
+       {
+        "known": "work",
+        "legoId": "S0126L02",
+        "target": " lavoro",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0050L02",
+        "target": " finire",
+        "known": "to finish",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " il",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": "S0126L02",
+        "target": " lavoro",
+        "known": "work",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0207L02U07",
+      "before": [
+       {
+        "known": "you needed to",
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "to learn",
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "isGhost": false
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " l'italiano",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0207L02",
+        "target": "dovevi",
+        "known": "you had to",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0002L02",
+        "target": " imparare",
+        "known": "to learn",
+        "isGhost": false
+       },
+       {
+        "legoId": null,
+        "target": " l'italiano",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U07",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to learn",
+       "legoId": "S0002L02",
+       "target": " imparare",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " l'italiano",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to finish",
+       "legoId": "S0050L02",
+       "target": " finire",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " il",
+       "isGhost": true
+      },
+      {
+       "known": "work",
+       "legoId": "S0126L02",
+       "target": " lavoro",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to tell me",
+       "legoId": "S0070L01",
+       "target": " dirmi",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "understand",
+       "legoId": "S0074L01",
+       "target": " capire",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "helping me",
+       "legoId": "S0063L02",
+       "target": " aiutarmi",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to do it",
+       "legoId": "S0092L02",
+       "target": " farlo",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you've done",
+       "legoId": "S0207L01",
+       "target": "hai fatto",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " quello",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": " dovevi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to make",
+       "legoId": "S0046L02",
+       "target": " fare",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U09",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "to finish",
+       "legoId": "S0050L02",
+       "target": " finire",
+       "isGhost": false
+      },
+      {
+       "known": "everything",
+       "legoId": "S0045L03",
+       "target": " tutto",
+       "isGhost": false
+      },
+      {
+       "known": "last night",
+       "legoId": "S0042L03",
+       "target": " ieri sera",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0467L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "it's next to",
+       "legoId": "S0467L01",
+       "target": "è accanto a",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "where",
+       "legoId": "S0382L02",
+       "target": " dove",
+       "isGhost": false
+      },
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": " dovevi",
+       "isGhost": false
+      },
+      {
+       "known": "to leave",
+       "legoId": "S0345L01",
+       "target": " andare via",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0594L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": "dovevi",
+       "isGhost": false
+      },
+      {
+       "known": "to share",
+       "legoId": "S0593L02",
+       "target": " condividere",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " i",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " tuoi",
+       "isGhost": true
+      },
+      {
+       "known": "toys",
+       "legoId": "S0594L01",
+       "target": " giocattoli",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0276L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "he wanted to",
+       "legoId": "S0052L01",
+       "target": "voleva",
+       "isGhost": false
+      },
+      {
+       "known": "to stay",
+       "legoId": "S0276L01",
+       "target": " restare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "but",
+       "legoId": "S0019L01",
+       "target": " ma",
+       "isGhost": false
+      },
+      {
+       "known": "you needed to",
+       "legoId": "S0207L02",
+       "target": " dovevi",
+       "isGhost": false
+      },
+      {
+       "known": "leave",
+       "legoId": "S0255L01",
+       "target": " partire",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 207,
+    "set": {
+     "known_text": "you've done what you needed to do",
+     "known_audio_id": "54dc3b90-e43b-4957-b09f-36b854ce3de9"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U08",
+    "set": {
+     "known_text": "you've done what you needed to do",
+     "known_audio_id": "54dc3b90-e43b-4957-b09f-36b854ce3de9"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U07",
+    "set": {
+     "known_text": "you needed to learn Italian",
+     "known_audio_id": "b9e9f50b-6b00-4c07-ab41-2b741bb48298"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U06",
+    "set": {
+     "known_text": "you needed to finish the work",
+     "known_audio_id": "b44b5882-cfce-458a-a300-8b4bd6767b94"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U04",
+    "set": {
+     "known_text": "you needed to tell me the truth",
+     "known_audio_id": "f0f1b388-7b3f-43ba-995f-de4d121c99fe"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U03",
+    "set": {
+     "known_text": "you needed to understand",
+     "known_audio_id": "95c4245a-18e3-411a-b8cf-af2d47fe49e7"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U02",
+    "set": {
+     "known_text": "you needed to help me, but you didn't want to",
+     "known_audio_id": "de9eebee-a09c-49b3-a82a-a4e6147a9459"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02U01",
+    "set": {
+     "known_text": "you needed to do it",
+     "known_audio_id": "11682183-1781-45fa-815d-9102d29b6c97"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0207L02B01",
+    "set": {
+     "known_text": "you needed to",
+     "known_audio_id": "0bcca41b-362d-4143-8d2d-4c912287ac13"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "08a1446a-6de7-4efe-8df8-ee32b6e3e743",
+    "set": {
+     "known_text": "you needed to",
+     "known_audio_id": "0bcca41b-362d-4143-8d2d-4c912287ac13",
+     "presentation_audio_id": "b02298fb-4a2b-4b44-ac3b-40226d822480"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0198L01U06",
+    "set": {
+     "known_text": "I need to talk to my daughter",
+     "known_audio_id": "788f9320-0abc-409e-9244-728aab418d32"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0197L01U06",
+    "set": {
+     "known_text": "I need to talk to my son",
+     "known_audio_id": "870a2593-622e-457a-9201-2cda4e4ba8c5"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0195L01U03",
+    "set": {
+     "known_text": "I need to find the money",
+     "known_audio_id": "b52cee23-a741-4930-a699-597625fad7b8"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0183L01U08",
+    "set": {
+     "known_text": "I'm afraid we need to talk about this",
+     "known_audio_id": "db0b0618-4d1c-4458-87af-94d05d02e521"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T13-31-43-876Z-d1858117-2f4c-4c22-be69-3f3c3e2ff9fb.json"
+ }
+}

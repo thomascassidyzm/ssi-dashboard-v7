@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0054L03","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0054L03 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.291Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0054L03U05","set":{"known_text":"あなたはもっと時間がほしかったですか？","target_text":"volevi più tempo?"},"expect":{"known_text":"もう少し時間をあげたいです。","target_text":"voglio darti un po' più di tempo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0054L03U05","slot":"known","audio_id":"e81b10c0-305b-4277-81ab-4eb4f61bf1f3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0054L03U05","slot":"target1","audio_id":"5b9254f0-8e1e-4950-8a16-b03d9cc2d790"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0054L03U05","slot":"target2","audio_id":"8e986235-5864-4a8a-aefd-0757ab51302b"}

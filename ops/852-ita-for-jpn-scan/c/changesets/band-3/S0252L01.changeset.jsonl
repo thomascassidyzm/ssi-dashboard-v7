@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0252L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0252L01 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.648Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0252L01U03","set":{"known_text":"今晩は家にいますか？","target_text":"sarai a casa stasera?"},"expect":{"known_text":"いつ終わる準備ができますか？","target_text":"quando sarai pronto per finire?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0252L01U03","slot":"known","audio_id":"c77aee5e-53eb-48a6-bacd-7c4ca51e2a70"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0252L01U03","slot":"target1","audio_id":"1287f942-5310-4ea9-893b-a49d73fa0ddd"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0252L01U03","slot":"target2","audio_id":"e929f00a-21aa-4172-9bd3-66b73b41b9dd"}

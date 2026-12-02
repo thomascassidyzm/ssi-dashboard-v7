@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0012L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0012L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.291Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0012L02U05","set":{"known_text":"何が起こるかイタリア語で説明したいです","target_text":"mi piacerebbe spiegare cosa succederà in italiano"},"expect":{"known_text":"何が起こるか思い出そうとしている","target_text":"sto cercando di ricordare cosa succederà"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0012L02U05","slot":"known","audio_id":"8ab4ad97-ad0e-4fec-bb9a-d30155d45f61"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0012L02U05","slot":"target1","audio_id":"95e64fec-feb5-41b3-9758-a062bb1e0a94"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0012L02U05","slot":"target2","audio_id":"83abebab-d14f-47e2-bb13-5c0a1f7ffedc"}
