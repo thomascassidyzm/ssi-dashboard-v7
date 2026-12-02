@@ -25,7 +25,12 @@
  *      refused and the slot left as it was), uploaded to a NEW mastered key, and swapped in by
  *      swapClipInPlace (revision bump + course_audio_revisions rollback ledger), governed by Popty's
  *      db-load-gate. The original raw and old mastered object are never touched.
- *  3 · Reads: the plan reads the nightly copy (worker pg default); the live slot check is one small REST
+ *  3 · THE CLEANED BYTES ARE A REVISION OF THE TAKE (cs #74·AO). The upload carries reclean_of; the
+ *      server files the result as a new revision of that take (whole identity inherited, the source
+ *      take superseded by it, original row and bytes kept for rollback), so the engine files from the
+ *      cleaned revision and a re-file cannot put the uncleaned take back. A later re-clean follows the
+ *      chain to the current revision and still cleans from the untouched raw.
+ *  4 · Reads: the plan reads the nightly copy (worker pg default); the live slot check is one small REST
  *      read per slot. Resumable via --checkpoint; --limit applies after it, so slices walk the list.
  *
  * USAGE (from a Popty checkout, AWS + Supabase env loaded)
@@ -131,8 +136,28 @@ async function main () {
         const t = byUuid.get(String(r.audio_uuid)) || byUuid.get(String(r.audio_uuid).toUpperCase())
         if (!t) continue
         let q = {}; try { q = JSON.parse(r.quality_notes || '{}') || {} } catch {}
-        Object.assign(t, { s3Key: q.s3_key || null, course: q.course_code || null, cadence: q.cadence || null, device: r.recording_device || null, raw: q.raw_s3_key || t.raw })
+        Object.assign(t, { revision: String(r.audio_uuid), supersededBy: q.superseded_by || null, s3Key: q.s3_key || null, course: q.course_code || null, cadence: q.cadence || null, device: r.recording_device || null, raw: q.raw_s3_key || t.raw })
       }
+    }
+    // FOLLOW THE RE-CLEAN CHAIN (cs #74·AO). A take re-cleaned before is superseded by its cleaned
+    // revision, which now holds the clip. Walk superseded_by while the successor is a re-clean of it
+    // (recleaned_from), never past a real retake, so a second re-clean replaces the CURRENT revision
+    // and still cleans from the speaker's untouched raw (the revision inherits raw_s3_key).
+    let frontier = takes.filter((t) => t.s3Key)
+    for (let hop = 0; hop < 10 && frontier.length; hop++) {
+      const nextIds = [...new Set(frontier.map((t) => t.supersededBy).filter(Boolean))]
+      if (!nextIds.length) break
+      const succ = new Map()
+      for (let i = 0; i < nextIds.length; i += 200) {
+        const { rows } = await pg.query('SELECT audio_uuid, quality_notes FROM recording_provenance WHERE audio_uuid = ANY($1)', [nextIds.slice(i, i + 200)])
+        for (const r of rows) { let q = {}; try { q = JSON.parse(r.quality_notes || '{}') || {} } catch {} succ.set(String(r.audio_uuid), q) }
+      }
+      frontier = frontier.filter((t) => {
+        const q = t.supersededBy && succ.get(String(t.supersededBy))
+        if (!q || !q.recleaned_from || String(q.recleaned_from).toLowerCase() !== String(t.revision).toLowerCase()) return false
+        Object.assign(t, { revision: t.supersededBy, s3Key: q.s3_key || null, supersededBy: q.superseded_by || null })
+        return true
+      })
     }
     const courses = [...new Set(takes.map((t) => t.course).filter(Boolean))]
     const keys = takes.map((t) => t.s3Key).filter(Boolean)
@@ -207,6 +232,8 @@ async function main () {
             mimeType: 'audio/wav',
             metadata: { text: slot.text, role: slot.role, voiceId: slot.voice_id },
             provenance: {
+              // Filed server-side as a REVISION of this take; refused 409 if the clip no longer holds it.
+              reclean_of: t.revision || t.uuid,
               recorded_by: `${agent} (Catrin's ${t.uuid}, cleaned)`,
               mode: 'reclean',
               recording_device: `${t.device || 'unknown'} · cleaned:${chain} from ${t.raw} (cs #12·AO)`,
@@ -215,7 +242,7 @@ async function main () {
         })
         const body = await res.json().catch(() => ({}))
         if (res.ok && body && body.success) { stats.swapped++; out.push({ id: slot.id, action: 'swapped', s3Key: body.s3Key || null }) }
-        else if (res.status === 422) { stats.refused++; out.push({ id: slot.id, action: 'refused-by-booth-gate', status: res.status, reason: body.reason || body.error, detail: body.detail || null }) }
+        else if (res.status === 422 || (res.status === 409 && String((body && body.reason) || '').startsWith('reclean_source'))) { stats.refused++; out.push({ id: slot.id, action: 'refused-by-booth-gate', status: res.status, reason: body.reason || body.error, detail: body.detail || null }) }
         else throw new Error(`upload ${res.status}: ${(body && (body.error || JSON.stringify(body))) || ''}`.slice(0, 300))
       }
       append(logFile, { ...rec, slots: out })

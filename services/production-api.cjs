@@ -43,7 +43,7 @@ const publishManifestService = require('./publish-manifest-service.cjs')
 const manifestDiffService = require('./manifest-diff-service.cjs')
 const languageCodeService = require('./language-code-service.cjs')
 const { decomposeText } = require('./phrase-decomposer.cjs')
-const { isScriptModeUpload, normalizeProvenance, buildProvenanceContext, resolveTakeVoiceId, retainAndProcessTake, MIN_TAKE_MS, DEFAULT_UPLOAD_MIME, readStyleForTake, takeGateText, refuseProcessedTake } = require('./recording-upload-helpers.cjs')
+const { isScriptModeUpload, normalizeProvenance, buildProvenanceContext, resolveTakeVoiceId, retainAndProcessTake, MIN_TAKE_MS, DEFAULT_UPLOAD_MIME, readStyleForTake, takeGateText, refuseProcessedTake, recleanSourceRefusal, recleanTakeContext, RECLEAN_ROW_FIELDS } = require('./recording-upload-helpers.cjs')
 const speechGate = require('./recording-speech-gate.cjs')
 const { planScriptTakeFiling, fileScriptTake } = require('./script-take-filing.cjs')
 const { createLastGoodCache, rowOrThrow } = require('./shared/last-good-cache.cjs')
@@ -5892,6 +5892,27 @@ async function handleRecordingUpload(req, res) {
       existingRow = row
     }
 
+    // A RE-CLEAN names the take it was made from (provenance.reclean_of, sent by
+    // tools/audio/take-reclean.cjs). It is filed as a new REVISION of that take —
+    // see recleanTakeContext — so it must be checked BEFORE any bytes go up: the
+    // clip has to still hold that take's own bytes, or the re-clean would overrule
+    // a later take. Regeneration mode only; script/pod uploads never carry it.
+    let recleanSource = null
+    const recleanOf = provenance && (provenance.reclean_of || provenance.recleanOf)
+    if (recleanOf) {
+      if (!existingRow) return res.status(400).json({ error: 'reclean_of needs a regeneration-mode upload (uuid = the clip row)' })
+      const ids = [...new Set([String(recleanOf), String(recleanOf).toUpperCase(), String(recleanOf).toLowerCase()])]
+      const { data: srcRows, error: srcErr } = await supabaseClient.getClient()
+        .from('recording_provenance').select('*').in('audio_uuid', ids)
+      if (srcErr) return res.status(503).json({ error: `reclean source read failed: ${srcErr.message}` })
+      const srcRow = (srcRows || [])[0] || null
+      let srcCtx = null
+      try { srcCtx = srcRow && typeof srcRow.quality_notes === 'string' && srcRow.quality_notes[0] === '{' ? JSON.parse(srcRow.quality_notes) : null } catch { srcCtx = null }
+      const refusal = recleanSourceRefusal({ sourceCtx: srcCtx, clipS3Key: existingRow.s3_key })
+      if (refusal) return res.status(refusal.status).json(refusal)
+      recleanSource = { row: srcRow, ctx: srcCtx, uuid: srcRow.audio_uuid }
+    }
+
     // Decode base64 audio data
     const rawBuffer = Buffer.from(audioData, 'base64')
     logger.log(`[Upload] Received ${rawBuffer.length} bytes for ${audioId}${isScriptMode ? ' (script mode, server-minted)' : ''}`)
@@ -6211,7 +6232,20 @@ async function handleRecordingUpload(req, res) {
       // rides in quality_notes as JSON. Keyed by the take's fresh S3 uuid so every
       // re-record gets its own row. voice_id was resolved above (hoisted so
       // filing and provenance can never disagree about the voice).
-      const provenanceContext = buildProvenanceContext({
+      // A re-clean is filed as a revision of its source take (recleanTakeContext): whole
+      // inherited identity, cleaned key, and the source superseded by it below.
+      const provenanceContext = recleanSource ? recleanTakeContext({
+        sourceCtx: recleanSource.ctx,
+        sourceUuid: recleanSource.uuid,
+        s3Key,
+        uploadRawKey: rawKey,
+        courseAudioId: uuid,
+        replacedS3Key: existingRow.s3_key,
+        voiceId: slotVoiceId,
+        recleanedBy: recordedBy,
+        note: prov.recordingDevice || null,
+        at: new Date().toISOString(),
+      }) : buildProvenanceContext({
         courseCode,
         isScriptMode,
         metadata,
@@ -6236,7 +6270,27 @@ async function handleRecordingUpload(req, res) {
         } : null
       })
       try {
-        await supabaseClient.insertRecordingProvenance({
+        // The revision's who/when/consent are the SOURCE take's: it is still that person's read.
+        const src = recleanSource ? recleanSource.row : null
+        const inherited = src ? Object.fromEntries(RECLEAN_ROW_FIELDS.map((k) => [k, src[k]])) : null
+        await supabaseClient.insertRecordingProvenance(inherited ? {
+          audioUuid: s3KeyUuid,
+          recordedBy: inherited.recorded_by,
+          speakerNativeLanguage: inherited.speaker_native_language,
+          speakerProficiency: inherited.speaker_proficiency,
+          speakerAgeRange: inherited.speaker_age_range,
+          speakerDialect: inherited.speaker_dialect,
+          speakerRegion: inherited.speaker_region,
+          recordedAt: inherited.recorded_at,
+          recordingLocation: inherited.recording_location,
+          recordingDevice: prov.recordingDevice,
+          recordingEnvironment: inherited.recording_environment,
+          speakerConsent: inherited.speaker_consent,
+          consentFormRef: inherited.consent_form_ref,
+          usageRights: inherited.usage_rights,
+          qualityNotes: JSON.stringify(provenanceContext),
+          retakeCount: inherited.retake_count || 0
+        } : {
           audioUuid: s3KeyUuid,
           recordedBy,
           speakerNativeLanguage: prov.speakerNativeLanguage,
@@ -6267,7 +6321,11 @@ async function handleRecordingUpload(req, res) {
         // it does not manage to mark, the reader falls back to recency exactly
         // as before.
         try {
-          const sup = await takeSupersede.supersedeEarlierTakes(supabaseClient.getClient(), {
+          // A re-clean retires exactly its source take — never "every earlier take of the
+          // line", which could retire a later plugged-in take (supersedeTakeBy).
+          const sup = recleanSource ? await takeSupersede.supersedeTakeBy(supabaseClient.getClient(), {
+            audioUuid: recleanSource.uuid, by: s3KeyUuid, reason: 'reclean'
+          }) : await takeSupersede.supersedeEarlierTakes(supabaseClient.getClient(), {
             courseCode,
             text: metadata.text || null,
             cadence: metadata.cadence || null,

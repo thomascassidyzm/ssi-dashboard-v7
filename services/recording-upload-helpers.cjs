@@ -579,7 +579,104 @@ async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gat
   return refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device, logger, onMeasured })
 }
 
+
+// ─────────────────────────────────────────────────────────────────────────────
+// A RE-CLEAN IS A NEW REVISION OF THE SAME TAKE, NOT A NEW TAKE (cs #74·AO).
+//
+// tools/audio/take-reclean.cjs re-masters a human take from its untouched raw
+// with a cleanup chain and hands the result to the regeneration upload, which
+// swaps the clip. Until this existed, that upload wrote a THIN fresh
+// provenance row (mode 'regeneration', no cadence, no seed, no chunk map,
+// recorded_by the agent) and left the original take's row exactly as it was:
+// unsuperseded and still pointing at the uncleaned mastered key. After #12·AO
+// re-cleaned 1,723 of Catrin's 24 Nov takes, every reader keyed on the take —
+// the engine's take grouping, the booth's voiceTakes seed lookup (it resolves
+// the clip's s3_key basename to its provenance row), the /stream take fallback —
+// was one step from the uncleaned bytes or from a take with no identity.
+//
+// So a re-clean upload names its source take (provenance.reclean_of) and the
+// server files the cleaned revision AS that take: the new row inherits the
+// source's whole context (who, when, cadence, seed, chunk map, pod identity),
+// carries the cleaned s3_key, and the source row is marked superseded by it —
+// so the engine files from the cleaned revision, and the original row and its
+// bytes stay for rollback. raw_s3_key keeps naming the UNTOUCHED original, so a
+// later re-clean always starts from the speaker's own bytes, never from a
+// cleaned copy.
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** Context keys that describe a row's own state, never inherited by a revision. */
+const RECLEAN_OWN_KEYS = ['superseded_by', 'superseded_at', 'superseded_reason']
+
+/**
+ * May this clip be re-cleaned from this source take? Only while the clip still
+ * holds the source take's own bytes (Tom, 2 Dec: "we can NEVER allow a built in
+ * mic to overrule a plugged in mic") — a slot re-recorded since is refused.
+ * Pure.
+ *
+ * @param {{ sourceCtx: object|null, clipS3Key: string|null }} args
+ * @returns {null|{ status: number, reason: string, error: string }} null = allowed
+ */
+function recleanSourceRefusal({ sourceCtx, clipS3Key }) {
+  if (!sourceCtx || typeof sourceCtx !== 'object') {
+    return { status: 409, reason: 'reclean_source_missing', error: 'reclean_of names no recorded take with a context' }
+  }
+  if (!sourceCtx.s3_key || sourceCtx.s3_key !== clipS3Key) {
+    return { status: 409, reason: 'reclean_source_not_on_clip', error: `the clip holds ${clipS3Key || 'nothing'}, not the source take's ${sourceCtx.s3_key || '(no key)'}; a slot re-recorded since is never overruled by a re-clean` }
+  }
+  if ((sourceCtx.method || 'take') !== 'take') {
+    return { status: 409, reason: 'reclean_source_not_a_take', error: `source is a ${sourceCtx.method}, not a recorded take` }
+  }
+  return null
+}
+
+/**
+ * The provenance context of a cleaned revision of `sourceUuid`. Pure.
+ * Inherits every identity field of the source; replaces only what the new
+ * bytes change. The source's raw_s3_key (the speaker's untouched original)
+ * is kept; the cleaned WAV the re-clean uploaded is cleaned_raw_s3_key.
+ *
+ * @param {object} args
+ * @param {object} args.sourceCtx     - the source take's parsed quality_notes
+ * @param {string} args.sourceUuid    - the source take's audio_uuid
+ * @param {string} args.s3Key         - the cleaned revision's mastered key
+ * @param {string|null} args.uploadRawKey - where the uploaded (cleaned) WAV was archived
+ * @param {string|null} args.courseAudioId - the clip the revision was swapped into
+ * @param {string|null} args.replacedS3Key - the clip's key before the swap
+ * @param {string|null} args.voiceId  - server-resolved voice, used only if the source has none
+ * @param {string|null} args.recleanedBy - who ran the re-clean
+ * @param {string|null} args.note     - how it was cleaned (chain, device)
+ * @param {string} args.at            - ISO time of the re-clean
+ */
+function recleanTakeContext({ sourceCtx, sourceUuid, s3Key, uploadRawKey = null, courseAudioId = null, replacedS3Key = null, voiceId = null, recleanedBy = null, note = null, at }) {
+  const base = { ...sourceCtx }
+  for (const k of RECLEAN_OWN_KEYS) delete base[k]
+  return {
+    ...base,
+    voice_id: base.voice_id || voiceId || null,
+    method: 'take',
+    s3_key: s3Key,
+    raw_s3_key: base.raw_s3_key || null,
+    cleaned_raw_s3_key: uploadRawKey || null,
+    course_audio_id: courseAudioId || base.course_audio_id || null,
+    replaced_s3_key: replacedS3Key,
+    recleaned_from: sourceUuid,
+    // The first take in the chain, so a reclean of a reclean still knows whose read it is.
+    reclean_root: base.reclean_root || base.recleaned_from || sourceUuid,
+    recleaned_at: at,
+    recleaned_by: recleanedBy || null,
+    reclean_note: note || null,
+  }
+}
+
+/** The recording_provenance row fields a cleaned revision inherits from its source row. Pure. */
+const RECLEAN_ROW_FIELDS = ['recorded_by', 'recorded_at', 'speaker_native_language', 'speaker_proficiency',
+  'speaker_age_range', 'speaker_dialect', 'speaker_region', 'recording_location', 'recording_environment',
+  'speaker_consent', 'consent_form_ref', 'usage_rights', 'retake_count']
+
 module.exports = {
+  recleanSourceRefusal,
+  recleanTakeContext,
+  RECLEAN_ROW_FIELDS,
   isScriptModeUpload,
   normalizeProvenance,
   buildProvenanceContext,
