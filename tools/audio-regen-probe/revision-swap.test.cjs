@@ -57,7 +57,8 @@ function supabaseOver (db) {
 
       // .eq -> `col = $n`; .in -> `col = ANY($n)`, which is how PostgREST
       // renders `.in()` too, so a multi-candidate key lookup is exercised for real.
-      const clause = (f, i) => f.vals ? `${f.col} = ANY($${i + 1})` : `${f.col} = $${i + 1}`
+      const clause = (f, i) => f.vals ? `${f.col} = ANY($${i + 1})`
+        : f.is ? `${f.col} IS NOT DISTINCT FROM $${i + 1}` : `${f.col} = $${i + 1}`
       const where = () => state.filters.length
         ? ' WHERE ' + state.filters.map((f, i) => clause(f, i)).join(' AND ')
         : ''
@@ -67,6 +68,8 @@ function supabaseOver (db) {
         select (cols) { state.columns = cols || '*'; if (!state.op) state.op = 'select'; return api },
         eq (col, val) { state.filters.push({ col, val }); return api },
         in (col, vals) { state.filters.push({ col, vals }); return api },
+        is (col, val) { state.filters.push({ col, val, is: true }); return api },
+        delete () { state.op = 'delete'; return api },
 
         update (payload) { state.op = 'update'; state.payload = payload; return api },
         insert (payload) { state.op = 'insert'; state.payload = payload; return api },
@@ -103,8 +106,15 @@ function supabaseOver (db) {
             const filterSql = state.filters.length
               ? ' WHERE ' + state.filters.map((f, i) => clause(f, cols.length + i)).join(' AND ')
               : ''
-            await run(`UPDATE ${state.table} SET ${sets}${filterSql}`, [...vals, ...params()])
-            return { data: null, error: null }
+            // RETURNING, so `.update().eq().select()` sees the rows it really
+            // matched — the compare-and-set swap reads "zero rows" as "lost the race".
+            const res = await run(`UPDATE ${state.table} SET ${sets}${filterSql} RETURNING *`, [...vals, ...params()])
+            return { data: res.rows, error: null }
+          }
+
+          if (state.op === 'delete') {
+            const res = await run(`DELETE FROM ${state.table}${where()} RETURNING *`, params())
+            return { data: res.rows, error: null }
           }
 
           if (state.op === 'insert' || state.op === 'upsert') {
@@ -262,14 +272,20 @@ test('V4. an interrupted swap can be retried — the 2026-08-08 poison pill stay
   const h = await history(db, id)
   show('after retry', { rev: after.audio_revision, s3: after.s3_key, historyRows: h.length })
 
-  assert.strictEqual(out.revision, 2)
-  assert.strictEqual(after.audio_revision, 2, 'the retry lands')
+  // cs #37: revisions are allocated past every ledger row, so the retry steps
+  // over the orphan's number (3, not 2) instead of overwriting it — no ledger
+  // row is ever rewritten, and no number ever names two different objects.
+  assert.strictEqual(out.revision, 3)
+  assert.strictEqual(out.previousRevision, 1)
+  assert.strictEqual(after.audio_revision, 3, 'the retry lands')
   assert.strictEqual(after.s3_key, NEW_GOOD)
-  assert.strictEqual(h.length, 1, 'the stale ledger row was rewritten, not duplicated')
-  assert.strictEqual(h[0].new_s3_key, NEW_GOOD, 'and it now describes the swap that actually happened')
-  assert.strictEqual(h[0].previous_s3_key, OLD_BAD, 'previous_s3_key is still the real predecessor')
+  assert.strictEqual(h.length, 2, 'the orphan is stepped over, not overwritten')
+  assert.strictEqual(h[1].revision, 3)
+  assert.strictEqual(h[1].new_s3_key, NEW_GOOD, 'the landed swap is recorded')
+  assert.strictEqual(h[1].previous_revision, 1)
+  assert.strictEqual(h[1].previous_s3_key, OLD_BAD, 'previous_s3_key is still the real predecessor')
 
-  console.log('V4. UPSERT on (audio_id, revision) means an interrupted clip is retryable, not bricked.')
+  console.log('V4. Revisions allocated past the ledger mean an interrupted clip is retryable, not bricked.')
 })
 
 // ===========================================================================
@@ -454,9 +470,9 @@ test('V7. a missing revision bump is caught, not shrugged off', async () => {
       if (table !== 'course_audio') return api
       // The UPDATE reports success and writes nothing — a silent no-op, which
       // is the failure mode a caller cannot see and the assertion exists for.
-      api.update = () => ({
-        eq: () => ({ then: (resolve) => resolve({ data: null, error: null }) }),
-      })
+      const nothing = { eq: () => nothing, is: () => nothing, select: () => nothing,
+        then: (resolve) => resolve({ data: [], error: null }) }
+      api.update = () => nothing
       return api
     },
   }
@@ -466,11 +482,44 @@ test('V7. a missing revision bump is caught, not shrugged off', async () => {
       supabase: deaf, audioId: id, newS3Key: NEW_GOOD, durationMs: 1800,
       source: 'test', acceptedBy: 'test',
     }),
-    /s3_key did not take|audio_revision is/,
-    'the post-swap assertion must fire'
+    /s3_key did not take|audio_revision is|kept moving/,
+    'the swap must refuse, never report success'
   )
+  assert.strictEqual((await clip(db, id)).s3_key, OLD_BAD, 'the old clip is still serving')
+  assert.strictEqual((await history(db, id)).length, 0, 'every unlanded ledger claim was withdrawn')
 
   console.log('V7. The helper verifies its own write. A swap that did not take is an error, not a success.')
+})
+
+// ===========================================================================
+// V9. CONCURRENT SWAPS NEVER SHARE A NUMBER (cs #37, found by #28·AO / #31·AO).
+// Both calls are started before either is awaited, so their reads, ledger
+// claims and updates interleave. Before the fix both read v1, both wrote v2
+// (the second UPSERT overwriting the first's ledger row) and the last UPDATE
+// won — two devices could hold `.v2` naming different bytes.
+test('V9. two concurrent swaps get distinct revisions and both stay in the ledger', async () => {
+  const db = await r.createRouteFixture()
+  const id = await oneClip(db)
+  const A = 'mastered/CONCURRENT-A.mp3'
+  const B = 'mastered/CONCURRENT-B.mp3'
+
+  const outs = await Promise.all([A, B].map(key => swapClipInPlace({
+    supabase: supabaseOver(db), audioId: id, newS3Key: key, durationMs: 1500,
+    source: 'test', acceptedBy: 'V9', reason: key,
+  })))
+
+  const after = await clip(db, id)
+  const h = await history(db, id)
+  show('returned', outs.map(o => o.revision))
+  show('ledger', h.map(x => [x.revision, x.previous_s3_key, x.new_s3_key]))
+
+  assert.deepStrictEqual(outs.map(o => o.revision).sort(), [2, 3], 'one number each, never shared')
+  assert.strictEqual(after.audio_revision, 3)
+  assert.strictEqual(h.length, 2, 'both swaps are in the rollback ledger')
+  assert.deepStrictEqual(h.map(x => x.revision), [2, 3])
+  assert.strictEqual(h[0].previous_s3_key, OLD_BAD)
+  assert.strictEqual(h[1].previous_s3_key, h[0].new_s3_key, 'the later swap records the earlier one as what it superseded')
+  assert.strictEqual(after.s3_key, h[1].new_s3_key, 'the row serves what the newest ledger row says')
 })
 
 // ===========================================================================
