@@ -21,8 +21,8 @@
  * WHAT IT NEVER DOES:
  *  - override a real cast. A speaker the course's podCast names keeps that entry; this is read
  *    only where the course cast has nothing for the speaker.
- *  - reach another pod. It is keyed by pod id; the North health pod (cym_n_for_eng:health) is
- *    cast in its own course row and is not listed here. A gender-only entry resolves in the
+ *  - reach another pod. It is keyed by pod id; the North health pod's Doctor and GP Patient are
+ *    cast in the course row (its recast nurse and patient are listed here, cs #864·AN). A gender-only entry resolves in the
  *    COURSE's dialect, so a South line can only ever be a South voice's line and a South take can
  *    never be filed onto a North line (North and South never share clips, Tom).
  *  - write anything. Booth display and routing only; no cast row is saved.
@@ -41,11 +41,26 @@ const DECLARED_POD_CASTS = {
     Anna: 'f', Beth: 'f', Newsreader: 'f', Villager: 'f', Councillor: 'f', Resident: 'f',
     James: 'm', Presenter: 'm', Forecaster: 'm', Reporter: 'm', 'Shop Owner': 'm', Narrator: 'm',
   },
+  // THE HEALTH PODS, RECAST (cs #864·AN). Aran, 2026-12-02: "Let's make the nurse a man, and the doctor a woman - that's
+  // less stereotyped", then "Y" to "Make the patient Wil a woman too (Gwen Hughes), with the nurse Nyrs Rhys?". So scenes
+  // 1-12 are Nyrs Rhys (m) and Gwen Hughes (f), scenes 13-23 the Doctor (f) and the GP Patient (m): one man and one woman
+  // in every scene. The lines were relabelled by pod.cast.set on both pods (edit door, same job).
+  // NORTH: the course cast (courses.voice_config.podCast) still names the OLD labels, Nurse Siân = Catrin and Wil Hughes =
+  // Aran (job #992, Sept). No Popty route lets an agent read that cast, and pod.cast.set replaces it only whole, so it was
+  // left as it was; no line carries those labels any more, and the NEW labels, which it does not name, are cast here.
+  // Doctor and GP Patient stay with the course cast (Catrin / Aran), which already agrees. f → Catrin, m → Aran (North).
+  'cym_n_for_eng:health': {
+    'Nyrs Rhys': 'm',
+    'Gwen Hughes': 'f',
+  },
+  // SOUTH: f → Eleri, m → Dan. The old labels stay listed until the relabel is applied, then match no line.
   'cym_s_for_eng:health': {
-    'Nurse Siân': 'f',
+    'Nyrs Rhys': 'm',
+    'Gwen Hughes': 'f',
     Doctor: 'f',
-    'Wil Hughes': 'm',
     'GP Patient': 'm',
+    'Nurse Siân': 'f',
+    'Wil Hughes': 'm',
   },
 }
 
