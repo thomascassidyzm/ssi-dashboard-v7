@@ -18,8 +18,16 @@ Health second helix, phase 2 (text only): scene 1 of the North health pod
   no audio). `node schedule.cjs > schedule.md` regenerates the schedule page
   byte for byte from `scene1-approved.json`, `scene1-pod-lines.json` and
   `scene2-pod-lines.json`. The rendered page is not committed; it is published.
-- `scene2-pod-lines.json` — scene 2's 18 lines (read 2026-12-02), used only for
-  the placeholder scene 2 builds and its first pairs.
+- `scene2-pod-lines.json` — scene 2's 18 lines, re-read live 2026-12-02 by #869
+  (before the recast #864 landed: still Nurse Siân / Wil Hughes); used by
+  `schedule.cjs` and `author-scene2.cjs`.
 - `plain-intros.cjs` — Aran's 2026-12-02 intro ruling applied to
   `scene1-approved.json`: plain "The Welsh for X is Y. Y." intros, short gloss
   only for the exceptions it lists. Idempotent.
+- `author-scene2.cjs` — the hand-authored scene 2 proposal (the nurse's 9 lines).
+  `node author-scene2.cjs` regenerates `scene2-proposed.json` and fails on a tiling
+  break, a ZUT clash across scenes 1 and 2, or a scene 1 piece introduced again.
+- `scene2-proposed.json` — the scene 2 proposal for Aran's review (status proposed).
+- `review-items-scene2.cjs` — scene 2 proposal -> review-page items (accept = keep),
+  with the new-vs-scene-1 recording count, counted as the booth counts
+  (`health-card.cjs` `sceneLinesOf`).
