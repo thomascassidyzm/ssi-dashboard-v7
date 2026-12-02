@@ -10,8 +10,8 @@
 const fs = require("fs");
 const path = require("path");
 
-// key = "<en>|<Welsh as introduced>" -> Aran's own spoken intro, verbatim (Aran, 2026-12-02: he rewrote six of
-// the seven short-gloss exceptions himself). These are his words, not formula output: spoken exactly as written,
+// key = "<en>|<Welsh as introduced>" -> Aran's own spoken intro, verbatim (Aran, 2026-12-02: he rewrote all seven
+// short-gloss exceptions himself). These are his words, not formula output: spoken exactly as written,
 // for every occurrence of the piece. #5 deliberately says "gwna i", not the piece's "y gwna i".
 const EXACT_INTROS = {
   "you|i chi": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
@@ -20,13 +20,12 @@ const EXACT_INTROS = {
   "for|ers": "The Welsh for since, or for, when you're talking about how long something's been happening, is ers. Ers.",
   "I will|y gwna i": "The Welsh for I will is gwna i. Gwna i. If you're saying 'maybe I will', you'll hear 'efallai y gwna i'. 'Efallai y gwna i'.",
   "two pairs|mae dau bâr": "The Welsh for there are two pairs is mae dau bâr. Mae dau bâr.",
+  "is|ydy": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
 };
 
 // key = "<en>|<Welsh as introduced>" -> the short gloss, and why the plain form would mislead.
-// is|ydy stays here: Aran is deciding it separately (2026-12-02).
-const EXCEPTIONS = {
-  "is|ydy": ["after the thing you've put first", "bare 'is' has many Welsh forms; ydy only fits this word order"],
-};
+// Empty since Aran wrote the last one (is|ydy) himself, 2026-12-02; the mechanism stays.
+const EXCEPTIONS = {};
 
 const cap = (s) => s.replace(/^./, (c) => c.toUpperCase());
 const welshOf = (p) => p.introCy || p.cy;
