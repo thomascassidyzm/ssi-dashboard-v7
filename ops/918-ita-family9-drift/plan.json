@@ -1,0 +1,4733 @@
+{
+ "course": "ita_for_eng",
+ "job": "#921",
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 7,
+   "set": {
+    "known_text": "I want to try as much as possible today"
+   },
+   "expect": {
+    "known_text": "I want to try as hard as I can today",
+    "target_text": "voglio provare il più possibile oggi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0007L03U05",
+   "set": {
+    "known_text": "I want to try as much as possible today"
+   },
+   "expect": {
+    "known_text": "I want to try as hard as I can today",
+    "target_text": "voglio provare il più possibile oggi"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 18,
+   "set": {
+    "known_text": "we want to meet up at six o'clock this evening"
+   },
+   "expect": {
+    "known_text": "we want to meet at six o'clock this evening",
+    "target_text": "vogliamo incontrarci alle sei questa sera"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0018L04U05",
+   "set": {
+    "known_text": "we want to meet up at six o'clock this evening"
+   },
+   "expect": {
+    "known_text": "we want to meet at six o'clock this evening",
+    "target_text": "vogliamo incontrarci alle sei questa sera"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 39,
+   "set": {
+    "known_text": "but I'm a bit tired this morning"
+   },
+   "expect": {
+    "known_text": "but I'm a little tired this morning",
+    "target_text": "ma sono un po' stanco stamattina"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0039L04U05",
+   "set": {
+    "known_text": "but I'm a bit tired this morning"
+   },
+   "expect": {
+    "known_text": "but I'm a little tired this morning",
+    "target_text": "ma sono un po' stanco stamattina"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 49,
+   "set": {
+    "known_text": "it's like this, if you understand what I mean"
+   },
+   "expect": {
+    "known_text": "it's like this, if you know what I mean",
+    "target_text": "è così, se capisci quello che intendo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0049L02U05",
+   "set": {
+    "known_text": "it's like this, if you understand what I mean"
+   },
+   "expect": {
+    "known_text": "it's like this, if you know what I mean",
+    "target_text": "è così, se capisci quello che intendo"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 55,
+   "set": {
+    "known_text": "I don't enjoy waking up when I haven't slept very well"
+   },
+   "expect": {
+    "known_text": "I don't enjoy waking up when I didn't sleep very well",
+    "target_text": "non mi piace svegliarmi quando non ho dormito molto bene"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0055L02U07",
+   "set": {
+    "known_text": "I don't enjoy waking up when I haven't slept very well"
+   },
+   "expect": {
+    "known_text": "I don't enjoy waking up when I didn't sleep very well",
+    "target_text": "non mi piace svegliarmi quando non ho dormito molto bene"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 92,
+   "set": {
+    "known_text": "I'd like to keep on doing it for a while"
+   },
+   "expect": {
+    "known_text": "I'd like to keep on doing this for a while",
+    "target_text": "mi piacerebbe continuare a farlo per un po'"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0092L02U09",
+   "set": {
+    "known_text": "I'd like to keep on doing it for a while"
+   },
+   "expect": {
+    "known_text": "I'd like to keep on doing this for a while",
+    "target_text": "mi piacerebbe continuare a farlo per un po'"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 109,
+   "set": {
+    "known_text": "we must work hard in order to learn a lot of new words"
+   },
+   "expect": {
+    "known_text": "we must work hard to learn a lot of new words",
+    "target_text": "dobbiamo lavorare sodo per imparare molte parole nuove"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0109L03U03",
+   "set": {
+    "known_text": "we must work hard in order to learn a lot of new words"
+   },
+   "expect": {
+    "known_text": "we must work hard to learn a lot of new words",
+    "target_text": "dobbiamo lavorare sodo per imparare molte parole nuove"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 114,
+   "set": {
+    "known_text": "I feel as if I were speaking worse today than yesterday"
+   },
+   "expect": {
+    "known_text": "I feel as if I'm speaking worse today than yesterday",
+    "target_text": "mi sento come se stessi parlando peggio oggi di ieri"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0114L02U09",
+   "set": {
+    "known_text": "I feel as if I were speaking worse today than yesterday"
+   },
+   "expect": {
+    "known_text": "I feel as if I'm speaking worse today than yesterday",
+    "target_text": "mi sento come se stessi parlando peggio oggi di ieri"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 115,
+   "set": {
+    "known_text": "I don't feel as if I were ready to have a conversation"
+   },
+   "expect": {
+    "known_text": "I don't feel as if I'm ready to have a conversation",
+    "target_text": "non mi sento come se fossi pronto a fare una conversazione"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 122,
+   "set": {
+    "known_text": "it's starting to seem easier and I'm excited about how it's going"
+   },
+   "expect": {
+    "known_text": "it's starting to feel easier and I'm excited about how it's going",
+    "target_text": "sta cominciando a sembrare più facile e sono entusiasta di come sta andando"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L05U01",
+   "set": {
+    "known_text": "it's starting to seem easier and I'm excited about how it's going"
+   },
+   "expect": {
+    "known_text": "it's starting to feel easier and I'm excited about how it's going",
+    "target_text": "sta cominciando a sembrare più facile e sono entusiasta di come sta andando"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 130,
+   "set": {
+    "known_text": "it was a surprise, because he's my friend"
+   },
+   "expect": {
+    "known_text": "that was a surrpise, because he's my friend",
+    "target_text": "è stata una sorpresa, perché è un mio amico"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0130L02U09",
+   "set": {
+    "known_text": "it was a surprise, because he's my friend"
+   },
+   "expect": {
+    "known_text": "that was a surrpise, because he's my friend",
+    "target_text": "è stata una sorpresa, perché è un mio amico"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 138,
+   "set": {
+    "known_text": "here is where my friend wanted to meet us"
+   },
+   "expect": {
+    "known_text": "this was where my friend wanted to meet us",
+    "target_text": "qui è dove il mio amico voleva incontrarci"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0138L02U01",
+   "set": {
+    "known_text": "here is where my friend wanted to meet us"
+   },
+   "expect": {
+    "known_text": "this was where my friend wanted to meet us",
+    "target_text": "qui è dove il mio amico voleva incontrarci"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 144,
+   "set": {
+    "known_text": "I woke up earlier than I wanted to this morning"
+   },
+   "expect": {
+    "known_text": "I woke earlier than I wanted to this morning",
+    "target_text": "mi sono svegliato prima di quanto volevo stamattina"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0144L02U10",
+   "set": {
+    "known_text": "I woke up earlier than I wanted to this morning"
+   },
+   "expect": {
+    "known_text": "I woke earlier than I wanted to this morning",
+    "target_text": "mi sono svegliato prima di quanto volevo stamattina"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 154,
+   "set": {
+    "known_text": "where do you want to meet up on Saturday night?"
+   },
+   "expect": {
+    "known_text": "where do you want to meet on Saturday night?",
+    "target_text": "dove vuoi incontrarti sabato sera?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0154L02U01",
+   "set": {
+    "known_text": "where do you want to meet up on Saturday night?"
+   },
+   "expect": {
+    "known_text": "where do you want to meet on Saturday night?",
+    "target_text": "dove vuoi incontrarti sabato sera?"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 162,
+   "set": {
+    "known_text": "what do you think about it?"
+   },
+   "expect": {
+    "known_text": "what do you think about that?",
+    "target_text": "che cosa ne pensi?"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 185,
+   "set": {
+    "known_text": "I think that you left them at work"
+   },
+   "expect": {
+    "known_text": "I think you left them at work",
+    "target_text": "penso che tu le abbia lasciate al lavoro"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 261,
+   "set": {
+    "known_text": "I think that it might be something important"
+   },
+   "expect": {
+    "known_text": "I think it might be something important",
+    "target_text": "penso che potrebbe essere qualcosa di importante"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 270,
+   "set": {
+    "known_text": "because I'm worried that I'll arrive late"
+   },
+   "expect": {
+    "known_text": "because I'm worried that I'm going to be late",
+    "target_text": "perché sono preoccupato che arriverò in ritardo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0270L03U01",
+   "set": {
+    "known_text": "because I'm worried that I'll arrive late"
+   },
+   "expect": {
+    "known_text": "because I'm worried that I'm going to be late",
+    "target_text": "perché sono preoccupato che arriverò in ritardo"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 305,
+   "set": {
+    "known_text": "a woman"
+   },
+   "expect": {
+    "known_text": "woman",
+    "target_text": "una donna"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 323,
+   "set": {
+    "known_text": "he said that he doesn't need to go to school on foot"
+   },
+   "expect": {
+    "known_text": "he said that he doesn't need to walk to school",
+    "target_text": "ha detto che non ha bisogno di andare a scuola a piedi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0323L02U07",
+   "set": {
+    "known_text": "he said that he doesn't need to go to school on foot"
+   },
+   "expect": {
+    "known_text": "he said that he doesn't need to walk to school",
+    "target_text": "ha detto che non ha bisogno di andare a scuola a piedi"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 328,
+   "set": {
+    "known_text": "yes I think she should"
+   },
+   "expect": {
+    "known_text": "yes I think she ought to",
+    "target_text": "sì, penso che dovrebbe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0328L01U07",
+   "set": {
+    "known_text": "yes I think she should"
+   },
+   "expect": {
+    "known_text": "yes I think she ought to",
+    "target_text": "sì, penso che dovrebbe"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 362,
+   "set": {
+    "known_text": "no he was rather silent after you left"
+   },
+   "expect": {
+    "known_text": "no he was rather quiet after you left",
+    "target_text": "no, era piuttosto silenzioso dopo che sei andato via"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0362L03U07",
+   "set": {
+    "known_text": "no he was rather silent after you left"
+   },
+   "expect": {
+    "known_text": "no he was rather quiet after you left",
+    "target_text": "no, era piuttosto silenzioso dopo che sei andato via"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 370,
+   "set": {
+    "known_text": "I didn't see anyone that I used to know"
+   },
+   "expect": {
+    "known_text": "I didn't see anyone that I knew",
+    "target_text": "non ho visto nessuno che conoscevo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0370L01U01",
+   "set": {
+    "known_text": "I didn't see anyone that I used to know"
+   },
+   "expect": {
+    "known_text": "I didn't see anyone that I knew",
+    "target_text": "non ho visto nessuno che conoscevo"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 378,
+   "set": {
+    "known_text": "no I didn't have enough money for the holidays"
+   },
+   "expect": {
+    "known_text": "no I didn't have enough money for holidays",
+    "target_text": "no, non avevo abbastanza soldi per le vacanze"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0378L01U07",
+   "set": {
+    "known_text": "no I didn't have enough money for the holidays"
+   },
+   "expect": {
+    "known_text": "no I didn't have enough money for holidays",
+    "target_text": "no, non avevo abbastanza soldi per le vacanze"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 408,
+   "set": {
+    "known_text": "yes that's the best way to have a happy family"
+   },
+   "expect": {
+    "known_text": "yes that's the best way to make a happy family",
+    "target_text": "sì, è il modo migliore per avere una famiglia felice"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0408L03U01",
+   "set": {
+    "known_text": "yes that's the best way to have a happy family"
+   },
+   "expect": {
+    "known_text": "yes that's the best way to make a happy family",
+    "target_text": "sì, è il modo migliore per avere una famiglia felice"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 410,
+   "set": {
+    "known_text": "they continue to fight with each other"
+   },
+   "expect": {
+    "known_text": "they still fight with each other",
+    "target_text": "continuano a litigare tra loro"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 429,
+   "set": {
+    "known_text": "yes it would be perfect for them"
+   },
+   "expect": {
+    "known_text": "yes that would be perfect for them",
+    "target_text": "sì, sarebbe perfetto per loro"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0429L01U01",
+   "set": {
+    "known_text": "yes it would be perfect for them"
+   },
+   "expect": {
+    "known_text": "yes that would be perfect for them",
+    "target_text": "sì, sarebbe perfetto per loro"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 430,
+   "set": {
+    "known_text": "no it wouldn't be possible"
+   },
+   "expect": {
+    "known_text": "no that wouldn't be possible",
+    "target_text": "no, non sarebbe possibile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0430L01U01",
+   "set": {
+    "known_text": "no it wouldn't be possible"
+   },
+   "expect": {
+    "known_text": "no that wouldn't be possible",
+    "target_text": "no, non sarebbe possibile"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 463,
+   "set": {
+    "known_text": "the number of my room"
+   },
+   "expect": {
+    "known_text": "my room number",
+    "target_text": "il numero della mia stanza"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 474,
+   "set": {
+    "known_text": "I don't even want it for free"
+   },
+   "expect": {
+    "known_text": "I don't even want it as a free offer",
+    "target_text": "non lo voglio nemmeno gratis"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 480,
+   "set": {
+    "known_text": "whatever he says it's not far ahead by now"
+   },
+   "expect": {
+    "known_text": "whatever he says it's not far ahead now",
+    "target_text": "qualunque cosa dica, ormai non è lontano"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0480L03U08",
+   "set": {
+    "known_text": "whatever he says it's not far ahead by now"
+   },
+   "expect": {
+    "known_text": "whatever he says it's not far ahead now",
+    "target_text": "qualunque cosa dica, ormai non è lontano"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 486,
+   "set": {
+    "known_text": "I think that your eyes are beautiful"
+   },
+   "expect": {
+    "known_text": "I think your eyes are beautiful",
+    "target_text": "penso che i tuoi occhi siano bellissimi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0486L02U07",
+   "set": {
+    "known_text": "I think that your eyes are beautiful"
+   },
+   "expect": {
+    "known_text": "I think your eyes are beautiful",
+    "target_text": "penso che i tuoi occhi siano bellissimi"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 497,
+   "set": {
+    "known_text": "it seems that you need to sleep a bit"
+   },
+   "expect": {
+    "known_text": "that sounds as though you need to get some sleep",
+    "target_text": "sembra che tu abbia bisogno di dormire un po'"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 505,
+   "set": {
+    "known_text": "so that I don't remain behind"
+   },
+   "expect": {
+    "known_text": "so that I don't get left behind",
+    "target_text": "così non rimango indietro"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0505L02U01",
+   "set": {
+    "known_text": "so that I don't remain behind"
+   },
+   "expect": {
+    "known_text": "so that I don't get left behind",
+    "target_text": "così non rimango indietro"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 517,
+   "set": {
+    "known_text": "but they left together"
+   },
+   "expect": {
+    "known_text": "but they left with each other",
+    "target_text": "ma sono andati via insieme"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0517L02U01",
+   "set": {
+    "known_text": "but they left together"
+   },
+   "expect": {
+    "known_text": "but they left with each other",
+    "target_text": "ma sono andati via insieme"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 518,
+   "set": {
+    "known_text": "I wasn't able to imagine myself having exactly the same problem"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine myself having exactly the same problem",
+    "target_text": "non riuscivo a immaginarmi con esattamente lo stesso problema"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0518L04U01",
+   "set": {
+    "known_text": "I wasn't able to imagine myself having exactly the same problem"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine myself having exactly the same problem",
+    "target_text": "non riuscivo a immaginarmi con esattamente lo stesso problema"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 526,
+   "set": {
+    "known_text": "I'm finding it hard to believe that you can't manage to guess"
+   },
+   "expect": {
+    "known_text": "I'm finding it hard to believe that you can't guess",
+    "target_text": "trovo difficile credere che tu non riesca a indovinare"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 536,
+   "set": {
+    "known_text": "I used to think that being crazy was a bad thing"
+   },
+   "expect": {
+    "known_text": "I used to think that being crazy was bad",
+    "target_text": "pensavo che essere pazzi fosse una cosa negativa"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0536L03U06",
+   "set": {
+    "known_text": "I used to think that being crazy was a bad thing"
+   },
+   "expect": {
+    "known_text": "I used to think that being crazy was bad",
+    "target_text": "pensavo che essere pazzi fosse una cosa negativa"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 585,
+   "set": {
+    "known_text": "I can see the mountains from the window of my bedroom"
+   },
+   "expect": {
+    "known_text": "I can see the mountains out of my bedroom window",
+    "target_text": "posso vedere le montagne dalla finestra della mia camera"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0585L02U01",
+   "set": {
+    "known_text": "I can see the mountains from the window of my bedroom"
+   },
+   "expect": {
+    "known_text": "I can see the mountains out of my bedroom window",
+    "target_text": "posso vedere le montagne dalla finestra della mia camera"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 603,
+   "set": {
+    "known_text": "we didn't have a place to live at the time"
+   },
+   "expect": {
+    "known_text": "we didn't have anywhere to live at the time",
+    "target_text": "non avevamo un posto dove vivere in quel periodo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0603L04U01",
+   "set": {
+    "known_text": "we didn't have a place to live at the time"
+   },
+   "expect": {
+    "known_text": "we didn't have anywhere to live at the time",
+    "target_text": "non avevamo un posto dove vivere in quel periodo"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 616,
+   "set": {
+    "known_text": "you were very brave to say you thought it"
+   },
+   "expect": {
+    "known_text": "you were very brave to say you thought that",
+    "target_text": "sei stato molto coraggioso a dire che lo pensavi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0616L02U01",
+   "set": {
+    "known_text": "you were very brave to say you thought it"
+   },
+   "expect": {
+    "known_text": "you were very brave to say you thought that",
+    "target_text": "sei stato molto coraggioso a dire che lo pensavi"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 618,
+   "set": {
+    "known_text": "it doesn't feel like a long time has passed"
+   },
+   "expect": {
+    "known_text": "it doesn't feel like a long time",
+    "target_text": "non sembra passato molto tempo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0618L03U01",
+   "set": {
+    "known_text": "it doesn't feel like a long time has passed"
+   },
+   "expect": {
+    "known_text": "it doesn't feel like a long time",
+    "target_text": "non sembra passato molto tempo"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 620,
+   "set": {
+    "known_text": "it's a really long time since the last time we saw each other"
+   },
+   "expect": {
+    "known_text": "it's a very long time since we last saw each other",
+    "target_text": "è passato davvero molto tempo dall'ultima volta che ci siamo visti"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0620L02U06",
+   "set": {
+    "known_text": "it's a really long time since the last time we saw each other"
+   },
+   "expect": {
+    "known_text": "it's a very long time since we last saw each other",
+    "target_text": "è passato davvero molto tempo dall'ultima volta che ci siamo visti"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 668,
+   "set": {
+    "known_text": "I hope that you'll all be able to go"
+   },
+   "expect": {
+    "known_text": "I hope you'll all be able to go",
+    "target_text": "spero che possiate andare tutti"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0668L01U10",
+   "set": {
+    "known_text": "I hope that you'll all be able to go"
+   },
+   "expect": {
+    "known_text": "I hope you'll all be able to go",
+    "target_text": "spero che possiate andare tutti"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L02B01",
+   "set": {
+    "known_text": "it's starting to seem"
+   },
+   "expect": {
+    "known_text": "it's starting to feel",
+    "target_text": "sta cominciando a sembrare"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L02B02",
+   "set": {
+    "known_text": "to seem easy"
+   },
+   "expect": {
+    "known_text": "to feel easy",
+    "target_text": "sembrare facile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L02B03",
+   "set": {
+    "known_text": "to seem better"
+   },
+   "expect": {
+    "known_text": "to feel better",
+    "target_text": "sembrare meglio"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L02U01",
+   "set": {
+    "known_text": "it's starting to seem easy"
+   },
+   "expect": {
+    "known_text": "it's starting to feel easy",
+    "target_text": "sta cominciando a sembrare facile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L02U02",
+   "set": {
+    "known_text": "speaking Italian is starting to seem fun"
+   },
+   "expect": {
+    "known_text": "speaking Italian is starting to feel fun",
+    "target_text": "parlare italiano sta cominciando a sembrare divertente"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L02U03",
+   "set": {
+    "known_text": "it's starting to seem easy now"
+   },
+   "expect": {
+    "known_text": "it's starting to feel easy now",
+    "target_text": "sta cominciando a sembrare facile adesso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L02U04",
+   "set": {
+    "known_text": "it's starting to seem a lot better"
+   },
+   "expect": {
+    "known_text": "it's starting to feel a lot better",
+    "target_text": "sta cominciando a sembrare molto meglio"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L02U05",
+   "set": {
+    "known_text": "everything is starting to seem easy"
+   },
+   "expect": {
+    "known_text": "everything is starting to feel easy",
+    "target_text": "tutto sta cominciando a sembrare facile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L03B02",
+   "set": {
+    "known_text": "to seem easier"
+   },
+   "expect": {
+    "known_text": "to feel easier",
+    "target_text": "sembrare più facile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L03U01",
+   "set": {
+    "known_text": "it's starting to seem easier"
+   },
+   "expect": {
+    "known_text": "it's starting to feel easier",
+    "target_text": "sta cominciando a sembrare più facile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L03U02",
+   "set": {
+    "known_text": "it's starting to seem easier now"
+   },
+   "expect": {
+    "known_text": "it's starting to feel easier now",
+    "target_text": "sta cominciando a sembrare più facile adesso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L03U03",
+   "set": {
+    "known_text": "everything is starting to seem easier"
+   },
+   "expect": {
+    "known_text": "everything is starting to feel easier",
+    "target_text": "tutto sta cominciando a sembrare più facile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L03U04",
+   "set": {
+    "known_text": "it's starting to seem much easier"
+   },
+   "expect": {
+    "known_text": "it's starting to feel much easier",
+    "target_text": "sta cominciando a sembrare molto più facile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0122L03U05",
+   "set": {
+    "known_text": "learning Italian is starting to seem easier"
+   },
+   "expect": {
+    "known_text": "learning Italian is starting to feel easier",
+    "target_text": "imparare italiano sta cominciando a sembrare più facile"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0323L02B02",
+   "set": {
+    "known_text": "to go to school on foot"
+   },
+   "expect": {
+    "known_text": "to walk to school",
+    "target_text": "andare a scuola a piedi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0323L02B03",
+   "set": {
+    "known_text": "he doesn't need to go to school on foot"
+   },
+   "expect": {
+    "known_text": "he doesn't need to walk to school",
+    "target_text": "non ha bisogno di andare a scuola a piedi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0323L02U05",
+   "set": {
+    "known_text": "that young man doesn't need to go to school on foot this year"
+   },
+   "expect": {
+    "known_text": "that young man doesn't need to walk to school this year",
+    "target_text": "quel giovane uomo non ha bisogno di andare a scuola a piedi quest'anno"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0323L02U06",
+   "set": {
+    "known_text": "he said he doesn't need to go to school on foot on Monday"
+   },
+   "expect": {
+    "known_text": "he said he doesn't need to walk to school on Monday",
+    "target_text": "ha detto che non ha bisogno di andare a scuola a piedi lunedì"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0362L03U01",
+   "set": {
+    "known_text": "he was rather silent after you left"
+   },
+   "expect": {
+    "known_text": "he was rather quiet after you left",
+    "target_text": "era piuttosto silenzioso dopo che sei andato via"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0362L03U02",
+   "set": {
+    "known_text": "the group was rather silent after you left"
+   },
+   "expect": {
+    "known_text": "the group was rather quiet after you left",
+    "target_text": "il gruppo era piuttosto silenzioso dopo che sei andato via"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0362L03U06",
+   "set": {
+    "known_text": "she said the group was silent after you left"
+   },
+   "expect": {
+    "known_text": "she said the group was quiet after you left",
+    "target_text": "ha detto che il gruppo era silenzioso dopo che sei andato via"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0370L01U02",
+   "set": {
+    "known_text": "I saw someone I used to know on the road"
+   },
+   "expect": {
+    "known_text": "I saw someone I knew on the road",
+    "target_text": "ho visto qualcuno che conoscevo sulla strada"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0370L01U03",
+   "set": {
+    "known_text": "I liked seeing someone I used to know at that place"
+   },
+   "expect": {
+    "known_text": "I liked seeing someone I knew at that place",
+    "target_text": "mi piaceva vedere qualcuno che conoscevo a quel posto"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0370L01U04",
+   "set": {
+    "known_text": "I saw the group and some people I used to know"
+   },
+   "expect": {
+    "known_text": "I saw the group and some people I knew",
+    "target_text": "ho visto il gruppo e alcune persone che conoscevo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0370L01U05",
+   "set": {
+    "known_text": "I saw a young woman I used to know"
+   },
+   "expect": {
+    "known_text": "I saw a young woman I knew",
+    "target_text": "ho visto una donna giovane che conoscevo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0370L01U06",
+   "set": {
+    "known_text": "I saw your friend that I used to know"
+   },
+   "expect": {
+    "known_text": "I saw your friend that I knew",
+    "target_text": "ho visto il tuo amico che conoscevo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0399L02B02",
+   "set": {
+    "known_text": "to lose hope"
+   },
+   "expect": {
+    "known_text": "to lose the hope",
+    "target_text": "perdere la speranza"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0399L02B03",
+   "set": {
+    "known_text": "I didn't want to lose hope"
+   },
+   "expect": {
+    "known_text": "I didn't want to lose the hope",
+    "target_text": "non volevo perdere la speranza"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0399L02U02",
+   "set": {
+    "known_text": "I asked not to lose hope"
+   },
+   "expect": {
+    "known_text": "I asked not to lose the hope",
+    "target_text": "ho chiesto di non perdere la speranza"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0399L02U03",
+   "set": {
+    "known_text": "she said not to lose hope"
+   },
+   "expect": {
+    "known_text": "she said not to lose the hope",
+    "target_text": "ha detto di non perdere la speranza"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0399L02U04",
+   "set": {
+    "known_text": "I'm trying not to lose hope"
+   },
+   "expect": {
+    "known_text": "I'm trying not to lose the hope",
+    "target_text": "sto provando a non perdere la speranza"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0399L02U05",
+   "set": {
+    "known_text": "everybody else didn't want to lose hope"
+   },
+   "expect": {
+    "known_text": "everybody else didn't want to lose the hope",
+    "target_text": "tutti gli altri non volevano perdere la speranza"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0480L03U01",
+   "set": {
+    "known_text": "whatever he says it's not far by now"
+   },
+   "expect": {
+    "known_text": "whatever he says it's not far now",
+    "target_text": "qualunque cosa dica ormai non è lontano"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0486L02U02",
+   "set": {
+    "known_text": "I think that they're beautiful"
+   },
+   "expect": {
+    "known_text": "I think they're beautiful",
+    "target_text": "penso che siano bellissimi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0486L02U03",
+   "set": {
+    "known_text": "I don't think that they're beautiful"
+   },
+   "expect": {
+    "known_text": "I don't think they're beautiful",
+    "target_text": "non penso che siano bellissimi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0486L02U06",
+   "set": {
+    "known_text": "do you think that they're beautiful?"
+   },
+   "expect": {
+    "known_text": "do you think they're beautiful?",
+    "target_text": "pensi che siano bellissimi?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0505L02B02",
+   "set": {
+    "known_text": "so that I don't remain very far behind"
+   },
+   "expect": {
+    "known_text": "so that I don't fall very far back",
+    "target_text": "così non rimango molto indietro"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0505L02B03",
+   "set": {
+    "known_text": "I'm trying so that I don't remain behind"
+   },
+   "expect": {
+    "known_text": "I'm trying so that I don't fall back",
+    "target_text": "sto provando così non rimango indietro"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0505L02U02",
+   "set": {
+    "known_text": "I'm going to run so that I don't remain behind"
+   },
+   "expect": {
+    "known_text": "I'm going to run so that I don't get left behind",
+    "target_text": "sto per correre così non rimango indietro"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0505L02U04",
+   "set": {
+    "known_text": "I need to do it so that I don't remain behind"
+   },
+   "expect": {
+    "known_text": "I need to do this so that I don't fall behind",
+    "target_text": "ho bisogno di farlo così non rimango indietro"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0505L02U05",
+   "set": {
+    "known_text": "I want to keep going so that I don't remain behind"
+   },
+   "expect": {
+    "known_text": "I want to keep going so that I don't get left behind",
+    "target_text": "voglio continuare così non rimango indietro"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0505L02U06",
+   "set": {
+    "known_text": "I want to practise so that I don't remain behind"
+   },
+   "expect": {
+    "known_text": "I want to practise so that I don't fall behind",
+    "target_text": "voglio fare pratica così non rimango indietro"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0507L02B01",
+   "set": {
+    "known_text": "we moved"
+   },
+   "expect": {
+    "known_text": "we have moved",
+    "target_text": "ci siamo trasferiti"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0507L02B02",
+   "set": {
+    "known_text": "we moved to this city"
+   },
+   "expect": {
+    "known_text": "we have moved to this city",
+    "target_text": "ci siamo trasferiti in questa città"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0507L02B03",
+   "set": {
+    "known_text": "we just moved"
+   },
+   "expect": {
+    "known_text": "we have just moved",
+    "target_text": "ci siamo appena trasferiti"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0507L02U06",
+   "set": {
+    "known_text": "we already moved"
+   },
+   "expect": {
+    "known_text": "we have already moved",
+    "target_text": "ci siamo già trasferiti"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0518L04B01",
+   "set": {
+    "known_text": "I wasn't able to"
+   },
+   "expect": {
+    "known_text": "I wasn't able to imagine",
+    "target_text": "non riuscivo a"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0518L04B02",
+   "set": {
+    "known_text": "I wasn't able to imagine"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine",
+    "target_text": "non riuscivo a immaginarmi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0518L04B03",
+   "set": {
+    "known_text": "I wasn't able to imagine the same problem"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine the same problem",
+    "target_text": "non riuscivo a immaginarmi lo stesso problema"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0518L04U02",
+   "set": {
+    "known_text": "I wasn't able to imagine what was going to happen"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine what was going to happen",
+    "target_text": "non riuscivo a immaginarmi quello che sarebbe successo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0518L04U03",
+   "set": {
+    "known_text": "I wasn't able to imagine having the same problem again"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine having the same problem again",
+    "target_text": "non riuscivo a immaginarmi lo stesso problema di nuovo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0518L04U04",
+   "set": {
+    "known_text": "I wasn't able to imagine it was exactly the same"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine it was exactly the same",
+    "target_text": "non riuscivo a immaginarmi che fosse esattamente lo stesso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0518L04U05",
+   "set": {
+    "known_text": "I wasn't able to imagine it was the same problem"
+   },
+   "expect": {
+    "known_text": "I couldn't imagine it was the same problem",
+    "target_text": "non riuscivo a immaginarmi che fosse lo stesso problema"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0596L02U02",
+   "set": {
+    "known_text": "I wasn't able to close my eyes"
+   },
+   "expect": {
+    "known_text": "I couldn't close my eyes",
+    "target_text": "non riuscivo a chiudere gli occhi"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0536L03B03",
+   "set": {
+    "known_text": "I used to think being crazy was a bad thing"
+   },
+   "expect": {
+    "known_text": "I used to think being crazy was bad",
+    "target_text": "pensavo che essere pazzi fosse una cosa negativa"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0620L02B01",
+   "set": {
+    "known_text": "since the last time"
+   },
+   "expect": {
+    "known_text": "from the last time",
+    "target_text": "dall'ultima volta"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0620L02B02",
+   "set": {
+    "known_text": "since the last time that"
+   },
+   "expect": {
+    "known_text": "since the last time",
+    "target_text": "dall'ultima volta che"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0620L02B03",
+   "set": {
+    "known_text": "a long time since the last time"
+   },
+   "expect": {
+    "known_text": "a long time from the last time",
+    "target_text": "molto tempo dall'ultima volta"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0620L02U02",
+   "set": {
+    "known_text": "it's been a long time since the last time we spoke"
+   },
+   "expect": {
+    "known_text": "it's been a long time from the last time we spoke",
+    "target_text": "è passato molto tempo dall'ultima volta che abbiamo parlato"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0620L02U05",
+   "set": {
+    "known_text": "he's better since the last time"
+   },
+   "expect": {
+    "known_text": "he's better from the last time",
+    "target_text": "sta meglio dall'ultima volta"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0399L02",
+   "set": {
+    "known_text": "to lose hope",
+    "target_text": "perdere la speranza",
+    "components": [
+     {
+      "known": "to lose hope",
+      "target": "perdere la speranza"
+     }
+    ],
+    "target1_audio_id": "7566694c-7af2-40c7-b222-b41984859315",
+    "target2_audio_id": "bc2f7589-75d9-4e42-a6ab-71c9b7620f3a"
+   },
+   "expect": {
+    "known_text": "the hope",
+    "target_text": "la speranza"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0507L02",
+   "set": {
+    "known_text": "we moved"
+   },
+   "expect": {
+    "known_text": "we have moved",
+    "target_text": "ci siamo trasferiti"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0518L04",
+   "set": {
+    "known_text": "I wasn't able to",
+    "components": [
+     {
+      "known": "I wasn't able to",
+      "target": "non riuscivo a"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "I wasn't able to imagine",
+    "target_text": "non riuscivo a"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0620L02",
+   "set": {
+    "known_text": "since the last time"
+   },
+   "expect": {
+    "known_text": "from the last time",
+    "target_text": "dall'ultima volta"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0387L02",
+   "set": {
+    "components": [
+     {
+      "known": "I didn't think she was right",
+      "target": "non pensavo che avesse ragione"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "I didn't think she was right",
+    "target_text": "non pensavo che avesse ragione"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0506L02",
+   "set": {
+    "components": [
+     {
+      "known": "before we moved",
+      "target": "prima che ci trasferissimo"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "before we moved",
+    "target_text": "prima che ci trasferissimo"
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S0204L02",
+   "set": {
+    "components": [
+     {
+      "known": "her to help you",
+      "target": "che lei ti aiutasse"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "her to help you",
+    "target_text": "che lei ti aiutasse"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0115L02U11",
+   "expect": {
+    "known_text": "I don't feel as if I'm ready to have a conversation",
+    "target_text": "non mi sento come se fossi pronto a fare una conversazione"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0162L01U11",
+   "expect": {
+    "known_text": "what do you think about that?",
+    "target_text": "che cosa ne pensi?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0185L01U09",
+   "expect": {
+    "known_text": "I think you left them at work",
+    "target_text": "penso che tu le abbia lasciate al lavoro"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0261L02U09",
+   "expect": {
+    "known_text": "I think it might be something important",
+    "target_text": "penso che potrebbe essere qualcosa di importante"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0410L03U01",
+   "expect": {
+    "known_text": "they still fight with each other",
+    "target_text": "continuano a litigare tra loro"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0463L02U06",
+   "expect": {
+    "known_text": "my room number",
+    "target_text": "il numero della mia stanza"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0497L03U06",
+   "expect": {
+    "known_text": "that sounds as though you need to get some sleep",
+    "target_text": "sembra che tu abbia bisogno di dormire un po'"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0526L03U06",
+   "expect": {
+    "known_text": "I'm finding it hard to believe that you can't guess",
+    "target_text": "trovo difficile credere che tu non riesca a indovinare"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0620L02U01",
+   "expect": {
+    "known_text": "it's been a very long time from the last time we saw each other",
+    "target_text": "è passato davvero molto tempo dall'ultima volta che ci siamo visti"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0378L01B03",
+   "expect": {
+    "known_text": "I didn't have enough money for holidays",
+    "target_text": "non avevo abbastanza soldi per le vacanze"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0399L02B01",
+   "expect": {
+    "known_text": "the hope",
+    "target_text": "la speranza"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0387L02C01",
+   "expect": {
+    "known_text": "I didn't think that",
+    "target_text": "non pensavo che"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0387L02C02",
+   "expect": {
+    "known_text": "she was right",
+    "target_text": "avesse ragione"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0506L02C01",
+   "expect": {
+    "known_text": "before",
+    "target_text": "prima che"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0506L02C02",
+   "expect": {
+    "known_text": "we moved",
+    "target_text": "ci trasferissimo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0518L04C01",
+   "expect": {
+    "known_text": "I wasn't able to",
+    "target_text": "non riuscivo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "ita_for_eng:S0518L04C02",
+   "expect": {
+    "known_text": "to imagine",
+    "target_text": "a"
+   }
+  }
+ ],
+ "links": [],
+ "missing_clips": [
+  [
+   "known",
+   "I want to try as much as possible today"
+  ],
+  [
+   "known",
+   "we want to meet up at six o'clock this evening"
+  ],
+  [
+   "known",
+   "but I'm a bit tired this morning"
+  ],
+  [
+   "known",
+   "it's like this, if you understand what I mean"
+  ],
+  [
+   "known",
+   "I don't enjoy waking up when I haven't slept very well"
+  ],
+  [
+   "known",
+   "I'd like to keep on doing it for a while"
+  ],
+  [
+   "known",
+   "we must work hard in order to learn a lot of new words"
+  ],
+  [
+   "known",
+   "I feel as if I were speaking worse today than yesterday"
+  ],
+  [
+   "known",
+   "I don't feel as if I were ready to have a conversation"
+  ],
+  [
+   "known",
+   "it's starting to seem easier and I'm excited about how it's going"
+  ],
+  [
+   "known",
+   "it was a surprise, because he's my friend"
+  ],
+  [
+   "known",
+   "here is where my friend wanted to meet us"
+  ],
+  [
+   "known",
+   "I woke up earlier than I wanted to this morning"
+  ],
+  [
+   "known",
+   "where do you want to meet up on Saturday night?"
+  ],
+  [
+   "known",
+   "what do you think about it?"
+  ],
+  [
+   "known",
+   "I think that you left them at work"
+  ],
+  [
+   "known",
+   "I think that it might be something important"
+  ],
+  [
+   "known",
+   "because I'm worried that I'll arrive late"
+  ],
+  [
+   "known",
+   "a woman"
+  ],
+  [
+   "known",
+   "he said that he doesn't need to go to school on foot"
+  ],
+  [
+   "known",
+   "yes I think she should"
+  ],
+  [
+   "known",
+   "no he was rather silent after you left"
+  ],
+  [
+   "known",
+   "I didn't see anyone that I used to know"
+  ],
+  [
+   "known",
+   "no I didn't have enough money for the holidays"
+  ],
+  [
+   "known",
+   "yes that's the best way to have a happy family"
+  ],
+  [
+   "known",
+   "they continue to fight with each other"
+  ],
+  [
+   "known",
+   "yes it would be perfect for them"
+  ],
+  [
+   "known",
+   "no it wouldn't be possible"
+  ],
+  [
+   "known",
+   "the number of my room"
+  ],
+  [
+   "known",
+   "I don't even want it for free"
+  ],
+  [
+   "known",
+   "whatever he says it's not far ahead by now"
+  ],
+  [
+   "known",
+   "I think that your eyes are beautiful"
+  ],
+  [
+   "known",
+   "it seems that you need to sleep a bit"
+  ],
+  [
+   "known",
+   "so that I don't remain behind"
+  ],
+  [
+   "known",
+   "but they left together"
+  ],
+  [
+   "known",
+   "I wasn't able to imagine myself having exactly the same problem"
+  ],
+  [
+   "known",
+   "I'm finding it hard to believe that you can't manage to guess"
+  ],
+  [
+   "known",
+   "I used to think that being crazy was a bad thing"
+  ],
+  [
+   "known",
+   "I can see the mountains from the window of my bedroom"
+  ],
+  [
+   "known",
+   "we didn't have a place to live at the time"
+  ],
+  [
+   "known",
+   "you were very brave to say you thought it"
+  ],
+  [
+   "known",
+   "it doesn't feel like a long time has passed"
+  ],
+  [
+   "known",
+   "it's a really long time since the last time we saw each other"
+  ],
+  [
+   "known",
+   "I hope that you'll all be able to go"
+  ],
+  [
+   "known",
+   "it's starting to seem"
+  ],
+  [
+   "known",
+   "to seem easy"
+  ],
+  [
+   "known",
+   "to seem better"
+  ],
+  [
+   "known",
+   "it's starting to seem easy"
+  ],
+  [
+   "known",
+   "speaking Italian is starting to seem fun"
+  ],
+  [
+   "known",
+   "it's starting to seem easy now"
+  ],
+  [
+   "known",
+   "it's starting to seem a lot better"
+  ],
+  [
+   "known",
+   "everything is starting to seem easy"
+  ],
+  [
+   "known",
+   "to seem easier"
+  ],
+  [
+   "known",
+   "it's starting to seem easier"
+  ],
+  [
+   "known",
+   "it's starting to seem easier now"
+  ],
+  [
+   "known",
+   "everything is starting to seem easier"
+  ],
+  [
+   "known",
+   "it's starting to seem much easier"
+  ],
+  [
+   "known",
+   "learning Italian is starting to seem easier"
+  ],
+  [
+   "known",
+   "to go to school on foot"
+  ],
+  [
+   "known",
+   "he doesn't need to go to school on foot"
+  ],
+  [
+   "known",
+   "that young man doesn't need to go to school on foot this year"
+  ],
+  [
+   "known",
+   "he said he doesn't need to go to school on foot on Monday"
+  ],
+  [
+   "known",
+   "he was rather silent after you left"
+  ],
+  [
+   "known",
+   "the group was rather silent after you left"
+  ],
+  [
+   "known",
+   "she said the group was silent after you left"
+  ],
+  [
+   "known",
+   "I saw someone I used to know on the road"
+  ],
+  [
+   "known",
+   "I liked seeing someone I used to know at that place"
+  ],
+  [
+   "known",
+   "I saw the group and some people I used to know"
+  ],
+  [
+   "known",
+   "I saw a young woman I used to know"
+  ],
+  [
+   "known",
+   "I saw your friend that I used to know"
+  ],
+  [
+   "known",
+   "to lose hope"
+  ],
+  [
+   "known",
+   "I didn't want to lose hope"
+  ],
+  [
+   "known",
+   "I asked not to lose hope"
+  ],
+  [
+   "known",
+   "she said not to lose hope"
+  ],
+  [
+   "known",
+   "I'm trying not to lose hope"
+  ],
+  [
+   "known",
+   "everybody else didn't want to lose hope"
+  ],
+  [
+   "known",
+   "whatever he says it's not far by now"
+  ],
+  [
+   "known",
+   "I think that they're beautiful"
+  ],
+  [
+   "known",
+   "I don't think that they're beautiful"
+  ],
+  [
+   "known",
+   "do you think that they're beautiful?"
+  ],
+  [
+   "known",
+   "so that I don't remain very far behind"
+  ],
+  [
+   "known",
+   "I'm trying so that I don't remain behind"
+  ],
+  [
+   "known",
+   "I'm going to run so that I don't remain behind"
+  ],
+  [
+   "known",
+   "I need to do it so that I don't remain behind"
+  ],
+  [
+   "known",
+   "I want to keep going so that I don't remain behind"
+  ],
+  [
+   "known",
+   "I want to practise so that I don't remain behind"
+  ],
+  [
+   "known",
+   "we moved"
+  ],
+  [
+   "known",
+   "we moved to this city"
+  ],
+  [
+   "known",
+   "we just moved"
+  ],
+  [
+   "known",
+   "we already moved"
+  ],
+  [
+   "known",
+   "I wasn't able to"
+  ],
+  [
+   "known",
+   "I wasn't able to imagine"
+  ],
+  [
+   "known",
+   "I wasn't able to imagine the same problem"
+  ],
+  [
+   "known",
+   "I wasn't able to imagine what was going to happen"
+  ],
+  [
+   "known",
+   "I wasn't able to imagine having the same problem again"
+  ],
+  [
+   "known",
+   "I wasn't able to imagine it was exactly the same"
+  ],
+  [
+   "known",
+   "I wasn't able to imagine it was the same problem"
+  ],
+  [
+   "known",
+   "I wasn't able to close my eyes"
+  ],
+  [
+   "known",
+   "I used to think being crazy was a bad thing"
+  ],
+  [
+   "known",
+   "since the last time"
+  ],
+  [
+   "known",
+   "since the last time that"
+  ],
+  [
+   "known",
+   "a long time since the last time"
+  ],
+  [
+   "known",
+   "it's been a long time since the last time we spoke"
+  ],
+  [
+   "known",
+   "he's better since the last time"
+  ],
+  [
+   "presentation",
+   "The Italian for: 'to lose hope', is:"
+  ],
+  [
+   "presentation",
+   "The Italian for: 'we moved', is:"
+  ],
+  [
+   "presentation",
+   "The Italian for: 'I wasn't able to', is:"
+  ],
+  [
+   "presentation",
+   "The Italian for: 'since the last time', is:"
+  ]
+ ],
+ "held": [],
+ "rows": [
+  {
+   "id": "S0007",
+   "kind": "seed",
+   "old": "I want to try as hard as I can today",
+   "new": "I want to try as much as possible today",
+   "target": "voglio provare il più possibile oggi",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0007L03U05",
+   "kind": "seed row",
+   "old": "I want to try as hard as I can today",
+   "new": "I want to try as much as possible today",
+   "target": "voglio provare il più possibile oggi"
+  },
+  {
+   "id": "S0018",
+   "kind": "seed",
+   "old": "we want to meet at six o'clock this evening",
+   "new": "we want to meet up at six o'clock this evening",
+   "target": "vogliamo incontrarci alle sei questa sera",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0018L04U05",
+   "kind": "seed row",
+   "old": "we want to meet at six o'clock this evening",
+   "new": "we want to meet up at six o'clock this evening",
+   "target": "vogliamo incontrarci alle sei questa sera"
+  },
+  {
+   "id": "S0039",
+   "kind": "seed",
+   "old": "but I'm a little tired this morning",
+   "new": "but I'm a bit tired this morning",
+   "target": "ma sono un po' stanco stamattina",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0039L04U05",
+   "kind": "seed row",
+   "old": "but I'm a little tired this morning",
+   "new": "but I'm a bit tired this morning",
+   "target": "ma sono un po' stanco stamattina"
+  },
+  {
+   "id": "S0049",
+   "kind": "seed",
+   "old": "it's like this, if you know what I mean",
+   "new": "it's like this, if you understand what I mean",
+   "target": "è così, se capisci quello che intendo",
+   "approved_at": null
+  },
+  {
+   "id": "S0049L02U05",
+   "kind": "seed row",
+   "old": "it's like this, if you know what I mean",
+   "new": "it's like this, if you understand what I mean",
+   "target": "è così, se capisci quello che intendo"
+  },
+  {
+   "id": "S0055",
+   "kind": "seed",
+   "old": "I don't enjoy waking up when I didn't sleep very well",
+   "new": "I don't enjoy waking up when I haven't slept very well",
+   "target": "non mi piace svegliarmi quando non ho dormito molto bene",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0055L02U07",
+   "kind": "seed row",
+   "old": "I don't enjoy waking up when I didn't sleep very well",
+   "new": "I don't enjoy waking up when I haven't slept very well",
+   "target": "non mi piace svegliarmi quando non ho dormito molto bene"
+  },
+  {
+   "id": "S0092",
+   "kind": "seed",
+   "old": "I'd like to keep on doing this for a while",
+   "new": "I'd like to keep on doing it for a while",
+   "target": "mi piacerebbe continuare a farlo per un po'",
+   "approved_at": null
+  },
+  {
+   "id": "S0092L02U09",
+   "kind": "seed row",
+   "old": "I'd like to keep on doing this for a while",
+   "new": "I'd like to keep on doing it for a while",
+   "target": "mi piacerebbe continuare a farlo per un po'"
+  },
+  {
+   "id": "S0109",
+   "kind": "seed",
+   "old": "we must work hard to learn a lot of new words",
+   "new": "we must work hard in order to learn a lot of new words",
+   "target": "dobbiamo lavorare sodo per imparare molte parole nuove",
+   "approved_at": "2026-07-02T14:40:27.854+00:00"
+  },
+  {
+   "id": "S0109L03U03",
+   "kind": "seed row",
+   "old": "we must work hard to learn a lot of new words",
+   "new": "we must work hard in order to learn a lot of new words",
+   "target": "dobbiamo lavorare sodo per imparare molte parole nuove"
+  },
+  {
+   "id": "S0114",
+   "kind": "seed",
+   "old": "I feel as if I'm speaking worse today than yesterday",
+   "new": "I feel as if I were speaking worse today than yesterday",
+   "target": "mi sento come se stessi parlando peggio oggi di ieri",
+   "approved_at": null
+  },
+  {
+   "id": "S0114L02U09",
+   "kind": "seed row",
+   "old": "I feel as if I'm speaking worse today than yesterday",
+   "new": "I feel as if I were speaking worse today than yesterday",
+   "target": "mi sento come se stessi parlando peggio oggi di ieri"
+  },
+  {
+   "id": "S0115",
+   "kind": "seed",
+   "old": "I don't feel as if I'm ready to have a conversation",
+   "new": "I don't feel as if I were ready to have a conversation",
+   "target": "non mi sento come se fossi pronto a fare una conversazione",
+   "approved_at": null
+  },
+  {
+   "id": "S0122",
+   "kind": "seed",
+   "old": "it's starting to feel easier and I'm excited about how it's going",
+   "new": "it's starting to seem easier and I'm excited about how it's going",
+   "target": "sta cominciando a sembrare più facile e sono entusiasta di come sta andando",
+   "approved_at": "2026-07-02T14:40:27.854+00:00"
+  },
+  {
+   "id": "S0122L05U01",
+   "kind": "seed row",
+   "old": "it's starting to feel easier and I'm excited about how it's going",
+   "new": "it's starting to seem easier and I'm excited about how it's going",
+   "target": "sta cominciando a sembrare più facile e sono entusiasta di come sta andando"
+  },
+  {
+   "id": "S0130",
+   "kind": "seed",
+   "old": "that was a surrpise, because he's my friend",
+   "new": "it was a surprise, because he's my friend",
+   "target": "è stata una sorpresa, perché è un mio amico",
+   "approved_at": null
+  },
+  {
+   "id": "S0130L02U09",
+   "kind": "seed row",
+   "old": "that was a surrpise, because he's my friend",
+   "new": "it was a surprise, because he's my friend",
+   "target": "è stata una sorpresa, perché è un mio amico"
+  },
+  {
+   "id": "S0138",
+   "kind": "seed",
+   "old": "this was where my friend wanted to meet us",
+   "new": "here is where my friend wanted to meet us",
+   "target": "qui è dove il mio amico voleva incontrarci",
+   "approved_at": "2026-07-02T14:40:27.854+00:00"
+  },
+  {
+   "id": "S0138L02U01",
+   "kind": "seed row",
+   "old": "this was where my friend wanted to meet us",
+   "new": "here is where my friend wanted to meet us",
+   "target": "qui è dove il mio amico voleva incontrarci"
+  },
+  {
+   "id": "S0144",
+   "kind": "seed",
+   "old": "I woke earlier than I wanted to this morning",
+   "new": "I woke up earlier than I wanted to this morning",
+   "target": "mi sono svegliato prima di quanto volevo stamattina",
+   "approved_at": null
+  },
+  {
+   "id": "S0144L02U10",
+   "kind": "seed row",
+   "old": "I woke earlier than I wanted to this morning",
+   "new": "I woke up earlier than I wanted to this morning",
+   "target": "mi sono svegliato prima di quanto volevo stamattina"
+  },
+  {
+   "id": "S0154",
+   "kind": "seed",
+   "old": "where do you want to meet on Saturday night?",
+   "new": "where do you want to meet up on Saturday night?",
+   "target": "dove vuoi incontrarti sabato sera?",
+   "approved_at": null
+  },
+  {
+   "id": "S0154L02U01",
+   "kind": "seed row",
+   "old": "where do you want to meet on Saturday night?",
+   "new": "where do you want to meet up on Saturday night?",
+   "target": "dove vuoi incontrarti sabato sera?"
+  },
+  {
+   "id": "S0162",
+   "kind": "seed",
+   "old": "what do you think about that?",
+   "new": "what do you think about it?",
+   "target": "che cosa ne pensi?",
+   "approved_at": null
+  },
+  {
+   "id": "S0185",
+   "kind": "seed",
+   "old": "I think you left them at work",
+   "new": "I think that you left them at work",
+   "target": "penso che tu le abbia lasciate al lavoro",
+   "approved_at": null
+  },
+  {
+   "id": "S0261",
+   "kind": "seed",
+   "old": "I think it might be something important",
+   "new": "I think that it might be something important",
+   "target": "penso che potrebbe essere qualcosa di importante",
+   "approved_at": null
+  },
+  {
+   "id": "S0270",
+   "kind": "seed",
+   "old": "because I'm worried that I'm going to be late",
+   "new": "because I'm worried that I'll arrive late",
+   "target": "perché sono preoccupato che arriverò in ritardo",
+   "approved_at": null
+  },
+  {
+   "id": "S0270L03U01",
+   "kind": "seed row",
+   "old": "because I'm worried that I'm going to be late",
+   "new": "because I'm worried that I'll arrive late",
+   "target": "perché sono preoccupato che arriverò in ritardo"
+  },
+  {
+   "id": "S0305",
+   "kind": "seed",
+   "old": "woman",
+   "new": "a woman",
+   "target": "una donna",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0323",
+   "kind": "seed",
+   "old": "he said that he doesn't need to walk to school",
+   "new": "he said that he doesn't need to go to school on foot",
+   "target": "ha detto che non ha bisogno di andare a scuola a piedi",
+   "approved_at": null
+  },
+  {
+   "id": "S0323L02U07",
+   "kind": "seed row",
+   "old": "he said that he doesn't need to walk to school",
+   "new": "he said that he doesn't need to go to school on foot",
+   "target": "ha detto che non ha bisogno di andare a scuola a piedi"
+  },
+  {
+   "id": "S0328",
+   "kind": "seed",
+   "old": "yes I think she ought to",
+   "new": "yes I think she should",
+   "target": "sì, penso che dovrebbe",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0328L01U07",
+   "kind": "seed row",
+   "old": "yes I think she ought to",
+   "new": "yes I think she should",
+   "target": "sì, penso che dovrebbe"
+  },
+  {
+   "id": "S0362",
+   "kind": "seed",
+   "old": "no he was rather quiet after you left",
+   "new": "no he was rather silent after you left",
+   "target": "no, era piuttosto silenzioso dopo che sei andato via",
+   "approved_at": null
+  },
+  {
+   "id": "S0362L03U07",
+   "kind": "seed row",
+   "old": "no he was rather quiet after you left",
+   "new": "no he was rather silent after you left",
+   "target": "no, era piuttosto silenzioso dopo che sei andato via"
+  },
+  {
+   "id": "S0370",
+   "kind": "seed",
+   "old": "I didn't see anyone that I knew",
+   "new": "I didn't see anyone that I used to know",
+   "target": "non ho visto nessuno che conoscevo",
+   "approved_at": null
+  },
+  {
+   "id": "S0370L01U01",
+   "kind": "seed row",
+   "old": "I didn't see anyone that I knew",
+   "new": "I didn't see anyone that I used to know",
+   "target": "non ho visto nessuno che conoscevo"
+  },
+  {
+   "id": "S0378",
+   "kind": "seed",
+   "old": "no I didn't have enough money for holidays",
+   "new": "no I didn't have enough money for the holidays",
+   "target": "no, non avevo abbastanza soldi per le vacanze",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0378L01U07",
+   "kind": "seed row",
+   "old": "no I didn't have enough money for holidays",
+   "new": "no I didn't have enough money for the holidays",
+   "target": "no, non avevo abbastanza soldi per le vacanze"
+  },
+  {
+   "id": "S0408",
+   "kind": "seed",
+   "old": "yes that's the best way to make a happy family",
+   "new": "yes that's the best way to have a happy family",
+   "target": "sì, è il modo migliore per avere una famiglia felice",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0408L03U01",
+   "kind": "seed row",
+   "old": "yes that's the best way to make a happy family",
+   "new": "yes that's the best way to have a happy family",
+   "target": "sì, è il modo migliore per avere una famiglia felice"
+  },
+  {
+   "id": "S0410",
+   "kind": "seed",
+   "old": "they still fight with each other",
+   "new": "they continue to fight with each other",
+   "target": "continuano a litigare tra loro",
+   "approved_at": null
+  },
+  {
+   "id": "S0429",
+   "kind": "seed",
+   "old": "yes that would be perfect for them",
+   "new": "yes it would be perfect for them",
+   "target": "sì, sarebbe perfetto per loro",
+   "approved_at": null
+  },
+  {
+   "id": "S0429L01U01",
+   "kind": "seed row",
+   "old": "yes that would be perfect for them",
+   "new": "yes it would be perfect for them",
+   "target": "sì, sarebbe perfetto per loro"
+  },
+  {
+   "id": "S0430",
+   "kind": "seed",
+   "old": "no that wouldn't be possible",
+   "new": "no it wouldn't be possible",
+   "target": "no, non sarebbe possibile",
+   "approved_at": "2026-07-03T14:00:03.584+00:00"
+  },
+  {
+   "id": "S0430L01U01",
+   "kind": "seed row",
+   "old": "no that wouldn't be possible",
+   "new": "no it wouldn't be possible",
+   "target": "no, non sarebbe possibile"
+  },
+  {
+   "id": "S0463",
+   "kind": "seed",
+   "old": "my room number",
+   "new": "the number of my room",
+   "target": "il numero della mia stanza",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0474",
+   "kind": "seed",
+   "old": "I don't even want it as a free offer",
+   "new": "I don't even want it for free",
+   "target": "non lo voglio nemmeno gratis",
+   "approved_at": null
+  },
+  {
+   "id": "S0480",
+   "kind": "seed",
+   "old": "whatever he says it's not far ahead now",
+   "new": "whatever he says it's not far ahead by now",
+   "target": "qualunque cosa dica, ormai non è lontano",
+   "approved_at": null
+  },
+  {
+   "id": "S0480L03U08",
+   "kind": "seed row",
+   "old": "whatever he says it's not far ahead now",
+   "new": "whatever he says it's not far ahead by now",
+   "target": "qualunque cosa dica, ormai non è lontano"
+  },
+  {
+   "id": "S0486",
+   "kind": "seed",
+   "old": "I think your eyes are beautiful",
+   "new": "I think that your eyes are beautiful",
+   "target": "penso che i tuoi occhi siano bellissimi",
+   "approved_at": "2026-07-03T14:00:03.584+00:00"
+  },
+  {
+   "id": "S0486L02U07",
+   "kind": "seed row",
+   "old": "I think your eyes are beautiful",
+   "new": "I think that your eyes are beautiful",
+   "target": "penso che i tuoi occhi siano bellissimi"
+  },
+  {
+   "id": "S0497",
+   "kind": "seed",
+   "old": "that sounds as though you need to get some sleep",
+   "new": "it seems that you need to sleep a bit",
+   "target": "sembra che tu abbia bisogno di dormire un po'",
+   "approved_at": null
+  },
+  {
+   "id": "S0505",
+   "kind": "seed",
+   "old": "so that I don't get left behind",
+   "new": "so that I don't remain behind",
+   "target": "così non rimango indietro",
+   "approved_at": null
+  },
+  {
+   "id": "S0505L02U01",
+   "kind": "seed row",
+   "old": "so that I don't get left behind",
+   "new": "so that I don't remain behind",
+   "target": "così non rimango indietro"
+  },
+  {
+   "id": "S0517",
+   "kind": "seed",
+   "old": "but they left with each other",
+   "new": "but they left together",
+   "target": "ma sono andati via insieme",
+   "approved_at": null
+  },
+  {
+   "id": "S0517L02U01",
+   "kind": "seed row",
+   "old": "but they left with each other",
+   "new": "but they left together",
+   "target": "ma sono andati via insieme"
+  },
+  {
+   "id": "S0518",
+   "kind": "seed",
+   "old": "I couldn't imagine myself having exactly the same problem",
+   "new": "I wasn't able to imagine myself having exactly the same problem",
+   "target": "non riuscivo a immaginarmi con esattamente lo stesso problema",
+   "approved_at": null
+  },
+  {
+   "id": "S0518L04U01",
+   "kind": "seed row",
+   "old": "I couldn't imagine myself having exactly the same problem",
+   "new": "I wasn't able to imagine myself having exactly the same problem",
+   "target": "non riuscivo a immaginarmi con esattamente lo stesso problema"
+  },
+  {
+   "id": "S0526",
+   "kind": "seed",
+   "old": "I'm finding it hard to believe that you can't guess",
+   "new": "I'm finding it hard to believe that you can't manage to guess",
+   "target": "trovo difficile credere che tu non riesca a indovinare",
+   "approved_at": null
+  },
+  {
+   "id": "S0536",
+   "kind": "seed",
+   "old": "I used to think that being crazy was bad",
+   "new": "I used to think that being crazy was a bad thing",
+   "target": "pensavo che essere pazzi fosse una cosa negativa",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0536L03U06",
+   "kind": "seed row",
+   "old": "I used to think that being crazy was bad",
+   "new": "I used to think that being crazy was a bad thing",
+   "target": "pensavo che essere pazzi fosse una cosa negativa"
+  },
+  {
+   "id": "S0585",
+   "kind": "seed",
+   "old": "I can see the mountains out of my bedroom window",
+   "new": "I can see the mountains from the window of my bedroom",
+   "target": "posso vedere le montagne dalla finestra della mia camera",
+   "approved_at": null
+  },
+  {
+   "id": "S0585L02U01",
+   "kind": "seed row",
+   "old": "I can see the mountains out of my bedroom window",
+   "new": "I can see the mountains from the window of my bedroom",
+   "target": "posso vedere le montagne dalla finestra della mia camera"
+  },
+  {
+   "id": "S0603",
+   "kind": "seed",
+   "old": "we didn't have anywhere to live at the time",
+   "new": "we didn't have a place to live at the time",
+   "target": "non avevamo un posto dove vivere in quel periodo",
+   "approved_at": "2026-06-17T22:05:13.585+00:00"
+  },
+  {
+   "id": "S0603L04U01",
+   "kind": "seed row",
+   "old": "we didn't have anywhere to live at the time",
+   "new": "we didn't have a place to live at the time",
+   "target": "non avevamo un posto dove vivere in quel periodo"
+  },
+  {
+   "id": "S0616",
+   "kind": "seed",
+   "old": "you were very brave to say you thought that",
+   "new": "you were very brave to say you thought it",
+   "target": "sei stato molto coraggioso a dire che lo pensavi",
+   "approved_at": null
+  },
+  {
+   "id": "S0616L02U01",
+   "kind": "seed row",
+   "old": "you were very brave to say you thought that",
+   "new": "you were very brave to say you thought it",
+   "target": "sei stato molto coraggioso a dire che lo pensavi"
+  },
+  {
+   "id": "S0618",
+   "kind": "seed",
+   "old": "it doesn't feel like a long time",
+   "new": "it doesn't feel like a long time has passed",
+   "target": "non sembra passato molto tempo",
+   "approved_at": null
+  },
+  {
+   "id": "S0618L03U01",
+   "kind": "seed row",
+   "old": "it doesn't feel like a long time",
+   "new": "it doesn't feel like a long time has passed",
+   "target": "non sembra passato molto tempo"
+  },
+  {
+   "id": "S0620",
+   "kind": "seed",
+   "old": "it's a very long time since we last saw each other",
+   "new": "it's a really long time since the last time we saw each other",
+   "target": "è passato davvero molto tempo dall'ultima volta che ci siamo visti",
+   "approved_at": null
+  },
+  {
+   "id": "S0620L02U06",
+   "kind": "seed row",
+   "old": "it's a very long time since we last saw each other",
+   "new": "it's a really long time since the last time we saw each other",
+   "target": "è passato davvero molto tempo dall'ultima volta che ci siamo visti"
+  },
+  {
+   "id": "S0668",
+   "kind": "seed",
+   "old": "I hope you'll all be able to go",
+   "new": "I hope that you'll all be able to go",
+   "target": "spero che possiate andare tutti",
+   "approved_at": null
+  },
+  {
+   "id": "S0668L01U10",
+   "kind": "seed row",
+   "old": "I hope you'll all be able to go",
+   "new": "I hope that you'll all be able to go",
+   "target": "spero che possiate andare tutti"
+  },
+  {
+   "id": "S0122L02B01",
+   "kind": "phrase",
+   "old": "it's starting to feel",
+   "new": "it's starting to seem",
+   "target": "sta cominciando a sembrare"
+  },
+  {
+   "id": "S0122L02B02",
+   "kind": "phrase",
+   "old": "to feel easy",
+   "new": "to seem easy",
+   "target": "sembrare facile"
+  },
+  {
+   "id": "S0122L02B03",
+   "kind": "phrase",
+   "old": "to feel better",
+   "new": "to seem better",
+   "target": "sembrare meglio"
+  },
+  {
+   "id": "S0122L02U01",
+   "kind": "phrase",
+   "old": "it's starting to feel easy",
+   "new": "it's starting to seem easy",
+   "target": "sta cominciando a sembrare facile"
+  },
+  {
+   "id": "S0122L02U02",
+   "kind": "phrase",
+   "old": "speaking Italian is starting to feel fun",
+   "new": "speaking Italian is starting to seem fun",
+   "target": "parlare italiano sta cominciando a sembrare divertente"
+  },
+  {
+   "id": "S0122L02U03",
+   "kind": "phrase",
+   "old": "it's starting to feel easy now",
+   "new": "it's starting to seem easy now",
+   "target": "sta cominciando a sembrare facile adesso"
+  },
+  {
+   "id": "S0122L02U04",
+   "kind": "phrase",
+   "old": "it's starting to feel a lot better",
+   "new": "it's starting to seem a lot better",
+   "target": "sta cominciando a sembrare molto meglio"
+  },
+  {
+   "id": "S0122L02U05",
+   "kind": "phrase",
+   "old": "everything is starting to feel easy",
+   "new": "everything is starting to seem easy",
+   "target": "tutto sta cominciando a sembrare facile"
+  },
+  {
+   "id": "S0122L03B02",
+   "kind": "phrase",
+   "old": "to feel easier",
+   "new": "to seem easier",
+   "target": "sembrare più facile"
+  },
+  {
+   "id": "S0122L03U01",
+   "kind": "phrase",
+   "old": "it's starting to feel easier",
+   "new": "it's starting to seem easier",
+   "target": "sta cominciando a sembrare più facile"
+  },
+  {
+   "id": "S0122L03U02",
+   "kind": "phrase",
+   "old": "it's starting to feel easier now",
+   "new": "it's starting to seem easier now",
+   "target": "sta cominciando a sembrare più facile adesso"
+  },
+  {
+   "id": "S0122L03U03",
+   "kind": "phrase",
+   "old": "everything is starting to feel easier",
+   "new": "everything is starting to seem easier",
+   "target": "tutto sta cominciando a sembrare più facile"
+  },
+  {
+   "id": "S0122L03U04",
+   "kind": "phrase",
+   "old": "it's starting to feel much easier",
+   "new": "it's starting to seem much easier",
+   "target": "sta cominciando a sembrare molto più facile"
+  },
+  {
+   "id": "S0122L03U05",
+   "kind": "phrase",
+   "old": "learning Italian is starting to feel easier",
+   "new": "learning Italian is starting to seem easier",
+   "target": "imparare italiano sta cominciando a sembrare più facile"
+  },
+  {
+   "id": "S0323L02B02",
+   "kind": "phrase",
+   "old": "to walk to school",
+   "new": "to go to school on foot",
+   "target": "andare a scuola a piedi"
+  },
+  {
+   "id": "S0323L02B03",
+   "kind": "phrase",
+   "old": "he doesn't need to walk to school",
+   "new": "he doesn't need to go to school on foot",
+   "target": "non ha bisogno di andare a scuola a piedi"
+  },
+  {
+   "id": "S0323L02U05",
+   "kind": "phrase",
+   "old": "that young man doesn't need to walk to school this year",
+   "new": "that young man doesn't need to go to school on foot this year",
+   "target": "quel giovane uomo non ha bisogno di andare a scuola a piedi quest'anno"
+  },
+  {
+   "id": "S0323L02U06",
+   "kind": "phrase",
+   "old": "he said he doesn't need to walk to school on Monday",
+   "new": "he said he doesn't need to go to school on foot on Monday",
+   "target": "ha detto che non ha bisogno di andare a scuola a piedi lunedì"
+  },
+  {
+   "id": "S0362L03U01",
+   "kind": "phrase",
+   "old": "he was rather quiet after you left",
+   "new": "he was rather silent after you left",
+   "target": "era piuttosto silenzioso dopo che sei andato via"
+  },
+  {
+   "id": "S0362L03U02",
+   "kind": "phrase",
+   "old": "the group was rather quiet after you left",
+   "new": "the group was rather silent after you left",
+   "target": "il gruppo era piuttosto silenzioso dopo che sei andato via"
+  },
+  {
+   "id": "S0362L03U06",
+   "kind": "phrase",
+   "old": "she said the group was quiet after you left",
+   "new": "she said the group was silent after you left",
+   "target": "ha detto che il gruppo era silenzioso dopo che sei andato via"
+  },
+  {
+   "id": "S0370L01U02",
+   "kind": "phrase",
+   "old": "I saw someone I knew on the road",
+   "new": "I saw someone I used to know on the road",
+   "target": "ho visto qualcuno che conoscevo sulla strada"
+  },
+  {
+   "id": "S0370L01U03",
+   "kind": "phrase",
+   "old": "I liked seeing someone I knew at that place",
+   "new": "I liked seeing someone I used to know at that place",
+   "target": "mi piaceva vedere qualcuno che conoscevo a quel posto"
+  },
+  {
+   "id": "S0370L01U04",
+   "kind": "phrase",
+   "old": "I saw the group and some people I knew",
+   "new": "I saw the group and some people I used to know",
+   "target": "ho visto il gruppo e alcune persone che conoscevo"
+  },
+  {
+   "id": "S0370L01U05",
+   "kind": "phrase",
+   "old": "I saw a young woman I knew",
+   "new": "I saw a young woman I used to know",
+   "target": "ho visto una donna giovane che conoscevo"
+  },
+  {
+   "id": "S0370L01U06",
+   "kind": "phrase",
+   "old": "I saw your friend that I knew",
+   "new": "I saw your friend that I used to know",
+   "target": "ho visto il tuo amico che conoscevo"
+  },
+  {
+   "id": "S0399L02B02",
+   "kind": "phrase",
+   "old": "to lose the hope",
+   "new": "to lose hope",
+   "target": "perdere la speranza"
+  },
+  {
+   "id": "S0399L02B03",
+   "kind": "phrase",
+   "old": "I didn't want to lose the hope",
+   "new": "I didn't want to lose hope",
+   "target": "non volevo perdere la speranza"
+  },
+  {
+   "id": "S0399L02U02",
+   "kind": "phrase",
+   "old": "I asked not to lose the hope",
+   "new": "I asked not to lose hope",
+   "target": "ho chiesto di non perdere la speranza"
+  },
+  {
+   "id": "S0399L02U03",
+   "kind": "phrase",
+   "old": "she said not to lose the hope",
+   "new": "she said not to lose hope",
+   "target": "ha detto di non perdere la speranza"
+  },
+  {
+   "id": "S0399L02U04",
+   "kind": "phrase",
+   "old": "I'm trying not to lose the hope",
+   "new": "I'm trying not to lose hope",
+   "target": "sto provando a non perdere la speranza"
+  },
+  {
+   "id": "S0399L02U05",
+   "kind": "phrase",
+   "old": "everybody else didn't want to lose the hope",
+   "new": "everybody else didn't want to lose hope",
+   "target": "tutti gli altri non volevano perdere la speranza"
+  },
+  {
+   "id": "S0480L03U01",
+   "kind": "phrase",
+   "old": "whatever he says it's not far now",
+   "new": "whatever he says it's not far by now",
+   "target": "qualunque cosa dica ormai non è lontano"
+  },
+  {
+   "id": "S0486L02U02",
+   "kind": "phrase",
+   "old": "I think they're beautiful",
+   "new": "I think that they're beautiful",
+   "target": "penso che siano bellissimi"
+  },
+  {
+   "id": "S0486L02U03",
+   "kind": "phrase",
+   "old": "I don't think they're beautiful",
+   "new": "I don't think that they're beautiful",
+   "target": "non penso che siano bellissimi"
+  },
+  {
+   "id": "S0486L02U06",
+   "kind": "phrase",
+   "old": "do you think they're beautiful?",
+   "new": "do you think that they're beautiful?",
+   "target": "pensi che siano bellissimi?"
+  },
+  {
+   "id": "S0505L02B02",
+   "kind": "phrase",
+   "old": "so that I don't fall very far back",
+   "new": "so that I don't remain very far behind",
+   "target": "così non rimango molto indietro"
+  },
+  {
+   "id": "S0505L02B03",
+   "kind": "phrase",
+   "old": "I'm trying so that I don't fall back",
+   "new": "I'm trying so that I don't remain behind",
+   "target": "sto provando così non rimango indietro"
+  },
+  {
+   "id": "S0505L02U02",
+   "kind": "phrase",
+   "old": "I'm going to run so that I don't get left behind",
+   "new": "I'm going to run so that I don't remain behind",
+   "target": "sto per correre così non rimango indietro"
+  },
+  {
+   "id": "S0505L02U04",
+   "kind": "phrase",
+   "old": "I need to do this so that I don't fall behind",
+   "new": "I need to do it so that I don't remain behind",
+   "target": "ho bisogno di farlo così non rimango indietro"
+  },
+  {
+   "id": "S0505L02U05",
+   "kind": "phrase",
+   "old": "I want to keep going so that I don't get left behind",
+   "new": "I want to keep going so that I don't remain behind",
+   "target": "voglio continuare così non rimango indietro"
+  },
+  {
+   "id": "S0505L02U06",
+   "kind": "phrase",
+   "old": "I want to practise so that I don't fall behind",
+   "new": "I want to practise so that I don't remain behind",
+   "target": "voglio fare pratica così non rimango indietro"
+  },
+  {
+   "id": "S0507L02B01",
+   "kind": "phrase",
+   "old": "we have moved",
+   "new": "we moved",
+   "target": "ci siamo trasferiti"
+  },
+  {
+   "id": "S0507L02B02",
+   "kind": "phrase",
+   "old": "we have moved to this city",
+   "new": "we moved to this city",
+   "target": "ci siamo trasferiti in questa città"
+  },
+  {
+   "id": "S0507L02B03",
+   "kind": "phrase",
+   "old": "we have just moved",
+   "new": "we just moved",
+   "target": "ci siamo appena trasferiti"
+  },
+  {
+   "id": "S0507L02U06",
+   "kind": "phrase",
+   "old": "we have already moved",
+   "new": "we already moved",
+   "target": "ci siamo già trasferiti"
+  },
+  {
+   "id": "S0518L04B01",
+   "kind": "phrase",
+   "old": "I wasn't able to imagine",
+   "new": "I wasn't able to",
+   "target": "non riuscivo a"
+  },
+  {
+   "id": "S0518L04B02",
+   "kind": "phrase",
+   "old": "I couldn't imagine",
+   "new": "I wasn't able to imagine",
+   "target": "non riuscivo a immaginarmi"
+  },
+  {
+   "id": "S0518L04B03",
+   "kind": "phrase",
+   "old": "I couldn't imagine the same problem",
+   "new": "I wasn't able to imagine the same problem",
+   "target": "non riuscivo a immaginarmi lo stesso problema"
+  },
+  {
+   "id": "S0518L04U02",
+   "kind": "phrase",
+   "old": "I couldn't imagine what was going to happen",
+   "new": "I wasn't able to imagine what was going to happen",
+   "target": "non riuscivo a immaginarmi quello che sarebbe successo"
+  },
+  {
+   "id": "S0518L04U03",
+   "kind": "phrase",
+   "old": "I couldn't imagine having the same problem again",
+   "new": "I wasn't able to imagine having the same problem again",
+   "target": "non riuscivo a immaginarmi lo stesso problema di nuovo"
+  },
+  {
+   "id": "S0518L04U04",
+   "kind": "phrase",
+   "old": "I couldn't imagine it was exactly the same",
+   "new": "I wasn't able to imagine it was exactly the same",
+   "target": "non riuscivo a immaginarmi che fosse esattamente lo stesso"
+  },
+  {
+   "id": "S0518L04U05",
+   "kind": "phrase",
+   "old": "I couldn't imagine it was the same problem",
+   "new": "I wasn't able to imagine it was the same problem",
+   "target": "non riuscivo a immaginarmi che fosse lo stesso problema"
+  },
+  {
+   "id": "S0596L02U02",
+   "kind": "phrase",
+   "old": "I couldn't close my eyes",
+   "new": "I wasn't able to close my eyes",
+   "target": "non riuscivo a chiudere gli occhi"
+  },
+  {
+   "id": "S0536L03B03",
+   "kind": "phrase",
+   "old": "I used to think being crazy was bad",
+   "new": "I used to think being crazy was a bad thing",
+   "target": "pensavo che essere pazzi fosse una cosa negativa"
+  },
+  {
+   "id": "S0620L02B01",
+   "kind": "phrase",
+   "old": "from the last time",
+   "new": "since the last time",
+   "target": "dall'ultima volta"
+  },
+  {
+   "id": "S0620L02B02",
+   "kind": "phrase",
+   "old": "since the last time",
+   "new": "since the last time that",
+   "target": "dall'ultima volta che"
+  },
+  {
+   "id": "S0620L02B03",
+   "kind": "phrase",
+   "old": "a long time from the last time",
+   "new": "a long time since the last time",
+   "target": "molto tempo dall'ultima volta"
+  },
+  {
+   "id": "S0620L02U02",
+   "kind": "phrase",
+   "old": "it's been a long time from the last time we spoke",
+   "new": "it's been a long time since the last time we spoke",
+   "target": "è passato molto tempo dall'ultima volta che abbiamo parlato"
+  },
+  {
+   "id": "S0620L02U05",
+   "kind": "phrase",
+   "old": "he's better from the last time",
+   "new": "he's better since the last time",
+   "target": "sta meglio dall'ultima volta"
+  },
+  {
+   "id": "S0399L02",
+   "kind": "lego",
+   "old": "the hope | la speranza | [{\"known\": \"the hope\", \"target\": \"la speranza\"}]",
+   "new": "{\"known_text\": \"to lose hope\", \"target_text\": \"perdere la speranza\", \"components\": [{\"known\": \"to lose hope\", \"target\": \"perdere la speranza\"}]}",
+   "target": "la speranza"
+  },
+  {
+   "id": "S0507L02",
+   "kind": "lego",
+   "old": "we have moved | ci siamo trasferiti | [{\"known\": \"we have\", \"target\": \"ci siamo\"}, {\"known\": \"moved\", \"target\": \"trasferiti\"}]",
+   "new": "{\"known_text\": \"we moved\"}",
+   "target": "ci siamo trasferiti"
+  },
+  {
+   "id": "S0518L04",
+   "kind": "lego",
+   "old": "I wasn't able to imagine | non riuscivo a | [{\"known\": \"I wasn't able to\", \"target\": \"non riuscivo\"}, {\"known\": \"to imagine\", \"target\": \"a\"}]",
+   "new": "{\"known_text\": \"I wasn't able to\", \"components\": [{\"known\": \"I wasn't able to\", \"target\": \"non riuscivo a\"}]}",
+   "target": "non riuscivo a"
+  },
+  {
+   "id": "S0620L02",
+   "kind": "lego",
+   "old": "from the last time | dall'ultima volta | [{\"known\": \"from\", \"target\": \"dall'\"}, {\"known\": \"last time\", \"target\": \"ultima volta\"}]",
+   "new": "{\"known_text\": \"since the last time\"}",
+   "target": "dall'ultima volta"
+  },
+  {
+   "id": "S0387L02",
+   "kind": "lego",
+   "old": "I didn't think she was right | non pensavo che avesse ragione | [{\"known\": \"I didn't think that\", \"target\": \"non pensavo che\"}, {\"known\": \"she was right\", \"target\": \"avesse ragione\"}]",
+   "new": "{\"components\": [{\"known\": \"I didn't think she was right\", \"target\": \"non pensavo che avesse ragione\"}]}",
+   "target": "non pensavo che avesse ragione"
+  },
+  {
+   "id": "S0506L02",
+   "kind": "lego",
+   "old": "before we moved | prima che ci trasferissimo | [{\"known\": \"before\", \"target\": \"prima che\"}, {\"known\": \"we moved\", \"target\": \"ci trasferissimo\"}]",
+   "new": "{\"components\": [{\"known\": \"before we moved\", \"target\": \"prima che ci trasferissimo\"}]}",
+   "target": "prima che ci trasferissimo"
+  },
+  {
+   "id": "S0204L02",
+   "kind": "lego",
+   "old": "her to help you | che lei ti aiutasse | [{\"known\": \"that she\", \"target\": \"che lei\"}, {\"known\": \"you\", \"target\": \"ti\"}, {\"known\": \"help\", \"target\": \"aiutasse\"}]",
+   "new": "{\"components\": [{\"known\": \"her to help you\", \"target\": \"che lei ti aiutasse\"}]}",
+   "target": "che lei ti aiutasse"
+  },
+  {
+   "id": "S0115L02U11",
+   "kind": "delete",
+   "old": "I don't feel as if I'm ready to have a conversation | non mi sento come se fossi pronto a fare una conversazione",
+   "new": "(deleted)",
+   "why": "twin of S0115L02U08 (already 'as if I were ready')"
+  },
+  {
+   "id": "S0162L01U11",
+   "kind": "delete",
+   "old": "what do you think about that? | che cosa ne pensi?",
+   "new": "(deleted)",
+   "why": "twin of S0162L01U02"
+  },
+  {
+   "id": "S0185L01U09",
+   "kind": "delete",
+   "old": "I think you left them at work | penso che tu le abbia lasciate al lavoro",
+   "new": "(deleted)",
+   "why": "twin of S0185L01U04"
+  },
+  {
+   "id": "S0261L02U09",
+   "kind": "delete",
+   "old": "I think it might be something important | penso che potrebbe essere qualcosa di importante",
+   "new": "(deleted)",
+   "why": "twin of S0261L02U06"
+  },
+  {
+   "id": "S0410L03U01",
+   "kind": "delete",
+   "old": "they still fight with each other | continuano a litigare tra loro",
+   "new": "(deleted)",
+   "why": "twin of S0410L03B03"
+  },
+  {
+   "id": "S0463L02U06",
+   "kind": "delete",
+   "old": "my room number | il numero della mia stanza",
+   "new": "(deleted)",
+   "why": "twin of S0463L02B02"
+  },
+  {
+   "id": "S0497L03U06",
+   "kind": "delete",
+   "old": "that sounds as though you need to get some sleep | sembra che tu abbia bisogno di dormire un po'",
+   "new": "(deleted)",
+   "why": "twin of S0497L03U01"
+  },
+  {
+   "id": "S0526L03U06",
+   "kind": "delete",
+   "old": "I'm finding it hard to believe that you can't guess | trovo difficile credere che tu non riesca a indovinare",
+   "new": "(deleted)",
+   "why": "twin of S0526L03B02"
+  },
+  {
+   "id": "S0620L02U01",
+   "kind": "delete",
+   "old": "it's been a very long time from the last time we saw each other | è passato davvero molto tempo dall'ultima volta che ci siamo visti",
+   "new": "(deleted)",
+   "why": "same Italian as the seed row S0620L02U06, older English variant"
+  },
+  {
+   "id": "S0378L01B03",
+   "kind": "delete",
+   "old": "I didn't have enough money for holidays | non avevo abbastanza soldi per le vacanze",
+   "new": "(deleted)",
+   "why": "becomes a twin of S0378L01U01"
+  },
+  {
+   "id": "S0399L02B01",
+   "kind": "delete",
+   "old": "the hope | la speranza",
+   "new": "(deleted)",
+   "why": "'the hope | la speranza' no longer contains the grown LEGO (P17); B02 is now the LEGO itself"
+  },
+  {
+   "id": "S0387L02C01",
+   "kind": "delete",
+   "old": "I didn't think that | non pensavo che",
+   "new": "(deleted)",
+   "why": "breakdown piece replaced by the whole-LEGO tile"
+  },
+  {
+   "id": "S0387L02C02",
+   "kind": "delete",
+   "old": "she was right | avesse ragione",
+   "new": "(deleted)",
+   "why": "bare subjunctive piece 'she was right | avesse ragione' (K40)"
+  },
+  {
+   "id": "S0506L02C01",
+   "kind": "delete",
+   "old": "before | prima che",
+   "new": "(deleted)",
+   "why": "breakdown piece replaced by the whole-LEGO tile"
+  },
+  {
+   "id": "S0506L02C02",
+   "kind": "delete",
+   "old": "we moved | ci trasferissimo",
+   "new": "(deleted)",
+   "why": "bare subjunctive piece 'we moved | ci trasferissimo' (K40)"
+  },
+  {
+   "id": "S0518L04C01",
+   "kind": "delete",
+   "old": "I wasn't able to | non riuscivo",
+   "new": "(deleted)",
+   "why": "piece 'I wasn't able to | non riuscivo' would give the LEGO's English a second Italian"
+  },
+  {
+   "id": "S0518L04C02",
+   "kind": "delete",
+   "old": "to imagine | a",
+   "new": "(deleted)",
+   "why": "piece 'to imagine | a' is wrong"
+  }
+ ],
+ "renders": [
+  {
+   "role": "known",
+   "text": "I want to try as much as possible today",
+   "chars": 39,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 7
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0007L03U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "we want to meet up at six o'clock this evening",
+   "chars": 46,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 18
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0018L04U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "but I'm a bit tired this morning",
+   "chars": 32,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 39
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0039L04U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's like this, if you understand what I mean",
+   "chars": 45,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 49
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0049L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I don't enjoy waking up when I haven't slept very well",
+   "chars": 54,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 55
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0055L02U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'd like to keep on doing it for a while",
+   "chars": 40,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 92
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0092L02U09"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "we must work hard in order to learn a lot of new words",
+   "chars": 54,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 109
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0109L03U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I feel as if I were speaking worse today than yesterday",
+   "chars": 55,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 114
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0114L02U09"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I don't feel as if I were ready to have a conversation",
+   "chars": 54,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 115
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's starting to seem easier and I'm excited about how it's going",
+   "chars": 65,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 122
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L05U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it was a surprise, because he's my friend",
+   "chars": 41,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 130
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0130L02U09"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "here is where my friend wanted to meet us",
+   "chars": 41,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 138
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0138L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I woke up earlier than I wanted to this morning",
+   "chars": 47,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 144
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0144L02U10"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "where do you want to meet up on Saturday night?",
+   "chars": 47,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 154
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0154L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "what do you think about it?",
+   "chars": 27,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 162
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I think that you left them at work",
+   "chars": 34,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 185
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I think that it might be something important",
+   "chars": 44,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 261
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "because I'm worried that I'll arrive late",
+   "chars": 41,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 270
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0270L03U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "a woman",
+   "chars": 7,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 305
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he said that he doesn't need to go to school on foot",
+   "chars": 52,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 323
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0323L02U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "yes I think she should",
+   "chars": 22,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 328
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0328L01U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "no he was rather silent after you left",
+   "chars": 38,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 362
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0362L03U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I didn't see anyone that I used to know",
+   "chars": 39,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 370
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0370L01U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "no I didn't have enough money for the holidays",
+   "chars": 46,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 378
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0378L01U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "yes that's the best way to have a happy family",
+   "chars": 46,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 408
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0408L03U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "they continue to fight with each other",
+   "chars": 38,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 410
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "yes it would be perfect for them",
+   "chars": 32,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 429
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0429L01U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "no it wouldn't be possible",
+   "chars": 26,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 430
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0430L01U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "the number of my room",
+   "chars": 21,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 463
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I don't even want it for free",
+   "chars": 29,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 474
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "whatever he says it's not far ahead by now",
+   "chars": 42,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 480
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0480L03U08"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I think that your eyes are beautiful",
+   "chars": 36,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 486
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0486L02U07"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it seems that you need to sleep a bit",
+   "chars": 37,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 497
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "so that I don't remain behind",
+   "chars": 29,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 505
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0505L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "but they left together",
+   "chars": 22,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 517
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0517L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to imagine myself having exactly the same problem",
+   "chars": 63,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 518
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0518L04U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'm finding it hard to believe that you can't manage to guess",
+   "chars": 61,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 526
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I used to think that being crazy was a bad thing",
+   "chars": 48,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 536
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0536L03U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I can see the mountains from the window of my bedroom",
+   "chars": 53,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 585
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0585L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "we didn't have a place to live at the time",
+   "chars": 42,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 603
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0603L04U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "you were very brave to say you thought it",
+   "chars": 41,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 616
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0616L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it doesn't feel like a long time has passed",
+   "chars": 43,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 618
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0618L03U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's a really long time since the last time we saw each other",
+   "chars": 61,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 620
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0620L02U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I hope that you'll all be able to go",
+   "chars": 36,
+   "slots": [
+    {
+     "target": "seed",
+     "seed_number": 668
+    },
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0668L01U10"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's starting to seem",
+   "chars": 21,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L02B01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "to seem easy",
+   "chars": 12,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L02B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "to seem better",
+   "chars": 14,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L02B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's starting to seem easy",
+   "chars": 26,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L02U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "speaking Italian is starting to seem fun",
+   "chars": 40,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L02U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's starting to seem easy now",
+   "chars": 30,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L02U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's starting to seem a lot better",
+   "chars": 34,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L02U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "everything is starting to seem easy",
+   "chars": 35,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "to seem easier",
+   "chars": 14,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L03B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's starting to seem easier",
+   "chars": 28,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L03U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's starting to seem easier now",
+   "chars": 32,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L03U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "everything is starting to seem easier",
+   "chars": 37,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L03U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's starting to seem much easier",
+   "chars": 33,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L03U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "learning Italian is starting to seem easier",
+   "chars": 43,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0122L03U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "to go to school on foot",
+   "chars": 23,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0323L02B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he doesn't need to go to school on foot",
+   "chars": 39,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0323L02B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "that young man doesn't need to go to school on foot this year",
+   "chars": 61,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0323L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he said he doesn't need to go to school on foot on Monday",
+   "chars": 57,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0323L02U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he was rather silent after you left",
+   "chars": 35,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0362L03U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "the group was rather silent after you left",
+   "chars": 42,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0362L03U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she said the group was silent after you left",
+   "chars": 44,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0362L03U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I saw someone I used to know on the road",
+   "chars": 40,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0370L01U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I liked seeing someone I used to know at that place",
+   "chars": 51,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0370L01U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I saw the group and some people I used to know",
+   "chars": 46,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0370L01U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I saw a young woman I used to know",
+   "chars": 34,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0370L01U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I saw your friend that I used to know",
+   "chars": 37,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0370L01U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "to lose hope",
+   "chars": 12,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0399L02B02"
+    },
+    {
+     "target": "lego",
+     "lego_id": "S0399L02",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I didn't want to lose hope",
+   "chars": 26,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0399L02B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I asked not to lose hope",
+   "chars": 24,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0399L02U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "she said not to lose hope",
+   "chars": 25,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0399L02U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'm trying not to lose hope",
+   "chars": 27,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0399L02U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "everybody else didn't want to lose hope",
+   "chars": 39,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0399L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "whatever he says it's not far by now",
+   "chars": 36,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0480L03U01"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I think that they're beautiful",
+   "chars": 30,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0486L02U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I don't think that they're beautiful",
+   "chars": 36,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0486L02U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "do you think that they're beautiful?",
+   "chars": 36,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0486L02U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "so that I don't remain very far behind",
+   "chars": 38,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0505L02B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'm trying so that I don't remain behind",
+   "chars": 40,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0505L02B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I'm going to run so that I don't remain behind",
+   "chars": 46,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0505L02U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I need to do it so that I don't remain behind",
+   "chars": 45,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0505L02U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I want to keep going so that I don't remain behind",
+   "chars": 50,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0505L02U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I want to practise so that I don't remain behind",
+   "chars": 48,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0505L02U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "we moved",
+   "chars": 8,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0507L02B01"
+    },
+    {
+     "target": "lego",
+     "lego_id": "S0507L02",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "we moved to this city",
+   "chars": 21,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0507L02B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "we just moved",
+   "chars": 13,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0507L02B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "we already moved",
+   "chars": 16,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0507L02U06"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to",
+   "chars": 16,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0518L04B01"
+    },
+    {
+     "target": "lego",
+     "lego_id": "S0518L04",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to imagine",
+   "chars": 24,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0518L04B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to imagine the same problem",
+   "chars": 41,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0518L04B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to imagine what was going to happen",
+   "chars": 49,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0518L04U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to imagine having the same problem again",
+   "chars": 54,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0518L04U03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to imagine it was exactly the same",
+   "chars": 48,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0518L04U04"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to imagine it was the same problem",
+   "chars": 48,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0518L04U05"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I wasn't able to close my eyes",
+   "chars": 30,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0596L02U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "I used to think being crazy was a bad thing",
+   "chars": 43,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0536L03B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "since the last time",
+   "chars": 19,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0620L02B01"
+    },
+    {
+     "target": "lego",
+     "lego_id": "S0620L02",
+     "slot": "known"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "since the last time that",
+   "chars": 24,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0620L02B02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "a long time since the last time",
+   "chars": 31,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0620L02B03"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "it's been a long time since the last time we spoke",
+   "chars": 50,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0620L02U02"
+    }
+   ]
+  },
+  {
+   "role": "known",
+   "text": "he's better since the last time",
+   "chars": 31,
+   "slots": [
+    {
+     "target": "phrase",
+     "phrase_id": "ita_for_eng:S0620L02U05"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'to lose hope', is:",
+   "chars": 36,
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0399L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'we moved', is:",
+   "chars": 32,
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0507L02",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'I wasn't able to', is:",
+   "chars": 40,
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0518L04",
+     "slot": "presentation"
+    }
+   ]
+  },
+  {
+   "role": "presentation",
+   "text": "The Italian for: 'since the last time', is:",
+   "chars": 43,
+   "slots": [
+    {
+     "target": "lego",
+     "lego_id": "S0620L02",
+     "slot": "presentation"
+    }
+   ]
+  }
+ ]
+}
