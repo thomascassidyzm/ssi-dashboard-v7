@@ -1,0 +1,249 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0181L02B02",
+  "set": {
+   "known_text": "I want to take this with me",
+   "target_text": "voglio portare questo con me",
+   "word_count": 28,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0001L01",
+     "target": "voglio",
+     "known": "I want",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0181L02",
+     "target": " portare",
+     "known": "to take",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0126L01",
+     "target": " questo",
+     "known": "this",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0015L03",
+     "target": " con me",
+     "known": "with me",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I want to take",
+   "target_text": "voglio portare"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0181L02B03",
+  "set": {
+   "known_text": "can you take this to work?",
+   "target_text": "puoi portare questo al lavoro?",
+   "word_count": 30,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": null,
+     "target": "puoi",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0181L02",
+     "target": " portare",
+     "known": "to take",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0126L01",
+     "target": " questo",
+     "known": "this",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " al",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0126L02",
+     "target": " lavoro",
+     "known": "work",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": "?",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "can you take this?",
+   "target_text": "puoi portare questo?"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0181L02U02",
+  "set": {
+   "known_text": "should I take something with me?",
+   "target_text": "dovrei portare qualcosa con me?",
+   "word_count": 31,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0098L01",
+     "target": "dovrei",
+     "known": "I should",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0181L02",
+     "target": " portare",
+     "known": "to take",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0004L01",
+     "target": " qualcosa",
+     "known": "something",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0015L03",
+     "target": " con me",
+     "known": "with me",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": "?",
+     "known": "",
+     "isGhost": true
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "should I take something?",
+   "target_text": "dovrei portare qualcosa?"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0181L02U08",
+  "set": {
+   "known_text": "I think you should take your bag to work",
+   "target_text": "penso che dovresti portare la tua borsa al lavoro",
+   "word_count": 49,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0072L01",
+     "target": "penso che",
+     "known": "I think that",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0099L01",
+     "target": " dovresti",
+     "known": "you should",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0181L02",
+     "target": " portare",
+     "known": "to take",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": null,
+     "target": " la",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0121L02",
+     "target": " tua",
+     "known": "your",
+     "isGhost": false
+    },
+    {
+     "legoId": null,
+     "target": " borsa",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": null,
+     "target": " al",
+     "known": "",
+     "isGhost": true
+    },
+    {
+     "legoId": "S0126L02",
+     "target": " lavoro",
+     "known": "work",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "I think you should take your bag",
+   "target_text": "penso che dovresti portare la tua borsa"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "ita_for_eng:S0545L02U02",
+  "set": {
+   "known_text": "I want to take the clean clothes with me",
+   "target_text": "voglio portare i vestiti puliti con me",
+   "word_count": 38,
+   "lego_position": "middle",
+   "decomposition": [
+    {
+     "legoId": "S0001L01",
+     "target": "voglio",
+     "known": "I want",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0181L02",
+     "target": " portare",
+     "known": "to take",
+     "isGhost": false
+    },
+    {
+     "legoId": "S0545L02",
+     "target": " i vestiti puliti",
+     "known": "the clean clothes",
+     "isGhost": false,
+     "isSalient": true
+    },
+    {
+     "legoId": "S0015L03",
+     "target": " con me",
+     "known": "with me",
+     "isGhost": false
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "take the clean clothes slowly",
+   "target_text": "portare i vestiti puliti lentamente"
+  }
+ }
+]
