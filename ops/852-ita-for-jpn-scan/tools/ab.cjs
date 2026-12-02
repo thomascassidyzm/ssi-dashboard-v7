@@ -167,8 +167,10 @@ function plan(liveFile) {
     const pos = Math.max(0, ...(dest.basket_phrases || []).map((q) => q.position || 0)) + 1
     const row = { id: `${COURSE}:${newId}`, course_code: COURSE, seed_number: dest.seed_number, lego_index: dest.lego_index, phrase_role: 'use',
       known_text: s.known_text, target_text: s.target_text, position: pos, introduce: ref.introduce ?? true, status: ref.status || 'draft',
+      word_count: s.target_text.length, // the course's convention (cs717 seed rows, #460): character length of the target
       metadata: { canon: 'P26', format: 'build_use', pipeline: 'cs852-family-B-seed-sentence', seed_sentence_of: n } }
     const dc = decomp(api, s.target_text, dest); if (dc) row.decomposition = dc
+    row.lego_count = dc ? Math.max(1, dc.filter((b) => b.legoId).length) : 1
     out.B.ops.push({ op: 'phrase.insert', row })
     for (const [slot, col] of [['known', 'known_audio_id'], ['target1', 'target1_audio_id'], ['target2', 'target2_audio_id']])
       out.B.ops.push({ op: 'audio.link', target: 'phrase', phrase_id: row.id, slot, audio_id: s[col] })
