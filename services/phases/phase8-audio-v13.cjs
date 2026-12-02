@@ -155,6 +155,7 @@ const { podLineVoice, clipColumnFor, castFor, englishPodKnownVoice } = require('
 const aranCloneStandIn = require('../shared/aran-clone-standin.cjs') // pod stand-in voices (job #334·AN)
 const { EXPECTED_ENGLISH_TARGET } = require('../shared/resolve-voice.cjs')
 const { characterSex } = require('../shared/pod-character-voice.cjs')
+const { declaredCastEntry } = require('../voice-engine/pod-declared-cast.cjs')
 const { isWelshCourse } = require('../shared/welsh-no-tom-clone.cjs')
 
 /**
@@ -180,6 +181,7 @@ async function loadPodCharacter(supabase, podSentenceId) {
     lineWelshVoice: voiceOf.get(line.target_audio_id) || null,
     characterWelshVoices: (sibs || []).map((r) => voiceOf.get(r.target_audio_id)).filter(Boolean),
     castGender: (castFor(pod && pod.speakers, line.speaker) || {}).gender || null,
+    recastGender: (declaredCastEntry(line.pod_id, line.speaker) || {}).gender || null, // cs #864·AN: a recast character
   })
   return { podId: line.pod_id, courseCode: pod && pod.course_code, speaker: line.speaker, ...cs }
 }

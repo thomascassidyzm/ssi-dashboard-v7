@@ -72,15 +72,20 @@ const isLiveRestUrl = (u) => /^https:\/\/[a-z0-9-]+\.supabase\.co\/rest\/v1\//i.
 
 /** The governor module: command-surface's when it is newer, else the vendored copy. */
 function loadGovernorModule() {
-  const files = [
+  // cs #886·AN: the vendored copy is a LITERAL require so tools/deploy/unit-restart-set.cjs can follow it. The
+  // old single loop over a path variable was unfollowable, so from 18 Nov every Popty deploy restarted all three units
+  // ("unfollowable require … never spared") — a restart every few minutes on a busy merge day, dropping
+  // in-flight API calls. The two outside-repo candidates carry the /* outside-repo */ marker the walker
+  // honours: no repo deploy can change a file outside the repo, so they never decide a restart.
+  const candidates = [
     process.env.CS_HOME && path.join(process.env.CS_HOME, 'ops', 'db-load-governor.cjs'),
     path.join(os.homedir(), 'command-surface', 'ops', 'db-load-governor.cjs'),
-    path.join(__dirname, 'db-load-governor.cjs'),
-  ].filter(Boolean)
+  ].filter(Boolean).map((f) => ({ f, load: () => require(/* outside-repo */ f) }))
+  candidates.push({ f: path.join(__dirname, 'db-load-governor.cjs'), load: () => require('./db-load-governor.cjs') })
   let best = null
-  for (const f of files) {
+  for (const { f, load } of candidates) {
     try {
-      const m = require(f)
+      const m = load()
       if (m && typeof m.createGovernor === 'function' && (!best || (m.GOVERNOR_VERSION || 0) > (best.m.GOVERNOR_VERSION || 0))) best = { m, f }
     } catch { /* next */ }
   }

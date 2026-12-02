@@ -1,0 +1,35 @@
+Health pod English re-voice, North (cym_n_for_eng:health) — job #900·AN. FOR KAI'S SEAT.
+UPDATE 2 Dec (cs #908): Aran's seat may now run this itself with APPROVAL='aran:2026-12-02:<reason>' (r-2026-12-02-aran-can-authorise-re-records-exists;
+services/shared/aran-pod-grant.cjs — an aran: token counts on a cym_ pod line, from an Aran-seat conversation). Kai's kai: token still works.
+
+Grant: Kai, 2 Dec 2026 12:32Z (thread ww-d199a4da msg 53), ~17,200 chars, one run via the Popty render route, dryRun first.
+Why not run by #900·AN: every line is refused EXISTS_IN_LANGUAGE without approval (dry runs included); a kai: approval is
+accepted only from a Kai-seat conversation (services/shared/approval-origin.cjs). #900·AN is on Aran's seat. No
+tts_rerecord_permissions row covers cym_n_for_eng (rerecord-permission.cjs status, 2 Dec ~13:00Z).
+
+Order:
+ 0. Wait until job #893·AN (recast WORDING, Aran approved 62 items on /d/86119c23) has landed. The runner prints the lines
+    whose English changed since baseline-2026-12-02.json; "NONE" means it has not landed — do not --go.
+ 1. Plan (whoami check, line list, characters, spot-check dry run of 30 lines; refuses over 17,500 chars):
+      APPROVAL='kai:2026-12-02:cym_n_for_eng health pod English re-voice after the #864 recast (Kai grant 12:32Z)' \
+        python3 ops/health-pod-english-revoice/revoice.py
+ 2. Render + link, one pass, no retries, stops on any refusal or a clip not in the character's stand-in voice:
+      APPROVAL='…same…' python3 ops/health-pod-english-revoice/revoice.py --go
+ 3. Re-cut for Drill (job #865's cutter, unchanged). It reads the NIGHTLY QA copy, so run it after the next 03:30Z
+    copy following step 2 (or the new English clips are not seen):
+      set -a; . ~/ssi-restore/qa-copy.env; set +a
+      POD_DRILL_OPS=$CS_SCRATCH/ops node tools/pods/pod-drill/whole-turns.mjs cym_n_for_eng --pod=health --write --known-clips
+      POD_DRILL_OPS=$CS_SCRATCH/ops node tools/pods/pod-drill/human-take-pieces.cjs cym_n_for_eng --pod=health --write
+      node tools/pods/pod-drill/pieces/wire-staging.cjs --course=cym_n_for_eng
+    (read each tool's header for where POD_DRILL_OPS output must be copied into ops/pod-drill/ before committing.)
+    Commit ops/pod-drill/*, merge to Popty main fast-forward only.
+
+Expected, from the live pod on 2 Dec ~13:10Z (before rewording):
+  Nyrs Rhys   117 lines, 11,384 chars -> cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef (Aran PRO clone); now Catrin's clone
+  Gwen Hughes 117 lines,  5,774 chars -> cartesia_130629d3-320c-441b-85a7-cecbd8ad8987 (Catrin's clone); now Aran PRO
+              (1 line, SC01-F03-S04 "What do you need me to do?", has no English clip at all; this fills it)
+  total 17,158 chars + the net change of the reworded lines (any reworded Doctor/GP Patient line is added).
+  Voice resolution confirmed by #900·AN from the live route: both probe dry runs named the expected voice in their
+  EXISTS_IN_LANGUAGE refusals.
+After: a clip in either voice on this pod is a stand-in that a same-sex booth take replaces (aran-clone-standin.cjs
+isReplaceablePodStandIn) — Aran's take replaces Rhys's, Catrin's replaces Gwen's. Old clone clips stay (never deleted).
