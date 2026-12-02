@@ -10,6 +10,7 @@
       <div class="bar">
         <button class="pill" :class="{ on: flaggedOnly }" @click="setFlaggedOnly(!flaggedOnly)">⚑ Flagged only</button>
         <button class="pill" :class="{ on: showEnglish }" :aria-pressed="showEnglish" @click="setShowEnglish(!showEnglish)">Show English</button>
+        <button class="pill" :disabled="loading || !shown.length" @click="markPlace">📍 Mark my place</button>
         <span class="count"><b>{{ flaggedCount }}</b> flagged · {{ total }}</span>
         <button class="pill" @click="exportFlags">Export</button>
       </div>
@@ -26,7 +27,8 @@
       <p v-if="hiddenHits" class="back">{{ hiddenHits }} more {{ hiddenHits === 1 ? 'match is' : 'matches are' }} hidden by Flagged only ·
         <a href="#" @click.prevent="setFlaggedOnly(false)">show all</a></p>
       <p v-if="msg" class="msg" :class="{ bad: msgBad }">{{ msg }}</p>
-      <!-- Shown when a load put the reader back at a remembered row: the row it went to, and the way out to the top. -->
+      <!-- The reader's marked place: set by "Mark my place", by starting a search, or (with no mark yet) the row a load
+           put them back at. The link clears any search and goes back to it; "Go to top" is the way out. -->
       <p v-if="cameBack" class="back">
         Back to where you were: <a href="#" @click.prevent="goBack">#{{ cameBack.n }}</a>
         · <a href="#" @click.prevent="goTop">Go to top</a>
@@ -134,6 +136,13 @@ const hitSet = computed(() => new Set(hits.value))
 const hiddenHits = computed(() => flaggedOnly.value && qTrim.value ? findHits(phrases.value, qTrim.value, (p) => foldedById.value.get(p.id) || []).length - hits.value.length : 0)
 let qTimer = 0
 function onQuery(v) {
+  // Starting a search (first letter typed after not searching) marks the row being read, so "Back to where you were"
+  // returns here rather than to where the session began — unless the reader pressed "Mark my place" since their last
+  // search began, in which case that mark stands (Deborah, 2026-12-02).
+  if (v.trim() && !query.value.trim() && !qTrim.value) {
+    if (markedByHand) markedByHand = false
+    else markPlace(false)
+  }
   query.value = v
   clearTimeout(qTimer)
   qTimer = setTimeout(() => { qTrim.value = v.trim(); startSearch() }, v.trim() ? 200 : 0)
@@ -255,13 +264,19 @@ function onWindowResize() {
 // so a reload lands on the same phrase. It lives in this browser only — there is no server-side per-user place yet.
 // The top of the list is never saved as a place, so "Go to top" does not wipe the place the reader came back to.
 const placeKey = (code) => `phraseProof:place:${code}`
-const cameBack = ref(null)         // { id, n } of the row a load scrolled back to; null = nothing to announce
+// The marked place ("Back to where you were") is kept apart from the scroll place, per course, so a search can wander
+// the course without moving it, and it survives a reload.
+const markKey = (code) => `phraseProof:mark:${code}`
+const cameBack = ref(null)         // { id, n } of the marked place; null = nothing to show
+let markedByHand = false           // "Mark my place" pressed since the last search began
+let msgTimer = 0
 // How much of the viewport's top the two sticky bars (Popty's navbar + this page's header) cover once scrolled.
 const navbarH = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--app-navbar-height')) || 0
 const coveredTop = () => navbarH() + (topEl.value?.offsetHeight || 0)
 let placeTimer = 0
 function savePlace(code) {
-  if (course.value !== code || flaggedOnly.value || loading.value || !shown.value.length) return
+  // While a search is on, the scroll is the search's, not the reader's: a reload must not land them on a match.
+  if (course.value !== code || flaggedOnly.value || qTrim.value || loading.value || !shown.value.length) return
   const i = rowAt(tops.value, viewTop.value + coveredTop())
   if (i <= 0) return
   try { localStorage.setItem(placeKey(code), shown.value[i].id) } catch { /* private mode */ }
@@ -290,14 +305,37 @@ async function restorePlace(announce = false) {
   let id = null
   try { id = localStorage.getItem(placeKey(course.value)) } catch { /* ignore */ }
   const i = id ? shown.value.findIndex((p) => p.id === id) : -1
-  if (announce) cameBack.value = i > 0 ? { id, n: shown.value[i].n } : null
+  if (announce) {
+    let mid = null
+    try { mid = localStorage.getItem(markKey(course.value)) } catch { /* ignore */ }
+    const m = mid ? phrases.value.find((p) => p.id === mid) : null
+    cameBack.value = m ? { id: m.id, n: m.n } : i > 0 ? { id, n: shown.value[i].n } : null
+  }
   await nextTick()             // the line above changes the sticky header's height; scroll after it is laid out
   scrollToRow(i)
 }
+// Mark the row at the top of the screen as the reader's place. `byHand` = the button (says which row, briefly).
+function markPlace(byHand = true) {
+  if (loading.value || !shown.value.length) return
+  readView()
+  const p = shown.value[rowAt(tops.value, viewTop.value + coveredTop())]
+  if (!p) return
+  cameBack.value = { id: p.id, n: p.n }
+  try { localStorage.setItem(markKey(course.value), p.id) } catch { /* private mode */ }
+  if (!byHand) return
+  markedByHand = true
+  const text = `Place marked: #${p.n}`
+  say(text)
+  clearTimeout(msgTimer)
+  msgTimer = setTimeout(() => { if (msg.value === text) say('') }, 2500)
+}
+// Back to the marked place, with the search cleared and Flagged only off, so the row is seen among its neighbours.
 async function goBack() {
   const id = cameBack.value?.id
   if (!id) return
-  if (flaggedOnly.value) { flaggedOnly.value = false; await nextTick() }
+  clearTimeout(qTimer); query.value = ''; qTrim.value = ''; cur.value = -1
+  if (flaggedOnly.value) flaggedOnly.value = false
+  await nextTick()
   scrollToRow(shown.value.findIndex((p) => p.id === id))
 }
 function goTop() { window.scrollTo(0, 0); readView() }
@@ -308,7 +346,7 @@ let loadGen = 0
 async function load() {
   const gen = ++loadGen
   const code = course.value
-  loading.value = true; loadError.value = ''; phrases.value = []; legos.value = []; total.value = 0; cameBack.value = null
+  loading.value = true; loadError.value = ''; phrases.value = []; legos.value = []; total.value = 0; cameBack.value = null; markedByHand = false
   for (const k of Object.keys(flags)) delete flags[k]
   measured.clear()
   try {
