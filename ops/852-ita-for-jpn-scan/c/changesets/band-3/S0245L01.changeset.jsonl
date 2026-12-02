@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-3-S0245L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0245L01 into a different frame, new clips linked","computed_from":"plans/band-3.plan.json + renders/band-3.jsonl","created_at":"2026-12-02T13:03:00.648Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0245L01U03","set":{"known_text":"彼は今日とても嬉しいです。","target_text":"lui è molto contento oggi"},"expect":{"known_text":"たくさん学んだことが嬉しいです。","target_text":"sono contento di quanto ho imparato"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0245L01U03","slot":"known","audio_id":"6aa9b83e-d864-4864-97a2-459cf07b6ad5"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0245L01U03","slot":"target1","audio_id":"4aab385b-1434-4517-84c1-ec5b08eb8333"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0245L01U03","slot":"target2","audio_id":"11a00a89-53e5-4d4c-a63d-4a00a206211e"}

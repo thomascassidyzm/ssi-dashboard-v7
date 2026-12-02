@@ -3523,7 +3523,11 @@ module.exports = function createRecordistRouter({
   router.post('/voice/:voiceId/sample-gate/approve', async (req, res) => {
     try {
       const build = req.body && req.body.build
-      const by = req.boothAccess === 'signed_in' ? 'reviewer' : (req.body && req.body.by === 'artist' ? 'artist' : (req.boothAccess || 'link'))
+      // A signed-in approval names the person, and says whether they are this voice's own artist: the
+      // recorder approving their own sample is never a reviewer (cs #916, Aran's 1 Dec Miliwn a Mwy session).
+      const by = req.boothAccess === 'signed_in'
+        ? `${req.boothOwnsVoice ? 'artist' : 'reviewer'}:${req.boothUserEmail || 'unknown'}`
+        : (req.body && req.body.by === 'artist' ? 'artist' : (req.boothAccess || 'link'))
       const record = await gateStore.approve(req.params.voiceId, { build, by })
       logger.log(`[SampleGate] voice=${req.params.voiceId} approved build=${record.approvedBuild} by=${record.approvedBy}`)
       res.json({ approvedBuild: record.approvedBuild, approvedAt: record.approvedAt, approvedBy: record.approvedBy })
