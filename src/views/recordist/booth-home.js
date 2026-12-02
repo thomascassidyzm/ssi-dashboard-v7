@@ -23,11 +23,13 @@ export const batchTickId = (trackKey, n) => `${trackKey}#${n}`
 // Pod 1 English (job #537) is new reading too: its card sits with the new work, after the phrases.
 // Pod lines waiting on new words (job #551) are new reading too, and go first: the pod changes when they are read.
 // The Encouragements card (job #104·AL) is new reading too: lines edited on the learner app's admin page, owed a take.
+// The Health card (cs #851) is new work too: its scenes are new reading, and its pod section was on new-work cards before.
 export const isNewWork = (t) =>
-  t.kind === 'phrase' || t.kind === 'podknown' || t.kind === 'podswap' || t.kind === 'introsentence' || t.kind === 'encouragement' || (t.kind === 'lego' && !!t.newCourse) || (t.kind === 'seed' && (t.newCourse || t.seedExisting === false))
+  t.kind === 'health' || t.kind === 'phrase' || t.kind === 'podknown' || t.kind === 'podswap' || t.kind === 'introsentence' || t.kind === 'encouragement' || (t.kind === 'lego' && !!t.newCourse) || (t.kind === 'seed' && (t.newCourse || t.seedExisting === false))
 
 /** A piece of work cut into batches the reader ticks one by one (sentences, LEGOs, introductions). */
-export const hasBatchTicks = (t) => (t.kind === 'seed' || t.kind === 'lego' || t.kind === 'introsentence') && (t.batches || []).length > 1
+// The Health card's batches are its SECTIONS (Health pod, Scene 1, …; cs #851), each ticked like a batch.
+export const hasBatchTicks = (t) => (t.kind === 'seed' || t.kind === 'lego' || t.kind === 'introsentence' || t.kind === 'health') && (t.batches || []).length > 1
 
 // A line read on this device and still uploading is NOT left to read (job #791): `uploading` is
 // set by withDeviceTakes below, and counts as done everywhere a batch is judged.
@@ -139,8 +141,9 @@ export function batchOpenable() { return true }
  * recorded (or uploading from this device) and lines still left is offered before anything else.
  * A pod nobody has started keeps its old place; nothing is locked and the ticks still win.
  */
+// A Health card whose lines are a Welsh pod script (scriptPod, cs #851) counts too: Dan's and Eleri's Health pod did.
 export const isStartedPod = (t) =>
-  !!t && t.kind === 'pod' && !!t.podSlug && ((t.recorded || 0) + (t.uploading || 0)) > 0 && !isFinished(t)
+  !!t && (t.kind === 'pod' || (t.kind === 'health' && !!t.scriptPod)) && !!t.podSlug && ((t.recorded || 0) + (t.uploading || 0)) > 0 && !isFinished(t)
 
 /**
  * Up next's order: a started pod, then new sentences, LEGOs and the LEGO Introductions, practice phrases (pass 1,

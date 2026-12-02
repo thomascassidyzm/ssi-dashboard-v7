@@ -81,6 +81,7 @@ const wantedPhrases = require('./booth-wanted-phrases.cjs')
 const introPieces = require('./intro-piece-lines.cjs')
 const englishLegos = require('./english-lego-lines.cjs')
 const videoVoiceovers = require('./video-voiceover-lines.cjs')
+const healthCard = require('./health-card.cjs')
 const podEnglish = require('./pod-english-lines.cjs')
 const podTextSwaps = require('./pod-text-swaps.cjs')
 const introSentences = require('./intro-sentence-lines.cjs')
@@ -1661,6 +1662,27 @@ module.exports = function createRecordistRouter({
   }
 
   /**
+   * A HEALTH SCENE LINE (cs #851, health-card.cjs): a scene's intro (Aran's English, a 'presentation' take carrying the
+   * intro's exact words, like the Introductions card #587) or a Welsh piece/chain/build (a target1 take of the voice that
+   * reads its pod line). Filed under the pod's course through the same seam as a voiceover; it fills no learner slot.
+   * THIS READER'S LINE ONLY: the line must be on the voice's own queue (the same build its booth was served), else 404.
+   */
+  async function healthSceneLineFor(recordist, parsed) {
+    const resolved = healthCard.resolveHealthSceneLine(parsed)
+    if (!resolved) return null
+    const cached = await homeQueueFor(recordist.voiceId, { allowStale: true })
+    const lines = (cached && cached.value && cached.value.queue && cached.value.queue.lines) || []
+    return lines.some((l) => l.id === parsed.raw) ? resolved : null
+  }
+  async function recordHealthSceneTake({ req, res, recordist, parsed, text, audioBase64, mimeType, device }) {
+    const resolved = await healthSceneLineFor(recordist, parsed)
+    if (!resolved) return res.status(404).json({ error: `No line ${parsed.raw}` })
+    const intro = resolved.role === 'presentation'
+    return fileKnownWordsTake({ req, res, recordist, raw: parsed.raw, resolved, kind: healthCard.HEALTH_SCENE_KIND,
+      metaKind: intro ? 'intro-sentence' : 'voiceover', role: resolved.role, text, audioBase64, mimeType, device })
+  }
+
+  /**
    * AN ENCOURAGEMENT (job #104·AL, encouragement-lines.cjs): one of the learner app's spoken encouragements, in this
    * voice. The line is re-read from shared_audio NOW (following a replaced row to its live successor), so the words
    * checked against the take are the ones the admin page holds this second. Filed as an English known take through
@@ -2504,6 +2526,11 @@ module.exports = function createRecordistRouter({
       if (voiceoverLine) {
         return await recordVoiceoverTake({ req, res, recordist, parsed: { ...voiceoverLine, raw: lineId }, text, audioBase64, mimeType, device })
       }
+      // A HEALTH SCENE line (cs #851). `healthscene:...` is not a uuid either.
+      const healthSceneLine = healthCard.parseHealthSceneLineId(lineId)
+      if (healthSceneLine) {
+        return await recordHealthSceneTake({ req, res, recordist, parsed: { ...healthSceneLine, raw: lineId }, text, audioBase64, mimeType, device })
+      }
       // An ENCOURAGEMENT (job #104·AL). `encouragement:...` is not a uuid either.
       const encouragementLine = encouragementLines.parseEncouragementLineId(lineId)
       if (encouragementLine) {
@@ -2781,6 +2808,12 @@ module.exports = function createRecordistRouter({
       const voiceoverLine = videoVoiceovers.parseVoiceoverLineId(req.params.lineId)
       if (voiceoverLine) {
         const resolved = videoVoiceovers.resolveVoiceoverLine(voiceoverLine, recordist)
+        if (!resolved) return res.status(404).json({ error: `No line ${req.params.lineId}` })
+        return await knownWordsClipResponse(req, res, recordist, resolved.text)
+      }
+      const healthSceneLine = healthCard.parseHealthSceneLineId(req.params.lineId)
+      if (healthSceneLine) {
+        const resolved = await healthSceneLineFor(recordist, { ...healthSceneLine, raw: req.params.lineId })
         if (!resolved) return res.status(404).json({ error: `No line ${req.params.lineId}` })
         return await knownWordsClipResponse(req, res, recordist, resolved.text)
       }

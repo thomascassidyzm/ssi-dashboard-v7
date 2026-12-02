@@ -16,13 +16,14 @@
           type="button" class="bt-fold" :data-test="`fold-${t.key}`"
           :aria-expanded="isOpen(t.key) ? 'true' : 'false'"
           @click="toggle(t.key)"
-        >{{ openBatches(t).length }} {{ openBatches(t).length === 1 ? 'batch' : 'batches' }} {{ isOpen(t.key) ? '▾' : '▸' }}</button>
+        >{{ openBatches(t).length }} {{ t.kind === 'health' ? (openBatches(t).length === 1 ? 'section' : 'sections') : openBatches(t).length === 1 ? 'batch' : 'batches' }} {{ isOpen(t.key) ? '▾' : '▸' }}</button>
       </div>
       <template v-if="hasBatchTicks(t) && ticked(t.key) && isOpen(t.key)">
         <div v-for="b in openBatches(t)" :key="b.n" class="bt-row bt-sub-row">
           <label class="bt-chk">
             <input type="checkbox" :checked="ticked(batchTickId(t.key, b.n))" @change="$emit('tick', batchTickId(t.key, b.n), $event.target.checked)" />
-            <span class="bt-grow">{{ batchName(t, b) }}<small>{{ t.kind === 'lego' ? 'LEGOs' : t.kind === 'introsentence' ? 'Introductions' : 'Sentences' }} {{ b.from }}–{{ b.to }} · {{ b.total - b.recorded }} left</small></span>
+            <span v-if="t.kind === 'health'" class="bt-grow">{{ batchName(t, b) }}<small>{{ b.recorded >= b.total ? `✓ all ${b.total} recorded` : `${b.total - b.recorded} left of ${b.total}` }}</small></span>
+            <span v-else class="bt-grow">{{ batchName(t, b) }}<small>{{ t.kind === 'lego' ? 'LEGOs' : t.kind === 'introsentence' ? 'Introductions' : 'Sentences' }} {{ b.from }}–{{ b.to }} · {{ b.total - b.recorded }} left</small></span>
           </label>
           <!-- Outside the label: a tap opens the batch (job #697), it never ticks it. -->
           <button type="button" class="bt-fold" :data-test="`open-${t.key}-${b.n}`" @click="$emit('open', t.key, b.n)">Open ›</button>
@@ -51,7 +52,8 @@ function toggle(key) {
   open.value = isOpen(key) ? open.value.filter((k) => k !== key) : [...open.value, key]
   saveTicksOpen(open.value)
 }
-const openBatches = (t) => (t.batches || []).filter((b) => b.recorded < b.total)
+// A Health card lists EVERY section, finished ones too (cs #851, Aran's rule that every section is always listed).
+const openBatches = (t) => (t.batches || []).filter((b) => t.kind === 'health' || b.recorded < b.total)
 // A FINISHED SECTION STAYS LISTED (job #823), marked as finished rather than dropped. "Finished"
 // counts takes still uploading on this device (#791), so it says which.
 function countWords(t) {

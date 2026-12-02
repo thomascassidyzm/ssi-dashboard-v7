@@ -70,7 +70,7 @@
             <h2 class="bh-h2">{{ next.track.title }}</h2>
             <p class="bh-sub">{{ next.track.what }}</p>
             <p class="bh-big">
-              <template v-if="next.track.batches.length > 1">{{ batchName(next.track, next.batch) }}<small> of {{ next.track.batches.length }}</small></template>
+              <template v-if="next.track.batches.length > 1">{{ batchName(next.track, next.batch) }}<small v-if="next.track.kind !== 'health'"> of {{ next.track.batches.length }}</small><small v-else> · {{ n(next.batch.total - doneN(next.batch)) }} lines left</small></template>
               <template v-else>{{ n(next.batch.total - doneN(next.batch)) }}<small> lines left</small></template>
             </p>
             <div class="bh-bar"><i :style="{ width: pct(next.batch) }"></i><i class="up" :style="{ width: pctUp(next.batch) }"></i></div>
@@ -79,7 +79,7 @@
               Open {{ next.track.batches.length > 1 ? batchName(next.track, next.batch).toLowerCase() : 'this' }} ›
             </button>
             <button v-if="next.track.batches.length > 1" type="button" class="bh-go bh-go-all" data-test="up-next-all" @click="$emit('card', next.track.key)">
-              All {{ next.track.batches.length }} batches ›
+              All {{ next.track.batches.length }} {{ next.track.kind === 'health' ? 'sections' : 'batches' }} ›
             </button>
           </div>
           <div v-else class="bh-hero bh-hero-done">
@@ -235,6 +235,8 @@ const canOpen = (t, b) => batchOpenable(t, b, props.tracks) && !(t.kind === 'phr
 const isUpNext = (t, b) => !!(next.value && next.value.track.key === t.key && next.value.batch.n === b.n)
 
 function batchName(t, b) {
+  // A Health card's batch is a section, named by its own title (cs #851): "Health pod", "Scene 1".
+  if (t.kind === 'health' && b.section && b.section.title) return b.section.title
   if (t.kind === 'phrase') return `${b.courseLabel || ''} batch ${b.batch}`.trim().replace(/^./, (c) => c.toUpperCase())
   return t.batches.length > 1 ? `Batch ${b.n}` : t.title
 }
@@ -244,11 +246,13 @@ function batchWords(t, b) {
     if (b.recorded >= b.total) return `${n(b.total)} phrases · all recorded`
     return `${done}${b.current ? ' · current batch' : ''}${b.held ? ` · ${b.held} held back for proofing` : ''}`
   }
+  if (t.kind === 'health') return done
   if (t.batches.length > 1) return `${t.kind === 'lego' ? 'LEGOs' : t.kind === 'introsentence' ? 'Introductions' : 'Sentences'} ${n(b.from)}–${n(b.to)} · ${done}`
   return done
 }
 function cardPill(t) {
   if (t.locked) return '🔒 after pass 1'
+  if (t.kind === 'health' && t.batches.length > 1) return `${t.batches.length} sections ›`
   if (t.batches.length > 1) return `${t.batches.length} batches ›`
   return `${n(t.total - doneN(t))} left ›`
 }

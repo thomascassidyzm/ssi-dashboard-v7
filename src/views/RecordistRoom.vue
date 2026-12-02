@@ -1135,6 +1135,8 @@ const SECTION_ORDER = [
   // THE INTRODUCTIONS (Aran, 2026-10-29, job #587): each LEGO intro of the new North and South courses, read WHOLE —
   // English and Welsh in one sentence. His take is that LEGO's intro. Replaces the intro pieces + splice below.
   { key: 'introsentence', heading: 'Introductions', blurb: 'Every LEGO introduction in the new North and South courses, in course order, earliest first. Read each whole sentence — the English and the Welsh together — the way you would say it to a learner. Your take is that LEGO\'s introduction.' },
+  // A HEALTH SCENE (cs #851, health-card.cjs): grouped per scene in rosterSections ("HEALTH · SCENE 1").
+  { key: 'healthscene', heading: 'HEALTH · SCENE', blurb: 'One scene of the health course, built up piece by piece: each piece, then the longer bits it builds into, then the whole sentence. Read each once, at your natural pace.' },
   { key: 'intro', heading: 'Intro pieces', blurb: 'Two short pieces, read once each: every LEGO intro in the new North and South courses is put together from them — "The Welsh for" + your English LEGO + "is" + the Welsh. Read them the way you would say them in an intro.' },
 ]
 // ONE POD IS NOT EVERY POD. Tom, 2026-09-04: "Aran's lines are now confusing -
@@ -1160,7 +1162,8 @@ const POD_SECTIONS = {
 }
 // Pods whose Welsh card is headed scene by scene and names scene + speaker on each line (job #348·AN).
 // Pod 2 North (job #387·AN) the same way: "POD 2 · SCENE 4", "Pod 2 · scene 4 · Newsreader".
-const SCENE_SECTION_PODS = new Set(['cym_s_for_eng/health', 'cym_n_for_eng/pod-2'])
+// The North health pod too (cs #851): it is the 'Health pod' section of each North voice's Health card.
+const SCENE_SECTION_PODS = new Set(['cym_s_for_eng/health', 'cym_n_for_eng/health', 'cym_n_for_eng/pod-2'])
 function podSectionFor(row) {
   // The booth's own pod names (Aran, 2026-10-13) win over every other heading,
   // so the section reads the same as its nav chip. Display only.
@@ -1232,9 +1235,15 @@ const rosterSections = computed(() => {
   const byPodKnownScene = new Map()
   // THE SOUTH HEALTH POD'S WELSH CARD (Aran 2026-12-01, d15, job #348·AN) is headed scene by scene the same way:
   // "HEALTH POD · SCENE 3". Its scene groups sit in the pod slot, in queue order; every other pod stays one section.
+  // A HEALTH SCENE (cs #851): one section per scene, in the healthscene slot.
+  const byHealthScene = new Map()
   const podSceneKey = (row) => (row.kind === 'pod' && SCENE_SECTION_PODS.has(`${row.courseCode}/${row.podSlug}`) ? `${row.podSlug}:${row.scene == null ? '' : row.scene}` : null)
   for (const row of rosterRows.value) {
-    if (row.kind === 'podknown' && row.podSlug && row.podSlug !== 'pod-1') {
+    if (row.kind === 'healthscene') {
+      const sc = row.healthScene && row.healthScene.scene
+      if (!byHealthScene.has(sc)) byHealthScene.set(sc, { key: `healthscene:${sc}`, heading: healthSceneHeading(row), blurb: SECTION_ORDER.find(x => x.key === 'healthscene').blurb, rows: [] })
+      byHealthScene.get(sc).rows.push(row)
+    } else if (row.kind === 'podknown' && row.podSlug && row.podSlug !== 'pod-1') {
       const key = `${row.podSlug}:${row.scene == null ? '' : row.scene}`
       const heading = `${podKnownTitle(row.podSlug, row.podTitle).toUpperCase()}${row.scene == null ? '' : ` · SCENE ${row.scene}`}`
       if (!byPodKnownScene.has(key)) byPodKnownScene.set(key, { key: `podknown:${key}`, heading, blurb: 'The English of your lines of this pod, scene by scene, read once each at your natural pace. The speaker is named on each line.', rows: [] })
@@ -1254,6 +1263,7 @@ const rosterSections = computed(() => {
   for (const s of SECTION_ORDER) {
     // The 'pod' slot in the order is where the pod groups go, in queue order.
     if (s.key === 'pod') { for (const g of byPod.values()) out.push(g); continue }
+    if (s.key === 'healthscene') { for (const g of byHealthScene.values()) out.push(g); continue }
     const rows = byKind.get(s.key)
     if (s.key === 'podknown') { if (rows.length) out.push({ ...s, rows }); for (const g of byPodKnownScene.values()) out.push(g); continue }
     if (rows.length && s.key === 'phrase' && phrasePlaceWords()) out.push({ ...s, heading: `PRACTICE PHRASES · ${phrasePlaceWords()}`, rows })
@@ -1311,9 +1321,16 @@ function podKnownTitle(podSlug, podTitle) {
   return PODKNOWN_TITLES[podSlug] || `${podTitle || 'Pod'} English`
 }
 
+// "HEALTH · SCENE 1" — a health scene's section (cs #851).
+function healthSceneHeading(line) {
+  const sc = line && line.healthScene && line.healthScene.scene
+  return `HEALTH · SCENE ${sc == null ? '' : sc}`.trim()
+}
+
 function sectionHeadingOf(line) {
   if (!line) return null
   const kind = sectionKeyOf(line)
+  if (kind === 'healthscene') return healthSceneHeading(line)
   if (kind === 'pod') return podSectionFor(line).heading
   if (kind === 'podknown' && line.podSlug && line.podSlug !== 'pod-1') return `${podKnownTitle(line.podSlug, line.podTitle).toUpperCase()}${line.scene == null ? '' : ` · SCENE ${line.scene}`}`
   const named = SECTION_ORDER.find(s => s.key === kind)
@@ -1410,6 +1427,12 @@ function kindWordsFor(l) {
     const e = l.encouragement
     const head = [e.set, e.n ? String(e.n) : null, e.why].filter(Boolean).join(' · ')
     return `${head}${e.was ? ` - replaces "${e.was}"` : ''}`
+  }
+  // A HEALTH SCENE line (cs #851): "Health scene 1 · introduction" / "Health scene 1 · a piece · I'm learning".
+  if (l.kind === 'healthscene' && l.healthScene) {
+    const h = l.healthScene
+    const what = h.part === 'intro' ? 'introduction - read the whole sentence, English and Welsh together' : h.part === 'piece' ? 'a piece' : h.part === 'chain' ? 'building up' : 'a whole sentence'
+    return `Health scene ${h.scene} · ${what}${h.part !== 'intro' && h.en ? ` · "${h.en}"` : ''}`
   }
   if (l.kind === 'podknown' && l.podSlug && l.podSlug !== 'pod-1') return `${podKnownTitle(l.podSlug, l.podTitle)}${l.scene != null ? ` · scene ${l.scene}` : ''}${l.speaker ? ` · ${l.speaker}` : ''}`
   if (l.kind === 'podknown') return `Pod 1 English${l.speaker ? ` · ${l.speaker}` : ''} - North and South`
@@ -3255,6 +3278,18 @@ function courseWordsFor(courseCode) {
   return `${h.languageName || lang} for ${words}`
 }
 function describeTrack(t) {
+  // ONE HEALTH CARD (Aran, 2026-12-02, cs #851): every health recording of this voice, in sections — the health pod
+  // first, then each scene. A section is opened like a batch.
+  if (t.kind === 'health') {
+    const names = (t.batches || []).map(b => b.section && b.section.title).filter(Boolean)
+    return {
+      short: 'Health', cls: 'k-sent',
+      title: 'Health',
+      what: names.length > 1
+        ? `All your health recordings, in sections: ${names.join(', then ')}. Open a section to record it.`
+        : `All your health recordings${names.length ? `: ${names[0]}` : ''}. Later scenes will be added here as new sections.`,
+    }
+  }
   if (t.kind === 'seed') {
     const isNew = !!(t.newCourse || t.seedExisting === false)
     const old = SECTION_ORDER.find(x => x.key === 'seedexisting')
@@ -3531,13 +3566,14 @@ const batchHeader = computed(() => {
   const b = t.batches.find(x => x.n === batchScope.value.batch)
   // Pod 1 English spans North and South, so no one course's words head it (job #537).
   // Encouragements (job #104·AL) are filed under a course only for the upload seam; no course's words head them.
-  const parts = [t.kind === 'podknown' || t.kind === 'podswap' || t.kind === 'voiceover' || t.kind === 'encouragement' ? null : courseWordsFor(t.courseCode), t.short]
+  const parts = [t.kind === 'podknown' || t.kind === 'podswap' || t.kind === 'voiceover' || t.kind === 'encouragement' || t.kind === 'health' ? null : courseWordsFor(t.courseCode), t.short]
   // WHICH LANGUAGE, in so many words (job #392): with Welsh and English one tab apart, the header
   // says it, unless the course words already begin with it ("English for New Welsh — North").
   const h = homeSummary.value
   const tongue = h ? headerLanguage(parts[0], h.language, h.languageName) : ''
   if (tongue) parts.unshift(tongue)
-  if (t.kind === 'phrase') parts.push(b ? `${b.courseLabel ? `${b.courseLabel} ` : ''}batch ${b.batch} of ${t.batches.length}` : null)
+  if (t.kind === 'health') parts.push(b && b.section ? b.section.title : null)
+  else if (t.kind === 'phrase') parts.push(b ? `${b.courseLabel ? `${b.courseLabel} ` : ''}batch ${b.batch} of ${t.batches.length}` : null)
   else if (t.batches.length > 1) parts.push(`batch ${batchScope.value.batch} of ${t.batches.length}`)
   else if (t.kind !== 'seed' && t.kind !== 'lego') parts[parts.length - 1] = t.title.replace(`${courseWordsFor(t.courseCode)}: `, '') // a script names itself
   parts.push(left)
