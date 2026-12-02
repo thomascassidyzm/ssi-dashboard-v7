@@ -8,7 +8,7 @@ def proof(c):
         return {p['id']: p['n'] for p in json.load(r)['phrases']}
 print("""# Welsh v2: comma after openers (the change list)
 
-Status: **queued, not yet applied.** The edits go in tonight from 22:05 UK through Popty's changeset applier, the estate's route for bulk edits. Every row keeps its current clips: each clip is relabelled first, then the row is updated with its own clip ids. A clip that belongs to a legacy course keeps its old label and is linked again. Dry runs covering every kind of change unlinked nothing.
+Status: **applied 2 Dec 2026, 22:21–22:40 UK**, through Popty's edit door in batches of up to 25 edits, with an undo file for each batch. Checked afterwards: North 603 rows and South 754 rows (seed sentences included) all hold their new text, and every clip linked before (1,520 North, 1,516 South) is still linked to the same row. Every row keeps its current clips: each clip is relabelled first, then the row is updated with its own clip ids. A clip that belongs to a legacy course keeps its old label and is linked again. Dry runs covering every kind of change unlinked nothing.
 
 ## Rulings built in
 1. **Aran (2026-12-02):** comma after a standalone opener, Welsh and English. The unclear rows ("sdim ots achos / ond", "dim problem achos / er / hyd yn hyn", South "wrth gwrs y …") get no comma.
