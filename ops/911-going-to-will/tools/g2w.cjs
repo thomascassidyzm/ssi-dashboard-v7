@@ -23,6 +23,24 @@ const sid = (n) => 'S' + String(n).padStart(4, '0')
 const norm = (s) => String(s || '').toLowerCase().replace(/[’']/g, "'").replace(/[?!.,;:¿¡"]/g, '').replace(/\s+/g, ' ').trim()
 const introPlain = (k) => `The Italian for: '${k}', is:`
 
+// Kai's hard rule (2 Dec): at most 3 jobs write to the SSi DB at once, and every writer checks Popty's load gate before
+// each batch and pauses while it is red. Waits (bounded: ~3.3 h) until GET /health dbLoadGate.level is not red AND fewer
+// than 3 OTHER running jobs are ita_for_eng apply writers. Needs CS_CONV_TOKEN in the env to read the surface's job list.
+async function waitTurn(what) {
+  const SELF = '3aceaf32-7063-4f48-b2dc-6dc343707bff'
+  for (let i = 0; i < 400; i++) {
+    let level = 'unknown'; let others = 99
+    try { level = ((await (await fetch(POPTY + '/health', { signal: AbortSignal.timeout(30000) })).json()).dbLoadGate || {}).level || 'unknown' } catch {}
+    try {
+      const r = await (await fetch('http://localhost:4317/api/jobs', { headers: { 'x-cs-conv': process.env.CS_CONV_TOKEN || '' } })).json()
+      others = (r.jobs || r).filter((j) => /running/.test(j.status) && j.id !== SELF && /APPLY/i.test(j.label || '') && /ita_for_eng/i.test(j.label || '')).length
+    } catch {}
+    if (level !== 'red' && level !== 'unknown' && others < 3) { console.log(`turn (${what}): gate ${level}, ${others} other ita_for_eng writers`); return }
+    console.log(`waiting (${what}): gate ${level}, ${others} other ita_for_eng writers`); await new Promise((ok) => setTimeout(ok, 30000))
+  }
+  throw new Error(`no write turn after ~3.3 h (${what})`)
+}
+
 async function plan() {
   const live = await get(`/api/production/${COURSE}/seeds`)
   fs.writeFileSync(path.join(EV, `seeds-live-${Date.now()}.json`), JSON.stringify(live))
@@ -74,12 +92,14 @@ async function plan() {
   for (const c of changes.filter((x) => x.zutNote)) console.log('ZUT note', c.id, c.zutNote)
 }
 
-function render(dry) {
+async function render(dry) {
   const { renders } = JSON.parse(fs.readFileSync(F.plan, 'utf8'))
-  const got = new Set(jl(F.renders).filter((x) => x.ok && x.audioId).map((x) => `${x.role}|${x.text}`))
+  // a line already answered (a clip, or an EXISTS_IN_LANGUAGE refusal for grant()) is never asked again
+  const got = new Set(jl(F.renders).filter((x) => (x.ok && x.audioId) || /EXISTS_IN_LANGUAGE/.test(x.error || '')).map((x) => `${x.role}|${x.text}`))
   let total = 0; let lib = 0; let fresh = 0
   for (const r of renders) {
     if (got.has(`${r.role}|${r.text}`)) continue
+    if (!dry) await waitTurn(`render "${r.text}"`)
     const args = [path.join(ROOT, 'tools/audio/render.cjs'), '--course', COURSE, '--role', r.role, '--text', r.text, '--purpose', PURPOSE]
     if (dry) args.push('--dry-run')
     let a; try { a = JSON.parse(execFileSync('node', args, { env: { ...process.env, AGENT_ID: AGENT }, encoding: 'utf8', timeout: 180000 })) } catch (e) { a = { ok: false, error: String(e.stdout || e.message).slice(0, 600) } }
@@ -124,6 +144,7 @@ async function batch(apply) {
   for (const [, ops] of [...groups].sort((a, b) => a[0] - b[0])) { if (cur.length + ops.length > 95) { reqs.push(cur); cur = [] } cur.push(...ops) }
   if (cur.length) reqs.push(cur)
   for (const ops0 of reqs) {
+    if (apply) await waitTurn(`edit-batch ${ops0.length} ops`)
     const ops = apply ? ops0 : ops0.filter((o) => o.op !== 'audio.link')
     const res = await post(`/api/production/${COURSE}/edit-batch`, { ops, apply: !!apply, reason: PURPOSE })
     const f = path.join(apply ? path.join(HERE, 'applied') : EV, `edit-batch-${apply ? 'apply' : 'dry'}-${new Date().toISOString().replace(/[:.]/g, '')}.json`)
@@ -163,13 +184,14 @@ function listen() {
 // EXISTS_IN_LANGUAGE (Kai's room, 2 Dec): never link another voice's clip (Azure, another course's voice). Re-record the
 // line ONCE in the course voice under Kai's YES (--approval kai:…); a refusal of that is the answer and the line is held.
 const GRANT = 'kai:2026-12-02:ita_for_eng going to -> will, re-record in the course English voice (Kai YES 2 Dec, cs #911)'
-function grant() {
+async function grant() {
   const all = jl(F.renders); const have = new Set(all.filter((x) => x.ok).map((x) => `${x.role}|${x.text}`)); const tried = new Set(all.filter((x) => x.granted).map((x) => `${x.role}|${x.text}`))
   let spent = 0
   for (const x of all) {
     const k = `${x.role}|${x.text}`
     if (x.ok || have.has(k) || tried.has(k) || !/EXISTS_IN_LANGUAGE/.test(x.error || '')) continue
     tried.add(k)
+    await waitTurn(`re-record "${x.text}"`)
     const args = [path.join(ROOT, 'tools/audio/render.cjs'), '--course', COURSE, '--role', x.role, '--text', x.text, '--purpose', PURPOSE, '--approval', GRANT]
     let a; try { a = JSON.parse(execFileSync('node', args, { env: { ...process.env, AGENT_ID: AGENT }, encoding: 'utf8', timeout: 180000 })) } catch (e) { a = { ok: false, error: String(e.stdout || e.message).slice(0, 800) } }
     const rec = { role: x.role, text: x.text, granted: true, ok: !!a.ok, source: a.source, audioId: a.audioId, s3Key: a.s3Key, charsSpent: a.charsSpent || 0, chars: x.text.length, code: a.code, error: a.ok ? undefined : (a.error || a.message || a.code) }
