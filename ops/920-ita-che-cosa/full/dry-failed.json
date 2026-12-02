@@ -1,0 +1,5 @@
+{
+ "error": "261 ops in one request (max 100): a heavy write to the live DB. Compute on the nightly copy, write a changeset (services/shared/changeset.cjs) and apply it with tools/changeset/apply-changeset.cjs (small governed batches, quiet hours). Design: https://watson-1.tail4968cb.ts.net/d/973c9f34",
+ "code": "BULK_EDIT",
+ "applied": false
+}
