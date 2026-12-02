@@ -1,0 +1,2411 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0396L01",
+   "set": {
+    "known_text": "we don't have to"
+   },
+   "expect": {
+    "known_text": "we don't need to",
+    "target_text": "non dobbiamo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0396L01",
+   "slot": "known",
+   "audio_id": "e1101344-af16-46fa-a86c-7c1ee31c44c1"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L01B01",
+   "set": {
+    "known_text": "we don't have to"
+   },
+   "expect": {
+    "known_text": "we don't need to",
+    "target_text": "non dobbiamo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L01B01",
+   "slot": "known",
+   "audio_id": "e1101344-af16-46fa-a86c-7c1ee31c44c1"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L01B02",
+   "set": {
+    "known_text": "we don't have to speak"
+   },
+   "expect": {
+    "known_text": "we don't need to speak",
+    "target_text": "non dobbiamo parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L01B02",
+   "slot": "known",
+   "audio_id": "bf571afd-3b9d-482c-86c6-2ed3529b43e2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L01B03",
+   "set": {
+    "known_text": "we don't have to ask"
+   },
+   "expect": {
+    "known_text": "we don't need to ask",
+    "target_text": "non dobbiamo chiedere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L01B03",
+   "slot": "known",
+   "audio_id": "5e26fe9c-cf76-4a4f-a415-4cf576f2db7d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L01U01",
+   "set": {
+    "known_text": "we don't have to ask her about that"
+   },
+   "expect": {
+    "known_text": "we don't need to ask her about that",
+    "target_text": "non dobbiamo chiedere a lei di quello"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L01U01",
+   "slot": "known",
+   "audio_id": "9712da00-c7f9-4523-b95b-015df9749189"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L01U02",
+   "set": {
+    "known_text": "we don't have to put it in the garden"
+   },
+   "expect": {
+    "known_text": "we don't need to put it in the garden",
+    "target_text": "non dobbiamo metterlo in giardino"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L01U02",
+   "slot": "known",
+   "audio_id": "58239c6d-1cd0-4fa7-9d0f-6a27c2d5ef2f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L01U03",
+   "set": {
+    "known_text": "we don't have to turn left at the next corner"
+   },
+   "expect": {
+    "known_text": "we don't need to turn left at the next corner",
+    "target_text": "non dobbiamo girare a sinistra al prossimo angolo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L01U03",
+   "slot": "known",
+   "audio_id": "4091b92d-0d60-4e3a-8c8b-150ab3763010"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L01U04",
+   "set": {
+    "known_text": "we don't have to travel to Africa"
+   },
+   "expect": {
+    "known_text": "we don't need to travel to Africa",
+    "target_text": "non dobbiamo viaggiare in Africa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L01U04",
+   "slot": "known",
+   "audio_id": "732d9593-090f-4fc5-9e42-9d614c2b8375"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L01U05",
+   "set": {
+    "known_text": "we don't have to follow"
+   },
+   "expect": {
+    "known_text": "we don't need to follow",
+    "target_text": "non dobbiamo seguire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L01U05",
+   "slot": "known",
+   "audio_id": "2da7c4c2-82f9-4d84-9e5a-1887ef3cff0b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L02B02",
+   "set": {
+    "known_text": "we don't have to stand"
+   },
+   "expect": {
+    "known_text": "we don't need to stand",
+    "target_text": "non dobbiamo stare in piedi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L02B02",
+   "slot": "known",
+   "audio_id": "b1396ab3-ad47-4609-aa61-cabfb0319f82"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L02B03",
+   "set": {
+    "known_text": "she has to stand"
+   },
+   "expect": {
+    "known_text": "she needs to stand",
+    "target_text": "deve stare in piedi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L02B03",
+   "slot": "known",
+   "audio_id": "fd2e7b6d-b8bb-44d8-91e4-3f553e20edbe"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L02U01",
+   "set": {
+    "known_text": "we don't have to stand here"
+   },
+   "expect": {
+    "known_text": "we don't need to stand here",
+    "target_text": "non dobbiamo stare in piedi qui"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L02U01",
+   "slot": "known",
+   "audio_id": "c9223814-29bb-486f-ad9f-c072cc1672e9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L02U04",
+   "set": {
+    "known_text": "the one near the entrance has to stand"
+   },
+   "expect": {
+    "known_text": "the one near the entrance needs to stand",
+    "target_text": "quella vicino all'ingresso deve stare in piedi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L02U04",
+   "slot": "known",
+   "audio_id": "5715a59a-0307-499c-a2bc-dc6a837fc8e0"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L02U05",
+   "set": {
+    "known_text": "we don't have to stand here all day"
+   },
+   "expect": {
+    "known_text": "we don't need to stand here all day",
+    "target_text": "non dobbiamo stare in piedi qui tutto il giorno"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L02U05",
+   "slot": "known",
+   "audio_id": "cdb578d9-143f-44ae-9e7b-9f2a2f831e02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L03B03",
+   "set": {
+    "known_text": "she had to wait until I was ready"
+   },
+   "expect": {
+    "known_text": "she needed to wait until I was ready",
+    "target_text": "doveva aspettare finché non ero pronto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L03B03",
+   "slot": "known",
+   "audio_id": "a739bd00-41c2-4146-a5d0-dab602544c6a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L03U02",
+   "set": {
+    "known_text": "she had to stand until everything was ready"
+   },
+   "expect": {
+    "known_text": "she needed to stand until everything was ready",
+    "target_text": "doveva stare in piedi finché tutto non era pronto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L03U02",
+   "slot": "known",
+   "audio_id": "d17c5f93-e41a-4723-8229-da5ad69837b5"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L03U03",
+   "set": {
+    "known_text": "we have to wait until it's ready"
+   },
+   "expect": {
+    "known_text": "we need to wait until it's ready",
+    "target_text": "dobbiamo aspettare finché non è pronto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L03U03",
+   "slot": "known",
+   "audio_id": "412a454a-5cf4-4a31-879d-78feb6725383"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L03U06",
+   "set": {
+    "known_text": "we don't have to wait until it's ready"
+   },
+   "expect": {
+    "known_text": "we don't need to wait until it's ready",
+    "target_text": "non dobbiamo aspettare finché non è pronto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L03U06",
+   "slot": "known",
+   "audio_id": "56e1d4e9-2f03-49b1-a65f-7727f5310064"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L04U01",
+   "set": {
+    "known_text": "we have to wait for everybody else"
+   },
+   "expect": {
+    "known_text": "we need to wait for everybody else",
+    "target_text": "dobbiamo aspettare tutti gli altri"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L04U01",
+   "slot": "known",
+   "audio_id": "09fff0b7-9909-47da-8a92-70684e94daf9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L05U01",
+   "set": {
+    "known_text": "we have to wait until everybody else is ready"
+   },
+   "expect": {
+    "known_text": "we need to wait until everybody else is ready",
+    "target_text": "dobbiamo aspettare finché tutti gli altri sono pronti"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L05U01",
+   "slot": "known",
+   "audio_id": "78c9b87e-bba1-4379-b3f7-27cbbd6e5213"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0396L05U04",
+   "set": {
+    "known_text": "we don't have to stand until everybody else is ready"
+   },
+   "expect": {
+    "known_text": "we don't need to stand until everybody else is ready",
+    "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0396L05U04",
+   "slot": "known",
+   "audio_id": "3d664128-23ad-4c95-bf8d-c44eb1450ffa"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 396,
+   "set": {
+    "known_text": "we don't have to stand until everybody else is ready"
+   },
+   "expect": {
+    "known_text": "we don't need to stand until everybody else is ready",
+    "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 396,
+   "slot": "known",
+   "audio_id": "3d664128-23ad-4c95-bf8d-c44eb1450ffa"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0396L01",
+   "kind": "lego",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to",
+   "after": "we don't have to",
+   "italian": "non dobbiamo",
+   "old_clip": "1556cea7-6a73-4c64-90d1-0221a77cb4e2",
+   "clip": "e1101344-af16-46fa-a86c-7c1ee31c44c1",
+   "source": "rendered",
+   "chars": 16,
+   "would": 16,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0396L01",
+   "kind": "intro",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "The Italian for: 'we don't need to', is:",
+   "after": "The Italian for: 'we don't have to', is:",
+   "italian": "non dobbiamo",
+   "old_clip": "73ada0e9-7678-4ebf-9b06-83256e00117d",
+   "clip": "1de57b0e-2678-425d-b7d7-fa451f7fe11b",
+   "source": "rendered",
+   "chars": 40,
+   "would": 40,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0396L01B01",
+   "kind": "build",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to",
+   "after": "we don't have to",
+   "italian": "non dobbiamo",
+   "old_clip": "1556cea7-6a73-4c64-90d1-0221a77cb4e2",
+   "clip": "e1101344-af16-46fa-a86c-7c1ee31c44c1",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0396L01B02",
+   "kind": "build",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to speak",
+   "after": "we don't have to speak",
+   "italian": "non dobbiamo parlare",
+   "old_clip": "3ee6672f-5bf5-4912-a9bb-a5916779ae94",
+   "clip": "bf571afd-3b9d-482c-86c6-2ed3529b43e2",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false
+  },
+  {
+   "id": "S0396L01B03",
+   "kind": "build",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to ask",
+   "after": "we don't have to ask",
+   "italian": "non dobbiamo chiedere",
+   "old_clip": "70ecdfae-e3d5-4019-ab5a-cd595ee4a22d",
+   "clip": "5e26fe9c-cf76-4a4f-a415-4cf576f2db7d",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  },
+  {
+   "id": "S0396L01U01",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to ask her about that",
+   "after": "we don't have to ask her about that",
+   "italian": "non dobbiamo chiedere a lei di quello",
+   "old_clip": "d6e8236f-a97f-44fc-a184-2b0e2771887a",
+   "clip": "9712da00-c7f9-4523-b95b-015df9749189",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0396L01U02",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to put it in the garden",
+   "after": "we don't have to put it in the garden",
+   "italian": "non dobbiamo metterlo in giardino",
+   "old_clip": "7b2bff4d-85ed-4f01-b3af-4b8238835f9f",
+   "clip": "58239c6d-1cd0-4fa7-9d0f-6a27c2d5ef2f",
+   "source": "rendered",
+   "chars": 37,
+   "would": 37,
+   "rederived": false
+  },
+  {
+   "id": "S0396L01U03",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to turn left at the next corner",
+   "after": "we don't have to turn left at the next corner",
+   "italian": "non dobbiamo girare a sinistra al prossimo angolo",
+   "old_clip": "6171a9c9-8a69-4df7-8eac-eaf009ae15ab",
+   "clip": "4091b92d-0d60-4e3a-8c8b-150ab3763010",
+   "source": "rendered",
+   "chars": 45,
+   "would": 45,
+   "rederived": false
+  },
+  {
+   "id": "S0396L01U04",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to travel to Africa",
+   "after": "we don't have to travel to Africa",
+   "italian": "non dobbiamo viaggiare in Africa",
+   "old_clip": "18bb86e6-f9fa-4b52-907b-d34e1f43187e",
+   "clip": "732d9593-090f-4fc5-9e42-9d614c2b8375",
+   "source": "rendered",
+   "chars": 33,
+   "would": 33,
+   "rederived": false
+  },
+  {
+   "id": "S0396L01U05",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L01",
+   "before": "we don't need to follow",
+   "after": "we don't have to follow",
+   "italian": "non dobbiamo seguire",
+   "old_clip": "95ac5cdb-1f27-4043-a086-b65eaebb7654",
+   "clip": "2da7c4c2-82f9-4d84-9e5a-1887ef3cff0b",
+   "source": "rendered",
+   "chars": 23,
+   "would": 23,
+   "rederived": false
+  },
+  {
+   "id": "S0396L02B02",
+   "kind": "build",
+   "seed": 396,
+   "lego": "S0396L02",
+   "before": "we don't need to stand",
+   "after": "we don't have to stand",
+   "italian": "non dobbiamo stare in piedi",
+   "old_clip": "8f086870-a976-421e-9feb-b1fc03cb118d",
+   "clip": "b1396ab3-ad47-4609-aa61-cabfb0319f82",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false
+  },
+  {
+   "id": "S0396L02B03",
+   "kind": "build",
+   "seed": 396,
+   "lego": "S0396L02",
+   "before": "she needs to stand",
+   "after": "she has to stand",
+   "italian": "deve stare in piedi",
+   "old_clip": "a99cc978-1802-4063-9361-ae8ea0fb33fb",
+   "clip": "fd2e7b6d-b8bb-44d8-91e4-3f553e20edbe",
+   "source": "rendered",
+   "chars": 16,
+   "would": 16,
+   "rederived": false
+  },
+  {
+   "id": "S0396L02U01",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L02",
+   "before": "we don't need to stand here",
+   "after": "we don't have to stand here",
+   "italian": "non dobbiamo stare in piedi qui",
+   "old_clip": "c2f3036e-6936-4bb1-ad47-f0bd185aaa63",
+   "clip": "c9223814-29bb-486f-ad9f-c072cc1672e9",
+   "source": "rendered",
+   "chars": 27,
+   "would": 27,
+   "rederived": false
+  },
+  {
+   "id": "S0396L02U04",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L02",
+   "before": "the one near the entrance needs to stand",
+   "after": "the one near the entrance has to stand",
+   "italian": "quella vicino all'ingresso deve stare in piedi",
+   "old_clip": "bd9466d0-8c25-45d3-94b7-b43296acd964",
+   "clip": "5715a59a-0307-499c-a2bc-dc6a837fc8e0",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0396L02U05",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L02",
+   "before": "we don't need to stand here all day",
+   "after": "we don't have to stand here all day",
+   "italian": "non dobbiamo stare in piedi qui tutto il giorno",
+   "old_clip": "0b228069-684c-4abf-b535-711abfa36ed9",
+   "clip": "cdb578d9-143f-44ae-9e7b-9f2a2f831e02",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0396L03B03",
+   "kind": "build",
+   "seed": 396,
+   "lego": "S0396L03",
+   "before": "she needed to wait until I was ready",
+   "after": "she had to wait until I was ready",
+   "italian": "doveva aspettare finché non ero pronto",
+   "old_clip": "1a723eaf-163a-4812-a630-db8054fbb1cf",
+   "clip": "a739bd00-41c2-4146-a5d0-dab602544c6a",
+   "source": "rendered",
+   "chars": 33,
+   "would": 33,
+   "rederived": false
+  },
+  {
+   "id": "S0396L03U02",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L03",
+   "before": "she needed to stand until everything was ready",
+   "after": "she had to stand until everything was ready",
+   "italian": "doveva stare in piedi finché tutto non era pronto",
+   "old_clip": "8e97f091-46f0-40f5-9eb9-1caf48548d4c",
+   "clip": "d17c5f93-e41a-4723-8229-da5ad69837b5",
+   "source": "rendered",
+   "chars": 43,
+   "would": 43,
+   "rederived": false
+  },
+  {
+   "id": "S0396L03U03",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L03",
+   "before": "we need to wait until it's ready",
+   "after": "we have to wait until it's ready",
+   "italian": "dobbiamo aspettare finché non è pronto",
+   "old_clip": "cd5c6cf4-258e-47d1-892e-500ef0f0502b",
+   "clip": "412a454a-5cf4-4a31-879d-78feb6725383",
+   "source": "rendered",
+   "chars": 32,
+   "would": 32,
+   "rederived": false
+  },
+  {
+   "id": "S0396L03U06",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L03",
+   "before": "we don't need to wait until it's ready",
+   "after": "we don't have to wait until it's ready",
+   "italian": "non dobbiamo aspettare finché non è pronto",
+   "old_clip": "f850b335-c162-4212-8dee-476904424f44",
+   "clip": "56e1d4e9-2f03-49b1-a65f-7727f5310064",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0396L04U01",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L04",
+   "before": "we need to wait for everybody else",
+   "after": "we have to wait for everybody else",
+   "italian": "dobbiamo aspettare tutti gli altri",
+   "old_clip": "e6d4b402-c315-48b3-8847-6207ff42ed28",
+   "clip": "09fff0b7-9909-47da-8a92-70684e94daf9",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "S0396L05U01",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L05",
+   "before": "we need to wait until everybody else is ready",
+   "after": "we have to wait until everybody else is ready",
+   "italian": "dobbiamo aspettare finché tutti gli altri sono pronti",
+   "old_clip": "7f8522f4-fd3a-48cf-a53d-dc3512031c49",
+   "clip": "78c9b87e-bba1-4379-b3f7-27cbbd6e5213",
+   "source": "rendered",
+   "chars": 45,
+   "would": 45,
+   "rederived": false
+  },
+  {
+   "id": "S0396L05U04",
+   "kind": "use",
+   "seed": 396,
+   "lego": "S0396L05",
+   "before": "we don't need to stand until everybody else is ready",
+   "after": "we don't have to stand until everybody else is ready",
+   "italian": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+   "old_clip": "29ef530b-edfe-4ebc-aa1b-a8c16decb93f",
+   "clip": "3d664128-23ad-4c95-bf8d-c44eb1450ffa",
+   "source": "rendered",
+   "chars": 52,
+   "would": 52,
+   "rederived": false
+  },
+  {
+   "id": "seed396",
+   "kind": "seed",
+   "seed": 396,
+   "lego": "",
+   "before": "we don't need to stand until everybody else is ready",
+   "after": "we don't have to stand until everybody else is ready",
+   "italian": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+   "old_clip": "29ef530b-edfe-4ebc-aa1b-a8c16decb93f",
+   "clip": "3d664128-23ad-4c95-bf8d-c44eb1450ffa",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0396L01"
+    },
+    "before": {
+     "id": "06b471fc-2125-4f1e-9860-96c5fb789326",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": "S0396L01",
+     "known_text": "we don't need to",
+     "target_text": "non dobbiamo",
+     "known_audio_id": "1556cea7-6a73-4c64-90d1-0221a77cb4e2",
+     "target1_audio_id": "889816a9-6782-4651-a9fd-ba7e0809627c",
+     "target2_audio_id": "74698df9-7616-46db-bba4-419db04c3fb8",
+     "presentation_audio_id": "1de57b0e-2678-425d-b7d7-fa451f7fe11b"
+    },
+    "after": {
+     "id": "06b471fc-2125-4f1e-9860-96c5fb789326",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": "S0396L01",
+     "known_text": "we don't have to",
+     "target_text": "non dobbiamo",
+     "known_audio_id": "e1101344-af16-46fa-a86c-7c1ee31c44c1",
+     "target1_audio_id": "889816a9-6782-4651-a9fd-ba7e0809627c",
+     "target2_audio_id": "74698df9-7616-46db-bba4-419db04c3fb8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0396L01"
+    },
+    "before": {
+     "id": "06b471fc-2125-4f1e-9860-96c5fb789326",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": "S0396L01",
+     "known_audio_id": "e1101344-af16-46fa-a86c-7c1ee31c44c1",
+     "known_text": "we don't have to",
+     "target_text": "non dobbiamo",
+     "target1_audio_id": "889816a9-6782-4651-a9fd-ba7e0809627c",
+     "target2_audio_id": "74698df9-7616-46db-bba4-419db04c3fb8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "06b471fc-2125-4f1e-9860-96c5fb789326",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": "S0396L01",
+     "known_audio_id": "e1101344-af16-46fa-a86c-7c1ee31c44c1",
+     "known_text": "we don't have to",
+     "target_text": "non dobbiamo",
+     "target1_audio_id": "889816a9-6782-4651-a9fd-ba7e0809627c",
+     "target2_audio_id": "74698df9-7616-46db-bba4-419db04c3fb8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01B01",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to",
+     "target_text": "non dobbiamo",
+     "known_audio_id": "1556cea7-6a73-4c64-90d1-0221a77cb4e2",
+     "target1_audio_id": "889816a9-6782-4651-a9fd-ba7e0809627c",
+     "target2_audio_id": "74698df9-7616-46db-bba4-419db04c3fb8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01B01",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to",
+     "target_text": "non dobbiamo",
+     "known_audio_id": "e1101344-af16-46fa-a86c-7c1ee31c44c1",
+     "target1_audio_id": "889816a9-6782-4651-a9fd-ba7e0809627c",
+     "target2_audio_id": "74698df9-7616-46db-bba4-419db04c3fb8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01B01",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e1101344-af16-46fa-a86c-7c1ee31c44c1",
+     "known_text": "we don't have to",
+     "target_text": "non dobbiamo",
+     "target1_audio_id": "889816a9-6782-4651-a9fd-ba7e0809627c",
+     "target2_audio_id": "74698df9-7616-46db-bba4-419db04c3fb8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01B01",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e1101344-af16-46fa-a86c-7c1ee31c44c1",
+     "known_text": "we don't have to",
+     "target_text": "non dobbiamo",
+     "target1_audio_id": "889816a9-6782-4651-a9fd-ba7e0809627c",
+     "target2_audio_id": "74698df9-7616-46db-bba4-419db04c3fb8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01B02",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to speak",
+     "target_text": "non dobbiamo parlare",
+     "known_audio_id": "3ee6672f-5bf5-4912-a9bb-a5916779ae94",
+     "target1_audio_id": "17fc0ecf-d752-40a1-9426-de89d54b59e4",
+     "target2_audio_id": "8c2761fa-7030-410e-94f9-008cdfa6ce85",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01B02",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to speak",
+     "target_text": "non dobbiamo parlare",
+     "known_audio_id": "bf571afd-3b9d-482c-86c6-2ed3529b43e2",
+     "target1_audio_id": "17fc0ecf-d752-40a1-9426-de89d54b59e4",
+     "target2_audio_id": "8c2761fa-7030-410e-94f9-008cdfa6ce85",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01B02",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bf571afd-3b9d-482c-86c6-2ed3529b43e2",
+     "known_text": "we don't have to speak",
+     "target_text": "non dobbiamo parlare",
+     "target1_audio_id": "17fc0ecf-d752-40a1-9426-de89d54b59e4",
+     "target2_audio_id": "8c2761fa-7030-410e-94f9-008cdfa6ce85",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01B02",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bf571afd-3b9d-482c-86c6-2ed3529b43e2",
+     "known_text": "we don't have to speak",
+     "target_text": "non dobbiamo parlare",
+     "target1_audio_id": "17fc0ecf-d752-40a1-9426-de89d54b59e4",
+     "target2_audio_id": "8c2761fa-7030-410e-94f9-008cdfa6ce85",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01B03",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to ask",
+     "target_text": "non dobbiamo chiedere",
+     "known_audio_id": "70ecdfae-e3d5-4019-ab5a-cd595ee4a22d",
+     "target1_audio_id": "7bf4a47e-84e3-44db-80e3-b7c7c886b281",
+     "target2_audio_id": "3b757d9d-d15d-4fc0-886a-21bd2ed26b01",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01B03",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to ask",
+     "target_text": "non dobbiamo chiedere",
+     "known_audio_id": "5e26fe9c-cf76-4a4f-a415-4cf576f2db7d",
+     "target1_audio_id": "7bf4a47e-84e3-44db-80e3-b7c7c886b281",
+     "target2_audio_id": "3b757d9d-d15d-4fc0-886a-21bd2ed26b01",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01B03",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5e26fe9c-cf76-4a4f-a415-4cf576f2db7d",
+     "known_text": "we don't have to ask",
+     "target_text": "non dobbiamo chiedere",
+     "target1_audio_id": "7bf4a47e-84e3-44db-80e3-b7c7c886b281",
+     "target2_audio_id": "3b757d9d-d15d-4fc0-886a-21bd2ed26b01",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01B03",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5e26fe9c-cf76-4a4f-a415-4cf576f2db7d",
+     "known_text": "we don't have to ask",
+     "target_text": "non dobbiamo chiedere",
+     "target1_audio_id": "7bf4a47e-84e3-44db-80e3-b7c7c886b281",
+     "target2_audio_id": "3b757d9d-d15d-4fc0-886a-21bd2ed26b01",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U01",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to ask her about that",
+     "target_text": "non dobbiamo chiedere a lei di quello",
+     "known_audio_id": "d6e8236f-a97f-44fc-a184-2b0e2771887a",
+     "target1_audio_id": "15d9b1b0-b6d8-47b1-86ca-4b8a8376e68c",
+     "target2_audio_id": "deef0313-8a43-4684-9457-dd9734d05edf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U01",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to ask her about that",
+     "target_text": "non dobbiamo chiedere a lei di quello",
+     "known_audio_id": "9712da00-c7f9-4523-b95b-015df9749189",
+     "target1_audio_id": "15d9b1b0-b6d8-47b1-86ca-4b8a8376e68c",
+     "target2_audio_id": "deef0313-8a43-4684-9457-dd9734d05edf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U01",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9712da00-c7f9-4523-b95b-015df9749189",
+     "known_text": "we don't have to ask her about that",
+     "target_text": "non dobbiamo chiedere a lei di quello",
+     "target1_audio_id": "15d9b1b0-b6d8-47b1-86ca-4b8a8376e68c",
+     "target2_audio_id": "deef0313-8a43-4684-9457-dd9734d05edf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U01",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9712da00-c7f9-4523-b95b-015df9749189",
+     "known_text": "we don't have to ask her about that",
+     "target_text": "non dobbiamo chiedere a lei di quello",
+     "target1_audio_id": "15d9b1b0-b6d8-47b1-86ca-4b8a8376e68c",
+     "target2_audio_id": "deef0313-8a43-4684-9457-dd9734d05edf",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U02",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to put it in the garden",
+     "target_text": "non dobbiamo metterlo in giardino",
+     "known_audio_id": "7b2bff4d-85ed-4f01-b3af-4b8238835f9f",
+     "target1_audio_id": "d5dbd4e4-2216-4090-b597-a3d2fc8a8b97",
+     "target2_audio_id": "85dfe4a3-309d-4478-ad5e-976b2c11e4e0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U02",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to put it in the garden",
+     "target_text": "non dobbiamo metterlo in giardino",
+     "known_audio_id": "58239c6d-1cd0-4fa7-9d0f-6a27c2d5ef2f",
+     "target1_audio_id": "d5dbd4e4-2216-4090-b597-a3d2fc8a8b97",
+     "target2_audio_id": "85dfe4a3-309d-4478-ad5e-976b2c11e4e0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U02",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "58239c6d-1cd0-4fa7-9d0f-6a27c2d5ef2f",
+     "known_text": "we don't have to put it in the garden",
+     "target_text": "non dobbiamo metterlo in giardino",
+     "target1_audio_id": "d5dbd4e4-2216-4090-b597-a3d2fc8a8b97",
+     "target2_audio_id": "85dfe4a3-309d-4478-ad5e-976b2c11e4e0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U02",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "58239c6d-1cd0-4fa7-9d0f-6a27c2d5ef2f",
+     "known_text": "we don't have to put it in the garden",
+     "target_text": "non dobbiamo metterlo in giardino",
+     "target1_audio_id": "d5dbd4e4-2216-4090-b597-a3d2fc8a8b97",
+     "target2_audio_id": "85dfe4a3-309d-4478-ad5e-976b2c11e4e0",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U03",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to turn left at the next corner",
+     "target_text": "non dobbiamo girare a sinistra al prossimo angolo",
+     "known_audio_id": "6171a9c9-8a69-4df7-8eac-eaf009ae15ab",
+     "target1_audio_id": "5b527376-8f62-4ddf-982e-cc2db9e97188",
+     "target2_audio_id": "b3da4ada-fb6a-4d57-b164-dd6fdffcf584",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U03",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to turn left at the next corner",
+     "target_text": "non dobbiamo girare a sinistra al prossimo angolo",
+     "known_audio_id": "4091b92d-0d60-4e3a-8c8b-150ab3763010",
+     "target1_audio_id": "5b527376-8f62-4ddf-982e-cc2db9e97188",
+     "target2_audio_id": "b3da4ada-fb6a-4d57-b164-dd6fdffcf584",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U03",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4091b92d-0d60-4e3a-8c8b-150ab3763010",
+     "known_text": "we don't have to turn left at the next corner",
+     "target_text": "non dobbiamo girare a sinistra al prossimo angolo",
+     "target1_audio_id": "5b527376-8f62-4ddf-982e-cc2db9e97188",
+     "target2_audio_id": "b3da4ada-fb6a-4d57-b164-dd6fdffcf584",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U03",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4091b92d-0d60-4e3a-8c8b-150ab3763010",
+     "known_text": "we don't have to turn left at the next corner",
+     "target_text": "non dobbiamo girare a sinistra al prossimo angolo",
+     "target1_audio_id": "5b527376-8f62-4ddf-982e-cc2db9e97188",
+     "target2_audio_id": "b3da4ada-fb6a-4d57-b164-dd6fdffcf584",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U04",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to travel to Africa",
+     "target_text": "non dobbiamo viaggiare in Africa",
+     "known_audio_id": "18bb86e6-f9fa-4b52-907b-d34e1f43187e",
+     "target1_audio_id": "c901d6cf-a45d-4761-8415-a69237aa2f77",
+     "target2_audio_id": "e64d6ffd-ae7a-4e85-aa61-d07eb216a862",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U04",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to travel to Africa",
+     "target_text": "non dobbiamo viaggiare in Africa",
+     "known_audio_id": "732d9593-090f-4fc5-9e42-9d614c2b8375",
+     "target1_audio_id": "c901d6cf-a45d-4761-8415-a69237aa2f77",
+     "target2_audio_id": "e64d6ffd-ae7a-4e85-aa61-d07eb216a862",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U04",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "732d9593-090f-4fc5-9e42-9d614c2b8375",
+     "known_text": "we don't have to travel to Africa",
+     "target_text": "non dobbiamo viaggiare in Africa",
+     "target1_audio_id": "c901d6cf-a45d-4761-8415-a69237aa2f77",
+     "target2_audio_id": "e64d6ffd-ae7a-4e85-aa61-d07eb216a862",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U04",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "732d9593-090f-4fc5-9e42-9d614c2b8375",
+     "known_text": "we don't have to travel to Africa",
+     "target_text": "non dobbiamo viaggiare in Africa",
+     "target1_audio_id": "c901d6cf-a45d-4761-8415-a69237aa2f77",
+     "target2_audio_id": "e64d6ffd-ae7a-4e85-aa61-d07eb216a862",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U05",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to follow",
+     "target_text": "non dobbiamo seguire",
+     "known_audio_id": "95ac5cdb-1f27-4043-a086-b65eaebb7654",
+     "target1_audio_id": "32812c18-bf0f-47e4-b333-5eb7a1c0f225",
+     "target2_audio_id": "baa1ecc1-016e-4860-83b3-d4b2ca5f953f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U05",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to follow",
+     "target_text": "non dobbiamo seguire",
+     "known_audio_id": "2da7c4c2-82f9-4d84-9e5a-1887ef3cff0b",
+     "target1_audio_id": "32812c18-bf0f-47e4-b333-5eb7a1c0f225",
+     "target2_audio_id": "baa1ecc1-016e-4860-83b3-d4b2ca5f953f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L01U05",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2da7c4c2-82f9-4d84-9e5a-1887ef3cff0b",
+     "known_text": "we don't have to follow",
+     "target_text": "non dobbiamo seguire",
+     "target1_audio_id": "32812c18-bf0f-47e4-b333-5eb7a1c0f225",
+     "target2_audio_id": "baa1ecc1-016e-4860-83b3-d4b2ca5f953f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L01U05",
+     "seed_number": 396,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2da7c4c2-82f9-4d84-9e5a-1887ef3cff0b",
+     "known_text": "we don't have to follow",
+     "target_text": "non dobbiamo seguire",
+     "target1_audio_id": "32812c18-bf0f-47e4-b333-5eb7a1c0f225",
+     "target2_audio_id": "baa1ecc1-016e-4860-83b3-d4b2ca5f953f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02B02",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't need to stand",
+     "target_text": "non dobbiamo stare in piedi",
+     "known_audio_id": "8f086870-a976-421e-9feb-b1fc03cb118d",
+     "target1_audio_id": "d864b1be-7cce-4fd1-9a21-79f36d43febc",
+     "target2_audio_id": "0f90717a-c6cf-43bf-8d36-d4ae230985c8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02B02",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't have to stand",
+     "target_text": "non dobbiamo stare in piedi",
+     "known_audio_id": "b1396ab3-ad47-4609-aa61-cabfb0319f82",
+     "target1_audio_id": "d864b1be-7cce-4fd1-9a21-79f36d43febc",
+     "target2_audio_id": "0f90717a-c6cf-43bf-8d36-d4ae230985c8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02B02",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b1396ab3-ad47-4609-aa61-cabfb0319f82",
+     "known_text": "we don't have to stand",
+     "target_text": "non dobbiamo stare in piedi",
+     "target1_audio_id": "d864b1be-7cce-4fd1-9a21-79f36d43febc",
+     "target2_audio_id": "0f90717a-c6cf-43bf-8d36-d4ae230985c8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02B02",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "b1396ab3-ad47-4609-aa61-cabfb0319f82",
+     "known_text": "we don't have to stand",
+     "target_text": "non dobbiamo stare in piedi",
+     "target1_audio_id": "d864b1be-7cce-4fd1-9a21-79f36d43febc",
+     "target2_audio_id": "0f90717a-c6cf-43bf-8d36-d4ae230985c8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02B03",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she needs to stand",
+     "target_text": "deve stare in piedi",
+     "known_audio_id": "a99cc978-1802-4063-9361-ae8ea0fb33fb",
+     "target1_audio_id": "912b53b1-00c0-4802-916a-cf48d6b6d5c1",
+     "target2_audio_id": "8c71f7d4-6c27-404e-964c-bc65fb4fc487",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02B03",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she has to stand",
+     "target_text": "deve stare in piedi",
+     "known_audio_id": "fd2e7b6d-b8bb-44d8-91e4-3f553e20edbe",
+     "target1_audio_id": "912b53b1-00c0-4802-916a-cf48d6b6d5c1",
+     "target2_audio_id": "8c71f7d4-6c27-404e-964c-bc65fb4fc487",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02B03",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "fd2e7b6d-b8bb-44d8-91e4-3f553e20edbe",
+     "known_text": "she has to stand",
+     "target_text": "deve stare in piedi",
+     "target1_audio_id": "912b53b1-00c0-4802-916a-cf48d6b6d5c1",
+     "target2_audio_id": "8c71f7d4-6c27-404e-964c-bc65fb4fc487",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02B03",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "fd2e7b6d-b8bb-44d8-91e4-3f553e20edbe",
+     "known_text": "she has to stand",
+     "target_text": "deve stare in piedi",
+     "target1_audio_id": "912b53b1-00c0-4802-916a-cf48d6b6d5c1",
+     "target2_audio_id": "8c71f7d4-6c27-404e-964c-bc65fb4fc487",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02U01",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't need to stand here",
+     "target_text": "non dobbiamo stare in piedi qui",
+     "known_audio_id": "c2f3036e-6936-4bb1-ad47-f0bd185aaa63",
+     "target1_audio_id": "aa6c7819-13fc-4182-8e49-03cbcee78262",
+     "target2_audio_id": "9e40ea25-672c-4332-a109-61a688639b55",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02U01",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't have to stand here",
+     "target_text": "non dobbiamo stare in piedi qui",
+     "known_audio_id": "c9223814-29bb-486f-ad9f-c072cc1672e9",
+     "target1_audio_id": "aa6c7819-13fc-4182-8e49-03cbcee78262",
+     "target2_audio_id": "9e40ea25-672c-4332-a109-61a688639b55",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02U01",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c9223814-29bb-486f-ad9f-c072cc1672e9",
+     "known_text": "we don't have to stand here",
+     "target_text": "non dobbiamo stare in piedi qui",
+     "target1_audio_id": "aa6c7819-13fc-4182-8e49-03cbcee78262",
+     "target2_audio_id": "9e40ea25-672c-4332-a109-61a688639b55",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02U01",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c9223814-29bb-486f-ad9f-c072cc1672e9",
+     "known_text": "we don't have to stand here",
+     "target_text": "non dobbiamo stare in piedi qui",
+     "target1_audio_id": "aa6c7819-13fc-4182-8e49-03cbcee78262",
+     "target2_audio_id": "9e40ea25-672c-4332-a109-61a688639b55",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02U04",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the one near the entrance needs to stand",
+     "target_text": "quella vicino all'ingresso deve stare in piedi",
+     "known_audio_id": "bd9466d0-8c25-45d3-94b7-b43296acd964",
+     "target1_audio_id": "584cce3e-e209-49c9-beb6-9903d5b36c2a",
+     "target2_audio_id": "3cf17e56-28b1-41a1-87ef-dead348d03fa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02U04",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "the one near the entrance has to stand",
+     "target_text": "quella vicino all'ingresso deve stare in piedi",
+     "known_audio_id": "5715a59a-0307-499c-a2bc-dc6a837fc8e0",
+     "target1_audio_id": "584cce3e-e209-49c9-beb6-9903d5b36c2a",
+     "target2_audio_id": "3cf17e56-28b1-41a1-87ef-dead348d03fa",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02U04",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5715a59a-0307-499c-a2bc-dc6a837fc8e0",
+     "known_text": "the one near the entrance has to stand",
+     "target_text": "quella vicino all'ingresso deve stare in piedi",
+     "target1_audio_id": "584cce3e-e209-49c9-beb6-9903d5b36c2a",
+     "target2_audio_id": "3cf17e56-28b1-41a1-87ef-dead348d03fa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02U04",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "5715a59a-0307-499c-a2bc-dc6a837fc8e0",
+     "known_text": "the one near the entrance has to stand",
+     "target_text": "quella vicino all'ingresso deve stare in piedi",
+     "target1_audio_id": "584cce3e-e209-49c9-beb6-9903d5b36c2a",
+     "target2_audio_id": "3cf17e56-28b1-41a1-87ef-dead348d03fa",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02U05",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't need to stand here all day",
+     "target_text": "non dobbiamo stare in piedi qui tutto il giorno",
+     "known_audio_id": "0b228069-684c-4abf-b535-711abfa36ed9",
+     "target1_audio_id": "0d706939-26b8-47ad-ba35-fb1db21777a5",
+     "target2_audio_id": "edfad2a5-537a-4284-b5b5-129839e901d9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02U05",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't have to stand here all day",
+     "target_text": "non dobbiamo stare in piedi qui tutto il giorno",
+     "known_audio_id": "cdb578d9-143f-44ae-9e7b-9f2a2f831e02",
+     "target1_audio_id": "0d706939-26b8-47ad-ba35-fb1db21777a5",
+     "target2_audio_id": "edfad2a5-537a-4284-b5b5-129839e901d9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L02U05",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "cdb578d9-143f-44ae-9e7b-9f2a2f831e02",
+     "known_text": "we don't have to stand here all day",
+     "target_text": "non dobbiamo stare in piedi qui tutto il giorno",
+     "target1_audio_id": "0d706939-26b8-47ad-ba35-fb1db21777a5",
+     "target2_audio_id": "edfad2a5-537a-4284-b5b5-129839e901d9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L02U05",
+     "seed_number": 396,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "cdb578d9-143f-44ae-9e7b-9f2a2f831e02",
+     "known_text": "we don't have to stand here all day",
+     "target_text": "non dobbiamo stare in piedi qui tutto il giorno",
+     "target1_audio_id": "0d706939-26b8-47ad-ba35-fb1db21777a5",
+     "target2_audio_id": "edfad2a5-537a-4284-b5b5-129839e901d9",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L03B03",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she needed to wait until I was ready",
+     "target_text": "doveva aspettare finché non ero pronto",
+     "known_audio_id": "1a723eaf-163a-4812-a630-db8054fbb1cf",
+     "target1_audio_id": "fc491954-ee8f-430c-8dff-db9ad3556e57",
+     "target2_audio_id": "866d7fa6-2028-485d-bb93-1d6247318a22",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L03B03",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she had to wait until I was ready",
+     "target_text": "doveva aspettare finché non ero pronto",
+     "known_audio_id": "a739bd00-41c2-4146-a5d0-dab602544c6a",
+     "target1_audio_id": "fc491954-ee8f-430c-8dff-db9ad3556e57",
+     "target2_audio_id": "866d7fa6-2028-485d-bb93-1d6247318a22",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L03B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L03B03",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "a739bd00-41c2-4146-a5d0-dab602544c6a",
+     "known_text": "she had to wait until I was ready",
+     "target_text": "doveva aspettare finché non ero pronto",
+     "target1_audio_id": "fc491954-ee8f-430c-8dff-db9ad3556e57",
+     "target2_audio_id": "866d7fa6-2028-485d-bb93-1d6247318a22",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L03B03",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "a739bd00-41c2-4146-a5d0-dab602544c6a",
+     "known_text": "she had to wait until I was ready",
+     "target_text": "doveva aspettare finché non ero pronto",
+     "target1_audio_id": "fc491954-ee8f-430c-8dff-db9ad3556e57",
+     "target2_audio_id": "866d7fa6-2028-485d-bb93-1d6247318a22",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L03U02",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she needed to stand until everything was ready",
+     "target_text": "doveva stare in piedi finché tutto non era pronto",
+     "known_audio_id": "8e97f091-46f0-40f5-9eb9-1caf48548d4c",
+     "target1_audio_id": "39b27039-a192-463c-a8c4-b172a40f6275",
+     "target2_audio_id": "5dfad42b-188f-449c-95b9-442133ed9dee",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L03U02",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "she had to stand until everything was ready",
+     "target_text": "doveva stare in piedi finché tutto non era pronto",
+     "known_audio_id": "d17c5f93-e41a-4723-8229-da5ad69837b5",
+     "target1_audio_id": "39b27039-a192-463c-a8c4-b172a40f6275",
+     "target2_audio_id": "5dfad42b-188f-449c-95b9-442133ed9dee",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L03U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L03U02",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "d17c5f93-e41a-4723-8229-da5ad69837b5",
+     "known_text": "she had to stand until everything was ready",
+     "target_text": "doveva stare in piedi finché tutto non era pronto",
+     "target1_audio_id": "39b27039-a192-463c-a8c4-b172a40f6275",
+     "target2_audio_id": "5dfad42b-188f-449c-95b9-442133ed9dee",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L03U02",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "d17c5f93-e41a-4723-8229-da5ad69837b5",
+     "known_text": "she had to stand until everything was ready",
+     "target_text": "doveva stare in piedi finché tutto non era pronto",
+     "target1_audio_id": "39b27039-a192-463c-a8c4-b172a40f6275",
+     "target2_audio_id": "5dfad42b-188f-449c-95b9-442133ed9dee",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L03U03",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we need to wait until it's ready",
+     "target_text": "dobbiamo aspettare finché non è pronto",
+     "known_audio_id": "cd5c6cf4-258e-47d1-892e-500ef0f0502b",
+     "target1_audio_id": "0346b647-e7bd-47bc-8d42-9f7bbc401572",
+     "target2_audio_id": "e41c3c05-b87e-45b1-b642-1a8e62a3a418",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L03U03",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we have to wait until it's ready",
+     "target_text": "dobbiamo aspettare finché non è pronto",
+     "known_audio_id": "412a454a-5cf4-4a31-879d-78feb6725383",
+     "target1_audio_id": "0346b647-e7bd-47bc-8d42-9f7bbc401572",
+     "target2_audio_id": "e41c3c05-b87e-45b1-b642-1a8e62a3a418",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L03U03",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "412a454a-5cf4-4a31-879d-78feb6725383",
+     "known_text": "we have to wait until it's ready",
+     "target_text": "dobbiamo aspettare finché non è pronto",
+     "target1_audio_id": "0346b647-e7bd-47bc-8d42-9f7bbc401572",
+     "target2_audio_id": "e41c3c05-b87e-45b1-b642-1a8e62a3a418",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L03U03",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "412a454a-5cf4-4a31-879d-78feb6725383",
+     "known_text": "we have to wait until it's ready",
+     "target_text": "dobbiamo aspettare finché non è pronto",
+     "target1_audio_id": "0346b647-e7bd-47bc-8d42-9f7bbc401572",
+     "target2_audio_id": "e41c3c05-b87e-45b1-b642-1a8e62a3a418",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L03U06",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we don't need to wait until it's ready",
+     "target_text": "non dobbiamo aspettare finché non è pronto",
+     "known_audio_id": "f850b335-c162-4212-8dee-476904424f44",
+     "target1_audio_id": "5bf8b03b-a597-453f-b8a9-b454624122b5",
+     "target2_audio_id": "8ccd863e-d496-49af-9d27-30d070313cc1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L03U06",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we don't have to wait until it's ready",
+     "target_text": "non dobbiamo aspettare finché non è pronto",
+     "known_audio_id": "56e1d4e9-2f03-49b1-a65f-7727f5310064",
+     "target1_audio_id": "5bf8b03b-a597-453f-b8a9-b454624122b5",
+     "target2_audio_id": "8ccd863e-d496-49af-9d27-30d070313cc1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L03U06",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "56e1d4e9-2f03-49b1-a65f-7727f5310064",
+     "known_text": "we don't have to wait until it's ready",
+     "target_text": "non dobbiamo aspettare finché non è pronto",
+     "target1_audio_id": "5bf8b03b-a597-453f-b8a9-b454624122b5",
+     "target2_audio_id": "8ccd863e-d496-49af-9d27-30d070313cc1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L03U06",
+     "seed_number": 396,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "56e1d4e9-2f03-49b1-a65f-7727f5310064",
+     "known_text": "we don't have to wait until it's ready",
+     "target_text": "non dobbiamo aspettare finché non è pronto",
+     "target1_audio_id": "5bf8b03b-a597-453f-b8a9-b454624122b5",
+     "target2_audio_id": "8ccd863e-d496-49af-9d27-30d070313cc1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 36,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L04U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L04U01",
+     "seed_number": 396,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "we need to wait for everybody else",
+     "target_text": "dobbiamo aspettare tutti gli altri",
+     "known_audio_id": "e6d4b402-c315-48b3-8847-6207ff42ed28",
+     "target1_audio_id": "e50d4858-fd70-4249-a180-644ca5a5bbb8",
+     "target2_audio_id": "ae5547f9-be59-4141-b2b0-5e689471a3ed",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L04U01",
+     "seed_number": 396,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "we have to wait for everybody else",
+     "target_text": "dobbiamo aspettare tutti gli altri",
+     "known_audio_id": "09fff0b7-9909-47da-8a92-70684e94daf9",
+     "target1_audio_id": "e50d4858-fd70-4249-a180-644ca5a5bbb8",
+     "target2_audio_id": "ae5547f9-be59-4141-b2b0-5e689471a3ed",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L04U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L04U01",
+     "seed_number": 396,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "09fff0b7-9909-47da-8a92-70684e94daf9",
+     "known_text": "we have to wait for everybody else",
+     "target_text": "dobbiamo aspettare tutti gli altri",
+     "target1_audio_id": "e50d4858-fd70-4249-a180-644ca5a5bbb8",
+     "target2_audio_id": "ae5547f9-be59-4141-b2b0-5e689471a3ed",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L04U01",
+     "seed_number": 396,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "09fff0b7-9909-47da-8a92-70684e94daf9",
+     "known_text": "we have to wait for everybody else",
+     "target_text": "dobbiamo aspettare tutti gli altri",
+     "target1_audio_id": "e50d4858-fd70-4249-a180-644ca5a5bbb8",
+     "target2_audio_id": "ae5547f9-be59-4141-b2b0-5e689471a3ed",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 38,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L05U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L05U01",
+     "seed_number": 396,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_text": "we need to wait until everybody else is ready",
+     "target_text": "dobbiamo aspettare finché tutti gli altri sono pronti",
+     "known_audio_id": "7f8522f4-fd3a-48cf-a53d-dc3512031c49",
+     "target1_audio_id": "aaaf74a6-024e-4eb4-9491-9bc4f6b312ce",
+     "target2_audio_id": "f83c6f82-e684-4695-8d6f-d5c63eeac46e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L05U01",
+     "seed_number": 396,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_text": "we have to wait until everybody else is ready",
+     "target_text": "dobbiamo aspettare finché tutti gli altri sono pronti",
+     "known_audio_id": "78c9b87e-bba1-4379-b3f7-27cbbd6e5213",
+     "target1_audio_id": "aaaf74a6-024e-4eb4-9491-9bc4f6b312ce",
+     "target2_audio_id": "f83c6f82-e684-4695-8d6f-d5c63eeac46e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L05U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L05U01",
+     "seed_number": 396,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_audio_id": "78c9b87e-bba1-4379-b3f7-27cbbd6e5213",
+     "known_text": "we have to wait until everybody else is ready",
+     "target_text": "dobbiamo aspettare finché tutti gli altri sono pronti",
+     "target1_audio_id": "aaaf74a6-024e-4eb4-9491-9bc4f6b312ce",
+     "target2_audio_id": "f83c6f82-e684-4695-8d6f-d5c63eeac46e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L05U01",
+     "seed_number": 396,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_audio_id": "78c9b87e-bba1-4379-b3f7-27cbbd6e5213",
+     "known_text": "we have to wait until everybody else is ready",
+     "target_text": "dobbiamo aspettare finché tutti gli altri sono pronti",
+     "target1_audio_id": "aaaf74a6-024e-4eb4-9491-9bc4f6b312ce",
+     "target2_audio_id": "f83c6f82-e684-4695-8d6f-d5c63eeac46e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 40,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L05U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L05U04",
+     "seed_number": 396,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_text": "we don't need to stand until everybody else is ready",
+     "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+     "known_audio_id": "29ef530b-edfe-4ebc-aa1b-a8c16decb93f",
+     "target1_audio_id": "f47cbc07-51f3-4670-9fb3-c6e6b336d50d",
+     "target2_audio_id": "0709f363-5ff0-44b4-9baa-f98bf9d81396",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L05U04",
+     "seed_number": 396,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_text": "we don't have to stand until everybody else is ready",
+     "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+     "known_audio_id": "3d664128-23ad-4c95-bf8d-c44eb1450ffa",
+     "target1_audio_id": "f47cbc07-51f3-4670-9fb3-c6e6b336d50d",
+     "target2_audio_id": "0709f363-5ff0-44b4-9baa-f98bf9d81396",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0396L05U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0396L05U04",
+     "seed_number": 396,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_audio_id": "3d664128-23ad-4c95-bf8d-c44eb1450ffa",
+     "known_text": "we don't have to stand until everybody else is ready",
+     "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+     "target1_audio_id": "f47cbc07-51f3-4670-9fb3-c6e6b336d50d",
+     "target2_audio_id": "0709f363-5ff0-44b4-9baa-f98bf9d81396",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0396L05U04",
+     "seed_number": 396,
+     "lego_index": 5,
+     "lego_id": null,
+     "known_audio_id": "3d664128-23ad-4c95-bf8d-c44eb1450ffa",
+     "known_text": "we don't have to stand until everybody else is ready",
+     "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+     "target1_audio_id": "f47cbc07-51f3-4670-9fb3-c6e6b336d50d",
+     "target2_audio_id": "0709f363-5ff0-44b4-9baa-f98bf9d81396",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 42,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 396
+    },
+    "before": {
+     "id": "6fbfcd4f-f8de-441c-bbe5-e0bffe91a7a6",
+     "seed_number": 396,
+     "known_text": "we don't need to stand until everybody else is ready",
+     "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+     "known_audio_id": "29ef530b-edfe-4ebc-aa1b-a8c16decb93f",
+     "target1_audio_id": "f47cbc07-51f3-4670-9fb3-c6e6b336d50d",
+     "target2_audio_id": "0709f363-5ff0-44b4-9baa-f98bf9d81396"
+    },
+    "after": {
+     "id": "6fbfcd4f-f8de-441c-bbe5-e0bffe91a7a6",
+     "seed_number": 396,
+     "known_text": "we don't have to stand until everybody else is ready",
+     "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+     "known_audio_id": "3d664128-23ad-4c95-bf8d-c44eb1450ffa",
+     "target1_audio_id": "f47cbc07-51f3-4670-9fb3-c6e6b336d50d",
+     "target2_audio_id": "0709f363-5ff0-44b4-9baa-f98bf9d81396"
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 396
+    },
+    "before": {
+     "id": "6fbfcd4f-f8de-441c-bbe5-e0bffe91a7a6",
+     "seed_number": 396,
+     "known_audio_id": "3d664128-23ad-4c95-bf8d-c44eb1450ffa",
+     "known_text": "we don't have to stand until everybody else is ready",
+     "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+     "target1_audio_id": "f47cbc07-51f3-4670-9fb3-c6e6b336d50d",
+     "target2_audio_id": "0709f363-5ff0-44b4-9baa-f98bf9d81396"
+    },
+    "after": {
+     "id": "6fbfcd4f-f8de-441c-bbe5-e0bffe91a7a6",
+     "seed_number": 396,
+     "known_audio_id": "3d664128-23ad-4c95-bf8d-c44eb1450ffa",
+     "known_text": "we don't have to stand until everybody else is ready",
+     "target_text": "non dobbiamo stare in piedi finché tutti gli altri sono pronti",
+     "target1_audio_id": "f47cbc07-51f3-4670-9fb3-c6e6b336d50d",
+     "target2_audio_id": "0709f363-5ff0-44b4-9baa-f98bf9d81396"
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0396L01"
+     ]
+    },
+    "skipped": true,
+    "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 396,
+    "set": {
+     "known_text": "we don't need to stand until everybody else is ready",
+     "known_audio_id": "29ef530b-edfe-4ebc-aa1b-a8c16decb93f"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L05U04",
+    "set": {
+     "known_text": "we don't need to stand until everybody else is ready",
+     "known_audio_id": "29ef530b-edfe-4ebc-aa1b-a8c16decb93f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L05U01",
+    "set": {
+     "known_text": "we need to wait until everybody else is ready",
+     "known_audio_id": "7f8522f4-fd3a-48cf-a53d-dc3512031c49"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L04U01",
+    "set": {
+     "known_text": "we need to wait for everybody else",
+     "known_audio_id": "e6d4b402-c315-48b3-8847-6207ff42ed28"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L03U06",
+    "set": {
+     "known_text": "we don't need to wait until it's ready",
+     "known_audio_id": "f850b335-c162-4212-8dee-476904424f44"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L03U03",
+    "set": {
+     "known_text": "we need to wait until it's ready",
+     "known_audio_id": "cd5c6cf4-258e-47d1-892e-500ef0f0502b"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L03U02",
+    "set": {
+     "known_text": "she needed to stand until everything was ready",
+     "known_audio_id": "8e97f091-46f0-40f5-9eb9-1caf48548d4c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L03B03",
+    "set": {
+     "known_text": "she needed to wait until I was ready",
+     "known_audio_id": "1a723eaf-163a-4812-a630-db8054fbb1cf"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L02U05",
+    "set": {
+     "known_text": "we don't need to stand here all day",
+     "known_audio_id": "0b228069-684c-4abf-b535-711abfa36ed9"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L02U04",
+    "set": {
+     "known_text": "the one near the entrance needs to stand",
+     "known_audio_id": "bd9466d0-8c25-45d3-94b7-b43296acd964"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L02U01",
+    "set": {
+     "known_text": "we don't need to stand here",
+     "known_audio_id": "c2f3036e-6936-4bb1-ad47-f0bd185aaa63"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L02B03",
+    "set": {
+     "known_text": "she needs to stand",
+     "known_audio_id": "a99cc978-1802-4063-9361-ae8ea0fb33fb"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L02B02",
+    "set": {
+     "known_text": "we don't need to stand",
+     "known_audio_id": "8f086870-a976-421e-9feb-b1fc03cb118d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L01U05",
+    "set": {
+     "known_text": "we don't need to follow",
+     "known_audio_id": "95ac5cdb-1f27-4043-a086-b65eaebb7654"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L01U04",
+    "set": {
+     "known_text": "we don't need to travel to Africa",
+     "known_audio_id": "18bb86e6-f9fa-4b52-907b-d34e1f43187e"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L01U03",
+    "set": {
+     "known_text": "we don't need to turn left at the next corner",
+     "known_audio_id": "6171a9c9-8a69-4df7-8eac-eaf009ae15ab"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L01U02",
+    "set": {
+     "known_text": "we don't need to put it in the garden",
+     "known_audio_id": "7b2bff4d-85ed-4f01-b3af-4b8238835f9f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L01U01",
+    "set": {
+     "known_text": "we don't need to ask her about that",
+     "known_audio_id": "d6e8236f-a97f-44fc-a184-2b0e2771887a"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L01B03",
+    "set": {
+     "known_text": "we don't need to ask",
+     "known_audio_id": "70ecdfae-e3d5-4019-ab5a-cd595ee4a22d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L01B02",
+    "set": {
+     "known_text": "we don't need to speak",
+     "known_audio_id": "3ee6672f-5bf5-4912-a9bb-a5916779ae94"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0396L01B01",
+    "set": {
+     "known_text": "we don't need to",
+     "known_audio_id": "1556cea7-6a73-4c64-90d1-0221a77cb4e2"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "06b471fc-2125-4f1e-9860-96c5fb789326",
+    "set": {
+     "known_text": "we don't need to",
+     "known_audio_id": "1556cea7-6a73-4c64-90d1-0221a77cb4e2",
+     "presentation_audio_id": "1de57b0e-2678-425d-b7d7-fa451f7fe11b"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

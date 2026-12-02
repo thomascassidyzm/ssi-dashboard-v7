@@ -1,0 +1,1361 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0418L01",
+   "set": {
+    "known_text": "they have to",
+    "components": [
+     {
+      "known": "they have to",
+      "target": "devono"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "they need to",
+    "target_text": "devono"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0418L01",
+   "slot": "known",
+   "audio_id": "4db60cfb-05ea-428f-a24b-2a9175bdfac8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L01B01",
+   "set": {
+    "known_text": "they have to"
+   },
+   "expect": {
+    "known_text": "they need to",
+    "target_text": "devono"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L01B01",
+   "slot": "known",
+   "audio_id": "4db60cfb-05ea-428f-a24b-2a9175bdfac8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L01B02",
+   "set": {
+    "known_text": "they have to speak"
+   },
+   "expect": {
+    "known_text": "they need to speak",
+    "target_text": "devono parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L01B02",
+   "slot": "known",
+   "audio_id": "18e1893f-5fb0-40ff-b0d4-81dacc176bad"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L01B03",
+   "set": {
+    "known_text": "they have to ask"
+   },
+   "expect": {
+    "known_text": "they need to ask",
+    "target_text": "devono chiedere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L01B03",
+   "slot": "known",
+   "audio_id": "02e2367b-ae49-4e72-8caf-9ec0253a286c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L01U01",
+   "set": {
+    "known_text": "they have to eat tonight"
+   },
+   "expect": {
+    "known_text": "they need to eat tonight",
+    "target_text": "devono mangiare stasera"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L01U01",
+   "slot": "known",
+   "audio_id": "b627cb8f-a788-401e-829f-ce3a29e48426"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L01U02",
+   "set": {
+    "known_text": "they have to remain quiet"
+   },
+   "expect": {
+    "known_text": "they need to remain quiet",
+    "target_text": "devono rimanere in silenzio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L01U02",
+   "slot": "known",
+   "audio_id": "6a54c353-c306-4f62-8201-0d17af1a3d54"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L01U03",
+   "set": {
+    "known_text": "they have to book a table"
+   },
+   "expect": {
+    "known_text": "they need to book a table",
+    "target_text": "devono prenotare un tavolo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L01U03",
+   "slot": "known",
+   "audio_id": "a64091c5-2000-45d3-aaae-c3baf2179d0b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L01U04",
+   "set": {
+    "known_text": "they have to win"
+   },
+   "expect": {
+    "known_text": "they need to win",
+    "target_text": "devono vincere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L01U04",
+   "slot": "known",
+   "audio_id": "e015a648-36c2-46b6-a1c8-e55020af5370"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L01U05",
+   "set": {
+    "known_text": "they have to travel there"
+   },
+   "expect": {
+    "known_text": "they need to travel there",
+    "target_text": "devono viaggiare laggiù"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L01U05",
+   "slot": "known",
+   "audio_id": "6af60382-0505-47b5-8adf-993e8afe9994"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0418L02B02",
+   "set": {
+    "known_text": "they have to serve the community"
+   },
+   "expect": {
+    "known_text": "they need to serve the community",
+    "target_text": "devono servire la comunità"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0418L02B02",
+   "slot": "known",
+   "audio_id": "ec9da6dc-5362-4457-9965-ca8b678de79e"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 418,
+   "set": {
+    "known_text": "they have to serve the community"
+   },
+   "expect": {
+    "known_text": "they need to serve the community",
+    "target_text": "devono servire la comunità"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 418,
+   "slot": "known",
+   "audio_id": "ec9da6dc-5362-4457-9965-ca8b678de79e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0419L01U04",
+   "set": {
+    "known_text": "they have to serve the community if they want people to like them"
+   },
+   "expect": {
+    "known_text": "they need to serve the community if they want people to like them",
+    "target_text": "devono servire la comunità se vogliono che la gente li apprezzi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0419L01U04",
+   "slot": "known",
+   "audio_id": "7359533d-0b37-43f9-8d5c-75989327dd1c"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0418L01",
+   "kind": "lego",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to",
+   "after": "they have to",
+   "italian": "devono",
+   "old_clip": "7ba21c7d-3b6a-4974-9f45-e6d40ca2f061",
+   "clip": "4db60cfb-05ea-428f-a24b-2a9175bdfac8",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false,
+   "components": [
+    {
+     "known": "they have to",
+     "target": "devono"
+    }
+   ]
+  },
+  {
+   "id": "intro:S0418L01",
+   "kind": "intro",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "The Italian for: 'they need to', is:",
+   "after": "The Italian for: 'they have to', is:",
+   "italian": "devono",
+   "old_clip": "63895e46-19b8-40e2-9056-b88c19e4e0ad",
+   "clip": "75e694f6-cc9b-4faf-b1fb-adadd8427784",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0418L01B01",
+   "kind": "build",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to",
+   "after": "they have to",
+   "italian": "devono",
+   "old_clip": "7ba21c7d-3b6a-4974-9f45-e6d40ca2f061",
+   "clip": "4db60cfb-05ea-428f-a24b-2a9175bdfac8",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0418L01B02",
+   "kind": "build",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to speak",
+   "after": "they have to speak",
+   "italian": "devono parlare",
+   "old_clip": "c0f16b05-b217-43d8-acc4-cd76d29ffff7",
+   "clip": "18e1893f-5fb0-40ff-b0d4-81dacc176bad",
+   "source": "rendered",
+   "chars": 18,
+   "would": 18,
+   "rederived": false
+  },
+  {
+   "id": "S0418L01B03",
+   "kind": "build",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to ask",
+   "after": "they have to ask",
+   "italian": "devono chiedere",
+   "old_clip": "5d44f100-1744-4c2d-bdd1-14f304d13280",
+   "clip": "02e2367b-ae49-4e72-8caf-9ec0253a286c",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0418L01U01",
+   "kind": "use",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to eat tonight",
+   "after": "they have to eat tonight",
+   "italian": "devono mangiare stasera",
+   "old_clip": "eed1a21b-c2de-4a6c-80d9-c3ab93aeab1f",
+   "clip": "b627cb8f-a788-401e-829f-ce3a29e48426",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0418L01U02",
+   "kind": "use",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to remain quiet",
+   "after": "they have to remain quiet",
+   "italian": "devono rimanere in silenzio",
+   "old_clip": "10fd33a2-8e95-4fb4-871d-91fb8e294900",
+   "clip": "6a54c353-c306-4f62-8201-0d17af1a3d54",
+   "source": "rendered",
+   "chars": 25,
+   "would": 25,
+   "rederived": false
+  },
+  {
+   "id": "S0418L01U03",
+   "kind": "use",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to book a table",
+   "after": "they have to book a table",
+   "italian": "devono prenotare un tavolo",
+   "old_clip": "a9575994-f3e0-4834-894a-3e382beadb29",
+   "clip": "a64091c5-2000-45d3-aaae-c3baf2179d0b",
+   "source": "rendered",
+   "chars": 25,
+   "would": 25,
+   "rederived": false
+  },
+  {
+   "id": "S0418L01U04",
+   "kind": "use",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to win",
+   "after": "they have to win",
+   "italian": "devono vincere",
+   "old_clip": "7355f446-3afc-4ca0-8385-bc9976cf2b7c",
+   "clip": "e015a648-36c2-46b6-a1c8-e55020af5370",
+   "source": "rendered",
+   "chars": 16,
+   "would": 16,
+   "rederived": false
+  },
+  {
+   "id": "S0418L01U05",
+   "kind": "use",
+   "seed": 418,
+   "lego": "S0418L01",
+   "before": "they need to travel there",
+   "after": "they have to travel there",
+   "italian": "devono viaggiare laggiù",
+   "old_clip": "a82027da-5c26-4175-aae4-8f4ac87ff40d",
+   "clip": "6af60382-0505-47b5-8adf-993e8afe9994",
+   "source": "rendered",
+   "chars": 25,
+   "would": 25,
+   "rederived": false
+  },
+  {
+   "id": "S0418L02B02",
+   "kind": "build",
+   "seed": 418,
+   "lego": "S0418L02",
+   "before": "they need to serve the community",
+   "after": "they have to serve the community",
+   "italian": "devono servire la comunità",
+   "old_clip": "c4094acf-ac42-45a2-b802-627a426ebfa1",
+   "clip": "ec9da6dc-5362-4457-9965-ca8b678de79e",
+   "source": "rendered",
+   "chars": 32,
+   "would": 32,
+   "rederived": false
+  },
+  {
+   "id": "seed418",
+   "kind": "seed",
+   "seed": 418,
+   "lego": "",
+   "before": "they need to serve the community",
+   "after": "they have to serve the community",
+   "italian": "devono servire la comunità",
+   "old_clip": "c4094acf-ac42-45a2-b802-627a426ebfa1",
+   "clip": "ec9da6dc-5362-4457-9965-ca8b678de79e",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0419L01U04",
+   "kind": "use",
+   "seed": 419,
+   "lego": "S0419L01",
+   "before": "they need to serve the community if they want people to like them",
+   "after": "they have to serve the community if they want people to like them",
+   "italian": "devono servire la comunità se vogliono che la gente li apprezzi",
+   "old_clip": "cbb3c6b2-39cf-4683-b703-3cc26c75d58a",
+   "clip": "7359533d-0b37-43f9-8d5c-75989327dd1c",
+   "source": "rendered",
+   "chars": 65,
+   "would": 65,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0418L01"
+    },
+    "before": {
+     "id": "b1b2e4ee-8e67-4a9c-8646-ac3df7d337c3",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": "S0418L01",
+     "known_text": "they need to",
+     "components": [
+      {
+       "known": "they need to",
+       "target": "devono"
+      }
+     ],
+     "target_text": "devono",
+     "known_audio_id": "7ba21c7d-3b6a-4974-9f45-e6d40ca2f061",
+     "target1_audio_id": "6b28730d-4772-4274-a56b-4c1fc43402c7",
+     "target2_audio_id": "0a58b106-6a67-494c-b534-43b1f58b7009",
+     "presentation_audio_id": "75e694f6-cc9b-4faf-b1fb-adadd8427784"
+    },
+    "after": {
+     "id": "b1b2e4ee-8e67-4a9c-8646-ac3df7d337c3",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": "S0418L01",
+     "known_text": "they have to",
+     "components": [
+      {
+       "known": "they have to",
+       "target": "devono"
+      }
+     ],
+     "target_text": "devono",
+     "known_audio_id": "4db60cfb-05ea-428f-a24b-2a9175bdfac8",
+     "target1_audio_id": "6b28730d-4772-4274-a56b-4c1fc43402c7",
+     "target2_audio_id": "0a58b106-6a67-494c-b534-43b1f58b7009",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0418L01"
+    },
+    "before": {
+     "id": "b1b2e4ee-8e67-4a9c-8646-ac3df7d337c3",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": "S0418L01",
+     "known_audio_id": "4db60cfb-05ea-428f-a24b-2a9175bdfac8",
+     "known_text": "they have to",
+     "target_text": "devono",
+     "target1_audio_id": "6b28730d-4772-4274-a56b-4c1fc43402c7",
+     "target2_audio_id": "0a58b106-6a67-494c-b534-43b1f58b7009",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "b1b2e4ee-8e67-4a9c-8646-ac3df7d337c3",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": "S0418L01",
+     "known_audio_id": "4db60cfb-05ea-428f-a24b-2a9175bdfac8",
+     "known_text": "they have to",
+     "target_text": "devono",
+     "target1_audio_id": "6b28730d-4772-4274-a56b-4c1fc43402c7",
+     "target2_audio_id": "0a58b106-6a67-494c-b534-43b1f58b7009",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01B01",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to",
+     "target_text": "devono",
+     "known_audio_id": "7ba21c7d-3b6a-4974-9f45-e6d40ca2f061",
+     "target1_audio_id": "6b28730d-4772-4274-a56b-4c1fc43402c7",
+     "target2_audio_id": "0a58b106-6a67-494c-b534-43b1f58b7009",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01B01",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to",
+     "target_text": "devono",
+     "known_audio_id": "4db60cfb-05ea-428f-a24b-2a9175bdfac8",
+     "target1_audio_id": "6b28730d-4772-4274-a56b-4c1fc43402c7",
+     "target2_audio_id": "0a58b106-6a67-494c-b534-43b1f58b7009",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01B01",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4db60cfb-05ea-428f-a24b-2a9175bdfac8",
+     "known_text": "they have to",
+     "target_text": "devono",
+     "target1_audio_id": "6b28730d-4772-4274-a56b-4c1fc43402c7",
+     "target2_audio_id": "0a58b106-6a67-494c-b534-43b1f58b7009",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01B01",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "4db60cfb-05ea-428f-a24b-2a9175bdfac8",
+     "known_text": "they have to",
+     "target_text": "devono",
+     "target1_audio_id": "6b28730d-4772-4274-a56b-4c1fc43402c7",
+     "target2_audio_id": "0a58b106-6a67-494c-b534-43b1f58b7009",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01B02",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to speak",
+     "target_text": "devono parlare",
+     "known_audio_id": "c0f16b05-b217-43d8-acc4-cd76d29ffff7",
+     "target1_audio_id": "73dfddb3-2756-4242-a54d-1f97b6c36e7f",
+     "target2_audio_id": "cb325d5c-25d3-4dd1-afb0-59a86dbaf731",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01B02",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to speak",
+     "target_text": "devono parlare",
+     "known_audio_id": "18e1893f-5fb0-40ff-b0d4-81dacc176bad",
+     "target1_audio_id": "73dfddb3-2756-4242-a54d-1f97b6c36e7f",
+     "target2_audio_id": "cb325d5c-25d3-4dd1-afb0-59a86dbaf731",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01B02",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "18e1893f-5fb0-40ff-b0d4-81dacc176bad",
+     "known_text": "they have to speak",
+     "target_text": "devono parlare",
+     "target1_audio_id": "73dfddb3-2756-4242-a54d-1f97b6c36e7f",
+     "target2_audio_id": "cb325d5c-25d3-4dd1-afb0-59a86dbaf731",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01B02",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "18e1893f-5fb0-40ff-b0d4-81dacc176bad",
+     "known_text": "they have to speak",
+     "target_text": "devono parlare",
+     "target1_audio_id": "73dfddb3-2756-4242-a54d-1f97b6c36e7f",
+     "target2_audio_id": "cb325d5c-25d3-4dd1-afb0-59a86dbaf731",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01B03",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to ask",
+     "target_text": "devono chiedere",
+     "known_audio_id": "5d44f100-1744-4c2d-bdd1-14f304d13280",
+     "target1_audio_id": "7ad8ffdf-46aa-4e4a-8890-a4d3fdecbf57",
+     "target2_audio_id": "c5d2fe1f-0d2b-4e39-9b35-93590f997d0a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01B03",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to ask",
+     "target_text": "devono chiedere",
+     "known_audio_id": "02e2367b-ae49-4e72-8caf-9ec0253a286c",
+     "target1_audio_id": "7ad8ffdf-46aa-4e4a-8890-a4d3fdecbf57",
+     "target2_audio_id": "c5d2fe1f-0d2b-4e39-9b35-93590f997d0a",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01B03",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "02e2367b-ae49-4e72-8caf-9ec0253a286c",
+     "known_text": "they have to ask",
+     "target_text": "devono chiedere",
+     "target1_audio_id": "7ad8ffdf-46aa-4e4a-8890-a4d3fdecbf57",
+     "target2_audio_id": "c5d2fe1f-0d2b-4e39-9b35-93590f997d0a",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01B03",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "02e2367b-ae49-4e72-8caf-9ec0253a286c",
+     "known_text": "they have to ask",
+     "target_text": "devono chiedere",
+     "target1_audio_id": "7ad8ffdf-46aa-4e4a-8890-a4d3fdecbf57",
+     "target2_audio_id": "c5d2fe1f-0d2b-4e39-9b35-93590f997d0a",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U01",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to eat tonight",
+     "target_text": "devono mangiare stasera",
+     "known_audio_id": "eed1a21b-c2de-4a6c-80d9-c3ab93aeab1f",
+     "target1_audio_id": "bff72995-e295-4205-9301-67ddb4be319c",
+     "target2_audio_id": "94b036ff-7910-425c-a9ec-e76a123f2a53",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U01",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to eat tonight",
+     "target_text": "devono mangiare stasera",
+     "known_audio_id": "b627cb8f-a788-401e-829f-ce3a29e48426",
+     "target1_audio_id": "bff72995-e295-4205-9301-67ddb4be319c",
+     "target2_audio_id": "94b036ff-7910-425c-a9ec-e76a123f2a53",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U01",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b627cb8f-a788-401e-829f-ce3a29e48426",
+     "known_text": "they have to eat tonight",
+     "target_text": "devono mangiare stasera",
+     "target1_audio_id": "bff72995-e295-4205-9301-67ddb4be319c",
+     "target2_audio_id": "94b036ff-7910-425c-a9ec-e76a123f2a53",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U01",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b627cb8f-a788-401e-829f-ce3a29e48426",
+     "known_text": "they have to eat tonight",
+     "target_text": "devono mangiare stasera",
+     "target1_audio_id": "bff72995-e295-4205-9301-67ddb4be319c",
+     "target2_audio_id": "94b036ff-7910-425c-a9ec-e76a123f2a53",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U02",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to remain quiet",
+     "target_text": "devono rimanere in silenzio",
+     "known_audio_id": "10fd33a2-8e95-4fb4-871d-91fb8e294900",
+     "target1_audio_id": "becc7dac-5836-46ff-839f-c4d86027e57c",
+     "target2_audio_id": "6626c8dc-eb5b-4f80-bf2f-5886c966fb4b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U02",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to remain quiet",
+     "target_text": "devono rimanere in silenzio",
+     "known_audio_id": "6a54c353-c306-4f62-8201-0d17af1a3d54",
+     "target1_audio_id": "becc7dac-5836-46ff-839f-c4d86027e57c",
+     "target2_audio_id": "6626c8dc-eb5b-4f80-bf2f-5886c966fb4b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U02",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6a54c353-c306-4f62-8201-0d17af1a3d54",
+     "known_text": "they have to remain quiet",
+     "target_text": "devono rimanere in silenzio",
+     "target1_audio_id": "becc7dac-5836-46ff-839f-c4d86027e57c",
+     "target2_audio_id": "6626c8dc-eb5b-4f80-bf2f-5886c966fb4b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U02",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6a54c353-c306-4f62-8201-0d17af1a3d54",
+     "known_text": "they have to remain quiet",
+     "target_text": "devono rimanere in silenzio",
+     "target1_audio_id": "becc7dac-5836-46ff-839f-c4d86027e57c",
+     "target2_audio_id": "6626c8dc-eb5b-4f80-bf2f-5886c966fb4b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U03",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to book a table",
+     "target_text": "devono prenotare un tavolo",
+     "known_audio_id": "a9575994-f3e0-4834-894a-3e382beadb29",
+     "target1_audio_id": "190787b7-b8f3-4a15-8c78-1d2c158dd1f8",
+     "target2_audio_id": "265916cf-a306-4dd8-97b3-e44409e8e8f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U03",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to book a table",
+     "target_text": "devono prenotare un tavolo",
+     "known_audio_id": "a64091c5-2000-45d3-aaae-c3baf2179d0b",
+     "target1_audio_id": "190787b7-b8f3-4a15-8c78-1d2c158dd1f8",
+     "target2_audio_id": "265916cf-a306-4dd8-97b3-e44409e8e8f4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U03",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a64091c5-2000-45d3-aaae-c3baf2179d0b",
+     "known_text": "they have to book a table",
+     "target_text": "devono prenotare un tavolo",
+     "target1_audio_id": "190787b7-b8f3-4a15-8c78-1d2c158dd1f8",
+     "target2_audio_id": "265916cf-a306-4dd8-97b3-e44409e8e8f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U03",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a64091c5-2000-45d3-aaae-c3baf2179d0b",
+     "known_text": "they have to book a table",
+     "target_text": "devono prenotare un tavolo",
+     "target1_audio_id": "190787b7-b8f3-4a15-8c78-1d2c158dd1f8",
+     "target2_audio_id": "265916cf-a306-4dd8-97b3-e44409e8e8f4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U04",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to win",
+     "target_text": "devono vincere",
+     "known_audio_id": "7355f446-3afc-4ca0-8385-bc9976cf2b7c",
+     "target1_audio_id": "d671872c-bcab-40ec-9e26-f1598a856ade",
+     "target2_audio_id": "b7529717-6bf0-4a8c-9258-fa6b7267450c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U04",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to win",
+     "target_text": "devono vincere",
+     "known_audio_id": "e015a648-36c2-46b6-a1c8-e55020af5370",
+     "target1_audio_id": "d671872c-bcab-40ec-9e26-f1598a856ade",
+     "target2_audio_id": "b7529717-6bf0-4a8c-9258-fa6b7267450c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U04",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e015a648-36c2-46b6-a1c8-e55020af5370",
+     "known_text": "they have to win",
+     "target_text": "devono vincere",
+     "target1_audio_id": "d671872c-bcab-40ec-9e26-f1598a856ade",
+     "target2_audio_id": "b7529717-6bf0-4a8c-9258-fa6b7267450c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U04",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e015a648-36c2-46b6-a1c8-e55020af5370",
+     "known_text": "they have to win",
+     "target_text": "devono vincere",
+     "target1_audio_id": "d671872c-bcab-40ec-9e26-f1598a856ade",
+     "target2_audio_id": "b7529717-6bf0-4a8c-9258-fa6b7267450c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U05",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to travel there",
+     "target_text": "devono viaggiare laggiù",
+     "known_audio_id": "a82027da-5c26-4175-aae4-8f4ac87ff40d",
+     "target1_audio_id": "f3cb555a-2ba5-4c5b-a58f-7d720af22836",
+     "target2_audio_id": "7e46f778-f7eb-4058-900b-62c84219d1d5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U05",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to travel there",
+     "target_text": "devono viaggiare laggiù",
+     "known_audio_id": "6af60382-0505-47b5-8adf-993e8afe9994",
+     "target1_audio_id": "f3cb555a-2ba5-4c5b-a58f-7d720af22836",
+     "target2_audio_id": "7e46f778-f7eb-4058-900b-62c84219d1d5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L01U05",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6af60382-0505-47b5-8adf-993e8afe9994",
+     "known_text": "they have to travel there",
+     "target_text": "devono viaggiare laggiù",
+     "target1_audio_id": "f3cb555a-2ba5-4c5b-a58f-7d720af22836",
+     "target2_audio_id": "7e46f778-f7eb-4058-900b-62c84219d1d5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L01U05",
+     "seed_number": 418,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6af60382-0505-47b5-8adf-993e8afe9994",
+     "known_text": "they have to travel there",
+     "target_text": "devono viaggiare laggiù",
+     "target1_audio_id": "f3cb555a-2ba5-4c5b-a58f-7d720af22836",
+     "target2_audio_id": "7e46f778-f7eb-4058-900b-62c84219d1d5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L02B02",
+     "seed_number": 418,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they need to serve the community",
+     "target_text": "devono servire la comunità",
+     "known_audio_id": "c4094acf-ac42-45a2-b802-627a426ebfa1",
+     "target1_audio_id": "f2567012-75a1-4c15-ba4f-5296cce17dcc",
+     "target2_audio_id": "f88df3c5-f576-4d81-8bf5-f506e6d2b438",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L02B02",
+     "seed_number": 418,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they have to serve the community",
+     "target_text": "devono servire la comunità",
+     "known_audio_id": "ec9da6dc-5362-4457-9965-ca8b678de79e",
+     "target1_audio_id": "f2567012-75a1-4c15-ba4f-5296cce17dcc",
+     "target2_audio_id": "f88df3c5-f576-4d81-8bf5-f506e6d2b438",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0418L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0418L02B02",
+     "seed_number": 418,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "ec9da6dc-5362-4457-9965-ca8b678de79e",
+     "known_text": "they have to serve the community",
+     "target_text": "devono servire la comunità",
+     "target1_audio_id": "f2567012-75a1-4c15-ba4f-5296cce17dcc",
+     "target2_audio_id": "f88df3c5-f576-4d81-8bf5-f506e6d2b438",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0418L02B02",
+     "seed_number": 418,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "ec9da6dc-5362-4457-9965-ca8b678de79e",
+     "known_text": "they have to serve the community",
+     "target_text": "devono servire la comunità",
+     "target1_audio_id": "f2567012-75a1-4c15-ba4f-5296cce17dcc",
+     "target2_audio_id": "f88df3c5-f576-4d81-8bf5-f506e6d2b438",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 418
+    },
+    "before": {
+     "id": "63df8e38-c77c-481d-94f5-332ff8fa2e76",
+     "seed_number": 418,
+     "known_text": "they need to serve the community",
+     "target_text": "devono servire la comunità",
+     "known_audio_id": "c4094acf-ac42-45a2-b802-627a426ebfa1",
+     "target1_audio_id": "f2567012-75a1-4c15-ba4f-5296cce17dcc",
+     "target2_audio_id": "f88df3c5-f576-4d81-8bf5-f506e6d2b438"
+    },
+    "after": {
+     "id": "63df8e38-c77c-481d-94f5-332ff8fa2e76",
+     "seed_number": 418,
+     "known_text": "they have to serve the community",
+     "target_text": "devono servire la comunità",
+     "known_audio_id": "ec9da6dc-5362-4457-9965-ca8b678de79e",
+     "target1_audio_id": "f2567012-75a1-4c15-ba4f-5296cce17dcc",
+     "target2_audio_id": "f88df3c5-f576-4d81-8bf5-f506e6d2b438"
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 418
+    },
+    "before": {
+     "id": "63df8e38-c77c-481d-94f5-332ff8fa2e76",
+     "seed_number": 418,
+     "known_audio_id": "ec9da6dc-5362-4457-9965-ca8b678de79e",
+     "known_text": "they have to serve the community",
+     "target_text": "devono servire la comunità",
+     "target1_audio_id": "f2567012-75a1-4c15-ba4f-5296cce17dcc",
+     "target2_audio_id": "f88df3c5-f576-4d81-8bf5-f506e6d2b438"
+    },
+    "after": {
+     "id": "63df8e38-c77c-481d-94f5-332ff8fa2e76",
+     "seed_number": 418,
+     "known_audio_id": "ec9da6dc-5362-4457-9965-ca8b678de79e",
+     "known_text": "they have to serve the community",
+     "target_text": "devono servire la comunità",
+     "target1_audio_id": "f2567012-75a1-4c15-ba4f-5296cce17dcc",
+     "target2_audio_id": "f88df3c5-f576-4d81-8bf5-f506e6d2b438"
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0419L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0419L01U04",
+     "seed_number": 419,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to serve the community if they want people to like them",
+     "target_text": "devono servire la comunità se vogliono che la gente li apprezzi",
+     "known_audio_id": "cbb3c6b2-39cf-4683-b703-3cc26c75d58a",
+     "target1_audio_id": "3544cc5a-3748-43f7-98b2-fa87396948ef",
+     "target2_audio_id": "363d10ab-ffc2-427f-a1f9-7399576796c7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0419L01U04",
+     "seed_number": 419,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to serve the community if they want people to like them",
+     "target_text": "devono servire la comunità se vogliono che la gente li apprezzi",
+     "known_audio_id": "7359533d-0b37-43f9-8d5c-75989327dd1c",
+     "target1_audio_id": "3544cc5a-3748-43f7-98b2-fa87396948ef",
+     "target2_audio_id": "363d10ab-ffc2-427f-a1f9-7399576796c7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0419L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0419L01U04",
+     "seed_number": 419,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7359533d-0b37-43f9-8d5c-75989327dd1c",
+     "known_text": "they have to serve the community if they want people to like them",
+     "target_text": "devono servire la comunità se vogliono che la gente li apprezzi",
+     "target1_audio_id": "3544cc5a-3748-43f7-98b2-fa87396948ef",
+     "target2_audio_id": "363d10ab-ffc2-427f-a1f9-7399576796c7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0419L01U04",
+     "seed_number": 419,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7359533d-0b37-43f9-8d5c-75989327dd1c",
+     "known_text": "they have to serve the community if they want people to like them",
+     "target_text": "devono servire la comunità se vogliono che la gente li apprezzi",
+     "target1_audio_id": "3544cc5a-3748-43f7-98b2-fa87396948ef",
+     "target2_audio_id": "363d10ab-ffc2-427f-a1f9-7399576796c7",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0418L01"
+     ]
+    },
+    "skipped": true,
+    "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0419L01U04",
+    "set": {
+     "known_text": "they need to serve the community if they want people to like them",
+     "known_audio_id": "cbb3c6b2-39cf-4683-b703-3cc26c75d58a"
+    },
+    "restore": true
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 418,
+    "set": {
+     "known_text": "they need to serve the community",
+     "known_audio_id": "c4094acf-ac42-45a2-b802-627a426ebfa1"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L02B02",
+    "set": {
+     "known_text": "they need to serve the community",
+     "known_audio_id": "c4094acf-ac42-45a2-b802-627a426ebfa1"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L01U05",
+    "set": {
+     "known_text": "they need to travel there",
+     "known_audio_id": "a82027da-5c26-4175-aae4-8f4ac87ff40d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L01U04",
+    "set": {
+     "known_text": "they need to win",
+     "known_audio_id": "7355f446-3afc-4ca0-8385-bc9976cf2b7c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L01U03",
+    "set": {
+     "known_text": "they need to book a table",
+     "known_audio_id": "a9575994-f3e0-4834-894a-3e382beadb29"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L01U02",
+    "set": {
+     "known_text": "they need to remain quiet",
+     "known_audio_id": "10fd33a2-8e95-4fb4-871d-91fb8e294900"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L01U01",
+    "set": {
+     "known_text": "they need to eat tonight",
+     "known_audio_id": "eed1a21b-c2de-4a6c-80d9-c3ab93aeab1f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L01B03",
+    "set": {
+     "known_text": "they need to ask",
+     "known_audio_id": "5d44f100-1744-4c2d-bdd1-14f304d13280"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L01B02",
+    "set": {
+     "known_text": "they need to speak",
+     "known_audio_id": "c0f16b05-b217-43d8-acc4-cd76d29ffff7"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0418L01B01",
+    "set": {
+     "known_text": "they need to",
+     "known_audio_id": "7ba21c7d-3b6a-4974-9f45-e6d40ca2f061"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "b1b2e4ee-8e67-4a9c-8646-ac3df7d337c3",
+    "set": {
+     "known_text": "they need to",
+     "components": [
+      {
+       "known": "they need to",
+       "target": "devono"
+      }
+     ],
+     "known_audio_id": "7ba21c7d-3b6a-4974-9f45-e6d40ca2f061",
+     "presentation_audio_id": "75e694f6-cc9b-4faf-b1fb-adadd8427784"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

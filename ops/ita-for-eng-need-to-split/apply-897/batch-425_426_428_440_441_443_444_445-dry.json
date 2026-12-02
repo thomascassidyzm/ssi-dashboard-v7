@@ -1,0 +1,1999 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0425L01B02",
+   "set": {
+    "known_text": "they have to make sure"
+   },
+   "expect": {
+    "known_text": "they need to make sure",
+    "target_text": "devono assicurarsi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0425L01B02",
+   "slot": "known",
+   "audio_id": "401e102f-8b32-4190-bdbd-6a0bcc6ec3c0"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0425L01B03",
+   "set": {
+    "known_text": "she has to make sure"
+   },
+   "expect": {
+    "known_text": "she needs to make sure",
+    "target_text": "deve assicurarsi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0425L01B03",
+   "slot": "known",
+   "audio_id": "9ebd8e31-72e0-427c-9259-4102fa9f15ed"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0425L01U02",
+   "set": {
+    "known_text": "they have to make sure they can travel"
+   },
+   "expect": {
+    "known_text": "they need to make sure they can travel",
+    "target_text": "devono assicurarsi di poter viaggiare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0425L01U02",
+   "slot": "known",
+   "audio_id": "d2554760-fdfa-4037-bbda-09e376ad1d0a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0425L02B02",
+   "set": {
+    "known_text": "they have to understand"
+   },
+   "expect": {
+    "known_text": "they need to understand",
+    "target_text": "devono capire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0425L02B02",
+   "slot": "known",
+   "audio_id": "ffdca7f0-35ad-4c35-8916-9f451b60cde9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0425L02U01",
+   "set": {
+    "known_text": "they have to make sure they understand"
+   },
+   "expect": {
+    "known_text": "they need to make sure they understand",
+    "target_text": "devono assicurarsi di capire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0425L02U01",
+   "slot": "known",
+   "audio_id": "c5bd1d65-fdde-477b-9ebb-cd1a80b9070f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0425L02U05",
+   "set": {
+    "known_text": "they have to understand how old he is"
+   },
+   "expect": {
+    "known_text": "they need to understand how old he is",
+    "target_text": "devono capire quanti anni ha"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0425L02U05",
+   "slot": "known",
+   "audio_id": "4d98f4d8-94cd-46bc-873a-46ac713b63d8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0425L02U07",
+   "set": {
+    "known_text": "yes they have to make sure they understand"
+   },
+   "expect": {
+    "known_text": "yes they need to make sure they understand",
+    "target_text": "sì, devono assicurarsi di capire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0425L02U07",
+   "slot": "known",
+   "audio_id": "abbe7cc2-921b-445b-8e95-cc9a3381a809"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 425,
+   "set": {
+    "known_text": "yes they have to make sure they understand"
+   },
+   "expect": {
+    "known_text": "yes they need to make sure they understand",
+    "target_text": "sì, devono assicurarsi di capire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 425,
+   "slot": "known",
+   "audio_id": "abbe7cc2-921b-445b-8e95-cc9a3381a809"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0426L02U01",
+   "set": {
+    "known_text": "they have to love each other"
+   },
+   "expect": {
+    "known_text": "they need to love each other",
+    "target_text": "devono amarsi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0426L02U01",
+   "slot": "known",
+   "audio_id": "4d837329-8157-4eb0-b2ea-9f830476c48c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0426L02U03",
+   "set": {
+    "known_text": "they have to make sure they love each other"
+   },
+   "expect": {
+    "known_text": "they need to make sure they love each other",
+    "target_text": "devono assicurarsi di amarsi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0426L02U03",
+   "slot": "known",
+   "audio_id": "628cb54f-a4bf-41a7-9167-3da384e9b78d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0428L02U05",
+   "set": {
+    "known_text": "they have to visit us on Tuesday evening"
+   },
+   "expect": {
+    "known_text": "they need to visit us on Tuesday evening",
+    "target_text": "devono venirci a trovare martedì sera"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0428L02U05",
+   "slot": "known",
+   "audio_id": "390d6430-4061-4cd0-b4f0-d18e7546a4d9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0440L01U05",
+   "set": {
+    "known_text": "they have to help while they're still unhappy"
+   },
+   "expect": {
+    "known_text": "they need to help while they're still unhappy",
+    "target_text": "devono aiutare finché sono ancora infelici"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0440L01U05",
+   "slot": "known",
+   "audio_id": "ed7f2e87-2348-44f8-b9a8-40ac37cd7ece"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0440L02U02",
+   "set": {
+    "known_text": "they have to raise money while they're still young"
+   },
+   "expect": {
+    "known_text": "they need to raise money while they're still young",
+    "target_text": "devono raccogliere soldi finché sono ancora giovani"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0440L02U02",
+   "slot": "known",
+   "audio_id": "64f6aa9b-6649-4592-a7e7-852015c66542"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0441L01U03",
+   "set": {
+    "known_text": "they have to find an approach"
+   },
+   "expect": {
+    "known_text": "they need to find an approach",
+    "target_text": "devono trovare un approccio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0441L01U03",
+   "slot": "known",
+   "audio_id": "2d77d2c9-73f6-429b-81f1-4972a2aff216"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0443L01U05",
+   "set": {
+    "known_text": "we have to keep doing it"
+   },
+   "expect": {
+    "known_text": "we need to keep doing it",
+    "target_text": "dobbiamo continuare a farlo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0443L01U05",
+   "slot": "known",
+   "audio_id": "a302d902-f928-4ba7-99c0-2fe920d24138"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0443L02U04",
+   "set": {
+    "known_text": "we have to do it the same way"
+   },
+   "expect": {
+    "known_text": "we need to do it the same way",
+    "target_text": "dobbiamo farlo allo stesso modo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0443L02U04",
+   "slot": "known",
+   "audio_id": "3078730c-d5d1-4b97-89d5-b5db5dd6c216"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0444L03U04",
+   "set": {
+    "known_text": "they have to develop more efficiently"
+   },
+   "expect": {
+    "known_text": "they need to develop more efficiently",
+    "target_text": "devono sviluppare in modo più efficiente"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0444L03U04",
+   "slot": "known",
+   "audio_id": "e5dd3617-a250-4a20-b43b-6e92b57a42d2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0445L02U05",
+   "set": {
+    "known_text": "we have to carry something"
+   },
+   "expect": {
+    "known_text": "we need to carry something",
+    "target_text": "dobbiamo portare qualcosa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0445L02U05",
+   "slot": "known",
+   "audio_id": "12b85c7e-8864-44a7-93c8-7bb23e3efbf1"
+  }
+ ],
+ "notes": [
+  {
+   "id": "intro:S0425L01",
+   "kind": "intro",
+   "seed": 425,
+   "lego": "S0425L01",
+   "before": "The Italian for: 'to make sure', as in — 'yes they need to make sure they understand', is:",
+   "after": "The Italian for: 'to make sure', as in — 'yes they have to make sure they understand', is:",
+   "italian": "assicurarsi",
+   "old_clip": "b3105d24-df23-4f00-8266-5a9e21d62b15",
+   "clip": "055f7215-ac28-4b7f-9fc0-0382c8b05856",
+   "source": "rendered",
+   "chars": 90,
+   "would": 90,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0425L01B02",
+   "kind": "build",
+   "seed": 425,
+   "lego": "S0425L01",
+   "before": "they need to make sure",
+   "after": "they have to make sure",
+   "italian": "devono assicurarsi",
+   "old_clip": "0046da9f-9d87-412b-bf36-a2bebf72dfc7",
+   "clip": "401e102f-8b32-4190-bdbd-6a0bcc6ec3c0",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false
+  },
+  {
+   "id": "S0425L01B03",
+   "kind": "build",
+   "seed": 425,
+   "lego": "S0425L01",
+   "before": "she needs to make sure",
+   "after": "she has to make sure",
+   "italian": "deve assicurarsi",
+   "old_clip": "0e050755-b7ce-4d11-871b-2a649f415948",
+   "clip": "9ebd8e31-72e0-427c-9259-4102fa9f15ed",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  },
+  {
+   "id": "S0425L01U02",
+   "kind": "use",
+   "seed": 425,
+   "lego": "S0425L01",
+   "before": "they need to make sure they can travel",
+   "after": "they have to make sure they can travel",
+   "italian": "devono assicurarsi di poter viaggiare",
+   "old_clip": "981cafdb-29da-4c8f-87ca-98ae85c17b03",
+   "clip": "d2554760-fdfa-4037-bbda-09e376ad1d0a",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0425L02B02",
+   "kind": "build",
+   "seed": 425,
+   "lego": "S0425L02",
+   "before": "they need to understand",
+   "after": "they have to understand",
+   "italian": "devono capire",
+   "old_clip": "129909e1-3eeb-47a1-bf5f-554029c9dcb9",
+   "clip": "ffdca7f0-35ad-4c35-8916-9f451b60cde9",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0425L02U01",
+   "kind": "use",
+   "seed": 425,
+   "lego": "S0425L02",
+   "before": "they need to make sure they understand",
+   "after": "they have to make sure they understand",
+   "italian": "devono assicurarsi di capire",
+   "old_clip": "da7298a4-00fd-44df-a8f4-c0fc0372a3b8",
+   "clip": "c5bd1d65-fdde-477b-9ebb-cd1a80b9070f",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0425L02U05",
+   "kind": "use",
+   "seed": 425,
+   "lego": "S0425L02",
+   "before": "they need to understand how old he is",
+   "after": "they have to understand how old he is",
+   "italian": "devono capire quanti anni ha",
+   "old_clip": "ed90b937-c415-4534-ba17-e7101002321c",
+   "clip": "4d98f4d8-94cd-46bc-873a-46ac713b63d8",
+   "source": "rendered",
+   "chars": 37,
+   "would": 37,
+   "rederived": false
+  },
+  {
+   "id": "S0425L02U07",
+   "kind": "use",
+   "seed": 425,
+   "lego": "S0425L02",
+   "before": "yes they need to make sure they understand",
+   "after": "yes they have to make sure they understand",
+   "italian": "sì, devono assicurarsi di capire",
+   "old_clip": "3d4f4521-2a38-43eb-bbab-05bbde320325",
+   "clip": "abbe7cc2-921b-445b-8e95-cc9a3381a809",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": false
+  },
+  {
+   "id": "seed425",
+   "kind": "seed",
+   "seed": 425,
+   "lego": "",
+   "before": "yes they need to make sure they understand",
+   "after": "yes they have to make sure they understand",
+   "italian": "sì, devono assicurarsi di capire",
+   "old_clip": "3d4f4521-2a38-43eb-bbab-05bbde320325",
+   "clip": "abbe7cc2-921b-445b-8e95-cc9a3381a809",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0426L02U01",
+   "kind": "use",
+   "seed": 426,
+   "lego": "S0426L02",
+   "before": "they need to love each other",
+   "after": "they have to love each other",
+   "italian": "devono amarsi",
+   "old_clip": "3f683985-cc39-4082-9c13-ab9016a63e6a",
+   "clip": "4d837329-8157-4eb0-b2ea-9f830476c48c",
+   "source": "rendered",
+   "chars": 28,
+   "would": 28,
+   "rederived": false
+  },
+  {
+   "id": "S0426L02U03",
+   "kind": "use",
+   "seed": 426,
+   "lego": "S0426L02",
+   "before": "they need to make sure they love each other",
+   "after": "they have to make sure they love each other",
+   "italian": "devono assicurarsi di amarsi",
+   "old_clip": "24e9fb4b-96e9-43e9-a1b6-2328e24fcb3a",
+   "clip": "628cb54f-a4bf-41a7-9167-3da384e9b78d",
+   "source": "rendered",
+   "chars": 43,
+   "would": 43,
+   "rederived": false
+  },
+  {
+   "id": "S0428L02U05",
+   "kind": "use",
+   "seed": 428,
+   "lego": "S0428L02",
+   "before": "they need to visit us on Tuesday evening",
+   "after": "they have to visit us on Tuesday evening",
+   "italian": "devono venirci a trovare martedì sera",
+   "old_clip": "17e3e995-b499-4138-969a-e68ce4d8cc9e",
+   "clip": "390d6430-4061-4cd0-b4f0-d18e7546a4d9",
+   "source": "rendered",
+   "chars": 40,
+   "would": 40,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0440L01",
+   "kind": "intro",
+   "seed": 440,
+   "lego": "S0440L01",
+   "before": "The Italian for: 'while they're still', as in — 'they need to help while they're still unhappy', is:",
+   "after": "The Italian for: 'while they're still', as in — 'they have to help while they're still unhappy', is:",
+   "italian": "finché sono ancora",
+   "old_clip": "89211949-1839-4095-b26c-904e110f05b3",
+   "clip": "584eb6c1-14ff-46eb-a5d6-f28fbca104c6",
+   "source": "rendered",
+   "chars": 100,
+   "would": 100,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0440L01U05",
+   "kind": "use",
+   "seed": 440,
+   "lego": "S0440L01",
+   "before": "they need to help while they're still unhappy",
+   "after": "they have to help while they're still unhappy",
+   "italian": "devono aiutare finché sono ancora infelici",
+   "old_clip": "c32436d0-a813-4e2a-a2cb-b151287c36e1",
+   "clip": "ed7f2e87-2348-44f8-b9a8-40ac37cd7ece",
+   "source": "rendered",
+   "chars": 45,
+   "would": 45,
+   "rederived": false
+  },
+  {
+   "id": "S0440L02U02",
+   "kind": "use",
+   "seed": 440,
+   "lego": "S0440L02",
+   "before": "they need to raise money while they're still young",
+   "after": "they have to raise money while they're still young",
+   "italian": "devono raccogliere soldi finché sono ancora giovani",
+   "old_clip": "506fdbc0-1c52-4a57-be1f-fc76a44798e6",
+   "clip": "64f6aa9b-6649-4592-a7e7-852015c66542",
+   "source": "rendered",
+   "chars": 50,
+   "would": 50,
+   "rederived": false
+  },
+  {
+   "id": "S0441L01U03",
+   "kind": "use",
+   "seed": 441,
+   "lego": "S0441L01",
+   "before": "they need to find an approach",
+   "after": "they have to find an approach",
+   "italian": "devono trovare un approccio",
+   "old_clip": "08b13da8-76d3-4f69-9af0-f30e1307dcbe",
+   "clip": "2d77d2c9-73f6-429b-81f1-4972a2aff216",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
+  },
+  {
+   "id": "S0443L01U05",
+   "kind": "use",
+   "seed": 443,
+   "lego": "S0443L01",
+   "before": "we need to keep doing it",
+   "after": "we have to keep doing it",
+   "italian": "dobbiamo continuare a farlo",
+   "old_clip": "fec5988c-6a28-46e4-afb1-8c28c8f7c3c8",
+   "clip": "a302d902-f928-4ba7-99c0-2fe920d24138",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0443L02U04",
+   "kind": "use",
+   "seed": 443,
+   "lego": "S0443L02",
+   "before": "we need to do it the same way",
+   "after": "we have to do it the same way",
+   "italian": "dobbiamo farlo allo stesso modo",
+   "old_clip": "ee5f614d-2e75-4244-93b5-8b554dbf4732",
+   "clip": "3078730c-d5d1-4b97-89d5-b5db5dd6c216",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
+  },
+  {
+   "id": "S0444L03U04",
+   "kind": "use",
+   "seed": 444,
+   "lego": "S0444L03",
+   "before": "they need to develop more efficiently",
+   "after": "they have to develop more efficiently",
+   "italian": "devono sviluppare in modo più efficiente",
+   "old_clip": "0106f2b8-7bd8-4c2e-a07b-106d9320068c",
+   "clip": "e5dd3617-a250-4a20-b43b-6e92b57a42d2",
+   "source": "rendered",
+   "chars": 37,
+   "would": 37,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0445L02",
+   "kind": "intro",
+   "seed": 445,
+   "lego": "S0445L02",
+   "before": "The Italian for: 'to carry', as in — 'we need to carry something', is:",
+   "after": "The Italian for: 'to carry', as in — 'we have to carry something', is:",
+   "italian": "portare",
+   "old_clip": "7234cd2d-b0e8-4a90-8ad3-c8c9e3bf09bc",
+   "clip": "6906bfbd-9a25-4e4b-b9b3-64a82693620d",
+   "source": "rendered",
+   "chars": 70,
+   "would": 70,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0445L02U05",
+   "kind": "use",
+   "seed": 445,
+   "lego": "S0445L02",
+   "before": "we need to carry something",
+   "after": "we have to carry something",
+   "italian": "dobbiamo portare qualcosa",
+   "old_clip": "dc555a5a-8c3d-408d-8f88-8c793127ec67",
+   "clip": "12b85c7e-8864-44a7-93c8-7bb23e3efbf1",
+   "source": "rendered",
+   "chars": 26,
+   "would": 26,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L01B02",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to make sure",
+     "target_text": "devono assicurarsi",
+     "known_audio_id": "0046da9f-9d87-412b-bf36-a2bebf72dfc7",
+     "target1_audio_id": "b2c05a75-4592-4225-afdf-1b90e9e25cbb",
+     "target2_audio_id": "b357b8a2-4d78-46a9-9c72-27c2cd4489af",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L01B02",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to make sure",
+     "target_text": "devono assicurarsi",
+     "known_audio_id": "401e102f-8b32-4190-bdbd-6a0bcc6ec3c0",
+     "target1_audio_id": "b2c05a75-4592-4225-afdf-1b90e9e25cbb",
+     "target2_audio_id": "b357b8a2-4d78-46a9-9c72-27c2cd4489af",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L01B02",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "401e102f-8b32-4190-bdbd-6a0bcc6ec3c0",
+     "known_text": "they have to make sure",
+     "target_text": "devono assicurarsi",
+     "target1_audio_id": "b2c05a75-4592-4225-afdf-1b90e9e25cbb",
+     "target2_audio_id": "b357b8a2-4d78-46a9-9c72-27c2cd4489af",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L01B02",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "401e102f-8b32-4190-bdbd-6a0bcc6ec3c0",
+     "known_text": "they have to make sure",
+     "target_text": "devono assicurarsi",
+     "target1_audio_id": "b2c05a75-4592-4225-afdf-1b90e9e25cbb",
+     "target2_audio_id": "b357b8a2-4d78-46a9-9c72-27c2cd4489af",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L01B03",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she needs to make sure",
+     "target_text": "deve assicurarsi",
+     "known_audio_id": "0e050755-b7ce-4d11-871b-2a649f415948",
+     "target1_audio_id": "4d686642-2e51-4a2f-868d-4ae7c1bc4e7c",
+     "target2_audio_id": "ebd0b9ac-4161-4ab7-8b32-a58877387c2f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L01B03",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she has to make sure",
+     "target_text": "deve assicurarsi",
+     "known_audio_id": "9ebd8e31-72e0-427c-9259-4102fa9f15ed",
+     "target1_audio_id": "4d686642-2e51-4a2f-868d-4ae7c1bc4e7c",
+     "target2_audio_id": "ebd0b9ac-4161-4ab7-8b32-a58877387c2f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L01B03",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9ebd8e31-72e0-427c-9259-4102fa9f15ed",
+     "known_text": "she has to make sure",
+     "target_text": "deve assicurarsi",
+     "target1_audio_id": "4d686642-2e51-4a2f-868d-4ae7c1bc4e7c",
+     "target2_audio_id": "ebd0b9ac-4161-4ab7-8b32-a58877387c2f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L01B03",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9ebd8e31-72e0-427c-9259-4102fa9f15ed",
+     "known_text": "she has to make sure",
+     "target_text": "deve assicurarsi",
+     "target1_audio_id": "4d686642-2e51-4a2f-868d-4ae7c1bc4e7c",
+     "target2_audio_id": "ebd0b9ac-4161-4ab7-8b32-a58877387c2f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L01U02",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to make sure they can travel",
+     "target_text": "devono assicurarsi di poter viaggiare",
+     "known_audio_id": "981cafdb-29da-4c8f-87ca-98ae85c17b03",
+     "target1_audio_id": "3aa2e8d1-e1a2-4d5d-b611-170da25bfb50",
+     "target2_audio_id": "99158aa7-0183-4c71-8635-cb625efbaa60",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L01U02",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to make sure they can travel",
+     "target_text": "devono assicurarsi di poter viaggiare",
+     "known_audio_id": "d2554760-fdfa-4037-bbda-09e376ad1d0a",
+     "target1_audio_id": "3aa2e8d1-e1a2-4d5d-b611-170da25bfb50",
+     "target2_audio_id": "99158aa7-0183-4c71-8635-cb625efbaa60",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L01U02",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d2554760-fdfa-4037-bbda-09e376ad1d0a",
+     "known_text": "they have to make sure they can travel",
+     "target_text": "devono assicurarsi di poter viaggiare",
+     "target1_audio_id": "3aa2e8d1-e1a2-4d5d-b611-170da25bfb50",
+     "target2_audio_id": "99158aa7-0183-4c71-8635-cb625efbaa60",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L01U02",
+     "seed_number": 425,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d2554760-fdfa-4037-bbda-09e376ad1d0a",
+     "known_text": "they have to make sure they can travel",
+     "target_text": "devono assicurarsi di poter viaggiare",
+     "target1_audio_id": "3aa2e8d1-e1a2-4d5d-b611-170da25bfb50",
+     "target2_audio_id": "99158aa7-0183-4c71-8635-cb625efbaa60",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L02B02",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they need to understand",
+     "target_text": "devono capire",
+     "known_audio_id": "129909e1-3eeb-47a1-bf5f-554029c9dcb9",
+     "target1_audio_id": "9df6c541-dc2f-4744-8491-a29520d2932c",
+     "target2_audio_id": "1737f834-dd29-4aab-aff2-7f6738ca7395",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L02B02",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they have to understand",
+     "target_text": "devono capire",
+     "known_audio_id": "ffdca7f0-35ad-4c35-8916-9f451b60cde9",
+     "target1_audio_id": "9df6c541-dc2f-4744-8491-a29520d2932c",
+     "target2_audio_id": "1737f834-dd29-4aab-aff2-7f6738ca7395",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L02B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L02B02",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "ffdca7f0-35ad-4c35-8916-9f451b60cde9",
+     "known_text": "they have to understand",
+     "target_text": "devono capire",
+     "target1_audio_id": "9df6c541-dc2f-4744-8491-a29520d2932c",
+     "target2_audio_id": "1737f834-dd29-4aab-aff2-7f6738ca7395",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L02B02",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "ffdca7f0-35ad-4c35-8916-9f451b60cde9",
+     "known_text": "they have to understand",
+     "target_text": "devono capire",
+     "target1_audio_id": "9df6c541-dc2f-4744-8491-a29520d2932c",
+     "target2_audio_id": "1737f834-dd29-4aab-aff2-7f6738ca7395",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L02U01",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they need to make sure they understand",
+     "target_text": "devono assicurarsi di capire",
+     "known_audio_id": "da7298a4-00fd-44df-a8f4-c0fc0372a3b8",
+     "target1_audio_id": "d2da1275-afe7-4bdb-9139-e0325a62c8b1",
+     "target2_audio_id": "aeb2e827-0a2c-40aa-b459-deada4f27df9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L02U01",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they have to make sure they understand",
+     "target_text": "devono assicurarsi di capire",
+     "known_audio_id": "c5bd1d65-fdde-477b-9ebb-cd1a80b9070f",
+     "target1_audio_id": "d2da1275-afe7-4bdb-9139-e0325a62c8b1",
+     "target2_audio_id": "aeb2e827-0a2c-40aa-b459-deada4f27df9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L02U01",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c5bd1d65-fdde-477b-9ebb-cd1a80b9070f",
+     "known_text": "they have to make sure they understand",
+     "target_text": "devono assicurarsi di capire",
+     "target1_audio_id": "d2da1275-afe7-4bdb-9139-e0325a62c8b1",
+     "target2_audio_id": "aeb2e827-0a2c-40aa-b459-deada4f27df9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L02U01",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "c5bd1d65-fdde-477b-9ebb-cd1a80b9070f",
+     "known_text": "they have to make sure they understand",
+     "target_text": "devono assicurarsi di capire",
+     "target1_audio_id": "d2da1275-afe7-4bdb-9139-e0325a62c8b1",
+     "target2_audio_id": "aeb2e827-0a2c-40aa-b459-deada4f27df9",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L02U05",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they need to understand how old he is",
+     "target_text": "devono capire quanti anni ha",
+     "known_audio_id": "ed90b937-c415-4534-ba17-e7101002321c",
+     "target1_audio_id": "add17806-a573-4db5-a90a-50161eca7836",
+     "target2_audio_id": "b7fd2553-b16a-4e4f-a32d-ffd21ebf944f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L02U05",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they have to understand how old he is",
+     "target_text": "devono capire quanti anni ha",
+     "known_audio_id": "4d98f4d8-94cd-46bc-873a-46ac713b63d8",
+     "target1_audio_id": "add17806-a573-4db5-a90a-50161eca7836",
+     "target2_audio_id": "b7fd2553-b16a-4e4f-a32d-ffd21ebf944f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L02U05",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "4d98f4d8-94cd-46bc-873a-46ac713b63d8",
+     "known_text": "they have to understand how old he is",
+     "target_text": "devono capire quanti anni ha",
+     "target1_audio_id": "add17806-a573-4db5-a90a-50161eca7836",
+     "target2_audio_id": "b7fd2553-b16a-4e4f-a32d-ffd21ebf944f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L02U05",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "4d98f4d8-94cd-46bc-873a-46ac713b63d8",
+     "known_text": "they have to understand how old he is",
+     "target_text": "devono capire quanti anni ha",
+     "target1_audio_id": "add17806-a573-4db5-a90a-50161eca7836",
+     "target2_audio_id": "b7fd2553-b16a-4e4f-a32d-ffd21ebf944f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L02U07",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": "S0425L02",
+     "known_text": "yes they need to make sure they understand",
+     "target_text": "sì, devono assicurarsi di capire",
+     "known_audio_id": "3d4f4521-2a38-43eb-bbab-05bbde320325",
+     "target1_audio_id": "f6f75016-d009-4495-b3c8-6aaacf5fd4f0",
+     "target2_audio_id": "87a04ff0-9c12-431b-bf2d-f54d907573d4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L02U07",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": "S0425L02",
+     "known_text": "yes they have to make sure they understand",
+     "target_text": "sì, devono assicurarsi di capire",
+     "known_audio_id": "abbe7cc2-921b-445b-8e95-cc9a3381a809",
+     "target1_audio_id": "f6f75016-d009-4495-b3c8-6aaacf5fd4f0",
+     "target2_audio_id": "87a04ff0-9c12-431b-bf2d-f54d907573d4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0425L02U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0425L02U07",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": "S0425L02",
+     "known_audio_id": "abbe7cc2-921b-445b-8e95-cc9a3381a809",
+     "known_text": "yes they have to make sure they understand",
+     "target_text": "sì, devono assicurarsi di capire",
+     "target1_audio_id": "f6f75016-d009-4495-b3c8-6aaacf5fd4f0",
+     "target2_audio_id": "87a04ff0-9c12-431b-bf2d-f54d907573d4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0425L02U07",
+     "seed_number": 425,
+     "lego_index": 2,
+     "lego_id": "S0425L02",
+     "known_audio_id": "abbe7cc2-921b-445b-8e95-cc9a3381a809",
+     "known_text": "yes they have to make sure they understand",
+     "target_text": "sì, devono assicurarsi di capire",
+     "target1_audio_id": "f6f75016-d009-4495-b3c8-6aaacf5fd4f0",
+     "target2_audio_id": "87a04ff0-9c12-431b-bf2d-f54d907573d4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 425
+    },
+    "before": {
+     "id": "dfcafe17-877b-4e7c-adfc-889b647a97a6",
+     "seed_number": 425,
+     "known_text": "yes they need to make sure they understand",
+     "target_text": "sì, devono assicurarsi di capire",
+     "known_audio_id": "3d4f4521-2a38-43eb-bbab-05bbde320325",
+     "target1_audio_id": "f6f75016-d009-4495-b3c8-6aaacf5fd4f0",
+     "target2_audio_id": "87a04ff0-9c12-431b-bf2d-f54d907573d4"
+    },
+    "after": {
+     "id": "dfcafe17-877b-4e7c-adfc-889b647a97a6",
+     "seed_number": 425,
+     "known_text": "yes they have to make sure they understand",
+     "target_text": "sì, devono assicurarsi di capire",
+     "known_audio_id": "abbe7cc2-921b-445b-8e95-cc9a3381a809",
+     "target1_audio_id": "f6f75016-d009-4495-b3c8-6aaacf5fd4f0",
+     "target2_audio_id": "87a04ff0-9c12-431b-bf2d-f54d907573d4"
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 425
+    },
+    "before": {
+     "id": "dfcafe17-877b-4e7c-adfc-889b647a97a6",
+     "seed_number": 425,
+     "known_audio_id": "abbe7cc2-921b-445b-8e95-cc9a3381a809",
+     "known_text": "yes they have to make sure they understand",
+     "target_text": "sì, devono assicurarsi di capire",
+     "target1_audio_id": "f6f75016-d009-4495-b3c8-6aaacf5fd4f0",
+     "target2_audio_id": "87a04ff0-9c12-431b-bf2d-f54d907573d4"
+    },
+    "after": {
+     "id": "dfcafe17-877b-4e7c-adfc-889b647a97a6",
+     "seed_number": 425,
+     "known_audio_id": "abbe7cc2-921b-445b-8e95-cc9a3381a809",
+     "known_text": "yes they have to make sure they understand",
+     "target_text": "sì, devono assicurarsi di capire",
+     "target1_audio_id": "f6f75016-d009-4495-b3c8-6aaacf5fd4f0",
+     "target2_audio_id": "87a04ff0-9c12-431b-bf2d-f54d907573d4"
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0426L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0426L02U01",
+     "seed_number": 426,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they need to love each other",
+     "target_text": "devono amarsi",
+     "known_audio_id": "3f683985-cc39-4082-9c13-ab9016a63e6a",
+     "target1_audio_id": "7805d689-c5f2-4dfc-b803-a50686323092",
+     "target2_audio_id": "ad078007-e2db-4738-b013-cebf29512fa7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0426L02U01",
+     "seed_number": 426,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they have to love each other",
+     "target_text": "devono amarsi",
+     "known_audio_id": "4d837329-8157-4eb0-b2ea-9f830476c48c",
+     "target1_audio_id": "7805d689-c5f2-4dfc-b803-a50686323092",
+     "target2_audio_id": "ad078007-e2db-4738-b013-cebf29512fa7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0426L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0426L02U01",
+     "seed_number": 426,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "4d837329-8157-4eb0-b2ea-9f830476c48c",
+     "known_text": "they have to love each other",
+     "target_text": "devono amarsi",
+     "target1_audio_id": "7805d689-c5f2-4dfc-b803-a50686323092",
+     "target2_audio_id": "ad078007-e2db-4738-b013-cebf29512fa7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0426L02U01",
+     "seed_number": 426,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "4d837329-8157-4eb0-b2ea-9f830476c48c",
+     "known_text": "they have to love each other",
+     "target_text": "devono amarsi",
+     "target1_audio_id": "7805d689-c5f2-4dfc-b803-a50686323092",
+     "target2_audio_id": "ad078007-e2db-4738-b013-cebf29512fa7",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0426L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0426L02U03",
+     "seed_number": 426,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they need to make sure they love each other",
+     "target_text": "devono assicurarsi di amarsi",
+     "known_audio_id": "24e9fb4b-96e9-43e9-a1b6-2328e24fcb3a",
+     "target1_audio_id": "3f126167-b4e6-4463-abf7-775ed0934564",
+     "target2_audio_id": "50f023f5-879c-4454-97a1-221302bc164e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0426L02U03",
+     "seed_number": 426,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they have to make sure they love each other",
+     "target_text": "devono assicurarsi di amarsi",
+     "known_audio_id": "628cb54f-a4bf-41a7-9167-3da384e9b78d",
+     "target1_audio_id": "3f126167-b4e6-4463-abf7-775ed0934564",
+     "target2_audio_id": "50f023f5-879c-4454-97a1-221302bc164e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0426L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0426L02U03",
+     "seed_number": 426,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "628cb54f-a4bf-41a7-9167-3da384e9b78d",
+     "known_text": "they have to make sure they love each other",
+     "target_text": "devono assicurarsi di amarsi",
+     "target1_audio_id": "3f126167-b4e6-4463-abf7-775ed0934564",
+     "target2_audio_id": "50f023f5-879c-4454-97a1-221302bc164e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0426L02U03",
+     "seed_number": 426,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "628cb54f-a4bf-41a7-9167-3da384e9b78d",
+     "known_text": "they have to make sure they love each other",
+     "target_text": "devono assicurarsi di amarsi",
+     "target1_audio_id": "3f126167-b4e6-4463-abf7-775ed0934564",
+     "target2_audio_id": "50f023f5-879c-4454-97a1-221302bc164e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0428L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0428L02U05",
+     "seed_number": 428,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they need to visit us on Tuesday evening",
+     "target_text": "devono venirci a trovare martedì sera",
+     "known_audio_id": "17e3e995-b499-4138-969a-e68ce4d8cc9e",
+     "target1_audio_id": "099c0c8b-9285-4ec9-b1a7-f60a3f0e96ad",
+     "target2_audio_id": "f78bbeb0-430c-4c5f-83df-7e24e7bdebb3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0428L02U05",
+     "seed_number": 428,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they have to visit us on Tuesday evening",
+     "target_text": "devono venirci a trovare martedì sera",
+     "known_audio_id": "390d6430-4061-4cd0-b4f0-d18e7546a4d9",
+     "target1_audio_id": "099c0c8b-9285-4ec9-b1a7-f60a3f0e96ad",
+     "target2_audio_id": "f78bbeb0-430c-4c5f-83df-7e24e7bdebb3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0428L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0428L02U05",
+     "seed_number": 428,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "390d6430-4061-4cd0-b4f0-d18e7546a4d9",
+     "known_text": "they have to visit us on Tuesday evening",
+     "target_text": "devono venirci a trovare martedì sera",
+     "target1_audio_id": "099c0c8b-9285-4ec9-b1a7-f60a3f0e96ad",
+     "target2_audio_id": "f78bbeb0-430c-4c5f-83df-7e24e7bdebb3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0428L02U05",
+     "seed_number": 428,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "390d6430-4061-4cd0-b4f0-d18e7546a4d9",
+     "known_text": "they have to visit us on Tuesday evening",
+     "target_text": "devono venirci a trovare martedì sera",
+     "target1_audio_id": "099c0c8b-9285-4ec9-b1a7-f60a3f0e96ad",
+     "target2_audio_id": "f78bbeb0-430c-4c5f-83df-7e24e7bdebb3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0440L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0440L01U05",
+     "seed_number": 440,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to help while they're still unhappy",
+     "target_text": "devono aiutare finché sono ancora infelici",
+     "known_audio_id": "c32436d0-a813-4e2a-a2cb-b151287c36e1",
+     "target1_audio_id": "5a4baca1-2453-45df-975d-5b292593a917",
+     "target2_audio_id": "fce18d82-448b-4209-8584-8b28efccbcfc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0440L01U05",
+     "seed_number": 440,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to help while they're still unhappy",
+     "target_text": "devono aiutare finché sono ancora infelici",
+     "known_audio_id": "ed7f2e87-2348-44f8-b9a8-40ac37cd7ece",
+     "target1_audio_id": "5a4baca1-2453-45df-975d-5b292593a917",
+     "target2_audio_id": "fce18d82-448b-4209-8584-8b28efccbcfc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0440L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0440L01U05",
+     "seed_number": 440,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "ed7f2e87-2348-44f8-b9a8-40ac37cd7ece",
+     "known_text": "they have to help while they're still unhappy",
+     "target_text": "devono aiutare finché sono ancora infelici",
+     "target1_audio_id": "5a4baca1-2453-45df-975d-5b292593a917",
+     "target2_audio_id": "fce18d82-448b-4209-8584-8b28efccbcfc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0440L01U05",
+     "seed_number": 440,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "ed7f2e87-2348-44f8-b9a8-40ac37cd7ece",
+     "known_text": "they have to help while they're still unhappy",
+     "target_text": "devono aiutare finché sono ancora infelici",
+     "target1_audio_id": "5a4baca1-2453-45df-975d-5b292593a917",
+     "target2_audio_id": "fce18d82-448b-4209-8584-8b28efccbcfc",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0440L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0440L02U02",
+     "seed_number": 440,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they need to raise money while they're still young",
+     "target_text": "devono raccogliere soldi finché sono ancora giovani",
+     "known_audio_id": "506fdbc0-1c52-4a57-be1f-fc76a44798e6",
+     "target1_audio_id": "d22948a1-a527-40f4-a3d5-64af17c8b564",
+     "target2_audio_id": "e0d9bcd8-6e01-4c53-a476-d314e8e7b2bc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0440L02U02",
+     "seed_number": 440,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "they have to raise money while they're still young",
+     "target_text": "devono raccogliere soldi finché sono ancora giovani",
+     "known_audio_id": "64f6aa9b-6649-4592-a7e7-852015c66542",
+     "target1_audio_id": "d22948a1-a527-40f4-a3d5-64af17c8b564",
+     "target2_audio_id": "e0d9bcd8-6e01-4c53-a476-d314e8e7b2bc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0440L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0440L02U02",
+     "seed_number": 440,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "64f6aa9b-6649-4592-a7e7-852015c66542",
+     "known_text": "they have to raise money while they're still young",
+     "target_text": "devono raccogliere soldi finché sono ancora giovani",
+     "target1_audio_id": "d22948a1-a527-40f4-a3d5-64af17c8b564",
+     "target2_audio_id": "e0d9bcd8-6e01-4c53-a476-d314e8e7b2bc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0440L02U02",
+     "seed_number": 440,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "64f6aa9b-6649-4592-a7e7-852015c66542",
+     "known_text": "they have to raise money while they're still young",
+     "target_text": "devono raccogliere soldi finché sono ancora giovani",
+     "target1_audio_id": "d22948a1-a527-40f4-a3d5-64af17c8b564",
+     "target2_audio_id": "e0d9bcd8-6e01-4c53-a476-d314e8e7b2bc",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0441L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0441L01U03",
+     "seed_number": 441,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they need to find an approach",
+     "target_text": "devono trovare un approccio",
+     "known_audio_id": "08b13da8-76d3-4f69-9af0-f30e1307dcbe",
+     "target1_audio_id": "e35e08c8-c460-491c-bf5c-704f01e135a9",
+     "target2_audio_id": "6c93986e-9475-423f-bffe-368ba747b333",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0441L01U03",
+     "seed_number": 441,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they have to find an approach",
+     "target_text": "devono trovare un approccio",
+     "known_audio_id": "2d77d2c9-73f6-429b-81f1-4972a2aff216",
+     "target1_audio_id": "e35e08c8-c460-491c-bf5c-704f01e135a9",
+     "target2_audio_id": "6c93986e-9475-423f-bffe-368ba747b333",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0441L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0441L01U03",
+     "seed_number": 441,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2d77d2c9-73f6-429b-81f1-4972a2aff216",
+     "known_text": "they have to find an approach",
+     "target_text": "devono trovare un approccio",
+     "target1_audio_id": "e35e08c8-c460-491c-bf5c-704f01e135a9",
+     "target2_audio_id": "6c93986e-9475-423f-bffe-368ba747b333",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0441L01U03",
+     "seed_number": 441,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2d77d2c9-73f6-429b-81f1-4972a2aff216",
+     "known_text": "they have to find an approach",
+     "target_text": "devono trovare un approccio",
+     "target1_audio_id": "e35e08c8-c460-491c-bf5c-704f01e135a9",
+     "target2_audio_id": "6c93986e-9475-423f-bffe-368ba747b333",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0443L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0443L01U05",
+     "seed_number": 443,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to keep doing it",
+     "target_text": "dobbiamo continuare a farlo",
+     "known_audio_id": "fec5988c-6a28-46e4-afb1-8c28c8f7c3c8",
+     "target1_audio_id": "664416f9-48a7-4967-b96f-dc974589c713",
+     "target2_audio_id": "6d1597ab-a84c-4925-a5c1-a7e0e32a91c4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0443L01U05",
+     "seed_number": 443,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to keep doing it",
+     "target_text": "dobbiamo continuare a farlo",
+     "known_audio_id": "a302d902-f928-4ba7-99c0-2fe920d24138",
+     "target1_audio_id": "664416f9-48a7-4967-b96f-dc974589c713",
+     "target2_audio_id": "6d1597ab-a84c-4925-a5c1-a7e0e32a91c4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0443L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0443L01U05",
+     "seed_number": 443,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a302d902-f928-4ba7-99c0-2fe920d24138",
+     "known_text": "we have to keep doing it",
+     "target_text": "dobbiamo continuare a farlo",
+     "target1_audio_id": "664416f9-48a7-4967-b96f-dc974589c713",
+     "target2_audio_id": "6d1597ab-a84c-4925-a5c1-a7e0e32a91c4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0443L01U05",
+     "seed_number": 443,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a302d902-f928-4ba7-99c0-2fe920d24138",
+     "known_text": "we have to keep doing it",
+     "target_text": "dobbiamo continuare a farlo",
+     "target1_audio_id": "664416f9-48a7-4967-b96f-dc974589c713",
+     "target2_audio_id": "6d1597ab-a84c-4925-a5c1-a7e0e32a91c4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0443L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0443L02U04",
+     "seed_number": 443,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to do it the same way",
+     "target_text": "dobbiamo farlo allo stesso modo",
+     "known_audio_id": "ee5f614d-2e75-4244-93b5-8b554dbf4732",
+     "target1_audio_id": "3f400243-7257-49b0-b334-fa653ddad342",
+     "target2_audio_id": "ae904705-10a5-4342-9b46-de758ef95b9e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0443L02U04",
+     "seed_number": 443,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to do it the same way",
+     "target_text": "dobbiamo farlo allo stesso modo",
+     "known_audio_id": "3078730c-d5d1-4b97-89d5-b5db5dd6c216",
+     "target1_audio_id": "3f400243-7257-49b0-b334-fa653ddad342",
+     "target2_audio_id": "ae904705-10a5-4342-9b46-de758ef95b9e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0443L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0443L02U04",
+     "seed_number": 443,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3078730c-d5d1-4b97-89d5-b5db5dd6c216",
+     "known_text": "we have to do it the same way",
+     "target_text": "dobbiamo farlo allo stesso modo",
+     "target1_audio_id": "3f400243-7257-49b0-b334-fa653ddad342",
+     "target2_audio_id": "ae904705-10a5-4342-9b46-de758ef95b9e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0443L02U04",
+     "seed_number": 443,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3078730c-d5d1-4b97-89d5-b5db5dd6c216",
+     "known_text": "we have to do it the same way",
+     "target_text": "dobbiamo farlo allo stesso modo",
+     "target1_audio_id": "3f400243-7257-49b0-b334-fa653ddad342",
+     "target2_audio_id": "ae904705-10a5-4342-9b46-de758ef95b9e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0444L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0444L03U04",
+     "seed_number": 444,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "they need to develop more efficiently",
+     "target_text": "devono sviluppare in modo più efficiente",
+     "known_audio_id": "0106f2b8-7bd8-4c2e-a07b-106d9320068c",
+     "target1_audio_id": "f998f515-4931-4d4d-b882-7d55d0026412",
+     "target2_audio_id": "90405dc6-9df9-4019-96c8-f9bf28371fb0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0444L03U04",
+     "seed_number": 444,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "they have to develop more efficiently",
+     "target_text": "devono sviluppare in modo più efficiente",
+     "known_audio_id": "e5dd3617-a250-4a20-b43b-6e92b57a42d2",
+     "target1_audio_id": "f998f515-4931-4d4d-b882-7d55d0026412",
+     "target2_audio_id": "90405dc6-9df9-4019-96c8-f9bf28371fb0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0444L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0444L03U04",
+     "seed_number": 444,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "e5dd3617-a250-4a20-b43b-6e92b57a42d2",
+     "known_text": "they have to develop more efficiently",
+     "target_text": "devono sviluppare in modo più efficiente",
+     "target1_audio_id": "f998f515-4931-4d4d-b882-7d55d0026412",
+     "target2_audio_id": "90405dc6-9df9-4019-96c8-f9bf28371fb0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0444L03U04",
+     "seed_number": 444,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "e5dd3617-a250-4a20-b43b-6e92b57a42d2",
+     "known_text": "they have to develop more efficiently",
+     "target_text": "devono sviluppare in modo più efficiente",
+     "target1_audio_id": "f998f515-4931-4d4d-b882-7d55d0026412",
+     "target2_audio_id": "90405dc6-9df9-4019-96c8-f9bf28371fb0",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0445L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0445L02U05",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to carry something",
+     "target_text": "dobbiamo portare qualcosa",
+     "known_audio_id": "dc555a5a-8c3d-408d-8f88-8c793127ec67",
+     "target1_audio_id": "07510d31-34f7-46a7-bc5f-9446dcbc7708",
+     "target2_audio_id": "377fd08b-d335-4da3-bfbf-a44c481f21c9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0445L02U05",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to carry something",
+     "target_text": "dobbiamo portare qualcosa",
+     "known_audio_id": "12b85c7e-8864-44a7-93c8-7bb23e3efbf1",
+     "target1_audio_id": "07510d31-34f7-46a7-bc5f-9446dcbc7708",
+     "target2_audio_id": "377fd08b-d335-4da3-bfbf-a44c481f21c9",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0445L02U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0445L02U05",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "12b85c7e-8864-44a7-93c8-7bb23e3efbf1",
+     "known_text": "we have to carry something",
+     "target_text": "dobbiamo portare qualcosa",
+     "target1_audio_id": "07510d31-34f7-46a7-bc5f-9446dcbc7708",
+     "target2_audio_id": "377fd08b-d335-4da3-bfbf-a44c481f21c9",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0445L02U05",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "12b85c7e-8864-44a7-93c8-7bb23e3efbf1",
+     "known_text": "we have to carry something",
+     "target_text": "dobbiamo portare qualcosa",
+     "target1_audio_id": "07510d31-34f7-46a7-bc5f-9446dcbc7708",
+     "target2_audio_id": "377fd08b-d335-4da3-bfbf-a44c481f21c9",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0445L02U05",
+    "set": {
+     "known_text": "we need to carry something",
+     "known_audio_id": "dc555a5a-8c3d-408d-8f88-8c793127ec67"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0444L03U04",
+    "set": {
+     "known_text": "they need to develop more efficiently",
+     "known_audio_id": "0106f2b8-7bd8-4c2e-a07b-106d9320068c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0443L02U04",
+    "set": {
+     "known_text": "we need to do it the same way",
+     "known_audio_id": "ee5f614d-2e75-4244-93b5-8b554dbf4732"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0443L01U05",
+    "set": {
+     "known_text": "we need to keep doing it",
+     "known_audio_id": "fec5988c-6a28-46e4-afb1-8c28c8f7c3c8"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0441L01U03",
+    "set": {
+     "known_text": "they need to find an approach",
+     "known_audio_id": "08b13da8-76d3-4f69-9af0-f30e1307dcbe"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0440L02U02",
+    "set": {
+     "known_text": "they need to raise money while they're still young",
+     "known_audio_id": "506fdbc0-1c52-4a57-be1f-fc76a44798e6"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0440L01U05",
+    "set": {
+     "known_text": "they need to help while they're still unhappy",
+     "known_audio_id": "c32436d0-a813-4e2a-a2cb-b151287c36e1"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0428L02U05",
+    "set": {
+     "known_text": "they need to visit us on Tuesday evening",
+     "known_audio_id": "17e3e995-b499-4138-969a-e68ce4d8cc9e"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0426L02U03",
+    "set": {
+     "known_text": "they need to make sure they love each other",
+     "known_audio_id": "24e9fb4b-96e9-43e9-a1b6-2328e24fcb3a"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0426L02U01",
+    "set": {
+     "known_text": "they need to love each other",
+     "known_audio_id": "3f683985-cc39-4082-9c13-ab9016a63e6a"
+    },
+    "restore": true
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 425,
+    "set": {
+     "known_text": "yes they need to make sure they understand",
+     "known_audio_id": "3d4f4521-2a38-43eb-bbab-05bbde320325"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0425L02U07",
+    "set": {
+     "known_text": "yes they need to make sure they understand",
+     "known_audio_id": "3d4f4521-2a38-43eb-bbab-05bbde320325"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0425L02U05",
+    "set": {
+     "known_text": "they need to understand how old he is",
+     "known_audio_id": "ed90b937-c415-4534-ba17-e7101002321c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0425L02U01",
+    "set": {
+     "known_text": "they need to make sure they understand",
+     "known_audio_id": "da7298a4-00fd-44df-a8f4-c0fc0372a3b8"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0425L02B02",
+    "set": {
+     "known_text": "they need to understand",
+     "known_audio_id": "129909e1-3eeb-47a1-bf5f-554029c9dcb9"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0425L01U02",
+    "set": {
+     "known_text": "they need to make sure they can travel",
+     "known_audio_id": "981cafdb-29da-4c8f-87ca-98ae85c17b03"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0425L01B03",
+    "set": {
+     "known_text": "she needs to make sure",
+     "known_audio_id": "0e050755-b7ce-4d11-871b-2a649f415948"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0425L01B02",
+    "set": {
+     "known_text": "they need to make sure",
+     "known_audio_id": "0046da9f-9d87-412b-bf36-a2bebf72dfc7"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
