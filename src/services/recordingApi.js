@@ -110,6 +110,24 @@ export function withBoothKey(url, voiceId) {
   return `${url}${url.includes('?') ? '&' : '?'}k=${encodeURIComponent(key)}`
 }
 
+/**
+ * A SIGNED-IN visitor with no key on this device (job #785): ask /tabs, which hands the key back to
+ * a God admin or to the voice's own artist (booth-tabs.cjs), and remember it. Fetches pass the key
+ * gate by sign-in alone, but an <audio src> cannot carry the sign-in header, so without this a
+ * key-less admin could load a booth's lists and not play a take once grace mode is off. Anonymous
+ * visitors get no key back, and nothing changes for them.
+ */
+export async function ensureBoothKey(voiceId) {
+  if (!voiceId || boothKey(voiceId)) return boothKey(voiceId)
+  try {
+    const res = await fetch(recordingUrl(`/api/recording/voice/${encodeURIComponent(voiceId)}/tabs`))
+    if (!res.ok) return null
+    const data = await res.json()
+    for (const t of (Array.isArray(data.tabs) ? data.tabs : [])) if (t.boothKey) rememberBoothKey(t.voiceId, t.boothKey)
+  } catch { /* the key is a convenience on top of sign-in */ }
+  return boothKey(voiceId)
+}
+
 /** The private link to send an artist. */
 export function privateBoothLink(origin, voiceId, key) {
   const base = `${origin}/r/${encodeURIComponent(voiceId)}`

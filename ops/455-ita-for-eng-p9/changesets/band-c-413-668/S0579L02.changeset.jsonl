@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0579L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0579L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0579L02U02","set":{"known_text":"we've often tried, but it's not easy","target_text":"abbiamo spesso provato, ma non è facile"},"expect":{"known_text":"we've often tried to find somewhere warmer","target_text":"abbiamo spesso provato a trovare da qualche parte più calda"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0579L02U02","slot":"known","audio_id":"0180141c-3d68-4592-af27-213fd7d1a5d3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0579L02U02","slot":"target1","audio_id":"66233080-3e89-4d99-8ac5-958a19145f45"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0579L02U02","slot":"target2","audio_id":"e748b8f1-cbb7-48bf-9d30-de0805703768"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0579L02U06","set":{"known_text":"we've often tried to understand why","target_text":"abbiamo spesso provato a capire perché"},"expect":{"known_text":"we've often tried to be there","target_text":"abbiamo spesso provato a esserci"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0579L02U06","slot":"known","audio_id":"c9cb4f1b-687d-4339-9e19-0f69d6a79b25"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0579L02U06","slot":"target1","audio_id":"0618eb83-02c0-43b9-a973-ac05953141cf"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0579L02U06","slot":"target2","audio_id":"a2cab016-29c5-4de9-9218-3077f9d50d63"}

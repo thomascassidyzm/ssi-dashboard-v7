@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0304L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0304L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.400Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0304L02U04","set":{"known_text":"it's important to work hard","target_text":"è importante lavorare sodo"},"expect":{"known_text":"I think that she doesn't want to work now","target_text":"penso che non voglia lavorare adesso"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0304L02U04","slot":"known","audio_id":"cc7f5730-5bed-48e9-b652-7b25c2088f0f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0304L02U04","slot":"target1","audio_id":"3ddc2fef-9515-4b5f-9b07-bd7082c1e346"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0304L02U04","slot":"target2","audio_id":"14ba74b5-97de-42c3-878e-63518b561ee7"}

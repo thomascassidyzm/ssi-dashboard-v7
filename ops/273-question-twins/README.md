@@ -28,3 +28,25 @@ Correction, 1 Dec (Astra): the 2 jpn groups (S0067L01, S0281L02) were held as "n
 have two target clips but NO KNOWN clip. `known-clips.json` names the library's existing known clip for each survivor's
 exact words (Popty render route, dryRun, source "library", 0 characters); plan.cjs links it to the survivor, then
 merges the twin as usual. 4 more jpn ops (111 in all), dry-run clean on live. Residue to expect after the night run: 5.
+
+STRICT FILTER, 1 Dec before the first night (Tom's room): merge only when BOTH sides are the survivor's exact words once a
+trailing "?" (and the space before it) is removed. 88 of the 109 merge ops pass (the original 107 plus the 2 jpn ones);
+21 are held in plan-log.json `held_not_strict`: 13 leading "¿", 7 capitals only, 1 both. None has different words.
+Tonight: 90 ops in 13 courses (88 merges + 2 jpn known-clip links), all dry-run clean on live. Residue to expect after the
+night run: the 5 unclear groups plus the groups still holding a held_not_strict row.
+
+NIGHT 2 (Kai, 1 Dec: the 21 pairs differing by a leading "¿" or capitals ARE the same phrase). Only after night 1 checks
+clean, on the next nightly copy: snapshot the courses, `census.cjs`, then `plan-night2.cjs <census> <snapdir>
+ops/273-question-twins/night2`. The survivor keeps its question clip and is spelled the course's way: an opening "¿" where
+that side's questions open with one, and the first letter cased as 80% of that side is ("I" never counts, never lowered;
+spa_for_eng is mixed, so its survivors keep their own casing). Live pre-check: dry-run every night2 batch through the edit
+door, then `night-run.sh ops/273-question-twins/night2` at 22:35 behind the same gate. Rehearsed on the 1 Dec copy: 27 ops
+in 10 courses (6 survivors re-spelled, 3 twins deleted, 18 slots given the survivor's words and clips), all dry-run clean.
+
+NIGHT 1 VERIFIED, 2 Dec (2 Dec 03:30Z copy, snapshots of the 21 courses): census = exactly 26 groups — the 5 unclear, the
+2 French groups Kai holds (S0150L02, S0160L01: space before "?"), and the 19 night-2 groups. NIGHT 2 built on that copy:
+27 ops in 10 courses (6 re-spelled, 3 deleted, 18 slots), `--check` OK, and every batch dry-run clean on live through
+/api/production/<course>/edit-batch with apply false (rolled back). The shared agent key is refused (403, no admin:all) even
+for `--dry-run`, so night 2 is Kai's to run, French first, 22:00-07:00 UK:
+`node tools/changeset/apply-changeset.cjs ops/273-question-twins/night2/<course>.changeset.jsonl --key kai --agent kai-273`.
+Residue to expect after it: 7 (the 5 unclear + the 2 French held).

@@ -1,0 +1,326 @@
+S	S0201	We wanted to know what was going to happen.	Մենք ուզում եինք գիտել ինչ պիտի լինի։
+L	S0201L01	going to	պիտի	A
+L	S0201L02	will be	լինի	A
+S	S0202	Nobody was sure how to answer the question.	Վոչ վոկ հաստատ չեի ինչպես պատասխանեի հարցերին։
+L	S0202L01	nobody	վոչ վոկ	M comps=not:վոչ;anyone:վոկ	CLIP=ոչ ոք
+L	S0202L02	sure	հաստատ	A
+L	S0202L03	chei	պատասխանեի հարցերին	M comps=to answer:պատասխանել;the question:հարցերին
+S	S0203	What would you do if I asked you to help me?	Ինչ կանեիր ետե ես քեզ հարծնեյի ոգնել ինձ?		CLIP=Ինչ կանեիր եթե Ես քեզ հարցնեի օգնել ինձ
+L	S0203L01	would do	կանեիր	A
+L	S0203L02	if	ետե	A repeat	CLIP=եթե
+L	S0203L03	I asked	հարծնեյի	A	CLIP=հարցնեի
+L	S0203L04	to help	ոգնել	A
+L	S0203L05	me	ինձ	A
+S	S0204	I wanted her to help you to deal with the arrangements.	Ես ուզում եի վոր նա քեզ ոգնա կազմավորումների հետ։
+L	S0204L01	she helps	ոգնա	A
+L	S0204L02	arrangements	կազմավորումների	A
+L	S0204L03	with	հետ	A
+S	S0205	I've forgotten the word I was trying to say.	Ես մարրեծի բարյ վոր փորձում եմ ասել։
+L	S0205L01	I forgot	մարրեծի	A
+L	S0205L02	the word I forgot	բարյ	A
+L	S0205L03	trying	փորձում	A
+L	S0205L04	to say	ասել	A
+S	S0206	I enjoy the chance to practise speaking with you.	Ես սիրում եմ հավակակյ խոսել փորձածել քեզնով։
+L	S0206L01	enjoy	սիրում	A
+L	S0206L02	chance	հավակակյ	A
+L	S0206L03	to practise	փորձածել	A
+L	S0206L04	practise with you	քեզնով	A
+S	S0207	You've done what you needed to do.	Դու արել ես ինչ պետք եիտ անել։
+L	S0207L01	you	դու	A repeat
+L	S0207L02	done	արել	A
+L	S0207L03	you needed	եիտ	A	CLIP=էր
+S	S0208	I didn't want to ask you how to say it.	Ես չուզում եի քեզ հարծնել ինչպես ասել այն։
+L	S0208L01	didn't want	չուզում	A
+L	S0208L02	to ask	հարցնել	A
+S	S0209	They want to spend more time meeting as a group.	Նրանք ուզում են ավել ժամանակ անդրել խումբով հանդիպվելու։
+L	S0209L01	more	ավելի	A
+L	S0209L02	to spend time	անդրել	A
+L	S0209L03	as a group	խումբով	A
+L	S0209L04	meeting as a group	հանդիպվելու	A
+S	S0210	They think that we need to discuss the problem.	Նրանք մտաձում են վոր մենք պետք ե զբահենք խտնանդիրյ։
+L	S0210L01	they think	մտաձում	A
+L	S0210L02	we discuss	զբահենք	A
+L	S0210L03	the problem	խտնանդիրյ	A
+S	S0211	They told us that they didn't want to explain.	Նրանք մենք ասեյին վոր չուզում են բացատրել։
+L	S0211L01	told	ասեյին	A	CLIP=ասեին
+L	S0211L02	they don't want	չուզում են	M comps=not wanting:չուզում;they are:են
+L	S0211L03	to explain	բացատրել	A repeat
+S	S0212	They wanted to ask for help.	Նրանք ուզում եին ոգնուտյուն խայնարկել։
+L	S0212L01	ognutyun	ոգնուտյուն	A
+L	S0212L02	to ask for	խայնարկել	A
+L	S0212L03	wanted	ուզում եին	M comps=wanting:ուզում;they were:եին	CLIP=ուզում էին
+S	S0213	We don't know what they're trying to achieve.	Մենք չգիտենք ինչ նրանք փորձում են հասնել։
+L	S0213L01	we don't know	չգիտենք	A
+L	S0213L02	to achieve	հասնել	A
+S	S0214	Did you have a good time at the weekend?	Լավ անծկածեծ շաբատ՝կիրակի?
+L	S0214L01	did you spend	անծկածեծ	A
+L	S0214L02	weekend	շաբատ՝կիրակի	A
+S	S0215	I went out on Saturday night.	Ես դուրս գերծի շաբատ գիշեր։
+L	S0215L01	out	դուրս	A
+L	S0215L02	went	գերծի	A
+L	S0215L03	saturday	շաբաթ	A
+S	S0216	I saw a few friends.	Ես մի քանի յնկերների տեսայ։
+L	S0216L01	a few friends	յնկերների	A	CLIP=ընկերների
+L	S0216L02	I saw	տեսա	A
+S	S0217	I had a glass or two of water.	Ես մեկ կամ երկու բաջան դջուր ունեյի։
+L	S0217L01	one	մեկ	A
+L	S0217L02	two	երկու	A
+L	S0217L03	glass	բաջան	A
+L	S0217L04	water	դջուր	A
+L	S0217L05	had	ունեյի	A
+S	S0218	I didn't do much on Sunday.	Ես շադ բան չարի կիրակի։
+L	S0218L01	much	շատ	A
+L	S0218L02	didn't do	չարի	A
+S	S0219	It was nice to relax for a while.	Լավ եիտ մի ժամանակ հանգրանալու։
+L	S0219L01	to relax	հանգրանալու	A
+S	S0220	Did you watch a bit of television?	Մի քիչ տելեվիսիոն նաեցիր?
+L	S0220L01	television	տելեվիսիոն	A
+L	S0220L02	did you watch	նաեցիր	A
+S	S0221	I watched the football and then I watched a film.	Ես ֆուտբոլյ նաեցա եվ ապատ ֆիլմ նաեցա։
+L	S0221L01	football	ֆուտբոլյ	A
+L	S0221L02	I watched	նաեցա	A
+L	S0221L03	and	և	A
+L	S0221L04	then	ապատ	A
+L	S0221L05	film	ֆիլմ	A
+S	S0222	He's trying to tell me what he wants	Նա փորձում ե ինձ ասել ինչ ուզում ե։
+L	S0222L01	trying	փորձում	A repeat
+S	S0223	He's going to ask you tomorrow.	Նա պիտի քեզ հարծնեե վաղն։
+L	S0223L01	will ask	հարծնեե	A	CLIP=հարցնեե
+L	S0223L02	tomorrow	վաղեն	A
+S	S0224	He's just started to learn.	Նա նորու սկսավ սովորել։
+L	S0224L01	just	նորու	A
+L	S0224L02	started	սկսավ	A
+L	S0224L03	to learn	սովորել	A
+S	S0225	He would give you an answer if he could.	Նա քեզ պատասխան տարի ետե կարող լինեյ։
+L	S0225L01	answer	պատասխան	A
+L	S0225L02	would give	տարի	A
+L	S0225L03	could	կարող	A
+L	S0225L04	could be	լինեյ	A
+S	S0226	The man is trying to help me.	Մարդյ փորձում ե ինձ ոգնել։
+L	S0226L01	the man	մարդյ	A	CLIP=մարդը
+S	S0227	That man is going to tell me something new.	Այն մարդյ պիտի ինձ մի նոր բան ասե։
+L	S0227L01	will say	ասե	A
+S	S0228	That man has just started to practise speaking.	Այն մարդյ նորու սկսավ խոսել փորձածել։
+L	S0228L01	just	նորու	A repeat
+S	S0229	That woman would help you if she could.	Այն կինյ քեզ ոգրեյի ետե կարող լինեյ։
+L	S0229L01	the woman	կինյ	A	CLIP=կինը
+L	S0229L02	would help	ոգրեյի	A
+S	S0230	I know a young man who wants to work with you.	Ես գիտեմ մի երիտեսի մարդ վոր ուզում ե քեզնով աշխատել։
+L	S0230L01	young	երիտեսի	A
+L	S0230L02	man	մարդ	A
+L	S0230L03	to work	աշխատել	A
+S	S0231	I know an old man who wanted to ask for help.	Ես գիտեմ մի ծերի մարդ վոր ուզում եիտ ոգնուտյուն խայնարկել։
+L	S0231L01	old	ծերի	A
+S	S0232	I know an old woman who can remember the answer.	Ես գիտեմ մի ծերի կին վոր կարող ե հիշել պատասխանե։
+L	S0232L01	woman	կին	A
+L	S0232L02	to remember	հիշել	A
+L	S0232L03	answer	պատասխանե	A repeat	CLIP=պատասխանը
+S	S0233	I know a young woman who knows your sister.	Ես գիտեմ մի երիտեսի կին վոր գիտե կո կոոյրե։
+L	S0233L01	knows	գիտե	A	CLIP=գիտի
+L	S0233L02	sister	կոոյրե	A
+S	S0234	I met someone last night who works with your brother.	Ես երեկի գիշեր հանդիպեծի մեկնին վոր աշխատում ե կո եղբայրով։
+L	S0234L01	of last night	երեկի	A
+L	S0234L02	someone	մեկնին	A
+L	S0234L03	with brother	եղբայրով	A
+L	S0234L04	gisher	հանդիպեծի	A
+S	S0235	I met someone who said that he wanted to tell you something.	Ես հանդիպեծի մեկնին վոր ասեր վոր ուզում ե քեզ մի բան ասել։
+L	S0235L01	said	ասար	A
+S	S0236	I know someone who said that she was going to try to help.	Ես գիտեմ մեկնին վոր ասեր վոր պիտի փորձատել ոգնել։
+L	S0236L01	to try	փորձել	A
+S	S0237	He wanted me to tell you before the weekend.	Նա ուզում եիտ վոր ես քեզ ասեյի մինչեվ շաբատ՝կիրակի։
+L	S0237L01	I would tell	ասեյի	A
+L	S0237L02	before the weekend	մինչեվ	A	CLIP=մինչև
+L	S0237L03	the weekend	շաբատ՝կիրակի	A
+S	S0238	He wanted you to tell me yesterday.	Նա ուզում եիտ վոր դու ինձ ասեիս երեկ։
+L	S0238L01	you would tell	ասեիս	A
+S	S0239	My mother likes to read.	Իմ մայրս սիրում ե կարդալ։
+L	S0239L01	my mother likes	մայրս	A
+S	S0240	My father doesn't like to stop talking.	Իմ հայրս չի սիրում խոսելք ավարտածնել։
+L	S0240L01	my father	հայրս	A
+L	S0240L02	talking	խոսելք	A
+L	S0240L03	finish talking	ավարտածնել	A
+S	S0241	I don't want to give it to him.	Ես չուզում եմ նրան այն տալ։
+L	S0241L01	don't want	չուզում	A
+S	S0242	I want to give her more time.	Ես ուզում եմ նրան ավել ժամանակ տալ։
+L	S0242L01	more	ավել	A repeat
+S	S0243	I'm going to ask for the same thing to eat.	Ես պիտի խայնարկեմ նույնի բան ուծել։
+L	S0243L01	I will ask for	խայնարկեմ	A
+L	S0243L02	to eat	ուծել	A
+S	S0244	I've learnt a lot already	Ես արդյուն շադ սովորել եմ։
+L	S0244L01	a lot already	արդյուն	A
+S	S0245	I'm happy with how much I've done in a short time	Ես ուրախ եմ ինչպես շադ եմ արել կծարր ժամանակումյ։
+L	S0245L01	I'm happy with	ուրախ	A
+L	S0245L02	a short time	կծարր	A
+L	S0245L03	in a time	ժամանակումյ	A
+S	S0246	I wanted her to help you but she was too busy.	Ես ուզում եի վոր նա քեզ ոգնա, բաից շադ զասկված եիտ։
+L	S0246L01	I was	եի	A repeat	CLIP=էի
+L	S0246L02	let help	ոգնա	A
+L	S0246L03	but	բայց	A
+L	S0246L04	too busy	զասկված	A
+S	S0247	I thought that book was fairly good.	Ես մտաձում եի վոր այն գիրքյ համարկեծով լավ եիտ։
+L	S0247L01	the book	գիրքյ	A repeat
+L	S0247L02	fairly	համարկեծով	A
+S	S0248	I thought the film was complete rubbish and I want my money back.	Ես մտաձում եի վոր ֆիլմյ ամբողջ անպետք եիտ եվ ուզում եմ իմ դրամյ հեզ։
+L	S0248L01	the film	ֆիլմյ	A	CLIP=ֆիլմը
+L	S0248L02	complete	ամբողջ	A
+L	S0248L03	rubbish	անպետք	A
+L	S0248L04	my money	դրամյ	A
+L	S0248L05	back	հեզ	A
+S	S0249	I want you to help me before you go.	Ես ուզեմ վոր դու ոգնես ինձ մինչեվ գնաս։
+L	S0249L01	I want	ուզեմ	A repeat
+L	S0249L02	you help	ոգնես	A	CLIP=օգնես
+L	S0249L03	you go	գնաս	A
+S	S0250	Can you tell me something else before I answer?	Կարող ես ինձ այլ բան ասել մինչեվ ես պատասխանեամ?
+L	S0250L01	I answer	պատասխանեամ	A repeat	CLIP=պատասխանեմ
+S	S0251	I don't want to find out until after we finish.	Ես չուզում եմ իմանալ մինչեվ մենք ավարտենք։
+L	S0251L01	I don't want to know	Ես չուզում եմ իմանալ	M comps=I:Ես;don't want:չուզում;am:եմ;to find out:իմանալ
+L	S0251L02	until we finish	մինչեվ մենք ավարտենք	M comps=until:մինչեվ;we:մենք;we finish:ավարտենք	CLIP=մինչև մենք ավարտենք
+S	S0252	When will you be ready to start?	Երբ պատրասրտ կես սկսել?		CLIP=Երբ պատրաստ կես սկսել?
+L	S0252L01	when will you be ready	Երբ պատրասրտ կես	M comps=when:Երբ;ready:պատրասրտ;will be (2sg fut):կես	CLIP=Երբ պատրաստ կես
+L	S0252L02	to start	սկսել	A repeat
+S	S0253	I should be ready in a few minutes.	Ես պետք ե պատրասրտ լինենայ մի քանի րոպեի մեջ։
+L	S0253L01	to be	լինենայ	A repeat
+L	S0253L02	minutes	րոպեի	A
+S	S0254	I've been ready since this morning.	Ես պատրասրտ եմ այս արավոտից։
+L	S0254L01	this	այս	A repeat
+L	S0254L02	since this morning	արավոտից	A	CLIP=առավոտից
+S	S0255	When do you think you'll be ready to leave?	Երբ մտաձում ես պատրասրտ կես գնալ?
+L	S0255L01	ready	պատրասրտ	A repeat
+S	S0256	I think I'll be ready in less than an hour.	Ես մտաձում եմ պատրասրտ եմ լինել մեկ ջամից պակե։
+L	S0256L01	to be	լինել	A repeat comps=
+L	S0256L02	an hour	ջամից	A comps=	CLIP=ժամից
+L	S0256L03	fewer than	պակե	A comps=
+S	S0257	I like that blue thing.	Ես սիրում եմ այն կարույտ բանյ։
+L	S0257L01	thing	բանյ	A repeat comps=
+L	S0257L02	blue	կարույտ	A comps=
+L	S0257L03	I like	սիրում եմ	M comps=
+S	S0258	What's that blue thing over there?	Ինչ ե այն կարույտ բանյ այնտեղ?
+L	S0258L01	over there	այնտեղ	A
+S	S0259	An idea.	Մի գաղասարկ։
+L	S0259L01	an idea	գաղասարկ	A comps=
+S	S0260	I don't have the faintest idea.	Ես նույնիսկի գաղասարկ չունեմ։
+L	S0260L01	I don't have	չունեմ	A comps=
+L	S0260L02	not even	նույնիսկի	A comps=	CLIP=նույնիսկ
+S	S0261	I think it might be something important.	Ես մտաձում եմ վոր գուշեծե մի կարեվորի բան ե։
+L	S0261L01	significant	կարեվորի	A comps=
+L	S0261L02	might be	գուշեծե	A comps=	CLIP=գուցե
+S	S0262	Who was that man you were talking to yesterday?	Ով եիտ այն մարդյ վոր երեկ նրանից խոսում եիտ?
+L	S0262L01	who	Ով	A
+L	S0262L02	from him were talking	նրանից խոսում եիտ	M comps=from him:նրանից;speaking:խոսում;were/was (past):եիտ
+L	S0262L03	that man	այն մարդյ	M comps=that:այն;man/person:մարդյ	CLIP=այն մարդը
+S	S0263	I don't know who you mean.	Ես չգիտեմ ովես նսանում ես։
+L	S0263L01	I don't know	չգիտեմ	A
+L	S0263L02	who you mean	ովես նսանում	M comps=who/which (that):ովես;you mean/intend:նսանում
+S	S0264	An old man.	Մի ծերի մարդ։
+L	S0264L01	old man's	ծերի	A repeat
+S	S0265	A friend.	Մի յնկեր։
+L	S0265L01	a friend	յնկեր	A	CLIP=ընկեր
+S	S0266	He was an old friend of my father.	Նա իմ հայրի ծերի յնկերյն եիտ։
+L	S0266L01	father's	հայրի	A
+L	S0266L02	the friend	յնկերյն	A	CLIP=ընկերըն
+S	S0267	Have you heard from your friend?	Լուսել ես կո յնկերից?
+L	S0267L01	to listen	Լուսել	A
+L	S0267L02	from your friend	կո յնկերից	M comps=your:կո;from friend:յնկերից	CLIP=քո ընկերից
+S	S0268	Yes she sent me two emails last week.	Այո, նա ինձ երկու նամեր ույարկեց անծած շապատ։
+L	S0268L01	emails	նամեր	A
+L	S0268L02	she sent	ույարկեց	A
+L	S0268L03	last	անցած	A
+L	S0268L04	week	շաբաթ	A
+S	S0269	Why don't you want to wait for your father?	Ինչու չուզում ես սպասել կո հայրյ?		CLIP=ինչու չուզում ես սպասել քո հայրյ
+L	S0269L01	your father	հայրյ	A
+S	S0270	Because I'm worried that I'm going to be late.	Վորովհետեվ ես անհանգստում եմ վոր պիտի ուշածնեմ։
+L	S0270L01	worried	անհանգստում	A
+L	S0270L02	to be late	ուշածնեմ	A
+S	S0271	Would you like to come with us next month?	Ուզում եիս գալ մենք հետ հարյի ամիս?
+L	S0271L01	you were wanting	Ուզում եիս	M comps=wanting:Ուզում;you were (past):եիս
+L	S0271L02	next month	հարյի ամիս	M comps=next (haryi):հարյի;month (amis):ամիս
+S	S0272	Yes that sounds like a great idea.	Այո, այն նման ե մեծ գաղասարկի։
+L	S0272L01	great	մեծ	A
+L	S0272L02	idea	գաղասարկի	A repeat
+S	S0273	No unfortunately I've got too much work.	Վոչ, ջբախտաբար ես շադ աշխատանք ունեմ։
+L	S0273L01	unfortunately	ջբախտաբար	A
+L	S0273L02	work	աշխատանք	A
+S	S0274	Do you have to leave in a few days?	Պետք ե գնաս մի քանի որի մեջ?
+L	S0274L01	day	որի	A
+S	S0275	Longer.	Ավել երղար։
+L	S0275L01	long	երղար	A	CLIP=երկար
+S	S0276	No I can stay here for a little longer.	Վոչ, ես կարող եմ աստեղ մանալ մի քիչ ավել։
+L	S0276L01	here	աստեղ	A
+L	S0276L02	to stay	մանալ	A
+S	S0277	Yes I've got an important meeting early next week.	Այո, ես կարեվորի համաջույր ունեմ հարյի շապատ շուտովմ։
+L	S0277L01	an important meeting	համաջույր	A
+L	S0277L02	early	շուտովմ	A
+S	S0278	Did you have to finish everything last night?	Պետք եիտ ավարտեիս ամենա ինչ երեկի գիշեր?		CLIP=Պետք էր ավարտեիս ամենա ինչ երեկի գիշեր
+L	S0278L01	you finished	ավարտեիս	A
+L	S0278L02	every	ամեն	A
+S	S0279	Yes because there wasn't much time left.	Այո, վորովհետեվ շադ ժամանակ մնտացել չեի։
+L	S0279L01	left	մնտացել	A
+S	S0280	No I only had to do the most important job.	Վոչ, ես մինայն պետք եի անեամ ամենակարեվոր գործե։
+L	S0280L01	job	գործե	A comps=	CLIP=գործը
+L	S0280L02	most important	ամենակարեվոր	A comps=	CLIP=ամենակարևոր
+L	S0280L03	to complete	անեամ	A comps=
+L	S0280L04	had to	պետք	A comps=
+L	S0280L05	solely	մինայն	A comps=
+S	S0281	Do you mind if I finish my coffee before you start?	Քեզ չե խանագարումյ ետե ես իմ կավեյ ավարտածնեմ մինչեվ սկսես?		CLIP=քեզ չե խանագարումյ եթե Ես իմ կավեյ ավարտեմ մինչև սկսես?
+L	S0281L01	don't mind if	չե խանագարումյ ետե	M comps=not/don't:չե;mind/bother:խանագարումյ;if (ete):ետե	CLIP=չե խանագարումյ եթե
+L	S0281L02	my coffee	իմ կավեյ	M comps=my:իմ;coffee:կավեյ
+L	S0281L03	finish before you start	ավարտածնեմ մինչեվ սկսես	M comps=to finish:ավարտածնեմ;before/until:մինչեվ;you start:սկսես	CLIP=ավարտեմ մինչև սկսես
+S	S0282	No that's not a problem.	Վոչ, խտանդիրե չե։
+L	S0282L01	the problem	խտնանդիրյ	A
+S	S0283	Which of your friends speak Armenian?	Կո յնկերներից վորքյ են խոսում հաերենի?
+L	S0283L01	from your friends	կո յնկերներից	M comps=your:կո;from friends (plural):յնկերներից	CLIP=քո ընկերներից
+L	S0283L02	which ones	վորքյ	A
+L	S0283L03	armenian (spoken form)	հայերենի	A
+S	S0284	Do you know my sister's friend?	Գիտես կո կոոյրյի յնկերյ?		CLIP=Գիտես քո կոոյրյի ընկերը
+L	S0284L01	your sister's	կոոյրյի	A
+L	S0284L02	friend	յնկերյ	A repeat	CLIP=ընկերը
+S	S0285	She speaks Armenian.	Նա խոսում ե հաերենի։
+L	S0285L01	she speaks	Նա խոսում ե	M comps=she/he:Նա;speaking/talking:խոսում;is (3sg):ե	CLIP=Նա խոսում է
+L	S0285L02	armenian	հաերենի	A repeat
+S	S0286	People who like speaking Armenian.	Մարդիկ վոր սիրում են հաերենի խոսել։
+L	S0286L01	to speak	խոսել	A repeat
+S	S0287	How many people do you know who like watching television?	Ինչ քանի մարդիկ գիտես վոր սիրում են տելեվիսիոն նաել?
+L	S0287L01	to watch	նաել	A	CLIP=նայել
+S	S0288	Most people I know like watching television.	Մարդկանց մեջիսակուտյունյ վոր գիտեմ սիրում են տելեվիսիոն նաել։
+L	S0288L01	of people	Մարդկանց	A
+L	S0288L02	the majority	մեջիսակուտյունյ	A
+S	S0289	I wonder if she's going to be there this afternoon.	Խետակնորում եմ արդու նա այնտեղ կլինի այսոր կեսդորի։
+L	S0289L01	I wonder if	Խետակնորում եմ արդու	M comps=wonder/curious:Խետակնորում;I am:եմ;whether/if (ardou):արդու
+L	S0289L02	will be there	այնտեղ կլինի	M comps=there:այնտեղ;will be:կլինի
+L	S0289L03	this afternoon	այսոր կեսդորի	M comps=today:այսոր;afternoon (kesdori):կեսդորի	CLIP=այսօր կեսօրի
+S	S0290	I wonder if he knows the answer.	Խետակնորում եմ արդու նա գիտե պատասխանե։
+L	S0290L01	I wonder	Խետակնորում եմ	M repeat comps=wondering/curious:Խետակնորում;am:եմ
+L	S0290L02	whether	արդու	A repeat
+L	S0290L03	he knows the answer	նա գիտե պատասխանե	M comps=he/she:նա;knows (3sg):գիտե;the answer:պատասխանե	CLIP=նա գիտի պատասխանը
+S	S0291	I hope I'll be able to speak better soon.	Ես հույս ունեմ վոր շուլով կարող եմ լինել ավել լավ խոսել։		CLIP=Ես համբերում եմ վոր շուլով կարող եմ լինել ավել լավ խոսել։
+L	S0291L01	I'm hoping	հույս ունեմ	M comps=hoping/waiting:համբերում;I am:եմ
+L	S0291L02	to be able soon	կարող լինել շուլով	M comps=able/can:կարող;to be:լինել;soon (shoullov):շուլով	CLIP=կարող լինել շուտով
+L	S0291L03	more	ավել	A repeat
+S	S0292	I hope you'll be able to come to the party.	Ես հույս ունեմ վոր կարող կես գալ խեյխին։		CLIP=Ես համբերում եմ վոր կարող կես գալ խեյխին։
+L	S0292L01	you (kes)	կես	A
+L	S0292L02	party	խեյխին	A
+S	S0293	I have to find out where he's going to meet me.	Պետք ե իմանամ ուր պիտի նա ինձ հանդիպեե։
+L	S0293L01	I'll find out	իմանամ	A comps=
+L	S0293L02	he'll meet me	հանդիպեե	A comps=
+S	S0294	I don't have enough time to call you tonight.	Ես բավարական ժամանակ չունեմ քեզ զվանել այսոր գիշեր։
+L	S0294L01	enough time	բավարական ժամանակ	M comps=enough (bavariakan):բավարական;time:ժամանակ
+L	S0294L02	I don't have	չունեմ	A repeat
+L	S0294L03	to call	զվանել	A
+S	S0295	I didn't say that I wanted to finish in a day.	Ես չասեյի վոր ուզում եմ ավարտածնել մեկ որովանյ։
+L	S0295L01	in a day	որովանյ	A comps=
+L	S0295L02	I didn't say	չասեյի	A comps=	CLIP=չասեի
+S	S0296	I said that I needed a little more time.	Ես ասեյի վոր պետք ե մի քիչ ավել ժամանակ։
+L	S0296L01	I said that	ասեյի	A comps=
+L	S0296L02	a little more	մի քիչ ավել	M comps=a little:քիչ;more:ավել	CLIP=մի քիչ ավելի
+S	S0297	I don't know many people who speak Armenian.	Ես շադ մարդիկ չգիտեմ վոր խոսում են հաերենի։
+L	S0297L01	I	Ես	A repeat
+S	S0298	I've got nothing left to say.	Ես վոչինչ մնտացել չունեմ ասել։
+L	S0298L01	I	Ես	A repeat
+L	S0298L02	nothing	վոչինչ	A
+L	S0298L03	left	մնտացել	A
+S	S0299	He wants to pay half.	Նա ուզում ե կարեկ վչարել։
+L	S0299L01	half	կարեկ	A
+L	S0299L02	to pay	վչարել	A	CLIP=վճարել
+S	S0300	She doesn't want to seem unfriendly.	Նա չի ուզում անբնախալկ երեվել։
+L	S0300L01	unfriendly	անբնախալկ	A
+L	S0300L02	to seem	երեվել	A	CLIP=երևալ

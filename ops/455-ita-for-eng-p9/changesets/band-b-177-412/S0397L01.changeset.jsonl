@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0397L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0397L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.402Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0397L01U05","set":{"known_text":"do we have enough time to get ready?","target_text":"abbiamo abbastanza tempo per prepararci?"},"expect":{"known_text":"do we need to get ready now?","target_text":"dobbiamo prepararci adesso?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0397L01U05","slot":"known","audio_id":"a1620aa4-7d6a-4a9a-9079-9315adacc5e4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0397L01U05","slot":"target1","audio_id":"c217fe4b-59de-46bf-b656-d6dd5ddb5b03"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0397L01U05","slot":"target2","audio_id":"91a0b718-3300-4c6c-b289-d1b2ad613073"}

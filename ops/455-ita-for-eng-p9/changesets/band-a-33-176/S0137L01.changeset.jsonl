@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0137L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0137L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0137L01U05","set":{"known_text":"we're not perfect, but we just need to work hard","target_text":"non siamo perfetti, ma dobbiamo solo lavorare sodo"},"expect":{"known_text":"we are not perfect, but we are learning","target_text":"non siamo perfetti, ma stiamo imparando"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0137L01U05","slot":"known","audio_id":"1be1c910-1d5f-4dc5-9226-4d77f28400b9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0137L01U05","slot":"target1","audio_id":"a0f4059f-faf1-427b-acfe-56478bafda67"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0137L01U05","slot":"target2","audio_id":"bd2ad78f-4a14-4cfa-8bcb-2d213d60f480"}

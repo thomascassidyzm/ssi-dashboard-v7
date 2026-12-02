@@ -1,0 +1,26 @@
+
+══ ita_for_eng — every seed sentence in a played basket — DRY RUN ══
+CENSUS {"seeds":668,"noNewLego":10,"covered":651,"uncovered":17,"darkOnly":0,"seedPhaseReach":573,"cupReach":600,"noRoute":2}
+PLAN: 0 rows — {}; listed (no row): 17; skipped (siblings): none
+LISTED for Kai (no row written):
+  seed 188 "so I don't need to change" → "quindi non ho bisogno di cambiare": no NEW LEGO in the course whose pair the sentence contains; the seed's LEGOs: S0188L01 (not new) "I don't need to | non ho bisogno di"; earlier candidates rejected — S0045L01: so,change,quindi,cambiare untaught by seed 45; S0044L02: so,change,quindi,cambiare untaught by seed 44
+  seed 193 "I'm sorry but I'm too busy today" → "mi dispiace, ma oggi sono troppo occupato": ZUT: "I'm sorry but I'm too busy today" already stands over "mi dispiace ma sono troppo occupato oggi" (S0193L01B03)
+  seed 259 "an idea" → "un'idea": no NEW LEGO in the course whose pair the sentence contains; the seed's LEGOs: S0259L01 (not new) "idea | idea"
+  seed 296 "I said that I needed a little more time" → "ho detto che avevo bisogno di un po' più di tempo": no NEW LEGO in the course whose pair the sentence contains; the seed's LEGOs: S0296L01 (not new) "a little more | un po' più"; earlier candidates rejected — S0054L05: said,needed,detto,avevo untaught by seed 54; S0054L04: said,needed,detto,avevo untaught by seed 54; S0054L03: said,needed,detto,avevo untaught by seed 54; S0023L02: said,needed,time,ho,detto,avevo,bisogno,tempo untaught by seed 23; S0009L02: said,that,needed,more,time,ho,detto,avevo,bisogno,tempo untaught by seed 9
+  seed 305 "woman" → "una donna": no NEW LEGO in the course whose pair the sentence contains; the seed's LEGOs: S0305L01 "a woman | una donna"
+  seed 380 "I asked what she wanted to include" → "ho chiesto che cosa voleva includere": ZUT: "I asked what she wanted to include" already stands over "ho chiesto cosa voleva includere" (S0380L03U02)
+  seed 384 "I couldn't agree with what he said a moment ago" → "non potevo essere d'accordo con quello che ha detto poco fa": ZUT: "I couldn't agree with what he said a moment ago" already stands over "non potevo essere d'accordo con quello che ha detto un momento fa" (S0384L03U01)
+  seed 402 "yes it would be nice to stop somewhere for food" → "sì, sarebbe bello fermarsi da qualche parte a mangiare": ZUT: "yes it would be nice to stop somewhere for food" already stands over "sì sarebbe bello fermarsi da qualche parte per mangiare" (S0402L04U01)
+  seed 407 "shouldn't we try to set a good example?" → "non dovremmo provare a dare il buon esempio?": ZUT: "shouldn't we try to set a good example?" already stands over "non dovremmo provare a dare un buon esempio" (S0407L02U01)
+  seed 420 "they don't need to ask how old he is" → "non hanno bisogno di chiedere quanti anni ha": ZUT: "they don't need to ask how old he is" already stands over "non devono chiedere quanti anni ha" (S0420L02U01)
+  seed 424 "no they're wasting everybody's time" → "no, stanno facendo perdere tempo a tutti": no NEW LEGO in the course whose pair the sentence contains; the seed's LEGOs: S0424L01 "they're wasting | stanno sprecando"; S0424L02 "everybody's time | il tempo di tutti"; earlier candidates rejected — S0213L02: wasting,everybody's,perdere untaught by seed 213; S0054L03: no,they're,wasting,everybody's,no,stanno,facendo,perdere untaught by seed 54
+  seed 444 "yes they thought it could be done more efficiently" → "sì, pensavano che si potesse fare in modo più efficiente": ZUT: "yes they thought it could be done more efficiently" already stands over "sì pensavano che potesse essere fatto in modo più efficiente" (S0444L03U01)
+  seed 451 "they said what they wanted to do" → "hanno detto che cosa volevano fare": ZUT: "they said what they wanted to do" already stands over "hanno detto quello che volevano fare" (S0451L01U01)
+  seed 452 "they didn't say what they wanted to do" → "non hanno detto che cosa volevano fare": ZUT: "they didn't say what they wanted to do" already stands over "non hanno detto quello che volevano fare" (S0452L01U02)
+  seed 477 "he's been sick since the second day of the holidays" → "è stato malato dal secondo giorno delle vacanze": ZUT: "he's been sick since the second day of the holidays" already stands over "è malato dal secondo giorno delle vacanze" (S0477L03U01)
+  seed 602 "how it started in the first place" → "di come è iniziato in primo luogo": ZUT: "how it started in the first place" already stands over "come è cominciato in primo luogo" (S0602L02U01)
+  seed 606 "if I'd known then what I know now I'd have waited" → "se avessi saputo allora quello che so ora, avrei aspettato": ZUT: "if I'd known then what I know now I'd have waited" already stands over "se avessi saputo allora quello che so adesso avrei aspettato" (S0606L03U01)
+SKIPPED (sibling jobs):
+
+no problems
+Wrote /home/tomcassidy/ssi-evidence/ssi-dashboard-v7/tools/course-optimization/ita-seed-sentences-in-played-baskets-2026-09-28/dryrun-2026-12-01T18-53-12-985Z.json

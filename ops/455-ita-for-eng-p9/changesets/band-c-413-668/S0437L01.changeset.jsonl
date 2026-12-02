@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0437L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0437L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.629Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0437L01U05","set":{"known_text":"how much do they want to raise?","target_text":"quanto vogliono raccogliere?"},"expect":{"known_text":"they could collect more","target_text":"potrebbero raccogliere di più"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0437L01U05","slot":"known","audio_id":"9ffeafc9-f551-42d4-966b-6523856c0d4c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0437L01U05","slot":"target1","audio_id":"c2de4116-9530-4c91-ad3f-91137aa3bdf0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0437L01U05","slot":"target2","audio_id":"c8bbb52e-3a20-4a31-99b0-02a4ad03cb68"}

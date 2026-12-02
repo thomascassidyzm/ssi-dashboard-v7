@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0293L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0293L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.399Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0293L01U03","set":{"known_text":"could you help me find out where he's going to take my mother?","target_text":"potresti aiutarmi a scoprire dove ha intenzione di portare mia madre?"},"expect":{"known_text":"I have to find out where he's going to go","target_text":"devo scoprire dove ha intenzione di andare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U03","slot":"known","audio_id":"fa1f51e3-703a-4bd1-84ba-52c41aea38d0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U03","slot":"target1","audio_id":"71798cd5-f2d3-4295-a045-d7fe913651f1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U03","slot":"target2","audio_id":"36d10736-ae93-4c11-b57d-44a899260e24"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0293L01U04","set":{"known_text":"it's difficult to find out where he's going to go","target_text":"è difficile scoprire dove ha intenzione di andare"},"expect":{"known_text":"I need to find out where he's going to stay","target_text":"devo scoprire dove ha intenzione di restare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U04","slot":"known","audio_id":"da15f9c0-9867-4bca-bf70-b1b53db19905"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U04","slot":"target1","audio_id":"69432a17-e9b6-4f50-9710-0547a9aca29e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U04","slot":"target2","audio_id":"c290ee77-9564-4263-94e5-5ef8144501c4"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0293L01U07","set":{"known_text":"I'm trying to find out where he's going to stay tonight","target_text":"sto provando a scoprire dove ha intenzione di restare stasera"},"expect":{"known_text":"I want to find out where he's going to speak","target_text":"voglio scoprire dove ha intenzione di parlare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U07","slot":"known","audio_id":"5a96fa9f-7ecf-47a2-9d79-f6a5c521acf1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U07","slot":"target1","audio_id":"b93efa72-a98c-48d1-ac14-3ceaa12ae15e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0293L01U07","slot":"target2","audio_id":"82e04f31-40a5-4148-9b2e-c71b31750551"}

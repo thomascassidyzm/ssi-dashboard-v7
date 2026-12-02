@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0460L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0460L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0460L03U02","set":{"known_text":"is there a shop near the hotel?","target_text":"c'è un negozio vicino all'hotel?"},"expect":{"known_text":"she wanted to find a shop near the hotel","target_text":"voleva trovare un negozio vicino all'hotel"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0460L03U02","slot":"known","audio_id":"130b2220-24c5-45e4-bbed-f9e4fb56083d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0460L03U02","slot":"target1","audio_id":"f233ca11-b616-42c8-8b33-197d8644b9fb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0460L03U02","slot":"target2","audio_id":"c5fe93d2-a3bb-4656-80c9-ad7f8c2d7a82"}

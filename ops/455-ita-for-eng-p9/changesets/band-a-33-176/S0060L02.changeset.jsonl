@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0060L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0060L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0060L02U06","set":{"known_text":"I'm not ready to go yet","target_text":"non sono ancora pronto ad andare"},"expect":{"known_text":"I can't finish it yet","target_text":"non riesco a finire questo ancora"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U06","slot":"known","audio_id":"bd9f3bad-b5d2-4092-b02f-2a464d4cd1ef"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U06","slot":"target1","audio_id":"6d5a84d2-8394-42a2-8c00-7555d0665e5c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U06","slot":"target2","audio_id":"6d760886-d79c-4806-bdcb-e9592e9d47cb"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0060L02U07","set":{"known_text":"I don't know yet if I can come back later on","target_text":"non so ancora se posso tornare più tardi"},"expect":{"known_text":"I don't know how to do it yet","target_text":"non so ancora come fare questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U07","slot":"known","audio_id":"cbf7a2f2-952f-4e88-8e77-af3a88aa4e84"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U07","slot":"target1","audio_id":"d7df6cf9-575d-4303-8f7d-c885e1bea893"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U07","slot":"target2","audio_id":"6a023d52-928b-4e40-893c-e248e39f0fae"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0060L02U08","set":{"known_text":"we don't want to meet up yet","target_text":"non vogliamo ancora incontrarci"},"expect":{"known_text":"I can't remember it yet","target_text":"non riesco a ricordare questo ancora"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U08","slot":"known","audio_id":"bd1e9898-b1c3-4307-b797-e55441d36518"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U08","slot":"target1","audio_id":"a5eb3c05-7abf-4756-8d55-4d32f927df46"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0060L02U08","slot":"target2","audio_id":"3ea0f569-e465-4484-923a-0fd5c916bab9"}

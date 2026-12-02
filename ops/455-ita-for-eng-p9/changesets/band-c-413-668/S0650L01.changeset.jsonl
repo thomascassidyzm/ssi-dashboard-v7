@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0650L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0650L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0650L01U05","set":{"known_text":"if you want to go madam, I can help you","target_text":"se vuole andare, signora, posso aiutarla"},"expect":{"known_text":"do you want to go today madam?","target_text":"vuole andare oggi, signora?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0650L01U05","slot":"known","audio_id":"10661689-5d6d-43e0-9c4c-b17f8f6b672c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0650L01U05","slot":"target1","audio_id":"39ab2641-ad08-48d1-bfb2-2ac31c1da904"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0650L01U05","slot":"target2","audio_id":"c7fc0eee-f01d-422d-96db-a231aa45e070"}

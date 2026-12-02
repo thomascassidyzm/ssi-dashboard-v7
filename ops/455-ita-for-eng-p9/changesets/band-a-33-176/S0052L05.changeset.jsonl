@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0052L05","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0052L05 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.650Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0052L05U05","set":{"known_text":"I started to learn Italian last week","target_text":"ho cominciato a imparare italiano la settimana scorsa"},"expect":{"known_text":"I wanted to finish it last week","target_text":"volevo finire questo la settimana scorsa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L05U05","slot":"known","audio_id":"def11150-d84b-4345-a3cf-1538efa6bd30"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L05U05","slot":"target1","audio_id":"42e50e11-66e0-4cef-8250-a7bdb7e20cc2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0052L05U05","slot":"target2","audio_id":"6f047acc-762a-4686-b6f7-357623ff5523"}

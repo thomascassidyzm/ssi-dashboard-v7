@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0212L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0212L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.396Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0212L01U01","set":{"known_text":"I don't like to ask for help","target_text":"non mi piace chiedere aiuto"},"expect":{"known_text":"I wanted to ask for help","target_text":"volevo chiedere aiuto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U01","slot":"known","audio_id":"b2d9c1e8-1602-497e-9778-35f31522cd69"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U01","slot":"target1","audio_id":"57102627-6f9c-4143-9196-f6098671afd4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U01","slot":"target2","audio_id":"9bd87b0b-79eb-425e-b846-03139a39e16f"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0212L01U02","set":{"known_text":"why don't you want to ask for help?","target_text":"perché non vuoi chiedere aiuto?"},"expect":{"known_text":"she wants to ask for help","target_text":"vuole chiedere aiuto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U02","slot":"known","audio_id":"62d632d7-7c1b-4dcb-83ed-e5cecb601ba9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U02","slot":"target1","audio_id":"1b6ed91c-dc13-452b-8ab4-49d9bf286a95"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U02","slot":"target2","audio_id":"3baa26ba-c662-4e47-a01d-eafde3376b7d"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0212L01U05","set":{"known_text":"it's not easy to ask for help","target_text":"non è facile chiedere aiuto"},"expect":{"known_text":"we wanted to ask for help","target_text":"volevamo chiedere aiuto"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U05","slot":"known","audio_id":"b751d66d-c6cd-4086-b97e-da614270622d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U05","slot":"target1","audio_id":"6df2a713-2936-430f-8e02-b8d5acbb0906"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0212L01U05","slot":"target2","audio_id":"9da4c33d-5941-4c4b-870a-58ed4c496934"}

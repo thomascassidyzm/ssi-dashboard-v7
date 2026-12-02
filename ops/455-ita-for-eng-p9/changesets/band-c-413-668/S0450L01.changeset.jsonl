@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0450L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0450L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.630Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0450L01U05","set":{"known_text":"she wants to catch the next bus","target_text":"vuole prendere il prossimo autobus"},"expect":{"known_text":"she asked to take that","target_text":"ha chiesto di prendere quello"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0450L01U05","slot":"known","audio_id":"34cd0c54-cb52-49ef-9c26-d1717bf99944"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0450L01U05","slot":"target1","audio_id":"2d3fb4a8-9eb3-4282-98be-494ce27058c0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0450L01U05","slot":"target2","audio_id":"9158d41d-ab11-4df7-8aea-8d5ed06daf6e"}

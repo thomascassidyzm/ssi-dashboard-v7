@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0203L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0203L02 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.394Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0203L02U05","set":{"known_text":"if I asked you to explain the story, could you do it in Italian?","target_text":"se ti chiedessi di spiegare la storia, potresti farlo in italiano?"},"expect":{"known_text":"what would you do if I asked you to wait?","target_text":"che cosa faresti se ti chiedessi di aspettare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0203L02U05","slot":"known","audio_id":"77a14ea7-475c-4db2-844f-1a34383c24f0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0203L02U05","slot":"target1","audio_id":"25eae39f-8349-431f-8d64-ff40450a97a6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0203L02U05","slot":"target2","audio_id":"09ae0c75-c10a-4663-8909-7c1dcfbb5a61"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0203L02U06","set":{"known_text":"if I asked you what you want, could you tell me the truth?","target_text":"se ti chiedessi che cosa vuoi, potresti dirmi la verità?"},"expect":{"known_text":"what would you do if I asked you to answer?","target_text":"che cosa faresti se ti chiedessi di rispondere?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0203L02U06","slot":"known","audio_id":"56892ee8-4a6e-46c5-94be-f0295b22f5f6"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0203L02U06","slot":"target1","audio_id":"9f6dc358-1e72-45ec-9275-df3a74656603"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0203L02U06","slot":"target2","audio_id":"d30a1aad-b81e-415a-8e10-2a04252813c5"}

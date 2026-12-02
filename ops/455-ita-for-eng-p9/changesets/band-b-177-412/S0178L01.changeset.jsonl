@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0178L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0178L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0178L01U02","set":{"known_text":"I didn't have time yesterday, but I can help you now","target_text":"non avevo tempo ieri, ma posso aiutarti adesso"},"expect":{"known_text":"I didn't have anything","target_text":"non avevo niente"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U02","slot":"known","audio_id":"5d4795ce-21d3-4b8e-a4b5-ad5bbb1cf47a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U02","slot":"target1","audio_id":"a5542d9a-d4e6-4b2f-ab12-b75d8bb992cb"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U02","slot":"target2","audio_id":"0c0245af-7d20-4feb-82aa-dc8b71c8fb6f"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0178L01U07","set":{"known_text":"I wanted to help you, but I didn't have time","target_text":"volevo aiutarti, ma non avevo tempo"},"expect":{"known_text":"I didn't have time to help you","target_text":"non avevo tempo di aiutarti"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U07","slot":"known","audio_id":"80258c39-696b-4fe8-9944-e09feac723c9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U07","slot":"target1","audio_id":"eb3f3139-779b-4dd7-a830-5575105e571f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U07","slot":"target2","audio_id":"a92584e0-006d-4266-8cf9-d29b56123c03"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0178L01U08","set":{"known_text":"I didn't have enough time to finish everything","target_text":"non avevo abbastanza tempo per finire tutto"},"expect":{"known_text":"I didn't have time to wait","target_text":"non avevo tempo di aspettare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U08","slot":"known","audio_id":"6c9fe0fe-95d6-4a6b-ae95-8a59ab299108"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U08","slot":"target1","audio_id":"778d36a9-25ff-4e6d-9b91-4e27fbd2683e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0178L01U08","slot":"target2","audio_id":"767259dc-a9ce-442e-912c-b9f29131574f"}

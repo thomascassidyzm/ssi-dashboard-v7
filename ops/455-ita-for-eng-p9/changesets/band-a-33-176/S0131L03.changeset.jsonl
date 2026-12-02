@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0131L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0131L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0131L03U02","set":{"known_text":"I have the whole sentence in my head","target_text":"ho tutta la frase in testa"},"expect":{"known_text":"I have too many things in my head","target_text":"ho troppe cose in testa"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0131L03U02","slot":"known","audio_id":"6fac328b-6059-4144-89a6-70e6e780dab9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0131L03U02","slot":"target1","audio_id":"9257652d-fe39-4520-9a70-f1a582b36291"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0131L03U02","slot":"target2","audio_id":"00c46394-92fe-47d3-8f50-4e14b3ffdd79"}

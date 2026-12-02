@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0428L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0428L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.628Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0428L02U04","set":{"known_text":"my mother would like to visit us on Tuesday","target_text":"a mia madre piacerebbe venirci a trovare martedì"},"expect":{"known_text":"they need to visit us on Tuesday","target_text":"devono venirci a trovare martedì"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0428L02U04","slot":"known","audio_id":"d4f7ea9a-5217-476d-8f32-e3923f6a2ba7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0428L02U04","slot":"target1","audio_id":"946348bd-ec32-4692-ada9-12956f4454c7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0428L02U04","slot":"target2","audio_id":"c9b3908b-2377-448f-a7f6-02a8de8d6f66"}

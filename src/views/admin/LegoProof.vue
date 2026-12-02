@@ -14,6 +14,7 @@
         <button class="pill" :class="{ on: flaggedOnly }" @click="flaggedOnly = !flaggedOnly">⚑ Flagged only</button>
         <button class="pill" :class="{ on: showEnglish }" :aria-pressed="showEnglish" @click="setShowEnglish(!showEnglish)">Show English</button>
         <button class="pill" :class="{ on: showTaught }" @click="showTaught = !showTaught">Show taught</button>
+        <button class="pill" :disabled="loading || !shown.length" @click="markPlace">📍 Mark my place</button>
         <span class="count"><b>{{ flaggedCount }}</b> flagged · {{ newCount }} new</span>
         <button class="pill" @click="exportFlags">Export flags</button>
       </div>
@@ -30,7 +31,8 @@
       <p v-if="hiddenHits" class="back">{{ hiddenHits }} more {{ hiddenHits === 1 ? 'match is' : 'matches are' }} hidden by the filters ·
         <a href="#" @click.prevent="showAll">show all</a></p>
       <p v-if="msg" class="msg" :class="{ bad: msgBad }">{{ msg }}</p>
-      <!-- Shown when a load put the reader back at a remembered row: the row it went to, and the way out to the top. -->
+      <!-- The reader's marked place: set by "Mark my place", by starting a search, or (with no mark yet) the row a load
+           put them back at. The link clears any search and goes back to it; "Go to top" is the way out. -->
       <p v-if="cameBack" class="back">
         Back to where you were: <a href="#" @click.prevent="goBack">{{ cameBack }}</a>
         · <a href="#" @click.prevent="goTop">Go to top</a>
@@ -148,6 +150,13 @@ const partsOf = (i, t) => (hitSet.value.has(i) ? markParts(t, qTrim.value) : pla
 const enHit = (i) => hitSet.value.has(i) && partsOf(i, shown.value[i].en).some((s) => s.hit)
 let qTimer = 0
 function onQuery(v) {
+  // Starting a search (first letter typed after not searching) marks the row being read, so "Back to where you were"
+  // returns here rather than to where the session began — unless the reader pressed "Mark my place" since their last
+  // search began, in which case that mark stands (Deborah, 2026-12-02).
+  if (v.trim() && !query.value.trim() && !qTrim.value) {
+    if (markedByHand) markedByHand = false
+    else markPlace(false)
+  }
   query.value = v
   clearTimeout(qTimer)
   qTimer = setTimeout(() => { qTrim.value = v.trim(); startSearch() }, v.trim() ? 200 : 0)
@@ -174,7 +183,7 @@ let loadGen = 0
 async function load() {
   const gen = ++loadGen
   const code = course.value
-  loading.value = true; loadError.value = ''; legos.value = []; cameBack.value = null
+  loading.value = true; loadError.value = ''; legos.value = []; cameBack.value = null; markedByHand = false
   try {
     const r = await fetch(base(code) + '/')
     const body = await r.json().catch(() => ({}))
@@ -192,9 +201,14 @@ async function load() {
 // top instead. It lives in this browser only — there is no server-side per-user place yet. The top of the list is never
 // saved as a place, so "Go to top" does not wipe the place the reader came back to. Same shape as the phrase proof page.
 const placeKey = (code) => `legoProof:place:${code}`
+// The marked place ("Back to where you were") is kept apart from the scroll place, per course, so a search can wander
+// the course without moving it, and it survives a reload.
+const markKey = (code) => `legoProof:mark:${code}`
+let markedByHand = false           // "Mark my place" pressed since the last search began
+let msgTimer = 0
 const topEl = ref(null)
 const listEl = ref(null)
-const cameBack = ref(null)         // id of the row a load scrolled back to; null = nothing to announce
+const cameBack = ref(null)         // id of the marked place; null = nothing to show
 // How much of the viewport's top the two sticky bars (Popty's navbar + this page's header) cover once scrolled.
 const navbarH = () => parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--app-navbar-height')) || 0
 const coveredTop = () => navbarH() + (topEl.value?.offsetHeight || 0)
@@ -204,7 +218,8 @@ function topRowId() {
   return document.elementFromPoint(box.left + box.width / 2, coveredTop() + 4)?.closest?.('.row')?.dataset.id || null
 }
 function savePlace(code) {
-  if (course.value !== code || flaggedOnly.value || loading.value || !shown.value.length) return
+  // While a search is on, the scroll is the search's, not the reader's: a reload must not land them on a match.
+  if (course.value !== code || flaggedOnly.value || qTrim.value || loading.value || !shown.value.length) return
   const id = topRowId()
   if (!id || id === shown.value[0].id) return
   try { localStorage.setItem(placeKey(code), id) } catch { /* private mode */ }
@@ -249,14 +264,34 @@ async function restorePlace() {
   let id = null
   try { id = localStorage.getItem(placeKey(course.value)) } catch { /* ignore */ }
   const row = id ? rowFor(id) : null
-  cameBack.value = row && row !== shown.value[0] ? row.id : null
+  let mid = null
+  try { mid = localStorage.getItem(markKey(course.value)) } catch { /* ignore */ }
+  const back = row && row !== shown.value[0] ? row.id : null
+  cameBack.value = mid && legos.value.some((l) => l.id === mid) ? mid : back
   await nextTick()             // the list, and the line in the sticky header, must be laid out before the scroll
-  if (cameBack.value) scrollToId(cameBack.value)
+  if (back) scrollToId(back)
   else window.scrollTo(0, 0)
 }
+// Mark the row at the top of the screen as the reader's place. `byHand` = the button (says which row, briefly).
+function markPlace(byHand = true) {
+  if (loading.value || !shown.value.length) return
+  const id = topRowId() || shown.value[0].id
+  cameBack.value = id
+  try { localStorage.setItem(markKey(course.value), id) } catch { /* private mode */ }
+  if (!byHand) return
+  markedByHand = true
+  const l = legos.value.find((x) => x.id === id)
+  const text = `Place marked: ${id}${l?.n ? ` (#${l.n})` : ''}`
+  say(text)
+  clearTimeout(msgTimer)
+  msgTimer = setTimeout(() => { if (msg.value === text) say('') }, 2500)
+}
+// Back to the marked place, with the search cleared and Flagged only off, so the row is seen among its neighbours.
 async function goBack() {
   if (!cameBack.value) return
-  if (flaggedOnly.value) { flaggedOnly.value = false; await nextTick() }
+  clearTimeout(qTimer); query.value = ''; qTrim.value = ''; cur.value = -1
+  if (flaggedOnly.value) flaggedOnly.value = false
+  await nextTick()
   const row = rowFor(cameBack.value)
   if (row) scrollToId(row.id)
 }

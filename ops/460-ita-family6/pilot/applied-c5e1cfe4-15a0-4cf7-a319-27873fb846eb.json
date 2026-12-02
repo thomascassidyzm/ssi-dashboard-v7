@@ -1,0 +1,611 @@
+{
+ "status": 200,
+ "notes": [
+  {
+   "id": "S0126L01U11",
+   "action": "moved",
+   "newId": "S0126L02U09",
+   "to": "S0126L02",
+   "known": "this is my friend's work",
+   "target": "questo è il lavoro del mio amico",
+   "clips": {
+    "known": "665c5e03-0dbc-40ea-8b77-270ec64c47b8",
+    "target1": "40177ded-9942-4db1-82a1-c30ed9f67bbc",
+    "target2": "62614d76-e338-4a92-9eb8-7ea958415eb3"
+   }
+  },
+  {
+   "id": "S0356L02U06",
+   "action": "reworded",
+   "lego": "S0356L02",
+   "from": [
+    "she was sure they had something to discuss",
+    "era sicura che avevano qualcosa da discutere"
+   ],
+   "known": "he was sure they had something to discuss",
+   "target": "era sicuro che avevano qualcosa da discutere",
+   "clips": {
+    "known": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc",
+    "target1": "cc499e20-8aa2-4a82-b946-343a2c8cc604",
+    "target2": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d"
+   }
+  },
+  {
+   "id": "S0445L02U01",
+   "action": "reworded",
+   "lego": "S0445L02",
+   "from": [
+    "she couldn't carry that",
+    "non riusciva a portare quello"
+   ],
+   "known": "she couldn't carry that",
+   "target": "non poteva portare quello",
+   "clips": {
+    "known": "ccf21e97-2b77-4a50-a7a7-a36c462af8a0",
+    "target1": "01c81734-a51a-4d7d-a673-cc05999405e4",
+    "target2": "7e5f9b9f-23eb-4f4d-8fb4-b71def4f69d6"
+   }
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "c5e1cfe4-15a0-4cf7-a319-27873fb846eb",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.insert",
+    "key": {
+     "id": "ita_for_eng:S0126L02U09"
+    },
+    "before": null,
+    "after": {
+     "id": "ita_for_eng:S0126L02U09",
+     "seed_number": 126,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "this is my friend's work",
+     "target_text": "questo è il lavoro del mio amico",
+     "known_audio_id": "665c5e03-0dbc-40ea-8b77-270ec64c47b8",
+     "target1_audio_id": "40177ded-9942-4db1-82a1-c30ed9f67bbc",
+     "target2_audio_id": "62614d76-e338-4a92-9eb8-7ea958415eb3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0126L01U11"
+    },
+    "before": {
+     "id": "ita_for_eng:S0126L01U11",
+     "seed_number": 126,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "this is my friend's work",
+     "target_text": "questo è il lavoro del mio amico",
+     "known_audio_id": "665c5e03-0dbc-40ea-8b77-270ec64c47b8",
+     "target1_audio_id": "40177ded-9942-4db1-82a1-c30ed9f67bbc",
+     "target2_audio_id": "62614d76-e338-4a92-9eb8-7ea958415eb3",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L02U06",
+     "seed_number": 356,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she was sure they had something to discuss",
+     "target_text": "era sicura che avevano qualcosa da discutere",
+     "word_count": 44,
+     "lego_position": "end",
+     "decomposition": [
+      {
+       "known": "it was",
+       "legoId": "S0112L01",
+       "target": "era",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sicura",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "they had",
+       "legoId": "S0356L01",
+       "target": " avevano",
+       "isGhost": false
+      },
+      {
+       "known": "something to discuss",
+       "legoId": "S0356L02",
+       "target": " qualcosa da discutere",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "known_audio_id": "92dc5c49-59ed-4c5c-9704-6bcb68f84215",
+     "target1_audio_id": "f60a7719-bf54-4466-af82-d33a97eb756c",
+     "target2_audio_id": "83cc2250-7f9a-4d69-8d87-b58584da27b2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L02U06",
+     "seed_number": 356,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "he was sure they had something to discuss",
+     "target_text": "era sicuro che avevano qualcosa da discutere",
+     "word_count": 44,
+     "lego_position": "end",
+     "decomposition": [
+      {
+       "known": "it was",
+       "legoId": "S0112L01",
+       "target": "era",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sicuro",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "they had",
+       "legoId": "S0356L01",
+       "target": " avevano",
+       "isGhost": false
+      },
+      {
+       "known": "something to discuss",
+       "legoId": "S0356L02",
+       "target": " qualcosa da discutere",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "known_audio_id": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc",
+     "target1_audio_id": "cc499e20-8aa2-4a82-b946-343a2c8cc604",
+     "target2_audio_id": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L02U06",
+     "seed_number": 356,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "cc499e20-8aa2-4a82-b946-343a2c8cc604",
+     "known_text": "he was sure they had something to discuss",
+     "target_text": "era sicuro che avevano qualcosa da discutere",
+     "known_audio_id": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc",
+     "target2_audio_id": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L02U06",
+     "seed_number": 356,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "cc499e20-8aa2-4a82-b946-343a2c8cc604",
+     "known_text": "he was sure they had something to discuss",
+     "target_text": "era sicuro che avevano qualcosa da discutere",
+     "known_audio_id": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc",
+     "target2_audio_id": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L02U06",
+     "seed_number": 356,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d",
+     "known_text": "he was sure they had something to discuss",
+     "target_text": "era sicuro che avevano qualcosa da discutere",
+     "known_audio_id": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc",
+     "target1_audio_id": "cc499e20-8aa2-4a82-b946-343a2c8cc604",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L02U06",
+     "seed_number": 356,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d",
+     "known_text": "he was sure they had something to discuss",
+     "target_text": "era sicuro che avevano qualcosa da discutere",
+     "known_audio_id": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc",
+     "target1_audio_id": "cc499e20-8aa2-4a82-b946-343a2c8cc604",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L02U06",
+     "seed_number": 356,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc",
+     "known_text": "he was sure they had something to discuss",
+     "target_text": "era sicuro che avevano qualcosa da discutere",
+     "target1_audio_id": "cc499e20-8aa2-4a82-b946-343a2c8cc604",
+     "target2_audio_id": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L02U06",
+     "seed_number": 356,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "113b978c-85f9-4b3a-bac8-ae6bf596f2fc",
+     "known_text": "he was sure they had something to discuss",
+     "target_text": "era sicuro che avevano qualcosa da discutere",
+     "target1_audio_id": "cc499e20-8aa2-4a82-b946-343a2c8cc604",
+     "target2_audio_id": "d8368369-9e37-4b72-bcc9-34f1a2d98f1d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0445L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0445L02U01",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she couldn't carry that",
+     "target_text": "non riusciva a portare quello",
+     "word_count": 29,
+     "lego_position": "end",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " riusciva",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " a",
+       "isGhost": true
+      },
+      {
+       "known": "to carry",
+       "legoId": "S0445L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " quello",
+       "isGhost": true
+      }
+     ],
+     "known_audio_id": "ccf21e97-2b77-4a50-a7a7-a36c462af8a0",
+     "target1_audio_id": "795d5872-184b-404b-a04a-720d2abff0ff",
+     "target2_audio_id": "92c6f186-0ec7-42b8-a83d-ee4c8a2b05f4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0445L02U01",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she couldn't carry that",
+     "target_text": "non poteva portare quello",
+     "word_count": 25,
+     "lego_position": "middle",
+     "decomposition": [
+      {
+       "known": "he couldn't",
+       "legoId": "S0311L01",
+       "target": "non poteva",
+       "isGhost": false
+      },
+      {
+       "known": "to carry",
+       "legoId": "S0445L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " quello",
+       "isGhost": true
+      }
+     ],
+     "known_audio_id": "ccf21e97-2b77-4a50-a7a7-a36c462af8a0",
+     "target1_audio_id": "01c81734-a51a-4d7d-a673-cc05999405e4",
+     "target2_audio_id": "7e5f9b9f-23eb-4f4d-8fb4-b71def4f69d6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0445L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0445L02U01",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "01c81734-a51a-4d7d-a673-cc05999405e4",
+     "known_text": "she couldn't carry that",
+     "target_text": "non poteva portare quello",
+     "known_audio_id": "ccf21e97-2b77-4a50-a7a7-a36c462af8a0",
+     "target2_audio_id": "7e5f9b9f-23eb-4f4d-8fb4-b71def4f69d6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0445L02U01",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "target1_audio_id": "01c81734-a51a-4d7d-a673-cc05999405e4",
+     "known_text": "she couldn't carry that",
+     "target_text": "non poteva portare quello",
+     "known_audio_id": "ccf21e97-2b77-4a50-a7a7-a36c462af8a0",
+     "target2_audio_id": "7e5f9b9f-23eb-4f4d-8fb4-b71def4f69d6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0445L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0445L02U01",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "7e5f9b9f-23eb-4f4d-8fb4-b71def4f69d6",
+     "known_text": "she couldn't carry that",
+     "target_text": "non poteva portare quello",
+     "known_audio_id": "ccf21e97-2b77-4a50-a7a7-a36c462af8a0",
+     "target1_audio_id": "01c81734-a51a-4d7d-a673-cc05999405e4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0445L02U01",
+     "seed_number": 445,
+     "lego_index": 2,
+     "lego_id": null,
+     "target2_audio_id": "7e5f9b9f-23eb-4f4d-8fb4-b71def4f69d6",
+     "known_text": "she couldn't carry that",
+     "target_text": "non poteva portare quello",
+     "known_audio_id": "ccf21e97-2b77-4a50-a7a7-a36c462af8a0",
+     "target1_audio_id": "01c81734-a51a-4d7d-a673-cc05999405e4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0445L02U01",
+    "set": {
+     "target_text": "non riusciva a portare quello",
+     "word_count": 29,
+     "lego_position": "end",
+     "target1_audio_id": "795d5872-184b-404b-a04a-720d2abff0ff",
+     "target2_audio_id": "92c6f186-0ec7-42b8-a83d-ee4c8a2b05f4",
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "non",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " riusciva",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " a",
+       "isGhost": true
+      },
+      {
+       "known": "to carry",
+       "legoId": "S0445L02",
+       "target": " portare",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " quello",
+       "isGhost": true
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0356L02U06",
+    "set": {
+     "known_text": "she was sure they had something to discuss",
+     "target_text": "era sicura che avevano qualcosa da discutere",
+     "known_audio_id": "92dc5c49-59ed-4c5c-9704-6bcb68f84215",
+     "target1_audio_id": "f60a7719-bf54-4466-af82-d33a97eb756c",
+     "target2_audio_id": "83cc2250-7f9a-4d69-8d87-b58584da27b2",
+     "decomposition": [
+      {
+       "known": "it was",
+       "legoId": "S0112L01",
+       "target": "era",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " sicura",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " che",
+       "isGhost": true
+      },
+      {
+       "known": "they had",
+       "legoId": "S0356L01",
+       "target": " avevano",
+       "isGhost": false
+      },
+      {
+       "known": "something to discuss",
+       "legoId": "S0356L02",
+       "target": " qualcosa da discutere",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "ita_for_eng:S0126L01U11",
+     "seed_number": 126,
+     "lego_index": 1,
+     "position": 14,
+     "known_text": "this is my friend's work",
+     "target_text": "questo è il lavoro del mio amico",
+     "word_count": 32,
+     "lego_count": 5,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "pipeline": "backfill",
+      "scored_at": "2026-08-03T00:09:14.998Z",
+      "target_score": 7
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-08-03T00:09:15.037Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "665c5e03-0dbc-40ea-8b77-270ec64c47b8",
+     "target1_audio_id": "40177ded-9942-4db1-82a1-c30ed9f67bbc",
+     "target2_audio_id": "62614d76-e338-4a92-9eb8-7ea958415eb3",
+     "qa_checked": null,
+     "target1_duration_ms": 2208,
+     "target2_duration_ms": 1760,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.delete",
+    "phrase_id": "ita_for_eng:S0126L02U09",
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-01T21-09-12-223Z-c5e1cfe4-15a0-4cf7-a319-27873fb846eb.json"
+ }
+}

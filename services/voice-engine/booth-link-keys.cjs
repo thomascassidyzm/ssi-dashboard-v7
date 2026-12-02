@@ -106,9 +106,12 @@ function stripKeyParam(url) {
  *   grace     grace mode is on
  * → { allow, reason, graceLogged }
  */
-function decideBoothAccess({ keyOk, privileged, grace, presented, hasKey }) {
+function decideBoothAccess({ keyOk, privileged, agent = false, grace, presented, hasKey }) {
   if (keyOk) return { allow: true, reason: 'key', graceLogged: false }
   if (privileged) return { allow: true, reason: 'signed_in', graceLogged: false }
+  // A signed same-host agent (x-agent-admin, verified) is counted as itself, never as a keyless
+  // visitor: Kai's and the room's take-reading tools were most of "Aran's" grace count (job #785).
+  if (agent) return { allow: true, reason: 'agent', graceLogged: false }
   const reason = !presented ? 'no_key' : (hasKey ? 'wrong_key' : 'no_key_issued')
   if (grace) return { allow: true, reason: `grace_${reason}`, graceLogged: true }
   return { allow: false, reason, graceLogged: false }
@@ -180,7 +183,7 @@ function createBoothKeyStore({ getDb, secret = secretFromEnv(), now = () => Date
  * WITHOUT answering (null when none); `ownsVoice(user, voiceKeyId)` says whether they read it.
  * Grace-mode passes are counted in `graceLog` (voice → { count, lastAt, lastReason }) for the panel.
  */
-function createBoothKeyGate({ store, identify = null, isGodAdmin, ownsVoice = null, grace = graceFromEnv(), logger = console, now = () => Date.now() }) {
+function createBoothKeyGate({ store, identify = null, isGodAdmin, ownsVoice = null, verifyAgent = null, grace = graceFromEnv(), logger = console, now = () => Date.now() }) {
   const graceLog = new Map()
   const graceOn = typeof grace === 'function' ? grace : () => grace
 
@@ -194,15 +197,29 @@ function createBoothKeyGate({ store, identify = null, isGodAdmin, ownsVoice = nu
       const r = await store.row(voiceId)
       const keyOk = keyMatches(presented, r && r.key_hash)
       let privileged = false
+      let agent = false
+      // SIGNED-IN BYPASS (job #785). The booth page's fetches carry the Supabase session as
+      // `Authorization: Bearer` (src/services/authFetch.js), so a signed-in God admin or the artist
+      // of this voice is admitted here without ?k=. An <audio src> cannot send that header: the
+      // page gets the key itself from /tabs for those (booth-tabs.cjs), so clips carry ?k=.
       if (!keyOk && identify && req.headers && req.headers.authorization) {
         const user = await identify(req).catch(() => null)
         if (user) privileged = !!(isGodAdmin && isGodAdmin(user)) || !!(ownsVoice && await ownsVoice(user, voiceId).catch(() => false))
       }
-      const verdict = decideBoothAccess({ keyOk, privileged, grace: graceOn(), presented: !!presented, hasKey: !!r })
+      // A signed agent is verified ONCE here (the signature is single-use) and stamped on the
+      // request, so the route's own scope check (requireAdminOrAgent) reads the same verdict.
+      if (!keyOk && !privileged && verifyAgent && req.headers && req.headers['x-agent-admin']) {
+        agent = !!(await Promise.resolve(verifyAgent(req)).catch(() => false))
+      }
+      const verdict = decideBoothAccess({ keyOk, privileged, agent, grace: graceOn(), presented: !!presented, hasKey: !!r })
       if (verdict.graceLogged) {
         const prev = graceLog.get(voiceId) || { count: 0 }
         graceLog.set(voiceId, { count: prev.count + 1, lastAt: new Date(now()).toISOString(), lastReason: verdict.reason })
-        logger.warn(`[BoothKey] GRACE ${verdict.reason} ${req.method} /voice/${voiceId}${req.path === '/' ? '' : req.path}`)
+        // `auth` says whether a sign-in header came and failed to admit (so a locked-out admin
+        // shows up in the log), never what it was.
+        logger.warn(`[BoothKey] GRACE ${verdict.reason} ${req.method} /voice/${voiceId}${req.path === '/' ? '' : req.path}${req.headers && req.headers.authorization ? ' auth=not-admitted' : ''}`)
+      } else if (verdict.reason === 'signed_in' || verdict.reason === 'agent') {
+        logger.info(`[BoothKey] ${verdict.reason} ${req.method} /voice/${voiceId}${req.path === '/' ? '' : req.path}`)
       }
       if (!verdict.allow) {
         logger.warn(`[BoothKey] refused ${verdict.reason} ${req.method} /voice/${voiceId}`)

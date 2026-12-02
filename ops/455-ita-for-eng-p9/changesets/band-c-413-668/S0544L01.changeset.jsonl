@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0544L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0544L01 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.632Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0544L01U05","set":{"known_text":"whoever said that didn't know the facts","target_text":"chiunque abbia detto quello non conosceva i fatti"},"expect":{"known_text":"whoever said it was true was right","target_text":"chiunque abbia detto che era vero aveva ragione"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0544L01U05","slot":"known","audio_id":"2abdf27d-61e5-4597-80f7-c837a2f93283"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0544L01U05","slot":"target1","audio_id":"b86ff485-87fd-4fa0-8fdf-eb43c2cb5733"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0544L01U05","slot":"target2","audio_id":"ebcaf461-303e-4347-868f-9ad465d7d8e4"}

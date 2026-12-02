@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0284L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0284L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.399Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0284L01U08","set":{"known_text":"I want to speak with my sister's friend tomorrow","target_text":"voglio parlare con l'amico di mia sorella domani"},"expect":{"known_text":"do you want my sister's friend?","target_text":"vuoi l'amico di mia sorella?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0284L01U08","slot":"known","audio_id":"c5fe774b-111e-42e2-8ba6-0790b54669c7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0284L01U08","slot":"target1","audio_id":"184d8ac9-dd8a-45f6-9bd6-6a06003901b4"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0284L01U08","slot":"target2","audio_id":"908faa0a-a1f6-4e43-ab42-ce5930d92484"}

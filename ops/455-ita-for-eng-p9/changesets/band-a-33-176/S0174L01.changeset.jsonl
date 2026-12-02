@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0174L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0174L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0174L01U03","set":{"known_text":"can you remember what he said?","target_text":"riesci a ricordare quello che ha detto?"},"expect":{"known_text":"can you remember?","target_text":"riesci a ricordare?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0174L01U03","slot":"known","audio_id":"c0e8b877-670a-4283-9fce-bc728a7618a2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0174L01U03","slot":"target1","audio_id":"2a0e1221-eaeb-413c-8eb0-950860ac8022"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0174L01U03","slot":"target2","audio_id":"3ba76f9e-5d28-425b-8141-fbf7a6738408"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0174L01U06","set":{"known_text":"can you come tomorrow afternoon?","target_text":"riesci a venire domani pomeriggio?"},"expect":{"known_text":"can you do that?","target_text":"riesci a fare quello?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0174L01U06","slot":"known","audio_id":"85067e5e-1d5a-46a0-bb3e-6fe484aae2b1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0174L01U06","slot":"target1","audio_id":"17c2d7bc-b5aa-437f-b476-a23cd19cd933"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0174L01U06","slot":"target2","audio_id":"be31c80e-3544-46ad-a33d-a9c6d85a3f0f"}

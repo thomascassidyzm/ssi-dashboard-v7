@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-b-177-412-S0179L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0179L01 into a different frame, new clips linked","computed_from":"plans/band-b-177-412.plan.json + renders/band-b-177-412.jsonl","created_at":"2026-12-01T20:21:58.393Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0179L01U02","set":{"known_text":"what are you going to do after you finish?","target_text":"che cosa farai dopo che finisci?"},"expect":{"known_text":"what are you going to do after?","target_text":"che cosa farai dopo?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U02","slot":"known","audio_id":"c52479c8-05df-4e43-9d70-4aab636f35b8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U02","slot":"target1","audio_id":"3963a482-d9a9-465b-bd56-f40f23be67ca"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U02","slot":"target2","audio_id":"90bf8d01-694e-4385-b9a9-27de57d5a700"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0179L01U03","set":{"known_text":"what are you going to do if he doesn't want to come?","target_text":"che cosa farai se non vuole venire?"},"expect":{"known_text":"what are you going to do now?","target_text":"che cosa farai adesso?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U03","slot":"known","audio_id":"5c5a7fbc-abd6-453f-a2a1-6926dd1e1b4b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U03","slot":"target1","audio_id":"01beb8dc-33a7-448b-96a3-8911ac85ae23"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U03","slot":"target2","audio_id":"e9a65aeb-0fe9-47ef-b99a-cf0115398bd4"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0179L01U04","set":{"known_text":"I want to know what you're going to do tomorrow","target_text":"voglio sapere che cosa farai domani"},"expect":{"known_text":"what are you going to do tomorrow?","target_text":"che cosa farai domani?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U04","slot":"known","audio_id":"fafaecb1-cabf-4d9e-ad90-c64f513df1b7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U04","slot":"target1","audio_id":"12576376-8f02-4762-b336-5668fd6fc0d2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0179L01U04","slot":"target2","audio_id":"faf2e20a-b22a-4779-96a5-6a3f2efb5098"}

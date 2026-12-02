@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0636L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0636L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.636Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0636L02U05","set":{"known_text":"I think that that is my mother's bag","target_text":"penso che quella sia la borsa di mia madre"},"expect":{"known_text":"I don't think that that is Jane's bag","target_text":"non penso che quella sia la borsa di Jane"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0636L02U05","slot":"known","audio_id":"5aa9c421-f0df-442c-8e2d-8dd500a8742d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0636L02U05","slot":"target1","audio_id":"e7c66dd1-1b8c-47ee-b66f-c2e3b5c3a18f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0636L02U05","slot":"target2","audio_id":"87e52da9-5c52-4ba2-b980-533251eb030d"}

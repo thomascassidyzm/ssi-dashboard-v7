@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0176L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0176L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.657Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0176L03U04","set":{"known_text":"I'll ask him if he wants to come next year","target_text":"gli chiederò se vuole venire l'anno prossimo"},"expect":{"known_text":"he will be able to help next year","target_text":"potrà aiutare l'anno prossimo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U04","slot":"known","audio_id":"73f59e50-2732-4b35-b93a-b2394c82734b"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U04","slot":"target1","audio_id":"32bea0e8-9af9-4689-8cc3-1f23e820e762"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U04","slot":"target2","audio_id":"40b05957-b589-4fee-98e9-8a8709d3eec4"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0176L03U05","set":{"known_text":"I'd like to speak Italian very well next year","target_text":"mi piacerebbe parlare italiano molto bene l'anno prossimo"},"expect":{"known_text":"I can help you next year","target_text":"posso aiutarti l'anno prossimo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U05","slot":"known","audio_id":"6b011582-8a75-424a-97f2-49d04aceac11"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U05","slot":"target1","audio_id":"68cbaa8b-412a-4e32-a9fb-22f202b386df"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U05","slot":"target2","audio_id":"9dfc1805-974c-4123-857c-b2ab390ef916"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0176L03U06","set":{"known_text":"I won't be able to be there next year","target_text":"non potrò esserci l'anno prossimo"},"expect":{"known_text":"I want to see you next year","target_text":"voglio vederti l'anno prossimo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U06","slot":"known","audio_id":"cd0c1f67-71e8-449d-94a2-357f663818b8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U06","slot":"target1","audio_id":"dcade391-78ea-4883-8722-a972ebd766da"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0176L03U06","slot":"target2","audio_id":"5d1780d9-5eaa-463f-a448-f564cc103fae"}

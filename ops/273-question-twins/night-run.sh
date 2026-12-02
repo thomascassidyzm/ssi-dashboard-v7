@@ -3,7 +3,7 @@
 # Run from the repo root of a Popty checkout at origin/main. Needs CS_CONV_TOKEN in the environment for the wake.
 set -u
 cd "$(dirname "$0")/../.."
-D=ops/273-question-twins/changesets
+D="${1:-ops/273-question-twins/changesets}"  # night 2: ops/273-question-twins/night2
 JOB="${CS_273_JOB:-3cc3c4c8-a3c3-4de7-aeab-912667421732}"
 apply() { node tools/changeset/apply-changeset.cjs "$1" --agent cs-273; echo "exit $? $1"; }
 # grep -c prints "0" AND exits 1 on no match, so "|| echo 0" used to print "0\n0" (verifier #284). Count, then default.
@@ -23,10 +23,12 @@ if [ "${OK:-0}" != 1 ]; then
 fi
 echo "pre-flight ok: cs198 idle, load gate green"
 
-apply "$D/fra_for_eng.changeset.jsonl"
-R=$(refused "$D/fra_for_eng.changeset.jsonl")
-if [ "$R" = "0" ] && [ -f "$D/fra_for_eng.changeset.jsonl.applied.jsonl" ]; then
-  for f in "$D"/*.changeset.jsonl; do [ "$(basename "$f")" = fra_for_eng.changeset.jsonl ] || apply "$f"; done
+# French goes first when the set has it (Tom's example); otherwise the first course in the set is the probe.
+FIRST="$D/fra_for_eng.changeset.jsonl"; [ -f "$FIRST" ] || FIRST=$(ls "$D"/*.changeset.jsonl | head -1)
+apply "$FIRST"
+R=$(refused "$FIRST")
+if [ "$R" = "0" ] && [ -f "$FIRST.applied.jsonl" ]; then
+  for f in "$D"/*.changeset.jsonl; do [ "$f" = "$FIRST" ] || apply "$f"; done
   M="WAKE: #273 night run done. $(summary)"
 else
   M="WAKE: #273 night run STOPPED after French (refused=$R, or no ledger). $(summary)"

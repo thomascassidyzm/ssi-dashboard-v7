@@ -670,6 +670,20 @@ const boothKeyGate = boothLinks.createBoothKeyGate({
     const { voicesForEmail } = require('./voice-engine/recordist-queue.cjs')
     return (await voicesForEmail(supabaseClient.getClient(), user.email)).some((v) => v.voiceId === voiceKeyId)
   },
+  // A signed same-host agent (Kai's take-reading tools, the room's wakers) passes the key gate as
+  // itself; the route still checks its scope. Verified once and stamped, as agentFrontDoor does,
+  // because a signature is single-use. A failed signature stamps nothing and the route answers it.
+  verifyAgent: (() => {
+    const verifier = agentAdminIdentity.createAgentAdminVerifier({ logger })
+    return (req) => {
+      if (req.agentAdmin) return true
+      const r = verifier.check(req, null)
+      if (!r || !r.ok) return false
+      req.agentAdmin = r
+      req.headers['x-agent-id'] = r.agent
+      return true
+    }
+  })(),
   logger,
 })
 logger.info(`[BoothKey] private booth links: grace ${boothKeyGate.graceOn() ? 'ON (id-only links served and logged)' : 'OFF (id-only links refused)'}`)
@@ -5283,6 +5297,56 @@ app.post('/api/admin/pods/:courseCode/:slug/stage-draft', async (req, res) => {
     res.json({ ok: true, dryRun: false, ...plan.summary, draftLinesInDb: count })
   } catch (e) {
     logger.error('[PodStageDraft] error:', e?.message || e)
+    res.status(500).json({ error: e?.message || 'unknown error' })
+  }
+})
+
+// POST /api/admin/pods/:courseCode/:slug/create-authored — create a HELD topic pod from text a human
+// already WROTE AND APPROVED (no mirror needed, no re-writing), or append further lines to one this door
+// made (append: true). No audio. Never a serving slug, never an overwrite. Rules in
+// services/pod-create-authored.cjs (job #387·AN, Pod 2 North). DRY RUN unless "apply": true.
+app.post('/api/admin/pods/:courseCode/:slug/create-authored', async (req, res) => {
+  const admin = await requireAdminOrAgent(req, res, agentAdminIdentity.SCOPES.POD_WRITE)
+  if (!admin) return
+  const { parseCreateAuthoredRequest, planCreateAuthored } = require('./pod-create-authored.cjs')
+  const parsed = parseCreateAuthoredRequest(req.params.courseCode, req.params.slug, req.body)
+  if (parsed.error) return res.status(400).json({ error: parsed.error })
+  const podId = `${parsed.courseCode}:${parsed.slug}`
+  try {
+    const sb = supabaseClient.getClient()
+    const [existing, others, course, have] = await Promise.all([
+      sb.from('listening_pods').select('id, speakers, metadata').eq('id', podId).maybeSingle(),
+      sb.from('listening_pods').select('id, pod_order').eq('course_code', parsed.courseCode),
+      sb.from('courses').select('course_code').eq('course_code', parsed.courseCode).maybeSingle(),
+      sb.from('listening_pod_sentences').select('id, scene_number, sentence_number, global_order').eq('pod_id', podId).range(0, 9999),
+    ])
+    for (const r of [existing, others, course, have]) if (r.error) throw r.error
+    if (!course.data) return res.status(404).json({ error: `course ${parsed.courseCode} not found` })
+    const by = (req.agentAdmin && req.agentAdmin.agent) || admin.email || null
+    const plan = planCreateAuthored(parsed, {
+      existingPod: existing.data,
+      existingSentences: have.data || [],
+      otherPodOrders: (others.data || []).filter((p) => p.id !== podId).map((p) => p.pod_order).filter((n) => n != null),
+      by,
+    })
+    if (plan.error) return res.status(409).json({ error: plan.error })
+    if (!parsed.apply) return res.json({ ok: true, dryRun: true, ...plan.summary, sample: plan.sentences.slice(0, 2), undo: plan.undo })
+
+    if (plan.pod) {
+      const { error: podErr } = await sb.from('listening_pods').insert(plan.pod)
+      if (podErr) throw podErr
+    }
+    const { error: sErr } = await sb.from('listening_pod_sentences').insert(plan.sentences)
+    if (sErr) {
+      // No transaction through this client: a fresh pod's header row is taken back so nothing is left half-made.
+      if (plan.pod) await sb.from('listening_pods').delete().eq('id', podId)
+      throw sErr
+    }
+    const { count } = await sb.from('listening_pod_sentences').select('*', { count: 'exact', head: true }).eq('pod_id', podId)
+    logger.info(`[PodCreateAuthored] ${podId} ${parsed.append ? 'appended' : 'created'} by ${by}: +${plan.sentences.length} lines (now ${count}), approved by ${parsed.approvedBy}`)
+    res.json({ ok: true, dryRun: false, ...plan.summary, linesInDb: count, undo: plan.undo })
+  } catch (e) {
+    logger.error('[PodCreateAuthored] error:', e?.message || e)
     res.status(500).json({ error: e?.message || 'unknown error' })
   }
 })

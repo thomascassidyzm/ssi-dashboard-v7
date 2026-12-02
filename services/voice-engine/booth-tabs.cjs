@@ -98,7 +98,12 @@ async function boothTabs({ db, voiceId, user = null, heldKeys = new Map(), store
 
   const god = !!(user && isGodAdmin && isGodAdmin(user))
   const own = new Set(user && user.email ? (await voicesForEmail(db, user.email)).map((v) => v.voiceId) : [])
-  const tabs = [{ ...current, boothKey: own.has(current.voiceId) ? await store.keyFor(current.voiceId).catch(() => null) : null }]
+  // The key goes back to whoever may open the voice by sign-in: its artist, and a God admin, who can
+  // already show and copy every link on the artists panel. The page needs it for <audio src> clip
+  // URLs, which cannot carry the sign-in header (job #785: with grace off, a key-less God admin
+  // could open a booth but not play a take in it).
+  const keyBack = (id) => (god || own.has(id) ? store.keyFor(id).catch(() => null) : null)
+  const tabs = [{ ...current, boothKey: await keyBack(current.voiceId) }]
   for (const v of siblings.values()) {
     const held = heldKeys.get(v.voiceId)
     const row = held ? await store.row(v.voiceId).catch(() => null) : null
@@ -106,7 +111,7 @@ async function boothTabs({ db, voiceId, user = null, heldKeys = new Map(), store
     if (!byKey && !god && !own.has(v.voiceId)) continue
     // The artist signed in to their own voice gets its key back, as /mine gives it, so the tab
     // keeps working on this device after they sign out. A God admin opens it by sign-in alone.
-    tabs.push({ ...v, boothKey: own.has(v.voiceId) ? await store.keyFor(v.voiceId).catch(() => null) : null })
+    tabs.push({ ...v, boothKey: await keyBack(v.voiceId) })
   }
   tabs.sort(tabOrder)
   return {

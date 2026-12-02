@@ -24,7 +24,8 @@ const slots = JSON.parse(fs.readFileSync(path.join(DIR, 'live/slots.json'), 'utf
 const ARA = fs.existsSync(path.join(__dirname, 'live/ara-candidates.json')) && ['ara_eg_for_eng', 'ara_lb_for_eng'].includes(course)
   ? JSON.parse(fs.readFileSync(path.join(__dirname, 'live/ara-candidates.json'), 'utf8')) : {}
 // A lego_debut row whose id is a bare uuid is script-view's stand-in for the LEGO itself: its slot is course_legos (link by legoId).
-const slotRef = s => /^[0-9a-f-]{36}$/i.test(s.phraseId) ? { legoId: s.lego } : { phraseId: s.phraseId }
+// A type:'seed' slot (cs #399, hye) is the seed row itself: link by seedNumber.
+const slotRef = s => s.type === 'seed' ? { seedNumber: s.seed } : /^[0-9a-f-]{36}$/i.test(s.phraseId) ? { legoId: s.lego } : { phraseId: s.phraseId }
 // --roles target1,target2: send only these roles (tel/mar known: one probe answered VOICE_NOT_CAST for the whole language).
 const ROLES = arg('--roles', null) ? arg('--roles').split(',') : null
 const key = s => `${s.phraseId}|${s.role}`

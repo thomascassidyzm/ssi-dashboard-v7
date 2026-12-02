@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0150L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0150L02 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.655Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0150L02U08","set":{"known_text":"I can't remember what your name is","target_text":"non riesco a ricordare come ti chiami"},"expect":{"known_text":"he wanted to know what your name is","target_text":"voleva sapere come ti chiami"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L02U08","slot":"known","audio_id":"38810654-1aea-4faf-9cd9-b150d59faef9"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L02U08","slot":"target1","audio_id":"ce597dc0-8738-456f-b7ef-4da16f974210"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0150L02U08","slot":"target2","audio_id":"072fa5e1-8a93-4696-9f5c-34442cd53d59"}

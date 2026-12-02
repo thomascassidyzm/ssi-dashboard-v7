@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0044L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0044L03 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.649Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0044L03U03","set":{"known_text":"I'm not sure if I can improve today","target_text":"non sono sicuro se posso migliorare oggi"},"expect":{"known_text":"I'm starting to improve","target_text":"sto cominciando a migliorare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0044L03U03","slot":"known","audio_id":"9ddd8675-397d-48f5-a0b6-4b827d70e654"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0044L03U03","slot":"target1","audio_id":"475108eb-7b5c-4585-9e56-8cf9d3f4d054"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0044L03U03","slot":"target2","audio_id":"ddb839d4-4040-4060-9dba-0d68d9140a01"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0560L02","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0560L02 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0560L02U04","set":{"known_text":"I know a path that goes down to the beach","target_text":"conosco un sentiero che scende fino alla spiaggia"},"expect":{"known_text":"the path goes down to the beach","target_text":"il sentiero scende fino alla spiaggia"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0560L02U04","slot":"known","audio_id":"0fb26bc3-7daa-4dc8-92aa-77814f184ea2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0560L02U04","slot":"target1","audio_id":"312fbe14-7ad8-420d-9ef9-84b9b8b28821"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0560L02U04","slot":"target2","audio_id":"dc33cf2b-6855-4abe-9fca-444f9271eb83"}

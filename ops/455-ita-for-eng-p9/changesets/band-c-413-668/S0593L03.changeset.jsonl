@@ -1,0 +1,13 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0593L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0593L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.634Z","ops":12}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0593L03U03","set":{"known_text":"however much I argued, I couldn't win","target_text":"per quanto discutessi, non potevo vincere"},"expect":{"known_text":"however much I argued I still had to try","target_text":"per quanto discutessi, dovevo comunque provare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U03","slot":"known","audio_id":"60a7db01-84ed-4001-8cfa-e1cd2b0204f3"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U03","slot":"target1","audio_id":"d0f9bfc6-d356-4e71-87da-225ea4411b1a"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U03","slot":"target2","audio_id":"5adffa77-7531-4a1c-8e2f-1daded019862"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0593L03U04","set":{"known_text":"however much I argued, I knew that she was right","target_text":"per quanto discutessi, sapevo che aveva ragione"},"expect":{"known_text":"however much I argued I still had to explain","target_text":"per quanto discutessi, dovevo comunque spiegare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U04","slot":"known","audio_id":"9f9a2b9d-214d-4bed-9db4-98fd15953a52"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U04","slot":"target1","audio_id":"a2477f27-210e-492a-8ea2-e1471781c7ce"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U04","slot":"target2","audio_id":"a9230350-cf50-43d1-8e6d-a9f2df08fa69"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0593L03U05","set":{"known_text":"however much I argued, nobody wanted to help","target_text":"per quanto discutessi, nessuno voleva aiutare"},"expect":{"known_text":"however much I argued I still had to go","target_text":"per quanto discutessi, dovevo comunque andare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U05","slot":"known","audio_id":"9cd5e4fb-159a-4952-8d62-f1b6e88c233c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U05","slot":"target1","audio_id":"aa4f2641-7990-42a4-bf66-1e8e918915e8"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0593L03U05","slot":"target2","audio_id":"710732cd-2022-48e6-8967-c4140ef60001"}

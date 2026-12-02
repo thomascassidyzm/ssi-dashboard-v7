@@ -1,0 +1,9 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0068L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0068L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.651Z","ops":8}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0068L01U05","set":{"known_text":"why are you looking for the letter?","target_text":"perché stai cercando la lettera?"},"expect":{"known_text":"you're looking for the letter?","target_text":"stai cercando la lettera?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0068L01U05","slot":"known","audio_id":"4c9fcbba-e2c3-4f37-93b6-5055603c8e42"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0068L01U05","slot":"target1","audio_id":"38ece374-2fe8-46f7-8dfb-ddd279e14f11"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0068L01U05","slot":"target2","audio_id":"2fa99a4b-4e96-4758-b0ea-25143dc74dd6"}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0068L01U07","set":{"known_text":"I don't know what you're looking for","target_text":"non so cosa stai cercando"},"expect":{"known_text":"you're looking for something easy?","target_text":"stai cercando qualcosa di facile?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0068L01U07","slot":"known","audio_id":"c244be35-7ce5-45b4-8f75-8c8e6b81c9af"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0068L01U07","slot":"target1","audio_id":"b3b8d87d-60fa-44ab-9329-3f0986f721ef"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0068L01U07","slot":"target2","audio_id":"04a2c344-f51d-4325-be50-4f8065567322"}

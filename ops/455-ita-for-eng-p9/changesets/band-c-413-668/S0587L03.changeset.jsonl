@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-c-413-668-S0587L03","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0587L03 into a different frame, new clips linked","computed_from":"plans/band-c-413-668.plan.json + renders/band-c-413-668.jsonl","created_at":"2026-12-01T20:22:00.633Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0587L03U02","set":{"known_text":"my mother used to insist that we ate together every evening","target_text":"mia madre insisteva che mangiassimo insieme ogni sera"},"expect":{"known_text":"she used to insist that we had something for supper","target_text":"insisteva che mangiassimo qualcosa a cena"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0587L03U02","slot":"known","audio_id":"90a8d7cf-b556-454a-b243-e7f38fb4ec6e"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0587L03U02","slot":"target1","audio_id":"fb3a6902-0ba2-48c7-a22a-7bf573cc8482"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0587L03U02","slot":"target2","audio_id":"4c733ea2-d9e4-4e9d-ae96-b50e9c679c1a"}

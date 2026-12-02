@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0105L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0105L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.653Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0105L01U07","set":{"known_text":"that is why I wanted to ask you something","target_text":"ecco perché volevo chiederti qualcosa"},"expect":{"known_text":"that is why we're doing this","target_text":"ecco perché stiamo facendo questo"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0105L01U07","slot":"known","audio_id":"4c36419f-2945-4d06-9277-be8ef7868e09"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0105L01U07","slot":"target1","audio_id":"0221c6ca-82ad-4624-94e1-588817490279"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0105L01U07","slot":"target2","audio_id":"e07967de-b747-48c1-ad58-b45e0ffde39f"}

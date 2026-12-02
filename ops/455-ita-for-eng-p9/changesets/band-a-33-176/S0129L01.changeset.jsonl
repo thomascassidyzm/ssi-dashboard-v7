@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_eng-455-band-a-33-176-S0129L01","course":"ita_for_eng","job":"#455 (Kai YES 1 Dec 18:43Z)","why":"P9: rewrite one-word-swap USE rows of S0129L01 into a different frame, new clips linked","computed_from":"plans/band-a-33-176.plan.json + renders/band-a-33-176.jsonl","created_at":"2026-12-01T20:18:05.654Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_eng:S0129L01U01","set":{"known_text":"I think that he's happy that you're speaking so well","target_text":"penso che sia felice che tu stia parlando così bene"},"expect":{"known_text":"I'm happy that you're speaking so well","target_text":"sono felice che tu stia parlando così bene"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0129L01U01","slot":"known","audio_id":"8843a2fa-d91d-410b-8aa7-9324d5772e8c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0129L01U01","slot":"target1","audio_id":"552a8ab1-c6f5-44b3-a02f-19b879669da0"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_eng:S0129L01U01","slot":"target2","audio_id":"2c44099d-63ad-486d-b2bf-e986e923e80e"}

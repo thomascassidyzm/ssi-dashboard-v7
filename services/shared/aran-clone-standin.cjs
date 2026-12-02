@@ -207,7 +207,8 @@ const ARAN_PRO_KNOWN_PACE = 1.1
  * keeps englishPodKnownVoice's Charlotte-for-women answer.
  */
 const CATRIN_ENGLISH_CLONE = 'cartesia_130629d3-320c-441b-85a7-cecbd8ad8987' // Catrin's 6 Oct Cartesia clone; Tom 2026-10-12: "Catrins is pretty good actually"
-const POD_STANDIN_PODS = Object.freeze(['cym_n_for_eng:health'])
+// Pod 2 North (job #387·AN, Aran 2026-12-01 brief): the same pair, the same rule — character sex decides, a same-sex take replaces.
+const POD_STANDIN_PODS = Object.freeze(['cym_n_for_eng:health', 'cym_n_for_eng:pod-2'])
 const POD_STANDIN_RULING = 'Aran 2026-12-01 Y ("Fill the health English with the clones now (Catrin\'s for Siân, yours for the rest)"), job #334·AN; pair = Aran PRO + Catrin clone (Tom, human-voice-courses.cjs)'
 const POD_STANDIN_VOICE = Object.freeze({ m: STANDIN_VOICE, f: CATRIN_ENGLISH_CLONE })
 
