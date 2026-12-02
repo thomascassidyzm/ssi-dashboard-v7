@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-2-S0150L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0150L02 into a different frame, new clips linked","computed_from":"plans/band-2.plan.json + renders/band-2.jsonl","created_at":"2026-12-02T13:02:10.692Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0150L02U05","set":{"known_text":"あなたに名前は何と言うか聞きたかった","target_text":"volevo chiederti come ti chiami"},"expect":{"known_text":"名前は何と言うか聞きたかった","target_text":"volevo sapere come ti chiami"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0150L02U05","slot":"known","audio_id":"57864b7d-b62e-462d-ba20-94db17967894"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0150L02U05","slot":"target1","audio_id":"ab2a84d6-be0b-4917-b6d1-4092bc4be5a1"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0150L02U05","slot":"target2","audio_id":"d3aabcc5-ce77-4fcd-b8dd-7affb3560a29"}
