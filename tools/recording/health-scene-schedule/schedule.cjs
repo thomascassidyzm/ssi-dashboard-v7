@@ -1,0 +1,189 @@
+#!/usr/bin/env node
+// schedule.cjs: the health second helix, block by block, from approved pieces.
+// Plain and deterministic: no model, no database, no audio, no clock. Same input -> same bytes.
+//   node schedule.cjs [scene1-approved.json] [scene1-pod-lines.json] [scene2-pod-lines.json] > schedule.md
+// The rule is the plan v2.1 (/d/99d9c2f2) sections 3.3, 3.4 and 3.8, as Aran approved it 2026-12-01.
+"use strict";
+const fs = require("fs");
+const path = require("path");
+const here = (f) => path.join(__dirname, f);
+
+// --- settled by the plan (decisions Aran accepted) ---
+const REVISITS_PER_BUILD = 3;        // 3.4: each built sentence is revisited in the 3 blocks after its build
+const PAIR_DELAY = REVISITS_PER_BUILD + 1; // decision 4: a line's pair arrives the block after its LAST build's 3rd revisit
+const FINAL_STAGE = 8;               // decision 5: stage 8 (A 2x, B 2x) is final; live stage 9 unused
+const BLOCKS_PER_STAGE = 1;          // decision 22: one stage per block
+const REMINDER = "You can practise earlier scenes in the listening mode"; // 3.8, after the outro in the drop-out block
+// --- choices the plan leaves unstated (listed at the top of the page so Aran can overrule) ---
+const REPLAY_INTRO_FOR_REPEATED_PIECE = true; // a piece met in an earlier build still gets its intro when a later build reaches it (3.3 read literally)
+const PLAY_DUPLICATE_BUILDS = true;  // builds marked duplicateOf (s08a, s14a, s14c, s24a, s30a) are built again, as approved
+// (the "English for B" in a pair is the pod line's own English, known_text: no constant, there is no other source)
+const NEXT_SCENE_SPLIT = /(?<=[.?!])\s+/; // scene 2 has no pieces yet: placeholder builds split mechanically at . ? ! like the plan's 3.9
+const BLOCKS_AFTER_DROPOUT = 3;      // how far past scene 1's drop-out the page runs (the plan's table ran 3 past)
+
+const STAGES = { // 3.4 health pair table: what plays at each stage
+  1: ["A", "B", "English for B", "B", "B"],
+  2: ["A", "B", "English for B", "B", "B"],
+  3: ["A", "B", "English for B", "B", "B 2x"],
+  4: ["A", "B", "English for B", "B 2x", "B 2x"],
+  5: ["A", "B", "B 2x", "B 2x"],
+  6: ["A", "B", "B 2x"],
+  7: ["A", "B 2x", "B 2x"],
+  8: ["A 2x", "B 2x"],
+};
+
+const cap = (s) => s.replace(/^./, (c) => c.toUpperCase());
+const line = (en, cy) => `${cap(en)} → ${cap(cy)}`;
+
+/** 3.3 for one build: an array of {kind, text}. */
+function buildLines(b, seen = new Set()) {
+  const p = b.pieces, n = p.length, out = [];
+  const chain = (k) => ({ en: k === n ? b.en : b.chains[k - 2], cy: p.slice(0, k).map((x) => x.cy).join(" ") });
+  const C = (k) => (k === n ? { en: b.en, cy: b.cy } : chain(k));
+  for (let k = 1; k <= n; k++) {
+    const pk = p[k - 1];
+    const key = (pk.introCy || pk.cy) + "|" + pk.en;
+    if (REPLAY_INTRO_FOR_REPEATED_PIECE || !seen.has(key)) out.push({ kind: "intro", text: pk.intro });
+    seen.add(key);
+    out.push({ kind: "line", text: line(pk.en, pk.cy) }, { kind: "line", text: line(pk.en, pk.cy) });
+    for (let j = k - 1; j >= 1; j--) out.push({ kind: "line", text: line(p[j - 1].en, p[j - 1].cy) });
+    for (let j = 2; j <= k; j++) { const c = C(j); out.push({ kind: "line", text: line(c.en, c.cy) }); }
+    if (k >= 2 && k < n) { const c = C(k); out.push({ kind: "line", text: line(c.en, c.cy) }); }
+  }
+  return out;
+}
+
+/** Professional lines of a scene, each with its sentence builds, and its pair partner (the next line). */
+function sceneLines(lines, sentences, sceneNo) {
+  const pros = [];
+  lines.forEach((l, i) => {
+    if (!/^(Nurse|Doctor)/.test(l.speaker)) return; // professionals: Nurse Siân, Doctor (the pod's speaker names)
+    const B = lines[i + 1];
+    if (!B || /^(Nurse|Doctor)/.test(B.speaker)) throw new Error(`${l.id}: no patient reply follows`);
+    pros.push({ id: l.id.split(":").pop(), A: l, B, builds: sentences(l, pros.length) });
+  });
+  return pros.map((x, i) => ({ ...x, pair: (sceneNo === 1 ? "P" : "Q") + (i + 1), scene: sceneNo }));
+}
+
+function generate(approved, s1lines, s2lines) {
+  const short = (id) => id.split(":").pop();
+  // scene 1: builds from the approved pieces, grouped by pod line
+  const byLine = new Map();
+  for (const s of approved.sentences) for (const b of s.builds) {
+    if (b.duplicateOf && !PLAY_DUPLICATE_BUILDS) continue;
+    const k = s.line; if (!byLine.has(k)) byLine.set(k, []);
+    byLine.get(k).push({ ...b, label: b.id });
+  }
+  const scene1 = sceneLines(s1lines, (l) => {
+    const bs = byLine.get(short(l.id)); if (!bs) throw new Error(`no approved builds for ${l.id}`); return bs;
+  }, 1);
+  let n2 = 0;
+  const scene2 = sceneLines(s2lines, (l) => l.target_text.split(NEXT_SCENE_SPLIT).map((cy) => ({ placeholder: true, label: `scene 2, sentence ${++n2}`, cy })), 2);
+  const order = [...scene1, ...scene2].flatMap((L) => L.builds.map((b) => ({ b, L })));
+
+  const built = []; // {b, block, revisits}
+  const pairs = []; // live pairs {L, arrive}
+  const blocks = [];
+  let dropBlock = null;
+  for (let blk = 1; ; blk++) {
+    const block = { n: blk, build: null, revisits: [], listening: [], reminder: false, drops: [] };
+    // 1. the build
+    const next = order[built.length];
+    if (next) { block.build = next; }
+    // 2. revisits: every earlier build with fewer than 3 revisits, oldest first
+    for (const r of built) if (r.revisits < REVISITS_PER_BUILD) { r.revisits++; block.revisits.push(r.b); }
+    if (next) built.push({ b: next.b, L: next.L, block: blk, revisits: 0 });
+    // pairs arriving: a line whose last build was PAIR_DELAY blocks ago
+    for (const L of [...scene1, ...scene2]) {
+      const last = L.builds[L.builds.length - 1];
+      const rec = built.find((r) => r.b === last);
+      if (rec && rec.block + PAIR_DELAY === blk) pairs.push({ L, arrive: blk });
+    }
+    // 3. listening: live pairs, older scene first, dialogue order (pairs list is already in that order)
+    const stageOf = (p) => Math.min(FINAL_STAGE, 1 + Math.floor((blk - p.arrive) / BLOCKS_PER_STAGE));
+    for (const p of pairs) block.listening.push({ L: p.L, stage: stageOf(p) });
+    // drop-out: a scene whose every pair is live and at the final stage
+    for (const sc of [scene1, scene2]) {
+      const live = pairs.filter((p) => p.L.scene === sc[0].scene);
+      if (live.length === sc.length && live.every((p) => stageOf(p) === FINAL_STAGE)) {
+        block.drops.push(sc[0].scene); block.reminder = true;
+        for (const p of live) pairs.splice(pairs.indexOf(p), 1);
+        if (sc[0].scene === 1) dropBlock = blk;
+      }
+    }
+    blocks.push(block);
+    if (dropBlock && blk >= dropBlock + BLOCKS_AFTER_DROPOUT) break;
+    if (blk > 1000) throw new Error("runaway");
+  }
+  return { scene1, scene2, blocks, dropBlock };
+}
+
+function render(approved, g) {
+  const o = [];
+  const lastS1 = g.blocks.filter((b) => b.build && b.build.L.scene === 1).pop().n;
+  const seen = new Set(), lines = g.blocks.map((b) => (b.build && !b.build.b.placeholder ? buildLines(b.build.b, seen) : []));
+  const counts = g.blocks.map((b) => {
+    const bl = lines[b.n - 1];
+    return { n: b.n, intros: bl.filter((x) => x.kind === "intro").length, lines: bl.filter((x) => x.kind === "line").length,
+      revisits: b.revisits.length, pairs: b.listening.length };
+  });
+  o.push("# Health scene 1: the block-by-block schedule", "");
+  o.push(`North health pod (cym_n_for_eng, pod "health"), scene 1, from the pieces Aran approved on ${approved.approval.date} (review ${approved.approval.reviewPage}). Text only: nothing here has been recorded or wired. Generated by tools/recording/health-scene-schedule/schedule.cjs; the same input gives the same page.`, "");
+  o.push("## Summary", "");
+  o.push(`- Scene 1 is ${g.scene1.length} professional lines (pairs P1 to P${g.scene1.length}), built as ${g.scene1.reduce((a, L) => a + L.builds.length, 0)} builds in blocks 1 to ${lastS1}.`);
+  o.push(`- Scene 2's builds start in block ${lastS1 + 1}, straight after scene 1's last build, and overlap its listening tail (shown as placeholders: scene 2 has no pieces yet).`);
+  o.push(`- Scene 1's first pair arrives in block ${Math.min(...g.blocks.filter((b) => b.listening.length).map((b) => b.n))}. Scene 1 drops out in block ${g.dropBlock}, followed by the reminder. The page runs to block ${g.blocks.length}.`);
+  o.push(`- Most pairs in one block: ${Math.max(...counts.map((c) => c.pairs))}. Longest build: ${Math.max(...counts.map((c) => c.lines))} practice lines plus intros.`);
+  o.push(`- Compared with the plan's table (34 builds, drop-out in block 45): the approved splits make 50 builds, so everything after block 1 moves later and the drop-out is block ${g.dropBlock}.`, "");
+  o.push("## Choices the plan leaves open (each is one named constant in the generator; say if you want any changed)", "");
+  o.push(`1. A piece already introduced in an earlier build gets its intro again when a later build reaches it (REPLAY_INTRO_FOR_REPEATED_PIECE = ${REPLAY_INTRO_FOR_REPEATED_PIECE}). The plan's build rule says the intro plays for every piece; the recording can be reused.`);
+  o.push(`2. The five word-for-word repeat builds (s08a, s14a, s14c, s24a, s30a) are built again, as approved (PLAY_DUPLICATE_BUILDS = ${PLAY_DUPLICATE_BUILDS}).`);
+  o.push("3. A revisit is the whole build's English then its Welsh, once (for a split line, each build is revisited on its own).");
+  o.push("4. The \"English for B\" in a pair is the pod line's own English. A is the whole recorded professional line, even where it was built in parts.");
+  o.push("5. Scene 2's placeholder builds are its professional lines split mechanically at full stops and question marks, as in the plan's 3.9. Its real splits will come from its own review page and will move scene 2's pair blocks.");
+  o.push("6. Nothing else is in a build: no review of other material inside it (plan 3.3). In the drop-out block, scene 1's last run-through is that block's own listening section, all at stage 8; nothing extra is added.", "");
+  o.push("## What a pair plays at each stage (plan 3.4)", "");
+  for (let s = 1; s <= FINAL_STAGE; s++) o.push(`- Stage ${s}: ${STAGES[s].join(", ")}`);
+  o.push("", "## The pairs", "");
+  for (const L of [...g.scene1, ...g.scene2]) {
+    o.push(`- **${L.pair}** (${L.id}; ${L.scene === 1 ? "built as " + L.builds.map((b) => b.label).join(", ") : L.builds.length + " placeholder builds"})`);
+    o.push(`  - A: ${L.A.known_text} → ${L.A.target_text}`);
+    o.push(`  - B: ${L.B.known_text} → ${L.B.target_text}`);
+  }
+  o.push("", "## Line counts per block", "", "| Block | Build | Intros | Build lines | Revisits | Pairs |", "|---|---|---|---|---|---|");
+  for (const b of g.blocks) { const c = counts[b.n - 1]; o.push(`| ${b.n} | ${b.build ? b.build.b.label : "none"} | ${c.intros} | ${b.build && b.build.b.placeholder ? "(scene 2)" : c.lines} | ${c.revisits} | ${c.pairs}${b.reminder ? " + drop-out + reminder" : ""} |`); }
+  o.push("");
+  for (const b of g.blocks) {
+    o.push(`## Block ${b.n}`, "");
+    if (b.build) {
+      const B = b.build.b;
+      if (B.placeholder) o.push(`**Build: ${B.label}** (placeholder; ${B.cy})`, "");
+      else {
+        o.push(`**Build ${B.label}: ${B.en} → ${B.cy}**`, "");
+        for (const x of lines[b.n - 1]) o.push(x.kind === "intro" ? `- _Intro:_ ${x.text}` : `- ${x.text}`);
+        o.push("");
+      }
+    } else o.push("**Build:** none", "");
+    if (b.revisits.length) {
+      o.push("**Revisits (oldest first)**", "");
+      for (const r of b.revisits) o.push(r.placeholder ? `- ${r.label}` : `- ${r.label}: ${line(r.en, r.cy)}`);
+      o.push("");
+    }
+    if (b.listening.length) {
+      o.push("**Listening**", "", "- Listening intro");
+      for (const p of b.listening) o.push(`- ${p.L.pair} stage ${p.stage}: ${STAGES[p.stage].join(", ")}`);
+      o.push("- Listening outro");
+      if (b.reminder) o.push(`- **Scene ${b.drops.join(", ")} drops out here.** Reminder: "${REMINDER}"`);
+      o.push("");
+    }
+  }
+  return o.join("\n") + "\n";
+}
+
+if (require.main === module) {
+  const [a = here("scene1-approved.json"), l1 = here("scene1-pod-lines.json"), l2 = here("scene2-pod-lines.json")] = process.argv.slice(2);
+  const approved = JSON.parse(fs.readFileSync(a, "utf8"));
+  const g = generate(approved, JSON.parse(fs.readFileSync(l1, "utf8")).lines, JSON.parse(fs.readFileSync(l2, "utf8")).lines);
+  process.stdout.write(render(approved, g));
+}
+module.exports = { buildLines, generate, render, STAGES };
