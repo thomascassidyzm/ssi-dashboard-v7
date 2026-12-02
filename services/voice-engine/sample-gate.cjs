@@ -78,6 +78,7 @@ const { createHash } = require('crypto')
  */
 const RECORDER_BUILD_FILES = [
   'src/composables/useTapRecorder.js', // microphone capture: getUserMedia constraints per profile, MediaRecorder mime/bitrate, pre-roll and tail
+  'src/views/recordist/mic-guard.js', // which microphone captures: a plugged-in mic always wins over the built-in (cs #13·AO)
   'src/composables/boothTakePolicy.js', // where a take ends (auto-advance quiet) and which takes are filed or refused as silent
   'src/composables/useRecordistQueue.js', // upload queue: what the booth sends and when, retries, supersession
   'src/services/takeStore.js', // on-device store the take's bytes wait in until they upload

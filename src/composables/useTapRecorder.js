@@ -108,6 +108,7 @@
 // independent of it, so a quiet meter never means lost audio).
 
 import { ref } from 'vue'
+import { chooseBoothMic, openedMicViolates, micChangeVerdict, classifyMic, realMicLabel, isIOSDevice } from '../views/recordist/mic-guard.js'
 
 function pickMime() {
   const opts = [
@@ -423,8 +424,10 @@ export function useTapRecorder() {
   async function listDevices() {
     try {
       const all = await navigator.mediaDevices.enumerateDevices()
+      // The label stays as the browser gave it, empty included: the mic guard reads it, and a made-up
+      // 'Microphone' would read as a plugged-in mic (src/views/recordist/mic-guard.js).
       devices.value = all.filter(d => d.kind === 'audioinput')
-        .map(d => ({ deviceId: d.deviceId, label: d.label || 'Microphone' }))
+        .map(d => ({ deviceId: d.deviceId, label: d.label || '' }))
     } catch { /* needs permission first */ }
     return devices.value
   }
@@ -518,8 +521,90 @@ export function useTapRecorder() {
   // Acquire the mic + start the meter + start capturing. Call from a user
   // gesture. Capture begins HERE, not at the first line: the pre-roll for line
   // one is the whole gap between tapping Start and the first word.
-  async function start(deviceId = null, profileName = null) {
+  // ── THE MIC GUARD (cs #13·AO) ─────────────────────────────────────────────
+  // The mic the session is really on, read off the opened track, never off what was asked for.
+  const openedMic = ref(null) // { deviceId, label, kind }
+  // Set when a mic is plugged in or pulled out under an open session: { kind: 'arrived'|'lost', label, at }.
+  // The booth answers it (RecordistRoom onMicTrip); the recorder never switches mics by itself mid-line.
+  const micTrip = ref(null)
+  let guardTrack = null
+  const ios = isIOSDevice()
+
+  function describeTrack(track) {
+    if (!track) return null
+    const s = track.getSettings ? track.getSettings() : {}
+    return { deviceId: s.deviceId || null, label: track.label || '' }
+  }
+
+  async function openStream(audio, deviceId) {
+    const ask = { ...audio }
+    if (deviceId) ask.deviceId = { exact: deviceId }
+    return navigator.mediaDevices.getUserMedia({ audio: ask, video: false })
+  }
+
+  function dropStream(s) { try { if (s) s.getTracks().forEach(t => t.stop()) } catch { /* already gone */ } }
+
+  // Open the mic the guard chooses, then CHECK the track the browser handed back: a wired mic present
+  // and anything else opened is reopened on the wired one by exact id, and if that still fails the
+  // session does not start. Labels only exist after permission, so the first open may be a default
+  // one; the check after it is what holds.
+  async function openGuarded(audio, deviceId, preferredLabel) {
+    const opts = { preferredId: deviceId, preferredLabel, isIOS: ios }
+    const before = chooseBoothMic(await listDevices(), opts)
+    let s
+    try { s = await openStream(audio, before ? before.deviceId : deviceId) } catch (err) {
+      // A remembered mic that is no longer there: open what is, and let the check below decide.
+      if (!err || (err.name !== 'OverconstrainedError' && err.name !== 'NotFoundError') || !(before || deviceId)) throw err
+      s = await openStream(audio, null)
+    }
+    let opened = describeTrack(s.getAudioTracks()[0])
+    const list = await listDevices()
+    if (openedMicViolates(opened, list, { isIOS: ios })) {
+      const pick = chooseBoothMic(list, opts)
+      dropStream(s)
+      s = null
+      try { s = await openStream(audio, pick.deviceId) } catch { /* said below */ }
+      opened = s ? describeTrack(s.getAudioTracks()[0]) : null
+      if (!s || openedMicViolates(opened, list, { isIOS: ios })) {
+        dropStream(s)
+        const e = new Error(`${realMicLabel(pick.label) || 'A plugged-in mic'} is connected, but the browser would not record from it, so nothing will be recorded on the computer's own mic instead. Unplug it, plug it back in, then tap Start again.`)
+        e.name = 'PluggedMicRefused'
+        throw e
+      }
+    }
+    const kind = classifyMic(opened.label, { isIOS: ios })
+    openedMic.value = { ...opened, label: realMicLabel(opened.label), kind }
+    return s
+  }
+
+  async function onDeviceChange() {
+    if (!stream || !openedMic.value) return
+    const list = await listDevices()
+    const ended = !guardTrack || guardTrack.readyState === 'ended'
+    const verdict = micChangeVerdict(openedMic.value, list, { trackEnded: ended, isIOS: ios })
+    if (!verdict) return
+    const pick = chooseBoothMic(list, { isIOS: ios })
+    micTrip.value = { kind: verdict, label: verdict === 'arrived' ? realMicLabel(pick && pick.label) : openedMic.value.label, at: Date.now() }
+  }
+  function onTrackEnded() {
+    if (!stream || !openedMic.value) return
+    micTrip.value = { kind: 'lost', label: openedMic.value.label, at: Date.now() }
+  }
+  function watchMic(s) {
+    unwatchMic()
+    guardTrack = s.getAudioTracks()[0] || null
+    if (guardTrack && guardTrack.addEventListener) guardTrack.addEventListener('ended', onTrackEnded)
+    try { navigator.mediaDevices.addEventListener('devicechange', onDeviceChange) } catch { /* old browser: Start still guards */ }
+  }
+  function unwatchMic() {
+    if (guardTrack && guardTrack.removeEventListener) guardTrack.removeEventListener('ended', onTrackEnded)
+    guardTrack = null
+    try { navigator.mediaDevices.removeEventListener('devicechange', onDeviceChange) } catch { /* never added */ }
+  }
+
+  async function start(deviceId = null, profileName = null, { preferredLabel = null } = {}) {
     error.value = null
+    micTrip.value = null
     // No profile named means "whatever this device should have" — see
     // resolveCaptureProfile above. A named one is still honoured exactly.
     const fallback = resolveCaptureProfile()
@@ -530,8 +615,8 @@ export function useTapRecorder() {
       channelCount: 1,
       sampleRate: 48000,
     }
-    if (deviceId) audio.deviceId = { exact: deviceId }
-    stream = await navigator.mediaDevices.getUserMedia({ audio, video: false })
+    stream = await openGuarded(audio, deviceId, preferredLabel)
+    watchMic(stream)
 
     const track = stream.getAudioTracks()[0]
     // Re-asserted rather than left to the getUserMedia call alone: on WebKit
@@ -829,6 +914,7 @@ export function useTapRecorder() {
     for (const entry of all) { try { await harvest(entry) } catch { /* already gone */ } }
     if (rafId) { cancelAnimationFrame(rafId); rafId = null }
     if (clipTimer) { clearTimeout(clipTimer); clipTimer = null }
+    unwatchMic()
     if (stream) stream.getTracks().forEach(t => t.stop())
     try { if (meterCtx) await meterCtx.close() } catch {}
     if (wakeLock) { try { await wakeLock.release() } catch {}; wakeLock = null }
@@ -840,7 +926,8 @@ export function useTapRecorder() {
   }
 
   return {
-    isRecording, level, clipping, devices, appliedSettings, profile, error,
+    isRecording, level, clipping, devices, appliedSettings, profile, error, openedMic, micTrip,
+    isOpen: () => !!stream,
     lineHasSpeech, quietMs, voicedMs, meterTrusted, inputPeak, roomTone,
     listDevices, start, beginLine, endLine, discardLine, stop,
     activeAgeMs, awaitLeadIn, advanceSnapshot,

@@ -92,6 +92,7 @@ const boothNextPod = require('./booth-next-pod.cjs')
 const boothActorQueue = require('./booth-actor-queue.cjs')
 const boothRerecord = require('./booth-rerecord.cjs')
 const takeReview = require('./take-review.cjs')
+const { sharedTakeQualityDrift } = require('./take-quality-drift.cjs')
 const { isRetryableFilingFailure, isUnknownLanguageFiling } = require('../script-take-filing.cjs')
 const { createLastGoodCache, rowOrThrow } = require('../shared/last-good-cache.cjs')
 
@@ -221,8 +222,11 @@ module.exports = function createRecordistRouter({
   takeLineLock = null,
   // THE SAMPLE GATE's per-voice approvals (job #428, sample-gate.cjs). Built over `s3` when left out.
   sampleGateStore = null,
+  // THE PER-SPEAKER TAKE CHECK (cs #13·AO). The process's one checker unless a test hands one in.
+  takeQuality = null,
 }) {
   const router = express.Router()
+  const takeQualityDrift = takeQuality || sharedTakeQualityDrift({ s3, logger })
   const uploadSetting = boothUpload || boothUploadConcurrency.createConcurrencySetting()
   const lineLock = takeLineLock || boothUploadConcurrency.createKeyedLock({
     onTimeout: (key) => logger.warn(`[BoothTake] line lock wait passed ${boothUploadConcurrency.WAIT_CAP_MS} ms for ${key} — proceeding unserialised`),
@@ -2421,6 +2425,13 @@ module.exports = function createRecordistRouter({
   router.post('/voice/:voiceId/take', async (req, res) => {
     // Said on every answer, refusals included, so a booth hears "1" on its very next reply.
     uploadSetting.advertise(res)
+    // A take saved but far below this speaker's usual (cs #13·AO, take-quality-drift.cjs) carries the
+    // flag on its answer, whichever kind of line it was: every kind answers with the take's rawKey.
+    const sendJson = res.json.bind(res)
+    res.json = (body) => {
+      const flag = body && !body.qualityDrop && body.rawKey && !(res.statusCode >= 400) ? takeQualityDrift.flagFor(body.rawKey) : null
+      return sendJson(flag ? { ...body, qualityDrop: flag } : body)
+    }
     // One timestamped line per take (the API log has no timestamps of its own): how long the
     // server held it and how many were in flight, which is what a drain-rate measurement reads.
     const tookStart = Date.now()

@@ -27,6 +27,7 @@ const logger = createLogger('ProductionAPI')
 const serverError = require('./shared/server-error.cjs').serverErrorResponder(logger)
 
 const s3Service = require('./s3-production-service.cjs')
+const { sharedTakeQualityDrift } = require('./voice-engine/take-quality-drift.cjs')
 const supabaseClient = require('./supabase-client.cjs')
 const { swapClipInPlace } = require('./shared/audio-revision-swap.cjs')
 const manifestGenerator = require('./manifest-generator.cjs')
@@ -5958,7 +5959,8 @@ async function handleRecordingUpload(req, res) {
     // covers them. Same order, same outcomes: refuse BEFORE the S3 PUT, raw already archived,
     // an UNCHECKED result logged and let through.
     const gateText = takeGateText(metadata, podContext)
-    let gateRefusal = await refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, rawBuffer, mimeType, device: provenance.recording_device || provenance.recordingDevice || null, logger })
+    let roomMeasures = null
+    let gateRefusal = await refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, rawBuffer, mimeType, device: provenance.recording_device || provenance.recordingDevice || null, logger, onMeasured: (m) => { roomMeasures = m } })
     // A CUT-OFF SOMEBODY HAS ALREADY HEARD AND ACCEPTED (cs #207·AI, Kai 16 Nov on the June angry-eyes
     // takes: "They mostly cut off at the end. I think you can use them for now"). Only the in-tray
     // (add-recording) can set req.acceptBoundaryCut, in-process, with a named person and basis; the
@@ -5977,6 +5979,15 @@ async function handleRecordingUpload(req, res) {
     }
     if (gateRefusal) {
       return res.status(gateRefusal.status).json(gateRefusal.body)
+    }
+    // A TAKE FAR BELOW THIS SPEAKER'S USUAL (cs #13·AO): saved, but flagged to the booth on this very
+    // answer and to the owner's Watson. Booth takes only (req.recordistVoiceId). Never refuses.
+    let qualityDrop = null
+    if (roomMeasures && req.recordistVoiceId) {
+      qualityDrop = await sharedTakeQualityDrift({ s3: s3Service, logger }).checkTake({
+        voiceId: req.recordistVoiceId, measures: roomMeasures, rawKey, audioId,
+        device: provenance.recording_device || provenance.recordingDevice || null,
+      })
     }
 
     // No speech-to-text on a human recording, ever (Tom, 2026-11-07,
@@ -6324,6 +6335,7 @@ async function handleRecordingUpload(req, res) {
       } : {}),
       s3Key: s3Key || null,
       rawKey: rawKey || null,
+      ...(qualityDrop ? { qualityDrop } : {}),
       uploaded: true,
       audioProcessing: audioMeta.processed ? {
         durationMs: audioMeta.durationMs,

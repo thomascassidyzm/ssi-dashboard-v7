@@ -5,7 +5,7 @@
 // Mirrors ops/intro-unmutated-panad-892: the NEW LEGO's own text (and its components) loses the slip mutation.
 // LEGO rows only. Seeds, triggered phrases and every phrase row (incl. C-component phrases) are NOT touched here —
 // phrase text was held for the #838 comma/caps changeset window. Category A of the #765 audit, re-judged row by row;
-// South S1524L04 'mhen' (= ymhen, "in [time]") and S1620L03 'ddiwetha’' (adverbial "last") went to Aran instead.
+// South S1620L03 'ddiwetha’' kept (Aran 2026-12-02 15:16Z); S1524L04 'mhen' -> 'ymhen' held, see the note in CHANGE.
 // Reads each course through Popty (/seeds?status=all), asserts the old text, posts ONE edit-batch per course with
 // `expect` on the old text + components. Dry run unless --apply. edit-batch unlinks the LEGO's target audio slots,
 // so the booth's Re-record card shows each as text_changed (job #113 path).
@@ -36,6 +36,11 @@ const CHANGE = {
   cym_sv2_for_eng: {
     S1271L02: ['ddod', 'dod'], S1293L04: ['gwrdd', 'cwrdd'], S1510L03: ['rywle', 'rhywle'],
     S1528L03: ['gadw', 'cadw'], S1529L02: ['roi', 'rhoi'],
+    // Aran 2026-12-02 15:16Z asked for S1524L04 'mhen' -> 'ymhen' with the phrases keeping spoken 'mhen'. HELD, back to
+    // Aran: the dry run's tile refresh cannot tile 'mhen' to a LEGO whose text is 'ymhen' — its 9 own phrases come back
+    // needs_a_person, and three S1524L06 phrases re-point their 'mhen' tile to S0318L04 ('mhen', seed 318, not in the
+    // running order). Re-enable only once he picks a way through (phrases to 'ymhen', or keep the LEGO 'mhen').
+    // S1524L04: ['mhen', 'ymhen'],
   },
 };
 // Only the FIRST word is swapped, and only when the text starts with it (the word stands at the head of the intro).
