@@ -1,0 +1,104 @@
+{
+ "ops": [
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "spero di poter venire alla festa perché mi piacerebbe vederti",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe lasciare casa",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe condividere qualcosa",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe stare con lei, signore",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe parlare con lei, signora",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe poterla aiutare, signore",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe parlare con voi tutti",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "la prossima volta mi piacerebbe venire con voi tutti",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  },
+  {
+   "op": "gender.insert",
+   "row": {
+    "course_code": "ita_for_eng",
+    "original_text": "mi piacerebbe aiutarvi oggi",
+    "language": "ita",
+    "text_side": "target",
+    "expanded_f": null,
+    "expanded_m": null
+   }
+  }
+ ],
+ "reason": "cs #970 Q23: pre-seed neutral gender rows for the 9 new mi piacerebbe texts (no speaker-gendered word; prevents generator misfeminising)"
+}
