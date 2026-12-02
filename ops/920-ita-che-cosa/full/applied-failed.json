@@ -1,0 +1,2840 @@
+{
+ "status": 503,
+ "changes": [
+  {
+   "kind": "seed",
+   "id": "seed 12",
+   "key": 12,
+   "seed": 12,
+   "known": "I wouldn't like to guess what's going to happen tomorrow",
+   "from": "non mi piacerebbe indovinare cosa succederà domani",
+   "clips": {
+    "target1": "9c543c52-2507-4f38-8167-08526944d596",
+    "target2": "56e5dd30-8ce8-4d56-bac0-e1730ec77325"
+   },
+   "rowId": "bf9170c0-f8b3-4bcf-8ac1-1775857d4d62",
+   "to": "non mi piacerebbe indovinare che cosa succederà domani",
+   "partHolds": []
+  },
+  {
+   "kind": "lego",
+   "id": "S0012L03",
+   "key": "S0012L03",
+   "seed": 12,
+   "known": "what's going to happen",
+   "from": "cosa succederà",
+   "clips": {
+    "target1": "095a8980-df9e-4ba2-be9d-713926ea2a9e",
+    "target2": "5e7861e0-456c-4eb8-9238-13ac879be795"
+   },
+   "components": [
+    {
+     "known": "what",
+     "target": "cosa"
+    },
+    {
+     "known": "is going to happen",
+     "target": "succederà"
+    }
+   ],
+   "rowId": "41976c1a-12c0-4494-bff9-761bb1d034f3",
+   "to": "che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03B01",
+   "key": "ita_for_eng:S0012L03B01",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "what's going to happen",
+   "from": "cosa succederà",
+   "clips": {
+    "target1": "095a8980-df9e-4ba2-be9d-713926ea2a9e",
+    "target2": "5e7861e0-456c-4eb8-9238-13ac879be795"
+   },
+   "rowId": "ita_for_eng:S0012L03B01",
+   "to": "che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03B03",
+   "key": "ita_for_eng:S0012L03B03",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "to try to guess what's going to happen",
+   "from": "provare a indovinare cosa succederà",
+   "clips": {
+    "target1": "58cba516-a08e-419c-b933-454ec85ed07d",
+    "target2": "f851e97b-6275-4875-b623-c2a9eb6e8b0b"
+   },
+   "rowId": "ita_for_eng:S0012L03B03",
+   "to": "provare a indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03B02",
+   "key": "ita_for_eng:S0012L03B02",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "to guess what's going to happen",
+   "from": "indovinare cosa succederà",
+   "clips": {
+    "target1": "da5a0331-c43e-4ad5-8e66-6f270681e9cb",
+    "target2": "672aee4a-b144-499d-acb5-78b7ffac418a"
+   },
+   "rowId": "ita_for_eng:S0012L03B02",
+   "to": "indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03C01",
+   "key": "ita_for_eng:S0012L03C01",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "what",
+   "from": "cosa",
+   "clips": {
+    "target1": "daf9a201-e73f-4a5f-bebb-03fc688d5127",
+    "target2": "2e2355be-1d35-4610-9803-bfddab31270e"
+   },
+   "rowId": "ita_for_eng:S0012L03C01",
+   "to": "che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U01",
+   "key": "ita_for_eng:S0012L03U01",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I'm trying to guess what's going to happen",
+   "from": "sto provando a indovinare cosa succederà",
+   "clips": {
+    "target1": "26213da4-9862-45d9-bdd6-f3d8f8e48beb",
+    "target2": "d6d7d059-0aa7-417f-8cdf-409b2ec2c0d8"
+   },
+   "rowId": "ita_for_eng:S0012L03U01",
+   "to": "sto provando a indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U05",
+   "key": "ita_for_eng:S0012L03U05",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I want to guess what's going to happen",
+   "from": "voglio indovinare cosa succederà",
+   "clips": {
+    "target1": "f23ef58b-87b9-49be-a37f-fd679c4477c8",
+    "target2": "cb1ba782-f51d-4d88-ad64-babaf515e77b"
+   },
+   "rowId": "ita_for_eng:S0012L03U05",
+   "to": "voglio indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U02",
+   "key": "ita_for_eng:S0012L03U02",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I wouldn't like to guess what's going to happen",
+   "from": "non mi piacerebbe indovinare cosa succederà",
+   "clips": {
+    "target1": "7f1890a4-6a16-4226-b5c7-234c10097163",
+    "target2": "eb61b42d-4bc9-46f1-a0af-a09d499a8b1f"
+   },
+   "rowId": "ita_for_eng:S0012L03U02",
+   "to": "non mi piacerebbe indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U06",
+   "key": "ita_for_eng:S0012L03U06",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I can try to guess what's going to happen",
+   "from": "posso provare a indovinare cosa succederà",
+   "clips": {
+    "target1": "7ebc1499-edf2-49ce-8510-34f687888cd1",
+    "target2": "c4b20306-ec5d-423e-b5d1-b35e649be026"
+   },
+   "rowId": "ita_for_eng:S0012L03U06",
+   "to": "posso provare a indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U04",
+   "key": "ita_for_eng:S0012L03U04",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I'm going to try to guess what's going to happen",
+   "from": "sto per provare a indovinare cosa succederà",
+   "clips": {
+    "target1": "9bad20ab-28b0-4f86-9fb5-7a19055b523a",
+    "target2": "49112bfd-8898-406a-8277-933080e4b259"
+   },
+   "rowId": "ita_for_eng:S0012L03U04",
+   "to": "sto per provare a indovinare che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L04U05",
+   "key": "ita_for_eng:S0012L04U05",
+   "seed": 12,
+   "lego": "S0012L04",
+   "known": "I wouldn't like to guess what's going to happen tomorrow",
+   "from": "non mi piacerebbe indovinare cosa succederà domani",
+   "clips": {
+    "target1": "9c543c52-2507-4f38-8167-08526944d596",
+    "target2": "56e5dd30-8ce8-4d56-bac0-e1730ec77325"
+   },
+   "rowId": "ita_for_eng:S0012L04U05",
+   "to": "non mi piacerebbe indovinare che cosa succederà domani",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0083L02U06",
+   "key": "ita_for_eng:S0083L02U06",
+   "seed": 83,
+   "lego": "S0083L02",
+   "known": "what do you want to say about your friend now?",
+   "from": "cosa vuoi dire del tuo amico adesso?",
+   "clips": {
+    "target1": "eac048f1-e818-4cba-bfe9-9730baf073ed",
+    "target2": "9daea200-6a5e-44a8-9614-ba8ec9890cbc"
+   },
+   "rowId": "ita_for_eng:S0083L02U06",
+   "to": "che cosa vuoi dire del tuo amico adesso?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0084L02U07",
+   "key": "ita_for_eng:S0084L02U07",
+   "seed": 84,
+   "lego": "S0084L02",
+   "known": "what do you want to say about my friend now?",
+   "from": "cosa vuoi dire del mio amico adesso?",
+   "clips": {
+    "target1": "97ed5569-d248-453c-b6ec-79a184db607d",
+    "target2": "70ee3c61-a6d1-43d5-9bda-a73d806c0154"
+   },
+   "rowId": "ita_for_eng:S0084L02U07",
+   "to": "che cosa vuoi dire del mio amico adesso?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U07",
+   "key": "ita_for_eng:S0101L01U07",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what you want",
+   "from": "mi piace scoprire cosa vuoi",
+   "clips": {
+    "target1": "ed81e142-efe4-4a59-aaf3-40146dffe2cb",
+    "target2": "2fde9c0b-4be0-48c8-9ddd-044abb1a087d"
+   },
+   "rowId": "ita_for_eng:S0101L01U07",
+   "to": "mi piace scoprire che cosa vuoi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U03",
+   "key": "ita_for_eng:S0101L01U03",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what it means",
+   "from": "mi piace scoprire cosa vuole dire",
+   "clips": {
+    "target1": "96842610-9be4-4ded-9e4d-ecf027903336",
+    "target2": "d0124bbc-3d49-40ec-a98e-93b280bafdf2"
+   },
+   "rowId": "ita_for_eng:S0101L01U03",
+   "to": "mi piace scoprire che cosa vuole dire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U01",
+   "key": "ita_for_eng:S0101L01U01",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what's going to happen",
+   "from": "mi piace scoprire cosa succederà",
+   "clips": {
+    "target1": "fff85906-f058-43da-929a-d8dada40327b",
+    "target2": "bcfbb729-929a-47d0-b74b-4de1ffd8f6f5"
+   },
+   "rowId": "ita_for_eng:S0101L01U01",
+   "to": "mi piace scoprire che cosa succederà",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0102L01U03",
+   "key": "ita_for_eng:S0102L01U03",
+   "seed": 102,
+   "lego": "S0102L01",
+   "known": "we're trying to say what we want",
+   "from": "stiamo provando a dire cosa vogliamo",
+   "clips": {
+    "target1": "f35449b7-3970-4697-9abd-e67179afc771",
+    "target2": "f050c1b3-be2e-43ab-9794-e8e399905328"
+   },
+   "rowId": "ita_for_eng:S0102L01U03",
+   "to": "stiamo provando a dire che cosa vogliamo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0103L01U05",
+   "key": "ita_for_eng:S0103L01U05",
+   "seed": 103,
+   "lego": "S0103L01",
+   "known": "we're not trying to hear what I think",
+   "from": "non stiamo provando a sentire cosa penso",
+   "clips": {
+    "target1": "27f85cda-536a-4913-a4fc-03d57e34b246",
+    "target2": "a376d436-e468-4b71-9ec7-a23a625cb326"
+   },
+   "rowId": "ita_for_eng:S0103L01U05",
+   "to": "non stiamo provando a sentire che cosa penso",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0107L01U04",
+   "key": "ita_for_eng:S0107L01U04",
+   "seed": 107,
+   "lego": "S0107L01",
+   "known": "we hoped to see what you want",
+   "from": "speravamo di vedere cosa vuoi",
+   "clips": {
+    "target1": "86c36a47-c8ff-4783-b0b3-52fcd6f74742",
+    "target2": "ed936d86-77c1-4b9b-9c11-031314df55bd"
+   },
+   "rowId": "ita_for_eng:S0107L01U04",
+   "to": "speravamo di vedere che cosa vuoi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0108L02U04",
+   "key": "ita_for_eng:S0108L02U04",
+   "seed": 108,
+   "lego": "S0108L02",
+   "known": "that is what I think in the middle of the night",
+   "from": "ecco cosa penso nel mezzo della notte",
+   "clips": {
+    "target1": "d6593b78-ada1-4e7d-98c4-a55cece7a97b",
+    "target2": "bdf49d6b-e1d6-40c4-8bb9-e813b7fa3fce"
+   },
+   "rowId": "ita_for_eng:S0108L02U04",
+   "to": "ecco che cosa penso nel mezzo della notte",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0110L02U05",
+   "key": "ita_for_eng:S0110L02U05",
+   "seed": 110,
+   "lego": "S0110L02",
+   "known": "that is what I want after we finish",
+   "from": "ecco cosa voglio dopo che finiamo",
+   "clips": {
+    "target1": "0217568b-3f2a-42bd-8258-75cf9ad14f52",
+    "target2": "761874d0-0529-4cc8-89b3-d2a63092a4c6"
+   },
+   "rowId": "ita_for_eng:S0110L02U05",
+   "to": "ecco che cosa voglio dopo che finiamo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0110L02U08",
+   "key": "ita_for_eng:S0110L02U08",
+   "seed": 110,
+   "lego": "S0110L02",
+   "known": "I'm trying to understand what I want after we finish",
+   "from": "sto provando a capire cosa voglio dopo che finiamo",
+   "clips": {
+    "target1": "22ff317d-dd5d-48bb-81f6-def1237b56cf",
+    "target2": "99989b26-9715-4acc-a8c0-57e7efba4f3c"
+   },
+   "rowId": "ita_for_eng:S0110L02U08",
+   "to": "sto provando a capire che cosa voglio dopo che finiamo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0126L03U03",
+   "key": "ita_for_eng:S0126L03U03",
+   "seed": 126,
+   "lego": "S0126L03",
+   "known": "something is changing, but I don't know what it is",
+   "from": "qualcosa sta cambiando, ma non so cosa sia",
+   "clips": {
+    "target1": "2f605721-0a99-4d56-b864-667ba52c4a62",
+    "target2": "66a0d122-f8bf-413d-a922-72d36c8ca1a0"
+   },
+   "rowId": "ita_for_eng:S0126L03U03",
+   "to": "qualcosa sta cambiando, ma non so che cosa sia",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0146L02U07",
+   "key": "ita_for_eng:S0146L02U07",
+   "seed": 146,
+   "lego": "S0146L02",
+   "known": "I don't know what to do since we tried to fix it",
+   "from": "non so cosa fare da quando abbiamo provato a sistemarlo",
+   "clips": {
+    "target1": "302b1d9d-a444-4e97-999b-da977a6e766c",
+    "target2": "30643d93-77b6-4f7b-91fe-062efbc56691"
+   },
+   "rowId": "ita_for_eng:S0146L02U07",
+   "to": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01B04",
+   "key": "ita_for_eng:S0150L01B04",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what",
+   "from": "puoi dirmi cosa",
+   "clips": {
+    "target1": "a24804b8-6fc1-4769-a2df-3716d1d048a7",
+    "target2": "4431b9d9-30e2-40d5-8e82-e4e0f6bf8b93"
+   },
+   "rowId": "ita_for_eng:S0150L01B04",
+   "to": "puoi dirmi che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01U06",
+   "key": "ita_for_eng:S0150L01U06",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what that is?",
+   "from": "puoi dirmi cosa è questo?",
+   "clips": {
+    "target1": "526a5ee7-a36a-4fec-b976-39105a9d3cfb",
+    "target2": "13c218ca-92d3-4b46-86e1-046a9c87ce53"
+   },
+   "rowId": "ita_for_eng:S0150L01U06",
+   "to": "puoi dirmi che cosa è questo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01U02",
+   "key": "ita_for_eng:S0150L01U02",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what you want?",
+   "from": "puoi dirmi cosa vuoi?",
+   "clips": {
+    "target1": "38d6c6fe-13ab-456d-9d0c-bfdb56a45f7d",
+    "target2": "2ecb956b-1607-493d-baee-c1ca0b3a74f3"
+   },
+   "rowId": "ita_for_eng:S0150L01U02",
+   "to": "puoi dirmi che cosa vuoi?",
+   "partHolds": []
+  },
+  {
+   "kind": "seed",
+   "id": "seed 152",
+   "key": 152,
+   "seed": 152,
+   "known": "I would have done it differently if I had known what you wanted",
+   "from": "l'avrei fatto diversamente se avessi saputo cosa volevi",
+   "clips": {
+    "target1": "a04b500e-19a3-4562-a2eb-533f5e80730b",
+    "target2": "0ca002ed-0312-42f4-aae3-fdf20caa8d36"
+   },
+   "rowId": "bf528054-f97e-4dd4-b691-3f6858d2b3e8",
+   "to": "l'avrei fatto diversamente se avessi saputo che cosa volevi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0152L03U07",
+   "key": "ita_for_eng:S0152L03U07",
+   "seed": 152,
+   "lego": "S0152L03",
+   "known": "if I had known what you wanted, I would have done that",
+   "from": "se avessi saputo cosa volevi, avrei fatto quello",
+   "clips": {
+    "target1": "87f434ea-e5b4-4a91-a0f3-598739028f8c",
+    "target2": "6a5f3625-36cb-4eea-b1de-d633404ee268"
+   },
+   "rowId": "ita_for_eng:S0152L03U07",
+   "to": "se avessi saputo che cosa volevi, avrei fatto quello",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0152L03U09",
+   "key": "ita_for_eng:S0152L03U09",
+   "seed": 152,
+   "lego": "S0152L03",
+   "known": "I would have done it differently if I had known what you wanted",
+   "from": "l'avrei fatto diversamente se avessi saputo cosa volevi",
+   "clips": {
+    "target1": "a04b500e-19a3-4562-a2eb-533f5e80730b",
+    "target2": "0ca002ed-0312-42f4-aae3-fdf20caa8d36"
+   },
+   "rowId": "ita_for_eng:S0152L03U09",
+   "to": "l'avrei fatto diversamente se avessi saputo che cosa volevi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0155L04U05",
+   "key": "ita_for_eng:S0155L04U05",
+   "seed": 155,
+   "lego": "S0155L04",
+   "known": "what are you doing tomorrow morning?",
+   "from": "cosa stai facendo domani mattina?",
+   "clips": {
+    "target1": "219e94c6-c8e2-4f5f-8be0-b265de2d2f9c",
+    "target2": "13aac8c7-55a0-4f29-b54e-90bc653b9c70"
+   },
+   "rowId": "ita_for_eng:S0155L04U05",
+   "to": "che cosa stai facendo domani mattina?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L01B03",
+   "key": "ita_for_eng:S0170L01B03",
+   "seed": 170,
+   "lego": "S0170L01",
+   "known": "I'd like you to tell me what",
+   "from": "vorrei che mi dicessi cosa",
+   "clips": {
+    "target1": "0f7d4745-15b9-48e3-a61b-b676518f9288",
+    "target2": "b7c28dcb-ca78-48f6-85ee-8e85d737cdbc"
+   },
+   "rowId": "ita_for_eng:S0170L01B03",
+   "to": "vorrei che mi dicessi che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L01U02",
+   "key": "ita_for_eng:S0170L01U02",
+   "seed": 170,
+   "lego": "S0170L01",
+   "known": "I'd like you to tell me what to do",
+   "from": "vorrei che mi dicessi cosa fare",
+   "clips": {
+    "target1": "989b850b-37e6-4430-b31c-272f42bce8d9",
+    "target2": "4a72d797-b2d5-4a51-98b5-797a3c919e9b"
+   },
+   "rowId": "ita_for_eng:S0170L01U02",
+   "to": "vorrei che mi dicessi che cosa fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0195L03U03",
+   "key": "ita_for_eng:S0195L03U03",
+   "seed": 195,
+   "lego": "S0195L03",
+   "known": "I don't know what's on the table",
+   "from": "non so cosa c'è sul tavolo",
+   "clips": {
+    "target1": "b68ddd8d-cdd1-4cf8-88f2-ef8b2e31aa8f",
+    "target2": "0a2d9b40-f765-45aa-8eca-d70cc8de90c3"
+   },
+   "rowId": "ita_for_eng:S0195L03U03",
+   "to": "non so che cosa c'è sul tavolo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U07",
+   "key": "ita_for_eng:S0196L01U07",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I was trying to say?",
+   "from": "hai sentito cosa stavo provando a dire?",
+   "clips": {
+    "target1": "d955e1ae-8e7c-4431-94cd-b19c768eea48",
+    "target2": "c917447c-6e4d-42b2-9e33-02cbb9d48366"
+   },
+   "rowId": "ita_for_eng:S0196L01U07",
+   "to": "hai sentito che cosa stavo provando a dire?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U06",
+   "key": "ita_for_eng:S0196L01U06",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I wanted to say?",
+   "from": "hai sentito cosa volevo dire?",
+   "clips": {
+    "target1": "ea650406-82d2-45e9-9cfa-2eaba5ae9aaf",
+    "target2": "ddfe5877-24b0-413a-8306-af89d487c10d"
+   },
+   "rowId": "ita_for_eng:S0196L01U06",
+   "to": "hai sentito che cosa volevo dire?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U05",
+   "key": "ita_for_eng:S0196L01U05",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I said?",
+   "from": "hai sentito cosa ho detto?",
+   "clips": {
+    "target1": "21daf184-303d-438e-8998-73a74a7674f3",
+    "target2": "3a98247b-faa5-43f8-87f1-f316e6560db4"
+   },
+   "rowId": "ita_for_eng:S0196L01U05",
+   "to": "hai sentito che cosa ho detto?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L02U04",
+   "key": "ita_for_eng:S0200L02U04",
+   "seed": 200,
+   "lego": "S0200L02",
+   "known": "I don't know what they want",
+   "from": "non so cosa vogliono",
+   "clips": {
+    "target1": "9d346d51-6182-4a5e-b655-20b39035cfd5",
+    "target2": "d6c1ad79-98c4-4fe8-b2dd-1bf9f3fec251"
+   },
+   "rowId": "ita_for_eng:S0200L02U04",
+   "to": "non so che cosa vogliono",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L01U02",
+   "key": "ita_for_eng:S0200L01U02",
+   "seed": 200,
+   "lego": "S0200L01",
+   "known": "I don't know what they say",
+   "from": "non so cosa dicono",
+   "clips": {
+    "target1": "2eb90b01-7f01-4bd3-85c8-4bc0364aa8ec",
+    "target2": "64aad53c-d281-4daf-be68-42a1ba959220"
+   },
+   "rowId": "ita_for_eng:S0200L01U02",
+   "to": "non so che cosa dicono",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L01U04",
+   "key": "ita_for_eng:S0200L01U04",
+   "seed": 200,
+   "lego": "S0200L01",
+   "known": "I heard what they say about it",
+   "from": "ho sentito cosa ne dicono",
+   "clips": {
+    "target1": "2d9af1d9-c300-4621-aa1a-e090ca7cf451",
+    "target2": "f6033e49-c82b-49ee-8b66-d798b6bde01a"
+   },
+   "rowId": "ita_for_eng:S0200L01U04",
+   "to": "ho sentito che cosa ne dicono",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0205L01U04",
+   "key": "ita_for_eng:S0205L01U04",
+   "seed": 205,
+   "lego": "S0205L01",
+   "known": "I've forgotten what I was saying",
+   "from": "ho dimenticato cosa stavo dicendo",
+   "clips": {
+    "target1": "895d3014-b862-4af2-b811-9d0cf0ffedb7",
+    "target2": "abf069d5-87ca-419b-b31e-39f14a6f0108"
+   },
+   "rowId": "ita_for_eng:S0205L01U04",
+   "to": "ho dimenticato che cosa stavo dicendo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0205L02U05",
+   "key": "ita_for_eng:S0205L02U05",
+   "seed": 205,
+   "lego": "S0205L02",
+   "known": "I was trying to find out what's going to happen tomorrow",
+   "from": "stavo provando a scoprire cosa succederà domani",
+   "clips": {
+    "target1": "ae5e5672-a503-4536-97cf-f949ef766d4c",
+    "target2": "deea96a8-60c4-4d8f-906d-5f2aeeb5189c"
+   },
+   "rowId": "ita_for_eng:S0205L02U05",
+   "to": "stavo provando a scoprire che cosa succederà domani",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0214L02U03",
+   "key": "ita_for_eng:S0214L02U03",
+   "seed": 214,
+   "lego": "S0214L02",
+   "known": "what did you do at the weekend?",
+   "from": "cosa hai fatto nel fine settimana?",
+   "clips": {
+    "target1": "904d5d5a-e5ca-448a-9a85-cb5220449694",
+    "target2": "18c7b528-ea3e-434f-bba4-cd0f665a1d2c"
+   },
+   "rowId": "ita_for_eng:S0214L02U03",
+   "to": "che cosa hai fatto nel fine settimana?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0263L02U03",
+   "key": "ita_for_eng:S0263L02U03",
+   "seed": 263,
+   "lego": "S0263L02",
+   "known": "I'm sorry, I don't understand what you mean",
+   "from": "mi dispiace, non capisco cosa intendi",
+   "clips": {
+    "target1": "baed33fa-8839-4996-9159-618f2d284109",
+    "target2": "e329577b-2733-400b-8273-599975e0ad45"
+   },
+   "rowId": "ita_for_eng:S0263L02U03",
+   "to": "mi dispiace, non capisco che cosa intendi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0263L02U07",
+   "key": "ita_for_eng:S0263L02U07",
+   "seed": 263,
+   "lego": "S0263L02",
+   "known": "what do you mean when you talk about that?",
+   "from": "cosa intendi quando parli di quello?",
+   "clips": {
+    "target1": "16894363-656f-46ca-b9d4-ca23c66f1337",
+    "target2": "c05ddb21-37ad-4665-9a75-0ba14ae9fc24"
+   },
+   "rowId": "ita_for_eng:S0263L02U07",
+   "to": "che cosa intendi quando parli di quello?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0268L01U05",
+   "key": "ita_for_eng:S0268L01U05",
+   "seed": 268,
+   "lego": "S0268L01",
+   "known": "she sent me something, but I don't know what it was",
+   "from": "mi ha mandato qualcosa, ma non so cosa era",
+   "clips": {
+    "target1": "bb64c23e-354d-45ad-958a-bf9a696c1c35",
+    "target2": "a16ea138-79ed-4cdf-8c22-f7dc8ec2b918"
+   },
+   "rowId": "ita_for_eng:S0268L01U05",
+   "to": "mi ha mandato qualcosa, ma non so che cosa era",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0291L01U04",
+   "key": "ita_for_eng:S0291L01U04",
+   "seed": 291,
+   "lego": "S0291L01",
+   "known": "I hope to understand what you're trying to say to me",
+   "from": "spero di capire cosa stai cercando di dirmi",
+   "clips": {
+    "target1": "edb796e3-15ca-4883-b0ab-8b9e50054a8e",
+    "target2": "60f73fb6-fb7f-49a1-afdd-e0f0f4002703"
+   },
+   "rowId": "ita_for_eng:S0291L01U04",
+   "to": "spero di capire che cosa stai cercando di dirmi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0292L02U02",
+   "key": "ita_for_eng:S0292L02U02",
+   "seed": 292,
+   "lego": "S0292L02",
+   "known": "I hope you'll be able to understand what I'm trying to say",
+   "from": "spero che tu possa capire cosa sto cercando di dire",
+   "clips": {
+    "target1": "aff424cb-e4c3-46e7-833f-ff9798a2a565",
+    "target2": "64112ba4-a4b1-4260-a5ef-7f7f158a2c27"
+   },
+   "rowId": "ita_for_eng:S0292L02U02",
+   "to": "spero che tu possa capire che cosa sto cercando di dire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03B03",
+   "key": "ita_for_eng:S0380L03B03",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "I asked what to include",
+   "from": "ho chiesto cosa includere",
+   "clips": {
+    "target1": "4ce5651d-7ef1-43d9-9623-f79566fbcbac",
+    "target2": "d56c77fc-278a-4f1a-a96c-1a9aa8cd377e"
+   },
+   "rowId": "ita_for_eng:S0380L03B03",
+   "to": "ho chiesto che cosa includere",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03B01",
+   "key": "ita_for_eng:S0380L03B01",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "what she wanted to include",
+   "from": "cosa voleva includere",
+   "clips": {
+    "target1": "f458af38-f4b8-4e0d-a4ec-2e6db94007fb",
+    "target2": "2efeee08-a5f1-4d4c-b8fd-81fc347e19e6"
+   },
+   "rowId": "ita_for_eng:S0380L03B01",
+   "to": "che cosa voleva includere",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03U02",
+   "key": "ita_for_eng:S0380L03U02",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "I asked what she wanted to include",
+   "from": "ho chiesto cosa voleva includere",
+   "clips": {
+    "target1": "43e021f6-120d-46e2-b6bf-ea5afbe5874e",
+    "target2": "b581c9c0-61bd-414a-bdba-61c238eb66d4"
+   },
+   "rowId": "ita_for_eng:S0380L03U02",
+   "to": "ho chiesto che cosa voleva includere",
+   "partHolds": []
+  },
+  {
+   "kind": "lego",
+   "id": "S0380L02",
+   "key": "S0380L02",
+   "seed": 380,
+   "known": "what she wanted to",
+   "from": "cosa voleva",
+   "clips": {
+    "target1": "3ddd89f2-4a11-43b3-b6e0-6a65bbb3c307",
+    "target2": "3bf94515-95b0-4ce7-bae0-e2756c31e06e"
+   },
+   "components": [
+    {
+     "known": "what",
+     "target": "cosa"
+    },
+    {
+     "known": "she wanted to",
+     "target": "voleva"
+    }
+   ],
+   "rowId": "52d9b0e2-d1c6-4e5a-b5e8-33d5435678b7",
+   "to": "che cosa voleva",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B01",
+   "key": "ita_for_eng:S0380L02B01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what she wanted to",
+   "from": "cosa voleva",
+   "clips": {
+    "target1": "3ddd89f2-4a11-43b3-b6e0-6a65bbb3c307",
+    "target2": "3bf94515-95b0-4ce7-bae0-e2756c31e06e"
+   },
+   "rowId": "ita_for_eng:S0380L02B01",
+   "to": "che cosa voleva",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B02",
+   "key": "ita_for_eng:S0380L02B02",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I asked what she wanted",
+   "from": "ho chiesto cosa voleva",
+   "clips": {
+    "target1": "6f603ed8-f9df-4cf6-b7c5-4cf8ee4a9140",
+    "target2": "5ca0a96b-210a-4bfa-aa48-d1be4c12ae80"
+   },
+   "rowId": "ita_for_eng:S0380L02B02",
+   "to": "ho chiesto che cosa voleva",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B03",
+   "key": "ita_for_eng:S0380L02B03",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what she wanted to say",
+   "from": "cosa voleva dire",
+   "clips": {
+    "target1": "7db8c7fb-ef8d-46ac-96a8-9322e185b5c8",
+    "target2": "b502ca3d-6e6d-4c5a-99ee-3d93e453d945"
+   },
+   "rowId": "ita_for_eng:S0380L02B03",
+   "to": "che cosa voleva dire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02C01",
+   "key": "ita_for_eng:S0380L02C01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what",
+   "from": "cosa",
+   "clips": {
+    "target1": "daf9a201-e73f-4a5f-bebb-03fc688d5127",
+    "target2": "2e2355be-1d35-4610-9803-bfddab31270e"
+   },
+   "rowId": "ita_for_eng:S0380L02C01",
+   "to": "che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U02",
+   "key": "ita_for_eng:S0380L02U02",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "she didn't tell me what she wanted to learn",
+   "from": "non mi ha detto cosa voleva imparare",
+   "clips": {
+    "target1": "2e1ce147-5131-41fa-84a6-f0f6fa768bec",
+    "target2": "06caef97-9fbb-47e8-95cb-45512ed8b3f9"
+   },
+   "rowId": "ita_for_eng:S0380L02U02",
+   "to": "non mi ha detto che cosa voleva imparare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U03",
+   "key": "ita_for_eng:S0380L02U03",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I wonder what she wanted to say",
+   "from": "mi chiedo cosa voleva dire",
+   "clips": {
+    "target1": "37178be0-89c0-4e6e-a16a-c361fd4fbc7d",
+    "target2": "801db267-5b65-4c33-8e00-16c4206a6279"
+   },
+   "rowId": "ita_for_eng:S0380L02U03",
+   "to": "mi chiedo che cosa voleva dire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U04",
+   "key": "ita_for_eng:S0380L02U04",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "can you tell me what she wanted to do last night?",
+   "from": "puoi dirmi cosa voleva fare ieri sera?",
+   "clips": {
+    "target1": "11adb22d-ced7-4692-b707-14b69c9e463c",
+    "target2": "08d5a28e-20dd-4477-906a-7e568118b9b6"
+   },
+   "rowId": "ita_for_eng:S0380L02U04",
+   "to": "puoi dirmi che cosa voleva fare ieri sera?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U05",
+   "key": "ita_for_eng:S0380L02U05",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I was trying to understand what she wanted to tell me",
+   "from": "stavo provando a capire cosa voleva dirmi",
+   "clips": {
+    "target1": "00cf9f21-c304-4608-901d-1919b2fef7d2",
+    "target2": "97a3f8a3-6e92-45a1-86d5-b1f07192d73d"
+   },
+   "rowId": "ita_for_eng:S0380L02U05",
+   "to": "stavo provando a capire che cosa voleva dirmi",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U01",
+   "key": "ita_for_eng:S0380L02U01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I asked what she wanted to do",
+   "from": "ho chiesto cosa voleva fare",
+   "clips": {
+    "target1": "7669dbb1-f3d6-41db-b8cf-24a47d6587f8",
+    "target2": "8612c3d7-2b77-4626-bb11-660534059be2"
+   },
+   "rowId": "ita_for_eng:S0380L02U01",
+   "to": "ho chiesto che cosa voleva fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L01B02",
+   "key": "ita_for_eng:S0380L01B02",
+   "seed": 380,
+   "lego": "S0380L01",
+   "known": "I asked what",
+   "from": "ho chiesto cosa",
+   "clips": {
+    "target1": "b6240c7b-0fbd-4273-9315-4e29dc5e247d",
+    "target2": "d098d7f0-b860-4363-97b7-d39675978ff2"
+   },
+   "rowId": "ita_for_eng:S0380L01B02",
+   "to": "ho chiesto che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L01U02",
+   "key": "ita_for_eng:S0380L01U02",
+   "seed": 380,
+   "lego": "S0380L01",
+   "known": "I asked what to do",
+   "from": "ho chiesto cosa fare",
+   "clips": {
+    "target1": "267f6f35-dc38-416a-873e-283305330081",
+    "target2": "7eefae48-ef22-400f-882a-babd32df3f69"
+   },
+   "rowId": "ita_for_eng:S0380L01U02",
+   "to": "ho chiesto che cosa fare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L01B02",
+   "key": "ita_for_eng:S0381L01B02",
+   "seed": 381,
+   "lego": "S0381L01",
+   "known": "I didn't ask what",
+   "from": "non ho chiesto cosa",
+   "clips": {
+    "target1": "51a487a8-7e4b-47dd-97a8-d8717b7296b6",
+    "target2": "aa7c26c0-b4ef-44df-8f43-df5cbbed35fe"
+   },
+   "rowId": "ita_for_eng:S0381L01B02",
+   "to": "non ho chiesto che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L01U01",
+   "key": "ita_for_eng:S0381L01U01",
+   "seed": 381,
+   "lego": "S0381L01",
+   "known": "I didn't ask what she wanted",
+   "from": "non ho chiesto cosa voleva",
+   "clips": {
+    "target1": "7cc03b77-db04-4e74-a8e9-1e43bb2eb676",
+    "target2": "8951a2fd-3017-4241-a6f9-b959c15e7150"
+   },
+   "rowId": "ita_for_eng:S0381L01U01",
+   "to": "non ho chiesto che cosa voleva",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L03U06",
+   "key": "ita_for_eng:S0381L03U06",
+   "seed": 381,
+   "lego": "S0381L03",
+   "known": "what she wanted to follow",
+   "from": "cosa voleva seguire",
+   "clips": {
+    "target1": "ea906d05-fc32-46b8-82a6-10e7ba77b585",
+    "target2": "2cb27593-cf1f-4a38-a793-3bcc45b32c03"
+   },
+   "rowId": "ita_for_eng:S0381L03U06",
+   "to": "che cosa voleva seguire",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0382L01B02",
+   "key": "ita_for_eng:S0382L01B02",
+   "seed": 382,
+   "lego": "S0382L01",
+   "known": "did you ask what",
+   "from": "hai chiesto cosa",
+   "clips": {
+    "target1": "508e6fa6-ae3a-48b1-8111-1ce02e906af7",
+    "target2": "4180ff77-e874-447a-807a-e0168162121f"
+   },
+   "rowId": "ita_for_eng:S0382L01B02",
+   "to": "hai chiesto che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0382L01U01",
+   "key": "ita_for_eng:S0382L01U01",
+   "seed": 382,
+   "lego": "S0382L01",
+   "known": "did you ask what she wanted?",
+   "from": "hai chiesto cosa voleva?",
+   "clips": {
+    "target1": "344167e6-41f9-42a8-8187-c187df073e14",
+    "target2": "935eb0f2-52e3-4d0e-9ddc-e7296331416d"
+   },
+   "rowId": "ita_for_eng:S0382L01U01",
+   "to": "hai chiesto che cosa voleva?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0383L02U07",
+   "key": "ita_for_eng:S0383L02U07",
+   "seed": 383,
+   "lego": "S0383L02",
+   "known": "what's going to happen in the garden",
+   "from": "cosa succederà in giardino",
+   "clips": {
+    "target1": "e63150d9-3b19-4448-8bc8-62836bbbc02f",
+    "target2": "82fcacfe-dbb8-4f9b-9103-afed2a19256a"
+   },
+   "rowId": "ita_for_eng:S0383L02U07",
+   "to": "che cosa succederà in giardino",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0400L01U04",
+   "key": "ita_for_eng:S0400L01U04",
+   "seed": 400,
+   "lego": "S0400L01",
+   "known": "I asked what to eat",
+   "from": "ho chiesto cosa mangiare",
+   "clips": {
+    "target1": "b8b6b024-8c99-4b8f-9cfb-23210928facf",
+    "target2": "5d7c801a-2279-4417-849a-4f9ef858daf2"
+   },
+   "rowId": "ita_for_eng:S0400L01U04",
+   "to": "ho chiesto che cosa mangiare",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0433L01U01",
+   "key": "ita_for_eng:S0433L01U01",
+   "seed": 433,
+   "lego": "S0433L01",
+   "known": "they couldn't find out what",
+   "from": "non sono riusciti a scoprire cosa",
+   "clips": {
+    "target1": "f2c5bedc-f237-4ae1-906c-b063c2b931bb",
+    "target2": "ffe4e62e-a658-404f-ae31-6dc036f5ad00"
+   },
+   "rowId": "ita_for_eng:S0433L01U01",
+   "to": "non sono riusciti a scoprire che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0434L01U05",
+   "key": "ita_for_eng:S0434L01U05",
+   "seed": 434,
+   "lego": "S0434L01",
+   "known": "what could they reduce?",
+   "from": "cosa potrebbero ridurre?",
+   "clips": {
+    "target1": "c5f76b5f-c584-4b52-afdd-68ea2519ed9a",
+    "target2": "c4738976-4a9a-4b54-b7e4-6b39e0751030"
+   },
+   "rowId": "ita_for_eng:S0434L01U05",
+   "to": "che cosa potrebbero ridurre?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0452L01B02",
+   "key": "ita_for_eng:S0452L01B02",
+   "seed": 452,
+   "lego": "S0452L01",
+   "known": "they didn't say what",
+   "from": "non hanno detto cosa",
+   "clips": {
+    "target1": "238908cd-1455-4775-866b-50bfc237938f",
+    "target2": "2322dec0-2a02-476e-9442-d92b297694eb"
+   },
+   "rowId": "ita_for_eng:S0452L01B02",
+   "to": "non hanno detto che cosa",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01U05",
+   "key": "ita_for_eng:S0490L01U05",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then what happened?",
+   "from": "allora cosa è successo?",
+   "clips": {
+    "target1": "aaba49b3-9607-4966-9094-832b7d67d322",
+    "target2": "9a332d6e-a693-41f9-b2cf-666a677ff6e7"
+   },
+   "rowId": "ita_for_eng:S0490L01U05",
+   "to": "allora che cosa è successo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01U01",
+   "key": "ita_for_eng:S0490L01U01",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then what do you want to do?",
+   "from": "allora cosa vuoi fare?",
+   "clips": {
+    "target1": "43b6d2ac-f3c1-4233-995b-b6bb32c5e5bf",
+    "target2": "368819ab-adec-474f-b44f-50d098bea9f5"
+   },
+   "rowId": "ita_for_eng:S0490L01U01",
+   "to": "allora che cosa vuoi fare?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01B02",
+   "key": "ita_for_eng:S0493L01B02",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what next",
+   "from": "cosa dopo",
+   "clips": {
+    "target1": "2290d21a-e749-4d7b-9f2b-fde6c58af22b",
+    "target2": "e0c80632-fe46-4653-ac67-f8da32097181"
+   },
+   "rowId": "ita_for_eng:S0493L01B02",
+   "to": "che cosa dopo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01U01",
+   "key": "ita_for_eng:S0493L01U01",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what will happen next?",
+   "from": "cosa succederà dopo?",
+   "clips": {
+    "target1": "c069f932-0c68-4a27-9866-59d3d31eb1c7",
+    "target2": "3a76cf12-09f5-4cd9-b2fb-d38d35fad725"
+   },
+   "rowId": "ita_for_eng:S0493L01U01",
+   "to": "che cosa succederà dopo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01U02",
+   "key": "ita_for_eng:S0493L01U02",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what do we do next?",
+   "from": "cosa facciamo dopo?",
+   "clips": {
+    "target1": "b956fef7-fc11-4c7c-b689-294e280ed149",
+    "target2": "a44af598-48e3-4a47-a91f-3f234d023060"
+   },
+   "rowId": "ita_for_eng:S0493L01U02",
+   "to": "che cosa facciamo dopo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0527L01B03",
+   "key": "ita_for_eng:S0527L01B03",
+   "seed": 527,
+   "lego": "S0527L01",
+   "known": "guess what happened",
+   "from": "indovina cosa è successo",
+   "clips": {
+    "target1": "61fc3852-79f3-4cb2-b94c-7e67e0a51a10",
+    "target2": "e712d804-daec-422c-9fab-6b7611d21018"
+   },
+   "rowId": "ita_for_eng:S0527L01B03",
+   "to": "indovina che cosa è successo",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0527L01U03",
+   "key": "ita_for_eng:S0527L01U03",
+   "seed": 527,
+   "lego": "S0527L01",
+   "known": "guess what I said",
+   "from": "indovina cosa ho detto",
+   "clips": {
+    "target1": "37cc81ba-39b6-4ecb-a323-1dc962459fc6",
+    "target2": "85258ee8-2b48-4814-a24b-99cd327eb48f"
+   },
+   "rowId": "ita_for_eng:S0527L01U03",
+   "to": "indovina che cosa ho detto",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0528L03U05",
+   "key": "ita_for_eng:S0528L03U05",
+   "seed": 528,
+   "lego": "S0528L03",
+   "known": "guess what those things are",
+   "from": "indovina cosa sono quelle cose",
+   "clips": {
+    "target1": "e31ba17b-3b52-47af-aebb-20c43ec63466",
+    "target2": "6afabc3e-360c-42d3-adbf-709e4dd081dc"
+   },
+   "rowId": "ita_for_eng:S0528L03U05",
+   "to": "indovina che cosa sono quelle cose",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0528L04U05",
+   "key": "ita_for_eng:S0528L04U05",
+   "seed": 528,
+   "lego": "S0528L04",
+   "known": "what happened in another room?",
+   "from": "cosa è successo in un'altra stanza?",
+   "clips": {
+    "target1": "204c6f41-69d0-409b-a967-eaf737311722",
+    "target2": "3912215c-579e-4c6e-96ec-8e84e9b1c428"
+   },
+   "rowId": "ita_for_eng:S0528L04U05",
+   "to": "che cosa è successo in un'altra stanza?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0569L01U01",
+   "key": "ita_for_eng:S0569L01U01",
+   "seed": 569,
+   "lego": "S0569L01",
+   "known": "have you decided what to do?",
+   "from": "hai deciso cosa fare?",
+   "clips": {
+    "target1": "943048e3-41ad-479a-96e2-4d26274f46bf",
+    "target2": "fd14abaf-e0e5-4f19-b235-919fd735673c"
+   },
+   "rowId": "ita_for_eng:S0569L01U01",
+   "to": "hai deciso che cosa fare?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0572L01U01",
+   "key": "ita_for_eng:S0572L01U01",
+   "seed": 572,
+   "lego": "S0572L01",
+   "known": "have you forgotten what to do?",
+   "from": "hai dimenticato cosa fare?",
+   "clips": {
+    "target1": "7f330d7a-afde-4b1a-857b-a4e4d9ec1714",
+    "target2": "30dea1ce-6a39-4bcc-a839-d09ab342975a"
+   },
+   "rowId": "ita_for_eng:S0572L01U01",
+   "to": "hai dimenticato che cosa fare?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0602L02U03",
+   "key": "ita_for_eng:S0602L02U03",
+   "seed": 602,
+   "lego": "S0602L02",
+   "known": "what did you want in the first place?",
+   "from": "cosa volevi in primo luogo?",
+   "clips": {
+    "target1": "3a986900-a87e-40fa-afa4-ad862ae0f762",
+    "target2": "4594e8d7-058a-45e9-b46b-94ba22f360e7"
+   },
+   "rowId": "ita_for_eng:S0602L02U03",
+   "to": "che cosa volevi in primo luogo?",
+   "partHolds": []
+  },
+  {
+   "kind": "phrase",
+   "id": "S0606L01B03",
+   "key": "ita_for_eng:S0606L01B03",
+   "seed": 606,
+   "lego": "S0606L01",
+   "known": "if I'd known then what to do",
+   "from": "se avessi saputo allora cosa fare",
+   "clips": {
+    "target1": "2d33369f-71e8-4bf2-b1d0-c039284c7bfd",
+    "target2": "cdf9d25e-ed53-4048-920a-00d5784708c8"
+   },
+   "rowId": "ita_for_eng:S0606L01B03",
+   "to": "se avessi saputo allora che cosa fare",
+   "partHolds": []
+  }
+ ],
+ "held": [
+  {
+   "kind": "lego",
+   "id": "S0380L02",
+   "key": "S0380L02",
+   "seed": 380,
+   "known": "what she wanted to",
+   "from": "cosa voleva",
+   "clips": {
+    "target1": "3ddd89f2-4a11-43b3-b6e0-6a65bbb3c307",
+    "target2": "3bf94515-95b0-4ce7-bae0-e2756c31e06e"
+   },
+   "components": [
+    {
+     "known": "what",
+     "target": "cosa"
+    },
+    {
+     "known": "she wanted to",
+     "target": "voleva"
+    }
+   ],
+   "rowId": "52d9b0e2-d1c6-4e5a-b5e8-33d5435678b7",
+   "to": "che cosa voleva",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "seed",
+   "id": "seed 152",
+   "key": 152,
+   "seed": 152,
+   "known": "I would have done it differently if I had known what you wanted",
+   "from": "l'avrei fatto diversamente se avessi saputo cosa volevi",
+   "clips": {
+    "target1": "a04b500e-19a3-4562-a2eb-533f5e80730b",
+    "target2": "0ca002ed-0312-42f4-aae3-fdf20caa8d36"
+   },
+   "rowId": "bf528054-f97e-4dd4-b691-3f6858d2b3e8",
+   "to": "l'avrei fatto diversamente se avessi saputo che cosa volevi",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03B02",
+   "key": "ita_for_eng:S0012L03B02",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "to guess what's going to happen",
+   "from": "indovinare cosa succederà",
+   "clips": {
+    "target1": "da5a0331-c43e-4ad5-8e66-6f270681e9cb",
+    "target2": "672aee4a-b144-499d-acb5-78b7ffac418a"
+   },
+   "rowId": "ita_for_eng:S0012L03B02",
+   "to": "indovinare che cosa succederà",
+   "partHolds": [],
+   "why": "no clip for target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03C01",
+   "key": "ita_for_eng:S0012L03C01",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "what",
+   "from": "cosa",
+   "clips": {
+    "target1": "daf9a201-e73f-4a5f-bebb-03fc688d5127",
+    "target2": "2e2355be-1d35-4610-9803-bfddab31270e"
+   },
+   "rowId": "ita_for_eng:S0012L03C01",
+   "to": "che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U01",
+   "key": "ita_for_eng:S0012L03U01",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I'm trying to guess what's going to happen",
+   "from": "sto provando a indovinare cosa succederà",
+   "clips": {
+    "target1": "26213da4-9862-45d9-bdd6-f3d8f8e48beb",
+    "target2": "d6d7d059-0aa7-417f-8cdf-409b2ec2c0d8"
+   },
+   "rowId": "ita_for_eng:S0012L03U01",
+   "to": "sto provando a indovinare che cosa succederà",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U05",
+   "key": "ita_for_eng:S0012L03U05",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I want to guess what's going to happen",
+   "from": "voglio indovinare cosa succederà",
+   "clips": {
+    "target1": "f23ef58b-87b9-49be-a37f-fd679c4477c8",
+    "target2": "cb1ba782-f51d-4d88-ad64-babaf515e77b"
+   },
+   "rowId": "ita_for_eng:S0012L03U05",
+   "to": "voglio indovinare che cosa succederà",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U02",
+   "key": "ita_for_eng:S0012L03U02",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I wouldn't like to guess what's going to happen",
+   "from": "non mi piacerebbe indovinare cosa succederà",
+   "clips": {
+    "target1": "7f1890a4-6a16-4226-b5c7-234c10097163",
+    "target2": "eb61b42d-4bc9-46f1-a0af-a09d499a8b1f"
+   },
+   "rowId": "ita_for_eng:S0012L03U02",
+   "to": "non mi piacerebbe indovinare che cosa succederà",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U06",
+   "key": "ita_for_eng:S0012L03U06",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I can try to guess what's going to happen",
+   "from": "posso provare a indovinare cosa succederà",
+   "clips": {
+    "target1": "7ebc1499-edf2-49ce-8510-34f687888cd1",
+    "target2": "c4b20306-ec5d-423e-b5d1-b35e649be026"
+   },
+   "rowId": "ita_for_eng:S0012L03U06",
+   "to": "posso provare a indovinare che cosa succederà",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L03U04",
+   "key": "ita_for_eng:S0012L03U04",
+   "seed": 12,
+   "lego": "S0012L03",
+   "known": "I'm going to try to guess what's going to happen",
+   "from": "sto per provare a indovinare cosa succederà",
+   "clips": {
+    "target1": "9bad20ab-28b0-4f86-9fb5-7a19055b523a",
+    "target2": "49112bfd-8898-406a-8277-933080e4b259"
+   },
+   "rowId": "ita_for_eng:S0012L03U04",
+   "to": "sto per provare a indovinare che cosa succederà",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0012L04U05",
+   "key": "ita_for_eng:S0012L04U05",
+   "seed": 12,
+   "lego": "S0012L04",
+   "known": "I wouldn't like to guess what's going to happen tomorrow",
+   "from": "non mi piacerebbe indovinare cosa succederà domani",
+   "clips": {
+    "target1": "9c543c52-2507-4f38-8167-08526944d596",
+    "target2": "56e5dd30-8ce8-4d56-bac0-e1730ec77325"
+   },
+   "rowId": "ita_for_eng:S0012L04U05",
+   "to": "non mi piacerebbe indovinare che cosa succederà domani",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0083L02U06",
+   "key": "ita_for_eng:S0083L02U06",
+   "seed": 83,
+   "lego": "S0083L02",
+   "known": "what do you want to say about your friend now?",
+   "from": "cosa vuoi dire del tuo amico adesso?",
+   "clips": {
+    "target1": "eac048f1-e818-4cba-bfe9-9730baf073ed",
+    "target2": "9daea200-6a5e-44a8-9614-ba8ec9890cbc"
+   },
+   "rowId": "ita_for_eng:S0083L02U06",
+   "to": "che cosa vuoi dire del tuo amico adesso?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0084L02U07",
+   "key": "ita_for_eng:S0084L02U07",
+   "seed": 84,
+   "lego": "S0084L02",
+   "known": "what do you want to say about my friend now?",
+   "from": "cosa vuoi dire del mio amico adesso?",
+   "clips": {
+    "target1": "97ed5569-d248-453c-b6ec-79a184db607d",
+    "target2": "70ee3c61-a6d1-43d5-9bda-a73d806c0154"
+   },
+   "rowId": "ita_for_eng:S0084L02U07",
+   "to": "che cosa vuoi dire del mio amico adesso?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U07",
+   "key": "ita_for_eng:S0101L01U07",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what you want",
+   "from": "mi piace scoprire cosa vuoi",
+   "clips": {
+    "target1": "ed81e142-efe4-4a59-aaf3-40146dffe2cb",
+    "target2": "2fde9c0b-4be0-48c8-9ddd-044abb1a087d"
+   },
+   "rowId": "ita_for_eng:S0101L01U07",
+   "to": "mi piace scoprire che cosa vuoi",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U03",
+   "key": "ita_for_eng:S0101L01U03",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what it means",
+   "from": "mi piace scoprire cosa vuole dire",
+   "clips": {
+    "target1": "96842610-9be4-4ded-9e4d-ecf027903336",
+    "target2": "d0124bbc-3d49-40ec-a98e-93b280bafdf2"
+   },
+   "rowId": "ita_for_eng:S0101L01U03",
+   "to": "mi piace scoprire che cosa vuole dire",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0101L01U01",
+   "key": "ita_for_eng:S0101L01U01",
+   "seed": 101,
+   "lego": "S0101L01",
+   "known": "I'm enjoying finding out what's going to happen",
+   "from": "mi piace scoprire cosa succederà",
+   "clips": {
+    "target1": "fff85906-f058-43da-929a-d8dada40327b",
+    "target2": "bcfbb729-929a-47d0-b74b-4de1ffd8f6f5"
+   },
+   "rowId": "ita_for_eng:S0101L01U01",
+   "to": "mi piace scoprire che cosa succederà",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0102L01U03",
+   "key": "ita_for_eng:S0102L01U03",
+   "seed": 102,
+   "lego": "S0102L01",
+   "known": "we're trying to say what we want",
+   "from": "stiamo provando a dire cosa vogliamo",
+   "clips": {
+    "target1": "f35449b7-3970-4697-9abd-e67179afc771",
+    "target2": "f050c1b3-be2e-43ab-9794-e8e399905328"
+   },
+   "rowId": "ita_for_eng:S0102L01U03",
+   "to": "stiamo provando a dire che cosa vogliamo",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0103L01U05",
+   "key": "ita_for_eng:S0103L01U05",
+   "seed": 103,
+   "lego": "S0103L01",
+   "known": "we're not trying to hear what I think",
+   "from": "non stiamo provando a sentire cosa penso",
+   "clips": {
+    "target1": "27f85cda-536a-4913-a4fc-03d57e34b246",
+    "target2": "a376d436-e468-4b71-9ec7-a23a625cb326"
+   },
+   "rowId": "ita_for_eng:S0103L01U05",
+   "to": "non stiamo provando a sentire che cosa penso",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0107L01U04",
+   "key": "ita_for_eng:S0107L01U04",
+   "seed": 107,
+   "lego": "S0107L01",
+   "known": "we hoped to see what you want",
+   "from": "speravamo di vedere cosa vuoi",
+   "clips": {
+    "target1": "86c36a47-c8ff-4783-b0b3-52fcd6f74742",
+    "target2": "ed936d86-77c1-4b9b-9c11-031314df55bd"
+   },
+   "rowId": "ita_for_eng:S0107L01U04",
+   "to": "speravamo di vedere che cosa vuoi",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0108L02U04",
+   "key": "ita_for_eng:S0108L02U04",
+   "seed": 108,
+   "lego": "S0108L02",
+   "known": "that is what I think in the middle of the night",
+   "from": "ecco cosa penso nel mezzo della notte",
+   "clips": {
+    "target1": "d6593b78-ada1-4e7d-98c4-a55cece7a97b",
+    "target2": "bdf49d6b-e1d6-40c4-8bb9-e813b7fa3fce"
+   },
+   "rowId": "ita_for_eng:S0108L02U04",
+   "to": "ecco che cosa penso nel mezzo della notte",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0110L02U05",
+   "key": "ita_for_eng:S0110L02U05",
+   "seed": 110,
+   "lego": "S0110L02",
+   "known": "that is what I want after we finish",
+   "from": "ecco cosa voglio dopo che finiamo",
+   "clips": {
+    "target1": "0217568b-3f2a-42bd-8258-75cf9ad14f52",
+    "target2": "761874d0-0529-4cc8-89b3-d2a63092a4c6"
+   },
+   "rowId": "ita_for_eng:S0110L02U05",
+   "to": "ecco che cosa voglio dopo che finiamo",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0110L02U08",
+   "key": "ita_for_eng:S0110L02U08",
+   "seed": 110,
+   "lego": "S0110L02",
+   "known": "I'm trying to understand what I want after we finish",
+   "from": "sto provando a capire cosa voglio dopo che finiamo",
+   "clips": {
+    "target1": "22ff317d-dd5d-48bb-81f6-def1237b56cf",
+    "target2": "99989b26-9715-4acc-a8c0-57e7efba4f3c"
+   },
+   "rowId": "ita_for_eng:S0110L02U08",
+   "to": "sto provando a capire che cosa voglio dopo che finiamo",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0126L03U03",
+   "key": "ita_for_eng:S0126L03U03",
+   "seed": 126,
+   "lego": "S0126L03",
+   "known": "something is changing, but I don't know what it is",
+   "from": "qualcosa sta cambiando, ma non so cosa sia",
+   "clips": {
+    "target1": "2f605721-0a99-4d56-b864-667ba52c4a62",
+    "target2": "66a0d122-f8bf-413d-a922-72d36c8ca1a0"
+   },
+   "rowId": "ita_for_eng:S0126L03U03",
+   "to": "qualcosa sta cambiando, ma non so che cosa sia",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0146L02U07",
+   "key": "ita_for_eng:S0146L02U07",
+   "seed": 146,
+   "lego": "S0146L02",
+   "known": "I don't know what to do since we tried to fix it",
+   "from": "non so cosa fare da quando abbiamo provato a sistemarlo",
+   "clips": {
+    "target1": "302b1d9d-a444-4e97-999b-da977a6e766c",
+    "target2": "30643d93-77b6-4f7b-91fe-062efbc56691"
+   },
+   "rowId": "ita_for_eng:S0146L02U07",
+   "to": "non so che cosa fare da quando abbiamo provato a sistemarlo",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01B04",
+   "key": "ita_for_eng:S0150L01B04",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what",
+   "from": "puoi dirmi cosa",
+   "clips": {
+    "target1": "a24804b8-6fc1-4769-a2df-3716d1d048a7",
+    "target2": "4431b9d9-30e2-40d5-8e82-e4e0f6bf8b93"
+   },
+   "rowId": "ita_for_eng:S0150L01B04",
+   "to": "puoi dirmi che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01U06",
+   "key": "ita_for_eng:S0150L01U06",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what that is?",
+   "from": "puoi dirmi cosa è questo?",
+   "clips": {
+    "target1": "526a5ee7-a36a-4fec-b976-39105a9d3cfb",
+    "target2": "13c218ca-92d3-4b46-86e1-046a9c87ce53"
+   },
+   "rowId": "ita_for_eng:S0150L01U06",
+   "to": "puoi dirmi che cosa è questo?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0150L01U02",
+   "key": "ita_for_eng:S0150L01U02",
+   "seed": 150,
+   "lego": "S0150L01",
+   "known": "can you tell me what you want?",
+   "from": "puoi dirmi cosa vuoi?",
+   "clips": {
+    "target1": "38d6c6fe-13ab-456d-9d0c-bfdb56a45f7d",
+    "target2": "2ecb956b-1607-493d-baee-c1ca0b3a74f3"
+   },
+   "rowId": "ita_for_eng:S0150L01U02",
+   "to": "puoi dirmi che cosa vuoi?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0152L03U07",
+   "key": "ita_for_eng:S0152L03U07",
+   "seed": 152,
+   "lego": "S0152L03",
+   "known": "if I had known what you wanted, I would have done that",
+   "from": "se avessi saputo cosa volevi, avrei fatto quello",
+   "clips": {
+    "target1": "87f434ea-e5b4-4a91-a0f3-598739028f8c",
+    "target2": "6a5f3625-36cb-4eea-b1de-d633404ee268"
+   },
+   "rowId": "ita_for_eng:S0152L03U07",
+   "to": "se avessi saputo che cosa volevi, avrei fatto quello",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0152L03U09",
+   "key": "ita_for_eng:S0152L03U09",
+   "seed": 152,
+   "lego": "S0152L03",
+   "known": "I would have done it differently if I had known what you wanted",
+   "from": "l'avrei fatto diversamente se avessi saputo cosa volevi",
+   "clips": {
+    "target1": "a04b500e-19a3-4562-a2eb-533f5e80730b",
+    "target2": "0ca002ed-0312-42f4-aae3-fdf20caa8d36"
+   },
+   "rowId": "ita_for_eng:S0152L03U09",
+   "to": "l'avrei fatto diversamente se avessi saputo che cosa volevi",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0155L04U05",
+   "key": "ita_for_eng:S0155L04U05",
+   "seed": 155,
+   "lego": "S0155L04",
+   "known": "what are you doing tomorrow morning?",
+   "from": "cosa stai facendo domani mattina?",
+   "clips": {
+    "target1": "219e94c6-c8e2-4f5f-8be0-b265de2d2f9c",
+    "target2": "13aac8c7-55a0-4f29-b54e-90bc653b9c70"
+   },
+   "rowId": "ita_for_eng:S0155L04U05",
+   "to": "che cosa stai facendo domani mattina?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L01B03",
+   "key": "ita_for_eng:S0170L01B03",
+   "seed": 170,
+   "lego": "S0170L01",
+   "known": "I'd like you to tell me what",
+   "from": "vorrei che mi dicessi cosa",
+   "clips": {
+    "target1": "0f7d4745-15b9-48e3-a61b-b676518f9288",
+    "target2": "b7c28dcb-ca78-48f6-85ee-8e85d737cdbc"
+   },
+   "rowId": "ita_for_eng:S0170L01B03",
+   "to": "vorrei che mi dicessi che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0170L01U02",
+   "key": "ita_for_eng:S0170L01U02",
+   "seed": 170,
+   "lego": "S0170L01",
+   "known": "I'd like you to tell me what to do",
+   "from": "vorrei che mi dicessi cosa fare",
+   "clips": {
+    "target1": "989b850b-37e6-4430-b31c-272f42bce8d9",
+    "target2": "4a72d797-b2d5-4a51-98b5-797a3c919e9b"
+   },
+   "rowId": "ita_for_eng:S0170L01U02",
+   "to": "vorrei che mi dicessi che cosa fare",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0195L03U03",
+   "key": "ita_for_eng:S0195L03U03",
+   "seed": 195,
+   "lego": "S0195L03",
+   "known": "I don't know what's on the table",
+   "from": "non so cosa c'è sul tavolo",
+   "clips": {
+    "target1": "b68ddd8d-cdd1-4cf8-88f2-ef8b2e31aa8f",
+    "target2": "0a2d9b40-f765-45aa-8eca-d70cc8de90c3"
+   },
+   "rowId": "ita_for_eng:S0195L03U03",
+   "to": "non so che cosa c'è sul tavolo",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U07",
+   "key": "ita_for_eng:S0196L01U07",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I was trying to say?",
+   "from": "hai sentito cosa stavo provando a dire?",
+   "clips": {
+    "target1": "d955e1ae-8e7c-4431-94cd-b19c768eea48",
+    "target2": "c917447c-6e4d-42b2-9e33-02cbb9d48366"
+   },
+   "rowId": "ita_for_eng:S0196L01U07",
+   "to": "hai sentito che cosa stavo provando a dire?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U06",
+   "key": "ita_for_eng:S0196L01U06",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I wanted to say?",
+   "from": "hai sentito cosa volevo dire?",
+   "clips": {
+    "target1": "ea650406-82d2-45e9-9cfa-2eaba5ae9aaf",
+    "target2": "ddfe5877-24b0-413a-8306-af89d487c10d"
+   },
+   "rowId": "ita_for_eng:S0196L01U06",
+   "to": "hai sentito che cosa volevo dire?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0196L01U05",
+   "key": "ita_for_eng:S0196L01U05",
+   "seed": 196,
+   "lego": "S0196L01",
+   "known": "have you heard what I said?",
+   "from": "hai sentito cosa ho detto?",
+   "clips": {
+    "target1": "21daf184-303d-438e-8998-73a74a7674f3",
+    "target2": "3a98247b-faa5-43f8-87f1-f316e6560db4"
+   },
+   "rowId": "ita_for_eng:S0196L01U05",
+   "to": "hai sentito che cosa ho detto?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L02U04",
+   "key": "ita_for_eng:S0200L02U04",
+   "seed": 200,
+   "lego": "S0200L02",
+   "known": "I don't know what they want",
+   "from": "non so cosa vogliono",
+   "clips": {
+    "target1": "9d346d51-6182-4a5e-b655-20b39035cfd5",
+    "target2": "d6c1ad79-98c4-4fe8-b2dd-1bf9f3fec251"
+   },
+   "rowId": "ita_for_eng:S0200L02U04",
+   "to": "non so che cosa vogliono",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L01U02",
+   "key": "ita_for_eng:S0200L01U02",
+   "seed": 200,
+   "lego": "S0200L01",
+   "known": "I don't know what they say",
+   "from": "non so cosa dicono",
+   "clips": {
+    "target1": "2eb90b01-7f01-4bd3-85c8-4bc0364aa8ec",
+    "target2": "64aad53c-d281-4daf-be68-42a1ba959220"
+   },
+   "rowId": "ita_for_eng:S0200L01U02",
+   "to": "non so che cosa dicono",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0200L01U04",
+   "key": "ita_for_eng:S0200L01U04",
+   "seed": 200,
+   "lego": "S0200L01",
+   "known": "I heard what they say about it",
+   "from": "ho sentito cosa ne dicono",
+   "clips": {
+    "target1": "2d9af1d9-c300-4621-aa1a-e090ca7cf451",
+    "target2": "f6033e49-c82b-49ee-8b66-d798b6bde01a"
+   },
+   "rowId": "ita_for_eng:S0200L01U04",
+   "to": "ho sentito che cosa ne dicono",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0205L01U04",
+   "key": "ita_for_eng:S0205L01U04",
+   "seed": 205,
+   "lego": "S0205L01",
+   "known": "I've forgotten what I was saying",
+   "from": "ho dimenticato cosa stavo dicendo",
+   "clips": {
+    "target1": "895d3014-b862-4af2-b811-9d0cf0ffedb7",
+    "target2": "abf069d5-87ca-419b-b31e-39f14a6f0108"
+   },
+   "rowId": "ita_for_eng:S0205L01U04",
+   "to": "ho dimenticato che cosa stavo dicendo",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0205L02U05",
+   "key": "ita_for_eng:S0205L02U05",
+   "seed": 205,
+   "lego": "S0205L02",
+   "known": "I was trying to find out what's going to happen tomorrow",
+   "from": "stavo provando a scoprire cosa succederà domani",
+   "clips": {
+    "target1": "ae5e5672-a503-4536-97cf-f949ef766d4c",
+    "target2": "deea96a8-60c4-4d8f-906d-5f2aeeb5189c"
+   },
+   "rowId": "ita_for_eng:S0205L02U05",
+   "to": "stavo provando a scoprire che cosa succederà domani",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0214L02U03",
+   "key": "ita_for_eng:S0214L02U03",
+   "seed": 214,
+   "lego": "S0214L02",
+   "known": "what did you do at the weekend?",
+   "from": "cosa hai fatto nel fine settimana?",
+   "clips": {
+    "target1": "904d5d5a-e5ca-448a-9a85-cb5220449694",
+    "target2": "18c7b528-ea3e-434f-bba4-cd0f665a1d2c"
+   },
+   "rowId": "ita_for_eng:S0214L02U03",
+   "to": "che cosa hai fatto nel fine settimana?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0263L02U03",
+   "key": "ita_for_eng:S0263L02U03",
+   "seed": 263,
+   "lego": "S0263L02",
+   "known": "I'm sorry, I don't understand what you mean",
+   "from": "mi dispiace, non capisco cosa intendi",
+   "clips": {
+    "target1": "baed33fa-8839-4996-9159-618f2d284109",
+    "target2": "e329577b-2733-400b-8273-599975e0ad45"
+   },
+   "rowId": "ita_for_eng:S0263L02U03",
+   "to": "mi dispiace, non capisco che cosa intendi",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0263L02U07",
+   "key": "ita_for_eng:S0263L02U07",
+   "seed": 263,
+   "lego": "S0263L02",
+   "known": "what do you mean when you talk about that?",
+   "from": "cosa intendi quando parli di quello?",
+   "clips": {
+    "target1": "16894363-656f-46ca-b9d4-ca23c66f1337",
+    "target2": "c05ddb21-37ad-4665-9a75-0ba14ae9fc24"
+   },
+   "rowId": "ita_for_eng:S0263L02U07",
+   "to": "che cosa intendi quando parli di quello?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0268L01U05",
+   "key": "ita_for_eng:S0268L01U05",
+   "seed": 268,
+   "lego": "S0268L01",
+   "known": "she sent me something, but I don't know what it was",
+   "from": "mi ha mandato qualcosa, ma non so cosa era",
+   "clips": {
+    "target1": "bb64c23e-354d-45ad-958a-bf9a696c1c35",
+    "target2": "a16ea138-79ed-4cdf-8c22-f7dc8ec2b918"
+   },
+   "rowId": "ita_for_eng:S0268L01U05",
+   "to": "mi ha mandato qualcosa, ma non so che cosa era",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0291L01U04",
+   "key": "ita_for_eng:S0291L01U04",
+   "seed": 291,
+   "lego": "S0291L01",
+   "known": "I hope to understand what you're trying to say to me",
+   "from": "spero di capire cosa stai cercando di dirmi",
+   "clips": {
+    "target1": "edb796e3-15ca-4883-b0ab-8b9e50054a8e",
+    "target2": "60f73fb6-fb7f-49a1-afdd-e0f0f4002703"
+   },
+   "rowId": "ita_for_eng:S0291L01U04",
+   "to": "spero di capire che cosa stai cercando di dirmi",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0292L02U02",
+   "key": "ita_for_eng:S0292L02U02",
+   "seed": 292,
+   "lego": "S0292L02",
+   "known": "I hope you'll be able to understand what I'm trying to say",
+   "from": "spero che tu possa capire cosa sto cercando di dire",
+   "clips": {
+    "target1": "aff424cb-e4c3-46e7-833f-ff9798a2a565",
+    "target2": "64112ba4-a4b1-4260-a5ef-7f7f158a2c27"
+   },
+   "rowId": "ita_for_eng:S0292L02U02",
+   "to": "spero che tu possa capire che cosa sto cercando di dire",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03B03",
+   "key": "ita_for_eng:S0380L03B03",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "I asked what to include",
+   "from": "ho chiesto cosa includere",
+   "clips": {
+    "target1": "4ce5651d-7ef1-43d9-9623-f79566fbcbac",
+    "target2": "d56c77fc-278a-4f1a-a96c-1a9aa8cd377e"
+   },
+   "rowId": "ita_for_eng:S0380L03B03",
+   "to": "ho chiesto che cosa includere",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03B01",
+   "key": "ita_for_eng:S0380L03B01",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "what she wanted to include",
+   "from": "cosa voleva includere",
+   "clips": {
+    "target1": "f458af38-f4b8-4e0d-a4ec-2e6db94007fb",
+    "target2": "2efeee08-a5f1-4d4c-b8fd-81fc347e19e6"
+   },
+   "rowId": "ita_for_eng:S0380L03B01",
+   "to": "che cosa voleva includere",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L03U02",
+   "key": "ita_for_eng:S0380L03U02",
+   "seed": 380,
+   "lego": "S0380L03",
+   "known": "I asked what she wanted to include",
+   "from": "ho chiesto cosa voleva includere",
+   "clips": {
+    "target1": "43e021f6-120d-46e2-b6bf-ea5afbe5874e",
+    "target2": "b581c9c0-61bd-414a-bdba-61c238eb66d4"
+   },
+   "rowId": "ita_for_eng:S0380L03U02",
+   "to": "ho chiesto che cosa voleva includere",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B01",
+   "key": "ita_for_eng:S0380L02B01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what she wanted to",
+   "from": "cosa voleva",
+   "clips": {
+    "target1": "3ddd89f2-4a11-43b3-b6e0-6a65bbb3c307",
+    "target2": "3bf94515-95b0-4ce7-bae0-e2756c31e06e"
+   },
+   "rowId": "ita_for_eng:S0380L02B01",
+   "to": "che cosa voleva",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B02",
+   "key": "ita_for_eng:S0380L02B02",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I asked what she wanted",
+   "from": "ho chiesto cosa voleva",
+   "clips": {
+    "target1": "6f603ed8-f9df-4cf6-b7c5-4cf8ee4a9140",
+    "target2": "5ca0a96b-210a-4bfa-aa48-d1be4c12ae80"
+   },
+   "rowId": "ita_for_eng:S0380L02B02",
+   "to": "ho chiesto che cosa voleva",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02B03",
+   "key": "ita_for_eng:S0380L02B03",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what she wanted to say",
+   "from": "cosa voleva dire",
+   "clips": {
+    "target1": "7db8c7fb-ef8d-46ac-96a8-9322e185b5c8",
+    "target2": "b502ca3d-6e6d-4c5a-99ee-3d93e453d945"
+   },
+   "rowId": "ita_for_eng:S0380L02B03",
+   "to": "che cosa voleva dire",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02C01",
+   "key": "ita_for_eng:S0380L02C01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "what",
+   "from": "cosa",
+   "clips": {
+    "target1": "daf9a201-e73f-4a5f-bebb-03fc688d5127",
+    "target2": "2e2355be-1d35-4610-9803-bfddab31270e"
+   },
+   "rowId": "ita_for_eng:S0380L02C01",
+   "to": "che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U02",
+   "key": "ita_for_eng:S0380L02U02",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "she didn't tell me what she wanted to learn",
+   "from": "non mi ha detto cosa voleva imparare",
+   "clips": {
+    "target1": "2e1ce147-5131-41fa-84a6-f0f6fa768bec",
+    "target2": "06caef97-9fbb-47e8-95cb-45512ed8b3f9"
+   },
+   "rowId": "ita_for_eng:S0380L02U02",
+   "to": "non mi ha detto che cosa voleva imparare",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U03",
+   "key": "ita_for_eng:S0380L02U03",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I wonder what she wanted to say",
+   "from": "mi chiedo cosa voleva dire",
+   "clips": {
+    "target1": "37178be0-89c0-4e6e-a16a-c361fd4fbc7d",
+    "target2": "801db267-5b65-4c33-8e00-16c4206a6279"
+   },
+   "rowId": "ita_for_eng:S0380L02U03",
+   "to": "mi chiedo che cosa voleva dire",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U04",
+   "key": "ita_for_eng:S0380L02U04",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "can you tell me what she wanted to do last night?",
+   "from": "puoi dirmi cosa voleva fare ieri sera?",
+   "clips": {
+    "target1": "11adb22d-ced7-4692-b707-14b69c9e463c",
+    "target2": "08d5a28e-20dd-4477-906a-7e568118b9b6"
+   },
+   "rowId": "ita_for_eng:S0380L02U04",
+   "to": "puoi dirmi che cosa voleva fare ieri sera?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U05",
+   "key": "ita_for_eng:S0380L02U05",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I was trying to understand what she wanted to tell me",
+   "from": "stavo provando a capire cosa voleva dirmi",
+   "clips": {
+    "target1": "00cf9f21-c304-4608-901d-1919b2fef7d2",
+    "target2": "97a3f8a3-6e92-45a1-86d5-b1f07192d73d"
+   },
+   "rowId": "ita_for_eng:S0380L02U05",
+   "to": "stavo provando a capire che cosa voleva dirmi",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L02U01",
+   "key": "ita_for_eng:S0380L02U01",
+   "seed": 380,
+   "lego": "S0380L02",
+   "known": "I asked what she wanted to do",
+   "from": "ho chiesto cosa voleva fare",
+   "clips": {
+    "target1": "7669dbb1-f3d6-41db-b8cf-24a47d6587f8",
+    "target2": "8612c3d7-2b77-4626-bb11-660534059be2"
+   },
+   "rowId": "ita_for_eng:S0380L02U01",
+   "to": "ho chiesto che cosa voleva fare",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L01B02",
+   "key": "ita_for_eng:S0380L01B02",
+   "seed": 380,
+   "lego": "S0380L01",
+   "known": "I asked what",
+   "from": "ho chiesto cosa",
+   "clips": {
+    "target1": "b6240c7b-0fbd-4273-9315-4e29dc5e247d",
+    "target2": "d098d7f0-b860-4363-97b7-d39675978ff2"
+   },
+   "rowId": "ita_for_eng:S0380L01B02",
+   "to": "ho chiesto che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0380L01U02",
+   "key": "ita_for_eng:S0380L01U02",
+   "seed": 380,
+   "lego": "S0380L01",
+   "known": "I asked what to do",
+   "from": "ho chiesto cosa fare",
+   "clips": {
+    "target1": "267f6f35-dc38-416a-873e-283305330081",
+    "target2": "7eefae48-ef22-400f-882a-babd32df3f69"
+   },
+   "rowId": "ita_for_eng:S0380L01U02",
+   "to": "ho chiesto che cosa fare",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L01B02",
+   "key": "ita_for_eng:S0381L01B02",
+   "seed": 381,
+   "lego": "S0381L01",
+   "known": "I didn't ask what",
+   "from": "non ho chiesto cosa",
+   "clips": {
+    "target1": "51a487a8-7e4b-47dd-97a8-d8717b7296b6",
+    "target2": "aa7c26c0-b4ef-44df-8f43-df5cbbed35fe"
+   },
+   "rowId": "ita_for_eng:S0381L01B02",
+   "to": "non ho chiesto che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L01U01",
+   "key": "ita_for_eng:S0381L01U01",
+   "seed": 381,
+   "lego": "S0381L01",
+   "known": "I didn't ask what she wanted",
+   "from": "non ho chiesto cosa voleva",
+   "clips": {
+    "target1": "7cc03b77-db04-4e74-a8e9-1e43bb2eb676",
+    "target2": "8951a2fd-3017-4241-a6f9-b959c15e7150"
+   },
+   "rowId": "ita_for_eng:S0381L01U01",
+   "to": "non ho chiesto che cosa voleva",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0381L03U06",
+   "key": "ita_for_eng:S0381L03U06",
+   "seed": 381,
+   "lego": "S0381L03",
+   "known": "what she wanted to follow",
+   "from": "cosa voleva seguire",
+   "clips": {
+    "target1": "ea906d05-fc32-46b8-82a6-10e7ba77b585",
+    "target2": "2cb27593-cf1f-4a38-a793-3bcc45b32c03"
+   },
+   "rowId": "ita_for_eng:S0381L03U06",
+   "to": "che cosa voleva seguire",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0382L01B02",
+   "key": "ita_for_eng:S0382L01B02",
+   "seed": 382,
+   "lego": "S0382L01",
+   "known": "did you ask what",
+   "from": "hai chiesto cosa",
+   "clips": {
+    "target1": "508e6fa6-ae3a-48b1-8111-1ce02e906af7",
+    "target2": "4180ff77-e874-447a-807a-e0168162121f"
+   },
+   "rowId": "ita_for_eng:S0382L01B02",
+   "to": "hai chiesto che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0382L01U01",
+   "key": "ita_for_eng:S0382L01U01",
+   "seed": 382,
+   "lego": "S0382L01",
+   "known": "did you ask what she wanted?",
+   "from": "hai chiesto cosa voleva?",
+   "clips": {
+    "target1": "344167e6-41f9-42a8-8187-c187df073e14",
+    "target2": "935eb0f2-52e3-4d0e-9ddc-e7296331416d"
+   },
+   "rowId": "ita_for_eng:S0382L01U01",
+   "to": "hai chiesto che cosa voleva?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0383L02U07",
+   "key": "ita_for_eng:S0383L02U07",
+   "seed": 383,
+   "lego": "S0383L02",
+   "known": "what's going to happen in the garden",
+   "from": "cosa succederà in giardino",
+   "clips": {
+    "target1": "e63150d9-3b19-4448-8bc8-62836bbbc02f",
+    "target2": "82fcacfe-dbb8-4f9b-9103-afed2a19256a"
+   },
+   "rowId": "ita_for_eng:S0383L02U07",
+   "to": "che cosa succederà in giardino",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0400L01U04",
+   "key": "ita_for_eng:S0400L01U04",
+   "seed": 400,
+   "lego": "S0400L01",
+   "known": "I asked what to eat",
+   "from": "ho chiesto cosa mangiare",
+   "clips": {
+    "target1": "b8b6b024-8c99-4b8f-9cfb-23210928facf",
+    "target2": "5d7c801a-2279-4417-849a-4f9ef858daf2"
+   },
+   "rowId": "ita_for_eng:S0400L01U04",
+   "to": "ho chiesto che cosa mangiare",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0433L01U01",
+   "key": "ita_for_eng:S0433L01U01",
+   "seed": 433,
+   "lego": "S0433L01",
+   "known": "they couldn't find out what",
+   "from": "non sono riusciti a scoprire cosa",
+   "clips": {
+    "target1": "f2c5bedc-f237-4ae1-906c-b063c2b931bb",
+    "target2": "ffe4e62e-a658-404f-ae31-6dc036f5ad00"
+   },
+   "rowId": "ita_for_eng:S0433L01U01",
+   "to": "non sono riusciti a scoprire che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0434L01U05",
+   "key": "ita_for_eng:S0434L01U05",
+   "seed": 434,
+   "lego": "S0434L01",
+   "known": "what could they reduce?",
+   "from": "cosa potrebbero ridurre?",
+   "clips": {
+    "target1": "c5f76b5f-c584-4b52-afdd-68ea2519ed9a",
+    "target2": "c4738976-4a9a-4b54-b7e4-6b39e0751030"
+   },
+   "rowId": "ita_for_eng:S0434L01U05",
+   "to": "che cosa potrebbero ridurre?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0452L01B02",
+   "key": "ita_for_eng:S0452L01B02",
+   "seed": 452,
+   "lego": "S0452L01",
+   "known": "they didn't say what",
+   "from": "non hanno detto cosa",
+   "clips": {
+    "target1": "238908cd-1455-4775-866b-50bfc237938f",
+    "target2": "2322dec0-2a02-476e-9442-d92b297694eb"
+   },
+   "rowId": "ita_for_eng:S0452L01B02",
+   "to": "non hanno detto che cosa",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01U05",
+   "key": "ita_for_eng:S0490L01U05",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then what happened?",
+   "from": "allora cosa è successo?",
+   "clips": {
+    "target1": "aaba49b3-9607-4966-9094-832b7d67d322",
+    "target2": "9a332d6e-a693-41f9-b2cf-666a677ff6e7"
+   },
+   "rowId": "ita_for_eng:S0490L01U05",
+   "to": "allora che cosa è successo?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0490L01U01",
+   "key": "ita_for_eng:S0490L01U01",
+   "seed": 490,
+   "lego": "S0490L01",
+   "known": "then what do you want to do?",
+   "from": "allora cosa vuoi fare?",
+   "clips": {
+    "target1": "43b6d2ac-f3c1-4233-995b-b6bb32c5e5bf",
+    "target2": "368819ab-adec-474f-b44f-50d098bea9f5"
+   },
+   "rowId": "ita_for_eng:S0490L01U01",
+   "to": "allora che cosa vuoi fare?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01B02",
+   "key": "ita_for_eng:S0493L01B02",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what next",
+   "from": "cosa dopo",
+   "clips": {
+    "target1": "2290d21a-e749-4d7b-9f2b-fde6c58af22b",
+    "target2": "e0c80632-fe46-4653-ac67-f8da32097181"
+   },
+   "rowId": "ita_for_eng:S0493L01B02",
+   "to": "che cosa dopo",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01U01",
+   "key": "ita_for_eng:S0493L01U01",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what will happen next?",
+   "from": "cosa succederà dopo?",
+   "clips": {
+    "target1": "c069f932-0c68-4a27-9866-59d3d31eb1c7",
+    "target2": "3a76cf12-09f5-4cd9-b2fb-d38d35fad725"
+   },
+   "rowId": "ita_for_eng:S0493L01U01",
+   "to": "che cosa succederà dopo?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0493L01U02",
+   "key": "ita_for_eng:S0493L01U02",
+   "seed": 493,
+   "lego": "S0493L01",
+   "known": "what do we do next?",
+   "from": "cosa facciamo dopo?",
+   "clips": {
+    "target1": "b956fef7-fc11-4c7c-b689-294e280ed149",
+    "target2": "a44af598-48e3-4a47-a91f-3f234d023060"
+   },
+   "rowId": "ita_for_eng:S0493L01U02",
+   "to": "che cosa facciamo dopo?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0527L01B03",
+   "key": "ita_for_eng:S0527L01B03",
+   "seed": 527,
+   "lego": "S0527L01",
+   "known": "guess what happened",
+   "from": "indovina cosa è successo",
+   "clips": {
+    "target1": "61fc3852-79f3-4cb2-b94c-7e67e0a51a10",
+    "target2": "e712d804-daec-422c-9fab-6b7611d21018"
+   },
+   "rowId": "ita_for_eng:S0527L01B03",
+   "to": "indovina che cosa è successo",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0527L01U03",
+   "key": "ita_for_eng:S0527L01U03",
+   "seed": 527,
+   "lego": "S0527L01",
+   "known": "guess what I said",
+   "from": "indovina cosa ho detto",
+   "clips": {
+    "target1": "37cc81ba-39b6-4ecb-a323-1dc962459fc6",
+    "target2": "85258ee8-2b48-4814-a24b-99cd327eb48f"
+   },
+   "rowId": "ita_for_eng:S0527L01U03",
+   "to": "indovina che cosa ho detto",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0528L03U05",
+   "key": "ita_for_eng:S0528L03U05",
+   "seed": 528,
+   "lego": "S0528L03",
+   "known": "guess what those things are",
+   "from": "indovina cosa sono quelle cose",
+   "clips": {
+    "target1": "e31ba17b-3b52-47af-aebb-20c43ec63466",
+    "target2": "6afabc3e-360c-42d3-adbf-709e4dd081dc"
+   },
+   "rowId": "ita_for_eng:S0528L03U05",
+   "to": "indovina che cosa sono quelle cose",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0528L04U05",
+   "key": "ita_for_eng:S0528L04U05",
+   "seed": 528,
+   "lego": "S0528L04",
+   "known": "what happened in another room?",
+   "from": "cosa è successo in un'altra stanza?",
+   "clips": {
+    "target1": "204c6f41-69d0-409b-a967-eaf737311722",
+    "target2": "3912215c-579e-4c6e-96ec-8e84e9b1c428"
+   },
+   "rowId": "ita_for_eng:S0528L04U05",
+   "to": "che cosa è successo in un'altra stanza?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0569L01U01",
+   "key": "ita_for_eng:S0569L01U01",
+   "seed": 569,
+   "lego": "S0569L01",
+   "known": "have you decided what to do?",
+   "from": "hai deciso cosa fare?",
+   "clips": {
+    "target1": "943048e3-41ad-479a-96e2-4d26274f46bf",
+    "target2": "fd14abaf-e0e5-4f19-b235-919fd735673c"
+   },
+   "rowId": "ita_for_eng:S0569L01U01",
+   "to": "hai deciso che cosa fare?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0572L01U01",
+   "key": "ita_for_eng:S0572L01U01",
+   "seed": 572,
+   "lego": "S0572L01",
+   "known": "have you forgotten what to do?",
+   "from": "hai dimenticato cosa fare?",
+   "clips": {
+    "target1": "7f330d7a-afde-4b1a-857b-a4e4d9ec1714",
+    "target2": "30dea1ce-6a39-4bcc-a839-d09ab342975a"
+   },
+   "rowId": "ita_for_eng:S0572L01U01",
+   "to": "hai dimenticato che cosa fare?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0602L02U03",
+   "key": "ita_for_eng:S0602L02U03",
+   "seed": 602,
+   "lego": "S0602L02",
+   "known": "what did you want in the first place?",
+   "from": "cosa volevi in primo luogo?",
+   "clips": {
+    "target1": "3a986900-a87e-40fa-afa4-ad862ae0f762",
+    "target2": "4594e8d7-058a-45e9-b46b-94ba22f360e7"
+   },
+   "rowId": "ita_for_eng:S0602L02U03",
+   "to": "che cosa volevi in primo luogo?",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  },
+  {
+   "kind": "phrase",
+   "id": "S0606L01B03",
+   "key": "ita_for_eng:S0606L01B03",
+   "seed": 606,
+   "lego": "S0606L01",
+   "known": "if I'd known then what to do",
+   "from": "se avessi saputo allora cosa fare",
+   "clips": {
+    "target1": "2d33369f-71e8-4bf2-b1d0-c039284c7bfd",
+    "target2": "cdf9d25e-ed53-4048-920a-00d5784708c8"
+   },
+   "rowId": "ita_for_eng:S0606L01B03",
+   "to": "se avessi saputo allora che cosa fare",
+   "partHolds": [],
+   "why": "no clip for target1, target2"
+  }
+ ],
+ "response": {
+  "ok": false,
+  "code": "POPTY_RESTARTING",
+  "retryAfterS": 120,
+  "error": "Popty is restarting for a deploy (draining since 2026-12-02T13:27:34.026Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+ }
+}

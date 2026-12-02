@@ -1,0 +1,1808 @@
+{
+ "status": 409,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0170L01B03",
+   "set": {
+    "target_text": "vorrei che mi dicessi che cosa",
+    "decomposition": [
+     {
+      "legoId": "S0170L01",
+      "target": "vorrei che mi dicessi",
+      "known": "I'd like you to tell me",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "vorrei che mi dicessi cosa",
+    "known_text": "I'd like you to tell me what"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0170L01B03",
+   "slot": "target1",
+   "audio_id": "f8b3ad8f-d8ea-43be-90cc-ccc557e593e8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0170L01B03",
+   "slot": "target2",
+   "audio_id": "62c20d89-347a-462a-b2cd-e2a4bd7570fe"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0170L01U02",
+   "set": {
+    "target_text": "vorrei che mi dicessi che cosa fare",
+    "decomposition": [
+     {
+      "legoId": "S0170L01",
+      "target": "vorrei che mi dicessi",
+      "known": "I'd like you to tell me",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0046L02",
+      "target": " fare",
+      "known": "to make",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "vorrei che mi dicessi cosa fare",
+    "known_text": "I'd like you to tell me what to do"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0170L01U02",
+   "slot": "target1",
+   "audio_id": "f6d62993-3e7e-4cb5-a0b5-dc3de179ffba"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0170L01U02",
+   "slot": "target2",
+   "audio_id": "55c50c81-9a69-4f06-bb45-31aaaf9f1c5f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0195L03U03",
+   "set": {
+    "target_text": "non so che cosa c'è sul tavolo",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "non",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " so",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " c'è",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0195L03",
+      "target": " sul tavolo",
+      "known": "on the table",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "non so cosa c'è sul tavolo",
+    "known_text": "I don't know what's on the table"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0195L03U03",
+   "slot": "target1",
+   "audio_id": "2a932f1e-4545-49fa-a23d-72af2d88ba51"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0195L03U03",
+   "slot": "target2",
+   "audio_id": "93381ea2-cc52-4ccb-a15e-9500e2437a22"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0196L01U07",
+   "set": {
+    "target_text": "hai sentito che cosa stavo provando a dire?",
+    "decomposition": [
+     {
+      "legoId": "S0196L01",
+      "target": "hai sentito",
+      "known": "have you heard",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " stavo",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " provando",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " a",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0004L02",
+      "target": " dire",
+      "known": "to say",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "hai sentito cosa stavo provando a dire?",
+    "known_text": "have you heard what I was trying to say?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0196L01U07",
+   "slot": "target1",
+   "audio_id": "1c7bd942-7cea-422d-a84d-de15b7383f56"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0196L01U07",
+   "slot": "target2",
+   "audio_id": "d5064d36-90f5-4343-822e-ef3e293a1195"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0196L01U06",
+   "set": {
+    "target_text": "hai sentito che cosa volevo dire?",
+    "decomposition": [
+     {
+      "legoId": "S0196L01",
+      "target": "hai sentito",
+      "known": "have you heard",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0030L01",
+      "target": " volevo",
+      "known": "I wanted",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0004L02",
+      "target": " dire",
+      "known": "to say",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "hai sentito cosa volevo dire?",
+    "known_text": "have you heard what I wanted to say?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0196L01U06",
+   "slot": "target1",
+   "audio_id": "c458d0c5-2a93-420b-b125-3c0add1ba8bd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0196L01U06",
+   "slot": "target2",
+   "audio_id": "38a9e8aa-6d86-4ad9-80ee-b5139110d849"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0196L01U05",
+   "set": {
+    "target_text": "hai sentito che cosa ho detto?",
+    "decomposition": [
+     {
+      "legoId": "S0196L01",
+      "target": "hai sentito",
+      "known": "have you heard",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ho",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " detto?",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "hai sentito cosa ho detto?",
+    "known_text": "have you heard what I said?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0196L01U05",
+   "slot": "target1",
+   "audio_id": "b7574493-93ad-416b-8f60-35765ad8de79"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0196L01U05",
+   "slot": "target2",
+   "audio_id": "559eac3a-5044-4916-8a6d-29dd9072d4b7"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0200L02U04",
+   "set": {
+    "target_text": "non so che cosa vogliono",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "non",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " so",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0200L02",
+      "target": " vogliono",
+      "known": "they want",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "non so cosa vogliono",
+    "known_text": "I don't know what they want"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0200L02U04",
+   "slot": "target1",
+   "audio_id": "f885b80a-7f34-48b6-b41c-358c6903dacf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0200L02U04",
+   "slot": "target2",
+   "audio_id": "1884aa26-fed3-4aaa-bb06-899af14454c8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0200L01U02",
+   "set": {
+    "target_text": "non so che cosa dicono",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "non",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " so",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0200L01",
+      "target": " dicono",
+      "known": "they say",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "non so cosa dicono",
+    "known_text": "I don't know what they say"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0200L01U02",
+   "slot": "target1",
+   "audio_id": "d8c46aa4-0da6-46e5-ae86-0dba3ad49e26"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0200L01U02",
+   "slot": "target2",
+   "audio_id": "18cd9ad2-2e65-495d-afc4-9f5419078a08"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0200L01U04",
+   "set": {
+    "target_text": "ho sentito che cosa ne dicono",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "ho",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " sentito",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0162L01",
+      "target": " ne",
+      "known": "about it",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0200L01",
+      "target": " dicono",
+      "known": "they say",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ho sentito cosa ne dicono",
+    "known_text": "I heard what they say about it"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0200L01U04",
+   "slot": "target1",
+   "audio_id": "ee39f449-c8ae-45d9-b41b-3ccf9ccf6bc7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0200L01U04",
+   "slot": "target2",
+   "audio_id": "bb9bffaa-1f0d-4a68-bdac-f150a33cb6ab"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0205L01U04",
+   "set": {
+    "target_text": "ho dimenticato che cosa stavo dicendo",
+    "decomposition": [
+     {
+      "legoId": "S0205L01",
+      "target": "ho dimenticato",
+      "known": "I've forgotten",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " stavo",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " dicendo",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ho dimenticato cosa stavo dicendo",
+    "known_text": "I've forgotten what I was saying"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0205L01U04",
+   "slot": "target1",
+   "audio_id": "a02ba403-8fa9-4003-bdd2-4939e496db27"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0205L01U04",
+   "slot": "target2",
+   "audio_id": "7a4945fb-74c6-4890-b4c6-29271443544a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0205L02U05",
+   "set": {
+    "target_text": "stavo provando a scoprire che cosa succederà domani",
+    "decomposition": [
+     {
+      "legoId": "S0205L02",
+      "target": "stavo provando a",
+      "known": "I was trying to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0017L01",
+      "target": " scoprire",
+      "known": "to find out",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0012L03",
+      "target": " che cosa succederà",
+      "known": "what's going to happen",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0012L04",
+      "target": " domani",
+      "known": "tomorrow",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "stavo provando a scoprire cosa succederà domani",
+    "known_text": "I was trying to find out what's going to happen tomorrow"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0205L02U05",
+   "slot": "target1",
+   "audio_id": "b3555ce3-248f-4d09-a335-e68db298e822"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0205L02U05",
+   "slot": "target2",
+   "audio_id": "a2c0160e-948f-40cc-8399-46079dc95393"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0214L02U03",
+   "set": {
+    "target_text": "che cosa hai fatto nel fine settimana?",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0207L01",
+      "target": " hai fatto",
+      "known": "you've done",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0214L02",
+      "target": " nel fine settimana",
+      "known": "at the weekend",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "cosa hai fatto nel fine settimana?",
+    "known_text": "what did you do at the weekend?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0214L02U03",
+   "slot": "target1",
+   "audio_id": "b9fbdb73-f5c9-43f7-86df-813d4903b4fa"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0214L02U03",
+   "slot": "target2",
+   "audio_id": "5a18aab2-3767-4be4-8f76-6350650468d8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0263L02U03",
+   "set": {
+    "target_text": "mi dispiace, non capisco che cosa intendi",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "mi",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " dispiace,",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0078L01",
+      "target": " non capisco",
+      "known": "I don't understand",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0263L02",
+      "target": " intendi",
+      "known": "you mean",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "mi dispiace, non capisco cosa intendi",
+    "known_text": "I'm sorry, I don't understand what you mean"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0263L02U03",
+   "slot": "target1",
+   "audio_id": "09d1b926-fdd8-4e95-8070-186fd18d0bbb"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0263L02U03",
+   "slot": "target2",
+   "audio_id": "6ae32881-8157-4aa8-82e0-fdc73575f6b5"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0263L02U07",
+   "set": {
+    "target_text": "che cosa intendi quando parli di quello?",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0263L02",
+      "target": " intendi",
+      "known": "you mean",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0034L03",
+      "target": " quando",
+      "known": "when",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0013L01",
+      "target": " parli",
+      "known": "you speak",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0042L02",
+      "target": " di",
+      "known": "than",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " quello?",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "cosa intendi quando parli di quello?",
+    "known_text": "what do you mean when you talk about that?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0263L02U07",
+   "slot": "target1",
+   "audio_id": "172d83dc-1502-4af0-a7f5-b100f0be87b3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0263L02U07",
+   "slot": "target2",
+   "audio_id": "3ad07a88-13b6-4ae6-b06e-07610978fc80"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0268L01U05",
+   "set": {
+    "target_text": "mi ha mandato qualcosa, ma non so che cosa era",
+    "decomposition": [
+     {
+      "legoId": "S0268L01",
+      "target": "mi ha mandato",
+      "known": "she sent me",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0004L01",
+      "target": " qualcosa",
+      "known": "something",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": ",",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0019L01",
+      "target": " ma",
+      "known": "but",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " non",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " so",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0112L01",
+      "target": " era",
+      "known": "it was",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "mi ha mandato qualcosa, ma non so cosa era",
+    "known_text": "she sent me something, but I don't know what it was"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0268L01U05",
+   "slot": "target1",
+   "audio_id": "6116823a-3a07-4701-8055-1d13976036e0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0268L01U05",
+   "slot": "target2",
+   "audio_id": "795e22f5-3735-4cf7-bb8e-93d1955a5590"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0291L01U04",
+   "set": {
+    "target_text": "spero di capire che cosa stai cercando di dirmi",
+    "decomposition": [
+     {
+      "legoId": "S0291L01",
+      "target": "spero",
+      "known": "I hope",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0042L02",
+      "target": " di",
+      "known": "than",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0074L01",
+      "target": " capire",
+      "known": "understand",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0194L01",
+      "target": " che cosa stai cercando",
+      "known": "what are you looking for",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0042L02",
+      "target": " di",
+      "known": "than",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0070L01",
+      "target": " dirmi",
+      "known": "to tell me",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "spero di capire cosa stai cercando di dirmi",
+    "known_text": "I hope to understand what you're trying to say to me"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0291L01U04",
+   "slot": "target1",
+   "audio_id": "6b3b850c-bfc1-4081-bd7b-149d14428e87"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0291L01U04",
+   "slot": "target2",
+   "audio_id": "368caa93-c4be-4a5f-b83a-58e3cae68d37"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0292L02U02",
+   "set": {
+    "target_text": "spero che tu possa capire che cosa sto cercando di dire",
+    "decomposition": [
+     {
+      "legoId": "S0292L02",
+      "target": "spero che tu possa",
+      "known": "I hope you'll be able to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0074L01",
+      "target": " capire",
+      "known": "understand",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " sto",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cercando",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0042L02",
+      "target": " di",
+      "known": "than",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0004L02",
+      "target": " dire",
+      "known": "to say",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "spero che tu possa capire cosa sto cercando di dire",
+    "known_text": "I hope you'll be able to understand what I'm trying to say"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0292L02U02",
+   "slot": "target1",
+   "audio_id": "2af54025-f641-4092-9318-ef6994f78c60"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0292L02U02",
+   "slot": "target2",
+   "audio_id": "e050d94c-0b43-4217-9c3b-de324197e8fe"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L03B03",
+   "set": {
+    "target_text": "ho chiesto che cosa includere",
+    "decomposition": [
+     {
+      "legoId": "S0380L01",
+      "target": "ho chiesto",
+      "known": "I asked",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0380L03",
+      "target": " includere",
+      "known": "to include",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ho chiesto cosa includere",
+    "known_text": "I asked what to include"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L03B03",
+   "slot": "target1",
+   "audio_id": "3e60dd5d-950b-4210-97d0-9366b854676a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L03B03",
+   "slot": "target2",
+   "audio_id": "23e1575b-7e59-422c-a0b3-f9b0cb7df28e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L03B01",
+   "set": {
+    "target_text": "che cosa voleva includere",
+    "decomposition": [
+     {
+      "legoId": "S0380L02",
+      "target": "che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0380L03",
+      "target": " includere",
+      "known": "to include",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "cosa voleva includere",
+    "known_text": "what she wanted to include"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L03B01",
+   "slot": "target1",
+   "audio_id": "1108610d-7b02-4476-ac98-31bd8a0199f9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L03B01",
+   "slot": "target2",
+   "audio_id": "268ffa60-bd92-4181-88b3-3a4f3f0d2a5c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L03U02",
+   "set": {
+    "target_text": "ho chiesto che cosa voleva includere",
+    "decomposition": [
+     {
+      "legoId": "S0380L01",
+      "target": "ho chiesto",
+      "known": "I asked",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0380L02",
+      "target": " che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0380L03",
+      "target": " includere",
+      "known": "to include",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ho chiesto cosa voleva includere",
+    "known_text": "I asked what she wanted to include"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L03U02",
+   "slot": "target1",
+   "audio_id": "b812c406-59e7-4564-9f77-f9ced7317105"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L03U02",
+   "slot": "target2",
+   "audio_id": "b9345602-1250-408b-9f2b-5acd200f364d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02B01",
+   "set": {
+    "target_text": "che cosa voleva",
+    "decomposition": [
+     {
+      "legoId": "S0380L02",
+      "target": "che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "cosa voleva",
+    "known_text": "what she wanted to"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02B01",
+   "slot": "target1",
+   "audio_id": "737ee2f7-1b12-473b-a552-f8d853f7818a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02B01",
+   "slot": "target2",
+   "audio_id": "a2448c50-d515-4765-ab72-ae54bca43c9e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02B02",
+   "set": {
+    "target_text": "ho chiesto che cosa voleva",
+    "decomposition": [
+     {
+      "legoId": "S0380L01",
+      "target": "ho chiesto",
+      "known": "I asked",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0380L02",
+      "target": " che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ho chiesto cosa voleva",
+    "known_text": "I asked what she wanted"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02B02",
+   "slot": "target1",
+   "audio_id": "5b84eb83-c69d-4410-8b3f-a548ed0ac1b7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02B02",
+   "slot": "target2",
+   "audio_id": "78c588db-1998-4abc-8669-a30a42faae71"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02B03",
+   "set": {
+    "target_text": "che cosa voleva dire",
+    "decomposition": [
+     {
+      "legoId": "S0380L02",
+      "target": "che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0004L02",
+      "target": " dire",
+      "known": "to say",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "cosa voleva dire",
+    "known_text": "what she wanted to say"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02B03",
+   "slot": "target1",
+   "audio_id": "7e6c7591-353d-4cce-8f89-16e946bd88a0"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02B03",
+   "slot": "target2",
+   "audio_id": "32491e38-8240-4a68-91f7-2610ce091043"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02C01",
+   "set": {
+    "target_text": "che cosa"
+   },
+   "expect": {
+    "target_text": "cosa",
+    "known_text": "what"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02C01",
+   "slot": "target1",
+   "audio_id": "a8090df9-948f-4a31-bf99-33aff15e289f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02C01",
+   "slot": "target2",
+   "audio_id": "fd19c1c4-b3fa-4d1a-a960-ae8559056f88"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02U02",
+   "set": {
+    "target_text": "non mi ha detto che cosa voleva imparare",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "non",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " mi",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " ha",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " detto",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0380L02",
+      "target": " che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0002L02",
+      "target": " imparare",
+      "known": "to learn",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "non mi ha detto cosa voleva imparare",
+    "known_text": "she didn't tell me what she wanted to learn"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U02",
+   "slot": "target1",
+   "audio_id": "721eea0c-2ea5-48be-b060-09d61b2a4f28"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U02",
+   "slot": "target2",
+   "audio_id": "ab8f33c4-3472-4963-82c9-0ae83a9f81c9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02U03",
+   "set": {
+    "target_text": "mi chiedo che cosa voleva dire",
+    "decomposition": [
+     {
+      "legoId": null,
+      "target": "mi",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " chiedo",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0380L02",
+      "target": " che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0004L02",
+      "target": " dire",
+      "known": "to say",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "mi chiedo cosa voleva dire",
+    "known_text": "I wonder what she wanted to say"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U03",
+   "slot": "target1",
+   "audio_id": "af071ddf-bbdb-48a0-a044-2585b5a5133b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U03",
+   "slot": "target2",
+   "audio_id": "b586db24-f28a-496a-9cf3-8e2850048e1d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02U04",
+   "set": {
+    "target_text": "puoi dirmi che cosa voleva fare ieri sera?",
+    "decomposition": [
+     {
+      "legoId": "S0150L01",
+      "target": "puoi dirmi",
+      "known": "can you tell me",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0380L02",
+      "target": " che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0046L02",
+      "target": " fare",
+      "known": "to make",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0042L03",
+      "target": " ieri sera",
+      "known": "last night",
+      "isGhost": false
+     },
+     {
+      "legoId": null,
+      "target": "?",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "puoi dirmi cosa voleva fare ieri sera?",
+    "known_text": "can you tell me what she wanted to do last night?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U04",
+   "slot": "target1",
+   "audio_id": "698ebc64-fbf4-40a9-a2b1-029b541cd7fe"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U04",
+   "slot": "target2",
+   "audio_id": "e8bf5044-5aa2-45ba-be1b-c26123aa34cf"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02U05",
+   "set": {
+    "target_text": "stavo provando a capire che cosa voleva dirmi",
+    "decomposition": [
+     {
+      "legoId": "S0205L02",
+      "target": "stavo provando a",
+      "known": "I was trying to",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0074L01",
+      "target": " capire",
+      "known": "understand",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0380L02",
+      "target": " che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0070L01",
+      "target": " dirmi",
+      "known": "to tell me",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "stavo provando a capire cosa voleva dirmi",
+    "known_text": "I was trying to understand what she wanted to tell me"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U05",
+   "slot": "target1",
+   "audio_id": "87c51a43-d62b-4199-bdb2-9ba72d8a7751"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U05",
+   "slot": "target2",
+   "audio_id": "2fda8045-9235-49b8-80ab-4cc44dde05c4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L02U01",
+   "set": {
+    "target_text": "ho chiesto che cosa voleva fare",
+    "decomposition": [
+     {
+      "legoId": "S0380L01",
+      "target": "ho chiesto",
+      "known": "I asked",
+      "isGhost": false
+     },
+     {
+      "legoId": "S0380L02",
+      "target": " che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0046L02",
+      "target": " fare",
+      "known": "to make",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ho chiesto cosa voleva fare",
+    "known_text": "I asked what she wanted to do"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U01",
+   "slot": "target1",
+   "audio_id": "b6af0e04-5afc-46b3-b614-e8003f111437"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L02U01",
+   "slot": "target2",
+   "audio_id": "3ad647c0-00ba-4d4f-9d5a-73a261bbc068"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L01B02",
+   "set": {
+    "target_text": "ho chiesto che cosa",
+    "decomposition": [
+     {
+      "legoId": "S0380L01",
+      "target": "ho chiesto",
+      "known": "I asked",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ho chiesto cosa",
+    "known_text": "I asked what"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L01B02",
+   "slot": "target1",
+   "audio_id": "718bd0cb-a253-458e-a105-cb2fda0a69a7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L01B02",
+   "slot": "target2",
+   "audio_id": "c239ff83-5de2-499c-b184-2a13bf1d21b2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0380L01U02",
+   "set": {
+    "target_text": "ho chiesto che cosa fare",
+    "decomposition": [
+     {
+      "legoId": "S0380L01",
+      "target": "ho chiesto",
+      "known": "I asked",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": "S0046L02",
+      "target": " fare",
+      "known": "to make",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ho chiesto cosa fare",
+    "known_text": "I asked what to do"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L01U02",
+   "slot": "target1",
+   "audio_id": "c925e9f8-db1f-4788-bd96-b0df8e14683f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0380L01U02",
+   "slot": "target2",
+   "audio_id": "f295a539-88e2-47b3-82e1-edc96fe6f7db"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0381L01B02",
+   "set": {
+    "target_text": "non ho chiesto che cosa",
+    "decomposition": [
+     {
+      "legoId": "S0381L01",
+      "target": "non ho chiesto",
+      "known": "I didn't ask",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": null,
+      "target": " che",
+      "known": "",
+      "isGhost": true
+     },
+     {
+      "legoId": null,
+      "target": " cosa",
+      "known": "",
+      "isGhost": true
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "non ho chiesto cosa",
+    "known_text": "I didn't ask what"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0381L01B02",
+   "slot": "target1",
+   "audio_id": "1fb94d8b-8c56-4f78-af88-ccfc77b76b9b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0381L01B02",
+   "slot": "target2",
+   "audio_id": "35c1281c-35e2-41fc-8e15-8735c34234f9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0381L01U01",
+   "set": {
+    "target_text": "non ho chiesto che cosa voleva",
+    "decomposition": [
+     {
+      "legoId": "S0381L01",
+      "target": "non ho chiesto",
+      "known": "I didn't ask",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "legoId": "S0380L02",
+      "target": " che cosa voleva",
+      "known": "what she wanted to",
+      "isGhost": false
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "non ho chiesto cosa voleva",
+    "known_text": "I didn't ask what she wanted"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0381L01U01",
+   "slot": "target1",
+   "audio_id": "da0f0157-f711-4d5f-bc74-9b5419936a8b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0381L01U01",
+   "slot": "target2",
+   "audio_id": "b57645cf-75c1-4bb5-823d-55a185d6693d"
+  }
+ ],
+ "response": {
+  "error": "op 30: before-state drift on known_text (expected \"I was trying to find out what's going to happen tomorrow\", found \"I was trying to find out what will happen tomorrow\")",
+  "code": "DRIFT",
+  "index": 30,
+  "applied": false
+ }
+}

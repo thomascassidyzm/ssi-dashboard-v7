@@ -133,7 +133,9 @@ async function main() {
   const api = JSON.parse(fs.readFileSync(seedsFile, 'utf8'));
   const p = plan(api);
   const only = process.env.ONLY ? new Set(process.env.ONLY.split(',')) : null;
-  const changes = only ? p.changes.filter((c) => only.has(c.id)) : p.changes;
+  // SKIP: rows held as "mismatch" — another job changed them after this job planned them; never overwritten
+  const skip = new Set((process.env.SKIP || '').split(',').filter(Boolean));
+  const changes = (only ? p.changes.filter((c) => only.has(c.id)) : p.changes).filter((c) => !skip.has(c.id));
   fs.writeFileSync(path.join(outDir, 'plan.json'), JSON.stringify(p, null, 1));
   console.log(`plan: ${p.changes.length} change, ${p.held.length} held${only ? `; this run ${changes.length}` : ''}`);
   const z = zut(api, p.changes); console.log(`new ZUT clashes: ${z.length}`); for (const x of z) console.log('  ZUT', JSON.stringify(x));
@@ -183,13 +185,19 @@ async function main() {
   const b = ops(api, changes, clips);
   for (const h of b.held) console.log('  HELD', h.id, h.why);
   fs.writeFileSync(path.join(outDir, 'batch-ops.json'), JSON.stringify(b.ops, null, 1));
-  const dry = await post(`${POPTY}/api/production/${COURSE}/edit-batch`, { ops: b.ops, previewTiles: true });
-  console.log(`batch dry run ${dry.status} ${dry.body.error || ''} ${dry.body.code || ''} (${b.ops.length} ops)`);
-  if (dry.status !== 200) { fs.writeFileSync(path.join(outDir, 'dry-failed.json'), JSON.stringify(dry.body, null, 1)); return; }
-  if (process.env.APPLY_CONFIRM !== '1') return;
-  const ap = await post(`${POPTY}/api/production/${COURSE}/edit-batch`, { ops: b.ops, apply: true });
-  fs.writeFileSync(path.join(outDir, `applied-${ap.body.event_id || 'failed'}.json`), JSON.stringify({ status: ap.status, changes, held: b.held, response: ap.body }, null, 1));
-  console.log(`APPLIED ${ap.status} event ${ap.body.event_id} ${ap.body.error || ''}`);
+  // Popty takes at most 100 ops a request: 3 ops a row (text + two clips), 33 rows a chunk, each chunk dry-run then applied
+  for (let i = 0, n = 1; i < b.ops.length; i += 99, n++) {
+    const chunk = b.ops.slice(i, i + 99);
+    const dry = await post(`${POPTY}/api/production/${COURSE}/edit-batch`, { ops: chunk, previewTiles: true });
+    console.log(`chunk ${n} dry run ${dry.status} ${dry.body.error || ''} ${dry.body.code || ''} (${chunk.length} ops)`);
+    if (dry.status !== 200) { fs.writeFileSync(path.join(outDir, `dry-failed-${n}.json`), JSON.stringify(dry.body, null, 1)); return; }
+    if (process.env.APPLY_CONFIRM !== '1') continue;
+    const ap = await post(`${POPTY}/api/production/${COURSE}/edit-batch`, { ops: chunk, apply: true });
+    fs.writeFileSync(path.join(outDir, `applied-${n}-${ap.body.event_id || 'failed'}.json`), JSON.stringify({ status: ap.status, ops: chunk, response: ap.body }, null, 1));
+    console.log(`chunk ${n} APPLIED ${ap.status} event ${ap.body.event_id} ${ap.body.error || ''}`);
+    if (ap.status !== 200) return;
+  }
+  fs.writeFileSync(path.join(outDir, 'held.json'), JSON.stringify(b.held, null, 1));
 }
 if (require.main === module) main().catch((e) => { console.error(e.stack || e.message); process.exit(1); });
 module.exports = { rewrite, plan, zut, ops };
