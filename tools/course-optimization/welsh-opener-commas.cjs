@@ -153,7 +153,23 @@ function decompositionWithComma(dec, oldTarget, end) {
   return null;
 }
 
-module.exports = { classify, decompositionWithComma, OPENERS };
+// Rows Aran ruled on one by one (2026-12-02) where the general rule cannot tell: the comma goes in both languages.
+// S1429L01U07 "sdim ots, byddai hynny'n berffaith" / "it doesn't matter, that would be perfect" ("that" is a
+// demonstrative here, not "it doesn't matter that …"). S1528L01U07 "sdim ots mwy na thebyg" stays as it is.
+const ARAN_ADD = new Set(['cym_sv2_for_eng:S1429L01U07']);
+
+/** classify(), with Aran's row-by-row rulings on top. */
+function classifyRow(id, known, target) {
+  const v = classify(known, target);
+  if (!ARAN_ADD.has(id) || v.verdict === 'change') return v;
+  for (const o of OPENERS) {
+    const cy = openerEnd(target, o.cy), en = openerEnd(known, o.en);
+    if (!cy || !en) continue;
+    return { verdict: 'change', kind: o.kind, newTarget: cy.hasComma ? null : withComma(target, cy), newKnown: en.hasComma ? null : withComma(known, en), cyEnd: cy.end };
+  }
+  return v;
+}
+
 
 /** Row by row: each row's relabels, then the row (carrying its own clip ids), then its re-links. */
 function groupByRow(ops) {
@@ -175,7 +191,7 @@ function groupByRow(ops) {
   return out;
 }
 
-module.exports = { classify, decompositionWithComma, groupByRow, OPENERS };
+module.exports = { classify, classifyRow, decompositionWithComma, groupByRow, OPENERS };
 
 if (require.main === module) {
   const argv = process.argv.slice(2);
@@ -227,7 +243,7 @@ if (require.main === module) {
     const chg = [], edges = [], decomp = new Map(), phraseById = new Map();
     for (const s of data.seeds) for (const l of s.legos || []) for (const p of l.basket_phrases || []) {
       phraseById.set(p.id, p);
-      const v = classify(p.known_text, p.target_text);
+      const v = classifyRow(p.id, p.known_text, p.target_text);
       if (v.verdict === 'edge') edges.push({ id: p.id, known: p.known_text, target: p.target_text, kind: v.kind, why: v.why, status: p.status });
       if (v.verdict !== 'change' || (only && !only.has(p.id))) continue;
       chg.push({ kind: 'phrase', id: p.id, known: p.known_text, target: p.target_text, newKnown: v.newKnown, newTarget: v.newTarget, audio: audio(p), opener: v.kind, status: p.status });

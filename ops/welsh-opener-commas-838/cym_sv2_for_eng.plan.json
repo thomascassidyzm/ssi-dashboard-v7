@@ -10396,6 +10396,21 @@
   },
   {
    "kind": "phrase",
+   "id": "cym_sv2_for_eng:S1429L01U07",
+   "known": "it doesn't matter that would be perfect",
+   "target": "sdim ots byddai hynny’n berffaith",
+   "newKnown": "it doesn't matter, that would be perfect",
+   "newTarget": "sdim ots, byddai hynny’n berffaith",
+   "audio": {
+    "known": "1f13c9a0-3291-4dde-be46-566a72f3827a",
+    "target1": null,
+    "target2": "875ed9e9-254b-4f5d-8e50-53b3e80a688b"
+   },
+   "opener": "does not matter",
+   "status": "draft"
+  },
+  {
+   "kind": "phrase",
    "id": "cym_sv2_for_eng:S1430L01B02",
    "known": "unfortunately that wouldn’t be possible",
    "target": "yn anffodus fyddai hynny ddim yn bosib",
@@ -11298,14 +11313,6 @@
  "holds": [],
  "edges": [
   {
-   "id": "cym_sv2_for_eng:S1429L01U07",
-   "known": "it doesn't matter that would be perfect",
-   "target": "sdim ots byddai hynny’n berffaith",
-   "kind": "does not matter",
-   "why": "English \"that\" binds the opener into the clause, the Welsh does not",
-   "status": "draft"
-  },
-  {
    "id": "cym_sv2_for_eng:S1528L01U07",
    "known": "it probably doesn’t matter",
    "target": "sdim ots mwy na thebyg",
@@ -11322,6 +11329,6 @@
   "664b603e-a573-49d5-b82d-4721c7dcc2d8",
   "dfca7fdb-b274-4cac-8084-d260d17938f9"
  ],
- "relabel": 1477,
+ "relabel": 1479,
  "relink": 7
 }
