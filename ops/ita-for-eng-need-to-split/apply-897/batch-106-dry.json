@@ -1,0 +1,550 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0106L03",
+   "set": {
+    "known_text": "we just have to work hard",
+    "components": [
+     {
+      "known": "we just have to",
+      "target": "dobbiamo solo"
+     },
+     {
+      "known": "to work hard",
+      "target": "lavorare sodo"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "we just need to work hard",
+    "target_text": "dobbiamo solo lavorare sodo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0106L03",
+   "slot": "known",
+   "audio_id": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L02U01",
+   "set": {
+    "known_text": "we don't have to feel happy"
+   },
+   "expect": {
+    "known_text": "we don't need to feel happy",
+    "target_text": "non dobbiamo sentirci felici"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L02U01",
+   "slot": "known",
+   "audio_id": "cf69872e-6ee9-4ba0-a9e1-b66194ec7526"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03B01",
+   "set": {
+    "known_text": "we just have to work hard"
+   },
+   "expect": {
+    "known_text": "we just need to work hard",
+    "target_text": "dobbiamo solo lavorare sodo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03B01",
+   "slot": "known",
+   "audio_id": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0106L01",
+   "kind": "lego",
+   "status": "already",
+   "after": "we don't have to feel"
+  },
+  {
+   "id": "S0106L03",
+   "kind": "lego",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "we just need to work hard",
+   "after": "we just have to work hard",
+   "italian": "dobbiamo solo lavorare sodo",
+   "old_clip": "9c37dd18-4166-4166-93dd-b77e9cb717e1",
+   "clip": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1",
+   "source": "rendered",
+   "chars": 25,
+   "would": 25,
+   "rederived": false,
+   "components": [
+    {
+     "known": "we just have to",
+     "target": "dobbiamo solo"
+    },
+    {
+     "known": "to work hard",
+     "target": "lavorare sodo"
+    }
+   ]
+  },
+  {
+   "id": "intro:S0106L01",
+   "kind": "intro",
+   "status": "already",
+   "after": "The Italian for: 'we don't have to feel', is:"
+  },
+  {
+   "id": "intro:S0106L03",
+   "kind": "intro",
+   "status": "already",
+   "after": "The Italian for: 'we just have to work hard', is:"
+  },
+  {
+   "id": "S0106L01B01",
+   "kind": "build",
+   "status": "already",
+   "after": "we don't have to feel"
+  },
+  {
+   "id": "S0106L01B03",
+   "kind": "build",
+   "status": "already",
+   "after": "we don't have to feel like this"
+  },
+  {
+   "id": "S0106L01B04",
+   "kind": "build",
+   "status": "already",
+   "after": "we don't have to feel that way"
+  },
+  {
+   "id": "S0106L01U01",
+   "kind": "use",
+   "status": "already",
+   "after": "we don't have to feel anything"
+  },
+  {
+   "id": "S0106L01U02",
+   "kind": "use",
+   "status": "already",
+   "after": "we don't have to feel like that"
+  },
+  {
+   "id": "S0106L01U03",
+   "kind": "use",
+   "status": "already",
+   "after": "I think we don't have to feel anything"
+  },
+  {
+   "id": "S0106L01U04",
+   "kind": "use",
+   "status": "already",
+   "after": "we don't have to feel like that when you speak quickly"
+  },
+  {
+   "id": "S0106L01U05",
+   "kind": "use",
+   "status": "already",
+   "after": "we don't have to feel that way now"
+  },
+  {
+   "id": "S0106L01U06",
+   "kind": "use",
+   "status": "already",
+   "after": "that is why we don't have to feel anything"
+  },
+  {
+   "id": "S0106L01U08",
+   "kind": "use",
+   "status": "already",
+   "after": "we don't have to feel very good"
+  },
+  {
+   "id": "S0106L02U01",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L02",
+   "before": "we don't need to feel happy",
+   "after": "we don't have to feel happy",
+   "italian": "non dobbiamo sentirci felici",
+   "old_clip": "a8824e38-c8c2-444c-84d5-02dc22bb4512",
+   "clip": "cf69872e-6ee9-4ba0-a9e1-b66194ec7526",
+   "source": "rendered",
+   "chars": 27,
+   "would": 27,
+   "rederived": false
+  },
+  {
+   "id": "S0106L02U08",
+   "kind": "use",
+   "status": "already",
+   "after": "we don't have to feel happy now"
+  },
+  {
+   "id": "S0106L03B01",
+   "kind": "build",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "we just need to work hard",
+   "after": "we just have to work hard",
+   "italian": "dobbiamo solo lavorare sodo",
+   "old_clip": "9c37dd18-4166-4166-93dd-b77e9cb717e1",
+   "clip": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03B04",
+   "kind": "build",
+   "status": "already",
+   "after": "we just have to work hard today"
+  },
+  {
+   "id": "S0106L03C01",
+   "kind": "component",
+   "status": "already",
+   "after": "we just have to"
+  },
+  {
+   "id": "S0106L03U01",
+   "kind": "use",
+   "status": "already",
+   "after": "I think that we just have to work hard"
+  },
+  {
+   "id": "S0106L03U03",
+   "kind": "use",
+   "status": "already",
+   "after": "that is why we just have to work hard"
+  },
+  {
+   "id": "S0106L03U04",
+   "kind": "use",
+   "status": "already",
+   "after": "we don't have to feel happy we just have to work hard"
+  },
+  {
+   "id": "S0106L03U05",
+   "kind": "use",
+   "status": "already",
+   "after": "we just have to work hard and learn"
+  },
+  {
+   "id": "S0106L03U06",
+   "kind": "use",
+   "status": "already",
+   "after": "we just have to work hard now"
+  },
+  {
+   "id": "S0106L03U07",
+   "kind": "use",
+   "status": "already",
+   "after": "we just have to work hard to understand"
+  },
+  {
+   "id": "S0106L03U08",
+   "kind": "use",
+   "status": "already",
+   "after": "if we want to speak Italian, we just have to work hard"
+  },
+  {
+   "id": "seed106",
+   "kind": "seed",
+   "status": "already",
+   "after": "we don't have to feel happy, we just have to work hard"
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0106L03"
+    },
+    "before": {
+     "id": "5ec7277b-0223-487e-9b8b-97a2903bdc0e",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": "S0106L03",
+     "known_text": "we just need to work hard",
+     "components": [
+      {
+       "known": "we just need",
+       "target": "dobbiamo solo"
+      },
+      {
+       "known": "to work hard",
+       "target": "lavorare sodo"
+      }
+     ],
+     "target_text": "dobbiamo solo lavorare sodo",
+     "known_audio_id": "9c37dd18-4166-4166-93dd-b77e9cb717e1",
+     "target1_audio_id": "72d3e8a6-5275-464d-99cc-1a07059299c4",
+     "target2_audio_id": "875027f7-bbca-4da3-b17f-d0f35d92ee4d",
+     "presentation_audio_id": "bd1a9b1b-b173-4fe4-8837-42776b113dae"
+    },
+    "after": {
+     "id": "5ec7277b-0223-487e-9b8b-97a2903bdc0e",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": "S0106L03",
+     "known_text": "we just have to work hard",
+     "components": [
+      {
+       "known": "we just have to",
+       "target": "dobbiamo solo"
+      },
+      {
+       "known": "to work hard",
+       "target": "lavorare sodo"
+      }
+     ],
+     "target_text": "dobbiamo solo lavorare sodo",
+     "known_audio_id": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1",
+     "target1_audio_id": "72d3e8a6-5275-464d-99cc-1a07059299c4",
+     "target2_audio_id": "875027f7-bbca-4da3-b17f-d0f35d92ee4d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0106L03"
+    },
+    "before": {
+     "id": "5ec7277b-0223-487e-9b8b-97a2903bdc0e",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": "S0106L03",
+     "known_audio_id": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1",
+     "known_text": "we just have to work hard",
+     "target_text": "dobbiamo solo lavorare sodo",
+     "target1_audio_id": "72d3e8a6-5275-464d-99cc-1a07059299c4",
+     "target2_audio_id": "875027f7-bbca-4da3-b17f-d0f35d92ee4d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "5ec7277b-0223-487e-9b8b-97a2903bdc0e",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": "S0106L03",
+     "known_audio_id": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1",
+     "known_text": "we just have to work hard",
+     "target_text": "dobbiamo solo lavorare sodo",
+     "target1_audio_id": "72d3e8a6-5275-464d-99cc-1a07059299c4",
+     "target2_audio_id": "875027f7-bbca-4da3-b17f-d0f35d92ee4d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L02U01",
+     "seed_number": 106,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't need to feel happy",
+     "target_text": "non dobbiamo sentirci felici",
+     "known_audio_id": "a8824e38-c8c2-444c-84d5-02dc22bb4512",
+     "target1_audio_id": "74951329-20c7-4da6-82a9-ff60a9d02a5f",
+     "target2_audio_id": "e7c5ebbd-0ba7-44ff-9ba1-ae76241a601f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L02U01",
+     "seed_number": 106,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't have to feel happy",
+     "target_text": "non dobbiamo sentirci felici",
+     "known_audio_id": "cf69872e-6ee9-4ba0-a9e1-b66194ec7526",
+     "target1_audio_id": "74951329-20c7-4da6-82a9-ff60a9d02a5f",
+     "target2_audio_id": "e7c5ebbd-0ba7-44ff-9ba1-ae76241a601f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L02U01",
+     "seed_number": 106,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "cf69872e-6ee9-4ba0-a9e1-b66194ec7526",
+     "known_text": "we don't have to feel happy",
+     "target_text": "non dobbiamo sentirci felici",
+     "target1_audio_id": "74951329-20c7-4da6-82a9-ff60a9d02a5f",
+     "target2_audio_id": "e7c5ebbd-0ba7-44ff-9ba1-ae76241a601f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L02U01",
+     "seed_number": 106,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "cf69872e-6ee9-4ba0-a9e1-b66194ec7526",
+     "known_text": "we don't have to feel happy",
+     "target_text": "non dobbiamo sentirci felici",
+     "target1_audio_id": "74951329-20c7-4da6-82a9-ff60a9d02a5f",
+     "target2_audio_id": "e7c5ebbd-0ba7-44ff-9ba1-ae76241a601f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03B01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just need to work hard",
+     "target_text": "dobbiamo solo lavorare sodo",
+     "known_audio_id": "9c37dd18-4166-4166-93dd-b77e9cb717e1",
+     "target1_audio_id": "72d3e8a6-5275-464d-99cc-1a07059299c4",
+     "target2_audio_id": "875027f7-bbca-4da3-b17f-d0f35d92ee4d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03B01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just have to work hard",
+     "target_text": "dobbiamo solo lavorare sodo",
+     "known_audio_id": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1",
+     "target1_audio_id": "72d3e8a6-5275-464d-99cc-1a07059299c4",
+     "target2_audio_id": "875027f7-bbca-4da3-b17f-d0f35d92ee4d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03B01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1",
+     "known_text": "we just have to work hard",
+     "target_text": "dobbiamo solo lavorare sodo",
+     "target1_audio_id": "72d3e8a6-5275-464d-99cc-1a07059299c4",
+     "target2_audio_id": "875027f7-bbca-4da3-b17f-d0f35d92ee4d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03B01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "d3feee87-8338-4fe7-a80c-ffc312b0d3e1",
+     "known_text": "we just have to work hard",
+     "target_text": "dobbiamo solo lavorare sodo",
+     "target1_audio_id": "72d3e8a6-5275-464d-99cc-1a07059299c4",
+     "target2_audio_id": "875027f7-bbca-4da3-b17f-d0f35d92ee4d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0106L03"
+     ]
+    },
+    "skipped": true,
+    "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03B01",
+    "set": {
+     "known_text": "we just need to work hard",
+     "known_audio_id": "9c37dd18-4166-4166-93dd-b77e9cb717e1"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L02U01",
+    "set": {
+     "known_text": "we don't need to feel happy",
+     "known_audio_id": "a8824e38-c8c2-444c-84d5-02dc22bb4512"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "5ec7277b-0223-487e-9b8b-97a2903bdc0e",
+    "set": {
+     "known_text": "we just need to work hard",
+     "components": [
+      {
+       "known": "we just need",
+       "target": "dobbiamo solo"
+      },
+      {
+       "known": "to work hard",
+       "target": "lavorare sodo"
+      }
+     ],
+     "known_audio_id": "9c37dd18-4166-4166-93dd-b77e9cb717e1",
+     "presentation_audio_id": "bd1a9b1b-b173-4fe4-8837-42776b113dae"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

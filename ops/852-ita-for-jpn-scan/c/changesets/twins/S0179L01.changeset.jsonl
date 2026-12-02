@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-twins-S0179L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0179L01 into a different frame, new clips linked","computed_from":"plans/twins.plan.json + renders/twins.jsonl","created_at":"2026-12-02T14:00:12.474Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0179L01U04","set":{"known_text":"終わったら何をするつもりですか？","target_text":"cosa vai a fare dopo che hai finito?"},"expect":{"known_text":"明日の午後何をするつもりですか","target_text":"cosa vai a fare domani pomeriggio?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0179L01U04","slot":"known","audio_id":"16e857bc-b401-4689-b146-ad333ff84885"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0179L01U04","slot":"target1","audio_id":"863bf605-b8d6-4976-a9ed-7c3783b93f37"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0179L01U04","slot":"target2","audio_id":"694b8310-7e18-46be-a136-98d273ff06be"}

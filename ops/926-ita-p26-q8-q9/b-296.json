@@ -1,0 +1,184 @@
+{
+ "ops": [
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 296,
+    "lego_index": 2,
+    "known_text": "I needed",
+    "target_text": "avevo bisogno di",
+    "type": "A",
+    "is_new": true,
+    "status": "draft",
+    "known_audio_id": "e84fc1e6-76f3-4051-aa63-7c2aaafc65b5",
+    "target1_audio_id": "73cec2da-6fcd-4d60-b1bd-a5cf3006712e",
+    "target2_audio_id": "b073392b-1726-4b54-975d-c1cf2d7f6b5e",
+    "presentation_audio_id": "302ef440-f129-47ed-8467-848963c87ba3"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0296L02B01",
+    "course_code": "ita_for_eng",
+    "seed_number": 296,
+    "lego_index": 2,
+    "position": 1,
+    "known_text": "I needed",
+    "target_text": "avevo bisogno di",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 16,
+    "lego_count": 1,
+    "known_audio_id": "e84fc1e6-76f3-4051-aa63-7c2aaafc65b5",
+    "target1_audio_id": "73cec2da-6fcd-4d60-b1bd-a5cf3006712e",
+    "target2_audio_id": "b073392b-1726-4b54-975d-c1cf2d7f6b5e"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0296L02B02",
+    "course_code": "ita_for_eng",
+    "seed_number": 296,
+    "lego_index": 2,
+    "position": 2,
+    "known_text": "I needed more time",
+    "target_text": "avevo bisogno di più tempo",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO I needed"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "word_count": 26,
+    "lego_count": 2,
+    "known_audio_id": "773218fb-4a1d-4772-bb6c-ca02deddb4fe",
+    "target1_audio_id": "c0c97e18-8ef2-4495-ad6c-9ea1414cf6bc",
+    "target2_audio_id": "1bcb676d-b2e2-4503-8945-ab6ffe9bfa22"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0296L02U01",
+    "course_code": "ita_for_eng",
+    "seed_number": 296,
+    "lego_index": 2,
+    "position": 3,
+    "known_text": "I needed money",
+    "target_text": "avevo bisogno di soldi",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO I needed"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "word_count": 22,
+    "lego_count": 2,
+    "known_audio_id": "845e8853-af27-4ce9-8679-a72d4c6e6e7b",
+    "target1_audio_id": "986ace31-1dd2-4057-a19d-c882d95ac1b3",
+    "target2_audio_id": "bc60f367-527c-4c2d-9f72-7273fdfb87b6"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0296L02U02",
+    "course_code": "ita_for_eng",
+    "seed_number": 296,
+    "lego_index": 2,
+    "position": 4,
+    "known_text": "I needed something",
+    "target_text": "avevo bisogno di qualcosa",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO I needed"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "word_count": 25,
+    "lego_count": 2,
+    "known_audio_id": "cfae322f-1a36-4b90-89ef-314d6f9e66f6",
+    "target1_audio_id": "2f68191c-4be7-464f-bdd9-61ff67d95af8",
+    "target2_audio_id": "f5ba4705-aa1c-4790-b47b-60ad9dccad47"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0296L02U03",
+    "course_code": "ita_for_eng",
+    "seed_number": 296,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "I needed time",
+    "target_text": "avevo bisogno di tempo",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO I needed"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "word_count": 22,
+    "lego_count": 2,
+    "known_audio_id": "1f244411-1200-47a3-9ba7-f5ba0b031c46",
+    "target1_audio_id": "1c648c85-43b7-430f-96f2-cc878aa2e4f4",
+    "target2_audio_id": "545ceec0-bdbf-43eb-8ba9-1d865a29fd84"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0296L02U04",
+    "course_code": "ita_for_eng",
+    "seed_number": 296,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "I said that I needed a little more time",
+    "target_text": "ho detto che avevo bisogno di un po' più di tempo",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 Kai Q8 2 Dec: new LEGO I needed"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 49,
+    "lego_count": 5,
+    "known_audio_id": "4bfe6b50-a115-4016-a9e4-74a1d9c668af",
+    "target1_audio_id": "a99fa5b0-84cf-4193-8637-2e728dd9ea7e",
+    "target2_audio_id": "2e6031eb-1f92-44b3-bf3b-7a8d4eaca618"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "302ef440-f129-47ed-8467-848963c87ba3",
+   "set": {
+    "lego_id": "S0296L02"
+   }
+  }
+ ],
+ "kai_go": "Kai 2 Dec 12:36Z audit d/db923b9c Q8: 'Seeds 424, 188 and 296 as recommended? Y'",
+ "reason": "cs #926: Kai 2 Dec 12:36Z audit d/db923b9c Q8: 'Seeds 424, 188 and 296 as recommended? Y'"
+}

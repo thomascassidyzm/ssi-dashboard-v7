@@ -1,0 +1,3318 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0106L01",
+   "set": {
+    "known_text": "we don't have to feel",
+    "components": [
+     {
+      "known": "we don't have to feel",
+      "target": "non dobbiamo sentirci"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "we don't need to feel",
+    "target_text": "non dobbiamo sentirci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0106L01",
+   "slot": "known",
+   "audio_id": "a383a4a7-6138-4c01-a266-1a20c413fb5f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01B01",
+   "set": {
+    "known_text": "we don't have to feel"
+   },
+   "expect": {
+    "known_text": "we don't need to feel",
+    "target_text": "non dobbiamo sentirci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01B01",
+   "slot": "known",
+   "audio_id": "a383a4a7-6138-4c01-a266-1a20c413fb5f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01B03",
+   "set": {
+    "known_text": "we don't have to feel like this"
+   },
+   "expect": {
+    "known_text": "we don't need to feel like this",
+    "target_text": "non dobbiamo sentirci così"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01B03",
+   "slot": "known",
+   "audio_id": "e92a4d06-4223-4df2-a494-a891eefa743c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01B04",
+   "set": {
+    "known_text": "we don't have to feel that way"
+   },
+   "expect": {
+    "known_text": "we don't need to feel that way",
+    "target_text": "non dobbiamo sentirci in questo modo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01B04",
+   "slot": "known",
+   "audio_id": "46db74c2-2dac-4b0f-ae97-a74d3bbb28f3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01U01",
+   "set": {
+    "known_text": "we don't have to feel anything"
+   },
+   "expect": {
+    "known_text": "we don't need to feel anything",
+    "target_text": "non dobbiamo sentirci niente"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01U01",
+   "slot": "known",
+   "audio_id": "3875f340-cde1-4145-bdcd-57e0255ecf4b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01U02",
+   "set": {
+    "known_text": "we don't have to feel like that"
+   },
+   "expect": {
+    "known_text": "we don't need to feel like that",
+    "target_text": "non dobbiamo sentirci così"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01U02",
+   "slot": "known",
+   "audio_id": "d0efb1ee-2ceb-4d67-9321-f748ee264ae5"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01U03",
+   "set": {
+    "known_text": "I think we don't have to feel anything"
+   },
+   "expect": {
+    "known_text": "I think we don't need to feel anything",
+    "target_text": "penso che non dobbiamo sentirci niente"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01U03",
+   "slot": "known",
+   "audio_id": "3c3cf8e6-9ff2-426a-8206-065684aa037e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01U04",
+   "set": {
+    "known_text": "we don't have to feel like that when you speak quickly"
+   },
+   "expect": {
+    "known_text": "we don't need to feel like that when you speak quickly",
+    "target_text": "non dobbiamo sentirci così quando parli velocemente"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01U04",
+   "slot": "known",
+   "audio_id": "2f198c1c-7c19-4dee-ad31-8cea4091f484"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01U05",
+   "set": {
+    "known_text": "we don't have to feel that way now"
+   },
+   "expect": {
+    "known_text": "we don't need to feel that way now",
+    "target_text": "non dobbiamo sentirci così adesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01U05",
+   "slot": "known",
+   "audio_id": "9d0af590-0d1c-4e57-af94-88bebe6ea9f7"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01U06",
+   "set": {
+    "known_text": "that is why we don't have to feel anything"
+   },
+   "expect": {
+    "known_text": "that is why we don't need to feel anything",
+    "target_text": "ecco perché non dobbiamo sentirci niente"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01U06",
+   "slot": "known",
+   "audio_id": "56972f26-6526-48ab-bde8-0a3e89beeded"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L01U08",
+   "set": {
+    "known_text": "we don't have to feel very good"
+   },
+   "expect": {
+    "known_text": "we don't need to feel very good",
+    "target_text": "non dobbiamo sentirci molto bene"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L01U08",
+   "slot": "known",
+   "audio_id": "2485d34e-3633-4119-b6b2-3a6fe883f081"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L02U08",
+   "set": {
+    "known_text": "we don't have to feel happy now"
+   },
+   "expect": {
+    "known_text": "we don't need to feel happy now",
+    "target_text": "non dobbiamo sentirci felici adesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L02U08",
+   "slot": "known",
+   "audio_id": "3adf1462-7caf-4664-a8f1-55caf763658c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03B04",
+   "set": {
+    "known_text": "we just have to work hard today"
+   },
+   "expect": {
+    "known_text": "we just need to work hard today",
+    "target_text": "dobbiamo solo lavorare sodo oggi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03B04",
+   "slot": "known",
+   "audio_id": "9c9c8591-9b92-4c21-a79c-0851ea1ee1f4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03C01",
+   "set": {
+    "known_text": "we just have to"
+   },
+   "expect": {
+    "known_text": "we just need",
+    "target_text": "dobbiamo solo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03C01",
+   "slot": "known",
+   "audio_id": "f96e57e8-921b-40a4-866b-b7fceaeec801"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03U01",
+   "set": {
+    "known_text": "I think that we just have to work hard"
+   },
+   "expect": {
+    "known_text": "I think that we just need to work hard",
+    "target_text": "penso che dobbiamo solo lavorare sodo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03U01",
+   "slot": "known",
+   "audio_id": "29183998-0582-4236-ab76-99a4ba4a6160"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03U03",
+   "set": {
+    "known_text": "that is why we just have to work hard"
+   },
+   "expect": {
+    "known_text": "that is why we just need to work hard",
+    "target_text": "ecco perché dobbiamo solo lavorare sodo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03U03",
+   "slot": "known",
+   "audio_id": "77950bba-1780-48c3-b190-9c18d75d9521"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03U04",
+   "set": {
+    "known_text": "we don't have to feel happy we just have to work hard"
+   },
+   "expect": {
+    "known_text": "we don't need to feel happy we just need to work hard",
+    "target_text": "non dobbiamo sentirci felici dobbiamo solo lavorare sodo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03U04",
+   "slot": "known",
+   "audio_id": "1aef833d-e637-48c4-afdc-2e8184b173df"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03U05",
+   "set": {
+    "known_text": "we just have to work hard and learn"
+   },
+   "expect": {
+    "known_text": "we just need to work hard and learn",
+    "target_text": "dobbiamo solo lavorare sodo e imparare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03U05",
+   "slot": "known",
+   "audio_id": "41772a41-7f07-4e50-aee9-b87e9bb90ada"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03U06",
+   "set": {
+    "known_text": "we just have to work hard now"
+   },
+   "expect": {
+    "known_text": "we just need to work hard now",
+    "target_text": "dobbiamo solo lavorare sodo adesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03U06",
+   "slot": "known",
+   "audio_id": "daad3cf0-c887-4341-9272-a03ada470748"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03U07",
+   "set": {
+    "known_text": "we just have to work hard to understand"
+   },
+   "expect": {
+    "known_text": "we just need to work hard to understand",
+    "target_text": "dobbiamo solo lavorare sodo per capire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03U07",
+   "slot": "known",
+   "audio_id": "314855c2-f13a-4523-a27e-64cd233c2c76"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0106L03U08",
+   "set": {
+    "known_text": "if we want to speak Italian, we just have to work hard"
+   },
+   "expect": {
+    "known_text": "if we want to speak Italian, we just need to work hard",
+    "target_text": "se vogliamo parlare italiano, dobbiamo solo lavorare sodo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0106L03U08",
+   "slot": "known",
+   "audio_id": "4e68afe8-d2e9-4d90-81b6-9afe150842c7"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 106,
+   "set": {
+    "known_text": "we don't have to feel happy, we just have to work hard"
+   },
+   "expect": {
+    "known_text": "we don't need to feel happy, we just need to work hard",
+    "target_text": "non dobbiamo sentirci felici, dobbiamo solo lavorare sodo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 106,
+   "slot": "known",
+   "audio_id": "eeec8505-81aa-413f-b061-f6c7c0393cb9"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0106L01",
+   "kind": "lego",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel",
+   "after": "we don't have to feel",
+   "italian": "non dobbiamo sentirci",
+   "old_clip": "1229000e-2345-4188-a72b-fd74bf962a51",
+   "clip": "a383a4a7-6138-4c01-a266-1a20c413fb5f",
+   "source": "rendered",
+   "chars": 21,
+   "would": 21,
+   "rederived": false,
+   "components": [
+    {
+     "known": "we don't have to feel",
+     "target": "non dobbiamo sentirci"
+    }
+   ]
+  },
+  {
+   "id": "intro:S0106L01",
+   "kind": "intro",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "The Italian for: 'we don't need to feel', is:",
+   "after": "The Italian for: 'we don't have to feel', is:",
+   "italian": "non dobbiamo sentirci",
+   "old_clip": "4d5db46e-dec6-4e3d-bd4b-455fd5c4ba1e",
+   "clip": "99f69a7d-f825-46a4-ab08-a354192110dd",
+   "source": "rendered",
+   "chars": 45,
+   "would": 45,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "intro:S0106L03",
+   "kind": "intro",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "The Italian for: 'we just need to work hard', is:",
+   "after": "The Italian for: 'we just have to work hard', is:",
+   "italian": "dobbiamo solo lavorare sodo",
+   "old_clip": "74cdb81a-4dad-459f-a799-cec8c07d78a9",
+   "clip": "bd1a9b1b-b173-4fe4-8837-42776b113dae",
+   "source": "rendered",
+   "chars": 49,
+   "would": 49,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0106L01B01",
+   "kind": "build",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel",
+   "after": "we don't have to feel",
+   "italian": "non dobbiamo sentirci",
+   "old_clip": "1229000e-2345-4188-a72b-fd74bf962a51",
+   "clip": "a383a4a7-6138-4c01-a266-1a20c413fb5f",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0106L01B03",
+   "kind": "build",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel like this",
+   "after": "we don't have to feel like this",
+   "italian": "non dobbiamo sentirci così",
+   "old_clip": "a1549c41-3776-4582-bbf6-03c0d32cffb8",
+   "clip": "e92a4d06-4223-4df2-a494-a891eefa743c",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0106L01B04",
+   "kind": "build",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel that way",
+   "after": "we don't have to feel that way",
+   "italian": "non dobbiamo sentirci in questo modo",
+   "old_clip": "c9b95d33-e6a3-4ec4-a4a9-8444c6b5b772",
+   "clip": "46db74c2-2dac-4b0f-ae97-a74d3bbb28f3",
+   "source": "rendered",
+   "chars": 30,
+   "would": 30,
+   "rederived": false
+  },
+  {
+   "id": "S0106L01U01",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel anything",
+   "after": "we don't have to feel anything",
+   "italian": "non dobbiamo sentirci niente",
+   "old_clip": "67b7a939-ea89-42c4-b811-c749a48edc9f",
+   "clip": "3875f340-cde1-4145-bdcd-57e0255ecf4b",
+   "source": "rendered",
+   "chars": 30,
+   "would": 30,
+   "rederived": false
+  },
+  {
+   "id": "S0106L01U02",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel like that",
+   "after": "we don't have to feel like that",
+   "italian": "non dobbiamo sentirci così",
+   "old_clip": "fe1ac852-1062-4c3f-a84f-ef0113b661c9",
+   "clip": "d0efb1ee-2ceb-4d67-9321-f748ee264ae5",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0106L01U03",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "I think we don't need to feel anything",
+   "after": "I think we don't have to feel anything",
+   "italian": "penso che non dobbiamo sentirci niente",
+   "old_clip": "aa5b35a5-118c-4643-800c-2323d4759acd",
+   "clip": "3c3cf8e6-9ff2-426a-8206-065684aa037e",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0106L01U04",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel like that when you speak quickly",
+   "after": "we don't have to feel like that when you speak quickly",
+   "italian": "non dobbiamo sentirci così quando parli velocemente",
+   "old_clip": "d4f2699e-c999-4a1c-8455-e45ed3e15b8f",
+   "clip": "2f198c1c-7c19-4dee-ad31-8cea4091f484",
+   "source": "rendered",
+   "chars": 54,
+   "would": 54,
+   "rederived": true
+  },
+  {
+   "id": "S0106L01U05",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel that way now",
+   "after": "we don't have to feel that way now",
+   "italian": "non dobbiamo sentirci così adesso",
+   "old_clip": "1ea476b3-1434-4cb0-ac5a-c097e33a6c5e",
+   "clip": "9d0af590-0d1c-4e57-af94-88bebe6ea9f7",
+   "source": "rendered",
+   "chars": 34,
+   "would": 34,
+   "rederived": false
+  },
+  {
+   "id": "S0106L01U06",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "that is why we don't need to feel anything",
+   "after": "that is why we don't have to feel anything",
+   "italian": "ecco perché non dobbiamo sentirci niente",
+   "old_clip": "58e666a0-9afc-4372-9875-2c4bb591f435",
+   "clip": "56972f26-6526-48ab-bde8-0a3e89beeded",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": false
+  },
+  {
+   "id": "S0106L01U08",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L01",
+   "before": "we don't need to feel very good",
+   "after": "we don't have to feel very good",
+   "italian": "non dobbiamo sentirci molto bene",
+   "old_clip": "b9af79a5-8aab-4e45-83d1-ce57e73d4631",
+   "clip": "2485d34e-3633-4119-b6b2-3a6fe883f081",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0106L02U08",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L02",
+   "before": "we don't need to feel happy now",
+   "after": "we don't have to feel happy now",
+   "italian": "non dobbiamo sentirci felici adesso",
+   "old_clip": "b21c8d6f-a293-424e-83d4-15fae24b316d",
+   "clip": "3adf1462-7caf-4664-a8f1-55caf763658c",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03B04",
+   "kind": "build",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "we just need to work hard today",
+   "after": "we just have to work hard today",
+   "italian": "dobbiamo solo lavorare sodo oggi",
+   "old_clip": "271e78c5-b40b-4c56-a6e2-55b26c6cee07",
+   "clip": "9c9c8591-9b92-4c21-a79c-0851ea1ee1f4",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03C01",
+   "kind": "component",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "we just need",
+   "after": "we just have to",
+   "italian": "dobbiamo solo",
+   "old_clip": "3a20abe0-6fb7-43a2-8658-2fde35abc52c",
+   "clip": "f96e57e8-921b-40a4-866b-b7fceaeec801",
+   "source": "rendered",
+   "chars": 15,
+   "would": 15,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03U01",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "I think that we just need to work hard",
+   "after": "I think that we just have to work hard",
+   "italian": "penso che dobbiamo solo lavorare sodo",
+   "old_clip": "56b45ed6-ede7-4215-92ea-d4396aa67767",
+   "clip": "29183998-0582-4236-ab76-99a4ba4a6160",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": true
+  },
+  {
+   "id": "S0106L03U03",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "that is why we just need to work hard",
+   "after": "that is why we just have to work hard",
+   "italian": "ecco perché dobbiamo solo lavorare sodo",
+   "old_clip": "3b7c1ef6-484b-49e3-ba04-f870ffb4e5e7",
+   "clip": "77950bba-1780-48c3-b190-9c18d75d9521",
+   "source": "rendered",
+   "chars": 37,
+   "would": 37,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03U04",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "we don't need to feel happy we just need to work hard",
+   "after": "we don't have to feel happy we just have to work hard",
+   "italian": "non dobbiamo sentirci felici dobbiamo solo lavorare sodo",
+   "old_clip": "e5c3264d-245f-4ca1-82b8-9d9d8801c69a",
+   "clip": "1aef833d-e637-48c4-afdc-2e8184b173df",
+   "source": "rendered",
+   "chars": 53,
+   "would": 53,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03U05",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "we just need to work hard and learn",
+   "after": "we just have to work hard and learn",
+   "italian": "dobbiamo solo lavorare sodo e imparare",
+   "old_clip": "db9cb0e2-cfd6-499f-820e-d830d333f603",
+   "clip": "41772a41-7f07-4e50-aee9-b87e9bb90ada",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03U06",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "we just need to work hard now",
+   "after": "we just have to work hard now",
+   "italian": "dobbiamo solo lavorare sodo adesso",
+   "old_clip": "651d7ebe-8666-46db-b0bf-3e02921ce897",
+   "clip": "daad3cf0-c887-4341-9272-a03ada470748",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03U07",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "we just need to work hard to understand",
+   "after": "we just have to work hard to understand",
+   "italian": "dobbiamo solo lavorare sodo per capire",
+   "old_clip": "a2d50174-8511-417f-8aa9-04b543cc4760",
+   "clip": "314855c2-f13a-4523-a27e-64cd233c2c76",
+   "source": "rendered",
+   "chars": 39,
+   "would": 39,
+   "rederived": false
+  },
+  {
+   "id": "S0106L03U08",
+   "kind": "use",
+   "seed": 106,
+   "lego": "S0106L03",
+   "before": "if we want to speak Italian, we just need to work hard",
+   "after": "if we want to speak Italian, we just have to work hard",
+   "italian": "se vogliamo parlare italiano, dobbiamo solo lavorare sodo",
+   "old_clip": "29617da9-9fa0-4f06-9f43-7df1687c07d3",
+   "clip": "4e68afe8-d2e9-4d90-81b6-9afe150842c7",
+   "source": "rendered",
+   "chars": 54,
+   "would": 54,
+   "rederived": true
+  },
+  {
+   "id": "seed106",
+   "kind": "seed",
+   "seed": 106,
+   "lego": "",
+   "before": "we don't need to feel happy, we just need to work hard",
+   "after": "we don't have to feel happy, we just have to work hard",
+   "italian": "non dobbiamo sentirci felici, dobbiamo solo lavorare sodo",
+   "old_clip": "0635331a-9468-4b80-8ed7-727b8e725ddb",
+   "clip": "eeec8505-81aa-413f-b061-f6c7c0393cb9",
+   "source": "rendered",
+   "chars": 54,
+   "would": 54,
+   "rederived": false
+  }
+ ],
+ "held": [
+  {
+   "id": "S0106L03",
+   "kind": "lego",
+   "live_known": "we just need to work hard",
+   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"we just have to work hard\" is already recorded in eng — 2 clip(s): 4648caea-9afa-49af-8e50-2cd848b15f83 (voice azure_en-GB-RyanNeural, eng_for_deu target2); 40a82eb5-d540-4c73-81b7-fdcee8853618 (voice azure_en-GB-SoniaNeural, eng_for_deu target1). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+  },
+  {
+   "id": "S0106L02U01",
+   "kind": "use",
+   "live_known": "we don't need to feel happy",
+   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"we don't have to feel happy\" is already recorded in eng — 2 clip(s): 45d4eb03-fef2-4c6f-b371-533975640041 (voice azure_en-GB-RyanNeural, eng_for_deu target2); 193684ef-5978-4d08-9d5d-a29542cfd96c (voice azure_en-GB-SoniaNeural, eng_for_deu target1). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+  },
+  {
+   "id": "S0106L03B01",
+   "kind": "build",
+   "live_known": "we just need to work hard",
+   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"we just have to work hard\" is already recorded in eng — 2 clip(s): 4648caea-9afa-49af-8e50-2cd848b15f83 (voice azure_en-GB-RyanNeural, eng_for_deu target2); 40a82eb5-d540-4c73-81b7-fdcee8853618 (voice azure_en-GB-SoniaNeural, eng_for_deu target1). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "ba60adcf-edf9-4dfd-a92b-45bb06b4a2a2",
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0106L01"
+    },
+    "before": {
+     "id": "f9e7901f-d835-4294-b965-01f149ae6907",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": "S0106L01",
+     "known_text": "we don't need to feel",
+     "components": [
+      {
+       "known": "we don't need to feel",
+       "target": "non dobbiamo sentirci"
+      }
+     ],
+     "target_text": "non dobbiamo sentirci",
+     "known_audio_id": "1229000e-2345-4188-a72b-fd74bf962a51",
+     "target1_audio_id": "7b43995f-3ca0-42db-9f24-fe0cac8e2e9c",
+     "target2_audio_id": "7f8b5544-8644-4e03-8c53-c43eed1f4223",
+     "presentation_audio_id": "99f69a7d-f825-46a4-ab08-a354192110dd"
+    },
+    "after": {
+     "id": "f9e7901f-d835-4294-b965-01f149ae6907",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": "S0106L01",
+     "known_text": "we don't have to feel",
+     "components": [
+      {
+       "known": "we don't have to feel",
+       "target": "non dobbiamo sentirci"
+      }
+     ],
+     "target_text": "non dobbiamo sentirci",
+     "known_audio_id": "a383a4a7-6138-4c01-a266-1a20c413fb5f",
+     "target1_audio_id": "7b43995f-3ca0-42db-9f24-fe0cac8e2e9c",
+     "target2_audio_id": "7f8b5544-8644-4e03-8c53-c43eed1f4223",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0106L01"
+    },
+    "before": {
+     "id": "f9e7901f-d835-4294-b965-01f149ae6907",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": "S0106L01",
+     "known_audio_id": "a383a4a7-6138-4c01-a266-1a20c413fb5f",
+     "known_text": "we don't have to feel",
+     "target_text": "non dobbiamo sentirci",
+     "target1_audio_id": "7b43995f-3ca0-42db-9f24-fe0cac8e2e9c",
+     "target2_audio_id": "7f8b5544-8644-4e03-8c53-c43eed1f4223",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "f9e7901f-d835-4294-b965-01f149ae6907",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": "S0106L01",
+     "known_audio_id": "a383a4a7-6138-4c01-a266-1a20c413fb5f",
+     "known_text": "we don't have to feel",
+     "target_text": "non dobbiamo sentirci",
+     "target1_audio_id": "7b43995f-3ca0-42db-9f24-fe0cac8e2e9c",
+     "target2_audio_id": "7f8b5544-8644-4e03-8c53-c43eed1f4223",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01B01",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to feel",
+     "target_text": "non dobbiamo sentirci",
+     "known_audio_id": "1229000e-2345-4188-a72b-fd74bf962a51",
+     "target1_audio_id": "7b43995f-3ca0-42db-9f24-fe0cac8e2e9c",
+     "target2_audio_id": "7f8b5544-8644-4e03-8c53-c43eed1f4223",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01B01",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to feel",
+     "target_text": "non dobbiamo sentirci",
+     "known_audio_id": "a383a4a7-6138-4c01-a266-1a20c413fb5f",
+     "target1_audio_id": "7b43995f-3ca0-42db-9f24-fe0cac8e2e9c",
+     "target2_audio_id": "7f8b5544-8644-4e03-8c53-c43eed1f4223",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01B01",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a383a4a7-6138-4c01-a266-1a20c413fb5f",
+     "known_text": "we don't have to feel",
+     "target_text": "non dobbiamo sentirci",
+     "target1_audio_id": "7b43995f-3ca0-42db-9f24-fe0cac8e2e9c",
+     "target2_audio_id": "7f8b5544-8644-4e03-8c53-c43eed1f4223",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01B01",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "a383a4a7-6138-4c01-a266-1a20c413fb5f",
+     "known_text": "we don't have to feel",
+     "target_text": "non dobbiamo sentirci",
+     "target1_audio_id": "7b43995f-3ca0-42db-9f24-fe0cac8e2e9c",
+     "target2_audio_id": "7f8b5544-8644-4e03-8c53-c43eed1f4223",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01B03",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to feel like this",
+     "target_text": "non dobbiamo sentirci così",
+     "known_audio_id": "a1549c41-3776-4582-bbf6-03c0d32cffb8",
+     "target1_audio_id": "9bdfcd9f-f564-4c33-b056-41c62f9f670c",
+     "target2_audio_id": "5eee04a4-d365-48ef-bb79-1248feae1930",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01B03",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to feel like this",
+     "target_text": "non dobbiamo sentirci così",
+     "known_audio_id": "e92a4d06-4223-4df2-a494-a891eefa743c",
+     "target1_audio_id": "9bdfcd9f-f564-4c33-b056-41c62f9f670c",
+     "target2_audio_id": "5eee04a4-d365-48ef-bb79-1248feae1930",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01B03",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e92a4d06-4223-4df2-a494-a891eefa743c",
+     "known_text": "we don't have to feel like this",
+     "target_text": "non dobbiamo sentirci così",
+     "target1_audio_id": "9bdfcd9f-f564-4c33-b056-41c62f9f670c",
+     "target2_audio_id": "5eee04a4-d365-48ef-bb79-1248feae1930",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01B03",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "e92a4d06-4223-4df2-a494-a891eefa743c",
+     "known_text": "we don't have to feel like this",
+     "target_text": "non dobbiamo sentirci così",
+     "target1_audio_id": "9bdfcd9f-f564-4c33-b056-41c62f9f670c",
+     "target2_audio_id": "5eee04a4-d365-48ef-bb79-1248feae1930",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01B04",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to feel that way",
+     "target_text": "non dobbiamo sentirci in questo modo",
+     "known_audio_id": "c9b95d33-e6a3-4ec4-a4a9-8444c6b5b772",
+     "target1_audio_id": "9dcd54ef-02d5-446d-a6e3-e56dcc42df95",
+     "target2_audio_id": "8cfa312c-803e-469d-bc02-8a2b3bc58d4d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01B04",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to feel that way",
+     "target_text": "non dobbiamo sentirci in questo modo",
+     "known_audio_id": "46db74c2-2dac-4b0f-ae97-a74d3bbb28f3",
+     "target1_audio_id": "9dcd54ef-02d5-446d-a6e3-e56dcc42df95",
+     "target2_audio_id": "8cfa312c-803e-469d-bc02-8a2b3bc58d4d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01B04",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "46db74c2-2dac-4b0f-ae97-a74d3bbb28f3",
+     "known_text": "we don't have to feel that way",
+     "target_text": "non dobbiamo sentirci in questo modo",
+     "target1_audio_id": "9dcd54ef-02d5-446d-a6e3-e56dcc42df95",
+     "target2_audio_id": "8cfa312c-803e-469d-bc02-8a2b3bc58d4d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01B04",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "46db74c2-2dac-4b0f-ae97-a74d3bbb28f3",
+     "known_text": "we don't have to feel that way",
+     "target_text": "non dobbiamo sentirci in questo modo",
+     "target1_audio_id": "9dcd54ef-02d5-446d-a6e3-e56dcc42df95",
+     "target2_audio_id": "8cfa312c-803e-469d-bc02-8a2b3bc58d4d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U01",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to feel anything",
+     "target_text": "non dobbiamo sentirci niente",
+     "known_audio_id": "67b7a939-ea89-42c4-b811-c749a48edc9f",
+     "target1_audio_id": "3274a222-fa83-4773-92cc-e65fd12bbf2e",
+     "target2_audio_id": "d7f4d9af-27bd-42a4-ac53-16aa68d8a826",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U01",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to feel anything",
+     "target_text": "non dobbiamo sentirci niente",
+     "known_audio_id": "3875f340-cde1-4145-bdcd-57e0255ecf4b",
+     "target1_audio_id": "3274a222-fa83-4773-92cc-e65fd12bbf2e",
+     "target2_audio_id": "d7f4d9af-27bd-42a4-ac53-16aa68d8a826",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U01",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3875f340-cde1-4145-bdcd-57e0255ecf4b",
+     "known_text": "we don't have to feel anything",
+     "target_text": "non dobbiamo sentirci niente",
+     "target1_audio_id": "3274a222-fa83-4773-92cc-e65fd12bbf2e",
+     "target2_audio_id": "d7f4d9af-27bd-42a4-ac53-16aa68d8a826",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U01",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3875f340-cde1-4145-bdcd-57e0255ecf4b",
+     "known_text": "we don't have to feel anything",
+     "target_text": "non dobbiamo sentirci niente",
+     "target1_audio_id": "3274a222-fa83-4773-92cc-e65fd12bbf2e",
+     "target2_audio_id": "d7f4d9af-27bd-42a4-ac53-16aa68d8a826",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U02",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to feel like that",
+     "target_text": "non dobbiamo sentirci così",
+     "known_audio_id": "fe1ac852-1062-4c3f-a84f-ef0113b661c9",
+     "target1_audio_id": "9bdfcd9f-f564-4c33-b056-41c62f9f670c",
+     "target2_audio_id": "5eee04a4-d365-48ef-bb79-1248feae1930",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U02",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to feel like that",
+     "target_text": "non dobbiamo sentirci così",
+     "known_audio_id": "d0efb1ee-2ceb-4d67-9321-f748ee264ae5",
+     "target1_audio_id": "9bdfcd9f-f564-4c33-b056-41c62f9f670c",
+     "target2_audio_id": "5eee04a4-d365-48ef-bb79-1248feae1930",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U02",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d0efb1ee-2ceb-4d67-9321-f748ee264ae5",
+     "known_text": "we don't have to feel like that",
+     "target_text": "non dobbiamo sentirci così",
+     "target1_audio_id": "9bdfcd9f-f564-4c33-b056-41c62f9f670c",
+     "target2_audio_id": "5eee04a4-d365-48ef-bb79-1248feae1930",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U02",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d0efb1ee-2ceb-4d67-9321-f748ee264ae5",
+     "known_text": "we don't have to feel like that",
+     "target_text": "non dobbiamo sentirci così",
+     "target1_audio_id": "9bdfcd9f-f564-4c33-b056-41c62f9f670c",
+     "target2_audio_id": "5eee04a4-d365-48ef-bb79-1248feae1930",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U03",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think we don't need to feel anything",
+     "target_text": "penso che non dobbiamo sentirci niente",
+     "known_audio_id": "aa5b35a5-118c-4643-800c-2323d4759acd",
+     "target1_audio_id": "75fd341b-fc5b-49db-9c69-f264de42fe9a",
+     "target2_audio_id": "658f88c9-111f-4363-97bd-442c6bd9f708",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U03",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think we don't have to feel anything",
+     "target_text": "penso che non dobbiamo sentirci niente",
+     "known_audio_id": "3c3cf8e6-9ff2-426a-8206-065684aa037e",
+     "target1_audio_id": "75fd341b-fc5b-49db-9c69-f264de42fe9a",
+     "target2_audio_id": "658f88c9-111f-4363-97bd-442c6bd9f708",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U03",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3c3cf8e6-9ff2-426a-8206-065684aa037e",
+     "known_text": "I think we don't have to feel anything",
+     "target_text": "penso che non dobbiamo sentirci niente",
+     "target1_audio_id": "75fd341b-fc5b-49db-9c69-f264de42fe9a",
+     "target2_audio_id": "658f88c9-111f-4363-97bd-442c6bd9f708",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U03",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3c3cf8e6-9ff2-426a-8206-065684aa037e",
+     "known_text": "I think we don't have to feel anything",
+     "target_text": "penso che non dobbiamo sentirci niente",
+     "target1_audio_id": "75fd341b-fc5b-49db-9c69-f264de42fe9a",
+     "target2_audio_id": "658f88c9-111f-4363-97bd-442c6bd9f708",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U04",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to feel like that when you speak quickly",
+     "target_text": "non dobbiamo sentirci così quando parli velocemente",
+     "known_audio_id": "d4f2699e-c999-4a1c-8455-e45ed3e15b8f",
+     "target1_audio_id": "69bae22d-aa8a-4ca7-babd-f204be6e9cdd",
+     "target2_audio_id": "754662a7-50e2-46f8-8192-4c537fb70476",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U04",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to feel like that when you speak quickly",
+     "target_text": "non dobbiamo sentirci così quando parli velocemente",
+     "known_audio_id": "2f198c1c-7c19-4dee-ad31-8cea4091f484",
+     "target1_audio_id": "69bae22d-aa8a-4ca7-babd-f204be6e9cdd",
+     "target2_audio_id": "754662a7-50e2-46f8-8192-4c537fb70476",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U04",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2f198c1c-7c19-4dee-ad31-8cea4091f484",
+     "known_text": "we don't have to feel like that when you speak quickly",
+     "target_text": "non dobbiamo sentirci così quando parli velocemente",
+     "target1_audio_id": "69bae22d-aa8a-4ca7-babd-f204be6e9cdd",
+     "target2_audio_id": "754662a7-50e2-46f8-8192-4c537fb70476",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U04",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2f198c1c-7c19-4dee-ad31-8cea4091f484",
+     "known_text": "we don't have to feel like that when you speak quickly",
+     "target_text": "non dobbiamo sentirci così quando parli velocemente",
+     "target1_audio_id": "69bae22d-aa8a-4ca7-babd-f204be6e9cdd",
+     "target2_audio_id": "754662a7-50e2-46f8-8192-4c537fb70476",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U05",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to feel that way now",
+     "target_text": "non dobbiamo sentirci così adesso",
+     "known_audio_id": "1ea476b3-1434-4cb0-ac5a-c097e33a6c5e",
+     "target1_audio_id": "a8736540-4f95-4b7d-9094-1b7d3c60fe06",
+     "target2_audio_id": "cccb867c-c4e0-4a75-8208-11759cede2bc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U05",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to feel that way now",
+     "target_text": "non dobbiamo sentirci così adesso",
+     "known_audio_id": "9d0af590-0d1c-4e57-af94-88bebe6ea9f7",
+     "target1_audio_id": "a8736540-4f95-4b7d-9094-1b7d3c60fe06",
+     "target2_audio_id": "cccb867c-c4e0-4a75-8208-11759cede2bc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U05",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9d0af590-0d1c-4e57-af94-88bebe6ea9f7",
+     "known_text": "we don't have to feel that way now",
+     "target_text": "non dobbiamo sentirci così adesso",
+     "target1_audio_id": "a8736540-4f95-4b7d-9094-1b7d3c60fe06",
+     "target2_audio_id": "cccb867c-c4e0-4a75-8208-11759cede2bc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U05",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "9d0af590-0d1c-4e57-af94-88bebe6ea9f7",
+     "known_text": "we don't have to feel that way now",
+     "target_text": "non dobbiamo sentirci così adesso",
+     "target1_audio_id": "a8736540-4f95-4b7d-9094-1b7d3c60fe06",
+     "target2_audio_id": "cccb867c-c4e0-4a75-8208-11759cede2bc",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U06",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "that is why we don't need to feel anything",
+     "target_text": "ecco perché non dobbiamo sentirci niente",
+     "known_audio_id": "58e666a0-9afc-4372-9875-2c4bb591f435",
+     "target1_audio_id": "dcd8259d-46c6-41b1-84f7-560fd76bfc35",
+     "target2_audio_id": "bbb27c54-a1f6-46f3-82c1-02b98fe4cca7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U06",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "that is why we don't have to feel anything",
+     "target_text": "ecco perché non dobbiamo sentirci niente",
+     "known_audio_id": "56972f26-6526-48ab-bde8-0a3e89beeded",
+     "target1_audio_id": "dcd8259d-46c6-41b1-84f7-560fd76bfc35",
+     "target2_audio_id": "bbb27c54-a1f6-46f3-82c1-02b98fe4cca7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U06",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "56972f26-6526-48ab-bde8-0a3e89beeded",
+     "known_text": "that is why we don't have to feel anything",
+     "target_text": "ecco perché non dobbiamo sentirci niente",
+     "target1_audio_id": "dcd8259d-46c6-41b1-84f7-560fd76bfc35",
+     "target2_audio_id": "bbb27c54-a1f6-46f3-82c1-02b98fe4cca7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U06",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "56972f26-6526-48ab-bde8-0a3e89beeded",
+     "known_text": "that is why we don't have to feel anything",
+     "target_text": "ecco perché non dobbiamo sentirci niente",
+     "target1_audio_id": "dcd8259d-46c6-41b1-84f7-560fd76bfc35",
+     "target2_audio_id": "bbb27c54-a1f6-46f3-82c1-02b98fe4cca7",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U08",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to feel very good",
+     "target_text": "non dobbiamo sentirci molto bene",
+     "known_audio_id": "b9af79a5-8aab-4e45-83d1-ce57e73d4631",
+     "target1_audio_id": "8f9d89fd-7490-4aca-9a6b-01b4e20b5c82",
+     "target2_audio_id": "a28e579c-6e62-49fe-aaab-edc58c8e6ae4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U08",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to feel very good",
+     "target_text": "non dobbiamo sentirci molto bene",
+     "known_audio_id": "2485d34e-3633-4119-b6b2-3a6fe883f081",
+     "target1_audio_id": "8f9d89fd-7490-4aca-9a6b-01b4e20b5c82",
+     "target2_audio_id": "a28e579c-6e62-49fe-aaab-edc58c8e6ae4",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L01U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L01U08",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2485d34e-3633-4119-b6b2-3a6fe883f081",
+     "known_text": "we don't have to feel very good",
+     "target_text": "non dobbiamo sentirci molto bene",
+     "target1_audio_id": "8f9d89fd-7490-4aca-9a6b-01b4e20b5c82",
+     "target2_audio_id": "a28e579c-6e62-49fe-aaab-edc58c8e6ae4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L01U08",
+     "seed_number": 106,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2485d34e-3633-4119-b6b2-3a6fe883f081",
+     "known_text": "we don't have to feel very good",
+     "target_text": "non dobbiamo sentirci molto bene",
+     "target1_audio_id": "8f9d89fd-7490-4aca-9a6b-01b4e20b5c82",
+     "target2_audio_id": "a28e579c-6e62-49fe-aaab-edc58c8e6ae4",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L02U08",
+     "seed_number": 106,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't need to feel happy now",
+     "target_text": "non dobbiamo sentirci felici adesso",
+     "known_audio_id": "b21c8d6f-a293-424e-83d4-15fae24b316d",
+     "target1_audio_id": "7367d876-25b8-4476-8dbe-823a06041ef9",
+     "target2_audio_id": "380bb9c1-67c6-414f-aa1f-c20ba2d7533c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L02U08",
+     "seed_number": 106,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we don't have to feel happy now",
+     "target_text": "non dobbiamo sentirci felici adesso",
+     "known_audio_id": "3adf1462-7caf-4664-a8f1-55caf763658c",
+     "target1_audio_id": "7367d876-25b8-4476-8dbe-823a06041ef9",
+     "target2_audio_id": "380bb9c1-67c6-414f-aa1f-c20ba2d7533c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L02U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L02U08",
+     "seed_number": 106,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3adf1462-7caf-4664-a8f1-55caf763658c",
+     "known_text": "we don't have to feel happy now",
+     "target_text": "non dobbiamo sentirci felici adesso",
+     "target1_audio_id": "7367d876-25b8-4476-8dbe-823a06041ef9",
+     "target2_audio_id": "380bb9c1-67c6-414f-aa1f-c20ba2d7533c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L02U08",
+     "seed_number": 106,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "3adf1462-7caf-4664-a8f1-55caf763658c",
+     "known_text": "we don't have to feel happy now",
+     "target_text": "non dobbiamo sentirci felici adesso",
+     "target1_audio_id": "7367d876-25b8-4476-8dbe-823a06041ef9",
+     "target2_audio_id": "380bb9c1-67c6-414f-aa1f-c20ba2d7533c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03B04",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just need to work hard today",
+     "target_text": "dobbiamo solo lavorare sodo oggi",
+     "known_audio_id": "271e78c5-b40b-4c56-a6e2-55b26c6cee07",
+     "target1_audio_id": "26175375-68c8-482d-97e4-9bb7596dcb9a",
+     "target2_audio_id": "5263ae69-6a8f-4727-8e24-d83324bded7b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03B04",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just have to work hard today",
+     "target_text": "dobbiamo solo lavorare sodo oggi",
+     "known_audio_id": "9c9c8591-9b92-4c21-a79c-0851ea1ee1f4",
+     "target1_audio_id": "26175375-68c8-482d-97e4-9bb7596dcb9a",
+     "target2_audio_id": "5263ae69-6a8f-4727-8e24-d83324bded7b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03B04",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "9c9c8591-9b92-4c21-a79c-0851ea1ee1f4",
+     "known_text": "we just have to work hard today",
+     "target_text": "dobbiamo solo lavorare sodo oggi",
+     "target1_audio_id": "26175375-68c8-482d-97e4-9bb7596dcb9a",
+     "target2_audio_id": "5263ae69-6a8f-4727-8e24-d83324bded7b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03B04",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "9c9c8591-9b92-4c21-a79c-0851ea1ee1f4",
+     "known_text": "we just have to work hard today",
+     "target_text": "dobbiamo solo lavorare sodo oggi",
+     "target1_audio_id": "26175375-68c8-482d-97e4-9bb7596dcb9a",
+     "target2_audio_id": "5263ae69-6a8f-4727-8e24-d83324bded7b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03C01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just need",
+     "target_text": "dobbiamo solo",
+     "known_audio_id": "3a20abe0-6fb7-43a2-8658-2fde35abc52c",
+     "target1_audio_id": "1fd64600-74bf-47a0-bc4d-dba7caf51377",
+     "target2_audio_id": "25c53037-3c20-4502-b256-494ffba0290a",
+     "presentation_audio_id": "369876f9-2b05-4037-a7c7-6fa026b2c467"
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03C01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just have to",
+     "target_text": "dobbiamo solo",
+     "known_audio_id": "f96e57e8-921b-40a4-866b-b7fceaeec801",
+     "target1_audio_id": "1fd64600-74bf-47a0-bc4d-dba7caf51377",
+     "target2_audio_id": "25c53037-3c20-4502-b256-494ffba0290a",
+     "presentation_audio_id": "369876f9-2b05-4037-a7c7-6fa026b2c467"
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03C01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03C01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "f96e57e8-921b-40a4-866b-b7fceaeec801",
+     "known_text": "we just have to",
+     "target_text": "dobbiamo solo",
+     "target1_audio_id": "1fd64600-74bf-47a0-bc4d-dba7caf51377",
+     "target2_audio_id": "25c53037-3c20-4502-b256-494ffba0290a",
+     "presentation_audio_id": "369876f9-2b05-4037-a7c7-6fa026b2c467"
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03C01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "f96e57e8-921b-40a4-866b-b7fceaeec801",
+     "known_text": "we just have to",
+     "target_text": "dobbiamo solo",
+     "target1_audio_id": "1fd64600-74bf-47a0-bc4d-dba7caf51377",
+     "target2_audio_id": "25c53037-3c20-4502-b256-494ffba0290a",
+     "presentation_audio_id": "369876f9-2b05-4037-a7c7-6fa026b2c467"
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I think that we just need to work hard",
+     "target_text": "penso che dobbiamo solo lavorare sodo",
+     "known_audio_id": "56b45ed6-ede7-4215-92ea-d4396aa67767",
+     "target1_audio_id": "57db77b6-8ddc-47ac-8e43-abdf3c6994dd",
+     "target2_audio_id": "4fe317be-75c1-4b9d-bc5c-c7e16f776307",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "I think that we just have to work hard",
+     "target_text": "penso che dobbiamo solo lavorare sodo",
+     "known_audio_id": "29183998-0582-4236-ab76-99a4ba4a6160",
+     "target1_audio_id": "57db77b6-8ddc-47ac-8e43-abdf3c6994dd",
+     "target2_audio_id": "4fe317be-75c1-4b9d-bc5c-c7e16f776307",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "29183998-0582-4236-ab76-99a4ba4a6160",
+     "known_text": "I think that we just have to work hard",
+     "target_text": "penso che dobbiamo solo lavorare sodo",
+     "target1_audio_id": "57db77b6-8ddc-47ac-8e43-abdf3c6994dd",
+     "target2_audio_id": "4fe317be-75c1-4b9d-bc5c-c7e16f776307",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U01",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "29183998-0582-4236-ab76-99a4ba4a6160",
+     "known_text": "I think that we just have to work hard",
+     "target_text": "penso che dobbiamo solo lavorare sodo",
+     "target1_audio_id": "57db77b6-8ddc-47ac-8e43-abdf3c6994dd",
+     "target2_audio_id": "4fe317be-75c1-4b9d-bc5c-c7e16f776307",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U03",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "that is why we just need to work hard",
+     "target_text": "ecco perché dobbiamo solo lavorare sodo",
+     "known_audio_id": "3b7c1ef6-484b-49e3-ba04-f870ffb4e5e7",
+     "target1_audio_id": "a780622c-18a3-4e2f-8fe5-259bd874c167",
+     "target2_audio_id": "1ffe5bbb-b601-4286-9196-e8eac6f44941",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U03",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "that is why we just have to work hard",
+     "target_text": "ecco perché dobbiamo solo lavorare sodo",
+     "known_audio_id": "77950bba-1780-48c3-b190-9c18d75d9521",
+     "target1_audio_id": "a780622c-18a3-4e2f-8fe5-259bd874c167",
+     "target2_audio_id": "1ffe5bbb-b601-4286-9196-e8eac6f44941",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U03",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "77950bba-1780-48c3-b190-9c18d75d9521",
+     "known_text": "that is why we just have to work hard",
+     "target_text": "ecco perché dobbiamo solo lavorare sodo",
+     "target1_audio_id": "a780622c-18a3-4e2f-8fe5-259bd874c167",
+     "target2_audio_id": "1ffe5bbb-b601-4286-9196-e8eac6f44941",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U03",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "77950bba-1780-48c3-b190-9c18d75d9521",
+     "known_text": "that is why we just have to work hard",
+     "target_text": "ecco perché dobbiamo solo lavorare sodo",
+     "target1_audio_id": "a780622c-18a3-4e2f-8fe5-259bd874c167",
+     "target2_audio_id": "1ffe5bbb-b601-4286-9196-e8eac6f44941",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U04",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we don't need to feel happy we just need to work hard",
+     "target_text": "non dobbiamo sentirci felici dobbiamo solo lavorare sodo",
+     "known_audio_id": "e5c3264d-245f-4ca1-82b8-9d9d8801c69a",
+     "target1_audio_id": "8720857f-a778-40ce-bdc4-835e3ad90a3b",
+     "target2_audio_id": "67b314b0-a373-453e-ad5b-a792419c2f77",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U04",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we don't have to feel happy we just have to work hard",
+     "target_text": "non dobbiamo sentirci felici dobbiamo solo lavorare sodo",
+     "known_audio_id": "1aef833d-e637-48c4-afdc-2e8184b173df",
+     "target1_audio_id": "8720857f-a778-40ce-bdc4-835e3ad90a3b",
+     "target2_audio_id": "67b314b0-a373-453e-ad5b-a792419c2f77",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U04",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "1aef833d-e637-48c4-afdc-2e8184b173df",
+     "known_text": "we don't have to feel happy we just have to work hard",
+     "target_text": "non dobbiamo sentirci felici dobbiamo solo lavorare sodo",
+     "target1_audio_id": "8720857f-a778-40ce-bdc4-835e3ad90a3b",
+     "target2_audio_id": "67b314b0-a373-453e-ad5b-a792419c2f77",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U04",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "1aef833d-e637-48c4-afdc-2e8184b173df",
+     "known_text": "we don't have to feel happy we just have to work hard",
+     "target_text": "non dobbiamo sentirci felici dobbiamo solo lavorare sodo",
+     "target1_audio_id": "8720857f-a778-40ce-bdc4-835e3ad90a3b",
+     "target2_audio_id": "67b314b0-a373-453e-ad5b-a792419c2f77",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U05",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just need to work hard and learn",
+     "target_text": "dobbiamo solo lavorare sodo e imparare",
+     "known_audio_id": "db9cb0e2-cfd6-499f-820e-d830d333f603",
+     "target1_audio_id": "dca282f8-d229-4f96-b53d-848a62c08daa",
+     "target2_audio_id": "be1753c3-d201-4b26-8bda-244646d17983",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U05",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just have to work hard and learn",
+     "target_text": "dobbiamo solo lavorare sodo e imparare",
+     "known_audio_id": "41772a41-7f07-4e50-aee9-b87e9bb90ada",
+     "target1_audio_id": "dca282f8-d229-4f96-b53d-848a62c08daa",
+     "target2_audio_id": "be1753c3-d201-4b26-8bda-244646d17983",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U05",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "41772a41-7f07-4e50-aee9-b87e9bb90ada",
+     "known_text": "we just have to work hard and learn",
+     "target_text": "dobbiamo solo lavorare sodo e imparare",
+     "target1_audio_id": "dca282f8-d229-4f96-b53d-848a62c08daa",
+     "target2_audio_id": "be1753c3-d201-4b26-8bda-244646d17983",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U05",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "41772a41-7f07-4e50-aee9-b87e9bb90ada",
+     "known_text": "we just have to work hard and learn",
+     "target_text": "dobbiamo solo lavorare sodo e imparare",
+     "target1_audio_id": "dca282f8-d229-4f96-b53d-848a62c08daa",
+     "target2_audio_id": "be1753c3-d201-4b26-8bda-244646d17983",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 36,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U06",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just need to work hard now",
+     "target_text": "dobbiamo solo lavorare sodo adesso",
+     "known_audio_id": "651d7ebe-8666-46db-b0bf-3e02921ce897",
+     "target1_audio_id": "28eb2e2c-4cbd-4eac-a6b7-97722d207c31",
+     "target2_audio_id": "7d7bd7cd-f2d7-4fc6-abd6-ac2cb7fc74bc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U06",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just have to work hard now",
+     "target_text": "dobbiamo solo lavorare sodo adesso",
+     "known_audio_id": "daad3cf0-c887-4341-9272-a03ada470748",
+     "target1_audio_id": "28eb2e2c-4cbd-4eac-a6b7-97722d207c31",
+     "target2_audio_id": "7d7bd7cd-f2d7-4fc6-abd6-ac2cb7fc74bc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U06",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "daad3cf0-c887-4341-9272-a03ada470748",
+     "known_text": "we just have to work hard now",
+     "target_text": "dobbiamo solo lavorare sodo adesso",
+     "target1_audio_id": "28eb2e2c-4cbd-4eac-a6b7-97722d207c31",
+     "target2_audio_id": "7d7bd7cd-f2d7-4fc6-abd6-ac2cb7fc74bc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U06",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "daad3cf0-c887-4341-9272-a03ada470748",
+     "known_text": "we just have to work hard now",
+     "target_text": "dobbiamo solo lavorare sodo adesso",
+     "target1_audio_id": "28eb2e2c-4cbd-4eac-a6b7-97722d207c31",
+     "target2_audio_id": "7d7bd7cd-f2d7-4fc6-abd6-ac2cb7fc74bc",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 38,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U07",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just need to work hard to understand",
+     "target_text": "dobbiamo solo lavorare sodo per capire",
+     "known_audio_id": "a2d50174-8511-417f-8aa9-04b543cc4760",
+     "target1_audio_id": "0e6769b9-9b8b-488a-b3bf-698ef07108ab",
+     "target2_audio_id": "24d9215e-e45d-4c05-a413-9e5649ec907d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U07",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we just have to work hard to understand",
+     "target_text": "dobbiamo solo lavorare sodo per capire",
+     "known_audio_id": "314855c2-f13a-4523-a27e-64cd233c2c76",
+     "target1_audio_id": "0e6769b9-9b8b-488a-b3bf-698ef07108ab",
+     "target2_audio_id": "24d9215e-e45d-4c05-a413-9e5649ec907d",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U07",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "314855c2-f13a-4523-a27e-64cd233c2c76",
+     "known_text": "we just have to work hard to understand",
+     "target_text": "dobbiamo solo lavorare sodo per capire",
+     "target1_audio_id": "0e6769b9-9b8b-488a-b3bf-698ef07108ab",
+     "target2_audio_id": "24d9215e-e45d-4c05-a413-9e5649ec907d",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U07",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "314855c2-f13a-4523-a27e-64cd233c2c76",
+     "known_text": "we just have to work hard to understand",
+     "target_text": "dobbiamo solo lavorare sodo per capire",
+     "target1_audio_id": "0e6769b9-9b8b-488a-b3bf-698ef07108ab",
+     "target2_audio_id": "24d9215e-e45d-4c05-a413-9e5649ec907d",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 40,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U08",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "if we want to speak Italian, we just need to work hard",
+     "target_text": "se vogliamo parlare italiano, dobbiamo solo lavorare sodo",
+     "known_audio_id": "29617da9-9fa0-4f06-9f43-7df1687c07d3",
+     "target1_audio_id": "d65b800f-82cb-4c04-ae57-447fc8e28993",
+     "target2_audio_id": "87dcc6b2-79cc-4f1d-8681-1c39c8ee3db3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U08",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "if we want to speak Italian, we just have to work hard",
+     "target_text": "se vogliamo parlare italiano, dobbiamo solo lavorare sodo",
+     "known_audio_id": "4e68afe8-d2e9-4d90-81b6-9afe150842c7",
+     "target1_audio_id": "d65b800f-82cb-4c04-ae57-447fc8e28993",
+     "target2_audio_id": "87dcc6b2-79cc-4f1d-8681-1c39c8ee3db3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0106L03U08"
+    },
+    "before": {
+     "id": "ita_for_eng:S0106L03U08",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "4e68afe8-d2e9-4d90-81b6-9afe150842c7",
+     "known_text": "if we want to speak Italian, we just have to work hard",
+     "target_text": "se vogliamo parlare italiano, dobbiamo solo lavorare sodo",
+     "target1_audio_id": "d65b800f-82cb-4c04-ae57-447fc8e28993",
+     "target2_audio_id": "87dcc6b2-79cc-4f1d-8681-1c39c8ee3db3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0106L03U08",
+     "seed_number": 106,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "4e68afe8-d2e9-4d90-81b6-9afe150842c7",
+     "known_text": "if we want to speak Italian, we just have to work hard",
+     "target_text": "se vogliamo parlare italiano, dobbiamo solo lavorare sodo",
+     "target1_audio_id": "d65b800f-82cb-4c04-ae57-447fc8e28993",
+     "target2_audio_id": "87dcc6b2-79cc-4f1d-8681-1c39c8ee3db3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 42,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 106
+    },
+    "before": {
+     "id": "a8ce1ecd-da39-4182-bf96-e9322c3df637",
+     "seed_number": 106,
+     "known_text": "we don't need to feel happy, we just need to work hard",
+     "target_text": "non dobbiamo sentirci felici, dobbiamo solo lavorare sodo",
+     "known_audio_id": "0635331a-9468-4b80-8ed7-727b8e725ddb",
+     "target1_audio_id": "c08a160c-d285-43c3-89a3-c94fcd85c8bb",
+     "target2_audio_id": "2fe4f704-4fd8-42f9-9176-490e00b3d0cb"
+    },
+    "after": {
+     "id": "a8ce1ecd-da39-4182-bf96-e9322c3df637",
+     "seed_number": 106,
+     "known_text": "we don't have to feel happy, we just have to work hard",
+     "target_text": "non dobbiamo sentirci felici, dobbiamo solo lavorare sodo",
+     "known_audio_id": "eeec8505-81aa-413f-b061-f6c7c0393cb9",
+     "target1_audio_id": "c08a160c-d285-43c3-89a3-c94fcd85c8bb",
+     "target2_audio_id": "2fe4f704-4fd8-42f9-9176-490e00b3d0cb"
+    },
+    "changed": true
+   },
+   {
+    "index": 43,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 106
+    },
+    "before": {
+     "id": "a8ce1ecd-da39-4182-bf96-e9322c3df637",
+     "seed_number": 106,
+     "known_audio_id": "eeec8505-81aa-413f-b061-f6c7c0393cb9",
+     "known_text": "we don't have to feel happy, we just have to work hard",
+     "target_text": "non dobbiamo sentirci felici, dobbiamo solo lavorare sodo",
+     "target1_audio_id": "c08a160c-d285-43c3-89a3-c94fcd85c8bb",
+     "target2_audio_id": "2fe4f704-4fd8-42f9-9176-490e00b3d0cb"
+    },
+    "after": {
+     "id": "a8ce1ecd-da39-4182-bf96-e9322c3df637",
+     "seed_number": 106,
+     "known_audio_id": "eeec8505-81aa-413f-b061-f6c7c0393cb9",
+     "known_text": "we don't have to feel happy, we just have to work hard",
+     "target_text": "non dobbiamo sentirci felici, dobbiamo solo lavorare sodo",
+     "target1_audio_id": "c08a160c-d285-43c3-89a3-c94fcd85c8bb",
+     "target2_audio_id": "2fe4f704-4fd8-42f9-9176-490e00b3d0cb"
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0106L01"
+     ]
+    },
+    "considered": 13,
+    "rewritten": [
+     {
+      "phrase_id": "ita_for_eng:S0106L01U02",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "so",
+        "legoId": "S0056L01",
+        "target": " così",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0056L01",
+        "target": " così",
+        "known": "so",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L02U01",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false
+       },
+       {
+        "known": "happy",
+        "legoId": "S0106L02",
+        "target": " felici",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0106L02",
+        "target": " felici",
+        "known": "happy",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01B01",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01B03",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "so",
+        "legoId": "S0056L01",
+        "target": " così",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0056L01",
+        "target": " così",
+        "known": "so",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01B04",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " in",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " questo",
+        "isGhost": true
+       },
+       {
+        "known": "",
+        "legoId": null,
+        "target": " modo",
+        "isGhost": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": null,
+        "target": " in",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " questo",
+        "known": "",
+        "isGhost": true
+       },
+       {
+        "legoId": null,
+        "target": " modo",
+        "known": "",
+        "isGhost": true
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01U01",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "anything",
+        "legoId": "S0035L02",
+        "target": " niente",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0035L02",
+        "target": " niente",
+        "known": "anything",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01U03",
+      "before": [
+       {
+        "known": "I think that",
+        "legoId": "S0072L01",
+        "target": "penso che",
+        "isGhost": false
+       },
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": " non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "anything",
+        "legoId": "S0035L02",
+        "target": " niente",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0072L01",
+        "target": "penso che",
+        "known": "I think that",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0106L01",
+        "target": " non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0035L02",
+        "target": " niente",
+        "known": "anything",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01U04",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "okay",
+        "legoId": "S0041L02",
+        "target": " bene",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0056L01",
+        "target": " così",
+        "known": "so",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0034L03",
+        "target": " quando",
+        "known": "when",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0013L01",
+        "target": " parli",
+        "known": "you speak",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0020L03",
+        "target": " velocemente",
+        "known": "quickly",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01U05",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "so",
+        "legoId": "S0056L01",
+        "target": " così",
+        "isGhost": false
+       },
+       {
+        "known": "now",
+        "legoId": "S0001L05",
+        "target": " adesso",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0056L01",
+        "target": " così",
+        "known": "so",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0001L05",
+        "target": " adesso",
+        "known": "now",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01U06",
+      "before": [
+       {
+        "known": "that is why",
+        "legoId": "S0105L01",
+        "target": "ecco perché",
+        "isGhost": false
+       },
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": " non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "anything",
+        "legoId": "S0035L02",
+        "target": " niente",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0105L01",
+        "target": "ecco perché",
+        "known": "that is why",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0106L01",
+        "target": " non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0035L02",
+        "target": " niente",
+        "known": "anything",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L01U08",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "very well",
+        "legoId": "S0013L02",
+        "target": " molto bene",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0013L02",
+        "target": " molto bene",
+        "known": "very well",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L02U08",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false
+       },
+       {
+        "known": "happy",
+        "legoId": "S0106L02",
+        "target": " felici",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "known": "now",
+        "legoId": "S0001L05",
+        "target": " adesso",
+        "isGhost": false
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0106L02",
+        "target": " felici",
+        "known": "happy",
+        "isGhost": false,
+        "isSalient": true
+       },
+       {
+        "legoId": "S0001L05",
+        "target": " adesso",
+        "known": "now",
+        "isGhost": false
+       }
+      ]
+     },
+     {
+      "phrase_id": "ita_for_eng:S0106L03U04",
+      "before": [
+       {
+        "known": "we don't need to feel",
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "isGhost": false
+       },
+       {
+        "known": "happy",
+        "legoId": "S0106L02",
+        "target": " felici",
+        "isGhost": false
+       },
+       {
+        "known": "we just need to work hard",
+        "legoId": "S0106L03",
+        "target": " dobbiamo solo lavorare sodo",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ],
+      "after": [
+       {
+        "legoId": "S0106L01",
+        "target": "non dobbiamo sentirci",
+        "known": "we don't have to feel",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0106L02",
+        "target": " felici",
+        "known": "happy",
+        "isGhost": false
+       },
+       {
+        "legoId": "S0106L03",
+        "target": " dobbiamo solo lavorare sodo",
+        "known": "we just need to work hard",
+        "isGhost": false,
+        "isSalient": true
+       }
+      ]
+     }
+    ],
+    "needs_a_person": [],
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false
+      },
+      {
+       "known": "happy",
+       "legoId": "S0106L02",
+       "target": " felici",
+       "isGhost": false
+      },
+      {
+       "known": "we just need to work hard",
+       "legoId": "S0106L03",
+       "target": " dobbiamo solo lavorare sodo",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L02U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false
+      },
+      {
+       "known": "happy",
+       "legoId": "S0106L02",
+       "target": " felici",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "now",
+       "legoId": "S0001L05",
+       "target": " adesso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U08",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "very well",
+       "legoId": "S0013L02",
+       "target": " molto bene",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U06",
+    "set": {
+     "decomposition": [
+      {
+       "known": "that is why",
+       "legoId": "S0105L01",
+       "target": "ecco perché",
+       "isGhost": false
+      },
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": " non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "anything",
+       "legoId": "S0035L02",
+       "target": " niente",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U05",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "so",
+       "legoId": "S0056L01",
+       "target": " così",
+       "isGhost": false
+      },
+      {
+       "known": "now",
+       "legoId": "S0001L05",
+       "target": " adesso",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "okay",
+       "legoId": "S0041L02",
+       "target": " bene",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "I think that",
+       "legoId": "S0072L01",
+       "target": "penso che",
+       "isGhost": false
+      },
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": " non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "anything",
+       "legoId": "S0035L02",
+       "target": " niente",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": 2305
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "anything",
+       "legoId": "S0035L02",
+       "target": " niente",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01B04",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " in",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " questo",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " modo",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01B03",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "so",
+       "legoId": "S0056L01",
+       "target": " così",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01B01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L02U01",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false
+      },
+      {
+       "known": "happy",
+       "legoId": "S0106L02",
+       "target": " felici",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U02",
+    "set": {
+     "decomposition": [
+      {
+       "known": "we don't need to feel",
+       "legoId": "S0106L01",
+       "target": "non dobbiamo sentirci",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "so",
+       "legoId": "S0056L01",
+       "target": " così",
+       "isGhost": false
+      }
+     ],
+     "decomposition_course_version": null
+    }
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 106,
+    "set": {
+     "known_text": "we don't need to feel happy, we just need to work hard",
+     "known_audio_id": "0635331a-9468-4b80-8ed7-727b8e725ddb"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03U08",
+    "set": {
+     "known_text": "if we want to speak Italian, we just need to work hard",
+     "known_audio_id": "29617da9-9fa0-4f06-9f43-7df1687c07d3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03U07",
+    "set": {
+     "known_text": "we just need to work hard to understand",
+     "known_audio_id": "a2d50174-8511-417f-8aa9-04b543cc4760"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03U06",
+    "set": {
+     "known_text": "we just need to work hard now",
+     "known_audio_id": "651d7ebe-8666-46db-b0bf-3e02921ce897"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03U05",
+    "set": {
+     "known_text": "we just need to work hard and learn",
+     "known_audio_id": "db9cb0e2-cfd6-499f-820e-d830d333f603"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03U04",
+    "set": {
+     "known_text": "we don't need to feel happy we just need to work hard",
+     "known_audio_id": "e5c3264d-245f-4ca1-82b8-9d9d8801c69a"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03U03",
+    "set": {
+     "known_text": "that is why we just need to work hard",
+     "known_audio_id": "3b7c1ef6-484b-49e3-ba04-f870ffb4e5e7"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03U01",
+    "set": {
+     "known_text": "I think that we just need to work hard",
+     "known_audio_id": "56b45ed6-ede7-4215-92ea-d4396aa67767"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03C01",
+    "set": {
+     "known_text": "we just need",
+     "known_audio_id": "3a20abe0-6fb7-43a2-8658-2fde35abc52c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L03B04",
+    "set": {
+     "known_text": "we just need to work hard today",
+     "known_audio_id": "271e78c5-b40b-4c56-a6e2-55b26c6cee07"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L02U08",
+    "set": {
+     "known_text": "we don't need to feel happy now",
+     "known_audio_id": "b21c8d6f-a293-424e-83d4-15fae24b316d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U08",
+    "set": {
+     "known_text": "we don't need to feel very good",
+     "known_audio_id": "b9af79a5-8aab-4e45-83d1-ce57e73d4631"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U06",
+    "set": {
+     "known_text": "that is why we don't need to feel anything",
+     "known_audio_id": "58e666a0-9afc-4372-9875-2c4bb591f435"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U05",
+    "set": {
+     "known_text": "we don't need to feel that way now",
+     "known_audio_id": "1ea476b3-1434-4cb0-ac5a-c097e33a6c5e"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U04",
+    "set": {
+     "known_text": "we don't need to feel like that when you speak quickly",
+     "known_audio_id": "d4f2699e-c999-4a1c-8455-e45ed3e15b8f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U03",
+    "set": {
+     "known_text": "I think we don't need to feel anything",
+     "known_audio_id": "aa5b35a5-118c-4643-800c-2323d4759acd"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U02",
+    "set": {
+     "known_text": "we don't need to feel like that",
+     "known_audio_id": "fe1ac852-1062-4c3f-a84f-ef0113b661c9"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01U01",
+    "set": {
+     "known_text": "we don't need to feel anything",
+     "known_audio_id": "67b7a939-ea89-42c4-b811-c749a48edc9f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01B04",
+    "set": {
+     "known_text": "we don't need to feel that way",
+     "known_audio_id": "c9b95d33-e6a3-4ec4-a4a9-8444c6b5b772"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01B03",
+    "set": {
+     "known_text": "we don't need to feel like this",
+     "known_audio_id": "a1549c41-3776-4582-bbf6-03c0d32cffb8"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0106L01B01",
+    "set": {
+     "known_text": "we don't need to feel",
+     "known_audio_id": "1229000e-2345-4188-a72b-fd74bf962a51"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "f9e7901f-d835-4294-b965-01f149ae6907",
+    "set": {
+     "known_text": "we don't need to feel",
+     "components": [
+      {
+       "known": "we don't need to feel",
+       "target": "non dobbiamo sentirci"
+      }
+     ],
+     "known_audio_id": "1229000e-2345-4188-a72b-fd74bf962a51",
+     "presentation_audio_id": "99f69a7d-f825-46a4-ab08-a354192110dd"
+    }
+   }
+  ],
+  "undo_file": "2026-12-02T12-54-43-471Z-ba60adcf-edf9-4dfd-a92b-45bb06b4a2a2.json"
+ }
+}

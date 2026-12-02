@@ -1,0 +1,400 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0119L01",
+   "set": {
+    "target_text": "digon",
+    "components": null
+   },
+   "expect": {
+    "target_text": "ddigon",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1369L01",
+   "set": {
+    "target_text": "rhai ceffylau",
+    "components": [
+     {
+      "known": "several",
+      "target": "rhai"
+     },
+     {
+      "known": "horses",
+      "target": "ceffylau"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "rai ceffylau",
+    "components": [
+     {
+      "known": "several",
+      "target": "rai"
+     },
+     {
+      "known": "horses",
+      "target": "ceffylau"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1390L03",
+   "set": {
+    "target_text": "mynedfa",
+    "components": null
+   },
+   "expect": {
+    "target_text": "fynedfa",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1450L02",
+   "set": {
+    "target_text": "dal y trên",
+    "components": [
+     {
+      "known": "to catch",
+      "target": "dal"
+     },
+     {
+      "known": "the train",
+      "target": "y trên"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ddal y trên",
+    "components": [
+     {
+      "known": "to catch",
+      "target": "ddal"
+     },
+     {
+      "known": "the train",
+      "target": "y trên"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1466L02",
+   "set": {
+    "target_text": "taflu",
+    "components": null
+   },
+   "expect": {
+    "target_text": "daflu",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1476L01",
+   "set": {
+    "target_text": "diwedd",
+    "components": null
+   },
+   "expect": {
+    "target_text": "ddiwedd",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1478L02",
+   "set": {
+    "target_text": "calon mor garedig",
+    "components": [
+     {
+      "known": "heart",
+      "target": "calon"
+     },
+     {
+      "known": "so kind",
+      "target": "mor garedig"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "galon mor garedig",
+    "components": [
+     {
+      "known": "heart",
+      "target": "galon"
+     },
+     {
+      "known": "so kind",
+      "target": "mor garedig"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1481L01",
+   "set": {
+    "target_text": "gobaith real",
+    "components": [
+     {
+      "known": "hope",
+      "target": "gobaith"
+     },
+     {
+      "known": "real",
+      "target": "real"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "obaith real",
+    "components": [
+     {
+      "known": "hope",
+      "target": "obaith"
+     },
+     {
+      "known": "real",
+      "target": "real"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1487L02",
+   "set": {
+    "target_text": "pont",
+    "components": null
+   },
+   "expect": {
+    "target_text": "bont",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1497L03",
+   "set": {
+    "target_text": "cael",
+    "components": null
+   },
+   "expect": {
+    "target_text": "gael",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1497L05",
+   "set": {
+    "target_text": "cwsg",
+    "components": null
+   },
+   "expect": {
+    "target_text": "gwsg",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1502L02",
+   "set": {
+    "target_text": "mynd ar goll",
+    "components": [
+     {
+      "known": "to go",
+      "target": "mynd"
+     },
+     {
+      "known": "lost",
+      "target": "ar goll"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "fynd ar goll",
+    "components": [
+     {
+      "known": "to go",
+      "target": "fynd"
+     },
+     {
+      "known": "lost",
+      "target": "ar goll"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1506L04",
+   "set": {
+    "target_text": "blynyddoedd",
+    "components": null
+   },
+   "expect": {
+    "target_text": "flynyddoedd",
+    "components": null
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1509L04",
+   "set": {
+    "target_text": "gwely newydd",
+    "components": [
+     {
+      "known": "bed",
+      "target": "gwely"
+     },
+     {
+      "known": "new",
+      "target": "newydd"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "wely newydd",
+    "components": [
+     {
+      "known": "bed",
+      "target": "wely"
+     },
+     {
+      "known": "new",
+      "target": "newydd"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1510L03",
+   "set": {
+    "target_text": "rhywle diogel",
+    "components": [
+     {
+      "known": "somewhere",
+      "target": "rhywle"
+     },
+     {
+      "known": "safe",
+      "target": "diogel"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "rywle diogel",
+    "components": [
+     {
+      "known": "somewhere",
+      "target": "rywle"
+     },
+     {
+      "known": "safe",
+      "target": "diogel"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1528L03",
+   "set": {
+    "target_text": "cadw’r pethau hynny",
+    "components": [
+     {
+      "known": "keep",
+      "target": "cadw"
+     },
+     {
+      "known": "those things",
+      "target": "’r pethau hynny"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "gadw’r pethau hynny",
+    "components": [
+     {
+      "known": "keep",
+      "target": "gadw"
+     },
+     {
+      "known": "those things",
+      "target": "’r pethau hynny"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1546L02",
+   "set": {
+    "target_text": "budr ac yn wlyb",
+    "components": [
+     {
+      "known": "dirty",
+      "target": "budr"
+     },
+     {
+      "known": "and wet",
+      "target": "ac yn wlyb"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "fudr ac yn wlyb",
+    "components": [
+     {
+      "known": "dirty",
+      "target": "fudr"
+     },
+     {
+      "known": "and wet",
+      "target": "ac yn wlyb"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1569L02",
+   "set": {
+    "target_text": "bodlon talu",
+    "components": [
+     {
+      "known": "willing",
+      "target": "bodlon"
+     },
+     {
+      "known": "to pay",
+      "target": "talu"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "fodlon talu",
+    "components": [
+     {
+      "known": "willing",
+      "target": "fodlon"
+     },
+     {
+      "known": "to pay",
+      "target": "talu"
+     }
+    ]
+   }
+  }
+ ]
+}

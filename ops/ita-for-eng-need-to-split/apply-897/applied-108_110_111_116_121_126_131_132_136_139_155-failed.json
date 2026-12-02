@@ -1,0 +1,427 @@
+{
+ "status": 503,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0108L02U06",
+   "set": {
+    "known_text": "we have to work hard in the middle of the night"
+   },
+   "expect": {
+    "known_text": "we need to work hard in the middle of the night",
+    "target_text": "dobbiamo lavorare sodo nel mezzo della notte"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0108L02U06",
+   "slot": "known",
+   "audio_id": "667cd50e-3a2f-47b5-9468-5c51f3ab0967"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0110L02U03",
+   "set": {
+    "known_text": "after we finish we have to talk"
+   },
+   "expect": {
+    "known_text": "after we finish we need to talk",
+    "target_text": "dopo che finiamo dobbiamo parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0110L02U03",
+   "slot": "known",
+   "audio_id": "548ba83e-4df8-47c7-bb61-a743d93c71a0"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0110L03U08",
+   "set": {
+    "known_text": "I don't have to work hard I'd like to relax"
+   },
+   "expect": {
+    "known_text": "I don't need to work hard I'd like to relax",
+    "target_text": "non devo lavorare sodo mi piacerebbe rilassarmi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0110L03U08",
+   "slot": "known",
+   "audio_id": "4331f2d0-e92f-4cf1-ae78-18c492b14a83"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0111L02U08",
+   "set": {
+    "known_text": "I have to do something new today"
+   },
+   "expect": {
+    "known_text": "I need to do something new today",
+    "target_text": "devo fare qualcosa di nuovo oggi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0111L02U08",
+   "slot": "known",
+   "audio_id": "05e92d42-38ff-4d4f-91e6-13fbe9877551"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0116L01U04",
+   "set": {
+    "known_text": "I have to make a choice"
+   },
+   "expect": {
+    "known_text": "I need to make a choice",
+    "target_text": "devo fare una scelta"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0116L01U04",
+   "slot": "known",
+   "audio_id": "0665dd6a-5216-4bd5-91b2-c7ccd2105bbb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0121L01U05",
+   "set": {
+    "known_text": "I have to use this tomorrow"
+   },
+   "expect": {
+    "known_text": "I need to use this tomorrow",
+    "target_text": "devo usare questo domani"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0121L01U05",
+   "slot": "known",
+   "audio_id": "e66b0057-86a1-4acb-a64c-5ae2a3d12df2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0126L01U04",
+   "set": {
+    "known_text": "this is something I have to think about"
+   },
+   "expect": {
+    "known_text": "this is something I need to think about",
+    "target_text": "questo è qualcosa a cui devo pensare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0126L01U04",
+   "slot": "known",
+   "audio_id": "688503c0-f8b2-4724-b0d6-d03f791221d2"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0126L02U02",
+   "set": {
+    "known_text": "I have to finish this work before tomorrow"
+   },
+   "expect": {
+    "known_text": "I need to finish this work before tomorrow",
+    "target_text": "devo finire questo lavoro prima di domani"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0126L02U02",
+   "slot": "known",
+   "audio_id": "f03c49c9-db3d-4dfb-98b3-4e4a92ecdf0e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0131L01U06",
+   "set": {
+    "known_text": "we have to think about some different ideas"
+   },
+   "expect": {
+    "known_text": "we need to think about some different ideas",
+    "target_text": "dobbiamo pensare ad alcune idee diverse"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0131L01U06",
+   "slot": "known",
+   "audio_id": "0d7b8f29-5331-444a-abf7-81c3f72cde85"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0131L03U07",
+   "set": {
+    "known_text": "I have to write this because I have too many ideas in my head"
+   },
+   "expect": {
+    "known_text": "I need to write this because I have too many ideas in my head",
+    "target_text": "devo scrivere questo perché ho troppe idee in testa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0131L03U07",
+   "slot": "known",
+   "audio_id": "140832ce-3cb4-4bc3-a5f3-2be9dc62372b"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0108L02U06",
+   "kind": "use",
+   "seed": 108,
+   "lego": "S0108L02",
+   "before": "we need to work hard in the middle of the night",
+   "after": "we have to work hard in the middle of the night",
+   "italian": "dobbiamo lavorare sodo nel mezzo della notte",
+   "old_clip": "5b40c4ad-29a5-40f0-91ab-da47fed9cc18",
+   "clip": "667cd50e-3a2f-47b5-9468-5c51f3ab0967",
+   "source": "rendered",
+   "chars": 47,
+   "would": 47,
+   "rederived": false
+  },
+  {
+   "id": "S0110L02U03",
+   "kind": "use",
+   "seed": 110,
+   "lego": "S0110L02",
+   "before": "after we finish we need to talk",
+   "after": "after we finish we have to talk",
+   "italian": "dopo che finiamo dobbiamo parlare",
+   "old_clip": "0f688b57-3509-41c0-83b0-3d8b30b1a2aa",
+   "clip": "548ba83e-4df8-47c7-bb61-a743d93c71a0",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0110L03U08",
+   "kind": "use",
+   "seed": 110,
+   "lego": "S0110L03",
+   "before": "I don't need to work hard I'd like to relax",
+   "after": "I don't have to work hard I'd like to relax",
+   "italian": "non devo lavorare sodo mi piacerebbe rilassarmi",
+   "old_clip": "dc8b7bac-b7ad-4ddd-84ff-f91e623531e5",
+   "clip": "4331f2d0-e92f-4cf1-ae78-18c492b14a83",
+   "source": "rendered",
+   "chars": 43,
+   "would": 43,
+   "rederived": false
+  },
+  {
+   "id": "S0111L02U08",
+   "kind": "use",
+   "seed": 111,
+   "lego": "S0111L02",
+   "before": "I need to do something new today",
+   "after": "I have to do something new today",
+   "italian": "devo fare qualcosa di nuovo oggi",
+   "old_clip": "50060185-b4bc-4ce5-82d0-844137563634",
+   "clip": "05e92d42-38ff-4d4f-91e6-13fbe9877551",
+   "source": "rendered",
+   "chars": 32,
+   "would": 32,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0116L01",
+   "kind": "intro",
+   "seed": 116,
+   "lego": "S0116L01",
+   "before": "The Italian for: 'choice', as in — 'I need to make a choice', is:",
+   "after": "The Italian for: 'choice', as in — 'I have to make a choice', is:",
+   "italian": "scelta",
+   "old_clip": "9ea6f239-9768-446d-9f35-9bb15f9d3aec",
+   "clip": "7f4a7d6a-abe1-4d4d-8dae-a6a18c5cff96",
+   "source": "rendered",
+   "chars": 65,
+   "would": 65,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0116L01U04",
+   "kind": "use",
+   "seed": 116,
+   "lego": "S0116L01",
+   "before": "I need to make a choice",
+   "after": "I have to make a choice",
+   "italian": "devo fare una scelta",
+   "old_clip": "e920613b-5f05-453c-8247-7a4ef89621f1",
+   "clip": "0665dd6a-5216-4bd5-91b2-c7ccd2105bbb",
+   "source": "rendered",
+   "chars": 23,
+   "would": 23,
+   "rederived": false
+  },
+  {
+   "id": "S0121L01U05",
+   "kind": "use",
+   "seed": 121,
+   "lego": "S0121L01",
+   "before": "I need to use this tomorrow",
+   "after": "I have to use this tomorrow",
+   "italian": "devo usare questo domani",
+   "old_clip": "aed1f3d3-9df7-4c08-b72a-57588d803ec7",
+   "clip": "e66b0057-86a1-4acb-a64c-5ae2a3d12df2",
+   "source": "rendered",
+   "chars": 27,
+   "would": 27,
+   "rederived": false
+  },
+  {
+   "id": "S0126L01U04",
+   "kind": "use",
+   "seed": 126,
+   "lego": "S0126L01",
+   "before": "this is something I need to think about",
+   "after": "this is something I have to think about",
+   "italian": "questo è qualcosa a cui devo pensare",
+   "old_clip": "e747ff31-c93f-4101-9265-3b78aae31418",
+   "clip": "688503c0-f8b2-4724-b0d6-d03f791221d2",
+   "source": "rendered",
+   "chars": 39,
+   "would": 39,
+   "rederived": false
+  },
+  {
+   "id": "S0126L02U02",
+   "kind": "use",
+   "seed": 126,
+   "lego": "S0126L02",
+   "before": "I need to finish this work before tomorrow",
+   "after": "I have to finish this work before tomorrow",
+   "italian": "devo finire questo lavoro prima di domani",
+   "old_clip": "b42dac1a-dac7-477a-9edb-3e4bf799d571",
+   "clip": "f03c49c9-db3d-4dfb-98b3-4e4a92ecdf0e",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": false
+  },
+  {
+   "id": "S0131L01U06",
+   "kind": "use",
+   "seed": 131,
+   "lego": "S0131L01",
+   "before": "we need to think about some different ideas",
+   "after": "we have to think about some different ideas",
+   "italian": "dobbiamo pensare ad alcune idee diverse",
+   "old_clip": "7e623145-4f09-45cc-ba18-c2c33c10bbda",
+   "clip": "0d7b8f29-5331-444a-abf7-81c3f72cde85",
+   "source": "rendered",
+   "chars": 43,
+   "would": 43,
+   "rederived": false
+  },
+  {
+   "id": "S0131L03U07",
+   "kind": "use",
+   "seed": 131,
+   "lego": "S0131L03",
+   "before": "I need to write this because I have too many ideas in my head",
+   "after": "I have to write this because I have too many ideas in my head",
+   "italian": "devo scrivere questo perché ho troppe idee in testa",
+   "old_clip": "85021106-e349-438f-bb46-c41680145bfb",
+   "clip": "140832ce-3cb4-4bc3-a5f3-2be9dc62372b",
+   "source": "rendered",
+   "chars": 61,
+   "would": 61,
+   "rederived": false
+  }
+ ],
+ "held": [
+  {
+   "id": "S0131L04U06",
+   "kind": "use",
+   "live_known": "I need to stop because too many ideas are going around in my head",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0132L01U07",
+   "kind": "use",
+   "live_known": "that's less important than what I need to do",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0136L02U05",
+   "kind": "use",
+   "live_known": "I was thinking that I need to ask her",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "intro:S0139L01",
+   "kind": "intro",
+   "live_known": "The Italian for: 'so early', as in — 'it's a problem that I need to leave so early', is:",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0139L01U01",
+   "kind": "use",
+   "live_known": "I need to leave so early",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0139L01U04",
+   "kind": "use",
+   "live_known": "I don't know why I need to leave so early",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0139L01U06",
+   "kind": "use",
+   "live_known": "it's a problem that I need to leave so early",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0139L01U07",
+   "kind": "use",
+   "live_known": "of course I'm sorry that I need to leave so early",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0139L01U08",
+   "kind": "use",
+   "live_known": "I'm sorry that I need to leave so early",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "seed139",
+   "kind": "seed",
+   "live_known": "I'm sorry that I need to leave so early",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0155L04U06",
+   "kind": "use",
+   "live_known": "I need to do it tomorrow morning, I think",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  }
+ ],
+ "response": {
+  "ok": false,
+  "code": "POPTY_RESTARTING",
+  "retryAfterS": 120,
+  "error": "Popty is restarting for a deploy (draining since 2026-12-02T12:55:29.474Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+ }
+}

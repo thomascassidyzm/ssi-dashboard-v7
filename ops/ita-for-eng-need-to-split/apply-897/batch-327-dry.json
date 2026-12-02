@@ -1,0 +1,769 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L01B01",
+   "set": {
+    "known_text": "I think that she has to offer"
+   },
+   "expect": {
+    "known_text": "I think that she needs to offer",
+    "target_text": "penso che debba offrire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L01B01",
+   "slot": "known",
+   "audio_id": "0b1b0930-c5fd-4a05-90b4-954a18d35a52"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L01B03",
+   "set": {
+    "known_text": "do you think that she has to offer"
+   },
+   "expect": {
+    "known_text": "do you think that she needs to offer",
+    "target_text": "pensi che debba offrire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L01B03",
+   "slot": "known",
+   "audio_id": "7612af10-471c-40d9-a109-4207862b4a68"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L01U01",
+   "set": {
+    "known_text": "do you think that she has to offer something?"
+   },
+   "expect": {
+    "known_text": "do you think that she needs to offer something?",
+    "target_text": "pensi che debba offrire qualcosa?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L01U01",
+   "slot": "known",
+   "audio_id": "2608b261-6423-494d-b95f-4248323100d3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L01U03",
+   "set": {
+    "known_text": "I think that she has to offer something"
+   },
+   "expect": {
+    "known_text": "I think that she needs to offer something",
+    "target_text": "penso che debba offrire qualcosa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L01U03",
+   "slot": "known",
+   "audio_id": "2a28b80f-944a-404a-a1dd-e7e4ccb516d6"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L02U01",
+   "set": {
+    "known_text": "do you think that she has to offer another way?"
+   },
+   "expect": {
+    "known_text": "do you think that she needs to offer another way?",
+    "target_text": "pensi che debba offrire un'altra possibilità?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L02U01",
+   "slot": "known",
+   "audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0327L02U03",
+   "set": {
+    "known_text": "I think that she has to offer another way"
+   },
+   "expect": {
+    "known_text": "I think that she needs to offer another way",
+    "target_text": "penso che debba offrire un'altra possibilità"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0327L02U03",
+   "slot": "known",
+   "audio_id": "8ee79bfa-7139-47ef-9357-6b6802f510a2"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 327,
+   "set": {
+    "known_text": "do you think that she has to offer another way?"
+   },
+   "expect": {
+    "known_text": "do you think that she needs to offer another way?",
+    "target_text": "pensi che debba offrire un'altra possibilità?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 327,
+   "slot": "known",
+   "audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f"
+  }
+ ],
+ "notes": [
+  {
+   "id": "intro:S0327L01",
+   "kind": "intro",
+   "status": "already",
+   "after": "The Italian for: 'to offer', as in — 'do you think that she has to offer another way?', is:"
+  },
+  {
+   "id": "S0327L01B01",
+   "kind": "build",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "I think that she needs to offer",
+   "after": "I think that she has to offer",
+   "italian": "penso che debba offrire",
+   "old_clip": "5ed6b294-f7f2-4aaa-b16a-54796af24f9f",
+   "clip": "0b1b0930-c5fd-4a05-90b4-954a18d35a52",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0327L01B03",
+   "kind": "build",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "do you think that she needs to offer",
+   "after": "do you think that she has to offer",
+   "italian": "pensi che debba offrire",
+   "old_clip": "8ccb9a70-24c1-42f4-9d1e-bd61b7ba5e1d",
+   "clip": "7612af10-471c-40d9-a109-4207862b4a68",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0327L01U01",
+   "kind": "use",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "do you think that she needs to offer something?",
+   "after": "do you think that she has to offer something?",
+   "italian": "pensi che debba offrire qualcosa?",
+   "old_clip": "ae6b6167-6435-49cd-84c6-9aa61072b2d5",
+   "clip": "2608b261-6423-494d-b95f-4248323100d3",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0327L01U03",
+   "kind": "use",
+   "seed": 327,
+   "lego": "S0327L01",
+   "before": "I think that she needs to offer something",
+   "after": "I think that she has to offer something",
+   "italian": "penso che debba offrire qualcosa",
+   "old_clip": "45ec20e3-a012-4cd6-8f6f-78b932996dad",
+   "clip": "2a28b80f-944a-404a-a1dd-e7e4ccb516d6",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0327L02U01",
+   "kind": "use",
+   "seed": 327,
+   "lego": "S0327L02",
+   "before": "do you think that she needs to offer another way?",
+   "after": "do you think that she has to offer another way?",
+   "italian": "pensi che debba offrire un'altra possibilità?",
+   "old_clip": "ce8f112f-fe5b-4bf8-a72a-993ea28d9963",
+   "clip": "d52055b6-9908-444c-bac3-4738faeedc3f",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0327L02U03",
+   "kind": "use",
+   "seed": 327,
+   "lego": "S0327L02",
+   "before": "I think that she needs to offer another way",
+   "after": "I think that she has to offer another way",
+   "italian": "penso che debba offrire un'altra possibilità",
+   "old_clip": "1f3d1b82-8147-4aa7-a64f-b9b96b5a9e12",
+   "clip": "8ee79bfa-7139-47ef-9357-6b6802f510a2",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "seed327",
+   "kind": "seed",
+   "seed": 327,
+   "lego": "",
+   "before": "do you think that she needs to offer another way?",
+   "after": "do you think that she has to offer another way?",
+   "italian": "pensi che debba offrire un'altra possibilità?",
+   "old_clip": "ce8f112f-fe5b-4bf8-a72a-993ea28d9963",
+   "clip": "d52055b6-9908-444c-bac3-4738faeedc3f",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L01B01",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that she needs to offer",
+     "target_text": "penso che debba offrire",
+     "known_audio_id": "5ed6b294-f7f2-4aaa-b16a-54796af24f9f",
+     "target1_audio_id": "66545ee8-200c-4f4a-b19b-9329fecd784a",
+     "target2_audio_id": "cce7d2b4-b795-4265-82dc-82a427eb63b1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L01B01",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that she has to offer",
+     "target_text": "penso che debba offrire",
+     "known_audio_id": "0b1b0930-c5fd-4a05-90b4-954a18d35a52",
+     "target1_audio_id": "66545ee8-200c-4f4a-b19b-9329fecd784a",
+     "target2_audio_id": "cce7d2b4-b795-4265-82dc-82a427eb63b1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L01B01",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0b1b0930-c5fd-4a05-90b4-954a18d35a52",
+     "known_text": "I think that she has to offer",
+     "target_text": "penso che debba offrire",
+     "target1_audio_id": "66545ee8-200c-4f4a-b19b-9329fecd784a",
+     "target2_audio_id": "cce7d2b4-b795-4265-82dc-82a427eb63b1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L01B01",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0b1b0930-c5fd-4a05-90b4-954a18d35a52",
+     "known_text": "I think that she has to offer",
+     "target_text": "penso che debba offrire",
+     "target1_audio_id": "66545ee8-200c-4f4a-b19b-9329fecd784a",
+     "target2_audio_id": "cce7d2b4-b795-4265-82dc-82a427eb63b1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L01B03",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you think that she needs to offer",
+     "target_text": "pensi che debba offrire",
+     "known_audio_id": "8ccb9a70-24c1-42f4-9d1e-bd61b7ba5e1d",
+     "target1_audio_id": "d747ad08-b043-421a-b888-a432e8906e4b",
+     "target2_audio_id": "3c7f8399-4860-43d6-97df-5ca381027276",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L01B03",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you think that she has to offer",
+     "target_text": "pensi che debba offrire",
+     "known_audio_id": "7612af10-471c-40d9-a109-4207862b4a68",
+     "target1_audio_id": "d747ad08-b043-421a-b888-a432e8906e4b",
+     "target2_audio_id": "3c7f8399-4860-43d6-97df-5ca381027276",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L01B03",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7612af10-471c-40d9-a109-4207862b4a68",
+     "known_text": "do you think that she has to offer",
+     "target_text": "pensi che debba offrire",
+     "target1_audio_id": "d747ad08-b043-421a-b888-a432e8906e4b",
+     "target2_audio_id": "3c7f8399-4860-43d6-97df-5ca381027276",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L01B03",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7612af10-471c-40d9-a109-4207862b4a68",
+     "known_text": "do you think that she has to offer",
+     "target_text": "pensi che debba offrire",
+     "target1_audio_id": "d747ad08-b043-421a-b888-a432e8906e4b",
+     "target2_audio_id": "3c7f8399-4860-43d6-97df-5ca381027276",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L01U01",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you think that she needs to offer something?",
+     "target_text": "pensi che debba offrire qualcosa?",
+     "known_audio_id": "ae6b6167-6435-49cd-84c6-9aa61072b2d5",
+     "target1_audio_id": "ff3fc481-842f-4f96-ac7a-49d0c3cb1662",
+     "target2_audio_id": "df65ddba-eb77-42d2-8252-a0af8e4d43d1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L01U01",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do you think that she has to offer something?",
+     "target_text": "pensi che debba offrire qualcosa?",
+     "known_audio_id": "2608b261-6423-494d-b95f-4248323100d3",
+     "target1_audio_id": "ff3fc481-842f-4f96-ac7a-49d0c3cb1662",
+     "target2_audio_id": "df65ddba-eb77-42d2-8252-a0af8e4d43d1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L01U01",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2608b261-6423-494d-b95f-4248323100d3",
+     "known_text": "do you think that she has to offer something?",
+     "target_text": "pensi che debba offrire qualcosa?",
+     "target1_audio_id": "ff3fc481-842f-4f96-ac7a-49d0c3cb1662",
+     "target2_audio_id": "df65ddba-eb77-42d2-8252-a0af8e4d43d1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L01U01",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2608b261-6423-494d-b95f-4248323100d3",
+     "known_text": "do you think that she has to offer something?",
+     "target_text": "pensi che debba offrire qualcosa?",
+     "target1_audio_id": "ff3fc481-842f-4f96-ac7a-49d0c3cb1662",
+     "target2_audio_id": "df65ddba-eb77-42d2-8252-a0af8e4d43d1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L01U03",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that she needs to offer something",
+     "target_text": "penso che debba offrire qualcosa",
+     "known_audio_id": "45ec20e3-a012-4cd6-8f6f-78b932996dad",
+     "target1_audio_id": "11d82698-dd28-4f09-8810-07f8510987af",
+     "target2_audio_id": "a22b5e31-cc86-44a1-ab11-21f8ce4f6ddc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L01U03",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think that she has to offer something",
+     "target_text": "penso che debba offrire qualcosa",
+     "known_audio_id": "2a28b80f-944a-404a-a1dd-e7e4ccb516d6",
+     "target1_audio_id": "11d82698-dd28-4f09-8810-07f8510987af",
+     "target2_audio_id": "a22b5e31-cc86-44a1-ab11-21f8ce4f6ddc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L01U03",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2a28b80f-944a-404a-a1dd-e7e4ccb516d6",
+     "known_text": "I think that she has to offer something",
+     "target_text": "penso che debba offrire qualcosa",
+     "target1_audio_id": "11d82698-dd28-4f09-8810-07f8510987af",
+     "target2_audio_id": "a22b5e31-cc86-44a1-ab11-21f8ce4f6ddc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L01U03",
+     "seed_number": 327,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2a28b80f-944a-404a-a1dd-e7e4ccb516d6",
+     "known_text": "I think that she has to offer something",
+     "target_text": "penso che debba offrire qualcosa",
+     "target1_audio_id": "11d82698-dd28-4f09-8810-07f8510987af",
+     "target2_audio_id": "a22b5e31-cc86-44a1-ab11-21f8ce4f6ddc",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L02U01",
+     "seed_number": 327,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "do you think that she needs to offer another way?",
+     "target_text": "pensi che debba offrire un'altra possibilità?",
+     "known_audio_id": "ce8f112f-fe5b-4bf8-a72a-993ea28d9963",
+     "target1_audio_id": "fbc9ca69-3a7d-4d02-aef4-5d26e3883d6f",
+     "target2_audio_id": "9c915000-6a5f-47f5-ae24-2dfb037babf8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L02U01",
+     "seed_number": 327,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "do you think that she has to offer another way?",
+     "target_text": "pensi che debba offrire un'altra possibilità?",
+     "known_audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f",
+     "target1_audio_id": "fbc9ca69-3a7d-4d02-aef4-5d26e3883d6f",
+     "target2_audio_id": "9c915000-6a5f-47f5-ae24-2dfb037babf8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L02U01",
+     "seed_number": 327,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f",
+     "known_text": "do you think that she has to offer another way?",
+     "target_text": "pensi che debba offrire un'altra possibilità?",
+     "target1_audio_id": "fbc9ca69-3a7d-4d02-aef4-5d26e3883d6f",
+     "target2_audio_id": "9c915000-6a5f-47f5-ae24-2dfb037babf8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L02U01",
+     "seed_number": 327,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f",
+     "known_text": "do you think that she has to offer another way?",
+     "target_text": "pensi che debba offrire un'altra possibilità?",
+     "target1_audio_id": "fbc9ca69-3a7d-4d02-aef4-5d26e3883d6f",
+     "target2_audio_id": "9c915000-6a5f-47f5-ae24-2dfb037babf8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L02U03",
+     "seed_number": 327,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think that she needs to offer another way",
+     "target_text": "penso che debba offrire un'altra possibilità",
+     "known_audio_id": "1f3d1b82-8147-4aa7-a64f-b9b96b5a9e12",
+     "target1_audio_id": "3e2b2ca0-e489-4c30-89bd-037b97f075c8",
+     "target2_audio_id": "c81de22d-9e42-474f-819a-2f37cf384762",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L02U03",
+     "seed_number": 327,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I think that she has to offer another way",
+     "target_text": "penso che debba offrire un'altra possibilità",
+     "known_audio_id": "8ee79bfa-7139-47ef-9357-6b6802f510a2",
+     "target1_audio_id": "3e2b2ca0-e489-4c30-89bd-037b97f075c8",
+     "target2_audio_id": "c81de22d-9e42-474f-819a-2f37cf384762",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0327L02U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0327L02U03",
+     "seed_number": 327,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8ee79bfa-7139-47ef-9357-6b6802f510a2",
+     "known_text": "I think that she has to offer another way",
+     "target_text": "penso che debba offrire un'altra possibilità",
+     "target1_audio_id": "3e2b2ca0-e489-4c30-89bd-037b97f075c8",
+     "target2_audio_id": "c81de22d-9e42-474f-819a-2f37cf384762",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0327L02U03",
+     "seed_number": 327,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "8ee79bfa-7139-47ef-9357-6b6802f510a2",
+     "known_text": "I think that she has to offer another way",
+     "target_text": "penso che debba offrire un'altra possibilità",
+     "target1_audio_id": "3e2b2ca0-e489-4c30-89bd-037b97f075c8",
+     "target2_audio_id": "c81de22d-9e42-474f-819a-2f37cf384762",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 327
+    },
+    "before": {
+     "id": "66a9c820-770c-4588-a993-de63e5bd396d",
+     "seed_number": 327,
+     "known_text": "do you think that she needs to offer another way?",
+     "target_text": "pensi che debba offrire un'altra possibilità?",
+     "known_audio_id": "ce8f112f-fe5b-4bf8-a72a-993ea28d9963",
+     "target1_audio_id": "fbc9ca69-3a7d-4d02-aef4-5d26e3883d6f",
+     "target2_audio_id": "9c915000-6a5f-47f5-ae24-2dfb037babf8"
+    },
+    "after": {
+     "id": "66a9c820-770c-4588-a993-de63e5bd396d",
+     "seed_number": 327,
+     "known_text": "do you think that she has to offer another way?",
+     "target_text": "pensi che debba offrire un'altra possibilità?",
+     "known_audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f",
+     "target1_audio_id": "fbc9ca69-3a7d-4d02-aef4-5d26e3883d6f",
+     "target2_audio_id": "9c915000-6a5f-47f5-ae24-2dfb037babf8"
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 327
+    },
+    "before": {
+     "id": "66a9c820-770c-4588-a993-de63e5bd396d",
+     "seed_number": 327,
+     "known_audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f",
+     "known_text": "do you think that she has to offer another way?",
+     "target_text": "pensi che debba offrire un'altra possibilità?",
+     "target1_audio_id": "fbc9ca69-3a7d-4d02-aef4-5d26e3883d6f",
+     "target2_audio_id": "9c915000-6a5f-47f5-ae24-2dfb037babf8"
+    },
+    "after": {
+     "id": "66a9c820-770c-4588-a993-de63e5bd396d",
+     "seed_number": 327,
+     "known_audio_id": "d52055b6-9908-444c-bac3-4738faeedc3f",
+     "known_text": "do you think that she has to offer another way?",
+     "target_text": "pensi che debba offrire un'altra possibilità?",
+     "target1_audio_id": "fbc9ca69-3a7d-4d02-aef4-5d26e3883d6f",
+     "target2_audio_id": "9c915000-6a5f-47f5-ae24-2dfb037babf8"
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "seed.update",
+    "seed_number": 327,
+    "set": {
+     "known_text": "do you think that she needs to offer another way?",
+     "known_audio_id": "ce8f112f-fe5b-4bf8-a72a-993ea28d9963"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0327L02U03",
+    "set": {
+     "known_text": "I think that she needs to offer another way",
+     "known_audio_id": "1f3d1b82-8147-4aa7-a64f-b9b96b5a9e12"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0327L02U01",
+    "set": {
+     "known_text": "do you think that she needs to offer another way?",
+     "known_audio_id": "ce8f112f-fe5b-4bf8-a72a-993ea28d9963"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0327L01U03",
+    "set": {
+     "known_text": "I think that she needs to offer something",
+     "known_audio_id": "45ec20e3-a012-4cd6-8f6f-78b932996dad"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0327L01U01",
+    "set": {
+     "known_text": "do you think that she needs to offer something?",
+     "known_audio_id": "ae6b6167-6435-49cd-84c6-9aa61072b2d5"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0327L01B03",
+    "set": {
+     "known_text": "do you think that she needs to offer",
+     "known_audio_id": "8ccb9a70-24c1-42f4-9d1e-bd61b7ba5e1d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0327L01B01",
+    "set": {
+     "known_text": "I think that she needs to offer",
+     "known_audio_id": "5ed6b294-f7f2-4aaa-b16a-54796af24f9f"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

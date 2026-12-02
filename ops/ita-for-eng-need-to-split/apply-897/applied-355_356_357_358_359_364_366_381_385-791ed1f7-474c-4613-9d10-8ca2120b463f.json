@@ -1,0 +1,1982 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0355L01U01",
+   "set": {
+    "known_text": "she had to talk to that woman you know"
+   },
+   "expect": {
+    "known_text": "she needed to talk to that woman you know",
+    "target_text": "doveva parlare con quella donna che conosci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0355L01U01",
+   "slot": "known",
+   "audio_id": "0239ae45-7803-4382-b835-856720ac2920"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0355L01U04",
+   "set": {
+    "known_text": "she said she had to speak with that woman you know"
+   },
+   "expect": {
+    "known_text": "she said she needed to speak with that woman you know",
+    "target_text": "ha detto che doveva parlare con quella donna che conosci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0355L01U04",
+   "slot": "known",
+   "audio_id": "95ef5a2d-e20f-4988-96fd-1b59a8667e6f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0355L01U07",
+   "set": {
+    "known_text": "did she have to talk to that woman you know?"
+   },
+   "expect": {
+    "known_text": "did she need to talk to that woman you know?",
+    "target_text": "doveva parlare con quella donna che conosci?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0355L01U07",
+   "slot": "known",
+   "audio_id": "366755af-18c0-475a-9e57-23ade78d7be1"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 355,
+   "set": {
+    "known_text": "did she have to talk to that woman you know?"
+   },
+   "expect": {
+    "known_text": "did she need to talk to that woman you know?",
+    "target_text": "doveva parlare con quella donna che conosci?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 355,
+   "slot": "known",
+   "audio_id": "366755af-18c0-475a-9e57-23ade78d7be1"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0356L01B03",
+   "set": {
+    "known_text": "they needed to talk"
+   },
+   "expect": {
+    "known_text": "they had to talk",
+    "target_text": "avevano bisogno di parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0356L01B03",
+   "slot": "known",
+   "audio_id": "089ad000-df73-4bd0-8a44-b30fde36401f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0356L01U01",
+   "set": {
+    "known_text": "they needed to go out on Friday"
+   },
+   "expect": {
+    "known_text": "they had to go out on Friday",
+    "target_text": "avevano bisogno di uscire venerdì"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0356L01U01",
+   "slot": "known",
+   "audio_id": "324c14d8-94bb-4f2a-8b13-65423d3524ef"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0356L01U02",
+   "set": {
+    "known_text": "they needed to see some old friends"
+   },
+   "expect": {
+    "known_text": "they had to see some old friends",
+    "target_text": "avevano bisogno di vedere alcuni vecchi amici"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0356L01U02",
+   "slot": "known",
+   "audio_id": "2c679f21-eda7-47ee-8183-c2af2767c02a"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0356L01U03",
+   "set": {
+    "known_text": "they needed to run around the field"
+   },
+   "expect": {
+    "known_text": "they had to run around the field",
+    "target_text": "avevano bisogno di correre intorno al campo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0356L01U03",
+   "slot": "known",
+   "audio_id": "b31fc007-eb78-4b76-8027-65d64647194f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0356L01U04",
+   "set": {
+    "known_text": "they needed to provide all the answers"
+   },
+   "expect": {
+    "known_text": "they had to provide all the answers",
+    "target_text": "avevano bisogno di fornire tutte le risposte"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0356L01U04",
+   "slot": "known",
+   "audio_id": "8a575def-b975-414d-9ea5-c32fa1f92d91"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0356L01U05",
+   "set": {
+    "known_text": "they needed to talk to that woman you know"
+   },
+   "expect": {
+    "known_text": "they had to talk to that woman you know",
+    "target_text": "avevano bisogno di parlare con quella donna che conosci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0356L01U05",
+   "slot": "known",
+   "audio_id": "873fcefc-79da-43ac-81e5-a9903e495d73"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0357L02U02",
+   "set": {
+    "known_text": "she had to send her a message"
+   },
+   "expect": {
+    "known_text": "she needed to send her a message",
+    "target_text": "doveva mandarle un messaggio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0357L02U02",
+   "slot": "known",
+   "audio_id": "6d0adc80-32d1-49ac-b45e-2bd0fd80cd02"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0357L02U06",
+   "set": {
+    "known_text": "she had to run to send her a message before going out"
+   },
+   "expect": {
+    "known_text": "she needed to run to send her a message before going out",
+    "target_text": "doveva correre per mandarle un messaggio prima di uscire"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0357L02U06",
+   "slot": "known",
+   "audio_id": "f1cb9735-0c70-41d0-8962-55a7c53b817b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0358L02U06",
+   "set": {
+    "known_text": "she had to run to reach the top"
+   },
+   "expect": {
+    "known_text": "she needed to run to reach the top",
+    "target_text": "doveva correre per raggiungere la cima"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0358L02U06",
+   "slot": "known",
+   "audio_id": "d64b596e-10a5-4060-b565-cd07e1013fa1"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0359L01U04",
+   "set": {
+    "known_text": "she had to turn to reach the top"
+   },
+   "expect": {
+    "known_text": "she needed to turn to reach the top",
+    "target_text": "doveva girare per raggiungere la cima"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0359L01U04",
+   "slot": "known",
+   "audio_id": "8fdb8783-6ea5-48ac-8dc0-4c3bfa0d30ee"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0364L01U05",
+   "set": {
+    "known_text": "I heard that she had to run around the field"
+   },
+   "expect": {
+    "known_text": "I heard that she needed to run around the field",
+    "target_text": "ho sentito che doveva correre intorno al campo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0364L01U05",
+   "slot": "known",
+   "audio_id": "2d906c57-2824-41cf-a052-b7762902b518"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0366L01U04",
+   "set": {
+    "known_text": "he had to grow something on his own"
+   },
+   "expect": {
+    "known_text": "he needed to grow something on his own",
+    "target_text": "doveva coltivare qualcosa da solo"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0366L01U04",
+   "slot": "known",
+   "audio_id": "185797a4-121f-4a27-89e1-dbab325b676f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0381L04B04",
+   "set": {
+    "known_text": "she had to follow us"
+   },
+   "expect": {
+    "known_text": "she needed to follow us",
+    "target_text": "doveva seguirci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0381L04B04",
+   "slot": "known",
+   "audio_id": "18f34d0c-8f40-4894-b43e-57c28729d4fb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0385L01U07",
+   "set": {
+    "known_text": "you have to agree with her"
+   },
+   "expect": {
+    "known_text": "you need to agree with her",
+    "target_text": "devi essere d'accordo con lei"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0385L01U07",
+   "slot": "known",
+   "audio_id": "b9d50f96-28c4-4a25-be01-101faa7ae3d6"
+  }
+ ],
+ "notes": [
+  {
+   "id": "intro:S0355L01",
+   "kind": "intro",
+   "seed": 355,
+   "lego": "S0355L01",
+   "before": "The Italian for: 'that woman you know', as in — 'did she need to talk to that woman you know?', is:",
+   "after": "The Italian for: 'that woman you know', as in — 'did she have to talk to that woman you know?', is:",
+   "italian": "quella donna che conosci",
+   "old_clip": "2e7412cd-63f9-417b-9fc4-b26af9d8b8aa",
+   "clip": "e73ccb8d-51fd-494d-938e-a85051212ec8",
+   "source": "rendered",
+   "chars": 99,
+   "would": 99,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0355L01U01",
+   "kind": "use",
+   "seed": 355,
+   "lego": "S0355L01",
+   "before": "she needed to talk to that woman you know",
+   "after": "she had to talk to that woman you know",
+   "italian": "doveva parlare con quella donna che conosci",
+   "old_clip": "fd831fb2-97d0-4e93-94bb-8f5cb1e9a323",
+   "clip": "0239ae45-7803-4382-b835-856720ac2920",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0355L01U04",
+   "kind": "use",
+   "seed": 355,
+   "lego": "S0355L01",
+   "before": "she said she needed to speak with that woman you know",
+   "after": "she said she had to speak with that woman you know",
+   "italian": "ha detto che doveva parlare con quella donna che conosci",
+   "old_clip": "aaae81d9-b38e-4b3d-961a-6b71b8d83d05",
+   "clip": "95ef5a2d-e20f-4988-96fd-1b59a8667e6f",
+   "source": "rendered",
+   "chars": 50,
+   "would": 50,
+   "rederived": false
+  },
+  {
+   "id": "S0355L01U07",
+   "kind": "use",
+   "seed": 355,
+   "lego": "S0355L01",
+   "before": "did she need to talk to that woman you know?",
+   "after": "did she have to talk to that woman you know?",
+   "italian": "doveva parlare con quella donna che conosci?",
+   "old_clip": "e0538a08-0b7b-4e7e-bf5c-ed61bce3da23",
+   "clip": "366755af-18c0-475a-9e57-23ade78d7be1",
+   "source": "rendered",
+   "chars": 44,
+   "would": 44,
+   "rederived": false
+  },
+  {
+   "id": "seed355",
+   "kind": "seed",
+   "seed": 355,
+   "lego": "",
+   "before": "did she need to talk to that woman you know?",
+   "after": "did she have to talk to that woman you know?",
+   "italian": "doveva parlare con quella donna che conosci?",
+   "old_clip": "e0538a08-0b7b-4e7e-bf5c-ed61bce3da23",
+   "clip": "366755af-18c0-475a-9e57-23ade78d7be1",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0356L01B03",
+   "kind": "build",
+   "seed": 356,
+   "lego": "S0356L01",
+   "before": "they had to talk",
+   "after": "they needed to talk",
+   "italian": "avevano bisogno di parlare",
+   "old_clip": "fd09130b-5a10-4da3-8c78-d583bb26c5d1",
+   "clip": "089ad000-df73-4bd0-8a44-b30fde36401f",
+   "source": "rendered",
+   "chars": 19,
+   "would": 19,
+   "rederived": false
+  },
+  {
+   "id": "S0356L01U01",
+   "kind": "use",
+   "seed": 356,
+   "lego": "S0356L01",
+   "before": "they had to go out on Friday",
+   "after": "they needed to go out on Friday",
+   "italian": "avevano bisogno di uscire venerdì",
+   "old_clip": "14da1dbe-80df-4a88-a815-f5e08b52aa61",
+   "clip": "324c14d8-94bb-4f2a-8b13-65423d3524ef",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0356L01U02",
+   "kind": "use",
+   "seed": 356,
+   "lego": "S0356L01",
+   "before": "they had to see some old friends",
+   "after": "they needed to see some old friends",
+   "italian": "avevano bisogno di vedere alcuni vecchi amici",
+   "old_clip": "13bcd6ca-827a-4dcf-af40-04ca925d7d28",
+   "clip": "2c679f21-eda7-47ee-8183-c2af2767c02a",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0356L01U03",
+   "kind": "use",
+   "seed": 356,
+   "lego": "S0356L01",
+   "before": "they had to run around the field",
+   "after": "they needed to run around the field",
+   "italian": "avevano bisogno di correre intorno al campo",
+   "old_clip": "fc854b67-755b-43ed-8fd0-5a14a3b49393",
+   "clip": "b31fc007-eb78-4b76-8027-65d64647194f",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0356L01U04",
+   "kind": "use",
+   "seed": 356,
+   "lego": "S0356L01",
+   "before": "they had to provide all the answers",
+   "after": "they needed to provide all the answers",
+   "italian": "avevano bisogno di fornire tutte le risposte",
+   "old_clip": "c7889eac-10dc-4845-a7fd-90ac551ae100",
+   "clip": "8a575def-b975-414d-9ea5-c32fa1f92d91",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0356L01U05",
+   "kind": "use",
+   "seed": 356,
+   "lego": "S0356L01",
+   "before": "they had to talk to that woman you know",
+   "after": "they needed to talk to that woman you know",
+   "italian": "avevano bisogno di parlare con quella donna che conosci",
+   "old_clip": "0e99baf7-c385-44a7-8478-ac5472261323",
+   "clip": "873fcefc-79da-43ac-81e5-a9903e495d73",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": false
+  },
+  {
+   "id": "S0357L02U02",
+   "kind": "use",
+   "seed": 357,
+   "lego": "S0357L02",
+   "before": "she needed to send her a message",
+   "after": "she had to send her a message",
+   "italian": "doveva mandarle un messaggio",
+   "old_clip": "254dbfd8-17a9-4f76-85f5-0cdb985356f6",
+   "clip": "6d0adc80-32d1-49ac-b45e-2bd0fd80cd02",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
+  },
+  {
+   "id": "S0357L02U06",
+   "kind": "use",
+   "seed": 357,
+   "lego": "S0357L02",
+   "before": "she needed to run to send her a message before going out",
+   "after": "she had to run to send her a message before going out",
+   "italian": "doveva correre per mandarle un messaggio prima di uscire",
+   "old_clip": "da204b1b-3b0e-4947-b263-6aee47acc01c",
+   "clip": "f1cb9735-0c70-41d0-8962-55a7c53b817b",
+   "source": "rendered",
+   "chars": 53,
+   "would": 53,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0358L01",
+   "kind": "intro",
+   "seed": 358,
+   "lego": "S0358L01",
+   "before": "The Italian for: 'to reach', as in — 'she said she needed to run to reach them', is:",
+   "after": "The Italian for: 'to reach', as in — 'she said she had to run to reach them', is:",
+   "italian": "raggiungere",
+   "old_clip": "a5e3b1c1-38ae-4eb3-a7e9-b2373de5e804",
+   "clip": "14e3e6d0-dd0c-4aa2-9116-ccb7a01aee73",
+   "source": "rendered",
+   "chars": 81,
+   "would": 81,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0358L02U06",
+   "kind": "use",
+   "seed": 358,
+   "lego": "S0358L02",
+   "before": "she needed to run to reach the top",
+   "after": "she had to run to reach the top",
+   "italian": "doveva correre per raggiungere la cima",
+   "old_clip": "3d3c0204-42ed-4ebe-8e05-e0d0684e2170",
+   "clip": "d64b596e-10a5-4060-b565-cd07e1013fa1",
+   "source": "rendered",
+   "chars": 31,
+   "would": 31,
+   "rederived": false
+  },
+  {
+   "id": "S0359L01U04",
+   "kind": "use",
+   "seed": 359,
+   "lego": "S0359L01",
+   "before": "she needed to turn to reach the top",
+   "after": "she had to turn to reach the top",
+   "italian": "doveva girare per raggiungere la cima",
+   "old_clip": "366d3ced-df81-4c7d-8cc2-10ded4207a3f",
+   "clip": "8fdb8783-6ea5-48ac-8dc0-4c3bfa0d30ee",
+   "source": "rendered",
+   "chars": 32,
+   "would": 32,
+   "rederived": false
+  },
+  {
+   "id": "S0364L01U05",
+   "kind": "use",
+   "seed": 364,
+   "lego": "S0364L01",
+   "before": "I heard that she needed to run around the field",
+   "after": "I heard that she had to run around the field",
+   "italian": "ho sentito che doveva correre intorno al campo",
+   "old_clip": "84efda3e-0cef-4cab-8a70-45d8ec35a06d",
+   "clip": "2d906c57-2824-41cf-a052-b7762902b518",
+   "source": "rendered",
+   "chars": 44,
+   "would": 44,
+   "rederived": false
+  },
+  {
+   "id": "S0366L01U04",
+   "kind": "use",
+   "seed": 366,
+   "lego": "S0366L01",
+   "before": "he needed to grow something on his own",
+   "after": "he had to grow something on his own",
+   "italian": "doveva coltivare qualcosa da solo",
+   "old_clip": "a605f552-9823-4254-b76a-ce051dfe6b9a",
+   "clip": "185797a4-121f-4a27-89e1-dbab325b676f",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  },
+  {
+   "id": "S0381L04B04",
+   "kind": "build",
+   "seed": 381,
+   "lego": "S0381L04",
+   "before": "she needed to follow us",
+   "after": "she had to follow us",
+   "italian": "doveva seguirci",
+   "old_clip": "618a9bb5-930a-4fc2-b27a-3598da2d4d8b",
+   "clip": "18f34d0c-8f40-4894-b43e-57c28729d4fb",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  },
+  {
+   "id": "S0385L01U07",
+   "kind": "use",
+   "seed": 385,
+   "lego": "S0385L01",
+   "before": "you need to agree with her",
+   "after": "you have to agree with her",
+   "italian": "devi essere d'accordo con lei",
+   "old_clip": "97c6c64e-4826-4817-8cb4-64b99e57ae5a",
+   "clip": "b9d50f96-28c4-4a25-be01-101faa7ae3d6",
+   "source": "rendered",
+   "chars": 26,
+   "would": 26,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": false,
+  "applied": true,
+  "event_id": "791ed1f7-474c-4613-9d10-8ca2120b463f",
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0355L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0355L01U01",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she needed to talk to that woman you know",
+     "target_text": "doveva parlare con quella donna che conosci",
+     "known_audio_id": "fd831fb2-97d0-4e93-94bb-8f5cb1e9a323",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0355L01U01",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she had to talk to that woman you know",
+     "target_text": "doveva parlare con quella donna che conosci",
+     "known_audio_id": "0239ae45-7803-4382-b835-856720ac2920",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0355L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0355L01U01",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0239ae45-7803-4382-b835-856720ac2920",
+     "known_text": "she had to talk to that woman you know",
+     "target_text": "doveva parlare con quella donna che conosci",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0355L01U01",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0239ae45-7803-4382-b835-856720ac2920",
+     "known_text": "she had to talk to that woman you know",
+     "target_text": "doveva parlare con quella donna che conosci",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0355L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0355L01U04",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she said she needed to speak with that woman you know",
+     "target_text": "ha detto che doveva parlare con quella donna che conosci",
+     "known_audio_id": "aaae81d9-b38e-4b3d-961a-6b71b8d83d05",
+     "target1_audio_id": "87451356-3502-4b0d-a420-6306de397112",
+     "target2_audio_id": "e99eafa4-da3b-44b2-8dbd-0edc5f1b5562",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0355L01U04",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she said she had to speak with that woman you know",
+     "target_text": "ha detto che doveva parlare con quella donna che conosci",
+     "known_audio_id": "95ef5a2d-e20f-4988-96fd-1b59a8667e6f",
+     "target1_audio_id": "87451356-3502-4b0d-a420-6306de397112",
+     "target2_audio_id": "e99eafa4-da3b-44b2-8dbd-0edc5f1b5562",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0355L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0355L01U04",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "95ef5a2d-e20f-4988-96fd-1b59a8667e6f",
+     "known_text": "she said she had to speak with that woman you know",
+     "target_text": "ha detto che doveva parlare con quella donna che conosci",
+     "target1_audio_id": "87451356-3502-4b0d-a420-6306de397112",
+     "target2_audio_id": "e99eafa4-da3b-44b2-8dbd-0edc5f1b5562",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0355L01U04",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "95ef5a2d-e20f-4988-96fd-1b59a8667e6f",
+     "known_text": "she said she had to speak with that woman you know",
+     "target_text": "ha detto che doveva parlare con quella donna che conosci",
+     "target1_audio_id": "87451356-3502-4b0d-a420-6306de397112",
+     "target2_audio_id": "e99eafa4-da3b-44b2-8dbd-0edc5f1b5562",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0355L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0355L01U07",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": "S0355L01",
+     "known_text": "did she need to talk to that woman you know?",
+     "target_text": "doveva parlare con quella donna che conosci?",
+     "known_audio_id": "e0538a08-0b7b-4e7e-bf5c-ed61bce3da23",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0355L01U07",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": "S0355L01",
+     "known_text": "did she have to talk to that woman you know?",
+     "target_text": "doveva parlare con quella donna che conosci?",
+     "known_audio_id": "366755af-18c0-475a-9e57-23ade78d7be1",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0355L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0355L01U07",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": "S0355L01",
+     "known_audio_id": "366755af-18c0-475a-9e57-23ade78d7be1",
+     "known_text": "did she have to talk to that woman you know?",
+     "target_text": "doveva parlare con quella donna che conosci?",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0355L01U07",
+     "seed_number": 355,
+     "lego_index": 1,
+     "lego_id": "S0355L01",
+     "known_audio_id": "366755af-18c0-475a-9e57-23ade78d7be1",
+     "known_text": "did she have to talk to that woman you know?",
+     "target_text": "doveva parlare con quella donna che conosci?",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 355
+    },
+    "before": {
+     "id": "e97c17b0-ae10-4e49-b1ea-b1050d59e9ef",
+     "seed_number": 355,
+     "known_text": "did she need to talk to that woman you know?",
+     "target_text": "doveva parlare con quella donna che conosci?",
+     "known_audio_id": "e0538a08-0b7b-4e7e-bf5c-ed61bce3da23",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2"
+    },
+    "after": {
+     "id": "e97c17b0-ae10-4e49-b1ea-b1050d59e9ef",
+     "seed_number": 355,
+     "known_text": "did she have to talk to that woman you know?",
+     "target_text": "doveva parlare con quella donna che conosci?",
+     "known_audio_id": "366755af-18c0-475a-9e57-23ade78d7be1",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2"
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 355
+    },
+    "before": {
+     "id": "e97c17b0-ae10-4e49-b1ea-b1050d59e9ef",
+     "seed_number": 355,
+     "known_audio_id": "366755af-18c0-475a-9e57-23ade78d7be1",
+     "known_text": "did she have to talk to that woman you know?",
+     "target_text": "doveva parlare con quella donna che conosci?",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2"
+    },
+    "after": {
+     "id": "e97c17b0-ae10-4e49-b1ea-b1050d59e9ef",
+     "seed_number": 355,
+     "known_audio_id": "366755af-18c0-475a-9e57-23ade78d7be1",
+     "known_text": "did she have to talk to that woman you know?",
+     "target_text": "doveva parlare con quella donna che conosci?",
+     "target1_audio_id": "d8f3909c-6c0d-499b-b7bc-ccb88cfb4d41",
+     "target2_audio_id": "5c7909df-42ba-4aa9-b81b-dda52102baa2"
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01B03",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they had to talk",
+     "target_text": "avevano bisogno di parlare",
+     "known_audio_id": "fd09130b-5a10-4da3-8c78-d583bb26c5d1",
+     "target1_audio_id": "6e864e0f-0664-4d43-b17c-c2252acd1028",
+     "target2_audio_id": "5114eae1-d450-4544-92ed-7db68bed3e60",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01B03",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they needed to talk",
+     "target_text": "avevano bisogno di parlare",
+     "known_audio_id": "089ad000-df73-4bd0-8a44-b30fde36401f",
+     "target1_audio_id": "6e864e0f-0664-4d43-b17c-c2252acd1028",
+     "target2_audio_id": "5114eae1-d450-4544-92ed-7db68bed3e60",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01B03",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "089ad000-df73-4bd0-8a44-b30fde36401f",
+     "known_text": "they needed to talk",
+     "target_text": "avevano bisogno di parlare",
+     "target1_audio_id": "6e864e0f-0664-4d43-b17c-c2252acd1028",
+     "target2_audio_id": "5114eae1-d450-4544-92ed-7db68bed3e60",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01B03",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "089ad000-df73-4bd0-8a44-b30fde36401f",
+     "known_text": "they needed to talk",
+     "target_text": "avevano bisogno di parlare",
+     "target1_audio_id": "6e864e0f-0664-4d43-b17c-c2252acd1028",
+     "target2_audio_id": "5114eae1-d450-4544-92ed-7db68bed3e60",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U01",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they had to go out on Friday",
+     "target_text": "avevano bisogno di uscire venerdì",
+     "known_audio_id": "14da1dbe-80df-4a88-a815-f5e08b52aa61",
+     "target1_audio_id": "2ad86ac5-dc72-4bbd-a8c9-3a574618b43f",
+     "target2_audio_id": "d82cbd9e-492d-4de7-a575-768d465a2b31",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U01",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they needed to go out on Friday",
+     "target_text": "avevano bisogno di uscire venerdì",
+     "known_audio_id": "324c14d8-94bb-4f2a-8b13-65423d3524ef",
+     "target1_audio_id": "2ad86ac5-dc72-4bbd-a8c9-3a574618b43f",
+     "target2_audio_id": "d82cbd9e-492d-4de7-a575-768d465a2b31",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U01",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "324c14d8-94bb-4f2a-8b13-65423d3524ef",
+     "known_text": "they needed to go out on Friday",
+     "target_text": "avevano bisogno di uscire venerdì",
+     "target1_audio_id": "2ad86ac5-dc72-4bbd-a8c9-3a574618b43f",
+     "target2_audio_id": "d82cbd9e-492d-4de7-a575-768d465a2b31",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U01",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "324c14d8-94bb-4f2a-8b13-65423d3524ef",
+     "known_text": "they needed to go out on Friday",
+     "target_text": "avevano bisogno di uscire venerdì",
+     "target1_audio_id": "2ad86ac5-dc72-4bbd-a8c9-3a574618b43f",
+     "target2_audio_id": "d82cbd9e-492d-4de7-a575-768d465a2b31",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U02",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they had to see some old friends",
+     "target_text": "avevano bisogno di vedere alcuni vecchi amici",
+     "known_audio_id": "13bcd6ca-827a-4dcf-af40-04ca925d7d28",
+     "target1_audio_id": "c08727c9-0e64-481a-b54c-9019202efa5e",
+     "target2_audio_id": "98489ba0-05f0-4deb-b12e-f5da904c7501",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U02",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they needed to see some old friends",
+     "target_text": "avevano bisogno di vedere alcuni vecchi amici",
+     "known_audio_id": "2c679f21-eda7-47ee-8183-c2af2767c02a",
+     "target1_audio_id": "c08727c9-0e64-481a-b54c-9019202efa5e",
+     "target2_audio_id": "98489ba0-05f0-4deb-b12e-f5da904c7501",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U02",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2c679f21-eda7-47ee-8183-c2af2767c02a",
+     "known_text": "they needed to see some old friends",
+     "target_text": "avevano bisogno di vedere alcuni vecchi amici",
+     "target1_audio_id": "c08727c9-0e64-481a-b54c-9019202efa5e",
+     "target2_audio_id": "98489ba0-05f0-4deb-b12e-f5da904c7501",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U02",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2c679f21-eda7-47ee-8183-c2af2767c02a",
+     "known_text": "they needed to see some old friends",
+     "target_text": "avevano bisogno di vedere alcuni vecchi amici",
+     "target1_audio_id": "c08727c9-0e64-481a-b54c-9019202efa5e",
+     "target2_audio_id": "98489ba0-05f0-4deb-b12e-f5da904c7501",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U03",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they had to run around the field",
+     "target_text": "avevano bisogno di correre intorno al campo",
+     "known_audio_id": "fc854b67-755b-43ed-8fd0-5a14a3b49393",
+     "target1_audio_id": "a84d3fc8-474f-4ccb-a7cc-a8ac6ada2f5c",
+     "target2_audio_id": "9c7212fa-e8ce-4b6c-afc8-6ff94db66187",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U03",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they needed to run around the field",
+     "target_text": "avevano bisogno di correre intorno al campo",
+     "known_audio_id": "b31fc007-eb78-4b76-8027-65d64647194f",
+     "target1_audio_id": "a84d3fc8-474f-4ccb-a7cc-a8ac6ada2f5c",
+     "target2_audio_id": "9c7212fa-e8ce-4b6c-afc8-6ff94db66187",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U03",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b31fc007-eb78-4b76-8027-65d64647194f",
+     "known_text": "they needed to run around the field",
+     "target_text": "avevano bisogno di correre intorno al campo",
+     "target1_audio_id": "a84d3fc8-474f-4ccb-a7cc-a8ac6ada2f5c",
+     "target2_audio_id": "9c7212fa-e8ce-4b6c-afc8-6ff94db66187",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U03",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b31fc007-eb78-4b76-8027-65d64647194f",
+     "known_text": "they needed to run around the field",
+     "target_text": "avevano bisogno di correre intorno al campo",
+     "target1_audio_id": "a84d3fc8-474f-4ccb-a7cc-a8ac6ada2f5c",
+     "target2_audio_id": "9c7212fa-e8ce-4b6c-afc8-6ff94db66187",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U04",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they had to provide all the answers",
+     "target_text": "avevano bisogno di fornire tutte le risposte",
+     "known_audio_id": "c7889eac-10dc-4845-a7fd-90ac551ae100",
+     "target1_audio_id": "aaa302b9-2384-483d-8920-f5a9259162d2",
+     "target2_audio_id": "d203f9f1-8394-4bd8-8f3a-ad9a27f719fd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U04",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they needed to provide all the answers",
+     "target_text": "avevano bisogno di fornire tutte le risposte",
+     "known_audio_id": "8a575def-b975-414d-9ea5-c32fa1f92d91",
+     "target1_audio_id": "aaa302b9-2384-483d-8920-f5a9259162d2",
+     "target2_audio_id": "d203f9f1-8394-4bd8-8f3a-ad9a27f719fd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U04",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8a575def-b975-414d-9ea5-c32fa1f92d91",
+     "known_text": "they needed to provide all the answers",
+     "target_text": "avevano bisogno di fornire tutte le risposte",
+     "target1_audio_id": "aaa302b9-2384-483d-8920-f5a9259162d2",
+     "target2_audio_id": "d203f9f1-8394-4bd8-8f3a-ad9a27f719fd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U04",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8a575def-b975-414d-9ea5-c32fa1f92d91",
+     "known_text": "they needed to provide all the answers",
+     "target_text": "avevano bisogno di fornire tutte le risposte",
+     "target1_audio_id": "aaa302b9-2384-483d-8920-f5a9259162d2",
+     "target2_audio_id": "d203f9f1-8394-4bd8-8f3a-ad9a27f719fd",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U05",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they had to talk to that woman you know",
+     "target_text": "avevano bisogno di parlare con quella donna che conosci",
+     "known_audio_id": "0e99baf7-c385-44a7-8478-ac5472261323",
+     "target1_audio_id": "1cc0a0d0-64ce-4ad3-9957-ae5f9dbeccd3",
+     "target2_audio_id": "a4d99095-f961-4516-9cc4-7137afb4f4b3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U05",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "they needed to talk to that woman you know",
+     "target_text": "avevano bisogno di parlare con quella donna che conosci",
+     "known_audio_id": "873fcefc-79da-43ac-81e5-a9903e495d73",
+     "target1_audio_id": "1cc0a0d0-64ce-4ad3-9957-ae5f9dbeccd3",
+     "target2_audio_id": "a4d99095-f961-4516-9cc4-7137afb4f4b3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0356L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0356L01U05",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "873fcefc-79da-43ac-81e5-a9903e495d73",
+     "known_text": "they needed to talk to that woman you know",
+     "target_text": "avevano bisogno di parlare con quella donna che conosci",
+     "target1_audio_id": "1cc0a0d0-64ce-4ad3-9957-ae5f9dbeccd3",
+     "target2_audio_id": "a4d99095-f961-4516-9cc4-7137afb4f4b3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0356L01U05",
+     "seed_number": 356,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "873fcefc-79da-43ac-81e5-a9903e495d73",
+     "known_text": "they needed to talk to that woman you know",
+     "target_text": "avevano bisogno di parlare con quella donna che conosci",
+     "target1_audio_id": "1cc0a0d0-64ce-4ad3-9957-ae5f9dbeccd3",
+     "target2_audio_id": "a4d99095-f961-4516-9cc4-7137afb4f4b3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0357L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0357L02U02",
+     "seed_number": 357,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she needed to send her a message",
+     "target_text": "doveva mandarle un messaggio",
+     "known_audio_id": "254dbfd8-17a9-4f76-85f5-0cdb985356f6",
+     "target1_audio_id": "3734614b-17d5-4ed6-a720-5f42ecb3dd40",
+     "target2_audio_id": "0eff9f57-6754-4799-a7f5-08fa552949f8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0357L02U02",
+     "seed_number": 357,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she had to send her a message",
+     "target_text": "doveva mandarle un messaggio",
+     "known_audio_id": "6d0adc80-32d1-49ac-b45e-2bd0fd80cd02",
+     "target1_audio_id": "3734614b-17d5-4ed6-a720-5f42ecb3dd40",
+     "target2_audio_id": "0eff9f57-6754-4799-a7f5-08fa552949f8",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0357L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0357L02U02",
+     "seed_number": 357,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "6d0adc80-32d1-49ac-b45e-2bd0fd80cd02",
+     "known_text": "she had to send her a message",
+     "target_text": "doveva mandarle un messaggio",
+     "target1_audio_id": "3734614b-17d5-4ed6-a720-5f42ecb3dd40",
+     "target2_audio_id": "0eff9f57-6754-4799-a7f5-08fa552949f8",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0357L02U02",
+     "seed_number": 357,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "6d0adc80-32d1-49ac-b45e-2bd0fd80cd02",
+     "known_text": "she had to send her a message",
+     "target_text": "doveva mandarle un messaggio",
+     "target1_audio_id": "3734614b-17d5-4ed6-a720-5f42ecb3dd40",
+     "target2_audio_id": "0eff9f57-6754-4799-a7f5-08fa552949f8",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0357L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0357L02U06",
+     "seed_number": 357,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she needed to run to send her a message before going out",
+     "target_text": "doveva correre per mandarle un messaggio prima di uscire",
+     "known_audio_id": "da204b1b-3b0e-4947-b263-6aee47acc01c",
+     "target1_audio_id": "59090f12-6161-40e0-a8a7-807293f82d2d",
+     "target2_audio_id": "9d6ad4ac-155f-4e08-add1-304f6bc13b28",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0357L02U06",
+     "seed_number": 357,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she had to run to send her a message before going out",
+     "target_text": "doveva correre per mandarle un messaggio prima di uscire",
+     "known_audio_id": "f1cb9735-0c70-41d0-8962-55a7c53b817b",
+     "target1_audio_id": "59090f12-6161-40e0-a8a7-807293f82d2d",
+     "target2_audio_id": "9d6ad4ac-155f-4e08-add1-304f6bc13b28",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0357L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0357L02U06",
+     "seed_number": 357,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f1cb9735-0c70-41d0-8962-55a7c53b817b",
+     "known_text": "she had to run to send her a message before going out",
+     "target_text": "doveva correre per mandarle un messaggio prima di uscire",
+     "target1_audio_id": "59090f12-6161-40e0-a8a7-807293f82d2d",
+     "target2_audio_id": "9d6ad4ac-155f-4e08-add1-304f6bc13b28",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0357L02U06",
+     "seed_number": 357,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "f1cb9735-0c70-41d0-8962-55a7c53b817b",
+     "known_text": "she had to run to send her a message before going out",
+     "target_text": "doveva correre per mandarle un messaggio prima di uscire",
+     "target1_audio_id": "59090f12-6161-40e0-a8a7-807293f82d2d",
+     "target2_audio_id": "9d6ad4ac-155f-4e08-add1-304f6bc13b28",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0358L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0358L02U06",
+     "seed_number": 358,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she needed to run to reach the top",
+     "target_text": "doveva correre per raggiungere la cima",
+     "known_audio_id": "3d3c0204-42ed-4ebe-8e05-e0d0684e2170",
+     "target1_audio_id": "f6e667cd-f5e8-40b6-9a25-eb9dcfd9556f",
+     "target2_audio_id": "fcacbe54-ab59-427e-81b4-d003a3ed0c23",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0358L02U06",
+     "seed_number": 358,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "she had to run to reach the top",
+     "target_text": "doveva correre per raggiungere la cima",
+     "known_audio_id": "d64b596e-10a5-4060-b565-cd07e1013fa1",
+     "target1_audio_id": "f6e667cd-f5e8-40b6-9a25-eb9dcfd9556f",
+     "target2_audio_id": "fcacbe54-ab59-427e-81b4-d003a3ed0c23",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0358L02U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0358L02U06",
+     "seed_number": 358,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d64b596e-10a5-4060-b565-cd07e1013fa1",
+     "known_text": "she had to run to reach the top",
+     "target_text": "doveva correre per raggiungere la cima",
+     "target1_audio_id": "f6e667cd-f5e8-40b6-9a25-eb9dcfd9556f",
+     "target2_audio_id": "fcacbe54-ab59-427e-81b4-d003a3ed0c23",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0358L02U06",
+     "seed_number": 358,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "d64b596e-10a5-4060-b565-cd07e1013fa1",
+     "known_text": "she had to run to reach the top",
+     "target_text": "doveva correre per raggiungere la cima",
+     "target1_audio_id": "f6e667cd-f5e8-40b6-9a25-eb9dcfd9556f",
+     "target2_audio_id": "fcacbe54-ab59-427e-81b4-d003a3ed0c23",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0359L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0359L01U04",
+     "seed_number": 359,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she needed to turn to reach the top",
+     "target_text": "doveva girare per raggiungere la cima",
+     "known_audio_id": "366d3ced-df81-4c7d-8cc2-10ded4207a3f",
+     "target1_audio_id": "ebae34ee-9989-458b-b8cf-6a4a5d0b94d7",
+     "target2_audio_id": "dad20286-921e-4bc4-adcd-b962221e326b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0359L01U04",
+     "seed_number": 359,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she had to turn to reach the top",
+     "target_text": "doveva girare per raggiungere la cima",
+     "known_audio_id": "8fdb8783-6ea5-48ac-8dc0-4c3bfa0d30ee",
+     "target1_audio_id": "ebae34ee-9989-458b-b8cf-6a4a5d0b94d7",
+     "target2_audio_id": "dad20286-921e-4bc4-adcd-b962221e326b",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0359L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0359L01U04",
+     "seed_number": 359,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8fdb8783-6ea5-48ac-8dc0-4c3bfa0d30ee",
+     "known_text": "she had to turn to reach the top",
+     "target_text": "doveva girare per raggiungere la cima",
+     "target1_audio_id": "ebae34ee-9989-458b-b8cf-6a4a5d0b94d7",
+     "target2_audio_id": "dad20286-921e-4bc4-adcd-b962221e326b",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0359L01U04",
+     "seed_number": 359,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "8fdb8783-6ea5-48ac-8dc0-4c3bfa0d30ee",
+     "known_text": "she had to turn to reach the top",
+     "target_text": "doveva girare per raggiungere la cima",
+     "target1_audio_id": "ebae34ee-9989-458b-b8cf-6a4a5d0b94d7",
+     "target2_audio_id": "dad20286-921e-4bc4-adcd-b962221e326b",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0364L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0364L01U05",
+     "seed_number": 364,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I heard that she needed to run around the field",
+     "target_text": "ho sentito che doveva correre intorno al campo",
+     "known_audio_id": "84efda3e-0cef-4cab-8a70-45d8ec35a06d",
+     "target1_audio_id": "6608da92-b418-4703-a448-7786dd5fbee3",
+     "target2_audio_id": "17a38494-134c-4f92-8483-e78533dae848",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0364L01U05",
+     "seed_number": 364,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I heard that she had to run around the field",
+     "target_text": "ho sentito che doveva correre intorno al campo",
+     "known_audio_id": "2d906c57-2824-41cf-a052-b7762902b518",
+     "target1_audio_id": "6608da92-b418-4703-a448-7786dd5fbee3",
+     "target2_audio_id": "17a38494-134c-4f92-8483-e78533dae848",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0364L01U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0364L01U05",
+     "seed_number": 364,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2d906c57-2824-41cf-a052-b7762902b518",
+     "known_text": "I heard that she had to run around the field",
+     "target_text": "ho sentito che doveva correre intorno al campo",
+     "target1_audio_id": "6608da92-b418-4703-a448-7786dd5fbee3",
+     "target2_audio_id": "17a38494-134c-4f92-8483-e78533dae848",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0364L01U05",
+     "seed_number": 364,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "2d906c57-2824-41cf-a052-b7762902b518",
+     "known_text": "I heard that she had to run around the field",
+     "target_text": "ho sentito che doveva correre intorno al campo",
+     "target1_audio_id": "6608da92-b418-4703-a448-7786dd5fbee3",
+     "target2_audio_id": "17a38494-134c-4f92-8483-e78533dae848",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0366L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0366L01U04",
+     "seed_number": 366,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he needed to grow something on his own",
+     "target_text": "doveva coltivare qualcosa da solo",
+     "known_audio_id": "a605f552-9823-4254-b76a-ce051dfe6b9a",
+     "target1_audio_id": "198177a1-77f6-49d2-b6e3-aad99ebfa701",
+     "target2_audio_id": "49bd7462-c3ec-44a8-a66c-81930cd6aa95",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0366L01U04",
+     "seed_number": 366,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "he had to grow something on his own",
+     "target_text": "doveva coltivare qualcosa da solo",
+     "known_audio_id": "185797a4-121f-4a27-89e1-dbab325b676f",
+     "target1_audio_id": "198177a1-77f6-49d2-b6e3-aad99ebfa701",
+     "target2_audio_id": "49bd7462-c3ec-44a8-a66c-81930cd6aa95",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0366L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0366L01U04",
+     "seed_number": 366,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "185797a4-121f-4a27-89e1-dbab325b676f",
+     "known_text": "he had to grow something on his own",
+     "target_text": "doveva coltivare qualcosa da solo",
+     "target1_audio_id": "198177a1-77f6-49d2-b6e3-aad99ebfa701",
+     "target2_audio_id": "49bd7462-c3ec-44a8-a66c-81930cd6aa95",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0366L01U04",
+     "seed_number": 366,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "185797a4-121f-4a27-89e1-dbab325b676f",
+     "known_text": "he had to grow something on his own",
+     "target_text": "doveva coltivare qualcosa da solo",
+     "target1_audio_id": "198177a1-77f6-49d2-b6e3-aad99ebfa701",
+     "target2_audio_id": "49bd7462-c3ec-44a8-a66c-81930cd6aa95",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0381L04B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0381L04B04",
+     "seed_number": 381,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "she needed to follow us",
+     "target_text": "doveva seguirci",
+     "known_audio_id": "618a9bb5-930a-4fc2-b27a-3598da2d4d8b",
+     "target1_audio_id": "c1b06697-c09c-4b98-8ddf-05f789ed7363",
+     "target2_audio_id": "fbfb023f-9327-4659-89e1-d9c8bf3a0f1e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0381L04B04",
+     "seed_number": 381,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "she had to follow us",
+     "target_text": "doveva seguirci",
+     "known_audio_id": "18f34d0c-8f40-4894-b43e-57c28729d4fb",
+     "target1_audio_id": "c1b06697-c09c-4b98-8ddf-05f789ed7363",
+     "target2_audio_id": "fbfb023f-9327-4659-89e1-d9c8bf3a0f1e",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0381L04B04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0381L04B04",
+     "seed_number": 381,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "18f34d0c-8f40-4894-b43e-57c28729d4fb",
+     "known_text": "she had to follow us",
+     "target_text": "doveva seguirci",
+     "target1_audio_id": "c1b06697-c09c-4b98-8ddf-05f789ed7363",
+     "target2_audio_id": "fbfb023f-9327-4659-89e1-d9c8bf3a0f1e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0381L04B04",
+     "seed_number": 381,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "18f34d0c-8f40-4894-b43e-57c28729d4fb",
+     "known_text": "she had to follow us",
+     "target_text": "doveva seguirci",
+     "target1_audio_id": "c1b06697-c09c-4b98-8ddf-05f789ed7363",
+     "target2_audio_id": "fbfb023f-9327-4659-89e1-d9c8bf3a0f1e",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0385L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0385L01U07",
+     "seed_number": 385,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you need to agree with her",
+     "target_text": "devi essere d'accordo con lei",
+     "known_audio_id": "97c6c64e-4826-4817-8cb4-64b99e57ae5a",
+     "target1_audio_id": "ae97917e-011d-4642-b49a-ffeb6be5ddb7",
+     "target2_audio_id": "4f23d1bb-ee11-41cd-bf1a-4febf5cc11ee",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0385L01U07",
+     "seed_number": 385,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you have to agree with her",
+     "target_text": "devi essere d'accordo con lei",
+     "known_audio_id": "b9d50f96-28c4-4a25-be01-101faa7ae3d6",
+     "target1_audio_id": "ae97917e-011d-4642-b49a-ffeb6be5ddb7",
+     "target2_audio_id": "4f23d1bb-ee11-41cd-bf1a-4febf5cc11ee",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0385L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0385L01U07",
+     "seed_number": 385,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b9d50f96-28c4-4a25-be01-101faa7ae3d6",
+     "known_text": "you have to agree with her",
+     "target_text": "devi essere d'accordo con lei",
+     "target1_audio_id": "ae97917e-011d-4642-b49a-ffeb6be5ddb7",
+     "target2_audio_id": "4f23d1bb-ee11-41cd-bf1a-4febf5cc11ee",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0385L01U07",
+     "seed_number": 385,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "b9d50f96-28c4-4a25-be01-101faa7ae3d6",
+     "known_text": "you have to agree with her",
+     "target_text": "devi essere d'accordo con lei",
+     "target1_audio_id": "ae97917e-011d-4642-b49a-ffeb6be5ddb7",
+     "target2_audio_id": "4f23d1bb-ee11-41cd-bf1a-4febf5cc11ee",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0385L01U07",
+    "set": {
+     "known_text": "you need to agree with her",
+     "known_audio_id": "97c6c64e-4826-4817-8cb4-64b99e57ae5a"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0381L04B04",
+    "set": {
+     "known_text": "she needed to follow us",
+     "known_audio_id": "618a9bb5-930a-4fc2-b27a-3598da2d4d8b"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0366L01U04",
+    "set": {
+     "known_text": "he needed to grow something on his own",
+     "known_audio_id": "a605f552-9823-4254-b76a-ce051dfe6b9a"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0364L01U05",
+    "set": {
+     "known_text": "I heard that she needed to run around the field",
+     "known_audio_id": "84efda3e-0cef-4cab-8a70-45d8ec35a06d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0359L01U04",
+    "set": {
+     "known_text": "she needed to turn to reach the top",
+     "known_audio_id": "366d3ced-df81-4c7d-8cc2-10ded4207a3f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0358L02U06",
+    "set": {
+     "known_text": "she needed to run to reach the top",
+     "known_audio_id": "3d3c0204-42ed-4ebe-8e05-e0d0684e2170"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0357L02U06",
+    "set": {
+     "known_text": "she needed to run to send her a message before going out",
+     "known_audio_id": "da204b1b-3b0e-4947-b263-6aee47acc01c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0357L02U02",
+    "set": {
+     "known_text": "she needed to send her a message",
+     "known_audio_id": "254dbfd8-17a9-4f76-85f5-0cdb985356f6"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0356L01U05",
+    "set": {
+     "known_text": "they had to talk to that woman you know",
+     "known_audio_id": "0e99baf7-c385-44a7-8478-ac5472261323"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0356L01U04",
+    "set": {
+     "known_text": "they had to provide all the answers",
+     "known_audio_id": "c7889eac-10dc-4845-a7fd-90ac551ae100"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0356L01U03",
+    "set": {
+     "known_text": "they had to run around the field",
+     "known_audio_id": "fc854b67-755b-43ed-8fd0-5a14a3b49393"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0356L01U02",
+    "set": {
+     "known_text": "they had to see some old friends",
+     "known_audio_id": "13bcd6ca-827a-4dcf-af40-04ca925d7d28"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0356L01U01",
+    "set": {
+     "known_text": "they had to go out on Friday",
+     "known_audio_id": "14da1dbe-80df-4a88-a815-f5e08b52aa61"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0356L01B03",
+    "set": {
+     "known_text": "they had to talk",
+     "known_audio_id": "fd09130b-5a10-4da3-8c78-d583bb26c5d1"
+    },
+    "restore": true
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 355,
+    "set": {
+     "known_text": "did she need to talk to that woman you know?",
+     "known_audio_id": "e0538a08-0b7b-4e7e-bf5c-ed61bce3da23"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0355L01U07",
+    "set": {
+     "known_text": "did she need to talk to that woman you know?",
+     "known_audio_id": "e0538a08-0b7b-4e7e-bf5c-ed61bce3da23"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0355L01U04",
+    "set": {
+     "known_text": "she said she needed to speak with that woman you know",
+     "known_audio_id": "aaae81d9-b38e-4b3d-961a-6b71b8d83d05"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0355L01U01",
+    "set": {
+     "known_text": "she needed to talk to that woman you know",
+     "known_audio_id": "fd831fb2-97d0-4e93-94bb-8f5cb1e9a323"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": "2026-12-02T14-32-52-054Z-791ed1f7-474c-4613-9d10-8ca2120b463f.json"
+ }
+}

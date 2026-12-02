@@ -118,3 +118,41 @@ export function clearBoothSettings(voiceId) {
   delete all[voiceId]
   writeAll(all)
 }
+
+/**
+ * A mic's name as a person would say it, from its settings key: no "label:"
+ * prefix, no "Default - " the OS puts on whichever input is current, and no
+ * ALSA card numbers. The card number is NOT the mic: Aran's and Catrin's Blue
+ * Snowball read "USB Audio:1,0" through October and "USB Audio:0,0" from
+ * 6 Nov on the same machine, so comparing raw keys would cry "changed" over
+ * the same microphone.
+ */
+export function micName(key) {
+  if (!key || key === 'unknown-mic' || !String(key).startsWith('label:')) return null
+  return String(key).slice('label:'.length)
+    .replace(/^Default\s*-\s*/i, '')
+    .replace(/:\s*USB Audio:\d+,\d+:/i, ': USB Audio:')
+    .trim() || null
+}
+
+/**
+ * THE MIC THAT WENT MISSING (cs #969, 2 Dec 2026). Aran's 1 Dec takes and all
+ * 1,754 of Catrin's 24 Nov takes were recorded on "Default - Internal Mic" —
+ * the laptop's own mic — after every earlier session on the Blue Snowball
+ * (recording_provenance.recording_device; tools/audio/take-capture-record.cjs).
+ * The Snowball was not plugged in, the OS default fell to the internal mic,
+ * the booth's mic picker hides itself when there is only one mic, and the
+ * takes came out ~20 dB noisier with nothing on screen saying why. #916 read
+ * it from the audio as "the room".
+ *
+ * So: when this artist last recorded here on a different mic, say so before
+ * Start. A notice, never a block: a built-in mic is an accepted setup
+ * (r-2026-10-31), only an UNNOTICED change of mic is the fault.
+ * Returns { was, now } or null.
+ */
+export function micChangeNotice(previousKey, currentKey) {
+  const was = micName(previousKey)
+  const now = micName(currentKey)
+  if (!was || !now || was === now) return null
+  return { was, now }
+}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0052L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0052L01 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.291Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0052L01U05","set":{"known_text":"彼は答えが何であるか知りたかったです。","target_text":"lui voleva scoprire qual è la risposta"},"expect":{"known_text":"彼はもっと上手に学びたかったです。","target_text":"lui voleva imparare meglio"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0052L01U05","slot":"known","audio_id":"1feb0ca1-59fc-453f-ad6b-e929f21b9c2c"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0052L01U05","slot":"target1","audio_id":"c49997ea-029b-44a7-a1ff-729fae49f8d7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0052L01U05","slot":"target2","audio_id":"94251a1b-c390-4c7f-abcc-2bd7040c3a0e"}

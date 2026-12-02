@@ -31,6 +31,14 @@ const PURPOSE = 'cs #852 ita_for_jpn P9 one-word-swap rewrite (Kai YES 2 Dec 11:
 // Kai's word for this occasion (1 Dec 18:43Z, from his room). Sent only so a text already recorded in another course's
 // voice is performed again in THIS course's cast voice (EXISTS_IN_LANGUAGE); the route stays library-first with it.
 const APPROVAL = "kai:2026-12-02:cs852 ita_for_jpn P9 rewrites (Kai YES 11:53Z) - perform in the course's own cast voice"
+// Rows whose gendered word IS the speaker (first person: "non sono ancora pronto", "non sono sicuro", "avermi aiutato"):
+// the female target1 voice saying the feminine form is the course's own convention — the LEGOs these rows sit under
+// carry expanded_f readings (S0088L01 "non sono ancora pronta", S0080L01 "sicura", S0026L04 "pronta"), as cs #460's
+// SPEAKER_GENDER exception. Their target1 clip is linked though its spoken text differs from the row text.
+const SPEAKER_GENDER = new Set([
+  'sto cercando di sentirmi quasi pronto ad andare', 'grazie mille per avermi aiutato ieri',
+  'non sono sicuro di quando lui vuole incontrarci', 'non sono sicuro di quando devo finire',
+  'non sono ancora pronto, ho bisogno di più tempo', 'ma non sono ancora pronto a smettere di imparare'])
 const STOP_RE = /402|DAILY_TOTAL_CAP|CAP|QUOTA|STOP|NOT_IN_CHAIN|BUDGET|LIMIT|REPEAT/i
 const EVID = path.join(os.homedir(), 'ssi-evidence/ssi-dashboard-v7/ops/852-ita-for-jpn-scan')
 const norm = (t) => String(t == null ? '' : t).normalize('NFC').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim()
@@ -217,7 +225,7 @@ function changeset(name) {
   const f = F(name), { rows } = load(f.plan)
   // cs #852: a target clip whose spoken words differ from its text (the route's gender prep read the row as the other
   // gender — cs #460's he-row) is never linked; its row is held and listed.
-  const differs = (x) => x.role !== 'known' && x.renderText && norm(x.renderText) !== norm(x.text)
+  const differs = (x) => x.role !== 'known' && x.renderText && norm(x.renderText) !== norm(x.text) && !SPEAKER_GENDER.has(x.text)
   const clip = new Map(readJsonl(f.renders).filter((x) => x.ok && x.audioId && !differs(x)).map((x) => [`${x.role}|${x.text}`, x.audioId]))
   const byLego = new Map(); const held = []
   for (const x of readJsonl(f.renders).filter(differs)) console.log(`  spoken differs, not linked: ${x.role} "${x.text}" spoken "${x.renderText}"`)
@@ -266,7 +274,7 @@ async function readback(name) {
   const out = { at: new Date().toISOString(), rows: [], silent: [], wrong: [] }
   for (const nm of names) {
     const f = F(nm), { rows } = load(f.plan)
-    const clip = new Map(readJsonl(f.renders).filter((x) => x.ok && x.audioId).map((x) => [`${x.role}|${x.text}`, x.audioId]))
+    const clip = new Map(readJsonl(f.renders).filter((x) => x.ok && x.audioId && !(x.role !== 'known' && x.renderText && norm(x.renderText) !== norm(x.text) && !SPEAKER_GENDER.has(x.text))).map((x) => [`${x.role}|${x.text}`, x.audioId]))
     const live = await scriptView(rows.map((r) => seedOf(r.id)))
     for (const r of rows) {
       const l = (live.get(seedOf(r.id))?.legos || []).find((x) => x.lego_id === legoOf(r.id)), p = (l?.phrases || []).find((x) => x.id === full(r.id))

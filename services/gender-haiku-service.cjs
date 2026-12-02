@@ -11,6 +11,7 @@
  */
 
 const { claudeChat } = require('./shared/claude-cli.cjs')
+const { guardSpeakerForm } = require('./shared/speaker-agreement-guard.cjs')
 
 // Languages with grammatical gender that affects 1st-person predicate forms.
 // (i.e. female speaker says different forms than male speaker for "I am tired",
@@ -53,7 +54,12 @@ function buildPrompt(items, language, role) {
   const langName = LANG_NAMES[language]
   const gender = role === 'target1' ? 'female' : 'male'
 
-  const numberedPhrases = items.map((item, i) => `${i + 1}. ${item.text}`).join('\n')
+  // The known-side meaning travels with each phrase (cs #974): a bare "pronto" or "divertito" cannot say whether it is
+  // about "I" or "you"; "did you have a good time" can.
+  const numberedPhrases = items.map((item, i) => {
+    const k = (item.known || []).filter(Boolean)
+    return `${i + 1}. ${item.text}${k.length ? `   [meaning: ${k.slice(0, 3).join(' | ')}]` : ''}`
+  }).join('\n')
 
   if (language === 'ara') {
     return buildArabicPrompt(numberedPhrases, gender)
@@ -67,19 +73,22 @@ function buildRomancePrompt(numberedPhrases, langName, gender) {
 
 The ONLY thing you may change is grammatical agreement with the first-person speaker (je/I). Kai's rule: a female form only applies where the word refers back to the speaker.
 
-- Adjectives describing the speaker: content→contente, prêt→prête, seul→seule
-- Past participles with être where the subject is the speaker: je suis allé→je suis allée
-- Fragments where the speaker is implied: "fatigué" → "fatiguée" (for female)
+- Adjectives describing the speaker: je suis content→contente, sono pronto→pronta, estoy cansado→cansada
+- Past participles with être/essere/estar where the subject is "I": je suis allé→je suis allée, sono andato→sono andata
+- A fragment with no subject ("fatigué", "tranquillo") ONLY when its [meaning] shows it is about "I" ("I'm tired"). No meaning, or a meaning about anyone else ("brave to say it", "calm"): leave it.
 
 You must NOT change:
-- Third-person references: "mon ami", "elle est contente", "il est parti" — leave exactly as-is
+- 2nd person — the person spoken TO (tu/Lei/voi, tú/usted, tu/vous, você): "sei pronto?", "ti sei divertito?", "sarai pronto", "¿estás seguro?", "tu es prêt ?" stay exactly as written
+- "We" (noi/nous/nosotros/nós): "non siamo perfetti", "ci siamo trasferiti", "nous sommes prêts" stay masculine plural — a mixed or unknown group
+- Third-person references: "mon ami", "elle est contente", "il est parti", "è troppo stanco", "non sono perfetti" (they), "era sicuro" — leave exactly as-is
+- Adverbs that look like adjectives: "solo quiero" (just), "lo rápido que" (how quickly)
 - Grammar errors — do NOT fix conjugations, spelling, or agreement with non-speaker nouns
 - Words like "monsieur"/"madame", "homme"/"femme" — these refer to other people
 - Meaning, word order, or word count — the output must have identical words except for speaker-agreement morphology
 - Past participles with avoir — these do NOT agree with the speaker (French rule)
 - Adjectives or participles on anyone or anything else: "I am tired" takes the female form, "the tired man" stays masculine. Only a word that agrees with / refers back to the speaker changes.
 
-If no speaker-agreement change is needed, return the original text EXACTLY as given, character for character.
+If no speaker-agreement change is needed, or you cannot tell who the word is about, return the original text EXACTLY as given, character for character. The [meaning] is context only: never copy it into the answer.
 
 Phrases:
 ${numberedPhrases}
@@ -94,17 +103,19 @@ The ONLY things you may change are grammatical forms that must agree with the fi
 
 - Predicate adjectives describing the speaker: أنا سعيد→أنا سعيدة, أنا مستعد→أنا مستعدة (for female)
 - Active/passive participles used as predicates about the speaker: أنا مسافر→أنا مسافرة, أنا متأكد→أنا متأكدة (for female)
-- Standalone adjective fragments where the speaker is implied: "متعب" → "متعبة" (for female)
+- Standalone adjective fragments whose [meaning] is about "I": "متعب" [meaning: I'm tired] → "متعبة" (for female)
 
 You must NOT change:
 - Verb conjugations — Arabic 1st person past (ـتُ) and present (أ) do NOT change for gender
 - Third-person references — هو سعيد, هي جميلة, صديقي — leave exactly as-is
-- 2nd person forms — do NOT change أنتَ/أنتِ or verb forms addressing someone else
+- 2nd person forms — do NOT change أنتَ/أنتِ or verb forms addressing someone else ("are you ready?" stays masculine)
+- "We" (نحن) forms — a mixed or unknown group stays masculine
+- A fragment with no subject ONLY changes when its [meaning] shows it is about "I"
 - Adjectives or participles on anyone or anything else: "I am tired" takes the female form, "the tired man" (الرجل المتعب) stays masculine. Only a word that agrees with / refers back to the speaker changes.
 - Grammar errors — do NOT fix anything unrelated to speaker-agreement
 - Meaning, word order, or word count — output must have identical words except for speaker-agreement morphology
 
-If no speaker-agreement change is needed, return the original text EXACTLY as given, character for character.
+If no speaker-agreement change is needed, or you cannot tell who the word is about, return the original text EXACTLY as given, character for character. The [meaning] is context only: never copy it into the answer.
 
 Phrases:
 ${numberedPhrases}
@@ -167,7 +178,17 @@ async function callHaikuBatch(items, language, role, opts = {}) {
     return items.map((item, idx) => {
       const expanded = resultMap.get(idx + 1) // 1-indexed in prompt
       if (expanded && expanded !== item.text) {
-        return { text: item.text, expandedText: expanded, wasModified: true }
+        // THE SPEAKER-ONLY CHECK (cs #974, shared/speaker-agreement-guard.cjs): the model's reading keeps only the
+        // changes that agree with "I"; you / he / she / we / avere-participles go back to the text as written, and a
+        // change it cannot place is reverted and flagged — never guessed.
+        const g = guardSpeakerForm({ language, original: item.text, variant: expanded, knownTexts: item.known || [] })
+        if (g.reverted.length || g.flags.length) {
+          console.log(`[GenderHaiku] guard ${language}/${role} "${item.text}": model "${expanded}" -> ${g.form ? `"${g.form}"` : 'as written'}; ` +
+            g.reverted.map(r => `${r.change} (${r.why})`).join('; '))
+        }
+        const guard = { kept: g.kept, reverted: g.reverted, flags: g.flags }
+        if (g.form) return { text: item.text, expandedText: g.form, wasModified: true, guard }
+        return { text: item.text, expandedText: item.text, wasModified: false, guard }
       }
       return { text: item.text, expandedText: item.text, wasModified: false }
     })
@@ -256,7 +277,8 @@ async function batchGenderExpand(items, opts = {}) {
     resultMap.set(r.key, {
       expandedText: r.expandedText,
       wasModified: r.wasModified,
-      ...(r.failed ? { failed: true } : {})
+      ...(r.failed ? { failed: true } : {}),
+      ...(r.guard ? { guard: r.guard } : {})
     })
   }
 
@@ -317,26 +339,15 @@ async function processAndStore(courseCode, supabase) {
   // Collect all unique target texts from phrases, LEGOs, and seeds
   const textSet = new Set()
 
-  const { data: phrases } = await supabase
-    .from('course_practice_phrases')
-    .select('target_text')
-    .eq('course_code', courseCode)
-
-  if (phrases) phrases.forEach(p => { if (p.target_text) textSet.add(p.target_text) })
-
-  const { data: legos } = await supabase
-    .from('course_legos')
-    .select('target_text')
-    .eq('course_code', courseCode)
-
-  if (legos) legos.forEach(l => { if (l.target_text) textSet.add(l.target_text) })
-
-  const { data: seeds } = await supabase
-    .from('course_seeds')
-    .select('target_text')
-    .eq('course_code', courseCode)
-
-  if (seeds) seeds.forEach(s => { if (s.target_text) textSet.add(s.target_text) })
+  const knownOf = new Map() // target text -> known texts it is paired with (context for the model and the guard)
+  for (const table of ['course_practice_phrases', 'course_legos', 'course_seeds']) {
+    const { data } = await supabase.from(table).select('target_text, known_text').eq('course_code', courseCode)
+    for (const r of data || []) {
+      if (!r.target_text) continue
+      textSet.add(r.target_text)
+      if (r.known_text) { const k = knownOf.get(r.target_text) || new Set(); k.add(r.known_text); knownOf.set(r.target_text, k) }
+    }
+  }
 
   const uniqueTexts = [...textSet]
   console.log(`[GenderHaiku] Processing ${uniqueTexts.length} unique texts for ${courseCode}`)
@@ -344,8 +355,9 @@ async function processAndStore(courseCode, supabase) {
   // Build items for both roles
   const allItems = []
   for (const text of uniqueTexts) {
-    allItems.push({ text, language, role: 'target1' }) // female
-    allItems.push({ text, language, role: 'target2' }) // male
+    const known = [...(knownOf.get(text) || [])].slice(0, 10)
+    allItems.push({ text, language, role: 'target1', known }) // female
+    allItems.push({ text, language, role: 'target2', known }) // male
   }
 
   // Call Haiku for all items
@@ -399,6 +411,22 @@ async function processAndStore(courseCode, supabase) {
   return { total: uniqueTexts.length, modified: rows.length, elapsed }
 }
 
+/**
+ * The known texts a target text is paired with in this course (phrases, LEGOs, seeds; at most 10): context for the
+ * model and for the speaker-agreement guard's bare-fragment rule. A read failure means "no context", never a refusal.
+ */
+async function knownTextsFor(courseCode, text, supabase) {
+  const out = new Set()
+  for (const table of ['course_practice_phrases', 'course_legos', 'course_seeds']) {
+    try {
+      const { data } = await supabase.from(table).select('known_text').eq('course_code', courseCode).eq('target_text', text).limit(10)
+      for (const r of data || []) if (r.known_text) out.add(r.known_text)
+    } catch { /* context only */ }
+    if (out.size >= 10) break
+  }
+  return [...out].slice(0, 10)
+}
+
 // In-flight refreshes, so an edit's fire-and-forget and the regenerate that follows it
 // share ONE model call instead of racing two.
 const _refreshing = new Map()
@@ -449,7 +477,8 @@ async function ensureExpansionForText(courseCode, text, supabase) {
     // That includes the background sync (gender-expansion-sync.cjs, up to 150 texts a pass), which calls this per text,
     // so the sync CAN spill onto the overspill account once both SSi accounts are spent. Tom accepted this (cs #788·AJ:
     // "It's ok to be sharing the account loading a bit more"). Only whole-course batch rebuilds never pass overspill.
-    const map = await batchGenderExpand([{ text, language, role: 'target1' }, { text, language, role: 'target2' }], { overspill: true })
+    const known = await knownTextsFor(courseCode, text, supabase)
+    const map = await batchGenderExpand([{ text, language, role: 'target1', known }, { text, language, role: 'target2', known }], { overspill: true })
     const f = map.get(`${text}|${language}|target1`), m = map.get(`${text}|${language}|target2`)
     if (f?.failed || m?.failed) return { status: 'llm-failed' }
     const row = {
@@ -459,11 +488,15 @@ async function ensureExpansionForText(courseCode, text, supabase) {
     }
     // A male answer identical to the female one is the model's error, never a reading (maleReading, cs #989·AI).
     row.expanded_m = maleReading(row)
-    if (!row.expanded_f && !row.expanded_m) return { status: 'no-variants' }
+    // What the speaker-agreement guard reverted without being able to place it: logged above, returned here so a
+    // caller (the sync tally, a tool) can list it. No column stores it (no schema change in cs #974).
+    const flagged = [...(f?.guard?.flags || []), ...(m?.guard?.flags || [])]
+    const extra = flagged.length ? { flagged } : {}
+    if (!row.expanded_f && !row.expanded_m) return { status: 'no-variants', ...extra }
     const { error } = await supabase.from('course_gender_expansions')
       .upsert(row, { onConflict: 'course_code,original_text,text_side', ignoreDuplicates: true })
     if (error) throw new Error(`gender expansion write failed: ${error.message}`)
-    return { status: 'written', row }
+    return { status: 'written', row, ...extra }
   })().finally(() => _refreshing.delete(k))
   _refreshing.set(k, p)
   return p
@@ -555,6 +588,7 @@ module.exports = {
   analyzeAndExpand,
   processAndStore,
   ensureExpansionForText,
+  knownTextsFor,
   loadGenderMap,
   GENDERED_LANGUAGES,
   // Exported for testing

@@ -1,0 +1,2275 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0397L01B02",
+   "set": {
+    "known_text": "we have to get ready"
+   },
+   "expect": {
+    "known_text": "we need to get ready",
+    "target_text": "dobbiamo prepararci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0397L01B02",
+   "slot": "known",
+   "audio_id": "26105642-f6c2-48d4-953e-cc7afde4f57b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0397L01B03",
+   "set": {
+    "known_text": "we don't have to get ready"
+   },
+   "expect": {
+    "known_text": "we don't need to get ready",
+    "target_text": "non dobbiamo prepararci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0397L01B03",
+   "slot": "known",
+   "audio_id": "bb3108ed-625f-486e-927d-15f1ab430ae6"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0397L01U01",
+   "set": {
+    "known_text": "do we have to get ready soon?"
+   },
+   "expect": {
+    "known_text": "do we need to get ready soon?",
+    "target_text": "dobbiamo prepararci presto?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0397L01U01",
+   "slot": "known",
+   "audio_id": "6699137d-8cab-40fb-afd0-b7a7d731f39f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0397L01U02",
+   "set": {
+    "known_text": "we don't have to get ready yet"
+   },
+   "expect": {
+    "known_text": "we don't need to get ready yet",
+    "target_text": "non dobbiamo prepararci ancora"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0397L01U02",
+   "slot": "known",
+   "audio_id": "feea2ac7-98b6-457f-8eea-295e1dd60f98"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0397L01U03",
+   "set": {
+    "known_text": "I asked if we have to get ready"
+   },
+   "expect": {
+    "known_text": "I asked if we need to get ready",
+    "target_text": "ho chiesto se dobbiamo prepararci"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0397L01U03",
+   "slot": "known",
+   "audio_id": "bc97cb37-25de-47b8-a774-b3fdd4b62798"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0397L01U04",
+   "set": {
+    "known_text": "we have to get ready before everybody else"
+   },
+   "expect": {
+    "known_text": "we need to get ready before everybody else",
+    "target_text": "dobbiamo prepararci prima di tutti gli altri"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0397L01U04",
+   "slot": "known",
+   "audio_id": "7dbc04c9-cfe9-493c-8872-09b7938626e9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0397L01U06",
+   "set": {
+    "known_text": "we have to get ready because it's late"
+   },
+   "expect": {
+    "known_text": "we need to get ready because it's late",
+    "target_text": "dobbiamo prepararci perché è tardi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0397L01U06",
+   "slot": "known",
+   "audio_id": "cb145ca7-bd74-4f52-b9eb-c6fdf0ddf865"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0397L01U07",
+   "set": {
+    "known_text": "we have to get ready as quickly as possible"
+   },
+   "expect": {
+    "known_text": "we need to get ready as quickly as possible",
+    "target_text": "dobbiamo prepararci il più velocemente possibile"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0397L01U07",
+   "slot": "known",
+   "audio_id": "ac8d51f5-1630-4a44-ae25-f466208f33dc"
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 397,
+   "set": {
+    "known_text": "do we have to get ready soon?"
+   },
+   "expect": {
+    "known_text": "do we need to get ready soon?",
+    "target_text": "dobbiamo prepararci presto?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "seed",
+   "seed_number": 397,
+   "slot": "known",
+   "audio_id": "6699137d-8cab-40fb-afd0-b7a7d731f39f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0399L01U02",
+   "set": {
+    "known_text": "we have to not lose"
+   },
+   "expect": {
+    "known_text": "we need to not lose",
+    "target_text": "dobbiamo non perdere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0399L01U02",
+   "slot": "known",
+   "audio_id": "5dab3801-79d9-409c-b7f1-d50ac18ac646"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0401L02U01",
+   "set": {
+    "known_text": "we have to go straight"
+   },
+   "expect": {
+    "known_text": "we need to go straight",
+    "target_text": "dobbiamo andare direttamente"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0401L02U01",
+   "slot": "known",
+   "audio_id": "514a2745-5565-456a-8962-503be7dc13fb"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0401L02U04",
+   "set": {
+    "known_text": "we have to go straight now"
+   },
+   "expect": {
+    "known_text": "we need to go straight now",
+    "target_text": "dobbiamo andare direttamente adesso"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0401L02U04",
+   "slot": "known",
+   "audio_id": "773c821c-fa6f-4f5a-a55a-00ca1d3f1d05"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0401L03U04",
+   "set": {
+    "known_text": "we have to go straight home"
+   },
+   "expect": {
+    "known_text": "we need to go straight home",
+    "target_text": "dobbiamo andare direttamente a casa"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0401L03U04",
+   "slot": "known",
+   "audio_id": "03334584-c642-4daf-a9ed-2c6bfba63ddd"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0403L02U02",
+   "set": {
+    "known_text": "we have to remain"
+   },
+   "expect": {
+    "known_text": "we need to remain",
+    "target_text": "dobbiamo rimanere"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0403L02U02",
+   "slot": "known",
+   "audio_id": "dc79f0ba-75e0-4669-a19f-df543b155fb3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0403L03U05",
+   "set": {
+    "known_text": "we have to remain silent"
+   },
+   "expect": {
+    "known_text": "we need to remain silent",
+    "target_text": "dobbiamo rimanere in silenzio"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0403L03U05",
+   "slot": "known",
+   "audio_id": "1d5a6421-35db-42cc-829d-d23f653cf69f"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0403L04U04",
+   "set": {
+    "known_text": "we have to remain quiet for as long as possible"
+   },
+   "expect": {
+    "known_text": "we need to remain quiet for as long as possible",
+    "target_text": "dobbiamo rimanere in silenzio il più a lungo possibile"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0403L04U04",
+   "slot": "known",
+   "audio_id": "cb11926f-59e8-47bb-8f8a-949106640a74"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0404L03U04",
+   "set": {
+    "known_text": "we have to get ready before Thursday"
+   },
+   "expect": {
+    "known_text": "we need to get ready before Thursday",
+    "target_text": "dobbiamo prepararci prima di giovedì"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0404L03U04",
+   "slot": "known",
+   "audio_id": "8193dcfd-776c-425c-8529-08d3b1236949"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0405L01U02",
+   "set": {
+    "known_text": "we have to book soon"
+   },
+   "expect": {
+    "known_text": "we need to book soon",
+    "target_text": "dobbiamo prenotare presto"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0405L01U02",
+   "slot": "known",
+   "audio_id": "14c96f3f-94a9-4ecd-88bf-e108ba266e96"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0405L01U04",
+   "set": {
+    "known_text": "we have to book before Thursday"
+   },
+   "expect": {
+    "known_text": "we need to book before Thursday",
+    "target_text": "dobbiamo prenotare prima di giovedì"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0405L01U04",
+   "slot": "known",
+   "audio_id": "d23914e4-d141-4a9e-ad26-660f571fe218"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0408L02U02",
+   "set": {
+    "known_text": "we have to have something to eat"
+   },
+   "expect": {
+    "known_text": "we need to have something to eat",
+    "target_text": "dobbiamo avere qualcosa da mangiare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0408L02U02",
+   "slot": "known",
+   "audio_id": "bc91df17-977c-4b10-9ca3-1a4c20ec4c08"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0411L02U04",
+   "set": {
+    "known_text": "we have to reserve a table for four"
+   },
+   "expect": {
+    "known_text": "we need to reserve a table for four",
+    "target_text": "dobbiamo prenotare un tavolo per quattro"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0411L02U04",
+   "slot": "known",
+   "audio_id": "37746257-ad0c-4b23-9c11-08aeeeb3a176"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0397L01B02",
+   "kind": "build",
+   "seed": 397,
+   "lego": "S0397L01",
+   "before": "we need to get ready",
+   "after": "we have to get ready",
+   "italian": "dobbiamo prepararci",
+   "old_clip": "63e1aee6-3651-4e15-95e1-68d40a95383c",
+   "clip": "26105642-f6c2-48d4-953e-cc7afde4f57b",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  },
+  {
+   "id": "S0397L01B03",
+   "kind": "build",
+   "seed": 397,
+   "lego": "S0397L01",
+   "before": "we don't need to get ready",
+   "after": "we don't have to get ready",
+   "italian": "non dobbiamo prepararci",
+   "old_clip": "775be2d9-f1b9-4b16-8ef6-964a5eb1a338",
+   "clip": "bb3108ed-625f-486e-927d-15f1ab430ae6",
+   "source": "rendered",
+   "chars": 26,
+   "would": 26,
+   "rederived": false
+  },
+  {
+   "id": "S0397L01U01",
+   "kind": "use",
+   "seed": 397,
+   "lego": "S0397L01",
+   "before": "do we need to get ready soon?",
+   "after": "do we have to get ready soon?",
+   "italian": "dobbiamo prepararci presto?",
+   "old_clip": "7dcd075a-b2f8-4b21-9e26-b1b9f4642781",
+   "clip": "6699137d-8cab-40fb-afd0-b7a7d731f39f",
+   "source": "rendered",
+   "chars": 29,
+   "would": 29,
+   "rederived": false
+  },
+  {
+   "id": "S0397L01U02",
+   "kind": "use",
+   "seed": 397,
+   "lego": "S0397L01",
+   "before": "we don't need to get ready yet",
+   "after": "we don't have to get ready yet",
+   "italian": "non dobbiamo prepararci ancora",
+   "old_clip": "05b5aadd-0734-41ba-98ec-f8077cf6d752",
+   "clip": "feea2ac7-98b6-457f-8eea-295e1dd60f98",
+   "source": "rendered",
+   "chars": 30,
+   "would": 30,
+   "rederived": false
+  },
+  {
+   "id": "S0397L01U03",
+   "kind": "use",
+   "seed": 397,
+   "lego": "S0397L01",
+   "before": "I asked if we need to get ready",
+   "after": "I asked if we have to get ready",
+   "italian": "ho chiesto se dobbiamo prepararci",
+   "old_clip": "2c6dd245-916d-491e-9720-b6fae8723ab2",
+   "clip": "bc97cb37-25de-47b8-a774-b3fdd4b62798",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0397L01U04",
+   "kind": "use",
+   "seed": 397,
+   "lego": "S0397L01",
+   "before": "we need to get ready before everybody else",
+   "after": "we have to get ready before everybody else",
+   "italian": "dobbiamo prepararci prima di tutti gli altri",
+   "old_clip": "0944b802-34a0-4541-8fad-f7d3c03b3e94",
+   "clip": "7dbc04c9-cfe9-493c-8872-09b7938626e9",
+   "source": "rendered",
+   "chars": 42,
+   "would": 42,
+   "rederived": false
+  },
+  {
+   "id": "S0397L01U06",
+   "kind": "use",
+   "seed": 397,
+   "lego": "S0397L01",
+   "before": "we need to get ready because it's late",
+   "after": "we have to get ready because it's late",
+   "italian": "dobbiamo prepararci perché è tardi",
+   "old_clip": "a35c9b58-a726-4f3a-aa73-4cfada164dea",
+   "clip": "cb145ca7-bd74-4f52-b9eb-c6fdf0ddf865",
+   "source": "rendered",
+   "chars": 38,
+   "would": 38,
+   "rederived": false
+  },
+  {
+   "id": "S0397L01U07",
+   "kind": "use",
+   "seed": 397,
+   "lego": "S0397L01",
+   "before": "we need to get ready as quickly as possible",
+   "after": "we have to get ready as quickly as possible",
+   "italian": "dobbiamo prepararci il più velocemente possibile",
+   "old_clip": "9dc641d5-250c-4244-a720-9ec15a2921cf",
+   "clip": "ac8d51f5-1630-4a44-ae25-f466208f33dc",
+   "source": "rendered",
+   "chars": 43,
+   "would": 43,
+   "rederived": false
+  },
+  {
+   "id": "seed397",
+   "kind": "seed",
+   "seed": 397,
+   "lego": "",
+   "before": "do we need to get ready soon?",
+   "after": "do we have to get ready soon?",
+   "italian": "dobbiamo prepararci presto?",
+   "old_clip": "7dcd075a-b2f8-4b21-9e26-b1b9f4642781",
+   "clip": "6699137d-8cab-40fb-afd0-b7a7d731f39f",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0399L01U02",
+   "kind": "use",
+   "seed": 399,
+   "lego": "S0399L01",
+   "before": "we need to not lose",
+   "after": "we have to not lose",
+   "italian": "dobbiamo non perdere",
+   "old_clip": "7788023f-304f-4e27-b3f9-1b4ea4f57a60",
+   "clip": "5dab3801-79d9-409c-b7f1-d50ac18ac646",
+   "source": "rendered",
+   "chars": 19,
+   "would": 19,
+   "rederived": false
+  },
+  {
+   "id": "S0401L02U01",
+   "kind": "use",
+   "seed": 401,
+   "lego": "S0401L02",
+   "before": "we need to go straight",
+   "after": "we have to go straight",
+   "italian": "dobbiamo andare direttamente",
+   "old_clip": "a693f148-83d0-4f3a-b0a5-49b44eecf607",
+   "clip": "514a2745-5565-456a-8962-503be7dc13fb",
+   "source": "rendered",
+   "chars": 22,
+   "would": 22,
+   "rederived": false
+  },
+  {
+   "id": "S0401L02U04",
+   "kind": "use",
+   "seed": 401,
+   "lego": "S0401L02",
+   "before": "we need to go straight now",
+   "after": "we have to go straight now",
+   "italian": "dobbiamo andare direttamente adesso",
+   "old_clip": "e1352088-e415-4ff0-a70b-f454152fa512",
+   "clip": "773c821c-fa6f-4f5a-a55a-00ca1d3f1d05",
+   "source": "rendered",
+   "chars": 26,
+   "would": 26,
+   "rederived": false
+  },
+  {
+   "id": "S0401L03U04",
+   "kind": "use",
+   "seed": 401,
+   "lego": "S0401L03",
+   "before": "we need to go straight home",
+   "after": "we have to go straight home",
+   "italian": "dobbiamo andare direttamente a casa",
+   "old_clip": "8c74fe22-c4bc-4a6d-a0a6-a3a91f3ff962",
+   "clip": "03334584-c642-4daf-a9ed-2c6bfba63ddd",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0403L02U02",
+   "kind": "use",
+   "seed": 403,
+   "lego": "S0403L02",
+   "before": "we need to remain",
+   "after": "we have to remain",
+   "italian": "dobbiamo rimanere",
+   "old_clip": "7dc2d8f2-5496-4d84-822a-fc5d6ec66c12",
+   "clip": "dc79f0ba-75e0-4669-a19f-df543b155fb3",
+   "source": "rendered",
+   "chars": 17,
+   "would": 17,
+   "rederived": false
+  },
+  {
+   "id": "S0403L03U05",
+   "kind": "use",
+   "seed": 403,
+   "lego": "S0403L03",
+   "before": "we need to remain silent",
+   "after": "we have to remain silent",
+   "italian": "dobbiamo rimanere in silenzio",
+   "old_clip": "844c246d-e3e5-4a43-b6ee-a25e33e8540f",
+   "clip": "1d5a6421-35db-42cc-829d-d23f653cf69f",
+   "source": "rendered",
+   "chars": 24,
+   "would": 24,
+   "rederived": false
+  },
+  {
+   "id": "S0403L04U04",
+   "kind": "use",
+   "seed": 403,
+   "lego": "S0403L04",
+   "before": "we need to remain quiet for as long as possible",
+   "after": "we have to remain quiet for as long as possible",
+   "italian": "dobbiamo rimanere in silenzio il più a lungo possibile",
+   "old_clip": "a4ac97d7-b5cf-4ffc-86c8-f8028de46874",
+   "clip": "cb11926f-59e8-47bb-8f8a-949106640a74",
+   "source": "rendered",
+   "chars": 47,
+   "would": 47,
+   "rederived": false
+  },
+  {
+   "id": "S0404L03U04",
+   "kind": "use",
+   "seed": 404,
+   "lego": "S0404L03",
+   "before": "we need to get ready before Thursday",
+   "after": "we have to get ready before Thursday",
+   "italian": "dobbiamo prepararci prima di giovedì",
+   "old_clip": "50b865eb-9add-4111-be5d-4023e854399f",
+   "clip": "8193dcfd-776c-425c-8529-08d3b1236949",
+   "source": "rendered",
+   "chars": 36,
+   "would": 36,
+   "rederived": false
+  },
+  {
+   "id": "S0405L01U02",
+   "kind": "use",
+   "seed": 405,
+   "lego": "S0405L01",
+   "before": "we need to book soon",
+   "after": "we have to book soon",
+   "italian": "dobbiamo prenotare presto",
+   "old_clip": "fb05e853-b2b8-4ca9-b67c-688b1fa5cd65",
+   "clip": "14c96f3f-94a9-4ecd-88bf-e108ba266e96",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  },
+  {
+   "id": "S0405L01U04",
+   "kind": "use",
+   "seed": 405,
+   "lego": "S0405L01",
+   "before": "we need to book before Thursday",
+   "after": "we have to book before Thursday",
+   "italian": "dobbiamo prenotare prima di giovedì",
+   "old_clip": "740d9148-1ea7-42b8-a4e8-c02fbd3f94a9",
+   "clip": "d23914e4-d141-4a9e-ad26-660f571fe218",
+   "source": "library",
+   "chars": 0,
+   "would": 0,
+   "rederived": false
+  },
+  {
+   "id": "S0408L02U02",
+   "kind": "use",
+   "seed": 408,
+   "lego": "S0408L02",
+   "before": "we need to have something to eat",
+   "after": "we have to have something to eat",
+   "italian": "dobbiamo avere qualcosa da mangiare",
+   "old_clip": "28b0a1a7-afef-4c26-bdfd-3cdbdb5c3cd3",
+   "clip": "bc91df17-977c-4b10-9ca3-1a4c20ec4c08",
+   "source": "rendered",
+   "chars": 32,
+   "would": 32,
+   "rederived": false
+  },
+  {
+   "id": "S0411L02U04",
+   "kind": "use",
+   "seed": 411,
+   "lego": "S0411L02",
+   "before": "we need to reserve a table for four",
+   "after": "we have to reserve a table for four",
+   "italian": "dobbiamo prenotare un tavolo per quattro",
+   "old_clip": "1a03110b-7992-4edb-bc9c-3531924f4066",
+   "clip": "37746257-ad0c-4b23-9c11-08aeeeb3a176",
+   "source": "rendered",
+   "chars": 35,
+   "would": 35,
+   "rederived": false
+  }
+ ],
+ "held": [],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01B02",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to get ready",
+     "target_text": "dobbiamo prepararci",
+     "known_audio_id": "63e1aee6-3651-4e15-95e1-68d40a95383c",
+     "target1_audio_id": "5c48638b-2662-40f4-8572-1cf507110c6a",
+     "target2_audio_id": "33602a14-e63e-4aec-8131-8e066bebbfaf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01B02",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to get ready",
+     "target_text": "dobbiamo prepararci",
+     "known_audio_id": "26105642-f6c2-48d4-953e-cc7afde4f57b",
+     "target1_audio_id": "5c48638b-2662-40f4-8572-1cf507110c6a",
+     "target2_audio_id": "33602a14-e63e-4aec-8131-8e066bebbfaf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01B02",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "26105642-f6c2-48d4-953e-cc7afde4f57b",
+     "known_text": "we have to get ready",
+     "target_text": "dobbiamo prepararci",
+     "target1_audio_id": "5c48638b-2662-40f4-8572-1cf507110c6a",
+     "target2_audio_id": "33602a14-e63e-4aec-8131-8e066bebbfaf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01B02",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "26105642-f6c2-48d4-953e-cc7afde4f57b",
+     "known_text": "we have to get ready",
+     "target_text": "dobbiamo prepararci",
+     "target1_audio_id": "5c48638b-2662-40f4-8572-1cf507110c6a",
+     "target2_audio_id": "33602a14-e63e-4aec-8131-8e066bebbfaf",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01B03",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to get ready",
+     "target_text": "non dobbiamo prepararci",
+     "known_audio_id": "775be2d9-f1b9-4b16-8ef6-964a5eb1a338",
+     "target1_audio_id": "82c37d20-6bab-4a28-a5a3-e3d1df0fed8d",
+     "target2_audio_id": "fe175dc0-2652-4214-a0e9-bae7ea4a7b48",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01B03",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to get ready",
+     "target_text": "non dobbiamo prepararci",
+     "known_audio_id": "bb3108ed-625f-486e-927d-15f1ab430ae6",
+     "target1_audio_id": "82c37d20-6bab-4a28-a5a3-e3d1df0fed8d",
+     "target2_audio_id": "fe175dc0-2652-4214-a0e9-bae7ea4a7b48",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01B03",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bb3108ed-625f-486e-927d-15f1ab430ae6",
+     "known_text": "we don't have to get ready",
+     "target_text": "non dobbiamo prepararci",
+     "target1_audio_id": "82c37d20-6bab-4a28-a5a3-e3d1df0fed8d",
+     "target2_audio_id": "fe175dc0-2652-4214-a0e9-bae7ea4a7b48",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01B03",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bb3108ed-625f-486e-927d-15f1ab430ae6",
+     "known_text": "we don't have to get ready",
+     "target_text": "non dobbiamo prepararci",
+     "target1_audio_id": "82c37d20-6bab-4a28-a5a3-e3d1df0fed8d",
+     "target2_audio_id": "fe175dc0-2652-4214-a0e9-bae7ea4a7b48",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U01",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do we need to get ready soon?",
+     "target_text": "dobbiamo prepararci presto?",
+     "known_audio_id": "7dcd075a-b2f8-4b21-9e26-b1b9f4642781",
+     "target1_audio_id": "c3d85770-c423-4582-9eda-ff32cce53c6c",
+     "target2_audio_id": "55d31f7c-af4e-4e52-b708-98fbdd9d2297",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U01",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "do we have to get ready soon?",
+     "target_text": "dobbiamo prepararci presto?",
+     "known_audio_id": "6699137d-8cab-40fb-afd0-b7a7d731f39f",
+     "target1_audio_id": "c3d85770-c423-4582-9eda-ff32cce53c6c",
+     "target2_audio_id": "55d31f7c-af4e-4e52-b708-98fbdd9d2297",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U01",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6699137d-8cab-40fb-afd0-b7a7d731f39f",
+     "known_text": "do we have to get ready soon?",
+     "target_text": "dobbiamo prepararci presto?",
+     "target1_audio_id": "c3d85770-c423-4582-9eda-ff32cce53c6c",
+     "target2_audio_id": "55d31f7c-af4e-4e52-b708-98fbdd9d2297",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U01",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6699137d-8cab-40fb-afd0-b7a7d731f39f",
+     "known_text": "do we have to get ready soon?",
+     "target_text": "dobbiamo prepararci presto?",
+     "target1_audio_id": "c3d85770-c423-4582-9eda-ff32cce53c6c",
+     "target2_audio_id": "55d31f7c-af4e-4e52-b708-98fbdd9d2297",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U02",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't need to get ready yet",
+     "target_text": "non dobbiamo prepararci ancora",
+     "known_audio_id": "05b5aadd-0734-41ba-98ec-f8077cf6d752",
+     "target1_audio_id": "ceecb526-e8a3-4e95-a7ed-6aa6b9f97003",
+     "target2_audio_id": "ea7eca24-bc0b-41fa-a18d-a8a8181fea5c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U02",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we don't have to get ready yet",
+     "target_text": "non dobbiamo prepararci ancora",
+     "known_audio_id": "feea2ac7-98b6-457f-8eea-295e1dd60f98",
+     "target1_audio_id": "ceecb526-e8a3-4e95-a7ed-6aa6b9f97003",
+     "target2_audio_id": "ea7eca24-bc0b-41fa-a18d-a8a8181fea5c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U02",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "feea2ac7-98b6-457f-8eea-295e1dd60f98",
+     "known_text": "we don't have to get ready yet",
+     "target_text": "non dobbiamo prepararci ancora",
+     "target1_audio_id": "ceecb526-e8a3-4e95-a7ed-6aa6b9f97003",
+     "target2_audio_id": "ea7eca24-bc0b-41fa-a18d-a8a8181fea5c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U02",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "feea2ac7-98b6-457f-8eea-295e1dd60f98",
+     "known_text": "we don't have to get ready yet",
+     "target_text": "non dobbiamo prepararci ancora",
+     "target1_audio_id": "ceecb526-e8a3-4e95-a7ed-6aa6b9f97003",
+     "target2_audio_id": "ea7eca24-bc0b-41fa-a18d-a8a8181fea5c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U03",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I asked if we need to get ready",
+     "target_text": "ho chiesto se dobbiamo prepararci",
+     "known_audio_id": "2c6dd245-916d-491e-9720-b6fae8723ab2",
+     "target1_audio_id": "1d4f6d05-82ea-4420-8319-fb188cd0489a",
+     "target2_audio_id": "fecd62e5-4ee1-4af1-900a-5b836b334656",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U03",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I asked if we have to get ready",
+     "target_text": "ho chiesto se dobbiamo prepararci",
+     "known_audio_id": "bc97cb37-25de-47b8-a774-b3fdd4b62798",
+     "target1_audio_id": "1d4f6d05-82ea-4420-8319-fb188cd0489a",
+     "target2_audio_id": "fecd62e5-4ee1-4af1-900a-5b836b334656",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U03",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bc97cb37-25de-47b8-a774-b3fdd4b62798",
+     "known_text": "I asked if we have to get ready",
+     "target_text": "ho chiesto se dobbiamo prepararci",
+     "target1_audio_id": "1d4f6d05-82ea-4420-8319-fb188cd0489a",
+     "target2_audio_id": "fecd62e5-4ee1-4af1-900a-5b836b334656",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U03",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "bc97cb37-25de-47b8-a774-b3fdd4b62798",
+     "known_text": "I asked if we have to get ready",
+     "target_text": "ho chiesto se dobbiamo prepararci",
+     "target1_audio_id": "1d4f6d05-82ea-4420-8319-fb188cd0489a",
+     "target2_audio_id": "fecd62e5-4ee1-4af1-900a-5b836b334656",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U04",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to get ready before everybody else",
+     "target_text": "dobbiamo prepararci prima di tutti gli altri",
+     "known_audio_id": "0944b802-34a0-4541-8fad-f7d3c03b3e94",
+     "target1_audio_id": "9aec3c03-5ffb-4cec-a6c7-336399d84d5e",
+     "target2_audio_id": "517d3953-8138-4c9b-a373-358063fb7234",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U04",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to get ready before everybody else",
+     "target_text": "dobbiamo prepararci prima di tutti gli altri",
+     "known_audio_id": "7dbc04c9-cfe9-493c-8872-09b7938626e9",
+     "target1_audio_id": "9aec3c03-5ffb-4cec-a6c7-336399d84d5e",
+     "target2_audio_id": "517d3953-8138-4c9b-a373-358063fb7234",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U04",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7dbc04c9-cfe9-493c-8872-09b7938626e9",
+     "known_text": "we have to get ready before everybody else",
+     "target_text": "dobbiamo prepararci prima di tutti gli altri",
+     "target1_audio_id": "9aec3c03-5ffb-4cec-a6c7-336399d84d5e",
+     "target2_audio_id": "517d3953-8138-4c9b-a373-358063fb7234",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U04",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "7dbc04c9-cfe9-493c-8872-09b7938626e9",
+     "known_text": "we have to get ready before everybody else",
+     "target_text": "dobbiamo prepararci prima di tutti gli altri",
+     "target1_audio_id": "9aec3c03-5ffb-4cec-a6c7-336399d84d5e",
+     "target2_audio_id": "517d3953-8138-4c9b-a373-358063fb7234",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U06",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to get ready because it's late",
+     "target_text": "dobbiamo prepararci perché è tardi",
+     "known_audio_id": "a35c9b58-a726-4f3a-aa73-4cfada164dea",
+     "target1_audio_id": "20b59090-d63c-49a3-87a3-d10621e0fd7a",
+     "target2_audio_id": "385b674d-9e86-44f3-9867-f5ab441b2dc6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U06",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to get ready because it's late",
+     "target_text": "dobbiamo prepararci perché è tardi",
+     "known_audio_id": "cb145ca7-bd74-4f52-b9eb-c6fdf0ddf865",
+     "target1_audio_id": "20b59090-d63c-49a3-87a3-d10621e0fd7a",
+     "target2_audio_id": "385b674d-9e86-44f3-9867-f5ab441b2dc6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 13,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U06"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U06",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "cb145ca7-bd74-4f52-b9eb-c6fdf0ddf865",
+     "known_text": "we have to get ready because it's late",
+     "target_text": "dobbiamo prepararci perché è tardi",
+     "target1_audio_id": "20b59090-d63c-49a3-87a3-d10621e0fd7a",
+     "target2_audio_id": "385b674d-9e86-44f3-9867-f5ab441b2dc6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U06",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "cb145ca7-bd74-4f52-b9eb-c6fdf0ddf865",
+     "known_text": "we have to get ready because it's late",
+     "target_text": "dobbiamo prepararci perché è tardi",
+     "target1_audio_id": "20b59090-d63c-49a3-87a3-d10621e0fd7a",
+     "target2_audio_id": "385b674d-9e86-44f3-9867-f5ab441b2dc6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 14,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U07",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to get ready as quickly as possible",
+     "target_text": "dobbiamo prepararci il più velocemente possibile",
+     "known_audio_id": "9dc641d5-250c-4244-a720-9ec15a2921cf",
+     "target1_audio_id": "07cdab66-2c58-4b5e-948b-00073117fd6a",
+     "target2_audio_id": "db1d09be-dc7a-4ca5-9f7d-8b1ebb276794",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U07",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to get ready as quickly as possible",
+     "target_text": "dobbiamo prepararci il più velocemente possibile",
+     "known_audio_id": "ac8d51f5-1630-4a44-ae25-f466208f33dc",
+     "target1_audio_id": "07cdab66-2c58-4b5e-948b-00073117fd6a",
+     "target2_audio_id": "db1d09be-dc7a-4ca5-9f7d-8b1ebb276794",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 15,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0397L01U07"
+    },
+    "before": {
+     "id": "ita_for_eng:S0397L01U07",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "ac8d51f5-1630-4a44-ae25-f466208f33dc",
+     "known_text": "we have to get ready as quickly as possible",
+     "target_text": "dobbiamo prepararci il più velocemente possibile",
+     "target1_audio_id": "07cdab66-2c58-4b5e-948b-00073117fd6a",
+     "target2_audio_id": "db1d09be-dc7a-4ca5-9f7d-8b1ebb276794",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0397L01U07",
+     "seed_number": 397,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "ac8d51f5-1630-4a44-ae25-f466208f33dc",
+     "known_text": "we have to get ready as quickly as possible",
+     "target_text": "dobbiamo prepararci il più velocemente possibile",
+     "target1_audio_id": "07cdab66-2c58-4b5e-948b-00073117fd6a",
+     "target2_audio_id": "db1d09be-dc7a-4ca5-9f7d-8b1ebb276794",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 16,
+    "op": "seed.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 397
+    },
+    "before": {
+     "id": "1d772270-be0a-4fa8-8381-61d1d2855f16",
+     "seed_number": 397,
+     "known_text": "do we need to get ready soon?",
+     "target_text": "dobbiamo prepararci presto?",
+     "known_audio_id": "7dcd075a-b2f8-4b21-9e26-b1b9f4642781",
+     "target1_audio_id": "c3d85770-c423-4582-9eda-ff32cce53c6c",
+     "target2_audio_id": "55d31f7c-af4e-4e52-b708-98fbdd9d2297"
+    },
+    "after": {
+     "id": "1d772270-be0a-4fa8-8381-61d1d2855f16",
+     "seed_number": 397,
+     "known_text": "do we have to get ready soon?",
+     "target_text": "dobbiamo prepararci presto?",
+     "known_audio_id": "6699137d-8cab-40fb-afd0-b7a7d731f39f",
+     "target1_audio_id": "c3d85770-c423-4582-9eda-ff32cce53c6c",
+     "target2_audio_id": "55d31f7c-af4e-4e52-b708-98fbdd9d2297"
+    },
+    "changed": true
+   },
+   {
+    "index": 17,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "seed_number": 397
+    },
+    "before": {
+     "id": "1d772270-be0a-4fa8-8381-61d1d2855f16",
+     "seed_number": 397,
+     "known_audio_id": "6699137d-8cab-40fb-afd0-b7a7d731f39f",
+     "known_text": "do we have to get ready soon?",
+     "target_text": "dobbiamo prepararci presto?",
+     "target1_audio_id": "c3d85770-c423-4582-9eda-ff32cce53c6c",
+     "target2_audio_id": "55d31f7c-af4e-4e52-b708-98fbdd9d2297"
+    },
+    "after": {
+     "id": "1d772270-be0a-4fa8-8381-61d1d2855f16",
+     "seed_number": 397,
+     "known_audio_id": "6699137d-8cab-40fb-afd0-b7a7d731f39f",
+     "known_text": "do we have to get ready soon?",
+     "target_text": "dobbiamo prepararci presto?",
+     "target1_audio_id": "c3d85770-c423-4582-9eda-ff32cce53c6c",
+     "target2_audio_id": "55d31f7c-af4e-4e52-b708-98fbdd9d2297"
+    },
+    "changed": false
+   },
+   {
+    "index": 18,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0399L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0399L01U02",
+     "seed_number": 399,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to not lose",
+     "target_text": "dobbiamo non perdere",
+     "known_audio_id": "7788023f-304f-4e27-b3f9-1b4ea4f57a60",
+     "target1_audio_id": "076d9da5-de94-4d5b-b9e5-11301339fe7b",
+     "target2_audio_id": "3f61122e-027d-4286-a5d3-56e493a8eda1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0399L01U02",
+     "seed_number": 399,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to not lose",
+     "target_text": "dobbiamo non perdere",
+     "known_audio_id": "5dab3801-79d9-409c-b7f1-d50ac18ac646",
+     "target1_audio_id": "076d9da5-de94-4d5b-b9e5-11301339fe7b",
+     "target2_audio_id": "3f61122e-027d-4286-a5d3-56e493a8eda1",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 19,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0399L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0399L01U02",
+     "seed_number": 399,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5dab3801-79d9-409c-b7f1-d50ac18ac646",
+     "known_text": "we have to not lose",
+     "target_text": "dobbiamo non perdere",
+     "target1_audio_id": "076d9da5-de94-4d5b-b9e5-11301339fe7b",
+     "target2_audio_id": "3f61122e-027d-4286-a5d3-56e493a8eda1",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0399L01U02",
+     "seed_number": 399,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "5dab3801-79d9-409c-b7f1-d50ac18ac646",
+     "known_text": "we have to not lose",
+     "target_text": "dobbiamo non perdere",
+     "target1_audio_id": "076d9da5-de94-4d5b-b9e5-11301339fe7b",
+     "target2_audio_id": "3f61122e-027d-4286-a5d3-56e493a8eda1",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 20,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0401L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0401L02U01",
+     "seed_number": 401,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to go straight",
+     "target_text": "dobbiamo andare direttamente",
+     "known_audio_id": "a693f148-83d0-4f3a-b0a5-49b44eecf607",
+     "target1_audio_id": "60e91f06-dc69-4321-8521-266a49090b4d",
+     "target2_audio_id": "e0a375aa-8e30-4845-a1df-f06b204be477",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0401L02U01",
+     "seed_number": 401,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to go straight",
+     "target_text": "dobbiamo andare direttamente",
+     "known_audio_id": "514a2745-5565-456a-8962-503be7dc13fb",
+     "target1_audio_id": "60e91f06-dc69-4321-8521-266a49090b4d",
+     "target2_audio_id": "e0a375aa-8e30-4845-a1df-f06b204be477",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 21,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0401L02U01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0401L02U01",
+     "seed_number": 401,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "514a2745-5565-456a-8962-503be7dc13fb",
+     "known_text": "we have to go straight",
+     "target_text": "dobbiamo andare direttamente",
+     "target1_audio_id": "60e91f06-dc69-4321-8521-266a49090b4d",
+     "target2_audio_id": "e0a375aa-8e30-4845-a1df-f06b204be477",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0401L02U01",
+     "seed_number": 401,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "514a2745-5565-456a-8962-503be7dc13fb",
+     "known_text": "we have to go straight",
+     "target_text": "dobbiamo andare direttamente",
+     "target1_audio_id": "60e91f06-dc69-4321-8521-266a49090b4d",
+     "target2_audio_id": "e0a375aa-8e30-4845-a1df-f06b204be477",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 22,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0401L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0401L02U04",
+     "seed_number": 401,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to go straight now",
+     "target_text": "dobbiamo andare direttamente adesso",
+     "known_audio_id": "e1352088-e415-4ff0-a70b-f454152fa512",
+     "target1_audio_id": "84c1b247-a0d5-4663-80ab-d9ce10f1c0de",
+     "target2_audio_id": "ffeb73d2-79d6-4d9f-91f4-f068695a4ce0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0401L02U04",
+     "seed_number": 401,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to go straight now",
+     "target_text": "dobbiamo andare direttamente adesso",
+     "known_audio_id": "773c821c-fa6f-4f5a-a55a-00ca1d3f1d05",
+     "target1_audio_id": "84c1b247-a0d5-4663-80ab-d9ce10f1c0de",
+     "target2_audio_id": "ffeb73d2-79d6-4d9f-91f4-f068695a4ce0",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 23,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0401L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0401L02U04",
+     "seed_number": 401,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "773c821c-fa6f-4f5a-a55a-00ca1d3f1d05",
+     "known_text": "we have to go straight now",
+     "target_text": "dobbiamo andare direttamente adesso",
+     "target1_audio_id": "84c1b247-a0d5-4663-80ab-d9ce10f1c0de",
+     "target2_audio_id": "ffeb73d2-79d6-4d9f-91f4-f068695a4ce0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0401L02U04",
+     "seed_number": 401,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "773c821c-fa6f-4f5a-a55a-00ca1d3f1d05",
+     "known_text": "we have to go straight now",
+     "target_text": "dobbiamo andare direttamente adesso",
+     "target1_audio_id": "84c1b247-a0d5-4663-80ab-d9ce10f1c0de",
+     "target2_audio_id": "ffeb73d2-79d6-4d9f-91f4-f068695a4ce0",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 24,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0401L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0401L03U04",
+     "seed_number": 401,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we need to go straight home",
+     "target_text": "dobbiamo andare direttamente a casa",
+     "known_audio_id": "8c74fe22-c4bc-4a6d-a0a6-a3a91f3ff962",
+     "target1_audio_id": "4b07d227-e937-4dbf-8f1a-565bbb6b6e80",
+     "target2_audio_id": "cc8863e1-68a6-4886-8a4f-d0430c607fbf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0401L03U04",
+     "seed_number": 401,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we have to go straight home",
+     "target_text": "dobbiamo andare direttamente a casa",
+     "known_audio_id": "03334584-c642-4daf-a9ed-2c6bfba63ddd",
+     "target1_audio_id": "4b07d227-e937-4dbf-8f1a-565bbb6b6e80",
+     "target2_audio_id": "cc8863e1-68a6-4886-8a4f-d0430c607fbf",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 25,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0401L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0401L03U04",
+     "seed_number": 401,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "03334584-c642-4daf-a9ed-2c6bfba63ddd",
+     "known_text": "we have to go straight home",
+     "target_text": "dobbiamo andare direttamente a casa",
+     "target1_audio_id": "4b07d227-e937-4dbf-8f1a-565bbb6b6e80",
+     "target2_audio_id": "cc8863e1-68a6-4886-8a4f-d0430c607fbf",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0401L03U04",
+     "seed_number": 401,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "03334584-c642-4daf-a9ed-2c6bfba63ddd",
+     "known_text": "we have to go straight home",
+     "target_text": "dobbiamo andare direttamente a casa",
+     "target1_audio_id": "4b07d227-e937-4dbf-8f1a-565bbb6b6e80",
+     "target2_audio_id": "cc8863e1-68a6-4886-8a4f-d0430c607fbf",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 26,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0403L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0403L02U02",
+     "seed_number": 403,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to remain",
+     "target_text": "dobbiamo rimanere",
+     "known_audio_id": "7dc2d8f2-5496-4d84-822a-fc5d6ec66c12",
+     "target1_audio_id": "ad1a1892-87ae-443a-ae07-2bbb205c9129",
+     "target2_audio_id": "3d45c832-74eb-428a-9d19-819895523d93",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0403L02U02",
+     "seed_number": 403,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to remain",
+     "target_text": "dobbiamo rimanere",
+     "known_audio_id": "dc79f0ba-75e0-4669-a19f-df543b155fb3",
+     "target1_audio_id": "ad1a1892-87ae-443a-ae07-2bbb205c9129",
+     "target2_audio_id": "3d45c832-74eb-428a-9d19-819895523d93",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 27,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0403L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0403L02U02",
+     "seed_number": 403,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "dc79f0ba-75e0-4669-a19f-df543b155fb3",
+     "known_text": "we have to remain",
+     "target_text": "dobbiamo rimanere",
+     "target1_audio_id": "ad1a1892-87ae-443a-ae07-2bbb205c9129",
+     "target2_audio_id": "3d45c832-74eb-428a-9d19-819895523d93",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0403L02U02",
+     "seed_number": 403,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "dc79f0ba-75e0-4669-a19f-df543b155fb3",
+     "known_text": "we have to remain",
+     "target_text": "dobbiamo rimanere",
+     "target1_audio_id": "ad1a1892-87ae-443a-ae07-2bbb205c9129",
+     "target2_audio_id": "3d45c832-74eb-428a-9d19-819895523d93",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 28,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0403L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0403L03U05",
+     "seed_number": 403,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we need to remain silent",
+     "target_text": "dobbiamo rimanere in silenzio",
+     "known_audio_id": "844c246d-e3e5-4a43-b6ee-a25e33e8540f",
+     "target1_audio_id": "3a22f24f-8b87-4872-8074-bcc3a256527b",
+     "target2_audio_id": "048a9a44-a0a2-488b-b94c-aea2382823e2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0403L03U05",
+     "seed_number": 403,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we have to remain silent",
+     "target_text": "dobbiamo rimanere in silenzio",
+     "known_audio_id": "1d5a6421-35db-42cc-829d-d23f653cf69f",
+     "target1_audio_id": "3a22f24f-8b87-4872-8074-bcc3a256527b",
+     "target2_audio_id": "048a9a44-a0a2-488b-b94c-aea2382823e2",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 29,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0403L03U05"
+    },
+    "before": {
+     "id": "ita_for_eng:S0403L03U05",
+     "seed_number": 403,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "1d5a6421-35db-42cc-829d-d23f653cf69f",
+     "known_text": "we have to remain silent",
+     "target_text": "dobbiamo rimanere in silenzio",
+     "target1_audio_id": "3a22f24f-8b87-4872-8074-bcc3a256527b",
+     "target2_audio_id": "048a9a44-a0a2-488b-b94c-aea2382823e2",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0403L03U05",
+     "seed_number": 403,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "1d5a6421-35db-42cc-829d-d23f653cf69f",
+     "known_text": "we have to remain silent",
+     "target_text": "dobbiamo rimanere in silenzio",
+     "target1_audio_id": "3a22f24f-8b87-4872-8074-bcc3a256527b",
+     "target2_audio_id": "048a9a44-a0a2-488b-b94c-aea2382823e2",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 30,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0403L04U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0403L04U04",
+     "seed_number": 403,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "we need to remain quiet for as long as possible",
+     "target_text": "dobbiamo rimanere in silenzio il più a lungo possibile",
+     "known_audio_id": "a4ac97d7-b5cf-4ffc-86c8-f8028de46874",
+     "target1_audio_id": "f99c4509-6e69-4d16-9981-803285bb8950",
+     "target2_audio_id": "1f30e8f7-2eed-4c12-a8ca-cbe95630c445",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0403L04U04",
+     "seed_number": 403,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_text": "we have to remain quiet for as long as possible",
+     "target_text": "dobbiamo rimanere in silenzio il più a lungo possibile",
+     "known_audio_id": "cb11926f-59e8-47bb-8f8a-949106640a74",
+     "target1_audio_id": "f99c4509-6e69-4d16-9981-803285bb8950",
+     "target2_audio_id": "1f30e8f7-2eed-4c12-a8ca-cbe95630c445",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 31,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0403L04U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0403L04U04",
+     "seed_number": 403,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "cb11926f-59e8-47bb-8f8a-949106640a74",
+     "known_text": "we have to remain quiet for as long as possible",
+     "target_text": "dobbiamo rimanere in silenzio il più a lungo possibile",
+     "target1_audio_id": "f99c4509-6e69-4d16-9981-803285bb8950",
+     "target2_audio_id": "1f30e8f7-2eed-4c12-a8ca-cbe95630c445",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0403L04U04",
+     "seed_number": 403,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "cb11926f-59e8-47bb-8f8a-949106640a74",
+     "known_text": "we have to remain quiet for as long as possible",
+     "target_text": "dobbiamo rimanere in silenzio il più a lungo possibile",
+     "target1_audio_id": "f99c4509-6e69-4d16-9981-803285bb8950",
+     "target2_audio_id": "1f30e8f7-2eed-4c12-a8ca-cbe95630c445",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 32,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0404L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0404L03U04",
+     "seed_number": 404,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we need to get ready before Thursday",
+     "target_text": "dobbiamo prepararci prima di giovedì",
+     "known_audio_id": "50b865eb-9add-4111-be5d-4023e854399f",
+     "target1_audio_id": "3828327e-e9e5-4a9c-935a-5093da57f187",
+     "target2_audio_id": "fbba0444-9336-4a7e-9ab1-1432069437bd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0404L03U04",
+     "seed_number": 404,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "we have to get ready before Thursday",
+     "target_text": "dobbiamo prepararci prima di giovedì",
+     "known_audio_id": "8193dcfd-776c-425c-8529-08d3b1236949",
+     "target1_audio_id": "3828327e-e9e5-4a9c-935a-5093da57f187",
+     "target2_audio_id": "fbba0444-9336-4a7e-9ab1-1432069437bd",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 33,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0404L03U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0404L03U04",
+     "seed_number": 404,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "8193dcfd-776c-425c-8529-08d3b1236949",
+     "known_text": "we have to get ready before Thursday",
+     "target_text": "dobbiamo prepararci prima di giovedì",
+     "target1_audio_id": "3828327e-e9e5-4a9c-935a-5093da57f187",
+     "target2_audio_id": "fbba0444-9336-4a7e-9ab1-1432069437bd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0404L03U04",
+     "seed_number": 404,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "8193dcfd-776c-425c-8529-08d3b1236949",
+     "known_text": "we have to get ready before Thursday",
+     "target_text": "dobbiamo prepararci prima di giovedì",
+     "target1_audio_id": "3828327e-e9e5-4a9c-935a-5093da57f187",
+     "target2_audio_id": "fbba0444-9336-4a7e-9ab1-1432069437bd",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 34,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0405L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0405L01U02",
+     "seed_number": 405,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to book soon",
+     "target_text": "dobbiamo prenotare presto",
+     "known_audio_id": "fb05e853-b2b8-4ca9-b67c-688b1fa5cd65",
+     "target1_audio_id": "664a04d6-ca9f-48f8-8460-c558b1ab994f",
+     "target2_audio_id": "1138a38e-b7ae-4ed9-b521-4751c00758a6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0405L01U02",
+     "seed_number": 405,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to book soon",
+     "target_text": "dobbiamo prenotare presto",
+     "known_audio_id": "14c96f3f-94a9-4ecd-88bf-e108ba266e96",
+     "target1_audio_id": "664a04d6-ca9f-48f8-8460-c558b1ab994f",
+     "target2_audio_id": "1138a38e-b7ae-4ed9-b521-4751c00758a6",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 35,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0405L01U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0405L01U02",
+     "seed_number": 405,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "14c96f3f-94a9-4ecd-88bf-e108ba266e96",
+     "known_text": "we have to book soon",
+     "target_text": "dobbiamo prenotare presto",
+     "target1_audio_id": "664a04d6-ca9f-48f8-8460-c558b1ab994f",
+     "target2_audio_id": "1138a38e-b7ae-4ed9-b521-4751c00758a6",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0405L01U02",
+     "seed_number": 405,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "14c96f3f-94a9-4ecd-88bf-e108ba266e96",
+     "known_text": "we have to book soon",
+     "target_text": "dobbiamo prenotare presto",
+     "target1_audio_id": "664a04d6-ca9f-48f8-8460-c558b1ab994f",
+     "target2_audio_id": "1138a38e-b7ae-4ed9-b521-4751c00758a6",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 36,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0405L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0405L01U04",
+     "seed_number": 405,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we need to book before Thursday",
+     "target_text": "dobbiamo prenotare prima di giovedì",
+     "known_audio_id": "740d9148-1ea7-42b8-a4e8-c02fbd3f94a9",
+     "target1_audio_id": "ec596194-ea94-4090-8269-fde3dfb1d1c8",
+     "target2_audio_id": "75be5767-20e9-4d01-91ba-393c7a3ea44f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0405L01U04",
+     "seed_number": 405,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "we have to book before Thursday",
+     "target_text": "dobbiamo prenotare prima di giovedì",
+     "known_audio_id": "d23914e4-d141-4a9e-ad26-660f571fe218",
+     "target1_audio_id": "ec596194-ea94-4090-8269-fde3dfb1d1c8",
+     "target2_audio_id": "75be5767-20e9-4d01-91ba-393c7a3ea44f",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 37,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0405L01U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0405L01U04",
+     "seed_number": 405,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d23914e4-d141-4a9e-ad26-660f571fe218",
+     "known_text": "we have to book before Thursday",
+     "target_text": "dobbiamo prenotare prima di giovedì",
+     "target1_audio_id": "ec596194-ea94-4090-8269-fde3dfb1d1c8",
+     "target2_audio_id": "75be5767-20e9-4d01-91ba-393c7a3ea44f",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0405L01U04",
+     "seed_number": 405,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "d23914e4-d141-4a9e-ad26-660f571fe218",
+     "known_text": "we have to book before Thursday",
+     "target_text": "dobbiamo prenotare prima di giovedì",
+     "target1_audio_id": "ec596194-ea94-4090-8269-fde3dfb1d1c8",
+     "target2_audio_id": "75be5767-20e9-4d01-91ba-393c7a3ea44f",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 38,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0408L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0408L02U02",
+     "seed_number": 408,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to have something to eat",
+     "target_text": "dobbiamo avere qualcosa da mangiare",
+     "known_audio_id": "28b0a1a7-afef-4c26-bdfd-3cdbdb5c3cd3",
+     "target1_audio_id": "1a4e5d6d-997a-457a-af23-31ff7910cccd",
+     "target2_audio_id": "31eb608f-0ac1-450e-b932-715153fd132c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0408L02U02",
+     "seed_number": 408,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to have something to eat",
+     "target_text": "dobbiamo avere qualcosa da mangiare",
+     "known_audio_id": "bc91df17-977c-4b10-9ca3-1a4c20ec4c08",
+     "target1_audio_id": "1a4e5d6d-997a-457a-af23-31ff7910cccd",
+     "target2_audio_id": "31eb608f-0ac1-450e-b932-715153fd132c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 39,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0408L02U02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0408L02U02",
+     "seed_number": 408,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "bc91df17-977c-4b10-9ca3-1a4c20ec4c08",
+     "known_text": "we have to have something to eat",
+     "target_text": "dobbiamo avere qualcosa da mangiare",
+     "target1_audio_id": "1a4e5d6d-997a-457a-af23-31ff7910cccd",
+     "target2_audio_id": "31eb608f-0ac1-450e-b932-715153fd132c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0408L02U02",
+     "seed_number": 408,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "bc91df17-977c-4b10-9ca3-1a4c20ec4c08",
+     "known_text": "we have to have something to eat",
+     "target_text": "dobbiamo avere qualcosa da mangiare",
+     "target1_audio_id": "1a4e5d6d-997a-457a-af23-31ff7910cccd",
+     "target2_audio_id": "31eb608f-0ac1-450e-b932-715153fd132c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 40,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0411L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0411L02U04",
+     "seed_number": 411,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we need to reserve a table for four",
+     "target_text": "dobbiamo prenotare un tavolo per quattro",
+     "known_audio_id": "1a03110b-7992-4edb-bc9c-3531924f4066",
+     "target1_audio_id": "f5e4e82c-6521-4567-819f-9b6954f65b8e",
+     "target2_audio_id": "f13dd51c-9b50-4cde-a601-66f85c51012c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0411L02U04",
+     "seed_number": 411,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "we have to reserve a table for four",
+     "target_text": "dobbiamo prenotare un tavolo per quattro",
+     "known_audio_id": "37746257-ad0c-4b23-9c11-08aeeeb3a176",
+     "target1_audio_id": "f5e4e82c-6521-4567-819f-9b6954f65b8e",
+     "target2_audio_id": "f13dd51c-9b50-4cde-a601-66f85c51012c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 41,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0411L02U04"
+    },
+    "before": {
+     "id": "ita_for_eng:S0411L02U04",
+     "seed_number": 411,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "37746257-ad0c-4b23-9c11-08aeeeb3a176",
+     "known_text": "we have to reserve a table for four",
+     "target_text": "dobbiamo prenotare un tavolo per quattro",
+     "target1_audio_id": "f5e4e82c-6521-4567-819f-9b6954f65b8e",
+     "target2_audio_id": "f13dd51c-9b50-4cde-a601-66f85c51012c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0411L02U04",
+     "seed_number": 411,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "37746257-ad0c-4b23-9c11-08aeeeb3a176",
+     "known_text": "we have to reserve a table for four",
+     "target_text": "dobbiamo prenotare un tavolo per quattro",
+     "target1_audio_id": "f5e4e82c-6521-4567-819f-9b6954f65b8e",
+     "target2_audio_id": "f13dd51c-9b50-4cde-a601-66f85c51012c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0411L02U04",
+    "set": {
+     "known_text": "we need to reserve a table for four",
+     "known_audio_id": "1a03110b-7992-4edb-bc9c-3531924f4066"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0408L02U02",
+    "set": {
+     "known_text": "we need to have something to eat",
+     "known_audio_id": "28b0a1a7-afef-4c26-bdfd-3cdbdb5c3cd3"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0405L01U04",
+    "set": {
+     "known_text": "we need to book before Thursday",
+     "known_audio_id": "740d9148-1ea7-42b8-a4e8-c02fbd3f94a9"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0405L01U02",
+    "set": {
+     "known_text": "we need to book soon",
+     "known_audio_id": "fb05e853-b2b8-4ca9-b67c-688b1fa5cd65"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0404L03U04",
+    "set": {
+     "known_text": "we need to get ready before Thursday",
+     "known_audio_id": "50b865eb-9add-4111-be5d-4023e854399f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0403L04U04",
+    "set": {
+     "known_text": "we need to remain quiet for as long as possible",
+     "known_audio_id": "a4ac97d7-b5cf-4ffc-86c8-f8028de46874"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0403L03U05",
+    "set": {
+     "known_text": "we need to remain silent",
+     "known_audio_id": "844c246d-e3e5-4a43-b6ee-a25e33e8540f"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0403L02U02",
+    "set": {
+     "known_text": "we need to remain",
+     "known_audio_id": "7dc2d8f2-5496-4d84-822a-fc5d6ec66c12"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0401L03U04",
+    "set": {
+     "known_text": "we need to go straight home",
+     "known_audio_id": "8c74fe22-c4bc-4a6d-a0a6-a3a91f3ff962"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0401L02U04",
+    "set": {
+     "known_text": "we need to go straight now",
+     "known_audio_id": "e1352088-e415-4ff0-a70b-f454152fa512"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0401L02U01",
+    "set": {
+     "known_text": "we need to go straight",
+     "known_audio_id": "a693f148-83d0-4f3a-b0a5-49b44eecf607"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0399L01U02",
+    "set": {
+     "known_text": "we need to not lose",
+     "known_audio_id": "7788023f-304f-4e27-b3f9-1b4ea4f57a60"
+    },
+    "restore": true
+   },
+   {
+    "op": "seed.update",
+    "seed_number": 397,
+    "set": {
+     "known_text": "do we need to get ready soon?",
+     "known_audio_id": "7dcd075a-b2f8-4b21-9e26-b1b9f4642781"
+    }
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0397L01U07",
+    "set": {
+     "known_text": "we need to get ready as quickly as possible",
+     "known_audio_id": "9dc641d5-250c-4244-a720-9ec15a2921cf"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0397L01U06",
+    "set": {
+     "known_text": "we need to get ready because it's late",
+     "known_audio_id": "a35c9b58-a726-4f3a-aa73-4cfada164dea"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0397L01U04",
+    "set": {
+     "known_text": "we need to get ready before everybody else",
+     "known_audio_id": "0944b802-34a0-4541-8fad-f7d3c03b3e94"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0397L01U03",
+    "set": {
+     "known_text": "I asked if we need to get ready",
+     "known_audio_id": "2c6dd245-916d-491e-9720-b6fae8723ab2"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0397L01U02",
+    "set": {
+     "known_text": "we don't need to get ready yet",
+     "known_audio_id": "05b5aadd-0734-41ba-98ec-f8077cf6d752"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0397L01U01",
+    "set": {
+     "known_text": "do we need to get ready soon?",
+     "known_audio_id": "7dcd075a-b2f8-4b21-9e26-b1b9f4642781"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0397L01B03",
+    "set": {
+     "known_text": "we don't need to get ready",
+     "known_audio_id": "775be2d9-f1b9-4b16-8ef6-964a5eb1a338"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0397L01B02",
+    "set": {
+     "known_text": "we need to get ready",
+     "known_audio_id": "63e1aee6-3651-4e15-95e1-68d40a95383c"
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

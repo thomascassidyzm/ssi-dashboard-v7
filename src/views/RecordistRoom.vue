@@ -434,6 +434,11 @@
             {{ autoAdvance ? 'Moves on when you stop' : 'Tap Next after each line' }} · {{ captureProfile === 'pro' ? 'Plugged-in mic' : 'Phone mic' }}
             · <button type="button" class="setline-change" @click="openSheet('settings')">Change</button>
           </p>
+          <!-- THE MIC THAT WENT MISSING (cs #969): a different mic from last time, said before Start. -->
+          <p v-if="micChange" class="mic-changed" data-test="mic-changed">
+            Recording on <strong>{{ micChange.now }}</strong>. Last time you used <strong>{{ micChange.was }}</strong>.
+            If you meant to use it, plug it in and reload this page.
+          </p>
         </div>
         <!-- The transport is dead while the editor is open and while paused: the mic is held, so
              Next would close a take of nothing. BACK IS LIVE WHILE PAUSED (Aran, 2026-09-10): it
@@ -764,7 +769,7 @@ import { useTapRecorder, resolveCaptureProfile } from '@/composables/useTapRecor
 // the sample gate's recorder hash covers them and not this screen (job #575).
 import { autoAdvanceDue, takeIsSilent, fileTakeOnAdvance, fileTakeOnStop } from '@/composables/boothTakePolicy'
 import { againReopensFiledLine } from '@/composables/boothAgainTarget'
-import { loadBoothSettings, saveBoothSettings, micKeyFor } from './recordist/booth-settings.js'
+import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice } from './recordist/booth-settings.js'
 import { useRecordistQueue, DURABLE_TAKES_FEATURE } from '@/composables/useRecordistQueue'
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
@@ -3775,6 +3780,11 @@ function applyBoothSettings(saved) {
 // of the request, so restoring it afterwards would cost a second round trip and
 // show him the wrong volume in between.
 applyBoothSettings(loadBoothSettings(props.voiceId))
+// The mic this artist last recorded through here, read ONCE before the watch
+// below records the current one over it (cs #969: see micChangeNotice).
+const previousMicKey = lastMicKey(props.voiceId)
+const micNow = ref(null)
+const micChange = computed(() => micChangeNotice(previousMicKey, micNow.value))
 
 function rememberBoothSettings() {
   saveBoothSettings(props.voiceId, settingsMicKey, {
@@ -3795,6 +3805,7 @@ watch([() => recorder.devices.value, selectedDeviceId], () => {
   if (!list.length) return
   const chosen = (selectedDeviceId.value ? list.find(d => d.deviceId === selectedDeviceId.value) : null) || list[0]
   const key = micKeyFor(chosen)
+  micNow.value = key
   if (key === settingsMicKey) return
   settingsMicKey = key
   // Only a record belonging to THIS mic overrides what is already on screen.
@@ -4193,6 +4204,7 @@ kbd {
 }
 
 .mic-pick { margin: 1rem 0; }
+.mic-changed { margin: 0.6rem 0 0; padding: 0.6rem 0.8rem; border-radius: 8px; border: 1px solid var(--color-amber, #f59e0b); color: inherit; font-size: 0.9rem; line-height: 1.4; }
 .mic-label { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-paper-dim, #c1c1bb); margin-bottom: 0.35rem; }
 .mic-select {
   width: 100%; padding: 0.7rem; border-radius: 8px;

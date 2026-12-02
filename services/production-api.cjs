@@ -5958,7 +5958,7 @@ async function handleRecordingUpload(req, res) {
     // covers them. Same order, same outcomes: refuse BEFORE the S3 PUT, raw already archived,
     // an UNCHECKED result logged and let through.
     const gateText = takeGateText(metadata, podContext)
-    let gateRefusal = await refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, rawBuffer, mimeType, logger })
+    let gateRefusal = await refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind: metadata.kind, audioId, rawKey, rawBuffer, mimeType, device: provenance.recording_device || provenance.recordingDevice || null, logger })
     // A CUT-OFF SOMEBODY HAS ALREADY HEARD AND ACCEPTED (cs #207·AI, Kai 16 Nov on the June angry-eyes
     // takes: "They mostly cut off at the end. I think you can use them for now"). Only the in-tray
     // (add-recording) can set req.acceptBoundaryCut, in-process, with a named person and basis; the

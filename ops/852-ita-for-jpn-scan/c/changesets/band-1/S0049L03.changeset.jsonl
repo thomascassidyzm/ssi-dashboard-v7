@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0049L03","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0049L03 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.291Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0049L03U04","set":{"known_text":"私が言いたいことがわかりませんか？","target_text":"non capisci cosa intendo?"},"expect":{"known_text":"わかるなら、こんな感じです。","target_text":"se capisci, è così"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0049L03U04","slot":"known","audio_id":"75564c4f-7e8d-4a06-8e4a-c1a09aa31773"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0049L03U04","slot":"target1","audio_id":"9727a8f4-12ea-4f48-a607-20fe29de2e1f"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0049L03U04","slot":"target2","audio_id":"b072fed5-55d3-4376-bf6d-192f0a46eb74"}

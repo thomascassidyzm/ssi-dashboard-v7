@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0093L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0093L01 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.292Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0093L01U04","set":{"known_text":"彼の友達に手紙を書く時間です","target_text":"è ora di scrivere una lettera al suo amico"},"expect":{"known_text":"続ける時間です","target_text":"è ora di continuare"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0093L01U04","slot":"known","audio_id":"474472ea-98f5-43a0-84e0-a9ea0c811bc2"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0093L01U04","slot":"target1","audio_id":"64eb642c-2959-47fe-b609-cc7b841fd1af"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0093L01U04","slot":"target2","audio_id":"ca991b5d-b4fe-464f-b614-21fce3d1fbe9"}
