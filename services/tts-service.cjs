@@ -1074,6 +1074,7 @@ async function speak(text, provider, config = {}, maxRetries = 3) {
     courseCode: door.courseCode || config.courseCode || null,
     replacing: door.replacing, slotRole: door.slotRole || null, voiceBound: !!door.voiceBound,
     forceRerecord: !!door.forceRerecord, dryRun: !!door.dryRun, job: door.job || null, approval: door.approval || null,
+    podLine: !!door.podLine, // an aran: approval counts only on a pod line he owns (aran-pod-grant.cjs)
   });
   }
   if (door.dryRun) {

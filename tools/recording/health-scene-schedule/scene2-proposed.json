@@ -1,0 +1,1115 @@
+{
+ "scene": 2,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, re-read 2026-12-02 by #915 after recast #864 landed: speakers are now Nyrs Rhys / Gwen Hughes, but the line TEXT still says Siân / Wil (the gendered-wording pass #893 had not applied yet); author-scene2.cjs maps the nurse Siân -> Rhys itself",
+ "practisedSpeaker": "Nyrs Rhys",
+ "status": "proposed",
+ "sentences": [
+  {
+   "id": "t01",
+   "line": "SC02-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Helô — Rhys dw i, un o'r nyrsys sy'n edrych ar eich ôl chi heddiw.",
+   "en": "Hello, I'm Rhys, one of the nurses looking after you today.",
+   "builds": [
+    {
+     "id": "t01a",
+     "cy": "Helô — Rhys dw i",
+     "en": "Hello, I'm Rhys",
+     "pieces": [
+      {
+       "cy": "helô",
+       "en": "hello",
+       "intro": "The Welsh for hello is helô. Helô."
+      },
+      {
+       "cy": "Rhys dw i",
+       "en": "I'm Rhys",
+       "note": "recast #864: the nurse is Nyrs Rhys",
+       "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
+      }
+     ],
+     "chains": [
+      "hello, I'm Rhys"
+     ]
+    },
+    {
+     "id": "t01b",
+     "cy": "un o'r nyrsys sy'n edrych ar eich ôl chi heddiw",
+     "en": "one of the nurses looking after you today",
+     "pieces": [
+      {
+       "cy": "un o'r nyrsys",
+       "en": "one of the nurses",
+       "intro": "The Welsh for one of the nurses is un o'r nyrsys. Un o'r nyrsys."
+      },
+      {
+       "cy": "sy'n edrych",
+       "en": "who's looking",
+       "intro": "The Welsh for who's looking is sy'n edrych. Sy'n edrych."
+      },
+      {
+       "cy": "ar eich ôl chi",
+       "en": "after you",
+       "note": "Welsh wraps you round it, eich before and chi after, like 'eich pwysau gwaed chi'",
+       "intro": "The Welsh for after you is ar eich ôl chi. Ar eich ôl chi."
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw."
+      }
+     ],
+     "chains": [
+      "one of the nurses who's looking",
+      "one of the nurses who's looking after you",
+      "one of the nurses looking after you today"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, split at the comma.",
+    "Chain English says 'who's looking' for 'sy'n edrych', like scene 1's 'sy'n siarad' = 'who speaks'; the full build drops 'who's' as natural English.",
+    "RECAST (#864): 'Siân dw i' is now 'Rhys dw i' (nurse is Nyrs Rhys). Only that piece and this build's first chain change."
+   ]
+  },
+  {
+   "id": "t02",
+   "line": "SC02-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Be ydy'ch enw chi, a be liciech chi i mi'ch galw chi?",
+   "en": "What's your name, and what would you like me to call you?",
+   "builds": [
+    {
+     "id": "t02a",
+     "cy": "Be ydy'ch enw chi?",
+     "en": "What's your name?",
+     "pieces": [
+      {
+       "cy": "be ydy'ch enw chi",
+       "en": "what's your name",
+       "intro": "The Welsh for what's your name is be ydy'ch enw chi. Be ydy'ch enw chi."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "t02b",
+     "cy": "a be liciech chi i mi'ch galw chi?",
+     "en": "and what would you like me to call you?",
+     "pieces": [
+      {
+       "cy": "a be",
+       "en": "and what",
+       "intro": "The Welsh for and what is a be. A be."
+      },
+      {
+       "cy": "liciech chi",
+       "en": "would you like",
+       "intro": "The Welsh for would you like is liciech chi. Liciech chi."
+      },
+      {
+       "cy": "i mi'ch galw chi",
+       "en": "me to call you",
+       "intro": "The Welsh for me to call you is i mi'ch galw chi. I mi'ch galw chi."
+      }
+     ],
+     "chains": [
+      "and what would you like",
+      "and what would you like me to call you?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'be ydy'ch enw chi' is kept whole: cut up, 'ydy'ch enw chi' would need the intro 'The Welsh for is your name …'.",
+    "'galw' (call) was introduced in scene 1; here it sits inside 'i mi'ch galw chi', which is kept whole because the 'ch (your) and chi wrap round it."
+   ]
+  },
+  {
+   "id": "t03",
+   "line": "SC02-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Braf eich cyfarfod chi, Wil.",
+   "en": "Lovely to meet you, Wil.",
+   "builds": [
+    {
+     "id": "t03",
+     "cy": "Braf eich cyfarfod chi",
+     "en": "Lovely to meet you",
+     "pieces": [
+      {
+       "cy": "braf eich cyfarfod chi",
+       "en": "lovely to meet you",
+       "intro": "The Welsh for lovely to meet you is braf eich cyfarfod chi. Braf eich cyfarfod chi."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "One piece, kept whole: 'braf' alone would be a third Welsh word for an English already taken ('lovely' = 'yn hyfryd', 'nice' = 'yn glên' in scene 1).",
+    "The patient's name 'Wil' is left out of the build (a name needs no practice, and the recast makes him Gwen). The pod line keeps it."
+   ]
+  },
+  {
+   "id": "t04",
+   "line": "SC02-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae gen i chydig o jobsys bach i'w gneud efo chi bore 'ma, os ydy hynny'n iawn.",
+   "en": "I've got a few little jobs to do with you this morning, if that's okay.",
+   "builds": [
+    {
+     "id": "t04a",
+     "cy": "Mae gen i chydig o jobsys bach i'w gneud",
+     "en": "I've got a few little jobs to do",
+     "pieces": [
+      {
+       "cy": "mae gen i",
+       "en": "I've got",
+       "intro": "The Welsh for I've got is mae gen i. Mae gen i."
+      },
+      {
+       "cy": "chydig o",
+       "en": "a few",
+       "intro": "The Welsh for a few is chydig o. Chydig o.",
+       "revisitOf": "s22"
+      },
+      {
+       "cy": "jobsys",
+       "en": "jobs",
+       "intro": "The Welsh for jobs is jobsys. Jobsys."
+      },
+      {
+       "cy": "bach",
+       "en": "little",
+       "intro": "The Welsh for little is bach. Bach."
+      },
+      {
+       "cy": "i'w gneud",
+       "en": "to do",
+       "intro": "The Welsh for to do is i'w gneud. I'w gneud."
+      }
+     ],
+     "chains": [
+      "I've got a few",
+      "I've got a few jobs",
+      "I've got a few little jobs",
+      "I've got a few little jobs to do"
+     ]
+    },
+    {
+     "id": "t04b",
+     "cy": "efo chi bore 'ma, os ydy hynny'n iawn",
+     "en": "with you this morning, if that's okay",
+     "pieces": [
+      {
+       "cy": "efo chi",
+       "en": "with you",
+       "intro": "The Welsh for with you is efo chi. Efo chi."
+      },
+      {
+       "cy": "bore 'ma",
+       "en": "this morning",
+       "intro": "The Welsh for this morning is bore 'ma. Bore 'ma."
+      },
+      {
+       "cy": "os ydy hynny'n iawn",
+       "en": "if that's okay",
+       "intro": "The Welsh for if that's okay is os ydy hynny'n iawn. Os ydy hynny'n iawn.",
+       "revisitOf": "s01d"
+      }
+     ],
+     "chains": [
+      "with you this morning",
+      "with you this morning, if that's okay"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, split after 'i'w gneud'. One build would be 8 pieces.",
+    "Welsh puts 'bach' after 'jobsys', so C3 is 'a few jobs' and C4 'a few little jobs' (as scene 1's 'tsiecs sydyn').",
+    "Chain English 'if that's okay' (pod English 'if that's alright'), as in scene 1."
+   ]
+  },
+  {
+   "id": "t05",
+   "line": "SC02-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Gynta, dw i jyst angen tsiecio'ch manylion chi.",
+   "en": "First, I just need to check your details.",
+   "builds": [
+    {
+     "id": "t05",
+     "cy": "Gynta, dw i jesd angen tsiecio'ch manylion chi",
+     "en": "First, I just need to check your details",
+     "pieces": [
+      {
+       "cy": "gynta",
+       "en": "first",
+       "introCy": "cynta",
+       "intro": "The Welsh for first is cynta. Cynta.",
+       "revisitOf": "s17"
+      },
+      {
+       "cy": "dw i jesd angen",
+       "en": "I just need",
+       "intro": "The Welsh for I just need is dw i jesd angen. Dw i jesd angen.",
+       "revisitOf": "s17"
+      },
+      {
+       "cy": "tsiecio",
+       "en": "check",
+       "intro": "The Welsh for check is tsiecio. Tsiecio."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "note": "said 'tsiecio'ch' (vowel + eich contracts)"
+      },
+      {
+       "cy": "manylion chi",
+       "en": "details",
+       "note": "the chi at the end goes with eich, so it isn't said in English (as 'pwysau gwaed chi')",
+       "intro": "The Welsh for details is manylion chi. Manylion chi."
+      }
+     ],
+     "chains": [
+      "first, I just need",
+      "first, I just need to check",
+      "first, I just need to check your",
+      "first, I just need to check your details"
+     ]
+    }
+   ],
+   "notes": [
+    "POD TEXT, for you: the pod line says 'jyst'. The build uses 'jesd' (your ruling), as scene 1's s17 did; the pod line and its recording are not touched here.",
+    "Same opening as scene 1's s17 ('Gynta, dw i jesd angen …'): every piece but two is a revisit."
+   ]
+  },
+  {
+   "id": "t06",
+   "line": "SC02-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Fedrwch chi ddeud eich dyddiad geni wrtha i?",
+   "en": "Can you tell me your date of birth?",
+   "builds": [
+    {
+     "id": "t06",
+     "cy": "Fedrwch chi ddeud eich dyddiad geni wrtha i?",
+     "en": "Can you tell me your date of birth?",
+     "pieces": [
+      {
+       "cy": "fedrwch chi",
+       "en": "can you",
+       "intro": "The Welsh for can you is fedrwch chi. Fedrwch chi.",
+       "revisitOf": "s23"
+      },
+      {
+       "cy": "ddeud",
+       "en": "say",
+       "introCy": "deud",
+       "note": "met as 'ddeud' after 'fedrwch chi' in the chain; introduced unmutated as 'deud'",
+       "intro": "The Welsh for say is deud. Deud."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07"
+      },
+      {
+       "cy": "dyddiad geni",
+       "en": "date of birth",
+       "intro": "The Welsh for date of birth is dyddiad geni. Dyddiad geni."
+      },
+      {
+       "cy": "wrtha i",
+       "en": "to me",
+       "intro": "The Welsh for to me is wrtha i. Wrtha i."
+      }
+     ],
+     "chains": [
+      "can you say",
+      "can you say your",
+      "can you say your date of birth",
+      "can you tell me your date of birth?"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh says 'say your date of birth to me', so the chain says 'can you say …' and the last step is 'can you tell me your date of birth?'.",
+    "'deud' (say) is new as a piece of its own; scene 1 met it only inside 'dw i'n deud', 'deudwch wrtha i' and 'ac mi ddeuda i'."
+   ]
+  },
+  {
+   "id": "t07",
+   "line": "SC02-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Helô — Rhys dw i, un o'r nyrsys sy 'mlaen heddiw.",
+   "en": "Hello, I'm Rhys, one of the nurses on today.",
+   "builds": [
+    {
+     "id": "t07a",
+     "cy": "Helô — Rhys dw i",
+     "en": "Hello, I'm Rhys",
+     "pieces": [
+      {
+       "cy": "helô",
+       "en": "hello",
+       "intro": "The Welsh for hello is helô. Helô."
+      },
+      {
+       "cy": "Rhys dw i",
+       "en": "I'm Rhys",
+       "note": "recast #864: the nurse is Nyrs Rhys",
+       "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
+      }
+     ],
+     "chains": [
+      "hello, I'm Rhys"
+     ],
+     "duplicateOf": "t01a"
+    },
+    {
+     "id": "t07b",
+     "cy": "un o'r nyrsys sy 'mlaen heddiw",
+     "en": "one of the nurses on today",
+     "pieces": [
+      {
+       "cy": "un o'r nyrsys",
+       "en": "one of the nurses",
+       "intro": "The Welsh for one of the nurses is un o'r nyrsys. Un o'r nyrsys."
+      },
+      {
+       "cy": "sy 'mlaen",
+       "en": "who's on",
+       "intro": "The Welsh for is on, as in 'is on duty' is sydd ymlaen, which you'll often hear as sy 'mlaen. Sy 'mlaen. If you hear this in the middle of a sentence, it works like the English 'who's on'.",
+       "exactIntro": true,
+       "glossCall": {
+        "proposed": "as in on duty, on shift",
+        "why": "'who's on' alone could mean anything; here it is being at work today",
+        "superseded": "Aran's exact intro"
+       }
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw."
+      }
+     ],
+     "chains": [
+      "one of the nurses who's on",
+      "one of the nurses on today"
+     ]
+    }
+   ],
+   "notes": [
+    "t07a is word for word t01a: a revisit of t01a, not a rebuild (your scene 1 rule)."
+   ]
+  },
+  {
+   "id": "t08",
+   "line": "SC02-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "A chithau?",
+   "en": "And you?",
+   "builds": [
+    {
+     "id": "t08",
+     "cy": "A chithau?",
+     "en": "And you?",
+     "pieces": [
+      {
+       "cy": "a chithau",
+       "en": "and you",
+       "note": "contains its trigger: 'a' changes chithau's c to ch",
+       "intro": "The Welsh for and you is a chithau. A chithau."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "One piece. Pod English 'And you are?'; the build says 'And you?', which is what the Welsh says."
+   ]
+  },
+  {
+   "id": "t09",
+   "line": "SC02-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae o ar fy mathodyn i, ylwch.",
+   "en": "It's on my badge, look.",
+   "builds": [
+    {
+     "id": "t09",
+     "cy": "Mae o ar fy mathodyn i, ylwch",
+     "en": "It's on my badge, look",
+     "pieces": [
+      {
+       "cy": "mae o",
+       "en": "it's",
+       "intro": "The Welsh for it's is mae o. Mae o."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar."
+      },
+      {
+       "cy": "fy mathodyn i",
+       "en": "my badge",
+       "note": "contains its trigger: 'fy' nasalises bathodyn to mathodyn inside the piece",
+       "intro": "The Welsh for my badge is fy mathodyn i. Fy mathodyn i."
+      },
+      {
+       "cy": "ylwch",
+       "en": "look",
+       "intro": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch.",
+       "exactIntro": true,
+       "glossCall": {
+        "proposed": null,
+        "why": "borderline: 'look' as in 'see?', pointing at something. Left plain; gloss offered",
+        "superseded": "Aran's exact intro"
+       }
+      }
+     ],
+     "chains": [
+      "it's on",
+      "it's on my badge",
+      "it's on my badge, look"
+     ]
+    }
+   ],
+   "notes": [
+    "The pod line starts with the name on its own ('Siân.'); a name alone is not built. It reads 'Rhys.' with the recast."
+   ]
+  },
+  {
+   "id": "t10",
+   "line": "SC02-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Peidiwch â phoeni — mae 'na lot ohonan ni i'w cofio.",
+   "en": "Don't worry, there's a lot of us to remember.",
+   "builds": [
+    {
+     "id": "t10a",
+     "cy": "Peidiwch â phoeni",
+     "en": "Don't worry",
+     "pieces": [
+      {
+       "cy": "peidiwch â",
+       "en": "don't",
+       "intro": "The Welsh for don't is peidiwch â. Peidiwch â."
+      },
+      {
+       "cy": "phoeni",
+       "en": "worry",
+       "introCy": "poeni",
+       "note": "met as 'phoeni' after 'â' in the chain; introduced unmutated as 'poeni'",
+       "intro": "The Welsh for worry is poeni. Poeni."
+      }
+     ],
+     "chains": [
+      "don't worry"
+     ]
+    },
+    {
+     "id": "t10b",
+     "cy": "mae 'na lot ohonan ni i'w cofio",
+     "en": "there's a lot of us to remember",
+     "pieces": [
+      {
+       "cy": "mae 'na",
+       "en": "there's",
+       "intro": "The Welsh for there's is mae 'na. Mae 'na."
+      },
+      {
+       "cy": "lot",
+       "en": "a lot",
+       "intro": "The Welsh for a lot is lot. Lot."
+      },
+      {
+       "cy": "ohonan ni",
+       "en": "of us",
+       "intro": "The Welsh for of us is ohonan ni. Ohonan ni."
+      },
+      {
+       "cy": "i'w cofio",
+       "en": "to remember",
+       "intro": "The Welsh for to remember is i'w cofio. I'w cofio."
+      }
+     ],
+     "chains": [
+      "there's a lot",
+      "there's a lot of us",
+      "there's a lot of us to remember"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'peidiwch â' is introduced as 'don't' (it carries on to 'peidiwch â poeni', 'peidiwch â symud' …); own wording could keep 'peidiwch â phoeni' whole as 'don't worry'."
+   ]
+  },
+  {
+   "id": "t11",
+   "line": "SC02-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Enw da i'w gofio, 'ta.",
+   "en": "A good name to remember, then.",
+   "builds": [
+    {
+     "id": "t11",
+     "cy": "Enw da i'w gofio, 'ta",
+     "en": "A good name to remember, then",
+     "pieces": [
+      {
+       "cy": "enw",
+       "en": "name",
+       "intro": "The Welsh for name is enw. Enw."
+      },
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06"
+      },
+      {
+       "cy": "i'w gofio",
+       "en": "to remember",
+       "introCy": "i'w cofio",
+       "note": "met as 'i'w gofio' (its, after a masculine word like enw, softens cofio); introduced as 'i'w cofio' in t10",
+       "intro": "The Welsh for to remember is i'w cofio. I'w cofio."
+      },
+      {
+       "cy": "'ta",
+       "en": "then",
+       "intro": "The Welsh for then, if you're just tagging it on the end of a sentence as a casual throwaway, as in well then, is 'ta. 'Ta.",
+       "exactIntro": true,
+       "glossCall": {
+        "proposed": null,
+        "why": "borderline: 'then' as in 'well then', not 'after that'. Left plain; gloss offered",
+        "superseded": "Aran's exact intro"
+       }
+      }
+     ],
+     "chains": [
+      "a good name",
+      "a good name to remember",
+      "a good name to remember, then"
+     ]
+    }
+   ],
+   "notes": [
+    "ZUT: 'to remember' is 'i'w cofio' in t10 and 'i'w gofio' here (their / its). Proposed as one piece met in two forms, like scene 1's 'pob dim' / 'bob dim'. Own wording if you'd rather they were two pieces with different English."
+   ]
+  },
+  {
+   "id": "t12",
+   "line": "SC02-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Cyn i ni ddechra — oes 'na rywbeth dach chi angen?",
+   "en": "Before we start, is there something you need?",
+   "builds": [
+    {
+     "id": "t12a",
+     "cy": "Cyn i ni ddechra",
+     "en": "Before we start",
+     "pieces": [
+      {
+       "cy": "cyn i ni",
+       "en": "before we",
+       "intro": "The Welsh for before we is cyn i ni. Cyn i ni."
+      },
+      {
+       "cy": "ddechra",
+       "en": "start",
+       "introCy": "dechra",
+       "intro": "The Welsh for start is dechra. Dechra.",
+       "revisitOf": "s12"
+      }
+     ],
+     "chains": [
+      "before we start"
+     ]
+    },
+    {
+     "id": "t12b",
+     "cy": "oes 'na rywbeth dach chi angen?",
+     "en": "is there something you need?",
+     "pieces": [
+      {
+       "cy": "oes 'na",
+       "en": "is there",
+       "intro": "The Welsh for is there is oes 'na. Oes 'na."
+      },
+      {
+       "cy": "rywbeth",
+       "en": "something",
+       "introCy": "rhywbeth",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "note": "met as 'rywbeth' after 'oes 'na'; introduced in scene 1 as 'rhywbeth'"
+      },
+      {
+       "cy": "dach chi angen",
+       "en": "you need",
+       "intro": "The Welsh for you need is dach chi angen. Dach chi angen."
+      }
+     ],
+     "chains": [
+      "is there something",
+      "is there something you need?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "English says 'something' (pod 'anything') because 'rhywbeth' is 'something' in scene 1 and 'any' is 'unrhyw'."
+   ]
+  },
+  {
+   "id": "t13",
+   "line": "SC02-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dŵr, clustog arall?",
+   "en": "Water, another pillow?",
+   "builds": [
+    {
+     "id": "t13",
+     "cy": "Dŵr, clustog arall?",
+     "en": "Water, another pillow?",
+     "pieces": [
+      {
+       "cy": "dŵr",
+       "en": "water",
+       "intro": "The Welsh for water is dŵr. Dŵr."
+      },
+      {
+       "cy": "clustog",
+       "en": "pillow",
+       "intro": "The Welsh for pillow is clustog. Clustog."
+      },
+      {
+       "cy": "arall",
+       "en": "another",
+       "intro": "The Welsh for another is arall. Arall."
+      }
+     ],
+     "chains": [
+      "water, a pillow",
+      "water, another pillow?"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh puts 'arall' after 'clustog', so C2 is 'a pillow' and C3 'another pillow'."
+   ]
+  },
+  {
+   "id": "t14",
+   "line": "SC02-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Helô — Rhys dw i, a fi sy'n edrych ar eich ôl chi heddiw.",
+   "en": "Hello, I'm Rhys, and I'm the one looking after you today.",
+   "builds": [
+    {
+     "id": "t14a",
+     "cy": "Helô — Rhys dw i",
+     "en": "Hello, I'm Rhys",
+     "pieces": [
+      {
+       "cy": "helô",
+       "en": "hello",
+       "intro": "The Welsh for hello is helô. Helô."
+      },
+      {
+       "cy": "Rhys dw i",
+       "en": "I'm Rhys",
+       "note": "recast #864: the nurse is Nyrs Rhys",
+       "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
+      }
+     ],
+     "chains": [
+      "hello, I'm Rhys"
+     ],
+     "duplicateOf": "t01a"
+    },
+    {
+     "id": "t14b",
+     "cy": "a fi sy'n edrych ar eich ôl chi heddiw",
+     "en": "and it's me who's looking after you today",
+     "pieces": [
+      {
+       "cy": "a fi",
+       "en": "and it's me",
+       "intro": "The Welsh for and it's me is a fi. A fi."
+      },
+      {
+       "cy": "sy'n edrych",
+       "en": "who's looking",
+       "intro": "The Welsh for who's looking is sy'n edrych. Sy'n edrych."
+      },
+      {
+       "cy": "ar eich ôl chi",
+       "en": "after you",
+       "note": "Welsh wraps you round it, eich before and chi after, like 'eich pwysau gwaed chi'",
+       "intro": "The Welsh for after you is ar eich ôl chi. Ar eich ôl chi."
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw."
+      }
+     ],
+     "chains": [
+      "and it's me who's looking",
+      "and it's me who's looking after you",
+      "and it's me who's looking after you today"
+     ]
+    }
+   ],
+   "notes": [
+    "t14a is word for word t01a: a revisit, not a rebuild.",
+    "Build English 'and it's me who's looking after you today' (pod 'I'm looking after you today'), so the English carries the Welsh 'fi' put first."
+   ]
+  },
+  {
+   "id": "t15",
+   "line": "SC02-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Be liciech chi i mi'ch galw chi?",
+   "en": "What would you like me to call you?",
+   "builds": [
+    {
+     "id": "t15",
+     "cy": "Be liciech chi i mi'ch galw chi?",
+     "en": "What would you like me to call you?",
+     "pieces": [
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be."
+      },
+      {
+       "cy": "liciech chi",
+       "en": "would you like",
+       "intro": "The Welsh for would you like is liciech chi. Liciech chi."
+      },
+      {
+       "cy": "i mi'ch galw chi",
+       "en": "me to call you",
+       "intro": "The Welsh for me to call you is i mi'ch galw chi. I mi'ch galw chi."
+      }
+     ],
+     "chains": [
+      "what would you like",
+      "what would you like me to call you?"
+     ]
+    }
+   ],
+   "notes": [
+    "'liciech chi' and 'i mi'ch galw chi' met in t02; 'be' (what) is new here."
+   ]
+  },
+  {
+   "id": "t16",
+   "line": "SC02-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dw i yma tan wyth heno, felly dach chi'n sownd efo fi.",
+   "en": "I'm here till eight tonight, so you're stuck with me.",
+   "builds": [
+    {
+     "id": "t16a",
+     "cy": "Dw i yma tan wyth heno",
+     "en": "I'm here till eight tonight",
+     "pieces": [
+      {
+       "cy": "dw i",
+       "en": "I am",
+       "intro": "The Welsh for I am is dw i. Dw i.",
+       "revisitOf": "s26"
+      },
+      {
+       "cy": "yma",
+       "en": "here",
+       "intro": "The Welsh for here is yma. Yma.",
+       "revisitOf": "s34"
+      },
+      {
+       "cy": "tan",
+       "en": "till",
+       "intro": "The Welsh for till is tan. Tan."
+      },
+      {
+       "cy": "wyth",
+       "en": "eight",
+       "intro": "The Welsh for eight is wyth. Wyth."
+      },
+      {
+       "cy": "heno",
+       "en": "tonight",
+       "intro": "The Welsh for tonight is heno. Heno."
+      }
+     ],
+     "chains": [
+      "I'm here",
+      "I'm here till",
+      "I'm here till eight",
+      "I'm here till eight tonight"
+     ]
+    },
+    {
+     "id": "t16b",
+     "cy": "felly dach chi'n sownd efo fi",
+     "en": "so you're stuck with me",
+     "pieces": [
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b"
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15"
+      },
+      {
+       "cy": "yn sownd",
+       "en": "stuck",
+       "note": "said 'chi'n sownd' after 'dach chi' (vowel + yn contracts)",
+       "intro": "The Welsh for stuck is yn sownd. Yn sownd."
+      },
+      {
+       "cy": "efo fi",
+       "en": "with me",
+       "intro": "The Welsh for with me is efo fi. Efo fi."
+      }
+     ],
+     "chains": [
+      "so you're",
+      "so you're stuck",
+      "so you're stuck with me"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma."
+   ]
+  },
+  {
+   "id": "t17",
+   "line": "SC02-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ac os dydw i ddim o gwmpas, mi fedar unrhyw un o'r tîm eich helpu chi.",
+   "en": "And if I'm not around, any of the team can help you.",
+   "builds": [
+    {
+     "id": "t17a",
+     "cy": "Ac os dydw i ddim o gwmpas",
+     "en": "And if I'm not around",
+     "pieces": [
+      {
+       "cy": "ac os",
+       "en": "and if",
+       "intro": "The Welsh for and if is ac os. Ac os.",
+       "revisitOf": "s21a"
+      },
+      {
+       "cy": "dydw i ddim",
+       "en": "I'm not",
+       "intro": "The Welsh for I'm not is dydw i ddim. Dydw i ddim."
+      },
+      {
+       "cy": "o gwmpas",
+       "en": "around",
+       "intro": "The Welsh for around is o gwmpas. O gwmpas."
+      }
+     ],
+     "chains": [
+      "and if I'm not",
+      "and if I'm not around"
+     ]
+    },
+    {
+     "id": "t17b",
+     "cy": "mi fedar unrhyw un o'r tîm eich helpu chi",
+     "en": "any one of the team can help you",
+     "pieces": [
+      {
+       "cy": "mi fedar",
+       "en": "can",
+       "intro": "The Welsh for can, as in someone can, is mi fedar. Mi fedar.",
+       "exactIntro": true,
+       "glossCall": {
+        "proposed": "when you're saying someone else can",
+        "why": "'can' alone could be heard as 'I can' (mi fedra i) or 'can you' (fedrwch chi); this is the form for anyone else",
+        "superseded": "Aran's exact intro"
+       }
+      },
+      {
+       "cy": "unrhyw un",
+       "en": "any one",
+       "intro": "The Welsh for any one is unrhyw un. Unrhyw un."
+      },
+      {
+       "cy": "o'r tîm",
+       "en": "of the team",
+       "intro": "The Welsh for of the team is o'r tîm. O'r tîm."
+      },
+      {
+       "cy": "eich helpu chi",
+       "en": "help you",
+       "intro": "The Welsh for help you is eich helpu chi. Eich helpu chi."
+      }
+     ],
+     "chains": [
+      "any one can",
+      "any one of the team can",
+      "any one of the team can help you"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Welsh says 'can any one of the team help you', so the chain is authored English ('any one can' …), not the pieces glued.",
+    "English 'around' (pod 'about') for 'o gwmpas'.",
+    "'mi fedar' is on the gloss list at the top."
+   ]
+  },
+  {
+   "id": "t18",
+   "line": "SC02-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "A, mae o'n hedfan.",
+   "en": "Ah, it's flying by.",
+   "builds": [
+    {
+     "id": "t18",
+     "cy": "Mae o'n hedfan",
+     "en": "It's flying by",
+     "pieces": [
+      {
+       "cy": "mae o",
+       "en": "it's",
+       "intro": "The Welsh for it's is mae o. Mae o."
+      },
+      {
+       "cy": "yn hedfan",
+       "en": "flying",
+       "note": "said 'o'n hedfan' after 'mae o' (vowel + yn contracts)",
+       "intro": "The Welsh for flying is yn hedfan. Yn hedfan."
+      }
+     ],
+     "chains": [
+      "it's flying by"
+     ]
+    }
+   ],
+   "notes": [
+    "The opening 'A,' (ah) is a sound, not a word: left out of the build."
+   ]
+  },
+  {
+   "id": "t19",
+   "line": "SC02-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Reit — fedrwch chi ddeud eich dyddiad geni wrtha i, i mi fod yn siŵr mai chi ydy'r person iawn?",
+   "en": "Right, can you tell me your date of birth, so I can be sure you're the right person?",
+   "builds": [
+    {
+     "id": "t19a",
+     "cy": "Fedrwch chi ddeud eich dyddiad geni wrtha i?",
+     "en": "Can you tell me your date of birth?",
+     "pieces": [
+      {
+       "cy": "fedrwch chi",
+       "en": "can you",
+       "intro": "The Welsh for can you is fedrwch chi. Fedrwch chi.",
+       "revisitOf": "s23"
+      },
+      {
+       "cy": "ddeud",
+       "en": "say",
+       "introCy": "deud",
+       "note": "met as 'ddeud' after 'fedrwch chi' in the chain; introduced unmutated as 'deud'",
+       "intro": "The Welsh for say is deud. Deud."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07"
+      },
+      {
+       "cy": "dyddiad geni",
+       "en": "date of birth",
+       "intro": "The Welsh for date of birth is dyddiad geni. Dyddiad geni."
+      },
+      {
+       "cy": "wrtha i",
+       "en": "to me",
+       "intro": "The Welsh for to me is wrtha i. Wrtha i."
+      }
+     ],
+     "chains": [
+      "can you say",
+      "can you say your",
+      "can you say your date of birth",
+      "can you tell me your date of birth?"
+     ],
+     "duplicateOf": "t06"
+    },
+    {
+     "id": "t19b",
+     "cy": "i mi fod yn siŵr mai chi ydy'r person iawn?",
+     "en": "so I can be sure you're the right person?",
+     "pieces": [
+      {
+       "cy": "i mi fod yn siŵr",
+       "en": "so I can be sure",
+       "note": "contains its trigger: 'i mi' softens bod to fod inside the piece",
+       "intro": "The Welsh for so I can be sure is i mi fod yn siŵr. I mi fod yn siŵr."
+      },
+      {
+       "cy": "mai chi",
+       "en": "that it's you",
+       "intro": "The Welsh for that it's you, when you're putting 'you' first to stress it, is mai chi. Mai chi.",
+       "glossCall": {
+        "proposed": "The Welsh for that it's you, when you're putting 'you' first to stress it, is mai chi. Mai chi.",
+        "why": "'mai' only appears when you put something first for emphasis, like 'Dim Cymraeg ydy'"
+       }
+      },
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "note": "said 'ydy'r' before 'y person iawn'"
+      },
+      {
+       "cy": "y person iawn",
+       "en": "the right person",
+       "intro": "The Welsh for the right person is y person iawn. Y person iawn."
+      }
+     ],
+     "chains": [
+      "so I can be sure that it's you",
+      "so I can be sure that it is you",
+      "so I can be sure you're the right person?"
+     ]
+    }
+   ],
+   "notes": [
+    "t19a is t06 word for word once 'Reit —' (a scene 1 revisit) is left off: a revisit of t06, not a rebuild. Own wording could make it a 6-piece build with 'reit' first.",
+    "'ydy' (is) is scene 1's, with your own intro; here it comes after 'mai chi' exactly as after 'Dim Cymraeg'.",
+    "'y person iawn' is kept whole: 'iawn' alone is 'very' (scene 1), so 'right' never stands alone for it ('right' is 'reit')."
+   ]
+  }
+ ]
+}

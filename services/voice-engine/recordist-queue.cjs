@@ -3749,7 +3749,17 @@ async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSee
   // HEALTH SCENES (cs #851): Aran's intros on his English booth; each Welsh piece on the booth of whoever reads its pod line.
   // Last in the queue, so the Health card keeps the place its pod lines gave it (booth-home: first appearance).
   const healthSceneLines = healthCard.healthSceneLinesFor(recordist, { podLines: podLinesOfVoice })
-  const mine = [...introPieces.introPieceLinesFor(recordist), ...videoVoiceovers.voiceoverLinesFor(recordist), ...encouragementCardLines, ...wantedLines, ...podSwapLines, ...podLinesOfVoice, ...englishLegoLines, ...podEnglishLines, ...introSentenceLines, ...healthSceneLines]
+  // A PENDING POD SWAP REPLACES THE POD LINE IT WILL CHANGE, on every booth (cs #917; booth-actor-queue scopeQueue did
+  // this for Dan's and Eleri's controlled queues only, job #849): without it Aran and Catrin were asked for the health
+  // pod's OLD words (e.g. "Siân dw i" in Nyrs Rhys's mouth) beside the new ones. After healthSceneLinesFor, which still
+  // needs the pod line to know who reads a scene's pieces.
+  const swappedIds = new Set()
+  for (const l of podSwapLines) {
+    const sw = podTextSwaps.parsePodSwapLineId(l.id)
+    if (sw) { swappedIds.add(sw.sentenceId); for (const d of l.duplicateOf || []) swappedIds.add(d.sentenceId) }
+  }
+  const podLinesShown = swappedIds.size ? podLinesOfVoice.filter((l) => !((l.kind || 'pod') === 'pod' && swappedIds.has(l.id))) : podLinesOfVoice
+  const mine = [...introPieces.introPieceLinesFor(recordist), ...videoVoiceovers.voiceoverLinesFor(recordist), ...encouragementCardLines, ...wantedLines, ...podSwapLines, ...podLinesShown, ...englishLegoLines, ...podEnglishLines, ...introSentenceLines, ...healthSceneLines]
   // MASKED BY DEFAULT, because the only caller in production is the artist's own
   // page and the failure that matters is showing them a verdict on their work.
   // A caller that wants the whole truth has to say so.
