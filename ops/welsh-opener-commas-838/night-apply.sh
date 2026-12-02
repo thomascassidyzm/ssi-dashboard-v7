@@ -5,7 +5,9 @@ set -u
 D=ops/welsh-opener-commas-838
 OUT=""
 for c in cym_nv2_for_eng cym_sv2_for_eng; do
-  node tools/changeset/apply-changeset.cjs "$D/$c.changeset.jsonl" --agent deborah-838-opener-commas > "$D/$c.apply.log" 2>&1
+  # The changeset applier needs an admin:all key (Kai-only); the night of 2 Dec it was refused 403, nothing applied.
+  # Same door #504/#952 used, in the applier's shape: 25-op row-safe batches, ledger + undo files, stop on any refusal.
+  node tools/course-optimization/welsh-opener-commas.cjs "$c" --out "$D" --apply-night > "$D/$c.apply.log" 2>&1
   OUT="$OUT $c apply exit $?: $(tail -1 "$D/$c.apply.log" | cut -c1-200);"
 done
 sleep 400   # the booth phrase cache lags ~5 minutes

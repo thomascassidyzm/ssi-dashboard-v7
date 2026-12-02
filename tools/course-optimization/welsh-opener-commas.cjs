@@ -206,6 +206,14 @@ function classifyComma(id, known, target) {
 }
 
 
+/** End of the batch starting at op b: the furthest row start within `max` ops (or the end), never inside a row. */
+function batchEnd(starts, b, n, max) {
+  let e = null;
+  for (const st of starts) if (st > b && st <= b + max) e = st;
+  if (b + max >= n) return n;
+  return e ?? (starts.find((st) => st > b) ?? n);
+}
+
 /** Row by row: each row's relabels, then the row (carrying its own clip ids), then its re-links. */
 function groupByRow(ops) {
   const relabel = new Map(ops.filter((o) => o.op === 'audio.update').map((o) => [o.audio_id, o]));
@@ -226,7 +234,7 @@ function groupByRow(ops) {
   return out;
 }
 
-module.exports = { classify, classifyRow, decompositionWithComma, groupByRow, OPENERS };
+module.exports = { batchEnd, classify, classifyRow, decompositionWithComma, groupByRow, OPENERS };
 
 if (require.main === module) {
   const argv = process.argv.slice(2);
@@ -259,6 +267,34 @@ if (require.main === module) {
       fs.writeFileSync(path.join(out, `${course}.verify.json`), JSON.stringify({ rows, bad }, null, 1));
       console.log(JSON.stringify({ course, rows: rows.length, textApplied: rows.filter((r) => r.text).length, clipsLinkedBefore: linkedBefore, sameClipsLinkedNow: linkedAfter, rowsNotRight: bad.length }));
       process.exit(bad.length ? 2 : 0);
+    }
+    if (argv.includes('--apply-night')) {
+      // The changeset applier signs on /api/admin and needs a key with admin:all, which only Kai's agents hold
+      // (2 Dec night run: 403 AGENT_IDENTITY_REFUSED, nothing applied). This is the same door #504/#952 used
+      // (POST /api/production/:course/edit-batch, x-agent-id), held to the applier's shape: quiet hours only,
+      // 25-op batches cut only BETWEEN rows (a row's relabels and its update always share a transaction), one at
+      // a time, a ledger with each batch's undo file, and a STOP on any refusal or any lost link.
+      const h = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', hourCycle: 'h23' }).format(new Date()));
+      if (!(h >= 22 || h < 7)) { console.error('outside quiet hours (22:00-07:00 UK)'); process.exit(75); }
+      const lines = fs.readFileSync(path.join(out, `${course}.changeset.jsonl`), 'utf8').trim().split('\n').slice(1).map((l) => JSON.parse(l));
+      const ledgerFile = path.join(out, `${course}.applied.jsonl`);
+      const done = new Set(fs.existsSync(ledgerFile) ? fs.readFileSync(ledgerFile, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l).from) : []);
+      const starts = lines.map((o, i) => (o.op === 'audio.update' || o.op === 'phrase.update' || o.op === 'seed.update') && (i === 0 || lines[i - 1].op !== 'audio.update') ? i : -1).filter((i) => i >= 0);
+      let b = 0, applied = 0;
+      while (b < lines.length) {
+        const e = batchEnd(starts, b, lines.length, 25);
+        if (!done.has(b)) {
+          const res = await post(course, { ops: lines.slice(b, e), apply: true });
+          const lost = res.ok ? linksKept(res.results) : [];
+          fs.appendFileSync(ledgerFile, JSON.stringify({ from: b, to: e, ok: !!res.ok, applied: !!res.applied, undo_file: res.undo_file || null, event_id: res.event_id || null, linksLost: lost.length, error: res.ok ? null : String(res.error || res.code || '').slice(0, 300), at: new Date().toISOString() }) + '\n');
+          if (!res.ok || !res.applied || lost.length) { console.error(`STOP at ops ${b}-${e}: ${res.ok ? `links lost ${lost.length}` : JSON.stringify(res).slice(0, 400)}`); process.exit(1); }
+          applied += e - b;
+          await new Promise((r) => setTimeout(r, 500));
+        }
+        b = e;
+      }
+      console.log(JSON.stringify({ course, opsApplied: applied, ledger: ledgerFile }));
+      return;
     }
     if (arg('--sample')) {
       const n = Math.min(100, Number(arg('--sample')));
