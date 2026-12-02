@@ -1,14 +1,79 @@
-{"job":"cs #859","course":"ita_for_jpn","ruling":"Kai YES 2 Dec 12:02Z: add the subject/number to the Japanese prompt for clarity",
- "source":"nightly scan 2026-11-30 hits.zut_use (9 pairs); live pre-read 2 Dec via Popty script-view",
- "edit":[
-  {"row":"S0051L02U02","target":"voglio parlare con i miei amici","before":"友達と話したいです。","after":"私の友達と話したいです。","why":"matches its own LEGO 私の友達 = i miei amici"},
-  {"row":"S0284L02B04","target":"voglio parlare con l'amica","before":"友達と話したいです。","after":"その友達と話したいです。","why":"third answer to the same bare prompt (not in the scan); その友達 as in S0284L02B03; leaves bare 友達と話したいです → con un amico (S0265L01U05) unique"},
-  {"row":"S0102L01U02","target":"stiamo cercando di parlare più lentamente","before":"もっとゆっくり話そうとしています","after":"私たちはもっとゆっくり話そうとしています","why":"matches its LEGO 私たちは〜しようとしている"},
-  {"row":"S0099L01U01","target":"dovresti andare a casa oggi","before":"今日家に帰った方がいい","after":"あなたは今日家に帰った方がいい","why":"dovresti = you"},
-  {"row":"S0296L01U04","target":"non avevo abbastanza tempo","before":"十分な時間がありませんでした。","after":"私は十分な時間がありませんでした。","why":"avevo = I had; c'era row S0279L01U02 keeps the bare prompt"}],
- "hold":[
-  {"pair":"始める: iniziare a (S0023L01) / iniziare (S0081L01)","why":"LEGO-level, a preposition not a subject; adding a subject does not separate them"},
-  {"pair":"できるだけ早くイタリア語を学びたいです: italiano (S0028L02U02) / l'italiano (S0033L02U02)","why":"Italian article only; Japanese cannot mark it; Italian is out of scope"},
-  {"pair":"もっと時間が必要です: di più tempo (S0054L03U04) / di avere più tempo (S0063L02U01)","why":"not a subject/number difference"},
-  {"pair":"全然心配していません: non mi preoccupo (S0191L01U04) / non sono preoccupato (S0270L02U04)","why":"not a subject/number difference"},
-  {"pair":"コーヒーを飲み終わるまで待っていいですか (S0281L02U04 / S0281L03U04)","why":"resolved since the scan: S0281L03U04 no longer exists; S0281L03U06 has different Japanese"}]}
+{
+ "job": "cs #859",
+ "course": "ita_for_jpn",
+ "ruling": "Kai YES 2 Dec 12:02Z: add the subject/number to the Japanese prompt for clarity",
+ "source": "nightly scan 2026-11-30 hits.zut_use (9 pairs); live pre-read 2 Dec via Popty script-view",
+ "edit": [
+  {
+   "row": "S0051L02U02",
+   "target": "voglio parlare con i miei amici",
+   "before": "友達と話したいです。",
+   "after": "私の友達と話したいです。",
+   "why": "matches its own LEGO 私の友達 = i miei amici"
+  },
+  {
+   "row": "S0284L02B04",
+   "target": "voglio parlare con l'amica",
+   "before": "友達と話したいです。",
+   "after": "その友達と話したいです。",
+   "why": "third answer to the same bare prompt (not in the scan); その友達 as in S0284L02B03; leaves bare 友達と話したいです → con un amico (S0265L01U05) unique"
+  },
+  {
+   "row": "S0102L01U02",
+   "target": "stiamo cercando di parlare più lentamente",
+   "before": "もっとゆっくり話そうとしています",
+   "after": "私たちはもっとゆっくり話そうとしています",
+   "why": "matches its LEGO 私たちは〜しようとしている"
+  },
+  {
+   "row": "S0099L01U01",
+   "target": "dovresti andare a casa oggi",
+   "before": "今日家に帰った方がいい",
+   "after": "あなたは今日家に帰った方がいい",
+   "why": "dovresti = you"
+  },
+  {
+   "row": "S0296L01U04",
+   "target": "non avevo abbastanza tempo",
+   "before": "十分な時間がありませんでした。",
+   "after": "私は十分な時間がありませんでした。",
+   "why": "avevo = I had; c'era row S0279L01U02 keeps the bare prompt"
+  }
+ ],
+ "hold": [
+  {
+   "pair": "始める: iniziare a (S0023L01) / iniziare (S0081L01)",
+   "why": "LEGO-level, a preposition not a subject; adding a subject does not separate them"
+  },
+  {
+   "pair": "できるだけ早くイタリア語を学びたいです: italiano (S0028L02U02) / l'italiano (S0033L02U02)",
+   "why": "Italian article only; Japanese cannot mark it; Italian is out of scope"
+  },
+  {
+   "pair": "もっと時間が必要です: di più tempo (S0054L03U04) / di avere più tempo (S0063L02U01)",
+   "why": "not a subject/number difference"
+  },
+  {
+   "pair": "全然心配していません: non mi preoccupo (S0191L01U04) / non sono preoccupato (S0270L02U04)",
+   "why": "not a subject/number difference"
+  },
+  {
+   "pair": "コーヒーを飲み終わるまで待っていいですか (S0281L02U04 / S0281L03U04)",
+   "why": "resolved since the scan: S0281L03U04 no longer exists; S0281L03U06 has different Japanese"
+  }
+ ],
+ "outcome": {
+  "applied_at": "2026-12-02T12:15:55Z",
+  "edit_event": "b194c733-541c-4f04-9840-d647418172cf",
+  "chars": 64,
+  "clips": {
+   "S0051L02U02": "2ab61c1a-b84b-4a18-9f1c-2c7245c49e9f (library, Shiori, EXISTS_IN_LANGUAGE)",
+   "S0284L02B04": "dd773a8f-9102-4355-a671-cf7be4f8ebf2",
+   "S0102L01U02": "59a9e169-8182-4f02-b398-b404c2009561",
+   "S0099L01U01": "3ad63f90-378f-433a-b4e8-6314533ab7e7",
+   "S0296L01U04": "1af7be7f-8328-422a-85f2-da6200831f24"
+  },
+  "table": "https://watson-1.tail4968cb.ts.net/d/700f0203",
+  "listen": "https://watson-1.tail4968cb.ts.net/d/6c63ceda (UNHEARD)"
+ }
+}
