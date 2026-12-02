@@ -13,3 +13,8 @@ Writer cap: gate.cjs (same test as #894 split.cjs waitTurn).
 Steps 1-2 go ahead under the gate. Proposed instead (awaiting Kai Y/N, not applied): non riesco a = English "I'm not able to", no explanation.
 Re-say count: S0113L01 6 rows after the deletes, 186 English chars + LEGO "I'm not able to" 15 (+ the intro);
 the other 44 non riesco rows course-wide (copy 2026-12-02 03:30Z) come to 1,807 English chars.
+
+APPLIED 2 Dec 14:57Z, edit event e1387e55-6277-4370-8e9c-2c7acfbdb3a4 (undo file on Popty 2026-12-02T14-57-41-559Z-e1387e55….json):
+S0113L01U01 + U05 deleted; S0059L03U08 target -> non posso…, t1 d6407fbd, t2 25fd1879 (86 chars). Read back live: readback.txt.
+Listen (UNHEARD): https://watson.saysomethingin.app/k/XHJumKYCohBFcovzXUyC2E/d/46bb04c9 . Audio pass touched (c63b4205).
+mi piacerebbe / vorrei intros (S0011L01, S0170L01, S0557L01, S0634L02) read 2 Dec ~15:00Z: none carries a sense explanation.
