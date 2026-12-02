@@ -1,0 +1,4 @@
+{"format":"ssi-changeset/1","id":"cs301-nld_for_eng","course":"nld_for_eng","job":"#301 (Kai)","why":"cs #301: settle #290·AN text-vs-clip rows — restore text where the clip is right, link the re-voiced clip where the text is right","computed_from":"nightly copy (~/ssi-restore)","created_at":"2026-12-01T22:42:50.018Z","ops":3}
+{"op":"seed.update","seed_number":254,"set":{"target_text":"ik ben al klaar sinds vanochtend"},"expect":{"target_text":"ik ben al klaar since vanochtend"}}
+{"op":"audio.link","target":"seed","seed_number":254,"slot":"target1","audio_id":"b029451d-fb22-4a58-901d-9a83fae345df","expect":{"target_text":"ik ben al klaar sinds vanochtend","target1_audio_id":"b029451d-fb22-4a58-901d-9a83fae345df"}}
+{"op":"audio.link","target":"seed","seed_number":254,"slot":"target2","audio_id":"58e26053-fbf0-4d92-88a1-03d331f4f78e","expect":{"target_text":"ik ben al klaar sinds vanochtend","target2_audio_id":"58e26053-fbf0-4d92-88a1-03d331f4f78e"}}
