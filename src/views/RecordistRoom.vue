@@ -1098,6 +1098,8 @@ function phrasePlaceWords(pass, batch) {
 }
 
 const SECTION_ORDER = [
+  // PINNED (cs #65·AO): lines a course is waiting on before it can go to learners, first on the booth home.
+  { key: 'pinned', heading: 'Record these first', blurb: 'Lines a course is waiting on before it can go to learners. Read each once at your natural pace.' },
   // POD-1 IS ITS NAME. Tom, 2026-09-02: "we're interested in the PODS — the
   // conversations — we should call it POD-1, because that's the name we've been
   // referring to it as". It is the name he and the artists say out loud, so it

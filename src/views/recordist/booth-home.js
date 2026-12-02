@@ -25,7 +25,7 @@ export const batchTickId = (trackKey, n) => `${trackKey}#${n}`
 // The Encouragements card (job #104·AL) is new reading too: lines edited on the learner app's admin page, owed a take.
 // The Health card (cs #851) is new work too: its scenes are new reading, and its pod section was on new-work cards before.
 export const isNewWork = (t) =>
-  t.kind === 'health' || t.kind === 'phrase' || t.kind === 'podknown' || t.kind === 'podswap' || t.kind === 'introsentence' || t.kind === 'encouragement' || (t.kind === 'lego' && !!t.newCourse) || (t.kind === 'seed' && (t.newCourse || t.seedExisting === false))
+  t.kind === 'pinned' || t.kind === 'health' || t.kind === 'phrase' || t.kind === 'podknown' || t.kind === 'podswap' || t.kind === 'introsentence' || t.kind === 'encouragement' || (t.kind === 'lego' && !!t.newCourse) || (t.kind === 'seed' && (t.newCourse || t.seedExisting === false))
 
 /** A piece of work cut into batches the reader ticks one by one (sentences, LEGOs, introductions). */
 // The Health card's batches are its SECTIONS (Health pod, Scene 1, …; cs #851), each ticked like a batch.
@@ -151,7 +151,8 @@ export const isStartedPod = (t) =>
  * not find them under four phrase cards and wants to concentrate on them this week).
  */
 export function orderedTracks(tracks) {
-  const rank = (t) => (isStartedPod(t) || t.kind === 'podswap' ? -1 : t.kind === 'seed' && isNewWork(t) ? 0 : (t.kind === 'lego' && isNewWork(t)) || t.kind === 'introsentence' ? 1 : t.kind === 'phrase' ? 2 : 3)
+  // A PINNED card (cs #65·AO: lines a course is waiting on, marked pin_top on their want) is first of all.
+  const rank = (t) => (t.kind === 'pinned' ? -2 : isStartedPod(t) || t.kind === 'podswap' ? -1 : t.kind === 'seed' && isNewWork(t) ? 0 : (t.kind === 'lego' && isNewWork(t)) || t.kind === 'introsentence' ? 1 : t.kind === 'phrase' ? 2 : 3)
   return tracks.map((t, i) => ({ t, i })).sort((a, b) => (rank(a.t) - rank(b.t)) || (a.i - b.i)).map((x) => x.t)
 }
 
