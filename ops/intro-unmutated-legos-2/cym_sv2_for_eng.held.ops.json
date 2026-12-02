@@ -1,0 +1,60 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S1271L02",
+   "set": {
+    "target_text": "dod gyda ni",
+    "components": [
+     {
+      "known": "to come with us",
+      "target": "dod gyda ni"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "ddod gyda ni",
+    "components": [
+     {
+      "known": "to come with us",
+      "target": "ddod gyda ni"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1293L04",
+   "set": {
+    "target_text": "cwrdd â fi",
+    "components": [
+     {
+      "known": "to meet me",
+      "target": "cwrdd â fi"
+     }
+    ]
+   },
+   "expect": {
+    "target_text": "gwrdd â fi",
+    "components": [
+     {
+      "known": "to meet me",
+      "target": "gwrdd â fi"
+     }
+    ]
+   }
+  },
+  {
+   "op": "lego.update",
+   "lego_id": "S1510L03",
+   "set": {
+    "target_text": "rhywle",
+    "components": null
+   },
+   "expect": {
+    "target_text": "rywle",
+    "components": null
+   }
+  }
+ ]
+}
