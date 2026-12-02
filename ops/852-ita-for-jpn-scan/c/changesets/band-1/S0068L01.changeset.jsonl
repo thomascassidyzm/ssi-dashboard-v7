@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0068L01","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0068L01 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.292Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0068L01U04","set":{"known_text":"今日は何を学んでいますか？","target_text":"cosa stai imparando oggi?"},"expect":{"known_text":"たくさん学んでいますか？","target_text":"stai imparando molto?"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0068L01U04","slot":"known","audio_id":"3c0b5b29-10ed-49d1-9199-e76b1bcba9d7"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0068L01U04","slot":"target1","audio_id":"bfd4fc12-3a3e-47de-8528-9e13b847057d"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0068L01U04","slot":"target2","audio_id":"ef381dda-b888-4d55-8053-378849c5624b"}

@@ -1,0 +1,5 @@
+{"format":"ssi-changeset/1","id":"ita_for_jpn-852-band-1-S0100L02","course":"ita_for_jpn","job":"#852 (Kai YES 2 Dec 11:53Z)","why":"P9: rewrite one-word-swap USE rows of S0100L02 into a different frame, new clips linked","computed_from":"plans/band-1.plan.json + renders/band-1.jsonl","created_at":"2026-12-02T13:41:51.293Z","ops":4}
+{"op":"phrase.update","phrase_id":"ita_for_jpn:S0100L02U02","set":{"known_text":"彼は似たようなことを言いたかった","target_text":"lui voleva dire qualcosa di simile"},"expect":{"known_text":"似たようなことをしたい","target_text":"voglio fare qualcosa di simile"}}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L02U02","slot":"known","audio_id":"e9358a7a-78d5-49c8-8d62-df49592554cf"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L02U02","slot":"target1","audio_id":"2764f2d4-8a1d-4132-9e87-df435db90d21"}
+{"op":"audio.link","target":"phrase","phrase_id":"ita_for_jpn:S0100L02U02","slot":"target2","audio_id":"ea5ed7b2-99f2-4644-9ec0-cbf1e534ee79"}
