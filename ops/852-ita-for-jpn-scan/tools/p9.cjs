@@ -215,8 +215,12 @@ function render(name, dry) {
 
 function changeset(name) {
   const f = F(name), { rows } = load(f.plan)
-  const clip = new Map(readJsonl(f.renders).filter((x) => x.ok && x.audioId).map((x) => [`${x.role}|${x.text}`, x.audioId]))
+  // cs #852: a target clip whose spoken words differ from its text (the route's gender prep read the row as the other
+  // gender — cs #460's he-row) is never linked; its row is held and listed.
+  const differs = (x) => x.role !== 'known' && x.renderText && norm(x.renderText) !== norm(x.text)
+  const clip = new Map(readJsonl(f.renders).filter((x) => x.ok && x.audioId && !differs(x)).map((x) => [`${x.role}|${x.text}`, x.audioId]))
   const byLego = new Map(); const held = []
+  for (const x of readJsonl(f.renders).filter(differs)) console.log(`  spoken differs, not linked: ${x.role} "${x.text}" spoken "${x.renderText}"`)
   for (const r of rows) {
     const ids = SLOTS.map(([role, , col]) => clip.get(`${role}|${r.to[col]}`))
     if (ids.some((x) => !x)) { held.push({ id: r.id, why: 'no clip for every slot yet' }); continue }
