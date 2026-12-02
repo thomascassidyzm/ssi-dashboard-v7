@@ -64,8 +64,9 @@ const args = new Set(process.argv.slice(2))
 function assertCopy() {
   const db = process.env.QA_COPY_DB
   const url = process.env.DATABASE_URL || ''
-  let named = ''
-  try { named = decodeURIComponent(new URL(url).pathname.replace(/^\//, '')) } catch { named = '' }
+  // Parsed by hand, not new URL(): the copy's url is a socket url (empty host, ?host=<dir>), which URL rejects.
+  const m = /^[a-z]+:\/\/[^/]*\/([^?#]+)/i.exec(url)
+  const named = m ? decodeURIComponent(m[1]) : ''
   if (!db || !named || named !== db) {
     console.error('refused: load the nightly copy first (set -a; . ~/ssi-restore/qa-copy.env; set +a). This tool never reads the live database.')
     process.exit(2)
