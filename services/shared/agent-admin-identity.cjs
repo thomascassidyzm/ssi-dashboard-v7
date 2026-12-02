@@ -32,6 +32,10 @@ const path = require('path');
 const SCOPES = Object.freeze({
   VOICE_SLOT_WRITE: 'voice-slot:write',
   TAKES_READ: 'takes:read',
+  // A signed agent ACTING on an artist's booth (cs #809): any non-GET under
+  // /api/recording/voice/:voiceId — flag a take, upload, re-record, setup check.
+  // No standing key carries it; admin:all satisfies it, as it does every scope.
+  TAKES_WRITE: 'takes:write',
   // Kai's agents (Tom 2026-10-14, r-2026-10-14-kai-is-team-his-agents-get): the
   // whole /api/admin and /api/voicelab surface, read and write. A key carrying
   // it satisfies EVERY narrower scope too.

@@ -275,6 +275,25 @@ module.exports = function createRecordistRouter({
   router.use('/voice/:voiceId', boothKeyGate || boothLinks.createBoothKeyGate({
     store: keys, identify: identifyCaller, isGodAdmin, ownsVoice, logger,
   }))
+  // AGENT SCOPE ON THE WHOLE BOOTH (cs #809). The key gate admits a verified signed agent as
+  // 'agent' without asking what its key may do, so a narrow key (pod:write, say) would read every
+  // artist's takes and flag them. Any caller that came in as an agent — or sent x-agent-admin and
+  // was admitted by grace alone — must carry takes:read to read here and takes:write to change
+  // anything; admin:all satisfies both. A booth key (?k=) or a signed-in God admin / the artist
+  // is answered by the gate and untouched here; so is a caller with no x-agent-admin header.
+  router.use('/voice/:voiceId', async (req, res, next) => {
+    try {
+      if (req.method === 'OPTIONS') return next()
+      if (req.boothAccess === 'key' || req.boothAccess === 'signed_in') return next()
+      if (req.boothAccess !== 'agent' && !(req.headers && req.headers['x-agent-admin'])) return next()
+      const scope = (req.method === 'GET' || req.method === 'HEAD') ? 'takes:read' : 'takes:write'
+      if (!(await requireAdminOrAgent(req, res, scope))) return // the gate has answered 403
+      next()
+    } catch (err) {
+      logger.error(`[BoothKey] agent scope ${req.params.voiceId}: ${err.message}`)
+      res.status(500).json({ error: err.message })
+    }
+  })
 
   /** Resolve :voiceId or answer 404 — the only gate routes 1-3 have, by design. */
   async function recordistOr404(req, res) {
