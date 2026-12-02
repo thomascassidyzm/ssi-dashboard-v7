@@ -30,7 +30,6 @@
 'use strict'
 
 const path = require('path')
-require('dotenv').config({ path: path.join(__dirname, '..', '..', '.env') })
 const fs = require('fs')
 const { recleanTakeContext, RECLEAN_ROW_FIELDS } = require('../../services/recording-upload-helpers.cjs')
 
@@ -96,17 +95,20 @@ async function main () {
   const appliedFile = arg('applied')
   const logFile = arg('log')
   if (!appliedFile) { console.error('FAILED: --applied=<applied.jsonl> is required'); process.exit(1) }
-  const { createClient } = require('@supabase/supabase-js')
-  const db = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SERVICE_KEY)
+  // agent-db: DATABASE_URL from the environment first, else .env.psql. pg, never supabase-js — the load governor sees pg only.
+  const db = await require('../../services/shared/agent-db.cjs').connect()
   const append = (o) => { if (logFile) fs.appendFileSync(logFile, JSON.stringify(o) + '\n') }
 
   const pairs = swappedPairs(fs.readFileSync(appliedFile, 'utf8'))
   const stats = { pairs: pairs.length, reconciled: 0, wouldReconcile: 0, sourceAlreadySuperseded: 0, skipped: 0, aborted: 0, failed: 0 }
   const read = async (uuid) => {
     const ids = [...new Set([uuid, uuid.toUpperCase(), uuid.toLowerCase()])]
-    const { data, error } = await db.from('recording_provenance').select('*').in('audio_uuid', ids)
-    if (error) throw new Error(`read ${uuid}: ${error.message}`)
-    return (data || [])[0] || null
+    const { rows } = await db.query('select * from recording_provenance where audio_uuid = any($1) limit 1', [ids])
+    return rows[0] || null
+  }
+  const update = async (uuid, set) => {
+    const cols = Object.keys(set)
+    await db.query(`update recording_provenance set ${cols.map((c, i) => `${c} = $${i + 2}`).join(', ')} where audio_uuid = $1`, [uuid, ...cols.map((c) => set[c])])
   }
   for (const p of pairs) {
     try {
@@ -116,17 +118,16 @@ async function main () {
       if (!plan.sourceUpdate) stats.sourceAlreadySuperseded++
       if (!apply) { stats.wouldReconcile++; append({ ...p, action: 'would-reconcile', sourceSuperseded: !!plan.sourceUpdate }); continue }
       if (plan.sourceUpdate) {
-        const { error: e2 } = await db.from('recording_provenance').update(plan.sourceUpdate).eq('audio_uuid', sourceRow.audio_uuid)
-        if (e2) throw new Error(`source supersede: ${e2.message}`)
+        await update(sourceRow.audio_uuid, plan.sourceUpdate)
       }
-      const { error: e1 } = await db.from('recording_provenance').update(plan.revisionUpdate).eq('audio_uuid', revisionRow.audio_uuid)
-      if (e1) throw new Error(`revision write: ${e1.message}`)
+      await update(revisionRow.audio_uuid, plan.revisionUpdate)
       stats.reconciled++
       append({ ...p, action: 'reconciled', sourceSuperseded: !!plan.sourceUpdate })
     } catch (e) {
       stats.failed++; append({ ...p, action: 'failed', error: e.message }); console.error(`[reconcile] FAILED ${p.source}: ${e.message}`)
     }
   }
+  await db.end()
   console.log(`${apply ? 'APPLIED' : 'DRY RUN'} ${JSON.stringify(stats)}`)
 }
 
