@@ -87,6 +87,8 @@ export function refusedRows({ takes, lines, tracks = [] }) {
 const REASONS = [
   // The room gate (cs #916, recording-upload-helpers.cjs ROOM_MESSAGES): a voice in a bad room, not an
   // empty one. Above the background-noise line so it is never read as "only background noise heard".
+  // cs #969: the take's own record names the laptop mic; say the mic, not the room. First, so it wins.
+  [/built-in mic/i, 'came through the built-in mic: plug in your usual mic'],
   [/room is too noisy/i, 'too noisy: quieter room, closer to the mic, mic on cardioid'],
   [/too far from the mic/i, 'too far from the mic: get closer, mic on cardioid'],
   [/your voice is clipping/i, 'your voice is clipping: speak a touch quieter'],

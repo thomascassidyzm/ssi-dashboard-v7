@@ -431,6 +431,22 @@ const ROOM_MESSAGES = Object.freeze({
   clipping: "This take didn't save: your voice is clipping. Speak a touch quieter or move back slightly.",
 })
 
+// THE MIC, BEFORE THE ROOM (cs #969, 2 Dec 2026). Aran's 1 Dec takes and Catrin's 24 Nov takes were
+// both ~20 dB noisier than their earlier sessions, and #916 sent them to a quieter room. The take's
+// own record said otherwise: both sessions ran on "Default - Internal Mic" (the laptop's own mic)
+// after every earlier session on the Blue Snowball (tools/audio/take-capture-record.cjs). A laptop mic
+// sits beside the fan and the keyboard and hears the whole room; no room move fixes that. So when the
+// take says it came through a built-in mic, the refusal says the mic first.
+const BUILT_IN_MIC = /\b(internal mic|built-in|builtin|macbook)\b/i
+const BUILT_IN_MESSAGE = "This take didn't save: it came through the computer's own built-in mic, which hears the whole room. If you have a plug-in mic, plug it in, choose it in the booth and read it again. If not, move somewhere quieter and closer to the computer."
+
+/** The refusal words for one flag, given the take's recording_device string. Pure. */
+function roomMessage(flag, device = null) {
+  const base = ROOM_MESSAGES[flag] || ROOM_MESSAGES.noise
+  if (flag === 'clipping' || !device || !BUILT_IN_MIC.test(String(device))) return base
+  return BUILT_IN_MESSAGE
+}
+
 /** The room verdict on one take's measures (recordist-setup-check measureTake). Pure. */
 function roomVerdict(measures, setupCheck) {
   if (!measures || !Number.isFinite(measures.speechDb) || !Number.isFinite(measures.floorDb)) return { checked: false, flags: [] }
@@ -439,7 +455,7 @@ function roomVerdict(measures, setupCheck) {
   return { checked: true, flags, pass: flags.length === 0 }
 }
 
-async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, logger = console, setupCheck = require('./voice-engine/recordist-setup-check.cjs') }) {
+async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device = null, logger = console, setupCheck = require('./voice-engine/recordist-setup-check.cjs') }) {
   if (!rawBuffer || !rawBuffer.length) {
     logger.warn(`[Upload] Room gate NOT RUN for ${audioId}: no raw bytes — saved UNCHECKED for room quality.`)
     return null
@@ -451,10 +467,10 @@ async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, logger 
     return null
   }
   if (verdict.pass) return null
-  const detail = { flags: verdict.flags, floorDb: measures.floorDb, speechDb: measures.speechDb, cleanSnrDb: measures.cleanSnrDb, clipFracPct: measures.clipFracPct, thresholds: setupCheck.SETUP_VERDICT }
+  const detail = { flags: verdict.flags, device: device || null, floorDb: measures.floorDb, speechDb: measures.speechDb, cleanSnrDb: measures.cleanSnrDb, clipFracPct: measures.clipFracPct, thresholds: setupCheck.SETUP_VERDICT }
   logger.error(`[Upload] REFUSED room-quality take ${audioId} (raw ${rawKey || 'not retained'}): ${verdict.flags.join(',')} ${JSON.stringify(detail)}`)
   return { status: 422, body: {
-    error: ROOM_MESSAGES[verdict.flags[0]] || ROOM_MESSAGES.noise,
+    error: roomMessage(verdict.flags[0], device),
     processed: true,
     roomQuality: true,
     reason: `room_${verdict.flags[0]}`,
@@ -468,7 +484,7 @@ async function refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, logger 
  * PROCESSED bytes), then room quality (on the RAW bytes, cs #916). Returns { status, body } for the
  * first that refuses, or null to carry on. `speechGate` is the caller's recording-speech-gate.cjs module.
  */
-async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind, audioId, rawKey, rawBuffer = null, mimeType = null, logger = console }) {
+async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gateText, courseCode, kind, audioId, rawKey, rawBuffer = null, mimeType = null, device = null, logger = console }) {
   // SPEECH-CONTENT GATE. Every check above this line is a LEVEL check, and a
   // level check cannot see the 2026-08-23 defect: three of Catrin's four
   // cym_n pod takes were 31-97 seconds of an empty room, recorded through
@@ -555,7 +571,7 @@ async function refuseProcessedTake({ speechGate, processedBuffer, audioMeta, gat
       rawKey: rawKey || null,
     } }
   }
-  return refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, logger })
+  return refuseRoomQuality({ rawBuffer, mimeType, audioId, rawKey, device, logger })
 }
 
 module.exports = {
@@ -572,6 +588,7 @@ module.exports = {
   takeGateText,
   refuseProcessedTake,
   refuseRoomQuality,
+  roomMessage,
   roomVerdict,
   ROOM_MESSAGES
 }
