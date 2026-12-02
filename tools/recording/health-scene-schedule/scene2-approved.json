@@ -1,7 +1,7 @@
 {
  "scene": 2,
  "podId": "cym_n_for_eng:health",
- "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-02 (re-read by #869·AN at 12:10Z; since recast: speakers Nyrs Rhys / Gwen Hughes; the pod line text still says Siân and Wil, which this tool does not edit)",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, re-read 2026-12-02 by #915 after recast #864 landed: speakers are now Nyrs Rhys / Gwen Hughes, but the line TEXT still says Siân / Wil (the gendered-wording pass #893 had not applied yet); author-scene2.cjs maps the nurse Siân -> Rhys itself",
  "practisedSpeaker": "Nyrs Rhys",
  "status": "approved",
  "sentences": [
@@ -25,7 +25,7 @@
       {
        "cy": "Rhys dw i",
        "en": "I'm Rhys",
-       "note": "name: the recast (#864) made the nurse Nyrs Rhys (Aran Y)",
+       "note": "recast #864: the nurse is Nyrs Rhys",
        "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
       }
      ],
@@ -69,7 +69,8 @@
    ],
    "notes": [
     "2 builds, split at the comma.",
-    "Chain English says 'who's looking' for 'sy'n edrych', like scene 1's 'sy'n siarad' = 'who speaks'; the full build drops 'who's' as natural English."
+    "Chain English says 'who's looking' for 'sy'n edrych', like scene 1's 'sy'n siarad' = 'who speaks'; the full build drops 'who's' as natural English.",
+    "RECAST (#864): 'Siân dw i' is now 'Rhys dw i' (nurse is Nyrs Rhys). Only that piece and this build's first chain change."
    ]
   },
   {
@@ -363,7 +364,7 @@
       {
        "cy": "Rhys dw i",
        "en": "I'm Rhys",
-       "note": "name: the recast (#864) made the nurse Nyrs Rhys (Aran Y)",
+       "note": "recast #864: the nurse is Nyrs Rhys",
        "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
       }
      ],
@@ -385,7 +386,13 @@
       {
        "cy": "sy 'mlaen",
        "en": "who's on",
-       "intro": "The Welsh for is on, as in 'is on duty' is sydd ymlaen, which you'll often hear as sy 'mlaen. Sy 'mlaen. If you hear this in the middle of a sentence, it works like the English 'who's on'."
+       "intro": "The Welsh for is on, as in 'is on duty' is sydd ymlaen, which you'll often hear as sy 'mlaen. Sy 'mlaen. If you hear this in the middle of a sentence, it works like the English 'who's on'.",
+       "exactIntro": true,
+       "glossCall": {
+        "proposed": "as in on duty, on shift",
+        "why": "'who's on' alone could mean anything; here it is being at work today",
+        "superseded": "Aran's exact intro"
+       }
       },
       {
        "cy": "heddiw",
@@ -460,7 +467,13 @@
       {
        "cy": "ylwch",
        "en": "look",
-       "intro": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch."
+       "intro": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch.",
+       "exactIntro": true,
+       "glossCall": {
+        "proposed": null,
+        "why": "borderline: 'look' as in 'see?', pointing at something. Left plain; gloss offered",
+        "superseded": "Aran's exact intro"
+       }
       }
      ],
      "chains": [
@@ -471,7 +484,7 @@
     }
    ],
    "notes": [
-    "The pod line starts with the name on its own ('Siân.'); a name alone is not built. It becomes 'Rhys.' with the recast."
+    "The pod line starts with the name on its own ('Siân.'); a name alone is not built. It reads 'Rhys.' with the recast."
    ]
   },
   {
@@ -574,7 +587,13 @@
       {
        "cy": "'ta",
        "en": "then",
-       "intro": "The Welsh for then, if you're just tagging it on the end of a sentence as a casual throwaway, as in well then, is 'ta. 'Ta."
+       "intro": "The Welsh for then, if you're just tagging it on the end of a sentence as a casual throwaway, as in well then, is 'ta. 'Ta.",
+       "exactIntro": true,
+       "glossCall": {
+        "proposed": null,
+        "why": "borderline: 'then' as in 'well then', not 'after that'. Left plain; gloss offered",
+        "superseded": "Aran's exact intro"
+       }
       }
      ],
      "chains": [
@@ -710,7 +729,7 @@
       {
        "cy": "Rhys dw i",
        "en": "I'm Rhys",
-       "note": "name: the recast (#864) made the nurse Nyrs Rhys (Aran Y)",
+       "note": "recast #864: the nurse is Nyrs Rhys",
        "intro": "The Welsh for I'm Rhys is Rhys dw i. Rhys dw i."
       }
      ],
@@ -925,7 +944,13 @@
       {
        "cy": "mi fedar",
        "en": "can",
-       "intro": "The Welsh for can, as in someone can, is mi fedar. Mi fedar."
+       "intro": "The Welsh for can, as in someone can, is mi fedar. Mi fedar.",
+       "exactIntro": true,
+       "glossCall": {
+        "proposed": "when you're saying someone else can",
+        "why": "'can' alone could be heard as 'I can' (mi fedra i) or 'can you' (fedrwch chi); this is the form for anyone else",
+        "superseded": "Aran's exact intro"
+       }
       },
       {
        "cy": "unrhyw un",
