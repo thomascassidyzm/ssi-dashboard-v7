@@ -24,15 +24,25 @@ if os.path.exists('renders-dry.jsonl'):
     x=json.loads(l); done[(x['role'],x['text'])]=x['r']
 import subprocess,time
 DEADLINE=time.time()+3*3600
+def draining():
+  r=subprocess.run(['node','../../tools/deploy/restart-hold.cjs','status'],capture_output=True,text=True)
+  return 'DRAINING' in r.stdout
 def wait_slot():
   while True:
     r=subprocess.run(['python3','slot.py'],capture_output=True,text=True)
-    if r.returncode==0: return True
+    if r.returncode==0 and not draining(): return True
     if time.time()>DEADLINE: print('SLOT TIMEOUT',r.stdout.strip()[:200],flush=True); return False
     time.sleep(90)
+APPROVALS={"Q8":"kai:2026-12-02:Q8 YES 12:36Z audit d/db923b9c 'Seeds 424, 188 and 296 as recommended? Y' (intro + basket budgeted) covers these re-records in ita_for_eng's own voices","Q9":"kai:2026-12-02:Q9 YES 12:37Z audit d/db923b9c 'The other four consistency calls, as recommended? Y' (~500 chars budgeted) covers these re-records in ita_for_eng's own voices"}
 APPROVAL="kai:2026-12-02:Q8 YES 12:36Z audit d/db923b9c 'Seeds 424, 188 and 296 as recommended? Y' covers the seed 424 re-record in ita_for_eng's own voices"
 def call424(role,text,why,dry):
-  a=['node','../../tools/audio/render.cjs','--course','ita_for_eng','--role',role,'--text',text,'--purpose',why,'--approval',APPROVAL]
+  for _ in range(12):
+    r=_call424(role,text,why,dry)
+    if r.get('code') not in ('POPTY_RESTARTING','POPTY_UNAVAILABLE'): return r
+    time.sleep(150); wait_slot()
+  return r
+def _call424(role,text,why,dry):
+  a=['node','../../tools/audio/render.cjs','--course','ita_for_eng','--role',role,'--text',text,'--purpose',why,'--approval',APPROVALS['Q9' if 'Q9' in why else 'Q8']]
   if dry: a.append('--dry-run')
   r=subprocess.run(a,capture_output=True,text=True,env={**os.environ,'AGENT_ID':'kai-926'})
   try: o=r.stdout; return json.loads(o[o.index('{'):]) if '{' in o else {'raw':r.stderr[-300:]}
@@ -48,6 +58,7 @@ if os.path.exists('renders-apply.jsonl'):
     x=json.loads(l)
     if x['r'].get('ok'): applied.add((x['role'],x['text']))
 for role,text,why in items:
+  if (role,text) in applied: continue
   if 'sprecando' in text:
     if not wait_slot(): raise SystemExit(3)
     dr=call424(role,text,why,True); open('renders-dry.jsonl','a').write(json.dumps({'role':role,'text':text,'r':dr},ensure_ascii=False)+'\n')
@@ -60,10 +71,23 @@ for role,text,why in items:
   dr=done.get((role,text))
   if not dr or not dr.get('ok'):
     dr=call(body); open('renders-dry.jsonl','a').write(json.dumps({'role':role,'text':text,'r':dr},ensure_ascii=False)+'\n')
+  if not dr.get('ok') and 'EXISTS_IN_LANGUAGE' in json.dumps(dr):
+    if not wait_slot(): raise SystemExit(3)
+    dr=call424(role,text,why,True); open('renders-dry.jsonl','a').write(json.dumps({'role':role,'text':text,'r':dr,'approval':True},ensure_ascii=False)+'\n')
+    if not dr.get('ok'): print('HOLD',role,text,json.dumps(dr)[:300],flush=True); continue
+    if not wait_slot(): raise SystemExit(3)
+    r=call424(role,text,why,False); open('renders-apply.jsonl','a').write(json.dumps({'role':role,'text':text,'r':r,'approval':True},ensure_ascii=False)+'\n'); print('APPROVED',role,text,json.dumps(r)[:200],flush=True)
+    continue
   if not dr.get('ok'): print('HOLD',role,text,json.dumps(dr)[:200],flush=True); continue
   body['dryRun']=False; r=call(body)
+  if 'EXISTS_IN_LANGUAGE' in json.dumps(r):
+    if not wait_slot(): raise SystemExit(3)
+    r=call424(role,text,why,False); open('renders-apply.jsonl','a').write(json.dumps({'role':role,'text':text,'r':r,'approval':True},ensure_ascii=False)+'\n'); print('APPROVED',role,text,json.dumps(r)[:200],flush=True)
+    continue
+  for _ in range(10):
+    if r.get('http')!=503: break
+    time.sleep(150); wait_slot(); r=call(body)
   open('renders-apply.jsonl','a').write(json.dumps({'role':role,'text':text,'r':r},ensure_ascii=False)+'\n'); print(role,text,json.dumps(r)[:160],flush=True)
-  if r.get('http')==503: break
 import sys; sys.exit(0)
 for role,text,why in items:
   body={"courseCode":"ita_for_eng","role":role,"text":text,"purpose":why,"dryRun":DRY}

@@ -36,7 +36,7 @@ B['407']=ops
 # ---- 424
 s=S[424]; t='no, stanno sprecando il tempo di tutti'
 ops=[{'op':'seed.update','seed_number':424,'expect':{'target_text':s['target_text']},'set':{'target_text':t,'target1_audio_id':a('target1',t),'target2_audio_id':a('target2',t)}},{'op':'seed.update','seed_number':424,'set':{'approved_at':now}}]
-ops.append({'op':'phrase.insert','row':{'id':C+':S0424L02U05','course_code':C,'seed_number':424,'lego_index':2,'position':10,'known_text':s['known_text'],'target_text':t,'phrase_role':'use','status':'draft','introduce':True,'metadata':{'format':'build_use','authored':'cs #926 P26 seed sentence (Kai Q8 2 Dec)'},'connected_lego_ids':[],'lego_position':'end','known_audio_id':s['known_audio_id'],'target1_audio_id':a('target1',t),'target2_audio_id':a('target2',t)}})
+ops.append({'op':'phrase.insert','row':{'id':C+':S0424L02U05','course_code':C,'seed_number':424,'lego_index':2,'position':10,'known_text':s['known_text'],'target_text':t,'phrase_role':'use','status':'draft','introduce':True,'metadata':{'format':'build_use','authored':'cs #926 P26 seed sentence (Kai Q8 2 Dec)'},'connected_lego_ids':[],'lego_position':'end','word_count':len(t),'lego_count':2,'known_audio_id':s['known_audio_id'],'target1_audio_id':a('target1',t),'target2_audio_id':a('target2',t)}})
 B['424']=ops
 # ---- new LEGOs
 def newlego(n,known,target,rows,why):
@@ -52,7 +52,7 @@ def newlego(n,known,target,rows,why):
     else: nu+=1; pid='%sU%02d'%(lid,nu)
     meta={'buildup':'lego'} if i==0 else {'format':'build_use','authored':why}
     lp='middle' if i==0 else ('end' if t.endswith(target) else 'start' if t.startswith(target) else 'middle')
-    row={'id':C+':'+pid,'course_code':C,'seed_number':n,'lego_index':li,'position':pos,'known_text':k,'target_text':t,'phrase_role':role,'status':'draft','introduce':True,'metadata':meta,'connected_lego_ids':[],'lego_position':lp}
+    row={'id':C+':'+pid,'course_code':C,'seed_number':n,'lego_index':li,'position':pos,'known_text':k,'target_text':t,'phrase_role':role,'status':'draft','introduce':True,'metadata':meta,'connected_lego_ids':[],'lego_position':lp,'word_count':len(t),'lego_count':1 if i==0 else max(2,len(t.split())//2)}
     if role=='seed':
       row['phrase_role']='use'; row.update(known_audio_id=s['known_audio_id'],target1_audio_id=s['target1_audio_id'],target2_audio_id=s['target2_audio_id'])
     else: row.update(known_audio_id=a('known',k),target1_audio_id=a('target1',t),target2_audio_id=a('target2',t))

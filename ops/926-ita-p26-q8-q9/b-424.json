@@ -1,0 +1,51 @@
+{
+ "ops": [
+  {
+   "op": "seed.update",
+   "seed_number": 424,
+   "expect": {
+    "target_text": "no, stanno facendo perdere tempo a tutti"
+   },
+   "set": {
+    "target_text": "no, stanno sprecando il tempo di tutti",
+    "target1_audio_id": "0c0c8b90-a42c-46c8-8703-ad55c4a4018f",
+    "target2_audio_id": "5c04800b-92c8-45ee-a3c0-a67d3fe7ef9d"
+   }
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 424,
+   "set": {
+    "approved_at": "2026-12-02T14:29:11.897218+00:00"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "ita_for_eng:S0424L02U05",
+    "course_code": "ita_for_eng",
+    "seed_number": 424,
+    "lego_index": 2,
+    "position": 10,
+    "known_text": "no they're wasting everybody's time",
+    "target_text": "no, stanno sprecando il tempo di tutti",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "authored": "cs #926 P26 seed sentence (Kai Q8 2 Dec)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "word_count": 38,
+    "lego_count": 2,
+    "known_audio_id": "290dc5e0-ce95-4da8-944d-12fca8d4a189",
+    "target1_audio_id": "0c0c8b90-a42c-46c8-8703-ad55c4a4018f",
+    "target2_audio_id": "5c04800b-92c8-45ee-a3c0-a67d3fe7ef9d"
+   }
+  }
+ ],
+ "kai_go": "Kai 2 Dec 12:36Z audit d/db923b9c Q8: 'Seeds 424, 188 and 296 as recommended? Y'",
+ "reason": "cs #926: Kai 2 Dec 12:36Z audit d/db923b9c Q8: 'Seeds 424, 188 and 296 as recommended? Y'"
+}
