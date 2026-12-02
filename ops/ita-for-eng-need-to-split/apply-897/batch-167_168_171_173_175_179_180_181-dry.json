@@ -1,0 +1,583 @@
+{
+ "status": 200,
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0167L01",
+   "set": {
+    "known_text": "you have to"
+   },
+   "expect": {
+    "known_text": "you need to",
+    "target_text": "devi"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "lego",
+   "lego_id": "S0167L01",
+   "slot": "known",
+   "audio_id": "e36ee77a-63ba-46ea-a7db-64c47cc204af"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01B01",
+   "set": {
+    "known_text": "you have to speak"
+   },
+   "expect": {
+    "known_text": "you need to speak",
+    "target_text": "devi parlare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01B01",
+   "slot": "known",
+   "audio_id": "3b4767b3-b5a0-4065-b48c-f7634e34430b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01B02",
+   "set": {
+    "known_text": "you have to do"
+   },
+   "expect": {
+    "known_text": "you need to do",
+    "target_text": "devi fare"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01B02",
+   "slot": "known",
+   "audio_id": "14944fc1-cf7c-4d9d-ace3-96a06a70c2b9"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ita_for_eng:S0167L01B03",
+   "set": {
+    "known_text": "you have to practise"
+   },
+   "expect": {
+    "known_text": "you need to practise",
+    "target_text": "devi fare pratica"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "ita_for_eng:S0167L01B03",
+   "slot": "known",
+   "audio_id": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e"
+  }
+ ],
+ "notes": [
+  {
+   "id": "S0167L01",
+   "kind": "lego",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to",
+   "after": "you have to",
+   "italian": "devi",
+   "old_clip": "96cfb44f-76a0-44c0-929f-afb5e39dfd79",
+   "clip": "e36ee77a-63ba-46ea-a7db-64c47cc204af",
+   "source": "rendered",
+   "chars": 11,
+   "would": 11,
+   "rederived": false
+  },
+  {
+   "id": "intro:S0167L01",
+   "kind": "intro",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "The Italian for: 'you need to', as in — 'if you need to work tomorrow, I can wait', is:",
+   "after": "The Italian for: 'you have to', as in — 'if you have to work tomorrow, I can wait', is:",
+   "italian": "devi",
+   "old_clip": "5608de16-19ed-460c-a680-a066bac2c7b8",
+   "clip": "4bce2816-01be-4c51-9844-3664c6a9a77c",
+   "source": "rendered",
+   "chars": 87,
+   "would": 87,
+   "rederived": false,
+   "status": "applied"
+  },
+  {
+   "id": "S0167L01B01",
+   "kind": "build",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to speak",
+   "after": "you have to speak",
+   "italian": "devi parlare",
+   "old_clip": "e2930eef-5509-4e85-8904-482229b64f96",
+   "clip": "3b4767b3-b5a0-4065-b48c-f7634e34430b",
+   "source": "rendered",
+   "chars": 17,
+   "would": 17,
+   "rederived": false
+  },
+  {
+   "id": "S0167L01B02",
+   "kind": "build",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to do",
+   "after": "you have to do",
+   "italian": "devi fare",
+   "old_clip": "46ff9157-6f4b-4887-ad93-5c9cb403911d",
+   "clip": "14944fc1-cf7c-4d9d-ace3-96a06a70c2b9",
+   "source": "rendered",
+   "chars": 14,
+   "would": 14,
+   "rederived": false
+  },
+  {
+   "id": "S0167L01B03",
+   "kind": "build",
+   "seed": 167,
+   "lego": "S0167L01",
+   "before": "you need to practise",
+   "after": "you have to practise",
+   "italian": "devi fare pratica",
+   "old_clip": "8b5644d4-e004-4431-97a4-cf2ba2478892",
+   "clip": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e",
+   "source": "rendered",
+   "chars": 20,
+   "would": 20,
+   "rederived": false
+  }
+ ],
+ "held": [
+  {
+   "id": "S0167L01U01",
+   "kind": "use",
+   "live_known": "what do you need to do?",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L01U02",
+   "kind": "use",
+   "live_known": "you need to speak Italian",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L01U03",
+   "kind": "use",
+   "live_known": "you need to practise more",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L01U04",
+   "kind": "use",
+   "live_known": "what do you need to do today?",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L01U05",
+   "kind": "use",
+   "live_known": "you need to speak with me",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L02U01",
+   "kind": "use",
+   "live_known": "what do you need to do tomorrow afternoon?",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0167L02U02",
+   "kind": "use",
+   "live_known": "you need to speak Italian tomorrow afternoon",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "seed167",
+   "kind": "seed",
+   "live_known": "what do you need to do tomorrow afternoon?",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0168L01U01",
+   "kind": "use",
+   "live_known": "and then I need to think about what to do",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0171L03B03",
+   "kind": "build",
+   "live_known": "I need to look for it",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0171L03U07",
+   "kind": "use",
+   "live_known": "we need to look for it together",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0173L01B03",
+   "kind": "build",
+   "live_known": "I need to manage on my own",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0175L02U01",
+   "kind": "use",
+   "live_known": "I need to do it on Sunday morning",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0179L02U02",
+   "kind": "use",
+   "live_known": "I need to do it on Sunday afternoon",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0180L01U02",
+   "kind": "use",
+   "live_known": "I need to read my book",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0180L02U01",
+   "kind": "use",
+   "live_known": "I need to stay for a while",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  },
+  {
+   "id": "S0181L03U07",
+   "kind": "use",
+   "live_known": "my friend said I need to go to the doctor",
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T13:11:32.448Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  }
+ ],
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "lego.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0167L01"
+    },
+    "before": {
+     "id": "b2d52b97-5101-4c43-9b34-85724ce9ba10",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": "S0167L01",
+     "known_text": "you need to",
+     "target_text": "devi",
+     "known_audio_id": "96cfb44f-76a0-44c0-929f-afb5e39dfd79",
+     "target1_audio_id": "10eeae59-17a6-48e1-a374-eb97a984d740",
+     "target2_audio_id": "4a1ac808-12d6-4baf-8940-cb7d2fe33600",
+     "presentation_audio_id": "4bce2816-01be-4c51-9844-3664c6a9a77c"
+    },
+    "after": {
+     "id": "b2d52b97-5101-4c43-9b34-85724ce9ba10",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": "S0167L01",
+     "known_text": "you have to",
+     "target_text": "devi",
+     "known_audio_id": "e36ee77a-63ba-46ea-a7db-64c47cc204af",
+     "target1_audio_id": "10eeae59-17a6-48e1-a374-eb97a984d740",
+     "target2_audio_id": "4a1ac808-12d6-4baf-8940-cb7d2fe33600",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "lego_id": "S0167L01"
+    },
+    "before": {
+     "id": "b2d52b97-5101-4c43-9b34-85724ce9ba10",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": "S0167L01",
+     "known_audio_id": "e36ee77a-63ba-46ea-a7db-64c47cc204af",
+     "known_text": "you have to",
+     "target_text": "devi",
+     "target1_audio_id": "10eeae59-17a6-48e1-a374-eb97a984d740",
+     "target2_audio_id": "4a1ac808-12d6-4baf-8940-cb7d2fe33600",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "b2d52b97-5101-4c43-9b34-85724ce9ba10",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": "S0167L01",
+     "known_audio_id": "e36ee77a-63ba-46ea-a7db-64c47cc204af",
+     "known_text": "you have to",
+     "target_text": "devi",
+     "target1_audio_id": "10eeae59-17a6-48e1-a374-eb97a984d740",
+     "target2_audio_id": "4a1ac808-12d6-4baf-8940-cb7d2fe33600",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01B01",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you need to speak",
+     "target_text": "devi parlare",
+     "known_audio_id": "e2930eef-5509-4e85-8904-482229b64f96",
+     "target1_audio_id": "554fd6f2-d970-44cb-b1c3-29c59e5d9257",
+     "target2_audio_id": "e66b64c7-4058-4f31-ba2a-3517cc546283",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01B01",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you have to speak",
+     "target_text": "devi parlare",
+     "known_audio_id": "3b4767b3-b5a0-4065-b48c-f7634e34430b",
+     "target1_audio_id": "554fd6f2-d970-44cb-b1c3-29c59e5d9257",
+     "target2_audio_id": "e66b64c7-4058-4f31-ba2a-3517cc546283",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01B01"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01B01",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3b4767b3-b5a0-4065-b48c-f7634e34430b",
+     "known_text": "you have to speak",
+     "target_text": "devi parlare",
+     "target1_audio_id": "554fd6f2-d970-44cb-b1c3-29c59e5d9257",
+     "target2_audio_id": "e66b64c7-4058-4f31-ba2a-3517cc546283",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01B01",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "3b4767b3-b5a0-4065-b48c-f7634e34430b",
+     "known_text": "you have to speak",
+     "target_text": "devi parlare",
+     "target1_audio_id": "554fd6f2-d970-44cb-b1c3-29c59e5d9257",
+     "target2_audio_id": "e66b64c7-4058-4f31-ba2a-3517cc546283",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01B02",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you need to do",
+     "target_text": "devi fare",
+     "known_audio_id": "46ff9157-6f4b-4887-ad93-5c9cb403911d",
+     "target1_audio_id": "a8ee1581-3910-46c0-85cf-928aaaa1786e",
+     "target2_audio_id": "daac51de-4893-4d48-8e82-964c7b7151a5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01B02",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you have to do",
+     "target_text": "devi fare",
+     "known_audio_id": "14944fc1-cf7c-4d9d-ace3-96a06a70c2b9",
+     "target1_audio_id": "a8ee1581-3910-46c0-85cf-928aaaa1786e",
+     "target2_audio_id": "daac51de-4893-4d48-8e82-964c7b7151a5",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01B02"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01B02",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "14944fc1-cf7c-4d9d-ace3-96a06a70c2b9",
+     "known_text": "you have to do",
+     "target_text": "devi fare",
+     "target1_audio_id": "a8ee1581-3910-46c0-85cf-928aaaa1786e",
+     "target2_audio_id": "daac51de-4893-4d48-8e82-964c7b7151a5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01B02",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "14944fc1-cf7c-4d9d-ace3-96a06a70c2b9",
+     "known_text": "you have to do",
+     "target_text": "devi fare",
+     "target1_audio_id": "a8ee1581-3910-46c0-85cf-928aaaa1786e",
+     "target2_audio_id": "daac51de-4893-4d48-8e82-964c7b7151a5",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01B03",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you need to practise",
+     "target_text": "devi fare pratica",
+     "known_audio_id": "8b5644d4-e004-4431-97a4-cf2ba2478892",
+     "target1_audio_id": "992ff43d-1da2-494e-8cdb-23887b3f5e4e",
+     "target2_audio_id": "6e4441b0-c0fe-4d55-804b-5c1e04e2a3db",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01B03",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "you have to practise",
+     "target_text": "devi fare pratica",
+     "known_audio_id": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e",
+     "target1_audio_id": "992ff43d-1da2-494e-8cdb-23887b3f5e4e",
+     "target2_audio_id": "6e4441b0-c0fe-4d55-804b-5c1e04e2a3db",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "ita_for_eng",
+     "id": "ita_for_eng:S0167L01B03"
+    },
+    "before": {
+     "id": "ita_for_eng:S0167L01B03",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e",
+     "known_text": "you have to practise",
+     "target_text": "devi fare pratica",
+     "target1_audio_id": "992ff43d-1da2-494e-8cdb-23887b3f5e4e",
+     "target2_audio_id": "6e4441b0-c0fe-4d55-804b-5c1e04e2a3db",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "ita_for_eng:S0167L01B03",
+     "seed_number": 167,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "0111951f-16a8-4126-bd2d-9fcbe4f6fc3e",
+     "known_text": "you have to practise",
+     "target_text": "devi fare pratica",
+     "target1_audio_id": "992ff43d-1da2-494e-8cdb-23887b3f5e4e",
+     "target2_audio_id": "6e4441b0-c0fe-4d55-804b-5c1e04e2a3db",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": null,
+    "op": "tiles.refresh",
+    "key": {
+     "lego_ids": [
+      "S0167L01"
+     ]
+    },
+    "skipped": true,
+    "note": "dry run: tile refresh not previewed; send \"previewTiles\": true to preview it. An apply always refreshes.",
+    "changed": false
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L01B03",
+    "set": {
+     "known_text": "you need to practise",
+     "known_audio_id": "8b5644d4-e004-4431-97a4-cf2ba2478892"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L01B02",
+    "set": {
+     "known_text": "you need to do",
+     "known_audio_id": "46ff9157-6f4b-4887-ad93-5c9cb403911d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "ita_for_eng:S0167L01B01",
+    "set": {
+     "known_text": "you need to speak",
+     "known_audio_id": "e2930eef-5509-4e85-8904-482229b64f96"
+    },
+    "restore": true
+   },
+   {
+    "op": "lego.update",
+    "id": "b2d52b97-5101-4c43-9b34-85724ce9ba10",
+    "set": {
+     "known_text": "you need to",
+     "known_audio_id": "96cfb44f-76a0-44c0-929f-afb5e39dfd79",
+     "presentation_audio_id": "4bce2816-01be-4c51-9844-3664c6a9a77c"
+    }
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}

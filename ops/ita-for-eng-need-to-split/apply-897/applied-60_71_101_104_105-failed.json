@@ -3,386 +3,207 @@
  "ops": [
   {
    "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0060L01U08",
+   "phrase_id": "ita_for_eng:S0071L02B02",
    "set": {
-    "known_text": "I don't know how to do what I have to do"
+    "known_text": "I have to know the truth"
    },
    "expect": {
-    "known_text": "I don't know how to do what I need to do",
-    "target_text": "non so come fare quello che devo fare"
+    "known_text": "I need to know the truth",
+    "target_text": "devo sapere la verità"
    }
   },
   {
    "op": "audio.link",
    "target": "phrase",
-   "phrase_id": "ita_for_eng:S0060L01U08",
+   "phrase_id": "ita_for_eng:S0071L02B02",
    "slot": "known",
-   "audio_id": "338d9fa5-a885-41c4-b85b-19e1f5d15550"
+   "audio_id": "7bcf8834-a268-4e45-9ad4-c1b972163385"
   },
   {
-   "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0101L02U01",
+   "op": "lego.update",
+   "lego_id": "S0104L01",
    "set": {
-    "known_text": "I have to know more about this"
+    "known_text": "we have to change",
+    "components": [
+     {
+      "known": "we have to",
+      "target": "dobbiamo"
+     },
+     {
+      "known": "to change",
+      "target": "cambiare"
+     }
+    ]
    },
    "expect": {
-    "known_text": "I need to know more about this",
-    "target_text": "devo sapere di più su questo"
+    "known_text": "we need to change",
+    "target_text": "dobbiamo cambiare"
    }
   },
   {
    "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "ita_for_eng:S0101L02U01",
+   "target": "lego",
+   "lego_id": "S0104L01",
    "slot": "known",
-   "audio_id": "94edfec3-8569-4118-b0fe-997fbdabeed5"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0101L03U07",
-   "set": {
-    "known_text": "I have to know more about this language"
-   },
-   "expect": {
-    "known_text": "I need to know more about this language",
-    "target_text": "devo sapere di più su questa lingua"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "ita_for_eng:S0101L03U07",
-   "slot": "known",
-   "audio_id": "bcbdb998-918f-418a-8473-c3270c68e951"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0104L01B02",
-   "set": {
-    "known_text": "we have to change this"
-   },
-   "expect": {
-    "known_text": "we need to change this",
-    "target_text": "dobbiamo cambiare questo"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "ita_for_eng:S0104L01B02",
-   "slot": "known",
-   "audio_id": "6abe9ff5-a314-4e76-a342-a08aeeb0f91b"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0104L01C01",
-   "set": {
-    "known_text": "we have to"
-   },
-   "expect": {
-    "known_text": "we need",
-    "target_text": "dobbiamo"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "ita_for_eng:S0104L01C01",
-   "slot": "known",
-   "audio_id": "8c2b6695-c434-46d8-8899-45df47489684"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0104L01U02",
-   "set": {
-    "known_text": "we have to change this language"
-   },
-   "expect": {
-    "known_text": "we need to change this language",
-    "target_text": "dobbiamo cambiare questa lingua"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "ita_for_eng:S0104L01U02",
-   "slot": "known",
-   "audio_id": "306a69b9-8457-422e-b56a-f48893e0ac57"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0104L01U03",
-   "set": {
-    "known_text": "we have to change that now"
-   },
-   "expect": {
-    "known_text": "we need to change that now",
-    "target_text": "dobbiamo cambiare quello adesso"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "ita_for_eng:S0104L01U03",
-   "slot": "known",
-   "audio_id": "8f84f37c-215a-47c3-ae0e-1ac95700c6f3"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0104L01U05",
-   "set": {
-    "known_text": "we have to change what I think"
-   },
-   "expect": {
-    "known_text": "we need to change what I think",
-    "target_text": "dobbiamo cambiare quello che penso"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "ita_for_eng:S0104L01U05",
-   "slot": "known",
-   "audio_id": "f95511f2-772c-491a-8f41-f9194e929c81"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "ita_for_eng:S0104L01U06",
-   "set": {
-    "known_text": "we have to change the answer"
-   },
-   "expect": {
-    "known_text": "we need to change the answer",
-    "target_text": "dobbiamo cambiare la risposta"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "ita_for_eng:S0104L01U06",
-   "slot": "known",
-   "audio_id": "df6da86c-0605-4de8-8416-6f30b3257b57"
+   "audio_id": "5689d745-57c9-4190-9229-bbdddc92712d"
   }
  ],
  "notes": [
   {
    "id": "S0060L01U08",
    "kind": "use",
-   "seed": 60,
-   "lego": "S0060L01",
-   "before": "I don't know how to do what I need to do",
-   "after": "I don't know how to do what I have to do",
-   "italian": "non so come fare quello che devo fare",
-   "old_clip": "9a4a42be-a290-4802-80f4-7e28e58af1b9",
-   "clip": "338d9fa5-a885-41c4-b85b-19e1f5d15550",
+   "status": "already",
+   "after": "I don't know how to do what I have to do"
+  },
+  {
+   "id": "S0071L02B02",
+   "kind": "build",
+   "seed": 71,
+   "lego": "S0071L02",
+   "before": "I need to know the truth",
+   "after": "I have to know the truth",
+   "italian": "devo sapere la verità",
+   "old_clip": "9adb5345-4f26-4a7d-bb25-d7ff626e0cc1",
+   "clip": "7bcf8834-a268-4e45-9ad4-c1b972163385",
    "source": "rendered",
-   "chars": 40,
-   "would": 40,
+   "chars": 24,
+   "would": 24,
    "rederived": false
   },
   {
    "id": "S0101L02U01",
    "kind": "use",
-   "seed": 101,
-   "lego": "S0101L02",
-   "before": "I need to know more about this",
-   "after": "I have to know more about this",
-   "italian": "devo sapere di più su questo",
-   "old_clip": "2d3d6421-4d59-491c-b219-0752b84022ff",
-   "clip": "94edfec3-8569-4118-b0fe-997fbdabeed5",
-   "source": "rendered",
-   "chars": 30,
-   "would": 30,
-   "rederived": false
+   "status": "already",
+   "after": "I have to know more about this"
   },
   {
    "id": "S0101L03U07",
    "kind": "use",
-   "seed": 101,
-   "lego": "S0101L03",
-   "before": "I need to know more about this language",
-   "after": "I have to know more about this language",
-   "italian": "devo sapere di più su questa lingua",
-   "old_clip": "0a06a66f-8148-4efc-b395-bde80971731f",
-   "clip": "bcbdb998-918f-418a-8473-c3270c68e951",
-   "source": "rendered",
-   "chars": 39,
-   "would": 39,
-   "rederived": false
-  },
-  {
-   "id": "intro:S0104L01",
-   "kind": "intro",
-   "seed": 104,
-   "lego": "S0104L01",
-   "before": "The Italian for: 'we need to change', as in — 'we need to change many more things', is:",
-   "after": "The Italian for: 'we have to change', as in — 'we have to change many more things', is:",
-   "italian": "dobbiamo cambiare",
-   "old_clip": "0b893ea3-3e08-4ffd-b84f-b4de472b1624",
-   "clip": "bfc86ac8-174a-482a-bd0a-3b3bc66e4081",
-   "source": "rendered",
-   "chars": 87,
-   "would": 87,
-   "rederived": false,
-   "status": "applied"
-  },
-  {
-   "id": "S0104L01B02",
-   "kind": "build",
-   "seed": 104,
-   "lego": "S0104L01",
-   "before": "we need to change this",
-   "after": "we have to change this",
-   "italian": "dobbiamo cambiare questo",
-   "old_clip": "a4cccfe2-1be6-4ce9-a346-db8d9b0593d7",
-   "clip": "6abe9ff5-a314-4e76-a342-a08aeeb0f91b",
-   "source": "rendered",
-   "chars": 22,
-   "would": 22,
-   "rederived": false
-  },
-  {
-   "id": "S0104L01C01",
-   "kind": "component",
-   "seed": 104,
-   "lego": "S0104L01",
-   "before": "we need",
-   "after": "we have to",
-   "italian": "dobbiamo",
-   "old_clip": "22b1a984-e2e3-423b-b8e7-7215b78848a0",
-   "clip": "8c2b6695-c434-46d8-8899-45df47489684",
-   "source": "library",
-   "chars": 0,
-   "would": 0,
-   "rederived": false
-  },
-  {
-   "id": "S0104L01U02",
-   "kind": "use",
-   "seed": 104,
-   "lego": "S0104L01",
-   "before": "we need to change this language",
-   "after": "we have to change this language",
-   "italian": "dobbiamo cambiare questa lingua",
-   "old_clip": "0f4d97c2-620b-414a-adae-3e76e3a52f4c",
-   "clip": "306a69b9-8457-422e-b56a-f48893e0ac57",
-   "source": "rendered",
-   "chars": 31,
-   "would": 31,
-   "rederived": false
-  },
-  {
-   "id": "S0104L01U03",
-   "kind": "use",
-   "seed": 104,
-   "lego": "S0104L01",
-   "before": "we need to change that now",
-   "after": "we have to change that now",
-   "italian": "dobbiamo cambiare quello adesso",
-   "old_clip": "a91eafa5-f9e3-4bc2-a870-3ac46864a073",
-   "clip": "8f84f37c-215a-47c3-ae0e-1ac95700c6f3",
-   "source": "rendered",
-   "chars": 26,
-   "would": 26,
-   "rederived": false
-  },
-  {
-   "id": "S0104L01U05",
-   "kind": "use",
-   "seed": 104,
-   "lego": "S0104L01",
-   "before": "we need to change what I think",
-   "after": "we have to change what I think",
-   "italian": "dobbiamo cambiare quello che penso",
-   "old_clip": "29b11650-32d3-4fdf-bea9-503f772ed40c",
-   "clip": "f95511f2-772c-491a-8f41-f9194e929c81",
-   "source": "rendered",
-   "chars": 30,
-   "would": 30,
-   "rederived": false
-  },
-  {
-   "id": "S0104L01U06",
-   "kind": "use",
-   "seed": 104,
-   "lego": "S0104L01",
-   "before": "we need to change the answer",
-   "after": "we have to change the answer",
-   "italian": "dobbiamo cambiare la risposta",
-   "old_clip": "23873b1a-b49c-4ca3-9293-6d9096c446ec",
-   "clip": "df6da86c-0605-4de8-8416-6f30b3257b57",
-   "source": "rendered",
-   "chars": 28,
-   "would": 28,
-   "rederived": false
-  }
- ],
- "held": [
-  {
-   "id": "S0071L02B02",
-   "kind": "build",
-   "live_known": "I need to know the truth",
-   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"I have to know the truth\" is already recorded in eng — 2 clip(s): 6f31046c-e34c-4cb7-81d3-28a7e4e15687 (voice xai_bedd6226, eng_for_hin target1); c72f19f5-5052-4895-b45f-601672075dee (voice xai_gfzdpspr5fdp, eng_for_hin target2). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+   "status": "already",
+   "after": "I have to know more about this language"
   },
   {
    "id": "S0104L01",
    "kind": "lego",
-   "live_known": "we need to change",
-   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"we have to change\" is already recorded in eng — 3 clip(s): 3d0d0217-354b-4b23-932d-4fcbbeb341d9 (voice azure_en-GB-RyanNeural, eng_for_deu target2); 587fb4fe-9372-4067-86f7-5ef875f03707 (voice azure_en-GB-SoniaNeural, eng_for_deu target1); ce26c9a3-50e7-4797-8124-548821a1157d (voice azure_en-GB-SoniaNeural, cat_for_eng known). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+   "seed": 104,
+   "lego": "S0104L01",
+   "before": "we need to change",
+   "after": "we have to change",
+   "italian": "dobbiamo cambiare",
+   "old_clip": "581aa365-ddd6-41e0-8abe-6e65a3d9ac4e",
+   "clip": "5689d745-57c9-4190-9229-bbdddc92712d",
+   "source": "rendered",
+   "chars": 17,
+   "would": 17,
+   "rederived": false,
+   "components": [
+    {
+     "known": "we have to",
+     "target": "dobbiamo"
+    },
+    {
+     "known": "to change",
+     "target": "cambiare"
+    }
+   ]
   },
+  {
+   "id": "intro:S0104L01",
+   "kind": "intro",
+   "status": "already",
+   "after": "The Italian for: 'we have to change', as in — 'we have to change many more things', is:"
+  },
+  {
+   "id": "S0104L01B02",
+   "kind": "build",
+   "status": "already",
+   "after": "we have to change this"
+  },
+  {
+   "id": "S0104L01C01",
+   "kind": "component",
+   "status": "already",
+   "after": "we have to"
+  },
+  {
+   "id": "S0104L01U02",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change this language"
+  },
+  {
+   "id": "S0104L01U03",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change that now"
+  },
+  {
+   "id": "S0104L01U05",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change what I think"
+  },
+  {
+   "id": "S0104L01U06",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change the answer"
+  },
+  {
+   "id": "S0104L01U08",
+   "kind": "use",
+   "status": "already",
+   "after": "we have to change many more things"
+  },
+  {
+   "id": "S0104L02U06",
+   "kind": "use",
+   "status": "already",
+   "after": "I have to know what we're doing"
+  },
+  {
+   "id": "S0105L01U03",
+   "kind": "use",
+   "status": "already",
+   "after": "that is why we have to change this"
+  }
+ ],
+ "held": [
   {
    "id": "S0104L01B01",
    "kind": "build",
    "live_known": "we need to change",
-   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"we have to change\" is already recorded in eng — 3 clip(s): 3d0d0217-354b-4b23-932d-4fcbbeb341d9 (voice azure_en-GB-RyanNeural, eng_for_deu target2); 587fb4fe-9372-4067-86f7-5ef875f03707 (voice azure_en-GB-SoniaNeural, eng_for_deu target1); ce26c9a3-50e7-4797-8124-548821a1157d (voice azure_en-GB-SoniaNeural, cat_for_eng known). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
   },
   {
    "id": "S0104L01B03",
    "kind": "build",
    "live_known": "we need to change that",
-   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"we have to change that\" is already recorded in eng — 2 clip(s): bcc774c8-9594-4bab-94f7-d09bee9c7fb5 (voice azure_en-GB-RyanNeural, eng_for_deu target2); df0bb0e4-1c31-40a5-8192-7f0fd2da3437 (voice azure_en-GB-SoniaNeural, eng_for_deu target1). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
   },
   {
    "id": "S0104L01U01",
    "kind": "use",
    "live_known": "we need to change something",
-   "why": "RENDER REFUSED 409 EXISTS_IN_LANGUAGE \"we have to change something\" is already recorded in eng — 2 clip(s): e9062953-fa13-4620-932e-2a4f3721977a (voice azure_en-GB-RyanNeural, eng_for_deu target2); 6084e127-d52f-4367-a643-170a618872da (voice azure_en-GB-SoniaNeural, eng_for_deu target1). Recordings are per language: link an existing clip (POST /api/production/ita_for_eng/link-clip), or take the voice question to a person. A second performance in cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 needs a re-record grant for ita_for_eng known (Tom's tts_rerecord_permissions row, or Kai's approval token sent from a Kai-seat conversation with its x-cs-conv header) — do not retry or route around this."
-  },
-  {
-   "id": "S0104L01U08",
-   "kind": "use",
-   "live_known": "we need to change many more things",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:49:29.142Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
-  },
-  {
-   "id": "S0104L02U06",
-   "kind": "use",
-   "live_known": "I need to know what we're doing",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:49:29.142Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
   },
   {
    "id": "S0104L02U09",
    "kind": "use",
    "live_known": "we need to change what we're doing",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:49:29.142Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
   },
   {
    "id": "seed104",
    "kind": "seed",
    "live_known": "we need to change what we're doing",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:49:29.142Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
-  },
-  {
-   "id": "S0105L01U03",
-   "kind": "use",
-   "live_known": "that is why we need to change this",
-   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:49:29.142Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+   "why": "RENDER REFUSED 503 POPTY_RESTARTING Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
   }
  ],
  "response": {
   "ok": false,
   "code": "POPTY_RESTARTING",
   "retryAfterS": 120,
-  "error": "Popty is restarting for a deploy (draining since 2026-12-02T12:49:29.142Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
+  "error": "Popty is restarting for a deploy (draining since 2026-12-02T12:59:29.893Z). Nothing was rendered, applied or spent: send this same call again in about 2 min."
  }
 }
