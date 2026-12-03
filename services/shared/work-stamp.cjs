@@ -55,7 +55,18 @@ const WORK_ROUTE = [
   /^\/api\/audio\/(render|render-batch|regenerate-[a-z-]+|reuse-apply)(\/|$)/,
   /^\/api\/production\/[^/]+\/(edit|edit-batch|regeneration\/trigger(-all)?)$/,
   /^\/api\/admin\/course-edit\/[^/]+\/edit-batch$/,
+  TAKE_ROUTE_RE(),
 ];
+
+// A BOOTH TAKE UPLOAD (cs #459·AO; Aran's standing rule: never restart while someone may be uploading takes).
+// Counted in flight like a render, so a drained restart waits for it — but NEVER refused by the drain gate: a
+// reader mid-session would watch their takes fail for minutes. Instead a take that finished within TAKE_QUIET_MS
+// holds the restart even after the gate shuts (the reader is mid-session; one every ~10 s), for at most
+// TAKE_HOLD_MAX_MS from drain start, after which only an upload actually in flight holds it.
+function TAKE_ROUTE_RE () { return /^\/api\/recording\/voice\/[^/]+\/take$/; }
+const TAKE_ROUTE = TAKE_ROUTE_RE();
+const TAKE_QUIET_MS = 90 * 1000;
+const TAKE_HOLD_MAX_MS = 10 * 60 * 1000;
 
 // Routes that are a DRY RUN unless the caller opts in (their own defaults, production-api.cjs): the stamp must read
 // a call exactly as the route will, or a default dry run holds a restart (cs #433 follow-up, 2026-12-01).
@@ -105,12 +116,13 @@ function middleware (unit, { dir = STAMP_DIR } = {}) {
   const file = path.join(dir, `${unit}.json`);
   // lastWorkEnd: the end of the last call that RAN (answered < 400). Only it opens the quiet window: a call the
   // route refused (rate cap, spend cap, no identity, bad body) did nothing, so it must not hold a restart.
-  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastWorkEnd: null, lastRoute: null, lastWho: null };
+  const state = { pid: process.pid, inFlight: 0, lastStart: null, lastEnd: null, lastWorkEnd: null, lastTakeEnd: null, lastRoute: null, lastWho: null };
   const save = () => { try { writeJson(file, state); } catch { /* never break a request over a stamp */ } };
   return (req, res, next) => {
     const p = (req.originalUrl || req.url || '').split('?')[0];
     if (!isWorkRequest(req.method, p, req.body)) return next();
-    const draining = readDraining({ dir });
+    const isTake = TAKE_ROUTE.test(p);
+    const draining = isTake ? null : readDraining({ dir });
     if (draining) {
       res.set('Retry-After', String(RETRY_AFTER_S));
       return res.status(503).json({ ok: false, code: 'POPTY_RESTARTING', retryAfterS: RETRY_AFTER_S, error: `Popty is restarting for a deploy (draining since ${draining.since}). Nothing was rendered, applied or spent: send this same call again in about ${Math.round(RETRY_AFTER_S / 60)} min.` });
@@ -122,6 +134,7 @@ function middleware (unit, { dir = STAMP_DIR } = {}) {
       if (done) return; done = true;
       state.inFlight = Math.max(0, state.inFlight - 1); state.lastEnd = new Date().toISOString();
       if (res.statusCode < 400) state.lastWorkEnd = state.lastEnd;
+      if (isTake) state.lastTakeEnd = state.lastEnd;
       save();
     };
     res.on('finish', end); res.on('close', end);
@@ -145,9 +158,15 @@ function judge ({ stamps, holds, now = Date.now(), quietMs = QUIET_MS, alive = p
   for (const s of stamps) {
     const live = s.pid && alive(s.pid);
     const by = s.lastWho ? ` by ${s.lastWho}` : '';
-    if (live && s.inFlight > 0) { reasons.push(`${s.unit}: ${s.inFlight} render/apply request(s) in flight (${s.lastRoute}${by})`); continue; }
-    if (gateShut) continue;
+    if (live && s.inFlight > 0) { reasons.push(`${s.unit}: ${s.inFlight} render/apply/take request(s) in flight (${s.lastRoute}${by})`); continue; }
     const ts = (v) => (v ? Date.parse(v) || 0 : 0);
+    if (gateShut) {
+      // A reader mid-session in the booth (cs #459·AO): held for a bounded while after the gate shuts.
+      const takeAgo = now - ts(s.lastTakeEnd);
+      const drainAge = now - (Date.parse(draining.since) || now);
+      if (s.lastTakeEnd && takeAgo < TAKE_QUIET_MS && drainAge < TAKE_HOLD_MAX_MS) reasons.push(`${s.unit}: booth take uploaded ${Math.round(takeAgo / 1000)} s ago (recording session; held up to ${Math.round(TAKE_HOLD_MAX_MS / 60000)} min of drain)`);
+      continue;
+    }
     // A stamp written by this code carries lastWorkEnd (null until a call has run); an older process's stamp does not.
     const last = 'lastWorkEnd' in s ? ts(s.lastWorkEnd) : Math.max(ts(s.lastEnd), ts(s.lastStart));
     if (last && now - last < quietMs) reasons.push(`${s.unit}: render/apply call ${Math.round((now - last) / 1000)} s ago (${s.lastRoute}${by}); quiet after ${Math.round(quietMs / 60000)} min`);
@@ -177,4 +196,4 @@ function drainState ({ dir = STAMP_DIR, now = Date.now(), quietMs = QUIET_MS, un
   return judge({ stamps, holds, now, quietMs, unitActive, draining: readDraining({ dir, now }) });
 }
 
-module.exports = { middleware, drainState, judge, isWorkRequest, isDryRun, writeJson, readDraining, markDraining, clearDraining, STAMP_DIR, QUIET_MS, WORK_ROUTE, RETRY_AFTER_S };
+module.exports = { middleware, drainState, judge, isWorkRequest, isDryRun, writeJson, readDraining, markDraining, clearDraining, STAMP_DIR, QUIET_MS, WORK_ROUTE, TAKE_ROUTE, TAKE_QUIET_MS, TAKE_HOLD_MAX_MS, RETRY_AFTER_S };

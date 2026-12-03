@@ -89,7 +89,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedSt
     if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at }
     if (hit && hit.value && allowStale && t - hit.at < (hit.saved ? savedStaleMs : staleMs)) {
       if (!hit.building) start(key, build).promise.catch(() => {})
-      return { value: hit.value, fresh: false, ageMs: t - hit.at }
+      return { value: hit.value, fresh: false, ageMs: t - hit.at, saved: !!hit.saved }
     }
     // A fresh caller never joins a build that a write has overtaken (dirtyOnArrival): it would be
     // handed counts missing the take it just made. It starts its own; the old one is not stored.

@@ -107,6 +107,24 @@ function createSavedQueues({ dir = defaultDir(), logger = console, now = () => D
     timers.set(key, t)
   }
 
+  /**
+   * WRITE EVERY PENDING COPY NOW (cs #459·AO): called on SIGTERM, so a restart inside the 10 s debounce
+   * does not lose the newest copy. Bounded by `withinMs`: a re-record list still building is waited for
+   * only that long, and a copy not written by then is simply the older one on disk.
+   */
+  async function flush({ withinMs = 3000 } = {}) {
+    for (const t of timers.values()) clearTimeout(t)
+    const keys = [...pending.keys()]
+    if (!keys.length) return 0
+    let timer
+    await Promise.race([
+      Promise.all(keys.map((k) => write(k))),
+      new Promise((r) => { timer = setTimeout(r, withinMs) }),
+    ])
+    clearTimeout(timer)
+    return keys.length
+  }
+
   /** Every saved copy younger than KEEP_MS, revived. Never throws. */
   async function loadAll() {
     let names = []
@@ -124,7 +142,7 @@ function createSavedQueues({ dir = defaultDir(), logger = console, now = () => D
     return out
   }
 
-  return { save, loadAll }
+  return { save, loadAll, flush }
 }
 
 module.exports = { createSavedQueues, toSaved, fromSaved, KEEP_MS }

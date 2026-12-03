@@ -579,6 +579,11 @@ module.exports = function createRecordistRouter({
   })
   /** {value: {recordist, queue, setupRow}, fresh, ageMs}, or null for an unknown voice. */
   async function homeQueueFor(voiceIdParam, { allowStale = false } = {}) {
+    if (savedLoad) {
+      let timer
+      await Promise.race([savedLoad, new Promise((r) => { timer = setTimeout(r, SAVED_LOAD_WAIT_MS) })])
+      clearTimeout(timer)
+    }
     const got = await boothQueue.get(voiceIdParam, async () => {
       const recordist = await resolveRecordist(db(), voiceIdParam, {})
       if (!recordist) return null
@@ -620,9 +625,14 @@ module.exports = function createRecordistRouter({
   // Production only (warmPhrasePlan); tests never touch the file.
   const recentBoothVoices = warmPhrasePlan ? createRecentVoices({ logger }) : null
   const noteBoothVoice = (voiceId) => { if (recentBoothVoices) recentBoothVoices.note(voiceId) }
+  // THE LOAD IS AWAITED BY THE FIRST READS (cs #459·AO): a read arriving before the copies were
+  // seeded used to start a cold build, whose entry seed() then refused to replace. homeQueueFor
+  // waits for this, at most SAVED_LOAD_WAIT_MS, before it asks the cache.
+  let savedLoad = null
+  const SAVED_LOAD_WAIT_MS = 3000
   if (savedBoothQueues) {
     const t0 = Date.now()
-    savedBoothQueues.loadAll().then((saved) => {
+    savedLoad = savedBoothQueues.loadAll().then((saved) => {
       const seeded = []
       for (const { key, at, value, list } of saved) {
         if (!boothQueue.seed(key, value, at)) continue
@@ -630,7 +640,17 @@ module.exports = function createRecordistRouter({
         seeded.push(`${key} (${Math.round((Date.now() - at) / 1000)} s old)`)
       }
       logger.info(`[Recordist] booth queue copies loaded in ${Date.now() - t0} ms: ${seeded.join(', ') || 'none'}`)
-    }, (e) => logger.warn(`[Recordist] booth queue copies not loaded: ${e.message}`))
+    }, (e) => logger.warn(`[Recordist] booth queue copies not loaded: ${e.message}`)).finally(() => { savedLoad = null })
+    // FLUSH ON SHUTDOWN (cs #459·AO): pending copies sit on a 10 s debounce; a restart inside it lost
+    // the newest. Bounded (3 s, well inside systemd's stop timeout), then the process exits as SIGTERM
+    // would have made it.
+    process.once('SIGTERM', () => {
+      const t1 = Date.now()
+      savedBoothQueues.flush({ withinMs: 3000 }).catch(() => 0).then((n) => {
+        logger.info(`[Recordist] booth queue copies flushed on SIGTERM: ${n} in ${Date.now() - t1} ms`)
+        process.exit(0)
+      })
+    })
   }
   if (recentBoothVoices) {
     const w = setTimeout(async () => {
@@ -943,6 +963,8 @@ module.exports = function createRecordistRouter({
         podsDone,
         // false = answered from the last build while a fresh one runs (cs #409·AO): read again with ?fresh=1.
         fresh: fromCache ? cachedHome.fresh !== false : true,
+        // true = answered from the copy saved to disk before the last restart (cs #455/#459·AO).
+        fromSavedCopy: !!(fromCache && cachedHome.saved),
         track: trackScope,
         batch: trackScope ? (parseInt(req.query.batch, 10) || 1) : null,
         voiceId: recordist.voiceId,
