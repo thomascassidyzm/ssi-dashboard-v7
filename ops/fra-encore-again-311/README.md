@@ -7,5 +7,6 @@ practice rows whose English says "again" and whose French bolts on a bare *encor
   taught "once again = encore une fois") | known-only (S0660L01B04: the French already means "still", English cue fixed).
   0 deletions. Every added word was checked taught at or before the row's seed (LEGO ids in the job report).
 - undo-*.json — the undo returned by each edit-batch apply; POST it back to edit-batch with "apply": true to revert.
-- renders.jsonl — the /api/audio/render answers.
+- renders.jsonl — the /api/audio/render answers (render.py, resumable). link-apply.json + undo-4-links.json: known clips linked (ev 96896d00).
+- readback.json — live read-back after apply: 56/56 as planned, 0 silent slots course-wide. Listening page d/34323c0f (UNHEARD).
 Nothing here regenerates; re-read live before reusing.
