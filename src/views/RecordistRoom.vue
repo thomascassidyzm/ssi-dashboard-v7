@@ -136,6 +136,7 @@
           <span class="mic-word">{{ micSignal.word }}</span>
           <span class="meter" :class="{ clip: recorder.clipping.value && !micHeld, held: micHeld }"><canvas ref="waveCanvas" class="wave"></canvas></span>
         </span>
+        <MicNow :name="activeMicName" :processing="activeMicProcessing" :devices="recorder.devices.value" :model-value="selectedDeviceId" :disabled="micSwapping" :blocked="micOptionBlocked" @choose="chooseMic" />
       </div>
       <!-- THE MIC GUARD (cs #13·AO): a mic plugged in or pulled out mid-session, said where he is looking. -->
       <p v-if="phase === 'recording' && micNotice" class="mic-changed mid" role="alert" data-test="mic-guard-notice">{{ micNotice }}</p>
@@ -245,6 +246,7 @@
               </template>
             </template>
             <p v-if="micError" class="note error">{{ micError }}</p>
+            <MicNow :name="activeMicName" :processing="activeMicProcessing" :devices="recorder.devices.value" :model-value="selectedDeviceId" :disabled="micSwapping" :blocked="micOptionBlocked" @choose="chooseMic" />
           </div>
           <!-- ONE COUNT AND ONE BAR, said once (it used to be said three ways). -->
           <div class="meta">
@@ -780,8 +782,9 @@ import { useTapRecorder, resolveCaptureProfile } from '@/composables/useTapRecor
 // the sample gate's recorder hash covers them and not this screen (job #575).
 import { autoAdvanceDue, takeIsSilent, fileTakeOnAdvance, fileTakeOnStop } from '@/composables/boothTakePolicy'
 import { againReopensFiledLine } from '@/composables/boothAgainTarget'
-import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice } from './recordist/booth-settings.js'
-import { realMics, classifyMic, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor } from './recordist/mic-guard.js'
+import { loadBoothSettings, saveBoothSettings, micKeyFor, lastMicKey, micChangeNotice, rememberedMicDeviceId, rememberMicDeviceId } from './recordist/booth-settings.js'
+import MicNow from './recordist/MicNow.vue'
+import { realMics, classifyMic, chooseBoothMic, isIOSDevice, currentDeviceClass, forcedProfileFor, realMicLabel, micProcessingWords } from './recordist/mic-guard.js'
 import { useRecordistQueue, DURABLE_TAKES_FEATURE } from '@/composables/useRecordistQueue'
 import { caretOffsetFromPoint, openEditorAt } from '@/utils/caretFromPoint'
 import StoredTakeButton from '@/components/production/autocue/StoredTakeButton.vue'
@@ -2842,6 +2845,47 @@ async function openMic() {
   const m = recorder.openedMic.value
   // The menu shows the mic really in use, so a hand-picked built-in visibly loses to the plug-in mic.
   if (m && m.deviceId && selectedDeviceId.value !== m.deviceId) selectedDeviceId.value = m.deviceId
+  // This browser opens the same mic next time even if its label changes again (cs #463·AO).
+  if (m && m.deviceId) rememberMicDeviceId(m.deviceId)
+}
+// THE MIC NAMED ON THE RECORDING SCREEN (cs #463·AO): the mic really open while the session runs,
+// otherwise the one Start would open; and what the browser is doing to it, from getSettings().
+const activeMicName = computed(() => {
+  const opened = recorder.isOpen() ? recorder.openedMic.value : null
+  if (opened && opened.label) return opened.label
+  const list = recorder.devices.value || []
+  const chosen = selectedDeviceId.value ? list.find(d => d.deviceId === selectedDeviceId.value) : null
+  return chosen && chosen.label ? realMicLabel(chosen.label) : null
+})
+const activeMicProcessing = computed(() => {
+  if (recorder.isOpen() && recorder.openedMic.value) return micProcessingWords(recorder.appliedSettings.value)
+  if (!activeMicName.value) return null
+  const p = forcedProfile.value || captureProfile.value
+  return p === 'pro' ? 'raw' : null
+})
+// A mic picked by hand on the recording screen. Before Start it only sets what Start opens; mid-session
+// the line being read is thrown away (as a pulled mic does) and the session waits on Resume, on the new mic.
+async function chooseMic(deviceId) {
+  if (!deviceId) return
+  selectedDeviceId.value = deviceId
+  rememberMicDeviceId(deviceId)
+  if (phase.value !== 'recording' || !recorder.isOpen() || micSwapping.value || sampleHeld.value) return
+  const m = recorder.openedMic.value
+  if (m && m.deviceId === deviceId) return
+  micSwapping.value = true
+  try {
+    if (playingId.value) stopPlayback()
+    lastAuto = null
+    paused.value = true
+    micHeld.value = true
+    try { recorder.discardLine() } catch { /* the stream is already gone */ }
+    await Promise.all([...closingTakes.values()])
+    await recorder.stop()
+    try {
+      await openMic()
+      micNotice.value = `Switched to ${(recorder.openedMic.value && recorder.openedMic.value.label) || 'the mic you picked'}. Tap Resume to carry on.`
+    } catch (err) { micNotice.value = friendlyMicError(err) }
+  } finally { micSwapping.value = false }
 }
 async function onMicTrip(trip) {
   if (!trip || phase.value !== 'recording' || micSwapping.value || sampleHeld.value) return
@@ -3932,7 +3976,7 @@ watch([captureProfile, autoAdvance, showRecorded, maxSeed], rememberBoothSetting
 // same mic Start would open (a wired one whenever one is connected).
 watch(() => recorder.devices.value, (list) => {
   if (selectedDeviceId.value || !list || !list.length) return
-  const pick = chooseBoothMic(list, { preferredLabel: previousMicLabel(), isIOS: isIOSDevice() })
+  const pick = chooseBoothMic(list, { preferredId: rememberedMicDeviceId(), preferredLabel: previousMicLabel(), isIOS: isIOSDevice() })
   if (pick && pick.deviceId) selectedDeviceId.value = pick.deviceId
 }, { deep: true, immediate: true })
 

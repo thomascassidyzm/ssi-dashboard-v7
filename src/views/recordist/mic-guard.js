@@ -146,3 +146,15 @@ export function forcedProfileFor(deviceClass, micKind = null) {
   if (micKind === 'wired') return 'pro'
   return null
 }
+
+// WHAT THE MIC IS DOING, IN WORDS (cs #463·AO): the recording screen names the mic and says whether
+// the browser is processing it, from the track's own getSettings() answer (the same facts the take's
+// provenance "got:" part records). Null when nothing has been opened yet. Pure.
+export function micProcessingWords(applied) {
+  if (!applied) return null
+  const on = []
+  if (applied.echoCancellation) on.push('echo cancelling')
+  if (applied.noiseSuppression) on.push('noise suppression')
+  if (applied.autoGainControl) on.push('auto gain')
+  return on.length ? `${on.join(', ')} on` : 'raw'
+}

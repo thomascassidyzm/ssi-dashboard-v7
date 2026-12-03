@@ -156,3 +156,20 @@ export function micChangeNotice(previousKey, currentKey) {
   if (!was || !now || was === now) return null
   return { was, now }
 }
+
+// THE MIC THIS BROWSER LAST RECORDED ON, by deviceId (cs #463·AO, Aran 3 Dec 2026: "it also still
+// seems not to be using the snowball"). The label key above survives a rotated id; this survives a
+// changed label (the Snowball's ALSA label moved twice under him, cs #415·AN). One per browser, not
+// per voice: the mic on the desk is the same whichever voice's link is open. It is only a preference —
+// mic-guard chooseBoothMic honours it only inside the best class present, so a remembered built-in
+// never beats a plugged-in mic.
+const MIC_ID_KEY = 'recordist.micDeviceId'
+
+export function rememberedMicDeviceId() {
+  try { return localStorage.getItem(MIC_ID_KEY) || null } catch { return null }
+}
+
+export function rememberMicDeviceId(deviceId) {
+  if (!deviceId || deviceId === 'default' || deviceId === 'communications') return
+  try { localStorage.setItem(MIC_ID_KEY, deviceId) } catch { /* private mode: the guard still picks */ }
+}
