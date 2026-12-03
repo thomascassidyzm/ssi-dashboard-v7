@@ -2966,8 +2966,12 @@ async function withPhraseBatch(db, recordist, queue, { includeRecorded = false, 
         .map((l) => phraseWireLine({ ...l, recorded: isRec(l) }, recordist, primary)),
     })
     for (const line of pinned) queue.lines.push({ ...phraseWireLine(line, recordist, primary), kind: PINNED_KIND, phraseTrack: null })
+    // One tally per course: a merged known-side line (cs #383) can be another course's than the first pin.
     if (pinned.length && Array.isArray(queue.tally)) {
-      queue.tally.push({ courseCode: pinned[0].courseCode, kind: PINNED_KIND, role: pinned[0].role, podSlug: null, podId: null, total: pinned.length, recorded: 0 })
+      for (const courseCode of new Set(pinned.map((l) => l.courseCode))) {
+        const n = pinned.filter((l) => l.courseCode === courseCode).length
+        queue.tally.push({ courseCode, kind: PINNED_KIND, role: pinned[0].role, podSlug: null, podId: null, total: n, recorded: 0 })
+      }
     }
     queue.total += pinned.length
     let recorded = 0
@@ -3789,10 +3793,29 @@ async function buildQueue(db, recordist, { includeRecorded = false, quarryMaxSee
   // page and the failure that matters is showing them a verdict on their work.
   // A caller that wants the whole truth has to say so.
   const recordedKeys = await recordedTextKeys(db, recordist)
-  const queue = await finishQueue(db, recordist, mine, language, { includeRecorded, maskRejectedHistory, recordedKeys })
+  const queue = await finishQueue(db, recordist, pinIntroLines(mine, recordist, recordedKeys), language, { includeRecorded, maskRejectedHistory, recordedKeys })
   // The Encouragements read failed: say so, so the home screen keeps the card listed (booth-home partialKinds).
   if (encouragementRows === null) queue.encouragementsUnavailable = true
   return withPhraseBatch(db, recordist, queue, { includeRecorded, recordedKeys })
+}
+
+/**
+ * PINNED INTRODUCTIONS (Aran, 2026-12-03, cs #364/#383; booth-wanted-phrases PINNED_INTRO_LINES): an UNRECORDED
+ * Introductions line on the pin list becomes a 'pinned' line (drawn once, on 'Record these first'); its id is unchanged,
+ * so the take still files through recordIntroSentenceTake. Any other course's Introductions line with the same words
+ * is dropped while the pin stands — the pinned line's duplicateOf already carries that copy, so one take fills both.
+ * Recorded, it is left as it was and goes back to its card.
+ */
+function pinIntroLines(lines, recordist, recordedKeys) {
+  const pinnedWords = new Set()
+  const out = lines.map((l) => {
+    if (!wantedPhrases.isPinnedIntroLine(l, recordist.spellings)) return l
+    if (isLineRecorded(l, { recordedKeys, spellings: recordist.spellings })) return l
+    pinnedWords.add(spokenWordsKey(l.text))
+    return { ...l, kind: PINNED_KIND }
+  })
+  if (!pinnedWords.size) return lines
+  return out.filter((l) => !(l.kind === introSentences.INTRO_SENTENCE_KIND && pinnedWords.has(spokenWordsKey(l.text))))
 }
 
 /**

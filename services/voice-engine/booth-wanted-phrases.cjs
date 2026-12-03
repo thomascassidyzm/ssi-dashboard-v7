@@ -58,13 +58,84 @@ const WANTED_PHRASE_SLOTS = Object.freeze([
  * drawn elsewhere while UNRECORDED; once her take lands it goes back to its batch as recorded. The pin lapses by
  * itself if a row's words change. Reversible: delete the entry.
  */
-const PINNED_PHRASE_LINES = Object.freeze([
+const PINNED_PHRASE_LINES = [
   ['cym_sv2_for_eng:S1271L02B01', 'dod gyda ni mis nesa’'],
   ['cym_sv2_for_eng:S1293L04B01', 'cwrdd â fi ’fory'],
   ['cym_sv2_for_eng:S1293L04B03', 'cwrdd â fi prynhawn ’ma'],
   ['cym_sv2_for_eng:S1510L03B01', 'rhywle ffor’ hyn'],
   ['cym_sv2_for_eng:S1510L03B03', 'rhywle ar bwys y fynedfa'],
-].map(([phraseId, text]) => Object.freeze({ phraseId, role: 'target2', voiceId: 'human_eleri_cym_s', text })))
+].map(([phraseId, text]) => Object.freeze({ phraseId, role: 'target2', voiceId: 'human_eleri_cym_s', text }))
+
+/**
+ * NV2 ROWS #364 RE-WORDED (Aran, 2026-12-03, cs #364/#383): Aran's accepted North proof fixes (edit event 9655255e)
+ * changed these cym_nv2_for_eng rows, and the text-change trigger emptied their slots. One entry per EMPTY slot, read
+ * live after the edit — a slot that kept a take is not listed. nv2 casts target1 to Catrin (human_catrinlliar_cym_n),
+ * target2 to Aran (human_aran_cym_n), and the known side to ONE voice per course (buildPhrasePlan seedCastEntry
+ * 'known' = human_aran_eng): practice phrases have no women's English line, so nothing goes to Catrin's English
+ * booth. Same rules as #362: fill-empty only, lapses if the words change, reversible by deleting the entry.
+ */
+const NV2_364_PINS = [
+  ['target1', 'human_catrinlliar_cym_n', [
+    ['S0046L01B04', 'mi fedri di ddeud rhywbeth'],
+    ['S0046L01B05', 'mi fedri di ddeud rhywbeth rŵan'],
+    ['S0046L01B07', 'ond mi fedri di ddeud rhywbeth rŵan'],
+    ['S0073L04B04', 'dw i’n nabod rhywun sy’n nabod chdi'],
+    ['S0073L04B05', 'dw i’n nabod rhywun sy’n nabod chdi yn dda iawn'],
+    ['S0073L04B06', 'mae gen i ffrind sy’n nabod chdi'],
+    ['S0073L04U03', 'rhywun neithiwr sy’n nabod chdi yn dda'],
+    ['S0073L04U04', 'rhywun sy’n nabod chdi'],
+    ['S0105L01B06', 'wnes i ddim gwneud beth o’n i isio'],
+    ['S0123L01B04', 'wela i chdi penwythnos nesa’'],
+    ['S0136L01B04', 'chlywes i ddim beth oedd o isio gwneud'],
+    ['S1023L03U07', 'diolch yn fawr, dw i’n mynd i ymarfer siarad cyn bo hir'],
+    ['S1025L01U06', 'diolch yn fawr, dw i angen ymlacio cyn i mi orfod cyfarfod fy mam'],
+    ['S1031L01U01', 'oeddat ti isio siarad ond chest ti ddim cyfle'],
+  ]],
+  ['target2', 'human_aran_cym_n', [
+    ['S0046L01B04', 'mi fedri di ddeud rhywbeth'],
+    ['S0046L01B05', 'mi fedri di ddeud rhywbeth rŵan'],
+    ['S0046L01B07', 'ond mi fedri di ddeud rhywbeth rŵan'],
+    ['S0073L04B04', 'dw i’n nabod rhywun sy’n nabod chdi'],
+    ['S0073L04B05', 'dw i’n nabod rhywun sy’n nabod chdi yn dda iawn'],
+    ['S0073L04B06', 'mae gen i ffrind sy’n nabod chdi'],
+    ['S0073L04U03', 'rhywun neithiwr sy’n nabod chdi yn dda'],
+    ['S0073L04U04', 'rhywun sy’n nabod chdi'],
+    ['S0105L01B06', 'wnes i ddim gwneud beth o’n i isio'],
+    ['S0123L01B04', 'wela i chdi penwythnos nesa’'],
+    ['S0136L01B04', 'chlywes i ddim beth oedd o isio gwneud'],
+    ['S1031L01U01', 'oeddat ti isio siarad ond chest ti ddim cyfle'],
+  ]],
+  ['known', 'human_aran_eng', [
+    ['S0046L01B04', 'you could say something'],
+    ['S0046L01B05', 'you could say something now'],
+    ['S0046L01B07', 'but you could say something now'],
+    ['S0105L01B06', 'I didn’t do what I wanted'],
+    ['S0136L01B04', 'I didn’t hear what he wanted to do'],
+    ['S1031L01U01', 'you wanted to speak but you didn’t get a chance'],
+    ['S1063L02B01', 'that you don’t mind making mistakes'],
+    ['S1063L02B02', 'that you don’t mind if I’m tired'],
+  ]],
+].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS)
+Object.freeze(PINNED_PHRASE_LINES)
+
+/**
+ * PINNED INTRODUCTIONS (Aran, 2026-12-03, cs #364/#383): #364 inserted LEGO S0030L02 'diddorol' = 'interesting'
+ * (course_legos row 083f2944); its whole-sentence intro has no take. Its Introductions line (intro-sentence-lines.cjs,
+ * id `introsentence:<lego row id>`) is drawn on 'Record these first' instead of the Introductions card while
+ * UNRECORDED; same id, same take route (recordIntroSentenceTake), so the take fills the same presentation slots
+ * (every same-words copy, both courses) and the line goes back to its card as recorded. A same-words line of another
+ * course is not asked for again while this one is pinned (one take does both). Lapses if the words change.
+ */
+const PINNED_INTRO_LINES = Object.freeze([
+  Object.freeze({ lineId: 'introsentence:083f2944-2980-4e35-b0db-8c1262f6b1f6', voiceId: 'human_aran_eng', text: 'The Welsh for <src>interesting</src> is <tgt>diddorol</tgt>.' }),
+])
+
+/** Is this Introductions line (`{id, kind:'introsentence', text}`) pinned for this reader? */
+function isPinnedIntroLine(line, spellings, pins = PINNED_INTRO_LINES) {
+  if (!line || line.kind !== 'introsentence') return false
+  return pins.some((p) => (spellings || []).includes(p.voiceId) && line.id === p.lineId && spokenWordsKey(line.text) === spokenWordsKey(p.text))
+}
 
 /** Is this phrase-plan line (`{role, text, copies:[{phraseId}]}`; one line may carry several same-words rows) pinned for this reader? */
 function isPinnedPhraseLine(line, spellings, pins = PINNED_PHRASE_LINES) {
@@ -127,4 +198,4 @@ function wantedPhraseLinesFor(recordist, { rowsById = new Map(), voiceOfClip = n
   return out
 }
 
-module.exports = { PINNED_PHRASE_LINES, isPinnedPhraseLine, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }
+module.exports = { PINNED_PHRASE_LINES, isPinnedPhraseLine, PINNED_INTRO_LINES, isPinnedIntroLine, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }
