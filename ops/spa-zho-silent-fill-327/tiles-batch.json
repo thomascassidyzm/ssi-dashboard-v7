@@ -1,0 +1,4 @@
+[
+ {"op":"phrase.update","phrase_id":"spa_for_zho:S0123L03C01","set":{"decomposition":[{"known":"好","legoId":"S0122L02","target":"buena","isGhost":false}]},"expect":{"known_text":"好的","target_text":"buena"}},
+ {"op":"phrase.update","phrase_id":"spa_for_zho:S0124L01C03","set":{"decomposition":[{"known":"","legoId":null,"target":"muy","isGhost":true},{"known":"好","legoId":"S0122L02","target":" buena","isGhost":false}]},"expect":{"known_text":"非常好","target_text":"muy buena"}}
+]
