@@ -10,3 +10,12 @@ Gate: live S0116 target = "esta no es la mejor decisión que podría tomar" → 
 4. `link.sh apply` (links-batch.json) → **event 4ed2b103-fdb0-4af3-ba26-32f8dd4034b2**, 52 links.
 5. `readback.py` → readback.json: 18 rows as planned, 0 deleted rows present, 0 pre-116 tomar rows, 1 silent (the hold).
 Table d/8d284649; listening page d/3ad4a465 (UNHEARD). `gate.cjs` = writer cap test (copied from #200).
+
+## Round 2 — Kai 3 Dec 10:14Z (earliest seed first) + 10:20Z (prefer new sentences over deletion)
+- 10:14Z rule: tomar is in seed sentences 116, 217, 450 and 630 only, so seed 116 IS the earliest; nothing moves.
+- 10:20Z rule: `variety.py <pre-apply dump> <current dump>` → variety-plan.json / variety-batch.json: the 27 rows deleted by 4b9cabfd come back
+  in their own ids/positions as new sentences (taught words only, LEGO contained, no basket duplicate). `variety.sh apply` → **event 6a09f351**.
+- `SLOTS=variety-slots.json render.py variety-real` (dry run stopped at 47/81 by Popty's BULK_DRY_RUN_ON_LIVE quota) → 2,284 chars, 73 rendered + 5 library,
+  3 known held EXISTS_IN_LANGUAGE (S0095L03U01, S0095L03U07, S0095L04U12). `variety-link.sh apply` → **event e8ec08c7**, 78 links.
+- readback2.json: 45 rows as planned, 0 wrong, 3 silent (the holds), 0 pre-116 tomar. S0094L03B05 known (held in round 1) is now filled — not by this job.
+- Table d/fd16e173 (rounds 1+2); listening round 2 d/ff5d800f (UNHEARD), round 1 d/3ad4a465 (UNHEARD).

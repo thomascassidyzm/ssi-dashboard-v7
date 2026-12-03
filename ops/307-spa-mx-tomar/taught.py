@@ -1,5 +1,5 @@
 import json,re,sys
-d=json.load(open('seeds.json'))
+d=json.load(open(__import__('os').environ.get('SEEDS','seeds.json')))
 legos=[]
 for s in d['seeds']:
   for l in s['legos']: legos.append((s['seed_number'],l['lego_index'],l['lego_id'],l['target_text'] or ''))
