@@ -6,7 +6,8 @@
  * auto-deploys), and the booth's per-voice queue cache lives in memory, so after each restart his
  * re-record batch waited on a whole cold queue build (12 s measured, 29 s under load) on
  * "Getting your lines…". Only voice ids and a time go to disk — never a line or a count; the queue
- * itself is always rebuilt from the database.
+ * itself is always rebuilt from the database. (Since cs #455·AO the built queue is ALSO saved, as a
+ * stale-only copy, by booth-queue-saved.cjs; this file still only names who to warm.)
  *
  * File: one small JSON object { voiceId: lastSeenMs }, written at most every WRITE_EVERY_MS.
  * A failed read or write is logged and ignored: the warm is a head start, never a gate.

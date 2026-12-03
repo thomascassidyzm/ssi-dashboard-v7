@@ -92,6 +92,7 @@ const boothNextPod = require('./booth-next-pod.cjs')
 const boothActorQueue = require('./booth-actor-queue.cjs')
 const boothRerecord = require('./booth-rerecord.cjs')
 const { createRecentVoices } = require('./booth-recent-voices.cjs')
+const { createSavedQueues } = require('./booth-queue-saved.cjs')
 const takeReview = require('./take-review.cjs')
 const { sharedTakeQualityDrift } = require('./take-quality-drift.cjs')
 const { isRetryableFilingFailure, isUnknownLanguageFiling } = require('../script-take-filing.cjs')
@@ -560,7 +561,13 @@ module.exports = function createRecordistRouter({
   // screen and the batch a card opens now share one cached build per voice
   // (booth-queue-cache.cjs says how fresh it is kept). Any write this process
   // makes for the voice drops it, and so does any invalidation of its language.
-  const boothQueue = createBoothQueueCache({ inHuman: inHumanRequest })
+  // SAVED TO DISK AS IT IS BUILT (cs #455·AO), production only (warmPhrasePlan): the first read
+  // after a restart is answered from the last copy while it is rebuilt (booth-queue-saved.cjs).
+  const savedBoothQueues = warmPhrasePlan ? createSavedQueues({ logger }) : null
+  const boothQueue = createBoothQueueCache({
+    inHuman: inHumanRequest,
+    onStored: savedBoothQueues ? (key, value, at) => savedBoothQueues.save(key, value, at, () => rerecordListFor(value)) : null,
+  })
   onLanguageQueueInvalidated((language) => { boothQueue.invalidateLanguage(language); invalidateArtistSummaries() })
   router.use('/voice/:voiceId', (req, res, next) => {
     if (req.method !== 'GET' && req.method !== 'HEAD' && req.method !== 'OPTIONS') {
@@ -613,6 +620,18 @@ module.exports = function createRecordistRouter({
   // Production only (warmPhrasePlan); tests never touch the file.
   const recentBoothVoices = warmPhrasePlan ? createRecentVoices({ logger }) : null
   const noteBoothVoice = (voiceId) => { if (recentBoothVoices) recentBoothVoices.note(voiceId) }
+  if (savedBoothQueues) {
+    const t0 = Date.now()
+    savedBoothQueues.loadAll().then((saved) => {
+      const seeded = []
+      for (const { key, at, value, list } of saved) {
+        if (!boothQueue.seed(key, value, at)) continue
+        if (list) rerecordLists.set(value, Promise.resolve(list))
+        seeded.push(`${key} (${Math.round((Date.now() - at) / 1000)} s old)`)
+      }
+      logger.info(`[Recordist] booth queue copies loaded in ${Date.now() - t0} ms: ${seeded.join(', ') || 'none'}`)
+    }, (e) => logger.warn(`[Recordist] booth queue copies not loaded: ${e.message}`))
+  }
   if (recentBoothVoices) {
     const w = setTimeout(async () => {
       for (const voiceId of recentBoothVoices.list()) {

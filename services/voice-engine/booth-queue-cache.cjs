@@ -37,8 +37,11 @@
 const FRESH_MS = 60_000
 const STALE_MS = 15 * 60_000
 const MAX_ENTRIES = 64
+// A copy loaded from disk after a restart is served stale for longer than STALE_MS (cs #455·AO):
+// it is the only copy there is, the page reads again behind it, and the boot warm rebuilds it.
+const SAVED_STALE_MS = 12 * 60 * 60_000
 
-function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntries = MAX_ENTRIES, now = () => Date.now(), inHuman = () => false } = {}) {
+function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, savedStaleMs = SAVED_STALE_MS, maxEntries = MAX_ENTRIES, now = () => Date.now(), inHuman = () => false, onStored = null } = {}) {
   const entries = new Map() // key -> { promise, value, at, language, voiceIds, generation }
   let generation = 0
 
@@ -48,7 +51,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
     const prev = entries.get(key)
     // Keep serving the previous value (if any) to allowStale callers while this one builds.
     // ...marked dirty, so a failed rebuild never turns the old value back into a fresh one.
-    if (prev && prev.value) { entry.value = prev.value; entry.at = prev.at; entry.language = prev.language; entry.voiceIds = prev.voiceIds; entry.dirty = true }
+    if (prev && prev.value) { entry.value = prev.value; entry.at = prev.at; entry.language = prev.language; entry.voiceIds = prev.voiceIds; entry.dirty = true; entry.saved = !!prev.saved }
     entry.promise = Promise.resolve().then(build).then((value) => {
       // An invalidation that landed mid-build replaced or removed this entry: the value is
       // handed to its own caller, never stored.
@@ -58,8 +61,10 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
         entry.building = false
         entry.dirty = !!entry.dirtyOnArrival // a write landed mid-build: stored, but never fresh
         entry.dirtyOnArrival = false
+        entry.saved = false
         entry.language = (value && value.recordist && value.recordist.language) || null
         entry.voiceIds = [key, ...((value && value.recordist && value.recordist.spellings) || []), value && value.recordist && value.recordist.voiceId].filter(Boolean)
+        if (value && onStored) { try { onStored(key, value, entry.at) } catch { /* a copy not saved costs nothing now */ } }
       }
       return value
     }, (err) => {
@@ -82,7 +87,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
     const hit = entries.get(key)
     const t = now()
     if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at }
-    if (hit && hit.value && allowStale && t - hit.at < staleMs) {
+    if (hit && hit.value && allowStale && t - hit.at < (hit.saved ? savedStaleMs : staleMs)) {
       if (!hit.building) start(key, build).promise.catch(() => {})
       return { value: hit.value, fresh: false, ageMs: t - hit.at }
     }
@@ -118,7 +123,20 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
   function markDirty(key, e) {
     if (e.building) { e.dirtyOnArrival = true; if (e.value) e.dirty = true; return }
     if (!e.value) { entries.delete(key); return }
-    entries.set(key, { promise: null, value: e.value, at: e.at, language: e.language, voiceIds: e.voiceIds, generation: ++generation, building: false, dirty: true })
+    entries.set(key, { promise: null, value: e.value, at: e.at, language: e.language, voiceIds: e.voiceIds, generation: ++generation, building: false, dirty: true, saved: !!e.saved })
+  }
+
+  /**
+   * A COPY SAVED BEFORE A RESTART (cs #455·AO, booth-queue-saved.cjs): held DIRTY — served at
+   * once to an allowStale caller, marked fresh:false, never as fresh — for up to savedStaleMs
+   * from when it was built, so the first read after a restart is not a cold build. Never
+   * replaces an entry this process already has.
+   */
+  function seed(key, value, at) {
+    if (!value || entries.has(key) || entries.size >= maxEntries) return false
+    const voiceIds = [key, ...((value.recordist && value.recordist.spellings) || []), value.recordist && value.recordist.voiceId].filter(Boolean)
+    entries.set(key, { promise: null, value, at, language: (value.recordist && value.recordist.language) || null, voiceIds, generation: ++generation, building: false, dirty: true, saved: true })
+    return true
   }
 
   /** Mark every entry for this voice id dirty (any spelling it was asked or resolved under). */
@@ -131,7 +149,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
     for (const [key, e] of [...entries]) if (!language || !e.language || e.language === language) markDirty(key, e)
   }
 
-  return { get, peekFresh, invalidateVoice, invalidateLanguage, size: () => entries.size }
+  return { get, peekFresh, invalidateVoice, invalidateLanguage, seed, size: () => entries.size }
 }
 
-module.exports = { createBoothQueueCache, FRESH_MS, STALE_MS }
+module.exports = { createBoothQueueCache, FRESH_MS, STALE_MS, SAVED_STALE_MS }
