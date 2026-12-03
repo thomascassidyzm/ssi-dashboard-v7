@@ -60,6 +60,16 @@ function toWordTimingsColumn(t) {
   return wordTimingsFromCartesia({ words: t.words, start: t.starts, end: t.ends })
 }
 
+/**
+ * The same timings after `seconds` of silence was put in FRONT of the clip (a re-record's lead-in pad, cs #220·AO):
+ * every start and end moves later by that much. Anything that is not the contract shape comes back unchanged.
+ */
+function shiftWordTimings(t, seconds) {
+  const d = Number(seconds)
+  if (!t || typeof t !== 'object' || !Array.isArray(t.starts) || !Array.isArray(t.ends) || !Number.isFinite(d) || d === 0) return t
+  return { ...t, starts: t.starts.map(x => round3(Number(x) + d)), ends: t.ends.map(x => round3(Number(x) + d)) }
+}
+
 function round3(x) { return Math.round(x * 1000) / 1000 }
 
-module.exports = { WORD_TIMINGS_SOURCE_CARTESIA, wordTimingsFromCartesia, toWordTimingsColumn }
+module.exports = { WORD_TIMINGS_SOURCE_CARTESIA, wordTimingsFromCartesia, toWordTimingsColumn, shiftWordTimings }
