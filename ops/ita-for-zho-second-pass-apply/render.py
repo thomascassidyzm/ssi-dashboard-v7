@@ -6,6 +6,10 @@ A refusal is recorded and never retried."""
 import json, sys, urllib.request
 dry = sys.argv[1] == 'dry'
 items = json.load(open('items.json'))
+# refused in the dry run (EXISTS_IN_LANGUAGE: the words exist in zho only in other voices; a Cartesia take needs a re-record
+# grant) — the refusal is the answer, never retried: these slots stay SILENT and are named in the results.
+REFUSED = {('S0041L01', 'known'), ('S0254L01', 'known')}
+items = [i for i in items if (i.get('legoId') or i.get('phraseId'), i['role']) not in REFUSED]
 out = open('dryrun.jsonl' if dry else 'renders.jsonl', 'a')
 tot = 0
 for it in items:
