@@ -1,0 +1,165 @@
+{
+ "status": 200,
+ "request": {
+  "ops": [
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "spa_mx_for_eng:S0095L03U01",
+    "slot": "known",
+    "audio_id": "cc837674-bd38-447f-9822-12dfc8cf4d7e"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "spa_mx_for_eng:S0095L03U07",
+    "slot": "known",
+    "audio_id": "ad9fefb0-07bd-4b48-ab16-65128566ec3d"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "spa_mx_for_eng:S0095L04U12",
+    "slot": "known",
+    "audio_id": "4bb463a8-92ed-4bc7-8eba-25a0162bc02f"
+   }
+  ],
+  "apply": false,
+  "reason": "kai: link 3 silent known clips, Kai YES 3 Dec 10:41Z (cs #323)"
+ },
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0095L03U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0095L03U01",
+     "seed_number": 95,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I can go by bus",
+     "target_text": "puedo ir en el camión",
+     "target1_audio_id": "f3552356-6958-4891-be8d-3140ca380efb",
+     "target2_audio_id": "5c9878e1-c79a-4d1e-bcf8-a856a856a83c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0095L03U01",
+     "seed_number": 95,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "cc837674-bd38-447f-9822-12dfc8cf4d7e",
+     "known_text": "I can go by bus",
+     "target_text": "puedo ir en el camión",
+     "target1_audio_id": "f3552356-6958-4891-be8d-3140ca380efb",
+     "target2_audio_id": "5c9878e1-c79a-4d1e-bcf8-a856a856a83c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0095L03U07"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0095L03U07",
+     "seed_number": 95,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "do you want to go home by bus?",
+     "target_text": "¿quieres ir a casa en el camión?",
+     "target1_audio_id": "1cb9a456-069d-4ce0-a650-04b3562f7d53",
+     "target2_audio_id": "801c455b-c49c-4b2f-a5c0-c361ca50a079",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0095L03U07",
+     "seed_number": 95,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "ad9fefb0-07bd-4b48-ab16-65128566ec3d",
+     "known_text": "do you want to go home by bus?",
+     "target_text": "¿quieres ir a casa en el camión?",
+     "target1_audio_id": "1cb9a456-069d-4ce0-a650-04b3562f7d53",
+     "target2_audio_id": "801c455b-c49c-4b2f-a5c0-c361ca50a079",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0095L04U12"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0095L04U12",
+     "seed_number": 95,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I think I'm going to go on the next bus",
+     "target_text": "creo que voy a ir en el próximo camión",
+     "target1_audio_id": "c2f2b98f-9e01-4f86-bc3a-b18f6abcc0af",
+     "target2_audio_id": "3cbb0a14-c15e-4aa6-bb87-d7872d0c1bef",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0095L04U12",
+     "seed_number": 95,
+     "lego_index": 4,
+     "lego_id": null,
+     "known_audio_id": "4bb463a8-92ed-4bc7-8eba-25a0162bc02f",
+     "known_text": "I think I'm going to go on the next bus",
+     "target_text": "creo que voy a ir en el próximo camión",
+     "target1_audio_id": "c2f2b98f-9e01-4f86-bc3a-b18f6abcc0af",
+     "target2_audio_id": "3cbb0a14-c15e-4aa6-bb87-d7872d0c1bef",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0095L04U12",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0095L03U07",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0095L03U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
