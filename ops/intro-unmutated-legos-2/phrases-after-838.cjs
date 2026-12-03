@@ -31,6 +31,9 @@ const OUT = path.dirname(__filename);
 const apply = process.argv.includes('--apply');
 const verify = process.argv.includes('--verify');
 const forceAll = process.argv.includes('--include-nulling'); // never used without Aran's side saying so
+// --course <code>: run one course only. Once a course's rows are all applied its batch would be empty, which
+// edit-batch refuses ("ops" must be non-empty), aborting the run before the next course (#352: South held rows).
+const onlyCourse = process.argv.includes('--course') ? process.argv[process.argv.indexOf('--course') + 1] : null;
 
 // phrase id suffix: [old head, new head]
 const LIST = {
@@ -155,6 +158,7 @@ async function runCourse(c) {
 
 (async () => {
   let fail = 0;
-  for (const c of Object.keys(LIST)) fail += await runCourse(c);
+  if (onlyCourse && !LIST[onlyCourse]) throw new Error(`--course ${onlyCourse}: not on the list`);
+  for (const c of Object.keys(LIST)) if (!onlyCourse || c === onlyCourse) fail += await runCourse(c);
   process.exit(fail ? 2 : 0);
 })().catch((e) => { console.error(e.message); process.exit(1); });
