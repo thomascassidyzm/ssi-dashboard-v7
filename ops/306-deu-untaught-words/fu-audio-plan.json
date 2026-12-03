@@ -1,225 +1,235 @@
 {
- "rows": [
-  {
-   "id": "S0657L01U01",
-   "phrase_id": "deu_for_eng:S0657L01U01",
-   "action": "R",
-   "after": {
-    "known": "do you all do it today?",
-    "target": "macht ihr das heute?"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L01B03",
-   "phrase_id": "deu_for_eng:S0657L01B03",
-   "action": "R",
-   "after": {
-    "known": "I also asked if you all try it",
-    "target": "ich habe auch gefragt, ob ihr das versucht"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0098L03U02",
-   "phrase_id": "deu_for_eng:S0098L03U02",
-   "action": "R",
-   "after": {
-    "known": "I want to play something else",
-    "target": "Ich will etwas anderes spielen"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0098L03U03",
-   "phrase_id": "deu_for_eng:S0098L03U03",
-   "action": "R",
-   "after": {
-    "known": "we need something else today",
-    "target": "Wir brauchen heute etwas anderes"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0098L03U04",
-   "phrase_id": "deu_for_eng:S0098L03U04",
-   "action": "R",
-   "after": {
-    "known": "can you say something else?",
-    "target": "Kannst du etwas anderes sagen?"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0098L03U05",
-   "phrase_id": "deu_for_eng:S0098L03U05",
-   "action": "R",
-   "after": {
-    "known": "I want to do something else tomorrow",
-    "target": "Ich will morgen etwas anderes machen"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L03B01",
-   "phrase_id": "deu_for_eng:S0657L03B01",
-   "action": "R",
-   "after": {
-    "known": "how do you all feel",
-    "target": "wie fühlt ihr euch"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L03B02",
-   "phrase_id": "deu_for_eng:S0657L03B02",
-   "action": "R",
-   "after": {
-    "known": "how do you all feel today?",
-    "target": "wie fühlt ihr euch heute?"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L03B03",
-   "phrase_id": "deu_for_eng:S0657L03B03",
-   "action": "R",
-   "after": {
-    "known": "how do you all feel now?",
-    "target": "wie fühlt ihr euch jetzt?"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L03U02",
-   "phrase_id": "deu_for_eng:S0657L03U02",
-   "action": "R",
-   "after": {
-    "known": "I also asked how you all feel",
-    "target": "ich habe auch gefragt, wie ihr euch fühlt"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L03U03",
-   "phrase_id": "deu_for_eng:S0657L03U03",
-   "action": "R",
-   "after": {
-    "known": "she asked how you all feel today",
-    "target": "sie hat gefragt, wie ihr euch heute fühlt"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L03U04",
-   "phrase_id": "deu_for_eng:S0657L03U04",
-   "action": "R",
-   "after": {
-    "known": "how do you all feel after work?",
-    "target": "wie fühlt ihr euch nach der Arbeit?"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L03U05",
-   "phrase_id": "deu_for_eng:S0657L03U05",
-   "action": "R",
-   "after": {
-    "known": "he wants to know how you all feel",
-    "target": "er will wissen, wie ihr euch fühlt"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0657L03U06",
-   "phrase_id": "deu_for_eng:S0657L03U06",
-   "action": "R",
-   "after": {
-    "known": "how do you all feel at home?",
-    "target": "wie fühlt ihr euch zu Hause?"
-   },
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2"
-   ]
-  }
- ],
- "new_legos": [
-  {
-   "lego_id": "S0657L03",
-   "known": "how do you all feel",
-   "target": "wie fühlt ihr euch",
-   "intro": "The German for: 'how do you all feel', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
-   "clips_needed": [
-    "known",
-    "target1",
-    "target2",
-    "presentation"
-   ],
-   "rows": []
-  },
-  {
-   "lego_id": "S0098L03",
-   "known": "something else",
-   "target": "etwas anderes",
-   "intro": "The German for: 'something else', as in — 'I should consider playing something else', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
-   "clips_needed": [
-    "presentation"
-   ],
-   "rows": []
-  }
- ]
+  "rows": [
+    {
+      "id": "S0657L01U01",
+      "phrase_id": "deu_for_eng:S0657L01U01",
+      "action": "R",
+      "after": {
+        "known": "do you all do it today?",
+        "target": "macht ihr das heute?"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L01B03",
+      "phrase_id": "deu_for_eng:S0657L01B03",
+      "action": "R",
+      "after": {
+        "known": "I also asked if you all try it",
+        "target": "ich habe auch gefragt, ob ihr das versucht"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0098L03U02",
+      "phrase_id": "deu_for_eng:S0098L03U02",
+      "action": "R",
+      "after": {
+        "known": "I want to play something else",
+        "target": "Ich will etwas anderes spielen"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0098L03U03",
+      "phrase_id": "deu_for_eng:S0098L03U03",
+      "action": "R",
+      "after": {
+        "known": "we need something else today",
+        "target": "Wir brauchen heute etwas anderes"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0098L03U04",
+      "phrase_id": "deu_for_eng:S0098L03U04",
+      "action": "R",
+      "after": {
+        "known": "can you say something else?",
+        "target": "Kannst du etwas anderes sagen?"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0098L03U05",
+      "phrase_id": "deu_for_eng:S0098L03U05",
+      "action": "R",
+      "after": {
+        "known": "I want to do something else tomorrow",
+        "target": "Ich will morgen etwas anderes machen"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L03B01",
+      "phrase_id": "deu_for_eng:S0657L03B01",
+      "action": "R",
+      "after": {
+        "known": "how do you all feel",
+        "target": "wie fühlt ihr euch"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L03B02",
+      "phrase_id": "deu_for_eng:S0657L03B02",
+      "action": "R",
+      "after": {
+        "known": "how do you all feel today?",
+        "target": "wie fühlt ihr euch heute?"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L03B03",
+      "phrase_id": "deu_for_eng:S0657L03B03",
+      "action": "R",
+      "after": {
+        "known": "how do you all feel now?",
+        "target": "wie fühlt ihr euch jetzt?"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L03U02",
+      "phrase_id": "deu_for_eng:S0657L03U02",
+      "action": "R",
+      "after": {
+        "known": "I also asked how you all feel",
+        "target": "ich habe auch gefragt, wie ihr euch fühlt"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L03U03",
+      "phrase_id": "deu_for_eng:S0657L03U03",
+      "action": "R",
+      "after": {
+        "known": "she asked how you all feel today",
+        "target": "sie hat gefragt, wie ihr euch heute fühlt"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L03U04",
+      "phrase_id": "deu_for_eng:S0657L03U04",
+      "action": "R",
+      "after": {
+        "known": "how do you all feel after work?",
+        "target": "wie fühlt ihr euch nach der Arbeit?"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L03U05",
+      "phrase_id": "deu_for_eng:S0657L03U05",
+      "action": "R",
+      "after": {
+        "known": "he wants to know how you all feel",
+        "target": "er will wissen, wie ihr euch fühlt"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    },
+    {
+      "id": "S0657L03U06",
+      "phrase_id": "deu_for_eng:S0657L03U06",
+      "action": "R",
+      "after": {
+        "known": "how do you all feel at home?",
+        "target": "wie fühlt ihr euch zu Hause?"
+      },
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2"
+      ]
+    }
+  ],
+  "new_legos": [
+    {
+      "lego_id": "S0657L03",
+      "known": "how do you all feel",
+      "target": "wie fühlt ihr euch",
+      "intro": "The German for: 'how do you all feel', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+      "clips_needed": [
+        "known",
+        "target1",
+        "target2",
+        "presentation"
+      ],
+      "rows": []
+    },
+    {
+      "lego_id": "S0098L03",
+      "known": "something else",
+      "target": "etwas anderes",
+      "intro": "The German for: 'something else', as in — 'I should consider playing something else', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+      "clips_needed": [
+        "presentation"
+      ],
+      "rows": []
+    },
+    {
+      "lego_id": "S0613L03",
+      "known": "there",
+      "target": "dort",
+      "intro": "The German for: 'there', as in — 'we would have bought a house there', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+      "clips_needed": [
+        "presentation"
+      ],
+      "rows": []
+    }
+  ]
 }

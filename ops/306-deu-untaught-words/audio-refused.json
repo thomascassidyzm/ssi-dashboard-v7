@@ -1,0 +1,12 @@
+{
+ "chars": 15555,
+ "needs": 422,
+ "refused": [
+  {
+   "key": "presentation|The German for: 'there', as in — 'we would have bought a house there', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+   "status": 403,
+   "code": "VOICE_POLICY",
+   "error": "deu_for_eng presentation is cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9 by resolveVoice rule intro-tom006; 71a7ad14-091c-4e8e-a314-022ece01c121 refused — voices are never hand-picked (tools/audio/voice-audit.cjs moves slots)"
+  }
+ ]
+}
