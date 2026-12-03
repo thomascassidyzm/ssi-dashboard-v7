@@ -22,6 +22,14 @@ STATUS 3 Dec 2026 (cs #404·AO, Kai seat): NOT RUN — 0 characters spent, 0 lin
   {known_audio_id}} is dry-run, then applied. Every line waits on Popty's load gate (GET :3470/health dbLoadGate.level
   green). The 17,500 ceiling is recomputed with the new words. The 14 SOUTH items (cym_s_for_eng) are not this runner's.
 
+STATUS 3 Dec 2026 15:58-15:59Z (cs #443·AO, Kai seat): --go RAN ONCE (Popty main d0119c206, no render dry runs) and STOPPED
+  at the first reworded line. 36/234 linked in the right stand-in voice (18 Rhys, 18 Gwen; 34 library hits + 2 renders,
+  86 chars; SC01-F03-S04 now has a clip). 198 still hold the old clone clip, 0 of the 14 rewordings applied.
+  STOP: SC02-F01-S01's render answered source library, clip d12df9e2-311a-40c4-b105-45723745a63a, with NO voiceId — every
+  answer this run carried voiceId null (rendered ones too), so the reworded branch (needs the answer's voiceId) can never
+  pass. Not linked. Its voice is unproven: link-clip refuses TEXT_MISMATCH before naming a voice, and pod.line.words
+  accepts the side's CURRENT voice (the old clone), so neither is a sex check. Fix needed before any rerun; log run.jsonl.
+
 Order:
  0. Wait until job #893·AN (recast WORDING, Aran approved 62 items on /d/86119c23) has landed. The runner prints the lines
     whose English changed since baseline-2026-12-02.json; "NONE" means it has not landed — do not --go.
