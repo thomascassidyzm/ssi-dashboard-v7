@@ -44,6 +44,32 @@ const italianModel = (prompt) => {
 beforeEach(() => { prompts = []; reply = italianModel })
 
 describe('ensureExpansionForText', () => {
+  // #199 → #216: a missing-English hold must not depend on the model proposing
+  // a change. Exercise the real expander and render prep; only I/O is faked.
+  it.each(['pronta', 'pronto'])('holds before English rows exist when the female model returns %s', async (femaleReply) => {
+    const { speakerForm } = require('./shared/render-gender-prep.cjs')
+    const db = fakeDb()
+    reply = (prompt) => JSON.stringify({
+      results: [{ i: 1, t: /female speaker/.test(prompt) ? femaleReply : 'pronto' }],
+    })
+    let ensured
+    const rendering = speakerForm(
+      { courseCode: 'ita_for_eng', text: 'pronto', role: 'target1' },
+      { language: 'ita' },
+      {
+        genderRow: async () => null,
+        ensureGender: async ({ courseCode, text, ...opts }) => {
+          ensured = await svc.ensureExpansionForText(courseCode, text, db, opts)
+          return ensured
+        },
+      },
+    )
+    await expect.soft(rendering).rejects.toMatchObject({ status: 409, code: 'GENDER_PREP_NO_KNOWN' })
+    expect(ensured.status).toBe('needs-known')
+    expect(db.upserts).toEqual([])
+    expect(db.rows).toEqual([])
+  })
+
   it('an edited phrase text gets a NEW expansion row for its new wording (the row from the old wording is left alone)', async () => {
     const old = { course_code: 'ita_for_eng', original_text: 'sono stanco oggi', language: 'ita', text_side: 'target', expanded_f: 'sono stanca oggi', expanded_m: null }
     const db = fakeDb({ rows: [old] })
