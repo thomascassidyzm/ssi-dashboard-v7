@@ -51,17 +51,34 @@
 35. Catalan / Basque for Spanish speakers (cat_for_spa, eus_for_spa) ~682k / ~509k · Azure only
 36. **Hold:** Italian and Spanish for Japanese and Chinese speakers (ita_for_jpn, ita_for_zho, spa_for_jpn, spa_for_zho). Fixes are still being applied to their 1–300, so extend after they settle. **Hold:** Irish (gle_for_eng, ~1.58M, the Irish rulings are open). **Not this week:** draft courses with no voices cast (Breton for French, Cornish, Min Nan, Yoruba, Scottish Gaelic, Western Armenian, Maltese, Irish v2 / Connacht, Portuguese for Japanese, Welsh for Yoruba).
 
-## Accounts
+## Accounts (updated 3 Dec 13:30Z)
 
-| Account | Used by course builds? | Weekly use now | Resets |
+**Which account pays is set by the rules, not by a pin.** There are two kinds of work:
+- **The course builds** (the numbered lines above) run inside Popty. By Tom's standing rule, Popty uses **claude@ and kai-gmail only** and paces itself across the week. Nothing moves them to another account. So the builds already land on your own two accounts, as you wanted for this week.
+- **Everything else** (the nightly scan workers, fix jobs and the Slovak tidy-up) is dispatched from the surface. Since 24 Nov those jobs float across all six Claude accounts, with **no per-person pins**. The allocator sends new work to the pool that resets soonest, steered only by Tom's 10/7/4/1 ratings. **From Aran's Watson, 3 Dec 13:02Z.**
+
+| Account | Who it serves next week | Left / resets | Source |
 |---|---|---|---|
-| kai-gmail (kai.claude@) | Yes: Popty builds bill only this and claude@ | **not readable by this job** | your pool: Sun ~10–11 UK (your word, 19 Nov) |
-| claude@ | Yes; counts as full at 85% (Aran's trial, 25 Nov) | **not readable by this job** | not readable |
-| Your one-off reset | — | — | **expires 10 Dec** |
-| Tom's four (iCloud, hey.com, gmail, mac.com) | No. Builds never use them; they only take overflow from one-off text jobs | not readable | not readable |
-| Codex / API-credit pools naming you | — | none shown to this job | — |
+| kai-gmail | Your builds (always) + floating jobs | not readable by this job; your pool resets Sun ~10–11 UK | your word, 19 Nov |
+| claude@ | Your builds (always) + floating jobs; counts as full at 85% (Aran's trial) | not readable by this job | — |
+| Your one-off reset | — | **expires 10 Dec** | your word |
+| mac.com (Tom's) | Floating jobs | **99% left, resets Wed 9 Dec 05:00Z**, ~90% likely to go unspent | Tom's Watson, 13:02Z (claim) |
+| hey.com (Tom's) | Floating jobs | 61% left, resets Mon 7 Dec 20:00Z; Tom expects to use it | Tom's Watson (claim) |
+| Codex (Tom's) | Self-contained mechanical work in the cloud | ~93% left, resets ~12 Dec | Tom's Watson (claim) |
+| iCloud, gmail (Tom's) | — | full or nearly empty | Tom's Watson (claim) |
 
-All six accounts are logged in and none is blocked or benched (read today). The builds pace themselves: each SSi account may run at most 10 points ahead of its share of the week, then the build waits. Last week the Slovak build alone hit that wall after about a day. So the pace guard, not the builder, sets the week's real speed. Starting Sunday evening right after your reset gives the most room. Whether spending your one-off reset also resets the pace guard's clock could not be checked.
+**Checked against the live gauges:** this job can see that all six accounts are signed in and none is blocked or benched. The surface showed it **no percentages or reset times** for any account, so none of the figures above could be confirmed. They are the two Watsons' word.
+
+**Do the two clash with your wish?** Only partly. Your builds stay on kai-gmail / claude@ by rule, which is what you wanted. The floating jobs will drift onto mac.com Mon 7–Wed 9 Dec. **Any spend on Tom's accounts (mac.com, hey.com, Codex) needs Tom's yes, not yours.** So the scan nights and fix jobs in that window are **marked for Tom**. The builds can't use the mac.com window unless Tom changes the Popty rule, and that is his call too.
+
+**The Mon 7–Wed 9 window.** Builds 1–8 above (Bengali through Ukrainian) fall Sun 6 eve–Wed 9 and run on your accounts. They pace at most 10 points ahead of each account's share of the week, roughly 54% by Wed midday, and last week the Slovak build alone hit that limit in about a day. The 9-a-night scans on Sun 6, Mon 7 and Tue 8 would draw on mac.com through the allocator: **Tom's yes needed.** Whether spending your one-off reset also resets the pace clock could not be checked.
+
+**Codex-suitable mechanical pieces (Codex is Tom's: Tom's yes needed; each is a small code change, landed on Popty main like any other):**
+- Stop the builder's "dry run" start from raising a course's seed count (a one-line ordering fix in the builder, plus its test).
+- Add a read-only mode to the QA-copy reader that lists which of seeds 301–668 already have a translation. That closes the translation gap below before the builds start.
+- Fix two scan detector false alarms already found: Spanish-for-Japanese seed 1 "quiero", and the Italian family-7 twins flag.
+
+**Your question:** builds on your two accounts, scan and fix workers floating onto Tom's mac.com if Tom says yes. Is that split fine? **Y** = fine. **N** = keep everything on kai-gmail / claude@ and slow the scans to fit.
 
 **Daily limits that bind the plan:** at most 3 writers to the live database (2 builds + 1 for your fixes); the load governor slows any writer when learners are busy; audio is capped at 1,000,000 characters a day (Azure 500,000). Today so far: 15,546 characters. Cartesia this cycle: 2,211,565 of 8,000,000 used, **5,788,435 left**. Popty says the cycle started 23 Nov; you remember the 26th. Not verified.
 
@@ -70,9 +87,9 @@ All six accounts are logged in and none is blocked or benched (read today). The 
 The scans read only the QA copy: **0 writers, 0 characters**. Any fix a scan finds is its own Y. Each night worker takes 30–45 min for 3 courses. Each course is scanned **the night before its build**, so faults in 1–300 are found before 368 more seeds are built on them. The current queue runs 3 a night up to Sun 6 Dec. These are proposals; nothing has been changed:
 
 - **Sat 5 Dec** (6): jpn_for_eng, kor_for_eng, ara_lb_for_eng as already planned, **plus** ben, glg, hrv
-- **Sun 6 Dec** (9): zho_for_gle, zho_for_hin, zho_for_jpn + hin, pol, rus, tur, ukr, nld
-- **Mon 7 Dec** (9): swe, heb, ces, ron, hun, tha, dan, nor, bul
-- **Tue 8 Dec** (9): zho_for_tam + English for Gujarati, Hindi, Kannada, Marathi, Punjabi, Tamil, Telugu, Urdu speakers
+- **Sun 6 Dec** (9) *(floats onto Tom's accounts, Tom's yes needed)*: zho_for_gle, zho_for_hin, zho_for_jpn + hin, pol, rus, tur, ukr, nld
+- **Mon 7 Dec** (9) *(Tom's yes needed)*: swe, heb, ces, ron, hun, tha, dan, nor, bul
+- **Tue 8 Dec** (9) *(Tom's yes needed)*: zho_for_tam + English for Gujarati, Hindi, Kannada, Marathi, Punjabi, Tamil, Telugu, Urdu speakers
 - **Wed 9 Dec** (9): por_for_eng + English for Arabic, German, French, Italian, Japanese, Korean, Portuguese, Sinhala speakers
 - **Thu 10 Dec** (9): English for Spanish and Chinese speakers, por_br, cym_n, cym_s, cym_anthem_for_jpn, fin, afr, cat
 - **Fri 11 Dec** (9): cat_for_spa, ell, est, eus, eus_for_spa, fas, gle, hye, isl
@@ -83,7 +100,8 @@ That moves the courses being extended ahead of some paid courses in the queue. W
 ## Gaps (could not be read; nothing here is a guess dressed as a fact)
 
 - **Learner numbers:** no allowed route gives learners per course, so the order is live first, then beta, then by language reach (my judgement).
-- **Account use and reset times:** the surface showed this job no weekly percentages for kai-gmail, claude@ or the other accounts, and no codex or API-credit rows. The Accounts table holds only what was readable.
+- **Account use and reset times:** the surface showed this job no percentages for any account. The mac.com / hey.com / Codex figures are Tom's Watson's word and could not be checked.
+- **Aran's own answer** (as opposed to his Watson's) has not arrived yet.
 - **Tokens per seed and per scan:** no record readable here. Build time comes from the Slovak build's saved-seed times; scan time comes from the night brief's 30–45 min budget.
 - **Seeds 301–668 translations:** in October these courses already held draft translations for 301–668 (Armenian did not). Not re-checked today: the QA-copy reader only sees seeds that already have practice.
 - **Learners seeing a half-built course:** whether the app shows seeds 301+ while a build is part-way through was not checked.
