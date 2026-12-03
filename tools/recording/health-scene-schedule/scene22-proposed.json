@@ -1,0 +1,1364 @@
+{
+ "scene": 22,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene21-proposed.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC22-F01-S03",
+   "text": "'Ac dim ond prin dros y llinell' — 'ac' goes before a vowel; before 'dim' it is 'a'. The build uses 'A dim ond'. Propose the pod line read 'A dim ond prin dros y llinell…'."
+  },
+  {
+   "kind": "pod-text",
+   "line": "SC22-F01-S01",
+   "text": "'dewch i ni gadw golwg' (and SC22-F03-S01 'dewch i ni gadw golwg arno fo'): your scene 1 ruling teaches 'let's' = 'gadewch i ni'; scene 1 also kept 'dewch i ni gael' / 'dewch i ni ddechra' as spoken. Proposed here: 'dewch i ni' = let's, as the pod says. Say if you want 'gadewch i ni gadw golwg'."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "22.01",
+   "line": "SC22-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Mae'ch canlyniadau chi wedi dod yn ôl, ac mae'n dda gen i ddeud bod bob dim yn edrych yn normal.",
+   "en": "Your results have come back, and I'm pleased to say everything looks normal.",
+   "builds": [
+    {
+     "id": "22.01a",
+     "cy": "Mae'ch canlyniadau chi wedi dod yn ôl",
+     "en": "Your results have come back",
+     "pieces": [
+      {
+       "cy": "mae'ch canlyniadau chi",
+       "en": "your results",
+       "intro": "The Welsh for your results is mae'ch canlyniadau chi. Mae'ch canlyniadau chi."
+      },
+      {
+       "cy": "wedi",
+       "en": "have",
+       "note": "wedi = have (done)",
+       "intro": "The Welsh for have is wedi. Wedi."
+      },
+      {
+       "cy": "dod yn ôl",
+       "en": "come back",
+       "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl.",
+       "revisitOf": "21.01d",
+       "revisitScene": 21
+      }
+     ],
+     "chains": [
+      "your results have",
+      "your results have come back"
+     ]
+    },
+    {
+     "id": "22.01b",
+     "cy": "ac mae'n dda gen i ddeud",
+     "en": "and I'm pleased to say",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "introCy": "a",
+       "intro": "The Welsh for and is a. A.",
+       "revisitOf": "21.04a",
+       "revisitScene": 21
+      },
+      {
+       "cy": "mae'n dda gen i",
+       "en": "I'm pleased",
+       "note": "literally 'it is good with me'",
+       "intro": "The Welsh for I'm pleased is mae'n dda gen i. Mae'n dda gen i."
+      },
+      {
+       "cy": "ddeud",
+       "en": "say",
+       "introCy": "deud",
+       "intro": "The Welsh for say is deud. Deud.",
+       "revisitOf": "t06",
+       "revisitScene": 2,
+       "note": "deud softened after 'gen i'"
+      }
+     ],
+     "chains": [
+      "and I'm pleased",
+      "and I'm pleased to say"
+     ]
+    },
+    {
+     "id": "22.01c",
+     "cy": "bod bob dim yn edrych yn normal",
+     "en": "that everything looks normal",
+     "pieces": [
+      {
+       "cy": "bod bob dim",
+       "en": "that everything",
+       "intro": "The Welsh for that everything is bod bob dim. Bod bob dim."
+      },
+      {
+       "cy": "yn edrych",
+       "en": "looks",
+       "intro": "The Welsh for looks is yn edrych. Yn edrych."
+      },
+      {
+       "cy": "yn normal",
+       "en": "normal",
+       "intro": "The Welsh for normal is yn normal. Yn normal."
+      }
+     ],
+     "chains": [
+      "that everything looks",
+      "that everything looks normal"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds, at the comma and after 'ddeud'."
+   ]
+  },
+  {
+   "id": "22.02",
+   "line": "SC22-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Roedd eich siwgr gwaed chi braidd yn uchel, felly dewch i ni gadw golwg ar hynny.",
+   "en": "Your blood sugar was a bit high, so let's keep an eye on that.",
+   "builds": [
+    {
+     "id": "22.02a",
+     "cy": "roedd eich siwgr gwaed chi braidd yn uchel",
+     "en": "your blood sugar was a bit high",
+     "pieces": [
+      {
+       "cy": "roedd",
+       "en": "was",
+       "intro": "The Welsh for was is roedd. Roedd."
+      },
+      {
+       "cy": "eich siwgr gwaed chi",
+       "en": "your blood sugar",
+       "note": "like scene 1's 'pwysau gwaed chi': eich … chi wraps the noun",
+       "intro": "The Welsh for your blood sugar is eich siwgr gwaed chi. Eich siwgr gwaed chi."
+      },
+      {
+       "cy": "braidd",
+       "en": "a bit",
+       "intro": "The Welsh for a bit is braidd. Braidd."
+      },
+      {
+       "cy": "yn uchel",
+       "en": "high",
+       "intro": "The Welsh for high is yn uchel. Yn uchel."
+      }
+     ],
+     "chains": [
+      "your blood sugar was",
+      "your blood sugar was a bit",
+      "your blood sugar was a bit high"
+     ]
+    },
+    {
+     "id": "22.02b",
+     "cy": "felly dewch i ni gadw golwg ar hynny",
+     "en": "so let's keep an eye on that",
+     "pieces": [
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dewch i ni gadw golwg",
+       "en": "let's keep an eye",
+       "note": "kept whole: the pod says 'dewch i ni', and scene 1 teaches 'let's' alone as 'gadewch i ni' (see the flag); 'gadw' is cadw softened after 'i ni'",
+       "intro": "The Welsh for let's keep an eye is dewch i ni gadw golwg. Dewch i ni gadw golwg."
+      },
+      {
+       "cy": "ar hynny",
+       "en": "on that",
+       "intro": "The Welsh for on that is ar hynny. Ar hynny."
+      }
+     ],
+     "chains": [
+      "so let's keep an eye",
+      "so let's keep an eye on that"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma."
+   ]
+  },
+  {
+   "id": "22.03",
+   "line": "SC22-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Mae o'n newyddion da, ydy.",
+   "en": "It is good news, yes.",
+   "builds": [
+    {
+     "id": "22.03a",
+     "cy": "Mae o'n newyddion da, ydy",
+     "en": "It is good news, yes",
+     "pieces": [
+      {
+       "cy": "mae o'n",
+       "en": "it's",
+       "introCy": "mae o",
+       "intro": "The Welsh for it's is mae o. Mae o.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "newyddion",
+       "en": "news",
+       "intro": "The Welsh for news is newyddion. Newyddion."
+      },
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "ydy",
+       "en": "yes, it is",
+       "note": "Welsh answers with the verb: 'ydy' = yes, it is",
+       "intro": "The Welsh for yes, it is is ydy. Ydy."
+      }
+     ],
+     "chains": [
+      "it's news",
+      "it's good news",
+      "it's good news, yes"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "22.04",
+   "line": "SC22-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Ac dim ond prin dros y llinell mae'r siwgr — meddyliwch amdano fo fel rhybudd, ymhell cyn unrhyw ddiagnosis.",
+   "en": "And the sugar is only just over the line: think of it as a warning, well before any diagnosis.",
+   "builds": [
+    {
+     "id": "22.04a",
+     "cy": "Ac dim ond prin dros y llinell mae'r siwgr",
+     "en": "And the sugar is only just over the line",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "introCy": "a",
+       "intro": "The Welsh for and is a. A.",
+       "revisitOf": "21.04a",
+       "revisitScene": 21
+      },
+      {
+       "cy": "dim ond",
+       "en": "only",
+       "intro": "The Welsh for only is dim ond. Dim ond."
+      },
+      {
+       "cy": "prin dros y llinell",
+       "en": "just over the line",
+       "note": "prin = barely",
+       "intro": "The Welsh for just over the line is prin dros y llinell. Prin dros y llinell."
+      },
+      {
+       "cy": "mae'r siwgr",
+       "en": "the sugar is",
+       "intro": "The Welsh for the sugar is is mae'r siwgr. Mae'r siwgr."
+      }
+     ],
+     "chains": [
+      "and only",
+      "and only just over the line",
+      "and the sugar is only just over the line"
+     ]
+    },
+    {
+     "id": "22.04b",
+     "cy": "meddyliwch amdano fo fel rhybudd",
+     "en": "think of it as a warning",
+     "pieces": [
+      {
+       "cy": "meddyliwch amdano fo",
+       "en": "think of it",
+       "intro": "The Welsh for think of it is meddyliwch amdano fo. Meddyliwch amdano fo."
+      },
+      {
+       "cy": "fel rhybudd",
+       "en": "as a warning",
+       "intro": "The Welsh for as a warning is fel rhybudd. Fel rhybudd."
+      }
+     ],
+     "chains": [
+      "think of it as a warning"
+     ]
+    },
+    {
+     "id": "22.04c",
+     "cy": "ymhell cyn unrhyw ddiagnosis",
+     "en": "well before any diagnosis",
+     "pieces": [
+      {
+       "cy": "ymhell cyn",
+       "en": "well before",
+       "intro": "The Welsh for well before is ymhell cyn. Ymhell cyn."
+      },
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "ddiagnosis",
+       "en": "diagnosis",
+       "introCy": "diagnosis",
+       "note": "met as 'ddiagnosis' after 'unrhyw'",
+       "intro": "The Welsh for diagnosis is diagnosis. Diagnosis."
+      }
+     ],
+     "chains": [
+      "well before any",
+      "well before any diagnosis"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds, at the dash and the comma.",
+    "The build follows the pod's 'Ac dim ond'; see the pod-text flag ('a' before a consonant)."
+   ]
+  },
+  {
+   "id": "22.05",
+   "line": "SC22-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Mi fedrwch, yn hollol — mae'r rhan fwya o bobl ar y cam yma yn gneud.",
+   "en": "You can, absolutely: most people at this stage do.",
+   "builds": [
+    {
+     "id": "22.05a",
+     "cy": "Mi fedrwch, yn hollol",
+     "en": "You can, absolutely",
+     "pieces": [
+      {
+       "cy": "mi fedrwch",
+       "en": "you can",
+       "note": "the short answer: 'yes, you can'",
+       "intro": "The Welsh for you can is mi fedrwch. Mi fedrwch."
+      },
+      {
+       "cy": "yn hollol",
+       "en": "absolutely",
+       "intro": "The Welsh for absolutely is yn hollol. Yn hollol."
+      }
+     ],
+     "chains": [
+      "you can, absolutely"
+     ]
+    },
+    {
+     "id": "22.05b",
+     "cy": "mae'r rhan fwya o bobl ar y cam yma yn gneud",
+     "en": "most people at this stage do",
+     "pieces": [
+      {
+       "cy": "mae'r rhan fwya o bobl",
+       "en": "most people",
+       "intro": "The Welsh for most people is mae'r rhan fwya o bobl. Mae'r rhan fwya o bobl."
+      },
+      {
+       "cy": "ar y cam yma",
+       "en": "at this stage",
+       "intro": "The Welsh for at this stage is ar y cam yma. Ar y cam yma."
+      },
+      {
+       "cy": "yn gneud",
+       "en": "do",
+       "note": "short answer 'do', from gneud",
+       "intro": "The Welsh for do is yn gneud. Yn gneud."
+      }
+     ],
+     "chains": [
+      "most people at this stage",
+      "most people at this stage do"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "22.06",
+   "line": "SC22-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Torrwch y diodydd melys gynta — dyna'r fuddugoliaeth fwya un — ac mi wnawn ni ail-brofi ymhen tri mis.",
+   "en": "Cut the sugary drinks first, that's the single biggest win, and we'll re-test in three months.",
+   "builds": [
+    {
+     "id": "22.06a",
+     "cy": "Torrwch y diodydd melys gynta",
+     "en": "Cut the sugary drinks first",
+     "pieces": [
+      {
+       "cy": "torrwch",
+       "en": "cut",
+       "intro": "The Welsh for cut is torrwch. Torrwch."
+      },
+      {
+       "cy": "y diodydd melys",
+       "en": "the sugary drinks",
+       "intro": "The Welsh for the sugary drinks is y diodydd melys. Y diodydd melys."
+      },
+      {
+       "cy": "gynta",
+       "en": "first",
+       "introCy": "cynta",
+       "intro": "The Welsh for first is cynta. Cynta.",
+       "revisitOf": "s17",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "cut the sugary drinks",
+      "cut the sugary drinks first"
+     ]
+    },
+    {
+     "id": "22.06b",
+     "cy": "dyna'r fuddugoliaeth fwya un",
+     "en": "that's the single biggest win",
+     "pieces": [
+      {
+       "cy": "dyna'r",
+       "en": "that's the",
+       "intro": "The Welsh for that's the is dyna'r. Dyna'r."
+      },
+      {
+       "cy": "fuddugoliaeth",
+       "en": "win",
+       "introCy": "buddugoliaeth",
+       "note": "met as 'fuddugoliaeth' after 'y' (a feminine noun); introduced unmutated as 'buddugoliaeth'",
+       "intro": "The Welsh for win is buddugoliaeth. Buddugoliaeth."
+      },
+      {
+       "cy": "fwya un",
+       "en": "single biggest",
+       "intro": "The Welsh for single biggest is fwya un. Fwya un."
+      }
+     ],
+     "chains": [
+      "that's the win",
+      "that's the single biggest win"
+     ]
+    },
+    {
+     "id": "22.06c",
+     "cy": "ac mi wnawn ni ail-brofi ymhen tri mis",
+     "en": "and we'll re-test in three months",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "introCy": "a",
+       "intro": "The Welsh for and is a. A.",
+       "revisitOf": "21.04a",
+       "revisitScene": 21
+      },
+      {
+       "cy": "mi wnawn ni",
+       "en": "we'll",
+       "intro": "The Welsh for we'll is mi wnawn ni. Mi wnawn ni."
+      },
+      {
+       "cy": "ail-brofi",
+       "en": "re-test",
+       "intro": "The Welsh for re-test is ail-brofi. Ail-brofi."
+      },
+      {
+       "cy": "ymhen tri mis",
+       "en": "in three months",
+       "note": "ymhen = in (a time from now)",
+       "intro": "The Welsh for in three months is ymhen tri mis. Ymhen tri mis."
+      }
+     ],
+     "chains": [
+      "and we'll",
+      "and we'll re-test",
+      "and we'll re-test in three months"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds, at each dash.",
+    "'gynta' is scene 1's 'first' (cynta), met softened as in scene 1."
+   ]
+  },
+  {
+   "id": "22.07",
+   "line": "SC22-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Mae bob dim yn edrych yn normal, ond roedd eich siwgr gwaed chi braidd yn uchel.",
+   "en": "Everything looks normal, but your blood sugar was a bit high.",
+   "builds": [
+    {
+     "id": "22.07a",
+     "cy": "Mae bob dim yn edrych yn normal",
+     "en": "Everything looks normal",
+     "pieces": [
+      {
+       "cy": "mae bob dim yn edrych",
+       "en": "everything looks",
+       "note": "'bob dim' is scene 1's pob dim, softened as spoken after mae",
+       "intro": "The Welsh for everything looks is mae bob dim yn edrych. Mae bob dim yn edrych."
+      },
+      {
+       "cy": "yn normal",
+       "en": "normal",
+       "intro": "The Welsh for normal is yn normal. Yn normal."
+      }
+     ],
+     "chains": [
+      "everything looks normal"
+     ]
+    },
+    {
+     "id": "22.07b",
+     "cy": "ond roedd eich siwgr gwaed chi braidd yn uchel",
+     "en": "but your blood sugar was a bit high",
+     "pieces": [
+      {
+       "cy": "ond",
+       "en": "but",
+       "intro": "The Welsh for but is ond. Ond.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "roedd",
+       "en": "was",
+       "intro": "The Welsh for was is roedd. Roedd."
+      },
+      {
+       "cy": "eich siwgr gwaed chi",
+       "en": "your blood sugar",
+       "intro": "The Welsh for your blood sugar is eich siwgr gwaed chi. Eich siwgr gwaed chi."
+      },
+      {
+       "cy": "braidd",
+       "en": "a bit",
+       "intro": "The Welsh for a bit is braidd. Braidd."
+      },
+      {
+       "cy": "yn uchel",
+       "en": "high",
+       "intro": "The Welsh for high is yn uchel. Yn uchel."
+      }
+     ],
+     "chains": [
+      "but was",
+      "but your blood sugar was",
+      "but your blood sugar was a bit",
+      "but your blood sugar was a bit high"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "22.08",
+   "line": "SC22-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Pedwar deg wyth oedd o.",
+   "en": "It was forty-eight.",
+   "builds": [
+    {
+     "id": "22.08a",
+     "cy": "Pedwar deg wyth oedd o",
+     "en": "It was forty-eight",
+     "pieces": [
+      {
+       "cy": "pedwar deg wyth",
+       "en": "forty-eight",
+       "intro": "The Welsh for forty-eight is pedwar deg wyth. Pedwar deg wyth."
+      },
+      {
+       "cy": "oedd o",
+       "en": "it was",
+       "intro": "The Welsh for it was is oedd o. Oedd o."
+      }
+     ],
+     "chains": [
+      "it was forty-eight"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh puts the number first for emphasis."
+   ]
+  },
+  {
+   "id": "22.09",
+   "line": "SC22-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Dan ni'n licio o dan bedwar deg dau, ac mae diabetes yn dechra ar bedwar deg wyth — felly dach chi'n union ar y trothwy.",
+   "en": "We like under forty-two, and diabetes starts at forty-eight, so you're right on the threshold.",
+   "builds": [
+    {
+     "id": "22.09a",
+     "cy": "Dan ni'n licio o dan bedwar deg dau",
+     "en": "We like under forty-two",
+     "pieces": [
+      {
+       "cy": "dan ni'n licio",
+       "en": "we like",
+       "intro": "The Welsh for we like is dan ni'n licio. Dan ni'n licio."
+      },
+      {
+       "cy": "o dan",
+       "en": "under",
+       "intro": "The Welsh for under is o dan. O dan."
+      },
+      {
+       "cy": "bedwar deg dau",
+       "en": "forty-two",
+       "introCy": "pedwar deg dau",
+       "note": "met as 'bedwar' after 'o dan'; introduced unmutated",
+       "intro": "The Welsh for forty-two is pedwar deg dau. Pedwar deg dau."
+      }
+     ],
+     "chains": [
+      "we like under",
+      "we like under forty-two"
+     ]
+    },
+    {
+     "id": "22.09b",
+     "cy": "ac mae diabetes yn dechra ar bedwar deg wyth",
+     "en": "and diabetes starts at forty-eight",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "introCy": "a",
+       "intro": "The Welsh for and is a. A.",
+       "revisitOf": "21.04a",
+       "revisitScene": 21
+      },
+      {
+       "cy": "mae diabetes yn dechra",
+       "en": "diabetes starts",
+       "intro": "The Welsh for diabetes starts is mae diabetes yn dechra. Mae diabetes yn dechra."
+      },
+      {
+       "cy": "ar bedwar deg wyth",
+       "en": "at forty-eight",
+       "note": "ar softens pedwar to bedwar",
+       "intro": "The Welsh for at forty-eight is ar bedwar deg wyth. Ar bedwar deg wyth."
+      }
+     ],
+     "chains": [
+      "and diabetes starts",
+      "and diabetes starts at forty-eight"
+     ]
+    },
+    {
+     "id": "22.09c",
+     "cy": "felly dach chi'n union ar y trothwy",
+     "en": "so you're right on the threshold",
+     "pieces": [
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "'n union",
+       "en": "exactly",
+       "introCy": "yn union",
+       "intro": "The Welsh for exactly is yn union. Yn union.",
+       "revisitOf": "21.17c",
+       "revisitScene": 21,
+       "note": "'yn union' = exactly; the build says 'right on'"
+      },
+      {
+       "cy": "ar y trothwy",
+       "en": "on the threshold",
+       "intro": "The Welsh for on the threshold is ar y trothwy. Ar y trothwy."
+      }
+     ],
+     "chains": [
+      "so you are",
+      "so you're exactly",
+      "so you're right on the threshold"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds, at the comma and the dash."
+   ]
+  },
+  {
+   "id": "22.10",
+   "line": "SC22-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Sy'n gneud hwn yn union yr adeg i weithredu, tra mae hi'n dal yn hawdd.",
+   "en": "Which makes this exactly the time to act, while it's still easy.",
+   "builds": [
+    {
+     "id": "22.10a",
+     "cy": "Sy'n gneud hwn yn union yr adeg i weithredu",
+     "en": "Which makes this exactly the time to act",
+     "pieces": [
+      {
+       "cy": "sy'n gneud hwn",
+       "en": "which makes this",
+       "intro": "The Welsh for which makes this is sy'n gneud hwn. Sy'n gneud hwn."
+      },
+      {
+       "cy": "yn union",
+       "en": "exactly",
+       "intro": "The Welsh for exactly is yn union. Yn union.",
+       "revisitOf": "21.17c",
+       "revisitScene": 21
+      },
+      {
+       "cy": "yr adeg",
+       "en": "the time",
+       "intro": "The Welsh for the time is yr adeg. Yr adeg."
+      },
+      {
+       "cy": "i weithredu",
+       "en": "to act",
+       "note": "contains its trigger: i softens gweithredu",
+       "intro": "The Welsh for to act is i weithredu. I weithredu."
+      }
+     ],
+     "chains": [
+      "which makes this exactly",
+      "which makes this exactly the time",
+      "which makes this exactly the time to act"
+     ]
+    },
+    {
+     "id": "22.10b",
+     "cy": "tra mae hi'n dal yn hawdd",
+     "en": "while it's still easy",
+     "pieces": [
+      {
+       "cy": "tra",
+       "en": "while",
+       "intro": "The Welsh for while is tra. Tra."
+      },
+      {
+       "cy": "mae hi'n dal",
+       "en": "it's still",
+       "intro": "The Welsh for it's still is mae hi'n dal. Mae hi'n dal."
+      },
+      {
+       "cy": "yn hawdd",
+       "en": "easy",
+       "intro": "The Welsh for easy is yn hawdd. Yn hawdd."
+      }
+     ],
+     "chains": [
+      "while it's still",
+      "while it's still easy"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma."
+   ]
+  },
+  {
+   "id": "22.11",
+   "line": "SC22-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Mae'r rhan fwya o bobl ar y cam yma yn gneud.",
+   "en": "Most people at this stage do.",
+   "builds": [
+    {
+     "id": "22.11a",
+     "cy": "mae'r rhan fwya o bobl ar y cam yma yn gneud",
+     "en": "most people at this stage do",
+     "pieces": [
+      {
+       "cy": "mae'r rhan fwya o bobl",
+       "en": "most people",
+       "intro": "The Welsh for most people is mae'r rhan fwya o bobl. Mae'r rhan fwya o bobl."
+      },
+      {
+       "cy": "ar y cam yma",
+       "en": "at this stage",
+       "intro": "The Welsh for at this stage is ar y cam yma. Ar y cam yma."
+      },
+      {
+       "cy": "yn gneud",
+       "en": "do",
+       "note": "short answer 'do', from gneud",
+       "intro": "The Welsh for do is yn gneud. Yn gneud."
+      }
+     ],
+     "chains": [
+      "most people at this stage",
+      "most people at this stage do"
+     ],
+     "duplicateOf": "22.05b",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "22.12",
+   "line": "SC22-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Mi wna i ofyn i'r nyrs eich bwcio chi i mewn i'r clinig ffordd o fyw — help ymarferol; does 'na neb yn mynd i bregethu wrthach chi.",
+   "en": "I'll ask the nurse to book you into the lifestyle clinic: practical help; nobody's going to lecture you.",
+   "builds": [
+    {
+     "id": "22.12a",
+     "cy": "Mi wna i ofyn i'r nyrs eich bwcio chi",
+     "en": "I'll ask the nurse to book you",
+     "pieces": [
+      {
+       "cy": "mi wna i",
+       "en": "I'll",
+       "intro": "The Welsh for I'll is mi wna i. Mi wna i."
+      },
+      {
+       "cy": "ofyn",
+       "en": "ask",
+       "introCy": "gofyn",
+       "intro": "The Welsh for ask is gofyn. Gofyn.",
+       "revisitOf": "s01d",
+       "revisitScene": 1,
+       "note": "scene 1's 'gofyn', met as 'ofyn' after 'mi wna i'"
+      },
+      {
+       "cy": "i'r nyrs",
+       "en": "the nurse",
+       "intro": "The Welsh for the nurse is i'r nyrs. I'r nyrs."
+      },
+      {
+       "cy": "eich bwcio chi",
+       "en": "to book you",
+       "intro": "The Welsh for to book you is eich bwcio chi. Eich bwcio chi."
+      }
+     ],
+     "chains": [
+      "I'll ask",
+      "I'll ask the nurse",
+      "I'll ask the nurse to book you"
+     ]
+    },
+    {
+     "id": "22.12b",
+     "cy": "i mewn i'r clinig ffordd o fyw",
+     "en": "into the lifestyle clinic",
+     "pieces": [
+      {
+       "cy": "i mewn i'r clinig",
+       "en": "into the clinic",
+       "intro": "The Welsh for into the clinic is i mewn i'r clinig. I mewn i'r clinig."
+      },
+      {
+       "cy": "ffordd o fyw",
+       "en": "lifestyle",
+       "note": "literally 'way of living'",
+       "intro": "The Welsh for lifestyle is ffordd o fyw. Ffordd o fyw."
+      }
+     ],
+     "chains": [
+      "into the lifestyle clinic"
+     ]
+    },
+    {
+     "id": "22.12c",
+     "cy": "help ymarferol",
+     "en": "practical help",
+     "pieces": [
+      {
+       "cy": "help ymarferol",
+       "en": "practical help",
+       "intro": "The Welsh for practical help is help ymarferol. Help ymarferol."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "22.12d",
+     "cy": "does 'na neb yn mynd i bregethu wrthach chi",
+     "en": "nobody's going to lecture you",
+     "pieces": [
+      {
+       "cy": "does 'na neb",
+       "en": "nobody",
+       "note": "literally 'there isn't anyone'",
+       "intro": "The Welsh for nobody is does 'na neb. Does 'na neb."
+      },
+      {
+       "cy": "yn mynd i",
+       "en": "going to",
+       "intro": "The Welsh for going to is yn mynd i. Yn mynd i."
+      },
+      {
+       "cy": "bregethu wrthach chi",
+       "en": "lecture you",
+       "introCy": "pregethu wrthach chi",
+       "note": "met as 'bregethu' after 'i'; introduced unmutated; literally 'preach at you' (wrthach chi = wrth + chi, spoken)",
+       "intro": "The Welsh for lecture you is pregethu wrthach chi. Pregethu wrthach chi."
+      }
+     ],
+     "chains": [
+      "nobody's going to",
+      "nobody's going to lecture you"
+     ]
+    }
+   ],
+   "notes": [
+    "4 builds, at the dash and the semicolon. 'ofyn' revisits scene 1's 'gofyn' (ask)."
+   ]
+  },
+  {
+   "id": "22.13",
+   "line": "SC22-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Mae bob dim yn edrych yn normal, ond roedd eich siwgr gwaed chi braidd yn uchel — dewch i ni gadw golwg arno fo.",
+   "en": "Everything looks normal, but your blood sugar was a bit high: let's keep an eye on it.",
+   "builds": [
+    {
+     "id": "22.13a",
+     "cy": "Mae bob dim yn edrych yn normal",
+     "en": "Everything looks normal",
+     "pieces": [
+      {
+       "cy": "mae bob dim yn edrych",
+       "en": "everything looks",
+       "note": "'bob dim' is scene 1's pob dim, softened as spoken after mae",
+       "intro": "The Welsh for everything looks is mae bob dim yn edrych. Mae bob dim yn edrych."
+      },
+      {
+       "cy": "yn normal",
+       "en": "normal",
+       "intro": "The Welsh for normal is yn normal. Yn normal."
+      }
+     ],
+     "chains": [
+      "everything looks normal"
+     ],
+     "duplicateOf": "22.07a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "22.13b",
+     "cy": "ond roedd eich siwgr gwaed chi braidd yn uchel",
+     "en": "but your blood sugar was a bit high",
+     "pieces": [
+      {
+       "cy": "ond",
+       "en": "but",
+       "intro": "The Welsh for but is ond. Ond.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "roedd",
+       "en": "was",
+       "intro": "The Welsh for was is roedd. Roedd."
+      },
+      {
+       "cy": "eich siwgr gwaed chi",
+       "en": "your blood sugar",
+       "intro": "The Welsh for your blood sugar is eich siwgr gwaed chi. Eich siwgr gwaed chi."
+      },
+      {
+       "cy": "braidd",
+       "en": "a bit",
+       "intro": "The Welsh for a bit is braidd. Braidd."
+      },
+      {
+       "cy": "yn uchel",
+       "en": "high",
+       "intro": "The Welsh for high is yn uchel. Yn uchel."
+      }
+     ],
+     "chains": [
+      "but was",
+      "but your blood sugar was",
+      "but your blood sugar was a bit",
+      "but your blood sugar was a bit high"
+     ],
+     "duplicateOf": "22.07b",
+     "autoDuplicate": true
+    },
+    {
+     "id": "22.13c",
+     "cy": "dewch i ni gadw golwg arno fo",
+     "en": "let's keep an eye on it",
+     "pieces": [
+      {
+       "cy": "dewch i ni gadw golwg",
+       "en": "let's keep an eye",
+       "note": "kept whole: the pod says 'dewch i ni', and scene 1 teaches 'let's' alone as 'gadewch i ni' (see the flag); 'gadw' is cadw softened after 'i ni'",
+       "intro": "The Welsh for let's keep an eye is dewch i ni gadw golwg. Dewch i ni gadw golwg."
+      },
+      {
+       "cy": "arno fo",
+       "en": "on it",
+       "intro": "The Welsh for on it is arno fo. Arno fo."
+      }
+     ],
+     "chains": [
+      "let's keep an eye on it"
+     ]
+    }
+   ],
+   "notes": [
+    "The first two builds repeat 22.07: revisits, not rebuilds."
+   ]
+  },
+  {
+   "id": "22.14",
+   "line": "SC22-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Mae hanes teulu yn codi'r siawns, ydy — dach chi'n iawn i sôn.",
+   "en": "Family history does raise the chances, yes; you're right to mention it.",
+   "builds": [
+    {
+     "id": "22.14a",
+     "cy": "Mae hanes teulu yn codi'r siawns, ydy",
+     "en": "Family history raises the chances, yes",
+     "pieces": [
+      {
+       "cy": "mae hanes teulu",
+       "en": "family history",
+       "intro": "The Welsh for family history is mae hanes teulu. Mae hanes teulu."
+      },
+      {
+       "cy": "yn codi'r siawns",
+       "en": "raises the chances",
+       "intro": "The Welsh for raises the chances is yn codi'r siawns. Yn codi'r siawns."
+      },
+      {
+       "cy": "ydy",
+       "en": "yes, it is",
+       "intro": "The Welsh for yes, it is is ydy. Ydy."
+      }
+     ],
+     "chains": [
+      "family history raises the chances",
+      "family history raises the chances, yes"
+     ]
+    },
+    {
+     "id": "22.14b",
+     "cy": "dach chi'n iawn i sôn",
+     "en": "you're right to mention it",
+     "pieces": [
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "'n iawn i sôn",
+       "en": "right to mention it",
+       "introCy": "yn iawn i sôn",
+       "note": "kept whole: scene 1 teaches 'right' as 'reit' and 'iawn' as 'very'",
+       "intro": "The Welsh for right to mention it is yn iawn i sôn. Yn iawn i sôn."
+      }
+     ],
+     "chains": [
+      "you're right to mention it"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "22.15",
+   "line": "SC22-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Ond mae be dach chi'n ei fwyta a sut dach chi'n symud yn cyfri mwy — ac mae newidiadau bach rŵan yn gneud gwahaniaeth go iawn.",
+   "en": "But what you eat and how you move count for more, and small changes now make a real difference.",
+   "builds": [
+    {
+     "id": "22.15a",
+     "cy": "Ond mae be dach chi'n ei fwyta",
+     "en": "But what you eat",
+     "pieces": [
+      {
+       "cy": "ond",
+       "en": "but",
+       "intro": "The Welsh for but is ond. Ond.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "mae be dach chi'n ei fwyta",
+       "en": "what you eat",
+       "note": "kept whole: 'be' is scene 2's 'what', and mae starts the Welsh sentence",
+       "intro": "The Welsh for what you eat is mae be dach chi'n ei fwyta. Mae be dach chi'n ei fwyta."
+      }
+     ],
+     "chains": [
+      "but what you eat"
+     ]
+    },
+    {
+     "id": "22.15b",
+     "cy": "a sut dach chi'n symud yn cyfri mwy",
+     "en": "and how you move count for more",
+     "pieces": [
+      {
+       "cy": "a",
+       "en": "and",
+       "intro": "The Welsh for and is a. A.",
+       "revisitOf": "21.04a",
+       "revisitScene": 21
+      },
+      {
+       "cy": "sut",
+       "en": "how",
+       "intro": "The Welsh for how is sut. Sut."
+      },
+      {
+       "cy": "dach chi'n symud",
+       "en": "you move",
+       "intro": "The Welsh for you move is dach chi'n symud. Dach chi'n symud."
+      },
+      {
+       "cy": "yn cyfri mwy",
+       "en": "count for more",
+       "intro": "The Welsh for count for more is yn cyfri mwy. Yn cyfri mwy."
+      }
+     ],
+     "chains": [
+      "and how",
+      "and how you move",
+      "and how you move count for more"
+     ]
+    },
+    {
+     "id": "22.15c",
+     "cy": "ac mae newidiadau bach rŵan",
+     "en": "and small changes now",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "introCy": "a",
+       "intro": "The Welsh for and is a. A.",
+       "revisitOf": "21.04a",
+       "revisitScene": 21
+      },
+      {
+       "cy": "mae newidiadau bach",
+       "en": "small changes",
+       "intro": "The Welsh for small changes is mae newidiadau bach. Mae newidiadau bach."
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "and small changes",
+      "and small changes now"
+     ]
+    },
+    {
+     "id": "22.15d",
+     "cy": "yn gneud gwahaniaeth go iawn",
+     "en": "make a real difference",
+     "pieces": [
+      {
+       "cy": "yn gneud",
+       "en": "make",
+       "intro": "The Welsh for make is yn gneud. Yn gneud."
+      },
+      {
+       "cy": "gwahaniaeth",
+       "en": "a difference",
+       "intro": "The Welsh for a difference is gwahaniaeth. Gwahaniaeth."
+      },
+      {
+       "cy": "go iawn",
+       "en": "real",
+       "intro": "The Welsh for real is go iawn. Go iawn."
+      }
+     ],
+     "chains": [
+      "make a difference",
+      "make a real difference"
+     ]
+    }
+   ],
+   "notes": [
+    "4 builds, at 'a sut', the dash and before 'yn gneud'."
+   ]
+  },
+  {
+   "id": "22.16",
+   "line": "SC22-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Mae gynnoch chi'r fantais na chafodd hi, 'ta.",
+   "en": "Then you've got the advantage she didn't have.",
+   "builds": [
+    {
+     "id": "22.16a",
+     "cy": "Mae gynnoch chi'r fantais na chafodd hi, 'ta",
+     "en": "Then you've got the advantage she didn't have",
+     "pieces": [
+      {
+       "cy": "mae gynnoch chi'r",
+       "en": "you've got the",
+       "note": "like scene 2's 'mae gen i' (I've got)",
+       "intro": "The Welsh for you've got the is mae gynnoch chi'r. Mae gynnoch chi'r."
+      },
+      {
+       "cy": "fantais",
+       "en": "advantage",
+       "introCy": "mantais",
+       "note": "met as 'fantais' after 'y' (a feminine noun); introduced unmutated",
+       "intro": "The Welsh for advantage is mantais. Mantais."
+      },
+      {
+       "cy": "na chafodd hi",
+       "en": "that she didn't have",
+       "intro": "The Welsh for that she didn't have is na chafodd hi. Na chafodd hi."
+      },
+      {
+       "cy": "'ta",
+       "en": "then",
+       "intro": "The Welsh for then, if you're just tagging it on the end of a sentence as a casual throwaway, as in well then, is 'ta. 'Ta.",
+       "revisitOf": "t11",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "you've got the advantage",
+      "you've got the advantage that she didn't have",
+      "then you've got the advantage she didn't have"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "22.17",
+   "line": "SC22-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Torrwch y diodydd melys gynta, ac mi wnawn ni ail-brofi ymhen tri mis.",
+   "en": "Cut the sugary drinks first, and we'll re-test in three months.",
+   "builds": [
+    {
+     "id": "22.17a",
+     "cy": "Torrwch y diodydd melys gynta",
+     "en": "Cut the sugary drinks first",
+     "pieces": [
+      {
+       "cy": "torrwch",
+       "en": "cut",
+       "intro": "The Welsh for cut is torrwch. Torrwch."
+      },
+      {
+       "cy": "y diodydd melys",
+       "en": "the sugary drinks",
+       "intro": "The Welsh for the sugary drinks is y diodydd melys. Y diodydd melys."
+      },
+      {
+       "cy": "gynta",
+       "en": "first",
+       "introCy": "cynta",
+       "intro": "The Welsh for first is cynta. Cynta.",
+       "revisitOf": "s17",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "cut the sugary drinks",
+      "cut the sugary drinks first"
+     ],
+     "duplicateOf": "22.06a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "22.17b",
+     "cy": "ac mi wnawn ni ail-brofi ymhen tri mis",
+     "en": "and we'll re-test in three months",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "introCy": "a",
+       "intro": "The Welsh for and is a. A.",
+       "revisitOf": "21.04a",
+       "revisitScene": 21
+      },
+      {
+       "cy": "mi wnawn ni",
+       "en": "we'll",
+       "intro": "The Welsh for we'll is mi wnawn ni. Mi wnawn ni."
+      },
+      {
+       "cy": "ail-brofi",
+       "en": "re-test",
+       "intro": "The Welsh for re-test is ail-brofi. Ail-brofi."
+      },
+      {
+       "cy": "ymhen tri mis",
+       "en": "in three months",
+       "note": "ymhen = in (a time from now)",
+       "intro": "The Welsh for in three months is ymhen tri mis. Ymhen tri mis."
+      }
+     ],
+     "chains": [
+      "and we'll",
+      "and we'll re-test",
+      "and we'll re-test in three months"
+     ],
+     "duplicateOf": "22.06c",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Both builds repeat 22.06: revisits, not rebuilds."
+   ]
+  }
+ ]
+}

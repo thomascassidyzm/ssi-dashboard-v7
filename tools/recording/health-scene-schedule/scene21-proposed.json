@@ -1,0 +1,1475 @@
+{
+ "scene": 21,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC21-F03-S05",
+   "text": "'gadwch iddi hi wneud' is the spoken short form of 'gadewch'. Your scene 1 ruling took 'gad i ni' to 'gadewch i ni'; the build keeps the pod's 'gadwch'. Say if you want 'gadewch iddi hi wneud'."
+  },
+  {
+   "kind": "pod-text",
+   "line": "SC21-F02-S03",
+   "text": "'efo paracetamol' is left out of the build (the same word in both languages); the pod line keeps it."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "21.01",
+   "line": "SC21-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Os eith o'n waeth, neu os dach chi'n dechra teimlo'n fyr eich gwynt neu efo gwres, dw i isio i chi ddod yn ôl yn syth neu ffonio 111.",
+   "en": "If it gets worse, or if you start to feel breathless or feverish, I want you to come straight back or ring 111.",
+   "builds": [
+    {
+     "id": "21.01a",
+     "cy": "Os eith o'n waeth",
+     "en": "If it gets worse",
+     "pieces": [
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "eith o",
+       "en": "it gets",
+       "note": "literally 'it will go'; with 'yn waeth' it is 'it gets worse'",
+       "intro": "The Welsh for it gets is eith o. Eith o."
+      },
+      {
+       "cy": "'n waeth",
+       "en": "worse",
+       "introCy": "yn waeth",
+       "intro": "The Welsh for worse is yn waeth. Yn waeth."
+      }
+     ],
+     "chains": [
+      "if it gets",
+      "if it gets worse"
+     ]
+    },
+    {
+     "id": "21.01b",
+     "cy": "neu os dach chi'n dechra teimlo'n fyr eich gwynt",
+     "en": "or if you start to feel breathless",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi'n dechra",
+       "en": "you start",
+       "intro": "The Welsh for you start is dach chi'n dechra. Dach chi'n dechra."
+      },
+      {
+       "cy": "teimlo",
+       "en": "feel",
+       "intro": "The Welsh for feel is teimlo. Teimlo."
+      },
+      {
+       "cy": "'n fyr eich gwynt",
+       "en": "breathless",
+       "introCy": "yn fyr eich gwynt",
+       "note": "literally 'short of your breath'; yn softens byr to fyr inside the piece",
+       "intro": "The Welsh for breathless is yn fyr eich gwynt. Yn fyr eich gwynt."
+      }
+     ],
+     "chains": [
+      "or if",
+      "or if you start",
+      "or if you start to feel",
+      "or if you start to feel breathless"
+     ]
+    },
+    {
+     "id": "21.01c",
+     "cy": "neu efo gwres",
+     "en": "or with a fever",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "gwres",
+       "en": "a fever",
+       "intro": "The Welsh for a fever is gwres. Gwres."
+      }
+     ],
+     "chains": [
+      "or with",
+      "or with a fever"
+     ]
+    },
+    {
+     "id": "21.01d",
+     "cy": "dw i isio i chi ddod yn ôl yn syth",
+     "en": "I want you to come back straight away",
+     "pieces": [
+      {
+       "cy": "dw i isio",
+       "en": "I want",
+       "intro": "The Welsh for I want is dw i isio. Dw i isio."
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      },
+      {
+       "cy": "ddod yn ôl",
+       "en": "come back",
+       "introCy": "dod yn ôl",
+       "note": "met as 'ddod' after 'i chi'; introduced unmutated as 'dod yn ôl'",
+       "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl."
+      },
+      {
+       "cy": "yn syth",
+       "en": "straight away",
+       "intro": "The Welsh for straight away is yn syth. Yn syth."
+      }
+     ],
+     "chains": [
+      "I want you",
+      "I want you to come back",
+      "I want you to come back straight away"
+     ]
+    },
+    {
+     "id": "21.01e",
+     "cy": "neu ffonio 111",
+     "en": "or ring 111",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "ffonio",
+       "en": "ring",
+       "intro": "The Welsh for ring is ffonio. Ffonio."
+      },
+      {
+       "cy": "111",
+       "en": "111",
+       "note": "said 'un un un'",
+       "intro": "The Welsh for 111 is 111. 111.",
+       "glossCall": {
+        "proposed": "The Welsh for 111 is 111. 111.",
+        "why": "the number is said 'un un un'; the plain intro would read 'The Welsh for 111 is 111'. Left plain; you may want to word it",
+        "offered": "The Welsh for 111, the number you ring, said un un un, is 111. 111."
+       }
+      }
+     ],
+     "chains": [
+      "or ring",
+      "or ring 111"
+     ]
+    }
+   ],
+   "notes": [
+    "5 builds, at the commas and before each 'neu'. One build would be 16 pieces.",
+    "Build English 'or with a fever' (pod 'or feverish'), which is what the Welsh says.",
+    "'i chi' is scene 1's 'you' (i chi); 'dw i isio i chi ddod' = I want you to come."
+   ]
+  },
+  {
+   "id": "21.02",
+   "line": "SC21-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Peidiwch ag aros am eich apwyntiad.",
+   "en": "Don't wait for your appointment.",
+   "builds": [
+    {
+     "id": "21.02a",
+     "cy": "Peidiwch ag aros am eich apwyntiad",
+     "en": "Don't wait for your appointment",
+     "pieces": [
+      {
+       "cy": "peidiwch ag",
+       "en": "don't",
+       "introCy": "peidiwch â",
+       "intro": "The Welsh for don't is peidiwch â. Peidiwch â.",
+       "revisitOf": "t10a",
+       "revisitScene": 2,
+       "note": "'â' becomes 'ag' before a vowel"
+      },
+      {
+       "cy": "aros",
+       "en": "wait",
+       "note": "the same word as scene 1's 'aros' (stay); here it is 'wait'",
+       "intro": "The Welsh for wait is aros. Aros."
+      },
+      {
+       "cy": "am eich apwyntiad",
+       "en": "for your appointment",
+       "note": "kept whole: 'for' alone is 'ers' in scene 1 (for three years)",
+       "intro": "The Welsh for for your appointment is am eich apwyntiad. Am eich apwyntiad."
+      }
+     ],
+     "chains": [
+      "don't wait",
+      "don't wait for your appointment"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.03",
+   "line": "SC21-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Da iawn.",
+   "en": "Very good.",
+   "builds": [
+    {
+     "id": "21.03a",
+     "cy": "Da iawn",
+     "en": "Very good",
+     "pieces": [
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "very good"
+     ],
+     "duplicateOf": "s06",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Pod English 'Good.'; 'da iawn' is 'very good'."
+   ]
+  },
+  {
+   "id": "21.04",
+   "line": "SC21-F01-S03",
+   "speaker": "Doctor",
+   "cy": "A dw i o ddifri os bydd hi'n anodd anadlu — galwch yr un diwrnod efo honno, peidiwch byth aros i weld.",
+   "en": "And I mean it about if it's hard to breathe: call the same day with that, don't ever wait to see.",
+   "builds": [
+    {
+     "id": "21.04a",
+     "cy": "A dw i o ddifri",
+     "en": "And I mean it",
+     "pieces": [
+      {
+       "cy": "a",
+       "en": "and",
+       "intro": "The Welsh for and is a. A."
+      },
+      {
+       "cy": "dw i o ddifri",
+       "en": "I mean it",
+       "note": "literally 'I am in earnest'",
+       "intro": "The Welsh for I mean it is dw i o ddifri. Dw i o ddifri."
+      }
+     ],
+     "chains": [
+      "and I mean it"
+     ]
+    },
+    {
+     "id": "21.04b",
+     "cy": "os bydd hi'n anodd anadlu",
+     "en": "if it's hard to breathe",
+     "pieces": [
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "bydd hi",
+       "en": "it'll be",
+       "note": "Welsh says 'if it will be' after os",
+       "intro": "The Welsh for it'll be is bydd hi. Bydd hi."
+      },
+      {
+       "cy": "'n anodd",
+       "en": "hard",
+       "introCy": "yn anodd",
+       "intro": "The Welsh for hard is yn anodd. Yn anodd."
+      },
+      {
+       "cy": "anadlu",
+       "en": "to breathe",
+       "intro": "The Welsh for to breathe is anadlu. Anadlu."
+      }
+     ],
+     "chains": [
+      "if it'll be",
+      "if it'll be hard",
+      "if it's hard to breathe"
+     ]
+    },
+    {
+     "id": "21.04c",
+     "cy": "galwch yr un diwrnod efo honno",
+     "en": "call the same day with that",
+     "pieces": [
+      {
+       "cy": "galwch",
+       "en": "call",
+       "introCy": "galw",
+       "intro": "The Welsh for call is galw. Galw.",
+       "revisitOf": "s02a",
+       "revisitScene": 1,
+       "note": "the 'you' command form of galw"
+      },
+      {
+       "cy": "yr un diwrnod",
+       "en": "the same day",
+       "intro": "The Welsh for the same day is yr un diwrnod. Yr un diwrnod."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "honno",
+       "en": "that one",
+       "note": "feminine 'that'",
+       "intro": "The Welsh for that one is honno. Honno."
+      }
+     ],
+     "chains": [
+      "call the same day",
+      "call the same day with",
+      "call the same day with that"
+     ]
+    },
+    {
+     "id": "21.04d",
+     "cy": "peidiwch byth aros i weld",
+     "en": "don't ever wait to see",
+     "pieces": [
+      {
+       "cy": "peidiwch byth",
+       "en": "don't ever",
+       "intro": "The Welsh for don't ever is peidiwch byth. Peidiwch byth."
+      },
+      {
+       "cy": "aros",
+       "en": "wait",
+       "note": "the same word as scene 1's 'aros' (stay); here it is 'wait'",
+       "intro": "The Welsh for wait is aros. Aros."
+      },
+      {
+       "cy": "i weld",
+       "en": "to see",
+       "note": "contains its trigger: i softens gweld",
+       "intro": "The Welsh for to see is i weld. I weld."
+      }
+     ],
+     "chains": [
+      "don't ever wait",
+      "don't ever wait to see"
+     ]
+    }
+   ],
+   "notes": [
+    "4 builds, at the dash and the commas.",
+    "'galwch' is scene 1's 'galw' (call) as a command, like 'gynta' / 'cynta'.",
+    "Chain 2 says 'if it'll be' because Welsh puts 'bydd' (will be) after 'os'; the full build says 'if it's hard to breathe'."
+   ]
+  },
+  {
+   "id": "21.05",
+   "line": "SC21-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Dyna bob dim gen i.",
+   "en": "That's everything from me.",
+   "builds": [
+    {
+     "id": "21.05a",
+     "cy": "Dyna bob dim gen i",
+     "en": "That's everything from me",
+     "pieces": [
+      {
+       "cy": "dyna bob dim",
+       "en": "that's everything",
+       "note": "'bob dim' is pob dim softened after dyna",
+       "intro": "The Welsh for that's everything is dyna bob dim. Dyna bob dim."
+      },
+      {
+       "cy": "gen i",
+       "en": "from me",
+       "note": "literally 'with me'",
+       "intro": "The Welsh for from me is gen i. Gen i."
+      }
+     ],
+     "chains": [
+      "that's everything from me"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.06",
+   "line": "SC21-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Unrhyw gwestiynau ola cyn i chi fynd?",
+   "en": "Any last questions before you go?",
+   "builds": [
+    {
+     "id": "21.06a",
+     "cy": "Unrhyw gwestiynau ola cyn i chi fynd?",
+     "en": "Any last questions before you go?",
+     "pieces": [
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "gwestiynau",
+       "en": "questions",
+       "introCy": "cwestiynau",
+       "note": "met as 'gwestiynau' after 'unrhyw'; introduced unmutated as 'cwestiynau'",
+       "intro": "The Welsh for questions is cwestiynau. Cwestiynau."
+      },
+      {
+       "cy": "ola",
+       "en": "last",
+       "intro": "The Welsh for last is ola. Ola."
+      },
+      {
+       "cy": "cyn i chi",
+       "en": "before you",
+       "intro": "The Welsh for before you is cyn i chi. Cyn i chi."
+      },
+      {
+       "cy": "fynd",
+       "en": "go",
+       "introCy": "mynd",
+       "note": "met as 'fynd' after 'cyn i chi'; introduced unmutated as 'mynd'",
+       "intro": "The Welsh for go is mynd. Mynd."
+      }
+     ],
+     "chains": [
+      "any questions",
+      "any last questions",
+      "any last questions before you",
+      "any last questions before you go?"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh puts 'ola' after 'cwestiynau', so C2 is 'any questions' and C3 'any last questions'."
+   ]
+  },
+  {
+   "id": "21.07",
+   "line": "SC21-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Os eith o'n waeth, neu os dach chi'n teimlo'n fyr eich gwynt neu'n cael gwres, dewch yn ôl yn syth neu ffoniwch 111.",
+   "en": "If it gets worse, or you feel breathless or get a fever, come straight back or ring 111.",
+   "builds": [
+    {
+     "id": "21.07a",
+     "cy": "Os eith o'n waeth",
+     "en": "If it gets worse",
+     "pieces": [
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "eith o",
+       "en": "it gets",
+       "note": "literally 'it will go'; with 'yn waeth' it is 'it gets worse'",
+       "intro": "The Welsh for it gets is eith o. Eith o."
+      },
+      {
+       "cy": "'n waeth",
+       "en": "worse",
+       "introCy": "yn waeth",
+       "intro": "The Welsh for worse is yn waeth. Yn waeth."
+      }
+     ],
+     "chains": [
+      "if it gets",
+      "if it gets worse"
+     ],
+     "duplicateOf": "21.01a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "21.07b",
+     "cy": "neu os dach chi'n teimlo'n fyr eich gwynt",
+     "en": "or if you feel breathless",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi'n teimlo",
+       "en": "you feel",
+       "intro": "The Welsh for you feel is dach chi'n teimlo. Dach chi'n teimlo."
+      },
+      {
+       "cy": "'n fyr eich gwynt",
+       "en": "breathless",
+       "introCy": "yn fyr eich gwynt",
+       "note": "literally 'short of your breath'; yn softens byr to fyr inside the piece",
+       "intro": "The Welsh for breathless is yn fyr eich gwynt. Yn fyr eich gwynt."
+      }
+     ],
+     "chains": [
+      "or if",
+      "or if you feel",
+      "or if you feel breathless"
+     ]
+    },
+    {
+     "id": "21.07c",
+     "cy": "neu'n cael gwres",
+     "en": "or get a fever",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "'n cael",
+       "en": "get",
+       "introCy": "cael",
+       "note": "met as 'neu'n cael' (or + yn); introduced as 'cael'",
+       "intro": "The Welsh for get is cael. Cael."
+      },
+      {
+       "cy": "gwres",
+       "en": "a fever",
+       "intro": "The Welsh for a fever is gwres. Gwres."
+      }
+     ],
+     "chains": [
+      "or get",
+      "or get a fever"
+     ]
+    },
+    {
+     "id": "21.07d",
+     "cy": "dewch yn ôl yn syth",
+     "en": "come back straight away",
+     "pieces": [
+      {
+       "cy": "dewch yn ôl",
+       "en": "come back",
+       "introCy": "dod yn ôl",
+       "note": "the 'you' command form of 'dod yn ôl', met in 21.01d",
+       "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl."
+      },
+      {
+       "cy": "yn syth",
+       "en": "straight away",
+       "intro": "The Welsh for straight away is yn syth. Yn syth."
+      }
+     ],
+     "chains": [
+      "come back straight away"
+     ]
+    },
+    {
+     "id": "21.07e",
+     "cy": "neu ffoniwch 111",
+     "en": "or ring 111",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "ffoniwch",
+       "en": "ring",
+       "introCy": "ffonio",
+       "note": "the 'you' command form of 'ffonio', met in 21.01e",
+       "intro": "The Welsh for ring is ffonio. Ffonio."
+      },
+      {
+       "cy": "111",
+       "en": "111",
+       "note": "said 'un un un'",
+       "intro": "The Welsh for 111 is 111. 111.",
+       "glossCall": {
+        "proposed": "The Welsh for 111 is 111. 111.",
+        "why": "the number is said 'un un un'; the plain intro would read 'The Welsh for 111 is 111'. Left plain; you may want to word it",
+        "offered": "The Welsh for 111, the number you ring, said un un un, is 111. 111."
+       }
+      }
+     ],
+     "chains": [
+      "or ring",
+      "or ring 111"
+     ]
+    }
+   ],
+   "notes": [
+    "The first build repeats 21.01a word for word: a revisit, not a rebuild.",
+    "'dewch yn ôl' / 'ffoniwch' are the command forms of 21.01's 'dod yn ôl' / 'ffonio': one piece each, met in two forms."
+   ]
+  },
+  {
+   "id": "21.08",
+   "line": "SC21-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Tri pheth.",
+   "en": "Three things.",
+   "builds": [
+    {
+     "id": "21.08a",
+     "cy": "Tri pheth",
+     "en": "Three things",
+     "pieces": [
+      {
+       "cy": "tri pheth",
+       "en": "three things",
+       "note": "contains its trigger: tri changes peth to pheth",
+       "intro": "The Welsh for three things is tri pheth. Tri pheth."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.09",
+   "line": "SC21-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Yn fyr eich gwynt yn ista'n llonydd.",
+   "en": "Breathless sitting still.",
+   "builds": [
+    {
+     "id": "21.09a",
+     "cy": "Yn fyr eich gwynt yn ista'n llonydd",
+     "en": "Breathless sitting still",
+     "pieces": [
+      {
+       "cy": "yn fyr eich gwynt",
+       "en": "breathless",
+       "introCy": "yn fyr eich gwynt",
+       "note": "literally 'short of your breath'; yn softens byr to fyr inside the piece",
+       "intro": "The Welsh for breathless is yn fyr eich gwynt. Yn fyr eich gwynt."
+      },
+      {
+       "cy": "yn ista",
+       "en": "sitting",
+       "intro": "The Welsh for sitting is yn ista. Yn ista."
+      },
+      {
+       "cy": "'n llonydd",
+       "en": "still",
+       "introCy": "yn llonydd",
+       "intro": "The Welsh for still is yn llonydd. Yn llonydd."
+      }
+     ],
+     "chains": [
+      "breathless sitting",
+      "breathless sitting still"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.10",
+   "line": "SC21-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Pesychu gwaed.",
+   "en": "Coughing up blood.",
+   "builds": [
+    {
+     "id": "21.10a",
+     "cy": "Pesychu gwaed",
+     "en": "Coughing up blood",
+     "pieces": [
+      {
+       "cy": "pesychu",
+       "en": "coughing up",
+       "intro": "The Welsh for coughing up is pesychu. Pesychu."
+      },
+      {
+       "cy": "gwaed",
+       "en": "blood",
+       "intro": "The Welsh for blood is gwaed. Gwaed."
+      }
+     ],
+     "chains": [
+      "coughing up blood"
+     ]
+    }
+   ],
+   "notes": [
+    "'gwaed' alone is new; scene 1 had it only inside 'pwysau gwaed chi'."
+   ]
+  },
+  {
+   "id": "21.11",
+   "line": "SC21-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Neu wres na ddaw i lawr efo paracetamol.",
+   "en": "Or a fever that won't come down with paracetamol.",
+   "builds": [
+    {
+     "id": "21.11a",
+     "cy": "Neu wres na ddaw i lawr",
+     "en": "Or a fever that won't come down",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "wres",
+       "en": "a fever",
+       "introCy": "gwres",
+       "note": "met as 'wres' after 'neu'; introduced as 'gwres' in 21.01",
+       "intro": "The Welsh for a fever is gwres. Gwres."
+      },
+      {
+       "cy": "na ddaw i lawr",
+       "en": "that won't come down",
+       "intro": "The Welsh for that won't come down is na ddaw i lawr. Na ddaw i lawr."
+      }
+     ],
+     "chains": [
+      "or a fever",
+      "or a fever that won't come down"
+     ]
+    }
+   ],
+   "notes": [
+    "'efo paracetamol' is left out of the build: the word is the same in both languages, so there is nothing to learn in it. The pod line keeps it."
+   ]
+  },
+  {
+   "id": "21.12",
+   "line": "SC21-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Unrhyw un o'r rheiny — yr un diwrnod, dim aros.",
+   "en": "Any of those: same day, no waiting.",
+   "builds": [
+    {
+     "id": "21.12a",
+     "cy": "Unrhyw un o'r rheiny",
+     "en": "Any one of those",
+     "pieces": [
+      {
+       "cy": "unrhyw un",
+       "en": "any one",
+       "intro": "The Welsh for any one is unrhyw un. Unrhyw un.",
+       "revisitOf": "t17b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "o'r rheiny",
+       "en": "of those",
+       "intro": "The Welsh for of those is o'r rheiny. O'r rheiny."
+      }
+     ],
+     "chains": [
+      "any one of those"
+     ]
+    },
+    {
+     "id": "21.12b",
+     "cy": "yr un diwrnod, dim aros",
+     "en": "the same day, no waiting",
+     "pieces": [
+      {
+       "cy": "yr un diwrnod",
+       "en": "the same day",
+       "intro": "The Welsh for the same day is yr un diwrnod. Yr un diwrnod."
+      },
+      {
+       "cy": "dim aros",
+       "en": "no waiting",
+       "intro": "The Welsh for no waiting is dim aros. Dim aros."
+      }
+     ],
+     "chains": [
+      "the same day, no waiting"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "21.13",
+   "line": "SC21-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Da iawn.",
+   "en": "Very good.",
+   "builds": [
+    {
+     "id": "21.13a",
+     "cy": "Da iawn",
+     "en": "Very good",
+     "pieces": [
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "very good"
+     ],
+     "duplicateOf": "s06",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.14",
+   "line": "SC21-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Rŵan deudwch y tri pheth yn ôl wrtha i unwaith eto — dw i'n gwybod ei fod o'n swnio'n wirion, ond mae o'n glynu'n well.",
+   "en": "Now say the three things back to me once more: I know it sounds daft, but it sticks better.",
+   "builds": [
+    {
+     "id": "21.14a",
+     "cy": "Rŵan deudwch y tri pheth yn ôl wrtha i",
+     "en": "Now say the three things back to me",
+     "pieces": [
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      },
+      {
+       "cy": "deudwch",
+       "en": "say",
+       "introCy": "deud",
+       "intro": "The Welsh for say is deud. Deud.",
+       "revisitOf": "t06",
+       "revisitScene": 2,
+       "note": "the 'you' command form of deud"
+      },
+      {
+       "cy": "y tri pheth",
+       "en": "the three things",
+       "intro": "The Welsh for the three things is y tri pheth. Y tri pheth."
+      },
+      {
+       "cy": "yn ôl",
+       "en": "back",
+       "intro": "The Welsh for back is yn ôl. Yn ôl."
+      },
+      {
+       "cy": "wrtha i",
+       "en": "to me",
+       "intro": "The Welsh for to me is wrtha i. Wrtha i.",
+       "revisitOf": "t06",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "now say",
+      "now say the three things",
+      "now say the three things back",
+      "now say the three things back to me"
+     ]
+    },
+    {
+     "id": "21.14b",
+     "cy": "unwaith eto",
+     "en": "once more",
+     "pieces": [
+      {
+       "cy": "unwaith eto",
+       "en": "once more",
+       "intro": "The Welsh for once more is unwaith eto. Unwaith eto."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "21.14c",
+     "cy": "dw i'n gwybod ei fod o'n swnio'n wirion",
+     "en": "I know it sounds daft",
+     "pieces": [
+      {
+       "cy": "dw i'n gwybod",
+       "en": "I know",
+       "intro": "The Welsh for I know is dw i'n gwybod. Dw i'n gwybod."
+      },
+      {
+       "cy": "ei fod o",
+       "en": "that it",
+       "intro": "The Welsh for that it is ei fod o. Ei fod o."
+      },
+      {
+       "cy": "'n swnio",
+       "en": "sounds",
+       "introCy": "yn swnio",
+       "intro": "The Welsh for sounds is yn swnio. Yn swnio."
+      },
+      {
+       "cy": "'n wirion",
+       "en": "daft",
+       "introCy": "yn wirion",
+       "intro": "The Welsh for daft is yn wirion. Yn wirion."
+      }
+     ],
+     "chains": [
+      "I know that it",
+      "I know that it sounds",
+      "I know it sounds daft"
+     ]
+    },
+    {
+     "id": "21.14d",
+     "cy": "ond mae o'n glynu'n well",
+     "en": "but it sticks better",
+     "pieces": [
+      {
+       "cy": "ond",
+       "en": "but",
+       "intro": "The Welsh for but is ond. Ond.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "mae o'n glynu",
+       "en": "it sticks",
+       "intro": "The Welsh for it sticks is mae o'n glynu. Mae o'n glynu."
+      },
+      {
+       "cy": "'n well",
+       "en": "better",
+       "introCy": "yn well",
+       "intro": "The Welsh for better is yn well. Yn well.",
+       "revisitOf": "s32",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "but it sticks",
+      "but it sticks better"
+     ]
+    }
+   ],
+   "notes": [
+    "4 builds, at the dash and the comma.",
+    "'deudwch' is 'deud' (say) as a command; scene 1's 'deudwch wrtha i' (tell me) is met here with 'y tri pheth yn ôl' in between."
+   ]
+  },
+  {
+   "id": "21.15",
+   "line": "SC21-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Os eith o'n waeth neu os dach chi'n teimlo'n fyr eich gwynt, ffoniwch 111 neu dewch yn ôl yn syth.",
+   "en": "If it gets worse or you feel breathless, ring 111 or come straight back.",
+   "builds": [
+    {
+     "id": "21.15a",
+     "cy": "Os eith o'n waeth",
+     "en": "If it gets worse",
+     "pieces": [
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "eith o",
+       "en": "it gets",
+       "note": "literally 'it will go'; with 'yn waeth' it is 'it gets worse'",
+       "intro": "The Welsh for it gets is eith o. Eith o."
+      },
+      {
+       "cy": "'n waeth",
+       "en": "worse",
+       "introCy": "yn waeth",
+       "intro": "The Welsh for worse is yn waeth. Yn waeth."
+      }
+     ],
+     "chains": [
+      "if it gets",
+      "if it gets worse"
+     ],
+     "duplicateOf": "21.01a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "21.15b",
+     "cy": "neu os dach chi'n teimlo'n fyr eich gwynt",
+     "en": "or if you feel breathless",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dach chi'n teimlo",
+       "en": "you feel",
+       "intro": "The Welsh for you feel is dach chi'n teimlo. Dach chi'n teimlo."
+      },
+      {
+       "cy": "'n fyr eich gwynt",
+       "en": "breathless",
+       "introCy": "yn fyr eich gwynt",
+       "note": "literally 'short of your breath'; yn softens byr to fyr inside the piece",
+       "intro": "The Welsh for breathless is yn fyr eich gwynt. Yn fyr eich gwynt."
+      }
+     ],
+     "chains": [
+      "or if",
+      "or if you feel",
+      "or if you feel breathless"
+     ],
+     "duplicateOf": "21.07b",
+     "autoDuplicate": true
+    },
+    {
+     "id": "21.15c",
+     "cy": "ffoniwch 111",
+     "en": "ring 111",
+     "pieces": [
+      {
+       "cy": "ffoniwch",
+       "en": "ring",
+       "introCy": "ffonio",
+       "note": "the 'you' command form of 'ffonio', met in 21.01e",
+       "intro": "The Welsh for ring is ffonio. Ffonio."
+      },
+      {
+       "cy": "111",
+       "en": "111",
+       "note": "said 'un un un'",
+       "intro": "The Welsh for 111 is 111. 111.",
+       "glossCall": {
+        "proposed": "The Welsh for 111 is 111. 111.",
+        "why": "the number is said 'un un un'; the plain intro would read 'The Welsh for 111 is 111'. Left plain; you may want to word it",
+        "offered": "The Welsh for 111, the number you ring, said un un un, is 111. 111."
+       }
+      }
+     ],
+     "chains": [
+      "ring 111"
+     ]
+    },
+    {
+     "id": "21.15d",
+     "cy": "neu dewch yn ôl yn syth",
+     "en": "or come back straight away",
+     "pieces": [
+      {
+       "cy": "neu",
+       "en": "or",
+       "intro": "The Welsh for or is neu. Neu."
+      },
+      {
+       "cy": "dewch yn ôl",
+       "en": "come back",
+       "introCy": "dod yn ôl",
+       "note": "the 'you' command form of 'dod yn ôl', met in 21.01d",
+       "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl."
+      },
+      {
+       "cy": "yn syth",
+       "en": "straight away",
+       "intro": "The Welsh for straight away is yn syth. Yn syth."
+      }
+     ],
+     "chains": [
+      "or come back",
+      "or come back straight away"
+     ]
+    }
+   ],
+   "notes": [
+    "The first two builds repeat 21.07: revisits, not rebuilds."
+   ]
+  },
+  {
+   "id": "21.16",
+   "line": "SC21-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Peidiwch ag aros.",
+   "en": "Don't wait.",
+   "builds": [
+    {
+     "id": "21.16a",
+     "cy": "Peidiwch ag aros",
+     "en": "Don't wait",
+     "pieces": [
+      {
+       "cy": "peidiwch ag",
+       "en": "don't",
+       "introCy": "peidiwch â",
+       "intro": "The Welsh for don't is peidiwch â. Peidiwch â.",
+       "revisitOf": "t10a",
+       "revisitScene": 2,
+       "note": "'â' becomes 'ag' before a vowel"
+      },
+      {
+       "cy": "aros",
+       "en": "wait",
+       "note": "the same word as scene 1's 'aros' (stay); here it is 'wait'",
+       "intro": "The Welsh for wait is aros. Aros."
+      }
+     ],
+     "chains": [
+      "don't wait"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.17",
+   "line": "SC21-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Gwrandwch — y bobl sy'n poeni am neud ffys ydy'n union y rhai dylai ffonio.",
+   "en": "Listen: the people who worry about making a fuss are exactly the ones who should ring.",
+   "builds": [
+    {
+     "id": "21.17a",
+     "cy": "Gwrandwch",
+     "en": "Listen",
+     "pieces": [
+      {
+       "cy": "gwrandwch",
+       "en": "listen",
+       "intro": "The Welsh for listen is gwrandwch. Gwrandwch."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "21.17b",
+     "cy": "y bobl sy'n poeni am neud ffys",
+     "en": "the people who worry about making a fuss",
+     "pieces": [
+      {
+       "cy": "y bobl",
+       "en": "the people",
+       "intro": "The Welsh for the people is y bobl. Y bobl."
+      },
+      {
+       "cy": "sy'n poeni",
+       "en": "who worry",
+       "intro": "The Welsh for who worry is sy'n poeni. Sy'n poeni."
+      },
+      {
+       "cy": "am neud",
+       "en": "about making",
+       "intro": "The Welsh for about making is am neud. Am neud."
+      },
+      {
+       "cy": "ffys",
+       "en": "a fuss",
+       "intro": "The Welsh for a fuss is ffys. Ffys."
+      }
+     ],
+     "chains": [
+      "the people who worry",
+      "the people who worry about making",
+      "the people who worry about making a fuss"
+     ]
+    },
+    {
+     "id": "21.17c",
+     "cy": "ydy'n union y rhai dylai ffonio",
+     "en": "are exactly the ones who should ring",
+     "pieces": [
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "'n union",
+       "en": "exactly",
+       "introCy": "yn union",
+       "intro": "The Welsh for exactly is yn union. Yn union."
+      },
+      {
+       "cy": "y rhai",
+       "en": "the ones",
+       "intro": "The Welsh for the ones is y rhai. Y rhai."
+      },
+      {
+       "cy": "dylai",
+       "en": "should",
+       "intro": "The Welsh for should is dylai. Dylai."
+      },
+      {
+       "cy": "ffonio",
+       "en": "ring",
+       "intro": "The Welsh for ring is ffonio. Ffonio."
+      }
+     ],
+     "chains": [
+      "are exactly",
+      "are exactly the ones",
+      "are exactly the ones who should",
+      "are exactly the ones who should ring"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds, at the dash and before 'ydy'.",
+    "'ydy' is scene 1's 'is'; the chain English says 'are' because 'the people' is plural in English."
+   ]
+  },
+  {
+   "id": "21.18",
+   "line": "SC21-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Gaddewch i mi y gwnewch chi.",
+   "en": "Promise me you will.",
+   "builds": [
+    {
+     "id": "21.18a",
+     "cy": "Gaddewch i mi y gwnewch chi",
+     "en": "Promise me you will",
+     "pieces": [
+      {
+       "cy": "gaddewch i mi",
+       "en": "promise me",
+       "intro": "The Welsh for promise me is gaddewch i mi. Gaddewch i mi."
+      },
+      {
+       "cy": "y gwnewch chi",
+       "en": "that you will",
+       "note": "like scene 1's 'y gwna i' (I will)",
+       "intro": "The Welsh for that you will is y gwnewch chi. Y gwnewch chi."
+      }
+     ],
+     "chains": [
+      "promise me you will"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.19",
+   "line": "SC21-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Da iawn — gadwch iddi hi wneud.",
+   "en": "Good, let her.",
+   "builds": [
+    {
+     "id": "21.19a",
+     "cy": "Da iawn",
+     "en": "Very good",
+     "pieces": [
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "very good"
+     ],
+     "duplicateOf": "s06",
+     "autoDuplicate": true
+    },
+    {
+     "id": "21.19b",
+     "cy": "gadwch iddi hi wneud",
+     "en": "let her do it",
+     "pieces": [
+      {
+       "cy": "gadwch iddi hi",
+       "en": "let her",
+       "intro": "The Welsh for let her is gadwch iddi hi. Gadwch iddi hi."
+      },
+      {
+       "cy": "wneud",
+       "en": "do it",
+       "introCy": "gwneud",
+       "note": "met as 'wneud' after 'iddi hi'; introduced unmutated as 'gwneud'",
+       "intro": "The Welsh for do it is gwneud. Gwneud."
+      }
+     ],
+     "chains": [
+      "let her do it"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.20",
+   "line": "SC21-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Dyna bob dim gen i.",
+   "en": "That's everything from me.",
+   "builds": [
+    {
+     "id": "21.20a",
+     "cy": "Dyna bob dim gen i",
+     "en": "That's everything from me",
+     "pieces": [
+      {
+       "cy": "dyna bob dim",
+       "en": "that's everything",
+       "note": "'bob dim' is pob dim softened after dyna",
+       "intro": "The Welsh for that's everything is dyna bob dim. Dyna bob dim."
+      },
+      {
+       "cy": "gen i",
+       "en": "from me",
+       "note": "literally 'with me'",
+       "intro": "The Welsh for from me is gen i. Gen i."
+      }
+     ],
+     "chains": [
+      "that's everything from me"
+     ],
+     "duplicateOf": "21.05a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "21.21",
+   "line": "SC21-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Unrhyw gwestiynau ola?",
+   "en": "Any last questions?",
+   "builds": [
+    {
+     "id": "21.21a",
+     "cy": "Unrhyw gwestiynau ola?",
+     "en": "Any last questions?",
+     "pieces": [
+      {
+       "cy": "unrhyw",
+       "en": "any",
+       "intro": "The Welsh for any is unrhyw. Unrhyw.",
+       "revisitOf": "s18b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "gwestiynau",
+       "en": "questions",
+       "introCy": "cwestiynau",
+       "note": "met as 'gwestiynau' after 'unrhyw'; introduced unmutated as 'cwestiynau'",
+       "intro": "The Welsh for questions is cwestiynau. Cwestiynau."
+      },
+      {
+       "cy": "ola",
+       "en": "last",
+       "intro": "The Welsh for last is ola. Ola."
+      }
+     ],
+     "chains": [
+      "any questions",
+      "any last questions?"
+     ]
+    }
+   ],
+   "notes": []
+  }
+ ]
+}
