@@ -1,0 +1,40 @@
+{
+  "ops": [
+    {
+      "op": "audio.link",
+      "target": "lego",
+      "lego_id": "S0653L01",
+      "slot": "known",
+      "audio_id": "02cfb769-ce8d-4ebf-b664-81a2e24e91e7"
+    },
+    {
+      "op": "audio.link",
+      "target": "lego",
+      "lego_id": "S0653L01",
+      "slot": "presentation",
+      "audio_id": "d8593a10-e512-4eee-a601-9e82042f3dc3"
+    },
+    {
+      "op": "audio.link",
+      "target": "phrase",
+      "phrase_id": "spa_mx_for_eng:S0653L01B01",
+      "slot": "known",
+      "audio_id": "02cfb769-ce8d-4ebf-b664-81a2e24e91e7"
+    },
+    {
+      "op": "audio.link",
+      "target": "phrase",
+      "phrase_id": "spa_mx_for_eng:S0653L01C01",
+      "slot": "known",
+      "audio_id": "6ec9f375-8a52-40d9-8380-35afecefeef1"
+    },
+    {
+      "op": "audio.link",
+      "target": "phrase",
+      "phrase_id": "spa_mx_for_eng:S0653L01U03",
+      "slot": "known",
+      "audio_id": "864a208c-37cb-4535-96d5-a6874b5c0bb9"
+    }
+  ],
+  "apply": false
+}

@@ -1,0 +1,70 @@
+{
+  "ops": [
+    {
+      "op": "lego.update",
+      "lego_id": "S0653L01",
+      "set": {
+        "known_text": "does it matter to you, madam",
+        "components": [
+          {
+            "known": "to you, madam",
+            "target": "le"
+          },
+          {
+            "known": "matter",
+            "target": "importa"
+          }
+        ]
+      },
+      "expect": {
+        "known_text": "does it matter to her",
+        "target_text": "le importa",
+        "components": [
+          {
+            "known": "to her",
+            "target": "le"
+          },
+          {
+            "known": "matter",
+            "target": "importa"
+          }
+        ]
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "spa_mx_for_eng:S0653L01C01",
+      "set": {
+        "known_text": "to you, madam"
+      },
+      "expect": {
+        "known_text": "to her",
+        "target_text": "le",
+        "phrase_role": "component"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "spa_mx_for_eng:S0653L01B01",
+      "set": {
+        "known_text": "does it matter to you, madam"
+      },
+      "expect": {
+        "known_text": "does it matter to her",
+        "target_text": "le importa"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "spa_mx_for_eng:S0653L01U03",
+      "set": {
+        "known_text": "does it matter to you today, madam?"
+      },
+      "expect": {
+        "known_text": "does it matter to her today?",
+        "target_text": "¿le importa hoy?"
+      }
+    }
+  ],
+  "apply": false
+}
