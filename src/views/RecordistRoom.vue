@@ -3176,7 +3176,11 @@ async function load({ quiet = false } = {}) {
     if (!res.ok) throw new Error(loadFailureMessage(res, body))
     applyQueueAnswer(body, b)
     lastQueueRead = Date.now()
-    if (quiet) { schedulePreload(); return }
+    if (quiet) {
+      if (b && body && body.fresh === false) reconcilePreloaded(gen, `${readUrl}&fresh=1`, b)
+      else schedulePreload()
+      return
+    }
     // RESUME. Anything left on the device by an earlier session — a tab closed
     // mid-upload, a phone that slept, a chalet with no signal — is picked up
     // here and starts going up before he reads a word.
@@ -3193,6 +3197,9 @@ async function load({ quiet = false } = {}) {
     pinnedId.value = loadCursor(props.voiceId, cursorScope())
     phase.value = 'ready'
     if (pre) reconcilePreloaded(gen, readUrl, b)
+    // ANSWERED FROM THE LAST BUILD (cs #409·AO): shown at once, then read again fresh behind it,
+    // exactly as a preloaded batch is.
+    else if (b && body && body.fresh === false) reconcilePreloaded(gen, `${readUrl}&fresh=1`, b)
     else schedulePreload()
   } catch (err) {
     if (quiet) return

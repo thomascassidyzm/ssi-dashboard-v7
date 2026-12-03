@@ -18,9 +18,14 @@
  *      old entry at once, marked `fresh: false`, and a rebuild starts behind it; a caller that
  *      does not (the batch a reader is about to record from) waits for a fresh one.
  *   3. ANY write this process makes for the voice — a take, a text edit, a re-record reset —
- *      drops the entry outright (`invalidateVoice`), and so does any invalidation of the voice's
- *      language queue (`invalidateLanguage`, wired to recordist-queue-cache), so a reader never
- *      comes home from recording to counts that do not include what they just read.
+ *      marks the entry DIRTY (`invalidateVoice`), and so does any invalidation of the voice's
+ *      language queue (`invalidateLanguage`, wired to recordist-queue-cache). A dirty entry is
+ *      never served as fresh, so a reader never comes home to counts that claim to include
+ *      what they just read; it IS still served, marked `fresh: false`, to an allowStale caller
+ *      while the rebuild runs behind it (cs #409·AO: dropping it outright made every read after
+ *      every take wait for a whole cold rebuild — 8-29 s for Aran's re-record batch while he
+ *      recorded — and the page sat on "Getting your lines…"). A build that was already running
+ *      when the write landed is handed to its own caller and never stored.
  * A take made through ANOTHER process (production and staging share one database) is caught by
  * rule 1's age limit, and on the home screen by the client asking again when told `fresh: false`.
  *
@@ -41,7 +46,8 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
     const entry = { promise: null, value: null, at: 0, language: null, voiceIds: [key], generation: gen, building: true }
     const prev = entries.get(key)
     // Keep serving the previous value (if any) to allowStale callers while this one builds.
-    if (prev && prev.value) { entry.value = prev.value; entry.at = prev.at; entry.language = prev.language; entry.voiceIds = prev.voiceIds }
+    // ...marked dirty, so a failed rebuild never turns the old value back into a fresh one.
+    if (prev && prev.value) { entry.value = prev.value; entry.at = prev.at; entry.language = prev.language; entry.voiceIds = prev.voiceIds; entry.dirty = true }
     entry.promise = Promise.resolve().then(build).then((value) => {
       // An invalidation that landed mid-build replaced or removed this entry: the value is
       // handed to its own caller, never stored.
@@ -49,6 +55,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
         entry.value = value
         entry.at = now()
         entry.building = false
+        entry.dirty = false
         entry.language = (value && value.recordist && value.recordist.language) || null
         entry.voiceIds = [key, ...((value && value.recordist && value.recordist.spellings) || []), value && value.recordist && value.recordist.voiceId].filter(Boolean)
       }
@@ -72,7 +79,7 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
   async function get(key, build, { allowStale = false } = {}) {
     const hit = entries.get(key)
     const t = now()
-    if (hit && hit.value && !hit.building && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at }
+    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at }
     if (hit && hit.value && allowStale && t - hit.at < staleMs) {
       if (!hit.building) start(key, build).promise.catch(() => {})
       return { value: hit.value, fresh: false, ageMs: t - hit.at }
@@ -91,18 +98,26 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
   function peekFresh(key) {
     const hit = entries.get(key)
     const t = now()
-    if (hit && hit.value && !hit.building && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at }
+    if (hit && hit.value && !hit.building && !hit.dirty && t - hit.at < freshMs) return { value: hit.value, fresh: true, ageMs: t - hit.at }
     return null
   }
 
-  /** Drop every entry for this voice id (any spelling it was asked or resolved under). */
-  function invalidateVoice(voiceId) {
-    for (const [key, e] of [...entries]) if (key === voiceId || e.voiceIds.includes(voiceId)) entries.delete(key)
+  // A DIRTY HOLDER (cs #409·AO): the last value, kept for allowStale callers, never fresh. It
+  // REPLACES the entry, so a build in flight from before the write no longer owns the key and is
+  // not stored. No value to keep: the entry simply goes.
+  function markDirty(key, e) {
+    if (!e.value) { entries.delete(key); return }
+    entries.set(key, { promise: null, value: e.value, at: e.at, language: e.language, voiceIds: e.voiceIds, generation: ++generation, building: false, dirty: true })
   }
 
-  /** Drop every entry of a language, or everything when no language is named. */
+  /** Mark every entry for this voice id dirty (any spelling it was asked or resolved under). */
+  function invalidateVoice(voiceId) {
+    for (const [key, e] of [...entries]) if (key === voiceId || e.voiceIds.includes(voiceId)) markDirty(key, e)
+  }
+
+  /** Mark every entry of a language dirty, or everything when no language is named. */
   function invalidateLanguage(language) {
-    for (const [key, e] of [...entries]) if (!language || !e.language || e.language === language) entries.delete(key)
+    for (const [key, e] of [...entries]) if (!language || !e.language || e.language === language) markDirty(key, e)
   }
 
   return { get, peekFresh, invalidateVoice, invalidateLanguage, size: () => entries.size }

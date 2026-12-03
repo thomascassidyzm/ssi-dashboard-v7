@@ -4,8 +4,9 @@
 //   - A repeat read inside the fresh window does not rebuild.
 //   - Past it, the home screen (allowStale) is answered at once, marked not fresh, and a rebuild
 //     starts behind it; a batch read (no allowStale) waits for a fresh build.
-//   - A write for the voice, under any spelling it resolved to, drops the entry; so does an
-//     invalidation of its language.
+//   - A write for the voice, under any spelling it resolved to, marks the entry dirty; so does an
+//     invalidation of its language. A dirty entry is never fresh, but the home screen and a
+//     stale-tolerant batch read (cs #409·AO) are still answered from it at once.
 'use strict'
 const assert = require('assert')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
@@ -35,8 +36,12 @@ const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
   assert.deepStrictEqual([r.value.n, r.fresh, builds], [3, true, 3], 'a batch read never takes stale')
 
   cache.invalidateVoice('aran_cym_n') // a take filed under another spelling of the same voice
+  assert.strictEqual(cache.peekFresh('human_aran_cym_n'), null, 'a dirty entry is never fresh')
   r = await cache.get('human_aran_cym_n', build, { allowStale: true })
-  assert.deepStrictEqual([r.value.n, r.fresh], [4, true], 'a write drops the entry, even for the home screen')
+  assert.deepStrictEqual([r.value.n, r.fresh], [3, false], 'a write leaves the last value for a stale-tolerant read')
+  await new Promise((ok) => setImmediate(ok))
+  r = await cache.get('human_aran_cym_n', build)
+  assert.deepStrictEqual([r.value.n, r.fresh, builds], [4, true, 4], 'and the rebuild behind it is fresh')
 
   cache.invalidateLanguage('eng')
   r = await cache.get('human_aran_cym_n', build)
