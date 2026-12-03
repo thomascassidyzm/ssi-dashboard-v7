@@ -58,3 +58,11 @@ Expected, from the live pod on 2 Dec ~13:10Z (before rewording):
   EXISTS_IN_LANGUAGE refusals.
 After: a clip in either voice on this pod is a stand-in that a same-sex booth take replaces (aran-clone-standin.cjs
 isReplaceablePodStandIn) — Aran's take replaces Rhys's, Catrin's replaces Gwen's. Old clone clips stay (never deleted).
+
+SOUTH (cym_s_for_eng:health), cs #445·AO, Aran Y 2026-12-03 14:55Z — DONE 3 Dec ~16:10Z:
+  cast: pod.cast.set event 6a001b35 (known = human_aran_eng men / human_catrinlliar_eng women; targets Dan/Eleri unchanged);
+  cym_s_for_eng:health in POD_STANDIN_PODS + POD_ENGLISH_PODS (a489b0fcf). Fill: revoice.py --course cym_s_for_eng --fill
+  --reworded south-english-approved.json --go --spend-cap (log run-south.jsonl): 438/438 linked — 203 library (Doctor 102,
+  GP Patient 98, Nyrs Rhys 2, Gwen 1), 235 rendered (Rhys 115, Gwen 116, GP Patient 4), 17,317 chars; all 14 reworded via
+  pod.line.words, voice proven from the stored clip (f9000792e). Voices: Rhys + GP Patient Aran PRO, Gwen + Doctor Catrin's clone.
+  Pod still visibility=held. OWED: South Drill re-cut (step 3 equivalent) after the next 03:30Z QA copy — not run.
