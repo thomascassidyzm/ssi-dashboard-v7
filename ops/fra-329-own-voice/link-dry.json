@@ -1,0 +1,389 @@
+{
+ "status": 200,
+ "request": {
+  "ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0534L03U03",
+    "set": {
+     "known_text": "let's not go outside with her",
+     "target_text": "n'allons pas dehors avec elle",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "decomposition": [
+      {
+       "known": "let's not go outside",
+       "legoId": "S0534L03",
+       "target": "n'allons pas dehors",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " avec",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " elle",
+       "isGhost": true
+      }
+     ]
+    }
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "fra_for_eng:S0556L02U01",
+    "slot": "known",
+    "audio_id": "1239518b-bec7-4a86-bd6b-0695c45d75b4"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "fra_for_eng:S0660L01B04",
+    "slot": "known",
+    "audio_id": "cac82a92-3fa9-4e8d-acfd-e6da31cb09b2"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "fra_for_eng:S0534L03U03",
+    "slot": "known",
+    "audio_id": "dcb5b4bb-df0d-48c6-9446-19202455b0bf"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "fra_for_eng:S0534L03U03",
+    "slot": "target1",
+    "audio_id": "62717ef4-0556-4dd9-99bd-790013525740"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "fra_for_eng:S0534L03U03",
+    "slot": "target2",
+    "audio_id": "f5ffc53f-61fe-476f-8b85-15be0e7982b9"
+   }
+  ],
+  "apply": false,
+  "reason": "kai: own-voice known clips + S0534L03U03 reword, Kai YES 3 Dec (cs #329, follows #311)"
+ },
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0534L03U03"
+    },
+    "before": {
+     "id": "fra_for_eng:S0534L03U03",
+     "seed_number": 534,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "let's not go outside again",
+     "target_text": "n'allons pas dehors encore",
+     "known_audio_id": "d35d9a84-1f96-4c0f-995a-b36df9220cdf",
+     "target1_audio_id": "fe5b9a87-5863-484f-acef-533047e2517e",
+     "target2_audio_id": "ba271569-a00d-4d17-849a-83c435a3f13f",
+     "decomposition": [
+      {
+       "known": "let's not go outside",
+       "legoId": "S0534L03",
+       "target": "n'allons pas dehors",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "yet",
+       "legoId": "S0519L01",
+       "target": " encore",
+       "isGhost": false
+      }
+     ],
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0534L03U03",
+     "seed_number": 534,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_text": "let's not go outside with her",
+     "target_text": "n'allons pas dehors avec elle",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "decomposition": [
+      {
+       "known": "let's not go outside",
+       "legoId": "S0534L03",
+       "target": "n'allons pas dehors",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " avec",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " elle",
+       "isGhost": true
+      }
+     ],
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0556L02U01"
+    },
+    "before": {
+     "id": "fra_for_eng:S0556L02U01",
+     "seed_number": 556,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "726b15ad-10b6-471f-a902-de9b2082d175",
+     "known_text": "late at night here",
+     "target_text": "tard le soir ici",
+     "target1_audio_id": "50b62685-cab3-41f6-ab66-0139f19e03c0",
+     "target2_audio_id": "b3f8c468-b7eb-4ffa-bb13-35d340d76eb7",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0556L02U01",
+     "seed_number": 556,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_audio_id": "1239518b-bec7-4a86-bd6b-0695c45d75b4",
+     "known_text": "late at night here",
+     "target_text": "tard le soir ici",
+     "target1_audio_id": "50b62685-cab3-41f6-ab66-0139f19e03c0",
+     "target2_audio_id": "b3f8c468-b7eb-4ffa-bb13-35d340d76eb7",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0660L01B04"
+    },
+    "before": {
+     "id": "fra_for_eng:S0660L01B04",
+     "seed_number": 660,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "10c96610-5ade-405b-85c2-c4ecbbe8ca90",
+     "known_text": "I can still help you all",
+     "target_text": "je peux encore vous aider tous",
+     "target1_audio_id": "8a3d8ed7-f3e0-41b4-8e69-6a4d785f4dd2",
+     "target2_audio_id": "397cac2c-734d-419f-8e66-2d50d25dea61",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0660L01B04",
+     "seed_number": 660,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "cac82a92-3fa9-4e8d-acfd-e6da31cb09b2",
+     "known_text": "I can still help you all",
+     "target_text": "je peux encore vous aider tous",
+     "target1_audio_id": "8a3d8ed7-f3e0-41b4-8e69-6a4d785f4dd2",
+     "target2_audio_id": "397cac2c-734d-419f-8e66-2d50d25dea61",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0534L03U03"
+    },
+    "before": {
+     "id": "fra_for_eng:S0534L03U03",
+     "seed_number": 534,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "let's not go outside with her",
+     "target_text": "n'allons pas dehors avec elle",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0534L03U03",
+     "seed_number": 534,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "dcb5b4bb-df0d-48c6-9446-19202455b0bf",
+     "known_text": "let's not go outside with her",
+     "target_text": "n'allons pas dehors avec elle",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0534L03U03"
+    },
+    "before": {
+     "id": "fra_for_eng:S0534L03U03",
+     "seed_number": 534,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": null,
+     "known_text": "let's not go outside with her",
+     "target_text": "n'allons pas dehors avec elle",
+     "known_audio_id": "dcb5b4bb-df0d-48c6-9446-19202455b0bf",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0534L03U03",
+     "seed_number": 534,
+     "lego_index": 3,
+     "lego_id": null,
+     "target1_audio_id": "62717ef4-0556-4dd9-99bd-790013525740",
+     "known_text": "let's not go outside with her",
+     "target_text": "n'allons pas dehors avec elle",
+     "known_audio_id": "dcb5b4bb-df0d-48c6-9446-19202455b0bf",
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "fra_for_eng",
+     "id": "fra_for_eng:S0534L03U03"
+    },
+    "before": {
+     "id": "fra_for_eng:S0534L03U03",
+     "seed_number": 534,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": null,
+     "known_text": "let's not go outside with her",
+     "target_text": "n'allons pas dehors avec elle",
+     "known_audio_id": "dcb5b4bb-df0d-48c6-9446-19202455b0bf",
+     "target1_audio_id": "62717ef4-0556-4dd9-99bd-790013525740",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "fra_for_eng:S0534L03U03",
+     "seed_number": 534,
+     "lego_index": 3,
+     "lego_id": null,
+     "target2_audio_id": "f5ffc53f-61fe-476f-8b85-15be0e7982b9",
+     "known_text": "let's not go outside with her",
+     "target_text": "n'allons pas dehors avec elle",
+     "known_audio_id": "dcb5b4bb-df0d-48c6-9446-19202455b0bf",
+     "target1_audio_id": "62717ef4-0556-4dd9-99bd-790013525740",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0534L03U03",
+    "set": {
+     "target2_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0534L03U03",
+    "set": {
+     "target1_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0534L03U03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0660L01B04",
+    "set": {
+     "known_audio_id": "10c96610-5ade-405b-85c2-c4ecbbe8ca90"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0556L02U01",
+    "set": {
+     "known_audio_id": "726b15ad-10b6-471f-a902-de9b2082d175"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "fra_for_eng:S0534L03U03",
+    "set": {
+     "known_text": "let's not go outside again",
+     "target_text": "n'allons pas dehors encore",
+     "known_audio_id": "d35d9a84-1f96-4c0f-995a-b36df9220cdf",
+     "target1_audio_id": "fe5b9a87-5863-484f-acef-533047e2517e",
+     "target2_audio_id": "ba271569-a00d-4d17-849a-83c435a3f13f",
+     "decomposition": [
+      {
+       "known": "let's not go outside",
+       "legoId": "S0534L03",
+       "target": "n'allons pas dehors",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "yet",
+       "legoId": "S0519L01",
+       "target": " encore",
+       "isGhost": false
+      }
+     ]
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
