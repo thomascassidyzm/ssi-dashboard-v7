@@ -16,7 +16,8 @@ const addPlan = (f) => { if (!fs.existsSync(path.join(D, f))) return; const j = 
   for (const e of rows) if (e.after) known.set(e.after.target, e.after.known)
   for (const l of j.new_legos || []) { known.set(l.target, l.known); for (const r of l.rows || []) known.set(r.target, r.known) } }
 ;['plan.json', 'replan2-plan.json', 'fu-audio-plan.json', 's83-audio-plan.json'].forEach(addPlan)
-const dir = path.join(process.env.HOME, 'ssi-evidence/ssi-dashboard-v7/ops/306-deu-untaught-words/listen') // evidence folder: $CS_SCRATCH is swept between turns (it was, mid-run, 3 Dec); fs.mkdirSync(dir, { recursive: true })
+// evidence folder: $CS_SCRATCH is swept between turns (it was, mid-run, 3 Dec)
+const dir = path.join(process.env.HOME, 'ssi-evidence/ssi-dashboard-v7/ops/306-deu-untaught-words/listen'); fs.mkdirSync(dir, { recursive: true })
 ;(async () => {
   const clips = []; let n = 0
   for (const r of R) {
