@@ -30,6 +30,7 @@ async function live() {
 }
 const clipsF = path.join(D, 'clips.json'); const clips = fs.existsSync(clipsF) ? J('clips.json') : {}
 const key = (role, text) => `${role}|${text}`
+const EXIST = fs.existsSync(path.join(D, 'linked-existing.json')) ? J('linked-existing.json') : {}
 const opsOf = (part, only) => PLAN.ops.filter((o) => o.part === part && (!only || only.includes(o.id)))
 
 async function precheck() {
@@ -52,17 +53,19 @@ async function render(part, real) {
   const refused = []; let would = 0
   for (const o of opsOf(part)) {
     if (o.action === 'del') continue
+    // budget per ROW (cs #318): a row whose remaining clips would take the job past CHAR_CAP is held whole, never half-recorded
+    const rowCost = ROLES.filter((r) => !clips[key(r, r === 'known' ? o.known : o.target)]).reduce((a, r) => a + (r === 'known' ? o.known : o.target).length, 0)
+    if (real && rowCost && spent + rowCost > CHAR_CAP) { refused.push({ id: o.id, code: 'JOB_CHAR_CAP', rowCost }); console.log(`HOLD ${o.id}: job cap (${spent}+${rowCost})`); continue }
     for (const role of ROLES) {
       const text = role === 'known' ? o.known : o.target; const k = key(role, text)
       if (clips[k]) continue
-      if (real && spent + text.length > CHAR_CAP) { refused.push({ id: o.id, role, code: 'JOB_CHAR_CAP' }); console.log(`HOLD ${o.id} ${role}: job cap`); continue }
       const body = { courseCode: COURSE, role, text, voiceId: VOICE[role], purpose: `${PURPOSE} ${o.id}`, dryRun: !real, ...(role === 'known' ? {} : { knownText: o.known }) }
       const r = await post('/api/audio/render', body); const b = r.body || {}
       if (r.status !== 200 || !b.ok) { refused.push({ id: o.id, role, status: r.status, code: b.code, error: String(b.error || '').slice(0, 300) }); console.log(`REFUSED ${o.id} ${role}: ${r.status} ${b.code} ${String(b.error || '').slice(0, 200)}`); if (real && /DAILY|402/.test(`${b.code} ${r.status}`)) return W(`renders-${part}-refused.json`, refused); continue }
       if (!real) { would += b.wouldSpendChars ?? 0; console.log(`DRY ${o.id} ${role} ${b.source} ${b.wouldSpendChars ?? 0}`); continue }
       spent += b.charsSpent || 0
       clips[k] = b.audioId; fs.writeFileSync(clipsF, JSON.stringify(clips, null, 1))
-      fs.appendFileSync(spentF, JSON.stringify({ at: new Date().toISOString(), id: o.id, role, text, audioId: b.audioId, source: b.source, voice: b.voiceId || null, charsSpent: b.charsSpent || 0, renderText: b.renderText }) + '\n')
+      fs.appendFileSync(spentF, JSON.stringify({ at: new Date().toISOString(), id: o.id, role, text, audioId: b.audioId, source: b.source, voice: b.voiceId || null, charsSpent: b.charsSpent || 0, renderText: b.renderText, s3Key: b.s3Key || null }) + '\n')
       console.log(`${o.id} ${role} ${b.source} ${b.charsSpent || 0} ${b.audioId}`)
     }
   }
@@ -76,7 +79,7 @@ async function batch(part, only, textOnly) {
     if (held.has(o.id)) { skip.push({ id: o.id, why: 'precheck held' }); continue }
     if (o.action === 'del') { const p = m.get(o.id); if (!p) { skip.push({ id: o.id, why: 'gone' }); continue }
       ops.push({ op: 'phrase.delete', phrase_id: `${COURSE}:${o.id}`, expect: { known_text: p.known_text, target_text: p.target_text } }); continue }
-    const ids = ROLES.map((r) => clips[key(r, r === 'known' ? o.known : o.target)])
+    const ids = ROLES.map((r) => { const k = key(r, r === 'known' ? o.known : o.target); return clips[k] || EXIST[k] })
     if (!textOnly && ids.some((x) => !x)) { skip.push({ id: o.id, why: 'clip missing (render held/refused) — text not written, slot would be silent' }); continue }
     const links = textOnly ? [] : ROLES.map((r, i) => ({ op: 'audio.link', target: 'phrase', phrase_id: `${COURSE}:${o.id}`, slot: r, audio_id: ids[i] }))
     if (o.action === 'edit') {

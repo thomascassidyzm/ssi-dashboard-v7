@@ -1,0 +1,754 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03B02",
+   "expect": {
+    "known_text": "When I was by the bus",
+    "target_text": "Als ich beim Bus war"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03U09",
+   "expect": {
+    "known_text": "She tells me she was by the bus",
+    "target_text": "Sie sagt mir sie war beim Bus"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0171L02U12",
+   "set": {
+    "known_text": "do you want me to help you?",
+    "target_text": "willst du, dass ich dir helfe?"
+   },
+   "expect": {
+    "known_text": "I believe I have a good idea that could help us with the problem here now",
+    "target_text": "Ich glaube ich habe eine gute Idee die uns mit dem Problem hier jetzt helfen könnte"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0171L02U12",
+   "slot": "known",
+   "audio_id": "2e7676c6-50e5-4fde-a728-bca8fbe7db13"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0171L02U12",
+   "slot": "target1",
+   "audio_id": "d24b7590-1a30-4e97-a76f-09cf10cbe052"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0171L02U12",
+   "slot": "target2",
+   "audio_id": "c5c53bc8-3320-42e9-b922-bd4c7fb3228c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02B01",
+   "set": {
+    "known_text": "yes, that person",
+    "target_text": "ja, diese Person"
+   },
+   "expect": {
+    "known_text": "this",
+    "target_text": "diese"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B01",
+   "slot": "known",
+   "audio_id": "231d4afa-952b-46e0-8968-dfe8bb16ac4e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B01",
+   "slot": "target1",
+   "audio_id": "7ee61d50-0c42-4bf8-96da-5a0b7e491147"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B01",
+   "slot": "target2",
+   "audio_id": "bfa5164b-4b12-4b24-8d7f-8c7f6c620b1d"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02B02",
+   "set": {
+    "known_text": "I know that person",
+    "target_text": "ich kenne diese Person"
+   },
+   "expect": {
+    "known_text": "not this",
+    "target_text": "nicht diese"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B02",
+   "slot": "known",
+   "audio_id": "bbc1731d-d5b5-4468-a881-fd99c39c60fd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B02",
+   "slot": "target1",
+   "audio_id": "6910ca24-d9d8-401e-82d9-e68e0e9f46f2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B02",
+   "slot": "target2",
+   "audio_id": "8436338c-d5d2-4a31-ae6e-4da67637b75e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02B03",
+   "set": {
+    "known_text": "not that person",
+    "target_text": "nicht diese Person"
+   },
+   "expect": {
+    "known_text": "yes this",
+    "target_text": "ja, diese"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B03",
+   "slot": "known",
+   "audio_id": "6d5563b0-60e4-4f01-a532-667f4fea58c5"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B03",
+   "slot": "target1",
+   "audio_id": "34bee98e-23b0-46ac-8674-b0f41a26a36d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02B03",
+   "slot": "target2",
+   "audio_id": "7e8ce7bc-4e36-4c62-83f1-9ffc6788caa4"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U01",
+   "set": {
+    "known_text": "I think that person is quite important",
+    "target_text": "ich denke, dass diese Person ziemlich wichtig ist"
+   },
+   "expect": {
+    "known_text": "I think this is quite important",
+    "target_text": "ich denke, dass diese ziemlich wichtig ist"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U01",
+   "slot": "known",
+   "audio_id": "51cb5242-8fd5-4dc6-bb89-0b2da2fa7aac"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U01",
+   "slot": "target1",
+   "audio_id": "eded9302-3827-4a7a-9ea6-47a038c688e1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U01",
+   "slot": "target2",
+   "audio_id": "fb9ef52e-c71a-4cd8-91f0-970168f53651"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U02",
+   "set": {
+    "known_text": "I asked if that person was ready",
+    "target_text": "ich habe gefragt, ob diese Person bereit war"
+   },
+   "expect": {
+    "known_text": "I asked if this was ready",
+    "target_text": "ich habe gefragt, ob diese bereit war"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U02",
+   "slot": "known",
+   "audio_id": "3f497901-4fa1-4d7c-835a-0e7c5d4f3f37"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U02",
+   "slot": "target1",
+   "audio_id": "168a4975-771a-4a69-a435-fb963d3f7d5e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U02",
+   "slot": "target2",
+   "audio_id": "f2306348-eb4d-45aa-aa96-fc3bbd76727e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U03",
+   "set": {
+    "known_text": "I thought that person was not right",
+    "target_text": "ich dachte, dass diese Person nicht recht hatte"
+   },
+   "expect": {
+    "known_text": "I thought this was not right",
+    "target_text": "ich dachte, dass diese nicht recht hatte"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U03",
+   "slot": "known",
+   "audio_id": "2a6f0b83-e28a-4188-a5ff-0c74f1c88231"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U03",
+   "slot": "target1",
+   "audio_id": "68aed00e-5b63-4c53-9e25-bdf28c5ff7cf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U03",
+   "slot": "target2",
+   "audio_id": "fdec2848-be89-4891-afa0-4a4ceeef310b"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U04",
+   "set": {
+    "known_text": "I knew that person was important",
+    "target_text": "ich wusste, dass diese Person wichtig war"
+   },
+   "expect": {
+    "known_text": "I knew this was important",
+    "target_text": "ich wusste, dass diese wichtig war"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U04",
+   "slot": "known",
+   "audio_id": "a1ba22b4-08ae-48c3-99ce-eaf78a721f26"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U04",
+   "slot": "target1",
+   "audio_id": "3a4e3a47-7001-494c-9c72-0eca74efae2b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U04",
+   "slot": "target2",
+   "audio_id": "37b984f7-f6a0-40da-a9fa-ba72d6ea94d8"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U05",
+   "set": {
+    "known_text": "I have heard that person was not here",
+    "target_text": "ich habe gehört, dass diese Person nicht hier war"
+   },
+   "expect": {
+    "known_text": "I have heard that this was not important",
+    "target_text": "ich habe gehört, dass diese nicht wichtig war"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U05",
+   "slot": "known",
+   "audio_id": "f9ba103b-c59d-4fef-9a85-9ca718f71622"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U05",
+   "slot": "target1",
+   "audio_id": "b472da51-5eaa-4bd6-bbea-5c3b084732f7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U05",
+   "slot": "target2",
+   "audio_id": "c3f742b8-f27f-483f-be1b-db57aeb269c0"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U06",
+   "set": {
+    "known_text": "that person is very kind",
+    "target_text": "diese Person ist sehr nett"
+   },
+   "expect": {
+    "known_text": "nobody told me that this was not ready yet",
+    "target_text": "niemand hat mir gesagt, dass diese noch nicht bereit war"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U06",
+   "slot": "known",
+   "audio_id": "a67ab547-e6da-4785-9d15-87e490b0c29e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U06",
+   "slot": "target1",
+   "audio_id": "8fa3be2c-28ca-4e42-bf66-6008031987cd"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0388L02U06",
+   "slot": "target2",
+   "audio_id": "cad92d36-7a08-4a8a-aff4-2947ecd1ea7e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0524L01B02",
+   "set": {
+    "known_text": "I'll call you back soon",
+    "target_text": "ich rufe dich bald zurück"
+   },
+   "expect": {
+    "known_text": "I found you",
+    "target_text": "ich habe dich gefunden"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01B02",
+   "slot": "known",
+   "audio_id": "7351d876-d925-42a3-98d1-38dbc6b3e9ab"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01B02",
+   "slot": "target1",
+   "audio_id": "6e832cdb-11f4-47db-8d10-11397c088136"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01B02",
+   "slot": "target2",
+   "audio_id": "648fadb6-7e6a-488d-92e1-eb77d2853c26"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0524L01B03",
+   "set": {
+    "known_text": "I'll call you back later",
+    "target_text": "ich rufe dich später zurück"
+   },
+   "expect": {
+    "known_text": "she wants you",
+    "target_text": "sie will dich"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01B03",
+   "slot": "known",
+   "audio_id": "0e17e415-3491-4a44-b57c-5f00c108f4e7"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01B03",
+   "slot": "target1",
+   "audio_id": "2d5a8ebb-3ba9-45b6-a2a8-68d6bdfea9b8"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01B03",
+   "slot": "target2",
+   "audio_id": "b677f2e7-b5f6-4f34-95c8-5615aca2df58"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0524L01U01",
+   "set": {
+    "known_text": "I'll call you back tomorrow",
+    "target_text": "ich rufe dich morgen zurück"
+   },
+   "expect": {
+    "known_text": "I need you",
+    "target_text": "ich brauche dich"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01U01",
+   "slot": "known",
+   "audio_id": "79b898d0-ce79-4884-8a84-3f07511622b4"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01U01",
+   "slot": "target1",
+   "audio_id": "51dab9ff-40df-43ff-a27b-8d4ce008d4be"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01U01",
+   "slot": "target2",
+   "audio_id": "741ecce9-046b-40bb-86b1-7b8c87169e49"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0524L01U02",
+   "set": {
+    "known_text": "I'll call you back this evening",
+    "target_text": "ich rufe dich heute Abend zurück"
+   },
+   "expect": {
+    "known_text": "I want you here",
+    "target_text": "ich will dich hier"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01U02",
+   "slot": "known",
+   "audio_id": "d12fc228-7135-4ef3-9490-5f537954240b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01U02",
+   "slot": "target1",
+   "audio_id": "08575772-3001-4e7c-8a93-7e14b69e4140"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0524L01U02",
+   "slot": "target2",
+   "audio_id": "cf98b7e8-8327-4f4a-99d3-ef41151bcffe"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0554L01B03",
+   "set": {
+    "known_text": "this towel is here",
+    "target_text": "dieses Handtuch ist hier"
+   },
+   "expect": {
+    "known_text": "this is here",
+    "target_text": "dieses ist hier"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01B03",
+   "slot": "known",
+   "audio_id": "0f5f0002-8c8f-4780-836b-848c27a0dbe2"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01B03",
+   "slot": "target1",
+   "audio_id": "1ee982cb-992b-446a-94c6-2ec66cc920c3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01B03",
+   "slot": "target2",
+   "audio_id": "74460b69-7dcc-481b-a1f0-d5f386c7f904"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0554L01U01",
+   "set": {
+    "known_text": "this towel is ugly",
+    "target_text": "dieses Handtuch ist hässlich"
+   },
+   "expect": {
+    "known_text": "this is ugly",
+    "target_text": "dieses ist hässlich"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U01",
+   "slot": "known",
+   "audio_id": "235d6b8c-4dca-47ea-b51e-cbbf3b14d081"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U01",
+   "slot": "target1",
+   "audio_id": "8525a173-9546-4f9b-8acf-d14d412fd01e"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U01",
+   "slot": "target2",
+   "audio_id": "a6319d40-cf51-43cd-a624-5d12ba48f05d"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0554L01U02",
+   "expect": {
+    "known_text": "this is sad",
+    "target_text": "dieses ist traurig"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0554L01U03",
+   "set": {
+    "known_text": "this towel is very good",
+    "target_text": "dieses Handtuch ist sehr gut"
+   },
+   "expect": {
+    "known_text": "this is very ugly",
+    "target_text": "dieses ist sehr hässlich"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U03",
+   "slot": "known",
+   "audio_id": "ed308926-8a53-4399-837f-0a52a7326224"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U03",
+   "slot": "target1",
+   "audio_id": "466293b1-c777-46e8-94af-1a09669ca92c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U03",
+   "slot": "target2",
+   "audio_id": "b3e5fa63-afff-45d7-8579-179745842047"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0554L01U04",
+   "set": {
+    "known_text": "is this towel ugly?",
+    "target_text": "ist dieses Handtuch hässlich?"
+   },
+   "expect": {
+    "known_text": "is this ugly?",
+    "target_text": "ist dieses hässlich?"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U04",
+   "slot": "known",
+   "audio_id": "3881ee87-3bca-4942-ba68-4b1328b89d0f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U04",
+   "slot": "target1",
+   "audio_id": "5dc0bc15-c2df-42af-90a8-3b35a051d5a9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0554L01U04",
+   "slot": "target2",
+   "audio_id": "036791ec-7f69-42c6-8db5-76da9af4474a"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0554L01U05",
+   "expect": {
+    "known_text": "this is good",
+    "target_text": "dieses ist gut"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0554L01U07",
+   "expect": {
+    "known_text": "this is very good",
+    "target_text": "dieses ist sehr gut"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0568L02U01",
+   "expect": {
+    "known_text": "the next time",
+    "target_text": "das nächste Mal"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0599L02U04",
+   "set": {
+    "known_text": "I would have been happy",
+    "target_text": "ich wäre glücklich gewesen"
+   },
+   "expect": {
+    "known_text": "she would be happy",
+    "target_text": "sie wäre glücklich"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U04",
+   "slot": "known",
+   "audio_id": "4d0df4cb-dd4e-4ef8-ba7a-cdf4a71da033"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U04",
+   "slot": "target1",
+   "audio_id": "8c365769-9f0f-4d3d-98b4-afc12bc0354c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U04",
+   "slot": "target2",
+   "audio_id": "989b696c-6138-478b-8ab7-4de3a20a9878"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0599L02U05",
+   "set": {
+    "known_text": "she said she would have been happy",
+    "target_text": "sie hat gesagt, sie wäre glücklich gewesen"
+   },
+   "expect": {
+    "known_text": "she said she would be happy",
+    "target_text": "sie hat gesagt, sie wäre glücklich"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U05",
+   "slot": "known",
+   "audio_id": "7c6218bd-c47b-4256-b174-6975313c44c1"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U05",
+   "slot": "target1",
+   "audio_id": "2793f433-d1e3-474c-ad6d-fbe444de41d6"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0599L02U05",
+   "slot": "target2",
+   "audio_id": "e576d105-58c0-44a1-9b4c-4f33cc582f58"
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U03",
+   "expect": {
+    "known_text": "she couldn't go anywhere",
+    "target_text": "sie konnte nirgendwo gehen"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0605L01U05",
+   "set": {
+    "known_text": "because we needed more help",
+    "target_text": "weil wir mehr Hilfe gebraucht haben"
+   },
+   "expect": {
+    "known_text": "she wants more help",
+    "target_text": "sie will mehr Hilfe"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0605L01U05",
+   "slot": "known",
+   "audio_id": "958fdef6-e1e2-45a5-9622-530f41b83b71"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0605L01U05",
+   "slot": "target1",
+   "audio_id": "fb6e1680-9833-446e-9f30-fd684cf67a5c"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "deu_for_eng:S0605L01U05",
+   "slot": "target2",
+   "audio_id": "c1a643f7-6e22-413e-b593-dfed10b84504"
+  }
+ ],
+ "reason": "cs #318 deu_for_eng card 7 baskets (Kai YES 3 Dec 10:41Z, #310·AO plan d/1e29786c)"
+}
