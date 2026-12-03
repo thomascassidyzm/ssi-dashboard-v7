@@ -1,0 +1,548 @@
+{
+ "ops": [
+  {
+   "op": "lego.update",
+   "lego_id": "S0116L02",
+   "set": {
+    "known_text": "I could make",
+    "target_text": "podría tomar",
+    "type": "M",
+    "components": [
+     {
+      "known": "could",
+      "target": "podría"
+     },
+     {
+      "known": "make",
+      "target": "tomar"
+     }
+    ]
+   },
+   "expect": {
+    "known_text": "could",
+    "target_text": "podría"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U09",
+   "set": {
+    "position": 13
+   },
+   "expect": {
+    "position": 12
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U08",
+   "set": {
+    "position": 12
+   },
+   "expect": {
+    "position": 11
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U06",
+   "set": {
+    "position": 10
+   },
+   "expect": {
+    "position": 9
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U05",
+   "set": {
+    "position": 9
+   },
+   "expect": {
+    "position": 8
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U04",
+   "set": {
+    "position": 8
+   },
+   "expect": {
+    "position": 7
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U03",
+   "set": {
+    "position": 7
+   },
+   "expect": {
+    "position": 6
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U02",
+   "set": {
+    "position": 6
+   },
+   "expect": {
+    "position": 5
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U01",
+   "set": {
+    "position": 5
+   },
+   "expect": {
+    "position": 4
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0094L03B02",
+   "expect": {
+    "known_text": "it's going to take a while",
+    "target_text": "va a tomar un rato"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0094L03B03",
+   "expect": {
+    "known_text": "it's going to take time",
+    "target_text": "va a tomar tiempo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0094L03B04",
+   "expect": {
+    "known_text": "it's not going to take long",
+    "target_text": "no va a tomar mucho"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0094L03B05",
+   "set": {
+    "known_text": "I think it's going to happen",
+    "target_text": "creo que va a pasar"
+   },
+   "expect": {
+    "known_text": "I think it's going to take more",
+    "target_text": "creo que va a tomar más"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0094L03B06",
+   "expect": {
+    "known_text": "it's going to take more time",
+    "target_text": "va a tomar más tiempo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0094L03B08",
+   "expect": {
+    "known_text": "I think it's going to take a while",
+    "target_text": "creo que va a tomar un rato"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0094L03U01",
+   "expect": {
+    "known_text": "I think it's going to take a while more",
+    "target_text": "creo que va a tomar un rato más"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0094L03U02",
+   "expect": {
+    "known_text": "it's going to take more time, but I'm trying",
+    "target_text": "va a tomar más tiempo, pero lo estoy intentando"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0094L03U03",
+   "expect": {
+    "known_text": "it's not going to take long, I think",
+    "target_text": "no va a tomar mucho, creo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0094L03U05",
+   "set": {
+    "known_text": "she's going to learn well",
+    "target_text": "ella va a aprender bien"
+   },
+   "expect": {
+    "known_text": "it's going to take time to learn well",
+    "target_text": "va a tomar tiempo aprender bien"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0094L03U07",
+   "set": {
+    "known_text": "I think she's going to understand",
+    "target_text": "creo que ella va a entender"
+   },
+   "expect": {
+    "known_text": "I think it's going to take a while to understand",
+    "target_text": "creo que va a tomar un rato para entender"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0094L03U08",
+   "set": {
+    "known_text": "it's not going to happen, unfortunately",
+    "target_text": "no va a pasar, desafortunadamente"
+   },
+   "expect": {
+    "known_text": "it's going to take more time, unfortunately",
+    "target_text": "va a tomar más tiempo, desafortunadamente"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0095L03B03",
+   "set": {
+    "known_text": "go by bus",
+    "target_text": "ir en el camión"
+   },
+   "expect": {
+    "known_text": "take the bus",
+    "target_text": "tomar el camión"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L03U01",
+   "expect": {
+    "known_text": "I can take the bus",
+    "target_text": "puedo tomar el camión"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L03U02",
+   "expect": {
+    "known_text": "I want to take the bus",
+    "target_text": "quiero tomar el camión"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L03U07",
+   "expect": {
+    "known_text": "I need to take the bus now",
+    "target_text": "necesito tomar el camión ahora"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L03U12",
+   "expect": {
+    "known_text": "I don't want to take the bus tonight",
+    "target_text": "no quiero tomar el camión esta noche"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L03U14",
+   "expect": {
+    "known_text": "I need to take the bus home",
+    "target_text": "necesito tomar el camión para ir a casa"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0095L04B03",
+   "set": {
+    "known_text": "go on the next bus",
+    "target_text": "ir en el próximo camión"
+   },
+   "expect": {
+    "known_text": "take the next bus",
+    "target_text": "tomar el próximo camión"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U01",
+   "expect": {
+    "known_text": "I can take the next bus",
+    "target_text": "puedo tomar el próximo camión"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U03",
+   "expect": {
+    "known_text": "I want to take the next bus",
+    "target_text": "quiero tomar el próximo camión"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U05",
+   "expect": {
+    "known_text": "do you want to take the next bus?",
+    "target_text": "¿quieres tomar el próximo camión?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U07",
+   "expect": {
+    "known_text": "I need to take the next bus now",
+    "target_text": "necesito tomar el próximo camión ahora"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U09",
+   "expect": {
+    "known_text": "I'm going to take the next bus home",
+    "target_text": "voy a tomar el próximo camión para ir a casa"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U10",
+   "expect": {
+    "known_text": "I don't want to take the next bus tonight",
+    "target_text": "no quiero tomar el próximo camión esta noche"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U11",
+   "expect": {
+    "known_text": "I want to take the next bus home",
+    "target_text": "quiero tomar el próximo camión para ir a casa"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U12",
+   "expect": {
+    "known_text": "can I take the next bus home?",
+    "target_text": "¿puedo tomar el próximo camión para ir a casa?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U14",
+   "expect": {
+    "known_text": "I would like to take the next bus home",
+    "target_text": "me gustaría tomar el próximo camión para ir a casa"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0095L04U15",
+   "expect": {
+    "known_text": "she wants to take the next bus home tonight",
+    "target_text": "ella quiere tomar el próximo camión para ir a casa esta noche"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0116L01U01",
+   "expect": {
+    "known_text": "to make a decision",
+    "target_text": "tomar una decisión"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0116L01U04",
+   "expect": {
+    "known_text": "the decision we have to make",
+    "target_text": "la decisión que tenemos que tomar"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0116L01U07",
+   "expect": {
+    "known_text": "we have to make a decision before I have to go",
+    "target_text": "tenemos que tomar una decisión antes de que tenga que irme"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0116L01U09",
+   "expect": {
+    "known_text": "that is why it is difficult to make a decision when you are not ready",
+    "target_text": "por eso es difícil tomar una decisión cuando no estás listo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L01U03",
+   "set": {
+    "known_text": "I think this is the best decision",
+    "target_text": "creo que esta es la mejor decisión"
+   },
+   "expect": {
+    "known_text": "the decision I want to make",
+    "target_text": "la decisión que quiero tomar"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L01U05",
+   "set": {
+    "known_text": "he knew that a decision like that is difficult",
+    "target_text": "él sabía que una decisión así es difícil"
+   },
+   "expect": {
+    "known_text": "he knew that making a decision like that is difficult",
+    "target_text": "él sabía que tomar una decisión así es difícil"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L01U06",
+   "set": {
+    "known_text": "I want to think about the decision",
+    "target_text": "quiero pensar en la decisión"
+   },
+   "expect": {
+    "known_text": "I want to think about the decision we have to make",
+    "target_text": "quiero pensar en la decisión que tenemos que tomar"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L01U08",
+   "set": {
+    "known_text": "it's a very important decision",
+    "target_text": "es una decisión muy importante"
+   },
+   "expect": {
+    "known_text": "I think this isn't the best decision I can make now",
+    "target_text": "creo que esta no es la mejor decisión que puedo tomar ahora"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02B02",
+   "set": {
+    "known_text": "I could make a decision",
+    "target_text": "podría tomar una decisión"
+   },
+   "expect": {
+    "known_text": "could make",
+    "target_text": "podría tomar"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02B01",
+   "set": {
+    "known_text": "I could make",
+    "target_text": "podría tomar"
+   },
+   "expect": {
+    "known_text": "could",
+    "target_text": "podría"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02B03",
+   "set": {
+    "known_text": "the decision I could make",
+    "target_text": "la decisión que podría tomar"
+   },
+   "expect": {
+    "known_text": "could speak",
+    "target_text": "podría hablar"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U01",
+   "set": {
+    "known_text": "I think it's the only decision I could make",
+    "target_text": "creo que es la única decisión que podría tomar"
+   },
+   "expect": {
+    "known_text": "could learn",
+    "target_text": "podría aprender"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U03",
+   "set": {
+    "known_text": "I couldn't make a decision",
+    "target_text": "no podría tomar una decisión"
+   },
+   "expect": {
+    "known_text": "couldn't remember",
+    "target_text": "no podría recordar"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U06",
+   "set": {
+    "known_text": "I just want to know if I could make a decision now",
+    "target_text": "solo quiero saber si podría tomar una decisión ahora"
+   },
+   "expect": {
+    "known_text": "I just want to know if I could do something different",
+    "target_text": "solo quiero saber si podría hacer algo diferente"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0116L02U08",
+   "set": {
+    "known_text": "he knew I could make a decision like that",
+    "target_text": "él sabía que podría tomar una decisión así"
+   },
+   "expect": {
+    "known_text": "he knew I could have a conversation in Spanish",
+    "target_text": "él sabía que podría tener una conversación en español"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0116L02B04",
+    "seed_number": 116,
+    "lego_index": 2,
+    "phrase_role": "build",
+    "position": 4,
+    "known_text": "I could make the decision",
+    "target_text": "podría tomar la decisión",
+    "lego_id": "S0116L02",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use"
+    },
+    "lego_position": "start",
+    "word_count": 24,
+    "lego_count": 2
+   }
+  }
+ ]
+}

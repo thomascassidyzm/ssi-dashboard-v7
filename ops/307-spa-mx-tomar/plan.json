@@ -1,0 +1,500 @@
+{
+ "lego": {
+  "lego_id": "S0116L02",
+  "expect": {
+   "known_text": "could",
+   "target_text": "podría"
+  },
+  "set": {
+   "known_text": "I could make",
+   "target_text": "podría tomar",
+   "type": "M",
+   "components": [
+    {
+     "known": "could",
+     "target": "podría"
+    },
+    {
+     "known": "make",
+     "target": "tomar"
+    }
+   ]
+  }
+ },
+ "rows": [
+  {
+   "id": "spa_mx_for_eng:S0094L03B02",
+   "role": "build",
+   "action": "delete",
+   "before": {
+    "known_text": "it's going to take a while",
+    "target_text": "va a tomar un rato"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03B03",
+   "role": "build",
+   "action": "delete",
+   "before": {
+    "known_text": "it's going to take time",
+    "target_text": "va a tomar tiempo"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03B04",
+   "role": "build",
+   "action": "delete",
+   "before": {
+    "known_text": "it's not going to take long",
+    "target_text": "no va a tomar mucho"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03B05",
+   "role": "build",
+   "action": "reword",
+   "before": {
+    "known_text": "I think it's going to take more",
+    "target_text": "creo que va a tomar más"
+   },
+   "after": {
+    "known_text": "I think it's going to happen",
+    "target_text": "creo que va a pasar"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03B06",
+   "role": "build",
+   "action": "delete",
+   "before": {
+    "known_text": "it's going to take more time",
+    "target_text": "va a tomar más tiempo"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03B08",
+   "role": "build",
+   "action": "delete",
+   "before": {
+    "known_text": "I think it's going to take a while",
+    "target_text": "creo que va a tomar un rato"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03U01",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I think it's going to take a while more",
+    "target_text": "creo que va a tomar un rato más"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03U02",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "it's going to take more time, but I'm trying",
+    "target_text": "va a tomar más tiempo, pero lo estoy intentando"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03U03",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "it's not going to take long, I think",
+    "target_text": "no va a tomar mucho, creo"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03U05",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "it's going to take time to learn well",
+    "target_text": "va a tomar tiempo aprender bien"
+   },
+   "after": {
+    "known_text": "she's going to learn well",
+    "target_text": "ella va a aprender bien"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03U07",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "I think it's going to take a while to understand",
+    "target_text": "creo que va a tomar un rato para entender"
+   },
+   "after": {
+    "known_text": "I think she's going to understand",
+    "target_text": "creo que ella va a entender"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0094L03U08",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "it's going to take more time, unfortunately",
+    "target_text": "va a tomar más tiempo, desafortunadamente"
+   },
+   "after": {
+    "known_text": "it's not going to happen, unfortunately",
+    "target_text": "no va a pasar, desafortunadamente"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L03B03",
+   "role": "build",
+   "action": "reword",
+   "before": {
+    "known_text": "take the bus",
+    "target_text": "tomar el camión"
+   },
+   "after": {
+    "known_text": "go by bus",
+    "target_text": "ir en el camión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L03U01",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I can take the bus",
+    "target_text": "puedo tomar el camión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L03U02",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I want to take the bus",
+    "target_text": "quiero tomar el camión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L03U07",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I need to take the bus now",
+    "target_text": "necesito tomar el camión ahora"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L03U12",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I don't want to take the bus tonight",
+    "target_text": "no quiero tomar el camión esta noche"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L03U14",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I need to take the bus home",
+    "target_text": "necesito tomar el camión para ir a casa"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04B03",
+   "role": "build",
+   "action": "reword",
+   "before": {
+    "known_text": "take the next bus",
+    "target_text": "tomar el próximo camión"
+   },
+   "after": {
+    "known_text": "go on the next bus",
+    "target_text": "ir en el próximo camión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U01",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I can take the next bus",
+    "target_text": "puedo tomar el próximo camión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U03",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I want to take the next bus",
+    "target_text": "quiero tomar el próximo camión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U05",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "do you want to take the next bus?",
+    "target_text": "¿quieres tomar el próximo camión?"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U07",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I need to take the next bus now",
+    "target_text": "necesito tomar el próximo camión ahora"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U09",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I'm going to take the next bus home",
+    "target_text": "voy a tomar el próximo camión para ir a casa"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U10",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I don't want to take the next bus tonight",
+    "target_text": "no quiero tomar el próximo camión esta noche"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U11",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I want to take the next bus home",
+    "target_text": "quiero tomar el próximo camión para ir a casa"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U12",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "can I take the next bus home?",
+    "target_text": "¿puedo tomar el próximo camión para ir a casa?"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U14",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "I would like to take the next bus home",
+    "target_text": "me gustaría tomar el próximo camión para ir a casa"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0095L04U15",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "she wants to take the next bus home tonight",
+    "target_text": "ella quiere tomar el próximo camión para ir a casa esta noche"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L01U01",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "to make a decision",
+    "target_text": "tomar una decisión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L01U04",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "the decision we have to make",
+    "target_text": "la decisión que tenemos que tomar"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L01U07",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "we have to make a decision before I have to go",
+    "target_text": "tenemos que tomar una decisión antes de que tenga que irme"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L01U09",
+   "role": "use",
+   "action": "delete",
+   "before": {
+    "known_text": "that is why it is difficult to make a decision when you are not ready",
+    "target_text": "por eso es difícil tomar una decisión cuando no estás listo"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L01U03",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "the decision I want to make",
+    "target_text": "la decisión que quiero tomar"
+   },
+   "after": {
+    "known_text": "I think this is the best decision",
+    "target_text": "creo que esta es la mejor decisión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L01U05",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "he knew that making a decision like that is difficult",
+    "target_text": "él sabía que tomar una decisión así es difícil"
+   },
+   "after": {
+    "known_text": "he knew that a decision like that is difficult",
+    "target_text": "él sabía que una decisión así es difícil"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L01U06",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "I want to think about the decision we have to make",
+    "target_text": "quiero pensar en la decisión que tenemos que tomar"
+   },
+   "after": {
+    "known_text": "I want to think about the decision",
+    "target_text": "quiero pensar en la decisión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L01U08",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "I think this isn't the best decision I can make now",
+    "target_text": "creo que esta no es la mejor decisión que puedo tomar ahora"
+   },
+   "after": {
+    "known_text": "it's a very important decision",
+    "target_text": "es una decisión muy importante"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L02B02",
+   "role": "build",
+   "action": "reword",
+   "before": {
+    "known_text": "could make",
+    "target_text": "podría tomar"
+   },
+   "after": {
+    "known_text": "I could make a decision",
+    "target_text": "podría tomar una decisión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L02B01",
+   "role": "build",
+   "action": "reword",
+   "before": {
+    "known_text": "could",
+    "target_text": "podría"
+   },
+   "after": {
+    "known_text": "I could make",
+    "target_text": "podría tomar"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L02B03",
+   "role": "build",
+   "action": "reword",
+   "before": {
+    "known_text": "could speak",
+    "target_text": "podría hablar"
+   },
+   "after": {
+    "known_text": "the decision I could make",
+    "target_text": "la decisión que podría tomar"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L02U01",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "could learn",
+    "target_text": "podría aprender"
+   },
+   "after": {
+    "known_text": "I think it's the only decision I could make",
+    "target_text": "creo que es la única decisión que podría tomar"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L02U03",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "couldn't remember",
+    "target_text": "no podría recordar"
+   },
+   "after": {
+    "known_text": "I couldn't make a decision",
+    "target_text": "no podría tomar una decisión"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L02U06",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "I just want to know if I could do something different",
+    "target_text": "solo quiero saber si podría hacer algo diferente"
+   },
+   "after": {
+    "known_text": "I just want to know if I could make a decision now",
+    "target_text": "solo quiero saber si podría tomar una decisión ahora"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L02U08",
+   "role": "use",
+   "action": "reword",
+   "before": {
+    "known_text": "he knew I could have a conversation in Spanish",
+    "target_text": "él sabía que podría tener una conversación en español"
+   },
+   "after": {
+    "known_text": "he knew I could make a decision like that",
+    "target_text": "él sabía que podría tomar una decisión así"
+   }
+  },
+  {
+   "id": "spa_mx_for_eng:S0116L02B04",
+   "role": "build",
+   "action": "insert",
+   "after": {
+    "known_text": "I could make the decision",
+    "target_text": "podría tomar la decisión"
+   }
+  }
+ ],
+ "held": []
+}
