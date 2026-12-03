@@ -1,7 +1,7 @@
 {
  "ok": true,
- "event_id": "073913bd-3f69-47a0-b3af-a025a06de8b8",
- "undo_file": "2026-12-03T12-19-56-261Z-073913bd-3f69-47a0-b3af-a025a06de8b8.json",
+ "event_id": "c6eb22a3-9a0a-40f5-a6fc-0cc7df51ba5a",
+ "undo_file": "2026-12-03T13-59-08-940Z-c6eb22a3-9a0a-40f5-a6fc-0cc7df51ba5a.json",
  "rows": [
   {
    "id": "cym_sv2_for_eng:S1271L02B01",
@@ -24,7 +24,12 @@
     "target2": null
    },
    "safe": false,
-   "status": "held"
+   "status": "applied",
+   "clipsAfter": {
+    "known": "0b3f76c2-a82b-40aa-b39c-0e48231fabc4",
+    "target1": null,
+    "target2": null
+   }
   },
   {
    "id": "cym_sv2_for_eng:S1293L04B03",
@@ -47,7 +52,12 @@
     "target2": null
    },
    "safe": false,
-   "status": "held"
+   "status": "applied",
+   "clipsAfter": {
+    "known": "29af9977-8086-42e3-9be4-e6c524c0aa5a",
+    "target1": null,
+    "target2": null
+   }
   },
   {
    "id": "cym_sv2_for_eng:S1293L04B01",
@@ -70,7 +80,12 @@
     "target2": null
    },
    "safe": false,
-   "status": "held"
+   "status": "applied",
+   "clipsAfter": {
+    "known": "ccb8c60c-6e04-47f1-9062-86e7e1c6f182",
+    "target1": null,
+    "target2": null
+   }
   },
   {
    "id": "cym_sv2_for_eng:S1510L03B01",
@@ -93,7 +108,12 @@
     "target2": null
    },
    "safe": false,
-   "status": "held"
+   "status": "applied",
+   "clipsAfter": {
+    "known": null,
+    "target1": null,
+    "target2": null
+   }
   },
   {
    "id": "cym_sv2_for_eng:S1510L03B03",
@@ -116,32 +136,9 @@
     "target2": null
    },
    "safe": false,
-   "status": "held"
-  },
-  {
-   "id": "cym_sv2_for_eng:S1528L03C01",
-   "role": "component",
-   "before": "gadw",
-   "after": "cadw",
-   "known": "to keep",
-   "clipsBefore": {
-    "known": null,
-    "target1": null,
-    "target2": null
-   },
-   "fate": {
-    "target1": "empty",
-    "target2": "empty"
-   },
-   "clipsDry": {
-    "known": null,
-    "target1": null,
-    "target2": null
-   },
-   "safe": true,
    "status": "applied",
    "clipsAfter": {
-    "known": null,
+    "known": "6157060b-9730-45ad-806c-350827f58d66",
     "target1": null,
     "target2": null
    }
@@ -151,35 +148,167 @@
   "ok": true,
   "dryRun": false,
   "applied": true,
-  "event_id": "073913bd-3f69-47a0-b3af-a025a06de8b8",
+  "event_id": "c6eb22a3-9a0a-40f5-a6fc-0cc7df51ba5a",
   "results": [
    {
     "index": 0,
     "op": "phrase.update",
     "key": {
      "course_code": "cym_sv2_for_eng",
-     "id": "cym_sv2_for_eng:S1528L03C01"
+     "id": "cym_sv2_for_eng:S1271L02B01"
     },
     "before": {
-     "id": "cym_sv2_for_eng:S1528L03C01",
-     "seed_number": 1528,
+     "id": "cym_sv2_for_eng:S1271L02B01",
+     "seed_number": 1271,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "ddod gyda ni mis nesa’",
+     "known_text": "to come with us next month",
+     "known_audio_id": "0b3f76c2-a82b-40aa-b39c-0e48231fabc4",
+     "target1_audio_id": null,
+     "target2_audio_id": "3ee1fdfa-ca08-4292-97d9-3070be5aa79e",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_sv2_for_eng:S1271L02B01",
+     "seed_number": 1271,
+     "lego_index": 2,
+     "lego_id": null,
+     "target_text": "dod gyda ni mis nesa’",
+     "known_text": "to come with us next month",
+     "known_audio_id": "0b3f76c2-a82b-40aa-b39c-0e48231fabc4",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_sv2_for_eng",
+     "id": "cym_sv2_for_eng:S1293L04B03"
+    },
+    "before": {
+     "id": "cym_sv2_for_eng:S1293L04B03",
+     "seed_number": 1293,
+     "lego_index": 4,
+     "lego_id": null,
+     "target_text": "gwrdd â fi prynhawn ’ma",
+     "known_text": "to meet me this afternoon",
+     "known_audio_id": "29af9977-8086-42e3-9be4-e6c524c0aa5a",
+     "target1_audio_id": null,
+     "target2_audio_id": "c7ae5590-3b88-4e25-bd3e-88b2fe51e98c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_sv2_for_eng:S1293L04B03",
+     "seed_number": 1293,
+     "lego_index": 4,
+     "lego_id": null,
+     "target_text": "cwrdd â fi prynhawn ’ma",
+     "known_text": "to meet me this afternoon",
+     "known_audio_id": "29af9977-8086-42e3-9be4-e6c524c0aa5a",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_sv2_for_eng",
+     "id": "cym_sv2_for_eng:S1293L04B01"
+    },
+    "before": {
+     "id": "cym_sv2_for_eng:S1293L04B01",
+     "seed_number": 1293,
+     "lego_index": 4,
+     "lego_id": null,
+     "target_text": "gwrdd â fi ’fory",
+     "known_text": "to meet me tomorrow",
+     "known_audio_id": "ccb8c60c-6e04-47f1-9062-86e7e1c6f182",
+     "target1_audio_id": null,
+     "target2_audio_id": "d1aa0cad-c5ef-46fd-a4ed-478b0b2a48f5",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_sv2_for_eng:S1293L04B01",
+     "seed_number": 1293,
+     "lego_index": 4,
+     "lego_id": null,
+     "target_text": "cwrdd â fi ’fory",
+     "known_text": "to meet me tomorrow",
+     "known_audio_id": "ccb8c60c-6e04-47f1-9062-86e7e1c6f182",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_sv2_for_eng",
+     "id": "cym_sv2_for_eng:S1510L03B01"
+    },
+    "before": {
+     "id": "cym_sv2_for_eng:S1510L03B01",
+     "seed_number": 1510,
      "lego_index": 3,
      "lego_id": null,
-     "target_text": "gadw",
-     "known_text": "to keep",
+     "target_text": "rywle ffor’ hyn",
+     "known_text": "somewhere around here",
+     "known_audio_id": null,
+     "target1_audio_id": null,
+     "target2_audio_id": "b2a49b28-6712-4da6-aa67-db50f123dede",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_sv2_for_eng:S1510L03B01",
+     "seed_number": 1510,
+     "lego_index": 3,
+     "lego_id": null,
+     "target_text": "rhywle ffor’ hyn",
+     "known_text": "somewhere around here",
      "known_audio_id": null,
      "target1_audio_id": null,
      "target2_audio_id": null,
      "presentation_audio_id": null
     },
-    "after": {
-     "id": "cym_sv2_for_eng:S1528L03C01",
-     "seed_number": 1528,
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "cym_sv2_for_eng",
+     "id": "cym_sv2_for_eng:S1510L03B03"
+    },
+    "before": {
+     "id": "cym_sv2_for_eng:S1510L03B03",
+     "seed_number": 1510,
      "lego_index": 3,
      "lego_id": null,
-     "target_text": "cadw",
-     "known_text": "to keep",
-     "known_audio_id": null,
+     "target_text": "rywle ar bwys y fynedfa",
+     "known_text": "somewhere near the entrance",
+     "known_audio_id": "6157060b-9730-45ad-806c-350827f58d66",
+     "target1_audio_id": null,
+     "target2_audio_id": "d1bc5bf5-0467-4b99-9255-6ca20801fc65",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "cym_sv2_for_eng:S1510L03B03",
+     "seed_number": 1510,
+     "lego_index": 3,
+     "lego_id": null,
+     "target_text": "rhywle ar bwys y fynedfa",
+     "known_text": "somewhere near the entrance",
+     "known_audio_id": "6157060b-9730-45ad-806c-350827f58d66",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "presentation_audio_id": null
@@ -190,13 +319,50 @@
   "undo_ops": [
    {
     "op": "phrase.update",
-    "phrase_id": "cym_sv2_for_eng:S1528L03C01",
+    "phrase_id": "cym_sv2_for_eng:S1510L03B03",
     "set": {
-     "target_text": "gadw"
+     "target_text": "rywle ar bwys y fynedfa",
+     "target2_audio_id": "d1bc5bf5-0467-4b99-9255-6ca20801fc65"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1510L03B01",
+    "set": {
+     "target_text": "rywle ffor’ hyn",
+     "target2_audio_id": "b2a49b28-6712-4da6-aa67-db50f123dede"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1293L04B01",
+    "set": {
+     "target_text": "gwrdd â fi ’fory",
+     "target2_audio_id": "d1aa0cad-c5ef-46fd-a4ed-478b0b2a48f5"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1293L04B03",
+    "set": {
+     "target_text": "gwrdd â fi prynhawn ’ma",
+     "target2_audio_id": "c7ae5590-3b88-4e25-bd3e-88b2fe51e98c"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "cym_sv2_for_eng:S1271L02B01",
+    "set": {
+     "target_text": "ddod gyda ni mis nesa’",
+     "target2_audio_id": "3ee1fdfa-ca08-4292-97d9-3070be5aa79e"
     },
     "restore": true
    }
   ],
-  "undo_file": "2026-12-03T12-19-56-261Z-073913bd-3f69-47a0-b3af-a025a06de8b8.json"
+  "undo_file": "2026-12-03T13-59-08-940Z-c6eb22a3-9a0a-40f5-a6fc-0cc7df51ba5a.json"
  }
 }
