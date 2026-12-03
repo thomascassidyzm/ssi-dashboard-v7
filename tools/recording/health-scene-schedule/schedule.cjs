@@ -241,6 +241,7 @@ function generateAll(all) {
   const flat = scenes.flat();
   const order = flat.flatMap((L) => L.builds.map((b) => ({ b, L })));
   const firstBuild = new Map(order.filter((o) => !o.b.revisitOf).map((o) => [o.b.label, o.b]));
+  const repeatOf = new Map(order.filter((o) => o.b.revisitOf).map((o) => [o.b.label, o.b.revisitOf]));
   let oi = 0;
   const built = [], pairs = [], blocks = [], drop = new Map(), repeatBlock = new Map();
   const arrivalBlock = (L) => {
@@ -252,7 +253,9 @@ function generateAll(all) {
   for (let blk = 1; ; blk++) {
     const block = { n: blk, build: null, revisits: [], repeats: [], listening: [], reminder: false, drops: [] };
     while (order[oi] && order[oi].b.revisitOf) {
-      const o = order[oi++]; const fb = firstBuild.get(o.b.revisitOf);
+      // a repeat of a repeat (13.13a -> 13.01a -> t12a) is a repeat of the first real build
+      const o = order[oi++]; let root = o.b.revisitOf; for (let i = 0; i < 20 && repeatOf.has(root); i++) root = repeatOf.get(root);
+      o.b.revisitOf = root; const fb = firstBuild.get(root);
       if (!fb) throw new Error(`${o.b.label}: repeat of ${o.b.revisitOf}, which is not built`);
       block.repeats.push({ ...fb, label: o.b.revisitOf, insteadOf: o.b.label }); repeatBlock.set(o.b.label, blk);
     }

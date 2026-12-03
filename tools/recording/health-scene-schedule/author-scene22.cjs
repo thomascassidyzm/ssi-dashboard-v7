@@ -98,7 +98,7 @@ add("16", "SC22-F03-S05", "Mae gynnoch chi'r fantais na chafodd hi, 'ta.", "Then
 add("17", "SC22-F03-S05", "Torrwch y diodydd melys gynta, ac mi wnawn ni ail-brofi ymhen tri mis.", "Cut the sugary drinks first, and we'll re-test in three months.",
   [X.torrwch(), X.ailBrofi()], ["Both builds repeat 22.06: revisits, not rebuilds."]);
 
-flag("pod-text", "SC22-F01-S03", "'Ac dim ond prin dros y llinell' — 'ac' goes before a vowel; before 'dim' it is 'a'. The build uses 'A dim ond'. Propose the pod line read 'A dim ond prin dros y llinell…'.");
+flag("pod-text", "SC22-F01-S03", "'Ac dim ond prin dros y llinell' — 'ac' goes before a vowel; before 'dim' it is 'a'. The build follows the pod ('Ac dim ond'). Proposed pod text: 'A dim ond prin dros y llinell…'; the build then changes to match.");
 flag("pod-text", "SC22-F01-S01", "'dewch i ni gadw golwg' (and SC22-F03-S01 'dewch i ni gadw golwg arno fo'): your scene 1 ruling teaches 'let's' = 'gadewch i ni'; scene 1 also kept 'dewch i ni gael' / 'dewch i ni ddechra' as spoken. Proposed here: 'dewch i ni' = let's, as the pod says. Say if you want 'gadewch i ni gadw golwg'.");
 
 module.exports = A.main({ GLOSS, glossOffer }, module);

@@ -38,3 +38,21 @@ Health second helix, phase 2 (text only): scene 1 of the North health pod
 - `scene2-approved.json` — scene 2 as approved (status approved; supersedes #915's partial file).
   `schedule.cjs` reads it when present and renders scenes 1 and 2; `--scene1-only` gives the old
   scene 1 page byte for byte.
+
+Scenes 3 to 23 (#401, 2026-12-03; text only, status proposed, nothing approved yet):
+
+- `snapshot-pod-lines.cjs` — reads Popty's `GET /api/pods/cym_n_for_eng/health` and writes
+  `scene3-pod-lines.json` … `scene23-pod-lines.json` (the 2026-12-03 snapshot, after the recast).
+- `scene-lib.cjs` — the shared authoring helpers (`P`, `R`, `B`, `add`, `flag`, `main`) and the stop-checks
+  every `author-sceneN.cjs` runs: TILE (the pieces must tile the build), BUILD-NOT-IN-SENTENCE, ZUT (one
+  English, one introduced Welsh form across every earlier scene), REPEAT-INTRO (a met piece must be `R()`).
+  A word-for-word repeat build becomes a revisit by itself. `HEALTH_STRICT=1` fails if an earlier scene's file
+  is missing.
+- `author-scene3.cjs` … `author-scene23.cjs` → `scene3-proposed.json` … `scene23-proposed.json`. Each scene is
+  built on every earlier one, so after editing scene N rerun N..23 in order
+  (`for n in $(seq N 23); do HEALTH_STRICT=1 node author-scene$n.cjs; done`): a failing scene does not rewrite
+  its JSON.
+- `review-items-scenes.cjs` — scenes 3 to 23 → one review page (accept = keep; gloss calls and flags on top),
+  packed to the page's 500-item cap.
+- `node schedule.cjs --all` — every scene, block by block, with each scene's drop-out block and NEW Welsh /
+  NEW intro counts; a repeat of a repeat counts as a repeat of the first real build.

@@ -27,7 +27,8 @@ const sum = later.map((x) => {
   return { n: x.n, speaker: x.data.practisedSpeaker, lines: new Set(x.data.sentences.map((s) => s.line)).size, builds: bs.filter((b) => !b.duplicateOf).length, reps: bs.filter((b) => b.duplicateOf).length, ...c, drop: g.drop.get(x.n) };
 });
 const tot = (k) => sum.reduce((a, s) => a + s[k], 0);
-const glossN = later.reduce((a, x) => a + x.data.sentences.flatMap((s) => s.builds).filter((b) => !b.duplicateOf).flatMap((b) => b.pieces).filter((p) => p.glossCall).length, 0);
+// one gloss call per piece (the same piece in a later build carries the same call): count as the gloss items are listed
+const glossN = new Set(later.flatMap((x) => x.data.sentences.flatMap((s) => s.builds).filter((b) => !b.duplicateOf).flatMap((b) => b.pieces).filter((p) => p.glossCall).map(keyOf))).size;
 items.push({
   id: "readme",
   source: `Health scenes 3 to 23 (North): the rest of the second helix, every professional line cut into pieces the same way as scenes 1 and 2. Only the professional's lines are practised (Nyrs Rhys in scenes 3-12, the Doctor in 13-23). Built on scenes 1 and 2 as you approved them and on each other in order: a piece met in any earlier scene is a revisit (never introduced again), one English prompt gives one Welsh form across all 23 scenes, and a word-for-word repeat build is a revisit, not a rebuild.\n\nIN TOTAL: ${tot("builds")} builds (+${tot("reps")} repeat builds that become revisits); ${tot("newWelsh")} NEW Welsh recordings and ${tot("newIntros")} NEW English intros for your card. The last scene drops out in block ${Math.max(...g.drop.values())} (scene 2 drops out in block ${g.drop.get(2)}). ${glossN} gloss call${glossN === 1 ? "" : "s"} for you to word, at the top.\n\nPER SCENE (builds / NEW Welsh / NEW intros / drop-out block):\n` + sum.map((s) => `Scene ${s.n} (${s.speaker}, ${s.lines} lines): ${s.builds}${s.reps ? ` +${s.reps} repeat` : ""} / ${s.newWelsh} / ${s.newIntros} / block ${s.drop}`).join("\n") + `\n\nCounted as the booth counts: every piece, chain step and build, repeat builds skipped, identical words folded into one recording; NEW = on no earlier scene's list.`,
@@ -68,11 +69,17 @@ for (const x of later) {
   const pieces = bs.flatMap(({ b }) => b.pieces.map((p) => ({ b, p })));
   const fresh = [], seen = new Set();
   for (const y of pieces) if (!y.p.revisitOf && !seen.has(keyOf(y.p))) { seen.add(keyOf(y.p)); fresh.push(y); }
-  const chunk = 20;
-  for (let i = 0; i < fresh.length; i += chunk) {
-    const part = fresh.slice(i, i + chunk);
-    items.push({ id: `s${x.n}-new-${1 + i / chunk}`, source: `SCENE ${x.n}: NEW PIECES ${i + 1}-${i + part.length} of ${fresh.length}, in the order the learner meets them`, proposed: "Keep these pieces and intros:\n" + part.map(({ b, p }) => `${b.id}: ${p.cy} = ${p.en}${p.introCy ? ` [introduced unmutated as '${p.introCy}']` : ""}\n   ${p.intro}`).join("\n") });
-  }
+  // packed by length, not by a fixed count: the review page holds at most 500 items, so each box takes as many
+  // new pieces as fit under the 4000-character field cap
+  const lineOf = ({ b, p }) => `${b.id}: ${p.cy} = ${p.en}${p.introCy ? ` [introduced unmutated as '${p.introCy}']` : ""}\n   ${p.intro}`;
+  const head = "Keep these pieces and intros:\n", parts = [[]];
+  for (const y of fresh) { const cur = parts[parts.length - 1]; if (cur.length && (head + [...cur, y].map(lineOf).join("\n")).length > 3900) parts.push([y]); else cur.push(y); }
+  let at = 0;
+  parts.forEach((part, k) => {
+    if (!part.length) return;
+    items.push({ id: `s${x.n}-new-${k + 1}`, source: `SCENE ${x.n}: NEW PIECES ${at + 1}-${at + part.length} of ${fresh.length}, in the order the learner meets them`, proposed: head + part.map(lineOf).join("\n") });
+    at += part.length;
+  });
   for (const s of x.data.sentences) {
     const parts = s.builds.map((b) => {
       if (b.duplicateOf) return `BUILD ${b.id}: ${b.cy} = ${b.en}\n   word for word ${b.duplicateOf}${sceneOf(b.duplicateOf) !== String(x.n) ? ` (scene ${sceneOf(b.duplicateOf)})` : ""}: a revisit, not a rebuild`;
@@ -85,7 +92,13 @@ for (const x of later) {
   const rv = new Map();
   for (const { b, p } of pieces) if (p.revisitOf) { const k = `${welshOf(p)} = ${p.en}`; (rv.get(k) || rv.set(k, { sc: p.revisitScene, of: p.revisitOf, in: [] }).get(k)).in.push(b.id); }
   const reps = x.data.sentences.flatMap((s) => s.builds).filter((b) => b.duplicateOf);
-  if (rv.size || reps.length) items.push({ id: `s${x.n}-revisits`, source: `SCENE ${x.n}: PIECES MET AGAIN (${rv.size}), never re-introduced${reps.length ? `; plus ${reps.length} repeat build${reps.length > 1 ? "s" : ""} (${reps.map((b) => `${b.id} = ${b.duplicateOf}`).join("; ")})` : ""}.`, proposed: "Keep as revisits:\n" + [...rv].map(([k, v]) => `${k} (scene ${v.sc} ${v.of}; here ${[...new Set(v.in)].join(", ")})`).join("\n") });
+  if (rv.size || reps.length) {
+    const r = { id: `s${x.n}-revisits`, source: `SCENE ${x.n}: PIECES MET AGAIN (${rv.size}), never re-introduced${reps.length ? `; plus ${reps.length} repeat build${reps.length > 1 ? "s" : ""} (${reps.map((b) => `${b.id} = ${b.duplicateOf}`).join("; ")})` : ""}.`, proposed: "Keep as revisits:\n" + [...rv].map(([k, v]) => `${k} (scene ${v.sc} ${v.of}; here ${[...new Set(v.in)].join(", ")})`).join("\n") };
+    // the 500-item cap: ride in the scene's last new-pieces box when both fit
+    const last = items.filter((i) => i.id.startsWith(`s${x.n}-new-`)).pop();
+    if (last && last.source.length + r.source.length < 3900 && last.proposed.length + r.proposed.length < 3900) { last.source += "\n" + r.source; last.proposed += "\n\n" + r.proposed; }
+    else items.push(r);
+  }
 }
 
 for (const i of items) for (const f of ["source", "proposed", "note"]) if ((i[f] || "").length > 4000) throw new Error(`${i.id}.${f} is ${i[f].length} chars`);
