@@ -2,6 +2,7 @@
 // schedule.cjs: the health second helix, block by block, from approved pieces.
 // Plain and deterministic: no model, no database, no audio, no clock. Same input -> same bytes.
 //   node schedule.cjs [scene1-approved.json] [scene1-pod-lines.json] [scene2-pod-lines.json] > schedule.md
+//   node schedule.cjs --all [--detail] > all.md   (every scene, approved else proposed; per-scene table; --detail adds every block)
 // The rule is the plan v2.1 (/d/99d9c2f2) sections 3.3, 3.4 and 3.8, as Aran approved it 2026-12-01.
 "use strict";
 const fs = require("fs");
@@ -64,7 +65,7 @@ function sceneLines(lines, sentences, sceneNo) {
     if (!B || /^(Nurse|Nyrs|Doctor)/.test(B.speaker)) throw new Error(`${l.id}: no patient reply follows`);
     pros.push({ id: l.id.split(":").pop(), A: l, B, builds: sentences(l, pros.length) });
   });
-  return pros.map((x, i) => ({ ...x, pair: (sceneNo === 1 ? "P" : "Q") + (i + 1), scene: sceneNo }));
+  return pros.map((x, i) => ({ ...x, pair: (sceneNo === 1 ? "P" : sceneNo === 2 ? "Q" : `P${sceneNo}.`) + (i + 1), scene: sceneNo }));
 }
 
 function generate(approved, s1lines, s2lines, approved2) {
@@ -207,11 +208,126 @@ function render(approved, g, approved2) {
   return o.join("\n") + "\n";
 }
 
-if (require.main === module) {
+// ---------------------------------------------------------------------------------------------------------------
+// --all: every scene of the pod (1 .. 23), each from its approved file, else its proposed one (scene-lib's
+// priorScenes; scenes 1 and 2 are approved). The same block rule as above, generalised to N scenes; the old 1+2 and
+// --scene1-only pages are untouched. One rule the two-scene page never needed: a line whose every build is a word-for-
+// word repeat of an earlier build has no build of its own, so its pair arrives PAIR_DELAY blocks after the block that
+// played the repeat (as a revisit), exactly as if that repeat had been its last build.
+function loadAll(upTo = 23) {
+  const { priorScenes } = require("./scene-lib.cjs");
+  return priorScenes(upTo + 1).map(({ scene: n, file, data }) => ({
+    n, file, data, podLines: JSON.parse(fs.readFileSync(here(`scene${n}-pod-lines.json`), "utf8")).lines,
+  }));
+}
+
+/** booth-counted recordings per scene: all Welsh / NEW Welsh (not on any earlier scene's list), NEW intros likewise */
+function sceneCounts(all) {
+  const { sceneLinesOf } = require("../../../services/voice-engine/health-card.cjs");
+  const kw = new Set(), ki = new Set();
+  return all.map(({ n, data }) => {
+    const r = sceneLinesOf(data);
+    const c = { n, welsh: r.welsh.length, newWelsh: r.welsh.filter((x) => !kw.has(x.key)).length, newIntros: r.intros.filter((x) => !ki.has(x.key)).length };
+    for (const x of r.welsh) kw.add(x.key); for (const x of r.intros) ki.add(x.key);
+    return c;
+  });
+}
+
+function generateAll(all) {
+  const scenes = all.map(({ n, data, podLines }) => sceneLines(podLines, (l) => {
+    const bs = data.sentences.filter((s) => s.line === l.id.split(":").pop()).flatMap((s) => s.builds.map((b) => ({ ...b, label: b.id, ...(b.duplicateOf ? { revisitOf: b.duplicateOf } : {}) })));
+    if (!bs.length) throw new Error(`scene ${n}: no builds for ${l.id}`); return bs;
+  }, n));
+  const flat = scenes.flat();
+  const order = flat.flatMap((L) => L.builds.map((b) => ({ b, L })));
+  const firstBuild = new Map(order.filter((o) => !o.b.revisitOf).map((o) => [o.b.label, o.b]));
+  let oi = 0;
+  const built = [], pairs = [], blocks = [], drop = new Map(), repeatBlock = new Map();
+  const arrivalBlock = (L) => {
+    const r = L.builds.filter((b) => !b.revisitOf);
+    if (r.length) { const rec = built.find((x) => x.b === r[r.length - 1]); return rec ? rec.block + PAIR_DELAY : null; }
+    const last = L.builds[L.builds.length - 1];
+    return repeatBlock.has(last.label) ? repeatBlock.get(last.label) + PAIR_DELAY : null;
+  };
+  for (let blk = 1; ; blk++) {
+    const block = { n: blk, build: null, revisits: [], repeats: [], listening: [], reminder: false, drops: [] };
+    while (order[oi] && order[oi].b.revisitOf) {
+      const o = order[oi++]; const fb = firstBuild.get(o.b.revisitOf);
+      if (!fb) throw new Error(`${o.b.label}: repeat of ${o.b.revisitOf}, which is not built`);
+      block.repeats.push({ ...fb, label: o.b.revisitOf, insteadOf: o.b.label }); repeatBlock.set(o.b.label, blk);
+    }
+    const next = order[oi]; if (next) { oi++; block.build = next; }
+    for (const r of built) if (r.revisits < REVISITS_PER_BUILD) { r.revisits++; block.revisits.push(r.b); }
+    if (next) built.push({ b: next.b, L: next.L, block: blk, revisits: 0 });
+    for (const L of flat) if (!pairs.some((p) => p.L === L) && arrivalBlock(L) === blk) pairs.push({ L, arrive: blk });
+    const stageOf = (p) => 1 + Math.floor((blk - p.arrive) / BLOCKS_PER_STAGE);
+    for (const p of pairs) if (stageOf(p) <= FINAL_STAGE) block.listening.push({ L: p.L, stage: stageOf(p) });
+    for (const sc of scenes) {
+      const s = sc[0].scene; if (drop.has(s)) continue;
+      const arrived = pairs.filter((p) => p.L.scene === s);
+      if (arrived.length === sc.length && arrived.every((p) => stageOf(p) >= FINAL_STAGE)) { block.drops.push(s); block.reminder = true; drop.set(s, blk); }
+    }
+    blocks.push(block);
+    if (drop.size === scenes.length && blk >= Math.max(...drop.values()) + BLOCKS_AFTER_DROPOUT) break;
+    if (blk > 5000) throw new Error("runaway");
+  }
+  return { scenes, blocks, drop };
+}
+
+function renderAll(all, g, { detail = false } = {}) {
+  const o = [], counts = sceneCounts(all);
+  const seen = new Set(), lines = g.blocks.map((b) => (b.build ? buildLines(b.build.b, seen) : []));
+  const per = g.blocks.map((b) => ({ intros: lines[b.n - 1].filter((x) => x.kind === "intro").length, lines: lines[b.n - 1].filter((x) => x.kind === "line").length, revisits: b.revisits.length + b.repeats.length, pairs: b.listening.length }));
+  const blocksOf = (s) => g.blocks.filter((b) => b.build && b.build.L.scene === s).map((b) => b.n);
+  const pairIn = (s) => Math.min(...g.blocks.filter((b) => b.listening.some((p) => p.L.scene === s)).map((b) => b.n));
+  const status = (x) => (/approved/.test(x.file) ? "approved" : "proposed");
+  o.push(`# Health scenes 1 to ${all.length}: the whole second helix, block by block`, "");
+  o.push(`North health pod (cym_n_for_eng, pod "health"), every scene, each from its approved pieces where Aran has approved them and from the proposal otherwise (approved: scenes ${all.filter((x) => status(x) === "approved").map((x) => x.n).join(", ")}; proposed: scenes ${all.filter((x) => status(x) === "proposed").map((x) => x.n).join(", ") || "none"}). Text only: nothing here has been recorded or wired. Generated by tools/recording/health-scene-schedule/schedule.cjs --all; the same input gives the same page. Same rules as the scenes 1 and 2 page: one build per block, each build revisited in the 3 blocks after it, a line's pair arrives ${PAIR_DELAY} blocks after its last build, one stage per block, a pair drops out after its stage-${FINAL_STAGE} block, a scene drops out (with the reminder) when its last pair plays stage ${FINAL_STAGE}.`, "");
+  o.push("## Per scene", "", "Counts are the booth's own (health-card.cjs sceneLinesOf: every piece, chain step and build; repeat builds skipped; identical words folded). NEW = not already on any earlier scene's list.", "");
+  o.push("| Scene | Status | Lines (pairs) | Builds | Repeat builds | Built in blocks | First pair | Drop-out block | Welsh recordings | NEW Welsh | NEW intros |", "|---|---|---|---|---|---|---|---|---|---|---|");
+  let tW = 0, tI = 0, tB = 0;
+  g.scenes.forEach((sc, i) => {
+    const s = sc[0].scene, bl = blocksOf(s), c = counts[i];
+    const nb = sc.reduce((a, L) => a + L.builds.filter((b) => !b.revisitOf).length, 0), nr = sc.reduce((a, L) => a + L.builds.filter((b) => b.revisitOf).length, 0);
+    tW += c.newWelsh; tI += c.newIntros; tB += nb;
+    o.push(`| ${s} | ${status(all[i])} | ${sc.length} (${sc[0].pair}…${sc[sc.length - 1].pair}) | ${nb} | ${nr} | ${bl.length ? `${bl[0]}–${bl[bl.length - 1]}` : "none"} | ${pairIn(s)} | ${g.drop.get(s)} | ${c.welsh} | ${c.newWelsh} | ${c.newIntros} |`);
+  });
+  o.push(`| **all** | | ${g.scenes.flat().length} | ${tB} | | | | ${Math.max(...g.drop.values())} | | ${tW} | ${tI} |`, "");
+  o.push(`- The last scene drops out in block ${Math.max(...g.drop.values())}; the page runs to block ${g.blocks.length}.`);
+  o.push(`- Most pairs in one block: ${Math.max(...per.map((c) => c.pairs))}. Longest build: ${Math.max(...per.map((c) => c.lines))} practice lines plus intros. Most new intros in one build: ${Math.max(...per.map((c) => c.intros))}.`);
+  o.push(`- A line whose every build is a word-for-word repeat of an earlier build has no build of its own: its pair arrives ${PAIR_DELAY} blocks after the block that played the repeat as a revisit.`, "");
+  o.push("## Line counts per block", "", "| Block | Build | Intros | Build lines | Revisits | Pairs |", "|---|---|---|---|---|---|");
+  for (const b of g.blocks) { const c = per[b.n - 1]; o.push(`| ${b.n} | ${b.build ? b.build.b.label : "none"} | ${c.intros} | ${c.lines} | ${c.revisits} | ${c.pairs}${b.reminder ? ` + scene ${b.drops.join(", ")} drops out + reminder` : ""} |`); }
+  o.push("");
+  if (detail) for (const b of g.blocks) {
+    o.push(`## Block ${b.n}`, "");
+    if (b.build) { const B = b.build.b; o.push(`**Build ${B.label}: ${B.en} → ${B.cy}**`, ""); for (const x of lines[b.n - 1]) o.push(x.kind === "intro" ? `- _Intro:_ ${x.text}` : `- ${x.text}`); o.push(""); }
+    else o.push("**Build:** none", "");
+    if (b.revisits.length || b.repeats.length) {
+      o.push("**Revisits (oldest first)**", "");
+      for (const r of b.revisits) o.push(`- ${r.label}: ${line(r.en, r.cy)}`);
+      for (const r of b.repeats) o.push(`- ${r.label} (in place of the repeat build ${r.insteadOf}): ${line(r.en, r.cy)}`);
+      o.push("");
+    }
+    if (b.listening.length) {
+      o.push("**Listening**", "", "- Listening intro");
+      for (const p of b.listening) o.push(`- ${p.L.pair} stage ${p.stage}: ${STAGES[p.stage].join(", ")}`);
+      o.push("- Listening outro");
+      if (b.reminder) o.push(`- **Scene ${b.drops.join(", ")} drops out here.** Reminder: "${REMINDER}"`);
+      o.push("");
+    }
+  }
+  return o.join("\n") + "\n";
+}
+
+if (require.main === module && process.argv.includes("--all")) {
+  const all = loadAll();
+  process.stdout.write(renderAll(all, generateAll(all), { detail: process.argv.includes("--detail") }));
+} else if (require.main === module) {
   const [a = here("scene1-approved.json"), l1 = here("scene1-pod-lines.json"), l2 = here("scene2-pod-lines.json")] = process.argv.slice(2).filter((x) => !x.startsWith("--"));
   const approved = JSON.parse(fs.readFileSync(a, "utf8"));
   const approved2 = fs.existsSync(here("scene2-approved.json")) && !process.argv.includes("--scene1-only") ? JSON.parse(fs.readFileSync(here("scene2-approved.json"), "utf8")) : null;
   const g = generate(approved, JSON.parse(fs.readFileSync(l1, "utf8")).lines, JSON.parse(fs.readFileSync(l2, "utf8")).lines, approved2);
   process.stdout.write(render(approved, g, approved2));
 }
-module.exports = { buildLines, generate, render, STAGES };
+module.exports = { buildLines, generate, render, STAGES, loadAll, sceneCounts, generateAll, renderAll };
