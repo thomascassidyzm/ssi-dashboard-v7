@@ -46,15 +46,23 @@ import json, os, sys, time, urllib.request, urllib.error
 
 POPTY = os.environ.get('POPTY_URL', 'http://localhost:3470').rstrip('/')
 SURFACE = os.environ.get('CS_SURFACE_URL', 'http://127.0.0.1:4317').rstrip('/')
-COURSE, POD_SLUG = 'cym_n_for_eng', 'health'
+def _arg(name, default=None):
+    a = sys.argv[1:]
+    return a[a.index(name) + 1] if name in a else default
+# --course cym_s_for_eng (cs #428·AO): SOUTH runs ONLY the approved --reworded lines (its English has no clips at all, so there
+# is no recast re-voice to do there); the seat is the approval's prefix (kai: from Kai's seat, aran: from Aran's seat).
+COURSE, POD_SLUG = _arg('--course', 'cym_n_for_eng'), 'health'
+if COURSE not in ('cym_n_for_eng', 'cym_s_for_eng'): sys.exit(f'--course must be cym_n_for_eng or cym_s_for_eng, not {COURSE!r}')
+NORTH = COURSE == 'cym_n_for_eng'
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASELINE = os.path.join(HERE, 'baseline-2026-12-02.json')
-LOG = os.environ.get('REVOICE_LOG') or os.path.expanduser('~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/run.jsonl')
+LOG = os.environ.get('REVOICE_LOG') or os.path.expanduser('~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/' + ('run.jsonl' if NORTH else 'run-south.jsonl'))
 RECAST = ('Nyrs Rhys', 'Gwen Hughes')
 SEX = {'Nyrs Rhys': 'm', 'GP Patient': 'm', 'Gwen Hughes': 'f', 'Doctor': 'f'}
 VOICE = {'m': 'cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef', 'f': 'cartesia_130629d3-320c-441b-85a7-cecbd8ad8987'}
-AGENT = 'cs-900-health-pod-english-revoice (Kai seat run)'
-PURPOSE = 'Kai grant 2026-12-02 12:32Z (thread ww-d199a4da msg 53): health pod English re-voiced after the #864 recast - Nyrs Rhys in Aran PRO, Gwen Hughes in Catrin clone; job #900'
+AGENT = 'cs-900-health-pod-english-revoice (Kai seat run)' if NORTH else 'cs-428-health-pod-english-recast-south (Aran seat run)'
+PURPOSE = ('Kai grant 2026-12-02 12:32Z (thread ww-d199a4da msg 53): health pod English re-voiced after the #864 recast - Nyrs Rhys in Aran PRO, Gwen Hughes in Catrin clone; job #900') if NORTH else "Aran 2026-12-03 14:43Z Y: South health pod English recast wording, 14 lines (/d/86119c23 approved), men Aran PRO / women Catrin's clone; job #428·AO"
+JOB = '#900·AN' if NORTH else '#428·AO'
 
 def arg(name, default=None):
     a = sys.argv[1:]
@@ -92,14 +100,15 @@ def gate_ok():
         print(f'load gate {level!r} (http {st}) — waiting 30 s'); time.sleep(30); waited += 30
 
 def main():
-    if not APPROVAL.startswith('kai:') or not TOKEN:
-        sys.exit('set APPROVAL=kai:YYYY-MM-DD:<reason> and CS_CONV_TOKEN (this Kai-seat conversation\'s own token)')
+    seat = APPROVAL.split(':', 1)[0]
+    if seat not in ('kai', 'aran') or not TOKEN:
+        sys.exit('set APPROVAL=kai:|aran:YYYY-MM-DD:<reason> and CS_CONV_TOKEN (this conversation\'s own token)')
     st, who = call('GET', f'{SURFACE}/api/whoami', headers={'x-cs-conv': TOKEN})
-    if st != 200 or who.get('id') != 'kai':
-        sys.exit(f'REFUSED: this conversation is on seat {who.get("id")!r}, not kai — the route would answer APPROVAL_UNVERIFIED. Nothing sent.')
+    if st != 200 or who.get('id') != seat:
+        sys.exit(f'REFUSED: this conversation is on seat {who.get("id")!r}, not {seat} — the route would answer APPROVAL_UNVERIFIED. Nothing sent.')
     auth = {'x-agent-id': AGENT, 'x-cs-conv': TOKEN}
 
-    base = {x['id']: x for x in json.load(open(BASELINE))['lines']}
+    base = {x['id']: x for x in json.load(open(BASELINE))['lines']} if NORTH else {}
     st, pod = call('GET', f'{POPTY}/api/pods/{COURSE}/{POD_SLUG}')
     if st != 200: sys.exit(f'pod read failed {st}: {pod}')
     lines = sorted(pod['sentences'], key=lambda x: x['global_order'])
@@ -112,7 +121,7 @@ def main():
         by_id = {x['id']: x for x in lines}
         for it in items:
             x = by_id.get(it['id'])
-            if not it['id'].startswith(f'{COURSE}:{POD_SLUG}:'): held.append((it, 'not a North health line'))
+            if not it['id'].startswith(f'{COURSE}:{POD_SLUG}:'): held.append((it, f'not a {COURSE} health line'))
             elif x is None: held.append((it, 'no such live line'))
             elif norm(x['known_text']) != norm(it['old']): held.append((it, f'live English is {x["known_text"]!r}, not the expected old words'))
             elif not norm(it['new']) or norm(it['new']) == norm(it['old']): held.append((it, 'new words empty or unchanged'))
@@ -123,7 +132,7 @@ def main():
         # the run renders the approved words; nothing else about the line changes
         lines = [dict(x, known_text=approved[x['id']], old_known_text=x['known_text'], reworded=True) if x['id'] in approved else x for x in lines]
     held_ids = {it['id'] for it, _ in held}
-    todo = [x for x in lines if x['id'] not in held_ids and (x['speaker'] in RECAST or x['id'] in {r['id'] for r in reworded} or x.get('reworded'))]
+    todo = [x for x in lines if x['id'] not in held_ids and ((NORTH and x['speaker'] in RECAST) or x['id'] in {r['id'] for r in reworded} or x.get('reworded'))]
     unknown = [x for x in todo if x['speaker'] not in SEX]
     if unknown: sys.exit(f'speaker with no stand-in sex: {sorted({x["speaker"] for x in unknown})} — stop')
     done = set()
@@ -168,7 +177,7 @@ def main():
         if x.get('reworded'): rec.update({'reworded': True, 'oldText': x['old_known_text']})
         if not gate_ok(): rec['stop'] = 'load gate'; log.write(json.dumps(rec) + '\n'); log.flush(); break
         st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
-                     'purpose': PURPOSE, 'approval': APPROVAL, 'job': '#900·AN'}, auth)
+                     'purpose': PURPOSE, 'approval': APPROVAL, 'job': JOB}, auth)
         rec.update({'render_status': st, 'source': r.get('source'), 'charsSpent': r.get('charsSpent'), 'audioId': r.get('audioId'), 'code': r.get('code'), 'err': (r.get('error') or '')[:500]})
         if st != 200 or not r.get('ok') or not r.get('audioId'):
             log.write(json.dumps(rec) + '\n'); log.flush(); print('REFUSED — the answer, not retried:', json.dumps(r)); break
