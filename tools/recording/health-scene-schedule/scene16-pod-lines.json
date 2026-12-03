@@ -1,0 +1,150 @@
+{
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "scene": 16,
+ "lines": [
+  {
+   "id": "cym_n_for_eng:health:SC16-F01-S01",
+   "global_order": 295,
+   "speaker": "Doctor",
+   "target_text": "Ydach chi'n cymryd unrhyw foddion ar y funud? Unrhyw beth dros y cownter? Unrhyw alergeddau dach chi'n gwybod amdanyn nhw?",
+   "known_text": "Are you taking any medication at the moment? Anything over the counter? Any allergies that you know of?",
+   "recast_text": "Ydach chi'n cymryd unrhyw foddion ar y funud? Unrhyw beth dros y cownter? Unrhyw alergeddau dach chi'n gwybod amdanyn nhw?"
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F01-S02",
+   "global_order": 296,
+   "speaker": "GP Patient",
+   "target_text": "Dim ond y dabled pwysau gwaed. Amlodipine, dw i'n meddwl ydy ei henw hi.",
+   "known_text": "Just the blood pressure tablet. Amlodipine, I think it's called.",
+   "recast_text": "Dim ond y dabled pwysau gwaed. Amlodipine, dw i'n meddwl ydy ei henw hi."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F01-S03",
+   "global_order": 297,
+   "speaker": "Doctor",
+   "target_text": "Amlodipine, dyna hi. Ac ydach chi'n ei chymryd hi bob dydd? Dim traffarth efo hi?",
+   "known_text": "Amlodipine, that's the one. And you're taking it every day? No trouble with it?",
+   "recast_text": "Amlodipine, dyna hi. Ac ydach chi'n ei chymryd hi bob dydd? Dim traffarth efo hi?"
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F01-S04",
+   "global_order": 298,
+   "speaker": "GP Patient",
+   "target_text": "Bob dydd efo fy mrecwast i, fel cloc.",
+   "known_text": "Every day with my breakfast, regular as clockwork.",
+   "recast_text": "Bob dydd efo fy mrecwast i, fel cloc."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F01-S05",
+   "global_order": 299,
+   "speaker": "Doctor",
+   "target_text": "Da iawn. Reit — mae gen i bob dim dw i ei angen. Dewch i ni gael golwg arnoch chi.",
+   "known_text": "Good. Right, I've got everything I need. Let's have a look at you.",
+   "recast_text": "Da iawn. Reit — mae gen i bob dim dw i ei angen. Dewch i ni gael golwg arnoch chi."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F01-S06",
+   "global_order": 300,
+   "speaker": "GP Patient",
+   "target_text": "O'r gorau. Ar y gwely archwilio, ia?",
+   "known_text": "Right you are. On the couch, is it?",
+   "recast_text": "O'r gorau. Ar y gwely archwilio, ia?"
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F02-S01",
+   "global_order": 301,
+   "speaker": "Doctor",
+   "target_text": "Unrhyw alergeddau dach chi'n gwybod amdanyn nhw? Unrhyw foddion dach chi'n eu cymryd?",
+   "known_text": "Any allergies that you know of? Any medication you're taking?",
+   "recast_text": "Unrhyw alergeddau dach chi'n gwybod amdanyn nhw? Unrhyw foddion dach chi'n eu cymryd?"
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F02-S02",
+   "global_order": 302,
+   "speaker": "GP Patient",
+   "target_text": "Dw i'n alergaidd i benisilin. Mae o'n codi brech ofnadwy arna i.",
+   "known_text": "I'm allergic to penicillin. It brings me out in a terrible rash.",
+   "recast_text": "Dw i'n alergaidd i benisilin. Mae o'n codi brech ofnadwy arna i."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F02-S03",
+   "global_order": 303,
+   "speaker": "Doctor",
+   "target_text": "Brech penisilin — dw i'n rhoi hynny mewn llythrennau bras ar eich cofnod chi rŵan. Be'n union sy'n digwydd? Dim ond y frech, neu unrhyw chwyddo, unrhyw drafferth anadlu?",
+   "known_text": "Penicillin rash - I'm putting that in big letters on your record now. What happens exactly? Just the rash, or any swelling, any trouble breathing?",
+   "recast_text": "Brech penisilin — dw i'n rhoi hynny mewn llythrennau bras ar eich cofnod chi rŵan. Be'n union sy'n digwydd? Dim ond y frech, neu unrhyw chwyddo, unrhyw drafferth anadlu?"
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F02-S04",
+   "global_order": 304,
+   "speaker": "GP Patient",
+   "target_text": "Dim ond y frech, ar hyd fy mreichiau i gyd. Dim chwyddo dw i'n ei gofio.",
+   "known_text": "Just the rash, all up my arms. No swelling that I remember.",
+   "recast_text": "Dim ond y frech, ar hyd fy mreichiau i gyd. Dim chwyddo dw i'n ei gofio."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F02-S05",
+   "global_order": 305,
+   "speaker": "Doctor",
+   "target_text": "Mae hynna wedi'i nodi. Mae o'n golygu bod 'na un neu ddau wrthfiotig y byddwn ni'n eu hosgoi — a digon o rai eraill y medrwn ni eu defnyddio'n saff.",
+   "known_text": "That's noted. It means there are one or two antibiotics we'll avoid - and plenty of others we can use safely.",
+   "recast_text": "Mae hynna wedi'i nodi. Mae o'n golygu bod 'na un neu ddau wrthfiotig y byddwn ni'n eu hosgoi — a digon o rai eraill y medrwn ni eu defnyddio'n saff."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F02-S06",
+   "global_order": 306,
+   "speaker": "GP Patient",
+   "target_text": "Da gwybod ei fod o wedi'i sgwennu i lawr yn rhywle swyddogol.",
+   "known_text": "Good to know it's written down somewhere official.",
+   "recast_text": "Da gwybod ei fod o wedi'i sgwennu i lawr yn rhywle swyddogol."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F03-S01",
+   "global_order": 307,
+   "speaker": "Doctor",
+   "target_text": "Ydach chi'n cymryd unrhyw foddion ar y funud?",
+   "known_text": "Are you taking any medication at the moment?",
+   "recast_text": "Ydach chi'n cymryd unrhyw foddion ar y funud?"
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F03-S02",
+   "global_order": 308,
+   "speaker": "GP Patient",
+   "target_text": "Dw i ar gymaint fel na fedra i eu cofio nhw i gyd. Mae'r cwbl ar fy rhestr ailadrodd i, beth bynnag sy arni hi.",
+   "known_text": "I'm on that many I can't remember them all. It's all on my repeat, whatever's on there.",
+   "recast_text": "Dw i ar gymaint fel na fedra i eu cofio nhw i gyd. Mae'r cwbl ar fy rhestr ailadrodd i, beth bynnag sy arni hi."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F03-S03",
+   "global_order": 309,
+   "speaker": "Doctor",
+   "target_text": "Mae hynny'n iawn — oes gynnoch chi'r rhestr ailadrodd efo chi?",
+   "known_text": "That's alright - do you have the repeat list with you?",
+   "recast_text": "Mae hynny'n iawn — oes gynnoch chi'r rhestr ailadrodd efo chi?"
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F03-S04",
+   "global_order": 310,
+   "speaker": "GP Patient",
+   "target_text": "Arhoswch funud — mae o gen i yn fan'ma yn fy mag i yn rhywle...",
+   "known_text": "Hold on, I've got it here in my bag somewhere...",
+   "recast_text": "Arhoswch funud — mae o gen i yn fan'ma yn fy mag i yn rhywle..."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F03-S05",
+   "global_order": 311,
+   "speaker": "Doctor",
+   "target_text": "Mae'r rhestr yna'n aur — gadwch i mi ei chopïo hi i mewn. Wedyn mae gen i bob dim, ac mi fedrwn ni gael golwg arnoch chi.",
+   "known_text": "That list is gold - let me copy it in. Then I've got everything, and we can have a look at you.",
+   "recast_text": "Mae'r rhestr yna'n aur — gadwch i mi ei chopïo hi i mewn. Wedyn mae gen i bob dim, ac mi fedrwn ni gael golwg arnoch chi."
+  },
+  {
+   "id": "cym_n_for_eng:health:SC16-F03-S06",
+   "global_order": 312,
+   "speaker": "GP Patient",
+   "target_text": "O'r gorau. Balch ei fod o o ryw ddefnydd.",
+   "known_text": "Right you are. Glad it's some use.",
+   "recast_text": "O'r gorau. Balch ei fod o o ryw ddefnydd."
+  }
+ ]
+}
