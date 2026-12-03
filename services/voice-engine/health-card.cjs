@@ -52,11 +52,12 @@ const HEALTH_INTRO_VOICE = 'human_aran_eng'
 const SCHEDULE_DIR = path.join(__dirname, '..', '..', 'tools', 'recording', 'health-scene-schedule')
 
 /**
- * The scenes on the booth, in number order. Scene 2 drops in as one more entry once its pieces are approved
- * (tools/recording/health-scene-schedule/scene2-*.json); it is NOT on the booth yet.
+ * The scenes on the booth, in number order (tools/recording/health-scene-schedule/scene<N>-approved.json).
+ * Scene 2 (Aran approved 2026-12-02, recast Nyrs Rhys / Gwen) joined as its own entry, cs #399.
  */
 const HEALTH_SCENES = Object.freeze([
   { scene: 1, title: 'Scene 1', file: 'scene1-approved.json' },
+  { scene: 2, title: 'Scene 2', file: 'scene2-approved.json' },
 ])
 
 const loaded = new Map()
