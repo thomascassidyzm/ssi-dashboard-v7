@@ -91,6 +91,20 @@ def call(method, url, body=None, headers=None, timeout=180):
         try: return e.code, json.loads(e.read() or b'{}')
         except Exception: return e.code, {}
 
+def clip_voices(d):
+    """Every clip_voice in an edit-batch answer (pod.line.words reports one per changed side)."""
+    out = []
+    def walk(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k == 'clip_voice' and v: out.append(v)
+                else: walk(v)
+        elif isinstance(o, list):
+            for v in o: walk(v)
+    walk(d)
+    return out
+
+
 bare = lambda v: str(v or '').replace('cartesia_', '')
 norm = lambda t: ' '.join(str(t or '').split())
 
@@ -205,17 +219,21 @@ def main():
             print(f'STOP: {x["id"]} render answered voice {r.get("voiceId")}, expected {want}; not linked'); break
         if x.get('reworded'):
             # NEW WORDS: pod.line.words carries the clip of the new words onto the line (make before break).
-            if bare(r.get('voiceId')) != bare(want):
-                rec.update({'voiceId': r.get('voiceId'), 'stop': 'wrong or unknown voice — not linked'}); log.write(json.dumps(rec) + '\n'); log.flush()
-                print(f'STOP: {x["id"]} clip {r["audioId"]} is {r.get("voiceId")}, expected {want}; not linked'); break
+            # The render answer carries no voiceId (audio-render-entry 'rendered' spreads the stored row only, cs #445·AO
+            # 2026-12-03: the first South reworded line stopped on voiceId None), so the clip's voice is read from the
+            # pod.line.words DRY RUN (sides[].clip_voice, read from course_audio) and must be the stand-in of the speaker's sex.
             op = {'op': 'pod.line.words', 'line_id': x['id'], 'set': {'known_text': x['known_text']}, 'clips': {'known_audio_id': r['audioId']}}
             st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op]}, auth)
             if st != 200 or d.get('error') or d.get('ok') is False:
                 rec.update({'link_status': st, 'words_dry': d, 'stop': 'pod.line.words dry run refused — not applied'}); log.write(json.dumps(rec, default=str) + '\n'); log.flush()
                 print(f'STOP: pod.line.words dry run refused on {x["id"]} ({st}): {json.dumps(d, default=str)[:600]}'); break
+            cv = clip_voices(d)
+            if not cv or any(bare(v) != bare(want) for v in cv):
+                rec.update({'voiceId': cv, 'words_dry': d, 'stop': 'wrong or unknown voice — not linked'}); log.write(json.dumps(rec, default=str) + '\n'); log.flush()
+                print(f'STOP: {x["id"]} clip {r["audioId"]} is {cv}, expected {want}; not linked'); break
             st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op], 'apply': True}, auth)
             ok = st == 200 and d.get('applied') is True
-            rec.update({'link_status': st, 'linked': ok, 'voiceId': r.get('voiceId'), 'words_event': d.get('event_id') or d.get('eventId'), 'undo_file': d.get('undo_file'), 'link_err': (d.get('error') or '')[:300]})
+            rec.update({'link_status': st, 'linked': ok, 'voiceId': cv[0], 'words_event': d.get('event_id') or d.get('eventId'), 'undo_file': d.get('undo_file'), 'link_err': (d.get('error') or '')[:300]})
             log.write(json.dumps(rec, default=str) + '\n'); log.flush()
             print(json.dumps({k: rec.get(k) for k in ('id', 'speaker', 'reworded', 'source', 'charsSpent', 'audioId', 'linked')}))
             if not ok: print('pod.line.words APPLY FAILED — stop:', json.dumps(d, default=str)[:600]); break
