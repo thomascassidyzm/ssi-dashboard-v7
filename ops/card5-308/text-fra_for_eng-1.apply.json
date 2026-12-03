@@ -1,0 +1,298 @@
+{
+  "ops": [
+    {
+      "op": "lego.insert",
+      "row": {
+        "seed_number": 174,
+        "lego_index": 2,
+        "known_text": "can you understand",
+        "target_text": "pouvez-vous comprendre",
+        "type": "M",
+        "is_new": true,
+        "components": [
+          {
+            "known": "can you",
+            "target": "pouvez-vous"
+          },
+          {
+            "known": "understand",
+            "target": "comprendre"
+          }
+        ],
+        "status": "draft"
+      }
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0174L02B01",
+        "course_code": "fra_for_eng",
+        "seed_number": 174,
+        "lego_index": 2,
+        "position": 1,
+        "known_text": "can you understand",
+        "target_text": "pouvez-vous comprendre",
+        "phrase_role": "build",
+        "status": "draft",
+        "introduce": true,
+        "metadata": {
+          "format": "build_use",
+          "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)",
+          "buildup": "lego"
+        },
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "word_count": 2,
+        "lego_count": 1
+      }
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0174L02B02",
+        "course_code": "fra_for_eng",
+        "seed_number": 174,
+        "lego_index": 2,
+        "position": 2,
+        "known_text": "can you understand that?",
+        "target_text": "pouvez-vous comprendre ça?",
+        "phrase_role": "build",
+        "status": "draft",
+        "introduce": true,
+        "metadata": {
+          "format": "build_use",
+          "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+        },
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "word_count": 3,
+        "lego_count": 1
+      }
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0174L02B03",
+        "course_code": "fra_for_eng",
+        "seed_number": 174,
+        "lego_index": 2,
+        "position": 3,
+        "known_text": "can you understand why?",
+        "target_text": "pouvez-vous comprendre pourquoi?",
+        "phrase_role": "build",
+        "status": "draft",
+        "introduce": true,
+        "metadata": {
+          "format": "build_use",
+          "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+        },
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "word_count": 3,
+        "lego_count": 1
+      }
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0174L02U01",
+        "course_code": "fra_for_eng",
+        "seed_number": 174,
+        "lego_index": 2,
+        "position": 4,
+        "known_text": "Can you understand what I'm saying?",
+        "target_text": "pouvez-vous comprendre ce que je dis?",
+        "phrase_role": "use",
+        "status": "draft",
+        "introduce": true,
+        "metadata": {
+          "format": "build_use",
+          "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+        },
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "word_count": 6,
+        "lego_count": 1
+      }
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0174L02U02",
+        "course_code": "fra_for_eng",
+        "seed_number": 174,
+        "lego_index": 2,
+        "position": 5,
+        "known_text": "can you understand what she wants?",
+        "target_text": "pouvez-vous comprendre ce qu'elle veut?",
+        "phrase_role": "use",
+        "status": "draft",
+        "introduce": true,
+        "metadata": {
+          "format": "build_use",
+          "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+        },
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "word_count": 5,
+        "lego_count": 1
+      }
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0174L02U03",
+        "course_code": "fra_for_eng",
+        "seed_number": 174,
+        "lego_index": 2,
+        "position": 6,
+        "known_text": "can you understand what I want to say?",
+        "target_text": "pouvez-vous comprendre ce que je veux dire?",
+        "phrase_role": "use",
+        "status": "draft",
+        "introduce": true,
+        "metadata": {
+          "format": "build_use",
+          "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+        },
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "word_count": 7,
+        "lego_count": 1
+      }
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0174L02U04",
+        "course_code": "fra_for_eng",
+        "seed_number": 174,
+        "lego_index": 2,
+        "position": 7,
+        "known_text": "can you understand what he's saying?",
+        "target_text": "pouvez-vous comprendre ce qu'il dit?",
+        "phrase_role": "use",
+        "status": "draft",
+        "introduce": true,
+        "metadata": {
+          "format": "build_use",
+          "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+        },
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "word_count": 5,
+        "lego_count": 1
+      }
+    },
+    {
+      "op": "phrase.insert",
+      "row": {
+        "id": "fra_for_eng:S0174L02U05",
+        "course_code": "fra_for_eng",
+        "seed_number": 174,
+        "lego_index": 2,
+        "position": 8,
+        "known_text": "can you understand French?",
+        "target_text": "pouvez-vous comprendre le français?",
+        "phrase_role": "use",
+        "status": "draft",
+        "introduce": true,
+        "metadata": {
+          "format": "build_use",
+          "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+        },
+        "connected_lego_ids": [],
+        "lego_position": "middle",
+        "word_count": 4,
+        "lego_count": 1
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "fra_for_eng:S0366L02U07",
+      "expect": {
+        "known_text": "she understood what he wanted to say",
+        "target_text": "elle a compris ce qu'il voulait dire"
+      },
+      "set": {
+        "known_text": "she knows what he wanted to say",
+        "target_text": "elle sait ce qu'il voulait dire"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "fra_for_eng:S0375L02U03",
+      "expect": {
+        "known_text": "he knew what she was doing",
+        "target_text": "il savait ce qu'elle faisait"
+      },
+      "set": {
+        "known_text": "he knows what she was doing",
+        "target_text": "il sait ce qu'elle faisait"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "fra_for_eng:S0387L02U05",
+      "expect": {
+        "known_text": "I didn't think she knew",
+        "target_text": "je ne pensais pas qu'elle savait"
+      },
+      "set": {
+        "known_text": "I didn't think she was doing it",
+        "target_text": "je ne pensais pas qu'elle le faisait"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "fra_for_eng:S0514L01U01",
+      "expect": {
+        "known_text": "she knew on the first day",
+        "target_text": "elle savait le premier jour"
+      },
+      "set": {
+        "known_text": "I knew on the first day",
+        "target_text": "je savais le premier jour"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "fra_for_eng:S0520L01U02",
+      "expect": {
+        "known_text": "the whole family knew",
+        "target_text": "toute la famille savait"
+      },
+      "set": {
+        "known_text": "the whole family knows",
+        "target_text": "toute la famille sait"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "fra_for_eng:S0622L03B03",
+      "expect": {
+        "known_text": "she knew they had broken it",
+        "target_text": "elle savait qu'ils l'avaient cassé"
+      },
+      "set": {
+        "known_text": "I know they had broken it",
+        "target_text": "je sais qu'ils l'avaient cassé"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "fra_for_eng:S0622L03U05",
+      "expect": {
+        "known_text": "she knew they had broken it before",
+        "target_text": "elle savait qu'ils l'avaient cassé avant"
+      },
+      "set": {
+        "known_text": "I knew they had broken it before",
+        "target_text": "je savais qu'ils l'avaient cassé avant"
+      }
+    }
+  ],
+  "kai_go": "Kai YES 3 Dec 10:14Z to card 5 of cs #301·AO (d/4555de7f), with: \"Yes, unless it's in a seed sentence before it of course in which case it should be added as a lego at that seed sentence.\"",
+  "reason": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z): untaught-word clusters, fra_for_eng (L27 at earliest seed, else K15 reword/delete)",
+  "apply": true
+}

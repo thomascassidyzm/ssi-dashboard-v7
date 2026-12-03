@@ -1,0 +1,27 @@
+{
+ "ops": [
+  {
+   "op": "audio.link",
+   "slot": "known",
+   "audio_id": "599b4dbd-e445-4291-9abf-fd8c08a5cb7d",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0174L02U01"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target1",
+   "audio_id": "436706df-b4ea-433c-8e7e-ce7cc127bdc6",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0174L02U01"
+  },
+  {
+   "op": "audio.link",
+   "slot": "target2",
+   "audio_id": "7f27a229-df82-4fc9-a7a6-ad7e937fc3f8",
+   "target": "phrase",
+   "phrase_id": "fra_for_eng:S0174L02U01"
+  }
+ ],
+ "apply": true,
+ "reason": "cs #308·AO card 5: link clips (links) for fra_for_eng"
+}
