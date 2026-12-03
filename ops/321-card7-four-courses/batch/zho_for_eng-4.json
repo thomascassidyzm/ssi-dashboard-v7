@@ -2,15 +2,109 @@
  "ops": [
   {
    "op": "phrase.update",
-   "phrase_id": "zho_for_eng:S0642L01U02",
+   "phrase_id": "zho_for_eng:S0627L01U02",
    "set": {
-    "known_text": "thank you, how do you feel madam?",
-    "target_text": "谢谢，您现在感觉怎么样，女士？",
-    "target_text_roman": "xièxie, nín xiànzài gǎnjué zěnmeyàng, nǚshì？"
+    "known_text": "she said your coffee is ready"
    },
    "expect": {
-    "known_text": "thank you very much, sir",
-    "target_text": "先生，非常谢谢您"
+    "known_text": "she said your coffee is ready",
+    "target_text": "她说你的咖啡好了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U02",
+   "slot": "known",
+   "audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U02",
+   "slot": "target1",
+   "audio_id": "6651a896-f56f-4851-9924-37797699c353"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U02",
+   "slot": "target2",
+   "audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0627L01U04",
+   "set": {
+    "known_text": "is your coffee ready?"
+   },
+   "expect": {
+    "known_text": "is your coffee ready?",
+    "target_text": "你的咖啡好了吗？"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U04",
+   "slot": "known",
+   "audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U04",
+   "slot": "target1",
+   "audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U04",
+   "slot": "target2",
+   "audio_id": "857a379f-8338-4755-a111-cf1928771132"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0627L01U05",
+   "set": {
+    "known_text": "I think your coffee is ready"
+   },
+   "expect": {
+    "known_text": "I think your coffee is ready",
+    "target_text": "我觉得你的咖啡好了"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U05",
+   "slot": "known",
+   "audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U05",
+   "slot": "target1",
+   "audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0627L01U05",
+   "slot": "target2",
+   "audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0642L01U02",
+   "set": {
+    "known_text": "thank you, how do you feel madam?"
+   },
+   "expect": {
+    "known_text": "thank you, how do you feel madam?",
+    "target_text": "谢谢，您现在感觉怎么样，女士？"
    }
   },
   {
@@ -38,13 +132,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0642L01U03",
    "set": {
-    "known_text": "hello, how do you feel madam?",
-    "target_text": "您好，您现在感觉怎么样，女士？",
-    "target_text_roman": "nín hǎo, nín xiànzài gǎnjué zěnmeyàng, nǚshì？"
+    "known_text": "hello, how do you feel madam?"
    },
    "expect": {
-    "known_text": "how are you, madam?",
-    "target_text": "女士，您好吗？"
+    "known_text": "hello, how do you feel madam?",
+    "target_text": "您好，您现在感觉怎么样，女士？"
    }
   },
   {
@@ -72,13 +164,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0642L01U04",
    "set": {
-    "known_text": "please sit down, how do you feel madam?",
-    "target_text": "您请坐，您现在感觉怎么样，女士？",
-    "target_text_roman": "nín qǐng zuò, nín xiànzài gǎnjué zěnmeyàng, nǚshì？"
+    "known_text": "please sit down, how do you feel madam?"
    },
    "expect": {
-    "known_text": "please sit down, sir",
-    "target_text": "先生，您请坐"
+    "known_text": "please sit down, how do you feel madam?",
+    "target_text": "您请坐，您现在感觉怎么样，女士？"
    }
   },
   {
@@ -106,13 +196,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0642L01U06",
    "set": {
-    "known_text": "I'd like to know how you feel madam",
-    "target_text": "我想知道您现在感觉怎么样，女士",
-    "target_text_roman": "wǒ xiǎng zhīdào nín xiànzài gǎnjué zěnmeyàng, nǚshì"
+    "known_text": "I'd like to know how you feel madam"
    },
    "expect": {
-    "known_text": "I'd like to help you, madam",
-    "target_text": "女士，我想帮助您"
+    "known_text": "I'd like to know how you feel madam",
+    "target_text": "我想知道您现在感觉怎么样，女士"
    }
   },
   {
@@ -142,7 +230,7 @@
     "id": "zho_for_eng:S0642L01U07",
     "seed_number": 642,
     "lego_index": 1,
-    "position": 10,
+    "position": 11,
     "known_text": "she asked how you feel madam",
     "target_text": "她问您现在感觉怎么样，女士",
     "phrase_role": "use",
@@ -184,13 +272,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0644L02U03",
    "set": {
-    "known_text": "could you say that sir? thank you",
-    "target_text": "先生，您能再说一遍吗？谢谢",
-    "target_text_roman": "xiānsheng, nín néng zài shuō yí biàn ma？ xièxie"
+    "known_text": "could you say that sir? thank you"
    },
    "expect": {
-    "known_text": "she said it three times",
-    "target_text": "她说了三遍"
+    "known_text": "could you say that sir? thank you",
+    "target_text": "先生，您能再说一遍吗？谢谢"
    }
   },
   {
@@ -218,13 +304,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0644L02U05",
    "set": {
-    "known_text": "could you say that sir? I don't understand",
-    "target_text": "先生，您能再说一遍吗？我不明白",
-    "target_text_roman": "xiānsheng, nín néng zài shuō yí biàn ma？ wǒ bù míngbai"
+    "known_text": "could you say that sir? I don't understand"
    },
    "expect": {
-    "known_text": "say it one more time",
-    "target_text": "再说一遍"
+    "known_text": "could you say that sir? I don't understand",
+    "target_text": "先生，您能再说一遍吗？我不明白"
    }
   },
   {
@@ -252,13 +336,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0644L02U06",
    "set": {
-    "known_text": "she asked, could you say that sir?",
-    "target_text": "她问：先生，您能再说一遍吗？",
-    "target_text_roman": "tā wèn: xiānsheng, nín néng zài shuō yí biàn ma？"
+    "known_text": "she asked, could you say that sir?"
    },
    "expect": {
-    "known_text": "she watched it twice",
-    "target_text": "她看了两遍"
+    "known_text": "she asked, could you say that sir?",
+    "target_text": "她问：先生，您能再说一遍吗？"
    }
   },
   {
@@ -288,7 +370,7 @@
     "id": "zho_for_eng:S0644L02U07",
     "seed_number": 644,
     "lego_index": 2,
-    "position": 10,
+    "position": 11,
     "known_text": "could you say that sir? I want to learn",
     "target_text": "先生，您能再说一遍吗？我想学",
     "phrase_role": "use",
@@ -330,13 +412,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0649L01U02",
    "set": {
-    "known_text": "she asked, are you ready sir?",
-    "target_text": "她问：先生，您准备好了吗？",
-    "target_text_roman": "tā wèn: xiānsheng, nín zhǔnbèi hǎo le ma？"
+    "known_text": "she asked, are you ready sir?"
    },
    "expect": {
-    "known_text": "I'm all ready",
-    "target_text": "我准备好了"
+    "known_text": "she asked, are you ready sir?",
+    "target_text": "她问：先生，您准备好了吗？"
    }
   },
   {
@@ -364,13 +444,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0649L01U04",
    "set": {
-    "known_text": "are you ready sir? the meal is ready",
-    "target_text": "先生，您准备好了吗？饭好了",
-    "target_text_roman": "xiānsheng, nín zhǔnbèi hǎo le ma？ fàn hǎo le"
+    "known_text": "are you ready sir? the meal is ready"
    },
    "expect": {
-    "known_text": "everything is prepared",
-    "target_text": "一切都准备好了"
+    "known_text": "are you ready sir? the meal is ready",
+    "target_text": "先生，您准备好了吗？饭好了"
    }
   },
   {
@@ -398,13 +476,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0649L01U06",
    "set": {
-    "known_text": "are you ready sir? let's go",
-    "target_text": "先生，您准备好了吗？我们走",
-    "target_text_roman": "xiānsheng, nín zhǔnbèi hǎo le ma？ wǒmen zǒu"
+    "known_text": "are you ready sir? let's go"
    },
    "expect": {
-    "known_text": "she got ready very quickly",
-    "target_text": "她很快准备好了"
+    "known_text": "are you ready sir? let's go",
+    "target_text": "先生，您准备好了吗？我们走"
    }
   },
   {
@@ -434,7 +510,7 @@
     "id": "zho_for_eng:S0649L01U07",
     "seed_number": 649,
     "lego_index": 1,
-    "position": 12,
+    "position": 13,
     "known_text": "I want to know, are you ready sir?",
     "target_text": "我想知道，先生，您准备好了吗？",
     "phrase_role": "use",
@@ -476,13 +552,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0651L01U04",
    "set": {
-    "known_text": "everyone wants to know, what do you think madam?",
-    "target_text": "大家都想知道，女士，您觉得怎么样？",
-    "target_text_roman": "dàjiā dōu xiǎng zhīdào, nǚshì, nín juéde zěnmeyàng？"
+    "known_text": "everyone wants to know, what do you think madam?"
    },
    "expect": {
-    "known_text": "he wants to know what you think",
-    "target_text": "他想知道你觉得怎么样"
+    "known_text": "everyone wants to know, what do you think madam?",
+    "target_text": "大家都想知道，女士，您觉得怎么样？"
    }
   },
   {
@@ -510,13 +584,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0651L01U05",
    "set": {
-    "known_text": "what do you think madam? I'd love to know",
-    "target_text": "女士，您觉得怎么样？我很想知道",
-    "target_text_roman": "nǚshì, nín juéde zěnmeyàng？ wǒ hěn xiǎng zhīdào"
+    "known_text": "what do you think madam? I'd love to know"
    },
    "expect": {
-    "known_text": "I'd love to know what you think",
-    "target_text": "我很想知道你觉得怎么样"
+    "known_text": "what do you think madam? I'd love to know",
+    "target_text": "女士，您觉得怎么样？我很想知道"
    }
   },
   {
@@ -544,13 +616,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0651L01U06",
    "set": {
-    "known_text": "she asked, what do you think madam?",
-    "target_text": "她问：女士，您觉得怎么样？",
-    "target_text_roman": "tā wèn: nǚshì, nín juéde zěnmeyàng？"
+    "known_text": "she asked, what do you think madam?"
    },
    "expect": {
-    "known_text": "everyone wants to know how she feels",
-    "target_text": "大家都想知道她觉得怎么样"
+    "known_text": "she asked, what do you think madam?",
+    "target_text": "她问：女士，您觉得怎么样？"
    }
   },
   {
@@ -580,7 +650,7 @@
     "id": "zho_for_eng:S0651L01U07",
     "seed_number": 651,
     "lego_index": 1,
-    "position": 13,
+    "position": 15,
     "known_text": "thank you, what do you think madam?",
     "target_text": "谢谢，女士，您觉得怎么样？",
     "phrase_role": "use",
@@ -624,7 +694,7 @@
     "id": "zho_for_eng:S0651L01U08",
     "seed_number": 651,
     "lego_index": 1,
-    "position": 14,
+    "position": 16,
     "known_text": "I want to know, what do you think madam?",
     "target_text": "我想知道，女士，您觉得怎么样？",
     "phrase_role": "use",

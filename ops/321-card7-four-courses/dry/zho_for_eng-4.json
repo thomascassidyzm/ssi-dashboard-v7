@@ -11,6 +11,408 @@
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U02",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "everything is ready",
+     "target_text": "一切都好了",
+     "target_text_roman": "yīqiè dōu hǎo le",
+     "known_audio_id": "5969b43e-4284-430d-b472-45a3e3c74b31",
+     "target1_audio_id": "51ebb01f-e040-4f68-bb2a-f90afbcc2410",
+     "target2_audio_id": "ce1b26fe-d857-47e9-b77b-bbcc966ba9b4",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U02",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "she said your coffee is ready",
+     "target_text": "她说你的咖啡好了",
+     "target_text_roman": "tā shuō nǐ de kāfēi hǎo le",
+     "known_audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf",
+     "target1_audio_id": "6651a896-f56f-4851-9924-37797699c353",
+     "target2_audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U02",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf",
+     "known_text": "she said your coffee is ready",
+     "target_text": "她说你的咖啡好了",
+     "target1_audio_id": "6651a896-f56f-4851-9924-37797699c353",
+     "target2_audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U02",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf",
+     "known_text": "she said your coffee is ready",
+     "target_text": "她说你的咖啡好了",
+     "target1_audio_id": "6651a896-f56f-4851-9924-37797699c353",
+     "target2_audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U02",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "6651a896-f56f-4851-9924-37797699c353",
+     "known_text": "she said your coffee is ready",
+     "target_text": "她说你的咖啡好了",
+     "known_audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf",
+     "target2_audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U02",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "6651a896-f56f-4851-9924-37797699c353",
+     "known_text": "she said your coffee is ready",
+     "target_text": "她说你的咖啡好了",
+     "known_audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf",
+     "target2_audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U02"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U02",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3",
+     "known_text": "she said your coffee is ready",
+     "target_text": "她说你的咖啡好了",
+     "known_audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf",
+     "target1_audio_id": "6651a896-f56f-4851-9924-37797699c353",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U02",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3",
+     "known_text": "she said your coffee is ready",
+     "target_text": "她说你的咖啡好了",
+     "known_audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf",
+     "target1_audio_id": "6651a896-f56f-4851-9924-37797699c353",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 4,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U04",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm all ready",
+     "target_text": "我准备好了",
+     "target_text_roman": "wǒ zhǔnbèi hǎo le",
+     "known_audio_id": "31717bf3-c00b-4d2b-9445-1fe7a83e9df3",
+     "target1_audio_id": "a68299fa-05d7-472f-8225-cb0d173405a0",
+     "target2_audio_id": "dbd33181-4d88-439a-b3f9-271f198afa23",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U04",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "is your coffee ready?",
+     "target_text": "你的咖啡好了吗？",
+     "target_text_roman": "nǐ de kāfēi hǎo le ma？",
+     "known_audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d",
+     "target1_audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce",
+     "target2_audio_id": "857a379f-8338-4755-a111-cf1928771132",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 5,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U04",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d",
+     "known_text": "is your coffee ready?",
+     "target_text": "你的咖啡好了吗？",
+     "target1_audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce",
+     "target2_audio_id": "857a379f-8338-4755-a111-cf1928771132",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U04",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d",
+     "known_text": "is your coffee ready?",
+     "target_text": "你的咖啡好了吗？",
+     "target1_audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce",
+     "target2_audio_id": "857a379f-8338-4755-a111-cf1928771132",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 6,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U04",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce",
+     "known_text": "is your coffee ready?",
+     "target_text": "你的咖啡好了吗？",
+     "known_audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d",
+     "target2_audio_id": "857a379f-8338-4755-a111-cf1928771132",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U04",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce",
+     "known_text": "is your coffee ready?",
+     "target_text": "你的咖啡好了吗？",
+     "known_audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d",
+     "target2_audio_id": "857a379f-8338-4755-a111-cf1928771132",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 7,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U04"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U04",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "857a379f-8338-4755-a111-cf1928771132",
+     "known_text": "is your coffee ready?",
+     "target_text": "你的咖啡好了吗？",
+     "known_audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d",
+     "target1_audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U04",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "857a379f-8338-4755-a111-cf1928771132",
+     "known_text": "is your coffee ready?",
+     "target_text": "你的咖啡好了吗？",
+     "known_audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d",
+     "target1_audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 8,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U05",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "is it ready yet?",
+     "target_text": "好了吗？",
+     "target_text_roman": "hǎo le ma?",
+     "known_audio_id": "6fc341bc-db22-44c2-9e1e-cdf47eec3edb",
+     "target1_audio_id": "b85a7983-97e1-42c6-ad9c-75ea91409bc1",
+     "target2_audio_id": "c8af19f0-9196-4326-8c02-75ce439b49cd",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U05",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I think your coffee is ready",
+     "target_text": "我觉得你的咖啡好了",
+     "target_text_roman": "wǒ juéde nǐ de kāfēi hǎo le",
+     "known_audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f",
+     "target1_audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec",
+     "target2_audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 9,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U05",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f",
+     "known_text": "I think your coffee is ready",
+     "target_text": "我觉得你的咖啡好了",
+     "target1_audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec",
+     "target2_audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U05",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f",
+     "known_text": "I think your coffee is ready",
+     "target_text": "我觉得你的咖啡好了",
+     "target1_audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec",
+     "target2_audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 10,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U05",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec",
+     "known_text": "I think your coffee is ready",
+     "target_text": "我觉得你的咖啡好了",
+     "known_audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f",
+     "target2_audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U05",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target1_audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec",
+     "known_text": "I think your coffee is ready",
+     "target_text": "我觉得你的咖啡好了",
+     "known_audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f",
+     "target2_audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 11,
+    "op": "audio.link",
+    "key": {
+     "course_code": "zho_for_eng",
+     "id": "zho_for_eng:S0627L01U05"
+    },
+    "before": {
+     "id": "zho_for_eng:S0627L01U05",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c",
+     "known_text": "I think your coffee is ready",
+     "target_text": "我觉得你的咖啡好了",
+     "known_audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f",
+     "target1_audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "zho_for_eng:S0627L01U05",
+     "seed_number": 627,
+     "lego_index": 1,
+     "lego_id": null,
+     "target2_audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c",
+     "known_text": "I think your coffee is ready",
+     "target_text": "我觉得你的咖啡好了",
+     "known_audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f",
+     "target1_audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec",
+     "presentation_audio_id": null
+    },
+    "changed": false
+   },
+   {
+    "index": 12,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "zho_for_eng",
      "id": "zho_for_eng:S0642L01U02"
     },
     "before": {
@@ -42,7 +444,7 @@
     "changed": true
    },
    {
-    "index": 1,
+    "index": 13,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -75,7 +477,7 @@
     "changed": false
    },
    {
-    "index": 2,
+    "index": 14,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -108,7 +510,7 @@
     "changed": false
    },
    {
-    "index": 3,
+    "index": 15,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -141,7 +543,7 @@
     "changed": false
    },
    {
-    "index": 4,
+    "index": 16,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -176,7 +578,7 @@
     "changed": true
    },
    {
-    "index": 5,
+    "index": 17,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -209,7 +611,7 @@
     "changed": false
    },
    {
-    "index": 6,
+    "index": 18,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -242,7 +644,7 @@
     "changed": false
    },
    {
-    "index": 7,
+    "index": 19,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -275,7 +677,7 @@
     "changed": false
    },
    {
-    "index": 8,
+    "index": 20,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -310,7 +712,7 @@
     "changed": true
    },
    {
-    "index": 9,
+    "index": 21,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -343,7 +745,7 @@
     "changed": false
    },
    {
-    "index": 10,
+    "index": 22,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -376,7 +778,7 @@
     "changed": false
    },
    {
-    "index": 11,
+    "index": 23,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -409,7 +811,7 @@
     "changed": false
    },
    {
-    "index": 12,
+    "index": 24,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -444,7 +846,7 @@
     "changed": true
    },
    {
-    "index": 13,
+    "index": 25,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -477,7 +879,7 @@
     "changed": false
    },
    {
-    "index": 14,
+    "index": 26,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -510,7 +912,7 @@
     "changed": false
    },
    {
-    "index": 15,
+    "index": 27,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -543,7 +945,7 @@
     "changed": false
    },
    {
-    "index": 16,
+    "index": 28,
     "op": "phrase.insert",
     "key": {
      "id": "zho_for_eng:S0642L01U07"
@@ -564,7 +966,7 @@
     "changed": true
    },
    {
-    "index": 17,
+    "index": 29,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -597,7 +999,7 @@
     "changed": true
    },
    {
-    "index": 18,
+    "index": 30,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -630,7 +1032,7 @@
     "changed": true
    },
    {
-    "index": 19,
+    "index": 31,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -663,7 +1065,7 @@
     "changed": true
    },
    {
-    "index": 20,
+    "index": 32,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -698,7 +1100,7 @@
     "changed": true
    },
    {
-    "index": 21,
+    "index": 33,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -731,7 +1133,7 @@
     "changed": false
    },
    {
-    "index": 22,
+    "index": 34,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -764,7 +1166,7 @@
     "changed": false
    },
    {
-    "index": 23,
+    "index": 35,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -797,7 +1199,7 @@
     "changed": false
    },
    {
-    "index": 24,
+    "index": 36,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -832,7 +1234,7 @@
     "changed": true
    },
    {
-    "index": 25,
+    "index": 37,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -865,7 +1267,7 @@
     "changed": false
    },
    {
-    "index": 26,
+    "index": 38,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -898,7 +1300,7 @@
     "changed": false
    },
    {
-    "index": 27,
+    "index": 39,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -931,7 +1333,7 @@
     "changed": false
    },
    {
-    "index": 28,
+    "index": 40,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -966,7 +1368,7 @@
     "changed": true
    },
    {
-    "index": 29,
+    "index": 41,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -999,7 +1401,7 @@
     "changed": false
    },
    {
-    "index": 30,
+    "index": 42,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1032,7 +1434,7 @@
     "changed": false
    },
    {
-    "index": 31,
+    "index": 43,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1065,7 +1467,7 @@
     "changed": false
    },
    {
-    "index": 32,
+    "index": 44,
     "op": "phrase.insert",
     "key": {
      "id": "zho_for_eng:S0644L02U07"
@@ -1086,7 +1488,7 @@
     "changed": true
    },
    {
-    "index": 33,
+    "index": 45,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1119,7 +1521,7 @@
     "changed": true
    },
    {
-    "index": 34,
+    "index": 46,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1152,7 +1554,7 @@
     "changed": true
    },
    {
-    "index": 35,
+    "index": 47,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1185,7 +1587,7 @@
     "changed": true
    },
    {
-    "index": 36,
+    "index": 48,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -1220,7 +1622,7 @@
     "changed": true
    },
    {
-    "index": 37,
+    "index": 49,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1253,7 +1655,7 @@
     "changed": false
    },
    {
-    "index": 38,
+    "index": 50,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1286,7 +1688,7 @@
     "changed": false
    },
    {
-    "index": 39,
+    "index": 51,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1319,7 +1721,7 @@
     "changed": false
    },
    {
-    "index": 40,
+    "index": 52,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -1354,7 +1756,7 @@
     "changed": true
    },
    {
-    "index": 41,
+    "index": 53,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1387,7 +1789,7 @@
     "changed": false
    },
    {
-    "index": 42,
+    "index": 54,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1420,7 +1822,7 @@
     "changed": false
    },
    {
-    "index": 43,
+    "index": 55,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1453,7 +1855,7 @@
     "changed": false
    },
    {
-    "index": 44,
+    "index": 56,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -1488,7 +1890,7 @@
     "changed": true
    },
    {
-    "index": 45,
+    "index": 57,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1521,7 +1923,7 @@
     "changed": false
    },
    {
-    "index": 46,
+    "index": 58,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1554,7 +1956,7 @@
     "changed": false
    },
    {
-    "index": 47,
+    "index": 59,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1587,7 +1989,7 @@
     "changed": false
    },
    {
-    "index": 48,
+    "index": 60,
     "op": "phrase.insert",
     "key": {
      "id": "zho_for_eng:S0649L01U07"
@@ -1608,7 +2010,7 @@
     "changed": true
    },
    {
-    "index": 49,
+    "index": 61,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1641,7 +2043,7 @@
     "changed": true
    },
    {
-    "index": 50,
+    "index": 62,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1674,7 +2076,7 @@
     "changed": true
    },
    {
-    "index": 51,
+    "index": 63,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1707,7 +2109,7 @@
     "changed": true
    },
    {
-    "index": 52,
+    "index": 64,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -1742,7 +2144,7 @@
     "changed": true
    },
    {
-    "index": 53,
+    "index": 65,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1775,7 +2177,7 @@
     "changed": false
    },
    {
-    "index": 54,
+    "index": 66,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1808,7 +2210,7 @@
     "changed": false
    },
    {
-    "index": 55,
+    "index": 67,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1841,7 +2243,7 @@
     "changed": false
    },
    {
-    "index": 56,
+    "index": 68,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -1876,7 +2278,7 @@
     "changed": true
    },
    {
-    "index": 57,
+    "index": 69,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1909,7 +2311,7 @@
     "changed": false
    },
    {
-    "index": 58,
+    "index": 70,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1942,7 +2344,7 @@
     "changed": false
    },
    {
-    "index": 59,
+    "index": 71,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -1975,7 +2377,7 @@
     "changed": false
    },
    {
-    "index": 60,
+    "index": 72,
     "op": "phrase.update",
     "key": {
      "course_code": "zho_for_eng",
@@ -2010,7 +2412,7 @@
     "changed": true
    },
    {
-    "index": 61,
+    "index": 73,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2043,7 +2445,7 @@
     "changed": false
    },
    {
-    "index": 62,
+    "index": 74,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2076,7 +2478,7 @@
     "changed": false
    },
    {
-    "index": 63,
+    "index": 75,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2109,7 +2511,7 @@
     "changed": false
    },
    {
-    "index": 64,
+    "index": 76,
     "op": "phrase.insert",
     "key": {
      "id": "zho_for_eng:S0651L01U07"
@@ -2130,7 +2532,7 @@
     "changed": true
    },
    {
-    "index": 65,
+    "index": 77,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2163,7 +2565,7 @@
     "changed": true
    },
    {
-    "index": 66,
+    "index": 78,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2196,7 +2598,7 @@
     "changed": true
    },
    {
-    "index": 67,
+    "index": 79,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2229,7 +2631,7 @@
     "changed": true
    },
    {
-    "index": 68,
+    "index": 80,
     "op": "phrase.insert",
     "key": {
      "id": "zho_for_eng:S0651L01U08"
@@ -2250,7 +2652,7 @@
     "changed": true
    },
    {
-    "index": 69,
+    "index": 81,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2283,7 +2685,7 @@
     "changed": true
    },
    {
-    "index": 70,
+    "index": 82,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2316,7 +2718,7 @@
     "changed": true
    },
    {
-    "index": 71,
+    "index": 83,
     "op": "audio.link",
     "key": {
      "course_code": "zho_for_eng",
@@ -2661,6 +3063,45 @@
      "target1_audio_id": "4abd9105-1ede-4958-b54d-2873aadcc8b9",
      "target2_audio_id": "78c680a5-ce8a-4539-ae36-3a119d1b9ebe",
      "target_text_roman": "xiānsheng, fēicháng xièxie nín"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0627L01U05",
+    "set": {
+     "known_text": "is it ready yet?",
+     "target_text": "好了吗？",
+     "known_audio_id": "6fc341bc-db22-44c2-9e1e-cdf47eec3edb",
+     "target1_audio_id": "b85a7983-97e1-42c6-ad9c-75ea91409bc1",
+     "target2_audio_id": "c8af19f0-9196-4326-8c02-75ce439b49cd",
+     "target_text_roman": "hǎo le ma?"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0627L01U04",
+    "set": {
+     "known_text": "I'm all ready",
+     "target_text": "我准备好了",
+     "known_audio_id": "31717bf3-c00b-4d2b-9445-1fe7a83e9df3",
+     "target1_audio_id": "a68299fa-05d7-472f-8225-cb0d173405a0",
+     "target2_audio_id": "dbd33181-4d88-439a-b3f9-271f198afa23",
+     "target_text_roman": "wǒ zhǔnbèi hǎo le"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "zho_for_eng:S0627L01U02",
+    "set": {
+     "known_text": "everything is ready",
+     "target_text": "一切都好了",
+     "known_audio_id": "5969b43e-4284-430d-b472-45a3e3c74b31",
+     "target1_audio_id": "51ebb01f-e040-4f68-bb2a-f90afbcc2410",
+     "target2_audio_id": "ce1b26fe-d857-47e9-b77b-bbcc966ba9b4",
+     "target_text_roman": "yīqiè dōu hǎo le"
     },
     "restore": true
    }

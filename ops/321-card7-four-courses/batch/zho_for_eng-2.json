@@ -4,13 +4,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0230L01U01",
    "set": {
-    "known_text": "he knows a young man",
-    "target_text": "他认识一个年轻男人",
-    "target_text_roman": "tā rènshi yí gè niánqīng nánrén"
+    "known_text": "he knows a young man"
    },
    "expect": {
-    "known_text": "I know that man",
-    "target_text": "我认识那个男人"
+    "known_text": "he knows a young man",
+    "target_text": "他认识一个年轻男人"
    }
   },
   {
@@ -38,13 +36,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0230L01U02",
    "set": {
-    "known_text": "do you know a young man?",
-    "target_text": "你认识一个年轻男人吗？",
-    "target_text_roman": "nǐ rènshi yí gè niánqīng nánrén ma？"
+    "known_text": "do you know a young man?"
    },
    "expect": {
-    "known_text": "do you know that woman?",
-    "target_text": "你认识那个女人吗？"
+    "known_text": "do you know a young man?",
+    "target_text": "你认识一个年轻男人吗？"
    }
   },
   {
@@ -72,13 +68,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0230L01U04",
    "set": {
-    "known_text": "she knows a young man",
-    "target_text": "她认识一个年轻男人",
-    "target_text_roman": "tā rènshi yí gè niánqīng nánrén"
+    "known_text": "she knows a young man"
    },
    "expect": {
-    "known_text": "I'm trying to get to know him",
-    "target_text": "我在试试认识他"
+    "known_text": "she knows a young man",
+    "target_text": "她认识一个年轻男人"
    }
   },
   {
@@ -106,13 +100,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0230L01U06",
    "set": {
-    "known_text": "my friend knows a young man",
-    "target_text": "我朋友认识一个年轻男人",
-    "target_text_roman": "wǒ péngyou rènshi yí gè niánqīng nánrén"
+    "known_text": "my friend knows a young man"
    },
    "expect": {
-    "known_text": "she doesn't know that man",
-    "target_text": "她不认识那个男人"
+    "known_text": "my friend knows a young man",
+    "target_text": "我朋友认识一个年轻男人"
    }
   },
   {
@@ -140,13 +132,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0230L01U07",
    "set": {
-    "known_text": "I know a young man who can help you",
-    "target_text": "我认识一个年轻男人，他能帮你",
-    "target_text_roman": "wǒ rènshi yí gè niánqīng nánrén, tā néng bāng nǐ"
+    "known_text": "I know a young man who can help you"
    },
    "expect": {
-    "known_text": "I know a woman who can help you",
-    "target_text": "我认识一个女人，她能帮你"
+    "known_text": "I know a young man who can help you",
+    "target_text": "我认识一个年轻男人，他能帮你"
    }
   },
   {
@@ -171,16 +161,58 @@
    "audio_id": "24cd4976-f1fe-4e7a-bd27-e8a4f8f81ab7"
   },
   {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0230L01U09",
+    "seed_number": 230,
+    "lego_index": 1,
+    "position": 16,
+    "known_text": "I know a young man who wants to work",
+    "target_text": "我认识一个年轻男人，他想工作",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "wǒ rènshi yí gè niánqīng nánrén, tā xiǎng gōngzuò",
+    "introduce": true,
+    "word_count": 14,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0230L01U09",
+   "slot": "known",
+   "audio_id": "b0f82074-db85-4a21-9379-73b3cd58412a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0230L01U09",
+   "slot": "target1",
+   "audio_id": "14cfd85a-df29-48a2-b80f-50d525f043ae"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0230L01U09",
+   "slot": "target2",
+   "audio_id": "f10373ca-4abc-40d9-9bda-fe9b1f7525ff"
+  },
+  {
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0404L01U01",
    "set": {
-    "known_text": "we shouldn't expect that",
-    "target_text": "我们不应该指望这个",
-    "target_text_roman": "wǒmen bù yīnggāi zhǐwàng zhège"
+    "known_text": "we shouldn't expect that"
    },
    "expect": {
-    "known_text": "nobody can expect that",
-    "target_text": "没有人能指望这个"
+    "known_text": "we shouldn't expect that",
+    "target_text": "我们不应该指望这个"
    }
   },
   {
@@ -208,13 +240,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0404L01U02",
    "set": {
-    "known_text": "I shouldn't expect her to do everything",
-    "target_text": "我不应该指望她做一切",
-    "target_text_roman": "wǒ bù yīnggāi zhǐwàng tā zuò yíqiè"
+    "known_text": "I shouldn't expect her to do everything"
    },
    "expect": {
-    "known_text": "I can't expect her to do everything",
-    "target_text": "我不能指望她做一切"
+    "known_text": "I shouldn't expect her to do everything",
+    "target_text": "我不应该指望她做一切"
    }
   },
   {
@@ -242,13 +272,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0404L01U04",
    "set": {
-    "known_text": "you shouldn't expect too much",
-    "target_text": "你不应该指望太多",
-    "target_text_roman": "nǐ bù yīnggāi zhǐwàng tài duō"
+    "known_text": "you shouldn't expect too much"
    },
    "expect": {
-    "known_text": "don't expect too much",
-    "target_text": "不要指望太多"
+    "known_text": "you shouldn't expect too much",
+    "target_text": "你不应该指望太多"
    }
   },
   {
@@ -276,13 +304,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0404L01U06",
    "set": {
-    "known_text": "I think we shouldn't expect too much",
-    "target_text": "我觉得我们不应该指望太多",
-    "target_text_roman": "wǒ juéde wǒmen bù yīnggāi zhǐwàng tài duō"
+    "known_text": "I think we shouldn't expect too much"
    },
    "expect": {
-    "known_text": "I wouldn't count on that",
-    "target_text": "我不会指望那个"
+    "known_text": "I think we shouldn't expect too much",
+    "target_text": "我觉得我们不应该指望太多"
    }
   },
   {
@@ -308,15 +334,47 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "zho_for_eng:S0426L01U02",
+   "phrase_id": "zho_for_eng:S0426L01U01",
    "set": {
-    "known_text": "she said they needed to love each other",
-    "target_text": "她说他们需要彼此相爱",
-    "target_text_roman": "tā shuō tāmen xūyào bǐcǐ xiāng'ài"
+    "known_text": "they want to love each other",
+    "target_text": "他们想彼此相爱",
+    "target_text_roman": "tāmen xiǎng bǐcǐ xiāng'ài"
    },
    "expect": {
-    "known_text": "she said they needed to help each other",
-    "target_text": "她说他们需要彼此帮助"
+    "known_text": "they know each other",
+    "target_text": "他们彼此了解"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0426L01U01",
+   "slot": "known",
+   "audio_id": "d570c7f2-a9c6-4650-96fa-6ad66103afa9"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0426L01U01",
+   "slot": "target1",
+   "audio_id": "dff903f8-6d7b-4f9d-bb8f-1e633505865a"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0426L01U01",
+   "slot": "target2",
+   "audio_id": "33e18b8c-3d9e-45ac-9663-f7bb263ce02e"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0426L01U02",
+   "set": {
+    "known_text": "she said they needed to love each other"
+   },
+   "expect": {
+    "known_text": "she said they needed to love each other",
+    "target_text": "她说他们需要彼此相爱"
    }
   },
   {
@@ -344,13 +402,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0426L01U04",
    "set": {
-    "known_text": "everybody should love each other",
-    "target_text": "大家都应该彼此相爱",
-    "target_text_roman": "dàjiā dōu yīnggāi bǐcǐ xiāng'ài"
+    "known_text": "everybody should love each other"
    },
    "expect": {
-    "known_text": "everybody should care about each other",
-    "target_text": "大家都应该彼此在乎"
+    "known_text": "everybody should love each other",
+    "target_text": "大家都应该彼此相爱"
    }
   },
   {
@@ -378,13 +434,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0426L01U05",
    "set": {
-    "known_text": "we love each other",
-    "target_text": "我们彼此相爱",
-    "target_text_roman": "wǒmen bǐcǐ xiāng'ài"
+    "known_text": "we love each other"
    },
    "expect": {
-    "known_text": "they know each other well",
-    "target_text": "他们彼此很了解"
+    "known_text": "we love each other",
+    "target_text": "我们彼此相爱"
    }
   },
   {
@@ -414,7 +468,7 @@
     "id": "zho_for_eng:S0426L01U07",
     "seed_number": 426,
     "lego_index": 1,
-    "position": 12,
+    "position": 13,
     "known_text": "I know they love each other",
     "target_text": "我知道他们彼此相爱",
     "phrase_role": "use",
@@ -456,13 +510,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0508L02U01",
    "set": {
-    "known_text": "I need to figure out how you're going to pay",
-    "target_text": "我需要弄清楚你怎么付钱",
-    "target_text_roman": "wǒ xūyào nòng qīngchu nǐ zěnme fù qián"
+    "known_text": "I need to figure out how you're going to pay"
    },
    "expect": {
-    "known_text": "I need to figure out how to pay",
-    "target_text": "我需要弄清楚怎么付钱"
+    "known_text": "I need to figure out how you're going to pay",
+    "target_text": "我需要弄清楚你怎么付钱"
    }
   },
   {
@@ -488,15 +540,45 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "zho_for_eng:S0508L02U03",
+   "phrase_id": "zho_for_eng:S0508L02U02",
    "set": {
-    "known_text": "she asked how you're going to pay",
-    "target_text": "她问你怎么付钱",
-    "target_text_roman": "tā wèn nǐ zěnme fù qián"
+    "known_text": "so how are you going to pay?"
    },
    "expect": {
-    "known_text": "she asked how to pay",
-    "target_text": "她问怎么付钱"
+    "known_text": "so how are you going to pay?",
+    "target_text": "那你怎么付钱？"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0508L02U02",
+   "slot": "known",
+   "audio_id": "4e1726b8-2792-4f3b-90a4-c78a81390c7b"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0508L02U02",
+   "slot": "target1",
+   "audio_id": "9c30c810-da08-4578-afa9-4c4bc75b62f3"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0508L02U02",
+   "slot": "target2",
+   "audio_id": "3f1f8cbf-0762-49e4-ad0d-a55f27ec0b41"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0508L02U03",
+   "set": {
+    "known_text": "she asked how you're going to pay"
+   },
+   "expect": {
+    "known_text": "she asked how you're going to pay",
+    "target_text": "她问你怎么付钱"
    }
   },
   {
@@ -524,13 +606,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0508L02U05",
    "set": {
-    "known_text": "I don't know how you're going to pay",
-    "target_text": "我不知道你怎么付钱",
-    "target_text_roman": "wǒ bù zhīdào nǐ zěnme fù qián"
+    "known_text": "I don't know how you're going to pay"
    },
    "expect": {
-    "known_text": "nobody wants to pay",
-    "target_text": "没有人想付钱"
+    "known_text": "I don't know how you're going to pay",
+    "target_text": "我不知道你怎么付钱"
    }
   },
   {
@@ -560,7 +640,7 @@
     "id": "zho_for_eng:S0508L02U07",
     "seed_number": 508,
     "lego_index": 2,
-    "position": 12,
+    "position": 13,
     "known_text": "don't worry about how you're going to pay",
     "target_text": "不要担心你怎么付钱",
     "phrase_role": "use",
@@ -602,13 +682,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0511L04U01",
    "set": {
-    "known_text": "everyone in the office knows",
-    "target_text": "办公室里的每个人都知道",
-    "target_text_roman": "bàngōngshì lǐ de měi gè rén dōu zhīdào"
+    "known_text": "everyone in the office knows"
    },
    "expect": {
-    "known_text": "everyone knows",
-    "target_text": "每个人都知道"
+    "known_text": "everyone in the office knows",
+    "target_text": "办公室里的每个人都知道"
    }
   },
   {
@@ -636,13 +714,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0511L04U03",
    "set": {
-    "known_text": "everyone in the office wants to know",
-    "target_text": "办公室里的每个人都想知道",
-    "target_text_roman": "bàngōngshì lǐ de měi gè rén dōu xiǎng zhīdào"
+    "known_text": "everyone in the office wants to know"
    },
    "expect": {
-    "known_text": "everyone wants to know",
-    "target_text": "每个人都想知道"
+    "known_text": "everyone in the office wants to know",
+    "target_text": "办公室里的每个人都想知道"
    }
   },
   {

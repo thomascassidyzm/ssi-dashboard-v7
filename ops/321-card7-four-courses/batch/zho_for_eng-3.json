@@ -4,13 +4,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0527L03U02",
    "set": {
-    "known_text": "she told me that funny story",
-    "target_text": "她给我讲了那个有趣的故事",
-    "target_text_roman": "tā gěi wǒ jiǎng le nàge yǒuqù de gùshi"
+    "known_text": "she told me that funny story"
    },
    "expect": {
-    "known_text": "she told me a story",
-    "target_text": "她给我讲了一个故事"
+    "known_text": "she told me that funny story",
+    "target_text": "她给我讲了那个有趣的故事"
    }
   },
   {
@@ -38,13 +36,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0527L03U05",
    "set": {
-    "known_text": "my friend told me that funny story",
-    "target_text": "我朋友给我讲了那个有趣的故事",
-    "target_text_roman": "wǒ péngyou gěi wǒ jiǎng le nàge yǒuqù de gùshi"
+    "known_text": "my friend told me that funny story"
    },
    "expect": {
-    "known_text": "nobody told me the story",
-    "target_text": "没有人给我讲那个故事"
+    "known_text": "my friend told me that funny story",
+    "target_text": "我朋友给我讲了那个有趣的故事"
    }
   },
   {
@@ -74,7 +70,7 @@
     "id": "zho_for_eng:S0527L03U07",
     "seed_number": 527,
     "lego_index": 3,
-    "position": 10,
+    "position": 13,
     "known_text": "he told me that funny story",
     "target_text": "他给我讲了那个有趣的故事",
     "phrase_role": "use",
@@ -118,7 +114,7 @@
     "id": "zho_for_eng:S0527L03U08",
     "seed_number": 527,
     "lego_index": 3,
-    "position": 11,
+    "position": 14,
     "known_text": "who told me that funny story?",
     "target_text": "谁给我讲了那个有趣的故事？",
     "phrase_role": "use",
@@ -162,7 +158,7 @@
     "id": "zho_for_eng:S0527L03U09",
     "seed_number": 527,
     "lego_index": 3,
-    "position": 12,
+    "position": 15,
     "known_text": "I think she told me that funny story",
     "target_text": "我觉得她给我讲了那个有趣的故事",
     "phrase_role": "use",
@@ -204,13 +200,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0589L01U01",
    "set": {
-    "known_text": "I just saw that man",
-    "target_text": "我刚看到那个男人",
-    "target_text_roman": "wǒ gāng kàndào nàge nánrén"
+    "known_text": "I just saw that man"
    },
    "expect": {
-    "known_text": "she just arrived",
-    "target_text": "她刚到达了"
+    "known_text": "I just saw that man",
+    "target_text": "我刚看到那个男人"
    }
   },
   {
@@ -238,13 +232,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0589L01U02",
    "set": {
-    "known_text": "did you just see it?",
-    "target_text": "你刚看到了吗？",
-    "target_text_roman": "nǐ gāng kàndào le ma？"
+    "known_text": "did you just see it?"
    },
    "expect": {
-    "known_text": "I just decided",
-    "target_text": "我刚决定了"
+    "known_text": "did you just see it?",
+    "target_text": "你刚看到了吗？"
    }
   },
   {
@@ -272,13 +264,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0589L01U06",
    "set": {
-    "known_text": "she told me she just saw it",
-    "target_text": "她告诉我她刚看到了",
-    "target_text_roman": "tā gàosu wǒ tā gāng kàndào le"
+    "known_text": "she told me she just saw it"
    },
    "expect": {
-    "known_text": "she just went outside",
-    "target_text": "她刚出去了"
+    "known_text": "she told me she just saw it",
+    "target_text": "她告诉我她刚看到了"
    }
   },
   {
@@ -304,15 +294,45 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "zho_for_eng:S0623L03U05",
+   "phrase_id": "zho_for_eng:S0623L03U03",
    "set": {
-    "known_text": "is it coffee or tea?",
-    "target_text": "是咖啡还是茶？",
-    "target_text_roman": "shì kāfēi háishi chá？"
+    "known_text": "do you want coffee or tea now?"
    },
    "expect": {
-    "known_text": "is she coming or not?",
-    "target_text": "她来还是不来？"
+    "known_text": "do you want coffee or tea now?",
+    "target_text": "你现在要咖啡还是茶？"
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U03",
+   "slot": "known",
+   "audio_id": "fb0e875b-ad46-4559-b7ce-754cb6d1ebcc"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U03",
+   "slot": "target1",
+   "audio_id": "ac1c3ffb-ac78-410c-828e-dc0271805548"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U03",
+   "slot": "target2",
+   "audio_id": "5e40fc8f-1918-4f3d-98ea-5a8709ba3998"
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "zho_for_eng:S0623L03U05",
+   "set": {
+    "known_text": "is it coffee or tea?"
+   },
+   "expect": {
+    "known_text": "is it coffee or tea?",
+    "target_text": "是咖啡还是茶？"
    }
   },
   {
@@ -340,13 +360,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0623L03U06",
    "set": {
-    "known_text": "coffee or tea?",
-    "target_text": "咖啡还是茶？",
-    "target_text_roman": "kāfēi háishi chá？"
+    "known_text": "coffee or tea?"
    },
    "expect": {
-    "known_text": "work or play?",
-    "target_text": "工作还是玩？"
+    "known_text": "coffee or tea?",
+    "target_text": "咖啡还是茶？"
    }
   },
   {
@@ -376,7 +394,7 @@
     "id": "zho_for_eng:S0623L03U07",
     "seed_number": 623,
     "lego_index": 3,
-    "position": 12,
+    "position": 15,
     "known_text": "what do you want, coffee or tea?",
     "target_text": "你想要什么，咖啡还是茶？",
     "phrase_role": "use",
@@ -420,7 +438,7 @@
     "id": "zho_for_eng:S0623L03U08",
     "seed_number": 623,
     "lego_index": 3,
-    "position": 13,
+    "position": 16,
     "known_text": "does she want coffee or tea?",
     "target_text": "她要咖啡还是茶？",
     "phrase_role": "use",
@@ -459,16 +477,58 @@
    "audio_id": "82edd101-1acd-4ee3-899c-79e31baf3c71"
   },
   {
+   "op": "phrase.insert",
+   "row": {
+    "id": "zho_for_eng:S0623L03U09",
+    "seed_number": 623,
+    "lego_index": 3,
+    "position": 17,
+    "known_text": "would she like coffee or tea?",
+    "target_text": "她想要咖啡还是茶？",
+    "phrase_role": "use",
+    "status": "draft",
+    "target_text_roman": "tā xiǎng yào kāfēi háishi chá？",
+    "introduce": true,
+    "word_count": 9,
+    "lego_count": 1,
+    "lego_position": "middle",
+    "connected_lego_ids": [],
+    "metadata": {
+     "format": "build_use",
+     "added_by": "cs #321 card 7 full-LEGO row (Kai 50% rule, 3 Dec 10:48Z)"
+    }
+   }
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U09",
+   "slot": "known",
+   "audio_id": "17e4b026-6c4d-4712-9dd2-e92a6310e973"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U09",
+   "slot": "target1",
+   "audio_id": "0a63459a-e8b0-4ff7-a1ed-507a4f292832"
+  },
+  {
+   "op": "audio.link",
+   "target": "phrase",
+   "phrase_id": "zho_for_eng:S0623L03U09",
+   "slot": "target2",
+   "audio_id": "25011f3d-b17a-4a91-86b9-ec849ae403d4"
+  },
+  {
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0624L01U01",
    "set": {
-    "known_text": "yes, that would be great, let's go",
-    "target_text": "好的，那太好了，我们走",
-    "target_text_roman": "hǎo de, nà tài hǎo le, wǒmen zǒu"
+    "known_text": "yes, that would be great, let's go"
    },
    "expect": {
-    "known_text": "okay, let's go",
-    "target_text": "好的，我们走"
+    "known_text": "yes, that would be great, let's go",
+    "target_text": "好的，那太好了，我们走"
    }
   },
   {
@@ -496,13 +556,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0624L01U03",
    "set": {
-    "known_text": "yes, that would be great, see you tomorrow",
-    "target_text": "好的，那太好了，明天见",
-    "target_text_roman": "hǎo de, nà tài hǎo le, míngtiān jiàn"
+    "known_text": "yes, that would be great, see you tomorrow"
    },
    "expect": {
-    "known_text": "okay, see you tomorrow",
-    "target_text": "好的，明天见"
+    "known_text": "yes, that would be great, see you tomorrow",
+    "target_text": "好的，那太好了，明天见"
    }
   },
   {
@@ -530,13 +588,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0624L01U04",
    "set": {
-    "known_text": "yes, that would be great, I'll try",
-    "target_text": "好的，那太好了，我试试",
-    "target_text_roman": "hǎo de, nà tài hǎo le, wǒ shìshi"
+    "known_text": "yes, that would be great, I'll try"
    },
    "expect": {
-    "known_text": "alright, I'll try",
-    "target_text": "好的，我试试"
+    "known_text": "yes, that would be great, I'll try",
+    "target_text": "好的，那太好了，我试试"
    }
   },
   {
@@ -566,7 +622,7 @@
     "id": "zho_for_eng:S0624L01U07",
     "seed_number": 624,
     "lego_index": 1,
-    "position": 11,
+    "position": 12,
     "known_text": "yes, that would be great, I'll do it",
     "target_text": "好的，那太好了，我来做",
     "phrase_role": "use",
@@ -608,13 +664,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0625L01U02",
    "set": {
-    "known_text": "she wants to drink something",
-    "target_text": "她想喝点什么",
-    "target_text_roman": "tā xiǎng hē diǎn shénme"
+    "known_text": "she wants to drink something"
    },
    "expect": {
-    "known_text": "eat a little",
-    "target_text": "吃一点"
+    "known_text": "she wants to drink something",
+    "target_text": "她想喝点什么"
    }
   },
   {
@@ -642,13 +696,11 @@
    "op": "phrase.update",
    "phrase_id": "zho_for_eng:S0625L01U05",
    "set": {
-    "known_text": "he wants to drink something",
-    "target_text": "他想喝点什么",
-    "target_text_roman": "tā xiǎng hē diǎn shénme"
+    "known_text": "he wants to drink something"
    },
    "expect": {
-    "known_text": "he ate a bit",
-    "target_text": "他吃了一点"
+    "known_text": "he wants to drink something",
+    "target_text": "他想喝点什么"
    }
   },
   {
@@ -678,7 +730,7 @@
     "id": "zho_for_eng:S0625L01U07",
     "seed_number": 625,
     "lego_index": 1,
-    "position": 10,
+    "position": 11,
     "known_text": "I need to drink something",
     "target_text": "我需要喝点什么",
     "phrase_role": "use",
@@ -715,108 +767,6 @@
    "phrase_id": "zho_for_eng:S0625L01U07",
    "slot": "target2",
    "audio_id": "2310189a-5f3c-408e-b5f6-74ad9af2e5bc"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "zho_for_eng:S0627L01U02",
-   "set": {
-    "known_text": "she said your coffee is ready",
-    "target_text": "她说你的咖啡好了",
-    "target_text_roman": "tā shuō nǐ de kāfēi hǎo le"
-   },
-   "expect": {
-    "known_text": "everything is ready",
-    "target_text": "一切都好了"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U02",
-   "slot": "known",
-   "audio_id": "11b68eda-526c-4dd5-a47b-a91eaac286cf"
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U02",
-   "slot": "target1",
-   "audio_id": "6651a896-f56f-4851-9924-37797699c353"
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U02",
-   "slot": "target2",
-   "audio_id": "b1fe82a7-afd2-49a7-b801-f50b96a577b3"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "zho_for_eng:S0627L01U04",
-   "set": {
-    "known_text": "is your coffee ready?",
-    "target_text": "你的咖啡好了吗？",
-    "target_text_roman": "nǐ de kāfēi hǎo le ma？"
-   },
-   "expect": {
-    "known_text": "I'm all ready",
-    "target_text": "我准备好了"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U04",
-   "slot": "known",
-   "audio_id": "6785fd19-b84c-4e05-a1ce-9c9ef00a9b5d"
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U04",
-   "slot": "target1",
-   "audio_id": "71e39471-9a7d-4bd3-91cf-cc7f2df376ce"
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U04",
-   "slot": "target2",
-   "audio_id": "857a379f-8338-4755-a111-cf1928771132"
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "zho_for_eng:S0627L01U05",
-   "set": {
-    "known_text": "I think your coffee is ready",
-    "target_text": "我觉得你的咖啡好了",
-    "target_text_roman": "wǒ juéde nǐ de kāfēi hǎo le"
-   },
-   "expect": {
-    "known_text": "is it ready yet?",
-    "target_text": "好了吗？"
-   }
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U05",
-   "slot": "known",
-   "audio_id": "6abc98fd-5945-49b7-9d3b-7109d94b5f3f"
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U05",
-   "slot": "target1",
-   "audio_id": "dacf4fe8-2920-436d-a6c9-3d79ff1deaec"
-  },
-  {
-   "op": "audio.link",
-   "target": "phrase",
-   "phrase_id": "zho_for_eng:S0627L01U05",
-   "slot": "target2",
-   "audio_id": "65075e8c-ecd9-4caf-9aa2-0a099b3f444c"
   }
  ],
  "reason": "cs #321 card 7 baskets + 50% full-form (Kai YES 3 Dec 10:48Z, #310·AO plan d/1e29786c)"

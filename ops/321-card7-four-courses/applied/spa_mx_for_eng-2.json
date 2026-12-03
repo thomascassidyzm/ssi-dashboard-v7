@@ -1,0 +1,3403 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "2d8e4651-6fc8-45f8-a8a3-8fd5dff92d55",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U01",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "that question",
+    "target_text": "esa pregunta",
+    "known_audio_id": "8842640d-2a97-4f82-b10d-200d91ea569e",
+    "target1_audio_id": "d33bb0c6-057f-4601-930c-1e712efd33dd",
+    "target2_audio_id": "7641081a-eda0-4a45-9e8e-4a71cecffd14",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U01",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "that woman wants to help",
+    "target_text": "esa mujer quiere ayudar",
+    "known_audio_id": "7bc9df35-892f-4d35-9299-e55a58dfc693",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U01",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "7bc9df35-892f-4d35-9299-e55a58dfc693",
+    "known_text": "that woman wants to help",
+    "target_text": "esa mujer quiere ayudar",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U01",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "7bc9df35-892f-4d35-9299-e55a58dfc693",
+    "known_text": "that woman wants to help",
+    "target_text": "esa mujer quiere ayudar",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 2,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U01",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "that woman wants to help",
+    "target_text": "esa mujer quiere ayudar",
+    "known_audio_id": "7bc9df35-892f-4d35-9299-e55a58dfc693",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U01",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": "8694fbd3-685b-4a43-91d2-c7bfc7a65997",
+    "known_text": "that woman wants to help",
+    "target_text": "esa mujer quiere ayudar",
+    "known_audio_id": "7bc9df35-892f-4d35-9299-e55a58dfc693",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U01",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "that woman wants to help",
+    "target_text": "esa mujer quiere ayudar",
+    "known_audio_id": "7bc9df35-892f-4d35-9299-e55a58dfc693",
+    "target1_audio_id": "8694fbd3-685b-4a43-91d2-c7bfc7a65997",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U01",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": "21a39a3f-c295-4677-83a6-98de195112b2",
+    "known_text": "that woman wants to help",
+    "target_text": "esa mujer quiere ayudar",
+    "known_audio_id": "7bc9df35-892f-4d35-9299-e55a58dfc693",
+    "target1_audio_id": "8694fbd3-685b-4a43-91d2-c7bfc7a65997",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U02",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "that response",
+    "target_text": "esa respuesta",
+    "known_audio_id": "0c791177-835d-4824-9d89-f806f080451d",
+    "target1_audio_id": "2ce8ee01-2aec-48af-99e4-aec901d5543a",
+    "target2_audio_id": "851b5aef-039f-4b87-9154-79b42c35d987",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U02",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "that woman wants to speak Spanish",
+    "target_text": "esa mujer quiere hablar español",
+    "known_audio_id": "68066833-98e6-4a47-a559-19aec9bd0db3",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U02",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "68066833-98e6-4a47-a559-19aec9bd0db3",
+    "known_text": "that woman wants to speak Spanish",
+    "target_text": "esa mujer quiere hablar español",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U02",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "68066833-98e6-4a47-a559-19aec9bd0db3",
+    "known_text": "that woman wants to speak Spanish",
+    "target_text": "esa mujer quiere hablar español",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 6,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U02",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "that woman wants to speak Spanish",
+    "target_text": "esa mujer quiere hablar español",
+    "known_audio_id": "68066833-98e6-4a47-a559-19aec9bd0db3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U02",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": "9d7e8aab-b02b-4ac4-aeb9-de9aad550d40",
+    "known_text": "that woman wants to speak Spanish",
+    "target_text": "esa mujer quiere hablar español",
+    "known_audio_id": "68066833-98e6-4a47-a559-19aec9bd0db3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U02",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "that woman wants to speak Spanish",
+    "target_text": "esa mujer quiere hablar español",
+    "known_audio_id": "68066833-98e6-4a47-a559-19aec9bd0db3",
+    "target1_audio_id": "9d7e8aab-b02b-4ac4-aeb9-de9aad550d40",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U02",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": "3dc0b3c0-aa29-475d-9f0a-d5d104ff2c40",
+    "known_text": "that woman wants to speak Spanish",
+    "target_text": "esa mujer quiere hablar español",
+    "known_audio_id": "68066833-98e6-4a47-a559-19aec9bd0db3",
+    "target1_audio_id": "9d7e8aab-b02b-4ac4-aeb9-de9aad550d40",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U03",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "that thing is difficult to achieve",
+    "target_text": "esa cosa es difícil de conseguir",
+    "known_audio_id": "37a2577d-abc6-4abe-93fd-bf3d60a20aba",
+    "target1_audio_id": "0b791c6f-eb75-4649-a56f-9684bd6c9641",
+    "target2_audio_id": "5dd6c17f-2dba-4de3-9d84-e29ef894f945",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U03",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I need to talk with that woman",
+    "target_text": "necesito hablar con esa mujer",
+    "known_audio_id": "819128ec-39f1-446b-9e74-998b3fbd0c05",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U03",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "819128ec-39f1-446b-9e74-998b3fbd0c05",
+    "known_text": "I need to talk with that woman",
+    "target_text": "necesito hablar con esa mujer",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U03",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "819128ec-39f1-446b-9e74-998b3fbd0c05",
+    "known_text": "I need to talk with that woman",
+    "target_text": "necesito hablar con esa mujer",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 10,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U03",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I need to talk with that woman",
+    "target_text": "necesito hablar con esa mujer",
+    "known_audio_id": "819128ec-39f1-446b-9e74-998b3fbd0c05",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U03",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": "441462f8-2081-4547-bf15-7a623a25d11e",
+    "known_text": "I need to talk with that woman",
+    "target_text": "necesito hablar con esa mujer",
+    "known_audio_id": "819128ec-39f1-446b-9e74-998b3fbd0c05",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U03",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I need to talk with that woman",
+    "target_text": "necesito hablar con esa mujer",
+    "known_audio_id": "819128ec-39f1-446b-9e74-998b3fbd0c05",
+    "target1_audio_id": "441462f8-2081-4547-bf15-7a623a25d11e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U03",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": "f0e1a8be-049a-4ec8-b4ae-5937c27a34f1",
+    "known_text": "I need to talk with that woman",
+    "target_text": "necesito hablar con esa mujer",
+    "known_audio_id": "819128ec-39f1-446b-9e74-998b3fbd0c05",
+    "target1_audio_id": "441462f8-2081-4547-bf15-7a623a25d11e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.insert",
+   "key": {
+    "id": "spa_mx_for_eng:S0229L02U08"
+   },
+   "before": null,
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U08",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "that woman was there",
+    "target_text": "esa mujer estaba ahí",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U08",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "that woman was there",
+    "target_text": "esa mujer estaba ahí",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U08",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "88e3a310-6d4b-4028-b5c3-f2b506bc7739",
+    "known_text": "that woman was there",
+    "target_text": "esa mujer estaba ahí",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U08",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "that woman was there",
+    "target_text": "esa mujer estaba ahí",
+    "known_audio_id": "88e3a310-6d4b-4028-b5c3-f2b506bc7739",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U08",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": "2e4e46c8-9e31-4078-87e7-eefa85cc1963",
+    "known_text": "that woman was there",
+    "target_text": "esa mujer estaba ahí",
+    "known_audio_id": "88e3a310-6d4b-4028-b5c3-f2b506bc7739",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U08",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "that woman was there",
+    "target_text": "esa mujer estaba ahí",
+    "known_audio_id": "88e3a310-6d4b-4028-b5c3-f2b506bc7739",
+    "target1_audio_id": "2e4e46c8-9e31-4078-87e7-eefa85cc1963",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U08",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": "128bd851-7d19-4781-b0f9-90e641eed7de",
+    "known_text": "that woman was there",
+    "target_text": "esa mujer estaba ahí",
+    "known_audio_id": "88e3a310-6d4b-4028-b5c3-f2b506bc7739",
+    "target1_audio_id": "2e4e46c8-9e31-4078-87e7-eefa85cc1963",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.insert",
+   "key": {
+    "id": "spa_mx_for_eng:S0229L02U09"
+   },
+   "before": null,
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U09",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "that woman is in the office",
+    "target_text": "esa mujer está en la oficina",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U09"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U09",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "that woman is in the office",
+    "target_text": "esa mujer está en la oficina",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U09",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "93c32176-1f9c-4c8b-9311-1f542a31f5f6",
+    "known_text": "that woman is in the office",
+    "target_text": "esa mujer está en la oficina",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U09"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U09",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "that woman is in the office",
+    "target_text": "esa mujer está en la oficina",
+    "known_audio_id": "93c32176-1f9c-4c8b-9311-1f542a31f5f6",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U09",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": "25bdbb1c-cbf2-42d8-bf62-e3e2b7e6a57d",
+    "known_text": "that woman is in the office",
+    "target_text": "esa mujer está en la oficina",
+    "known_audio_id": "93c32176-1f9c-4c8b-9311-1f542a31f5f6",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0229L02U09"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0229L02U09",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "that woman is in the office",
+    "target_text": "esa mujer está en la oficina",
+    "known_audio_id": "93c32176-1f9c-4c8b-9311-1f542a31f5f6",
+    "target1_audio_id": "25bdbb1c-cbf2-42d8-bf62-e3e2b7e6a57d",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0229L02U09",
+    "seed_number": 229,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": "e2a692bd-5ffe-4744-835c-ecdc59170a18",
+    "known_text": "that woman is in the office",
+    "target_text": "esa mujer está en la oficina",
+    "known_audio_id": "93c32176-1f9c-4c8b-9311-1f542a31f5f6",
+    "target1_audio_id": "25bdbb1c-cbf2-42d8-bf62-e3e2b7e6a57d",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U01",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she knows my friend",
+    "target_text": "conoce a mi amigo",
+    "known_audio_id": "f7cc9dbb-d11c-47da-9f1c-1c53db3d73ec",
+    "target1_audio_id": "eddf6200-5767-4e5c-ac0a-e319c171b2f2",
+    "target2_audio_id": "4ddcf06b-44ea-42d1-99da-f5ad91cacb17",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U01",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "my friend knows your sister",
+    "target_text": "mi amigo conoce a tu hermana",
+    "known_audio_id": "5ecfe629-1173-4979-b58d-7d5143ec43ea",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U01",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "5ecfe629-1173-4979-b58d-7d5143ec43ea",
+    "known_text": "my friend knows your sister",
+    "target_text": "mi amigo conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U01",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "5ecfe629-1173-4979-b58d-7d5143ec43ea",
+    "known_text": "my friend knows your sister",
+    "target_text": "mi amigo conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 22,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U01",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "my friend knows your sister",
+    "target_text": "mi amigo conoce a tu hermana",
+    "known_audio_id": "5ecfe629-1173-4979-b58d-7d5143ec43ea",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U01",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "efc80c83-8eb6-4c39-bcaa-d5c183a144b4",
+    "known_text": "my friend knows your sister",
+    "target_text": "mi amigo conoce a tu hermana",
+    "known_audio_id": "5ecfe629-1173-4979-b58d-7d5143ec43ea",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U01",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "my friend knows your sister",
+    "target_text": "mi amigo conoce a tu hermana",
+    "known_audio_id": "5ecfe629-1173-4979-b58d-7d5143ec43ea",
+    "target1_audio_id": "efc80c83-8eb6-4c39-bcaa-d5c183a144b4",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U01",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "084cb29c-95e9-409e-a496-4e7bf246e3d5",
+    "known_text": "my friend knows your sister",
+    "target_text": "mi amigo conoce a tu hermana",
+    "known_audio_id": "5ecfe629-1173-4979-b58d-7d5143ec43ea",
+    "target1_audio_id": "efc80c83-8eb6-4c39-bcaa-d5c183a144b4",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U02",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she knows my mother",
+    "target_text": "conoce a mi madre",
+    "known_audio_id": "43fe6299-8d7e-4d87-9efd-b0e1dbde5b8f",
+    "target1_audio_id": "8b237c89-c3bc-46fe-87cf-4656f3dc3b36",
+    "target2_audio_id": "a0ee830d-4c85-41c2-bdad-dce172e5c098",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U02",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "my mother knows your sister",
+    "target_text": "mi madre conoce a tu hermana",
+    "known_audio_id": "26c61609-5f67-4f5e-9f28-e7488cce3e67",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U02",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "26c61609-5f67-4f5e-9f28-e7488cce3e67",
+    "known_text": "my mother knows your sister",
+    "target_text": "mi madre conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U02",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "26c61609-5f67-4f5e-9f28-e7488cce3e67",
+    "known_text": "my mother knows your sister",
+    "target_text": "mi madre conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 26,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U02",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "my mother knows your sister",
+    "target_text": "mi madre conoce a tu hermana",
+    "known_audio_id": "26c61609-5f67-4f5e-9f28-e7488cce3e67",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U02",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "1657f10e-5831-42d3-b61b-c81b281cce16",
+    "known_text": "my mother knows your sister",
+    "target_text": "mi madre conoce a tu hermana",
+    "known_audio_id": "26c61609-5f67-4f5e-9f28-e7488cce3e67",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U02",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "my mother knows your sister",
+    "target_text": "mi madre conoce a tu hermana",
+    "known_audio_id": "26c61609-5f67-4f5e-9f28-e7488cce3e67",
+    "target1_audio_id": "1657f10e-5831-42d3-b61b-c81b281cce16",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U02",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "c57d21f9-cfee-4d47-a7ff-6aee83b42a00",
+    "known_text": "my mother knows your sister",
+    "target_text": "mi madre conoce a tu hermana",
+    "known_audio_id": "26c61609-5f67-4f5e-9f28-e7488cce3e67",
+    "target1_audio_id": "1657f10e-5831-42d3-b61b-c81b281cce16",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U03",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "nobody knows him",
+    "target_text": "no lo conoce nadie",
+    "known_audio_id": "1c3028da-c305-4799-9bc7-21317f4bd6db",
+    "target1_audio_id": "227c4645-0b95-421d-80be-e0969d318fb5",
+    "target2_audio_id": "ae35a556-047c-462d-b398-771036ae3c7e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U03",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "nobody knows your sister",
+    "target_text": "nadie conoce a tu hermana",
+    "known_audio_id": "55608591-f161-4f7b-8c9d-75ae29d7d138",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U03",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "55608591-f161-4f7b-8c9d-75ae29d7d138",
+    "known_text": "nobody knows your sister",
+    "target_text": "nadie conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U03",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "55608591-f161-4f7b-8c9d-75ae29d7d138",
+    "known_text": "nobody knows your sister",
+    "target_text": "nadie conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 30,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U03",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "nobody knows your sister",
+    "target_text": "nadie conoce a tu hermana",
+    "known_audio_id": "55608591-f161-4f7b-8c9d-75ae29d7d138",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U03",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "d3d33c6a-6646-4510-998b-f9ac573abd89",
+    "known_text": "nobody knows your sister",
+    "target_text": "nadie conoce a tu hermana",
+    "known_audio_id": "55608591-f161-4f7b-8c9d-75ae29d7d138",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 31,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U03",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "nobody knows your sister",
+    "target_text": "nadie conoce a tu hermana",
+    "known_audio_id": "55608591-f161-4f7b-8c9d-75ae29d7d138",
+    "target1_audio_id": "d3d33c6a-6646-4510-998b-f9ac573abd89",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U03",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "37879279-57eb-4bf5-ada2-e230cd19bbfc",
+    "known_text": "nobody knows your sister",
+    "target_text": "nadie conoce a tu hermana",
+    "known_audio_id": "55608591-f161-4f7b-8c9d-75ae29d7d138",
+    "target1_audio_id": "d3d33c6a-6646-4510-998b-f9ac573abd89",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 32,
+   "op": "phrase.insert",
+   "key": {
+    "id": "spa_mx_for_eng:S0233L01U08"
+   },
+   "before": null,
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U08",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he doesn't know your sister",
+    "target_text": "no conoce a tu hermana",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 33,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U08",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "he doesn't know your sister",
+    "target_text": "no conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U08",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "2347d37f-800d-42b6-8cc9-7f70cbcfeddf",
+    "known_text": "he doesn't know your sister",
+    "target_text": "no conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 34,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U08",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "he doesn't know your sister",
+    "target_text": "no conoce a tu hermana",
+    "known_audio_id": "2347d37f-800d-42b6-8cc9-7f70cbcfeddf",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U08",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "b6a0a8c5-012f-4eb1-a889-7e21d2c20678",
+    "known_text": "he doesn't know your sister",
+    "target_text": "no conoce a tu hermana",
+    "known_audio_id": "2347d37f-800d-42b6-8cc9-7f70cbcfeddf",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 35,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U08",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "he doesn't know your sister",
+    "target_text": "no conoce a tu hermana",
+    "known_audio_id": "2347d37f-800d-42b6-8cc9-7f70cbcfeddf",
+    "target1_audio_id": "b6a0a8c5-012f-4eb1-a889-7e21d2c20678",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U08",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "ddbf137e-6f7e-4352-a0d8-c98ca01761bf",
+    "known_text": "he doesn't know your sister",
+    "target_text": "no conoce a tu hermana",
+    "known_audio_id": "2347d37f-800d-42b6-8cc9-7f70cbcfeddf",
+    "target1_audio_id": "b6a0a8c5-012f-4eb1-a889-7e21d2c20678",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 36,
+   "op": "phrase.insert",
+   "key": {
+    "id": "spa_mx_for_eng:S0233L01U09"
+   },
+   "before": null,
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "that man knows your sister",
+    "target_text": "ese hombre conoce a tu hermana",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 37,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U09"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "that man knows your sister",
+    "target_text": "ese hombre conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "71f8175b-79c7-4adc-ac98-7e05ffdd3f03",
+    "known_text": "that man knows your sister",
+    "target_text": "ese hombre conoce a tu hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 38,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U09"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "that man knows your sister",
+    "target_text": "ese hombre conoce a tu hermana",
+    "known_audio_id": "71f8175b-79c7-4adc-ac98-7e05ffdd3f03",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "cf6d7e8a-11cf-4a40-bb3a-d109935d2c57",
+    "known_text": "that man knows your sister",
+    "target_text": "ese hombre conoce a tu hermana",
+    "known_audio_id": "71f8175b-79c7-4adc-ac98-7e05ffdd3f03",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 39,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0233L01U09"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "that man knows your sister",
+    "target_text": "ese hombre conoce a tu hermana",
+    "known_audio_id": "71f8175b-79c7-4adc-ac98-7e05ffdd3f03",
+    "target1_audio_id": "cf6d7e8a-11cf-4a40-bb3a-d109935d2c57",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "db179fb6-81bb-437d-88b2-b9e9e36c762f",
+    "known_text": "that man knows your sister",
+    "target_text": "ese hombre conoce a tu hermana",
+    "known_audio_id": "71f8175b-79c7-4adc-ac98-7e05ffdd3f03",
+    "target1_audio_id": "cf6d7e8a-11cf-4a40-bb3a-d109935d2c57",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 40,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U02",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "have you had enough time?",
+    "target_text": "¿has tenido bastante tiempo?",
+    "known_audio_id": "33532cdb-6539-4ba3-9b19-300c5631f769",
+    "target1_audio_id": "6e7c5a70-0116-41e4-ae57-5d85f554741c",
+    "target2_audio_id": "5b85760d-592d-4215-8d11-a6488817aa6c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U02",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "have you had news about that?",
+    "target_text": "¿has tenido noticias de eso?",
+    "known_audio_id": "2bc93140-b277-4c43-a729-55e70365842d",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 41,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U02",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "2bc93140-b277-4c43-a729-55e70365842d",
+    "known_text": "have you had news about that?",
+    "target_text": "¿has tenido noticias de eso?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U02",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "2bc93140-b277-4c43-a729-55e70365842d",
+    "known_text": "have you had news about that?",
+    "target_text": "¿has tenido noticias de eso?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 42,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U02",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "have you had news about that?",
+    "target_text": "¿has tenido noticias de eso?",
+    "known_audio_id": "2bc93140-b277-4c43-a729-55e70365842d",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U02",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "98c89817-c8da-4c20-9b8e-6b7f22368208",
+    "known_text": "have you had news about that?",
+    "target_text": "¿has tenido noticias de eso?",
+    "known_audio_id": "2bc93140-b277-4c43-a729-55e70365842d",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 43,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U02",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "have you had news about that?",
+    "target_text": "¿has tenido noticias de eso?",
+    "known_audio_id": "2bc93140-b277-4c43-a729-55e70365842d",
+    "target1_audio_id": "98c89817-c8da-4c20-9b8e-6b7f22368208",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U02",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "a3c56d43-bfdb-413b-8400-193bbe001002",
+    "known_text": "have you had news about that?",
+    "target_text": "¿has tenido noticias de eso?",
+    "known_audio_id": "2bc93140-b277-4c43-a729-55e70365842d",
+    "target1_audio_id": "98c89817-c8da-4c20-9b8e-6b7f22368208",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 44,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U04"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U04",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I haven't had time to do it",
+    "target_text": "no he tenido tiempo para hacerlo",
+    "known_audio_id": "1648fff1-e396-427a-b978-acf69edc20cb",
+    "target1_audio_id": "df082998-6fc8-4aae-8cab-a42d1893cb8d",
+    "target2_audio_id": "1ceea0cb-ff9b-4bcb-903b-183f433c8edb",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U04",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "have you had news from my friend?",
+    "target_text": "¿has tenido noticias de mi amigo?",
+    "known_audio_id": "d4c1ad61-5639-414a-a611-56147bbf2bc3",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 45,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U04"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U04",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "d4c1ad61-5639-414a-a611-56147bbf2bc3",
+    "known_text": "have you had news from my friend?",
+    "target_text": "¿has tenido noticias de mi amigo?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U04",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "d4c1ad61-5639-414a-a611-56147bbf2bc3",
+    "known_text": "have you had news from my friend?",
+    "target_text": "¿has tenido noticias de mi amigo?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 46,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U04"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U04",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "have you had news from my friend?",
+    "target_text": "¿has tenido noticias de mi amigo?",
+    "known_audio_id": "d4c1ad61-5639-414a-a611-56147bbf2bc3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U04",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "e8041a19-6d72-4e1a-a2aa-79d0e4553bdc",
+    "known_text": "have you had news from my friend?",
+    "target_text": "¿has tenido noticias de mi amigo?",
+    "known_audio_id": "d4c1ad61-5639-414a-a611-56147bbf2bc3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 47,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U04"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U04",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "have you had news from my friend?",
+    "target_text": "¿has tenido noticias de mi amigo?",
+    "known_audio_id": "d4c1ad61-5639-414a-a611-56147bbf2bc3",
+    "target1_audio_id": "e8041a19-6d72-4e1a-a2aa-79d0e4553bdc",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U04",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "3e9ef622-ad55-4114-afaa-395258b6fc6f",
+    "known_text": "have you had news from my friend?",
+    "target_text": "¿has tenido noticias de mi amigo?",
+    "known_audio_id": "d4c1ad61-5639-414a-a611-56147bbf2bc3",
+    "target1_audio_id": "e8041a19-6d72-4e1a-a2aa-79d0e4553bdc",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 48,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U05",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think I've had too much work",
+    "target_text": "creo que he tenido demasiado trabajo",
+    "known_audio_id": "4cf2a57a-e197-40c8-b624-231bef904ad9",
+    "target1_audio_id": "f3b212ef-23c1-40a0-aee0-57d8817cae11",
+    "target2_audio_id": "5cb73bac-5b89-4d9a-aefb-d4db0b877950",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U05",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think you've had news",
+    "target_text": "creo que has tenido noticias",
+    "known_audio_id": "f46875e7-fc04-4f97-aa70-72c2b1b68824",
+    "target1_audio_id": "0a76360f-f9a2-43a2-971e-db1fd5217310",
+    "target2_audio_id": "d7d07ea4-595a-409e-8e19-e6312afcd2a1",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 49,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U05",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "f46875e7-fc04-4f97-aa70-72c2b1b68824",
+    "known_text": "I think you've had news",
+    "target_text": "creo que has tenido noticias",
+    "target1_audio_id": "0a76360f-f9a2-43a2-971e-db1fd5217310",
+    "target2_audio_id": "d7d07ea4-595a-409e-8e19-e6312afcd2a1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U05",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "f46875e7-fc04-4f97-aa70-72c2b1b68824",
+    "known_text": "I think you've had news",
+    "target_text": "creo que has tenido noticias",
+    "target1_audio_id": "0a76360f-f9a2-43a2-971e-db1fd5217310",
+    "target2_audio_id": "d7d07ea4-595a-409e-8e19-e6312afcd2a1",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 50,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U05",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "0a76360f-f9a2-43a2-971e-db1fd5217310",
+    "known_text": "I think you've had news",
+    "target_text": "creo que has tenido noticias",
+    "known_audio_id": "f46875e7-fc04-4f97-aa70-72c2b1b68824",
+    "target2_audio_id": "d7d07ea4-595a-409e-8e19-e6312afcd2a1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U05",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "0a76360f-f9a2-43a2-971e-db1fd5217310",
+    "known_text": "I think you've had news",
+    "target_text": "creo que has tenido noticias",
+    "known_audio_id": "f46875e7-fc04-4f97-aa70-72c2b1b68824",
+    "target2_audio_id": "d7d07ea4-595a-409e-8e19-e6312afcd2a1",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 51,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U05",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "d7d07ea4-595a-409e-8e19-e6312afcd2a1",
+    "known_text": "I think you've had news",
+    "target_text": "creo que has tenido noticias",
+    "known_audio_id": "f46875e7-fc04-4f97-aa70-72c2b1b68824",
+    "target1_audio_id": "0a76360f-f9a2-43a2-971e-db1fd5217310",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U05",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "d7d07ea4-595a-409e-8e19-e6312afcd2a1",
+    "known_text": "I think you've had news",
+    "target_text": "creo que has tenido noticias",
+    "known_audio_id": "f46875e7-fc04-4f97-aa70-72c2b1b68824",
+    "target1_audio_id": "0a76360f-f9a2-43a2-971e-db1fd5217310",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 52,
+   "op": "phrase.insert",
+   "key": {
+    "id": "spa_mx_for_eng:S0267L01U06"
+   },
+   "before": null,
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U06",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "have you had news from your mother?",
+    "target_text": "¿has tenido noticias de tu madre?",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 53,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U06"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U06",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "have you had news from your mother?",
+    "target_text": "¿has tenido noticias de tu madre?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U06",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "957d139f-ae52-44d7-b33f-968d6e388e66",
+    "known_text": "have you had news from your mother?",
+    "target_text": "¿has tenido noticias de tu madre?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 54,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U06"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U06",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "have you had news from your mother?",
+    "target_text": "¿has tenido noticias de tu madre?",
+    "known_audio_id": "957d139f-ae52-44d7-b33f-968d6e388e66",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U06",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "e2a8a8dc-8a56-4876-b86d-4ce2a037038e",
+    "known_text": "have you had news from your mother?",
+    "target_text": "¿has tenido noticias de tu madre?",
+    "known_audio_id": "957d139f-ae52-44d7-b33f-968d6e388e66",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 55,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U06"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U06",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "have you had news from your mother?",
+    "target_text": "¿has tenido noticias de tu madre?",
+    "known_audio_id": "957d139f-ae52-44d7-b33f-968d6e388e66",
+    "target1_audio_id": "e2a8a8dc-8a56-4876-b86d-4ce2a037038e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U06",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "952ebc4b-f3dc-4961-a0d4-c5958292f678",
+    "known_text": "have you had news from your mother?",
+    "target_text": "¿has tenido noticias de tu madre?",
+    "known_audio_id": "957d139f-ae52-44d7-b33f-968d6e388e66",
+    "target1_audio_id": "e2a8a8dc-8a56-4876-b86d-4ce2a037038e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 56,
+   "op": "phrase.insert",
+   "key": {
+    "id": "spa_mx_for_eng:S0267L01U07"
+   },
+   "before": null,
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U07",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "have you had news from that man?",
+    "target_text": "¿has tenido noticias de ese hombre?",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 57,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U07"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U07",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "have you had news from that man?",
+    "target_text": "¿has tenido noticias de ese hombre?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U07",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "f955edfd-b72b-4cfc-a164-051aef273c81",
+    "known_text": "have you had news from that man?",
+    "target_text": "¿has tenido noticias de ese hombre?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 58,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U07"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U07",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "have you had news from that man?",
+    "target_text": "¿has tenido noticias de ese hombre?",
+    "known_audio_id": "f955edfd-b72b-4cfc-a164-051aef273c81",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U07",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "863a2d01-044a-4300-a2dd-ea0ccf888fd9",
+    "known_text": "have you had news from that man?",
+    "target_text": "¿has tenido noticias de ese hombre?",
+    "known_audio_id": "f955edfd-b72b-4cfc-a164-051aef273c81",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 59,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0267L01U07"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0267L01U07",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "have you had news from that man?",
+    "target_text": "¿has tenido noticias de ese hombre?",
+    "known_audio_id": "f955edfd-b72b-4cfc-a164-051aef273c81",
+    "target1_audio_id": "863a2d01-044a-4300-a2dd-ea0ccf888fd9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0267L01U07",
+    "seed_number": 267,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "e23c1f80-bdb9-484f-9964-050763f041aa",
+    "known_text": "have you had news from that man?",
+    "target_text": "¿has tenido noticias de ese hombre?",
+    "known_audio_id": "f955edfd-b72b-4cfc-a164-051aef273c81",
+    "target1_audio_id": "863a2d01-044a-4300-a2dd-ea0ccf888fd9",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 60,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0277L02U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0277L02U03",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I'll be ready at the beginning of next month",
+    "target_text": "estaré listo a principios del mes que viene",
+    "known_audio_id": "e7725f9b-c312-4ff8-a0c2-2b77c9839157",
+    "target1_audio_id": "be589c65-6f6f-453e-a365-42168a1dbddf",
+    "target2_audio_id": "21deb4ab-5bb7-409d-b8a4-7e9051ad6202",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0277L02U03",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "the meeting is early next week",
+    "target_text": "la reunión es a principios de la semana que viene",
+    "known_audio_id": "b12ecc82-355d-4769-a3a1-d1c0cc7671b3",
+    "target1_audio_id": "50fc2ccc-324f-42cd-89c6-93bd1664beb3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 61,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0277L02U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0277L02U03",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "b12ecc82-355d-4769-a3a1-d1c0cc7671b3",
+    "known_text": "the meeting is early next week",
+    "target_text": "la reunión es a principios de la semana que viene",
+    "target1_audio_id": "50fc2ccc-324f-42cd-89c6-93bd1664beb3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0277L02U03",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "b12ecc82-355d-4769-a3a1-d1c0cc7671b3",
+    "known_text": "the meeting is early next week",
+    "target_text": "la reunión es a principios de la semana que viene",
+    "target1_audio_id": "50fc2ccc-324f-42cd-89c6-93bd1664beb3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 62,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0277L02U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0277L02U03",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": "50fc2ccc-324f-42cd-89c6-93bd1664beb3",
+    "known_text": "the meeting is early next week",
+    "target_text": "la reunión es a principios de la semana que viene",
+    "known_audio_id": "b12ecc82-355d-4769-a3a1-d1c0cc7671b3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0277L02U03",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": "50fc2ccc-324f-42cd-89c6-93bd1664beb3",
+    "known_text": "the meeting is early next week",
+    "target_text": "la reunión es a principios de la semana que viene",
+    "known_audio_id": "b12ecc82-355d-4769-a3a1-d1c0cc7671b3",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 63,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0277L02U03"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0277L02U03",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "the meeting is early next week",
+    "target_text": "la reunión es a principios de la semana que viene",
+    "known_audio_id": "b12ecc82-355d-4769-a3a1-d1c0cc7671b3",
+    "target1_audio_id": "50fc2ccc-324f-42cd-89c6-93bd1664beb3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0277L02U03",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": "d9a73702-8056-4465-b854-98473fefa11f",
+    "known_text": "the meeting is early next week",
+    "target_text": "la reunión es a principios de la semana que viene",
+    "known_audio_id": "b12ecc82-355d-4769-a3a1-d1c0cc7671b3",
+    "target1_audio_id": "50fc2ccc-324f-42cd-89c6-93bd1664beb3",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 64,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0277L02U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0277L02U05",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I would like to arrive early next month",
+    "target_text": "me gustaría llegar a principios del mes que viene",
+    "known_audio_id": "9bee2739-901f-4a25-812a-ed150db984a0",
+    "target1_audio_id": "df6e7de0-2502-4af3-904c-6a4981f6bd2a",
+    "target2_audio_id": "841871f8-f736-45fe-82c8-9833d0b31e6e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0277L02U05",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I would like to arrive early next week",
+    "target_text": "me gustaría llegar a principios de la semana que viene",
+    "known_audio_id": "cbaffcfc-a442-4944-9a85-38a64e3c6f17",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 65,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0277L02U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0277L02U05",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "cbaffcfc-a442-4944-9a85-38a64e3c6f17",
+    "known_text": "I would like to arrive early next week",
+    "target_text": "me gustaría llegar a principios de la semana que viene",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0277L02U05",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_audio_id": "cbaffcfc-a442-4944-9a85-38a64e3c6f17",
+    "known_text": "I would like to arrive early next week",
+    "target_text": "me gustaría llegar a principios de la semana que viene",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 66,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0277L02U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0277L02U05",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "I would like to arrive early next week",
+    "target_text": "me gustaría llegar a principios de la semana que viene",
+    "known_audio_id": "cbaffcfc-a442-4944-9a85-38a64e3c6f17",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0277L02U05",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "target1_audio_id": "02647482-5b0a-4a72-b010-ac3458d355f7",
+    "known_text": "I would like to arrive early next week",
+    "target_text": "me gustaría llegar a principios de la semana que viene",
+    "known_audio_id": "cbaffcfc-a442-4944-9a85-38a64e3c6f17",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 67,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0277L02U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0277L02U05",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "I would like to arrive early next week",
+    "target_text": "me gustaría llegar a principios de la semana que viene",
+    "known_audio_id": "cbaffcfc-a442-4944-9a85-38a64e3c6f17",
+    "target1_audio_id": "02647482-5b0a-4a72-b010-ac3458d355f7",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0277L02U05",
+    "seed_number": 277,
+    "lego_index": 2,
+    "lego_id": null,
+    "target2_audio_id": "153fe17d-79e2-4600-aae1-838bca85e2a4",
+    "known_text": "I would like to arrive early next week",
+    "target_text": "me gustaría llegar a principios de la semana que viene",
+    "known_audio_id": "cbaffcfc-a442-4944-9a85-38a64e3c6f17",
+    "target1_audio_id": "02647482-5b0a-4a72-b010-ac3458d355f7",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 68,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U01",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "do you know that man?",
+    "target_text": "¿conoces a ese hombre?",
+    "known_audio_id": "c2b6da23-a098-45d5-b7b8-c69856529742",
+    "target1_audio_id": "d059e01c-ccc5-4392-8239-9a2b7116cbbc",
+    "target2_audio_id": "19774d97-ecbc-42bd-9f46-af1dcbb32b17",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U01",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "do you know my sister?",
+    "target_text": "¿conoces a mi hermana?",
+    "known_audio_id": "90795be3-f8ea-4a88-8913-7930d651ea54",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 69,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U01",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "90795be3-f8ea-4a88-8913-7930d651ea54",
+    "known_text": "do you know my sister?",
+    "target_text": "¿conoces a mi hermana?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U01",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "90795be3-f8ea-4a88-8913-7930d651ea54",
+    "known_text": "do you know my sister?",
+    "target_text": "¿conoces a mi hermana?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 70,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U01",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "do you know my sister?",
+    "target_text": "¿conoces a mi hermana?",
+    "known_audio_id": "90795be3-f8ea-4a88-8913-7930d651ea54",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U01",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "401afb50-b42d-4bdd-8b67-6e3d0876396c",
+    "known_text": "do you know my sister?",
+    "target_text": "¿conoces a mi hermana?",
+    "known_audio_id": "90795be3-f8ea-4a88-8913-7930d651ea54",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 71,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U01"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U01",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "do you know my sister?",
+    "target_text": "¿conoces a mi hermana?",
+    "known_audio_id": "90795be3-f8ea-4a88-8913-7930d651ea54",
+    "target1_audio_id": "401afb50-b42d-4bdd-8b67-6e3d0876396c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U01",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "9a320337-91ee-4b85-a9aa-c3a246a1664d",
+    "known_text": "do you know my sister?",
+    "target_text": "¿conoces a mi hermana?",
+    "known_audio_id": "90795be3-f8ea-4a88-8913-7930d651ea54",
+    "target1_audio_id": "401afb50-b42d-4bdd-8b67-6e3d0876396c",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 72,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U02",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "you don't know my father",
+    "target_text": "no conoces a mi padre",
+    "known_audio_id": "85938573-ff03-438c-9de5-4f53e9401100",
+    "target1_audio_id": "d1d37dfd-8eb0-422e-ac2b-a17548d8c6f1",
+    "target2_audio_id": "90d70bf7-8f24-415d-ab32-abe0a25cba4a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U02",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "you don't know my sister",
+    "target_text": "no conoces a mi hermana",
+    "known_audio_id": "29a37edb-2a91-4d11-9259-f369dd97c6cc",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 73,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U02",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "29a37edb-2a91-4d11-9259-f369dd97c6cc",
+    "known_text": "you don't know my sister",
+    "target_text": "no conoces a mi hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U02",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "29a37edb-2a91-4d11-9259-f369dd97c6cc",
+    "known_text": "you don't know my sister",
+    "target_text": "no conoces a mi hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 74,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U02",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "you don't know my sister",
+    "target_text": "no conoces a mi hermana",
+    "known_audio_id": "29a37edb-2a91-4d11-9259-f369dd97c6cc",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U02",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "00697a53-d109-4458-8574-45cf077b6066",
+    "known_text": "you don't know my sister",
+    "target_text": "no conoces a mi hermana",
+    "known_audio_id": "29a37edb-2a91-4d11-9259-f369dd97c6cc",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 75,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U02"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U02",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "you don't know my sister",
+    "target_text": "no conoces a mi hermana",
+    "known_audio_id": "29a37edb-2a91-4d11-9259-f369dd97c6cc",
+    "target1_audio_id": "00697a53-d109-4458-8574-45cf077b6066",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U02",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "049c5429-aad6-4e83-9f22-e57ae6ed84d0",
+    "known_text": "you don't know my sister",
+    "target_text": "no conoces a mi hermana",
+    "known_audio_id": "29a37edb-2a91-4d11-9259-f369dd97c6cc",
+    "target1_audio_id": "00697a53-d109-4458-8574-45cf077b6066",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 76,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U05",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think you know that old man",
+    "target_text": "creo que conoces a ese hombre viejo",
+    "known_audio_id": "04a5a733-f46f-4158-bf8d-99b3c0e60c95",
+    "target1_audio_id": "83662292-cefa-4283-8ddf-c2065f3cf7d1",
+    "target2_audio_id": "1e133902-bea5-4924-abe9-199a55099a8e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U05",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think you know my sister",
+    "target_text": "creo que conoces a mi hermana",
+    "known_audio_id": "c31dc9d4-b77b-4b5c-8bbe-210dade5431a",
+    "target1_audio_id": "59b990e1-87a0-4148-be7c-6d0cbe533324",
+    "target2_audio_id": "8978a606-5d21-47aa-80dd-f75e37fe82ef",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 77,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U05",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "c31dc9d4-b77b-4b5c-8bbe-210dade5431a",
+    "known_text": "I think you know my sister",
+    "target_text": "creo que conoces a mi hermana",
+    "target1_audio_id": "59b990e1-87a0-4148-be7c-6d0cbe533324",
+    "target2_audio_id": "8978a606-5d21-47aa-80dd-f75e37fe82ef",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U05",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "c31dc9d4-b77b-4b5c-8bbe-210dade5431a",
+    "known_text": "I think you know my sister",
+    "target_text": "creo que conoces a mi hermana",
+    "target1_audio_id": "59b990e1-87a0-4148-be7c-6d0cbe533324",
+    "target2_audio_id": "8978a606-5d21-47aa-80dd-f75e37fe82ef",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 78,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U05",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "59b990e1-87a0-4148-be7c-6d0cbe533324",
+    "known_text": "I think you know my sister",
+    "target_text": "creo que conoces a mi hermana",
+    "known_audio_id": "c31dc9d4-b77b-4b5c-8bbe-210dade5431a",
+    "target2_audio_id": "8978a606-5d21-47aa-80dd-f75e37fe82ef",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U05",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "59b990e1-87a0-4148-be7c-6d0cbe533324",
+    "known_text": "I think you know my sister",
+    "target_text": "creo que conoces a mi hermana",
+    "known_audio_id": "c31dc9d4-b77b-4b5c-8bbe-210dade5431a",
+    "target2_audio_id": "8978a606-5d21-47aa-80dd-f75e37fe82ef",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 79,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U05"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U05",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "8978a606-5d21-47aa-80dd-f75e37fe82ef",
+    "known_text": "I think you know my sister",
+    "target_text": "creo que conoces a mi hermana",
+    "known_audio_id": "c31dc9d4-b77b-4b5c-8bbe-210dade5431a",
+    "target1_audio_id": "59b990e1-87a0-4148-be7c-6d0cbe533324",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U05",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "8978a606-5d21-47aa-80dd-f75e37fe82ef",
+    "known_text": "I think you know my sister",
+    "target_text": "creo que conoces a mi hermana",
+    "known_audio_id": "c31dc9d4-b77b-4b5c-8bbe-210dade5431a",
+    "target1_audio_id": "59b990e1-87a0-4148-be7c-6d0cbe533324",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 80,
+   "op": "phrase.insert",
+   "key": {
+    "id": "spa_mx_for_eng:S0284L01U07"
+   },
+   "before": null,
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U07",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "of course you know my sister",
+    "target_text": "claro que conoces a mi hermana",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 81,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U07"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U07",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "of course you know my sister",
+    "target_text": "claro que conoces a mi hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U07",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "fd6cf512-217b-40fb-a8e9-3ace4d2c379b",
+    "known_text": "of course you know my sister",
+    "target_text": "claro que conoces a mi hermana",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 82,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U07"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U07",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "of course you know my sister",
+    "target_text": "claro que conoces a mi hermana",
+    "known_audio_id": "fd6cf512-217b-40fb-a8e9-3ace4d2c379b",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U07",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "b47af5be-bc7d-4fe5-bab0-e8e40dc19a93",
+    "known_text": "of course you know my sister",
+    "target_text": "claro que conoces a mi hermana",
+    "known_audio_id": "fd6cf512-217b-40fb-a8e9-3ace4d2c379b",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 83,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U07"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U07",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "of course you know my sister",
+    "target_text": "claro que conoces a mi hermana",
+    "known_audio_id": "fd6cf512-217b-40fb-a8e9-3ace4d2c379b",
+    "target1_audio_id": "b47af5be-bc7d-4fe5-bab0-e8e40dc19a93",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U07",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "751da836-c116-4057-a6d9-86351219b1d7",
+    "known_text": "of course you know my sister",
+    "target_text": "claro que conoces a mi hermana",
+    "known_audio_id": "fd6cf512-217b-40fb-a8e9-3ace4d2c379b",
+    "target1_audio_id": "b47af5be-bc7d-4fe5-bab0-e8e40dc19a93",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 84,
+   "op": "phrase.insert",
+   "key": {
+    "id": "spa_mx_for_eng:S0284L01U08"
+   },
+   "before": null,
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U08",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "you know my sister and my father",
+    "target_text": "conoces a mi hermana y a mi padre",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 85,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U08",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": null,
+    "known_text": "you know my sister and my father",
+    "target_text": "conoces a mi hermana y a mi padre",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U08",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_audio_id": "97a1591c-da83-4b91-a243-1336cb62caaa",
+    "known_text": "you know my sister and my father",
+    "target_text": "conoces a mi hermana y a mi padre",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 86,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U08",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": null,
+    "known_text": "you know my sister and my father",
+    "target_text": "conoces a mi hermana y a mi padre",
+    "known_audio_id": "97a1591c-da83-4b91-a243-1336cb62caaa",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U08",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target1_audio_id": "26d643fe-2f66-4306-9846-e43f6af2d982",
+    "known_text": "you know my sister and my father",
+    "target_text": "conoces a mi hermana y a mi padre",
+    "known_audio_id": "97a1591c-da83-4b91-a243-1336cb62caaa",
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 87,
+   "op": "audio.link",
+   "key": {
+    "course_code": "spa_mx_for_eng",
+    "id": "spa_mx_for_eng:S0284L01U08"
+   },
+   "before": {
+    "id": "spa_mx_for_eng:S0284L01U08",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": null,
+    "known_text": "you know my sister and my father",
+    "target_text": "conoces a mi hermana y a mi padre",
+    "known_audio_id": "97a1591c-da83-4b91-a243-1336cb62caaa",
+    "target1_audio_id": "26d643fe-2f66-4306-9846-e43f6af2d982",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "spa_mx_for_eng:S0284L01U08",
+    "seed_number": 284,
+    "lego_index": 1,
+    "lego_id": null,
+    "target2_audio_id": "50a31de5-3479-4cf9-b5ba-3eca1afd25c9",
+    "known_text": "you know my sister and my father",
+    "target_text": "conoces a mi hermana y a mi padre",
+    "known_audio_id": "97a1591c-da83-4b91-a243-1336cb62caaa",
+    "target1_audio_id": "26d643fe-2f66-4306-9846-e43f6af2d982",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U08",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U08",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U08",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0284L01U08",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U07",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U07",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U07",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0284L01U07",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U05",
+   "set": {
+    "known_text": "I think you know that old man",
+    "target_text": "creo que conoces a ese hombre viejo",
+    "known_audio_id": "04a5a733-f46f-4158-bf8d-99b3c0e60c95",
+    "target1_audio_id": "83662292-cefa-4283-8ddf-c2065f3cf7d1",
+    "target2_audio_id": "1e133902-bea5-4924-abe9-199a55099a8e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U02",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U02",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U02",
+   "set": {
+    "known_text": "you don't know my father",
+    "target_text": "no conoces a mi padre",
+    "known_audio_id": "85938573-ff03-438c-9de5-4f53e9401100",
+    "target1_audio_id": "d1d37dfd-8eb0-422e-ac2b-a17548d8c6f1",
+    "target2_audio_id": "90d70bf7-8f24-415d-ab32-abe0a25cba4a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U01",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U01",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0284L01U01",
+   "set": {
+    "known_text": "do you know that man?",
+    "target_text": "¿conoces a ese hombre?",
+    "known_audio_id": "c2b6da23-a098-45d5-b7b8-c69856529742",
+    "target1_audio_id": "d059e01c-ccc5-4392-8239-9a2b7116cbbc",
+    "target2_audio_id": "19774d97-ecbc-42bd-9f46-af1dcbb32b17"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0277L02U05",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0277L02U05",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0277L02U05",
+   "set": {
+    "known_text": "I would like to arrive early next month",
+    "target_text": "me gustaría llegar a principios del mes que viene",
+    "known_audio_id": "9bee2739-901f-4a25-812a-ed150db984a0",
+    "target1_audio_id": "df6e7de0-2502-4af3-904c-6a4981f6bd2a",
+    "target2_audio_id": "841871f8-f736-45fe-82c8-9833d0b31e6e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0277L02U03",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0277L02U03",
+   "set": {
+    "known_text": "I'll be ready at the beginning of next month",
+    "target_text": "estaré listo a principios del mes que viene",
+    "known_audio_id": "e7725f9b-c312-4ff8-a0c2-2b77c9839157",
+    "target1_audio_id": "be589c65-6f6f-453e-a365-42168a1dbddf",
+    "target2_audio_id": "21deb4ab-5bb7-409d-b8a4-7e9051ad6202"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U07",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U07",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U07",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0267L01U07",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U06",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U06",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U06",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0267L01U06",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U05",
+   "set": {
+    "known_text": "I think I've had too much work",
+    "target_text": "creo que he tenido demasiado trabajo",
+    "known_audio_id": "4cf2a57a-e197-40c8-b624-231bef904ad9",
+    "target1_audio_id": "f3b212ef-23c1-40a0-aee0-57d8817cae11",
+    "target2_audio_id": "5cb73bac-5b89-4d9a-aefb-d4db0b877950"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U04",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U04",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U04",
+   "set": {
+    "known_text": "I haven't had time to do it",
+    "target_text": "no he tenido tiempo para hacerlo",
+    "known_audio_id": "1648fff1-e396-427a-b978-acf69edc20cb",
+    "target1_audio_id": "df082998-6fc8-4aae-8cab-a42d1893cb8d",
+    "target2_audio_id": "1ceea0cb-ff9b-4bcb-903b-183f433c8edb"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U02",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U02",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0267L01U02",
+   "set": {
+    "known_text": "have you had enough time?",
+    "target_text": "¿has tenido bastante tiempo?",
+    "known_audio_id": "33532cdb-6539-4ba3-9b19-300c5631f769",
+    "target1_audio_id": "6e7c5a70-0116-41e4-ae57-5d85f554741c",
+    "target2_audio_id": "5b85760d-592d-4215-8d11-a6488817aa6c"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U09",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U09",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U09",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0233L01U09",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U08",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U08",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U08",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0233L01U08",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U03",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U03",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U03",
+   "set": {
+    "known_text": "nobody knows him",
+    "target_text": "no lo conoce nadie",
+    "known_audio_id": "1c3028da-c305-4799-9bc7-21317f4bd6db",
+    "target1_audio_id": "227c4645-0b95-421d-80be-e0969d318fb5",
+    "target2_audio_id": "ae35a556-047c-462d-b398-771036ae3c7e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U02",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U02",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U02",
+   "set": {
+    "known_text": "she knows my mother",
+    "target_text": "conoce a mi madre",
+    "known_audio_id": "43fe6299-8d7e-4d87-9efd-b0e1dbde5b8f",
+    "target1_audio_id": "8b237c89-c3bc-46fe-87cf-4656f3dc3b36",
+    "target2_audio_id": "a0ee830d-4c85-41c2-bdad-dce172e5c098"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U01",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U01",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0233L01U01",
+   "set": {
+    "known_text": "she knows my friend",
+    "target_text": "conoce a mi amigo",
+    "known_audio_id": "f7cc9dbb-d11c-47da-9f1c-1c53db3d73ec",
+    "target1_audio_id": "eddf6200-5767-4e5c-ac0a-e319c171b2f2",
+    "target2_audio_id": "4ddcf06b-44ea-42d1-99da-f5ad91cacb17"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U09",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U09",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U09",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0229L02U09",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U08",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U08",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U08",
+   "set": {
+    "known_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0229L02U08",
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U03",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U03",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U03",
+   "set": {
+    "known_text": "that thing is difficult to achieve",
+    "target_text": "esa cosa es difícil de conseguir",
+    "known_audio_id": "37a2577d-abc6-4abe-93fd-bf3d60a20aba",
+    "target1_audio_id": "0b791c6f-eb75-4649-a56f-9684bd6c9641",
+    "target2_audio_id": "5dd6c17f-2dba-4de3-9d84-e29ef894f945"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U02",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U02",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U02",
+   "set": {
+    "known_text": "that response",
+    "target_text": "esa respuesta",
+    "known_audio_id": "0c791177-835d-4824-9d89-f806f080451d",
+    "target1_audio_id": "2ce8ee01-2aec-48af-99e4-aec901d5543a",
+    "target2_audio_id": "851b5aef-039f-4b87-9154-79b42c35d987"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U01",
+   "set": {
+    "target2_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U01",
+   "set": {
+    "target1_audio_id": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0229L02U01",
+   "set": {
+    "known_text": "that question",
+    "target_text": "esa pregunta",
+    "known_audio_id": "8842640d-2a97-4f82-b10d-200d91ea569e",
+    "target1_audio_id": "d33bb0c6-057f-4601-930c-1e712efd33dd",
+    "target2_audio_id": "7641081a-eda0-4a45-9e8e-4a71cecffd14"
+   },
+   "restore": true
+  }
+ ],
+ "undo_file": "2026-12-03T13-14-26-447Z-2d8e4651-6fc8-45f8-a8a3-8fd5dff92d55.json"
+}
