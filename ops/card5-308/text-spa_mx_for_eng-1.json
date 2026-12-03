@@ -1,0 +1,655 @@
+{
+ "ops": [
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 135,
+    "lego_index": 2,
+    "known_text": "why you think",
+    "target_text": "por qué piensas",
+    "type": "M",
+    "is_new": true,
+    "components": [
+     {
+      "known": "why",
+      "target": "por qué"
+     },
+     {
+      "known": "you think",
+      "target": "piensas"
+     }
+    ],
+    "status": "draft"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0135L01U01",
+   "expect": {
+    "known_text": "why you think",
+    "target_text": "por qué piensas"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L02B01",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 1,
+    "known_text": "why you think",
+    "target_text": "por qué piensas",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)",
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 3,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L02B02",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 2,
+    "known_text": "why do you think that?",
+    "target_text": "¿por qué piensas eso?",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 4,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L02B03",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 3,
+    "known_text": "why do you think it's good?",
+    "target_text": "¿por qué piensas que es bueno?",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 6,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0135L01U03",
+   "expect": {
+    "known_text": "I don't know why you think",
+    "target_text": "no sé por qué piensas"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L02U01",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 4,
+    "known_text": "I don't know why you think",
+    "target_text": "no sé por qué piensas",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0135L01U08",
+   "expect": {
+    "known_text": "I don't know why you think that it's so good",
+    "target_text": "no sé por qué piensas que es tan bueno"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L02U02",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 5,
+    "known_text": "I don't know why you think that it's so good",
+    "target_text": "no sé por qué piensas que es tan bueno",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 9,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0135L01U10",
+   "expect": {
+    "known_text": "he knew why you think it's the same",
+    "target_text": "él sabía por qué piensas que es lo mismo"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L02U03",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 6,
+    "known_text": "he knew why you think it's the same",
+    "target_text": "él sabía por qué piensas que es lo mismo",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 9,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L02U04",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 7,
+    "known_text": "I want to know why you think that",
+    "target_text": "quiero saber por qué piensas eso",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 6,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L02U05",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 2,
+    "position": 8,
+    "known_text": "why do you think it's so difficult?",
+    "target_text": "¿por qué piensas que es tan difícil?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 7,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 510,
+    "lego_index": 3,
+    "known_text": "to look for",
+    "target_text": "buscar",
+    "type": "A",
+    "is_new": true,
+    "components": null,
+    "status": "draft"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L03B01",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 3,
+    "position": 1,
+    "known_text": "to look for",
+    "target_text": "buscar",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)",
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 1,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L03B02",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 3,
+    "position": 2,
+    "known_text": "to look for something",
+    "target_text": "buscar algo",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 2,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L03B03",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 3,
+    "position": 3,
+    "known_text": "I need to look for something",
+    "target_text": "necesito buscar algo",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 3,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0510L01U05",
+   "expect": {
+    "known_text": "she has gone to look for something",
+    "target_text": "ha ido a buscar algo"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L03U01",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 3,
+    "position": 4,
+    "known_text": "she has gone to look for something",
+    "target_text": "ha ido a buscar algo",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0510L02U05",
+   "expect": {
+    "known_text": "she's gone to look for somewhere safe to park the car",
+    "target_text": "ha ido a buscar un lugar seguro para estacionar el carro"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L03U02",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 3,
+    "position": 5,
+    "known_text": "she's gone to look for somewhere safe to park the car",
+    "target_text": "ha ido a buscar un lugar seguro para estacionar el carro",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 11,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L03U03",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 3,
+    "position": 6,
+    "known_text": "I'm going to look for the car",
+    "target_text": "voy a buscar el carro",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L03U04",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 3,
+    "position": 7,
+    "known_text": "we need to look for somewhere safe",
+    "target_text": "necesitamos buscar un lugar seguro",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L03U05",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 3,
+    "position": 8,
+    "known_text": "she wants to look for something",
+    "target_text": "quiere buscar algo",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 3,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L01B04",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 1,
+    "position": 15,
+    "known_text": "you think it's the same",
+    "target_text": "crees que es lo mismo",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0135L01U12",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 135,
+    "lego_index": 1,
+    "position": 16,
+    "known_text": "I don't know if you think it's difficult",
+    "target_text": "no sé si crees que es difícil",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 7,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L01U06",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "I think she has gone to school",
+    "target_text": "creo que ha ido a la escuela",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 7,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_mx_for_eng:S0510L02U06",
+    "course_code": "spa_mx_for_eng",
+    "seed_number": 510,
+    "lego_index": 2,
+    "position": 9,
+    "known_text": "she wants to park here",
+    "target_text": "quiere estacionar aquí",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 3,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0135L01B03",
+   "expect": {
+    "known_text": "what do you think?",
+    "target_text": "¿qué piensas?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0135L01U06",
+   "expect": {
+    "known_text": "I don't know what you think about it",
+    "target_text": "no sé qué piensas de eso"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0135L01U07",
+   "expect": {
+    "known_text": "that's why I want to know what you think",
+    "target_text": "por eso quiero saber qué piensas"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0079L01U05",
+   "expect": {
+    "known_text": "I don't know when, but I want to try",
+    "target_text": "no sé cuándo, pero quiero intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0086L02U08",
+   "expect": {
+    "known_text": "it wasn't possible, unfortunately, but I'm going to try",
+    "target_text": "no fue posible, desafortunadamente, pero voy a intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0088L01U05",
+   "expect": {
+    "known_text": "I'm not ready, unfortunately, but I'm going to try",
+    "target_text": "no estoy listo, desafortunadamente, pero voy a intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0134L01U09",
+   "expect": {
+    "known_text": "I think there's no problem if you want to try",
+    "target_text": "creo que no hay problema si quieres intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0147L03U08",
+   "expect": {
+    "known_text": "I'm nervous but of course I'm going to try",
+    "target_text": "estoy nervioso pero claro que voy a intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0123L01U06",
+   "expect": {
+    "known_text": "I think about what you said the last time we talked",
+    "target_text": "pienso en lo que dijiste la última vez que hablamos"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0123L01U02",
+   "expect": {
+    "known_text": "I think about that",
+    "target_text": "pienso en eso"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0126L03U04",
+   "expect": {
+    "known_text": "I think it's changing the way I think in Spanish",
+    "target_text": "creo que está cambiando la forma en que pienso en español"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0128L02U07",
+   "expect": {
+    "known_text": "it's like something that is changing the way I think",
+    "target_text": "es como algo que está cambiando la forma en que pienso"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_mx_for_eng:S0361L01B02",
+   "expect": {
+    "known_text": "I think he was quiet",
+    "target_text": "pienso que estaba callado"
+   }
+  }
+ ],
+ "kai_go": "Kai YES 3 Dec 10:14Z to card 5 of cs #301·AO (d/4555de7f), with: \"Yes, unless it's in a seed sentence before it of course in which case it should be added as a lego at that seed sentence.\"",
+ "reason": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z): untaught-word clusters, spa_mx_for_eng (L27 at earliest seed, else K15 reword/delete)"
+}

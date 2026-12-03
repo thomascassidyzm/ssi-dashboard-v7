@@ -1,0 +1,120 @@
+{
+ "job": "cs #308·AO",
+ "approval": "Kai YES 3 Dec 10:14Z to card 5 of cs #301·AO (d/4555de7f), with: \"Yes, unless it's in a seed sentence before it of course in which case it should be added as a lego at that seed sentence.\"",
+ "rule": "(a) L27 LEGO at the earliest seed whose own sentence carries the exact form, at or before its first use; (b) else K15 reword down into taught words, or delete where the basket stays at its floor (3 BUILD + 5 USE from seed 4).",
+ "courses": {
+  "fra_for_eng": {
+   "new_legos": [
+    {"word": "pouvez-vous", "seed": 174, "idx": 2, "type": "M", "known": "can you understand", "target": "pouvez-vous comprendre",
+     "components": [{"known": "can you", "target": "pouvez-vous"}, {"known": "understand", "target": "comprendre"}],
+     "why": "Seed 174's own sentence 'pouvez-vous comprendre ce que je dis?' is the first seed carrying pouvez-vous; its only LEGO is 'saying|dis'. Grown to the verb (card-4 podría tomar shape) rather than bare 'can you|pouvez-vous', because S0161L01 already teaches 'can you|peux-tu' and a bare LEGO would put one known prompt on two targets. Later pouvez-vous rows (181-208, 642) become legal under P2 (word met inside a chunk).",
+     "intro": "The French for: 'can you understand', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+     "rows": [
+      {"id": "B01", "role": "build", "known": "can you understand", "target": "pouvez-vous comprendre", "bare": true},
+      {"id": "B02", "role": "build", "known": "can you understand that?", "target": "pouvez-vous comprendre ça?"},
+      {"id": "B03", "role": "build", "known": "can you understand why?", "target": "pouvez-vous comprendre pourquoi?"},
+      {"id": "U01", "role": "use", "known": "Can you understand what I'm saying?", "target": "pouvez-vous comprendre ce que je dis?", "clips_from": "seed:174", "why": "P26: seed 174's own sentence, never in a played basket before"},
+      {"id": "U02", "role": "use", "known": "can you understand what she wants?", "target": "pouvez-vous comprendre ce qu'elle veut?"},
+      {"id": "U03", "role": "use", "known": "can you understand what I want to say?", "target": "pouvez-vous comprendre ce que je veux dire?"},
+      {"id": "U04", "role": "use", "known": "can you understand what he's saying?", "target": "pouvez-vous comprendre ce qu'il dit?"},
+      {"id": "U05", "role": "use", "known": "can you understand French?", "target": "pouvez-vous comprendre le français?"}
+     ]}
+   ],
+   "edits": [
+    {"word": "compris", "id": "S0366L02U07", "from": ["she understood what he wanted to say", "elle a compris ce qu'il voulait dire"], "to": ["she knows what he wanted to say", "elle sait ce qu'il voulait dire"]},
+    {"word": "compris", "id": "S0372L01U07", "from": ["I understood what she was trying to do", "j'ai compris ce qu'elle essayait de faire"], "to": ["I know what she was trying to do", "je sais ce qu'elle essayait de faire"]},
+    {"word": "savait", "id": "S0375L02U03", "from": ["he knew what she was doing", "il savait ce qu'elle faisait"], "to": ["he knows what she was doing", "il sait ce qu'elle faisait"]},
+    {"word": "savait", "id": "S0387L02U05", "from": ["I didn't think she knew", "je ne pensais pas qu'elle savait"], "to": ["I didn't think she was doing it", "je ne pensais pas qu'elle le faisait"]},
+    {"word": "savait", "id": "S0514L01U01", "from": ["she knew on the first day", "elle savait le premier jour"], "to": ["I knew on the first day", "je savais le premier jour"]},
+    {"word": "savait", "id": "S0520L01U02", "from": ["the whole family knew", "toute la famille savait"], "to": ["the whole family knows", "toute la famille sait"]},
+    {"word": "savait", "id": "S0622L03B03", "from": ["she knew they had broken it", "elle savait qu'ils l'avaient cassé"], "to": ["I know they had broken it", "je sais qu'ils l'avaient cassé"]},
+    {"word": "savait", "id": "S0622L03U03", "from": ["she knew the children had broken it", "elle savait que les enfants l'avaient cassé"], "to": ["I know the children had broken it", "je sais que les enfants l'avaient cassé"]},
+    {"word": "savait", "id": "S0622L03U05", "from": ["she knew they had broken it before", "elle savait qu'ils l'avaient cassé avant"], "to": ["I knew they had broken it before", "je savais qu'ils l'avaient cassé avant"]}
+   ],
+   "deletes": [], "new_rows": [], "moves": []
+  },
+  "spa_for_eng": {
+   "new_legos": [
+    {"word": "querer", "seed": 432, "idx": 3, "type": "M", "known": "to mean", "target": "querer decir",
+     "components": [{"known": "to want", "target": "querer"}, {"known": "to say", "target": "decir"}],
+     "why": "Seed 432's own sentence 'podrían querer decir que…' is the first seed carrying querer (426 has only the bound component inside quererse). querer decir is an idiom taught whole (L12). Added as its own LEGO rather than growing S0432L02 'they could|podrían', which would force O12 rewrites of six podrían rows. Later querer rows (450, 470, 485, 625) become legal under P2.",
+     "intro": "The Spanish for: 'to mean', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+     "rows": [
+      {"id": "B01", "role": "build", "known": "to mean", "target": "querer decir", "bare": true},
+      {"id": "B02", "role": "build", "known": "they could mean", "target": "podrían querer decir", "clips_from": "S0432L02B02", "replaces": "S0432L02B02"},
+      {"id": "B03", "role": "build", "known": "it could mean", "target": "podría querer decir"},
+      {"id": "U01", "role": "use", "known": "they could mean that they want you to ask", "target": "podrían querer decir que quieren que preguntes", "clips_from": "S0432L02U01", "replaces": "S0432L02U01", "why": "seed sentence moves to the seed's last new LEGO (P26)"},
+      {"id": "U02", "role": "use", "known": "I don't know what it could mean", "target": "no sé qué podría querer decir"},
+      {"id": "U03", "role": "use", "known": "what could it mean?", "target": "¿qué podría querer decir?"},
+      {"id": "U04", "role": "use", "known": "that could mean something", "target": "eso podría querer decir algo"},
+      {"id": "U05", "role": "use", "known": "they could mean something else", "target": "podrían querer decir otra cosa"}
+     ]}
+   ],
+   "new_rows": [
+    {"word": "querer", "lego": "S0432L02", "id": "B04", "role": "build", "known": "they could win", "target": "podrían ganar", "why": "keeps S0432L02 at its BUILD floor after B02 moves to L03"},
+    {"word": "querer", "lego": "S0432L02", "id": "U07", "role": "use", "known": "I think they could visit us tomorrow", "target": "creo que podrían visitarnos mañana", "why": "keeps S0432L02 at its USE floor after U01 moves to L03"}
+   ],
+   "edits": [
+    {"word": "intentarlo", "id": "S0178L02B04", "from": ["Although I wanted to try it", "Aunque quería intentarlo"], "to": ["Although I wanted to try that", "Aunque quería intentar eso"]},
+    {"word": "intentarlo", "id": "S0466L01B03", "from": ["let me try it", "déjame intentarlo"], "to": ["let me try that", "déjame intentar eso"]},
+    {"word": "intentarlo", "id": "S0531L01U02", "from": ["anyone can try it", "cualquiera puede intentarlo"], "to": ["anyone can try that", "cualquiera puede intentar eso"]},
+    {"word": "intentarlo", "id": "S0587L01U05", "from": ["she insisted on trying it again many times", "ella insistía en intentarlo de nuevo muchas veces"], "to": ["she insisted on trying that again", "ella insistía en intentar eso otra vez"]},
+    {"word": "intentarlo", "id": "S0631L01B03", "from": ["you'd like to try it", "te gustaría intentarlo"], "to": ["you'd like to try that", "te gustaría intentar eso"]},
+    {"word": "guardarlo", "id": "S0528L02B04", "from": ["I'm supposed to keep it for a long time, aren't I?", "se supone que debo guardarlo por mucho tiempo, ¿no?"], "to": ["I'm supposed to keep this for a long time, aren't I?", "se supone que debo guardar esto por mucho tiempo, ¿no?"]},
+    {"word": "guardarlo", "id": "S0528L02U04", "from": ["I'm supposed to keep it today", "se supone que debo guardarlo hoy"], "to": ["I'm supposed to keep this today", "se supone que debo guardar esto hoy"]},
+    {"word": "guardarlo", "id": "S0528L02U02", "from": ["I'm supposed to keep it here", "se supone que debo guardarlo aquí"], "to": ["I'm supposed to keep this here", "se supone que debo guardar esto aquí"]},
+    {"word": "guardarlo", "id": "S0528L02U03", "from": ["I'm supposed to keep it before selling it", "se supone que debo guardarlo antes de venderlo"], "to": ["I'm supposed to keep this before I leave", "se supone que debo guardar esto antes de irme"]}
+   ],
+   "deletes": [
+    {"word": "todos los días", "ids": ["S0064L02U14","S0065L01U01","S0065L02U01","S0066L02U01","S0069L03U11","S0069L03U05","S0072L02U08","S0076L03U06","S0084L02U07","S0090L05U08","S0094L02U10","S0100L02U02","S0109L01U02","S0109L01U06","S0115L03U03","S0115L01U05","S0116L01U11","S0116L01U05","S0117L01U11","S0122L05U15","S0123L02U12","S0134L03U01","S0134L03U16","S0134L03U08","S0135L02U01","S0189L01U01","S0190L01U05","S0259L01U09"]},
+    {"word": "intentarlo", "ids": ["S0146L05U07","S0146L01U02","S0147L04U05","S0152L02U13","S0152L02U05","S0172L01U03","S0186L02B04","S0200L02B04","S0244L03U04","S0295L03B06","S0295L01U12","S0296L02U15","S0569L03U01"]},
+    {"word": "mucha", "ids": ["S0217L07B04","S0217L07U08","S0217L07U14","S0217L07U03","S0217L07U06"]}
+   ],
+   "moves": []
+  },
+  "spa_mx_for_eng": {
+   "new_legos": [
+    {"word": "piensas", "seed": 135, "idx": 2, "type": "M", "known": "why you think", "target": "por qué piensas",
+     "components": [{"known": "why", "target": "por qué"}, {"known": "you think", "target": "piensas"}],
+     "why": "Seed 135's own sentence 'no sé por qué piensas que es tan bueno' carries piensas; its only LEGO S0135L01 is 'you think|crees', which the sentence does not contain (crees is load-bearing: taught only there, used at 162-617, so it stays). A bare 'you think|piensas' would put one known prompt on two targets in one seed, so the LEGO is the seed's own 'why you think' piece. L01's piensas rows move into the new basket (clips reused); 136 and later piensas rows become legal under P2.",
+     "intro": "The Spanish for: 'why you think', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+     "rows": [
+      {"id": "B01", "role": "build", "known": "why you think", "target": "por qué piensas", "bare": true, "clips_from": "S0135L01U01", "replaces": "S0135L01U01"},
+      {"id": "B02", "role": "build", "known": "why do you think that?", "target": "¿por qué piensas eso?"},
+      {"id": "B03", "role": "build", "known": "why do you think it's good?", "target": "¿por qué piensas que es bueno?"},
+      {"id": "U01", "role": "use", "known": "I don't know why you think", "target": "no sé por qué piensas", "clips_from": "S0135L01U03", "replaces": "S0135L01U03"},
+      {"id": "U02", "role": "use", "known": "I don't know why you think that it's so good", "target": "no sé por qué piensas que es tan bueno", "clips_from": "S0135L01U08", "replaces": "S0135L01U08", "why": "seed sentence moves to the seed's last new LEGO (P26)"},
+      {"id": "U03", "role": "use", "known": "he knew why you think it's the same", "target": "él sabía por qué piensas que es lo mismo", "clips_from": "S0135L01U10", "replaces": "S0135L01U10"},
+      {"id": "U04", "role": "use", "known": "I want to know why you think that", "target": "quiero saber por qué piensas eso"},
+      {"id": "U05", "role": "use", "known": "why do you think it's so difficult?", "target": "¿por qué piensas que es tan difícil?"}
+     ]},
+    {"word": "buscar", "seed": 510, "idx": 3, "type": "A", "known": "to look for", "target": "buscar", "components": [],
+     "why": "Seed 510's own sentence 'ha ido a buscar un lugar seguro…' is the first seed carrying bare buscar, and the first non-component use is at 510. (S0171L02 'look for it|buscarlo' carries buscar only as a component of the bound form.) L01/L02's buscar rows move into the new basket (clips reused); 554 and later rows become legal.",
+     "intro": "The Spanish for: 'to look for', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+     "rows": [
+      {"id": "B01", "role": "build", "known": "to look for", "target": "buscar", "bare": true},
+      {"id": "B02", "role": "build", "known": "to look for something", "target": "buscar algo"},
+      {"id": "B03", "role": "build", "known": "I need to look for something", "target": "necesito buscar algo"},
+      {"id": "U01", "role": "use", "known": "she has gone to look for something", "target": "ha ido a buscar algo", "clips_from": "S0510L01U05", "replaces": "S0510L01U05"},
+      {"id": "U02", "role": "use", "known": "she's gone to look for somewhere safe to park the car", "target": "ha ido a buscar un lugar seguro para estacionar el carro", "clips_from": "S0510L02U05", "replaces": "S0510L02U05", "why": "seed sentence moves to the seed's last new LEGO (P26)"},
+      {"id": "U03", "role": "use", "known": "I'm going to look for the car", "target": "voy a buscar el carro"},
+      {"id": "U04", "role": "use", "known": "we need to look for somewhere safe", "target": "necesitamos buscar un lugar seguro"},
+      {"id": "U05", "role": "use", "known": "she wants to look for something", "target": "quiere buscar algo"}
+     ]}
+   ],
+   "new_rows": [
+    {"word": "piensas", "lego": "S0135L01", "id": "B04", "role": "build", "known": "you think it's the same", "target": "crees que es lo mismo", "why": "keeps S0135L01 at its BUILD floor after B03 (¿qué piensas?) is deleted"},
+    {"word": "piensas", "lego": "S0135L01", "id": "U12", "role": "use", "known": "I don't know if you think it's difficult", "target": "no sé si crees que es difícil", "why": "keeps S0135L01 at its USE floor after 4 rows move and 2 are deleted"},
+    {"word": "buscar", "lego": "S0510L01", "id": "U06", "role": "use", "known": "I think she has gone to school", "target": "creo que ha ido a la escuela", "why": "keeps S0510L01 at its USE floor after U05 moves to L03"},
+    {"word": "buscar", "lego": "S0510L02", "id": "U06", "role": "use", "known": "she wants to park here", "target": "quiere estacionar aquí", "why": "keeps S0510L02 at its USE floor after U05 (seed sentence) moves to L03"}
+   ],
+   "edits": [],
+   "deletes": [
+    {"word": "piensas", "ids": ["S0135L01B03","S0135L01U06","S0135L01U07"], "why": "use piensas in L01's basket, before the new L02 teaches it, and do not contain L02's 'por qué piensas'; ¿qué piensas? is taught at 162"},
+    {"word": "intentarlo", "ids": ["S0079L01U05","S0086L02U08","S0088L01U05","S0134L01U09","S0147L03U08"]},
+    {"word": "pienso", "ids": ["S0123L01U06","S0123L01U02","S0126L03U04","S0128L02U07","S0361L01B02"], "why": "pienso 'I think' before 496; the first seed carrying pienso is 496 (after these rows), so K15"}
+   ],
+   "moves": []
+  }
+ }
+}

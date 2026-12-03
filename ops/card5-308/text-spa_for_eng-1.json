@@ -1,0 +1,751 @@
+{
+ "ops": [
+  {
+   "op": "lego.insert",
+   "row": {
+    "seed_number": 432,
+    "lego_index": 3,
+    "known_text": "to mean",
+    "target_text": "querer decir",
+    "type": "M",
+    "is_new": true,
+    "components": [
+     {
+      "known": "to want",
+      "target": "querer"
+     },
+     {
+      "known": "to say",
+      "target": "decir"
+     }
+    ],
+    "status": "draft"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L03B01",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 3,
+    "position": 1,
+    "known_text": "to mean",
+    "target_text": "querer decir",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)",
+     "buildup": "lego"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 2,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0432L02B02",
+   "expect": {
+    "known_text": "they could mean",
+    "target_text": "podrían querer decir"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L03B02",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 3,
+    "position": 2,
+    "known_text": "they could mean",
+    "target_text": "podrían querer decir",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 3,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L03B03",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 3,
+    "position": 3,
+    "known_text": "it could mean",
+    "target_text": "podría querer decir",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 3,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0432L02U01",
+   "expect": {
+    "known_text": "they could mean that they want you to ask",
+    "target_text": "podrían querer decir que quieren que preguntes"
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L03U01",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 3,
+    "position": 4,
+    "known_text": "they could mean that they want you to ask",
+    "target_text": "podrían querer decir que quieren que preguntes",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 7,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L03U02",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 3,
+    "position": 5,
+    "known_text": "I don't know what it could mean",
+    "target_text": "no sé qué podría querer decir",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 6,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L03U03",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 3,
+    "position": 6,
+    "known_text": "what could it mean?",
+    "target_text": "¿qué podría querer decir?",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 4,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L03U04",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 3,
+    "position": 7,
+    "known_text": "that could mean something",
+    "target_text": "eso podría querer decir algo",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L03U05",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 3,
+    "position": 8,
+    "known_text": "they could mean something else",
+    "target_text": "podrían querer decir otra cosa",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L02B04",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 2,
+    "position": 10,
+    "known_text": "they could win",
+    "target_text": "podrían ganar",
+    "phrase_role": "build",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 2,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "spa_for_eng:S0432L02U07",
+    "course_code": "spa_for_eng",
+    "seed_number": 432,
+    "lego_index": 2,
+    "position": 11,
+    "known_text": "I think they could visit us tomorrow",
+    "target_text": "creo que podrían visitarnos mañana",
+    "phrase_role": "use",
+    "status": "draft",
+    "introduce": true,
+    "metadata": {
+     "format": "build_use",
+     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
+    },
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "word_count": 5,
+    "lego_count": 1
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0178L02B04",
+   "expect": {
+    "known_text": "Although I wanted to try it",
+    "target_text": "Aunque quería intentarlo"
+   },
+   "set": {
+    "known_text": "Although I wanted to try that",
+    "target_text": "Aunque quería intentar eso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0466L01B03",
+   "expect": {
+    "known_text": "let me try it",
+    "target_text": "déjame intentarlo"
+   },
+   "set": {
+    "known_text": "let me try that",
+    "target_text": "déjame intentar eso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0531L01U02",
+   "expect": {
+    "known_text": "anyone can try it",
+    "target_text": "cualquiera puede intentarlo"
+   },
+   "set": {
+    "known_text": "anyone can try that",
+    "target_text": "cualquiera puede intentar eso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0587L01U05",
+   "expect": {
+    "known_text": "she insisted on trying it again many times",
+    "target_text": "ella insistía en intentarlo de nuevo muchas veces"
+   },
+   "set": {
+    "known_text": "she insisted on trying that again",
+    "target_text": "ella insistía en intentar eso otra vez"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0631L01B03",
+   "expect": {
+    "known_text": "you'd like to try it",
+    "target_text": "te gustaría intentarlo"
+   },
+   "set": {
+    "known_text": "you'd like to try that",
+    "target_text": "te gustaría intentar eso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0528L02B04",
+   "expect": {
+    "known_text": "I'm supposed to keep it for a long time, aren't I?",
+    "target_text": "se supone que debo guardarlo por mucho tiempo, ¿no?"
+   },
+   "set": {
+    "known_text": "I'm supposed to keep this for a long time, aren't I?",
+    "target_text": "se supone que debo guardar esto por mucho tiempo, ¿no?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0528L02U04",
+   "expect": {
+    "known_text": "I'm supposed to keep it today",
+    "target_text": "se supone que debo guardarlo hoy"
+   },
+   "set": {
+    "known_text": "I'm supposed to keep this today",
+    "target_text": "se supone que debo guardar esto hoy"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0528L02U02",
+   "expect": {
+    "known_text": "I'm supposed to keep it here",
+    "target_text": "se supone que debo guardarlo aquí"
+   },
+   "set": {
+    "known_text": "I'm supposed to keep this here",
+    "target_text": "se supone que debo guardar esto aquí"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0528L02U03",
+   "expect": {
+    "known_text": "I'm supposed to keep it before selling it",
+    "target_text": "se supone que debo guardarlo antes de venderlo"
+   },
+   "set": {
+    "known_text": "I'm supposed to keep this before I leave",
+    "target_text": "se supone que debo guardar esto antes de irme"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0064L02U14",
+   "expect": {
+    "known_text": "I think it's useful and fun to practise every day",
+    "target_text": "Creo que es útil y divertido practicar todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0065L01U01",
+   "expect": {
+    "known_text": "I think it's very important to practise every day",
+    "target_text": "Creo que es muy importante practicar todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0065L02U01",
+   "expect": {
+    "known_text": "I think it's important to test yourself every day",
+    "target_text": "Creo que es importante ponerte a prueba todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0066L02U01",
+   "expect": {
+    "known_text": "I want to find time to practise every day",
+    "target_text": "Quiero encontrar tiempo para practicar todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0069L03U11",
+   "expect": {
+    "known_text": "It's important to look after the dog every day",
+    "target_text": "Es importante cuidar al perro todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0069L03U05",
+   "expect": {
+    "known_text": "I think it's important to look after the dog every day",
+    "target_text": "Creo que es importante cuidar al perro todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0072L02U08",
+   "expect": {
+    "known_text": "I think you are doing it because you want to learn and improve every day",
+    "target_text": "Creo que lo estás haciendo porque quieres aprender y mejorar todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0076L03U06",
+   "expect": {
+    "known_text": "I think I have learned more than she has because I speak Spanish every day",
+    "target_text": "Creo que he aprendido más que ella porque hablo español todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0084L02U07",
+   "expect": {
+    "known_text": "I enjoy doing interesting things with my friend every day",
+    "target_text": "Disfruto haciendo cosas interesantes con mi amigo todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0090L05U08",
+   "expect": {
+    "known_text": "That would be great for practising speaking Spanish every day",
+    "target_text": "Eso sería genial para practicar hablando español todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0094L02U10",
+   "expect": {
+    "known_text": "I think doing this every day will work",
+    "target_text": "Creo que hacer esto todos los días va a funcionar"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0100L02U02",
+   "expect": {
+    "known_text": "I feel good about doing this every day",
+    "target_text": "Me siento bien por hacer esto todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0109L01U02",
+   "expect": {
+    "known_text": "We must try to practise speaking as much as possible every day",
+    "target_text": "Tenemos que intentar practicar hablando lo más posible todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0109L01U06",
+   "expect": {
+    "known_text": "If we want to get better we have to practise speaking a little every day",
+    "target_text": "Si queremos mejorar tenemos que practicar hablando un poco todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0115L03U03",
+   "expect": {
+    "known_text": "I think it's important to have a conversation in this language every day",
+    "target_text": "Creo que es importante tener una conversación en este idioma todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0115L01U05",
+   "expect": {
+    "known_text": "I think it's important to have time to practise every day",
+    "target_text": "Creo que es importante tener tiempo para practicar todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0116L01U11",
+   "expect": {
+    "known_text": "I feel like working hard every day is the best option",
+    "target_text": "Siento que trabajar duro todos los días es la mejor opción"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0116L01U05",
+   "expect": {
+    "known_text": "I think practising every day is the best option",
+    "target_text": "Creo que practicar todos los días es la mejor opción"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0117L01U11",
+   "expect": {
+    "known_text": "I definitely think practising every day is the best thing I can do",
+    "target_text": "Sin duda creo que practicar todos los días es lo mejor que puedo hacer"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0122L05U15",
+   "expect": {
+    "known_text": "I think it will work but you have to keep doing this every day",
+    "target_text": "Creo que va a funcionar pero tienes que seguir haciendo esto todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0123L02U12",
+   "expect": {
+    "known_text": "I think the idea of practising every day is very important",
+    "target_text": "Creo que la idea de practicar todos los días es muy importante"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0134L03U01",
+   "expect": {
+    "known_text": "I think it is very interesting to work together at something difficult with them every day",
+    "target_text": "Creo que es muy interesante trabajar juntos en algo difícil con ellos todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0134L03U16",
+   "expect": {
+    "known_text": "I think working at something difficult with them every day is a very good way to learn",
+    "target_text": "Creo que trabajar en algo difícil con ellos todos los días es una muy buena manera de aprender"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0134L03U08",
+   "expect": {
+    "known_text": "She told me that working with them every day was very good for her speaking",
+    "target_text": "Ella me dijo que trabajar con ellos todos los días fue muy bueno para su forma de hablar"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0135L02U01",
+   "expect": {
+    "known_text": "Do you think that it is not a problem to work at something difficult with them every day?",
+    "target_text": "¿Crees que no es un problema trabajar en algo difícil con ellos todos los días?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0189L01U01",
+   "expect": {
+    "known_text": "I think it is a good idea to try speaking with someone every day",
+    "target_text": "Creo que es una buena idea intentar hablar con alguien todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0190L01U05",
+   "expect": {
+    "known_text": "What I do is try to practise speaking a little every day",
+    "target_text": "Lo que hago es intentar practicar hablando un poco todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0259L01U09",
+   "expect": {
+    "known_text": "A useful idea is to practise speaking every day",
+    "target_text": "Una idea útil es practicar hablando todos los días"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0146L05U07",
+   "expect": {
+    "known_text": "It's not easy to fix it but I'm going to try",
+    "target_text": "No es fácil arreglarlo pero voy a intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0146L01U02",
+   "expect": {
+    "known_text": "It seems very difficult but I think it is important to try",
+    "target_text": "Parece muy difícil pero creo que es importante intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0147L04U05",
+   "expect": {
+    "known_text": "I feel nervous but I'm going to try it",
+    "target_text": "Me siento nervioso pero voy a intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0152L02U13",
+   "expect": {
+    "known_text": "We were doing it differently before and now I want to try again",
+    "target_text": "Lo estábamos haciendo de manera diferente antes y ahora quiero intentarlo otra vez"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0152L02U05",
+   "expect": {
+    "known_text": "I am not doing it differently yet but I am going to try",
+    "target_text": "No lo estoy haciendo de manera diferente todavía pero voy a intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0172L01U03",
+   "expect": {
+    "known_text": "Yes, I know it's difficult but I'm going to try it",
+    "target_text": "Sí, sé que es difícil pero voy a intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0186L02B04",
+   "expect": {
+    "known_text": "I will try it next week",
+    "target_text": "Voy a intentarlo la semana que viene"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0200L02B04",
+   "expect": {
+    "known_text": "They want to try it",
+    "target_text": "Quieren intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0244L03U04",
+   "expect": {
+    "known_text": "I already know that it's not going to be easy but I want to try it",
+    "target_text": "Ya sé que no va a ser fácil pero quiero intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0295L03B06",
+   "expect": {
+    "known_text": "I didn't say that I wanted to finish in a day but I said I was going to try it",
+    "target_text": "No dije que quería terminar en un día pero dije que iba a intentarlo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0295L01U12",
+   "expect": {
+    "known_text": "I already said that I wanted to try it again and I still want to",
+    "target_text": "Ya dije que quería intentarlo de nuevo y todavía quiero"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0296L02U15",
+   "expect": {
+    "known_text": "I said that I needed a little more time to feel ready to try it again",
+    "target_text": "Dije que necesitaba un poco más de tiempo para sentirme listo para intentarlo de nuevo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0569L03U01",
+   "expect": {
+    "known_text": "are you willing to try it?",
+    "target_text": "¿estás dispuesto a intentarlo?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0217L07B04",
+   "expect": {
+    "known_text": "A lot of water",
+    "target_text": "Mucha agua"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0217L07U08",
+   "expect": {
+    "known_text": "I think you need a lot of water when you are trying to learn something new",
+    "target_text": "Creo que necesitas mucha agua cuando intentas aprender algo nuevo"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0217L07U14",
+   "expect": {
+    "known_text": "I need a lot of water this morning because I haven't slept very well",
+    "target_text": "Necesito mucha agua esta mañana porque no he dormido muy bien"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0217L07U03",
+   "expect": {
+    "known_text": "You need a lot of water today",
+    "target_text": "Necesitas mucha agua hoy"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "spa_for_eng:S0217L07U06",
+   "expect": {
+    "known_text": "I need a lot of water today because I am feeling very tired",
+    "target_text": "Necesito mucha agua hoy porque me siento muy cansado"
+   }
+  }
+ ],
+ "kai_go": "Kai YES 3 Dec 10:14Z to card 5 of cs #301·AO (d/4555de7f), with: \"Yes, unless it's in a seed sentence before it of course in which case it should be added as a lego at that seed sentence.\"",
+ "reason": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z): untaught-word clusters, spa_for_eng (L27 at earliest seed, else K15 reword/delete)"
+}
