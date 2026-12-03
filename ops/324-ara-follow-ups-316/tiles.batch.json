@@ -1,0 +1,118 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0211L01U07",
+   "set": {
+    "decomposition": [
+     {
+      "known": "they told us that they",
+      "legoId": "S0211L01",
+      "target": "أَخْبَرونا أَنَّهُمْ",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "they want",
+      "legoId": "S0200L03",
+      "target": " يُريدونَ",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " أَنْ",
+      "isGhost": true
+     },
+     {
+      "known": "he comes back",
+      "legoId": "S0016L03",
+      "target": " يَعودَ",
+      "isGhost": false
+     },
+     {
+      "known": "later",
+      "legoId": "S0016L01",
+      "target": " لاحِقاً",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 1998
+   },
+   "expect": {
+    "decomposition": null,
+    "target_text": "أَخْبَرونا أَنَّهُمْ يُريدونَ أَنْ يَعودَ لاحِقاً"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0228L01U06",
+   "set": {
+    "decomposition": [
+     {
+      "known": "that",
+      "legoId": "S0112L01",
+      "target": "ذٰلِكَ",
+      "isGhost": false
+     },
+     {
+      "known": "the man",
+      "legoId": "S0226L01",
+      "target": " الرَّجُلُ",
+      "isGhost": false
+     },
+     {
+      "known": "he has just started",
+      "legoId": "S0228L01",
+      "target": " بَدَأَ لِلتَّوِّ",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " هُنا",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 1998
+   },
+   "expect": {
+    "decomposition": null,
+    "target_text": "ذٰلِكَ الرَّجُلُ بَدَأَ لِلتَّوِّ هُنا"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "ara_for_eng:S0664L01U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I hope",
+      "legoId": "S0149L01",
+      "target": "أَرْجو",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " أَنَّكُمْ",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " مُسْتَعِدّونَ",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 1998
+   },
+   "expect": {
+    "decomposition": null,
+    "target_text": "أَرْجو أَنَّكُمْ مُسْتَعِدّونَ"
+   }
+  }
+ ],
+ "reason": "cs #324: tiles for 3 rows the recompute door skipped (SKIP_PARENT_UNLOCATABLE), built by hand from each row's own LEGOs"
+}
