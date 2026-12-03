@@ -145,10 +145,13 @@ scene. Same length as a health scene: about 9 turns each.
   fairness only. These topics sit badly in a scripted teen chat, and Eduqas says themes are not named in its
   tests. If schools ask, a 15th scene (volunteering at a food bank) would close it.
 
-**One open question:** which language goes first. The source covers French, Spanish and German for AQA, Edexcel
-and Eduqas in England, and French plus Welsh for WJEC in Wales. Welsh is the pod pipeline we already run, and
-its exam (Core Cymraeg pair or group discussion of a visual) is the closest exam format to a two-speaker pod.
-French is the only language offered by all four boards.
+**Language: Welsh first** (Aran, 12-03). WJEC and Eduqas are the main boards, and AQA and Edexcel come later
+with other languages. The WJEC Welsh exam is a pair or group discussion of a visual, which is the closest exam
+format to a two-speaker pod. So for Welsh, write scenes 10–14 as real back-and-forth between equals.
+
+**One gap:** the source has no Eduqas Welsh specification. Its Eduqas column is Eduqas French (England). So
+for Welsh, the Eduqas tags are the Eduqas French themes, used as a guide. Check which Eduqas Welsh
+qualification, if any, schools in England sit.
 
 ---
 
