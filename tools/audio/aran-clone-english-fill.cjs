@@ -16,7 +16,17 @@
  *            human_aran_eng, copies on the two courses whose known slot is empty;
  *   minus every slot sameWordsGaps says he ALREADY has a take of (those are a link to make with
  *   tools/recording/fill-same-words-gaps.cjs, never a clone to render).
- * LEGO known slots, intros and pod lines are not touched.
+ * LEGO known slots are not touched by the default scope; --legos (job #386·AO, below) is their own scope. Intros and pod
+ * lines are never touched.
+ *
+ * --legos (job #386·AO, Aran 2026-12-03: nv2 launches 9 Dec and #383·AO found LEGOs whose English known slot is empty).
+ * The booth never fills a LEGO's KNOWN slot (recordist-queue fillSameWordsSlots links LEGOs for target roles only), so
+ * these slots have no take coming: the clone is their clip. Scope = every course_legos row of the two courses (any
+ * status — draft LEGOs are on the course's round map too, e.g. S0030L02 'interesting') whose known_audio_id is empty,
+ * read through Popty's GET /api/production/:course/seeds?status=all. One entry per (course, exact text); a LEGO's pace is
+ * its earliest slot's seed (seedPositionOfSlot reads legoId). An empty PRESENTATION slot (an intro) is listed in the plan,
+ * never rendered: intros are spliced from his takes. Own files (lego-*.json/jsonl), so the phrase run's ledger is
+ * untouched; links go through link-clip by legoId, at most 100 a request.
  *
  * HOW — only Popty's own routes write:
  *   render: POST /api/audio/render (production :3470) — library first, spend guard, one render, no retries.
@@ -32,7 +42,8 @@
  *   node tools/audio/aran-clone-english-fill.cjs status                     # what the log holds
  *   node tools/audio/aran-clone-english-fill.cjs render --granted [--dry] [--max-chars N]   # job #740, see GRANTED below
  *   node tools/audio/aran-clone-english-fill.cjs link --granted [--dry]
- * Files: ~/ssi-evidence/ssi-dashboard-v7/tools/audio/aran-clone-english-fill/{plan.json,render.jsonl,link.jsonl}
+ *   node tools/audio/aran-clone-english-fill.cjs plan --legos | census --legos | render --legos [...] | link --legos [--dry] | status --legos   # job #386·AO
+ * Files: ~/ssi-evidence/ssi-dashboard-v7/tools/audio/aran-clone-english-fill/{plan.json,render.jsonl,link.jsonl} (--legos: lego-*.json/jsonl)
  */
 const fs = require('fs')
 const path = require('path')
@@ -40,16 +51,20 @@ const os = require('os')
 
 const COURSES = ['cym_nv2_for_eng', 'cym_sv2_for_eng']
 const VOICE = 'human_aran_eng'
-const AGENT = 'aran-clone-english-fill (job #557)'
-const PURPOSE = "Aran 2026-10-29 (job #557): his clone stands in on the nv2/sv2 English known side until his booth take replaces it"
+const AGENT_DEFAULT = 'aran-clone-english-fill (job #557)'
+const PURPOSE_DEFAULT = "Aran 2026-10-29 (job #557): his clone stands in on the nv2/sv2 English known side until his booth take replaces it"
 const POPTY = (process.env.POPTY_URL || 'http://localhost:3470').replace(/\/$/, '')
 const DIR = process.env.ARAN_FILL_DIR || path.join(os.homedir(), 'ssi-evidence/ssi-dashboard-v7/tools/audio/aran-clone-english-fill')
-const PLAN = path.join(DIR, 'plan.json'), RENDER_LOG = path.join(DIR, 'render.jsonl'), LINK_LOG = path.join(DIR, 'link.jsonl')
+const PLAN_DEFAULT = path.join(DIR, 'plan.json'), RENDER_LOG_DEFAULT = path.join(DIR, 'render.jsonl'), LINK_LOG_DEFAULT = path.join(DIR, 'link.jsonl')
 // GRANTED (job #740): Tom's re-record grant of 2026-11-03 17:08Z (via Tom's Watson, thread ww-0cd7dd69 msg 202) for the
 // lines the bulk run left EMPTY on EXISTS_IN_LANGUAGE (already recorded in English in Sonia/Ryan/Ada's voices). The door
 // lets them past only while a Tom-signed tts_rerecord_permissions row covers the course + role 'known'
 // (tools/audio/rerecord-permission.cjs grant); this tool carries no authority of its own. Its own logs, so the bulk
 // run's ledger and pendingEntries are untouched; still fill-only (link-clip refuses a slot that is no longer empty).
+// --legos: its own plan and logs (job #386·AO).
+const LEGO_FILES = { PLAN: path.join(DIR, 'lego-plan.json'), RENDER_LOG: path.join(DIR, 'lego-render.jsonl'), LINK_LOG: path.join(DIR, 'lego-link.jsonl'), CENSUS_LOG: path.join(DIR, 'lego-census.jsonl') }
+const LEGO_PURPOSE = "Aran 2026-12-03 (job #386·AO): his PRO clone fills the empty English known slots of nv2/sv2 LEGOs (no booth take ever fills these) before the 9 Dec launch"
+const LEGO_LINK_BATCH = 100
 const GRANTED_RENDER_LOG = path.join(DIR, 'granted-740.jsonl'), GRANTED_LINK_LOG = path.join(DIR, 'granted-740-link.jsonl')
 const GRANTED_PURPOSE = "Tom 2026-11-03 17:08Z re-record grant (job #740): Aran's PRO clone fills the nv2/sv2 English known slots #592 left empty because the words exist only in other voices; fill-only"
 
@@ -112,6 +127,33 @@ function planEntries({ seedLines = [], seedRows = new Map(), phraseLines = [], h
   return { entries: [...entries.values()].sort(cmp), skipped }
 }
 
+/**
+ * THE LEGO PLAN, pure (job #386·AO). Every LEGO of the two courses whose known slot is empty → one entry per (course, exact
+ * known text) carrying every such LEGO as a slot { target: 'lego', legoId }; order = earliest seed, then LEGO index.
+ * Empty presentation (intro) slots are only LISTED (introsEmpty) — never an entry.
+ * @param {{legoRows: object[], courses?: string[]}} p  legoRows: {course_code, lego_id, seed_number, lego_index, known_text, known_audio_id, presentation_audio_id, is_new, status}
+ */
+function legoPlanEntries({ legoRows = [], courses = COURSES }) {
+  const entries = new Map()
+  const skipped = { otherCourse: 0, notEmpty: 0, noText: 0 }
+  const introsEmpty = []
+  for (const l of legoRows) {
+    if (!courses.includes(l.course_code)) { skipped.otherCourse += 1; continue }
+    if (!l.presentation_audio_id && l.is_new) introsEmpty.push({ courseCode: l.course_code, legoId: l.lego_id, text: l.known_text, status: l.status })
+    if (l.known_audio_id) { skipped.notEmpty += 1; continue }
+    const text = String(l.known_text || '').trim()
+    if (!text || !l.lego_id) { skipped.noText += 1; continue }
+    const k = entryKey(l.course_code, text)
+    const order = [l.seed_number || 0, l.lego_index || 0, 0]
+    if (!entries.has(k)) entries.set(k, { courseCode: l.course_code, text, chars: text.length, order, slots: [] })
+    const e = entries.get(k)
+    if (order[0] < e.order[0] || (order[0] === e.order[0] && order[1] < e.order[1])) e.order = order
+    if (!e.slots.some((s) => s.legoId === l.lego_id)) e.slots.push({ target: 'lego', legoId: l.lego_id, status: l.status, isNew: !!l.is_new })
+  }
+  const cmp = (a, b) => (a.courseCode === b.courseCode ? (a.order[0] - b.order[0]) || (a.order[1] - b.order[1]) : a.courseCode < b.courseCode ? -1 : 1)
+  return { entries: [...entries.values()].sort(cmp), skipped, introsEmpty }
+}
+
 /** sameWordsGaps output → the set of slots he already has a take of. */
 function takeSlots(gaps) {
   const out = new Set()
@@ -127,6 +169,7 @@ function takeSlots(gaps) {
 
 /** The link-clip requests for every plan entry the render log holds a clip for: per course, ≤500 links each. */
 function linkRequests(entries, renders, size = 500) {
+  // slot → the link-clip slot name: seedNumber, phraseId or (job #386·AO) legoId.
   const clip = new Map()
   for (const r of renders) if (r.status >= 200 && r.status < 300 && r.body && r.body.audioId && !r.dry) clip.set(entryKey(r.courseCode, r.text), r.body.audioId)
   const byCourse = new Map()
@@ -134,7 +177,7 @@ function linkRequests(entries, renders, size = 500) {
     const audioId = clip.get(entryKey(e.courseCode, e.text))
     if (!audioId) continue
     if (!byCourse.has(e.courseCode)) byCourse.set(e.courseCode, [])
-    for (const s of e.slots) byCourse.get(e.courseCode).push({ ...(s.target === 'seed' ? { seedNumber: s.seedNumber } : { phraseId: s.phraseId }), role: 'known', audioId })
+    for (const s of e.slots) byCourse.get(e.courseCode).push({ ...(s.target === 'seed' ? { seedNumber: s.seedNumber } : s.target === 'lego' ? { legoId: s.legoId } : { phraseId: s.phraseId }), role: 'known', audioId })
   }
   const out = []
   for (const [courseCode, links] of byCourse) for (let i = 0; i < links.length; i += size) out.push({ courseCode, links: links.slice(i, i + size) })
@@ -166,6 +209,22 @@ function grantedEntries(entries, renders, grantedRenders, { dry = false } = {}) 
   return entries.filter((e) => left.has(entryKey(e.courseCode, e.text)))
 }
 
+/** A dry-run census log → per course: entries, slots, library hits, renders needed (+ chars), EXISTS_IN_LANGUAGE, other refusals. */
+function censusSummary(rows) {
+  const out = {}
+  for (const r of rows) {
+    const c = (out[r.courseCode] = out[r.courseCode] || { entries: 0, slots: 0, library: 0, librarySlots: 0, render: 0, renderSlots: 0, renderChars: 0, existsInLanguage: 0, eilSlots: 0, refused: 0, refusedSlots: 0, refusedCodes: {} })
+    const n = (r.slots || []).length
+    c.entries += 1; c.slots += n
+    const src = r.body && r.body.source
+    if (r.status >= 200 && r.status < 300 && src === 'library') { c.library += 1; c.librarySlots += n }
+    else if (r.status >= 200 && r.status < 300) { c.render += 1; c.renderSlots += n; c.renderChars += (r.body && r.body.wouldSpendChars) || r.chars || String(r.text || '').length }
+    else if (isExistsInLanguage(r)) { c.existsInLanguage += 1; c.eilSlots += n }
+    else { c.refused += 1; c.refusedSlots += n; const k = (r.body && r.body.code) || r.code || String(r.status); c.refusedCodes[k] = (c.refusedCodes[k] || 0) + 1 }
+  }
+  return out
+}
+
 const readJsonl = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [])
 const arg = (name, dflt = null) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : dflt }
 
@@ -193,12 +252,22 @@ async function buildPlan() {
   return { builtAt: new Date().toISOString(), ...out }
 }
 
+async function buildLegoPlan() {
+  const legoRows = []
+  for (const c of COURSES) {
+    const r = await fetch(`${POPTY}/api/production/${c}/seeds?status=all`, { signal: AbortSignal.timeout(600000) })
+    if (!r.ok) throw new Error(`GET seeds ${c}: ${r.status}`)
+    for (const s of (await r.json()).seeds || []) for (const l of s.legos || []) legoRows.push({ ...l, course_code: l.course_code || c })
+  }
+  return { builtAt: new Date().toISOString(), scope: 'legos', ...legoPlanEntries({ legoRows }) }
+}
+
 function summary(entries) {
   const s = {}
   for (const e of entries) {
     const c = (s[e.courseCode] = s[e.courseCode] || { texts: 0, chars: 0, seedSlots: 0, phraseSlots: 0, pass1Texts: 0, pass2Texts: 0 })
     c.texts += 1; c.chars += e.chars
-    for (const sl of e.slots) sl.target === 'seed' ? (c.seedSlots += 1) : (c.phraseSlots += 1)
+    for (const sl of e.slots) sl.target === 'seed' ? (c.seedSlots += 1) : sl.target === 'lego' ? (c.legoSlots = (c.legoSlots || 0) + 1) : (c.phraseSlots += 1)
     if (e.order[0] === 1) c.pass1Texts += 1
     if (e.order[0] === 2) c.pass2Texts += 1
   }
@@ -208,10 +277,14 @@ function summary(entries) {
 async function main() {
   const mode = process.argv[2]
   fs.mkdirSync(DIR, { recursive: true })
+  const legos = process.argv.includes('--legos')
+  if (legos && process.argv.includes('--granted')) throw new Error('--granted is the phrase run\'s #740 grant; it does not combine with --legos')
+  const PLAN = legos ? LEGO_FILES.PLAN : PLAN_DEFAULT, RENDER_LOG = legos ? LEGO_FILES.RENDER_LOG : RENDER_LOG_DEFAULT, LINK_LOG = legos ? LEGO_FILES.LINK_LOG : LINK_LOG_DEFAULT
+  const PURPOSE = legos ? LEGO_PURPOSE : PURPOSE_DEFAULT, AGENT = legos ? 'aran-clone-english-fill --legos (job #386·AO)' : AGENT_DEFAULT
   if (mode === 'plan') {
-    const p = await buildPlan()
+    const p = legos ? await buildLegoPlan() : await buildPlan()
     fs.writeFileSync(PLAN, JSON.stringify(p))
-    console.log(JSON.stringify({ plan: PLAN, entries: p.entries.length, skipped: p.skipped, byCourse: summary(p.entries) }, null, 1))
+    console.log(JSON.stringify({ plan: PLAN, entries: p.entries.length, skipped: p.skipped, byCourse: summary(p.entries), ...(legos ? { introsEmpty: p.introsEmpty } : {}) }, null, 1))
     return
   }
   const plan = fs.existsSync(PLAN) ? JSON.parse(fs.readFileSync(PLAN, 'utf8')) : null
@@ -231,7 +304,7 @@ async function main() {
     // Job #578: READ-ONLY census of the EXISTS_IN_LANGUAGE refusals. Asks the render door with dryRun:true for every
     // plan entry (the door's per-language stop answers a dry run too; nothing is rendered or spent), never stops on
     // another answer, and logs each answer to census.jsonl (not render.jsonl, so the real run's ledger is untouched).
-    const CENSUS_LOG = path.join(DIR, 'census.jsonl')
+    const CENSUS_LOG = legos ? LEGO_FILES.CENSUS_LOG : path.join(DIR, 'census.jsonl')
     const done = new Set(readJsonl(CENSUS_LOG).map((r) => entryKey(r.courseCode, r.text)))
     const todo = plan.entries.filter((e) => !done.has(entryKey(e.courseCode, e.text)))
     const conc = Number(arg('--concurrency', '6')) || 6
@@ -242,14 +315,15 @@ async function main() {
         let status = 0, body = {}
         try {
           const r = await fetch(`${POPTY}/api/audio/render`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT },
-            body: JSON.stringify({ courseCode: e.courseCode, role: 'known', language: 'eng', text: e.text, purpose: 'census (job #578): is this line already recorded in English? dry run, nothing rendered', dryRun: true }), signal: AbortSignal.timeout(60000) })
+            body: JSON.stringify({ courseCode: e.courseCode, role: 'known', language: 'eng', text: e.text, seedPosition: entrySeedPosition(e) || undefined, purpose: legos ? `dry run (job #386·AO): ${LEGO_PURPOSE}` : 'census (job #578): is this line already recorded in English? dry run, nothing rendered', dryRun: true }), signal: AbortSignal.timeout(60000) })
           status = r.status; body = await r.json().catch(() => ({}))
         } catch (err) { body = { error: String(err && err.name) } }
         const hit = isExistsInLanguage({ status, body }); if (hit) hits += 1
-        fs.appendFileSync(CENSUS_LOG, JSON.stringify({ courseCode: e.courseCode, text: e.text, slots: e.slots, status, code: body.code || body.source || null, existing: hit ? body.existing : undefined }) + '\n')
+        fs.appendFileSync(CENSUS_LOG, JSON.stringify({ courseCode: e.courseCode, text: e.text, chars: e.chars, slots: e.slots, status, code: body.code || body.source || null, existing: hit ? body.existing : undefined, body: legos ? body : undefined }) + '\n')
       }
     }))
     console.log(`census asked ${todo.length} of ${plan.entries.length}; EXISTS_IN_LANGUAGE ${hits}; log ${CENSUS_LOG}`)
+    if (legos) console.log(JSON.stringify(censusSummary(readJsonl(CENSUS_LOG)), null, 1))
     return
   }
   if (mode === 'render') {
@@ -289,14 +363,14 @@ async function main() {
     const granted = process.argv.includes('--granted')
     const LINK = granted ? GRANTED_LINK_LOG : LINK_LOG
     const linkedAlready = new Set(readJsonl(LINK).filter((l) => !l.dry).flatMap((l) => l.okKeys || []))
-    for (const req of linkRequests(plan.entries, readJsonl(granted ? GRANTED_RENDER_LOG : RENDER_LOG))) {
-      const links = req.links.filter((l) => !linkedAlready.has(`${req.courseCode}|${l.seedNumber ?? l.phraseId}`))
+    for (const req of linkRequests(plan.entries, readJsonl(granted ? GRANTED_RENDER_LOG : RENDER_LOG), legos ? LEGO_LINK_BATCH : 500)) {
+      const links = req.links.filter((l) => !linkedAlready.has(`${req.courseCode}|${l.seedNumber ?? l.legoId ?? l.phraseId}`))
       if (!links.length) continue
       const r = await fetch(`${POPTY}/api/production/${req.courseCode}/link-clip`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-agent-id': AGENT },
         body: JSON.stringify({ links, dryRun: dry }), signal: AbortSignal.timeout(300000) })
       const out = await r.json().catch(() => ({}))
       const results = out.results || []
-      const okKeys = results.map((x, i) => (x.ok ? `${req.courseCode}|${links[i].seedNumber ?? links[i].phraseId}` : null)).filter(Boolean)
+      const okKeys = results.map((x, i) => (x.ok ? `${req.courseCode}|${links[i].seedNumber ?? links[i].legoId ?? links[i].phraseId}` : null)).filter(Boolean)
       const refused = results.filter((x) => !x.ok)
       fs.appendFileSync(LINK, JSON.stringify({ at: new Date().toISOString(), courseCode: req.courseCode, dry, status: r.status, asked: links.length, linked: dry ? 0 : okKeys.length, okKeys: dry ? [] : okKeys, refused: refused.slice(0, 20) }) + '\n')
       console.log(req.courseCode, r.status, 'asked', links.length, 'ok', okKeys.length, 'refused', refused.length, refused.length ? JSON.stringify(refused.slice(0, 3)) : '')
@@ -304,9 +378,9 @@ async function main() {
     }
     return
   }
-  console.error('usage: plan | render --limit N [--dry] [--max-chars N] | link [--dry] | status | census [--concurrency N]'); process.exit(1)
+  console.error('usage: [--legos] plan | render --limit N [--dry] [--max-chars N] | link [--dry] | status | census [--concurrency N]'); process.exit(1)
 }
 
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1) })
 
-module.exports = { COURSES, entrySeedPosition, planEntries, takeSlots, linkRequests, pendingEntries, grantedEntries, entryKey, slotKey }
+module.exports = { COURSES, LEGO_LINK_BATCH, legoPlanEntries, censusSummary, entrySeedPosition, planEntries, takeSlots, linkRequests, pendingEntries, grantedEntries, entryKey, slotKey }

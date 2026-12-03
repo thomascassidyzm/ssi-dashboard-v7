@@ -74,3 +74,37 @@ describe('render log → what is still owed, and what links', () => {
     expect(linkRequests(many, renders).map((r) => r.links.length)).toEqual([500, 500, 201])
   })
 })
+
+// --legos (job #386·AO): the empty English known slots of nv2/sv2 LEGOs, which no booth take ever fills.
+describe('legoPlanEntries: every LEGO of nv2/sv2 with an empty known slot, any status; intros only listed', () => {
+  const { legoPlanEntries, linkRequests: lr, censusSummary, entrySeedPosition, LEGO_LINK_BATCH } = fill
+  const legoRows = [
+    { course_code: N, lego_id: 'S1051L03', seed_number: 1051, lego_index: 3, known_text: 'interesting', known_audio_id: null, presentation_audio_id: 'p1', is_new: false, status: 'draft' },
+    { course_code: N, lego_id: 'S0030L02', seed_number: 30, lego_index: 2, known_text: 'interesting', known_audio_id: null, presentation_audio_id: null, is_new: true, status: 'draft' },
+    { course_code: N, lego_id: 'S0001L01', seed_number: 1, lego_index: 1, known_text: 'I want', known_audio_id: 'a1', presentation_audio_id: 'p2', is_new: true, status: 'released' },
+    { course_code: S, lego_id: 'S0050L01', seed_number: 50, lego_index: 1, known_text: 'understand', known_audio_id: null, presentation_audio_id: 'p3', is_new: true, status: 'released' },
+    { course_code: 'cym_n_for_eng', lego_id: 'S0002L01', seed_number: 2, lego_index: 1, known_text: 'to speak', known_audio_id: null, presentation_audio_id: null, is_new: true, status: 'released' },
+  ]
+  const { entries, skipped, introsEmpty } = legoPlanEntries({ legoRows })
+  it('one entry per (course, words), every LEGO of those words a slot, paced by the earliest seed', () => {
+    expect(entries.map((e) => `${e.courseCode}|${e.text}|${e.slots.map((s) => s.legoId).join(',')}`)).toEqual([`${N}|interesting|S1051L03,S0030L02`, `${S}|understand|S0050L01`])
+    expect(entrySeedPosition(entries[0])).toBe(30)
+  })
+  it('never a filled known slot or a live course; an empty intro is listed, never planned', () => {
+    expect(skipped).toEqual({ otherCourse: 1, notEmpty: 1, noText: 0 })
+    expect(introsEmpty).toEqual([{ courseCode: N, legoId: 'S0030L02', text: 'interesting', status: 'draft' }])
+  })
+  it('links by legoId, role known, at most 100 a request', () => {
+    const renders = [{ courseCode: N, text: 'interesting', status: 200, body: { audioId: 'c1' } }]
+    expect(lr(entries, renders, LEGO_LINK_BATCH)).toEqual([{ courseCode: N, links: [{ legoId: 'S1051L03', role: 'known', audioId: 'c1' }, { legoId: 'S0030L02', role: 'known', audioId: 'c1' }] }])
+    expect(LEGO_LINK_BATCH).toBe(100)
+  })
+  it('censusSummary counts library hits, renders (with characters) and refusals per course', () => {
+    const s = censusSummary([
+      { courseCode: N, text: 'interesting', chars: 11, slots: [1, 2], status: 200, body: { source: 'would-render', wouldSpendChars: 11 } },
+      { courseCode: N, text: 'the book', chars: 8, slots: [1], status: 200, body: { source: 'library' } },
+      { courseCode: N, text: 'thank you', chars: 9, slots: [1], status: 409, body: { code: 'EXISTS_IN_LANGUAGE' } },
+    ])[N]
+    expect(s).toMatchObject({ entries: 3, slots: 4, library: 1, render: 1, renderSlots: 2, renderChars: 11, existsInLanguage: 1, refused: 0 })
+  })
+})
