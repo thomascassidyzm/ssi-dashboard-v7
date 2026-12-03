@@ -1,0 +1,2542 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "1082f07b-1338-4796-9e9a-4a3efd6563cb",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0293L02U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0293L02U03",
+    "seed_number": 293,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "he will meet his sister at the weekend",
+    "target_text": "Er wird seine Schwester am Wochenende treffen",
+    "target1_audio_id": "414bcd1f-01a8-434c-a43c-f31e41537d9c",
+    "target2_audio_id": "8cc72420-74a6-4ddf-ad98-9e777f0ac600",
+    "known_audio_id": "d5a97e3e-951b-480b-b89b-01903dc5a1ff",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0293L02U03",
+    "seed_number": 293,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "he will meet my sister at the weekend",
+    "target_text": "Er wird meine Schwester am Wochenende treffen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0300L02U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0300L02U10",
+    "seed_number": 300,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I don't want to seem unfriendly when I talk with people",
+    "target_text": "Ich will nicht unfreundlich wirken wenn ich mit Leuten spreche",
+    "target1_audio_id": "c997b88e-f915-4e38-91e0-876746e100c0",
+    "target2_audio_id": "f218845a-b662-43fc-b581-b67cd39dc2e0",
+    "known_audio_id": "c22126e0-d122-48bf-bb20-09a71f9da672",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0300L02U10",
+    "seed_number": 300,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I don't want to seem nervous",
+    "target_text": "Ich will nicht nervös wirken",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01B01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01B01",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "to watch",
+    "target_text": "schauen",
+    "target1_audio_id": "e4309563-2ad2-43ea-842f-3a68653d2d9a",
+    "target2_audio_id": "440f4b2f-26f3-4e3e-b781-578f739d3e91",
+    "known_audio_id": "14206b09-e80e-44b5-b9ab-52480e497a4c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01B01",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I want to watch all five games",
+    "target_text": "ich will alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01B02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01B02",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he said he couldn't watch",
+    "target_text": "er hat gesagt, er konnte nicht schauen",
+    "target1_audio_id": "67d95b76-a6aa-443d-b2b4-e8132c7d6111",
+    "target2_audio_id": "8180f1f0-e1d8-4ffb-9286-0d3c827d218c",
+    "known_audio_id": "9030ae15-d0d3-4e2b-82d1-670282c8bd8d",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01B02",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he couldn't watch all five games",
+    "target_text": "er konnte nicht alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01B03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01B03",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she said she couldn't watch",
+    "target_text": "sie hat gesagt, sie konnte nicht schauen",
+    "target1_audio_id": "ad1fd041-f35a-4490-abb4-518f1fcb2355",
+    "target2_audio_id": "fceb6a97-2747-42ea-8304-92c21ac0c9cb",
+    "known_audio_id": "baf461c0-fb51-4abd-a7cd-929c9d89e3bd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01B03",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she wants to watch all five games",
+    "target_text": "sie will alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01U01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01U01",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "yesterday he couldn't watch that",
+    "target_text": "gestern konnte er das nicht schauen",
+    "target1_audio_id": "1d068838-fd1d-41ea-8c39-7c870f184aa6",
+    "target2_audio_id": "ef2d9a6b-f9e4-4093-8e90-8bceb0a170de",
+    "known_audio_id": "13021133-bff8-49de-97d7-5efa38b1000e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01U01",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "yesterday he couldn't watch all five games",
+    "target_text": "gestern konnte er nicht alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01U02",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I would like to watch something",
+    "target_text": "ich möchte etwas schauen",
+    "target1_audio_id": "8017d3b9-3454-4358-9119-6d924624557b",
+    "target2_audio_id": "71b18da1-04df-4d08-9a74-2eeaf1883a35",
+    "known_audio_id": "234c80ca-8b62-4858-9953-b2898a08ec4d",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01U02",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "we want to watch all five games",
+    "target_text": "wir wollen alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01U03",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "do you want to watch something?",
+    "target_text": "willst du etwas schauen?",
+    "target1_audio_id": "4c53fb39-0294-4dcd-8450-373a8b00dbc3",
+    "target2_audio_id": "0cc8a377-0eea-44a1-853b-9c6765f5638d",
+    "known_audio_id": "112335ee-a8e1-438d-b0ca-9797338845ed",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01U03",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "can you watch all five games?",
+    "target_text": "kannst du alle fünf Spiele sehen?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01U04",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he has said that he wants to watch something",
+    "target_text": "er hat gesagt, dass er etwas schauen will",
+    "target1_audio_id": "df0c2ef1-2d31-4e7f-9a65-3b53ab6f60a9",
+    "target2_audio_id": "94e5ad27-7c8b-411f-aa98-1d5c0dc4a2ef",
+    "known_audio_id": "afca2d5e-79b4-433f-8b7a-ebb06ba9af6f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01U04",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he has said that he wants to watch all five games",
+    "target_text": "er hat gesagt, dass er alle fünf Spiele sehen will",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01U05",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think she wants to watch this",
+    "target_text": "ich denke, dass sie das schauen will",
+    "target1_audio_id": "81c12a22-1b6a-421d-8f71-dce26f896a75",
+    "target2_audio_id": "0a79091a-bf57-4dd8-b06e-9e177e91ee9b",
+    "known_audio_id": "e0781286-38c9-41ee-824d-5540fd3dda1d",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01U05",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think she wants to watch all five games",
+    "target_text": "ich denke, dass sie alle fünf Spiele sehen will",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L01U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L01U06",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "last week I couldn't watch this",
+    "target_text": "letzte Woche konnte ich das nicht schauen",
+    "target1_audio_id": "84822312-ccf2-469b-88cc-3b184ed1d819",
+    "target2_audio_id": "b084e4ab-c0f3-49af-b685-053fe257b02b",
+    "known_audio_id": "24bb38c5-72d8-4d10-92c6-2238668bba5e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L01U06",
+    "seed_number": 313,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "last week she couldn't watch all five games",
+    "target_text": "letzte Woche konnte sie nicht alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L02B02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L02B02",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "he said he couldn't watch all five games",
+    "target_text": "er hat gesagt, er konnte nicht alle fünf Spiele schauen",
+    "target1_audio_id": "08b5eec7-c54c-456c-b743-ec4f94760321",
+    "target2_audio_id": "ecd58879-bee6-4a14-8492-f5bd05725b32",
+    "known_audio_id": "236cb96f-2157-4887-8971-33be906e7caa",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L02B02",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "he said he couldn't watch all five games",
+    "target_text": "er hat gesagt, er konnte nicht alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "236cb96f-2157-4887-8971-33be906e7caa",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L02B03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L02B03",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "she said she couldn't watch all five games",
+    "target_text": "sie hat gesagt, sie konnte nicht alle fünf Spiele schauen",
+    "target1_audio_id": "6c44d3d8-9231-430d-8b6f-557a95a71b2f",
+    "target2_audio_id": "48846e06-f488-4635-8c0e-86b4e4895162",
+    "known_audio_id": "977e7aff-ee28-49c0-95ef-9bc3d23feb16",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L02B03",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "she said she couldn't watch all five games",
+    "target_text": "sie hat gesagt, sie konnte nicht alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "977e7aff-ee28-49c0-95ef-9bc3d23feb16",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L02U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L02U02",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I would like to watch all five games",
+    "target_text": "ich möchte alle fünf Spiele schauen",
+    "target1_audio_id": "ecdb2a4f-1f87-4298-a552-9868bb854074",
+    "target2_audio_id": "ffd612bf-f61c-431d-b4fc-c63815acc2c2",
+    "known_audio_id": "3a1833c7-b3a2-49b4-b8b3-8ace46436aa5",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L02U02",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I would like to watch all five games",
+    "target_text": "ich möchte alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "3a1833c7-b3a2-49b4-b8b3-8ace46436aa5",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L02U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L02U03",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "do you want to watch all five games?",
+    "target_text": "willst du alle fünf Spiele schauen?",
+    "target1_audio_id": "ac5e3913-f9b1-4935-a2d1-bf04615c5404",
+    "target2_audio_id": "2d8855f1-3cdc-48c5-884d-eb5585d2cf27",
+    "known_audio_id": "74a55364-a8a0-4dc5-ad96-2554033fa85f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L02U03",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "do you want to watch all five games?",
+    "target_text": "willst du alle fünf Spiele sehen?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "74a55364-a8a0-4dc5-ad96-2554033fa85f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L02U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L02U04",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "yesterday she couldn't watch all five games",
+    "target_text": "gestern konnte sie nicht alle fünf Spiele schauen",
+    "target1_audio_id": "92ccda9d-3e77-42d3-9d93-d300085f4cd5",
+    "target2_audio_id": "ab41a6bf-9f13-4210-8b68-3720b2d5925c",
+    "known_audio_id": "9a4fa9e5-1bf4-4eff-a72d-be91d9400fc1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L02U04",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "yesterday she couldn't watch all five games",
+    "target_text": "gestern konnte sie nicht alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "9a4fa9e5-1bf4-4eff-a72d-be91d9400fc1",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L02U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L02U05",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I think he wants to watch all five games",
+    "target_text": "ich denke, dass er alle fünf Spiele schauen will",
+    "target1_audio_id": "bcb60cbd-7a11-421e-9f4a-220bb99f81e3",
+    "target2_audio_id": "571a6f2b-2a87-41a5-879d-92bc53176556",
+    "known_audio_id": "bb1788fa-88a9-4f77-995d-f1d07e80665e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L02U05",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I think he wants to watch all five games",
+    "target_text": "ich denke, dass er alle fünf Spiele sehen will",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "bb1788fa-88a9-4f77-995d-f1d07e80665e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0313L02U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0313L02U06",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "last week I couldn't watch all five games",
+    "target_text": "letzte Woche konnte ich nicht alle fünf Spiele schauen",
+    "target1_audio_id": "714f689a-0cb3-46f8-967a-43f29c4446df",
+    "target2_audio_id": "0e55dc7f-e0cd-40df-a3af-0e32a7d2db99",
+    "known_audio_id": "7cd397f1-8ff5-4e3b-ab41-445f1395ee87",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0313L02U06",
+    "seed_number": 313,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "last week I couldn't watch all five games",
+    "target_text": "letzte Woche konnte ich nicht alle fünf Spiele sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "7cd397f1-8ff5-4e3b-ab41-445f1395ee87",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0315L01U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0315L01U05",
+    "seed_number": 315,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he wants to afford something good",
+    "target_text": "er will sich etwas Gutes leisten",
+    "target1_audio_id": "e5ca10fd-c118-4607-98d5-f5830fd693b2",
+    "target2_audio_id": "f5c7a392-5d7b-436c-8a5a-f81fe7832eff",
+    "known_audio_id": "d1ed63c6-c492-4ad7-946c-8f13f336120c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0315L01U05",
+    "seed_number": 315,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he can't afford that today",
+    "target_text": "er kann sich das heute nicht leisten",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0316L04U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0316L04U03",
+    "seed_number": 316,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "I think he wants to watch all five games on Monday",
+    "target_text": "ich denke, dass er am Montag alle fünf Spiele schauen will",
+    "target1_audio_id": "e8a95d81-e8d8-4c69-8462-10bcb7cb0c8d",
+    "target2_audio_id": "0b6c59a6-8471-4013-85ee-af604581a69c",
+    "known_audio_id": "72f46bae-cb4b-4115-a26e-2c04b773256c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0316L04U03",
+    "seed_number": 316,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "I think he wants to watch all five games on Monday",
+    "target_text": "ich denke, dass er am Montag alle fünf Spiele sehen will",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "72f46bae-cb4b-4115-a26e-2c04b773256c",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0318L01U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0318L01U06",
+    "seed_number": 318,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he has said that he could not watch all five games this time",
+    "target_text": "er hat gesagt, dass er diesmal nicht alle fünf Spiele schauen konnte",
+    "target1_audio_id": "aaade5e6-41f1-40f4-9fc8-2fab563d994d",
+    "target2_audio_id": "a3314664-fee8-4e3e-96ef-d9c7a9998e0a",
+    "known_audio_id": "7b4f61a0-e3a6-4a5a-af79-0fe24c16adbe",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0318L01U06",
+    "seed_number": 318,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "he has said that he could not watch all five games this time",
+    "target_text": "er hat gesagt, dass er diesmal nicht alle fünf Spiele sehen konnte",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "7b4f61a0-e3a6-4a5a-af79-0fe24c16adbe",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0379L01U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0379L01U04",
+    "seed_number": 379,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I thought it was luck that she was there",
+    "target_text": "ich dachte, dass es Glück war, dass sie dort war",
+    "target1_audio_id": "17a01c2a-c22c-4789-b260-6b2f414479f5",
+    "target2_audio_id": "e0f07118-e79f-4855-a910-51ee59a09721",
+    "known_audio_id": "9a016abf-fa18-4f44-b31b-ffdb93a4e97e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0379L01U04",
+    "seed_number": 379,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I thought it was luck that she was there",
+    "target_text": "ich dachte, dass es Glück war, dass sie da war",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "9a016abf-fa18-4f44-b31b-ffdb93a4e97e",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0399L02U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0399L02U02",
+    "seed_number": 399,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I think we need to not lose hope",
+    "target_text": "ich denke, dass wir die Hoffnung nicht verlieren dürfen",
+    "target1_audio_id": "8336ca5f-8cd6-4436-9a9f-931a56614bd3",
+    "target2_audio_id": "ae2f5cc9-862b-488b-9bd6-465996a9bd1c",
+    "known_audio_id": "dba08e67-05b7-4521-9910-60e683606a01",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0399L02U02",
+    "seed_number": 399,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I think she does not want to lose hope",
+    "target_text": "ich denke, dass sie die Hoffnung nicht verlieren will",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0399L02U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0399L02U04",
+    "seed_number": 399,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I thought we had to not lose hope",
+    "target_text": "ich dachte, dass wir die Hoffnung nicht verlieren durften",
+    "target1_audio_id": "dfe7abb8-0ff7-409e-b7da-52b26ec04ee9",
+    "target2_audio_id": "fe893c02-ebb5-41cf-996d-1406bfb4a643",
+    "known_audio_id": "b62fc661-48c6-4a09-a4e5-ca63ea5bfbc3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0399L02U04",
+    "seed_number": 399,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I knew she did not want to lose hope",
+    "target_text": "ich wusste, dass sie die Hoffnung nicht verlieren wollte",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0419L01U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0419L01U03",
+    "seed_number": 419,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I thought the people would like them",
+    "target_text": "ich dachte, dass die Leute sie mögen würden",
+    "target1_audio_id": "63f4249b-0c4b-4971-8c82-5c8c955b5900",
+    "target2_audio_id": "1b0e03d6-8c61-415f-88a8-1d81b5c77de0",
+    "known_audio_id": "0455960d-4593-429c-9263-31bc49fd124d",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0419L01U03",
+    "seed_number": 419,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I hope the people like them",
+    "target_text": "ich hoffe, dass die Leute sie mögen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0419L01U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0419L01U04",
+    "seed_number": 419,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she told me the people would like them",
+    "target_text": "sie hat mir gesagt, dass die Leute sie mögen würden",
+    "target1_audio_id": "42aadcba-8980-415c-83a7-fb951de92286",
+    "target2_audio_id": "561f111a-8612-410d-a556-a16d97ea36b2",
+    "known_audio_id": "c640d84f-5814-4d31-8dae-dba633d56874",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0419L01U04",
+    "seed_number": 419,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she told me the people like them",
+    "target_text": "sie hat mir gesagt, dass die Leute sie mögen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0419L01U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0419L01U06",
+    "seed_number": 419,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I knew the people would like them",
+    "target_text": "ich wusste, dass die Leute sie mögen würden",
+    "target1_audio_id": "e32e7e18-3216-4690-a516-f82da373323a",
+    "target2_audio_id": "0d86091d-1b47-4e00-be3e-26618913fcfe",
+    "known_audio_id": "51a23f7d-081b-47e2-a7db-0418cb7214b8",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0419L01U06",
+    "seed_number": 419,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I know the people like them",
+    "target_text": "ich weiß, dass die Leute sie mögen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0424L01U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0424L01U02",
+    "seed_number": 424,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I thought we had to not waste time",
+    "target_text": "ich dachte, dass wir keine Zeit verschwenden durften",
+    "target1_audio_id": "cee52be6-b4dc-4a20-803b-8afb47109a40",
+    "target2_audio_id": "8e2cda38-c939-42ab-9855-a0c37741c9d8",
+    "known_audio_id": "a74239d5-3db0-4add-bbb8-ea298d58e538",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0424L01U02",
+    "seed_number": 424,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I thought we should not waste time",
+    "target_text": "ich dachte, dass wir keine Zeit verschwenden sollten",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0424L01U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0424L01U04",
+    "seed_number": 424,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I knew we had to not waste time",
+    "target_text": "ich wusste, dass wir keine Zeit verschwenden durften",
+    "target1_audio_id": "d903541c-5e4d-4b3f-ac22-1f5f3d4c5671",
+    "target2_audio_id": "8312986d-b22d-4351-b4d2-c1b59d6a96c8",
+    "known_audio_id": "1dd1136d-cca1-465f-b96d-892cdad341f9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0424L01U04",
+    "seed_number": 424,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I knew we should not waste time",
+    "target_text": "ich wusste, dass wir keine Zeit verschwenden sollten",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0424L03U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0424L03U03",
+    "seed_number": 424,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I thought we did not have to waste the time of everyone",
+    "target_text": "ich dachte, dass wir die Zeit von allen nicht verschwenden mussten",
+    "target1_audio_id": "f3cf4abf-08bc-408b-afc1-065fd66f4b3c",
+    "target2_audio_id": "1b6c8b89-634d-4149-8c5b-01b0a62bde0e",
+    "known_audio_id": "0b2e7b82-37eb-4c4c-aef8-9996e36c2f40",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0424L03U03",
+    "seed_number": 424,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "we should not waste everyone's time",
+    "target_text": "wir sollten die Zeit von allen nicht verschwenden",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 30,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0434L02U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0434L02U05",
+    "seed_number": 434,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I think all thought the number of students was important",
+    "target_text": "ich denke, dass alle dachten, dass die Zahl der Studenten wichtig war",
+    "target1_audio_id": "a771bd0e-9f1f-4576-9823-c3686b118452",
+    "target2_audio_id": "dff7e59f-5ecd-43c1-b78d-641317f9f6fc",
+    "known_audio_id": "1f92f4e4-b0e6-4383-af69-4a496b4bf076",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0434L02U05",
+    "seed_number": 434,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "she said the number of students is important",
+    "target_text": "sie hat gesagt, dass die Zahl der Studenten wichtig ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 31,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0441L01U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0441L01U05",
+    "seed_number": 441,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think all thought that was an approach",
+    "target_text": "ich denke, dass alle dachten, dass das ein Ansatz war",
+    "target1_audio_id": "1f69d0bc-349c-4c28-b845-10542cb9fba6",
+    "target2_audio_id": "e6903771-f428-4105-9139-fe24b8ee1d5c",
+    "known_audio_id": "fc97893a-f25c-4443-9320-c18bcd9241d1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0441L01U05",
+    "seed_number": 441,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I believe that is an approach",
+    "target_text": "ich glaube, dass das ein Ansatz ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 32,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0454L03B03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0454L03B03",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "they were there at about six",
+    "target_text": "sie waren gegen sechs dort",
+    "target1_audio_id": "e0554696-e360-47a0-a537-900694ba41fe",
+    "target2_audio_id": "cefc9f56-c8b8-4f59-a8df-7085c3df097c",
+    "known_audio_id": "27d0854e-2ad4-4c75-a002-37cab0839c9f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0454L03B03",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "they were there at about six",
+    "target_text": "sie waren gegen sechs da",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "27d0854e-2ad4-4c75-a002-37cab0839c9f",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 33,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0454L03U01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0454L03U01",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I think they were there at about six",
+    "target_text": "ich denke, dass sie gegen sechs dort waren",
+    "target1_audio_id": "b7c6e573-4dba-421d-844a-1fb488d809e1",
+    "target2_audio_id": "fd6f7d65-d0ab-45eb-a497-d4821e60e667",
+    "known_audio_id": "8e6dc8bd-3be6-48e6-99a7-7c8222af1c63",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0454L03U01",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I think they were there at about six",
+    "target_text": "ich denke, dass sie gegen sechs da waren",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "8e6dc8bd-3be6-48e6-99a7-7c8222af1c63",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 34,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0454L03U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0454L03U02",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I thought they were there at about six",
+    "target_text": "ich dachte, dass sie gegen sechs dort waren",
+    "target1_audio_id": "6de8be16-f89a-4d79-8c4a-bbb85f4b10f6",
+    "target2_audio_id": "fdf49573-faa0-4029-892e-2e5d701b33cc",
+    "known_audio_id": "5fc4abc3-d561-4a31-ba38-d10923189280",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0454L03U02",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I thought they were there at about six",
+    "target_text": "ich dachte, dass sie gegen sechs da waren",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "5fc4abc3-d561-4a31-ba38-d10923189280",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 35,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0454L03U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0454L03U03",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "she told me they were there at about six",
+    "target_text": "sie hat mir gesagt, dass sie gegen sechs dort waren",
+    "target1_audio_id": "d998860d-0ca7-4318-92bc-7c168d999a61",
+    "target2_audio_id": "4fdf8d8f-8abe-4bbd-b041-e14dc146a28a",
+    "known_audio_id": "1145deda-37a8-4c5e-a0b8-24186bab91ed",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0454L03U03",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "she told me they were there at about six",
+    "target_text": "sie hat mir gesagt, dass sie gegen sechs da waren",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "1145deda-37a8-4c5e-a0b8-24186bab91ed",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 36,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0454L03U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0454L03U04",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I believe they were there at about six",
+    "target_text": "ich glaube, dass sie gegen sechs dort waren",
+    "target1_audio_id": "fb892c93-c24a-41bf-875e-7e32fdb1373c",
+    "target2_audio_id": "972142be-079a-4319-be34-b0661e36eec8",
+    "known_audio_id": "d4de277a-7f83-43b9-b4c9-7fff58c8aaeb",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0454L03U04",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I believe they were there at about six",
+    "target_text": "ich glaube, dass sie gegen sechs da waren",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "d4de277a-7f83-43b9-b4c9-7fff58c8aaeb",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 37,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0454L03U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0454L03U05",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "please could they be there at about six",
+    "target_text": "bitte könnten sie gegen sechs dort sein",
+    "target1_audio_id": "0eed3be9-8de0-4acd-89c3-0fa20560019d",
+    "target2_audio_id": "4becf3ef-a161-41b2-b545-636990695652",
+    "known_audio_id": "641a2289-0b56-4719-9b72-5934ef6fd375",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0454L03U05",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "please could they be there at about six",
+    "target_text": "bitte könnten sie gegen sechs da sein",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "641a2289-0b56-4719-9b72-5934ef6fd375",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 38,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0454L03U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0454L03U06",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I knew they were there at about six",
+    "target_text": "ich wusste, dass sie gegen sechs dort waren",
+    "target1_audio_id": "986ee710-07aa-4b44-8213-3aa18831cbca",
+    "target2_audio_id": "fa135855-6a14-464f-a61a-0a81c7836b04",
+    "known_audio_id": "5f44aac9-6b28-442d-91e0-df53326d17c7",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0454L03U06",
+    "seed_number": 454,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I knew they were there at about six",
+    "target_text": "ich wusste, dass sie gegen sechs da waren",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "5f44aac9-6b28-442d-91e0-df53326d17c7",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 39,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0463L01B03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0463L01B03",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "this is mine",
+    "target_text": "das ist meins",
+    "target1_audio_id": "558833d1-ba0d-4eb2-9d8b-44ab307d19aa",
+    "target2_audio_id": "ad04373d-9b8b-4421-9eaa-b147c0e7e85d",
+    "known_audio_id": "4ecc3bc0-5fd1-43a4-af88-60eb90562414",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0463L01B03",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "this is my sister",
+    "target_text": "das ist meine Schwester",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 40,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0463L01U01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0463L01U01",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think that is mine",
+    "target_text": "ich denke, dass das meins ist",
+    "target1_audio_id": "a2dc62d5-14e9-4a25-813a-62a9c3c885f8",
+    "target2_audio_id": "d5f052cb-5916-4113-8fda-b11c47b327b8",
+    "known_audio_id": "cc390dfe-72a0-4a50-acc1-2187809972c8",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0463L01U01",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think that is my sister",
+    "target_text": "ich denke, dass das meine Schwester ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 41,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0463L01U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0463L01U02",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I thought that was mine",
+    "target_text": "ich dachte, dass das meins war",
+    "target1_audio_id": "c7b1aa0f-4bb3-467e-99d6-2f5970226315",
+    "target2_audio_id": "ed7c8bfe-65a1-4a1c-8364-ffff1c8e2867",
+    "known_audio_id": "aa4e7862-d726-4db4-b5d6-4690b0a4e34e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0463L01U02",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I thought that was my mother",
+    "target_text": "ich dachte, dass das meine Mutter war",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 42,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0463L01U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0463L01U03",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I believe that is mine",
+    "target_text": "ich glaube, dass das meins ist",
+    "target1_audio_id": "d647b57d-be0f-4a36-bf00-e67ed1f7a539",
+    "target2_audio_id": "2a7f7752-88a7-4230-8edc-08432de33343",
+    "known_audio_id": "838abb6a-e2ce-495c-a300-39531ed376d3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0463L01U03",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I believe that is my answer",
+    "target_text": "ich glaube, dass das meine Antwort ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 43,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0463L01U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0463L01U04",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I want to know if that is mine",
+    "target_text": "ich will wissen, ob das meins ist",
+    "target1_audio_id": "1de4bcb5-bc08-47e8-9d52-7d01c3f9ae82",
+    "target2_audio_id": "7f500553-6b49-402e-8fdd-b2eb1561c754",
+    "known_audio_id": "32974477-0cfe-48fa-9a98-505c1d5bde57",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0463L01U04",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I want to know if that is my friend",
+    "target_text": "ich will wissen, ob das meine Freundin ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 44,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0463L01U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0463L01U05",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think everything that is mine is important",
+    "target_text": "ich denke, dass alles, was meins ist, wichtig ist",
+    "target1_audio_id": "43840c8f-2913-4663-b65b-14dae2ca6f81",
+    "target2_audio_id": "3be94ff2-d10d-43ef-baa3-578f44a14003",
+    "known_audio_id": "1fbc6988-6524-40d1-af23-ca34ad5a2292",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0463L01U05",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I think my work is important",
+    "target_text": "ich denke, dass meine Arbeit wichtig ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 45,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0463L01U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0463L01U06",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I knew that was mine",
+    "target_text": "ich wusste, dass das meins war",
+    "target1_audio_id": "0abc5c03-b4fb-4c39-982b-d1fde8d65693",
+    "target2_audio_id": "975214aa-d35b-4259-8657-76102bc1058d",
+    "known_audio_id": "31e10822-9b60-4e3c-a5fa-fab0ba09d570",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0463L01U06",
+    "seed_number": 463,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I knew that was my friend",
+    "target_text": "ich wusste, dass das meine Freundin war",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 46,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0486L02U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0486L02U04",
+    "seed_number": 486,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I want to look into your eyes",
+    "target_text": "ich will in deine Augen schauen",
+    "target1_audio_id": "ec554c11-0db0-4ff1-82e7-071175adf6ec",
+    "target2_audio_id": "e275e294-bc54-4216-8007-ccb6cf79edc5",
+    "known_audio_id": "f5756345-8510-4f1c-9f38-ed3fb90b027e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0486L02U04",
+    "seed_number": 486,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I like your eyes",
+    "target_text": "ich mag deine Augen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 47,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0500L01U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0500L01U02",
+    "seed_number": 500,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I want to stand between you",
+    "target_text": "ich will zwischen euch stehen",
+    "target1_audio_id": "5ee6094f-3a77-430f-a51b-f35698a17951",
+    "target2_audio_id": "bc3ec2af-f881-4a9d-9187-da3369124758",
+    "known_audio_id": "e81dfca9-541f-419d-86e9-a9321828ad10",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0500L01U02",
+    "seed_number": 500,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "there is nothing between them",
+    "target_text": "da ist nichts zwischen ihnen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 48,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0522L05B02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0522L05B02",
+    "seed_number": 522,
+    "lego_index": 5,
+    "lego_id": null,
+    "known_text": "they agreed",
+    "target_text": "sie haben sich geeinigt",
+    "target1_audio_id": "0813c6cb-6b62-476b-bac7-b78857c9b6c8",
+    "target2_audio_id": "0d04b9ca-66e3-43d7-94e2-21d8db86f79f",
+    "known_audio_id": "b0235b0f-1f51-47ff-a7c0-851b29d31991",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0522L05B02",
+    "seed_number": 522,
+    "lego_index": 5,
+    "lego_id": null,
+    "known_text": "they want to agree",
+    "target_text": "sie wollen sich einigen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 49,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0527L03B01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0527L03B01",
+    "seed_number": 527,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "she is funny",
+    "target_text": "sie ist lustig",
+    "target1_audio_id": "e8c83cfb-054f-49b9-9f8c-fe254ba5f2f1",
+    "target2_audio_id": "411ac443-6885-4ba9-bb8f-4213c31a181f",
+    "known_audio_id": "4d78e229-7a3f-4f61-885f-e01426a9732f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0527L03B01",
+    "seed_number": 527,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "the funny story",
+    "target_text": "die lustige Geschichte",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 50,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0529L03U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0529L03U02",
+    "seed_number": 529,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "you all want that",
+    "target_text": "ihr alle wollt das",
+    "target1_audio_id": "65c026a4-b3d8-447c-bab0-25f22968dd52",
+    "target2_audio_id": "b637aea3-0446-4324-aa1d-f021d306fad0",
+    "known_audio_id": "8f20e8da-c735-4ab1-92a0-c082601682b8",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0529L03U02",
+    "seed_number": 529,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "you all try it now",
+    "target_text": "ihr alle versucht es jetzt",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 51,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0529L03U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0529L03U03",
+    "seed_number": 529,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "you all can raise them",
+    "target_text": "ihr könnt alle die Hände heben",
+    "target1_audio_id": "309c0deb-313c-439a-b0d2-4cc5abff5e6d",
+    "target2_audio_id": "a5cee63e-fca9-4eb4-ae88-f105704cce1e",
+    "known_audio_id": "a987dd1b-76d9-4411-8e6e-71f4f3f1d14f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0529L03U03",
+    "seed_number": 529,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "you all try that today",
+    "target_text": "ihr alle versucht das heute",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 52,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0529L03U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0529L03U05",
+    "seed_number": 529,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "you all find it",
+    "target_text": "ihr alle findet das",
+    "target1_audio_id": "ec2982ae-eb55-4d48-8599-8a65d756d53e",
+    "target2_audio_id": "f3ad9860-d9c9-4c5e-a6b1-0d5421302604",
+    "known_audio_id": "23de8606-3ae6-4eab-b0b6-1561d75a35bd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0529L03U05",
+    "seed_number": 529,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "you all do it here",
+    "target_text": "ihr macht das alle hier",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 53,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0529L03U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0529L03U06",
+    "seed_number": 529,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "you all want to do that",
+    "target_text": "ihr alle wollt das machen",
+    "target1_audio_id": "8d04a1b7-c887-4349-88db-10b3b3b5a545",
+    "target2_audio_id": "2e086f84-de73-4f5d-a137-8c760cae447e",
+    "known_audio_id": "15c53c2a-54ea-41a8-af6a-8c797fc6e6af",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0529L03U06",
+    "seed_number": 529,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "you all do that today",
+    "target_text": "ihr macht das alle heute",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 54,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0535L03B02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0535L03B02",
+    "seed_number": 535,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "she chose the wrong one",
+    "target_text": "sie hat den falschen gewählt",
+    "target1_audio_id": "219c7cff-84d7-4a5c-8aa1-2188f870614c",
+    "target2_audio_id": "832cdb5a-704c-4db8-85af-cd1985abaa38",
+    "known_audio_id": "9499afc5-b8dd-415b-a49f-aee6a608c381",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0535L03B02",
+    "seed_number": 535,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "she has the wrong one",
+    "target_text": "sie hat den falschen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 55,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0575L01U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0575L01U05",
+    "seed_number": 575,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "she also finds it upsetting",
+    "target_text": "sie findet es auch beunruhigend",
+    "target1_audio_id": "c9bdfd1f-4baa-47f6-898c-bb3a777522ff",
+    "target2_audio_id": "e26595f8-4a60-4734-87d7-51e4e2dfdf3b",
+    "known_audio_id": "74c3e0af-e988-454a-9166-8a63edb0e63f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0575L01U05",
+    "seed_number": 575,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "it is also upsetting",
+    "target_text": "es ist auch beunruhigend",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 56,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0629L01U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0629L01U08",
+    "seed_number": 629,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I like to look out of my bedroom window",
+    "target_text": "ich mag es, aus meinem Schlafzimmerfenster zu schauen",
+    "target1_audio_id": "fe0af58e-074b-46a0-912d-cfaa2bda7d9a",
+    "target2_audio_id": "df71fee5-3a04-481e-a610-002472cc2cc4",
+    "known_audio_id": "723765dc-be3f-4557-add7-07793ec0ab0b",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0629L01U08",
+    "seed_number": 629,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I like it here",
+    "target_text": "ich mag es hier",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0629L01U08",
+   "set": {
+    "known_text": "I like to look out of my bedroom window",
+    "target_text": "ich mag es, aus meinem Schlafzimmerfenster zu schauen",
+    "known_audio_id": "723765dc-be3f-4557-add7-07793ec0ab0b",
+    "target1_audio_id": "fe0af58e-074b-46a0-912d-cfaa2bda7d9a",
+    "target2_audio_id": "df71fee5-3a04-481e-a610-002472cc2cc4"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0575L01U05",
+   "set": {
+    "known_text": "she also finds it upsetting",
+    "target_text": "sie findet es auch beunruhigend",
+    "known_audio_id": "74c3e0af-e988-454a-9166-8a63edb0e63f",
+    "target1_audio_id": "c9bdfd1f-4baa-47f6-898c-bb3a777522ff",
+    "target2_audio_id": "e26595f8-4a60-4734-87d7-51e4e2dfdf3b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0535L03B02",
+   "set": {
+    "known_text": "she chose the wrong one",
+    "target_text": "sie hat den falschen gewählt",
+    "known_audio_id": "9499afc5-b8dd-415b-a49f-aee6a608c381",
+    "target1_audio_id": "219c7cff-84d7-4a5c-8aa1-2188f870614c",
+    "target2_audio_id": "832cdb5a-704c-4db8-85af-cd1985abaa38"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0529L03U06",
+   "set": {
+    "known_text": "you all want to do that",
+    "target_text": "ihr alle wollt das machen",
+    "known_audio_id": "15c53c2a-54ea-41a8-af6a-8c797fc6e6af",
+    "target1_audio_id": "8d04a1b7-c887-4349-88db-10b3b3b5a545",
+    "target2_audio_id": "2e086f84-de73-4f5d-a137-8c760cae447e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0529L03U05",
+   "set": {
+    "known_text": "you all find it",
+    "target_text": "ihr alle findet das",
+    "known_audio_id": "23de8606-3ae6-4eab-b0b6-1561d75a35bd",
+    "target1_audio_id": "ec2982ae-eb55-4d48-8599-8a65d756d53e",
+    "target2_audio_id": "f3ad9860-d9c9-4c5e-a6b1-0d5421302604"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0529L03U03",
+   "set": {
+    "known_text": "you all can raise them",
+    "target_text": "ihr könnt alle die Hände heben",
+    "known_audio_id": "a987dd1b-76d9-4411-8e6e-71f4f3f1d14f",
+    "target1_audio_id": "309c0deb-313c-439a-b0d2-4cc5abff5e6d",
+    "target2_audio_id": "a5cee63e-fca9-4eb4-ae88-f105704cce1e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0529L03U02",
+   "set": {
+    "known_text": "you all want that",
+    "target_text": "ihr alle wollt das",
+    "known_audio_id": "8f20e8da-c735-4ab1-92a0-c082601682b8",
+    "target1_audio_id": "65c026a4-b3d8-447c-bab0-25f22968dd52",
+    "target2_audio_id": "b637aea3-0446-4324-aa1d-f021d306fad0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0527L03B01",
+   "set": {
+    "known_text": "she is funny",
+    "target_text": "sie ist lustig",
+    "known_audio_id": "4d78e229-7a3f-4f61-885f-e01426a9732f",
+    "target1_audio_id": "e8c83cfb-054f-49b9-9f8c-fe254ba5f2f1",
+    "target2_audio_id": "411ac443-6885-4ba9-bb8f-4213c31a181f"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0522L05B02",
+   "set": {
+    "known_text": "they agreed",
+    "target_text": "sie haben sich geeinigt",
+    "known_audio_id": "b0235b0f-1f51-47ff-a7c0-851b29d31991",
+    "target1_audio_id": "0813c6cb-6b62-476b-bac7-b78857c9b6c8",
+    "target2_audio_id": "0d04b9ca-66e3-43d7-94e2-21d8db86f79f"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0500L01U02",
+   "set": {
+    "known_text": "I want to stand between you",
+    "target_text": "ich will zwischen euch stehen",
+    "known_audio_id": "e81dfca9-541f-419d-86e9-a9321828ad10",
+    "target1_audio_id": "5ee6094f-3a77-430f-a51b-f35698a17951",
+    "target2_audio_id": "bc3ec2af-f881-4a9d-9187-da3369124758"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0486L02U04",
+   "set": {
+    "known_text": "I want to look into your eyes",
+    "target_text": "ich will in deine Augen schauen",
+    "known_audio_id": "f5756345-8510-4f1c-9f38-ed3fb90b027e",
+    "target1_audio_id": "ec554c11-0db0-4ff1-82e7-071175adf6ec",
+    "target2_audio_id": "e275e294-bc54-4216-8007-ccb6cf79edc5"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0463L01U06",
+   "set": {
+    "known_text": "I knew that was mine",
+    "target_text": "ich wusste, dass das meins war",
+    "known_audio_id": "31e10822-9b60-4e3c-a5fa-fab0ba09d570",
+    "target1_audio_id": "0abc5c03-b4fb-4c39-982b-d1fde8d65693",
+    "target2_audio_id": "975214aa-d35b-4259-8657-76102bc1058d"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0463L01U05",
+   "set": {
+    "known_text": "I think everything that is mine is important",
+    "target_text": "ich denke, dass alles, was meins ist, wichtig ist",
+    "known_audio_id": "1fbc6988-6524-40d1-af23-ca34ad5a2292",
+    "target1_audio_id": "43840c8f-2913-4663-b65b-14dae2ca6f81",
+    "target2_audio_id": "3be94ff2-d10d-43ef-baa3-578f44a14003"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0463L01U04",
+   "set": {
+    "known_text": "I want to know if that is mine",
+    "target_text": "ich will wissen, ob das meins ist",
+    "known_audio_id": "32974477-0cfe-48fa-9a98-505c1d5bde57",
+    "target1_audio_id": "1de4bcb5-bc08-47e8-9d52-7d01c3f9ae82",
+    "target2_audio_id": "7f500553-6b49-402e-8fdd-b2eb1561c754"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0463L01U03",
+   "set": {
+    "known_text": "I believe that is mine",
+    "target_text": "ich glaube, dass das meins ist",
+    "known_audio_id": "838abb6a-e2ce-495c-a300-39531ed376d3",
+    "target1_audio_id": "d647b57d-be0f-4a36-bf00-e67ed1f7a539",
+    "target2_audio_id": "2a7f7752-88a7-4230-8edc-08432de33343"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0463L01U02",
+   "set": {
+    "known_text": "I thought that was mine",
+    "target_text": "ich dachte, dass das meins war",
+    "known_audio_id": "aa4e7862-d726-4db4-b5d6-4690b0a4e34e",
+    "target1_audio_id": "c7b1aa0f-4bb3-467e-99d6-2f5970226315",
+    "target2_audio_id": "ed7c8bfe-65a1-4a1c-8364-ffff1c8e2867"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0463L01U01",
+   "set": {
+    "known_text": "I think that is mine",
+    "target_text": "ich denke, dass das meins ist",
+    "known_audio_id": "cc390dfe-72a0-4a50-acc1-2187809972c8",
+    "target1_audio_id": "a2dc62d5-14e9-4a25-813a-62a9c3c885f8",
+    "target2_audio_id": "d5f052cb-5916-4113-8fda-b11c47b327b8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0463L01B03",
+   "set": {
+    "known_text": "this is mine",
+    "target_text": "das ist meins",
+    "known_audio_id": "4ecc3bc0-5fd1-43a4-af88-60eb90562414",
+    "target1_audio_id": "558833d1-ba0d-4eb2-9d8b-44ab307d19aa",
+    "target2_audio_id": "ad04373d-9b8b-4421-9eaa-b147c0e7e85d"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0454L03U06",
+   "set": {
+    "target_text": "ich wusste, dass sie gegen sechs dort waren",
+    "target1_audio_id": "986ee710-07aa-4b44-8213-3aa18831cbca",
+    "target2_audio_id": "fa135855-6a14-464f-a61a-0a81c7836b04"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0454L03U05",
+   "set": {
+    "target_text": "bitte könnten sie gegen sechs dort sein",
+    "target1_audio_id": "0eed3be9-8de0-4acd-89c3-0fa20560019d",
+    "target2_audio_id": "4becf3ef-a161-41b2-b545-636990695652"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0454L03U04",
+   "set": {
+    "target_text": "ich glaube, dass sie gegen sechs dort waren",
+    "target1_audio_id": "fb892c93-c24a-41bf-875e-7e32fdb1373c",
+    "target2_audio_id": "972142be-079a-4319-be34-b0661e36eec8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0454L03U03",
+   "set": {
+    "target_text": "sie hat mir gesagt, dass sie gegen sechs dort waren",
+    "target1_audio_id": "d998860d-0ca7-4318-92bc-7c168d999a61",
+    "target2_audio_id": "4fdf8d8f-8abe-4bbd-b041-e14dc146a28a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0454L03U02",
+   "set": {
+    "target_text": "ich dachte, dass sie gegen sechs dort waren",
+    "target1_audio_id": "6de8be16-f89a-4d79-8c4a-bbb85f4b10f6",
+    "target2_audio_id": "fdf49573-faa0-4029-892e-2e5d701b33cc"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0454L03U01",
+   "set": {
+    "target_text": "ich denke, dass sie gegen sechs dort waren",
+    "target1_audio_id": "b7c6e573-4dba-421d-844a-1fb488d809e1",
+    "target2_audio_id": "fd6f7d65-d0ab-45eb-a497-d4821e60e667"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0454L03B03",
+   "set": {
+    "target_text": "sie waren gegen sechs dort",
+    "target1_audio_id": "e0554696-e360-47a0-a537-900694ba41fe",
+    "target2_audio_id": "cefc9f56-c8b8-4f59-a8df-7085c3df097c"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0441L01U05",
+   "set": {
+    "known_text": "I think all thought that was an approach",
+    "target_text": "ich denke, dass alle dachten, dass das ein Ansatz war",
+    "known_audio_id": "fc97893a-f25c-4443-9320-c18bcd9241d1",
+    "target1_audio_id": "1f69d0bc-349c-4c28-b845-10542cb9fba6",
+    "target2_audio_id": "e6903771-f428-4105-9139-fe24b8ee1d5c"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0434L02U05",
+   "set": {
+    "known_text": "I think all thought the number of students was important",
+    "target_text": "ich denke, dass alle dachten, dass die Zahl der Studenten wichtig war",
+    "known_audio_id": "1f92f4e4-b0e6-4383-af69-4a496b4bf076",
+    "target1_audio_id": "a771bd0e-9f1f-4576-9823-c3686b118452",
+    "target2_audio_id": "dff7e59f-5ecd-43c1-b78d-641317f9f6fc"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0424L03U03",
+   "set": {
+    "known_text": "I thought we did not have to waste the time of everyone",
+    "target_text": "ich dachte, dass wir die Zeit von allen nicht verschwenden mussten",
+    "known_audio_id": "0b2e7b82-37eb-4c4c-aef8-9996e36c2f40",
+    "target1_audio_id": "f3cf4abf-08bc-408b-afc1-065fd66f4b3c",
+    "target2_audio_id": "1b6c8b89-634d-4149-8c5b-01b0a62bde0e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0424L01U04",
+   "set": {
+    "known_text": "I knew we had to not waste time",
+    "target_text": "ich wusste, dass wir keine Zeit verschwenden durften",
+    "known_audio_id": "1dd1136d-cca1-465f-b96d-892cdad341f9",
+    "target1_audio_id": "d903541c-5e4d-4b3f-ac22-1f5f3d4c5671",
+    "target2_audio_id": "8312986d-b22d-4351-b4d2-c1b59d6a96c8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0424L01U02",
+   "set": {
+    "known_text": "I thought we had to not waste time",
+    "target_text": "ich dachte, dass wir keine Zeit verschwenden durften",
+    "known_audio_id": "a74239d5-3db0-4add-bbb8-ea298d58e538",
+    "target1_audio_id": "cee52be6-b4dc-4a20-803b-8afb47109a40",
+    "target2_audio_id": "8e2cda38-c939-42ab-9855-a0c37741c9d8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0419L01U06",
+   "set": {
+    "known_text": "I knew the people would like them",
+    "target_text": "ich wusste, dass die Leute sie mögen würden",
+    "known_audio_id": "51a23f7d-081b-47e2-a7db-0418cb7214b8",
+    "target1_audio_id": "e32e7e18-3216-4690-a516-f82da373323a",
+    "target2_audio_id": "0d86091d-1b47-4e00-be3e-26618913fcfe"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0419L01U04",
+   "set": {
+    "known_text": "she told me the people would like them",
+    "target_text": "sie hat mir gesagt, dass die Leute sie mögen würden",
+    "known_audio_id": "c640d84f-5814-4d31-8dae-dba633d56874",
+    "target1_audio_id": "42aadcba-8980-415c-83a7-fb951de92286",
+    "target2_audio_id": "561f111a-8612-410d-a556-a16d97ea36b2"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0419L01U03",
+   "set": {
+    "known_text": "I thought the people would like them",
+    "target_text": "ich dachte, dass die Leute sie mögen würden",
+    "known_audio_id": "0455960d-4593-429c-9263-31bc49fd124d",
+    "target1_audio_id": "63f4249b-0c4b-4971-8c82-5c8c955b5900",
+    "target2_audio_id": "1b0e03d6-8c61-415f-88a8-1d81b5c77de0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0399L02U04",
+   "set": {
+    "known_text": "I thought we had to not lose hope",
+    "target_text": "ich dachte, dass wir die Hoffnung nicht verlieren durften",
+    "known_audio_id": "b62fc661-48c6-4a09-a4e5-ca63ea5bfbc3",
+    "target1_audio_id": "dfe7abb8-0ff7-409e-b7da-52b26ec04ee9",
+    "target2_audio_id": "fe893c02-ebb5-41cf-996d-1406bfb4a643"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0399L02U02",
+   "set": {
+    "known_text": "I think we need to not lose hope",
+    "target_text": "ich denke, dass wir die Hoffnung nicht verlieren dürfen",
+    "known_audio_id": "dba08e67-05b7-4521-9910-60e683606a01",
+    "target1_audio_id": "8336ca5f-8cd6-4436-9a9f-931a56614bd3",
+    "target2_audio_id": "ae2f5cc9-862b-488b-9bd6-465996a9bd1c"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0379L01U04",
+   "set": {
+    "target_text": "ich dachte, dass es Glück war, dass sie dort war",
+    "target1_audio_id": "17a01c2a-c22c-4789-b260-6b2f414479f5",
+    "target2_audio_id": "e0f07118-e79f-4855-a910-51ee59a09721"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0318L01U06",
+   "set": {
+    "target_text": "er hat gesagt, dass er diesmal nicht alle fünf Spiele schauen konnte",
+    "target1_audio_id": "aaade5e6-41f1-40f4-9fc8-2fab563d994d",
+    "target2_audio_id": "a3314664-fee8-4e3e-96ef-d9c7a9998e0a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0316L04U03",
+   "set": {
+    "target_text": "ich denke, dass er am Montag alle fünf Spiele schauen will",
+    "target1_audio_id": "e8a95d81-e8d8-4c69-8462-10bcb7cb0c8d",
+    "target2_audio_id": "0b6c59a6-8471-4013-85ee-af604581a69c"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0315L01U05",
+   "set": {
+    "known_text": "he wants to afford something good",
+    "target_text": "er will sich etwas Gutes leisten",
+    "known_audio_id": "d1ed63c6-c492-4ad7-946c-8f13f336120c",
+    "target1_audio_id": "e5ca10fd-c118-4607-98d5-f5830fd693b2",
+    "target2_audio_id": "f5c7a392-5d7b-436c-8a5a-f81fe7832eff"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L02U06",
+   "set": {
+    "target_text": "letzte Woche konnte ich nicht alle fünf Spiele schauen",
+    "target1_audio_id": "714f689a-0cb3-46f8-967a-43f29c4446df",
+    "target2_audio_id": "0e55dc7f-e0cd-40df-a3af-0e32a7d2db99"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L02U05",
+   "set": {
+    "target_text": "ich denke, dass er alle fünf Spiele schauen will",
+    "target1_audio_id": "bcb60cbd-7a11-421e-9f4a-220bb99f81e3",
+    "target2_audio_id": "571a6f2b-2a87-41a5-879d-92bc53176556"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L02U04",
+   "set": {
+    "target_text": "gestern konnte sie nicht alle fünf Spiele schauen",
+    "target1_audio_id": "92ccda9d-3e77-42d3-9d93-d300085f4cd5",
+    "target2_audio_id": "ab41a6bf-9f13-4210-8b68-3720b2d5925c"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L02U03",
+   "set": {
+    "target_text": "willst du alle fünf Spiele schauen?",
+    "target1_audio_id": "ac5e3913-f9b1-4935-a2d1-bf04615c5404",
+    "target2_audio_id": "2d8855f1-3cdc-48c5-884d-eb5585d2cf27"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L02U02",
+   "set": {
+    "target_text": "ich möchte alle fünf Spiele schauen",
+    "target1_audio_id": "ecdb2a4f-1f87-4298-a552-9868bb854074",
+    "target2_audio_id": "ffd612bf-f61c-431d-b4fc-c63815acc2c2"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L02B03",
+   "set": {
+    "target_text": "sie hat gesagt, sie konnte nicht alle fünf Spiele schauen",
+    "target1_audio_id": "6c44d3d8-9231-430d-8b6f-557a95a71b2f",
+    "target2_audio_id": "48846e06-f488-4635-8c0e-86b4e4895162"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L02B02",
+   "set": {
+    "target_text": "er hat gesagt, er konnte nicht alle fünf Spiele schauen",
+    "target1_audio_id": "08b5eec7-c54c-456c-b743-ec4f94760321",
+    "target2_audio_id": "ecd58879-bee6-4a14-8492-f5bd05725b32"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01U06",
+   "set": {
+    "known_text": "last week I couldn't watch this",
+    "target_text": "letzte Woche konnte ich das nicht schauen",
+    "known_audio_id": "24bb38c5-72d8-4d10-92c6-2238668bba5e",
+    "target1_audio_id": "84822312-ccf2-469b-88cc-3b184ed1d819",
+    "target2_audio_id": "b084e4ab-c0f3-49af-b685-053fe257b02b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01U05",
+   "set": {
+    "known_text": "I think she wants to watch this",
+    "target_text": "ich denke, dass sie das schauen will",
+    "known_audio_id": "e0781286-38c9-41ee-824d-5540fd3dda1d",
+    "target1_audio_id": "81c12a22-1b6a-421d-8f71-dce26f896a75",
+    "target2_audio_id": "0a79091a-bf57-4dd8-b06e-9e177e91ee9b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01U04",
+   "set": {
+    "known_text": "he has said that he wants to watch something",
+    "target_text": "er hat gesagt, dass er etwas schauen will",
+    "known_audio_id": "afca2d5e-79b4-433f-8b7a-ebb06ba9af6f",
+    "target1_audio_id": "df0c2ef1-2d31-4e7f-9a65-3b53ab6f60a9",
+    "target2_audio_id": "94e5ad27-7c8b-411f-aa98-1d5c0dc4a2ef"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01U03",
+   "set": {
+    "known_text": "do you want to watch something?",
+    "target_text": "willst du etwas schauen?",
+    "known_audio_id": "112335ee-a8e1-438d-b0ca-9797338845ed",
+    "target1_audio_id": "4c53fb39-0294-4dcd-8450-373a8b00dbc3",
+    "target2_audio_id": "0cc8a377-0eea-44a1-853b-9c6765f5638d"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01U02",
+   "set": {
+    "known_text": "I would like to watch something",
+    "target_text": "ich möchte etwas schauen",
+    "known_audio_id": "234c80ca-8b62-4858-9953-b2898a08ec4d",
+    "target1_audio_id": "8017d3b9-3454-4358-9119-6d924624557b",
+    "target2_audio_id": "71b18da1-04df-4d08-9a74-2eeaf1883a35"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01U01",
+   "set": {
+    "known_text": "yesterday he couldn't watch that",
+    "target_text": "gestern konnte er das nicht schauen",
+    "known_audio_id": "13021133-bff8-49de-97d7-5efa38b1000e",
+    "target1_audio_id": "1d068838-fd1d-41ea-8c39-7c870f184aa6",
+    "target2_audio_id": "ef2d9a6b-f9e4-4093-8e90-8bceb0a170de"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01B03",
+   "set": {
+    "known_text": "she said she couldn't watch",
+    "target_text": "sie hat gesagt, sie konnte nicht schauen",
+    "known_audio_id": "baf461c0-fb51-4abd-a7cd-929c9d89e3bd",
+    "target1_audio_id": "ad1fd041-f35a-4490-abb4-518f1fcb2355",
+    "target2_audio_id": "fceb6a97-2747-42ea-8304-92c21ac0c9cb"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01B02",
+   "set": {
+    "known_text": "he said he couldn't watch",
+    "target_text": "er hat gesagt, er konnte nicht schauen",
+    "known_audio_id": "9030ae15-d0d3-4e2b-82d1-670282c8bd8d",
+    "target1_audio_id": "67d95b76-a6aa-443d-b2b4-e8132c7d6111",
+    "target2_audio_id": "8180f1f0-e1d8-4ffb-9286-0d3c827d218c"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0313L01B01",
+   "set": {
+    "known_text": "to watch",
+    "target_text": "schauen",
+    "known_audio_id": "14206b09-e80e-44b5-b9ab-52480e497a4c",
+    "target1_audio_id": "e4309563-2ad2-43ea-842f-3a68653d2d9a",
+    "target2_audio_id": "440f4b2f-26f3-4e3e-b781-578f739d3e91"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0300L02U10",
+   "set": {
+    "known_text": "I don't want to seem unfriendly when I talk with people",
+    "target_text": "Ich will nicht unfreundlich wirken wenn ich mit Leuten spreche",
+    "known_audio_id": "c22126e0-d122-48bf-bb20-09a71f9da672",
+    "target1_audio_id": "c997b88e-f915-4e38-91e0-876746e100c0",
+    "target2_audio_id": "f218845a-b662-43fc-b581-b67cd39dc2e0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0293L02U03",
+   "set": {
+    "known_text": "he will meet his sister at the weekend",
+    "target_text": "Er wird seine Schwester am Wochenende treffen",
+    "known_audio_id": "d5a97e3e-951b-480b-b89b-01903dc5a1ff",
+    "target1_audio_id": "414bcd1f-01a8-434c-a43c-f31e41537d9c",
+    "target2_audio_id": "8cc72420-74a6-4ddf-ad98-9e777f0ac600"
+   },
+   "restore": true
+  }
+ ],
+ "undo_file": "2026-12-03T10-44-27-155Z-1082f07b-1338-4796-9e9a-4a3efd6563cb.json"
+}

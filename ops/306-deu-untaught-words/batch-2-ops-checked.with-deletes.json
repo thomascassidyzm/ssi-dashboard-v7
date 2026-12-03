@@ -1,0 +1,856 @@
+[
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0293L02U03",
+  "set": {
+   "known_text": "he will meet my sister at the weekend",
+   "target_text": "Er wird meine Schwester am Wochenende treffen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "he will meet his sister at the weekend",
+   "target_text": "Er wird seine Schwester am Wochenende treffen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0300L02U10",
+  "set": {
+   "known_text": "I don't want to seem nervous",
+   "target_text": "Ich will nicht nervös wirken",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I don't want to seem unfriendly when I talk with people",
+   "target_text": "Ich will nicht unfreundlich wirken wenn ich mit Leuten spreche"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01B01",
+  "set": {
+   "known_text": "I want to watch all five games",
+   "target_text": "ich will alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "to watch",
+   "target_text": "schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01B02",
+  "set": {
+   "known_text": "he couldn't watch all five games",
+   "target_text": "er konnte nicht alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "he said he couldn't watch",
+   "target_text": "er hat gesagt, er konnte nicht schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01B03",
+  "set": {
+   "known_text": "she wants to watch all five games",
+   "target_text": "sie will alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "she said she couldn't watch",
+   "target_text": "sie hat gesagt, sie konnte nicht schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01U01",
+  "set": {
+   "known_text": "yesterday he couldn't watch all five games",
+   "target_text": "gestern konnte er nicht alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "yesterday he couldn't watch that",
+   "target_text": "gestern konnte er das nicht schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01U02",
+  "set": {
+   "known_text": "we want to watch all five games",
+   "target_text": "wir wollen alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I would like to watch something",
+   "target_text": "ich möchte etwas schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01U03",
+  "set": {
+   "known_text": "can you watch all five games?",
+   "target_text": "kannst du alle fünf Spiele sehen?",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "do you want to watch something?",
+   "target_text": "willst du etwas schauen?"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01U04",
+  "set": {
+   "known_text": "he has said that he wants to watch all five games",
+   "target_text": "er hat gesagt, dass er alle fünf Spiele sehen will",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "he has said that he wants to watch something",
+   "target_text": "er hat gesagt, dass er etwas schauen will"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01U05",
+  "set": {
+   "known_text": "I think she wants to watch all five games",
+   "target_text": "ich denke, dass sie alle fünf Spiele sehen will",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think she wants to watch this",
+   "target_text": "ich denke, dass sie das schauen will"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L01U06",
+  "set": {
+   "known_text": "last week she couldn't watch all five games",
+   "target_text": "letzte Woche konnte sie nicht alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "last week I couldn't watch this",
+   "target_text": "letzte Woche konnte ich das nicht schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L02B02",
+  "set": {
+   "known_text": "he said he couldn't watch all five games",
+   "target_text": "er hat gesagt, er konnte nicht alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "he said he couldn't watch all five games",
+   "target_text": "er hat gesagt, er konnte nicht alle fünf Spiele schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L02B03",
+  "set": {
+   "known_text": "she said she couldn't watch all five games",
+   "target_text": "sie hat gesagt, sie konnte nicht alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "she said she couldn't watch all five games",
+   "target_text": "sie hat gesagt, sie konnte nicht alle fünf Spiele schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L02U02",
+  "set": {
+   "known_text": "I would like to watch all five games",
+   "target_text": "ich möchte alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "I would like to watch all five games",
+   "target_text": "ich möchte alle fünf Spiele schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L02U03",
+  "set": {
+   "known_text": "do you want to watch all five games?",
+   "target_text": "willst du alle fünf Spiele sehen?",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "do you want to watch all five games?",
+   "target_text": "willst du alle fünf Spiele schauen?"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L02U04",
+  "set": {
+   "known_text": "yesterday she couldn't watch all five games",
+   "target_text": "gestern konnte sie nicht alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "yesterday she couldn't watch all five games",
+   "target_text": "gestern konnte sie nicht alle fünf Spiele schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L02U05",
+  "set": {
+   "known_text": "I think he wants to watch all five games",
+   "target_text": "ich denke, dass er alle fünf Spiele sehen will",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think he wants to watch all five games",
+   "target_text": "ich denke, dass er alle fünf Spiele schauen will"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0313L02U06",
+  "set": {
+   "known_text": "last week I couldn't watch all five games",
+   "target_text": "letzte Woche konnte ich nicht alle fünf Spiele sehen",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "last week I couldn't watch all five games",
+   "target_text": "letzte Woche konnte ich nicht alle fünf Spiele schauen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0315L01U05",
+  "set": {
+   "known_text": "he can't afford that today",
+   "target_text": "er kann sich das heute nicht leisten",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "he wants to afford something good",
+   "target_text": "er will sich etwas Gutes leisten"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0316L04U03",
+  "set": {
+   "known_text": "I think he wants to watch all five games on Monday",
+   "target_text": "ich denke, dass er am Montag alle fünf Spiele sehen will",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think he wants to watch all five games on Monday",
+   "target_text": "ich denke, dass er am Montag alle fünf Spiele schauen will"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0318L01U06",
+  "set": {
+   "known_text": "he has said that he could not watch all five games this time",
+   "target_text": "er hat gesagt, dass er diesmal nicht alle fünf Spiele sehen konnte",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "he has said that he could not watch all five games this time",
+   "target_text": "er hat gesagt, dass er diesmal nicht alle fünf Spiele schauen konnte"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0379L01U04",
+  "set": {
+   "known_text": "I thought it was luck that she was there",
+   "target_text": "ich dachte, dass es Glück war, dass sie da war",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "I thought it was luck that she was there",
+   "target_text": "ich dachte, dass es Glück war, dass sie dort war"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0399L02U02",
+  "set": {
+   "known_text": "I think she does not want to lose hope",
+   "target_text": "ich denke, dass sie die Hoffnung nicht verlieren will",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think we need to not lose hope",
+   "target_text": "ich denke, dass wir die Hoffnung nicht verlieren dürfen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0399L02U04",
+  "set": {
+   "known_text": "I knew she did not want to lose hope",
+   "target_text": "ich wusste, dass sie die Hoffnung nicht verlieren wollte",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I thought we had to not lose hope",
+   "target_text": "ich dachte, dass wir die Hoffnung nicht verlieren durften"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0419L01U03",
+  "set": {
+   "known_text": "I hope the people like them",
+   "target_text": "ich hoffe, dass die Leute sie mögen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I thought the people would like them",
+   "target_text": "ich dachte, dass die Leute sie mögen würden"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0419L01U04",
+  "set": {
+   "known_text": "she told me the people like them",
+   "target_text": "sie hat mir gesagt, dass die Leute sie mögen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "she told me the people would like them",
+   "target_text": "sie hat mir gesagt, dass die Leute sie mögen würden"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0419L01U06",
+  "set": {
+   "known_text": "I know the people like them",
+   "target_text": "ich weiß, dass die Leute sie mögen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I knew the people would like them",
+   "target_text": "ich wusste, dass die Leute sie mögen würden"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0424L01U02",
+  "set": {
+   "known_text": "I thought we should not waste time",
+   "target_text": "ich dachte, dass wir keine Zeit verschwenden sollten",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I thought we had to not waste time",
+   "target_text": "ich dachte, dass wir keine Zeit verschwenden durften"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0424L01U04",
+  "set": {
+   "known_text": "I knew we should not waste time",
+   "target_text": "ich wusste, dass wir keine Zeit verschwenden sollten",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I knew we had to not waste time",
+   "target_text": "ich wusste, dass wir keine Zeit verschwenden durften"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0424L03U03",
+  "set": {
+   "known_text": "we should not waste everyone's time",
+   "target_text": "wir sollten die Zeit von allen nicht verschwenden",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I thought we did not have to waste the time of everyone",
+   "target_text": "ich dachte, dass wir die Zeit von allen nicht verschwenden mussten"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0424L03U06",
+  "expect": {
+   "known_text": "I knew we did not have to waste everyone's time",
+   "target_text": "ich wusste, dass wir die Zeit von allen nicht verschwenden mussten"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0434L02U05",
+  "set": {
+   "known_text": "she said the number of students is important",
+   "target_text": "sie hat gesagt, dass die Zahl der Studenten wichtig ist",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think all thought the number of students was important",
+   "target_text": "ich denke, dass alle dachten, dass die Zahl der Studenten wichtig war"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0441L01U05",
+  "set": {
+   "known_text": "I believe that is an approach",
+   "target_text": "ich glaube, dass das ein Ansatz ist",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think all thought that was an approach",
+   "target_text": "ich denke, dass alle dachten, dass das ein Ansatz war"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0454L03B03",
+  "set": {
+   "known_text": "they were there at about six",
+   "target_text": "sie waren gegen sechs da",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "they were there at about six",
+   "target_text": "sie waren gegen sechs dort"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0454L03U01",
+  "set": {
+   "known_text": "I think they were there at about six",
+   "target_text": "ich denke, dass sie gegen sechs da waren",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think they were there at about six",
+   "target_text": "ich denke, dass sie gegen sechs dort waren"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0454L03U02",
+  "set": {
+   "known_text": "I thought they were there at about six",
+   "target_text": "ich dachte, dass sie gegen sechs da waren",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "I thought they were there at about six",
+   "target_text": "ich dachte, dass sie gegen sechs dort waren"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0454L03U03",
+  "set": {
+   "known_text": "she told me they were there at about six",
+   "target_text": "sie hat mir gesagt, dass sie gegen sechs da waren",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "she told me they were there at about six",
+   "target_text": "sie hat mir gesagt, dass sie gegen sechs dort waren"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0454L03U04",
+  "set": {
+   "known_text": "I believe they were there at about six",
+   "target_text": "ich glaube, dass sie gegen sechs da waren",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "I believe they were there at about six",
+   "target_text": "ich glaube, dass sie gegen sechs dort waren"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0454L03U05",
+  "set": {
+   "known_text": "please could they be there at about six",
+   "target_text": "bitte könnten sie gegen sechs da sein",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "please could they be there at about six",
+   "target_text": "bitte könnten sie gegen sechs dort sein"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0454L03U06",
+  "set": {
+   "known_text": "I knew they were there at about six",
+   "target_text": "ich wusste, dass sie gegen sechs da waren",
+   "target1_audio_id": null,
+   "target2_audio_id": null
+  },
+  "expect": {
+   "known_text": "I knew they were there at about six",
+   "target_text": "ich wusste, dass sie gegen sechs dort waren"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0463L01B03",
+  "set": {
+   "known_text": "this is my sister",
+   "target_text": "das ist meine Schwester",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "this is mine",
+   "target_text": "das ist meins"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0463L01U01",
+  "set": {
+   "known_text": "I think that is my sister",
+   "target_text": "ich denke, dass das meine Schwester ist",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think that is mine",
+   "target_text": "ich denke, dass das meins ist"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0463L01U02",
+  "set": {
+   "known_text": "I thought that was my mother",
+   "target_text": "ich dachte, dass das meine Mutter war",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I thought that was mine",
+   "target_text": "ich dachte, dass das meins war"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0463L01U03",
+  "set": {
+   "known_text": "I believe that is my answer",
+   "target_text": "ich glaube, dass das meine Antwort ist",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I believe that is mine",
+   "target_text": "ich glaube, dass das meins ist"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0463L01U04",
+  "set": {
+   "known_text": "I want to know if that is my friend",
+   "target_text": "ich will wissen, ob das meine Freundin ist",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I want to know if that is mine",
+   "target_text": "ich will wissen, ob das meins ist"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0463L01U05",
+  "set": {
+   "known_text": "I think my work is important",
+   "target_text": "ich denke, dass meine Arbeit wichtig ist",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I think everything that is mine is important",
+   "target_text": "ich denke, dass alles, was meins ist, wichtig ist"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0463L01U06",
+  "set": {
+   "known_text": "I knew that was my friend",
+   "target_text": "ich wusste, dass das meine Freundin war",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I knew that was mine",
+   "target_text": "ich wusste, dass das meins war"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0486L02U04",
+  "set": {
+   "known_text": "I like your eyes",
+   "target_text": "ich mag deine Augen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I want to look into your eyes",
+   "target_text": "ich will in deine Augen schauen"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0496L01U03",
+  "expect": {
+   "known_text": "I'm really not planning to lose today",
+   "target_text": "ich habe heute wirklich nicht vor zu verlieren"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0500L01U02",
+  "set": {
+   "known_text": "there is nothing between them",
+   "target_text": "da ist nichts zwischen ihnen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I want to stand between you",
+   "target_text": "ich will zwischen euch stehen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0522L05B02",
+  "set": {
+   "known_text": "they want to agree",
+   "target_text": "sie wollen sich einigen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "they agreed",
+   "target_text": "sie haben sich geeinigt"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0527L03B01",
+  "set": {
+   "known_text": "the funny story",
+   "target_text": "die lustige Geschichte",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "she is funny",
+   "target_text": "sie ist lustig"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0529L03U02",
+  "set": {
+   "known_text": "you all try it now",
+   "target_text": "ihr alle versucht es jetzt",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "you all want that",
+   "target_text": "ihr alle wollt das"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0529L03U03",
+  "set": {
+   "known_text": "you all try that today",
+   "target_text": "ihr alle versucht das heute",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "you all can raise them",
+   "target_text": "ihr könnt alle die Hände heben"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0529L03U05",
+  "set": {
+   "known_text": "you all do it here",
+   "target_text": "ihr macht das alle hier",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "you all find it",
+   "target_text": "ihr alle findet das"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0529L03U06",
+  "set": {
+   "known_text": "you all do that today",
+   "target_text": "ihr macht das alle heute",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "you all want to do that",
+   "target_text": "ihr alle wollt das machen"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0535L03B02",
+  "set": {
+   "known_text": "she has the wrong one",
+   "target_text": "sie hat den falschen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "she chose the wrong one",
+   "target_text": "sie hat den falschen gewählt"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0575L01U05",
+  "set": {
+   "known_text": "it is also upsetting",
+   "target_text": "es ist auch beunruhigend",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "she also finds it upsetting",
+   "target_text": "sie findet es auch beunruhigend"
+  }
+ },
+ {
+  "op": "phrase.update",
+  "phrase_id": "deu_for_eng:S0629L01U08",
+  "set": {
+   "known_text": "I like it here",
+   "target_text": "ich mag es hier",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
+  "expect": {
+   "known_text": "I like to look out of my bedroom window",
+   "target_text": "ich mag es, aus meinem Schlafzimmerfenster zu schauen"
+  }
+ }
+]

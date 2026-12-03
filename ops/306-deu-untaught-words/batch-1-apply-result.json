@@ -1,0 +1,4428 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "806cbcf4-40ba-410f-8452-638caba033db",
+ "results": [
+  {
+   "index": 0,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0018L02U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0018L02U03",
+    "seed_number": 18,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I want to meet you tomorrow",
+    "target_text": "Ich will dich morgen treffen",
+    "target1_audio_id": "810681fe-63ae-4cda-a35a-9dea8b7dc323",
+    "target2_audio_id": "c8963113-82b2-43d3-954c-d474f05c7fa7",
+    "known_audio_id": "7cf55595-4eac-4dd9-a4b0-60edec5a9ae3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0018L02U03",
+    "seed_number": 18,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I want to meet her tomorrow",
+    "target_text": "Ich will sie morgen treffen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0018L02B03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0018L02B03",
+    "seed_number": 18,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I would like to meet you",
+    "target_text": "Ich möchte dich treffen",
+    "target1_audio_id": "f039c491-3fa4-4528-8393-64a0db333991",
+    "target2_audio_id": "2845afc2-4ea9-4540-8dba-5b7364998fbe",
+    "known_audio_id": "44fda323-986e-4d98-b996-fdaf63052108",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0018L02B03",
+    "seed_number": 18,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I would like to meet her",
+    "target_text": "Ich möchte sie treffen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0018L02U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0018L02U07",
+    "seed_number": 18,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "We want to meet you tomorrow",
+    "target_text": "Wir wollen dich morgen treffen",
+    "target1_audio_id": "e269d290-f771-4c7c-8c1b-ca5c275c8550",
+    "target2_audio_id": "975610a2-c2bc-469e-954e-95972a182f1a",
+    "known_audio_id": "6fd71673-72ed-4b30-918a-a5e42395d278",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0018L02U07",
+    "seed_number": 18,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "We want to meet her tomorrow",
+    "target_text": "Wir wollen sie morgen treffen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0049L01U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0049L01U06",
+    "seed_number": 49,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "it's good if you know what's going to happen tomorrow",
+    "target_text": "Es ist gut, wenn du weißt, was morgen passieren wird",
+    "known_audio_id": "5dc8f65a-1761-4ec4-b961-1d54e0d33238",
+    "target1_audio_id": "e1fb59f4-b4a0-4103-b465-c83476c9a4e4",
+    "target2_audio_id": "c444f95d-3b72-4995-979c-026c30dbb2fb",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0053L03U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0053L03U10",
+    "seed_number": 53,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "She will put that in her bag",
+    "target_text": "Sie wird das in ihre Tasche stecken",
+    "target1_audio_id": "20cf61cf-511f-415f-b87e-9063a2b24959",
+    "target2_audio_id": "473ed180-cb70-4987-b3e2-d811f2a17115",
+    "known_audio_id": "a332564b-0574-4c90-ab36-d8e78059b0fe",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0053L03U10",
+    "seed_number": 53,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I am going to put that in her bag",
+    "target_text": "Ich werde das in ihre Tasche stecken",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0055L02U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0055L02U09",
+    "seed_number": 55,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "He slept well yesterday",
+    "target_text": "Er hat gestern gut geschlafen",
+    "target1_audio_id": "03df7ada-f8b1-4bd8-a4e0-6fe063529bb4",
+    "target2_audio_id": "89723920-74ee-4e1a-ab00-dea79c88edd6",
+    "known_audio_id": "aff2f30c-ca76-4ad8-a6af-9d92e0014e10",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0055L02U09",
+    "seed_number": 55,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I slept well yesterday",
+    "target_text": "Ich habe gestern gut geschlafen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0056L02U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0056L02U05",
+    "seed_number": 56,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I feel good when I can remember the words",
+    "target_text": "Ich fühle mich gut wenn ich mich an die Wörter erinnern kann",
+    "target1_audio_id": "8c35b773-5b00-46bd-8749-545b131ca0e8",
+    "target2_audio_id": "54bbb6f5-57bb-479d-80d7-42291d520119",
+    "known_audio_id": "7be2a13f-34ad-430e-9c13-659de6bd279b",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0056L02U05",
+    "seed_number": 56,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I feel good when I can remember",
+    "target_text": "Ich fühle mich gut, wenn ich mich erinnern kann",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0057L02U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0057L02U08",
+    "seed_number": 57,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "What can you say in German?",
+    "target_text": "Was kannst du auf Deutsch sagen?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "e629a809-efbc-4309-8630-f75c1d256ca5",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0057L02U08",
+    "seed_number": 57,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "What can I say in German?",
+    "target_text": "Was kann ich auf Deutsch sagen?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0058L03U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0058L03U10",
+    "seed_number": 58,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I have learned enough German today",
+    "target_text": "Ich habe heute genug Deutsch gelernt",
+    "target1_audio_id": "4b11e43d-573b-4f17-9a7d-455c8db5d06a",
+    "target2_audio_id": "1b09a260-1ba8-4db1-8dbc-33afe0845f11",
+    "known_audio_id": "48900a66-9a3a-40e7-bcff-325d935c7bd5",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0058L03U10",
+    "seed_number": 58,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I want to learn enough German today",
+    "target_text": "Ich will heute genug Deutsch lernen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0058L03U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0058L03U11",
+    "seed_number": 58,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I think you have learned enough",
+    "target_text": "Ich denke du hast genug gelernt",
+    "target1_audio_id": "f2aafb35-783f-49ff-8e79-10a98c556c50",
+    "target2_audio_id": "4f5b4a08-4dd9-4740-83e3-e9af27e6b73f",
+    "known_audio_id": "3b481578-2f7e-422b-93a2-55b442fd4f7a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0058L03U11",
+    "seed_number": 58,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I think you understand enough",
+    "target_text": "Ich denke, du verstehst genug",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0060L01U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0060L01U07",
+    "seed_number": 60,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'd like to write the interesting story but I do not know the words yet",
+    "target_text": "Ich möchte die interessante Geschichte schreiben aber ich kenne die Wörter noch nicht",
+    "target1_audio_id": "ab42a2f6-d884-45d6-835a-b5e4c93cf01c",
+    "target2_audio_id": "9841139b-2157-469b-ba92-9ac05ae8f723",
+    "known_audio_id": "e19a6f14-e50c-4095-80ab-6932d53e8f45",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0060L01U07",
+    "seed_number": 60,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'm not ready to write yet",
+    "target_text": "Ich bin noch nicht bereit zu schreiben",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0063L02U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0063L02U09",
+    "seed_number": 63,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I know that you do not mind if I practise here",
+    "target_text": "Ich weiß dass es dir nichts ausmacht wenn ich hier übe",
+    "target1_audio_id": "40bf13b5-192b-4075-94b8-251256c161ec",
+    "target2_audio_id": "e34f40db-fd47-4695-992a-7f97c6fae8f9",
+    "known_audio_id": "612101fb-7fb3-4b98-b9d2-c691c9a102f6",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0063L02U09",
+    "seed_number": 63,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I know that you do not mind if I speak here",
+    "target_text": "Ich weiß, dass es dir nichts ausmacht, wenn ich hier spreche",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0067L01U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0067L01U07",
+    "seed_number": 67,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "Why do you want to stop reading this very interesting story before you understand what happens?",
+    "target_text": "Warum willst du aufhören, diese sehr interessante Geschichte zu lesen, bevor du verstehst, was passiert?",
+    "target1_audio_id": "d50e3de5-5bb1-40ef-8627-81a2c51a3e51",
+    "target2_audio_id": "77ae0a40-c171-45c8-8dda-3c6e0d73587c",
+    "known_audio_id": "75d414f4-5255-417c-a047-31595a26f89f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0067L01U07",
+    "seed_number": 67,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "Why do you want to stop reading the story?",
+    "target_text": "Warum willst du aufhören, die Geschichte zu lesen?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0082L01U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0082L01U09",
+    "seed_number": 82,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'm not going to wait for you, and I'm going now",
+    "target_text": "Ich werde nicht auf dich warten, und ich gehe jetzt",
+    "target1_audio_id": "3f010ae0-bc45-450f-822b-878047ac5b84",
+    "target2_audio_id": "1c00bf44-14e3-421f-b220-d8ec5d1a7db5",
+    "known_audio_id": "8edf6bb7-92ae-4304-b554-df057cf88590",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0082L01U09",
+    "seed_number": 82,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'm not going to wait for you, and I have to go now",
+    "target_text": "Ich werde nicht auf dich warten, und ich muss jetzt gehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0087L01U12"
+   },
+   "before": {
+    "id": "deu_for_eng:S0087L01U12",
+    "seed_number": 87,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I said they are people I do not know",
+    "target_text": "Ich sagte es sind Leute, die ich nicht kenne",
+    "target1_audio_id": "9318e3fb-0a72-4ba5-abc9-c1ed33fe1639",
+    "target2_audio_id": "b1b913e3-e64b-4b01-9f80-57f9e5ce2b43",
+    "known_audio_id": "af03f472-43d1-40a5-9af5-5a26e406705a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0087L01U12",
+    "seed_number": 87,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "She said they are people I do not know",
+    "target_text": "Sie hat gesagt, es sind Leute, die ich nicht kenne",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0088L01U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0088L01U11",
+    "seed_number": 88,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'm very happy with talking to people",
+    "target_text": "ich bin sehr zufrieden damit, mit Leuten zu reden",
+    "target1_audio_id": "54a1a43a-93a7-4fb0-aa59-3f2db7764afa",
+    "target2_audio_id": "f669f82f-5182-48d1-93c5-88e0422c7069",
+    "known_audio_id": "c4caf327-f8d1-4453-b7a0-c1bd30d110bd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0088L01U11",
+    "seed_number": 88,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'm very happy to speak with people",
+    "target_text": "Ich bin sehr zufrieden damit, mit Leuten zu sprechen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0088L01U12"
+   },
+   "before": {
+    "id": "deu_for_eng:S0088L01U12",
+    "seed_number": 88,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I want to talk about your friend with people",
+    "target_text": "ich will über deinen Freund mit Leuten reden",
+    "target1_audio_id": "17758e4e-4f69-4805-ac3a-08bfc1d76cd8",
+    "target2_audio_id": "7ba27cfa-d8b6-4c96-a8a4-476d8ca55807",
+    "known_audio_id": "a6b8db30-c943-41fe-b384-6406eaab7b99",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0088L01U12",
+    "seed_number": 88,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I want to speak about your friend with people",
+    "target_text": "Ich will über deinen Freund mit Leuten sprechen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0088L02U13"
+   },
+   "before": {
+    "id": "deu_for_eng:S0088L02U13",
+    "seed_number": 88,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "we need to talk now",
+    "target_text": "Wir müssen jetzt reden",
+    "target1_audio_id": "52ec5717-8530-4822-a140-70116e737eab",
+    "target2_audio_id": "b94e70dd-64b0-4cd3-a3f8-1492e66f218d",
+    "known_audio_id": "dcfd8cea-bccb-4d80-b3a6-26a1eaab5de2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0088L02U13",
+    "seed_number": 88,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I need to talk now",
+    "target_text": "Ich muss jetzt reden",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0091L01B01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0091L01B01",
+    "seed_number": 91,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'd like to think about it",
+    "target_text": "Ich möchte darüber nachdenken",
+    "target1_audio_id": "a7088654-85e9-41cf-9f3b-133149bd9f60",
+    "target2_audio_id": "67a9f068-186d-4fc7-8818-2c374aeaafb5",
+    "known_audio_id": "1fd1ee30-a73b-4c3c-8a7f-a76da983840f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0091L01B01",
+    "seed_number": 91,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'd like to think quickly",
+    "target_text": "Ich möchte schnell denken",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0091L01U01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0091L01U01",
+    "seed_number": 91,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I need to think about it before I can answer you",
+    "target_text": "Ich muss darüber nachdenken bevor ich dir antworten kann",
+    "target1_audio_id": "16126ac0-c770-471d-b2ca-613e37954707",
+    "target2_audio_id": "13746f37-e594-4347-b899-af455ccf9083",
+    "known_audio_id": "41114150-6cea-4519-8bb7-994b20a74b06",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0091L01U01",
+    "seed_number": 91,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I can't think quickly enough to answer you",
+    "target_text": "Ich kann nicht schnell genug denken, um dir zu antworten",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0091L01U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0091L01U02",
+    "seed_number": 91,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'd like to think about what you said yesterday",
+    "target_text": "Ich möchte darüber nachdenken was du gestern gesagt hast",
+    "target1_audio_id": "86d73f59-f06b-43d1-9a72-de8457d6b79b",
+    "target2_audio_id": "99ed6a51-a56c-425c-acb7-2954d314490b",
+    "known_audio_id": "0b878dc5-fa5d-4759-842d-b96039c15126",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0091L01U02",
+    "seed_number": 91,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "It's difficult to think when I am tired",
+    "target_text": "Es ist schwierig zu denken, wenn ich müde bin",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0091L01U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0091L01U08",
+    "seed_number": 91,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'd like to think about it because it is very important",
+    "target_text": "Ich möchte darüber nachdenken weil es sehr wichtig ist",
+    "target1_audio_id": "c16abb4a-3d1c-4b00-ad71-46616fe5290a",
+    "target2_audio_id": "9e7e0401-4c26-4c03-acb4-445c7edcae37",
+    "known_audio_id": "d4ed1a7d-60c1-4e33-b5cc-3f1bb184d8ac",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0091L01U08",
+    "seed_number": 91,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "It is very important to think quickly",
+    "target_text": "Es ist sehr wichtig, schnell zu denken",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0092L02U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0092L02U11",
+    "seed_number": 92,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "Shall we keep on going",
+    "target_text": "Sollen wir weitermachen",
+    "target1_audio_id": "2dfbfff9-a38b-4225-b46a-d31c5b82a7db",
+    "target2_audio_id": "0ec7e944-d927-4527-8eac-b42174868ac7",
+    "known_audio_id": "affeaa14-edc2-425a-9450-38ace3da4aed",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0092L02U11",
+    "seed_number": 92,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "We want to keep on doing it",
+    "target_text": "Wir wollen weitermachen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0093L01U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0093L01U04",
+    "seed_number": 93,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I was surprised when she said it is time to go because I was having fun",
+    "target_text": "Ich war überrascht, als sie gesagt hat, es ist Zeit zu gehen, weil ich Spaß hatte",
+    "target1_audio_id": "7a4b4288-51b9-412f-a349-41e6a1963e46",
+    "target2_audio_id": "5817b731-df75-4196-810b-545b710bb4f0",
+    "known_audio_id": "7958a185-771d-499e-ac40-333f981eb6d4",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0093L01U04",
+    "seed_number": 93,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "She said it is time to go",
+    "target_text": "Sie hat gesagt, es ist Zeit zu gehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0095L01U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0095L01U08",
+    "seed_number": 95,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "She will go on the next bus",
+    "target_text": "Sie wird mit dem nächsten Bus fahren",
+    "target1_audio_id": "597d939c-b6b8-4527-b522-a8c71c6fe8e3",
+    "target2_audio_id": "25233691-0fa4-414e-9863-6fea8e0bda03",
+    "known_audio_id": "9ff07cd4-2350-4fb6-aa8a-3317b4c14ba8",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0095L01U08",
+    "seed_number": 95,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "She will come back on the next bus",
+    "target_text": "Sie wird mit dem nächsten Bus zurückkommen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0095L01U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0095L01U09",
+    "seed_number": 95,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I would like to go on the next bus",
+    "target_text": "Ich möchte mit dem nächsten Bus fahren",
+    "target1_audio_id": "4f11250a-1f24-4a96-8580-f7d1d0e98a6a",
+    "target2_audio_id": "a719402a-af79-4c27-912e-923472891af0",
+    "known_audio_id": "fb3a9711-bf80-4fee-95e6-8071f30ca4aa",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0095L01U09",
+    "seed_number": 95,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I would like to come back on the next bus",
+    "target_text": "Ich möchte mit dem nächsten Bus zurückkommen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0095L01U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0095L01U10",
+    "seed_number": 95,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "Do you want to go on the next bus?",
+    "target_text": "Willst du mit dem nächsten Bus fahren?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "b04187fb-1404-4830-8c30-768edf61c723",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0095L01U10",
+    "seed_number": 95,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "Do you want to come back on the next bus?",
+    "target_text": "Willst du mit dem nächsten Bus zurückkommen?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0095L01U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0095L01U11",
+    "seed_number": 95,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'm not going to go on the next bus",
+    "target_text": "Ich werde nicht mit dem nächsten Bus fahren",
+    "target1_audio_id": "f4efc590-f884-49b8-bc0c-cdd53a6283ee",
+    "target2_audio_id": "075e7391-776d-4c5a-b819-096f9f90e32a",
+    "known_audio_id": "adf6bcb6-9c8c-4c58-972d-8ff4d91d5d1c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0095L01U11",
+    "seed_number": 95,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'm not going to come back on the next bus",
+    "target_text": "Ich werde nicht mit dem nächsten Bus zurückkommen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0107L01U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0107L01U08",
+    "seed_number": 107,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "They hoped that they could speak German well",
+    "target_text": "Sie hofften dass sie gut Deutsch sprechen könnten",
+    "target1_audio_id": "d740b19c-5472-4b66-bb47-b300dc526a90",
+    "target2_audio_id": "f2de4bd3-7e3f-4c9a-8b82-efccb7d549f8",
+    "known_audio_id": "0d5ef913-26bd-4f30-8c59-108074357712",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0107L01U08",
+    "seed_number": 107,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "They hoped that they could speak German well",
+    "target_text": "Sie hofften, dass sie gut Deutsch sprechen können",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "0d5ef913-26bd-4f30-8c59-108074357712",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 29,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0108L02B02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0108L02B02",
+    "seed_number": 108,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "Something can happen in the middle of the night",
+    "target_text": "Etwas kann mitten in der Nacht passieren",
+    "target1_audio_id": "f4135063-ae2c-49aa-b4fa-f8a6d8d6aa0b",
+    "target2_audio_id": "cca5ceb4-8acf-423c-9448-37edb486a5f8",
+    "known_audio_id": "c928594b-a79a-43f2-bb1a-a0cc2a6faac5",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0108L02B02",
+    "seed_number": 108,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "Something happened in the middle of the night",
+    "target_text": "Etwas ist mitten in der Nacht passiert",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 30,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0108L02U01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0108L02U01",
+    "seed_number": 108,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "Something very interesting can happen in the middle of the night I think",
+    "target_text": "Etwas sehr Interessantes kann mitten in der Nacht passieren, denke ich",
+    "target1_audio_id": "e67f7e4d-17dd-4e40-a537-4fdd1b8b0d0b",
+    "target2_audio_id": "35526a7a-29b6-40da-b6e3-b48be93a2515",
+    "known_audio_id": "f3e0419e-d8df-4fd8-8695-84ce3ecba169",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0108L02U01",
+    "seed_number": 108,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I think something happened in the middle of the night",
+    "target_text": "Ich denke, etwas ist mitten in der Nacht passiert",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 31,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0109L01U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0109L01U08",
+    "seed_number": 109,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I know many interesting stories",
+    "target_text": "Ich kenne viele interessante Geschichten",
+    "target1_audio_id": "81a56123-662c-4074-b1c3-52088a1611ec",
+    "target2_audio_id": "517dd611-0382-4f1e-91db-33d32667cbb9",
+    "known_audio_id": "26c7e5d0-9834-4012-abf9-0519ae8a836c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0109L01U08",
+    "seed_number": 109,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I know many people who speak German well",
+    "target_text": "Ich kenne viele Leute, die gut Deutsch sprechen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 32,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0110L02U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0110L02U10",
+    "seed_number": 110,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I will feel better after I speak to her",
+    "target_text": "Ich werde mich besser fühlen nachdem ich mit ihr spreche",
+    "target1_audio_id": "6d588bf2-ad3f-4efd-9138-4ecd58ad2f5e",
+    "target2_audio_id": "34ef8b95-02f4-447a-a2af-649750b38c06",
+    "known_audio_id": "22f010aa-16a0-4ff8-b6cd-f4c0433e0655",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0110L02U10",
+    "seed_number": 110,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I will feel better after I speak with you",
+    "target_text": "Ich werde mich besser fühlen, nachdem ich mit dir spreche",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 33,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0111L02U14"
+   },
+   "before": {
+    "id": "deu_for_eng:S0111L02U14",
+    "seed_number": 111,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "When you practise more, it changes how you learn",
+    "target_text": "Wenn du mehr übst, verändert es wie du lernst",
+    "target1_audio_id": "241851a5-dede-48d6-99ea-5d28cfdb84ad",
+    "target2_audio_id": "4a7b779c-daf0-4bb0-ac8a-79812f32a1d5",
+    "known_audio_id": "d3786c50-4a5a-4c54-ac35-5ddeb6f67619",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0111L02U14",
+    "seed_number": 111,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "When you speak more, it changes how you learn",
+    "target_text": "Wenn du mehr sprichst, verändert es, wie du lernst",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 34,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0111L02U15"
+   },
+   "before": {
+    "id": "deu_for_eng:S0111L02U15",
+    "seed_number": 111,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "When you sleep well, it changes how you feel",
+    "target_text": "Wenn du gut schläfst, verändert es wie du dich fühlst",
+    "target1_audio_id": "476ff25d-432c-4bc1-a242-f8276f66547b",
+    "target2_audio_id": "8d0e1f02-3354-4a37-a3f7-60976d0a0ab8",
+    "known_audio_id": "576d4f0e-9062-49fa-8e70-d62322212bd2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0111L02U15",
+    "seed_number": 111,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "When you are tired, it changes how you feel",
+    "target_text": "Wenn du müde bist, verändert es, wie du dich fühlst",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 35,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0111L02U16"
+   },
+   "before": {
+    "id": "deu_for_eng:S0111L02U16",
+    "seed_number": 111,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "When you learn more, it changes how you speak",
+    "target_text": "Wenn man mehr lernt, verändert es wie man spricht",
+    "target1_audio_id": "6b5e6ec0-60b3-4f4f-9024-67cc6af5a0ef",
+    "target2_audio_id": "7fd14e4e-f8ea-4cf8-a92c-661d886ec06b",
+    "known_audio_id": "5d7b60fc-2e80-4c0b-aa00-ab05ba511c23",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0111L02U16",
+    "seed_number": 111,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "When you learn more, it changes how you speak",
+    "target_text": "Wenn du mehr lernst, verändert es, wie du sprichst",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "5d7b60fc-2e80-4c0b-aa00-ab05ba511c23",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 36,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0112L01U13"
+   },
+   "before": {
+    "id": "deu_for_eng:S0112L01U13",
+    "seed_number": 112,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I was not expecting that she wanted to come",
+    "target_text": "Ich habe es nicht erwartet dass sie kommen wollte",
+    "target1_audio_id": "12062fd5-60d5-438e-90f4-3bb8fff3dd7d",
+    "target2_audio_id": "2b7727cf-f23e-4148-8244-40fd7349818b",
+    "known_audio_id": "7602ff7b-f10b-448a-ae1a-e93a6a12436f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0112L01U13",
+    "seed_number": 112,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I was not expecting that she wanted to come back",
+    "target_text": "Ich habe es nicht erwartet, dass sie zurückkommen wollte",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 37,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0122L01U01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0122L01U01",
+    "seed_number": 122,
+    "lego_index": 1,
+    "lego_id": "S0122L01",
+    "known_text": "I think it is starting, and I want to see how it is going",
+    "target_text": "ich denke, es fängt an, und ich will sehen, wie es läuft",
+    "target1_audio_id": "8bd62a93-277f-49e6-ab1e-b2251fe88f65",
+    "target2_audio_id": "83a43e02-57ed-453c-9bb3-b5eb8ba93191",
+    "known_audio_id": "4b47debc-92ba-4634-a34f-9ea6d3b4ba76",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0122L01U01",
+    "seed_number": 122,
+    "lego_index": 1,
+    "lego_id": "S0122L01",
+    "known_text": "I think it is starting, and I want to see it",
+    "target_text": "ich denke, es fängt an, und ich will es sehen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 38,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0124L01U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0124L01U10",
+    "seed_number": 124,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I thought it would not be so difficult",
+    "target_text": "Ich dachte es würde nicht so schwierig sein",
+    "known_audio_id": "a9377034-ed62-477b-a2b5-ff305aa1f495",
+    "target1_audio_id": "8ed5d60a-59be-4bd3-9a48-518424f99eb0",
+    "target2_audio_id": "8e9f9b39-f574-445e-9c59-1160e4f3adb4",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 39,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0130L01U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0130L01U09",
+    "seed_number": 130,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I wanted to say that was a surprise for me",
+    "target_text": "Ich wollte sagen das war eine Überraschung für mich",
+    "target1_audio_id": "7baa02ab-6a3e-49a7-bf14-86b942841035",
+    "target2_audio_id": "0a6e0bec-142d-474b-b080-f94950b42ed0",
+    "known_audio_id": "b0d98ee3-7afd-49aa-a2e9-49fec6f1e6d0",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0130L01U09",
+    "seed_number": 130,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I wanted to say that was a surprise",
+    "target_text": "Ich wollte sagen, das war eine Überraschung",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 40,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0131L03U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0131L03U09",
+    "seed_number": 131,
+    "lego_index": 3,
+    "lego_id": "S0131L03",
+    "known_text": "I have too many ideas in my brain",
+    "target_text": "Ich habe zu viele Ideen in meinem Gehirn",
+    "known_audio_id": "63c17e0c-3116-4409-8c67-9a897c622639",
+    "target1_audio_id": "44b141c1-c9b6-40c6-a601-2fb063ee3c0c",
+    "target2_audio_id": "23ba702a-cbe1-4849-887a-cfbd451652d6",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 41,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0131L04B03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0131L04B03",
+    "seed_number": 131,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "I had the words in my head",
+    "target_text": "Ich hatte die Wörter in meinem Kopf",
+    "target1_audio_id": "b6a93c0b-233b-412f-9151-d05b7a9a2ddb",
+    "target2_audio_id": "295e6189-bcef-499c-8ac1-5e6fe68ab635",
+    "known_audio_id": "a84e306a-2b2d-4899-85b3-962276ed6b2f",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0131L04B03",
+    "seed_number": 131,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "I have the words in my head",
+    "target_text": "Ich habe die Wörter in meinem Kopf",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 42,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0132L01B03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0132L01B03",
+    "seed_number": 132,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'd like to think less about it",
+    "target_text": "Ich möchte weniger darüber nachdenken",
+    "target1_audio_id": "d2b82eeb-4f1b-4a1f-9c23-d55b5406edb7",
+    "target2_audio_id": "178fd89c-6c0c-4914-8a51-2d13af63b5df",
+    "known_audio_id": "392f6786-c8d7-4486-8c77-9468aaa66614",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0132L01B03",
+    "seed_number": 132,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I'd like to talk less about it",
+    "target_text": "Ich möchte weniger darüber reden",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 43,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0132L02U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0132L02U04",
+    "seed_number": 132,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "It was less exciting than I had hoped but still interesting",
+    "target_text": "Es war weniger aufregend als ich gehofft hatte aber noch interessant",
+    "target1_audio_id": "45d79e35-9bfa-410f-92e2-572717d4e7e5",
+    "target2_audio_id": "7cb3e3f9-34f9-4147-a6c0-ae9aafe4b058",
+    "known_audio_id": "54939862-e529-4388-b222-27fa90f6fdf9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0132L02U04",
+    "seed_number": 132,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "It was less exciting than I thought",
+    "target_text": "Es war weniger aufregend, als ich dachte",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 44,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0132L02U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0132L02U08",
+    "seed_number": 132,
+    "lego_index": 2,
+    "lego_id": "S0132L02",
+    "known_text": "It was less exciting than I had hoped but it was okay",
+    "target_text": "Es war weniger aufregend als ich gehofft hatte aber es war okay",
+    "target1_audio_id": "942d9d82-6297-4dad-a518-7227919bb57d",
+    "target2_audio_id": "5297bd8b-8fd0-4d24-b31f-8ba2a6a6dfd4",
+    "known_audio_id": "cb2da4c2-9a05-4da4-b3ea-3f4fdeabc678",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0132L02U08",
+    "seed_number": 132,
+    "lego_index": 2,
+    "lego_id": "S0132L02",
+    "known_text": "It was less exciting but okay",
+    "target_text": "Es war weniger aufregend, aber okay",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 45,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0133L01B03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0133L01B03",
+    "seed_number": 133,
+    "lego_index": 1,
+    "lego_id": "S0133L01",
+    "known_text": "you get to know someone",
+    "target_text": "man lernt jemanden kennen",
+    "target1_audio_id": "3e992a2c-9cdf-4939-931c-11133929934c",
+    "target2_audio_id": "395cb397-f31f-4701-9131-69c50834025e",
+    "known_audio_id": "1a35bc45-90eb-459b-86f5-4a6b58b0bd65",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0133L01B03",
+    "seed_number": 133,
+    "lego_index": 1,
+    "lego_id": "S0133L01",
+    "known_text": "you get to know new people",
+    "target_text": "man lernt neue Leute kennen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 46,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0133L01U01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0133L01U01",
+    "seed_number": 133,
+    "lego_index": 1,
+    "lego_id": "S0133L01",
+    "known_text": "you get to know people when you work together",
+    "target_text": "man lernt Leute kennen, wenn man zusammen arbeitet",
+    "target1_audio_id": "5d50a6bd-156d-458e-8781-0b57c10d8296",
+    "target2_audio_id": "e271ddcd-b45b-47ac-b451-b1ff78f5034a",
+    "known_audio_id": "64b4be98-9a44-4ec9-86a3-55cbd952a5b6",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0133L01U01",
+    "seed_number": 133,
+    "lego_index": 1,
+    "lego_id": "S0133L01",
+    "known_text": "you get to know people when you are here",
+    "target_text": "man lernt Leute kennen, wenn man hier ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 47,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0133L01U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0133L01U03",
+    "seed_number": 133,
+    "lego_index": 1,
+    "lego_id": "S0133L01",
+    "known_text": "you get to know someone well when you learn together",
+    "target_text": "man lernt jemanden gut kennen, wenn man zusammen lernt",
+    "target1_audio_id": "9638dfc3-ea20-4d35-a588-230bfa987160",
+    "target2_audio_id": "262efd5f-e05d-4cf2-b210-55e0d9ff905b",
+    "known_audio_id": "17bdcba1-5e11-43e6-8e16-ab0ab44fcb2a",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0133L01U03",
+    "seed_number": 133,
+    "lego_index": 1,
+    "lego_id": "S0133L01",
+    "known_text": "you get to know people better when you speak German",
+    "target_text": "man lernt Leute besser kennen, wenn man Deutsch spricht",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 48,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0133L01U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0133L01U05",
+    "seed_number": 133,
+    "lego_index": 1,
+    "lego_id": "S0133L01",
+    "known_text": "you get to know something new when you work together",
+    "target_text": "man lernt etwas Neues kennen, wenn man zusammen arbeitet",
+    "target1_audio_id": "6dd993cb-625d-4358-ad3f-5cc8519c2564",
+    "target2_audio_id": "d55086a1-e6d2-4656-a985-3f21b9042d57",
+    "known_audio_id": "e5dd9789-d071-42ec-91e5-51913240f1bc",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0133L01U05",
+    "seed_number": 133,
+    "lego_index": 1,
+    "lego_id": "S0133L01",
+    "known_text": "you get to know something new when you are with friends",
+    "target_text": "man lernt etwas Neues kennen, wenn man mit Freunden ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 49,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0134L01U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0134L01U07",
+    "seed_number": 134,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "She said it is not a problem for her",
+    "target_text": "Sie sagte es ist kein Problem für sie",
+    "target1_audio_id": "242992ad-607d-4d35-a205-361545be2955",
+    "target2_audio_id": "a24272c5-b42e-48ee-9dc7-f82d98c25d39",
+    "known_audio_id": "6dc194ed-4802-4bbf-9ee1-545d4a0d9ada",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0134L01U07",
+    "seed_number": 134,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "She has said it is not a problem",
+    "target_text": "Sie hat gesagt, es ist kein Problem",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 50,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0134L02U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0134L02U02",
+    "seed_number": 134,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "When I talked with them yesterday they told me something very exciting and new",
+    "target_text": "Als ich gestern mit ihnen geredet habe haben sie mir etwas sehr Aufregendes und Neues gesagt",
+    "target1_audio_id": "82c8b64d-e34d-449e-ad53-fa443b26ca82",
+    "target2_audio_id": "9b220be9-bbcb-4561-80df-c50b98149968",
+    "known_audio_id": "68b7d46e-55c3-419c-a425-ecf0cbfd2cbc",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0134L02U02",
+    "seed_number": 134,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I talked with them yesterday",
+    "target_text": "Ich habe gestern mit ihnen geredet",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 51,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0142L01U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0142L01U08",
+    "seed_number": 142,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "It is very kind of you to make everything in order for me today",
+    "target_text": "Es ist sehr nett von dir heute alles in Ordnung für mich zu machen",
+    "target1_audio_id": "18884f5d-2db0-4bb6-bd03-7cf6e8a75a11",
+    "target2_audio_id": "bd89da94-1462-4572-91c8-f17a870f7027",
+    "known_audio_id": "360e27b3-3a3b-4922-ab10-7d34309c6ace",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0142L01U08",
+    "seed_number": 142,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "It was very kind of you to say that",
+    "target_text": "Es war sehr nett von dir, das zu sagen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 52,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0142L02U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0142L02U04",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I am sorry but I am not grateful for what happened yesterday evening",
+    "target_text": "Es tut mir leid aber ich bin nicht dankbar für was gestern Abend passiert ist",
+    "target1_audio_id": "e77817c1-e756-4c7a-a832-e3301c9719cf",
+    "target2_audio_id": "762c7e76-13fd-4ccb-8c83-155d17cafc90",
+    "known_audio_id": "3262db25-d119-4224-9d37-688c7cad7159",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0142L02U04",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I am grateful that you are here",
+    "target_text": "Ich bin dankbar, dass du hier bist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 53,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0142L02U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0142L02U05",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "It would be more important if I could be grateful for the time we have together",
+    "target_text": "Es wäre wichtiger wenn ich dankbar für die Zeit sein könnte die wir zusammen haben",
+    "target1_audio_id": "3d800542-f63b-41fd-af11-bb89c493cd77",
+    "target2_audio_id": "00936a91-cc89-4634-af1d-356c6b20796f",
+    "known_audio_id": "27bea894-b625-4a7b-89e5-d451c436300e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0142L02U05",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I am grateful that we have time together",
+    "target_text": "Ich bin dankbar, dass wir zusammen Zeit haben",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 54,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0142L02U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0142L02U06",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "My friend and I are very grateful that you wanted to be here for us so early",
+    "target_text": "Meine Freundin und ich sind sehr dankbar dass du so früh hier für uns sein wolltest",
+    "target1_audio_id": "f82dd1d5-5f07-4ed3-9856-e4db330cc04a",
+    "target2_audio_id": "9adb1abd-6732-4c86-bcdb-7d6750eb72ec",
+    "known_audio_id": "83a976bd-7f33-4965-ba47-f74e6271e2c1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0142L02U06",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "We are very grateful that you wanted to help",
+    "target_text": "Wir sind sehr dankbar, dass du helfen wolltest",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 55,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0142L02U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0142L02U07",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I wanted to say that I am grateful for everything you do for me often",
+    "target_text": "Ich wollte sagen dass ich dankbar für alles bin was du oft für mich machst",
+    "target1_audio_id": "865d8cb0-3cf5-41c1-9f83-dd137bad477e",
+    "target2_audio_id": "6d238ff7-a24a-4a64-85e3-d4a24929c395",
+    "known_audio_id": "b8e246e7-6b5b-49de-83fb-fccdf1daf041",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0142L02U07",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I am grateful that you can help me",
+    "target_text": "Ich bin dankbar, dass du mir helfen kannst",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 56,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0142L02U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0142L02U08",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "It is perfect when I can be grateful for things around me",
+    "target_text": "Es ist perfekt wenn ich dankbar für Sachen um mich sein kann",
+    "target1_audio_id": "fa85f9f6-ff36-47d4-b1e7-0c7c5f1da2a4",
+    "target2_audio_id": "67b2e000-ed98-4af9-94f1-7449f8684b4f",
+    "known_audio_id": "e4ef9153-5498-4c68-9403-1483a45944e9",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0142L02U08",
+    "seed_number": 142,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "It is good when I can be grateful",
+    "target_text": "Es ist gut, wenn ich dankbar sein kann",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 57,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0151L02U17"
+   },
+   "before": {
+    "id": "deu_for_eng:S0151L02U17",
+    "seed_number": 151,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I had hoped it would be easier",
+    "target_text": "Ich hatte gehofft es würde einfacher sein",
+    "target1_audio_id": "9d3ee775-ed1c-46f2-a685-0d1405594712",
+    "target2_audio_id": "a7226973-5b4f-4c26-934d-2f553a3db190",
+    "known_audio_id": "5ebca683-0cf2-48fa-a389-3ec388fb0864",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0151L02U17",
+    "seed_number": 151,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I had hoped it would be easier",
+    "target_text": "Ich hatte gehofft, es wäre leichter",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": "5ebca683-0cf2-48fa-a389-3ec388fb0864",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 58,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0152L01U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0152L01U11",
+    "seed_number": 152,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I would have helped you if I had known about this",
+    "target_text": "Ich hätte dir geholfen wenn ich das gewusst hätte",
+    "target1_audio_id": "c8543be2-4da6-410f-a3b7-0472e232d8bd",
+    "target2_audio_id": "7c4e2964-6d5d-4235-9d23-8c1a704ac190",
+    "known_audio_id": "b7d49e5a-f7f0-4d1b-8f39-4c5bd5fc0d63",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0152L01U11",
+    "seed_number": 152,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I would have helped you but I had no time",
+    "target_text": "Ich hätte dir geholfen, aber ich hatte keine Zeit",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 59,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0152L02B01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0152L02B01",
+    "seed_number": 152,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I would do it differently",
+    "target_text": "Ich würde es anders machen",
+    "target1_audio_id": "01215259-d0f6-4e2c-abcd-e57dfa159311",
+    "target2_audio_id": "c5565bf2-577c-47dd-8eb1-fa9ec803ae5b",
+    "known_audio_id": "91c1657f-3b48-409d-afd6-02f768075d93",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0152L02B01",
+    "seed_number": 152,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I would have done it differently",
+    "target_text": "Ich hätte es anders gemacht",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 60,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0152L02U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0152L02U03",
+    "seed_number": 152,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "Everything worked differently than I had hoped it would work for us yesterday afternoon",
+    "target_text": "Alles hat anders funktioniert als ich gehofft hatte es würde gestern Nachmittag für uns funktionieren",
+    "target1_audio_id": "3dc3e478-b9a9-4381-ad1d-ab08feea33a9",
+    "target2_audio_id": "552f743d-cd81-4ee4-90f4-e2b19d197175",
+    "known_audio_id": "03351836-4ece-416c-8a5e-560bb2b485be",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0152L02U03",
+    "seed_number": 152,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "Everything worked differently than I had hoped",
+    "target_text": "Alles hat anders funktioniert, als ich gehofft hatte",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 61,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0153L01U08"
+   },
+   "before": {
+    "id": "deu_for_eng:S0153L01U08",
+    "seed_number": 153,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I would not have thought it would be so easy",
+    "target_text": "Ich hätte nicht gedacht dass es so einfach sein würde",
+    "target1_audio_id": "ea486d73-18fd-42c4-85fc-5f0ae8863e12",
+    "target2_audio_id": "3d1d7970-dc31-4dcf-a627-de7f24bfeb0b",
+    "known_audio_id": "6f818e66-4742-4b60-b688-c6527f6ec4ec",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0153L01U08",
+    "seed_number": 153,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I would not have said that it is so easy",
+    "target_text": "Ich hätte nicht gesagt, dass es so einfach ist",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 62,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0155L01U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0155L01U05",
+    "seed_number": 155,
+    "lego_index": 1,
+    "lego_id": "S0155L01",
+    "known_text": "I don't mind working a few minutes more",
+    "target_text": "es macht mir nichts aus, ein paar Minuten mehr zu arbeiten",
+    "known_audio_id": "3fcbaf61-8527-4b0c-9673-2fd075ca2f61",
+    "target1_audio_id": "e9d87e0f-9bc9-40a0-993e-dcd992566c7d",
+    "target2_audio_id": "ff2db0bc-75ab-4365-a5ab-1bcf6f45a59a",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 63,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0161L02U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0161L02U10",
+    "seed_number": 161,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "on Sunday morning I go to a restaurant",
+    "target_text": "am Sonntagmorgen gehe ich in ein Restaurant",
+    "known_audio_id": "1418c1c8-e320-4b88-8e7a-ddfcaa315a54",
+    "target1_audio_id": "9be2f07c-2017-49fd-bf83-a7560d205702",
+    "target2_audio_id": "174318c5-a7dd-4b11-9b94-314e874d0173",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 64,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0171L03U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0171L03U04",
+    "seed_number": 171,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I will look for it because he told me yesterday that it would be very important here",
+    "target_text": "Ich werde danach suchen weil er mir gestern gesagt hat dass es hier sehr wichtig sein wird",
+    "target1_audio_id": "204669a7-39b4-4590-b8ae-29875e21acf5",
+    "target2_audio_id": "75329140-43d5-4ee7-8c3f-43299435fe19",
+    "known_audio_id": "5c829403-82fe-451a-be05-c5aa5ac7798e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0171L03U04",
+    "seed_number": 171,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I will ask for it tomorrow",
+    "target_text": "Ich werde morgen danach fragen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 65,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0171L03U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0171L03U07",
+    "seed_number": 171,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I will look for it and I think I will ask you to help me find it later today here",
+    "target_text": "Ich werde danach suchen und ich denke ich werde dich fragen mir zu helfen es später heute hier zu finden",
+    "target1_audio_id": "016badc6-2187-4503-9774-f0566817ff99",
+    "target2_audio_id": "aa4bc6d6-cfe2-4e02-9e60-1301b99c38c3",
+    "known_audio_id": "d2727b3e-47fc-45f2-bb6b-81fc85257da8",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0171L03U07",
+    "seed_number": 171,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I will ask for it because I need it",
+    "target_text": "Ich werde danach fragen, weil ich es brauche",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 66,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0174L01U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0174L01U09",
+    "seed_number": 174,
+    "lego_index": 1,
+    "lego_id": "S0174L01",
+    "known_text": "That is a good idea so let me think about it and I will tell you tomorrow morning",
+    "target_text": "Das ist eine gute Idee also lass mich darüber nachdenken und ich sage dir morgen früh",
+    "known_audio_id": "848ea5fb-d5d7-4c84-8553-db692f3208b0",
+    "target1_audio_id": "9a3bfc79-f3e0-42f2-8769-9ab36da2d891",
+    "target2_audio_id": "0b47d8f7-d32a-4901-a12b-8f9f3a561b40",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 67,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0190L03U01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0190L03U01",
+    "seed_number": 190,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I know that the question I am asking you is very important",
+    "target_text": "Ich weiß dass die Frage die ich dir stelle sehr wichtig ist",
+    "target1_audio_id": "c66c8889-2267-4478-8adb-d67a7e1e0538",
+    "target2_audio_id": "02f1522f-a462-4aad-ae2e-fe6909b740c7",
+    "known_audio_id": "5c94b2bd-f90d-49f9-bc1b-d7d277e987b1",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0190L03U01",
+    "seed_number": 190,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "The questions I am asking you are important",
+    "target_text": "Die Fragen, die ich dir stelle, sind wichtig",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 68,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0190L03U02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0190L03U02",
+    "seed_number": 190,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I hope that the question I am asking you is not too difficult",
+    "target_text": "Ich hoffe dass die Frage die ich dir stelle nicht zu schwierig ist",
+    "target1_audio_id": "f59504b6-7813-4533-bde6-4a1f037ae498",
+    "target2_audio_id": "8a031b4d-40bb-475a-bcc8-872b37ed8c07",
+    "known_audio_id": "e877ab16-0320-4833-865a-c636bd8c2a14",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0190L03U02",
+    "seed_number": 190,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "The questions I am asking you are not difficult",
+    "target_text": "Die Fragen, die ich dir stelle, sind nicht schwierig",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 69,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0190L03U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0190L03U03",
+    "seed_number": 190,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I am sure that you can understand the question I am asking you",
+    "target_text": "Ich bin sicher dass du die Frage die ich dir stelle verstehen kannst",
+    "target1_audio_id": "cfd7cc14-4234-495a-b51b-09bafb1d1907",
+    "target2_audio_id": "0547e6f7-683e-433b-8faf-e398f7f69562",
+    "known_audio_id": "81c819a8-3bc3-4e51-9cbc-d7bad8c99e35",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0190L03U03",
+    "seed_number": 190,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "Can you understand the questions I am asking you?",
+    "target_text": "Kannst du die Fragen verstehen, die ich dir stelle?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 70,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0190L03U04"
+   },
+   "before": {
+    "id": "deu_for_eng:S0190L03U04",
+    "seed_number": 190,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "Can you answer the question I am asking you?",
+    "target_text": "Kannst du auf die Frage antworten die ich dir stelle?",
+    "target1_audio_id": "bf4f1cd0-445b-44c7-b354-a2539f922966",
+    "target2_audio_id": "4c74e2c3-ea6a-4c85-8984-fb1a646b0fdf",
+    "known_audio_id": "a14866d3-bcdd-48ee-83d2-5350f434a22b",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0190L03U04",
+    "seed_number": 190,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "Can you answer the questions I am asking you?",
+    "target_text": "Kannst du auf die Fragen antworten, die ich dir stelle?",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 71,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0209L01U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0209L01U09",
+    "seed_number": 209,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I wouldn't like to spend time alone",
+    "target_text": "Ich möchte nicht allein Zeit verbringen",
+    "target1_audio_id": "8b86f025-a9f2-4bf8-b112-82682f5cc10f",
+    "target2_audio_id": "2f5d19d0-ab69-4b70-9df2-9b5ce6d06a7b",
+    "known_audio_id": "e9ef9052-ce9d-4c54-81ea-fd8e4af712b2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0209L01U09",
+    "seed_number": 209,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I wouldn't like to spend time here",
+    "target_text": "Ich möchte nicht hier Zeit verbringen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 72,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0217L01B01"
+   },
+   "before": {
+    "id": "deu_for_eng:S0217L01B01",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": "S0217L01",
+    "known_text": "I need two glasses",
+    "target_text": "Ich brauche zwei Gläser",
+    "target1_audio_id": "887dba0a-df7c-49dd-86ba-860d4a34a74b",
+    "target2_audio_id": "db268d79-dd6d-4ddf-b075-8fcad6d2f7da",
+    "known_audio_id": "dc5fdbb0-e0ba-49ae-a4a9-fdc684da5173",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0217L01B01",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": "S0217L01",
+    "known_text": "I need the glasses",
+    "target_text": "Ich brauche die Gläser",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 73,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0217L01U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0217L01U07",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I have two glasses here",
+    "target_text": "Ich habe hier zwei Gläser",
+    "target1_audio_id": "606d1da8-ecd1-4e12-82fc-2befc63d0680",
+    "target2_audio_id": "30907c19-e849-418b-85e4-b6ad14234380",
+    "known_audio_id": "bc817ae5-206b-42e5-b36c-6bc040c4bd07",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0217L01U07",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I have the glasses at home",
+    "target_text": "Ich habe die Gläser zu Hause",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 74,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0217L01U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0217L01U09",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "Can you please bring me two glasses",
+    "target_text": "Kannst du mir bitte zwei Gläser bringen",
+    "target1_audio_id": "1f259d13-8344-4f79-904d-f58077f66742",
+    "target2_audio_id": "4fc2b867-7f10-43b9-a764-5008ab425e28",
+    "known_audio_id": "67f63d55-e3f4-4d51-953f-49faa711da57",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0217L01U09",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "Can you please bring me the glasses",
+    "target_text": "Kannst du mir bitte die Gläser bringen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 75,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0217L01U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0217L01U10",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "There are still two glasses here",
+    "target_text": "Es gibt noch zwei Gläser hier",
+    "target1_audio_id": "49d5d457-703b-41a8-9c80-2b415289b48a",
+    "target2_audio_id": "e8b1279e-7cd2-4ab8-acf4-fecd8acd32fb",
+    "known_audio_id": "95e5dc02-5162-4214-a308-ebf0452503ef",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0217L01U10",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "There are still glasses here",
+    "target_text": "Es gibt noch Gläser hier",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 76,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0217L01U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0217L01U11",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I will bring two glasses for us",
+    "target_text": "Ich werde zwei Gläser für uns bringen",
+    "target1_audio_id": "e20594e2-b836-4c6b-94a3-dd16e6ac29bc",
+    "target2_audio_id": "be266ef5-c532-44f3-948e-ed33c06f9a20",
+    "known_audio_id": "8f873e24-9290-4f40-84a6-d236491375f2",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0217L01U11",
+    "seed_number": 217,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I will bring the glasses for us",
+    "target_text": "Ich werde die Gläser für uns bringen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 77,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0221L02U10"
+   },
+   "before": {
+    "id": "deu_for_eng:S0221L02U10",
+    "seed_number": 221,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I'd like to watch the football with my friends this evening",
+    "target_text": "Ich möchte heute Abend mit meinen Freunden Fußball schauen",
+    "target1_audio_id": "f927fd06-bb37-4f38-98d8-e8feea677fb8",
+    "target2_audio_id": "e20d8ad0-98cd-45b4-a529-cc7d39ad0eaa",
+    "known_audio_id": "8dab6f35-c32f-4c04-92cb-991b2ce66d56",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0221L02U10",
+    "seed_number": 221,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I watched the football with my friends this evening",
+    "target_text": "Ich habe heute Abend mit meinen Freunden Fußball geschaut",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 78,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0221L04U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0221L04U07",
+    "seed_number": 221,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "I'd like to watch a film with you this evening",
+    "target_text": "Ich möchte heute Abend einen Film mit dir schauen",
+    "target1_audio_id": "c830984f-b81f-4872-add5-d2f932d06015",
+    "target2_audio_id": "fee58a7e-bd64-4e12-ba6b-cb4e46f362aa",
+    "known_audio_id": "473d26a2-7ea8-45e0-9418-bfc81eb3b5f8",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0221L04U07",
+    "seed_number": 221,
+    "lego_index": 4,
+    "lego_id": null,
+    "known_text": "I watched a film with you this evening",
+    "target_text": "Ich habe heute Abend einen Film mit dir geschaut",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 79,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0233L01U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I met a young woman today who is learning German",
+    "target_text": "Ich habe heute eine junge Frau getroffen die Deutsch lernt",
+    "target1_audio_id": "ba273e29-e4b8-40b8-b625-90d104330a5e",
+    "target2_audio_id": "9d3c5634-8b66-456f-8139-ae68a006ef32",
+    "known_audio_id": "b2b00333-33f8-4b26-ae06-c0edb6f2c229",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0233L01U09",
+    "seed_number": 233,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "I saw a young woman today who speaks German",
+    "target_text": "Ich habe heute eine junge Frau gesehen, die Deutsch spricht",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 80,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0233L02U07"
+   },
+   "before": {
+    "id": "deu_for_eng:S0233L02U07",
+    "seed_number": 233,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I know a woman, and she knows my sister",
+    "target_text": "Ich kenne eine Frau, und die kennt meine Schwester",
+    "target1_audio_id": "50294ed0-81a2-4959-8475-6a340b7a19d9",
+    "target2_audio_id": "cc4cf2d3-a021-41eb-87d6-1b11a1b41c0d",
+    "known_audio_id": "a655025a-e8f2-4f30-9fe4-4e63fb7b7463",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0233L02U07",
+    "seed_number": 233,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I know a woman, and she knows my friend",
+    "target_text": "Ich kenne eine Frau, und die kennt meinen Freund",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 81,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0237L01B02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0237L01B02",
+    "seed_number": 237,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "He wanted me to wait for him",
+    "target_text": "Er wollte, dass ich auf ihn warte",
+    "target1_audio_id": "79c9aa05-4db2-41be-aefd-6dd2fe3722d6",
+    "target2_audio_id": "875c3247-dc02-4db6-b4f1-c31baaf20ea9",
+    "known_audio_id": "a3e2db1c-9ed3-442b-8a2b-a440bdbc8ea0",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0237L01B02",
+    "seed_number": 237,
+    "lego_index": 1,
+    "lego_id": null,
+    "known_text": "He wanted me to speak with you",
+    "target_text": "Er wollte, dass ich mit dir spreche",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 82,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0250L02U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0250L02U06",
+    "seed_number": 250,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "This is something else that I have been thinking about for a long time now",
+    "target_text": "Das ist etwas anderes über das ich schon lange nachdenke",
+    "known_audio_id": "ca663b2e-d98e-4a71-b54e-074f97897a5f",
+    "target1_audio_id": "ddeb3e12-e225-4261-8121-8e0c8e2e340d",
+    "target2_audio_id": "70bc2b22-12c1-4558-8968-7e6aca6f6b1b",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 83,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0250L03B02"
+   },
+   "before": {
+    "id": "deu_for_eng:S0250L03B02",
+    "seed_number": 250,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I need to think before I answer",
+    "target_text": "Ich muss nachdenken bevor ich antworte",
+    "target1_audio_id": "f6d09f25-852a-446a-a96c-ed1436d4e6b6",
+    "target2_audio_id": "27f101c2-98b3-40d8-b337-29eaefdcc106",
+    "known_audio_id": "2bf9be33-aed4-4b83-9a37-23c72a18354e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0250L03B02",
+    "seed_number": 250,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I need time before I answer",
+    "target_text": "Ich brauche Zeit, bevor ich antworte",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 84,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0250L03U06"
+   },
+   "before": {
+    "id": "deu_for_eng:S0250L03U06",
+    "seed_number": 250,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I need to think for a long time before I answer because I want to be sure",
+    "target_text": "Ich muss lange nachdenken bevor ich antworte weil ich sicher sein will",
+    "target1_audio_id": "277932be-5d1d-4c61-8044-110a0fdc7596",
+    "target2_audio_id": "d4429312-630e-4df4-8deb-a11e77b37fcf",
+    "known_audio_id": "63cd8141-b9d2-4e6a-8165-bb71e62ef5b3",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0250L03U06",
+    "seed_number": 250,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "I want to be sure before I answer",
+    "target_text": "Ich will sicher sein, bevor ich antworte",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 85,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0271L02U05"
+   },
+   "before": {
+    "id": "deu_for_eng:S0271L02U05",
+    "seed_number": 271,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I told my teacher that I want to finish the work before next month if I can do that",
+    "target_text": "Ich habe meinem Lehrer gesagt dass ich die Arbeit vor nächstem Monat fertig machen will wenn ich das machen kann",
+    "target1_audio_id": "6ad854a2-fa9a-422a-8182-331966a06520",
+    "target2_audio_id": "db16f075-b1a7-4a67-8fc4-1e51815e254a",
+    "known_audio_id": "86a832e3-7f19-4dac-be91-1bad7c6c5112",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0271L02U05",
+    "seed_number": 271,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I want to finish the work next month",
+    "target_text": "Ich will die Arbeit nächsten Monat fertig machen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 86,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0271L02U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0271L02U11",
+    "seed_number": 271,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "We are trying to finish this work before next month so we can have some time for ourselves",
+    "target_text": "Wir versuchen diese Arbeit vor nächstem Monat fertig zu machen damit wir etwas Zeit für uns haben",
+    "target1_audio_id": "eb93e0a9-cb4a-4e32-8195-db60b049e34c",
+    "target2_audio_id": "fa17725c-3f78-4f89-9b65-610318dd8d0d",
+    "known_audio_id": "cd43deeb-3dff-42ce-a927-2730e900205c",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0271L02U11",
+    "seed_number": 271,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "We are trying to finish this work next month",
+    "target_text": "Wir versuchen, diese Arbeit nächsten Monat fertig zu machen",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 87,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0280L03U03"
+   },
+   "before": {
+    "id": "deu_for_eng:S0280L03U03",
+    "seed_number": 280,
+    "lego_index": 3,
+    "lego_id": null,
+    "known_text": "When you think about the things we talked about this is the most important one",
+    "target_text": "Wenn du über die Sachen nachdenkst über die wir geredet haben ist das die wichtigste",
+    "known_audio_id": "0bb2c3b8-6940-4aa6-8280-e8dd8b5dd68d",
+    "target1_audio_id": "04623003-bdbc-42e8-9c1c-3d7edeff66c1",
+    "target2_audio_id": "20d60de5-bc29-4ea5-a254-fb4588ec09fe",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  },
+  {
+   "index": 88,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0283L02U11"
+   },
+   "before": {
+    "id": "deu_for_eng:S0283L02U11",
+    "seed_number": 283,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I think his friends speak German very well",
+    "target_text": "Ich denke seine Freunde sprechen sehr gut Deutsch",
+    "target1_audio_id": "c52b9bd6-6ff9-4db1-a4ca-4d7c3092bfca",
+    "target2_audio_id": "3fc02d7b-56ce-466c-9d91-b9a8b4953810",
+    "known_audio_id": "cfc5c6e7-5756-4c65-be4b-bdefc1c2ddbd",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "deu_for_eng:S0283L02U11",
+    "seed_number": 283,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I think her friends speak German very well",
+    "target_text": "Ich denke, ihre Freunde sprechen sehr gut Deutsch",
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "known_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 89,
+   "op": "phrase.delete",
+   "key": {
+    "course_code": "deu_for_eng",
+    "id": "deu_for_eng:S0292L02U09"
+   },
+   "before": {
+    "id": "deu_for_eng:S0292L02U09",
+    "seed_number": 292,
+    "lego_index": 2,
+    "lego_id": null,
+    "known_text": "I finish and go to the party",
+    "target_text": "ich trinke fertig und gehe zur Party",
+    "known_audio_id": "b7ffd0cd-5882-46fe-ac07-e0a8e4e07078",
+    "target1_audio_id": "a24acf30-f655-4ab5-9dfa-284cb055ea81",
+    "target2_audio_id": "ea0d94ef-6f22-403b-930d-b16df0839c26",
+    "presentation_audio_id": null
+   },
+   "after": null,
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0292L02U09",
+    "seed_number": 292,
+    "lego_index": 2,
+    "position": 15,
+    "known_text": "I finish and go to the party",
+    "target_text": "ich trinke fertig und gehe zur Party",
+    "word_count": 36,
+    "lego_count": 7,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "pipeline": "backfill",
+     "scored_at": "2026-08-03T00:37:26.926Z",
+     "target_score": 7
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-08-03T00:37:26.962Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "known_audio_id": "b7ffd0cd-5882-46fe-ac07-e0a8e4e07078",
+    "target1_audio_id": "a24acf30-f655-4ab5-9dfa-284cb055ea81",
+    "target2_audio_id": "ea0d94ef-6f22-403b-930d-b16df0839c26",
+    "qa_checked": null,
+    "target1_duration_ms": 2496,
+    "target2_duration_ms": 2352,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0283L02U11",
+   "set": {
+    "known_text": "I think his friends speak German very well",
+    "target_text": "Ich denke seine Freunde sprechen sehr gut Deutsch",
+    "known_audio_id": "cfc5c6e7-5756-4c65-be4b-bdefc1c2ddbd",
+    "target1_audio_id": "c52b9bd6-6ff9-4db1-a4ca-4d7c3092bfca",
+    "target2_audio_id": "3fc02d7b-56ce-466c-9d91-b9a8b4953810"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0280L03U03",
+    "seed_number": 280,
+    "lego_index": 3,
+    "position": 8,
+    "known_text": "When you think about the things we talked about this is the most important one",
+    "target_text": "Wenn du über die Sachen nachdenkst über die wir geredet haben ist das die wichtigste",
+    "word_count": 80,
+    "lego_count": 15,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use",
+     "pipeline": "v2",
+     "scored_at": "2026-02-14T15:32:19.210Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-14T15:32:19.279Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "end",
+    "known_audio_id": "0bb2c3b8-6940-4aa6-8280-e8dd8b5dd68d",
+    "target1_audio_id": "04623003-bdbc-42e8-9c1c-3d7edeff66c1",
+    "target2_audio_id": "20d60de5-bc29-4ea5-a254-fb4588ec09fe",
+    "qa_checked": "2026-02-14T17:07:09.328Z",
+    "target1_duration_ms": 4560,
+    "target2_duration_ms": 4776,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "Wenn",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " du",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " über",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " die",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " Sachen",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " denkst",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " über",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " die",
+      "isGhost": true
+     },
+     {
+      "known": "we talked",
+      "legoId": "S0117L05",
+      "target": " wir geredet haben",
+      "isGhost": false
+     },
+     {
+      "known": "is",
+      "legoId": "S0017L03",
+      "target": " ist",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " das",
+      "isGhost": true
+     },
+     {
+      "known": "the most important",
+      "legoId": "S0280L03",
+      "target": " die wichtigste",
+      "isGhost": false,
+      "isSalient": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0271L02U11",
+   "set": {
+    "known_text": "We are trying to finish this work before next month so we can have some time for ourselves",
+    "target_text": "Wir versuchen diese Arbeit vor nächstem Monat fertig zu machen damit wir etwas Zeit für uns haben",
+    "known_audio_id": "cd43deeb-3dff-42ce-a927-2730e900205c",
+    "target1_audio_id": "eb93e0a9-cb4a-4e32-8195-db60b049e34c",
+    "target2_audio_id": "fa17725c-3f78-4f89-9b65-610318dd8d0d"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0271L02U05",
+   "set": {
+    "known_text": "I told my teacher that I want to finish the work before next month if I can do that",
+    "target_text": "Ich habe meinem Lehrer gesagt dass ich die Arbeit vor nächstem Monat fertig machen will wenn ich das machen kann",
+    "known_audio_id": "86a832e3-7f19-4dac-be91-1bad7c6c5112",
+    "target1_audio_id": "6ad854a2-fa9a-422a-8182-331966a06520",
+    "target2_audio_id": "db16f075-b1a7-4a67-8fc4-1e51815e254a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0250L03U06",
+   "set": {
+    "known_text": "I need to think for a long time before I answer because I want to be sure",
+    "target_text": "Ich muss lange nachdenken bevor ich antworte weil ich sicher sein will",
+    "known_audio_id": "63cd8141-b9d2-4e6a-8165-bb71e62ef5b3",
+    "target1_audio_id": "277932be-5d1d-4c61-8044-110a0fdc7596",
+    "target2_audio_id": "d4429312-630e-4df4-8deb-a11e77b37fcf"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0250L03B02",
+   "set": {
+    "known_text": "I need to think before I answer",
+    "target_text": "Ich muss nachdenken bevor ich antworte",
+    "known_audio_id": "2bf9be33-aed4-4b83-9a37-23c72a18354e",
+    "target1_audio_id": "f6d09f25-852a-446a-a96c-ed1436d4e6b6",
+    "target2_audio_id": "27f101c2-98b3-40d8-b337-29eaefdcc106"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0250L02U06",
+    "seed_number": 250,
+    "lego_index": 2,
+    "position": 14,
+    "known_text": "This is something else that I have been thinking about for a long time now",
+    "target_text": "Das ist etwas anderes über das ich schon lange nachdenke",
+    "word_count": 52,
+    "lego_count": 15,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use",
+     "pipeline": "v2",
+     "scored_at": "2026-02-14T14:52:57.951Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-14T14:52:57.994Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "ca663b2e-d98e-4a71-b54e-074f97897a5f",
+    "target1_audio_id": "ddeb3e12-e225-4261-8121-8e0c8e2e340d",
+    "target2_audio_id": "70bc2b22-12c1-4558-8968-7e6aca6f6b1b",
+    "qa_checked": "2026-02-14T17:07:09.328Z",
+    "target1_duration_ms": 3048,
+    "target2_duration_ms": 3192,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "Das",
+      "isGhost": true
+     },
+     {
+      "known": "is",
+      "legoId": "S0017L03",
+      "target": " ist",
+      "isGhost": false
+     },
+     {
+      "known": "something else",
+      "legoId": "S0250L02",
+      "target": " etwas anderes",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " über",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " das",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ich",
+      "isGhost": true
+     },
+     {
+      "known": "already",
+      "legoId": "S0033L02",
+      "target": " schon",
+      "isGhost": false
+     },
+     {
+      "known": "long",
+      "legoId": "S0033L01",
+      "target": " lange",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " denke",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0237L01B02",
+   "set": {
+    "known_text": "He wanted me to wait for him",
+    "target_text": "Er wollte, dass ich auf ihn warte",
+    "known_audio_id": "a3e2db1c-9ed3-442b-8a2b-a440bdbc8ea0",
+    "target1_audio_id": "79c9aa05-4db2-41be-aefd-6dd2fe3722d6",
+    "target2_audio_id": "875c3247-dc02-4db6-b4f1-c31baaf20ea9"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0233L02U07",
+   "set": {
+    "known_text": "I know a woman, and she knows my sister",
+    "target_text": "Ich kenne eine Frau, und die kennt meine Schwester",
+    "known_audio_id": "a655025a-e8f2-4f30-9fe4-4e63fb7b7463",
+    "target1_audio_id": "50294ed0-81a2-4959-8475-6a340b7a19d9",
+    "target2_audio_id": "cc4cf2d3-a021-41eb-87d6-1b11a1b41c0d"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0233L01U09",
+   "set": {
+    "known_text": "I met a young woman today who is learning German",
+    "target_text": "Ich habe heute eine junge Frau getroffen die Deutsch lernt",
+    "known_audio_id": "b2b00333-33f8-4b26-ae06-c0edb6f2c229",
+    "target1_audio_id": "ba273e29-e4b8-40b8-b625-90d104330a5e",
+    "target2_audio_id": "9d3c5634-8b66-456f-8139-ae68a006ef32"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0221L04U07",
+   "set": {
+    "known_text": "I'd like to watch a film with you this evening",
+    "target_text": "Ich möchte heute Abend einen Film mit dir schauen",
+    "known_audio_id": "473d26a2-7ea8-45e0-9418-bfc81eb3b5f8",
+    "target1_audio_id": "c830984f-b81f-4872-add5-d2f932d06015",
+    "target2_audio_id": "fee58a7e-bd64-4e12-ba6b-cb4e46f362aa"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0221L02U10",
+   "set": {
+    "known_text": "I'd like to watch the football with my friends this evening",
+    "target_text": "Ich möchte heute Abend mit meinen Freunden Fußball schauen",
+    "known_audio_id": "8dab6f35-c32f-4c04-92cb-991b2ce66d56",
+    "target1_audio_id": "f927fd06-bb37-4f38-98d8-e8feea677fb8",
+    "target2_audio_id": "e20d8ad0-98cd-45b4-a529-cc7d39ad0eaa"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0217L01U11",
+   "set": {
+    "known_text": "I will bring two glasses for us",
+    "target_text": "Ich werde zwei Gläser für uns bringen",
+    "known_audio_id": "8f873e24-9290-4f40-84a6-d236491375f2",
+    "target1_audio_id": "e20594e2-b836-4c6b-94a3-dd16e6ac29bc",
+    "target2_audio_id": "be266ef5-c532-44f3-948e-ed33c06f9a20"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0217L01U10",
+   "set": {
+    "known_text": "There are still two glasses here",
+    "target_text": "Es gibt noch zwei Gläser hier",
+    "known_audio_id": "95e5dc02-5162-4214-a308-ebf0452503ef",
+    "target1_audio_id": "49d5d457-703b-41a8-9c80-2b415289b48a",
+    "target2_audio_id": "e8b1279e-7cd2-4ab8-acf4-fecd8acd32fb"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0217L01U09",
+   "set": {
+    "known_text": "Can you please bring me two glasses",
+    "target_text": "Kannst du mir bitte zwei Gläser bringen",
+    "known_audio_id": "67f63d55-e3f4-4d51-953f-49faa711da57",
+    "target1_audio_id": "1f259d13-8344-4f79-904d-f58077f66742",
+    "target2_audio_id": "4fc2b867-7f10-43b9-a764-5008ab425e28"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0217L01U07",
+   "set": {
+    "known_text": "I have two glasses here",
+    "target_text": "Ich habe hier zwei Gläser",
+    "known_audio_id": "bc817ae5-206b-42e5-b36c-6bc040c4bd07",
+    "target1_audio_id": "606d1da8-ecd1-4e12-82fc-2befc63d0680",
+    "target2_audio_id": "30907c19-e849-418b-85e4-b6ad14234380"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0217L01B01",
+   "set": {
+    "known_text": "I need two glasses",
+    "target_text": "Ich brauche zwei Gläser",
+    "known_audio_id": "dc5fdbb0-e0ba-49ae-a4a9-fdc684da5173",
+    "target1_audio_id": "887dba0a-df7c-49dd-86ba-860d4a34a74b",
+    "target2_audio_id": "db268d79-dd6d-4ddf-b075-8fcad6d2f7da"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0209L01U09",
+   "set": {
+    "known_text": "I wouldn't like to spend time alone",
+    "target_text": "Ich möchte nicht allein Zeit verbringen",
+    "known_audio_id": "e9ef9052-ce9d-4c54-81ea-fd8e4af712b2",
+    "target1_audio_id": "8b86f025-a9f2-4bf8-b112-82682f5cc10f",
+    "target2_audio_id": "2f5d19d0-ab69-4b70-9df2-9b5ce6d06a7b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0190L03U04",
+   "set": {
+    "known_text": "Can you answer the question I am asking you?",
+    "target_text": "Kannst du auf die Frage antworten die ich dir stelle?",
+    "known_audio_id": "a14866d3-bcdd-48ee-83d2-5350f434a22b",
+    "target1_audio_id": "bf4f1cd0-445b-44c7-b354-a2539f922966",
+    "target2_audio_id": "4c74e2c3-ea6a-4c85-8984-fb1a646b0fdf"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0190L03U03",
+   "set": {
+    "known_text": "I am sure that you can understand the question I am asking you",
+    "target_text": "Ich bin sicher dass du die Frage die ich dir stelle verstehen kannst",
+    "known_audio_id": "81c819a8-3bc3-4e51-9cbc-d7bad8c99e35",
+    "target1_audio_id": "cfd7cc14-4234-495a-b51b-09bafb1d1907",
+    "target2_audio_id": "0547e6f7-683e-433b-8faf-e398f7f69562"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0190L03U02",
+   "set": {
+    "known_text": "I hope that the question I am asking you is not too difficult",
+    "target_text": "Ich hoffe dass die Frage die ich dir stelle nicht zu schwierig ist",
+    "known_audio_id": "e877ab16-0320-4833-865a-c636bd8c2a14",
+    "target1_audio_id": "f59504b6-7813-4533-bde6-4a1f037ae498",
+    "target2_audio_id": "8a031b4d-40bb-475a-bcc8-872b37ed8c07"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0190L03U01",
+   "set": {
+    "known_text": "I know that the question I am asking you is very important",
+    "target_text": "Ich weiß dass die Frage die ich dir stelle sehr wichtig ist",
+    "known_audio_id": "5c94b2bd-f90d-49f9-bc1b-d7d277e987b1",
+    "target1_audio_id": "c66c8889-2267-4478-8adb-d67a7e1e0538",
+    "target2_audio_id": "02f1522f-a462-4aad-ae2e-fe6909b740c7"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0174L01U09",
+    "seed_number": 174,
+    "lego_index": 1,
+    "position": 12,
+    "known_text": "That is a good idea so let me think about it and I will tell you tomorrow morning",
+    "target_text": "Das ist eine gute Idee also lass mich darüber nachdenken und ich sage dir morgen früh",
+    "word_count": 16,
+    "lego_count": 14,
+    "difficulty": null,
+    "register": null,
+    "metadata": {},
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-03-09T22:32:26.440Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": null,
+    "known_audio_id": "848ea5fb-d5d7-4c84-8553-db692f3208b0",
+    "target1_audio_id": "9a3bfc79-f3e0-42f2-8769-9ab36da2d891",
+    "target2_audio_id": "0b47d8f7-d32a-4901-a12b-8f9f3a561b40",
+    "qa_checked": null,
+    "target1_duration_ms": 4728,
+    "target2_duration_ms": 5376,
+    "lego_id": "S0174L01",
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0171L03U07",
+   "set": {
+    "known_text": "I will look for it and I think I will ask you to help me find it later today here",
+    "target_text": "Ich werde danach suchen und ich denke ich werde dich fragen mir zu helfen es später heute hier zu finden",
+    "known_audio_id": "d2727b3e-47fc-45f2-bb6b-81fc85257da8",
+    "target1_audio_id": "016badc6-2187-4503-9774-f0566817ff99",
+    "target2_audio_id": "aa4bc6d6-cfe2-4e02-9e60-1301b99c38c3"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0171L03U04",
+   "set": {
+    "known_text": "I will look for it because he told me yesterday that it would be very important here",
+    "target_text": "Ich werde danach suchen weil er mir gestern gesagt hat dass es hier sehr wichtig sein wird",
+    "known_audio_id": "5c829403-82fe-451a-be05-c5aa5ac7798e",
+    "target1_audio_id": "204669a7-39b4-4590-b8ae-29875e21acf5",
+    "target2_audio_id": "75329140-43d5-4ee7-8c3f-43299435fe19"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0161L02U10",
+    "seed_number": 161,
+    "lego_index": 2,
+    "position": 16,
+    "known_text": "on Sunday morning I go to a restaurant",
+    "target_text": "am Sonntagmorgen gehe ich in ein Restaurant",
+    "word_count": 43,
+    "lego_count": 8,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "pipeline": "backfill",
+     "scored_at": "2026-08-03T00:37:27.772Z",
+     "target_score": 7
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-08-03T00:37:27.809Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "1418c1c8-e320-4b88-8e7a-ddfcaa315a54",
+    "target1_audio_id": "9be2f07c-2017-49fd-bf83-a7560d205702",
+    "target2_audio_id": "174318c5-a7dd-4b11-9b94-314e874d0173",
+    "qa_checked": null,
+    "target1_duration_ms": 2400,
+    "target2_duration_ms": 2808,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0155L01U05",
+    "seed_number": 155,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "I don't mind working a few minutes more",
+    "target_text": "es macht mir nichts aus, ein paar Minuten mehr zu arbeiten",
+    "word_count": 58,
+    "lego_count": 8,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "ruling": "separable-verbs: rejoin, drill both shapes (Kai 2026-09-21)",
+     "separable": [
+      "ausmachen:split"
+     ],
+     "authored_by": "tools:deu-rejoin-separable-legos-2026-09-21"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-09-21T14:31:16.372Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": null,
+    "known_audio_id": "3fcbaf61-8527-4b0c-9673-2fd075ca2f61",
+    "target1_audio_id": "e9d87e0f-9bc9-40a0-993e-dcd992566c7d",
+    "target2_audio_id": "ff2db0bc-75ab-4365-a5ab-1bcf6f45a59a",
+    "qa_checked": null,
+    "target1_duration_ms": 3648,
+    "target2_duration_ms": 3440,
+    "lego_id": "S0155L01",
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0153L01U08",
+   "set": {
+    "known_text": "I would not have thought it would be so easy",
+    "target_text": "Ich hätte nicht gedacht dass es so einfach sein würde",
+    "known_audio_id": "6f818e66-4742-4b60-b688-c6527f6ec4ec",
+    "target1_audio_id": "ea486d73-18fd-42c4-85fc-5f0ae8863e12",
+    "target2_audio_id": "3d1d7970-dc31-4dcf-a627-de7f24bfeb0b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0152L02U03",
+   "set": {
+    "known_text": "Everything worked differently than I had hoped it would work for us yesterday afternoon",
+    "target_text": "Alles hat anders funktioniert als ich gehofft hatte es würde gestern Nachmittag für uns funktionieren",
+    "known_audio_id": "03351836-4ece-416c-8a5e-560bb2b485be",
+    "target1_audio_id": "3dc3e478-b9a9-4381-ad1d-ab08feea33a9",
+    "target2_audio_id": "552f743d-cd81-4ee4-90f4-e2b19d197175"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0152L02B01",
+   "set": {
+    "known_text": "I would do it differently",
+    "target_text": "Ich würde es anders machen",
+    "known_audio_id": "91c1657f-3b48-409d-afd6-02f768075d93",
+    "target1_audio_id": "01215259-d0f6-4e2c-abcd-e57dfa159311",
+    "target2_audio_id": "c5565bf2-577c-47dd-8eb1-fa9ec803ae5b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0152L01U11",
+   "set": {
+    "known_text": "I would have helped you if I had known about this",
+    "target_text": "Ich hätte dir geholfen wenn ich das gewusst hätte",
+    "known_audio_id": "b7d49e5a-f7f0-4d1b-8f39-4c5bd5fc0d63",
+    "target1_audio_id": "c8543be2-4da6-410f-a3b7-0472e232d8bd",
+    "target2_audio_id": "7c4e2964-6d5d-4235-9d23-8c1a704ac190"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0151L02U17",
+   "set": {
+    "target_text": "Ich hatte gehofft es würde einfacher sein",
+    "target1_audio_id": "9d3ee775-ed1c-46f2-a685-0d1405594712",
+    "target2_audio_id": "a7226973-5b4f-4c26-934d-2f553a3db190"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0142L02U08",
+   "set": {
+    "known_text": "It is perfect when I can be grateful for things around me",
+    "target_text": "Es ist perfekt wenn ich dankbar für Sachen um mich sein kann",
+    "known_audio_id": "e4ef9153-5498-4c68-9403-1483a45944e9",
+    "target1_audio_id": "fa85f9f6-ff36-47d4-b1e7-0c7c5f1da2a4",
+    "target2_audio_id": "67b2e000-ed98-4af9-94f1-7449f8684b4f"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0142L02U07",
+   "set": {
+    "known_text": "I wanted to say that I am grateful for everything you do for me often",
+    "target_text": "Ich wollte sagen dass ich dankbar für alles bin was du oft für mich machst",
+    "known_audio_id": "b8e246e7-6b5b-49de-83fb-fccdf1daf041",
+    "target1_audio_id": "865d8cb0-3cf5-41c1-9f83-dd137bad477e",
+    "target2_audio_id": "6d238ff7-a24a-4a64-85e3-d4a24929c395"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0142L02U06",
+   "set": {
+    "known_text": "My friend and I are very grateful that you wanted to be here for us so early",
+    "target_text": "Meine Freundin und ich sind sehr dankbar dass du so früh hier für uns sein wolltest",
+    "known_audio_id": "83a976bd-7f33-4965-ba47-f74e6271e2c1",
+    "target1_audio_id": "f82dd1d5-5f07-4ed3-9856-e4db330cc04a",
+    "target2_audio_id": "9adb1abd-6732-4c86-bcdb-7d6750eb72ec"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0142L02U05",
+   "set": {
+    "known_text": "It would be more important if I could be grateful for the time we have together",
+    "target_text": "Es wäre wichtiger wenn ich dankbar für die Zeit sein könnte die wir zusammen haben",
+    "known_audio_id": "27bea894-b625-4a7b-89e5-d451c436300e",
+    "target1_audio_id": "3d800542-f63b-41fd-af11-bb89c493cd77",
+    "target2_audio_id": "00936a91-cc89-4634-af1d-356c6b20796f"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0142L02U04",
+   "set": {
+    "known_text": "I am sorry but I am not grateful for what happened yesterday evening",
+    "target_text": "Es tut mir leid aber ich bin nicht dankbar für was gestern Abend passiert ist",
+    "known_audio_id": "3262db25-d119-4224-9d37-688c7cad7159",
+    "target1_audio_id": "e77817c1-e756-4c7a-a832-e3301c9719cf",
+    "target2_audio_id": "762c7e76-13fd-4ccb-8c83-155d17cafc90"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0142L01U08",
+   "set": {
+    "known_text": "It is very kind of you to make everything in order for me today",
+    "target_text": "Es ist sehr nett von dir heute alles in Ordnung für mich zu machen",
+    "known_audio_id": "360e27b3-3a3b-4922-ab10-7d34309c6ace",
+    "target1_audio_id": "18884f5d-2db0-4bb6-bd03-7cf6e8a75a11",
+    "target2_audio_id": "bd89da94-1462-4572-91c8-f17a870f7027"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0134L02U02",
+   "set": {
+    "known_text": "When I talked with them yesterday they told me something very exciting and new",
+    "target_text": "Als ich gestern mit ihnen geredet habe haben sie mir etwas sehr Aufregendes und Neues gesagt",
+    "known_audio_id": "68b7d46e-55c3-419c-a425-ecf0cbfd2cbc",
+    "target1_audio_id": "82c8b64d-e34d-449e-ad53-fa443b26ca82",
+    "target2_audio_id": "9b220be9-bbcb-4561-80df-c50b98149968"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0134L01U07",
+   "set": {
+    "known_text": "She said it is not a problem for her",
+    "target_text": "Sie sagte es ist kein Problem für sie",
+    "known_audio_id": "6dc194ed-4802-4bbf-9ee1-545d4a0d9ada",
+    "target1_audio_id": "242992ad-607d-4d35-a205-361545be2955",
+    "target2_audio_id": "a24272c5-b42e-48ee-9dc7-f82d98c25d39"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0133L01U05",
+   "set": {
+    "known_text": "you get to know something new when you work together",
+    "target_text": "man lernt etwas Neues kennen, wenn man zusammen arbeitet",
+    "known_audio_id": "e5dd9789-d071-42ec-91e5-51913240f1bc",
+    "target1_audio_id": "6dd993cb-625d-4358-ad3f-5cc8519c2564",
+    "target2_audio_id": "d55086a1-e6d2-4656-a985-3f21b9042d57"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0133L01U03",
+   "set": {
+    "known_text": "you get to know someone well when you learn together",
+    "target_text": "man lernt jemanden gut kennen, wenn man zusammen lernt",
+    "known_audio_id": "17bdcba1-5e11-43e6-8e16-ab0ab44fcb2a",
+    "target1_audio_id": "9638dfc3-ea20-4d35-a588-230bfa987160",
+    "target2_audio_id": "262efd5f-e05d-4cf2-b210-55e0d9ff905b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0133L01U01",
+   "set": {
+    "known_text": "you get to know people when you work together",
+    "target_text": "man lernt Leute kennen, wenn man zusammen arbeitet",
+    "known_audio_id": "64b4be98-9a44-4ec9-86a3-55cbd952a5b6",
+    "target1_audio_id": "5d50a6bd-156d-458e-8781-0b57c10d8296",
+    "target2_audio_id": "e271ddcd-b45b-47ac-b451-b1ff78f5034a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0133L01B03",
+   "set": {
+    "known_text": "you get to know someone",
+    "target_text": "man lernt jemanden kennen",
+    "known_audio_id": "1a35bc45-90eb-459b-86f5-4a6b58b0bd65",
+    "target1_audio_id": "3e992a2c-9cdf-4939-931c-11133929934c",
+    "target2_audio_id": "395cb397-f31f-4701-9131-69c50834025e"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0132L02U08",
+   "set": {
+    "known_text": "It was less exciting than I had hoped but it was okay",
+    "target_text": "Es war weniger aufregend als ich gehofft hatte aber es war okay",
+    "known_audio_id": "cb2da4c2-9a05-4da4-b3ea-3f4fdeabc678",
+    "target1_audio_id": "942d9d82-6297-4dad-a518-7227919bb57d",
+    "target2_audio_id": "5297bd8b-8fd0-4d24-b31f-8ba2a6a6dfd4"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0132L02U04",
+   "set": {
+    "known_text": "It was less exciting than I had hoped but still interesting",
+    "target_text": "Es war weniger aufregend als ich gehofft hatte aber noch interessant",
+    "known_audio_id": "54939862-e529-4388-b222-27fa90f6fdf9",
+    "target1_audio_id": "45d79e35-9bfa-410f-92e2-572717d4e7e5",
+    "target2_audio_id": "7cb3e3f9-34f9-4147-a6c0-ae9aafe4b058"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0132L01B03",
+   "set": {
+    "known_text": "I'd like to think less about it",
+    "target_text": "Ich möchte weniger darüber nachdenken",
+    "known_audio_id": "392f6786-c8d7-4486-8c77-9468aaa66614",
+    "target1_audio_id": "d2b82eeb-4f1b-4a1f-9c23-d55b5406edb7",
+    "target2_audio_id": "178fd89c-6c0c-4914-8a51-2d13af63b5df"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0131L04B03",
+   "set": {
+    "known_text": "I had the words in my head",
+    "target_text": "Ich hatte die Wörter in meinem Kopf",
+    "known_audio_id": "a84e306a-2b2d-4899-85b3-962276ed6b2f",
+    "target1_audio_id": "b6a93c0b-233b-412f-9151-d05b7a9a2ddb",
+    "target2_audio_id": "295e6189-bcef-499c-8ac1-5e6fe68ab635"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0131L03U09",
+    "seed_number": 131,
+    "lego_index": 3,
+    "position": 14,
+    "known_text": "I have too many ideas in my brain",
+    "target_text": "Ich habe zu viele Ideen in meinem Gehirn",
+    "word_count": 40,
+    "lego_count": 8,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use",
+     "pipeline": "v2",
+     "scored_at": "2026-02-14T15:32:04.980Z"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-03-09T16:00:33.609Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "63c17e0c-3116-4409-8c67-9a897c622639",
+    "target1_audio_id": "44b141c1-c9b6-40c6-a601-2fb063ee3c0c",
+    "target2_audio_id": "23ba702a-cbe1-4849-887a-cfbd451652d6",
+    "qa_checked": "2026-02-14T17:07:09.328Z",
+    "target1_duration_ms": 2376,
+    "target2_duration_ms": 2664,
+    "lego_id": "S0131L03",
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0130L01U09",
+   "set": {
+    "known_text": "I wanted to say that was a surprise for me",
+    "target_text": "Ich wollte sagen das war eine Überraschung für mich",
+    "known_audio_id": "b0d98ee3-7afd-49aa-a2e9-49fec6f1e6d0",
+    "target1_audio_id": "7baa02ab-6a3e-49a7-bf14-86b942841035",
+    "target2_audio_id": "0a6e0bec-142d-474b-b080-f94950b42ed0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0124L01U10",
+    "seed_number": 124,
+    "lego_index": 1,
+    "position": 16,
+    "known_text": "I thought it would not be so difficult",
+    "target_text": "Ich dachte es würde nicht so schwierig sein",
+    "word_count": 43,
+    "lego_count": 8,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "score": 7,
+     "format": "build_use",
+     "pipeline": "backfill",
+     "scored_at": "2026-04-16T11:48:49.312Z",
+     "target_score": 7
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-04-16T11:48:49.374Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "start",
+    "known_audio_id": "a9377034-ed62-477b-a2b5-ff305aa1f495",
+    "target1_audio_id": "8ed5d60a-59be-4bd3-9a48-518424f99eb0",
+    "target2_audio_id": "8e9f9b39-f574-445e-9c59-1160e4f3adb4",
+    "qa_checked": null,
+    "target1_duration_ms": 2472,
+    "target2_duration_ms": 2544,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0122L01U01",
+   "set": {
+    "known_text": "I think it is starting, and I want to see how it is going",
+    "target_text": "ich denke, es fängt an, und ich will sehen, wie es läuft",
+    "known_audio_id": "4b47debc-92ba-4634-a34f-9ea6d3b4ba76",
+    "target1_audio_id": "8bd62a93-277f-49e6-ab1e-b2251fe88f65",
+    "target2_audio_id": "83a43e02-57ed-453c-9bb3-b5eb8ba93191"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0112L01U13",
+   "set": {
+    "known_text": "I was not expecting that she wanted to come",
+    "target_text": "Ich habe es nicht erwartet dass sie kommen wollte",
+    "known_audio_id": "7602ff7b-f10b-448a-ae1a-e93a6a12436f",
+    "target1_audio_id": "12062fd5-60d5-438e-90f4-3bb8fff3dd7d",
+    "target2_audio_id": "2b7727cf-f23e-4148-8244-40fd7349818b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0111L02U16",
+   "set": {
+    "target_text": "Wenn man mehr lernt, verändert es wie man spricht",
+    "target1_audio_id": "6b5e6ec0-60b3-4f4f-9024-67cc6af5a0ef",
+    "target2_audio_id": "7fd14e4e-f8ea-4cf8-a92c-661d886ec06b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0111L02U15",
+   "set": {
+    "known_text": "When you sleep well, it changes how you feel",
+    "target_text": "Wenn du gut schläfst, verändert es wie du dich fühlst",
+    "known_audio_id": "576d4f0e-9062-49fa-8e70-d62322212bd2",
+    "target1_audio_id": "476ff25d-432c-4bc1-a242-f8276f66547b",
+    "target2_audio_id": "8d0e1f02-3354-4a37-a3f7-60976d0a0ab8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0111L02U14",
+   "set": {
+    "known_text": "When you practise more, it changes how you learn",
+    "target_text": "Wenn du mehr übst, verändert es wie du lernst",
+    "known_audio_id": "d3786c50-4a5a-4c54-ac35-5ddeb6f67619",
+    "target1_audio_id": "241851a5-dede-48d6-99ea-5d28cfdb84ad",
+    "target2_audio_id": "4a7b779c-daf0-4bb0-ac8a-79812f32a1d5"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0110L02U10",
+   "set": {
+    "known_text": "I will feel better after I speak to her",
+    "target_text": "Ich werde mich besser fühlen nachdem ich mit ihr spreche",
+    "known_audio_id": "22f010aa-16a0-4ff8-b6cd-f4c0433e0655",
+    "target1_audio_id": "6d588bf2-ad3f-4efd-9138-4ecd58ad2f5e",
+    "target2_audio_id": "34ef8b95-02f4-447a-a2af-649750b38c06"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0109L01U08",
+   "set": {
+    "known_text": "I know many interesting stories",
+    "target_text": "Ich kenne viele interessante Geschichten",
+    "known_audio_id": "26c7e5d0-9834-4012-abf9-0519ae8a836c",
+    "target1_audio_id": "81a56123-662c-4074-b1c3-52088a1611ec",
+    "target2_audio_id": "517dd611-0382-4f1e-91db-33d32667cbb9"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0108L02U01",
+   "set": {
+    "known_text": "Something very interesting can happen in the middle of the night I think",
+    "target_text": "Etwas sehr Interessantes kann mitten in der Nacht passieren, denke ich",
+    "known_audio_id": "f3e0419e-d8df-4fd8-8695-84ce3ecba169",
+    "target1_audio_id": "e67f7e4d-17dd-4e40-a537-4fdd1b8b0d0b",
+    "target2_audio_id": "35526a7a-29b6-40da-b6e3-b48be93a2515"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0108L02B02",
+   "set": {
+    "known_text": "Something can happen in the middle of the night",
+    "target_text": "Etwas kann mitten in der Nacht passieren",
+    "known_audio_id": "c928594b-a79a-43f2-bb1a-a0cc2a6faac5",
+    "target1_audio_id": "f4135063-ae2c-49aa-b4fa-f8a6d8d6aa0b",
+    "target2_audio_id": "cca5ceb4-8acf-423c-9448-37edb486a5f8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0107L01U08",
+   "set": {
+    "target_text": "Sie hofften dass sie gut Deutsch sprechen könnten",
+    "target1_audio_id": "d740b19c-5472-4b66-bb47-b300dc526a90",
+    "target2_audio_id": "f2de4bd3-7e3f-4c9a-8b82-efccb7d549f8"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0095L01U11",
+   "set": {
+    "known_text": "I'm not going to go on the next bus",
+    "target_text": "Ich werde nicht mit dem nächsten Bus fahren",
+    "known_audio_id": "adf6bcb6-9c8c-4c58-972d-8ff4d91d5d1c",
+    "target1_audio_id": "f4efc590-f884-49b8-bc0c-cdd53a6283ee",
+    "target2_audio_id": "075e7391-776d-4c5a-b819-096f9f90e32a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0095L01U10",
+   "set": {
+    "known_text": "Do you want to go on the next bus?",
+    "target_text": "Willst du mit dem nächsten Bus fahren?",
+    "known_audio_id": "b04187fb-1404-4830-8c30-768edf61c723"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0095L01U09",
+   "set": {
+    "known_text": "I would like to go on the next bus",
+    "target_text": "Ich möchte mit dem nächsten Bus fahren",
+    "known_audio_id": "fb3a9711-bf80-4fee-95e6-8071f30ca4aa",
+    "target1_audio_id": "4f11250a-1f24-4a96-8580-f7d1d0e98a6a",
+    "target2_audio_id": "a719402a-af79-4c27-912e-923472891af0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0095L01U08",
+   "set": {
+    "known_text": "She will go on the next bus",
+    "target_text": "Sie wird mit dem nächsten Bus fahren",
+    "known_audio_id": "9ff07cd4-2350-4fb6-aa8a-3317b4c14ba8",
+    "target1_audio_id": "597d939c-b6b8-4527-b522-a8c71c6fe8e3",
+    "target2_audio_id": "25233691-0fa4-414e-9863-6fea8e0bda03"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0093L01U04",
+   "set": {
+    "known_text": "I was surprised when she said it is time to go because I was having fun",
+    "target_text": "Ich war überrascht, als sie gesagt hat, es ist Zeit zu gehen, weil ich Spaß hatte",
+    "known_audio_id": "7958a185-771d-499e-ac40-333f981eb6d4",
+    "target1_audio_id": "7a4b4288-51b9-412f-a349-41e6a1963e46",
+    "target2_audio_id": "5817b731-df75-4196-810b-545b710bb4f0"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0092L02U11",
+   "set": {
+    "known_text": "Shall we keep on going",
+    "target_text": "Sollen wir weitermachen",
+    "known_audio_id": "affeaa14-edc2-425a-9450-38ace3da4aed",
+    "target1_audio_id": "2dfbfff9-a38b-4225-b46a-d31c5b82a7db",
+    "target2_audio_id": "0ec7e944-d927-4527-8eac-b42174868ac7"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0091L01U08",
+   "set": {
+    "known_text": "I'd like to think about it because it is very important",
+    "target_text": "Ich möchte darüber nachdenken weil es sehr wichtig ist",
+    "known_audio_id": "d4ed1a7d-60c1-4e33-b5cc-3f1bb184d8ac",
+    "target1_audio_id": "c16abb4a-3d1c-4b00-ad71-46616fe5290a",
+    "target2_audio_id": "9e7e0401-4c26-4c03-acb4-445c7edcae37"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0091L01U02",
+   "set": {
+    "known_text": "I'd like to think about what you said yesterday",
+    "target_text": "Ich möchte darüber nachdenken was du gestern gesagt hast",
+    "known_audio_id": "0b878dc5-fa5d-4759-842d-b96039c15126",
+    "target1_audio_id": "86d73f59-f06b-43d1-9a72-de8457d6b79b",
+    "target2_audio_id": "99ed6a51-a56c-425c-acb7-2954d314490b"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0091L01U01",
+   "set": {
+    "known_text": "I need to think about it before I can answer you",
+    "target_text": "Ich muss darüber nachdenken bevor ich dir antworten kann",
+    "known_audio_id": "41114150-6cea-4519-8bb7-994b20a74b06",
+    "target1_audio_id": "16126ac0-c770-471d-b2ca-613e37954707",
+    "target2_audio_id": "13746f37-e594-4347-b899-af455ccf9083"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0091L01B01",
+   "set": {
+    "known_text": "I'd like to think about it",
+    "target_text": "Ich möchte darüber nachdenken",
+    "known_audio_id": "1fd1ee30-a73b-4c3c-8a7f-a76da983840f",
+    "target1_audio_id": "a7088654-85e9-41cf-9f3b-133149bd9f60",
+    "target2_audio_id": "67a9f068-186d-4fc7-8818-2c374aeaafb5"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0088L02U13",
+   "set": {
+    "known_text": "we need to talk now",
+    "target_text": "Wir müssen jetzt reden",
+    "known_audio_id": "dcfd8cea-bccb-4d80-b3a6-26a1eaab5de2",
+    "target1_audio_id": "52ec5717-8530-4822-a140-70116e737eab",
+    "target2_audio_id": "b94e70dd-64b0-4cd3-a3f8-1492e66f218d"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0088L01U12",
+   "set": {
+    "known_text": "I want to talk about your friend with people",
+    "target_text": "ich will über deinen Freund mit Leuten reden",
+    "known_audio_id": "a6b8db30-c943-41fe-b384-6406eaab7b99",
+    "target1_audio_id": "17758e4e-4f69-4805-ac3a-08bfc1d76cd8",
+    "target2_audio_id": "7ba27cfa-d8b6-4c96-a8a4-476d8ca55807"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0088L01U11",
+   "set": {
+    "known_text": "I'm very happy with talking to people",
+    "target_text": "ich bin sehr zufrieden damit, mit Leuten zu reden",
+    "known_audio_id": "c4caf327-f8d1-4453-b7a0-c1bd30d110bd",
+    "target1_audio_id": "54a1a43a-93a7-4fb0-aa59-3f2db7764afa",
+    "target2_audio_id": "f669f82f-5182-48d1-93c5-88e0422c7069"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0087L01U12",
+   "set": {
+    "known_text": "I said they are people I do not know",
+    "target_text": "Ich sagte es sind Leute, die ich nicht kenne",
+    "known_audio_id": "af03f472-43d1-40a5-9af5-5a26e406705a",
+    "target1_audio_id": "9318e3fb-0a72-4ba5-abc9-c1ed33fe1639",
+    "target2_audio_id": "b1b913e3-e64b-4b01-9f80-57f9e5ce2b43"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0082L01U09",
+   "set": {
+    "known_text": "I'm not going to wait for you, and I'm going now",
+    "target_text": "Ich werde nicht auf dich warten, und ich gehe jetzt",
+    "known_audio_id": "8edf6bb7-92ae-4304-b554-df057cf88590",
+    "target1_audio_id": "3f010ae0-bc45-450f-822b-878047ac5b84",
+    "target2_audio_id": "1c00bf44-14e3-421f-b220-d8ec5d1a7db5"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0067L01U07",
+   "set": {
+    "known_text": "Why do you want to stop reading this very interesting story before you understand what happens?",
+    "target_text": "Warum willst du aufhören, diese sehr interessante Geschichte zu lesen, bevor du verstehst, was passiert?",
+    "known_audio_id": "75d414f4-5255-417c-a047-31595a26f89f",
+    "target1_audio_id": "d50e3de5-5bb1-40ef-8627-81a2c51a3e51",
+    "target2_audio_id": "77ae0a40-c171-45c8-8dda-3c6e0d73587c"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0063L02U09",
+   "set": {
+    "known_text": "I know that you do not mind if I practise here",
+    "target_text": "Ich weiß dass es dir nichts ausmacht wenn ich hier übe",
+    "known_audio_id": "612101fb-7fb3-4b98-b9d2-c691c9a102f6",
+    "target1_audio_id": "40bf13b5-192b-4075-94b8-251256c161ec",
+    "target2_audio_id": "e34f40db-fd47-4695-992a-7f97c6fae8f9"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0060L01U07",
+   "set": {
+    "known_text": "I'd like to write the interesting story but I do not know the words yet",
+    "target_text": "Ich möchte die interessante Geschichte schreiben aber ich kenne die Wörter noch nicht",
+    "known_audio_id": "e19a6f14-e50c-4095-80ab-6932d53e8f45",
+    "target1_audio_id": "ab42a2f6-d884-45d6-835a-b5e4c93cf01c",
+    "target2_audio_id": "9841139b-2157-469b-ba92-9ac05ae8f723"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0058L03U11",
+   "set": {
+    "known_text": "I think you have learned enough",
+    "target_text": "Ich denke du hast genug gelernt",
+    "known_audio_id": "3b481578-2f7e-422b-93a2-55b442fd4f7a",
+    "target1_audio_id": "f2aafb35-783f-49ff-8e79-10a98c556c50",
+    "target2_audio_id": "4f5b4a08-4dd9-4740-83e3-e9af27e6b73f"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0058L03U10",
+   "set": {
+    "known_text": "I have learned enough German today",
+    "target_text": "Ich habe heute genug Deutsch gelernt",
+    "known_audio_id": "48900a66-9a3a-40e7-bcff-325d935c7bd5",
+    "target1_audio_id": "4b11e43d-573b-4f17-9a7d-455c8db5d06a",
+    "target2_audio_id": "1b09a260-1ba8-4db1-8dbc-33afe0845f11"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0057L02U08",
+   "set": {
+    "known_text": "What can you say in German?",
+    "target_text": "Was kannst du auf Deutsch sagen?",
+    "known_audio_id": "e629a809-efbc-4309-8630-f75c1d256ca5"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0056L02U05",
+   "set": {
+    "known_text": "I feel good when I can remember the words",
+    "target_text": "Ich fühle mich gut wenn ich mich an die Wörter erinnern kann",
+    "known_audio_id": "7be2a13f-34ad-430e-9c13-659de6bd279b",
+    "target1_audio_id": "8c35b773-5b00-46bd-8749-545b131ca0e8",
+    "target2_audio_id": "54bbb6f5-57bb-479d-80d7-42291d520119"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0055L02U09",
+   "set": {
+    "known_text": "He slept well yesterday",
+    "target_text": "Er hat gestern gut geschlafen",
+    "known_audio_id": "aff2f30c-ca76-4ad8-a6af-9d92e0014e10",
+    "target1_audio_id": "03df7ada-f8b1-4bd8-a4e0-6fe063529bb4",
+    "target2_audio_id": "89723920-74ee-4e1a-ab00-dea79c88edd6"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0053L03U10",
+   "set": {
+    "known_text": "She will put that in her bag",
+    "target_text": "Sie wird das in ihre Tasche stecken",
+    "known_audio_id": "a332564b-0574-4c90-ab36-d8e78059b0fe",
+    "target1_audio_id": "20cf61cf-511f-415f-b87e-9063a2b24959",
+    "target2_audio_id": "473ed180-cb70-4987-b3e2-d811f2a17115"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.insert",
+   "row": {
+    "id": "deu_for_eng:S0049L01U06",
+    "seed_number": 49,
+    "lego_index": 1,
+    "position": 9,
+    "known_text": "it's good if you know what's going to happen tomorrow",
+    "target_text": "Es ist gut, wenn du weißt, was morgen passieren wird",
+    "word_count": 52,
+    "lego_count": 10,
+    "difficulty": null,
+    "register": null,
+    "metadata": {
+     "format": "build_use",
+     "scored_at": "2026-02-12T14:48:37.448Z",
+     "authored_by": "job #252 (K48, Kai 19 Oct): if you know | wenn du weißt"
+    },
+    "status": "draft",
+    "release_batch": null,
+    "created_at": "2026-02-12T14:48:37.478Z",
+    "target_syllable_count": null,
+    "phrase_role": "use",
+    "connected_lego_ids": [],
+    "lego_position": "middle",
+    "known_audio_id": "5dc8f65a-1761-4ec4-b961-1d54e0d33238",
+    "target1_audio_id": "e1fb59f4-b4a0-4103-b465-c83476c9a4e4",
+    "target2_audio_id": "c444f95d-3b72-4995-979c-026c30dbb2fb",
+    "qa_checked": "2026-02-14T18:26:20.887Z",
+    "target1_duration_ms": 3792,
+    "target2_duration_ms": 3552,
+    "lego_id": null,
+    "target_text_roman": null,
+    "target_phrase_id": null,
+    "presentation_audio_id": null,
+    "introduce": true,
+    "decomposition": null,
+    "decomposition_course_version": null,
+    "display_tiling": null,
+    "display_tiling_version": null,
+    "known_gloss_segments": null,
+    "frame_mask": null,
+    "hand_edited_by": null,
+    "hand_edited_at": null,
+    "hand_order": null,
+    "hand_edit_held": null,
+    "hand_lock_overrides": null
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0018L02U07",
+   "set": {
+    "known_text": "We want to meet you tomorrow",
+    "target_text": "Wir wollen dich morgen treffen",
+    "known_audio_id": "6fd71673-72ed-4b30-918a-a5e42395d278",
+    "target1_audio_id": "e269d290-f771-4c7c-8c1b-ca5c275c8550",
+    "target2_audio_id": "975610a2-c2bc-469e-954e-95972a182f1a"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0018L02B03",
+   "set": {
+    "known_text": "I would like to meet you",
+    "target_text": "Ich möchte dich treffen",
+    "known_audio_id": "44fda323-986e-4d98-b996-fdaf63052108",
+    "target1_audio_id": "f039c491-3fa4-4528-8393-64a0db333991",
+    "target2_audio_id": "2845afc2-4ea9-4540-8dba-5b7364998fbe"
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0018L02U03",
+   "set": {
+    "known_text": "I want to meet you tomorrow",
+    "target_text": "Ich will dich morgen treffen",
+    "known_audio_id": "7cf55595-4eac-4dd9-a4b0-60edec5a9ae3",
+    "target1_audio_id": "810681fe-63ae-4cda-a35a-9dea8b7dc323",
+    "target2_audio_id": "c8963113-82b2-43d3-954c-d474f05c7fa7"
+   },
+   "restore": true
+  }
+ ],
+ "undo_file": "2026-12-03T10-43-23-208Z-806cbcf4-40ba-410f-8452-638caba033db.json"
+}
