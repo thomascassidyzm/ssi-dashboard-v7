@@ -1,0 +1,325 @@
+{
+ "ops": [
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03B02",
+   "expect": {
+    "known_text": "When I was by the bus",
+    "target_text": "Als ich beim Bus war"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0117L03U09",
+   "expect": {
+    "known_text": "She tells me she was by the bus",
+    "target_text": "Sie sagt mir sie war beim Bus"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0171L02U12",
+   "set": {
+    "known_text": "do you want me to help you?",
+    "target_text": "willst du, dass ich dir helfe?"
+   },
+   "expect": {
+    "known_text": "I believe I have a good idea that could help us with the problem here now",
+    "target_text": "Ich glaube ich habe eine gute Idee die uns mit dem Problem hier jetzt helfen könnte"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02B01",
+   "set": {
+    "known_text": "yes, that person",
+    "target_text": "ja, diese Person"
+   },
+   "expect": {
+    "known_text": "this",
+    "target_text": "diese"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02B02",
+   "set": {
+    "known_text": "I know that person",
+    "target_text": "ich kenne diese Person"
+   },
+   "expect": {
+    "known_text": "not this",
+    "target_text": "nicht diese"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02B03",
+   "set": {
+    "known_text": "not that person",
+    "target_text": "nicht diese Person"
+   },
+   "expect": {
+    "known_text": "yes this",
+    "target_text": "ja, diese"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U01",
+   "set": {
+    "known_text": "I think that person is quite important",
+    "target_text": "ich denke, dass diese Person ziemlich wichtig ist"
+   },
+   "expect": {
+    "known_text": "I think this is quite important",
+    "target_text": "ich denke, dass diese ziemlich wichtig ist"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U02",
+   "set": {
+    "known_text": "I asked if that person was ready",
+    "target_text": "ich habe gefragt, ob diese Person bereit war"
+   },
+   "expect": {
+    "known_text": "I asked if this was ready",
+    "target_text": "ich habe gefragt, ob diese bereit war"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U03",
+   "set": {
+    "known_text": "I thought that person was not right",
+    "target_text": "ich dachte, dass diese Person nicht recht hatte"
+   },
+   "expect": {
+    "known_text": "I thought this was not right",
+    "target_text": "ich dachte, dass diese nicht recht hatte"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U04",
+   "set": {
+    "known_text": "I knew that person was important",
+    "target_text": "ich wusste, dass diese Person wichtig war"
+   },
+   "expect": {
+    "known_text": "I knew this was important",
+    "target_text": "ich wusste, dass diese wichtig war"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U05",
+   "set": {
+    "known_text": "I have heard that person was not here",
+    "target_text": "ich habe gehört, dass diese Person nicht hier war"
+   },
+   "expect": {
+    "known_text": "I have heard that this was not important",
+    "target_text": "ich habe gehört, dass diese nicht wichtig war"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0388L02U06",
+   "set": {
+    "known_text": "that person is very kind",
+    "target_text": "diese Person ist sehr nett"
+   },
+   "expect": {
+    "known_text": "nobody told me that this was not ready yet",
+    "target_text": "niemand hat mir gesagt, dass diese noch nicht bereit war"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0524L01B02",
+   "set": {
+    "known_text": "I'll call you back soon",
+    "target_text": "ich rufe dich bald zurück"
+   },
+   "expect": {
+    "known_text": "I found you",
+    "target_text": "ich habe dich gefunden"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0524L01B03",
+   "set": {
+    "known_text": "I'll call you back later",
+    "target_text": "ich rufe dich später zurück"
+   },
+   "expect": {
+    "known_text": "she wants you",
+    "target_text": "sie will dich"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0524L01U01",
+   "set": {
+    "known_text": "I'll call you back tomorrow",
+    "target_text": "ich rufe dich morgen zurück"
+   },
+   "expect": {
+    "known_text": "I need you",
+    "target_text": "ich brauche dich"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0524L01U02",
+   "set": {
+    "known_text": "I'll call you back this evening",
+    "target_text": "ich rufe dich heute Abend zurück"
+   },
+   "expect": {
+    "known_text": "I want you here",
+    "target_text": "ich will dich hier"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0554L01B03",
+   "set": {
+    "known_text": "this towel is here",
+    "target_text": "dieses Handtuch ist hier"
+   },
+   "expect": {
+    "known_text": "this is here",
+    "target_text": "dieses ist hier"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0554L01U01",
+   "set": {
+    "known_text": "this towel is ugly",
+    "target_text": "dieses Handtuch ist hässlich"
+   },
+   "expect": {
+    "known_text": "this is ugly",
+    "target_text": "dieses ist hässlich"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0554L01U02",
+   "expect": {
+    "known_text": "this is sad",
+    "target_text": "dieses ist traurig"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0554L01U03",
+   "set": {
+    "known_text": "this towel is very good",
+    "target_text": "dieses Handtuch ist sehr gut"
+   },
+   "expect": {
+    "known_text": "this is very ugly",
+    "target_text": "dieses ist sehr hässlich"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0554L01U04",
+   "set": {
+    "known_text": "is this towel ugly?",
+    "target_text": "ist dieses Handtuch hässlich?"
+   },
+   "expect": {
+    "known_text": "is this ugly?",
+    "target_text": "ist dieses hässlich?"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0554L01U05",
+   "expect": {
+    "known_text": "this is good",
+    "target_text": "dieses ist gut"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0554L01U07",
+   "expect": {
+    "known_text": "this is very good",
+    "target_text": "dieses ist sehr gut"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0568L02U01",
+   "expect": {
+    "known_text": "the next time",
+    "target_text": "das nächste Mal"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0599L02U04",
+   "set": {
+    "known_text": "I would have been happy",
+    "target_text": "ich wäre glücklich gewesen"
+   },
+   "expect": {
+    "known_text": "she would be happy",
+    "target_text": "sie wäre glücklich"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0599L02U05",
+   "set": {
+    "known_text": "she said she would have been happy",
+    "target_text": "sie hat gesagt, sie wäre glücklich gewesen"
+   },
+   "expect": {
+    "known_text": "she said she would be happy",
+    "target_text": "sie hat gesagt, sie wäre glücklich"
+   }
+  },
+  {
+   "op": "phrase.delete",
+   "phrase_id": "deu_for_eng:S0603L03U03",
+   "expect": {
+    "known_text": "she couldn't go anywhere",
+    "target_text": "sie konnte nirgendwo gehen"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0605L01U01",
+   "set": {
+    "known_text": "because we needed help yesterday",
+    "target_text": "weil wir gestern Hilfe gebraucht haben"
+   },
+   "expect": {
+    "known_text": "she wants help",
+    "target_text": "sie will Hilfe"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "deu_for_eng:S0605L01U05",
+   "set": {
+    "known_text": "because we needed more help",
+    "target_text": "weil wir mehr Hilfe gebraucht haben"
+   },
+   "expect": {
+    "known_text": "she wants more help",
+    "target_text": "sie will mehr Hilfe"
+   }
+  }
+ ],
+ "reason": "cs #318 deu_for_eng card 7 baskets (Kai YES 3 Dec 10:41Z, #310·AO plan d/1e29786c)"
+}
