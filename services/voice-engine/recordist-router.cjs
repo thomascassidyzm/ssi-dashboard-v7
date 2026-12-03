@@ -73,7 +73,7 @@ const {
   invalidateIntroSentenceInputs,
 } = require('./recordist-queue.cjs')
 const { seedTextGrant, seedTextGrantApplies, applySeedTextGrant } = require('./seed-text-grant.cjs')
-const { enableRewarmAfterInvalidate, onLanguageQueueInvalidated } = require('./recordist-queue-cache.cjs')
+const { enableRewarmAfterInvalidate, onLanguageQueueInvalidated, inHumanRequest } = require('./recordist-queue-cache.cjs')
 const { invalidateArtistSummaries } = require('./booth-artists-summary-cache.cjs')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
@@ -91,6 +91,7 @@ const boothHome = require('./booth-home.cjs')
 const boothNextPod = require('./booth-next-pod.cjs')
 const boothActorQueue = require('./booth-actor-queue.cjs')
 const boothRerecord = require('./booth-rerecord.cjs')
+const { createRecentVoices } = require('./booth-recent-voices.cjs')
 const takeReview = require('./take-review.cjs')
 const { sharedTakeQualityDrift } = require('./take-quality-drift.cjs')
 const { isRetryableFilingFailure, isUnknownLanguageFiling } = require('../script-take-filing.cjs')
@@ -559,7 +560,7 @@ module.exports = function createRecordistRouter({
   // screen and the batch a card opens now share one cached build per voice
   // (booth-queue-cache.cjs says how fresh it is kept). Any write this process
   // makes for the voice drops it, and so does any invalidation of its language.
-  const boothQueue = createBoothQueueCache()
+  const boothQueue = createBoothQueueCache({ inHuman: inHumanRequest })
   onLanguageQueueInvalidated((language) => { boothQueue.invalidateLanguage(language); invalidateArtistSummaries() })
   router.use('/voice/:voiceId', (req, res, next) => {
     if (req.method !== 'GET' && req.method !== 'HEAD' && req.method !== 'OPTIONS') {
@@ -578,7 +579,13 @@ module.exports = function createRecordistRouter({
         buildQueue(db(), recordist, { includeRecorded: true }),
         loadSetupRow(recordist.voiceId),
       ])
-      return { recordist, queue, setupRow }
+      const value = { recordist, queue, setupRow }
+      // THE RE-RECORD LIST IS PART OF THE BUILD (cs #409·AO): a new build only replaces the old one
+      // once its re-record list is ready, so a re-record batch read while it builds is answered from
+      // the old build's list at once (measured: 6.3 s when the list was computed on the reader's tap).
+      // A list that fails is not cached (rerecordListFor) and is tried again on the read.
+      await rerecordListFor(value).catch(() => {})
+      return value
     }, { allowStale })
     if (!got.value) { boothQueue.invalidateVoice(voiceIdParam); return null }
     return got
@@ -600,6 +607,28 @@ module.exports = function createRecordistRouter({
     }
     return p
   }
+  // WARM THE BOOTHS IN USE AT BOOT (cs #409·AO): the voices read in the last 12 h are remembered
+  // on disk (booth-recent-voices.cjs) and their queues, and re-record lists, are built one at a
+  // time shortly after boot, so the first read after a deploy restart is not a cold build.
+  // Production only (warmPhrasePlan); tests never touch the file.
+  const recentBoothVoices = warmPhrasePlan ? createRecentVoices({ logger }) : null
+  const noteBoothVoice = (voiceId) => { if (recentBoothVoices) recentBoothVoices.note(voiceId) }
+  if (recentBoothVoices) {
+    const w = setTimeout(async () => {
+      for (const voiceId of recentBoothVoices.list()) {
+        const t0 = Date.now()
+        try {
+          const got = await homeQueueFor(voiceId)
+          if (got && got.value) await rerecordListFor(got.value)
+          logger.info(`[Recordist] booth warm ${voiceId}: ${Date.now() - t0} ms`)
+        } catch (e) {
+          logger.warn(`[Recordist] booth warm ${voiceId} failed: ${e.message}`)
+        }
+      }
+    }, 20_000)
+    if (typeof w.unref === 'function') w.unref()
+  }
+
   // WHO CHANGED THE WORDS (job #261): each text-change row's content row, its last_edit_event_id,
   // and that event's editor and time — a few reads by primary key, only for the text changes. A
   // failed read costs the card its "by X", never the list.
@@ -674,6 +703,7 @@ module.exports = function createRecordistRouter({
       const cached = await homeQueueFor(req.params.voiceId, { allowStale: true })
       if (!cached) return res.status(404).json({ error: `No recording voice ${req.params.voiceId}.` })
       const { recordist, setupRow } = cached.value
+      noteBoothVoice(recordist.voiceId)
       // AN ACTOR WITH A CONTROLLED QUEUE (job #247) is shown only its steps' lines.
       const queue = boothActorQueue.scopeQueue(recordist.voiceId, cached.value.queue)
       // The home screen is where he now ARRIVES, so the arrival is counted here
@@ -757,8 +787,16 @@ module.exports = function createRecordistRouter({
       // handed a stale recorded flag. Any other shape of read builds its own.
       const homeBatchRead = includeRecorded && quarryMaxSeed === undefined && typeof req.query.track === 'string' &&
         !(typeof req.query.course === 'string' && req.query.course.trim()) && !(typeof req.query.pod === 'string' && req.query.pod.trim())
-      const cachedHome = preloaded || (homeBatchRead ? await homeQueueFor(req.params.voiceId) : null)
+      // STALE IS SHOWN, THEN READ AGAIN (cs #409·AO, Aran 2026-12-03: his re-record batch sat on
+      // "Getting your lines…" 8-29 s while he recorded, because every take dropped his cached
+      // queue and this read then waited for a whole cold rebuild). A home batch is now answered
+      // at once from the last build when it is not fresh, marked `fresh: false`, and the booth
+      // reads it again behind it with ?fresh=1, which waits for the fresh build as before. A
+      // preload (above) still takes fresh only.
+      const wantFresh = req.query.fresh === '1'
+      const cachedHome = preloaded || (homeBatchRead ? await homeQueueFor(req.params.voiceId, { allowStale: !wantFresh }) : null)
       const fromCache = !!(cachedHome && cachedHome.value.recordist.voiceId === recordist.voiceId)
+      if (fromCache && !preload) noteBoothVoice(recordist.voiceId)
       if (preload && !fromCache) return res.status(204).end() // never a build behind a preload
       const builtQueue = fromCache
         ? cachedHome.value.queue
@@ -776,9 +814,12 @@ module.exports = function createRecordistRouter({
       // would be and counted the same way (casting-rights.boothArrival).
       // Refused = this voice is not cast on the course the link names.
       // A preload is not an arrival: she is already here, and the batch she opens is counted by its reconcile read.
-      const arrival = preload ? { refused: [] } : await castingRights.boothArrival({
-        db: db(), recordist, courseCodes: scoped ? [scoped] : queue.courses, method: req.method, path: req.originalUrl || req.path, logger,
-      })
+      // Only a COURSE link can be refused, so only it waits on the arrival; any other read counts it
+      // without holding the answer (as /summary does, job #378), cs #409·AO.
+      const arrivalArgs = { db: db(), recordist, courseCodes: scoped ? [scoped] : queue.courses, method: req.method, path: req.originalUrl || req.path, logger }
+      let arrival = { refused: [] }
+      if (preload) { /* a preload is not an arrival */ } else if (scoped) arrival = await castingRights.boothArrival(arrivalArgs)
+      else castingRights.boothArrival(arrivalArgs).catch((e) => logger.warn(`[Recordist] batch arrival not counted: ${e.message}`))
       if (scoped && arrival.refused.length) {
         return res.status(403).json({ error: arrival.refused[0].sentence, courseCode: scoped, reason: 'not_cast_no_grant' })
       }
@@ -881,6 +922,8 @@ module.exports = function createRecordistRouter({
         // {nextPod: {courseCode, podSlug, podTitle, remaining} | null, remainingOutsidePods}, or
         // null when this is not a pod link or it could not be worked out (job #189).
         podsDone,
+        // false = answered from the last build while a fresh one runs (cs #409·AO): read again with ?fresh=1.
+        fresh: fromCache ? cachedHome.fresh !== false : true,
         track: trackScope,
         batch: trackScope ? (parseInt(req.query.batch, 10) || 1) : null,
         voiceId: recordist.voiceId,

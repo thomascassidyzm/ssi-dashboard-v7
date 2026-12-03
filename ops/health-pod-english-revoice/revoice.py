@@ -13,7 +13,7 @@ WHAT IT DOES — Popty routes only, no database code, no provider key:
   1. GET  :3470/api/pods/cym_n_for_eng/health            live lines, read AFTER #893·AN's rewording has landed
   2. picks every line of Nyrs Rhys and Gwen Hughes, plus any other line whose English changed since baseline-2026-12-02.json
      (a reworded Doctor / GP Patient line); prints the reworded ones; refuses if the total is over --max-chars (17,500)
-  3. spot-check DRY RUN (POST :3470/api/audio/render dryRun) of at most --dry lines — the route allows 100 dry runs an hour
+  3. PLAN PASS ONLY (never with --go, cs #443·AO): spot-check DRY RUN (POST :3470/api/audio/render dryRun) of at most --dry lines — the route allows 100 dry runs an hour
      per caller (agent-rate-cap.cjs), so a full 234-line dry run is not possible; the voice is checked per line at step 4
   4. per line: ONE real render (no retries; any refusal stops the run and is printed verbatim), then link-clip DRY to read the
      voice the slot would hold — a voice that is not the character's stand-in stops the run BEFORE linking — then link-clip for
@@ -27,6 +27,18 @@ RUN (from a Kai-seat conversation, in a Popty checkout; CS_CONV_TOKEN is that co
   APPROVAL='kai:2026-12-02:cym_n_for_eng health pod English re-voice after the #864 recast (Kai grant 12:32Z)' \\
     python3 ops/health-pod-english-revoice/revoice.py            # plan only: lines, voices, characters
   APPROVAL=... python3 ops/health-pod-english-revoice/revoice.py --go
+APPROVED REWORDINGS (cs #404·AO, 3 Dec): #917·AN applied the recast's Welsh words only. The 14 North English items Aran
+approved on /d/86119c23 cannot be applied by pod.line.text (WORDS_CHANGED) and pod.line.words needs a clip of the new words,
+so THIS run makes that clip. Pass them as --reworded <file>, a JSON list of {"id": "<pod line id>", "old": "<live English
+the item expects>", "new": "<approved English>"}. Per item: the live known_text must equal "old" (whitespace-trimmed) — any
+other text (already changed, or the item misread) is HELD, logged, and not rendered. A passing item renders "new" with
+podSentenceId (the route picks the character's stand-in voice; it does not check the words against the line), the
+answer's voiceId must be the stand-in, then edit-batch pod.line.words {set: {known_text: new}, clips: {known_audio_id}}
+is dry-run and applied (the door refuses CLIP_TEXT_MISMATCH / CLIP_VOICE_MISMATCH itself; the pod is HELD, which the
+op requires). --go REFUSES without --reworded: rendering those lines from the live text would spend characters on the
+OLD words. The ceiling is recomputed with the new words. Before every line the run reads Popty's DB load gate
+(GET :3470/health -> dbLoadGate.level) and waits while it is not green (bounded: --gate-wait-min, default 30, then stops).
+
 Log (one JSON line per line, resumable — a line already linked is skipped): $REVOICE_LOG or
   ~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/run.jsonl
 """
@@ -34,23 +46,39 @@ import json, os, sys, time, urllib.request, urllib.error
 
 POPTY = os.environ.get('POPTY_URL', 'http://localhost:3470').rstrip('/')
 SURFACE = os.environ.get('CS_SURFACE_URL', 'http://127.0.0.1:4317').rstrip('/')
-COURSE, POD_SLUG = 'cym_n_for_eng', 'health'
+def _arg(name, default=None):
+    a = sys.argv[1:]
+    return a[a.index(name) + 1] if name in a else default
+# --course cym_s_for_eng (cs #428·AO): SOUTH runs ONLY the approved --reworded lines (its English has no clips at all, so there
+# is no recast re-voice to do there); the seat is the approval's prefix (kai: from Kai's seat, aran: from Aran's seat).
+COURSE, POD_SLUG = _arg('--course', 'cym_n_for_eng'), 'health'
+if COURSE not in ('cym_n_for_eng', 'cym_s_for_eng'): sys.exit(f'--course must be cym_n_for_eng or cym_s_for_eng, not {COURSE!r}')
+NORTH = COURSE == 'cym_n_for_eng'
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASELINE = os.path.join(HERE, 'baseline-2026-12-02.json')
-LOG = os.environ.get('REVOICE_LOG') or os.path.expanduser('~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/run.jsonl')
+LOG = os.environ.get('REVOICE_LOG') or os.path.expanduser('~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/' + ('run.jsonl' if NORTH else 'run-south.jsonl'))
 RECAST = ('Nyrs Rhys', 'Gwen Hughes')
 SEX = {'Nyrs Rhys': 'm', 'GP Patient': 'm', 'Gwen Hughes': 'f', 'Doctor': 'f'}
 VOICE = {'m': 'cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef', 'f': 'cartesia_130629d3-320c-441b-85a7-cecbd8ad8987'}
-AGENT = 'cs-900-health-pod-english-revoice (Kai seat run)'
-PURPOSE = 'Kai grant 2026-12-02 12:32Z (thread ww-d199a4da msg 53): health pod English re-voiced after the #864 recast - Nyrs Rhys in Aran PRO, Gwen Hughes in Catrin clone; job #900'
+AGENT = 'cs-900-health-pod-english-revoice (Kai seat run)' if NORTH else 'cs-428-health-pod-english-recast-south (Aran seat run)'
+PURPOSE = ('Kai grant 2026-12-02 12:32Z (thread ww-d199a4da msg 53): health pod English re-voiced after the #864 recast - Nyrs Rhys in Aran PRO, Gwen Hughes in Catrin clone; job #900') if NORTH else "Aran 2026-12-03 14:43Z Y: South health pod English recast wording, 14 lines (/d/86119c23 approved), men Aran PRO / women Catrin's clone; job #428·AO"
+JOB = '#900·AN' if NORTH else '#428·AO'
 
 def arg(name, default=None):
     a = sys.argv[1:]
     return a[a.index(name) + 1] if name in a else default
 
 GO = '--go' in sys.argv
+# --fill (cs #445·AO, South only): ALSO every line with NO English clip — rendered by the route (library first: words already
+# voiced in the character's stand-in voice are linked free) and linked fill-only (link-clip, no replace). Aran 2026-12-03 14:55Z Y.
+FILL = '--fill' in sys.argv
+# --spend-cap N: a LIVE stop — the run stops before any line whose words would take the characters actually spent past N (a
+# library link spends 0, so this caps what is rendered, not what is linked). Default off for North (its --max-chars governs).
+SPEND_CAP = int(arg('--spend-cap', 0)) or None
 MAX_CHARS = int(arg('--max-chars', 17500))
 DRY_N = min(int(arg('--dry', 30)), 60)
+REWORDED_FILE = arg('--reworded')
+GATE_WAIT_MIN = int(arg('--gate-wait-min', 30))
 TOKEN, APPROVAL = os.environ.get('CS_CONV_TOKEN', ''), os.environ.get('APPROVAL', '')
 
 def call(method, url, body=None, headers=None, timeout=180):
@@ -64,21 +92,55 @@ def call(method, url, body=None, headers=None, timeout=180):
         except Exception: return e.code, {}
 
 bare = lambda v: str(v or '').replace('cartesia_', '')
+norm = lambda t: ' '.join(str(t or '').split())
+
+def gate_ok():
+    """Popty's live-DB load gate: True when green; waits (bounded) while it is not; False = stop."""
+    waited = 0
+    while True:
+        st, h = call('GET', f'{POPTY}/health', timeout=30)
+        level = ((h or {}).get('dbLoadGate') or {}).get('level') if st == 200 else None
+        if level == 'green': return True
+        if waited >= GATE_WAIT_MIN * 60:
+            print(f'STOP: load gate {level!r} (http {st}) for {GATE_WAIT_MIN} min — nothing more sent'); return False
+        print(f'load gate {level!r} (http {st}) — waiting 30 s'); time.sleep(30); waited += 30
 
 def main():
-    if not APPROVAL.startswith('kai:') or not TOKEN:
-        sys.exit('set APPROVAL=kai:YYYY-MM-DD:<reason> and CS_CONV_TOKEN (this Kai-seat conversation\'s own token)')
+    seat = APPROVAL.split(':', 1)[0]
+    if seat not in ('kai', 'aran') or not TOKEN:
+        sys.exit('set APPROVAL=kai:|aran:YYYY-MM-DD:<reason> and CS_CONV_TOKEN (this conversation\'s own token)')
     st, who = call('GET', f'{SURFACE}/api/whoami', headers={'x-cs-conv': TOKEN})
-    if st != 200 or who.get('id') != 'kai':
-        sys.exit(f'REFUSED: this conversation is on seat {who.get("id")!r}, not kai — the route would answer APPROVAL_UNVERIFIED. Nothing sent.')
+    if st != 200 or who.get('id') != seat:
+        sys.exit(f'REFUSED: this conversation is on seat {who.get("id")!r}, not {seat} — the route would answer APPROVAL_UNVERIFIED. Nothing sent.')
     auth = {'x-agent-id': AGENT, 'x-cs-conv': TOKEN}
 
-    base = {x['id']: x for x in json.load(open(BASELINE))['lines']}
+    base = {x['id']: x for x in json.load(open(BASELINE))['lines']} if NORTH else {}
     st, pod = call('GET', f'{POPTY}/api/pods/{COURSE}/{POD_SLUG}')
     if st != 200: sys.exit(f'pod read failed {st}: {pod}')
     lines = sorted(pod['sentences'], key=lambda x: x['global_order'])
     reworded = [x for x in lines if x['id'] in base and (x.get('known_text') or '') != (base[x['id']]['known_text'] or '')]
-    todo = [x for x in lines if x['speaker'] in RECAST or x in reworded]
+    if GO and not REWORDED_FILE:
+        sys.exit('REFUSED: --go needs --reworded <file> (the approved North English items); without it those lines render their OLD words.')
+    approved, held = {}, []
+    if REWORDED_FILE:
+        items = json.load(open(REWORDED_FILE))
+        by_id = {x['id']: x for x in lines}
+        for it in items:
+            x = by_id.get(it['id'])
+            if not it['id'].startswith(f'{COURSE}:{POD_SLUG}:'): held.append((it, f'not a {COURSE} health line'))
+            elif x is None: held.append((it, 'no such live line'))
+            elif norm(x['known_text']) != norm(it['old']): held.append((it, f'live English is {x["known_text"]!r}, not the expected old words'))
+            elif not norm(it['new']) or norm(it['new']) == norm(it['old']): held.append((it, 'new words empty or unchanged'))
+            else: approved[it['id']] = it['new']
+        print(f'approved rewordings: {len(items)} in file, {len(approved)} pass the live pre-check, {len(held)} HELD')
+        for it, why in held: print(f'  HELD {it["id"]}: {why}')
+        for i, new in approved.items(): print(f'  NEW  {i}: {by_id[i]["known_text"]!r} -> {new!r}')
+        # the run renders the approved words; nothing else about the line changes
+        lines = [dict(x, known_text=approved[x['id']], old_known_text=x['known_text'], reworded=True) if x['id'] in approved else x for x in lines]
+    held_ids = {it['id'] for it, _ in held}
+    if FILL and NORTH: sys.exit('--fill is South only (cym_s_for_eng): North has its English clips')
+    todo = [x for x in lines if x['id'] not in held_ids and ((NORTH and x['speaker'] in RECAST) or x['id'] in {r['id'] for r in reworded} or x.get('reworded')
+            or (FILL and not x.get('known_audio_id')))]
     unknown = [x for x in todo if x['speaker'] not in SEX]
     if unknown: sys.exit(f'speaker with no stand-in sex: {sorted({x["speaker"] for x in unknown})} — stop')
     done = set()
@@ -94,23 +156,31 @@ def main():
     print(f'characters (upper bound; a line whose words are already a clip in its voice is a free library link): {chars} total {total}')
     print(f'reworded since baseline ({len(reworded)}):')
     for x in reworded: print(f'  {x["id"]} {x["speaker"]}: {base[x["id"]]["known_text"]!r} -> {x["known_text"]!r}')
-    if len(reworded) == 0: print('  NONE — has #893·AN landed? Its reworded lines would render with their OLD words. Check before --go.')
+    if len(reworded) == 0 and not approved: print('  NONE — #917·AN applied Welsh only; pass the approved English as --reworded <file>.')
     if total > MAX_CHARS: sys.exit(f'STOP: {total} characters is over the {MAX_CHARS} grant ceiling. Nothing rendered.')
 
-    sample = [x for x in todo if x in reworded] + [x for x in todo if x not in reworded]
+    first = lambda x: x.get('reworded') or x['id'] in {r['id'] for r in reworded}
+    sample = [x for x in todo if first(x)] + [x for x in todo if not first(x)]
     picked, seen = [], {}
     for x in sample:  # reworded first, then a spread across both characters
         if len(picked) >= DRY_N: break
-        if x in reworded or seen.get(x['speaker'], 0) < DRY_N // 2:
+        if first(x) or seen.get(x['speaker'], 0) < DRY_N // 2:
             picked.append(x); seen[x['speaker']] = seen.get(x['speaker'], 0) + 1
     would = 0
+    # --go sends NO render dry runs (cs #443·AO, 3 Dec): BULK_DRY_RUN_ON_LIVE (agent-rate-cap.cjs, Tom 2026-11-05) gives a
+    # caller 100 dry-run /api/audio/render calls a rolling hour, and three 30-line plan passes spent them, so #435·AO's --go
+    # was refused on its first line. The plan pass already proved voice resolution; in --go each REAL render's returned
+    # voiceId is checked before anything is linked. link-clip / edit-batch dry runs are not render calls and are not
+    # counted by that cap (it lives only on /api/audio/render and phase8 /render). Render dry runs in --go: 0.
+    if GO: picked = []
     for x in picked:
         st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
                      'purpose': PURPOSE, 'approval': APPROVAL, 'dryRun': True}, auth)
         if st != 200 or not r.get('ok'): sys.exit(f'DRY RUN REFUSED on {x["id"]} ({st}): {json.dumps(r)[:600]} — stop, render nothing')
+        if r.get('voiceId') and bare(r.get('voiceId')) != bare(VOICE[SEX[x['speaker']]]): sys.exit(f'DRY RUN on {x["id"]} names voice {r.get("voiceId")}, expected {VOICE[SEX[x["speaker"]]]} — stop, render nothing')
         would += r.get('wouldSpendChars') or 0
-    print(f'dry run ok on {len(picked)} lines, wouldSpendChars {would}')
-    if not GO: print('plan only — add --go to render'); return
+    if not GO: print(f'dry run ok on {len(picked)} lines, wouldSpendChars {would}'); print('plan only — add --go to render'); return
+    print('--go: no pre-render dry run (the plan pass proved voice resolution; each real render\'s voice is checked) — render dry runs this pass: 0')
 
     os.makedirs(os.path.dirname(LOG), exist_ok=True)
     log = open(LOG, 'a')
@@ -118,12 +188,38 @@ def main():
     for x in todo:
         want = VOICE[SEX[x['speaker']]]
         rec = {'id': x['id'], 'speaker': x['speaker'], 'text': x['known_text'], 'expectVoice': want, 'old': x.get('known_audio_id')}
+        if x.get('reworded'): rec.update({'reworded': True, 'oldText': x['old_known_text']})
+        if not gate_ok(): rec['stop'] = 'load gate'; log.write(json.dumps(rec) + '\n'); log.flush(); break
+        if SPEND_CAP and sum(spent.values()) + len(x['known_text'] or '') > SPEND_CAP:
+            rec['stop'] = f'spend cap {SPEND_CAP}'; log.write(json.dumps(rec) + '\n'); log.flush()
+            print(f'STOP: {sum(spent.values())} spent; {x["id"]} ({len(x["known_text"] or "")} chars) could pass the {SPEND_CAP} cap — nothing more sent'); break
         st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
-                     'purpose': PURPOSE, 'approval': APPROVAL, 'job': '#900·AN'}, auth)
+                     'purpose': PURPOSE, 'approval': APPROVAL, 'job': JOB}, auth)
         rec.update({'render_status': st, 'source': r.get('source'), 'charsSpent': r.get('charsSpent'), 'audioId': r.get('audioId'), 'code': r.get('code'), 'err': (r.get('error') or '')[:500]})
         if st != 200 or not r.get('ok') or not r.get('audioId'):
             log.write(json.dumps(rec) + '\n'); log.flush(); print('REFUSED — the answer, not retried:', json.dumps(r)); break
         spent[x['speaker']] = spent.get(x['speaker'], 0) + (r.get('charsSpent') or 0)
+        rec['renderVoice'] = r.get('voiceId')
+        if r.get('voiceId') and bare(r.get('voiceId')) != bare(want):
+            rec['stop'] = 'render answered the wrong voice — not linked'; log.write(json.dumps(rec) + '\n'); log.flush()
+            print(f'STOP: {x["id"]} render answered voice {r.get("voiceId")}, expected {want}; not linked'); break
+        if x.get('reworded'):
+            # NEW WORDS: pod.line.words carries the clip of the new words onto the line (make before break).
+            if bare(r.get('voiceId')) != bare(want):
+                rec.update({'voiceId': r.get('voiceId'), 'stop': 'wrong or unknown voice — not linked'}); log.write(json.dumps(rec) + '\n'); log.flush()
+                print(f'STOP: {x["id"]} clip {r["audioId"]} is {r.get("voiceId")}, expected {want}; not linked'); break
+            op = {'op': 'pod.line.words', 'line_id': x['id'], 'set': {'known_text': x['known_text']}, 'clips': {'known_audio_id': r['audioId']}}
+            st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op]}, auth)
+            if st != 200 or d.get('error') or d.get('ok') is False:
+                rec.update({'link_status': st, 'words_dry': d, 'stop': 'pod.line.words dry run refused — not applied'}); log.write(json.dumps(rec, default=str) + '\n'); log.flush()
+                print(f'STOP: pod.line.words dry run refused on {x["id"]} ({st}): {json.dumps(d, default=str)[:600]}'); break
+            st, d = call('POST', f'{POPTY}/api/production/{COURSE}/edit-batch', {'ops': [op], 'apply': True}, auth)
+            ok = st == 200 and d.get('applied') is True
+            rec.update({'link_status': st, 'linked': ok, 'voiceId': r.get('voiceId'), 'words_event': d.get('event_id') or d.get('eventId'), 'undo_file': d.get('undo_file'), 'link_err': (d.get('error') or '')[:300]})
+            log.write(json.dumps(rec, default=str) + '\n'); log.flush()
+            print(json.dumps({k: rec.get(k) for k in ('id', 'speaker', 'reworded', 'source', 'charsSpent', 'audioId', 'linked')}))
+            if not ok: print('pod.line.words APPLY FAILED — stop:', json.dumps(d, default=str)[:600]); break
+            time.sleep(0.2); continue
         link = {'podSentenceId': x['id'], 'role': 'known', 'audioId': r['audioId']}
         if x.get('known_audio_id'):
             if x['known_audio_id'] == r['audioId']: rec.update({'linked': True, 'note': 'already the slot clip'}); log.write(json.dumps(rec) + '\n'); log.flush(); continue

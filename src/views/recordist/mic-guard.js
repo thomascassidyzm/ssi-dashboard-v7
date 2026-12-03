@@ -125,7 +125,24 @@ export function currentDeviceClass() {
   return deviceClassOf({ userAgent: navigator.userAgent, maxTouchPoints: navigator.maxTouchPoints })
 }
 
-/** The capture profile a device class must use, or null when the artist's choice stands. Pure. */
-export function forcedProfileFor(deviceClass) {
-  return deviceClass === 'phone' ? 'phone' : null
+// A PLUGGED-IN MIC ON A LAPTOP OR DESKTOP RECORDS RAW (cs #415·AN, 3 Dec 2026). Aran's North Welsh
+// takes of 3 Dec came off his Blue Snowball on the Chromebook with capture:phone, i.e. Chrome's echo
+// canceller ON (got:ec1), and the take-quality monitor flagged them ~14 dB under his usual clean SNR.
+// His good sessions (22-28 Oct) were capture:pro, ec0. The 'pro' choice had been remembered per mic
+// LABEL (booth-settings.js), and the Snowball's label changed twice under him (ALSA card 1,0 -> 0,0 on
+// 6 Nov; "Default - " dropped once #13·AO opened the exact device on 2 Dec), so each change met a
+// "mic never seen" and fell back to the voice chain. Tom, 2 Dec: "anytime we're recording on a laptop
+// with a plugged-in mic, we should have no problems at all" — so this is decided by WHAT the mic is,
+// not by a remembered tick: on a laptop or desktop a wired mic is always 'pro'.
+/**
+ * The capture profile a device class must use with a mic of `micKind` ('wired' | 'builtin' | ...), or
+ * null when the artist's choice stands. Pure.
+ *   phone                    -> 'phone' (always, whatever mic)
+ *   plugged_in + wired mic   -> 'pro'   (raw: no echo cancel, no noise suppression, no auto gain)
+ *   plugged_in + anything else -> null  (the artist's choice; the default is the voice chain)
+ */
+export function forcedProfileFor(deviceClass, micKind = null) {
+  if (deviceClass === 'phone') return 'phone'
+  if (micKind === 'wired') return 'pro'
+  return null
 }

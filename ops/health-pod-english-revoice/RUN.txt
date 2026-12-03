@@ -7,6 +7,21 @@ Why not run by #900·AN: every line is refused EXISTS_IN_LANGUAGE without approv
 accepted only from a Kai-seat conversation (services/shared/approval-origin.cjs). #900·AN is on Aran's seat. No
 tts_rerecord_permissions row covers cym_n_for_eng (rerecord-permission.cjs status, 2 Dec ~13:00Z).
 
+STATUS 3 Dec 2026 (cs #404·AO, Kai seat): NOT RUN — 0 characters spent, 0 lines rendered.
+  #917·AN (Popty main ee8d9dbbc + addendum 002e47a6f) applied the recast's 33 Welsh changes ONLY; its commit says
+  "English (28) not applied" (14 North, 14 South). So "reworded since baseline" stays 0 and a plain run would render the
+  14 North lines in their OLD words. revoice.py now takes them as --reworded <file> and --go REFUSES without it.
+  BLOCKED: the approved wording is only on /d/86119c23 (Aran's seat), which answers "outside your workspace" to Kai's
+  seat; no copy is in this repo, ~/ssi-evidence or the ledger rows Kai's seat can read. Nobody has guessed the words.
+  TO UNBLOCK: whoever can read /d/86119c23 (Aran's seat, or its owner adding readers ["kai"]) writes the 14 NORTH English
+  items, exactly as approved, to ops/health-pod-english-revoice/north-english-approved.json:
+      [{"id": "cym_n_for_eng:health:SCxx-Fxx-Sxx", "old": "<live English now>", "new": "<approved English>"}, ...]
+  then steps 1-2 below run with  --reworded ops/health-pod-english-revoice/north-english-approved.json  added.
+  Per item the live English must equal "old" or the line is HELD (not rendered, logged). A reworded line renders "new"
+  with podSentenceId, its voiceId must be the stand-in, then edit-batch pod.line.words {set:{known_text}, clips:
+  {known_audio_id}} is dry-run, then applied. Every line waits on Popty's load gate (GET :3470/health dbLoadGate.level
+  green). The 17,500 ceiling is recomputed with the new words. The 14 SOUTH items (cym_s_for_eng) are not this runner's.
+
 Order:
  0. Wait until job #893·AN (recast WORDING, Aran approved 62 items on /d/86119c23) has landed. The runner prints the lines
     whose English changed since baseline-2026-12-02.json; "NONE" means it has not landed — do not --go.
@@ -23,6 +38,8 @@ Order:
       node tools/pods/pod-drill/pieces/wire-staging.cjs --course=cym_n_for_eng
     (read each tool's header for where POD_DRILL_OPS output must be copied into ops/pod-drill/ before committing.)
     Commit ops/pod-drill/*, merge to Popty main fast-forward only.
+    OWED (cs #404·AO): step 3 has NOT run — step 2 has not run, and step 3 needs the first 03:30Z QA copy AFTER step 2.
+    Nothing is armed to wait for it; whoever runs step 2 runs the three commands above after the next 03:30Z copy.
 
 Expected, from the live pod on 2 Dec ~13:10Z (before rewording):
   Nyrs Rhys   117 lines, 11,384 chars -> cartesia_5b7a17f4-3850-4dee-ab54-2967a9c042ef (Aran PRO clone); now Catrin's clone

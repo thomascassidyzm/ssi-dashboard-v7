@@ -61,7 +61,9 @@ const POD_ENGLISH_PREFIX = 'podeng:'
  * "Health pod English".
  */
 // Pod 2 North (job #387·AN): men's lines on Aran's English card, women's on Catrin's, by gender exactly as health (#562).
-const POD_ENGLISH_PODS = Object.freeze(['cym_n_for_eng:pod-1', 'cym_s_for_eng:pod-1', 'cym_n_for_eng:health', 'cym_n_for_eng:pod-2'])
+// South health (cs #445·AO, Aran 2026-12-03): after North health, so a South line of North's words collapses onto North's line
+// (one take fills both copies, and replaces the South clone stand-in too); a South line of different words is its own line.
+const POD_ENGLISH_PODS = Object.freeze(['cym_n_for_eng:pod-1', 'cym_s_for_eng:pod-1', 'cym_n_for_eng:health', 'cym_s_for_eng:health', 'cym_n_for_eng:pod-2'])
 
 /**
  * THE HEALTH POD'S ENGLISH (Aran, 2026-12-01, job #330·AN: "all of the pod lines for health will need English audio, so
