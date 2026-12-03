@@ -456,52 +456,6 @@
   {
    "op": "phrase.insert",
    "row": {
-    "id": "spa_mx_for_eng:S0135L01B04",
-    "course_code": "spa_mx_for_eng",
-    "seed_number": 135,
-    "lego_index": 1,
-    "position": 15,
-    "known_text": "you think it's the same",
-    "target_text": "crees que es lo mismo",
-    "phrase_role": "build",
-    "status": "draft",
-    "introduce": true,
-    "metadata": {
-     "format": "build_use",
-     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
-    },
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "word_count": 5,
-    "lego_count": 1
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
-    "id": "spa_mx_for_eng:S0135L01U12",
-    "course_code": "spa_mx_for_eng",
-    "seed_number": 135,
-    "lego_index": 1,
-    "position": 16,
-    "known_text": "I don't know if you think it's difficult",
-    "target_text": "no sé si crees que es difícil",
-    "phrase_role": "use",
-    "status": "draft",
-    "introduce": true,
-    "metadata": {
-     "format": "build_use",
-     "source": "cs #308·AO card 5 (Kai YES 3 Dec 10:14Z)"
-    },
-    "connected_lego_ids": [],
-    "lego_position": "middle",
-    "word_count": 7,
-    "lego_count": 1
-   }
-  },
-  {
-   "op": "phrase.insert",
-   "row": {
     "id": "spa_mx_for_eng:S0510L01U06",
     "course_code": "spa_mx_for_eng",
     "seed_number": 510,
@@ -546,107 +500,159 @@
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0135L01B03",
    "expect": {
     "known_text": "what do you think?",
     "target_text": "¿qué piensas?"
+   },
+   "set": {
+    "known_text": "you think it's the same",
+    "target_text": "crees que es lo mismo"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0135L01U06",
    "expect": {
     "known_text": "I don't know what you think about it",
     "target_text": "no sé qué piensas de eso"
+   },
+   "set": {
+    "known_text": "do you think it's important?",
+    "target_text": "¿crees que es importante?"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0135L01U07",
    "expect": {
     "known_text": "that's why I want to know what you think",
     "target_text": "por eso quiero saber qué piensas"
+   },
+   "set": {
+    "known_text": "that's why I want to know if you think it's good",
+    "target_text": "por eso quiero saber si crees que es bueno"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0079L01U05",
    "expect": {
     "known_text": "I don't know when, but I want to try",
     "target_text": "no sé cuándo, pero quiero intentarlo"
+   },
+   "set": {
+    "known_text": "I don't know when, but I want to talk",
+    "target_text": "no sé cuándo, pero quiero hablar"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0086L02U08",
    "expect": {
     "known_text": "it wasn't possible, unfortunately, but I'm going to try",
     "target_text": "no fue posible, desafortunadamente, pero voy a intentarlo"
+   },
+   "set": {
+    "known_text": "it wasn't possible, unfortunately, but I'm going to speak with him",
+    "target_text": "no fue posible, desafortunadamente, pero voy a hablar con él"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0088L01U05",
    "expect": {
     "known_text": "I'm not ready, unfortunately, but I'm going to try",
     "target_text": "no estoy listo, desafortunadamente, pero voy a intentarlo"
+   },
+   "set": {
+    "known_text": "I'm not ready, unfortunately, but I want to learn",
+    "target_text": "no estoy listo, desafortunadamente, pero quiero aprender"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0134L01U09",
    "expect": {
     "known_text": "I think there's no problem if you want to try",
     "target_text": "creo que no hay problema si quieres intentarlo"
+   },
+   "set": {
+    "known_text": "I think there's no problem if you want to talk",
+    "target_text": "creo que no hay problema si quieres hablar"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0147L03U08",
    "expect": {
     "known_text": "I'm nervous but of course I'm going to try",
     "target_text": "estoy nervioso pero claro que voy a intentarlo"
+   },
+   "set": {
+    "known_text": "I'm nervous but of course I'm going to speak",
+    "target_text": "estoy nervioso pero claro que voy a hablar"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0123L01U06",
    "expect": {
     "known_text": "I think about what you said the last time we talked",
     "target_text": "pienso en lo que dijiste la última vez que hablamos"
+   },
+   "set": {
+    "known_text": "I think what you said the last time we talked is important",
+    "target_text": "creo que lo que dijiste la última vez que hablamos es importante"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0123L01U02",
    "expect": {
     "known_text": "I think about that",
     "target_text": "pienso en eso"
+   },
+   "set": {
+    "known_text": "I think that's good",
+    "target_text": "creo que eso es bueno"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0126L03U04",
    "expect": {
     "known_text": "I think it's changing the way I think in Spanish",
     "target_text": "creo que está cambiando la forma en que pienso en español"
+   },
+   "set": {
+    "known_text": "I think it's changing the way I speak in Spanish",
+    "target_text": "creo que está cambiando la forma en que hablo en español"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0128L02U07",
    "expect": {
     "known_text": "it's like something that is changing the way I think",
     "target_text": "es como algo que está cambiando la forma en que pienso"
+   },
+   "set": {
+    "known_text": "it's like something that is changing the way I speak",
+    "target_text": "es como algo que está cambiando la forma en que hablo"
    }
   },
   {
-   "op": "phrase.delete",
+   "op": "phrase.update",
    "phrase_id": "spa_mx_for_eng:S0361L01B02",
    "expect": {
     "known_text": "I think he was quiet",
     "target_text": "pienso que estaba callado"
+   },
+   "set": {
+    "known_text": "I think he was quiet",
+    "target_text": "creo que estaba callado"
    }
   }
  ],

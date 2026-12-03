@@ -378,35 +378,299 @@
    }
   },
   {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0065L01U01",
+   "expect": {
+    "known_text": "I think it's very important to practise every day",
+    "target_text": "Creo que es muy importante practicar todos los días"
+   },
+   "set": {
+    "known_text": "I think it's very important to speak Spanish today",
+    "target_text": "Creo que es muy importante hablar español hoy"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0065L02U01",
+   "expect": {
+    "known_text": "I think it's important to test yourself every day",
+    "target_text": "Creo que es importante ponerte a prueba todos los días"
+   },
+   "set": {
+    "known_text": "It's useful to test yourself now",
+    "target_text": "Es útil ponerte a prueba ahora"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0066L02U01",
+   "expect": {
+    "known_text": "I want to find time to practise every day",
+    "target_text": "Quiero encontrar tiempo para practicar todos los días"
+   },
+   "set": {
+    "known_text": "I want to find time to speak Spanish with you",
+    "target_text": "Quiero encontrar tiempo para hablar español contigo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0072L02U08",
+   "expect": {
+    "known_text": "I think you are doing it because you want to learn and improve every day",
+    "target_text": "Creo que lo estás haciendo porque quieres aprender y mejorar todos los días"
+   },
+   "set": {
+    "known_text": "I think you are doing it because you want to speak Spanish",
+    "target_text": "Creo que lo estás haciendo porque quieres hablar español"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0076L03U06",
+   "expect": {
+    "known_text": "I think I have learned more than she has because I speak Spanish every day",
+    "target_text": "Creo que he aprendido más que ella porque hablo español todos los días"
+   },
+   "set": {
+    "known_text": "I think I have learned more than she has because I speak a lot",
+    "target_text": "Creo que he aprendido más que ella porque hablo mucho"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0084L02U07",
+   "expect": {
+    "known_text": "I enjoy doing interesting things with my friend every day",
+    "target_text": "Disfruto haciendo cosas interesantes con mi amigo todos los días"
+   },
+   "set": {
+    "known_text": "I enjoy speaking Spanish with my friend",
+    "target_text": "Disfruto hablando español con mi amigo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0100L02U02",
+   "expect": {
+    "known_text": "I feel good about doing this every day",
+    "target_text": "Me siento bien por hacer esto todos los días"
+   },
+   "set": {
+    "known_text": "I feel good about doing this with you",
+    "target_text": "Me siento bien por hacer esto contigo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0109L01U02",
+   "expect": {
+    "known_text": "We must try to practise speaking as much as possible every day",
+    "target_text": "Tenemos que intentar practicar hablando lo más posible todos los días"
+   },
+   "set": {
+    "known_text": "We must try to speak as much as possible",
+    "target_text": "Tenemos que intentar hablar lo más posible"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0109L01U06",
+   "expect": {
+    "known_text": "If we want to get better we have to practise speaking a little every day",
+    "target_text": "Si queremos mejorar tenemos que practicar hablando un poco todos los días"
+   },
+   "set": {
+    "known_text": "If we want to get better we have to speak more",
+    "target_text": "Si queremos mejorar tenemos que hablar más"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0115L01U05",
+   "expect": {
+    "known_text": "I think it's important to have time to practise every day",
+    "target_text": "Creo que es importante tener tiempo para practicar todos los días"
+   },
+   "set": {
+    "known_text": "I think it's important to have time to talk",
+    "target_text": "Creo que es importante tener tiempo para hablar"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0116L01U11",
+   "expect": {
+    "known_text": "I feel like working hard every day is the best option",
+    "target_text": "Siento que trabajar duro todos los días es la mejor opción"
+   },
+   "set": {
+    "known_text": "I feel like working hard is the best option",
+    "target_text": "Siento que trabajar duro es la mejor opción"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0116L01U05",
+   "expect": {
+    "known_text": "I think practising every day is the best option",
+    "target_text": "Creo que practicar todos los días es la mejor opción"
+   },
+   "set": {
+    "known_text": "I think speaking Spanish is the best option",
+    "target_text": "Creo que hablar español es la mejor opción"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0117L01U11",
+   "expect": {
+    "known_text": "I definitely think practising every day is the best thing I can do",
+    "target_text": "Sin duda creo que practicar todos los días es lo mejor que puedo hacer"
+   },
+   "set": {
+    "known_text": "I definitely think practising is the best thing I can do",
+    "target_text": "Sin duda creo que practicar es lo mejor que puedo hacer"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0122L05U15",
+   "expect": {
+    "known_text": "I think it will work but you have to keep doing this every day",
+    "target_text": "Creo que va a funcionar pero tienes que seguir haciendo esto todos los días"
+   },
+   "set": {
+    "known_text": "I think it will work but you have to speak more",
+    "target_text": "Creo que va a funcionar pero tienes que hablar más"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0123L02U12",
+   "expect": {
+    "known_text": "I think the idea of practising every day is very important",
+    "target_text": "Creo que la idea de practicar todos los días es muy importante"
+   },
+   "set": {
+    "known_text": "I think the idea of practising with you is very good",
+    "target_text": "Creo que la idea de practicar contigo es muy buena"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0135L02U01",
+   "expect": {
+    "known_text": "Do you think that it is not a problem to work at something difficult with them every day?",
+    "target_text": "¿Crees que no es un problema trabajar en algo difícil con ellos todos los días?"
+   },
+   "set": {
+    "known_text": "Do you think that it is not a problem to work at something difficult?",
+    "target_text": "¿Crees que no es un problema trabajar en algo difícil?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0189L01U01",
+   "expect": {
+    "known_text": "I think it is a good idea to try speaking with someone every day",
+    "target_text": "Creo que es una buena idea intentar hablar con alguien todos los días"
+   },
+   "set": {
+    "known_text": "I think it is a good idea to try speaking Spanish with my friend",
+    "target_text": "Creo que es una buena idea intentar hablar español con mi amigo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0190L01U05",
+   "expect": {
+    "known_text": "What I do is try to practise speaking a little every day",
+    "target_text": "Lo que hago es intentar practicar hablando un poco todos los días"
+   },
+   "set": {
+    "known_text": "What I do is try to speak a little with my friend",
+    "target_text": "Lo que hago es intentar hablar un poco con mi amigo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0152L02U13",
+   "expect": {
+    "known_text": "We were doing it differently before and now I want to try again",
+    "target_text": "Lo estábamos haciendo de manera diferente antes y ahora quiero intentarlo otra vez"
+   },
+   "set": {
+    "known_text": "We were doing it differently before and now we are doing it well",
+    "target_text": "Lo estábamos haciendo de manera diferente antes y ahora lo estamos haciendo bien"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0152L02U05",
+   "expect": {
+    "known_text": "I am not doing it differently yet but I am going to try",
+    "target_text": "No lo estoy haciendo de manera diferente todavía pero voy a intentarlo"
+   },
+   "set": {
+    "known_text": "I am not doing it differently yet but I want to",
+    "target_text": "No lo estoy haciendo de manera diferente todavía pero quiero"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0200L02B04",
+   "expect": {
+    "known_text": "They want to try it",
+    "target_text": "Quieren intentarlo"
+   },
+   "set": {
+    "known_text": "They want to try that",
+    "target_text": "Quieren intentar eso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0295L03B06",
+   "expect": {
+    "known_text": "I didn't say that I wanted to finish in a day but I said I was going to try it",
+    "target_text": "No dije que quería terminar en un día pero dije que iba a intentarlo"
+   },
+   "set": {
+    "known_text": "I didn't say that I wanted to finish in a day but I said I was going to try that",
+    "target_text": "No dije que quería terminar en un día pero dije que iba a intentar eso"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0569L03U01",
+   "expect": {
+    "known_text": "are you willing to try it?",
+    "target_text": "¿estás dispuesto a intentarlo?"
+   },
+   "set": {
+    "known_text": "are you willing to try that?",
+    "target_text": "¿estás dispuesto a intentar eso?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_for_eng:S0217L07B04",
+   "expect": {
+    "known_text": "A lot of water",
+    "target_text": "Mucha agua"
+   },
+   "set": {
+    "known_text": "More water",
+    "target_text": "Más agua"
+   }
+  },
+  {
    "op": "phrase.delete",
    "phrase_id": "spa_for_eng:S0064L02U14",
    "expect": {
     "known_text": "I think it's useful and fun to practise every day",
     "target_text": "Creo que es útil y divertido practicar todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0065L01U01",
-   "expect": {
-    "known_text": "I think it's very important to practise every day",
-    "target_text": "Creo que es muy importante practicar todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0065L02U01",
-   "expect": {
-    "known_text": "I think it's important to test yourself every day",
-    "target_text": "Creo que es importante ponerte a prueba todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0066L02U01",
-   "expect": {
-    "known_text": "I want to find time to practise every day",
-    "target_text": "Quiero encontrar tiempo para practicar todos los días"
    }
   },
   {
@@ -427,30 +691,6 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0072L02U08",
-   "expect": {
-    "known_text": "I think you are doing it because you want to learn and improve every day",
-    "target_text": "Creo que lo estás haciendo porque quieres aprender y mejorar todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0076L03U06",
-   "expect": {
-    "known_text": "I think I have learned more than she has because I speak Spanish every day",
-    "target_text": "Creo que he aprendido más que ella porque hablo español todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0084L02U07",
-   "expect": {
-    "known_text": "I enjoy doing interesting things with my friend every day",
-    "target_text": "Disfruto haciendo cosas interesantes con mi amigo todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
    "phrase_id": "spa_for_eng:S0090L05U08",
    "expect": {
     "known_text": "That would be great for practising speaking Spanish every day",
@@ -467,82 +707,10 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0100L02U02",
-   "expect": {
-    "known_text": "I feel good about doing this every day",
-    "target_text": "Me siento bien por hacer esto todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0109L01U02",
-   "expect": {
-    "known_text": "We must try to practise speaking as much as possible every day",
-    "target_text": "Tenemos que intentar practicar hablando lo más posible todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0109L01U06",
-   "expect": {
-    "known_text": "If we want to get better we have to practise speaking a little every day",
-    "target_text": "Si queremos mejorar tenemos que practicar hablando un poco todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
    "phrase_id": "spa_for_eng:S0115L03U03",
    "expect": {
     "known_text": "I think it's important to have a conversation in this language every day",
     "target_text": "Creo que es importante tener una conversación en este idioma todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0115L01U05",
-   "expect": {
-    "known_text": "I think it's important to have time to practise every day",
-    "target_text": "Creo que es importante tener tiempo para practicar todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0116L01U11",
-   "expect": {
-    "known_text": "I feel like working hard every day is the best option",
-    "target_text": "Siento que trabajar duro todos los días es la mejor opción"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0116L01U05",
-   "expect": {
-    "known_text": "I think practising every day is the best option",
-    "target_text": "Creo que practicar todos los días es la mejor opción"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0117L01U11",
-   "expect": {
-    "known_text": "I definitely think practising every day is the best thing I can do",
-    "target_text": "Sin duda creo que practicar todos los días es lo mejor que puedo hacer"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0122L05U15",
-   "expect": {
-    "known_text": "I think it will work but you have to keep doing this every day",
-    "target_text": "Creo que va a funcionar pero tienes que seguir haciendo esto todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0123L02U12",
-   "expect": {
-    "known_text": "I think the idea of practising every day is very important",
-    "target_text": "Creo que la idea de practicar todos los días es muy importante"
    }
   },
   {
@@ -567,30 +735,6 @@
    "expect": {
     "known_text": "She told me that working with them every day was very good for her speaking",
     "target_text": "Ella me dijo que trabajar con ellos todos los días fue muy bueno para su forma de hablar"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0135L02U01",
-   "expect": {
-    "known_text": "Do you think that it is not a problem to work at something difficult with them every day?",
-    "target_text": "¿Crees que no es un problema trabajar en algo difícil con ellos todos los días?"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0189L01U01",
-   "expect": {
-    "known_text": "I think it is a good idea to try speaking with someone every day",
-    "target_text": "Creo que es una buena idea intentar hablar con alguien todos los días"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0190L01U05",
-   "expect": {
-    "known_text": "What I do is try to practise speaking a little every day",
-    "target_text": "Lo que hago es intentar practicar hablando un poco todos los días"
    }
   },
   {
@@ -627,22 +771,6 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0152L02U13",
-   "expect": {
-    "known_text": "We were doing it differently before and now I want to try again",
-    "target_text": "Lo estábamos haciendo de manera diferente antes y ahora quiero intentarlo otra vez"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0152L02U05",
-   "expect": {
-    "known_text": "I am not doing it differently yet but I am going to try",
-    "target_text": "No lo estoy haciendo de manera diferente todavía pero voy a intentarlo"
-   }
-  },
-  {
-   "op": "phrase.delete",
    "phrase_id": "spa_for_eng:S0172L01U03",
    "expect": {
     "known_text": "Yes, I know it's difficult but I'm going to try it",
@@ -659,26 +787,10 @@
   },
   {
    "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0200L02B04",
-   "expect": {
-    "known_text": "They want to try it",
-    "target_text": "Quieren intentarlo"
-   }
-  },
-  {
-   "op": "phrase.delete",
    "phrase_id": "spa_for_eng:S0244L03U04",
    "expect": {
     "known_text": "I already know that it's not going to be easy but I want to try it",
     "target_text": "Ya sé que no va a ser fácil pero quiero intentarlo"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0295L03B06",
-   "expect": {
-    "known_text": "I didn't say that I wanted to finish in a day but I said I was going to try it",
-    "target_text": "No dije que quería terminar en un día pero dije que iba a intentarlo"
    }
   },
   {
@@ -695,22 +807,6 @@
    "expect": {
     "known_text": "I said that I needed a little more time to feel ready to try it again",
     "target_text": "Dije que necesitaba un poco más de tiempo para sentirme listo para intentarlo de nuevo"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0569L03U01",
-   "expect": {
-    "known_text": "are you willing to try it?",
-    "target_text": "¿estás dispuesto a intentarlo?"
-   }
-  },
-  {
-   "op": "phrase.delete",
-   "phrase_id": "spa_for_eng:S0217L07B04",
-   "expect": {
-    "known_text": "A lot of water",
-    "target_text": "Mucha agua"
    }
   },
   {
