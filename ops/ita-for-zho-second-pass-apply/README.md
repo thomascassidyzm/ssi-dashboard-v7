@@ -21,5 +21,5 @@ Undo: post `undo_ops` from `undo/batch-*.apply.json` back to the same door; a li
 7. `deliver.py table results.md` (published for Kai: d/8191145d) and `deliver.py listen <clipdir> <spec>` → `listening-spec.json`
    → `clip-page.cjs` (d/8f2e5409, 38 rendered clips, UNHEARD). Plain page, not review mode: clip-page's review mode is refused
    by /api/review-page since signed file urls start /k/… (3 Dec).
-Result 3 Dec: 941 chars, 38 recorded + 11 library, 29 intros bound, 20 slots linked (ev 36c1f932). Silent: S0041L01 known
-我感觉 and S0254L01 known 从早上 (EXISTS_IN_LANGUAGE — only Azure/xAI takes in zho; needs a re-record grant). Held: 1.l03.
+Result 3 Dec: 941 chars, 38 recorded + 11 library, 29 intros bound, 20 slots linked (ev 36c1f932). The 2 refused known
+slots (S0041L01 我感觉, S0254L01 从早上; EXISTS_IN_LANGUAGE) got the existing Azure Xiaochen takes, ev 90b2e90c (undo/link-silent2.*). Live read-back: 0 silent.

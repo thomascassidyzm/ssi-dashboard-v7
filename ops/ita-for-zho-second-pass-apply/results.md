@@ -2,15 +2,15 @@
 
 Plan #954·AN families Q1–Q4, Kai "2. Yes" 3 Dec 00:24Z. Every op was checked against the live text before writing (77/77 plan items matched live, 0 drift). Edit events: Q3 862341bb, Q1 d7877f6a, Q2+Q4 25d1804a; clips linked in 36c1f932. Seeds 174/265 (family 5) and H1/H2/H3 stay held, untouched.
 
-**Audio:** 941 characters, 38 clips recorded, 11 reused from the library. **Held:** 1 item (1.l03). **Silent:** 2 slots. Every new clip is UNHEARD.
+**Audio:** 941 characters, 38 clips recorded, 11 reused from the library. **Held:** 1 item (1.l03). **Silent:** 0 slots (2 filled with an existing Azure take). Every new clip is UNHEARD.
 
 ## Held / silent
 
 | item | what | why |
 |---|---|---|
 | 1.l03 | S0203L01 → cosa faresti (merge) | refused by the database: S0203L01 would be left with only its bare echo row (DEBUT_WITHOUT_PRACTICE). Not forced; nothing written. |
-| 2.02 | S0041L01 known 「我感觉」 | row text is live; no Chinese clip. The audio route refused (EXISTS_IN_LANGUAGE: these words are recorded in Chinese only in other voices, Azure/xAI). Needs a re-record grant or a decision to link an existing voice. |
-| 4.04 | S0254L01 known 「从早上」 | row text is live; no Chinese clip. The audio route refused (EXISTS_IN_LANGUAGE: these words are recorded in Chinese only in other voices, Azure/xAI). Needs a re-record grant or a decision to link an existing voice. |
+| 2.02 | S0041L01 known 「我感觉」 | not silent: a new Cartesia take was refused (EXISTS_IN_LANGUAGE), so the existing Azure Xiaochen take is linked (ev 90b2e90c). The voice differs from the course's Cartesia prompts; re-record with a grant later if wanted. |
+| 4.04 | S0254L01 known 「从早上」 | not silent: a new Cartesia take was refused (EXISTS_IN_LANGUAGE), so the existing Azure Xiaochen take is linked (ev 90b2e90c). The voice differs from the course's Cartesia prompts; re-record with a grant later if wanted. |
 
 ## Applied, op by op
 

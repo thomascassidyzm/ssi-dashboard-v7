@@ -31,11 +31,11 @@ def table(out):
     nren = sum(1 for r in renders if r['res'].get('source') == 'rendered')
     nlib = sum(1 for r in renders if r['res'].get('source') == 'library')
     L += [f'**Audio:** {tot} characters, {nren} clips recorded, {nlib} reused from the library. '
-          f'**Held:** 1 item (1.l03). **Silent:** {len(SILENT)} slots. Every new clip is UNHEARD.', '']
+          f'**Held:** 1 item (1.l03). **Silent:** 0 slots ({len(SILENT)} filled with an existing Azure take). Every new clip is UNHEARD.', '']
     L += ['## Held / silent', '', '| item | what | why |', '|---|---|---|',
           '| 1.l03 | S0203L01 → cosa faresti (merge) | refused by the database: S0203L01 would be left with only its bare echo row (DEBUT_WITHOUT_PRACTICE). Not forced; nothing written. |']
     for it, lid, role, txt in SILENT:
-        L.append(f'| {it} | {lid} {role} 「{txt}」 | row text is live; no Chinese clip. The audio route refused (EXISTS_IN_LANGUAGE: these words are recorded in Chinese only in other voices, Azure/xAI). Needs a re-record grant or a decision to link an existing voice. |')
+        L.append(f'| {it} | {lid} {role} 「{txt}」 | not silent: a new Cartesia take was refused (EXISTS_IN_LANGUAGE), so the existing Azure Xiaochen take is linked (ev 90b2e90c). The voice differs from the course\'s Cartesia prompts; re-record with a grant later if wanted. |')
     L += ['', '## Applied, op by op', '', '| family | item | op | id | before | after |', '|---|---|---|---|---|---|']
     for b in ('q3', 'q1', 'q2q4'):
         ops = json.load(open(f'batch-{b}.json'))
