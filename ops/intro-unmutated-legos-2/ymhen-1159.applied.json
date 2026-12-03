@@ -1,0 +1,2638 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "9f055667-46d9-42d5-b520-d1142822ab9f",
+ "results": [
+  {
+   "index": 0,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "de5f0f40-4d25-4f88-98a7-c7e26a24551f"
+   },
+   "before": {
+    "id": "de5f0f40-4d25-4f88-98a7-c7e26a24551f",
+    "course_code": "cym_sv2_for_eng",
+    "text": "na i dy alw di nôl mhen tair neu bedair munud",
+    "text_normalized": "na i dy alw di nôl mhen tair neu bedair munud",
+    "language": "cym",
+    "role": "target1",
+    "voice_id": "human_dan_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/35728EB5-9278-42A3-83FF-BAE838A64FDA.mp3",
+    "duration_ms": 3149,
+    "file_size_bytes": null,
+    "created_at": "2026-11-23T14:10:22.061Z",
+    "lego_id": null,
+    "text_stripped": "na i dy alw di nôl mhen tair neu bedair munud",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "de5f0f40-4d25-4f88-98a7-c7e26a24551f",
+    "course_code": "cym_sv2_for_eng",
+    "text": "na i dy alw di nôl ymhen tair neu bedair munud",
+    "text_normalized": "na i dy alw di nôl ymhen tair neu bedair munud",
+    "language": "cym",
+    "role": "target1",
+    "voice_id": "human_dan_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/35728EB5-9278-42A3-83FF-BAE838A64FDA.mp3",
+    "duration_ms": 3149,
+    "file_size_bytes": null,
+    "created_at": "2026-11-23T14:10:22.061Z",
+    "lego_id": null,
+    "text_stripped": "na i dy alw di nôl ymhen tair neu bedair munud",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "9a689081-8c27-416a-9972-59d528b6bbb3"
+   },
+   "before": {
+    "id": "9a689081-8c27-416a-9972-59d528b6bbb3",
+    "course_code": "cym_sv2_for_eng",
+    "text": "na i dy alw di nôl mhen tair neu bedair munud",
+    "text_normalized": "na i dy alw di nôl mhen tair neu bedair munud",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/DA8C9B3F-DE37-4364-84F5-797AACE2F99F.mp3",
+    "duration_ms": 4133,
+    "file_size_bytes": null,
+    "created_at": "2026-10-20T20:44:12.024Z",
+    "lego_id": null,
+    "text_stripped": "na i dy alw di nôl mhen tair neu bedair munud",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "9a689081-8c27-416a-9972-59d528b6bbb3",
+    "course_code": "cym_sv2_for_eng",
+    "text": "na i dy alw di nôl ymhen tair neu bedair munud",
+    "text_normalized": "na i dy alw di nôl ymhen tair neu bedair munud",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/DA8C9B3F-DE37-4364-84F5-797AACE2F99F.mp3",
+    "duration_ms": 4133,
+    "file_size_bytes": null,
+    "created_at": "2026-10-20T20:44:12.024Z",
+    "lego_id": null,
+    "text_stripped": "na i dy alw di nôl ymhen tair neu bedair munud",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "70521c7c-0e84-4cf5-88d0-ac65b05630ae"
+   },
+   "before": {
+    "id": "70521c7c-0e84-4cf5-88d0-ac65b05630ae",
+    "course_code": "cym_sv2_for_eng",
+    "text": "stopo mhen sawl awr",
+    "text_normalized": "stopo mhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/1282B10C-2D1F-4F02-8CFB-646AD8D411C5.mp3",
+    "duration_ms": 2354,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:53:43.053Z",
+    "lego_id": null,
+    "text_stripped": "stopo mhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "70521c7c-0e84-4cf5-88d0-ac65b05630ae",
+    "course_code": "cym_sv2_for_eng",
+    "text": "stopo ymhen sawl awr",
+    "text_normalized": "stopo ymhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/1282B10C-2D1F-4F02-8CFB-646AD8D411C5.mp3",
+    "duration_ms": 2354,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:53:43.053Z",
+    "lego_id": null,
+    "text_stripped": "stopo ymhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 3,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "bf189bfe-9d74-4866-bddb-08ea43429e67"
+   },
+   "before": {
+    "id": "bf189bfe-9d74-4866-bddb-08ea43429e67",
+    "course_code": "cym_sv2_for_eng",
+    "text": "byddan nhw’n hapus mhen sawl awr",
+    "text_normalized": "byddan nhw’n hapus mhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/A3F7E4BC-6415-4034-889A-BDEE66B8D7D8.mp3",
+    "duration_ms": 2739,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:53:51.288Z",
+    "lego_id": null,
+    "text_stripped": "byddan nhw’n hapus mhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "bf189bfe-9d74-4866-bddb-08ea43429e67",
+    "course_code": "cym_sv2_for_eng",
+    "text": "byddan nhw’n hapus ymhen sawl awr",
+    "text_normalized": "byddan nhw’n hapus ymhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/A3F7E4BC-6415-4034-889A-BDEE66B8D7D8.mp3",
+    "duration_ms": 2739,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:53:51.288Z",
+    "lego_id": null,
+    "text_stripped": "byddan nhw’n hapus ymhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 4,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "8d801c1d-4fef-4d4c-b37f-e04f963552dd"
+   },
+   "before": {
+    "id": "8d801c1d-4fef-4d4c-b37f-e04f963552dd",
+    "course_code": "cym_sv2_for_eng",
+    "text": "mhen sawl awr na i stopo",
+    "text_normalized": "mhen sawl awr na i stopo",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/F5F6E174-2748-4726-9688-6C8CBB80DD79.mp3",
+    "duration_ms": 2614,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:53:52.256Z",
+    "lego_id": null,
+    "text_stripped": "mhen sawl awr na i stopo",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "8d801c1d-4fef-4d4c-b37f-e04f963552dd",
+    "course_code": "cym_sv2_for_eng",
+    "text": "ymhen sawl awr na i stopo",
+    "text_normalized": "ymhen sawl awr na i stopo",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/F5F6E174-2748-4726-9688-6C8CBB80DD79.mp3",
+    "duration_ms": 2614,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:53:52.256Z",
+    "lego_id": null,
+    "text_stripped": "ymhen sawl awr na i stopo",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 5,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "084c1e24-5077-4644-b7ae-5dddc96f87fa"
+   },
+   "before": {
+    "id": "084c1e24-5077-4644-b7ae-5dddc96f87fa",
+    "course_code": "cym_sv2_for_eng",
+    "text": "na i anghofio mhen sawl awr",
+    "text_normalized": "na i anghofio mhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/C4789BA6-1F12-47C7-B878-75413F2ABE1D.mp3",
+    "duration_ms": 2624,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:13.688Z",
+    "lego_id": null,
+    "text_stripped": "na i anghofio mhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "084c1e24-5077-4644-b7ae-5dddc96f87fa",
+    "course_code": "cym_sv2_for_eng",
+    "text": "na i anghofio ymhen sawl awr",
+    "text_normalized": "na i anghofio ymhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/C4789BA6-1F12-47C7-B878-75413F2ABE1D.mp3",
+    "duration_ms": 2624,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:13.688Z",
+    "lego_id": null,
+    "text_stripped": "na i anghofio ymhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 6,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "80a62f84-6c28-4952-9e48-f4c48420c6c4"
+   },
+   "before": {
+    "id": "80a62f84-6c28-4952-9e48-f4c48420c6c4",
+    "course_code": "cym_sv2_for_eng",
+    "text": "mae rhaid iddyn nhw ddal y trên mhen sawl awr",
+    "text_normalized": "mae rhaid iddyn nhw ddal y trên mhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/5AD62A73-A2BB-4A9C-A6E0-DA024F881E78.mp3",
+    "duration_ms": 3566,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:28.725Z",
+    "lego_id": null,
+    "text_stripped": "mae rhaid iddyn nhw ddal y trên mhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "80a62f84-6c28-4952-9e48-f4c48420c6c4",
+    "course_code": "cym_sv2_for_eng",
+    "text": "mae rhaid iddyn nhw ddal y trên ymhen sawl awr",
+    "text_normalized": "mae rhaid iddyn nhw ddal y trên ymhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/5AD62A73-A2BB-4A9C-A6E0-DA024F881E78.mp3",
+    "duration_ms": 3566,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:28.725Z",
+    "lego_id": null,
+    "text_stripped": "mae rhaid iddyn nhw ddal y trên ymhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 7,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "d18dde0c-3ff4-40fa-a635-99cd383de9cb"
+   },
+   "before": {
+    "id": "d18dde0c-3ff4-40fa-a635-99cd383de9cb",
+    "course_code": "cym_sv2_for_eng",
+    "text": "byddan nhw’n gallu ein gyrru ni gytre mhen sawl awr",
+    "text_normalized": "byddan nhw’n gallu ein gyrru ni gytre mhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/0D23CA5E-7051-475E-A590-CD580EB21456.mp3",
+    "duration_ms": 3249,
+    "file_size_bytes": null,
+    "created_at": "2026-11-19T14:04:10.788Z",
+    "lego_id": null,
+    "text_stripped": "byddan nhw’n gallu ein gyrru ni gytre mhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "d18dde0c-3ff4-40fa-a635-99cd383de9cb",
+    "course_code": "cym_sv2_for_eng",
+    "text": "byddan nhw’n gallu ein gyrru ni gytre ymhen sawl awr",
+    "text_normalized": "byddan nhw’n gallu ein gyrru ni gytre ymhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/0D23CA5E-7051-475E-A590-CD580EB21456.mp3",
+    "duration_ms": 3249,
+    "file_size_bytes": null,
+    "created_at": "2026-11-19T14:04:10.788Z",
+    "lego_id": null,
+    "text_stripped": "byddan nhw’n gallu ein gyrru ni gytre ymhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 8,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "0ea6feb5-ccc3-439b-bdc6-c92db36ab7f7"
+   },
+   "before": {
+    "id": "0ea6feb5-ccc3-439b-bdc6-c92db36ab7f7",
+    "course_code": "cym_sv2_for_eng",
+    "text": "falle dylen ni stopo am hoe mhen sawl awr",
+    "text_normalized": "falle dylen ni stopo am hoe mhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/D05D6B2C-A34B-4B65-9C6F-B33432D9F6D3.mp3",
+    "duration_ms": 3207,
+    "file_size_bytes": null,
+    "created_at": "2026-11-19T14:04:10.265Z",
+    "lego_id": null,
+    "text_stripped": "falle dylen ni stopo am hoe mhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "0ea6feb5-ccc3-439b-bdc6-c92db36ab7f7",
+    "course_code": "cym_sv2_for_eng",
+    "text": "falle dylen ni stopo am hoe ymhen sawl awr",
+    "text_normalized": "falle dylen ni stopo am hoe ymhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/D05D6B2C-A34B-4B65-9C6F-B33432D9F6D3.mp3",
+    "duration_ms": 3207,
+    "file_size_bytes": null,
+    "created_at": "2026-11-19T14:04:10.265Z",
+    "lego_id": null,
+    "text_stripped": "falle dylen ni stopo am hoe ymhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 9,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "e29a3553-697c-4177-a9ae-7c85cc2c7cc9"
+   },
+   "before": {
+    "id": "e29a3553-697c-4177-a9ae-7c85cc2c7cc9",
+    "course_code": "cym_sv2_for_eng",
+    "text": "dw i’n siŵr bydd hi’n iawn mhen sawl awr",
+    "text_normalized": "dw i’n siŵr bydd hi’n iawn mhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/35BF2F3C-E233-42DB-ACEA-7AF9A35ABD50.mp3",
+    "duration_ms": 3156,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:22.056Z",
+    "lego_id": null,
+    "text_stripped": "dw i’n siŵr bydd hi’n iawn mhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "e29a3553-697c-4177-a9ae-7c85cc2c7cc9",
+    "course_code": "cym_sv2_for_eng",
+    "text": "dw i’n siŵr bydd hi’n iawn ymhen sawl awr",
+    "text_normalized": "dw i’n siŵr bydd hi’n iawn ymhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/35BF2F3C-E233-42DB-ACEA-7AF9A35ABD50.mp3",
+    "duration_ms": 3156,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:22.056Z",
+    "lego_id": null,
+    "text_stripped": "dw i’n siŵr bydd hi’n iawn ymhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 10,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "d124089e-3136-44b9-8d98-5cf76b2cd2b6"
+   },
+   "before": {
+    "id": "d124089e-3136-44b9-8d98-5cf76b2cd2b6",
+    "course_code": "cym_sv2_for_eng",
+    "text": "so nhw’n barod ond byddan nhw’n barod mhen sawl awr",
+    "text_normalized": "so nhw’n barod ond byddan nhw’n barod mhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/E260B796-E822-40EB-B71A-7F29097FC51A.mp3",
+    "duration_ms": 3894,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:37.161Z",
+    "lego_id": null,
+    "text_stripped": "so nhw’n barod ond byddan nhw’n barod mhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "d124089e-3136-44b9-8d98-5cf76b2cd2b6",
+    "course_code": "cym_sv2_for_eng",
+    "text": "so nhw’n barod ond byddan nhw’n barod ymhen sawl awr",
+    "text_normalized": "so nhw’n barod ond byddan nhw’n barod ymhen sawl awr",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/E260B796-E822-40EB-B71A-7F29097FC51A.mp3",
+    "duration_ms": 3894,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:37.161Z",
+    "lego_id": null,
+    "text_stripped": "so nhw’n barod ond byddan nhw’n barod ymhen sawl awr",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 11,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "1841ef93-bf0c-4a0a-bc52-97879ad5daa7"
+   },
+   "before": {
+    "id": "1841ef93-bf0c-4a0a-bc52-97879ad5daa7",
+    "course_code": "cym_sv2_for_eng",
+    "text": "mhen pedair munud byddan nhw’n barod",
+    "text_normalized": "mhen pedair munud byddan nhw’n barod",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/A8ABBEAF-53DC-4015-BE9E-2AE2EE5C3504.mp3",
+    "duration_ms": 2895,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:47.154Z",
+    "lego_id": null,
+    "text_stripped": "mhen pedair munud byddan nhw’n barod",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "1841ef93-bf0c-4a0a-bc52-97879ad5daa7",
+    "course_code": "cym_sv2_for_eng",
+    "text": "ymhen pedair munud byddan nhw’n barod",
+    "text_normalized": "ymhen pedair munud byddan nhw’n barod",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/A8ABBEAF-53DC-4015-BE9E-2AE2EE5C3504.mp3",
+    "duration_ms": 2895,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:54:47.154Z",
+    "lego_id": null,
+    "text_stripped": "ymhen pedair munud byddan nhw’n barod",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 12,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "212d0690-26c0-4495-badb-0071d26fe42c"
+   },
+   "before": {
+    "id": "212d0690-26c0-4495-badb-0071d26fe42c",
+    "course_code": "cym_sv2_for_eng",
+    "text": "byddan nhw’n barod mhen pedair munud",
+    "text_normalized": "byddan nhw’n barod mhen pedair munud",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/A030EB2B-6544-4EA0-9F19-7096CD319D21.mp3",
+    "duration_ms": 2973,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:55:03.970Z",
+    "lego_id": null,
+    "text_stripped": "byddan nhw’n barod mhen pedair munud",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "212d0690-26c0-4495-badb-0071d26fe42c",
+    "course_code": "cym_sv2_for_eng",
+    "text": "byddan nhw’n barod ymhen pedair munud",
+    "text_normalized": "byddan nhw’n barod ymhen pedair munud",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/A030EB2B-6544-4EA0-9F19-7096CD319D21.mp3",
+    "duration_ms": 2973,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:55:03.970Z",
+    "lego_id": null,
+    "text_stripped": "byddan nhw’n barod ymhen pedair munud",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 13,
+   "op": "audio.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "665eedd7-9696-4662-84ae-c0996ffa24ea"
+   },
+   "before": {
+    "id": "665eedd7-9696-4662-84ae-c0996ffa24ea",
+    "course_code": "cym_sv2_for_eng",
+    "text": "mhen pedair munud dw i’n mynd i stopo",
+    "text_normalized": "mhen pedair munud dw i’n mynd i stopo",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/A09960E1-A623-4FAD-B955-C7193FC1BA46.mp3",
+    "duration_ms": 3114,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:55:16.220Z",
+    "lego_id": null,
+    "text_stripped": "mhen pedair munud dw i’n mynd i stopo",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "after": {
+    "id": "665eedd7-9696-4662-84ae-c0996ffa24ea",
+    "course_code": "cym_sv2_for_eng",
+    "text": "ymhen pedair munud dw i’n mynd i stopo",
+    "text_normalized": "ymhen pedair munud dw i’n mynd i stopo",
+    "language": "cym",
+    "role": "target2",
+    "voice_id": "human_eleri_cym_s",
+    "origin": "human",
+    "s3_key": "mastered/A09960E1-A623-4FAD-B955-C7193FC1BA46.mp3",
+    "duration_ms": 3114,
+    "file_size_bytes": null,
+    "created_at": "2026-11-12T14:55:16.220Z",
+    "lego_id": null,
+    "text_stripped": "ymhen pedair munud dw i’n mynd i stopo",
+    "word_boundaries": null,
+    "sequence": null,
+    "veracity_checked_at": null,
+    "veracity_pass": null,
+    "veracity_reason": null,
+    "veracity_cer": null,
+    "veracity_attempts": null,
+    "veracity_checker": null,
+    "audio_revision": 1,
+    "clip_id": null,
+    "rerecord_wanted": null,
+    "word_timings": null,
+    "recorded_at": null,
+    "spliced_from": null
+   },
+   "changed": true
+  },
+  {
+   "index": 14,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "lego_id": "S1524L04"
+   },
+   "before": {
+    "id": "479c13dd-dcfd-45f6-842b-571ce973ca8f",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": "S1524L04",
+    "target_text": "mhen",
+    "known_audio_id": null,
+    "target1_audio_id": "dffd6dd1-36ac-4c27-8509-8d69afc05c4d",
+    "target2_audio_id": "ed9b216a-e7c6-4dd2-bbcd-87e05aa22ab0",
+    "known_text": "in",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "479c13dd-dcfd-45f6-842b-571ce973ca8f",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": "S1524L04",
+    "target_text": "ymhen",
+    "known_audio_id": null,
+    "target1_audio_id": "dffd6dd1-36ac-4c27-8509-8d69afc05c4d",
+    "target2_audio_id": "ed9b216a-e7c6-4dd2-bbcd-87e05aa22ab0",
+    "known_text": "in",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 15,
+   "op": "seed.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "seed_number": 1524
+   },
+   "before": {
+    "id": "563dabb8-06e7-4a07-850f-3fb063f69b94",
+    "seed_number": 1524,
+    "target_text": "na i dy alw di nôl mhen tair neu bedair munud",
+    "known_audio_id": "215396b8-7e7c-4431-9a69-bf4115eb24f6",
+    "target1_audio_id": "de5f0f40-4d25-4f88-98a7-c7e26a24551f",
+    "target2_audio_id": "9a689081-8c27-416a-9972-59d528b6bbb3",
+    "known_text": "I'll call you back in three or four minutes"
+   },
+   "after": {
+    "id": "563dabb8-06e7-4a07-850f-3fb063f69b94",
+    "seed_number": 1524,
+    "target_text": "na i dy alw di nôl ymhen tair neu bedair munud",
+    "known_audio_id": "215396b8-7e7c-4431-9a69-bf4115eb24f6",
+    "target1_audio_id": "de5f0f40-4d25-4f88-98a7-c7e26a24551f",
+    "target2_audio_id": "9a689081-8c27-416a-9972-59d528b6bbb3",
+    "known_text": "I'll call you back in three or four minutes"
+   },
+   "changed": true
+  },
+  {
+   "index": 16,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04B03"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04B03",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "stopo mhen sawl awr",
+    "known_audio_id": "825f6228-b0f8-47c8-878d-6c11ee41bdb0",
+    "target1_audio_id": null,
+    "target2_audio_id": "70521c7c-0e84-4cf5-88d0-ac65b05630ae",
+    "decomposition": [
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": "stopo",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "to stop in several hours",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04B03",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "stopo ymhen sawl awr",
+    "known_audio_id": "825f6228-b0f8-47c8-878d-6c11ee41bdb0",
+    "target1_audio_id": null,
+    "target2_audio_id": "70521c7c-0e84-4cf5-88d0-ac65b05630ae",
+    "decomposition": [
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": "stopo",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "to stop in several hours",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 17,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04B01"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04B01",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "byddan nhw’n hapus mhen sawl awr",
+    "known_audio_id": "447b7ada-ebf1-470c-bbe0-0cf431efa8cb",
+    "target1_audio_id": null,
+    "target2_audio_id": "bf189bfe-9d74-4866-bddb-08ea43429e67",
+    "decomposition": [
+     {
+      "known": "they’ll be happy",
+      "legoId": "S1448L01",
+      "target": "byddan nhw’n hapus",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they’ll be happy in several hours",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04B01",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "byddan nhw’n hapus ymhen sawl awr",
+    "known_audio_id": "447b7ada-ebf1-470c-bbe0-0cf431efa8cb",
+    "target1_audio_id": null,
+    "target2_audio_id": "bf189bfe-9d74-4866-bddb-08ea43429e67",
+    "decomposition": [
+     {
+      "known": "they’ll be happy",
+      "legoId": "S1448L01",
+      "target": "byddan nhw’n hapus",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they’ll be happy in several hours",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 18,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04B02"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04B02",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "mhen sawl awr na i stopo",
+    "known_audio_id": "06d3b3df-4c31-4088-ade5-87258b437eff",
+    "target1_audio_id": null,
+    "target2_audio_id": "8d801c1d-4fef-4d4c-b37f-e04f963552dd",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     },
+     {
+      "known": "I’ll",
+      "legoId": "S1524L01",
+      "target": " na i",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     }
+    ],
+    "known_text": "in several hours I’ll stop",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04B02",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "ymhen sawl awr na i stopo",
+    "known_audio_id": "06d3b3df-4c31-4088-ade5-87258b437eff",
+    "target1_audio_id": null,
+    "target2_audio_id": "8d801c1d-4fef-4d4c-b37f-e04f963552dd",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     },
+     {
+      "known": "I’ll",
+      "legoId": "S1524L01",
+      "target": " na i",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     }
+    ],
+    "known_text": "in several hours I’ll stop",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 19,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04B04"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04B04",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "na i anghofio mhen sawl awr",
+    "known_audio_id": "a05a463d-4e04-4b99-8280-30993c2941f7",
+    "target1_audio_id": null,
+    "target2_audio_id": "084c1e24-5077-4644-b7ae-5dddc96f87fa",
+    "decomposition": [
+     {
+      "known": "I’ll",
+      "legoId": "S1524L01",
+      "target": "na i",
+      "isGhost": false
+     },
+     {
+      "known": "forget",
+      "legoId": "S1521L03",
+      "target": " anghofio",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "I’ll forget in several hours",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04B04",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "na i anghofio ymhen sawl awr",
+    "known_audio_id": "a05a463d-4e04-4b99-8280-30993c2941f7",
+    "target1_audio_id": null,
+    "target2_audio_id": "084c1e24-5077-4644-b7ae-5dddc96f87fa",
+    "decomposition": [
+     {
+      "known": "I’ll",
+      "legoId": "S1524L01",
+      "target": "na i",
+      "isGhost": false
+     },
+     {
+      "known": "forget",
+      "legoId": "S1521L03",
+      "target": " anghofio",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "I’ll forget in several hours",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 20,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04U04"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04U04",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "mae rhaid iddyn nhw ddal y trên mhen sawl awr",
+    "known_audio_id": "edb36e36-58e5-4cde-9241-c07b277fe23e",
+    "target1_audio_id": null,
+    "target2_audio_id": "80a62f84-6c28-4952-9e48-f4c48420c6c4",
+    "decomposition": [
+     {
+      "known": "they have to",
+      "legoId": "S1450L01",
+      "target": "mae rhaid iddyn nhw",
+      "isGhost": false
+     },
+     {
+      "known": "catch the train",
+      "legoId": "S1450L02",
+      "target": " ddal y trên",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they have to catch the train in several hours",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04U04",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "mae rhaid iddyn nhw ddal y trên ymhen sawl awr",
+    "known_audio_id": "edb36e36-58e5-4cde-9241-c07b277fe23e",
+    "target1_audio_id": null,
+    "target2_audio_id": "80a62f84-6c28-4952-9e48-f4c48420c6c4",
+    "decomposition": [
+     {
+      "known": "they have to",
+      "legoId": "S1450L01",
+      "target": "mae rhaid iddyn nhw",
+      "isGhost": false
+     },
+     {
+      "known": "catch the train",
+      "legoId": "S1450L02",
+      "target": " ddal y trên",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they have to catch the train in several hours",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 21,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04U03"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04U03",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "byddan nhw’n gallu ein gyrru ni gytre mhen sawl awr",
+    "known_audio_id": "8bb17ab6-e832-4e7d-82c5-e7d8fcb63aae",
+    "target1_audio_id": null,
+    "target2_audio_id": "d18dde0c-3ff4-40fa-a635-99cd383de9cb",
+    "decomposition": [
+     {
+      "known": "they will be able to",
+      "legoId": "S1445L01",
+      "target": "byddan nhw’n gallu",
+      "isGhost": false
+     },
+     {
+      "known": "drive us home",
+      "legoId": "S1447L02",
+      "target": " ein gyrru ni gytre",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they will be able to drive us home in several hours",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04U03",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "byddan nhw’n gallu ein gyrru ni gytre ymhen sawl awr",
+    "known_audio_id": "8bb17ab6-e832-4e7d-82c5-e7d8fcb63aae",
+    "target1_audio_id": null,
+    "target2_audio_id": "d18dde0c-3ff4-40fa-a635-99cd383de9cb",
+    "decomposition": [
+     {
+      "known": "they will be able to",
+      "legoId": "S1445L01",
+      "target": "byddan nhw’n gallu",
+      "isGhost": false
+     },
+     {
+      "known": "drive us home",
+      "legoId": "S1447L02",
+      "target": " ein gyrru ni gytre",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they will be able to drive us home in several hours",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 22,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04U05"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04U05",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "falle dylen ni stopo am hoe mhen sawl awr",
+    "known_audio_id": "d8772740-eb07-4e7a-aceb-ac096c3dbc3e",
+    "target1_audio_id": null,
+    "target2_audio_id": "0ea6feb5-ccc3-439b-bdc6-c92db36ab7f7",
+    "decomposition": [
+     {
+      "known": "maybe",
+      "legoId": "S1499L01",
+      "target": "falle",
+      "isGhost": false
+     },
+     {
+      "known": "we should",
+      "legoId": "S1403L01",
+      "target": " dylen ni",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     },
+     {
+      "known": "for a rest",
+      "legoId": "S1471L03",
+      "target": " am hoe",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "maybe we should stop for a rest in several hours",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04U05",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "falle dylen ni stopo am hoe ymhen sawl awr",
+    "known_audio_id": "d8772740-eb07-4e7a-aceb-ac096c3dbc3e",
+    "target1_audio_id": null,
+    "target2_audio_id": "0ea6feb5-ccc3-439b-bdc6-c92db36ab7f7",
+    "decomposition": [
+     {
+      "known": "maybe",
+      "legoId": "S1499L01",
+      "target": "falle",
+      "isGhost": false
+     },
+     {
+      "known": "we should",
+      "legoId": "S1403L01",
+      "target": " dylen ni",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     },
+     {
+      "known": "for a rest",
+      "legoId": "S1471L03",
+      "target": " am hoe",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "maybe we should stop for a rest in several hours",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 23,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04U01"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04U01",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "dw i’n siŵr bydd hi’n iawn mhen sawl awr",
+    "known_audio_id": "0229b959-b87b-47e1-a23d-53c509da2647",
+    "target1_audio_id": null,
+    "target2_audio_id": "e29a3553-697c-4177-a9ae-7c85cc2c7cc9",
+    "decomposition": [
+     {
+      "known": "I’m sure",
+      "legoId": "S1340L01",
+      "target": "dw i’n siŵr",
+      "isGhost": false
+     },
+     {
+      "known": "it will be okay",
+      "legoId": "S1406L02",
+      "target": " bydd hi’n iawn",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "I’m sure it will be okay in several hours",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04U01",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "dw i’n siŵr bydd hi’n iawn ymhen sawl awr",
+    "known_audio_id": "0229b959-b87b-47e1-a23d-53c509da2647",
+    "target1_audio_id": null,
+    "target2_audio_id": "e29a3553-697c-4177-a9ae-7c85cc2c7cc9",
+    "decomposition": [
+     {
+      "known": "I’m sure",
+      "legoId": "S1340L01",
+      "target": "dw i’n siŵr",
+      "isGhost": false
+     },
+     {
+      "known": "it will be okay",
+      "legoId": "S1406L02",
+      "target": " bydd hi’n iawn",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "I’m sure it will be okay in several hours",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 24,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L04U02"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L04U02",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "so nhw’n barod ond byddan nhw’n barod mhen sawl awr",
+    "known_audio_id": "ef6e42e6-456f-46d3-b8fc-0d1b623309ae",
+    "target1_audio_id": null,
+    "target2_audio_id": "d124089e-3136-44b9-8d98-5cf76b2cd2b6",
+    "decomposition": [
+     {
+      "known": "they’re not ready",
+      "legoId": "S1431L01",
+      "target": "so nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "but",
+      "legoId": "S1019L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": " byddan nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they’re not ready but they’ll be ready in several hours",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L04U02",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": null,
+    "target_text": "so nhw’n barod ond byddan nhw’n barod ymhen sawl awr",
+    "known_audio_id": "ef6e42e6-456f-46d3-b8fc-0d1b623309ae",
+    "target1_audio_id": null,
+    "target2_audio_id": "d124089e-3136-44b9-8d98-5cf76b2cd2b6",
+    "decomposition": [
+     {
+      "known": "they’re not ready",
+      "legoId": "S1431L01",
+      "target": "so nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "but",
+      "legoId": "S1019L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": " byddan nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they’re not ready but they’ll be ready in several hours",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 25,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L06B04"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L06B04",
+    "seed_number": 1524,
+    "lego_index": 6,
+    "lego_id": null,
+    "target_text": "mhen pedair munud byddan nhw’n barod",
+    "known_audio_id": "9671bec5-e967-4e3e-8cfd-ee264e7dd249",
+    "target1_audio_id": null,
+    "target2_audio_id": "1841ef93-bf0c-4a0a-bc52-97879ad5daa7",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "mhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     },
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": " byddan nhw’n barod",
+      "isGhost": false
+     }
+    ],
+    "known_text": "in four minutes they’ll be ready",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L06B04",
+    "seed_number": 1524,
+    "lego_index": 6,
+    "lego_id": null,
+    "target_text": "ymhen pedair munud byddan nhw’n barod",
+    "known_audio_id": "9671bec5-e967-4e3e-8cfd-ee264e7dd249",
+    "target1_audio_id": null,
+    "target2_audio_id": "1841ef93-bf0c-4a0a-bc52-97879ad5daa7",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     },
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": " byddan nhw’n barod",
+      "isGhost": false
+     }
+    ],
+    "known_text": "in four minutes they’ll be ready",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 26,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L06U04"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L06U04",
+    "seed_number": 1524,
+    "lego_index": 6,
+    "lego_id": null,
+    "target_text": "byddan nhw’n barod mhen pedair munud",
+    "known_audio_id": "57a02dd7-866c-4c4f-bab4-2c9daedefdb1",
+    "target1_audio_id": null,
+    "target2_audio_id": "212d0690-26c0-4495-badb-0071d26fe42c",
+    "decomposition": [
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": "byddan nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they’ll be ready in four minutes",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L06U04",
+    "seed_number": 1524,
+    "lego_index": 6,
+    "lego_id": null,
+    "target_text": "byddan nhw’n barod ymhen pedair munud",
+    "known_audio_id": "57a02dd7-866c-4c4f-bab4-2c9daedefdb1",
+    "target1_audio_id": null,
+    "target2_audio_id": "212d0690-26c0-4495-badb-0071d26fe42c",
+    "decomposition": [
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": "byddan nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     }
+    ],
+    "known_text": "they’ll be ready in four minutes",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 27,
+   "op": "phrase.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "id": "cym_sv2_for_eng:S1524L06U02"
+   },
+   "before": {
+    "id": "cym_sv2_for_eng:S1524L06U02",
+    "seed_number": 1524,
+    "lego_index": 6,
+    "lego_id": null,
+    "target_text": "mhen pedair munud dw i’n mynd i stopo",
+    "known_audio_id": "552a7d0b-a054-48df-ad11-875708e59014",
+    "target1_audio_id": null,
+    "target2_audio_id": "665eedd7-9696-4662-84ae-c0996ffa24ea",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "mhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     },
+     {
+      "known": "I’m going to",
+      "legoId": "S1005L01",
+      "target": " dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     }
+    ],
+    "known_text": "in four minutes I’m going to stop",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "cym_sv2_for_eng:S1524L06U02",
+    "seed_number": 1524,
+    "lego_index": 6,
+    "lego_id": null,
+    "target_text": "ymhen pedair munud dw i’n mynd i stopo",
+    "known_audio_id": "552a7d0b-a054-48df-ad11-875708e59014",
+    "target1_audio_id": null,
+    "target2_audio_id": "665eedd7-9696-4662-84ae-c0996ffa24ea",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "ymhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     },
+     {
+      "known": "I’m going to",
+      "legoId": "S1005L01",
+      "target": " dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     }
+    ],
+    "known_text": "in four minutes I’m going to stop",
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 28,
+   "op": "audio.link",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "lego_id": "S1524L04"
+   },
+   "before": {
+    "id": "479c13dd-dcfd-45f6-842b-571ce973ca8f",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": "S1524L04",
+    "target1_audio_id": "dffd6dd1-36ac-4c27-8509-8d69afc05c4d",
+    "known_text": "in",
+    "target_text": "ymhen",
+    "known_audio_id": null,
+    "target2_audio_id": "ed9b216a-e7c6-4dd2-bbcd-87e05aa22ab0",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "479c13dd-dcfd-45f6-842b-571ce973ca8f",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": "S1524L04",
+    "target1_audio_id": "dffd6dd1-36ac-4c27-8509-8d69afc05c4d",
+    "known_text": "in",
+    "target_text": "ymhen",
+    "known_audio_id": null,
+    "target2_audio_id": "ed9b216a-e7c6-4dd2-bbcd-87e05aa22ab0",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": 29,
+   "op": "audio.link",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "lego_id": "S1524L04"
+   },
+   "before": {
+    "id": "479c13dd-dcfd-45f6-842b-571ce973ca8f",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": "S1524L04",
+    "target2_audio_id": "ed9b216a-e7c6-4dd2-bbcd-87e05aa22ab0",
+    "known_text": "in",
+    "target_text": "ymhen",
+    "known_audio_id": null,
+    "target1_audio_id": "dffd6dd1-36ac-4c27-8509-8d69afc05c4d",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "479c13dd-dcfd-45f6-842b-571ce973ca8f",
+    "seed_number": 1524,
+    "lego_index": 4,
+    "lego_id": "S1524L04",
+    "target2_audio_id": "ed9b216a-e7c6-4dd2-bbcd-87e05aa22ab0",
+    "known_text": "in",
+    "target_text": "ymhen",
+    "known_audio_id": null,
+    "target1_audio_id": "dffd6dd1-36ac-4c27-8509-8d69afc05c4d",
+    "presentation_audio_id": null
+   },
+   "changed": false
+  },
+  {
+   "index": null,
+   "op": "tiles.refresh",
+   "key": {
+    "lego_ids": [
+     "S1524L04"
+    ]
+   },
+   "considered": 0,
+   "rewritten": [],
+   "needs_a_person": [],
+   "changed": false
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L06U02",
+   "set": {
+    "target_text": "mhen pedair munud dw i’n mynd i stopo",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "mhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     },
+     {
+      "known": "I’m going to",
+      "legoId": "S1005L01",
+      "target": " dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L06U04",
+   "set": {
+    "target_text": "byddan nhw’n barod mhen pedair munud",
+    "decomposition": [
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": "byddan nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L06B04",
+   "set": {
+    "target_text": "mhen pedair munud byddan nhw’n barod",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "mhen",
+      "isGhost": false
+     },
+     {
+      "known": "four minutes",
+      "legoId": "S1524L06",
+      "target": " pedair munud",
+      "isGhost": false
+     },
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": " byddan nhw’n barod",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04U02",
+   "set": {
+    "target_text": "so nhw’n barod ond byddan nhw’n barod mhen sawl awr",
+    "decomposition": [
+     {
+      "known": "they’re not ready",
+      "legoId": "S1431L01",
+      "target": "so nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "but",
+      "legoId": "S1019L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "they’ll be ready",
+      "legoId": "S1431L04",
+      "target": " byddan nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04U01",
+   "set": {
+    "target_text": "dw i’n siŵr bydd hi’n iawn mhen sawl awr",
+    "decomposition": [
+     {
+      "known": "I’m sure",
+      "legoId": "S1340L01",
+      "target": "dw i’n siŵr",
+      "isGhost": false
+     },
+     {
+      "known": "it will be okay",
+      "legoId": "S1406L02",
+      "target": " bydd hi’n iawn",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04U05",
+   "set": {
+    "target_text": "falle dylen ni stopo am hoe mhen sawl awr",
+    "decomposition": [
+     {
+      "known": "maybe",
+      "legoId": "S1499L01",
+      "target": "falle",
+      "isGhost": false
+     },
+     {
+      "known": "we should",
+      "legoId": "S1403L01",
+      "target": " dylen ni",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     },
+     {
+      "known": "for a rest",
+      "legoId": "S1471L03",
+      "target": " am hoe",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04U03",
+   "set": {
+    "target_text": "byddan nhw’n gallu ein gyrru ni gytre mhen sawl awr",
+    "decomposition": [
+     {
+      "known": "they will be able to",
+      "legoId": "S1445L01",
+      "target": "byddan nhw’n gallu",
+      "isGhost": false
+     },
+     {
+      "known": "drive us home",
+      "legoId": "S1447L02",
+      "target": " ein gyrru ni gytre",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04U04",
+   "set": {
+    "target_text": "mae rhaid iddyn nhw ddal y trên mhen sawl awr",
+    "decomposition": [
+     {
+      "known": "they have to",
+      "legoId": "S1450L01",
+      "target": "mae rhaid iddyn nhw",
+      "isGhost": false
+     },
+     {
+      "known": "catch the train",
+      "legoId": "S1450L02",
+      "target": " ddal y trên",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04B04",
+   "set": {
+    "target_text": "na i anghofio mhen sawl awr",
+    "decomposition": [
+     {
+      "known": "I’ll",
+      "legoId": "S1524L01",
+      "target": "na i",
+      "isGhost": false
+     },
+     {
+      "known": "forget",
+      "legoId": "S1521L03",
+      "target": " anghofio",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04B02",
+   "set": {
+    "target_text": "mhen sawl awr na i stopo",
+    "decomposition": [
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": "mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     },
+     {
+      "known": "I’ll",
+      "legoId": "S1524L01",
+      "target": " na i",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04B01",
+   "set": {
+    "target_text": "byddan nhw’n hapus mhen sawl awr",
+    "decomposition": [
+     {
+      "known": "they’ll be happy",
+      "legoId": "S1448L01",
+      "target": "byddan nhw’n hapus",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1524L04B03",
+   "set": {
+    "target_text": "stopo mhen sawl awr",
+    "decomposition": [
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": "stopo",
+      "isGhost": false
+     },
+     {
+      "known": "in",
+      "legoId": "S1524L04",
+      "target": " mhen",
+      "isGhost": false
+     },
+     {
+      "known": "several hours",
+      "legoId": "S1511L03",
+      "target": " sawl awr",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "seed.update",
+   "seed_number": 1524,
+   "set": {
+    "target_text": "na i dy alw di nôl mhen tair neu bedair munud"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "479c13dd-dcfd-45f6-842b-571ce973ca8f",
+   "set": {
+    "target_text": "mhen"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "665eedd7-9696-4662-84ae-c0996ffa24ea",
+   "set": {
+    "text": "mhen pedair munud dw i’n mynd i stopo"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "212d0690-26c0-4495-badb-0071d26fe42c",
+   "set": {
+    "text": "byddan nhw’n barod mhen pedair munud"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "1841ef93-bf0c-4a0a-bc52-97879ad5daa7",
+   "set": {
+    "text": "mhen pedair munud byddan nhw’n barod"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "d124089e-3136-44b9-8d98-5cf76b2cd2b6",
+   "set": {
+    "text": "so nhw’n barod ond byddan nhw’n barod mhen sawl awr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "e29a3553-697c-4177-a9ae-7c85cc2c7cc9",
+   "set": {
+    "text": "dw i’n siŵr bydd hi’n iawn mhen sawl awr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "0ea6feb5-ccc3-439b-bdc6-c92db36ab7f7",
+   "set": {
+    "text": "falle dylen ni stopo am hoe mhen sawl awr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "d18dde0c-3ff4-40fa-a635-99cd383de9cb",
+   "set": {
+    "text": "byddan nhw’n gallu ein gyrru ni gytre mhen sawl awr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "80a62f84-6c28-4952-9e48-f4c48420c6c4",
+   "set": {
+    "text": "mae rhaid iddyn nhw ddal y trên mhen sawl awr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "084c1e24-5077-4644-b7ae-5dddc96f87fa",
+   "set": {
+    "text": "na i anghofio mhen sawl awr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "8d801c1d-4fef-4d4c-b37f-e04f963552dd",
+   "set": {
+    "text": "mhen sawl awr na i stopo"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "bf189bfe-9d74-4866-bddb-08ea43429e67",
+   "set": {
+    "text": "byddan nhw’n hapus mhen sawl awr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "70521c7c-0e84-4cf5-88d0-ac65b05630ae",
+   "set": {
+    "text": "stopo mhen sawl awr"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "9a689081-8c27-416a-9972-59d528b6bbb3",
+   "set": {
+    "text": "na i dy alw di nôl mhen tair neu bedair munud"
+   }
+  },
+  {
+   "op": "audio.update",
+   "audio_id": "de5f0f40-4d25-4f88-98a7-c7e26a24551f",
+   "set": {
+    "text": "na i dy alw di nôl mhen tair neu bedair munud"
+   }
+  }
+ ],
+ "undo_file": "2026-12-03T07-32-11-347Z-9f055667-46d9-42d5-b520-d1142822ab9f.json"
+}

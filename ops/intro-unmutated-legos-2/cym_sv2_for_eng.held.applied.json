@@ -1,0 +1,4444 @@
+{
+ "ok": true,
+ "dryRun": false,
+ "applied": true,
+ "event_id": "0a329f40-d4a9-40d8-90ae-46d6d789a486",
+ "results": [
+  {
+   "index": 0,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "lego_id": "S1271L02"
+   },
+   "before": {
+    "id": "27b6d270-aa07-4899-9926-47fec45b50c5",
+    "seed_number": 1271,
+    "lego_index": 2,
+    "lego_id": "S1271L02",
+    "target_text": "ddod gyda ni",
+    "components": [
+     {
+      "known": "to come with us",
+      "target": "ddod gyda ni"
+     }
+    ],
+    "known_text": "to come with us",
+    "known_audio_id": null,
+    "target1_audio_id": "5e642eef-f14b-4782-a451-b19089e7eaff",
+    "target2_audio_id": "e5db44dc-201b-425a-bb91-63579602a70e",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "27b6d270-aa07-4899-9926-47fec45b50c5",
+    "seed_number": 1271,
+    "lego_index": 2,
+    "lego_id": "S1271L02",
+    "target_text": "dod gyda ni",
+    "components": [
+     {
+      "known": "to come with us",
+      "target": "dod gyda ni"
+     }
+    ],
+    "known_text": "to come with us",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 1,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "lego_id": "S1293L04"
+   },
+   "before": {
+    "id": "fc9b1954-f53f-43f1-8c2d-7a4c6a8ae489",
+    "seed_number": 1293,
+    "lego_index": 4,
+    "lego_id": "S1293L04",
+    "target_text": "gwrdd â fi",
+    "components": [
+     {
+      "known": "to meet me",
+      "target": "gwrdd â fi"
+     }
+    ],
+    "known_text": "to meet me",
+    "known_audio_id": null,
+    "target1_audio_id": "72bfb0b1-fbe4-41ef-b875-cfb5c7a0eef2",
+    "target2_audio_id": "9b51a286-cf3a-4294-b3cc-519fd4f2708d",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "fc9b1954-f53f-43f1-8c2d-7a4c6a8ae489",
+    "seed_number": 1293,
+    "lego_index": 4,
+    "lego_id": "S1293L04",
+    "target_text": "cwrdd â fi",
+    "components": [
+     {
+      "known": "to meet me",
+      "target": "cwrdd â fi"
+     }
+    ],
+    "known_text": "to meet me",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": 2,
+   "op": "lego.update",
+   "key": {
+    "course_code": "cym_sv2_for_eng",
+    "lego_id": "S1510L03"
+   },
+   "before": {
+    "id": "574e434f-6348-4660-8e3e-5a5effb51131",
+    "seed_number": 1510,
+    "lego_index": 3,
+    "lego_id": "S1510L03",
+    "target_text": "rywle",
+    "components": null,
+    "known_text": "somewhere",
+    "known_audio_id": null,
+    "target1_audio_id": "44ab500d-9e23-4c6b-bf20-eee1e547bdd4",
+    "target2_audio_id": "8a5734ec-8919-43ef-aa3c-e0135f00d577",
+    "presentation_audio_id": null
+   },
+   "after": {
+    "id": "574e434f-6348-4660-8e3e-5a5effb51131",
+    "seed_number": 1510,
+    "lego_index": 3,
+    "lego_id": "S1510L03",
+    "target_text": "rhywle",
+    "components": null,
+    "known_text": "somewhere",
+    "known_audio_id": null,
+    "target1_audio_id": null,
+    "target2_audio_id": null,
+    "presentation_audio_id": null
+   },
+   "changed": true
+  },
+  {
+   "index": null,
+   "op": "tiles.refresh",
+   "key": {
+    "lego_ids": [
+     "S1271L02",
+     "S1293L04",
+     "S1510L03"
+    ]
+   },
+   "considered": 49,
+   "rewritten": [
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02U04",
+     "before": [
+      {
+       "known": "he's going to",
+       "legoId": "S0061L01",
+       "target": "ma fe’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "next week",
+       "legoId": "S0220L03",
+       "target": " wythnos nesa’",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0061L01",
+       "target": "ma fe’n mynd i",
+       "known": "he's going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0220L03",
+       "target": " wythnos nesa’",
+       "known": "next week",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02U03",
+     "before": [
+      {
+       "known": "I met",
+       "legoId": "S0073L01",
+       "target": "wnes i gwrdd â",
+       "isGhost": false
+      },
+      {
+       "known": "someone who said",
+       "legoId": "S0080L01",
+       "target": " rhywun ddwedodd",
+       "isGhost": false
+      },
+      {
+       "known": "that she was going to",
+       "legoId": "S1236L03",
+       "target": " bod hi’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0073L01",
+       "target": "wnes i gwrdd â",
+       "known": "I met",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0080L01",
+       "target": " rhywun ddwedodd",
+       "known": "someone who said",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1236L03",
+       "target": " bod hi’n mynd i",
+       "known": "that she’s going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04U05",
+     "before": [
+      {
+       "known": "I’m happy",
+       "legoId": "S0098L01",
+       "target": "dw i’n hapus",
+       "isGhost": false
+      },
+      {
+       "known": "because",
+       "legoId": "S0028L02",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "he's going to",
+       "legoId": "S0061L01",
+       "target": " ma fe’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "at the weekend",
+       "legoId": "S0091L01",
+       "target": " ar y penwythnos",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0098L01",
+       "target": "dw i’n hapus",
+       "known": "I’m happy",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0028L02",
+       "target": " achos",
+       "known": "because",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0061L01",
+       "target": " ma fe’n mynd i",
+       "known": "he's going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0091L01",
+       "target": " ar y penwythnos",
+       "known": "at the weekend",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1450L01U02",
+     "before": [
+      {
+       "known": "they’re not ready",
+       "legoId": "S1431L01",
+       "target": "so nhw’n barod",
+       "isGhost": false
+      },
+      {
+       "known": "but",
+       "legoId": "S1019L01",
+       "target": " ond",
+       "isGhost": false
+      },
+      {
+       "known": "they have to",
+       "legoId": "S1450L01",
+       "target": " mae rhaid iddyn nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1431L01",
+       "target": "so nhw’n barod",
+       "known": "they’re not ready",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0011L01",
+       "target": " ond",
+       "known": "but",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1450L01",
+       "target": " mae rhaid iddyn nhw",
+       "known": "they have to",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02U05",
+     "before": [
+      {
+       "known": "of course",
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "I want you to",
+       "legoId": "S1249L01",
+       "target": " dw i’n moyn i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "known": "of course",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1249L01",
+       "target": " dw i’n moyn i ti",
+       "known": "I want you to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02B04",
+     "before": [
+      {
+       "known": "he's going to",
+       "legoId": "S0061L01",
+       "target": "ma fe’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "tomorrow",
+       "legoId": "S0110L01",
+       "target": " ’fory",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0061L01",
+       "target": "ma fe’n mynd i",
+       "known": "he's going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0110L01",
+       "target": " ’fory",
+       "known": "tomorrow",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02B01",
+     "before": [
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": "ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "next month",
+       "legoId": "S1157L03",
+       "target": " mis nesa’",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1271L02",
+       "target": "ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1157L03",
+       "target": " mis nesa’",
+       "known": "next month",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02B02",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "hoffet",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ti",
+       "isGhost": true
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "hoffet",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ti",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02B03",
+     "before": [
+      {
+       "known": "I want you to",
+       "legoId": "S1249L01",
+       "target": "dw i’n moyn i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1249L01",
+       "target": "dw i’n moyn i ti",
+       "known": "I want you to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02U01",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "hoffet",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ti",
+       "isGhost": true
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "on Saturday night",
+       "legoId": "S0093L01",
+       "target": " nos Sadwrn",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "hoffet",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ti",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0093L01",
+       "target": " nos Sadwrn",
+       "known": "on Saturday night",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02U02",
+     "before": [
+      {
+       "known": "I want you to",
+       "legoId": "S1249L01",
+       "target": "dw i’n moyn i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "because",
+       "legoId": "S0028L02",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "I’m worried",
+       "legoId": "S1270L02",
+       "target": " dw i’n becso",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1249L01",
+       "target": "dw i’n moyn i ti",
+       "known": "I want you to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0028L02",
+       "target": " achos",
+       "known": "because",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1270L02",
+       "target": " dw i’n becso",
+       "known": "I’m worried",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1271L02U06",
+     "before": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "hoffet",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ti",
+       "isGhost": true
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "in less than an hour",
+       "legoId": "S1256L03",
+       "target": " mewn llai nag awr",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "hoffet",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ti",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "known": "to come with us",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1256L03",
+       "target": " mewn llai nag awr",
+       "known": "in less than an hour",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1274L01U01",
+     "before": [
+      {
+       "known": "do you have to",
+       "legoId": "S1274L01",
+       "target": "oes rhaid i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "next month",
+       "legoId": "S1157L03",
+       "target": " mis nesa’",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1274L01",
+       "target": "oes rhaid i ti",
+       "known": "do you have to?",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1157L03",
+       "target": " mis nesa’",
+       "known": "next month",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1274L03U07",
+     "before": [
+      {
+       "known": "do you have to",
+       "legoId": "S1274L01",
+       "target": "oes rhaid i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "in a few days",
+       "legoId": "S1274L03",
+       "target": " mewn cwpl o ddiwrnodiau",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "oes",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " rhaid",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " i",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ti",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1274L03",
+       "target": " mewn cwpl o ddiwrnodiau",
+       "known": "in a few days",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1310L01U02",
+     "before": [
+      {
+       "known": "of course",
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "she could",
+       "legoId": "S1310L01",
+       "target": " gallai hi",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "known": "of course",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1310L01",
+       "target": " gallai hi",
+       "known": "she could",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04B02",
+     "before": [
+      {
+       "known": "he's going to",
+       "legoId": "S0061L01",
+       "target": "ma fe’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0061L01",
+       "target": "ma fe’n mynd i",
+       "known": "he's going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04B03",
+     "before": [
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": "gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "this afternoon",
+       "legoId": "S1035L04",
+       "target": " prynhawn ’ma",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1293L04",
+       "target": "gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1035L04",
+       "target": " prynhawn ’ma",
+       "known": "this afternoon",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04U02",
+     "before": [
+      {
+       "known": "I don’t know",
+       "legoId": "S1060L01",
+       "target": "dw i ddim yn gwybod",
+       "isGhost": false
+      },
+      {
+       "known": "where he’s going to",
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1060L01",
+       "target": "dw i ddim yn gwybod",
+       "known": "I don’t know",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "known": "where he’s going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04U04",
+     "before": [
+      {
+       "known": "I want you to",
+       "legoId": "S1249L01",
+       "target": "dw i’n moyn i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "in the pub",
+       "legoId": "S1118L04",
+       "target": " yn y dafarn",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0087L02",
+       "target": " heno",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1249L01",
+       "target": "dw i’n moyn i ti",
+       "known": "I want you to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1118L04",
+       "target": " yn y dafarn",
+       "known": "in the pub",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0087L02",
+       "target": " heno",
+       "known": "tonight",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1317L03U07",
+     "before": [
+      {
+       "known": "she could",
+       "legoId": "S1310L01",
+       "target": "gallai hi",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S0087L02",
+       "target": " heno",
+       "isGhost": false
+      },
+      {
+       "known": "if she wanted",
+       "legoId": "S1317L03",
+       "target": " ’se hi’n moyn",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1310L01",
+       "target": "gallai hi",
+       "known": "she could",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0087L02",
+       "target": " heno",
+       "known": "tonight",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1317L03",
+       "target": " ’se hi’n moyn",
+       "known": "if she wanted",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1328L02U01",
+     "before": [
+      {
+       "known": "of course",
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "isGhost": false
+      },
+      {
+       "known": "she ought to",
+       "legoId": "S1328L02",
+       "target": " y dylai hi",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "known": "of course",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1328L02",
+       "target": " y dylai hi",
+       "known": "she ought to",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1403L01U03",
+     "before": [
+      {
+       "known": "we should",
+       "legoId": "S0210L01",
+       "target": "dylen ni",
+       "isGhost": false
+      },
+      {
+       "known": "find out",
+       "legoId": "S0261L02",
+       "target": " ffeindio mas",
+       "isGhost": false
+      },
+      {
+       "known": "where he’s going to",
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1403L01",
+       "target": "dylen ni",
+       "known": "we should",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0261L02",
+       "target": " ffeindio mas",
+       "known": "find out",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "known": "where he’s going to",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " gwrdd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " â",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " fi",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1432L01U06",
+     "before": [
+      {
+       "known": "it doesn’t matter",
+       "legoId": "S1409L01",
+       "target": "sdim ots",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "they could",
+       "legoId": "S1432L01",
+       "target": " gallen nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "later",
+       "legoId": "S0122L03",
+       "target": " nes ymlaen",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1409L01",
+       "target": "sdim ots",
+       "known": "it doesn’t matter",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1432L01",
+       "target": " gallen nhw",
+       "known": "they could",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0122L03",
+       "target": " nes ymlaen",
+       "known": "later",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1428L03U04",
+     "before": [
+      {
+       "known": "do you have to",
+       "legoId": "S1274L01",
+       "target": "oes rhaid i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "on Tuesday",
+       "legoId": "S0244L01",
+       "target": " ddydd Mawrth",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": "?",
+       "isGhost": true
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "oes",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " rhaid",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " i",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ti",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gwrdd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " â",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " fi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1428L03",
+       "target": " ddydd Mawrth",
+       "known": "on Tuesday",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1466L01U02",
+     "before": [
+      {
+       "known": "I don’t know",
+       "legoId": "S1060L01",
+       "target": "dw i ddim yn gwybod",
+       "isGhost": false
+      },
+      {
+       "known": "where he’s going to",
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "let me",
+       "legoId": "S0278L01",
+       "target": " gad i fi",
+       "isGhost": false
+      },
+      {
+       "known": "find out",
+       "legoId": "S0261L02",
+       "target": " ffeindio mas",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1060L01",
+       "target": "dw i ddim yn gwybod",
+       "known": "I don’t know",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "known": "where he’s going to",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " gwrdd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " â",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " fi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1466L01",
+       "target": " gad i fi",
+       "known": "let me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0261L02",
+       "target": " ffeindio mas",
+       "known": "find out",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03U07",
+     "before": [
+      {
+       "known": "it doesn’t matter",
+       "legoId": "S1409L01",
+       "target": "sdim ots",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "you’re going to",
+       "legoId": "S1508L04",
+       "target": " ŷch chi’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "isGhost": false
+      },
+      {
+       "known": "together",
+       "legoId": "S1501L05",
+       "target": " gyda’ch gilydd",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1409L01",
+       "target": "sdim ots",
+       "known": "it doesn’t matter",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1508L04",
+       "target": " ŷch chi’n mynd i",
+       "known": "you’re going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0301L05",
+       "target": " gyda’ch gilydd",
+       "known": "together",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1491L01U05",
+     "before": [
+      {
+       "known": "I must",
+       "legoId": "S0021L01",
+       "target": "mae rhaid i fi",
+       "isGhost": false
+      },
+      {
+       "known": "find out",
+       "legoId": "S0261L02",
+       "target": " ffeindio mas",
+       "isGhost": false
+      },
+      {
+       "known": "where he’s going to",
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "because",
+       "legoId": "S0028L02",
+       "target": " achos",
+       "isGhost": false
+      },
+      {
+       "known": "I love",
+       "legoId": "S1491L01",
+       "target": " dw i’n dwlu ar",
+       "isGhost": false
+      },
+      {
+       "known": "that young man",
+       "legoId": "S1307L02",
+       "target": " y dyn ifanc ’na",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0021L01",
+       "target": "mae rhaid i fi",
+       "known": "I must",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0261L02",
+       "target": " ffeindio mas",
+       "known": "find out",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "known": "where he’s going to",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " gwrdd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " â",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " fi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0028L02",
+       "target": " achos",
+       "known": "because",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1491L01",
+       "target": " dw i’n dwlu ar",
+       "known": "I love",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1307L02",
+       "target": " y dyn ifanc ’na",
+       "known": "that young man",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03U02",
+     "before": [
+      {
+       "known": "you’re going to",
+       "legoId": "S1508L04",
+       "target": "ŷch chi’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "isGhost": false
+      },
+      {
+       "known": "on Friday night",
+       "legoId": "S1349L03",
+       "target": " nos Wener",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1508L04",
+       "target": "ŷch chi’n mynd i",
+       "known": "you’re going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1349L03",
+       "target": " nos Wener",
+       "known": "on Friday night",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04U06",
+     "before": [
+      {
+       "known": "of course",
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": ",",
+       "isGhost": true
+      },
+      {
+       "known": "he's going to",
+       "legoId": "S0061L01",
+       "target": " ma fe’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "in the office",
+       "legoId": "S1184L02",
+       "target": " yn y swyddfa",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1136L01",
+       "target": "wrth gwrs",
+       "known": "of course",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": ",",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0061L01",
+       "target": " ma fe’n mynd i",
+       "known": "he's going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1184L02",
+       "target": " yn y swyddfa",
+       "known": "in the office",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03U06",
+     "before": [
+      {
+       "known": "I’m going to",
+       "legoId": "S1005L01",
+       "target": "dw i’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "isGhost": false
+      },
+      {
+       "known": "on my own",
+       "legoId": "S1173L04",
+       "target": " ar fy mhen fy hunan",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0003L01",
+       "target": "dw i’n mynd i",
+       "known": "I’m going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1173L04",
+       "target": " ar fy mhen fy hunan",
+       "known": "on my own",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03B01",
+     "before": [
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": "rywle",
+       "isGhost": false
+      },
+      {
+       "known": "around here",
+       "legoId": "S1506L03",
+       "target": " ffor’ hyn",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1510L03",
+       "target": "rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0305L03",
+       "target": " ffor’ hyn",
+       "known": "around here",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03U01",
+     "before": [
+      {
+       "known": "I’m going to",
+       "legoId": "S1005L01",
+       "target": "dw i’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "isGhost": false
+      },
+      {
+       "known": "later",
+       "legoId": "S1016L04",
+       "target": " nes ymlaen",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0003L01",
+       "target": "dw i’n mynd i",
+       "known": "I’m going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0122L03",
+       "target": " nes ymlaen",
+       "known": "later",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03U05",
+     "before": [
+      {
+       "known": "I’m going to",
+       "legoId": "S1005L01",
+       "target": "dw i’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "isGhost": false
+      },
+      {
+       "known": "where I can",
+       "legoId": "S1461L02",
+       "target": " lle alla i",
+       "isGhost": false
+      },
+      {
+       "known": "to stop",
+       "legoId": "S1019L03",
+       "target": " stopo",
+       "isGhost": false
+      },
+      {
+       "known": "for a rest",
+       "legoId": "S1471L03",
+       "target": " am hoe",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0003L01",
+       "target": "dw i’n mynd i",
+       "known": "I’m going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1461L02",
+       "target": " lle alla i",
+       "known": "where I can",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0028L03",
+       "target": " stopo",
+       "known": "to stop",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1471L03",
+       "target": " am hoe",
+       "known": "for a rest",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04U01",
+     "before": [
+      {
+       "known": "he's going to",
+       "legoId": "S0061L01",
+       "target": "ma fe’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "tomorrow night",
+       "legoId": "S1192L02",
+       "target": " nos ’fory",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0061L01",
+       "target": "ma fe’n mynd i",
+       "known": "he's going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1192L02",
+       "target": " nos ’fory",
+       "known": "tomorrow night",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1310L01B04",
+     "before": [
+      {
+       "known": "she could",
+       "legoId": "S1310L01",
+       "target": "gallai hi",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "next month",
+       "legoId": "S1157L03",
+       "target": " mis nesa’",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1310L01",
+       "target": "gallai hi",
+       "known": "she could",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1157L03",
+       "target": " mis nesa’",
+       "known": "next month",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04B01",
+     "before": [
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": "gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "tomorrow",
+       "legoId": "S0110L01",
+       "target": " ’fory",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1293L04",
+       "target": "gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0110L01",
+       "target": " ’fory",
+       "known": "tomorrow",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04U03",
+     "before": [
+      {
+       "known": "do you have to",
+       "legoId": "S1274L01",
+       "target": "oes rhaid i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "tomorrow morning",
+       "legoId": "S1155L04",
+       "target": " bore ’fory",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "oes",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " rhaid",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " i",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ti",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1155L04",
+       "target": " bore ’fory",
+       "known": "tomorrow morning",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04U07",
+     "before": [
+      {
+       "known": "did you have to",
+       "legoId": "S1278L01",
+       "target": "oedd rhaid i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "last night",
+       "legoId": "S0073L03",
+       "target": " neithiwr",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": null,
+       "target": "oedd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " rhaid",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " i",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " ti",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S0073L03",
+       "target": " neithiwr",
+       "known": "last night",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1293L04B04",
+     "before": [
+      {
+       "known": "I want you to",
+       "legoId": "S1249L01",
+       "target": "dw i’n moyn i ti",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1249L01",
+       "target": "dw i’n moyn i ti",
+       "known": "I want you to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "known": "to meet me",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1421L02U03",
+     "before": [
+      {
+       "known": "they know",
+       "legoId": "S1421L02",
+       "target": "maen nhw’n gwybod",
+       "isGhost": false
+      },
+      {
+       "known": "where he’s going to",
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1421L02",
+       "target": "maen nhw’n gwybod",
+       "known": "they know",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "known": "where he’s going to",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " gwrdd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " â",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " fi",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1432L01B04",
+     "before": [
+      {
+       "known": "but",
+       "legoId": "S0011L01",
+       "target": "ond",
+       "isGhost": false
+      },
+      {
+       "known": "they could",
+       "legoId": "S1432L01",
+       "target": " gallen nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0011L01",
+       "target": "ond",
+       "known": "but",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1432L01",
+       "target": " gallen nhw",
+       "known": "they could",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1432L01U01",
+     "before": [
+      {
+       "known": "if they want",
+       "legoId": "S1419L01",
+       "target": "os ŷn nhw’n moyn",
+       "isGhost": false
+      },
+      {
+       "known": "they could",
+       "legoId": "S1432L01",
+       "target": " gallen nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to come with us",
+       "legoId": "S1271L02",
+       "target": " ddod gyda ni",
+       "isGhost": false
+      },
+      {
+       "known": "next month",
+       "legoId": "S1157L03",
+       "target": " mis nesa’",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1419L01",
+       "target": "os ŷn nhw’n moyn",
+       "known": "if they want",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1432L01",
+       "target": " gallen nhw",
+       "known": "they could",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " ddod",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " gyda",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0178L02",
+       "target": " ni",
+       "known": "us",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1157L03",
+       "target": " mis nesa’",
+       "known": "next month",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1450L01B04",
+     "before": [
+      {
+       "known": "they have to",
+       "legoId": "S1450L01",
+       "target": "mae rhaid iddyn nhw",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      },
+      {
+       "known": "tonight",
+       "legoId": "S1018L04",
+       "target": " heno",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1450L01",
+       "target": "mae rhaid iddyn nhw",
+       "known": "they have to",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": " gwrdd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " â",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " fi",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": "S0087L02",
+       "target": " heno",
+       "known": "tonight",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03B02",
+     "before": [
+      {
+       "known": "I’m going to",
+       "legoId": "S1005L01",
+       "target": "dw i’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S0003L01",
+       "target": "dw i’n mynd i",
+       "known": "I’m going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03B03",
+     "before": [
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": "rywle",
+       "isGhost": false
+      },
+      {
+       "known": "near the entrance",
+       "legoId": "S1390L02",
+       "target": " ar bwys y fynedfa",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1510L03",
+       "target": "rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1390L02",
+       "target": " ar bwys y fynedfa",
+       "known": "near the entrance",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1382L01U01",
+     "before": [
+      {
+       "known": "did you ask",
+       "legoId": "S1382L01",
+       "target": "wnest ti ofyn",
+       "isGhost": false
+      },
+      {
+       "known": "where he’s going to",
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1382L01",
+       "target": "wnest ti ofyn",
+       "known": "did you ask?",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "known": "where he’s going to",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " gwrdd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " â",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " fi?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03B04",
+     "before": [
+      {
+       "known": "you’re going to",
+       "legoId": "S1508L04",
+       "target": "ŷch chi’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1508L04",
+       "target": "ŷch chi’n mynd i",
+       "known": "you’re going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": null,
+       "target": "?",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1510L03U04",
+     "before": [
+      {
+       "known": "I’m sure",
+       "legoId": "S1340L01",
+       "target": "dw i’n siŵr",
+       "isGhost": false
+      },
+      {
+       "known": "that you’re going to",
+       "legoId": "S1509L02",
+       "target": " bo’ chi’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "somewhere",
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "isGhost": false
+      },
+      {
+       "known": "after the meal",
+       "legoId": "S1447L03",
+       "target": " ar ôl y pryd o fwyd",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1340L01",
+       "target": "dw i’n siŵr",
+       "known": "I’m sure",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1509L02",
+       "target": " bo’ chi’n mynd i",
+       "known": "that you’re going to",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1510L03",
+       "target": " rywle",
+       "known": "somewhere",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1447L03",
+       "target": " ar ôl y pryd o fwyd",
+       "known": "after the meal",
+       "isGhost": false
+      }
+     ]
+    },
+    {
+     "phrase_id": "cym_sv2_for_eng:S1470L04U03",
+     "before": [
+      {
+       "known": "before we",
+       "legoId": "S0280L03",
+       "target": "cyn i ni",
+       "isGhost": false
+      },
+      {
+       "known": "to book",
+       "legoId": "S1405L04",
+       "target": " archebu",
+       "isGhost": false
+      },
+      {
+       "known": "I must",
+       "legoId": "S0021L01",
+       "target": " mae rhaid i fi",
+       "isGhost": false
+      },
+      {
+       "known": "find out",
+       "legoId": "S0261L02",
+       "target": " ffeindio mas",
+       "isGhost": false
+      },
+      {
+       "known": "where he’s going to",
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "isGhost": false
+      },
+      {
+       "known": "to meet me",
+       "legoId": "S1293L04",
+       "target": " gwrdd â fi",
+       "isGhost": false
+      }
+     ],
+     "after": [
+      {
+       "legoId": "S1470L04",
+       "target": "cyn i ni",
+       "known": "before we",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "legoId": "S1405L04",
+       "target": " archebu",
+       "known": "to book",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0021L01",
+       "target": " mae rhaid i fi",
+       "known": "I must",
+       "isGhost": false
+      },
+      {
+       "legoId": "S0261L02",
+       "target": " ffeindio mas",
+       "known": "find out",
+       "isGhost": false
+      },
+      {
+       "legoId": "S1293L03",
+       "target": " ble mae e’n mynd i",
+       "known": "where he’s going to",
+       "isGhost": false
+      },
+      {
+       "legoId": null,
+       "target": " gwrdd",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " â",
+       "known": "",
+       "isGhost": true
+      },
+      {
+       "legoId": null,
+       "target": " fi",
+       "known": "",
+       "isGhost": true
+      }
+     ]
+    }
+   ],
+   "needs_a_person": [],
+   "changed": true
+  }
+ ],
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1470L04U03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "before we",
+      "legoId": "S0280L03",
+      "target": "cyn i ni",
+      "isGhost": false
+     },
+     {
+      "known": "to book",
+      "legoId": "S1405L04",
+      "target": " archebu",
+      "isGhost": false
+     },
+     {
+      "known": "I must",
+      "legoId": "S0021L01",
+      "target": " mae rhaid i fi",
+      "isGhost": false
+     },
+     {
+      "known": "find out",
+      "legoId": "S0261L02",
+      "target": " ffeindio mas",
+      "isGhost": false
+     },
+     {
+      "known": "where he’s going to",
+      "legoId": "S1293L03",
+      "target": " ble mae e’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03U04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I’m sure",
+      "legoId": "S1340L01",
+      "target": "dw i’n siŵr",
+      "isGhost": false
+     },
+     {
+      "known": "that you’re going to",
+      "legoId": "S1509L02",
+      "target": " bo’ chi’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": " rywle",
+      "isGhost": false
+     },
+     {
+      "known": "after the meal",
+      "legoId": "S1447L03",
+      "target": " ar ôl y pryd o fwyd",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03B04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "you’re going to",
+      "legoId": "S1508L04",
+      "target": "ŷch chi’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": " rywle",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1382L01U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "did you ask",
+      "legoId": "S1382L01",
+      "target": "wnest ti ofyn",
+      "isGhost": false
+     },
+     {
+      "known": "where he’s going to",
+      "legoId": "S1293L03",
+      "target": " ble mae e’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": "rywle",
+      "isGhost": false
+     },
+     {
+      "known": "near the entrance",
+      "legoId": "S1390L02",
+      "target": " ar bwys y fynedfa",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I’m going to",
+      "legoId": "S1005L01",
+      "target": "dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": " rywle",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1450L01B04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "they have to",
+      "legoId": "S1450L01",
+      "target": "mae rhaid iddyn nhw",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S1018L04",
+      "target": " heno",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1432L01U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "if they want",
+      "legoId": "S1419L01",
+      "target": "os ŷn nhw’n moyn",
+      "isGhost": false
+     },
+     {
+      "known": "they could",
+      "legoId": "S1432L01",
+      "target": " gallen nhw",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "next month",
+      "legoId": "S1157L03",
+      "target": " mis nesa’",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1432L01B04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "but",
+      "legoId": "S0011L01",
+      "target": "ond",
+      "isGhost": false
+     },
+     {
+      "known": "they could",
+      "legoId": "S1432L01",
+      "target": " gallen nhw",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1421L02U03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "they know",
+      "legoId": "S1421L02",
+      "target": "maen nhw’n gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "where he’s going to",
+      "legoId": "S1293L03",
+      "target": " ble mae e’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04B04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I want you to",
+      "legoId": "S1249L01",
+      "target": "dw i’n moyn i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04U07",
+   "set": {
+    "decomposition": [
+     {
+      "known": "did you have to",
+      "legoId": "S1278L01",
+      "target": "oedd rhaid i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "last night",
+      "legoId": "S0073L03",
+      "target": " neithiwr",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04U03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "do you have to",
+      "legoId": "S1274L01",
+      "target": "oes rhaid i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "tomorrow morning",
+      "legoId": "S1155L04",
+      "target": " bore ’fory",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": "gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "tomorrow",
+      "legoId": "S0110L01",
+      "target": " ’fory",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1310L01B04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "she could",
+      "legoId": "S1310L01",
+      "target": "gallai hi",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "next month",
+      "legoId": "S1157L03",
+      "target": " mis nesa’",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "he's going to",
+      "legoId": "S0061L01",
+      "target": "ma fe’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "tomorrow night",
+      "legoId": "S1192L02",
+      "target": " nos ’fory",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I’m going to",
+      "legoId": "S1005L01",
+      "target": "dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": " rywle",
+      "isGhost": false
+     },
+     {
+      "known": "where I can",
+      "legoId": "S1461L02",
+      "target": " lle alla i",
+      "isGhost": false
+     },
+     {
+      "known": "to stop",
+      "legoId": "S1019L03",
+      "target": " stopo",
+      "isGhost": false
+     },
+     {
+      "known": "for a rest",
+      "legoId": "S1471L03",
+      "target": " am hoe",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I’m going to",
+      "legoId": "S1005L01",
+      "target": "dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": " rywle",
+      "isGhost": false
+     },
+     {
+      "known": "later",
+      "legoId": "S1016L04",
+      "target": " nes ymlaen",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": "rywle",
+      "isGhost": false
+     },
+     {
+      "known": "around here",
+      "legoId": "S1506L03",
+      "target": " ffor’ hyn",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03U06",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I’m going to",
+      "legoId": "S1005L01",
+      "target": "dw i’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": " rywle",
+      "isGhost": false
+     },
+     {
+      "known": "on my own",
+      "legoId": "S1173L04",
+      "target": " ar fy mhen fy hunan",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04U06",
+   "set": {
+    "decomposition": [
+     {
+      "known": "of course",
+      "legoId": "S1136L01",
+      "target": "wrth gwrs",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "he's going to",
+      "legoId": "S0061L01",
+      "target": " ma fe’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "in the office",
+      "legoId": "S1184L02",
+      "target": " yn y swyddfa",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "you’re going to",
+      "legoId": "S1508L04",
+      "target": "ŷch chi’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": " rywle",
+      "isGhost": false
+     },
+     {
+      "known": "on Friday night",
+      "legoId": "S1349L03",
+      "target": " nos Wener",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1491L01U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I must",
+      "legoId": "S0021L01",
+      "target": "mae rhaid i fi",
+      "isGhost": false
+     },
+     {
+      "known": "find out",
+      "legoId": "S0261L02",
+      "target": " ffeindio mas",
+      "isGhost": false
+     },
+     {
+      "known": "where he’s going to",
+      "legoId": "S1293L03",
+      "target": " ble mae e’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "because",
+      "legoId": "S0028L02",
+      "target": " achos",
+      "isGhost": false
+     },
+     {
+      "known": "I love",
+      "legoId": "S1491L01",
+      "target": " dw i’n dwlu ar",
+      "isGhost": false
+     },
+     {
+      "known": "that young man",
+      "legoId": "S1307L02",
+      "target": " y dyn ifanc ’na",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1510L03U07",
+   "set": {
+    "decomposition": [
+     {
+      "known": "it doesn’t matter",
+      "legoId": "S1409L01",
+      "target": "sdim ots",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "you’re going to",
+      "legoId": "S1508L04",
+      "target": " ŷch chi’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "somewhere",
+      "legoId": "S1510L03",
+      "target": " rywle",
+      "isGhost": false
+     },
+     {
+      "known": "together",
+      "legoId": "S1501L05",
+      "target": " gyda’ch gilydd",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1466L01U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I don’t know",
+      "legoId": "S1060L01",
+      "target": "dw i ddim yn gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "where he’s going to",
+      "legoId": "S1293L03",
+      "target": " ble mae e’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "let me",
+      "legoId": "S0278L01",
+      "target": " gad i fi",
+      "isGhost": false
+     },
+     {
+      "known": "find out",
+      "legoId": "S0261L02",
+      "target": " ffeindio mas",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1428L03U04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "do you have to",
+      "legoId": "S1274L01",
+      "target": "oes rhaid i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "on Tuesday",
+      "legoId": "S0244L01",
+      "target": " ddydd Mawrth",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1432L01U06",
+   "set": {
+    "decomposition": [
+     {
+      "known": "it doesn’t matter",
+      "legoId": "S1409L01",
+      "target": "sdim ots",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "they could",
+      "legoId": "S1432L01",
+      "target": " gallen nhw",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "later",
+      "legoId": "S0122L03",
+      "target": " nes ymlaen",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1403L01U03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "we should",
+      "legoId": "S0210L01",
+      "target": "dylen ni",
+      "isGhost": false
+     },
+     {
+      "known": "find out",
+      "legoId": "S0261L02",
+      "target": " ffeindio mas",
+      "isGhost": false
+     },
+     {
+      "known": "where he’s going to",
+      "legoId": "S1293L03",
+      "target": " ble mae e’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1328L02U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "of course",
+      "legoId": "S1136L01",
+      "target": "wrth gwrs",
+      "isGhost": false
+     },
+     {
+      "known": "she ought to",
+      "legoId": "S1328L02",
+      "target": " y dylai hi",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1317L03U07",
+   "set": {
+    "decomposition": [
+     {
+      "known": "she could",
+      "legoId": "S1310L01",
+      "target": "gallai hi",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0087L02",
+      "target": " heno",
+      "isGhost": false
+     },
+     {
+      "known": "if she wanted",
+      "legoId": "S1317L03",
+      "target": " ’se hi’n moyn",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04U04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I want you to",
+      "legoId": "S1249L01",
+      "target": "dw i’n moyn i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "in the pub",
+      "legoId": "S1118L04",
+      "target": " yn y dafarn",
+      "isGhost": false
+     },
+     {
+      "known": "tonight",
+      "legoId": "S0087L02",
+      "target": " heno",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I don’t know",
+      "legoId": "S1060L01",
+      "target": "dw i ddim yn gwybod",
+      "isGhost": false
+     },
+     {
+      "known": "where he’s going to",
+      "legoId": "S1293L03",
+      "target": " ble mae e’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": "gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "this afternoon",
+      "legoId": "S1035L04",
+      "target": " prynhawn ’ma",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "he's going to",
+      "legoId": "S0061L01",
+      "target": "ma fe’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1310L01U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "of course",
+      "legoId": "S1136L01",
+      "target": "wrth gwrs",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "she could",
+      "legoId": "S1310L01",
+      "target": " gallai hi",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1274L03U07",
+   "set": {
+    "decomposition": [
+     {
+      "known": "do you have to",
+      "legoId": "S1274L01",
+      "target": "oes rhaid i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "in a few days",
+      "legoId": "S1274L03",
+      "target": " mewn cwpl o ddiwrnodiau",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1274L01U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "do you have to",
+      "legoId": "S1274L01",
+      "target": "oes rhaid i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "next month",
+      "legoId": "S1157L03",
+      "target": " mis nesa’",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02U06",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "hoffet",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ti",
+      "isGhost": true
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "in less than an hour",
+      "legoId": "S1256L03",
+      "target": " mewn llai nag awr",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I want you to",
+      "legoId": "S1249L01",
+      "target": "dw i’n moyn i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "because",
+      "legoId": "S0028L02",
+      "target": " achos",
+      "isGhost": false
+     },
+     {
+      "known": "I’m worried",
+      "legoId": "S1270L02",
+      "target": " dw i’n becso",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02U01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "hoffet",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ti",
+      "isGhost": true
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "on Saturday night",
+      "legoId": "S0093L01",
+      "target": " nos Sadwrn",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I want you to",
+      "legoId": "S1249L01",
+      "target": "dw i’n moyn i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02B02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "",
+      "legoId": null,
+      "target": "hoffet",
+      "isGhost": true
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": " ti",
+      "isGhost": true
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": "?",
+      "isGhost": true
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02B01",
+   "set": {
+    "decomposition": [
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": "ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "next month",
+      "legoId": "S1157L03",
+      "target": " mis nesa’",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02B04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "he's going to",
+      "legoId": "S0061L01",
+      "target": "ma fe’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "tomorrow",
+      "legoId": "S0110L01",
+      "target": " ’fory",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "of course",
+      "legoId": "S1136L01",
+      "target": "wrth gwrs",
+      "isGhost": false
+     },
+     {
+      "known": "",
+      "legoId": null,
+      "target": ",",
+      "isGhost": true
+     },
+     {
+      "known": "I want you to",
+      "legoId": "S1249L01",
+      "target": " dw i’n moyn i ti",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1450L01U02",
+   "set": {
+    "decomposition": [
+     {
+      "known": "they’re not ready",
+      "legoId": "S1431L01",
+      "target": "so nhw’n barod",
+      "isGhost": false
+     },
+     {
+      "known": "but",
+      "legoId": "S1019L01",
+      "target": " ond",
+      "isGhost": false
+     },
+     {
+      "known": "they have to",
+      "legoId": "S1450L01",
+      "target": " mae rhaid iddyn nhw",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1293L04U05",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I’m happy",
+      "legoId": "S0098L01",
+      "target": "dw i’n hapus",
+      "isGhost": false
+     },
+     {
+      "known": "because",
+      "legoId": "S0028L02",
+      "target": " achos",
+      "isGhost": false
+     },
+     {
+      "known": "he's going to",
+      "legoId": "S0061L01",
+      "target": " ma fe’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to meet me",
+      "legoId": "S1293L04",
+      "target": " gwrdd â fi",
+      "isGhost": false
+     },
+     {
+      "known": "at the weekend",
+      "legoId": "S0091L01",
+      "target": " ar y penwythnos",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02U03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "I met",
+      "legoId": "S0073L01",
+      "target": "wnes i gwrdd â",
+      "isGhost": false
+     },
+     {
+      "known": "someone who said",
+      "legoId": "S0080L01",
+      "target": " rhywun ddwedodd",
+      "isGhost": false
+     },
+     {
+      "known": "that she was going to",
+      "legoId": "S1236L03",
+      "target": " bod hi’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "cym_sv2_for_eng:S1271L02U04",
+   "set": {
+    "decomposition": [
+     {
+      "known": "he's going to",
+      "legoId": "S0061L01",
+      "target": "ma fe’n mynd i",
+      "isGhost": false
+     },
+     {
+      "known": "to come with us",
+      "legoId": "S1271L02",
+      "target": " ddod gyda ni",
+      "isGhost": false
+     },
+     {
+      "known": "next week",
+      "legoId": "S0220L03",
+      "target": " wythnos nesa’",
+      "isGhost": false
+     }
+    ],
+    "decomposition_course_version": 2633
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "574e434f-6348-4660-8e3e-5a5effb51131",
+   "set": {
+    "target_text": "rywle",
+    "target1_audio_id": "44ab500d-9e23-4c6b-bf20-eee1e547bdd4",
+    "target2_audio_id": "8a5734ec-8919-43ef-aa3c-e0135f00d577"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "fc9b1954-f53f-43f1-8c2d-7a4c6a8ae489",
+   "set": {
+    "target_text": "gwrdd â fi",
+    "components": [
+     {
+      "known": "to meet me",
+      "target": "gwrdd â fi"
+     }
+    ],
+    "target1_audio_id": "72bfb0b1-fbe4-41ef-b875-cfb5c7a0eef2",
+    "target2_audio_id": "9b51a286-cf3a-4294-b3cc-519fd4f2708d"
+   }
+  },
+  {
+   "op": "lego.update",
+   "id": "27b6d270-aa07-4899-9926-47fec45b50c5",
+   "set": {
+    "target_text": "ddod gyda ni",
+    "components": [
+     {
+      "known": "to come with us",
+      "target": "ddod gyda ni"
+     }
+    ],
+    "target1_audio_id": "5e642eef-f14b-4782-a451-b19089e7eaff",
+    "target2_audio_id": "e5db44dc-201b-425a-bb91-63579602a70e"
+   }
+  }
+ ],
+ "undo_file": "2026-12-03T07-31-25-636Z-0a329f40-d4a9-40d8-90ae-46d6d789a486.json"
+}
