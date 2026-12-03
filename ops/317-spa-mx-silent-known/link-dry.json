@@ -1,0 +1,261 @@
+{
+ "status": 200,
+ "request": {
+  "ops": [
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "spa_mx_for_eng:S0211L01B02",
+    "slot": "known",
+    "audio_id": "01303334-10ee-4638-b3e7-5dd01d3541a6"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "spa_mx_for_eng:S0211L01B03",
+    "slot": "known",
+    "audio_id": "106401b6-2ce9-47ce-8098-c967edbd650a"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "spa_mx_for_eng:S0211L01U01",
+    "slot": "known",
+    "audio_id": "dd3f0a5e-cb2e-45f9-a12b-681a505817bb"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "spa_mx_for_eng:S0211L01U02",
+    "slot": "known",
+    "audio_id": "c8a8c230-f4ff-492d-bf27-158d9c2ecf9c"
+   },
+   {
+    "op": "audio.link",
+    "target": "phrase",
+    "phrase_id": "spa_mx_for_eng:S0094L03B05",
+    "slot": "known",
+    "audio_id": "4a179d2d-cbd8-4c9b-89f7-d5b7062f4d89"
+   }
+  ],
+  "apply": false,
+  "reason": "kai: link 5 silent known clips, Kai YES 3 Dec 10:41Z (cs #317)"
+ },
+ "response": {
+  "ok": true,
+  "dryRun": true,
+  "applied": false,
+  "event_id": null,
+  "results": [
+   {
+    "index": 0,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0211L01B02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0211L01B02",
+     "seed_number": 211,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "they told us something",
+     "target_text": "nos dijeron algo",
+     "target1_audio_id": "a1fbbcad-5b2e-4138-85a7-6e5242cb20b8",
+     "target2_audio_id": "fdf1c55b-9de3-4cc3-852c-8c194d0e6e26",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0211L01B02",
+     "seed_number": 211,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "01303334-10ee-4638-b3e7-5dd01d3541a6",
+     "known_text": "they told us something",
+     "target_text": "nos dijeron algo",
+     "target1_audio_id": "a1fbbcad-5b2e-4138-85a7-6e5242cb20b8",
+     "target2_audio_id": "fdf1c55b-9de3-4cc3-852c-8c194d0e6e26",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 1,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0211L01B03"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0211L01B03",
+     "seed_number": 211,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "they told us everything",
+     "target_text": "nos dijeron todo",
+     "target1_audio_id": "2c1aee85-0fab-422d-b76b-6ad2a9e5d420",
+     "target2_audio_id": "351e797e-a7a4-47b7-83b3-f87bb21b8266",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0211L01B03",
+     "seed_number": 211,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "106401b6-2ce9-47ce-8098-c967edbd650a",
+     "known_text": "they told us everything",
+     "target_text": "nos dijeron todo",
+     "target1_audio_id": "2c1aee85-0fab-422d-b76b-6ad2a9e5d420",
+     "target2_audio_id": "351e797e-a7a4-47b7-83b3-f87bb21b8266",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 2,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0211L01U01"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0211L01U01",
+     "seed_number": 211,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "they already told us",
+     "target_text": "ya nos dijeron",
+     "target1_audio_id": "6b80eb6f-2321-4787-ae6e-da1ec8009be5",
+     "target2_audio_id": "90bd001f-fc61-4bfb-87c6-741077071714",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0211L01U01",
+     "seed_number": 211,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "dd3f0a5e-cb2e-45f9-a12b-681a505817bb",
+     "known_text": "they already told us",
+     "target_text": "ya nos dijeron",
+     "target1_audio_id": "6b80eb6f-2321-4787-ae6e-da1ec8009be5",
+     "target2_audio_id": "90bd001f-fc61-4bfb-87c6-741077071714",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 3,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0211L01U02"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0211L01U02",
+     "seed_number": 211,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "they told us the truth",
+     "target_text": "nos dijeron la verdad",
+     "target1_audio_id": "ca5b7b26-a8e8-4880-aa3a-ebe9f4e196b2",
+     "target2_audio_id": "bd343ad8-93b6-439d-86ad-f0b56af17caa",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0211L01U02",
+     "seed_number": 211,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_audio_id": "c8a8c230-f4ff-492d-bf27-158d9c2ecf9c",
+     "known_text": "they told us the truth",
+     "target_text": "nos dijeron la verdad",
+     "target1_audio_id": "ca5b7b26-a8e8-4880-aa3a-ebe9f4e196b2",
+     "target2_audio_id": "bd343ad8-93b6-439d-86ad-f0b56af17caa",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 4,
+    "op": "audio.link",
+    "key": {
+     "course_code": "spa_mx_for_eng",
+     "id": "spa_mx_for_eng:S0094L03B05"
+    },
+    "before": {
+     "id": "spa_mx_for_eng:S0094L03B05",
+     "seed_number": 94,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": null,
+     "known_text": "I think it's going to happen",
+     "target_text": "creo que va a pasar",
+     "target1_audio_id": "bebda68e-e616-425d-8ce3-4485c19902f7",
+     "target2_audio_id": "5de8029e-9747-4fb2-9244-0fe9507a7cfc",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "spa_mx_for_eng:S0094L03B05",
+     "seed_number": 94,
+     "lego_index": 3,
+     "lego_id": null,
+     "known_audio_id": "4a179d2d-cbd8-4c9b-89f7-d5b7062f4d89",
+     "known_text": "I think it's going to happen",
+     "target_text": "creo que va a pasar",
+     "target1_audio_id": "bebda68e-e616-425d-8ce3-4485c19902f7",
+     "target2_audio_id": "5de8029e-9747-4fb2-9244-0fe9507a7cfc",
+     "presentation_audio_id": null
+    },
+    "changed": true
+   }
+  ],
+  "undo_ops": [
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0094L03B05",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0211L01U02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0211L01U01",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0211L01B03",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "spa_mx_for_eng:S0211L01B02",
+    "set": {
+     "known_audio_id": null
+    },
+    "restore": true
+   }
+  ],
+  "undo_file": null,
+  "note": "Dry run: the transaction ran and was rolled back. Send \"apply\": true to commit."
+ }
+}
