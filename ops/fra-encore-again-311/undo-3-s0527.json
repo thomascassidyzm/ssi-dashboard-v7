@@ -1,0 +1,58 @@
+{
+ "event_id": "9470f7bc-ebde-4734-8913-37deabfc9a3b",
+ "undo_file": "2026-12-03T11-02-12-372Z-9470f7bc-ebde-4734-8913-37deabfc9a3b.json",
+ "undo_ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0527L04B03",
+   "set": {
+    "decomposition": [
+     {
+      "known": "guess (imperative)",
+      "legoId": "S0527L04",
+      "target": "devine",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "yet/still",
+      "legoId": "S0431L02",
+      "target": " encore",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "fra_for_eng:S0527L04U04",
+   "set": {
+    "known_text": "guess where she is",
+    "target_text": "devine où elle est",
+    "decomposition": [
+     {
+      "known": "guess (imperative)",
+      "legoId": "S0527L04",
+      "target": "devine",
+      "isGhost": false,
+      "isSalient": true
+     },
+     {
+      "known": "yet/still",
+      "legoId": "S0431L02",
+      "target": " encore",
+      "isGhost": false
+     },
+     {
+      "known": "now",
+      "legoId": "S0001L05",
+      "target": " maintenant",
+      "isGhost": false
+     }
+    ]
+   },
+   "restore": true
+  }
+ ]
+}
