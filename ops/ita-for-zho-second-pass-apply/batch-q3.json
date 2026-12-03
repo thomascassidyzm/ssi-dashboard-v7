@@ -1,0 +1,671 @@
+[
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0005L01C01",
+  "expect": {
+   "known_text": "我",
+   "target_text": "io",
+   "phrase_role": "component"
+  },
+  "_item": "3.01"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0008L03C01",
+  "expect": {
+   "known_text": "我",
+   "target_text": "io",
+   "phrase_role": "component"
+  },
+  "_item": "3.02"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0009L01C01",
+  "expect": {
+   "known_text": "我",
+   "target_text": "io",
+   "phrase_role": "component"
+  },
+  "_item": "3.03"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0025L05C01",
+  "expect": {
+   "known_text": "帮",
+   "target_text": "aiutare",
+   "phrase_role": "component"
+  },
+  "_item": "3.04"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0052L02C01",
+  "expect": {
+   "known_text": "过去",
+   "target_text": "a",
+   "phrase_role": "component"
+  },
+  "_item": "3.05"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0062L02C01",
+  "expect": {
+   "known_text": "同样的",
+   "target_text": "lo stesso",
+   "phrase_role": "component"
+  },
+  "_item": "3.06"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0063L03C01",
+  "expect": {
+   "known_text": "你",
+   "target_text": "tu",
+   "phrase_role": "component"
+  },
+  "_item": "3.07"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0069L02C01",
+  "expect": {
+   "known_text": "顾",
+   "target_text": "al",
+   "phrase_role": "component"
+  },
+  "_item": "3.08"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0071L01C01",
+  "expect": {
+   "known_text": "我们",
+   "target_text": "noi",
+   "phrase_role": "component"
+  },
+  "_item": "3.09"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0071L02C01",
+  "expect": {
+   "known_text": "真",
+   "target_text": "vera",
+   "phrase_role": "component"
+  },
+  "_item": "3.10"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0248L01U04",
+  "expect": {
+   "known_text": "这件事真的是垃圾。",
+   "target_text": "questa cosa è una vera schifezza",
+   "phrase_role": "use"
+  },
+  "_item": "3.10"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0072L01C01",
+  "expect": {
+   "known_text": "我",
+   "target_text": "io",
+   "phrase_role": "component"
+  },
+  "_item": "3.11"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0076L03C02",
+  "expect": {
+   "known_text": "多",
+   "target_text": "molto",
+   "phrase_role": "component"
+  },
+  "_item": "3.12"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0086L03C01",
+  "expect": {
+   "known_text": "很",
+   "target_text": "molto",
+   "phrase_role": "component"
+  },
+  "_item": "3.13"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0196L02C01",
+  "expect": {
+   "known_text": "最新",
+   "target_text": "l'",
+   "phrase_role": "component"
+  },
+  "_item": "3.14"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0196L02C02",
+  "expect": {
+   "known_text": "的",
+   "target_text": "ultima",
+   "phrase_role": "component"
+  },
+  "_item": "3.15"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0211L01C01",
+  "expect": {
+   "known_text": "他们",
+   "target_text": "loro",
+   "phrase_role": "component"
+  },
+  "_item": "3.16"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0222L01C01",
+  "expect": {
+   "known_text": "他",
+   "target_text": "lui",
+   "phrase_role": "component"
+  },
+  "_item": "3.17"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0223L01C01",
+  "expect": {
+   "known_text": "他",
+   "target_text": "lui",
+   "phrase_role": "component"
+  },
+  "_item": "3.18"
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "ita_for_zho:S0224L02C01",
+  "expect": {
+   "known_text": "他",
+   "target_text": "lui",
+   "phrase_role": "component"
+  },
+  "_item": "3.19"
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0005L01",
+  "set": {
+   "components": [
+    {
+     "known": "要",
+     "target": "vado a"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我要",
+   "target_text": "vado a",
+   "type": "M"
+  },
+  "_item": "3.01",
+  "_components_before": [
+   {
+    "known": "我",
+    "target": "io"
+   },
+   {
+    "known": "要",
+    "target": "vado a"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0008L03",
+  "set": {
+   "components": [
+    {
+     "known": "的意思",
+     "target": "intendo"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我的意思",
+   "target_text": "cosa intendo",
+   "type": "M"
+  },
+  "_item": "3.02",
+  "_components_before": [
+   {
+    "known": "我",
+    "target": "io"
+   },
+   {
+    "known": "的意思",
+    "target": "intendo"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0009L01",
+  "set": {
+   "components": [
+    {
+     "known": "说",
+     "target": "parlo"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我说",
+   "target_text": "parlo",
+   "type": "M"
+  },
+  "_item": "3.03",
+  "_components_before": [
+   {
+    "known": "我",
+    "target": "io"
+   },
+   {
+    "known": "说",
+    "target": "parlo"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0025L05",
+  "set": {
+   "components": [
+    {
+     "known": "我",
+     "target": "mi"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "帮我",
+   "target_text": "mi aiuterai",
+   "type": "M"
+  },
+  "_item": "3.04",
+  "_components_before": [
+   {
+    "known": "帮",
+    "target": "aiutare"
+   },
+   {
+    "known": "我",
+    "target": "mi"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0052L02",
+  "set": {
+   "components": [
+    {
+     "known": "他",
+     "target": "voleva"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "他过去想",
+   "target_text": "voleva",
+   "type": "M"
+  },
+  "_item": "3.05",
+  "_components_before": [
+   {
+    "known": "他",
+    "target": "voleva"
+   },
+   {
+    "known": "过去",
+    "target": "a"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0062L02",
+  "set": {
+   "components": [
+    {
+     "known": "时间",
+     "target": "tempo"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "同时",
+   "target_text": "allo stesso tempo",
+   "type": "M"
+  },
+  "_item": "3.06",
+  "_components_before": [
+   {
+    "known": "同样的",
+    "target": "lo stesso",
+    "introduce": false
+   },
+   {
+    "known": "时间",
+    "target": "tempo"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0063L03",
+  "set": {
+   "components": [
+    {
+     "known": "确定",
+     "target": "sei sicuro di"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "介意",
+   "target_text": "sei sicuro di",
+   "type": "M"
+  },
+  "_item": "3.07",
+  "_components_before": [
+   {
+    "known": "你",
+    "target": "tu"
+   },
+   {
+    "known": "确定",
+    "target": "sei sicuro di"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0069L02",
+  "set": {
+   "components": [
+    {
+     "known": "照",
+     "target": "badare"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "照顾",
+   "target_text": "badare",
+   "type": "M"
+  },
+  "_item": "3.08",
+  "_components_before": [
+   {
+    "known": "照",
+    "target": "badare"
+   },
+   {
+    "known": "顾",
+    "target": "al"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0071L01",
+  "set": {
+   "components": [
+    {
+     "known": "不想",
+     "target": "non volevamo"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我们不想",
+   "target_text": "non volevamo",
+   "type": "M"
+  },
+  "_item": "3.09",
+  "_components_before": [
+   {
+    "known": "我们",
+    "target": "noi"
+   },
+   {
+    "known": "不想",
+    "target": "non volevamo"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0071L02",
+  "set": {
+   "components": [
+    {
+     "known": "相",
+     "target": "la verità"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "真相",
+   "target_text": "la verità",
+   "type": "M"
+  },
+  "_item": "3.10",
+  "_components_before": [
+   {
+    "known": "真",
+    "target": "vera"
+   },
+   {
+    "known": "相",
+    "target": "la verità"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0072L01",
+  "set": {
+   "components": [
+    {
+     "known": "觉得",
+     "target": "penso che"
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "我觉得",
+   "target_text": "penso che",
+   "type": "M"
+  },
+  "_item": "3.11",
+  "_components_before": [
+   {
+    "known": "我",
+    "target": "io"
+   },
+   {
+    "known": "觉得",
+    "target": "penso che"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0076L03",
+  "set": {
+   "components": [
+    {
+     "known": "\"这么\"",
+     "target": "\"quanto\""
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "这么多",
+   "target_text": "quanto",
+   "type": "M"
+  },
+  "_item": "3.12",
+  "_components_before": [
+   {
+    "known": "\"这么\"",
+    "target": "\"quanto\""
+   },
+   {
+    "known": "\"多\"",
+    "target": "\"molto\""
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0086L03",
+  "set": {
+   "components": [
+    {
+     "known": "\"可惜\"",
+     "target": "\"purtroppo\""
+    }
+   ]
+  },
+  "expect": {
+   "known_text": "很可惜",
+   "target_text": "purtroppo",
+   "type": "M"
+  },
+  "_item": "3.13",
+  "_components_before": [
+   {
+    "known": "\"很\"",
+    "target": "\"molto\""
+   },
+   {
+    "known": "\"可惜\"",
+    "target": "\"purtroppo\""
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0196L02",
+  "set": {
+   "type": "A",
+   "components": null
+  },
+  "expect": {
+   "known_text": "最新的",
+   "target_text": "l'ultima",
+   "type": "M"
+  },
+  "_item": "3.14,3.15",
+  "_components_before": [
+   {
+    "known": "\"最新\"",
+    "target": "\"l'\""
+   },
+   {
+    "known": "\"的\"",
+    "target": "\"ultima\""
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0211L01",
+  "set": {
+   "type": "A",
+   "components": null
+  },
+  "expect": {
+   "known_text": "他们不想",
+   "target_text": "non volevano",
+   "type": "M"
+  },
+  "_item": "3.16",
+  "_components_before": [
+   {
+    "known": "他们",
+    "target": "loro"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0222L01",
+  "set": {
+   "type": "A",
+   "components": null
+  },
+  "expect": {
+   "known_text": "他在试着",
+   "target_text": "sta cercando di",
+   "type": "M"
+  },
+  "_item": "3.17",
+  "_components_before": [
+   {
+    "known": "他",
+    "target": "lui"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0223L01",
+  "set": {
+   "type": "A",
+   "components": null
+  },
+  "expect": {
+   "known_text": "他会问",
+   "target_text": "ti chiederà",
+   "type": "M"
+  },
+  "_item": "3.18",
+  "_components_before": [
+   {
+    "known": "他",
+    "target": "lui"
+   }
+  ]
+ },
+ {
+  "op": "lego.update",
+  "lego_id": "S0224L02",
+  "set": {
+   "type": "A",
+   "components": null
+  },
+  "expect": {
+   "known_text": "他开始了",
+   "target_text": "ha cominciato a",
+   "type": "M"
+  },
+  "_item": "3.19",
+  "_components_before": [
+   {
+    "known": "他",
+    "target": "lui"
+   }
+  ]
+ }
+]
