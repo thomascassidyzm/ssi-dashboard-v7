@@ -30,6 +30,19 @@ STATUS 3 Dec 2026 15:58-15:59Z (cs #443·AO, Kai seat): --go RAN ONCE (Popty mai
   pass. Not linked. Its voice is unproven: link-clip refuses TEXT_MISMATCH before naming a voice, and pod.line.words
   accepts the side's CURRENT voice (the old clone), so neither is a sex check. Fix needed before any rerun; log run.jsonl.
 
+STATUS 3 Dec 2026 16:27Z (cs #472·AO, Kai seat): NORTH RE-VOICE DONE — 234/234 lines linked in the stand-in voice, 0 held.
+  Fix (Popty main d42dd9a64, on #445·AO's f9000792e): every clip's voice is proven from course_audio.voice_id via the link-clip /
+  pod.line.words DRY RUNS (edit/link doors, not /api/audio/render — the 100/hr render dry-run cap does not count them), never
+  the render answer; one line's failure HOLDS that line and the run carries on. 5d572422a: waits through a deploy drain.
+  --go: 0 render dry runs; resumed after Popty deploy drains (16:05Z, 16:09Z) and a Command Surface restart (16:22Z) — each
+  refused call answered "nothing was rendered", so nothing was re-sent that had run. 230 library links + 4 renders, 183
+  chars in total over #443·AO + #472·AO (97 this job), well inside the ~17,200 grant.
+  Read-back (link-clip dry run of every slot's current clip, live DB): Nyrs Rhys 117 = cartesia_5b7a17f4, Gwen Hughes 117 =
+  cartesia_130629d3, all ok (text matches the line); the 14 rewordings are live in their new words. Evidence:
+  ~/ssi-evidence/ssi-dashboard-v7/ops/health-pod-english-revoice/ readback-472-2026-12-03.json, pod-after-472-2026-12-03.json,
+  go-472{,b,c,d,e,f}-2026-12-03.log, run.jsonl.
+  STEP 3 (Drill re-cut) STILL OWED: run it after the next 03:30Z QA copy (4 Dec), nothing armed.
+
 Order:
  0. Wait until job #893·AN (recast WORDING, Aran approved 62 items on /d/86119c23) has landed. The runner prints the lines
     whose English changed since baseline-2026-12-02.json; "NONE" means it has not landed — do not --go.
