@@ -1,0 +1,1290 @@
+{
+ "scene": 8,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene7-proposed.json"
+ ],
+ "practisedSpeaker": "Nyrs Rhys",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC08-F01-S03",
+   "text": "English side still says 'You look like a pudding man to me' (old cast); the Welsh is right for Gwen ('dynes bwdin'). Proposed English: 'You look like a pudding woman to me.'"
+  },
+  {
+   "kind": "pod-text",
+   "line": "SC08-F02-S03",
+   "text": "'Gadwch i mi' looks like the clipped form; scene 1 taught 'gadewch i ni'. Proposed: 'Gadewch i mi tsiecio'r cerdyn...'. If you change it, the 8.09 piece becomes 'gadewch i mi' (let me)."
+  },
+  {
+   "kind": "pod-text",
+   "line": "SC08-F03-S05",
+   "text": "'fel ei fod o'n gwybod' makes the doctor a man (English 'so they're aware'). If this is the female Doctor of scenes 13-23: 'fel ei bod hi'n gwybod'. The build keeps that bit as one piece, 'so they know', so either way only that piece changes."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "8.01",
+   "line": "SC08-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Be fasach chi'n licio i ginio — y cyw iâr 'ta'r cawl?",
+   "en": "What would you like for lunch, the chicken or the soup?",
+   "builds": [
+    {
+     "id": "8.01a",
+     "cy": "Be fasach chi'n licio i ginio",
+     "en": "What would you like for lunch",
+     "pieces": [
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "fasach chi",
+       "en": "would you",
+       "intro": "The Welsh for would you is fasach chi. Fasach chi."
+      },
+      {
+       "cy": "yn licio",
+       "en": "like",
+       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'",
+       "intro": "The Welsh for like is yn licio. Yn licio."
+      },
+      {
+       "cy": "i ginio",
+       "en": "for lunch",
+       "note": "contains its trigger: 'i' softens cinio",
+       "intro": "The Welsh for for lunch is i ginio. I ginio."
+      }
+     ],
+     "chains": [
+      "what would you",
+      "what would you like",
+      "what would you like for lunch"
+     ]
+    },
+    {
+     "id": "8.01b",
+     "cy": "y cyw iâr 'ta'r cawl?",
+     "en": "the chicken or the soup?",
+     "pieces": [
+      {
+       "cy": "y cyw iâr",
+       "en": "the chicken",
+       "intro": "The Welsh for the chicken is y cyw iâr. Y cyw iâr."
+      },
+      {
+       "cy": "'ta",
+       "en": "or",
+       "note": "said ''ta'r cawl'",
+       "intro": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
+       "glossCall": {
+        "proposed": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
+        "why": "'ta was met as 'then' (scene 2); here it is the 'or' of a choice between two things"
+       }
+      },
+      {
+       "cy": "y cawl",
+       "en": "the soup",
+       "intro": "The Welsh for the soup is y cawl. Y cawl."
+      }
+     ],
+     "chains": [
+      "the chicken or",
+      "the chicken or the soup?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'would you like' as one piece is scene 2's 'liciech chi'; this longer 'fasach chi'n licio' is taught as 'would you' + 'like' so no piece shares its English. The chain 'what would you like' can be answered either way, and both are right.",
+    "''ta' is on the gloss list at the top: met as 'then' in scene 2, here it is 'or'."
+   ]
+  },
+  {
+   "id": "8.02",
+   "line": "SC08-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "A triwch yfed chydig mwy o ddŵr i mi, os fedrwch chi.",
+   "en": "And try to drink a bit more water for me, if you can.",
+   "builds": [
+    {
+     "id": "8.02a",
+     "cy": "A triwch yfed chydig mwy o ddŵr i mi",
+     "en": "And try to drink a bit more water for me",
+     "pieces": [
+      {
+       "cy": "a triwch",
+       "en": "and try",
+       "intro": "The Welsh for and try is a triwch. A triwch."
+      },
+      {
+       "cy": "yfed",
+       "en": "drink",
+       "intro": "The Welsh for drink is yfed. Yfed."
+      },
+      {
+       "cy": "chydig mwy o",
+       "en": "a bit more",
+       "intro": "The Welsh for a bit more is chydig mwy o. Chydig mwy o."
+      },
+      {
+       "cy": "ddŵr",
+       "en": "water",
+       "introCy": "dŵr",
+       "intro": "The Welsh for water is dŵr. Dŵr.",
+       "revisitOf": "t13",
+       "revisitScene": 2,
+       "note": "said 'ddŵr' after 'o'"
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "and try to drink",
+      "and try to drink a bit more",
+      "and try to drink a bit more water",
+      "and try to drink a bit more water for me"
+     ]
+    },
+    {
+     "id": "8.02b",
+     "cy": "os fedrwch chi",
+     "en": "if you can",
+     "pieces": [
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "fedrwch chi",
+       "en": "can you",
+       "intro": "The Welsh for can you is fedrwch chi. Fedrwch chi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "if you can"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'a triwch' kept whole as 'and try', like scene 2's 'a be' and 'a chithau'. The pod says 'a triwch' without the aspirate (spoken); built as it is.",
+    "'os fedrwch chi' is two scene 1 pieces; the chain says 'if you can'."
+   ]
+  },
+  {
+   "id": "8.03",
+   "line": "SC08-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Cyw iâr amdani.",
+   "en": "Chicken it is.",
+   "builds": [
+    {
+     "id": "8.03a",
+     "cy": "Cyw iâr amdani",
+     "en": "Chicken it is",
+     "pieces": [
+      {
+       "cy": "cyw iâr amdani",
+       "en": "chicken it is",
+       "intro": "The Welsh for chicken it is is cyw iâr amdani. Cyw iâr amdani."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "Kept whole: 'amdani' alone would need the intro 'The Welsh for go for it is amdani'."
+   ]
+  },
+  {
+   "id": "8.04",
+   "line": "SC08-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "A wna i roi'ch enw chi i lawr am y sbwnj a'r cwstard?",
+   "en": "And shall I put your name down for the sponge and custard?",
+   "builds": [
+    {
+     "id": "8.04a",
+     "cy": "A wna i roi'ch enw chi i lawr",
+     "en": "And shall I put your name down",
+     "pieces": [
+      {
+       "cy": "a wna i",
+       "en": "and shall I",
+       "intro": "The Welsh for and shall I is a wna i. A wna i."
+      },
+      {
+       "cy": "roi",
+       "en": "put",
+       "introCy": "rhoi",
+       "note": "met as 'roi' after 'wna i'; introduced unmutated as 'rhoi'",
+       "intro": "The Welsh for put is rhoi. Rhoi."
+      },
+      {
+       "cy": "eich enw chi",
+       "en": "your name",
+       "note": "said 'roi'ch enw chi'; kept whole because scene 2's 'name' is plain 'enw'",
+       "intro": "The Welsh for your name is eich enw chi. Eich enw chi."
+      },
+      {
+       "cy": "i lawr",
+       "en": "down",
+       "intro": "The Welsh for down is i lawr. I lawr."
+      }
+     ],
+     "chains": [
+      "and shall I put",
+      "and shall I put your name",
+      "and shall I put your name down"
+     ]
+    },
+    {
+     "id": "8.04b",
+     "cy": "am y sbwnj a'r cwstard?",
+     "en": "for the sponge and custard?",
+     "pieces": [
+      {
+       "cy": "am y sbwnj",
+       "en": "for the sponge",
+       "intro": "The Welsh for for the sponge is am y sbwnj. Am y sbwnj."
+      },
+      {
+       "cy": "a'r cwstard",
+       "en": "and custard",
+       "intro": "The Welsh for and custard is a'r cwstard. A'r cwstard."
+      }
+     ],
+     "chains": [
+      "for the sponge and custard?"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds, split before 'am'.",
+    "'am y sbwnj' kept whole as 'for the sponge': 'am' alone is 'about' (scene 7) and 'for' is scene 1's 'ers'."
+   ]
+  },
+  {
+   "id": "8.05",
+   "line": "SC08-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dach chi'n edrych fel dynes bwdin i mi.",
+   "en": "You look like a pudding woman to me.",
+   "builds": [
+    {
+     "id": "8.05a",
+     "cy": "Dach chi'n edrych fel dynes bwdin i mi",
+     "en": "You look like a pudding woman to me",
+     "pieces": [
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn edrych fel",
+       "en": "look like",
+       "note": "said 'chi'n edrych fel'",
+       "intro": "The Welsh for look like is yn edrych fel. Yn edrych fel."
+      },
+      {
+       "cy": "dynes bwdin",
+       "en": "a pudding woman",
+       "note": "contains its trigger: the feminine 'dynes' softens pwdin",
+       "intro": "The Welsh for a pudding woman is dynes bwdin. Dynes bwdin."
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "you look like",
+      "you look like a pudding woman",
+      "you look like a pudding woman to me"
+     ]
+    }
+   ],
+   "notes": [
+    "'i mi' is scene 1's 'for me'; the chain says the natural 'to me'.",
+    "'yn edrych fel' kept whole: 'look' alone is scene 2's 'ylwch'."
+   ]
+  },
+  {
+   "id": "8.06",
+   "line": "SC08-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Da iawn.",
+   "en": "Very good.",
+   "builds": [
+    {
+     "id": "8.06a",
+     "cy": "Da iawn",
+     "en": "Very good",
+     "pieces": [
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "very good"
+     ],
+     "duplicateOf": "s06",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Scene 1's s06 word for word: a revisit."
+   ]
+  },
+  {
+   "id": "8.07",
+   "line": "SC08-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi adawa i'r jwg dŵr 'ma yn fan'ma — gawn ni weld fedrwch chi ei orffen o cyn i mi ddod yn ôl.",
+   "en": "I'll leave this water jug right here, we'll see if you can finish it before I come back.",
+   "builds": [
+    {
+     "id": "8.07a",
+     "cy": "Mi adawa i'r jwg dŵr 'ma yn fan'ma",
+     "en": "I'll leave this water jug right here",
+     "pieces": [
+      {
+       "cy": "mi adawa i",
+       "en": "I'll leave",
+       "note": "contains its trigger: 'mi' softens gadawa",
+       "intro": "The Welsh for I'll leave is mi adawa i. Mi adawa i."
+      },
+      {
+       "cy": "y jwg dŵr 'ma",
+       "en": "this water jug",
+       "note": "said 'i'r jwg'; kept whole (Welsh says 'the water jug here')",
+       "intro": "The Welsh for this water jug is y jwg dŵr 'ma. Y jwg dŵr 'ma."
+      },
+      {
+       "cy": "yn fan'ma",
+       "en": "right here",
+       "note": "'here' alone is scene 1's 'yma'",
+       "intro": "The Welsh for right here is yn fan'ma. Yn fan'ma."
+      }
+     ],
+     "chains": [
+      "I'll leave this water jug",
+      "I'll leave this water jug right here"
+     ]
+    },
+    {
+     "id": "8.07b",
+     "cy": "gawn ni weld fedrwch chi ei orffen o",
+     "en": "we'll see if you can finish it",
+     "pieces": [
+      {
+       "cy": "gawn ni weld",
+       "en": "we'll see",
+       "intro": "The Welsh for we'll see is gawn ni weld. Gawn ni weld."
+      },
+      {
+       "cy": "fedrwch chi",
+       "en": "can you",
+       "intro": "The Welsh for can you is fedrwch chi. Fedrwch chi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      },
+      {
+       "cy": "ei orffen o",
+       "en": "finish it",
+       "note": "contains its trigger: 'ei' (his/its) softens gorffen",
+       "intro": "The Welsh for finish it is ei orffen o. Ei orffen o."
+      }
+     ],
+     "chains": [
+      "we'll see if you can",
+      "we'll see if you can finish it"
+     ]
+    },
+    {
+     "id": "8.07c",
+     "cy": "cyn i mi ddod yn ôl",
+     "en": "before I come back",
+     "pieces": [
+      {
+       "cy": "cyn i mi",
+       "en": "before I",
+       "intro": "The Welsh for before I is cyn i mi. Cyn i mi."
+      },
+      {
+       "cy": "ddod yn ôl",
+       "en": "come back",
+       "introCy": "dod yn ôl",
+       "note": "met as 'ddod' after 'cyn i mi'; introduced unmutated as 'dod yn ôl'",
+       "intro": "The Welsh for come back is dod yn ôl. Dod yn ôl."
+      }
+     ],
+     "chains": [
+      "before I come back"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds: at the dash and before 'cyn'.",
+    "'gawn ni weld' kept whole as 'we'll see' (the idiom).",
+    "Welsh has no 'if' after 'gawn ni weld'; the chain adds it."
+   ]
+  },
+  {
+   "id": "8.08",
+   "line": "SC08-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Be fasach chi'n licio i ginio — y cyw iâr 'ta'r cawl?",
+   "en": "What would you like for lunch, the chicken or the soup?",
+   "builds": [
+    {
+     "id": "8.08a",
+     "cy": "Be fasach chi'n licio i ginio",
+     "en": "What would you like for lunch",
+     "pieces": [
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "fasach chi",
+       "en": "would you",
+       "intro": "The Welsh for would you is fasach chi. Fasach chi."
+      },
+      {
+       "cy": "yn licio",
+       "en": "like",
+       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'",
+       "intro": "The Welsh for like is yn licio. Yn licio."
+      },
+      {
+       "cy": "i ginio",
+       "en": "for lunch",
+       "note": "contains its trigger: 'i' softens cinio",
+       "intro": "The Welsh for for lunch is i ginio. I ginio."
+      }
+     ],
+     "chains": [
+      "what would you",
+      "what would you like",
+      "what would you like for lunch"
+     ],
+     "duplicateOf": "8.01a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "8.08b",
+     "cy": "y cyw iâr 'ta'r cawl?",
+     "en": "the chicken or the soup?",
+     "pieces": [
+      {
+       "cy": "y cyw iâr",
+       "en": "the chicken",
+       "intro": "The Welsh for the chicken is y cyw iâr. Y cyw iâr."
+      },
+      {
+       "cy": "'ta",
+       "en": "or",
+       "note": "said ''ta'r cawl'",
+       "intro": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
+       "glossCall": {
+        "proposed": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
+        "why": "'ta was met as 'then' (scene 2); here it is the 'or' of a choice between two things"
+       }
+      },
+      {
+       "cy": "y cawl",
+       "en": "the soup",
+       "intro": "The Welsh for the soup is y cawl. Y cawl."
+      }
+     ],
+     "chains": [
+      "the chicken or",
+      "the chicken or the soup?"
+     ],
+     "duplicateOf": "8.01b",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "8.01 word for word: both builds are revisits."
+   ]
+  },
+  {
+   "id": "8.09",
+   "line": "SC08-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Gadwch i mi tsiecio'r cerdyn...",
+   "en": "Let me check the card...",
+   "builds": [
+    {
+     "id": "8.09a",
+     "cy": "Gadwch i mi tsiecio'r cerdyn",
+     "en": "Let me check the card",
+     "pieces": [
+      {
+       "cy": "gadwch i mi",
+       "en": "let me",
+       "intro": "The Welsh for let me is gadwch i mi. Gadwch i mi."
+      },
+      {
+       "cy": "tsiecio",
+       "en": "check",
+       "intro": "The Welsh for check is tsiecio. Tsiecio.",
+       "revisitOf": "t05",
+       "revisitScene": 2
+      },
+      {
+       "cy": "y cerdyn",
+       "en": "the card",
+       "note": "said 'tsiecio'r cerdyn'",
+       "intro": "The Welsh for the card is y cerdyn. Y cerdyn."
+      }
+     ],
+     "chains": [
+      "let me check",
+      "let me check the card"
+     ]
+    }
+   ],
+   "notes": [
+    "Built as the pod has it ('Gadwch'); see the pod-text flag."
+   ]
+  },
+  {
+   "id": "8.10",
+   "line": "SC08-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae 'na hufen yn y cawl, felly mi gadwn ni draw.",
+   "en": "There's cream in the soup, so we'll steer clear.",
+   "builds": [
+    {
+     "id": "8.10a",
+     "cy": "Mae 'na hufen yn y cawl",
+     "en": "There's cream in the soup",
+     "pieces": [
+      {
+       "cy": "mae 'na",
+       "en": "there's",
+       "intro": "The Welsh for there's is mae 'na. Mae 'na.",
+       "revisitOf": "t10b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "hufen",
+       "en": "cream",
+       "intro": "The Welsh for cream is hufen. Hufen."
+      },
+      {
+       "cy": "yn y cawl",
+       "en": "in the soup",
+       "intro": "The Welsh for in the soup is yn y cawl. Yn y cawl."
+      }
+     ],
+     "chains": [
+      "there's cream",
+      "there's cream in the soup"
+     ]
+    },
+    {
+     "id": "8.10b",
+     "cy": "felly mi gadwn ni draw",
+     "en": "so we'll steer clear",
+     "pieces": [
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "mi gadwn ni draw",
+       "en": "we'll steer clear",
+       "note": "kept whole: 'cadw draw' is the idiom; contains its trigger ('mi' softens cadwn)",
+       "intro": "The Welsh for we'll steer clear is mi gadwn ni draw. Mi gadwn ni draw."
+      }
+     ],
+     "chains": [
+      "so we'll steer clear"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'yn y cawl' kept whole as 'in the soup', so plain 'in' stays unclaimed."
+   ]
+  },
+  {
+   "id": "8.11",
+   "line": "SC08-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae'r cyw iâr yn saff.",
+   "en": "The chicken's safe.",
+   "builds": [
+    {
+     "id": "8.11a",
+     "cy": "Mae'r cyw iâr yn saff",
+     "en": "The chicken's safe",
+     "pieces": [
+      {
+       "cy": "mae'r cyw iâr",
+       "en": "the chicken is",
+       "intro": "The Welsh for the chicken is is mae'r cyw iâr. Mae'r cyw iâr."
+      },
+      {
+       "cy": "yn saff",
+       "en": "safe",
+       "intro": "The Welsh for safe is yn saff. Yn saff."
+      }
+     ],
+     "chains": [
+      "the chicken's safe"
+     ]
+    }
+   ],
+   "notes": [
+    "'mae'r cyw iâr' as one piece, like scene 1's 'mae'r bobl' (the people are)."
+   ]
+  },
+  {
+   "id": "8.12",
+   "line": "SC08-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ac mi ddeuda i wrth y gegin am y llefrith, fel ei fod o ar eich prydau chi i gyd o hyn ymlaen.",
+   "en": "And I'll tell the kitchen about the milk, so that it's on all your meals from now on.",
+   "builds": [
+    {
+     "id": "8.12a",
+     "cy": "Ac mi ddeuda i wrth y gegin am y llefrith",
+     "en": "And I'll tell the kitchen about the milk",
+     "pieces": [
+      {
+       "cy": "ac mi ddeuda i",
+       "en": "and I'll say",
+       "intro": "The Welsh for and I'll say is ac mi ddeuda i. Ac mi ddeuda i.",
+       "revisitOf": "s21b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wrth y gegin",
+       "en": "to the kitchen",
+       "note": "contains its trigger: 'y' softens the feminine cegin",
+       "intro": "The Welsh for to the kitchen is wrth y gegin. Wrth y gegin."
+      },
+      {
+       "cy": "am",
+       "en": "about",
+       "intro": "The Welsh for about is am. Am.",
+       "revisitOf": "7.19a",
+       "revisitScene": 7
+      },
+      {
+       "cy": "y llefrith",
+       "en": "the milk",
+       "intro": "The Welsh for the milk is y llefrith. Y llefrith."
+      }
+     ],
+     "chains": [
+      "and I'll tell the kitchen",
+      "and I'll tell the kitchen about",
+      "and I'll tell the kitchen about the milk"
+     ]
+    },
+    {
+     "id": "8.12b",
+     "cy": "fel ei fod o ar eich prydau chi i gyd",
+     "en": "so that it's on all your meals",
+     "pieces": [
+      {
+       "cy": "fel",
+       "en": "so that",
+       "intro": "The Welsh for so that is fel. Fel."
+      },
+      {
+       "cy": "ei fod o",
+       "en": "that it's",
+       "intro": "The Welsh for that it's is ei fod o. Ei fod o."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "prydau chi",
+       "en": "meals",
+       "note": "the chi goes with eich, as scene 2's 'manylion chi'",
+       "intro": "The Welsh for meals is prydau chi. Prydau chi."
+      },
+      {
+       "cy": "i gyd",
+       "en": "all",
+       "intro": "The Welsh for all is i gyd. I gyd."
+      }
+     ],
+     "chains": [
+      "so that it's",
+      "so that it's on",
+      "so that it's on your",
+      "so that it's on your meals",
+      "so that it's on all your meals"
+     ]
+    },
+    {
+     "id": "8.12c",
+     "cy": "o hyn ymlaen",
+     "en": "from now on",
+     "pieces": [
+      {
+       "cy": "o hyn ymlaen",
+       "en": "from now on",
+       "intro": "The Welsh for from now on is o hyn ymlaen. O hyn ymlaen."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "3 builds: at the comma and before 'o hyn ymlaen'.",
+    "'ac mi ddeuda i' is scene 1's 'and I'll say'; the chain says 'tell the kitchen', as scene 2's date-of-birth build did.",
+    "'fel' is 'so that' ('so' is scene 1's 'felly')."
+   ]
+  },
+  {
+   "id": "8.13",
+   "line": "SC08-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ddim tra bydda i yma.",
+   "en": "Not while I'm here.",
+   "builds": [
+    {
+     "id": "8.13a",
+     "cy": "Ddim tra bydda i yma",
+     "en": "Not while I'm here",
+     "pieces": [
+      {
+       "cy": "ddim",
+       "en": "not",
+       "introCy": "dim",
+       "intro": "The Welsh for not is dim. Dim.",
+       "revisitOf": "s18a",
+       "revisitScene": 1,
+       "note": "said 'ddim' here; scene 1's 'dim'"
+      },
+      {
+       "cy": "tra bydda i",
+       "en": "while I'm",
+       "intro": "The Welsh for while I'm is tra bydda i. Tra bydda i."
+      },
+      {
+       "cy": "yma",
+       "en": "here",
+       "intro": "The Welsh for here is yma. Yma.",
+       "revisitOf": "s34",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "not while I'm",
+      "not while I'm here"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'not while I'm here' (pod 'not on my watch'), which is what the Welsh says."
+   ]
+  },
+  {
+   "id": "8.14",
+   "line": "SC08-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Cyw iâr amdani — ac mi wna i'n siŵr ei fod o wedi'i nodi'n iawn.",
+   "en": "Chicken it is, and I'll make sure it's been noted properly.",
+   "builds": [
+    {
+     "id": "8.14a",
+     "cy": "Cyw iâr amdani",
+     "en": "Chicken it is",
+     "pieces": [
+      {
+       "cy": "cyw iâr amdani",
+       "en": "chicken it is",
+       "intro": "The Welsh for chicken it is is cyw iâr amdani. Cyw iâr amdani."
+      }
+     ],
+     "chains": [],
+     "duplicateOf": "8.03a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "8.14b",
+     "cy": "ac mi wna i'n siŵr ei fod o wedi'i nodi'n iawn",
+     "en": "and I'll make sure it's been noted properly",
+     "pieces": [
+      {
+       "cy": "ac mi wna i'n siŵr",
+       "en": "and I'll make sure",
+       "intro": "The Welsh for and I'll make sure is ac mi wna i'n siŵr. Ac mi wna i'n siŵr."
+      },
+      {
+       "cy": "ei fod o",
+       "en": "that it's",
+       "intro": "The Welsh for that it's is ei fod o. Ei fod o."
+      },
+      {
+       "cy": "wedi'i nodi",
+       "en": "been noted",
+       "intro": "The Welsh for been noted is wedi'i nodi. Wedi'i nodi."
+      },
+      {
+       "cy": "yn iawn",
+       "en": "properly",
+       "intro": "The Welsh for properly is yn iawn. Yn iawn."
+      }
+     ],
+     "chains": [
+      "and I'll make sure that it's",
+      "and I'll make sure it's been noted",
+      "and I'll make sure it's been noted properly"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash. The first is 8.03 word for word: a revisit.",
+    "'ac mi wna i'n siŵr' kept whole: 'mi wna i' alone would sit beside scene 1's 'I will' (y gwna i).",
+    "'yn iawn' is 'properly' here; scene 1's 'very' is plain 'iawn'."
+   ]
+  },
+  {
+   "id": "8.15",
+   "line": "SC08-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Be fasach chi'n licio i ginio — y cyw iâr 'ta'r cawl?",
+   "en": "What would you like for lunch, the chicken or the soup?",
+   "builds": [
+    {
+     "id": "8.15a",
+     "cy": "Be fasach chi'n licio i ginio",
+     "en": "What would you like for lunch",
+     "pieces": [
+      {
+       "cy": "be",
+       "en": "what",
+       "intro": "The Welsh for what is be. Be.",
+       "revisitOf": "t15",
+       "revisitScene": 2
+      },
+      {
+       "cy": "fasach chi",
+       "en": "would you",
+       "intro": "The Welsh for would you is fasach chi. Fasach chi."
+      },
+      {
+       "cy": "yn licio",
+       "en": "like",
+       "note": "said 'chi'n licio' (vowel + yn contracts), as scene 1's 'yn dallt' = 'understand'",
+       "intro": "The Welsh for like is yn licio. Yn licio."
+      },
+      {
+       "cy": "i ginio",
+       "en": "for lunch",
+       "note": "contains its trigger: 'i' softens cinio",
+       "intro": "The Welsh for for lunch is i ginio. I ginio."
+      }
+     ],
+     "chains": [
+      "what would you",
+      "what would you like",
+      "what would you like for lunch"
+     ],
+     "duplicateOf": "8.01a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "8.15b",
+     "cy": "y cyw iâr 'ta'r cawl?",
+     "en": "the chicken or the soup?",
+     "pieces": [
+      {
+       "cy": "y cyw iâr",
+       "en": "the chicken",
+       "intro": "The Welsh for the chicken is y cyw iâr. Y cyw iâr."
+      },
+      {
+       "cy": "'ta",
+       "en": "or",
+       "note": "said ''ta'r cawl'",
+       "intro": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
+       "glossCall": {
+        "proposed": "The Welsh for or, when you're offering a choice, is 'ta. 'ta.",
+        "why": "'ta was met as 'then' (scene 2); here it is the 'or' of a choice between two things"
+       }
+      },
+      {
+       "cy": "y cawl",
+       "en": "the soup",
+       "intro": "The Welsh for the soup is y cawl. Y cawl."
+      }
+     ],
+     "chains": [
+      "the chicken or",
+      "the chicken or the soup?"
+     ],
+     "duplicateOf": "8.01b",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "8.01 word for word: both builds are revisits."
+   ]
+  },
+  {
+   "id": "8.16",
+   "line": "SC08-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae'n ddrwg gen i glywed.",
+   "en": "I'm sorry to hear that.",
+   "builds": [
+    {
+     "id": "8.16a",
+     "cy": "Mae'n ddrwg gen i glywed",
+     "en": "I'm sorry to hear that",
+     "pieces": [
+      {
+       "cy": "mae'n ddrwg gen i",
+       "en": "I'm sorry",
+       "intro": "The Welsh for I'm sorry is mae'n ddrwg gen i. Mae'n ddrwg gen i."
+      },
+      {
+       "cy": "glywed",
+       "en": "hear",
+       "introCy": "clywed",
+       "note": "met as 'glywed' after 'gen i'; introduced unmutated as 'clywed'",
+       "intro": "The Welsh for hear is clywed. Clywed."
+      }
+     ],
+     "chains": [
+      "I'm sorry to hear that"
+     ]
+    }
+   ],
+   "notes": [
+    "'to hear' is scene 1's 'i'w glywed', so this 'clywed' is taught as plain 'hear'."
+   ]
+  },
+  {
+   "id": "8.17",
+   "line": "SC08-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Pryd ddechreuodd y salwch?",
+   "en": "When did the sickness start?",
+   "builds": [
+    {
+     "id": "8.17a",
+     "cy": "Pryd ddechreuodd y salwch?",
+     "en": "When did the sickness start?",
+     "pieces": [
+      {
+       "cy": "pryd",
+       "en": "when",
+       "intro": "The Welsh for when is pryd. Pryd."
+      },
+      {
+       "cy": "ddechreuodd",
+       "en": "started",
+       "introCy": "dechreuodd",
+       "note": "met as 'ddechreuodd' after 'pryd'; introduced unmutated as 'dechreuodd'",
+       "intro": "The Welsh for started is dechreuodd. Dechreuodd."
+      },
+      {
+       "cy": "y salwch",
+       "en": "the sickness",
+       "intro": "The Welsh for the sickness is y salwch. Y salwch."
+      }
+     ],
+     "chains": [
+      "when did it start",
+      "when did the sickness start?"
+     ]
+    }
+   ],
+   "notes": [
+    "Welsh says 'when started the sickness', so the chain English is authored."
+   ]
+  },
+  {
+   "id": "8.18",
+   "line": "SC08-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi fedra i nôl rhywbeth i chi at hynny, ac ella y triwn ni chydig o dost sych.",
+   "en": "I can fetch you something for that, and maybe we'll try a little dry toast.",
+   "builds": [
+    {
+     "id": "8.18a",
+     "cy": "Mi fedra i nôl rhywbeth i chi at hynny",
+     "en": "I can fetch you something for that",
+     "pieces": [
+      {
+       "cy": "mi fedra i",
+       "en": "I can",
+       "intro": "The Welsh for I can is mi fedra i. Mi fedra i.",
+       "revisitOf": "s02a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "nôl",
+       "en": "fetch",
+       "intro": "The Welsh for fetch is nôl. Nôl."
+      },
+      {
+       "cy": "rhywbeth",
+       "en": "something",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1
+      },
+      {
+       "cy": "i chi",
+       "en": "you",
+       "intro": "The Welsh for you, when you're going to be saying something like 'I want you to do something' - so it's a bit like 'for you to', is i chi. I chi.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      },
+      {
+       "cy": "at hynny",
+       "en": "for that",
+       "intro": "The Welsh for for that is at hynny. At hynny."
+      }
+     ],
+     "chains": [
+      "I can fetch",
+      "I can fetch something",
+      "I can fetch you something",
+      "I can fetch you something for that"
+     ]
+    },
+    {
+     "id": "8.18b",
+     "cy": "ac ella y triwn ni chydig o dost sych",
+     "en": "and maybe we'll try a little dry toast",
+     "pieces": [
+      {
+       "cy": "ac ella",
+       "en": "and maybe",
+       "intro": "The Welsh for and maybe is ac ella. Ac ella."
+      },
+      {
+       "cy": "y triwn ni",
+       "en": "we'll try",
+       "intro": "The Welsh for we'll try is y triwn ni. Y triwn ni."
+      },
+      {
+       "cy": "chydig o",
+       "en": "a little",
+       "intro": "The Welsh for a little is chydig o. Chydig o.",
+       "revisitOf": "7.01a",
+       "revisitScene": 7
+      },
+      {
+       "cy": "dost",
+       "en": "toast",
+       "introCy": "tost",
+       "note": "met as 'dost' after 'chydig o'; introduced unmutated as 'tost'",
+       "intro": "The Welsh for toast is tost. Tost."
+      },
+      {
+       "cy": "sych",
+       "en": "dry",
+       "intro": "The Welsh for dry is sych. Sych."
+      }
+     ],
+     "chains": [
+      "and maybe we'll try",
+      "and maybe we'll try a little",
+      "and maybe we'll try a little toast",
+      "and maybe we'll try a little dry toast"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'i chi' is scene 1's 'you' (with your own intro); 'nôl' is 'fetch'.",
+    "'a little' (chydig o) is scene 7's. 'y triwn ni' is shaped like scene 1's 'y gwna i' after 'ella'."
+   ]
+  },
+  {
+   "id": "8.19",
+   "line": "SC08-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi wna i sortio'r stwff gwrth-salwch gynta, wedyn y tost.",
+   "en": "I'll sort the anti-sickness stuff first, after that the toast.",
+   "builds": [
+    {
+     "id": "8.19a",
+     "cy": "Mi wna i sortio'r stwff gwrth-salwch gynta",
+     "en": "I'll sort the anti-sickness stuff first",
+     "pieces": [
+      {
+       "cy": "mi wna i sortio",
+       "en": "I'll sort",
+       "intro": "The Welsh for I'll sort is mi wna i sortio. Mi wna i sortio."
+      },
+      {
+       "cy": "y stwff",
+       "en": "the stuff",
+       "note": "said 'sortio'r stwff'",
+       "intro": "The Welsh for the stuff is y stwff. Y stwff."
+      },
+      {
+       "cy": "gwrth-salwch",
+       "en": "anti-sickness",
+       "intro": "The Welsh for anti-sickness is gwrth-salwch. Gwrth-salwch."
+      },
+      {
+       "cy": "gynta",
+       "en": "first",
+       "introCy": "cynta",
+       "intro": "The Welsh for first is cynta. Cynta.",
+       "revisitOf": "s17",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "I'll sort the stuff",
+      "I'll sort the anti-sickness stuff",
+      "I'll sort the anti-sickness stuff first"
+     ]
+    },
+    {
+     "id": "8.19b",
+     "cy": "wedyn y tost",
+     "en": "after that, the toast",
+     "pieces": [
+      {
+       "cy": "wedyn",
+       "en": "after that",
+       "intro": "The Welsh for after that is wedyn. Wedyn."
+      },
+      {
+       "cy": "y tost",
+       "en": "the toast",
+       "intro": "The Welsh for the toast is y tost. Y tost."
+      }
+     ],
+     "chains": [
+      "after that, the toast"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'mi wna i sortio' kept whole as 'I'll sort' (see 8.14 on 'mi wna i').",
+    "English 'after that' for 'wedyn' (pod 'then'): 'then' is scene 2's ''ta'."
+   ]
+  },
+  {
+   "id": "8.20",
+   "line": "SC08-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ac mi ro i wybod i'r doctor, jesd fel ei fod o'n gwybod.",
+   "en": "And I'll let the doctor know, just so they know.",
+   "builds": [
+    {
+     "id": "8.20a",
+     "cy": "Ac mi ro i wybod i'r doctor",
+     "en": "And I'll let the doctor know",
+     "pieces": [
+      {
+       "cy": "ac mi ro i wybod",
+       "en": "and I'll let them know",
+       "intro": "The Welsh for and I'll let them know is ac mi ro i wybod. Ac mi ro i wybod."
+      },
+      {
+       "cy": "i'r doctor",
+       "en": "to the doctor",
+       "intro": "The Welsh for to the doctor is i'r doctor. I'r doctor."
+      }
+     ],
+     "chains": [
+      "and I'll let the doctor know"
+     ]
+    },
+    {
+     "id": "8.20b",
+     "cy": "jesd fel ei fod o'n gwybod",
+     "en": "just so they know",
+     "pieces": [
+      {
+       "cy": "jesd",
+       "en": "just",
+       "intro": "The Welsh for just is jesd. Jesd."
+      },
+      {
+       "cy": "fel ei fod o'n gwybod",
+       "en": "so they know",
+       "note": "kept whole; see the pod-text flag",
+       "intro": "The Welsh for so they know is fel ei fod o'n gwybod. Fel ei fod o'n gwybod."
+      }
+     ],
+     "chains": [
+      "just so they know"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "The pod says 'jyst'; the build says 'jesd' (your ruling), as scene 2 did.",
+    "'ac mi ro i wybod' is like scene 1's 'rhowch wybod i mi' (let me know): Welsh leaves 'them' out, so the piece's English says it."
+   ]
+  }
+ ]
+}

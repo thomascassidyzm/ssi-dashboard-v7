@@ -1,0 +1,1342 @@
+{
+ "scene": 7,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json"
+ ],
+ "practisedSpeaker": "Nyrs Rhys",
+ "status": "proposed",
+ "flags": [
+  {
+   "kind": "pod-text",
+   "line": "SC07-F02-S05",
+   "text": "'trefn arferol' (routine) reads as the written word. Spoken might be 'jesd tsiec arferol ydy o' (just a routine check). Built as the pod has it; your call."
+  }
+ ],
+ "sentences": [
+  {
+   "id": "7.01",
+   "line": "SC07-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dw i angen cymryd chydig o waed gynnoch chi rŵan.",
+   "en": "I need to take a little blood from you now.",
+   "builds": [
+    {
+     "id": "7.01a",
+     "cy": "Dw i angen cymryd chydig o waed gynnoch chi rŵan",
+     "en": "I need to take a little blood from you now",
+     "pieces": [
+      {
+       "cy": "dw i angen",
+       "en": "I need",
+       "intro": "The Welsh for I need is dw i angen. Dw i angen.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "cymryd",
+       "en": "take",
+       "intro": "The Welsh for take is cymryd. Cymryd.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "chydig o",
+       "en": "a little",
+       "note": "the same Welsh as scene 1's 'a few' (chydig o): Welsh uses one word for both; English 'a little' because 'a few blood' is not English",
+       "intro": "The Welsh for a little is chydig o. Chydig o."
+      },
+      {
+       "cy": "waed",
+       "en": "blood",
+       "introCy": "gwaed",
+       "note": "met as 'waed' after 'chydig o'; introduced unmutated as 'gwaed'",
+       "intro": "The Welsh for blood is gwaed. Gwaed."
+      },
+      {
+       "cy": "gynnoch chi",
+       "en": "from you",
+       "intro": "The Welsh for from you is gynnoch chi. Gynnoch chi."
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "I need to take",
+      "I need to take a little",
+      "I need to take a little blood",
+      "I need to take a little blood from you",
+      "I need to take a little blood from you now"
+     ]
+    }
+   ],
+   "notes": [
+    "One build of 6: 'I need' and 'take' are scene 1's (s07), 'now' too.",
+    "'chydig o' is the same Welsh as scene 1's 'a few'; here it is introduced as 'a little' (one Welsh, two Englishes is allowed; never the other way round)."
+   ]
+  },
+  {
+   "id": "7.02",
+   "line": "SC07-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Pigiad siarp yn dod... da iawn chi, wedi gorffen.",
+   "en": "Sharp scratch coming... well done, all finished.",
+   "builds": [
+    {
+     "id": "7.02a",
+     "cy": "Pigiad siarp yn dod",
+     "en": "Sharp jab coming",
+     "pieces": [
+      {
+       "cy": "pigiad",
+       "en": "jab",
+       "intro": "The Welsh for jab is pigiad. Pigiad."
+      },
+      {
+       "cy": "siarp",
+       "en": "sharp",
+       "intro": "The Welsh for sharp is siarp. Siarp."
+      },
+      {
+       "cy": "yn dod",
+       "en": "coming",
+       "intro": "The Welsh for coming is yn dod. Yn dod."
+      }
+     ],
+     "chains": [
+      "sharp jab",
+      "sharp jab coming"
+     ]
+    },
+    {
+     "id": "7.02b",
+     "cy": "da iawn chi, wedi gorffen",
+     "en": "well done, all finished",
+     "pieces": [
+      {
+       "cy": "da iawn chi",
+       "en": "well done",
+       "intro": "The Welsh for well done is da iawn chi. Da iawn chi."
+      },
+      {
+       "cy": "wedi gorffen",
+       "en": "finished",
+       "intro": "The Welsh for finished is wedi gorffen. Wedi gorffen."
+      }
+     ],
+     "chains": [
+      "well done, all finished"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the '...'.",
+    "'pigiad' is taught as 'jab' and 'crafiad' (in 7.10) as 'scratch': the pod uses both for the English 'sharp scratch', so one of them needs other English (ZUT). 'Pigiad' is the usual nurse's word; 'crafiad' is the word-for-word 'scratch'.",
+    "'da iawn chi' kept whole as 'well done': 'da iawn' alone is scene 1's 'very good'."
+   ]
+  },
+  {
+   "id": "7.03",
+   "line": "SC07-F01-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Pwyswch ar hwnna i mi.",
+   "en": "Press on that for me.",
+   "builds": [
+    {
+     "id": "7.03a",
+     "cy": "Pwyswch ar hwnna i mi",
+     "en": "Press on that for me",
+     "pieces": [
+      {
+       "cy": "pwyswch",
+       "en": "press",
+       "intro": "The Welsh for press is pwyswch. Pwyswch."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "hwnna",
+       "en": "that one",
+       "intro": "The Welsh for that one is hwnna. Hwnna."
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "press on",
+      "press on that",
+      "press on that for me"
+     ]
+    }
+   ],
+   "notes": [
+    "'hwnna' is 'that one' (a thing you can point at); 'that's' is scene 1's 'mae hynna', so 'that' never stands alone for either."
+   ]
+  },
+  {
+   "id": "7.04",
+   "line": "SC07-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dyna ni — i mewn y tro cynta.",
+   "en": "There we are, in first time.",
+   "builds": [
+    {
+     "id": "7.04a",
+     "cy": "Dyna ni",
+     "en": "There we are",
+     "pieces": [
+      {
+       "cy": "dyna ni",
+       "en": "there we are",
+       "intro": "The Welsh for there we are is dyna ni. Dyna ni."
+      }
+     ],
+     "chains": []
+    },
+    {
+     "id": "7.04b",
+     "cy": "i mewn y tro cynta",
+     "en": "in first time",
+     "pieces": [
+      {
+       "cy": "i mewn",
+       "en": "into",
+       "intro": "The Welsh for into is i mewn. I mewn."
+      },
+      {
+       "cy": "y tro cynta",
+       "en": "the first time",
+       "intro": "The Welsh for the first time is y tro cynta. Y tro cynta."
+      }
+     ],
+     "chains": [
+      "in first time"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'i mewn' is introduced as 'into' so that plain 'in' stays free for 'yn' later; the chain says the natural 'in first time'."
+   ]
+  },
+  {
+   "id": "7.05",
+   "line": "SC07-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Daliwch i bwyso am funud.",
+   "en": "Keep pressing for a minute.",
+   "builds": [
+    {
+     "id": "7.05a",
+     "cy": "Daliwch i bwyso am funud",
+     "en": "Keep pressing for a minute",
+     "pieces": [
+      {
+       "cy": "daliwch i",
+       "en": "keep",
+       "intro": "The Welsh for keep is daliwch i. Daliwch i."
+      },
+      {
+       "cy": "bwyso",
+       "en": "pressing",
+       "introCy": "pwyso",
+       "note": "met as 'bwyso' after 'daliwch i'; introduced unmutated as 'pwyso'",
+       "intro": "The Welsh for pressing is pwyso. Pwyso."
+      },
+      {
+       "cy": "am funud",
+       "en": "for a minute",
+       "note": "contains its trigger: 'am' softens munud",
+       "intro": "The Welsh for for a minute is am funud. Am funud."
+      }
+     ],
+     "chains": [
+      "keep pressing",
+      "keep pressing for a minute"
+     ]
+    }
+   ],
+   "notes": [
+    "'pwyswch' (7.03) is 'press'; 'pwyso' here is 'pressing', so the two forms have their own English."
+   ]
+  },
+  {
+   "id": "7.06",
+   "line": "SC07-F01-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ella cewch chi glais bach, dim byd i boeni amdano fo.",
+   "en": "You might get a little bruise, nothing to worry about.",
+   "builds": [
+    {
+     "id": "7.06a",
+     "cy": "Ella cewch chi glais bach",
+     "en": "You might get a little bruise",
+     "pieces": [
+      {
+       "cy": "ella",
+       "en": "maybe",
+       "intro": "The Welsh for maybe is ella. Ella.",
+       "revisitOf": "s01d",
+       "revisitScene": 1
+      },
+      {
+       "cy": "cewch chi",
+       "en": "you'll get",
+       "intro": "The Welsh for you'll get is cewch chi. Cewch chi."
+      },
+      {
+       "cy": "glais",
+       "en": "a bruise",
+       "introCy": "clais",
+       "note": "met as 'glais' after 'cewch chi'; introduced unmutated as 'clais'",
+       "intro": "The Welsh for a bruise is clais. Clais."
+      },
+      {
+       "cy": "bach",
+       "en": "little",
+       "intro": "The Welsh for little is bach. Bach.",
+       "revisitOf": "t04a",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "maybe you'll get",
+      "maybe you'll get a bruise",
+      "you might get a little bruise"
+     ]
+    },
+    {
+     "id": "7.06b",
+     "cy": "dim byd i boeni amdano fo",
+     "en": "nothing to worry about",
+     "pieces": [
+      {
+       "cy": "dim byd",
+       "en": "nothing",
+       "intro": "The Welsh for nothing is dim byd. Dim byd."
+      },
+      {
+       "cy": "i boeni",
+       "en": "to worry",
+       "note": "contains its trigger: 'i' softens poeni (scene 2's 'worry')",
+       "intro": "The Welsh for to worry is i boeni. I boeni."
+      },
+      {
+       "cy": "amdano fo",
+       "en": "about it",
+       "intro": "The Welsh for about it is amdano fo. Amdano fo."
+      }
+     ],
+     "chains": [
+      "nothing to worry",
+      "nothing to worry about"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Welsh puts 'bach' after 'clais', so C3 is where 'little' arrives.",
+    "'amdano fo' is 'about it'; the natural English drops the 'it'."
+   ]
+  },
+  {
+   "id": "7.07",
+   "line": "SC07-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi gymra i'r ganmoliaeth.",
+   "en": "I'll take the compliment.",
+   "builds": [
+    {
+     "id": "7.07a",
+     "cy": "Mi gymra i'r ganmoliaeth",
+     "en": "I'll take the compliment",
+     "pieces": [
+      {
+       "cy": "mi gymra i",
+       "en": "I'll take",
+       "note": "contains its trigger: 'mi' softens cymra",
+       "intro": "The Welsh for I'll take is mi gymra i. Mi gymra i."
+      },
+      {
+       "cy": "y ganmoliaeth",
+       "en": "the compliment",
+       "note": "said 'i'r ganmoliaeth'; contains its trigger ('y' softens a feminine word)",
+       "intro": "The Welsh for the compliment is y ganmoliaeth. Y ganmoliaeth."
+      }
+     ],
+     "chains": [
+      "I'll take the compliment"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "7.08",
+   "line": "SC07-F01-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dyna chi wedi gorffen — mi fydd y canlyniadau gan y doctor fory.",
+   "en": "That's you finished, the doctor will have the results tomorrow.",
+   "builds": [
+    {
+     "id": "7.08a",
+     "cy": "Dyna chi wedi gorffen",
+     "en": "That's you finished",
+     "pieces": [
+      {
+       "cy": "dyna chi",
+       "en": "that's you",
+       "intro": "The Welsh for that's you is dyna chi. Dyna chi."
+      },
+      {
+       "cy": "wedi gorffen",
+       "en": "finished",
+       "intro": "The Welsh for finished is wedi gorffen. Wedi gorffen."
+      }
+     ],
+     "chains": [
+      "that's you finished"
+     ]
+    },
+    {
+     "id": "7.08b",
+     "cy": "mi fydd y canlyniadau gan y doctor fory",
+     "en": "the doctor will have the results tomorrow",
+     "pieces": [
+      {
+       "cy": "mi fydd",
+       "en": "will be",
+       "intro": "The Welsh for will be is mi fydd. Mi fydd."
+      },
+      {
+       "cy": "y canlyniadau",
+       "en": "the results",
+       "intro": "The Welsh for the results is y canlyniadau. Y canlyniadau."
+      },
+      {
+       "cy": "gan y doctor",
+       "en": "with the doctor",
+       "intro": "The Welsh for with the doctor is gan y doctor. Gan y doctor."
+      },
+      {
+       "cy": "fory",
+       "en": "tomorrow",
+       "intro": "The Welsh for tomorrow is fory. Fory."
+      }
+     ],
+     "chains": [
+      "the results will be",
+      "the results will be with the doctor",
+      "the doctor will have the results tomorrow"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "Welsh says 'will be the results with the doctor tomorrow', so the chain English is authored, not the pieces glued.",
+    "'gan y doctor' is 'with the doctor' as one piece: plain 'with' is scene 1's 'efo'."
+   ]
+  },
+  {
+   "id": "7.09",
+   "line": "SC07-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dw i angen cymryd chydig o waed rŵan.",
+   "en": "I need to take a little blood now.",
+   "builds": [
+    {
+     "id": "7.09a",
+     "cy": "Dw i angen cymryd chydig o waed rŵan",
+     "en": "I need to take a little blood now",
+     "pieces": [
+      {
+       "cy": "dw i angen",
+       "en": "I need",
+       "intro": "The Welsh for I need is dw i angen. Dw i angen.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "cymryd",
+       "en": "take",
+       "intro": "The Welsh for take is cymryd. Cymryd.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "chydig o",
+       "en": "a little",
+       "note": "the same Welsh as scene 1's 'a few' (chydig o): Welsh uses one word for both; English 'a little' because 'a few blood' is not English",
+       "intro": "The Welsh for a little is chydig o. Chydig o."
+      },
+      {
+       "cy": "waed",
+       "en": "blood",
+       "introCy": "gwaed",
+       "note": "met as 'waed' after 'chydig o'; introduced unmutated as 'gwaed'",
+       "intro": "The Welsh for blood is gwaed. Gwaed."
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "I need to take",
+      "I need to take a little",
+      "I need to take a little blood",
+      "I need to take a little blood now"
+     ]
+    }
+   ],
+   "notes": [
+    "7.01 without 'gynnoch chi': every piece already met."
+   ]
+  },
+  {
+   "id": "7.10",
+   "line": "SC07-F02-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Crafiad siarp yn dod...",
+   "en": "Sharp scratch coming...",
+   "builds": [
+    {
+     "id": "7.10a",
+     "cy": "Crafiad siarp yn dod",
+     "en": "Sharp scratch coming",
+     "pieces": [
+      {
+       "cy": "crafiad",
+       "en": "scratch",
+       "intro": "The Welsh for scratch is crafiad. Crafiad."
+      },
+      {
+       "cy": "siarp",
+       "en": "sharp",
+       "intro": "The Welsh for sharp is siarp. Siarp."
+      },
+      {
+       "cy": "yn dod",
+       "en": "coming",
+       "intro": "The Welsh for coming is yn dod. Yn dod."
+      }
+     ],
+     "chains": [
+      "sharp scratch",
+      "sharp scratch coming"
+     ]
+    }
+   ],
+   "notes": [
+    "'crafiad' is 'scratch' (see 7.02 for 'pigiad' = 'jab')."
+   ]
+  },
+  {
+   "id": "7.11",
+   "line": "SC07-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dim ond dwy botel fach.",
+   "en": "Only two little bottles.",
+   "builds": [
+    {
+     "id": "7.11a",
+     "cy": "Dim ond dwy botel fach",
+     "en": "Only two little bottles",
+     "pieces": [
+      {
+       "cy": "dim ond",
+       "en": "only",
+       "intro": "The Welsh for only is dim ond. Dim ond."
+      },
+      {
+       "cy": "dwy botel",
+       "en": "two bottles",
+       "note": "contains its trigger: 'dwy' softens potel",
+       "intro": "The Welsh for two bottles is dwy botel. Dwy botel."
+      },
+      {
+       "cy": "fach",
+       "en": "little",
+       "introCy": "bach",
+       "intro": "The Welsh for little is bach. Bach.",
+       "revisitOf": "t04a",
+       "revisitScene": 2,
+       "note": "said 'fach' after the feminine 'potel'"
+      }
+     ],
+     "chains": [
+      "only two bottles",
+      "only two little bottles"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'only' (pod 'just'): 'jesd' is the Welsh 'just' (see scene 8)."
+   ]
+  },
+  {
+   "id": "7.12",
+   "line": "SC07-F02-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mae'r doctor yn tsiecio'ch arennau chi a'ch cyfrif gwaed chi — gweld sut dach chi'n gneud ar y tabledi newydd.",
+   "en": "The doctor's checking your kidneys and your blood count, to see how you're doing on the new tablets.",
+   "builds": [
+    {
+     "id": "7.12a",
+     "cy": "Mae'r doctor yn tsiecio'ch arennau chi",
+     "en": "The doctor's checking your kidneys",
+     "pieces": [
+      {
+       "cy": "mae'r doctor",
+       "en": "the doctor is",
+       "intro": "The Welsh for the doctor is is mae'r doctor. Mae'r doctor."
+      },
+      {
+       "cy": "yn tsiecio",
+       "en": "checking",
+       "intro": "The Welsh for checking is yn tsiecio. Yn tsiecio."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'tsiecio'ch' (vowel + eich contracts)"
+      },
+      {
+       "cy": "arennau chi",
+       "en": "kidneys",
+       "note": "the chi goes with eich, as scene 2's 'manylion chi'",
+       "intro": "The Welsh for kidneys is arennau chi. Arennau chi."
+      }
+     ],
+     "chains": [
+      "the doctor's checking",
+      "the doctor's checking your",
+      "the doctor's checking your kidneys"
+     ]
+    },
+    {
+     "id": "7.12b",
+     "cy": "a'ch cyfrif gwaed chi",
+     "en": "and your blood count",
+     "pieces": [
+      {
+       "cy": "a'ch",
+       "en": "and your",
+       "intro": "The Welsh for and your is a'ch. A'ch."
+      },
+      {
+       "cy": "cyfrif gwaed chi",
+       "en": "blood count",
+       "note": "the chi goes with a'ch",
+       "intro": "The Welsh for blood count is cyfrif gwaed chi. Cyfrif gwaed chi."
+      }
+     ],
+     "chains": [
+      "and your blood count"
+     ]
+    },
+    {
+     "id": "7.12c",
+     "cy": "gweld sut dach chi'n gneud",
+     "en": "to see how you're doing",
+     "pieces": [
+      {
+       "cy": "gweld",
+       "en": "see",
+       "intro": "The Welsh for see is gweld. Gweld.",
+       "revisitOf": "s16",
+       "revisitScene": 1,
+       "note": "met unmutated here"
+      },
+      {
+       "cy": "sut",
+       "en": "how",
+       "intro": "The Welsh for how is sut. Sut."
+      },
+      {
+       "cy": "dach chi",
+       "en": "you are",
+       "intro": "The Welsh for you are is dach chi. Dach chi.",
+       "revisitOf": "s15",
+       "revisitScene": 1
+      },
+      {
+       "cy": "yn gneud",
+       "en": "doing",
+       "intro": "The Welsh for doing is yn gneud. Yn gneud."
+      }
+     ],
+     "chains": [
+      "to see how",
+      "to see how you're",
+      "to see how you're doing"
+     ]
+    },
+    {
+     "id": "7.12d",
+     "cy": "ar y tabledi newydd",
+     "en": "on the new tablets",
+     "pieces": [
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "y tabledi",
+       "en": "the tablets",
+       "intro": "The Welsh for the tablets is y tabledi. Y tabledi."
+      },
+      {
+       "cy": "newydd",
+       "en": "new",
+       "intro": "The Welsh for new is newydd. Newydd."
+      }
+     ],
+     "chains": [
+      "on the tablets",
+      "on the new tablets"
+     ]
+    }
+   ],
+   "notes": [
+    "4 builds: at 'a'ch', at the dash, and before 'ar'. As one or two builds it would be 8-14 pieces.",
+    "'yn tsiecio' (checking) is new as a piece; scene 2 met 'tsiecio' (check).",
+    "'y tabledi' is a piece of its own because it comes back in 7.15."
+   ]
+  },
+  {
+   "id": "7.13",
+   "line": "SC07-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Does 'na ddim byd o'i le — trefn arferol ydy o.",
+   "en": "There's nothing wrong, it's routine.",
+   "builds": [
+    {
+     "id": "7.13a",
+     "cy": "Does 'na ddim byd o'i le",
+     "en": "There's nothing wrong",
+     "pieces": [
+      {
+       "cy": "does 'na ddim byd",
+       "en": "there's nothing",
+       "intro": "The Welsh for there's nothing is does 'na ddim byd. Does 'na ddim byd."
+      },
+      {
+       "cy": "o'i le",
+       "en": "wrong",
+       "intro": "The Welsh for wrong is o'i le. O'i le.",
+       "glossCall": {
+        "proposed": "The Welsh for wrong is o'i le. O'i le.",
+        "why": "borderline: 'wrong' as in amiss (literally 'out of its place'), not 'incorrect'. Left plain; gloss offered",
+        "offered": "The Welsh for wrong, as in something's amiss, is o'i le. O'i le."
+       }
+      }
+     ],
+     "chains": [
+      "there's nothing wrong"
+     ]
+    },
+    {
+     "id": "7.13b",
+     "cy": "trefn arferol ydy o",
+     "en": "it's routine",
+     "pieces": [
+      {
+       "cy": "trefn arferol",
+       "en": "routine",
+       "intro": "The Welsh for routine is trefn arferol. Trefn arferol."
+      },
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "o",
+       "en": "it",
+       "intro": "The Welsh for it is o. O."
+      }
+     ],
+     "chains": [
+      "routine is",
+      "it's routine"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'does 'na ddim byd' kept whole as 'there's nothing': cut, it would be 'there isn't' + 'nothing', a double negative in English.",
+    "'routine ydy o' puts 'routine' first like scene 1's 'Dim Cymraeg ydy'; 'ydy' is scene 1's, with your own intro."
+   ]
+  },
+  {
+   "id": "7.14",
+   "line": "SC07-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Mi fedar y tabledi fod yn galed ar yr arennau, felly dan ni'n cadw golwg.",
+   "en": "The tablets can be hard on the kidneys, so we're keeping an eye.",
+   "builds": [
+    {
+     "id": "7.14a",
+     "cy": "Mi fedar y tabledi fod yn galed ar yr arennau",
+     "en": "The tablets can be hard on the kidneys",
+     "pieces": [
+      {
+       "cy": "mi fedar",
+       "en": "can",
+       "intro": "The Welsh for can, as in someone can, is mi fedar. Mi fedar.",
+       "revisitOf": "t17b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "y tabledi",
+       "en": "the tablets",
+       "intro": "The Welsh for the tablets is y tabledi. Y tabledi."
+      },
+      {
+       "cy": "fod",
+       "en": "be",
+       "introCy": "bod",
+       "note": "met as 'fod' after 'mi fedar'; introduced unmutated as 'bod'",
+       "intro": "The Welsh for be is bod. Bod."
+      },
+      {
+       "cy": "yn galed",
+       "en": "hard",
+       "note": "contains its trigger: 'yn' softens caled",
+       "intro": "The Welsh for hard is yn galed. Yn galed."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "yr arennau",
+       "en": "the kidneys",
+       "intro": "The Welsh for the kidneys is yr arennau. Yr arennau."
+      }
+     ],
+     "chains": [
+      "the tablets can",
+      "the tablets can be",
+      "the tablets can be hard",
+      "the tablets can be hard on",
+      "the tablets can be hard on the kidneys"
+     ]
+    },
+    {
+     "id": "7.14b",
+     "cy": "felly dan ni'n cadw golwg",
+     "en": "so we're keeping an eye",
+     "pieces": [
+      {
+       "cy": "felly",
+       "en": "so",
+       "intro": "The Welsh for so is felly. Felly.",
+       "revisitOf": "s01b",
+       "revisitScene": 1
+      },
+      {
+       "cy": "dan ni",
+       "en": "we are",
+       "intro": "The Welsh for we are is dan ni. Dan ni."
+      },
+      {
+       "cy": "yn cadw golwg",
+       "en": "keeping an eye",
+       "note": "kept whole: 'cadw golwg' is the idiom",
+       "intro": "The Welsh for keeping an eye is yn cadw golwg. Yn cadw golwg."
+      }
+     ],
+     "chains": [
+      "so we're",
+      "so we're keeping an eye"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Welsh says 'can the tablets be hard', so the chain English is authored ('the tablets can' …).",
+    "'mi fedar' (can) is scene 2's, with your own intro."
+   ]
+  },
+  {
+   "id": "7.15",
+   "line": "SC07-F02-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Wedi gorffen, ylwch — pwyswch ar hwnna i mi.",
+   "en": "Finished, look, press on that for me.",
+   "builds": [
+    {
+     "id": "7.15a",
+     "cy": "Wedi gorffen, ylwch",
+     "en": "All finished, look",
+     "pieces": [
+      {
+       "cy": "wedi gorffen",
+       "en": "finished",
+       "intro": "The Welsh for finished is wedi gorffen. Wedi gorffen."
+      },
+      {
+       "cy": "ylwch",
+       "en": "look",
+       "intro": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "all finished, look"
+     ]
+    },
+    {
+     "id": "7.15b",
+     "cy": "Pwyswch ar hwnna i mi",
+     "en": "Press on that for me",
+     "pieces": [
+      {
+       "cy": "pwyswch",
+       "en": "press",
+       "intro": "The Welsh for press is pwyswch. Pwyswch."
+      },
+      {
+       "cy": "ar",
+       "en": "on",
+       "intro": "The Welsh for on is ar. Ar.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "hwnna",
+       "en": "that one",
+       "intro": "The Welsh for that one is hwnna. Hwnna."
+      },
+      {
+       "cy": "i mi",
+       "en": "for me",
+       "intro": "The Welsh for for me is i mi. I mi.",
+       "revisitOf": "s23",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "press on",
+      "press on that",
+      "press on that for me"
+     ],
+     "duplicateOf": "7.03a",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "2 builds at the dash. The second is 7.03 word for word: a revisit, not a rebuild."
+   ]
+  },
+  {
+   "id": "7.16",
+   "line": "SC07-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dw i angen cymryd chydig o waed gynnoch chi.",
+   "en": "I need to take a little blood from you.",
+   "builds": [
+    {
+     "id": "7.16a",
+     "cy": "Dw i angen cymryd chydig o waed gynnoch chi",
+     "en": "I need to take a little blood from you",
+     "pieces": [
+      {
+       "cy": "dw i angen",
+       "en": "I need",
+       "intro": "The Welsh for I need is dw i angen. Dw i angen.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "cymryd",
+       "en": "take",
+       "intro": "The Welsh for take is cymryd. Cymryd.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "chydig o",
+       "en": "a little",
+       "note": "the same Welsh as scene 1's 'a few' (chydig o): Welsh uses one word for both; English 'a little' because 'a few blood' is not English",
+       "intro": "The Welsh for a little is chydig o. Chydig o."
+      },
+      {
+       "cy": "waed",
+       "en": "blood",
+       "introCy": "gwaed",
+       "note": "met as 'waed' after 'chydig o'; introduced unmutated as 'gwaed'",
+       "intro": "The Welsh for blood is gwaed. Gwaed."
+      },
+      {
+       "cy": "gynnoch chi",
+       "en": "from you",
+       "intro": "The Welsh for from you is gynnoch chi. Gynnoch chi."
+      }
+     ],
+     "chains": [
+      "I need to take",
+      "I need to take a little",
+      "I need to take a little blood",
+      "I need to take a little blood from you"
+     ]
+    }
+   ],
+   "notes": [
+    "7.01 without 'rŵan': every piece already met."
+   ]
+  },
+  {
+   "id": "7.17",
+   "line": "SC07-F03-S01",
+   "speaker": "Nyrs Rhys",
+   "cy": "Pigiad siarp yn dod rŵan.",
+   "en": "Sharp jab coming now.",
+   "builds": [
+    {
+     "id": "7.17a",
+     "cy": "Pigiad siarp yn dod rŵan",
+     "en": "Sharp jab coming now",
+     "pieces": [
+      {
+       "cy": "pigiad",
+       "en": "jab",
+       "intro": "The Welsh for jab is pigiad. Pigiad."
+      },
+      {
+       "cy": "siarp",
+       "en": "sharp",
+       "intro": "The Welsh for sharp is siarp. Siarp."
+      },
+      {
+       "cy": "yn dod",
+       "en": "coming",
+       "intro": "The Welsh for coming is yn dod. Yn dod."
+      },
+      {
+       "cy": "rŵan",
+       "en": "now",
+       "intro": "The Welsh for now is rŵan. Rŵan.",
+       "revisitOf": "s10",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "sharp jab",
+      "sharp jab coming",
+      "sharp jab coming now"
+     ]
+    }
+   ],
+   "notes": [
+    "7.02's first build plus scene 1's 'now'."
+   ]
+  },
+  {
+   "id": "7.18",
+   "line": "SC07-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Edrychwch i ffwrdd, mae hynny'n iawn — mae 'na lot o bobl yn gneud.",
+   "en": "Look away, that's okay, lots of people do.",
+   "builds": [
+    {
+     "id": "7.18a",
+     "cy": "Edrychwch i ffwrdd, mae hynny'n iawn",
+     "en": "Look away, that's okay",
+     "pieces": [
+      {
+       "cy": "edrychwch i ffwrdd",
+       "en": "look away",
+       "intro": "The Welsh for look away is edrychwch i ffwrdd. Edrychwch i ffwrdd."
+      },
+      {
+       "cy": "mae hynny'n iawn",
+       "en": "that's okay",
+       "intro": "The Welsh for that's okay is mae hynny'n iawn. Mae hynny'n iawn."
+      }
+     ],
+     "chains": [
+      "look away, that's okay"
+     ]
+    },
+    {
+     "id": "7.18b",
+     "cy": "mae 'na lot o bobl yn gneud",
+     "en": "a lot of people do",
+     "pieces": [
+      {
+       "cy": "mae 'na",
+       "en": "there's",
+       "intro": "The Welsh for there's is mae 'na. Mae 'na.",
+       "revisitOf": "t10b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "lot",
+       "en": "a lot",
+       "intro": "The Welsh for a lot is lot. Lot.",
+       "revisitOf": "t10b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "o bobl",
+       "en": "of people",
+       "note": "contains its trigger: 'o' softens pobl",
+       "intro": "The Welsh for of people is o bobl. O bobl."
+      },
+      {
+       "cy": "yn gneud",
+       "en": "doing",
+       "intro": "The Welsh for doing is yn gneud. Yn gneud."
+      }
+     ],
+     "chains": [
+      "there's a lot",
+      "there's a lot of people",
+      "a lot of people do"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'edrychwch i ffwrdd' kept whole: 'look' alone is scene 2's 'ylwch'.",
+    "'mae hynny'n iawn' kept whole as 'that's okay': 'that's' alone is scene 1's 'mae hynna'. Scene 1's 'if that's okay' is 'os ydy hynny'n iawn'."
+   ]
+  },
+  {
+   "id": "7.19",
+   "line": "SC07-F03-S03",
+   "speaker": "Nyrs Rhys",
+   "cy": "Deudwch wrtha i am eich wyrion, ac mi fydd o wedi'i neud cyn i chi sylwi.",
+   "en": "Tell me about your grandchildren, and it'll be done before you notice.",
+   "builds": [
+    {
+     "id": "7.19a",
+     "cy": "Deudwch wrtha i am eich wyrion",
+     "en": "Tell me about your grandchildren",
+     "pieces": [
+      {
+       "cy": "deudwch wrtha i",
+       "en": "tell me",
+       "intro": "The Welsh for tell me is deudwch wrtha i. Deudwch wrtha i.",
+       "revisitOf": "s24c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "am",
+       "en": "about",
+       "intro": "The Welsh for about is am. Am."
+      },
+      {
+       "cy": "eich",
+       "en": "your",
+       "intro": "The Welsh for your is eich. Eich.",
+       "revisitOf": "s07",
+       "revisitScene": 1
+      },
+      {
+       "cy": "wyrion",
+       "en": "grandchildren",
+       "intro": "The Welsh for grandchildren is wyrion. Wyrion."
+      }
+     ],
+     "chains": [
+      "tell me about",
+      "tell me about your",
+      "tell me about your grandchildren"
+     ]
+    },
+    {
+     "id": "7.19b",
+     "cy": "ac mi fydd o wedi'i neud cyn i chi sylwi",
+     "en": "and it'll be done before you notice",
+     "pieces": [
+      {
+       "cy": "ac mi fydd o",
+       "en": "and it'll be",
+       "intro": "The Welsh for and it'll be is ac mi fydd o. Ac mi fydd o."
+      },
+      {
+       "cy": "wedi'i neud",
+       "en": "done",
+       "intro": "The Welsh for done is wedi'i neud. Wedi'i neud."
+      },
+      {
+       "cy": "cyn i chi",
+       "en": "before you",
+       "intro": "The Welsh for before you is cyn i chi. Cyn i chi."
+      },
+      {
+       "cy": "sylwi",
+       "en": "notice",
+       "intro": "The Welsh for notice is sylwi. Sylwi."
+      }
+     ],
+     "chains": [
+      "and it'll be done",
+      "and it'll be done before you",
+      "and it'll be done before you notice"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'ac mi fydd o' kept whole as 'and it'll be'.",
+    "English 'before you notice' (pod 'before you know it'), which is what the Welsh says."
+   ]
+  },
+  {
+   "id": "7.20",
+   "line": "SC07-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Pedwar!",
+   "en": "Four!",
+   "builds": [
+    {
+     "id": "7.20a",
+     "cy": "Pedwar!",
+     "en": "Four!",
+     "pieces": [
+      {
+       "cy": "pedwar",
+       "en": "four",
+       "intro": "The Welsh for four is pedwar. Pedwar."
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "7.21",
+   "line": "SC07-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Dechreuwch efo'r hyna — dyna ni, wedi gorffen yn barod.",
+   "en": "Begin with the eldest, there we are, finished already.",
+   "builds": [
+    {
+     "id": "7.21a",
+     "cy": "Dechreuwch efo'r hyna",
+     "en": "Begin with the eldest",
+     "pieces": [
+      {
+       "cy": "dechreuwch",
+       "en": "begin",
+       "intro": "The Welsh for begin is dechreuwch. Dechreuwch."
+      },
+      {
+       "cy": "efo",
+       "en": "with",
+       "intro": "The Welsh for with is efo. Efo.",
+       "revisitOf": "s22",
+       "revisitScene": 1
+      },
+      {
+       "cy": "y hyna",
+       "en": "the eldest",
+       "introCy": "yr hyna",
+       "note": "said 'efo'r hyna'; on its own it is 'yr hyna'",
+       "intro": "The Welsh for the eldest is yr hyna. Yr hyna."
+      }
+     ],
+     "chains": [
+      "begin with",
+      "begin with the eldest"
+     ]
+    },
+    {
+     "id": "7.21b",
+     "cy": "dyna ni, wedi gorffen yn barod",
+     "en": "there we are, all finished already",
+     "pieces": [
+      {
+       "cy": "dyna ni",
+       "en": "there we are",
+       "intro": "The Welsh for there we are is dyna ni. Dyna ni."
+      },
+      {
+       "cy": "wedi gorffen",
+       "en": "finished",
+       "intro": "The Welsh for finished is wedi gorffen. Wedi gorffen."
+      },
+      {
+       "cy": "yn barod",
+       "en": "already",
+       "intro": "The Welsh for already is yn barod. Yn barod."
+      }
+     ],
+     "chains": [
+      "there we are, finished",
+      "there we are, all finished already"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "English 'begin' (pod 'start'): 'start' is scene 1's 'dechra' (ZUT)."
+   ]
+  },
+  {
+   "id": "7.22",
+   "line": "SC07-F03-S05",
+   "speaker": "Nyrs Rhys",
+   "cy": "Ylwch!",
+   "en": "Look!",
+   "builds": [
+    {
+     "id": "7.22a",
+     "cy": "Ylwch!",
+     "en": "Look!",
+     "pieces": [
+      {
+       "cy": "ylwch",
+       "en": "look",
+       "intro": "The Welsh for look, as in order, as in 'look at that!', is ylwch. Ylwch.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": [
+    "Scene 2's 'ylwch', on its own."
+   ]
+  }
+ ]
+}
