@@ -1,0 +1,10 @@
+{"kai_go": "Kai, 3 Dec 09:56Z: YES to 'Apply the silent-slot fix to Spanish for Japanese speakers? Y/N' (plan cs #298·AO section 5; cs #302·AO)",
+ "ops": [
+ {"op": "lego.update", "lego_id": "S0147L02", "set": {"known_text": "感じている私を見た"}, "expect": {"known_text": "私を見た", "target_text": "me vio sintiéndome"}},
+ {"op": "lego.update", "lego_id": "S0267L02", "set": {"known_text": "〜から聞いた"}, "expect": {"known_text": "聞いた", "target_text": "sabido de"}},
+ {"op": "lego.update", "lego_id": "S0274L01", "set": {"known_text": "あなたは〜しなければなりません"}, "expect": {"known_text": "しなければなりません", "target_text": "tienes que"}},
+ {"op": "phrase.update", "phrase_id": "spa_for_jpn:S0267L02B02", "set": {"known_text": "あなたのお母さんから聞いた。"}, "expect": {"known_text": "お母さんから聞いた。", "target_text": "he sabido de tu madre"}},
+ {"op": "phrase.update", "phrase_id": "spa_for_jpn:S0267L02B04", "set": {"known_text": "お兄さんから聞きましたか？"}, "expect": {"known_text": "兄から聞きましたか？", "target_text": "¿has sabido de tu hermano?"}},
+ {"op": "phrase.update", "phrase_id": "spa_for_jpn:S0274L01U05", "set": {"known_text": "私に何か教えなければなりませんか？"}, "expect": {"known_text": "何か教えなければなりませんか？", "target_text": "¿Tienes que decirme algo?"}},
+ {"op": "phrase.delete", "phrase_id": "spa_for_jpn:S0267L02B01", "expect": {"known_text": "聞いた", "target_text": "sabido de"}}
+ ]}
