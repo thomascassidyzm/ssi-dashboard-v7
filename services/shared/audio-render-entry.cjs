@@ -121,6 +121,10 @@ function validate(input) {
     // What to SAY when it differs from the stored text (qualcos'altro-style
     // pronunciation fixes). The stored text is never changed by it.
     spokenText: input.spokenText ? String(input.spokenText) : null,
+    // TARGET SEATS ONLY (cs #199·AO): the English this target text is paired with (string or array, at most 10), for
+    // gender prep when the caller renders BEFORE writing its phrase/LEGO rows. Without it, and with no row yet, a text
+    // whose speaker word only the English can place is refused 409 GENDER_PREP_NO_KNOWN (shared/render-gender-prep.cjs).
+    knownTexts: [].concat(input.knownText == null ? [] : input.knownText).map(t => String(t).trim()).filter(Boolean).slice(0, 10).map(t => t.slice(0, 1000)),
     // The job this render belongs to ("#913"). It rides into the spend ledger, and a
     // job Tom has approved (tools/tts-cap.cjs approve) spends from its own
     // allowance up to the 3M ceiling instead of the automatic 1M cap (job #913; figures since 2026-10-07/12).

@@ -452,11 +452,20 @@ const _refreshing = new Map()
  * A model failure writes nothing and says so ('llm-failed'), so a later call
  * tries again rather than filing "no variants" for a text nobody analysed.
  *
- * @returns {Promise<{status: 'written'|'exists'|'no-variants'|'not-gendered'|'skipped'|'llm-failed', row?: object}>}
+ * opts.knownTexts (cs #199·AO): the English the CALLER already knows for this text (string or array) — merged with
+ * the rows' own known_text, for a caller that renders before its phrase/LEGO rows are written (the ops/ apply tools).
+ * opts.holdWithoutKnown (the render route only): when the guard reverted a word only the English could place
+ * (flag needsKnown) and there was NO English at all, write nothing and answer 'needs-known' — the stored row is
+ * never overwritten, so writing the masculine here pinned it for good (#988·AN "come se fossi pronto a", re-recorded
+ * by hand in #56·AO). Other callers (edit-time ensure, the sync) run after their rows exist and keep today's answer.
+ *
+ * @returns {Promise<{status: 'written'|'exists'|'no-variants'|'not-gendered'|'skipped'|'llm-failed'|'needs-known', row?: object}>}
  */
-async function ensureExpansionForText(courseCode, text, supabase) {
+async function ensureExpansionForText(courseCode, text, supabase, opts = {}) {
   if (!courseCode || typeof text !== 'string' || !text.trim()) return { status: 'skipped' }
-  const k = `${courseCode}|${text}`
+  const given = [].concat(opts.knownTexts || []).map(t => (t == null ? '' : String(t).trim())).filter(Boolean)
+  // The caller's English and the hold change the answer, so they are part of the shared-call key.
+  const k = `${courseCode}|${text}|${opts.holdWithoutKnown ? 'hold' : ''}|${given.join('\u0001')}`
   if (_refreshing.has(k)) return _refreshing.get(k)
   const p = (async () => {
     const { data: course } = await supabase.from('courses')
@@ -477,7 +486,7 @@ async function ensureExpansionForText(courseCode, text, supabase) {
     // That includes the background sync (gender-expansion-sync.cjs, up to 150 texts a pass), which calls this per text,
     // so the sync CAN spill onto the overspill account once both SSi accounts are spent. Tom accepted this (cs #788·AJ:
     // "It's ok to be sharing the account loading a bit more"). Only whole-course batch rebuilds never pass overspill.
-    const known = await knownTextsFor(courseCode, text, supabase)
+    const known = [...new Set([...given, ...await knownTextsFor(courseCode, text, supabase)])].slice(0, 10)
     const map = await batchGenderExpand([{ text, language, role: 'target1', known }, { text, language, role: 'target2', known }], { overspill: true })
     const f = map.get(`${text}|${language}|target1`), m = map.get(`${text}|${language}|target2`)
     if (f?.failed || m?.failed) return { status: 'llm-failed' }
@@ -492,6 +501,7 @@ async function ensureExpansionForText(courseCode, text, supabase) {
     // caller (the sync tally, a tool) can list it. No column stores it (no schema change in cs #974).
     const flagged = [...(f?.guard?.flags || []), ...(m?.guard?.flags || [])]
     const extra = flagged.length ? { flagged } : {}
+    if (opts.holdWithoutKnown && !known.length && flagged.some(fl => fl.needsKnown)) return { status: 'needs-known', ...extra }
     if (!row.expanded_f && !row.expanded_m) return { status: 'no-variants', ...extra }
     const { error } = await supabase.from('course_gender_expansions')
       .upsert(row, { onConflict: 'course_code,original_text,text_side', ignoreDuplicates: true })
