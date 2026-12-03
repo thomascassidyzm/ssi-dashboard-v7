@@ -2,6 +2,14 @@
   "ops": [
     {
       "op": "phrase.delete",
+      "phrase_id": "deu_for_eng:S0525L01B03",
+      "expect": {
+        "known_text": "in order to check",
+        "target_text": "um zu überprüfen"
+      }
+    },
+    {
+      "op": "phrase.delete",
       "phrase_id": "deu_for_eng:S0525L01U06",
       "expect": {
         "known_text": "to check if you've been able to finish",
@@ -71,5 +79,5 @@
     }
   ],
   "apply": true,
-  "reason": "cs #306·AO seed 525 twin (Kai 11:25Z): delete S0525L02U01 (in order to… — in order prompts in Ordnung), keep the seed-English row and move it under L02 (konntest)"
+  "reason": "cs #306·AO seed 525 twin (Kai 11:25Z): delete S0525L02U01 (in order to… — in order prompts in Ordnung), keep the seed-English row and move it under L02 (konntest); delete S0525L01B03 in order to check (Kai 11:30Z)"
 }
