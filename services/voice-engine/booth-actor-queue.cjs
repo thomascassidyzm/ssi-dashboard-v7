@@ -75,6 +75,9 @@ const ACTOR_QUEUES = {
   human_eleri_cym_s: [
     // The same pinned step as Dan's (cs #65·AO): empty unless a pin_top want names her.
     { key: 'pinned', title: 'Record these first', courseCode: 'cym_s_for_eng', kind: 'pinned' },
+    // Aran, 2026-12-03 (cs #362): the five cym_sv2 South phrase rows cs #352 re-worded, both Welsh slots empty —
+    // pinned by booth-wanted-phrases PINNED_PHRASE_LINES; her take fills her target2 slot (recordPhraseTake).
+    { key: 'pinned-sv2', title: 'Record these first', courseCode: 'cym_sv2_for_eng', kind: 'pinned' },
     { key: 'pod-1', title: 'Pod 1', courseCode: 'cym_s_for_eng', pod: 'pod-1' },
     { key: 'sv2-seeds', title: 'New course: seed sentences', courseCode: 'cym_sv2_for_eng', kind: 'seed' },
     { key: 'sv2-legos', title: 'New course: LEGOs', courseCode: 'cym_sv2_for_eng', kind: 'lego' },

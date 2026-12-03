@@ -2925,8 +2925,8 @@ async function withPhraseBatch(db, recordist, queue, { includeRecorded = false, 
     const langs = await phraseQueueLanguages(db)
     if (!langs.has(recordist.language)) return queue
     const plan = await getPhrasePlan(db)
-    const mine = recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])
-    if (!mine.length) return queue
+    const planned = recordist.spellings.flatMap((sp) => plan.byVoice.get(sp) || [])
+    if (!planned.length) return queue
     const keys = recordedKeys || await recordedTextKeys(db, recordist)
     // A NAMED RE-QUEUE GRANT on the clip a copy's slot holds, for THIS reader, re-opens the phrase
     // line exactly as it re-opens a seed or LEGO line (cs #896·AK). Written by the reader's own take
@@ -2934,6 +2934,11 @@ async function withPhraseBatch(db, recordist, queue, { includeRecorded = false, 
     // same row (script-take-filing.cjs), and retireRequeueGrants then clears the grant.
     const granted = await phraseGrantedClips(db, recordist)
     const isRec = (l) => phraseLineRecorded(l, keys, recordist.spellings) && !l.copies.some((c) => c.clipId && granted.has(c.clipId))
+    // PINNED PHRASE LINES (cs #362, booth-wanted-phrases PINNED_PHRASE_LINES): while unrecorded, a pinned line leaves
+    // its batch (and so the Re-record card's batch pool) and is served once, as a 'pinned' line on 'Record these first'.
+    const isPinned = (l) => !isRec(l) && wantedPhrases.isPinnedPhraseLine(l, recordist.spellings)
+    const pinned = planned.filter(isPinned)
+    const mine = pinned.length ? planned.filter((l) => !pinned.includes(l)) : planned
     const primary = primaryPhraseCourse(mine)
     const { lines, summary } = phraseQueue.servePhraseBatch(mine, isRec, plan.batchCounts)
     // Every batch, counted, for the booth's home screen (job #347). Serves nothing.
@@ -2960,6 +2965,11 @@ async function withPhraseBatch(db, recordist, queue, { includeRecorded = false, 
         .filter((l) => !l.copies.every((c) => c.flagged))
         .map((l) => phraseWireLine({ ...l, recorded: isRec(l) }, recordist, primary)),
     })
+    for (const line of pinned) queue.lines.push({ ...phraseWireLine(line, recordist, primary), kind: PINNED_KIND, phraseTrack: null })
+    if (pinned.length && Array.isArray(queue.tally)) {
+      queue.tally.push({ courseCode: pinned[0].courseCode, kind: PINNED_KIND, role: pinned[0].role, podSlug: null, podId: null, total: pinned.length, recorded: 0 })
+    }
+    queue.total += pinned.length
     let recorded = 0
     for (const line of lines) {
       if (line.recorded) recorded += 1

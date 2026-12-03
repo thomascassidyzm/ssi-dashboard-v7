@@ -297,6 +297,8 @@ function buildRerecordList(queue, takes = [], idx = indexQueue(queue)) {
   for (const b of batches) for (const l of skippedIn(b.lines)) why.set(l.id, { why: 'skipped' })
   const paired = pairTextChanges([...pool.values()].map((p) => p.line), liveKeys, takes)
   for (const [id, take] of paired) {
+    // A PINNED line (cs #65·AO want, cs #362 phrase pin) is asked for once, on 'Record these first', never here too.
+    if (pool.get(id).line.kind === 'pinned') continue
     why.set(id, {
       why: 'text_changed', oldText: take.text, recordedAt: take.created_at || null,
       ...(paired.shared && paired.shared.has(id) ? { shared: true, was: why.get(id) || null } : {}),

@@ -49,6 +49,30 @@ const WANTED_PHRASE_SLOTS = Object.freeze([
   }),
 ])
 
+/**
+ * PINNED PHRASE LINES (Aran, 2026-12-03, cs #362): booth phrase-plan lines drawn on 'Record these first' instead of
+ * their phrase batch or the Re-record card. These five cym_sv2_for_eng South rows were text-changed by cs #352
+ * (edit event c6eb22a3); target1 AND target2 are empty, so they are silent until Eleri reads them. #65·AO's pin_top
+ * want hangs off a CLIP; these slots have none, so the pin is this list. The line is the plan's own phrase line
+ * (same id, same take route recordPhraseTake -> linkPhraseTake, fill-empty only on her cast slot target2), only
+ * drawn elsewhere while UNRECORDED; once her take lands it goes back to its batch as recorded. The pin lapses by
+ * itself if a row's words change. Reversible: delete the entry.
+ */
+const PINNED_PHRASE_LINES = Object.freeze([
+  ['cym_sv2_for_eng:S1271L02B01', 'dod gyda ni mis nesa’'],
+  ['cym_sv2_for_eng:S1293L04B01', 'cwrdd â fi ’fory'],
+  ['cym_sv2_for_eng:S1293L04B03', 'cwrdd â fi prynhawn ’ma'],
+  ['cym_sv2_for_eng:S1510L03B01', 'rhywle ffor’ hyn'],
+  ['cym_sv2_for_eng:S1510L03B03', 'rhywle ar bwys y fynedfa'],
+].map(([phraseId, text]) => Object.freeze({ phraseId, role: 'target2', voiceId: 'human_eleri_cym_s', text })))
+
+/** Is this phrase-plan line (`{role, text, copies:[{phraseId}]}`; one line may carry several same-words rows) pinned for this reader? */
+function isPinnedPhraseLine(line, spellings, pins = PINNED_PHRASE_LINES) {
+  if (!line || !Array.isArray(line.copies)) return false
+  return pins.some((p) => (spellings || []).includes(p.voiceId) && line.role === p.role &&
+    line.copies.some((c) => c.phraseId === p.phraseId) && spokenWordsKey(line.text) === spokenWordsKey(p.text))
+}
+
 function isWantedVoice(want, spellings) {
   return (spellings || []).includes(want.voiceId)
 }
@@ -103,4 +127,4 @@ function wantedPhraseLinesFor(recordist, { rowsById = new Map(), voiceOfClip = n
   return out
 }
 
-module.exports = { WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }
+module.exports = { PINNED_PHRASE_LINES, isPinnedPhraseLine, WANTED_KIND, WANTED_PHRASE_SLOTS, wantedFor, wantsForVoice, wantedPhraseLinesFor }
