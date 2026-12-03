@@ -1,0 +1,256 @@
+{
+  "ops": [
+    {
+      "op": "lego.update",
+      "lego_id": "S0123L03",
+      "set": {
+        "target_text": "yn nes ymlaen"
+      },
+      "expect": {
+        "target_text": "nes ymlaen",
+        "known_text": "later",
+        "target1_audio_id": "845f2299-b395-4c69-8091-b6f3d052230d",
+        "target2_audio_id": "9343c326-a376-47da-85c6-2f6f9db11480"
+      }
+    },
+    {
+      "op": "audio.link",
+      "target": "lego",
+      "lego_id": "S0123L03",
+      "slot": "target1",
+      "audio_id": "10a5626a-edc6-443c-8936-feb300479d41"
+    },
+    {
+      "op": "audio.link",
+      "target": "lego",
+      "lego_id": "S0123L03",
+      "slot": "target2",
+      "audio_id": "fc3bec93-f087-4f58-b2da-18f4700b796f"
+    },
+    {
+      "op": "lego.update",
+      "lego_id": "S1573L02",
+      "set": {
+        "target_text": "gwneud y gwyliau’n arbennig iawn",
+        "known_text": "to make the holidays very special",
+        "components": [
+          {
+            "known": "to make",
+            "target": "gwneud"
+          },
+          {
+            "known": "the holidays",
+            "target": "y gwyliau"
+          },
+          {
+            "known": "very special",
+            "target": "’n arbennig iawn"
+          }
+        ]
+      },
+      "expect": {
+        "target_text": "y gwyliau’n arbennig iawn",
+        "known_text": "the holidays very special",
+        "target1_audio_id": "d8c916b0-a345-48ea-8a5b-be6872526a0d",
+        "target2_audio_id": "9d53ad74-98b9-48db-96ed-8b3f48cf6183"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02B01",
+      "set": {
+        "target_text": "dw i isio gwneud y gwyliau’n arbennig iawn",
+        "known_text": "I want to make the holidays very special"
+      },
+      "expect": {
+        "target_text": "dw i’n cael y gwyliau’n arbennig iawn",
+        "known_text": "I'm finding the holidays very special",
+        "known_audio_id": "40769a3a-547b-472b-9009-c51326a58758",
+        "target1_audio_id": "2860df18-44da-41ff-ae7e-9b04a65f1a74",
+        "target2_audio_id": "db107015-4bab-4822-bbdb-468d4653670c"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02B02",
+      "set": {
+        "target_text": "dw i’n trio gwneud y gwyliau’n arbennig iawn ar hyn o bryd",
+        "known_text": "I’m trying to make the holidays very special at the moment"
+      },
+      "expect": {
+        "target_text": "dw i’n cael y gwyliau’n arbennig iawn ar hyn o bryd",
+        "known_text": "I'm finding the holidays very special at the moment",
+        "known_audio_id": "478bd62b-f205-42d5-ac3c-d68b2d20c3e0",
+        "target1_audio_id": "5240eda2-011e-435f-88ba-630d01db2be0",
+        "target2_audio_id": "c8b3905d-34e0-466a-aad1-439031bbd1f9"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02B03",
+      "set": {
+        "target_text": "ond dw i isio gwneud y gwyliau’n arbennig iawn",
+        "known_text": "but I want to make the holidays very special"
+      },
+      "expect": {
+        "target_text": "ond dw i’n cael y gwyliau’n arbennig iawn",
+        "known_text": "but I'm finding the holidays very special",
+        "known_audio_id": "31cc1358-b5bd-42c9-9ae6-6ee071875e03",
+        "target1_audio_id": "24b9e5c0-e348-4fbe-a424-a49d5af3570f",
+        "target2_audio_id": "0d0fd9f8-8c06-4f04-8478-79d498d473c4"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02B04",
+      "set": {
+        "target_text": "dw i isio gwneud y gwyliau’n arbennig iawn eto",
+        "known_text": "I want to make the holidays very special again"
+      },
+      "expect": {
+        "target_text": "dw i’n cael y gwyliau’n arbennig iawn eto",
+        "known_text": "I'm finding the holidays very special again",
+        "known_audio_id": "61bbab94-bc95-492b-9d20-e9ebdf6ef40b",
+        "target1_audio_id": "41dc701a-7b5a-443d-ada6-94d5dd42cc75",
+        "target2_audio_id": "4c751709-3cfa-4b0b-8256-fc9b284b07fb"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02U01",
+      "set": {
+        "target_text": "dw i ddim isio stopio achos dw i’n trio gwneud y gwyliau’n arbennig iawn",
+        "known_text": "I don’t want to stop because I’m trying to make the holidays very special"
+      },
+      "expect": {
+        "target_text": "dw i ddim isio stopio achos dw i’n cael y gwyliau’n arbennig iawn",
+        "known_text": "I don't want to stop because I'm finding the holidays very special",
+        "known_audio_id": "6d06051c-d266-4291-bff6-e3a9ad764eff",
+        "target1_audio_id": null,
+        "target2_audio_id": null
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02U02",
+      "set": {
+        "target_text": "dw i wedi blino ond dw i isio gwneud y gwyliau’n arbennig iawn",
+        "known_text": "I’m tired but I want to make the holidays very special"
+      },
+      "expect": {
+        "target_text": "dw i wedi blino ond dw i’n cael y gwyliau’n arbennig iawn",
+        "known_text": "I'm tired but I'm finding the holidays very special",
+        "known_audio_id": "124565a6-f5f1-403d-b940-b7155c6070d3",
+        "target1_audio_id": "a83ffe9c-cdcf-4bbd-be05-960219b35132",
+        "target2_audio_id": "a45be1ee-ac34-4b90-a8a3-e5d7b0a1df93"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02U03",
+      "set": {
+        "target_text": "dw i isio stopio am saib ond dw i’n trio gwneud y gwyliau’n arbennig iawn",
+        "known_text": "I want to stop for a rest but I’m trying to make the holidays very special"
+      },
+      "expect": {
+        "target_text": "dw i isio stopio am saib ond dw i’n cael y gwyliau’n arbennig iawn",
+        "known_text": "I want to stop for a rest but I'm finding the holidays very special",
+        "known_audio_id": "c488db6b-2767-4269-9921-42d1dc409043",
+        "target1_audio_id": null,
+        "target2_audio_id": null
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02U04",
+      "set": {
+        "target_text": "mae hi mor hwyr ond dw i isio gwneud y gwyliau’n arbennig iawn heno",
+        "known_text": "it’s so late but I want to make the holidays very special tonight"
+      },
+      "expect": {
+        "target_text": "mae hi mor hwyr ond dw i’n cael y gwyliau’n arbennig iawn heno",
+        "known_text": "it's so late but I'm finding the holidays very special tonight",
+        "known_audio_id": "ab93f52a-2263-4af3-9148-c10df27b3308",
+        "target1_audio_id": "f48118e1-d451-48d8-aac0-eaa620d20662",
+        "target2_audio_id": "f070f5bb-6678-4a6e-a593-8b79e351875e"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02U05",
+      "set": {
+        "target_text": "dw i isio gwneud y gwyliau’n arbennig iawn yn yr Eidal",
+        "known_text": "I want to make the holidays very special in Italy"
+      },
+      "expect": {
+        "target_text": "dw i’n cael y gwyliau’n arbennig iawn yn yr Eidal",
+        "known_text": "I'm finding the holidays very special in Italy",
+        "known_audio_id": "e7fe58fa-92be-4fa4-8fe7-8156fd469408",
+        "target1_audio_id": "97f60da7-8efc-4918-a722-617b1d128429",
+        "target2_audio_id": "6f806564-5ef9-40a2-bad3-23b04ef03499"
+      }
+    },
+    {
+      "op": "phrase.update",
+      "phrase_id": "cym_nv2_for_eng:S1573L02U06",
+      "set": {
+        "target_text": "dw i isio gwneud y gwyliau’n arbennig iawn rŵan achos mae hi wedi bod yn hyfryd tu allan",
+        "known_text": "I want to make the holidays very special now because it’s been lovely outdoors"
+      },
+      "expect": {
+        "target_text": "dw i’n cael y gwyliau’n arbennig iawn rŵan achos mae hi wedi bod yn hyfryd tu allan",
+        "known_text": "I'm finding the holidays very special now because it's been lovely outdoors",
+        "known_audio_id": "2f63631b-e277-4c0a-b1b4-6c6ae4847606",
+        "target1_audio_id": null,
+        "target2_audio_id": null
+      }
+    },
+    {
+      "op": "lego.update",
+      "lego_id": "S0224L01",
+      "set": {
+        "known_text": "to give it to him"
+      },
+      "expect": {
+        "target_text": "rhoi fo iddo fo",
+        "known_text": "to give",
+        "target1_audio_id": "7952b359-5f32-497d-a77f-958bece72513",
+        "target2_audio_id": "164b3673-5bb9-4d48-afe8-a82060ce86d4"
+      }
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0115L02B03",
+      "expect": {
+        "target_text": "ddudodd dy fam wrthaf fi y byddai hi’n licio helpu chdi",
+        "known_text": "your mother told me that she’d like to help you"
+      }
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0116L02B04",
+      "expect": {
+        "target_text": "ddudodd pawb wrthaf fi y byddai fo’n licio siarad Cymraeg weithiau",
+        "known_text": "everyone told me that he’d like to speak Welsh sometimes"
+      }
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0123L02B02",
+      "expect": {
+        "target_text": "ddudodd dy fam wrthaf fi y gwela i chdi yno",
+        "known_text": "your mother told me that I’ll see you there"
+      }
+    },
+    {
+      "op": "phrase.delete",
+      "phrase_id": "cym_nv2_for_eng:S0127L01B07",
+      "expect": {
+        "target_text": "mae’n bwysig cofio y gwela i chdi yno",
+        "known_text": "it’s important to remember that I’ll see you there"
+      }
+    }
+  ],
+  "apply": false,
+  "previewTiles": true
+}

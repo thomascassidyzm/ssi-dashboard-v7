@@ -116,7 +116,51 @@ const NV2_364_PINS = [
     ['S1063L02B02', 'that you don’t mind if I’m tired'],
   ]],
 ].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
-PINNED_PHRASE_LINES.push(...NV2_364_PINS)
+/**
+ * NV2 ROWS #384 RE-WORDED (Aran's choices on the 8 open North proof flags, 2026-12-03, cs #384·AO, edit event
+ * 5e7d2b8e): LEGO S1573L02 re-cut to 'gwneud y gwyliau’n arbennig iawn' = 'to make the holidays very special' and its
+ * 10 build/use phrases re-worded round 'gwneud'; the text-change trigger emptied every slot of the 10 (read live after
+ * the edit). Same cast and rules as NV2_364_PINS (target1 Catrin, target2 Aran, known human_aran_eng).
+ */
+const NV2_384_PINS = [
+  ['target1', 'human_catrinlliar_cym_n', [
+    ['S1573L02B01', 'dw i isio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02B02', 'dw i’n trio gwneud y gwyliau’n arbennig iawn ar hyn o bryd'],
+    ['S1573L02B03', 'ond dw i isio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02B04', 'dw i isio gwneud y gwyliau’n arbennig iawn eto'],
+    ['S1573L02U01', 'dw i ddim isio stopio achos dw i’n trio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02U02', 'dw i wedi blino ond dw i isio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02U03', 'dw i isio stopio am saib ond dw i’n trio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02U04', 'mae hi mor hwyr ond dw i isio gwneud y gwyliau’n arbennig iawn heno'],
+    ['S1573L02U05', 'dw i isio gwneud y gwyliau’n arbennig iawn yn yr Eidal'],
+    ['S1573L02U06', 'dw i isio gwneud y gwyliau’n arbennig iawn rŵan achos mae hi wedi bod yn hyfryd tu allan'],
+  ]],
+  ['target2', 'human_aran_cym_n', [
+    ['S1573L02B01', 'dw i isio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02B02', 'dw i’n trio gwneud y gwyliau’n arbennig iawn ar hyn o bryd'],
+    ['S1573L02B03', 'ond dw i isio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02B04', 'dw i isio gwneud y gwyliau’n arbennig iawn eto'],
+    ['S1573L02U01', 'dw i ddim isio stopio achos dw i’n trio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02U02', 'dw i wedi blino ond dw i isio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02U03', 'dw i isio stopio am saib ond dw i’n trio gwneud y gwyliau’n arbennig iawn'],
+    ['S1573L02U04', 'mae hi mor hwyr ond dw i isio gwneud y gwyliau’n arbennig iawn heno'],
+    ['S1573L02U05', 'dw i isio gwneud y gwyliau’n arbennig iawn yn yr Eidal'],
+    ['S1573L02U06', 'dw i isio gwneud y gwyliau’n arbennig iawn rŵan achos mae hi wedi bod yn hyfryd tu allan'],
+  ]],
+  ['known', 'human_aran_eng', [
+    ['S1573L02B01', 'I want to make the holidays very special'],
+    ['S1573L02B02', 'I’m trying to make the holidays very special at the moment'],
+    ['S1573L02B03', 'but I want to make the holidays very special'],
+    ['S1573L02B04', 'I want to make the holidays very special again'],
+    ['S1573L02U01', 'I don’t want to stop because I’m trying to make the holidays very special'],
+    ['S1573L02U02', 'I’m tired but I want to make the holidays very special'],
+    ['S1573L02U03', 'I want to stop for a rest but I’m trying to make the holidays very special'],
+    ['S1573L02U04', 'it’s so late but I want to make the holidays very special tonight'],
+    ['S1573L02U05', 'I want to make the holidays very special in Italy'],
+    ['S1573L02U06', 'I want to make the holidays very special now because it’s been lovely outdoors'],
+  ]],
+].flatMap(([role, voiceId, rows]) => rows.map(([id, text]) => Object.freeze({ phraseId: `cym_nv2_for_eng:${id}`, role, voiceId, text })))
+PINNED_PHRASE_LINES.push(...NV2_364_PINS, ...NV2_384_PINS)
 Object.freeze(PINNED_PHRASE_LINES)
 
 /**
@@ -129,6 +173,11 @@ Object.freeze(PINNED_PHRASE_LINES)
  */
 const PINNED_INTRO_LINES = Object.freeze([
   Object.freeze({ lineId: 'introsentence:083f2944-2980-4e35-b0db-8c1262f6b1f6', voiceId: 'human_aran_eng', text: 'The Welsh for <src>interesting</src> is <tgt>diddorol</tgt>.' }),
+  // cs #384·AO (event 5e7d2b8e): S0123L03 re-cut to 'yn nes ymlaen', S0224L01 English now 'to give it to him' (both
+  // intros emptied by the text change); S1573L02 re-cut (its intro never had a take; new words).
+  Object.freeze({ lineId: 'introsentence:eda78575-eff2-440c-83b6-599a52fae3a2', voiceId: 'human_aran_eng', text: 'The Welsh for <src>later</src> is <tgt>yn nes ymlaen</tgt>.' }),
+  Object.freeze({ lineId: 'introsentence:d1339fe7-b713-423f-a9eb-b47b8ac1962d', voiceId: 'human_aran_eng', text: 'The Welsh for <src>to give it to him</src> is <tgt>rhoi fo iddo fo</tgt>.' }),
+  Object.freeze({ lineId: 'introsentence:8faf22c0-8239-4aa4-a4c4-5c83bbaa8e11', voiceId: 'human_aran_eng', text: 'The Welsh for <src>to make the holidays very special</src> is <tgt>gwneud y gwyliau’n arbennig iawn</tgt>.' }),
 ])
 
 /** Is this Introductions line (`{id, kind:'introsentence', text}`) pinned for this reader? */
