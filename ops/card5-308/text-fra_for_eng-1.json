@@ -221,18 +221,6 @@
   },
   {
    "op": "phrase.update",
-   "phrase_id": "fra_for_eng:S0372L01U07",
-   "expect": {
-    "known_text": "I understood what she was trying to do",
-    "target_text": "j'ai compris ce qu'elle essayait de faire"
-   },
-   "set": {
-    "known_text": "I know what she was trying to do",
-    "target_text": "je sais ce qu'elle essayait de faire"
-   }
-  },
-  {
-   "op": "phrase.update",
    "phrase_id": "fra_for_eng:S0375L02U03",
    "expect": {
     "known_text": "he knew what she was doing",
@@ -289,18 +277,6 @@
    "set": {
     "known_text": "I know they had broken it",
     "target_text": "je sais qu'ils l'avaient cassé"
-   }
-  },
-  {
-   "op": "phrase.update",
-   "phrase_id": "fra_for_eng:S0622L03U03",
-   "expect": {
-    "known_text": "she knew the children had broken it",
-    "target_text": "elle savait que les enfants l'avaient cassé"
-   },
-   "set": {
-    "known_text": "I know the children had broken it",
-    "target_text": "je sais que les enfants l'avaient cassé"
    }
   },
   {

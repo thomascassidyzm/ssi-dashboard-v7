@@ -20,7 +20,9 @@ def prow(lid, seed, idx, rid, role, known, target, pos, bare=False):
             'position': pos, 'known_text': known, 'target_text': target, 'phrase_role': role, 'status': 'draft', 'introduce': True,
             'metadata': {'format': 'build_use', 'source': SRC, **({'buildup': 'lego'} if bare else {})},
             'connected_lego_ids': [], 'lego_position': 'middle', 'word_count': len(target.split()), 'lego_count': 1}}
+LX = P.get('link_existing', {})
 def need(kind, key, role, text, known=None, lego=None):
+    if role in LX.get(key, {}): links.append({('lego_id' if kind == 'lego' else 'phrase_id'): (key if kind == 'lego' else f"{c}:{key}"), 'from': 'existing same-course clip', role: LX[key][role]}); return
     renders.append({'target': kind, 'key': key, 'role': role, 'text': text, **({'knownText': known} if known else {}), **({'lego': lego} if lego else {})})
 def need_row(pid, known, target, sides=('known', 'target1', 'target2')):
     for s in sides: need('phrase', pid, s, known if s == 'known' else target, None if s == 'known' else known)
