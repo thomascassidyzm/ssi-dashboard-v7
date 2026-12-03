@@ -4,7 +4,7 @@
 # guard reads it; LEGO and presentation slots carry --lego. argv: <course> dry|real. One JSON line per slot appended to
 # renders-<course>-<mode>.jsonl. A refusal is recorded and never retried.
 set -u; c=$1; mode=$2; cd "$(dirname "$0")"; out=renders-$c-$mode.jsonl
-jq -c '.[]' renders-$c.json | while IFS= read -r r; do
+jq -c '.[]' "${3:-renders-$c.json}" | while IFS= read -r r; do
   role=$(jq -r .role <<<"$r"); text=$(jq -r .text <<<"$r"); key=$(jq -r .key <<<"$r"); kn=$(jq -r '.knownText // ""' <<<"$r"); lego=$(jq -r '.lego // ""' <<<"$r")
   args=(--course "$c" --role "$role" --text "$text" --job "#308·AO" --purpose "cs #308·AO card 5 untaught-word fix (Kai YES 3 Dec 10:14Z) $key $role")
   [[ -n $lego ]] && args+=(--lego "$lego")

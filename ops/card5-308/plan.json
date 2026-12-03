@@ -282,10 +282,11 @@
      "lego": "S0432L02",
      "id": "B04",
      "role": "build",
-     "known": "they could come tomorrow",
-     "target": "podrían venir mañana",
+     "known": "they could help",
+     "target": "podrían ayudar",
      "why": "keeps S0432L02 at its BUILD floor after B02 moves to L03",
-     "note": "'they could win' known refused EXISTS_IN_LANGUAGE at dry run; replaced before any write"
+     "note": "'they could win' known refused EXISTS_IN_LANGUAGE at dry run; replaced before any write",
+     "note2": "'they could come tomorrow' known refused EXISTS_IN_LANGUAGE at real render (Azure Sonia, deu_at_for_eng); swapped, ev in applied-fix-spa.json"
     },
     {
      "word": "querer",
@@ -416,19 +417,6 @@
      "to": [
       "I think it's very important to speak Spanish today",
       "Creo que es muy importante hablar español hoy"
-     ],
-     "note": "reworded instead of deleted (Kai 10:20Z: add back variety)"
-    },
-    {
-     "word": "todos los días",
-     "id": "S0065L02U01",
-     "from": [
-      "I think it's important to test yourself every day",
-      "Creo que es importante ponerte a prueba todos los días"
-     ],
-     "to": [
-      "It's useful to test yourself now",
-      "Es útil ponerte a prueba ahora"
      ],
      "note": "reworded instead of deleted (Kai 10:20Z: add back variety)"
     },
@@ -704,19 +692,6 @@
       "¿estás dispuesto a intentar eso?"
      ],
      "note": "reworded instead of deleted (Kai 10:20Z: add back variety)"
-    },
-    {
-     "word": "mucha",
-     "id": "S0217L07B04",
-     "from": [
-      "A lot of water",
-      "Mucha agua"
-     ],
-     "to": [
-      "More water",
-      "Más agua"
-     ],
-     "note": "reworded instead of deleted (Kai 10:20Z: add back variety)"
     }
    ],
    "deletes": [
@@ -756,6 +731,20 @@
       "S0217L07U03",
       "S0217L07U06"
      ]
+    },
+    {
+     "word": "todos los días",
+     "ids": [
+      "S0065L02U01"
+     ],
+     "why": "reword 'Es útil ponerte a prueba ahora' refused EXISTS_IN_LANGUAGE on all three slots (eng_for_spa Azure clips); deleted as last resort, basket keeps 6 USE"
+    },
+    {
+     "word": "mucha",
+     "ids": [
+      "S0217L07B04"
+     ],
+     "why": "reword 'More water' known refused EXISTS_IN_LANGUAGE (other voice/course); deleted, basket keeps 4 BUILD / 12 USE"
     }
    ],
    "moves": []
@@ -800,9 +789,10 @@
       {
        "id": "B03",
        "role": "build",
-       "known": "why do you think it's important?",
-       "target": "¿por qué piensas que es importante?",
-       "note": "'why do you think it's good?' known refused EXISTS_IN_LANGUAGE at dry run; replaced before any write"
+       "known": "why do you think it's better?",
+       "target": "¿por qué piensas que es mejor?",
+       "note": "'why do you think it's good?' known refused EXISTS_IN_LANGUAGE at dry run; replaced before any write",
+       "note2": "'why do you think it's important?' known refused EXISTS_IN_LANGUAGE at real render; swapped"
       },
       {
        "id": "U01",

@@ -1,0 +1,6 @@
+{"apply": true, "reason": "cs #308·AO: S0135L02B03 known refused EXISTS_IN_LANGUAGE (Azure Sonia, swa/kan) -> new text; S0361L01B02 target refused EXISTS_IN_LANGUAGE pointing at same-course clips -> linked",
+ "ops": [
+  {"op": "phrase.update", "phrase_id": "spa_mx_for_eng:S0135L02B03", "expect": {"known_text": "why do you think it's important?", "target_text": "¿por qué piensas que es importante?"}, "set": {"known_text": "why do you think it's better?", "target_text": "¿por qué piensas que es mejor?"}},
+  {"op": "audio.link", "target": "phrase", "phrase_id": "spa_mx_for_eng:S0361L01B02", "slot": "target1", "audio_id": "b91e86d5-0f9a-4c50-a49d-3b4c048a3998"},
+  {"op": "audio.link", "target": "phrase", "phrase_id": "spa_mx_for_eng:S0361L01B02", "slot": "target2", "audio_id": "5429067a-0dbf-47f2-844d-5557102cd510"}
+ ]}

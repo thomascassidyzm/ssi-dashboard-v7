@@ -1,0 +1,5 @@
+{"apply": true, "reason": "cs #308·AO: render refused EXISTS_IN_LANGUAGE (other-voice clips in other courses) — S0432L02B04 swapped to a library-backed text; S0065L02U01 deleted (basket keeps 6 USE)",
+ "ops": [
+  {"op": "phrase.update", "phrase_id": "spa_for_eng:S0432L02B04", "expect": {"known_text": "they could come tomorrow", "target_text": "podrían venir mañana"}, "set": {"known_text": "they could help", "target_text": "podrían ayudar"}},
+  {"op": "phrase.delete", "phrase_id": "spa_for_eng:S0065L02U01", "expect": {"known_text": "It's useful to test yourself now", "target_text": "Es útil ponerte a prueba ahora"}}
+ ]}
