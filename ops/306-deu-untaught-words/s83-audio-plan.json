@@ -1,0 +1,117 @@
+{
+ "rows": [
+  {
+   "id": "S0083L03B01",
+   "phrase_id": "deu_for_eng:S0083L03B01",
+   "action": "R",
+   "after": {
+    "known": "with that",
+    "target": "dem"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  },
+  {
+   "id": "S0083L03B02",
+   "phrase_id": "deu_for_eng:S0083L03B02",
+   "action": "R",
+   "after": {
+    "known": "I agree with that",
+    "target": "Ich stimme dem zu"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  },
+  {
+   "id": "S0083L03B03",
+   "phrase_id": "deu_for_eng:S0083L03B03",
+   "action": "R",
+   "after": {
+    "known": "I don't agree with that",
+    "target": "Ich stimme dem nicht zu"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  },
+  {
+   "id": "S0083L03U02",
+   "phrase_id": "deu_for_eng:S0083L03U02",
+   "action": "R",
+   "after": {
+    "known": "I want to agree with that",
+    "target": "Ich will dem zustimmen"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  },
+  {
+   "id": "S0083L03U03",
+   "phrase_id": "deu_for_eng:S0083L03U03",
+   "action": "R",
+   "after": {
+    "known": "do you agree with that?",
+    "target": "Stimmst du dem zu?"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  },
+  {
+   "id": "S0083L03U04",
+   "phrase_id": "deu_for_eng:S0083L03U04",
+   "action": "R",
+   "after": {
+    "known": "he agrees with that",
+    "target": "Er stimmt dem zu"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  },
+  {
+   "id": "S0083L03U05",
+   "phrase_id": "deu_for_eng:S0083L03U05",
+   "action": "R",
+   "after": {
+    "known": "I can agree with that",
+    "target": "Ich kann dem zustimmen"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  }
+ ],
+ "new_legos": [
+  {
+   "lego_id": "S0083L03",
+   "known": "with that",
+   "target": "dem",
+   "intro": "The German for: 'with that', as in — 'I agree with what you said about your friend', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2",
+    "presentation"
+   ],
+   "rows": []
+  }
+ ]
+}
