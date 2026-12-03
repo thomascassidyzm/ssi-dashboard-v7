@@ -327,7 +327,7 @@
    },
    {
     "index": 10,
-    "op": "phrase.delete",
+    "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
      "id": "deu_for_eng:S0060L01U07"
@@ -339,12 +339,23 @@
      "lego_id": null,
      "known_text": "I'd like to write the interesting story but I do not know the words yet",
      "target_text": "Ich möchte die interessante Geschichte schreiben aber ich kenne die Wörter noch nicht",
-     "known_audio_id": "e19a6f14-e50c-4095-80ab-6932d53e8f45",
      "target1_audio_id": "ab42a2f6-d884-45d6-835a-b5e4c93cf01c",
      "target2_audio_id": "9841139b-2157-469b-ba92-9ac05ae8f723",
+     "known_audio_id": "e19a6f14-e50c-4095-80ab-6932d53e8f45",
      "presentation_audio_id": null
     },
-    "after": null,
+    "after": {
+     "id": "deu_for_eng:S0060L01U07",
+     "seed_number": 60,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm not ready to write yet",
+     "target_text": "Ich bin noch nicht bereit zu schreiben",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
     "changed": true
    },
    {
@@ -404,8 +415,8 @@
      "seed_number": 67,
      "lego_index": 1,
      "lego_id": null,
-     "known_text": "Why do you want to stop reading the very interesting story before you understand what happens?",
-     "target_text": "Warum willst du aufhören, die sehr interessante Geschichte zu lesen, bevor du verstehst, was passiert?",
+     "known_text": "Why do you want to stop reading the story?",
+     "target_text": "Warum willst du aufhören, die Geschichte zu lesen?",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -448,61 +459,6 @@
    },
    {
     "index": 14,
-    "op": "phrase.delete",
-    "key": {
-     "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0084L01U03"
-    },
-    "before": {
-     "id": "deu_for_eng:S0084L01U03",
-     "seed_number": 84,
-     "lego_index": 1,
-     "lego_id": null,
-     "known_text": "I agree with what you said about my friend",
-     "target_text": "Ich stimme dem zu, was du über meinen Freund gesagt hast",
-     "known_audio_id": "02059561-a1be-46c0-ae1c-f0a6f03b18cd",
-     "target1_audio_id": "764a453b-32ab-41ca-8713-e8ac2ab12591",
-     "target2_audio_id": "c5f96ffe-0d33-4982-af7c-3364fabf45fc",
-     "presentation_audio_id": null
-    },
-    "after": null,
-    "changed": true
-   },
-   {
-    "index": 15,
-    "op": "phrase.update",
-    "key": {
-     "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0084L02U08"
-    },
-    "before": {
-     "id": "deu_for_eng:S0084L02U08",
-     "seed_number": 84,
-     "lego_index": 2,
-     "lego_id": null,
-     "known_text": "I don't agree with what he said",
-     "target_text": "Ich stimme dem nicht zu was er gesagt hat",
-     "target1_audio_id": "08a57215-2ab1-483c-bcd7-f52e54f6376e",
-     "target2_audio_id": "717bd979-792b-4bcc-98e9-5e5d27e3125e",
-     "known_audio_id": "e1a9776a-c843-47b9-8e2c-106d4c69b8cb",
-     "presentation_audio_id": null
-    },
-    "after": {
-     "id": "deu_for_eng:S0084L02U08",
-     "seed_number": 84,
-     "lego_index": 2,
-     "lego_id": null,
-     "known_text": "I don't know what he said",
-     "target_text": "Ich weiß nicht, was er gesagt hat",
-     "target1_audio_id": null,
-     "target2_audio_id": null,
-     "known_audio_id": null,
-     "presentation_audio_id": null
-    },
-    "changed": true
-   },
-   {
-    "index": 16,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -535,8 +491,8 @@
     "changed": true
    },
    {
-    "index": 17,
-    "op": "phrase.delete",
+    "index": 15,
+    "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
      "id": "deu_for_eng:S0088L01U11"
@@ -548,16 +504,27 @@
      "lego_id": null,
      "known_text": "I'm very happy with talking to people",
      "target_text": "ich bin sehr zufrieden damit, mit Leuten zu reden",
-     "known_audio_id": "c4caf327-f8d1-4453-b7a0-c1bd30d110bd",
      "target1_audio_id": "54a1a43a-93a7-4fb0-aa59-3f2db7764afa",
      "target2_audio_id": "f669f82f-5182-48d1-93c5-88e0422c7069",
+     "known_audio_id": "c4caf327-f8d1-4453-b7a0-c1bd30d110bd",
      "presentation_audio_id": null
     },
-    "after": null,
+    "after": {
+     "id": "deu_for_eng:S0088L01U11",
+     "seed_number": 88,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "I'm very happy to speak with people",
+     "target_text": "Ich bin sehr zufrieden damit, mit Leuten zu sprechen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
     "changed": true
    },
    {
-    "index": 18,
+    "index": 16,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -590,7 +557,7 @@
     "changed": true
    },
    {
-    "index": 19,
+    "index": 17,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -623,7 +590,7 @@
     "changed": true
    },
    {
-    "index": 20,
+    "index": 18,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -656,7 +623,7 @@
     "changed": true
    },
    {
-    "index": 21,
+    "index": 19,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -689,7 +656,7 @@
     "changed": true
    },
    {
-    "index": 22,
+    "index": 20,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -722,7 +689,7 @@
     "changed": true
    },
    {
-    "index": 23,
+    "index": 21,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -755,7 +722,7 @@
     "changed": true
    },
    {
-    "index": 24,
+    "index": 22,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -788,7 +755,7 @@
     "changed": true
    },
    {
-    "index": 25,
+    "index": 23,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -811,8 +778,8 @@
      "seed_number": 93,
      "lego_index": 1,
      "lego_id": null,
-     "known_text": "I was surprised when she said it is time to go",
-     "target_text": "Ich war überrascht, als sie gesagt hat, es ist Zeit zu gehen",
+     "known_text": "She said it is time to go",
+     "target_text": "Sie hat gesagt, es ist Zeit zu gehen",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -821,7 +788,7 @@
     "changed": true
    },
    {
-    "index": 26,
+    "index": 24,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -854,7 +821,7 @@
     "changed": true
    },
    {
-    "index": 27,
+    "index": 25,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -887,7 +854,7 @@
     "changed": true
    },
    {
-    "index": 28,
+    "index": 26,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -920,7 +887,7 @@
     "changed": true
    },
    {
-    "index": 29,
+    "index": 27,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -953,7 +920,7 @@
     "changed": true
    },
    {
-    "index": 30,
+    "index": 28,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -986,7 +953,7 @@
     "changed": true
    },
    {
-    "index": 31,
+    "index": 29,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1019,7 +986,7 @@
     "changed": true
    },
    {
-    "index": 32,
+    "index": 30,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1052,7 +1019,7 @@
     "changed": true
    },
    {
-    "index": 33,
+    "index": 31,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1085,7 +1052,7 @@
     "changed": true
    },
    {
-    "index": 34,
+    "index": 32,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1118,7 +1085,7 @@
     "changed": true
    },
    {
-    "index": 35,
+    "index": 33,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1151,7 +1118,7 @@
     "changed": true
    },
    {
-    "index": 36,
+    "index": 34,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1184,7 +1151,7 @@
     "changed": true
    },
    {
-    "index": 37,
+    "index": 35,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1217,7 +1184,7 @@
     "changed": true
    },
    {
-    "index": 38,
+    "index": 36,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1250,7 +1217,7 @@
     "changed": true
    },
    {
-    "index": 39,
+    "index": 37,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1283,7 +1250,7 @@
     "changed": true
    },
    {
-    "index": 40,
+    "index": 38,
     "op": "phrase.delete",
     "key": {
      "course_code": "deu_for_eng",
@@ -1305,7 +1272,7 @@
     "changed": true
    },
    {
-    "index": 41,
+    "index": 39,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1338,7 +1305,7 @@
     "changed": true
    },
    {
-    "index": 42,
+    "index": 40,
     "op": "phrase.delete",
     "key": {
      "course_code": "deu_for_eng",
@@ -1360,7 +1327,7 @@
     "changed": true
    },
    {
-    "index": 43,
+    "index": 41,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1393,7 +1360,7 @@
     "changed": true
    },
    {
-    "index": 44,
+    "index": 42,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1426,7 +1393,7 @@
     "changed": true
    },
    {
-    "index": 45,
+    "index": 43,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1449,8 +1416,8 @@
      "seed_number": 132,
      "lego_index": 2,
      "lego_id": null,
-     "known_text": "It was less exciting than I thought but still interesting",
-     "target_text": "Es war weniger aufregend, als ich dachte, aber noch interessant",
+     "known_text": "It was less exciting than I thought",
+     "target_text": "Es war weniger aufregend, als ich dachte",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -1459,7 +1426,7 @@
     "changed": true
    },
    {
-    "index": 46,
+    "index": 44,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1482,8 +1449,8 @@
      "seed_number": 132,
      "lego_index": 2,
      "lego_id": "S0132L02",
-     "known_text": "It was less exciting than I thought but it was okay",
-     "target_text": "Es war weniger aufregend, als ich dachte, aber es war okay",
+     "known_text": "It was less exciting but okay",
+     "target_text": "Es war weniger aufregend, aber okay",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -1492,7 +1459,7 @@
     "changed": true
    },
    {
-    "index": 47,
+    "index": 45,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1525,7 +1492,7 @@
     "changed": true
    },
    {
-    "index": 48,
+    "index": 46,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1548,8 +1515,8 @@
      "seed_number": 133,
      "lego_index": 1,
      "lego_id": "S0133L01",
-     "known_text": "you get to know people when you speak German",
-     "target_text": "man lernt Leute kennen, wenn man Deutsch spricht",
+     "known_text": "you get to know people when you are here",
+     "target_text": "man lernt Leute kennen, wenn man hier ist",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -1558,8 +1525,8 @@
     "changed": true
    },
    {
-    "index": 49,
-    "op": "phrase.delete",
+    "index": 47,
+    "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
      "id": "deu_for_eng:S0133L01U03"
@@ -1571,17 +1538,28 @@
      "lego_id": "S0133L01",
      "known_text": "you get to know someone well when you learn together",
      "target_text": "man lernt jemanden gut kennen, wenn man zusammen lernt",
-     "known_audio_id": "17bdcba1-5e11-43e6-8e16-ab0ab44fcb2a",
      "target1_audio_id": "9638dfc3-ea20-4d35-a588-230bfa987160",
      "target2_audio_id": "262efd5f-e05d-4cf2-b210-55e0d9ff905b",
+     "known_audio_id": "17bdcba1-5e11-43e6-8e16-ab0ab44fcb2a",
      "presentation_audio_id": null
     },
-    "after": null,
+    "after": {
+     "id": "deu_for_eng:S0133L01U03",
+     "seed_number": 133,
+     "lego_index": 1,
+     "lego_id": "S0133L01",
+     "known_text": "you get to know people better when you speak German",
+     "target_text": "man lernt Leute besser kennen, wenn man Deutsch spricht",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
     "changed": true
    },
    {
-    "index": 50,
-    "op": "phrase.delete",
+    "index": 48,
+    "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
      "id": "deu_for_eng:S0133L01U05"
@@ -1593,17 +1571,28 @@
      "lego_id": "S0133L01",
      "known_text": "you get to know something new when you work together",
      "target_text": "man lernt etwas Neues kennen, wenn man zusammen arbeitet",
-     "known_audio_id": "e5dd9789-d071-42ec-91e5-51913240f1bc",
      "target1_audio_id": "6dd993cb-625d-4358-ad3f-5cc8519c2564",
      "target2_audio_id": "d55086a1-e6d2-4656-a985-3f21b9042d57",
+     "known_audio_id": "e5dd9789-d071-42ec-91e5-51913240f1bc",
      "presentation_audio_id": null
     },
-    "after": null,
+    "after": {
+     "id": "deu_for_eng:S0133L01U05",
+     "seed_number": 133,
+     "lego_index": 1,
+     "lego_id": "S0133L01",
+     "known_text": "you get to know something new when you are with friends",
+     "target_text": "man lernt etwas Neues kennen, wenn man mit Freunden ist",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
     "changed": true
    },
    {
-    "index": 51,
-    "op": "phrase.delete",
+    "index": 49,
+    "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
      "id": "deu_for_eng:S0134L01U07"
@@ -1615,16 +1604,27 @@
      "lego_id": null,
      "known_text": "She said it is not a problem for her",
      "target_text": "Sie sagte es ist kein Problem für sie",
-     "known_audio_id": "6dc194ed-4802-4bbf-9ee1-545d4a0d9ada",
      "target1_audio_id": "242992ad-607d-4d35-a205-361545be2955",
      "target2_audio_id": "a24272c5-b42e-48ee-9dc7-f82d98c25d39",
+     "known_audio_id": "6dc194ed-4802-4bbf-9ee1-545d4a0d9ada",
      "presentation_audio_id": null
     },
-    "after": null,
+    "after": {
+     "id": "deu_for_eng:S0134L01U07",
+     "seed_number": 134,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "She has said it is not a problem",
+     "target_text": "Sie hat gesagt, es ist kein Problem",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
     "changed": true
    },
    {
-    "index": 52,
+    "index": 50,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1647,8 +1647,8 @@
      "seed_number": 134,
      "lego_index": 2,
      "lego_id": null,
-     "known_text": "When I talked with them yesterday they told me something new",
-     "target_text": "Als ich gestern mit ihnen geredet habe, haben sie mir etwas Neues gesagt",
+     "known_text": "I talked with them yesterday",
+     "target_text": "Ich habe gestern mit ihnen geredet",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -1657,30 +1657,8 @@
     "changed": true
    },
    {
-    "index": 53,
-    "op": "phrase.delete",
-    "key": {
-     "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0136L02U06"
-    },
-    "before": {
-     "id": "deu_for_eng:S0136L02U06",
-     "seed_number": 136,
-     "lego_index": 2,
-     "lego_id": "S0136L02",
-     "known_text": "My friend is learning German with me",
-     "target_text": "Meine Freundin lernt Deutsch mit mir",
-     "known_audio_id": "835a5afd-d08c-46c7-b523-fb1f0fcc1184",
-     "target1_audio_id": "8d8f4a42-14f6-4ab3-8f55-ddc4bef0ecbc",
-     "target2_audio_id": "7ae920af-46c4-4711-934f-88e3ef5efca2",
-     "presentation_audio_id": null
-    },
-    "after": null,
-    "changed": true
-   },
-   {
-    "index": 54,
-    "op": "phrase.delete",
+    "index": 51,
+    "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
      "id": "deu_for_eng:S0142L01U08"
@@ -1692,17 +1670,28 @@
      "lego_id": null,
      "known_text": "It is very kind of you to make everything in order for me today",
      "target_text": "Es ist sehr nett von dir heute alles in Ordnung für mich zu machen",
-     "known_audio_id": "360e27b3-3a3b-4922-ab10-7d34309c6ace",
      "target1_audio_id": "18884f5d-2db0-4bb6-bd03-7cf6e8a75a11",
      "target2_audio_id": "bd89da94-1462-4572-91c8-f17a870f7027",
+     "known_audio_id": "360e27b3-3a3b-4922-ab10-7d34309c6ace",
      "presentation_audio_id": null
     },
-    "after": null,
+    "after": {
+     "id": "deu_for_eng:S0142L01U08",
+     "seed_number": 142,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "It was very kind of you to say that",
+     "target_text": "Es war sehr nett von dir, das zu sagen",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
     "changed": true
    },
    {
-    "index": 55,
-    "op": "phrase.delete",
+    "index": 52,
+    "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
      "id": "deu_for_eng:S0142L02U04"
@@ -1714,16 +1703,27 @@
      "lego_id": null,
      "known_text": "I am sorry but I am not grateful for what happened yesterday evening",
      "target_text": "Es tut mir leid aber ich bin nicht dankbar für was gestern Abend passiert ist",
-     "known_audio_id": "3262db25-d119-4224-9d37-688c7cad7159",
      "target1_audio_id": "e77817c1-e756-4c7a-a832-e3301c9719cf",
      "target2_audio_id": "762c7e76-13fd-4ccb-8c83-155d17cafc90",
+     "known_audio_id": "3262db25-d119-4224-9d37-688c7cad7159",
      "presentation_audio_id": null
     },
-    "after": null,
+    "after": {
+     "id": "deu_for_eng:S0142L02U04",
+     "seed_number": 142,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I am grateful that you are here",
+     "target_text": "Ich bin dankbar, dass du hier bist",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
     "changed": true
    },
    {
-    "index": 56,
+    "index": 53,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1756,7 +1756,7 @@
     "changed": true
    },
    {
-    "index": 57,
+    "index": 54,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1779,8 +1779,8 @@
      "seed_number": 142,
      "lego_index": 2,
      "lego_id": null,
-     "known_text": "My friend and I are very grateful that you wanted to be here so early",
-     "target_text": "Meine Freundin und ich sind sehr dankbar, dass du so früh hier sein wolltest",
+     "known_text": "We are very grateful that you wanted to help",
+     "target_text": "Wir sind sehr dankbar, dass du helfen wolltest",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -1789,7 +1789,7 @@
     "changed": true
    },
    {
-    "index": 58,
+    "index": 55,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1812,8 +1812,8 @@
      "seed_number": 142,
      "lego_index": 2,
      "lego_id": null,
-     "known_text": "I wanted to say that I am grateful that you can help me",
-     "target_text": "Ich wollte sagen, dass ich dankbar bin, dass du mir helfen kannst",
+     "known_text": "I am grateful that you can help me",
+     "target_text": "Ich bin dankbar, dass du mir helfen kannst",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -1822,7 +1822,7 @@
     "changed": true
    },
    {
-    "index": 59,
+    "index": 56,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1855,7 +1855,7 @@
     "changed": true
    },
    {
-    "index": 60,
+    "index": 57,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1888,7 +1888,7 @@
     "changed": true
    },
    {
-    "index": 61,
+    "index": 58,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1921,7 +1921,7 @@
     "changed": true
    },
    {
-    "index": 62,
+    "index": 59,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1954,7 +1954,7 @@
     "changed": true
    },
    {
-    "index": 63,
+    "index": 60,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -1987,7 +1987,7 @@
     "changed": true
    },
    {
-    "index": 64,
+    "index": 61,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2020,7 +2020,7 @@
     "changed": true
    },
    {
-    "index": 65,
+    "index": 62,
     "op": "phrase.delete",
     "key": {
      "course_code": "deu_for_eng",
@@ -2042,7 +2042,7 @@
     "changed": true
    },
    {
-    "index": 66,
+    "index": 63,
     "op": "phrase.delete",
     "key": {
      "course_code": "deu_for_eng",
@@ -2064,7 +2064,7 @@
     "changed": true
    },
    {
-    "index": 67,
+    "index": 64,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2097,7 +2097,7 @@
     "changed": true
    },
    {
-    "index": 68,
+    "index": 65,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2130,7 +2130,7 @@
     "changed": true
    },
    {
-    "index": 69,
+    "index": 66,
     "op": "phrase.delete",
     "key": {
      "course_code": "deu_for_eng",
@@ -2152,7 +2152,7 @@
     "changed": true
    },
    {
-    "index": 70,
+    "index": 67,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2175,8 +2175,8 @@
      "seed_number": 190,
      "lego_index": 3,
      "lego_id": null,
-     "known_text": "I know that the questions I am asking you are very important",
-     "target_text": "Ich weiß, dass die Fragen, die ich dir stelle, sehr wichtig sind",
+     "known_text": "The questions I am asking you are important",
+     "target_text": "Die Fragen, die ich dir stelle, sind wichtig",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2185,7 +2185,7 @@
     "changed": true
    },
    {
-    "index": 71,
+    "index": 68,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2208,8 +2208,8 @@
      "seed_number": 190,
      "lego_index": 3,
      "lego_id": null,
-     "known_text": "I hope that the questions I am asking you are not too difficult",
-     "target_text": "Ich hoffe, dass die Fragen, die ich dir stelle, nicht zu schwierig sind",
+     "known_text": "The questions I am asking you are not difficult",
+     "target_text": "Die Fragen, die ich dir stelle, sind nicht schwierig",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2218,7 +2218,7 @@
     "changed": true
    },
    {
-    "index": 72,
+    "index": 69,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2241,8 +2241,8 @@
      "seed_number": 190,
      "lego_index": 3,
      "lego_id": null,
-     "known_text": "I am sure that you can understand the questions I am asking you",
-     "target_text": "Ich bin sicher, dass du die Fragen, die ich dir stelle, verstehen kannst",
+     "known_text": "Can you understand the questions I am asking you?",
+     "target_text": "Kannst du die Fragen verstehen, die ich dir stelle?",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2251,7 +2251,7 @@
     "changed": true
    },
    {
-    "index": 73,
+    "index": 70,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2284,7 +2284,7 @@
     "changed": true
    },
    {
-    "index": 74,
+    "index": 71,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2317,7 +2317,7 @@
     "changed": true
    },
    {
-    "index": 75,
+    "index": 72,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2350,7 +2350,7 @@
     "changed": true
    },
    {
-    "index": 76,
+    "index": 73,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2383,7 +2383,7 @@
     "changed": true
    },
    {
-    "index": 77,
+    "index": 74,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2416,7 +2416,7 @@
     "changed": true
    },
    {
-    "index": 78,
+    "index": 75,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2449,7 +2449,7 @@
     "changed": true
    },
    {
-    "index": 79,
+    "index": 76,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2482,7 +2482,7 @@
     "changed": true
    },
    {
-    "index": 80,
+    "index": 77,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2515,7 +2515,7 @@
     "changed": true
    },
    {
-    "index": 81,
+    "index": 78,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
@@ -2548,31 +2548,31 @@
     "changed": true
    },
    {
-    "index": 82,
+    "index": 79,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0226L01B01"
+     "id": "deu_for_eng:S0233L01U09"
     },
     "before": {
-     "id": "deu_for_eng:S0226L01B01",
-     "seed_number": 226,
+     "id": "deu_for_eng:S0233L01U09",
+     "seed_number": 233,
      "lego_index": 1,
      "lego_id": null,
-     "known_text": "The man is learning German",
-     "target_text": "Der Mann lernt Deutsch",
-     "target1_audio_id": "8ee97a03-de80-4f21-ab5c-b08cbcf6175e",
-     "target2_audio_id": "79e083c6-e1f8-4dc7-a207-ad197648069c",
-     "known_audio_id": "519b85bf-82d8-4db9-9e62-ac6b96f46df0",
+     "known_text": "I met a young woman today who is learning German",
+     "target_text": "Ich habe heute eine junge Frau getroffen die Deutsch lernt",
+     "target1_audio_id": "ba273e29-e4b8-40b8-b625-90d104330a5e",
+     "target2_audio_id": "9d3c5634-8b66-456f-8139-ae68a006ef32",
+     "known_audio_id": "b2b00333-33f8-4b26-ae06-c0edb6f2c229",
      "presentation_audio_id": null
     },
     "after": {
-     "id": "deu_for_eng:S0226L01B01",
-     "seed_number": 226,
+     "id": "deu_for_eng:S0233L01U09",
+     "seed_number": 233,
      "lego_index": 1,
      "lego_id": null,
-     "known_text": "The man wants to learn German",
-     "target_text": "Der Mann will Deutsch lernen",
+     "known_text": "I saw a young woman today who speaks German",
+     "target_text": "Ich habe heute eine junge Frau gesehen, die Deutsch spricht",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2581,31 +2581,119 @@
     "changed": true
    },
    {
+    "index": 80,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0233L02U07"
+    },
+    "before": {
+     "id": "deu_for_eng:S0233L02U07",
+     "seed_number": 233,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know a woman, and she knows my sister",
+     "target_text": "Ich kenne eine Frau, und die kennt meine Schwester",
+     "target1_audio_id": "50294ed0-81a2-4959-8475-6a340b7a19d9",
+     "target2_audio_id": "cc4cf2d3-a021-41eb-87d6-1b11a1b41c0d",
+     "known_audio_id": "a655025a-e8f2-4f30-9fe4-4e63fb7b7463",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0233L02U07",
+     "seed_number": 233,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "I know a woman, and she knows my friend",
+     "target_text": "Ich kenne eine Frau, und die kennt meinen Freund",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 81,
+    "op": "phrase.update",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0237L01B02"
+    },
+    "before": {
+     "id": "deu_for_eng:S0237L01B02",
+     "seed_number": 237,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "He wanted me to wait for him",
+     "target_text": "Er wollte, dass ich auf ihn warte",
+     "target1_audio_id": "79c9aa05-4db2-41be-aefd-6dd2fe3722d6",
+     "target2_audio_id": "875c3247-dc02-4db6-b4f1-c31baaf20ea9",
+     "known_audio_id": "a3e2db1c-9ed3-442b-8a2b-a440bdbc8ea0",
+     "presentation_audio_id": null
+    },
+    "after": {
+     "id": "deu_for_eng:S0237L01B02",
+     "seed_number": 237,
+     "lego_index": 1,
+     "lego_id": null,
+     "known_text": "He wanted me to speak with you",
+     "target_text": "Er wollte, dass ich mit dir spreche",
+     "target1_audio_id": null,
+     "target2_audio_id": null,
+     "known_audio_id": null,
+     "presentation_audio_id": null
+    },
+    "changed": true
+   },
+   {
+    "index": 82,
+    "op": "phrase.delete",
+    "key": {
+     "course_code": "deu_for_eng",
+     "id": "deu_for_eng:S0250L02U06"
+    },
+    "before": {
+     "id": "deu_for_eng:S0250L02U06",
+     "seed_number": 250,
+     "lego_index": 2,
+     "lego_id": null,
+     "known_text": "This is something else that I have been thinking about for a long time now",
+     "target_text": "Das ist etwas anderes über das ich schon lange nachdenke",
+     "known_audio_id": "ca663b2e-d98e-4a71-b54e-074f97897a5f",
+     "target1_audio_id": "ddeb3e12-e225-4261-8121-8e0c8e2e340d",
+     "target2_audio_id": "70bc2b22-12c1-4558-8968-7e6aca6f6b1b",
+     "presentation_audio_id": null
+    },
+    "after": null,
+    "changed": true
+   },
+   {
     "index": 83,
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0226L01U01"
+     "id": "deu_for_eng:S0250L03B02"
     },
     "before": {
-     "id": "deu_for_eng:S0226L01U01",
-     "seed_number": 226,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0250L03B02",
+     "seed_number": 250,
+     "lego_index": 3,
      "lego_id": null,
-     "known_text": "The man is learning German at home with friends",
-     "target_text": "Der Mann lernt zu Hause Deutsch mit Freunden",
-     "target1_audio_id": "e94becc5-47fd-4158-9d96-b49ffcd315dd",
-     "target2_audio_id": "3011978c-7e1a-4f89-b559-d34d5d82c7da",
-     "known_audio_id": "e94cd1e3-4543-45ca-9094-e2eef5f2b39a",
+     "known_text": "I need to think before I answer",
+     "target_text": "Ich muss nachdenken bevor ich antworte",
+     "target1_audio_id": "f6d09f25-852a-446a-a96c-ed1436d4e6b6",
+     "target2_audio_id": "27f101c2-98b3-40d8-b337-29eaefdcc106",
+     "known_audio_id": "2bf9be33-aed4-4b83-9a37-23c72a18354e",
      "presentation_audio_id": null
     },
     "after": {
-     "id": "deu_for_eng:S0226L01U01",
-     "seed_number": 226,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0250L03B02",
+     "seed_number": 250,
+     "lego_index": 3,
      "lego_id": null,
-     "known_text": "The man wants to learn German at home with friends",
-     "target_text": "Der Mann will zu Hause mit Freunden Deutsch lernen",
+     "known_text": "I need time before I answer",
+     "target_text": "Ich brauche Zeit, bevor ich antworte",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2618,27 +2706,27 @@
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0227L01B01"
+     "id": "deu_for_eng:S0250L03U06"
     },
     "before": {
-     "id": "deu_for_eng:S0227L01B01",
-     "seed_number": 227,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0250L03U06",
+     "seed_number": 250,
+     "lego_index": 3,
      "lego_id": null,
-     "known_text": "That man is learning German",
-     "target_text": "Dieser Mann lernt Deutsch",
-     "target1_audio_id": "bcd54648-ef80-4ee8-8368-78ad22811ca9",
-     "target2_audio_id": "54a99a2e-65bf-4c13-b0bf-5ae89fd9d2c0",
-     "known_audio_id": "79e2f33b-bc74-4232-a236-a45fb41110b8",
+     "known_text": "I need to think for a long time before I answer because I want to be sure",
+     "target_text": "Ich muss lange nachdenken bevor ich antworte weil ich sicher sein will",
+     "target1_audio_id": "277932be-5d1d-4c61-8044-110a0fdc7596",
+     "target2_audio_id": "d4429312-630e-4df4-8deb-a11e77b37fcf",
+     "known_audio_id": "63cd8141-b9d2-4e6a-8165-bb71e62ef5b3",
      "presentation_audio_id": null
     },
     "after": {
-     "id": "deu_for_eng:S0227L01B01",
-     "seed_number": 227,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0250L03U06",
+     "seed_number": 250,
+     "lego_index": 3,
      "lego_id": null,
-     "known_text": "That man wants to learn German",
-     "target_text": "Dieser Mann will Deutsch lernen",
+     "known_text": "I want to be sure before I answer",
+     "target_text": "Ich will sicher sein, bevor ich antworte",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2651,27 +2739,27 @@
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0227L01U01"
+     "id": "deu_for_eng:S0271L02U05"
     },
     "before": {
-     "id": "deu_for_eng:S0227L01U01",
-     "seed_number": 227,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0271L02U05",
+     "seed_number": 271,
+     "lego_index": 2,
      "lego_id": null,
-     "known_text": "That man is learning German at home with his friends",
-     "target_text": "Dieser Mann lernt zu Hause Deutsch mit seinen Freunden",
-     "target1_audio_id": "4bb3fdf6-bb10-4106-94b2-13904c9bda00",
-     "target2_audio_id": "f8e1c7ee-645c-4973-b473-76c0d66a8111",
-     "known_audio_id": "59ab7fc4-935c-466c-99cc-c979dd9f32b4",
+     "known_text": "I told my teacher that I want to finish the work before next month if I can do that",
+     "target_text": "Ich habe meinem Lehrer gesagt dass ich die Arbeit vor nächstem Monat fertig machen will wenn ich das machen kann",
+     "target1_audio_id": "6ad854a2-fa9a-422a-8182-331966a06520",
+     "target2_audio_id": "db16f075-b1a7-4a67-8fc4-1e51815e254a",
+     "known_audio_id": "86a832e3-7f19-4dac-be91-1bad7c6c5112",
      "presentation_audio_id": null
     },
     "after": {
-     "id": "deu_for_eng:S0227L01U01",
-     "seed_number": 227,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0271L02U05",
+     "seed_number": 271,
+     "lego_index": 2,
      "lego_id": null,
-     "known_text": "That man wants to learn German at home with his friends",
-     "target_text": "Dieser Mann will zu Hause mit seinen Freunden Deutsch lernen",
+     "known_text": "I want to finish the work next month",
+     "target_text": "Ich will die Arbeit nächsten Monat fertig machen",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2684,27 +2772,27 @@
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0227L01U07"
+     "id": "deu_for_eng:S0271L02U11"
     },
     "before": {
-     "id": "deu_for_eng:S0227L01U07",
-     "seed_number": 227,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0271L02U11",
+     "seed_number": 271,
+     "lego_index": 2,
      "lego_id": null,
-     "known_text": "That man was at the restaurant yesterday evening with his friends from the office",
-     "target_text": "Dieser Mann war gestern Abend im Restaurant mit seinen Freunden aus dem Büro",
-     "target1_audio_id": "56da4980-1342-4bd9-9cc8-d8edb610461e",
-     "target2_audio_id": "b4f65db9-a16f-47d5-aa43-e14749ffd2bf",
-     "known_audio_id": "53fbeeaf-182f-447c-bd70-e56c02f80202",
+     "known_text": "We are trying to finish this work before next month so we can have some time for ourselves",
+     "target_text": "Wir versuchen diese Arbeit vor nächstem Monat fertig zu machen damit wir etwas Zeit für uns haben",
+     "target1_audio_id": "eb93e0a9-cb4a-4e32-8195-db60b049e34c",
+     "target2_audio_id": "fa17725c-3f78-4f89-9b65-610318dd8d0d",
+     "known_audio_id": "cd43deeb-3dff-42ce-a927-2730e900205c",
      "presentation_audio_id": null
     },
     "after": {
-     "id": "deu_for_eng:S0227L01U07",
-     "seed_number": 227,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0271L02U11",
+     "seed_number": 271,
+     "lego_index": 2,
      "lego_id": null,
-     "known_text": "That man was at the restaurant yesterday evening with his friends from work",
-     "target_text": "Dieser Mann war gestern Abend im Restaurant mit seinen Freunden von der Arbeit",
+     "known_text": "We are trying to finish this work next month",
+     "target_text": "Wir versuchen, diese Arbeit nächsten Monat fertig zu machen",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2714,35 +2802,24 @@
    },
    {
     "index": 87,
-    "op": "phrase.update",
+    "op": "phrase.delete",
     "key": {
      "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0229L01B01"
+     "id": "deu_for_eng:S0280L03U03"
     },
     "before": {
-     "id": "deu_for_eng:S0229L01B01",
-     "seed_number": 229,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0280L03U03",
+     "seed_number": 280,
+     "lego_index": 3,
      "lego_id": null,
-     "known_text": "That woman is learning German",
-     "target_text": "Diese Frau lernt Deutsch",
-     "target1_audio_id": "93ab15dd-dbd5-4616-af1b-6823a48baa2b",
-     "target2_audio_id": "b2ba39dc-6988-4b20-8af0-18b44ac6af66",
-     "known_audio_id": "f69e059b-8280-4655-84fb-6668e4c398e0",
+     "known_text": "When you think about the things we talked about this is the most important one",
+     "target_text": "Wenn du über die Sachen nachdenkst über die wir geredet haben ist das die wichtigste",
+     "known_audio_id": "0bb2c3b8-6940-4aa6-8280-e8dd8b5dd68d",
+     "target1_audio_id": "04623003-bdbc-42e8-9c1c-3d7edeff66c1",
+     "target2_audio_id": "20d60de5-bc29-4ea5-a254-fb4588ec09fe",
      "presentation_audio_id": null
     },
-    "after": {
-     "id": "deu_for_eng:S0229L01B01",
-     "seed_number": 229,
-     "lego_index": 1,
-     "lego_id": null,
-     "known_text": "That woman wants to learn German",
-     "target_text": "Diese Frau will Deutsch lernen",
-     "target1_audio_id": null,
-     "target2_audio_id": null,
-     "known_audio_id": null,
-     "presentation_audio_id": null
-    },
+    "after": null,
     "changed": true
    },
    {
@@ -2750,27 +2827,27 @@
     "op": "phrase.update",
     "key": {
      "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0229L01U01"
+     "id": "deu_for_eng:S0283L02U11"
     },
     "before": {
-     "id": "deu_for_eng:S0229L01U01",
-     "seed_number": 229,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0283L02U11",
+     "seed_number": 283,
+     "lego_index": 2,
      "lego_id": null,
-     "known_text": "That woman is learning German at home with her friends",
-     "target_text": "Diese Frau lernt zu Hause Deutsch mit ihren Freunden",
-     "target1_audio_id": "eaabdb57-27ee-4179-9ac2-8ee58820e2ae",
-     "target2_audio_id": "20ac5f2e-d0c7-4a85-87cb-ee29deaf5ee4",
-     "known_audio_id": "2b98a064-85b6-4e85-91b0-46047e86924f",
+     "known_text": "I think his friends speak German very well",
+     "target_text": "Ich denke seine Freunde sprechen sehr gut Deutsch",
+     "target1_audio_id": "c52b9bd6-6ff9-4db1-a4ca-4d7c3092bfca",
+     "target2_audio_id": "3fc02d7b-56ce-466c-9d91-b9a8b4953810",
+     "known_audio_id": "cfc5c6e7-5756-4c65-be4b-bdefc1c2ddbd",
      "presentation_audio_id": null
     },
     "after": {
-     "id": "deu_for_eng:S0229L01U01",
-     "seed_number": 229,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0283L02U11",
+     "seed_number": 283,
+     "lego_index": 2,
      "lego_id": null,
-     "known_text": "That woman wants to learn German at home with her friends",
-     "target_text": "Diese Frau will zu Hause mit ihren Freunden Deutsch lernen",
+     "known_text": "I think her friends speak German very well",
+     "target_text": "Ich denke, ihre Freunde sprechen sehr gut Deutsch",
      "target1_audio_id": null,
      "target2_audio_id": null,
      "known_audio_id": null,
@@ -2780,132 +2857,403 @@
    },
    {
     "index": 89,
-    "op": "phrase.update",
+    "op": "phrase.delete",
     "key": {
      "course_code": "deu_for_eng",
-     "id": "deu_for_eng:S0229L01U07"
+     "id": "deu_for_eng:S0292L02U09"
     },
     "before": {
-     "id": "deu_for_eng:S0229L01U07",
-     "seed_number": 229,
-     "lego_index": 1,
+     "id": "deu_for_eng:S0292L02U09",
+     "seed_number": 292,
+     "lego_index": 2,
      "lego_id": null,
-     "known_text": "That woman was at the restaurant yesterday evening with her friends from the office",
-     "target_text": "Diese Frau war gestern Abend im Restaurant mit ihren Freunden aus dem Büro",
-     "target1_audio_id": "63a254d7-9f0f-4c47-bec1-105afce5d44a",
-     "target2_audio_id": "1e66f0ce-427e-48ed-880a-5d583115a1a1",
-     "known_audio_id": "e80ae2b8-da4c-44d5-a229-3b0c8d313ed2",
+     "known_text": "I finish and go to the party",
+     "target_text": "ich trinke fertig und gehe zur Party",
+     "known_audio_id": "b7ffd0cd-5882-46fe-ac07-e0a8e4e07078",
+     "target1_audio_id": "a24acf30-f655-4ab5-9dfa-284cb055ea81",
+     "target2_audio_id": "ea0d94ef-6f22-403b-930d-b16df0839c26",
      "presentation_audio_id": null
     },
-    "after": {
-     "id": "deu_for_eng:S0229L01U07",
-     "seed_number": 229,
-     "lego_index": 1,
-     "lego_id": null,
-     "known_text": "That woman was at the restaurant yesterday evening with her friends from work",
-     "target_text": "Diese Frau war gestern Abend im Restaurant mit ihren Freunden von der Arbeit",
-     "target1_audio_id": null,
-     "target2_audio_id": null,
-     "known_audio_id": null,
-     "presentation_audio_id": null
-    },
+    "after": null,
     "changed": true
    }
   ],
   "undo_ops": [
    {
-    "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0229L01U07",
-    "set": {
-     "known_text": "That woman was at the restaurant yesterday evening with her friends from the office",
-     "target_text": "Diese Frau war gestern Abend im Restaurant mit ihren Freunden aus dem Büro",
-     "known_audio_id": "e80ae2b8-da4c-44d5-a229-3b0c8d313ed2",
-     "target1_audio_id": "63a254d7-9f0f-4c47-bec1-105afce5d44a",
-     "target2_audio_id": "1e66f0ce-427e-48ed-880a-5d583115a1a1"
+    "op": "phrase.insert",
+    "row": {
+     "id": "deu_for_eng:S0292L02U09",
+     "seed_number": 292,
+     "lego_index": 2,
+     "position": 15,
+     "known_text": "I finish and go to the party",
+     "target_text": "ich trinke fertig und gehe zur Party",
+     "word_count": 36,
+     "lego_count": 7,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "score": 7,
+      "format": "build_use",
+      "pipeline": "backfill",
+      "scored_at": "2026-08-03T00:37:26.926Z",
+      "target_score": 7
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-08-03T00:37:26.962Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "b7ffd0cd-5882-46fe-ac07-e0a8e4e07078",
+     "target1_audio_id": "a24acf30-f655-4ab5-9dfa-284cb055ea81",
+     "target2_audio_id": "ea0d94ef-6f22-403b-930d-b16df0839c26",
+     "qa_checked": null,
+     "target1_duration_ms": 2496,
+     "target2_duration_ms": 2352,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": null,
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
     },
     "restore": true
    },
    {
     "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0229L01U01",
+    "phrase_id": "deu_for_eng:S0283L02U11",
     "set": {
-     "known_text": "That woman is learning German at home with her friends",
-     "target_text": "Diese Frau lernt zu Hause Deutsch mit ihren Freunden",
-     "known_audio_id": "2b98a064-85b6-4e85-91b0-46047e86924f",
-     "target1_audio_id": "eaabdb57-27ee-4179-9ac2-8ee58820e2ae",
-     "target2_audio_id": "20ac5f2e-d0c7-4a85-87cb-ee29deaf5ee4"
+     "known_text": "I think his friends speak German very well",
+     "target_text": "Ich denke seine Freunde sprechen sehr gut Deutsch",
+     "known_audio_id": "cfc5c6e7-5756-4c65-be4b-bdefc1c2ddbd",
+     "target1_audio_id": "c52b9bd6-6ff9-4db1-a4ca-4d7c3092bfca",
+     "target2_audio_id": "3fc02d7b-56ce-466c-9d91-b9a8b4953810"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "deu_for_eng:S0280L03U03",
+     "seed_number": 280,
+     "lego_index": 3,
+     "position": 8,
+     "known_text": "When you think about the things we talked about this is the most important one",
+     "target_text": "Wenn du über die Sachen nachdenkst über die wir geredet haben ist das die wichtigste",
+     "word_count": 80,
+     "lego_count": 15,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use",
+      "pipeline": "v2",
+      "scored_at": "2026-02-14T15:32:19.210Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-14T15:32:19.279Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "end",
+     "known_audio_id": "0bb2c3b8-6940-4aa6-8280-e8dd8b5dd68d",
+     "target1_audio_id": "04623003-bdbc-42e8-9c1c-3d7edeff66c1",
+     "target2_audio_id": "20d60de5-bc29-4ea5-a254-fb4588ec09fe",
+     "qa_checked": "2026-02-14T17:07:09.328Z",
+     "target1_duration_ms": 4560,
+     "target2_duration_ms": 4776,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "Wenn",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " du",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " über",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " die",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " Sachen",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " denkst",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " über",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " die",
+       "isGhost": true
+      },
+      {
+       "known": "we talked",
+       "legoId": "S0117L05",
+       "target": " wir geredet haben",
+       "isGhost": false
+      },
+      {
+       "known": "is",
+       "legoId": "S0017L03",
+       "target": " ist",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " das",
+       "isGhost": true
+      },
+      {
+       "known": "the most important",
+       "legoId": "S0280L03",
+       "target": " die wichtigste",
+       "isGhost": false,
+       "isSalient": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
     },
     "restore": true
    },
    {
     "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0229L01B01",
+    "phrase_id": "deu_for_eng:S0271L02U11",
     "set": {
-     "known_text": "That woman is learning German",
-     "target_text": "Diese Frau lernt Deutsch",
-     "known_audio_id": "f69e059b-8280-4655-84fb-6668e4c398e0",
-     "target1_audio_id": "93ab15dd-dbd5-4616-af1b-6823a48baa2b",
-     "target2_audio_id": "b2ba39dc-6988-4b20-8af0-18b44ac6af66"
+     "known_text": "We are trying to finish this work before next month so we can have some time for ourselves",
+     "target_text": "Wir versuchen diese Arbeit vor nächstem Monat fertig zu machen damit wir etwas Zeit für uns haben",
+     "known_audio_id": "cd43deeb-3dff-42ce-a927-2730e900205c",
+     "target1_audio_id": "eb93e0a9-cb4a-4e32-8195-db60b049e34c",
+     "target2_audio_id": "fa17725c-3f78-4f89-9b65-610318dd8d0d"
     },
     "restore": true
    },
    {
     "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0227L01U07",
+    "phrase_id": "deu_for_eng:S0271L02U05",
     "set": {
-     "known_text": "That man was at the restaurant yesterday evening with his friends from the office",
-     "target_text": "Dieser Mann war gestern Abend im Restaurant mit seinen Freunden aus dem Büro",
-     "known_audio_id": "53fbeeaf-182f-447c-bd70-e56c02f80202",
-     "target1_audio_id": "56da4980-1342-4bd9-9cc8-d8edb610461e",
-     "target2_audio_id": "b4f65db9-a16f-47d5-aa43-e14749ffd2bf"
+     "known_text": "I told my teacher that I want to finish the work before next month if I can do that",
+     "target_text": "Ich habe meinem Lehrer gesagt dass ich die Arbeit vor nächstem Monat fertig machen will wenn ich das machen kann",
+     "known_audio_id": "86a832e3-7f19-4dac-be91-1bad7c6c5112",
+     "target1_audio_id": "6ad854a2-fa9a-422a-8182-331966a06520",
+     "target2_audio_id": "db16f075-b1a7-4a67-8fc4-1e51815e254a"
     },
     "restore": true
    },
    {
     "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0227L01U01",
+    "phrase_id": "deu_for_eng:S0250L03U06",
     "set": {
-     "known_text": "That man is learning German at home with his friends",
-     "target_text": "Dieser Mann lernt zu Hause Deutsch mit seinen Freunden",
-     "known_audio_id": "59ab7fc4-935c-466c-99cc-c979dd9f32b4",
-     "target1_audio_id": "4bb3fdf6-bb10-4106-94b2-13904c9bda00",
-     "target2_audio_id": "f8e1c7ee-645c-4973-b473-76c0d66a8111"
+     "known_text": "I need to think for a long time before I answer because I want to be sure",
+     "target_text": "Ich muss lange nachdenken bevor ich antworte weil ich sicher sein will",
+     "known_audio_id": "63cd8141-b9d2-4e6a-8165-bb71e62ef5b3",
+     "target1_audio_id": "277932be-5d1d-4c61-8044-110a0fdc7596",
+     "target2_audio_id": "d4429312-630e-4df4-8deb-a11e77b37fcf"
     },
     "restore": true
    },
    {
     "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0227L01B01",
+    "phrase_id": "deu_for_eng:S0250L03B02",
     "set": {
-     "known_text": "That man is learning German",
-     "target_text": "Dieser Mann lernt Deutsch",
-     "known_audio_id": "79e2f33b-bc74-4232-a236-a45fb41110b8",
-     "target1_audio_id": "bcd54648-ef80-4ee8-8368-78ad22811ca9",
-     "target2_audio_id": "54a99a2e-65bf-4c13-b0bf-5ae89fd9d2c0"
+     "known_text": "I need to think before I answer",
+     "target_text": "Ich muss nachdenken bevor ich antworte",
+     "known_audio_id": "2bf9be33-aed4-4b83-9a37-23c72a18354e",
+     "target1_audio_id": "f6d09f25-852a-446a-a96c-ed1436d4e6b6",
+     "target2_audio_id": "27f101c2-98b3-40d8-b337-29eaefdcc106"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.insert",
+    "row": {
+     "id": "deu_for_eng:S0250L02U06",
+     "seed_number": 250,
+     "lego_index": 2,
+     "position": 14,
+     "known_text": "This is something else that I have been thinking about for a long time now",
+     "target_text": "Das ist etwas anderes über das ich schon lange nachdenke",
+     "word_count": 52,
+     "lego_count": 15,
+     "difficulty": null,
+     "register": null,
+     "metadata": {
+      "format": "build_use",
+      "pipeline": "v2",
+      "scored_at": "2026-02-14T14:52:57.951Z"
+     },
+     "status": "draft",
+     "release_batch": null,
+     "created_at": "2026-02-14T14:52:57.994Z",
+     "target_syllable_count": null,
+     "phrase_role": "use",
+     "connected_lego_ids": [],
+     "lego_position": "start",
+     "known_audio_id": "ca663b2e-d98e-4a71-b54e-074f97897a5f",
+     "target1_audio_id": "ddeb3e12-e225-4261-8121-8e0c8e2e340d",
+     "target2_audio_id": "70bc2b22-12c1-4558-8968-7e6aca6f6b1b",
+     "qa_checked": "2026-02-14T17:07:09.328Z",
+     "target1_duration_ms": 3048,
+     "target2_duration_ms": 3192,
+     "lego_id": null,
+     "target_text_roman": null,
+     "target_phrase_id": null,
+     "presentation_audio_id": null,
+     "introduce": true,
+     "decomposition": [
+      {
+       "known": "",
+       "legoId": null,
+       "target": "Das",
+       "isGhost": true
+      },
+      {
+       "known": "is",
+       "legoId": "S0017L03",
+       "target": " ist",
+       "isGhost": false
+      },
+      {
+       "known": "something else",
+       "legoId": "S0250L02",
+       "target": " etwas anderes",
+       "isGhost": false,
+       "isSalient": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " über",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " das",
+       "isGhost": true
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " ich",
+       "isGhost": true
+      },
+      {
+       "known": "already",
+       "legoId": "S0033L02",
+       "target": " schon",
+       "isGhost": false
+      },
+      {
+       "known": "long",
+       "legoId": "S0033L01",
+       "target": " lange",
+       "isGhost": false
+      },
+      {
+       "known": "",
+       "legoId": null,
+       "target": " denke",
+       "isGhost": true
+      }
+     ],
+     "decomposition_course_version": null,
+     "display_tiling": null,
+     "display_tiling_version": null,
+     "known_gloss_segments": null,
+     "frame_mask": null,
+     "hand_edited_by": null,
+     "hand_edited_at": null,
+     "hand_order": null,
+     "hand_edit_held": null,
+     "hand_lock_overrides": null
     },
     "restore": true
    },
    {
     "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0226L01U01",
+    "phrase_id": "deu_for_eng:S0237L01B02",
     "set": {
-     "known_text": "The man is learning German at home with friends",
-     "target_text": "Der Mann lernt zu Hause Deutsch mit Freunden",
-     "known_audio_id": "e94cd1e3-4543-45ca-9094-e2eef5f2b39a",
-     "target1_audio_id": "e94becc5-47fd-4158-9d96-b49ffcd315dd",
-     "target2_audio_id": "3011978c-7e1a-4f89-b559-d34d5d82c7da"
+     "known_text": "He wanted me to wait for him",
+     "target_text": "Er wollte, dass ich auf ihn warte",
+     "known_audio_id": "a3e2db1c-9ed3-442b-8a2b-a440bdbc8ea0",
+     "target1_audio_id": "79c9aa05-4db2-41be-aefd-6dd2fe3722d6",
+     "target2_audio_id": "875c3247-dc02-4db6-b4f1-c31baaf20ea9"
     },
     "restore": true
    },
    {
     "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0226L01B01",
+    "phrase_id": "deu_for_eng:S0233L02U07",
     "set": {
-     "known_text": "The man is learning German",
-     "target_text": "Der Mann lernt Deutsch",
-     "known_audio_id": "519b85bf-82d8-4db9-9e62-ac6b96f46df0",
-     "target1_audio_id": "8ee97a03-de80-4f21-ab5c-b08cbcf6175e",
-     "target2_audio_id": "79e083c6-e1f8-4dc7-a207-ad197648069c"
+     "known_text": "I know a woman, and she knows my sister",
+     "target_text": "Ich kenne eine Frau, und die kennt meine Schwester",
+     "known_audio_id": "a655025a-e8f2-4f30-9fe4-4e63fb7b7463",
+     "target1_audio_id": "50294ed0-81a2-4959-8475-6a340b7a19d9",
+     "target2_audio_id": "cc4cf2d3-a021-41eb-87d6-1b11a1b41c0d"
+    },
+    "restore": true
+   },
+   {
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0233L01U09",
+    "set": {
+     "known_text": "I met a young woman today who is learning German",
+     "target_text": "Ich habe heute eine junge Frau getroffen die Deutsch lernt",
+     "known_audio_id": "b2b00333-33f8-4b26-ae06-c0edb6f2c229",
+     "target1_audio_id": "ba273e29-e4b8-40b8-b625-90d104330a5e",
+     "target2_audio_id": "9d3c5634-8b66-456f-8139-ae68a006ef32"
     },
     "restore": true
    },
@@ -3085,87 +3433,7 @@
      "target_phrase_id": null,
      "presentation_audio_id": null,
      "introduce": true,
-     "decomposition": [
-      {
-       "known": "",
-       "legoId": null,
-       "target": "Das",
-       "isGhost": true
-      },
-      {
-       "known": "is",
-       "legoId": "S0017L03",
-       "target": " ist",
-       "isGhost": false
-      },
-      {
-       "known": "a good idea",
-       "legoId": "S0123L01",
-       "target": " eine gute Idee",
-       "isGhost": false
-      },
-      {
-       "known": "so",
-       "legoId": "S0056L01",
-       "target": " also",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " lass",
-       "isGhost": true
-      },
-      {
-       "known": "myself",
-       "legoId": "S0056L02",
-       "target": " mich",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " darüber",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " überlegen",
-       "isGhost": true
-      },
-      {
-       "known": "and",
-       "legoId": "S0015L01",
-       "target": " und",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " ich",
-       "isGhost": true
-      },
-      {
-       "known": "saying",
-       "legoId": "S0174L01",
-       "target": " sage",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " dir",
-       "isGhost": true
-      },
-      {
-       "known": "tomorrow morning",
-       "legoId": "S0155L03",
-       "target": " morgen früh",
-       "isGhost": false
-      }
-     ],
+     "decomposition": null,
      "decomposition_course_version": null,
      "display_tiling": null,
      "display_tiling_version": null,
@@ -3414,328 +3682,26 @@
     "restore": true
    },
    {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0142L02U04",
-     "seed_number": 142,
-     "lego_index": 2,
-     "position": 7,
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0142L02U04",
+    "set": {
      "known_text": "I am sorry but I am not grateful for what happened yesterday evening",
      "target_text": "Es tut mir leid aber ich bin nicht dankbar für was gestern Abend passiert ist",
-     "word_count": 77,
-     "lego_count": 13,
-     "difficulty": null,
-     "register": null,
-     "metadata": {
-      "format": "build_use",
-      "pipeline": "v2",
-      "scored_at": "2026-02-14T15:28:47.210Z"
-     },
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-02-14T15:28:47.624Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": "middle",
      "known_audio_id": "3262db25-d119-4224-9d37-688c7cad7159",
      "target1_audio_id": "e77817c1-e756-4c7a-a832-e3301c9719cf",
-     "target2_audio_id": "762c7e76-13fd-4ccb-8c83-155d17cafc90",
-     "qa_checked": "2026-02-14T17:07:09.328Z",
-     "target1_duration_ms": 4176,
-     "target2_duration_ms": 4320,
-     "lego_id": null,
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": [
-      {
-       "known": "I am sorry",
-       "legoId": "S0139L01",
-       "target": "Es tut mir leid",
-       "isGhost": false
-      },
-      {
-       "known": "but",
-       "legoId": "S0019L01",
-       "target": " aber",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " ich",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " bin",
-       "isGhost": true
-      },
-      {
-       "known": "not",
-       "legoId": "S0010L01",
-       "target": " nicht",
-       "isGhost": false
-      },
-      {
-       "known": "grateful",
-       "legoId": "S0142L02",
-       "target": " dankbar",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " für",
-       "isGhost": true
-      },
-      {
-       "known": "what",
-       "legoId": "S0057L02",
-       "target": " was",
-       "isGhost": false
-      },
-      {
-       "known": "yesterday",
-       "legoId": "S0030L03",
-       "target": " gestern",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " Abend",
-       "isGhost": true
-      },
-      {
-       "known": "happens",
-       "legoId": "S0012L03",
-       "target": " passiert",
-       "isGhost": false
-      },
-      {
-       "known": "is",
-       "legoId": "S0017L03",
-       "target": " ist",
-       "isGhost": false
-      }
-     ],
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
+     "target2_audio_id": "762c7e76-13fd-4ccb-8c83-155d17cafc90"
     },
     "restore": true
    },
    {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0142L01U08",
-     "seed_number": 142,
-     "lego_index": 1,
-     "position": 15,
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0142L01U08",
+    "set": {
      "known_text": "It is very kind of you to make everything in order for me today",
      "target_text": "Es ist sehr nett von dir heute alles in Ordnung für mich zu machen",
-     "word_count": 66,
-     "lego_count": 14,
-     "difficulty": null,
-     "register": null,
-     "metadata": {
-      "format": "build_use",
-      "pipeline": "v2",
-      "scored_at": "2026-02-14T15:27:48.584Z"
-     },
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-02-14T15:27:48.673Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": "start",
      "known_audio_id": "360e27b3-3a3b-4922-ab10-7d34309c6ace",
      "target1_audio_id": "18884f5d-2db0-4bb6-bd03-7cf6e8a75a11",
-     "target2_audio_id": "bd89da94-1462-4572-91c8-f17a870f7027",
-     "qa_checked": "2026-02-14T17:07:09.328Z",
-     "target1_duration_ms": 3264,
-     "target2_duration_ms": 3528,
-     "lego_id": null,
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": [
-      {
-       "known": "it",
-       "legoId": "S0027L01",
-       "target": "Es",
-       "isGhost": false
-      },
-      {
-       "known": "is",
-       "legoId": "S0017L03",
-       "target": " ist",
-       "isGhost": false
-      },
-      {
-       "known": "very",
-       "legoId": "S0013L03",
-       "target": " sehr",
-       "isGhost": false
-      },
-      {
-       "known": "kind of you",
-       "legoId": "S0142L01",
-       "target": " nett von dir",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "today",
-       "legoId": "S0007L01",
-       "target": " heute",
-       "isGhost": false
-      },
-      {
-       "known": "everything",
-       "legoId": "S0045L01",
-       "target": " alles",
-       "isGhost": false
-      },
-      {
-       "known": "in order",
-       "legoId": "S0141L02",
-       "target": " in Ordnung",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " für",
-       "isGhost": true
-      },
-      {
-       "known": "myself",
-       "legoId": "S0056L02",
-       "target": " mich",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " zu",
-       "isGhost": true
-      },
-      {
-       "known": "to make",
-       "legoId": "S0048L02",
-       "target": " machen",
-       "isGhost": false
-      }
-     ],
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
-    },
-    "restore": true
-   },
-   {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0136L02U06",
-     "seed_number": 136,
-     "lego_index": 2,
-     "position": 7,
-     "known_text": "My friend is learning German with me",
-     "target_text": "Meine Freundin lernt Deutsch mit mir",
-     "word_count": 6,
-     "lego_count": 1,
-     "difficulty": null,
-     "register": null,
-     "metadata": {},
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-03-09T23:05:01.709Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": null,
-     "known_audio_id": "835a5afd-d08c-46c7-b523-fb1f0fcc1184",
-     "target1_audio_id": "8d8f4a42-14f6-4ab3-8f55-ddc4bef0ecbc",
-     "target2_audio_id": "7ae920af-46c4-4711-934f-88e3ef5efca2",
-     "qa_checked": null,
-     "target1_duration_ms": 2064,
-     "target2_duration_ms": 2256,
-     "lego_id": "S0136L02",
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": [
-      {
-       "known": "",
-       "legoId": null,
-       "target": "Meine",
-       "isGhost": true
-      },
-      {
-       "known": "friend",
-       "legoId": "S0136L02",
-       "target": " Freundin",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " lernt",
-       "isGhost": true
-      },
-      {
-       "known": "German",
-       "legoId": "S0001L03",
-       "target": " Deutsch",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " mit",
-       "isGhost": true
-      },
-      {
-       "known": "me",
-       "legoId": "S0025L03",
-       "target": " mir",
-       "isGhost": false
-      }
-     ],
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
+     "target2_audio_id": "bd89da94-1462-4572-91c8-f17a870f7027"
     },
     "restore": true
    },
@@ -3752,190 +3718,38 @@
     "restore": true
    },
    {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0134L01U07",
-     "seed_number": 134,
-     "lego_index": 1,
-     "position": 12,
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0134L01U07",
+    "set": {
      "known_text": "She said it is not a problem for her",
      "target_text": "Sie sagte es ist kein Problem für sie",
-     "word_count": 37,
-     "lego_count": 9,
-     "difficulty": null,
-     "register": null,
-     "metadata": {
-      "score": 7,
-      "format": "build_use",
-      "pipeline": "backfill",
-      "scored_at": "2026-04-16T11:49:22.597Z",
-      "target_score": 7
-     },
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-04-16T11:49:22.660Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": "middle",
      "known_audio_id": "6dc194ed-4802-4bbf-9ee1-545d4a0d9ada",
      "target1_audio_id": "242992ad-607d-4d35-a205-361545be2955",
-     "target2_audio_id": "a24272c5-b42e-48ee-9dc7-f82d98c25d39",
-     "qa_checked": null,
-     "target1_duration_ms": 2304,
-     "target2_duration_ms": 2448,
-     "lego_id": null,
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": [
-      {
-       "known": "",
-       "legoId": null,
-       "target": "Sie",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " sagte",
-       "isGhost": true
-      },
-      {
-       "known": "it's not a problem",
-       "legoId": "S0134L01",
-       "target": " es ist kein Problem",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " für",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " sie",
-       "isGhost": true
-      }
-     ],
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
+     "target2_audio_id": "a24272c5-b42e-48ee-9dc7-f82d98c25d39"
     },
     "restore": true
    },
    {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0133L01U05",
-     "seed_number": 133,
-     "lego_index": 1,
-     "position": 9,
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0133L01U05",
+    "set": {
      "known_text": "you get to know something new when you work together",
      "target_text": "man lernt etwas Neues kennen, wenn man zusammen arbeitet",
-     "word_count": 56,
-     "lego_count": 10,
-     "difficulty": null,
-     "register": null,
-     "metadata": {
-      "ruling": "separable-verbs: rejoin, drill both shapes (Kai 2026-09-21)",
-      "separable": [
-       "kennenlernen:split"
-      ],
-      "authored_by": "tools:deu-rejoin-separable-legos-2026-09-21"
-     },
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-09-21T14:31:15.750Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": null,
      "known_audio_id": "e5dd9789-d071-42ec-91e5-51913240f1bc",
      "target1_audio_id": "6dd993cb-625d-4358-ad3f-5cc8519c2564",
-     "target2_audio_id": "d55086a1-e6d2-4656-a985-3f21b9042d57",
-     "qa_checked": null,
-     "target1_duration_ms": 3888,
-     "target2_duration_ms": 3440,
-     "lego_id": "S0133L01",
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": null,
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
+     "target2_audio_id": "d55086a1-e6d2-4656-a985-3f21b9042d57"
     },
     "restore": true
    },
    {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0133L01U03",
-     "seed_number": 133,
-     "lego_index": 1,
-     "position": 7,
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0133L01U03",
+    "set": {
      "known_text": "you get to know someone well when you learn together",
      "target_text": "man lernt jemanden gut kennen, wenn man zusammen lernt",
-     "word_count": 54,
-     "lego_count": 10,
-     "difficulty": null,
-     "register": null,
-     "metadata": {
-      "ruling": "separable-verbs: rejoin, drill both shapes (Kai 2026-09-21)",
-      "separable": [
-       "kennenlernen:split"
-      ],
-      "authored_by": "tools:deu-rejoin-separable-legos-2026-09-21"
-     },
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-09-21T14:31:15.750Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": null,
      "known_audio_id": "17bdcba1-5e11-43e6-8e16-ab0ab44fcb2a",
      "target1_audio_id": "9638dfc3-ea20-4d35-a588-230bfa987160",
-     "target2_audio_id": "262efd5f-e05d-4cf2-b210-55e0d9ff905b",
-     "qa_checked": null,
-     "target1_duration_ms": 3768,
-     "target2_duration_ms": 3680,
-     "lego_id": "S0133L01",
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": null,
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
+     "target2_audio_id": "262efd5f-e05d-4cf2-b210-55e0d9ff905b"
     },
     "restore": true
    },
@@ -4047,51 +3861,7 @@
      "target_phrase_id": null,
      "presentation_audio_id": null,
      "introduce": true,
-     "decomposition": [
-      {
-       "known": "",
-       "legoId": null,
-       "target": "Ich",
-       "isGhost": true
-      },
-      {
-       "known": "have",
-       "legoId": "S0037L01",
-       "target": " habe",
-       "isGhost": false
-      },
-      {
-       "known": "too many",
-       "legoId": "S0131L02",
-       "target": " zu viele",
-       "isGhost": false
-      },
-      {
-       "known": "ideas",
-       "legoId": "S0131L03",
-       "target": " Ideen",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " in",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " meinem",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " Gehirn",
-       "isGhost": true
-      }
-     ],
+     "decomposition": null,
      "decomposition_course_version": null,
      "display_tiling": null,
      "display_tiling_version": null,
@@ -4155,51 +3925,7 @@
      "target_phrase_id": null,
      "presentation_audio_id": null,
      "introduce": true,
-     "decomposition": [
-      {
-       "known": "I thought",
-       "legoId": "S0124L01",
-       "target": "Ich dachte",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "it",
-       "legoId": "S0027L01",
-       "target": " es",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " würde",
-       "isGhost": true
-      },
-      {
-       "known": "not",
-       "legoId": "S0010L01",
-       "target": " nicht",
-       "isGhost": false
-      },
-      {
-       "known": "like that",
-       "legoId": "S0102L01",
-       "target": " so",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " schwierig",
-       "isGhost": true
-      },
-      {
-       "known": "to be",
-       "legoId": "S0026L05",
-       "target": " sein",
-       "isGhost": false
-      }
-     ],
+     "decomposition": null,
      "decomposition_course_version": null,
      "display_tiling": null,
      "display_tiling_version": null,
@@ -4472,54 +4198,14 @@
     "restore": true
    },
    {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0088L01U11",
-     "seed_number": 88,
-     "lego_index": 1,
-     "position": 17,
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0088L01U11",
+    "set": {
      "known_text": "I'm very happy with talking to people",
      "target_text": "ich bin sehr zufrieden damit, mit Leuten zu reden",
-     "word_count": 49,
-     "lego_count": 7,
-     "difficulty": null,
-     "register": null,
-     "metadata": {
-      "score": 7,
-      "format": "build_use",
-      "pipeline": "backfill",
-      "scored_at": "2026-08-03T00:33:11.155Z",
-      "target_score": 7
-     },
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-08-03T00:33:11.192Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": "end",
      "known_audio_id": "c4caf327-f8d1-4453-b7a0-c1bd30d110bd",
      "target1_audio_id": "54a1a43a-93a7-4fb0-aa59-3f2db7764afa",
-     "target2_audio_id": "f669f82f-5182-48d1-93c5-88e0422c7069",
-     "qa_checked": null,
-     "target1_duration_ms": 3072,
-     "target2_duration_ms": 2904,
-     "lego_id": null,
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": null,
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
+     "target2_audio_id": "f669f82f-5182-48d1-93c5-88e0422c7069"
     },
     "restore": true
    },
@@ -4532,112 +4218,6 @@
      "known_audio_id": "af03f472-43d1-40a5-9af5-5a26e406705a",
      "target1_audio_id": "9318e3fb-0a72-4ba5-abc9-c1ed33fe1639",
      "target2_audio_id": "b1b913e3-e64b-4b01-9f80-57f9e5ce2b43"
-    },
-    "restore": true
-   },
-   {
-    "op": "phrase.update",
-    "phrase_id": "deu_for_eng:S0084L02U08",
-    "set": {
-     "known_text": "I don't agree with what he said",
-     "target_text": "Ich stimme dem nicht zu was er gesagt hat",
-     "known_audio_id": "e1a9776a-c843-47b9-8e2c-106d4c69b8cb",
-     "target1_audio_id": "08a57215-2ab1-483c-bcd7-f52e54f6376e",
-     "target2_audio_id": "717bd979-792b-4bcc-98e9-5e5d27e3125e"
-    },
-    "restore": true
-   },
-   {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0084L01U03",
-     "seed_number": 84,
-     "lego_index": 1,
-     "position": 9,
-     "known_text": "I agree with what you said about my friend",
-     "target_text": "Ich stimme dem zu, was du über meinen Freund gesagt hast",
-     "word_count": 56,
-     "lego_count": 9,
-     "difficulty": null,
-     "register": null,
-     "metadata": {
-      "score": 15,
-      "format": "build_use",
-      "scored_at": "2026-02-13T00:49:33.424Z"
-     },
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-02-13T00:49:33.512Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": "middle",
-     "known_audio_id": "02059561-a1be-46c0-ae1c-f0a6f03b18cd",
-     "target1_audio_id": "764a453b-32ab-41ca-8713-e8ac2ab12591",
-     "target2_audio_id": "c5f96ffe-0d33-4982-af7c-3364fabf45fc",
-     "qa_checked": "2026-02-14T17:07:09.328Z",
-     "target1_duration_ms": 3720,
-     "target2_duration_ms": 3480,
-     "lego_id": null,
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": [
-      {
-       "known": "I agree with",
-       "legoId": "S0083L01",
-       "target": "Ich stimme dem zu",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": ",",
-       "isGhost": true
-      },
-      {
-       "known": "what",
-       "legoId": "S0057L02",
-       "target": " was",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " du",
-       "isGhost": true
-      },
-      {
-       "known": "about my friend",
-       "legoId": "S0084L01",
-       "target": " über meinen Freund",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " gesagt",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " hast",
-       "isGhost": true
-      }
-     ],
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
     },
     "restore": true
    },
@@ -4678,126 +4258,14 @@
     "restore": true
    },
    {
-    "op": "phrase.insert",
-    "row": {
-     "id": "deu_for_eng:S0060L01U07",
-     "seed_number": 60,
-     "lego_index": 1,
-     "position": 10,
+    "op": "phrase.update",
+    "phrase_id": "deu_for_eng:S0060L01U07",
+    "set": {
      "known_text": "I'd like to write the interesting story but I do not know the words yet",
      "target_text": "Ich möchte die interessante Geschichte schreiben aber ich kenne die Wörter noch nicht",
-     "word_count": 84,
-     "lego_count": 15,
-     "difficulty": null,
-     "register": null,
-     "metadata": {
-      "format": "build_use",
-      "pipeline": "v2",
-      "scored_at": "2026-02-14T15:31:40.113Z"
-     },
-     "status": "draft",
-     "release_batch": null,
-     "created_at": "2026-02-14T15:31:40.160Z",
-     "target_syllable_count": null,
-     "phrase_role": "use",
-     "connected_lego_ids": [],
-     "lego_position": "end",
      "known_audio_id": "e19a6f14-e50c-4095-80ab-6932d53e8f45",
      "target1_audio_id": "ab42a2f6-d884-45d6-835a-b5e4c93cf01c",
-     "target2_audio_id": "9841139b-2157-469b-ba92-9ac05ae8f723",
-     "qa_checked": "2026-02-14T17:07:09.328Z",
-     "target1_duration_ms": 4440,
-     "target2_duration_ms": 4200,
-     "lego_id": null,
-     "target_text_roman": null,
-     "target_phrase_id": null,
-     "presentation_audio_id": null,
-     "introduce": true,
-     "decomposition": [
-      {
-       "known": "I'd like",
-       "legoId": "S0011L01",
-       "target": "Ich möchte",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " die",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " interessante",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " Geschichte",
-       "isGhost": true
-      },
-      {
-       "known": "to write",
-       "legoId": "S0052L01",
-       "target": " schreiben",
-       "isGhost": false
-      },
-      {
-       "known": "but",
-       "legoId": "S0019L01",
-       "target": " aber",
-       "isGhost": false
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " ich",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " kenne",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " die",
-       "isGhost": true
-      },
-      {
-       "known": "",
-       "legoId": null,
-       "target": " Wörter",
-       "isGhost": true
-      },
-      {
-       "known": "yet",
-       "legoId": "S0060L01",
-       "target": " noch",
-       "isGhost": false,
-       "isSalient": true
-      },
-      {
-       "known": "not",
-       "legoId": "S0010L01",
-       "target": " nicht",
-       "isGhost": false
-      }
-     ],
-     "decomposition_course_version": null,
-     "display_tiling": null,
-     "display_tiling_version": null,
-     "known_gloss_segments": null,
-     "frame_mask": null,
-     "hand_edited_by": null,
-     "hand_edited_at": null,
-     "hand_order": null,
-     "hand_edit_held": null,
-     "hand_lock_overrides": null
+     "target2_audio_id": "9841139b-2157-469b-ba92-9ac05ae8f723"
     },
     "restore": true
    },

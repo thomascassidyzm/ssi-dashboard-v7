@@ -1,7 +1,7 @@
 {
  "course": "deu_for_eng",
- "snapshot": "snap-plan.json",
- "built": "2026-12-03T10:20:03.750Z",
+ "snapshot": "snap-plan3.json",
+ "built": "2026-12-03T10:38:37.645Z",
  "missing": [],
  "rows": [
   {
@@ -86,7 +86,7 @@
    "lego_target": "wenn du weißt",
    "role": "use",
    "action": "D",
-   "why": "passieren (201) + wird (94); basket U7/5",
+   "why": "passieren (201) + wird (94); basket U7, 10 varied rows (delete, 16k cap)",
    "before": {
     "known": "it's good if you know what's going to happen tomorrow",
     "target": "Es ist gut, wenn du weißt, was morgen passieren wird",
@@ -251,15 +251,24 @@
    "lego": "S0060L01",
    "lego_target": "noch",
    "role": "use",
-   "action": "D",
-   "why": "kenne taught at 85; basket U7/5",
+   "action": "R",
+   "why": "kenne taught at 85",
    "before": {
     "known": "I'd like to write the interesting story but I do not know the words yet",
     "target": "Ich möchte die interessante Geschichte schreiben aber ich kenne die Wörter noch nicht",
     "known_audio_id": "e19a6f14-e50c-4095-80ab-6932d53e8f45",
     "target1_audio_id": "ab42a2f6-d884-45d6-835a-b5e4c93cf01c",
     "target2_audio_id": "9841139b-2157-469b-ba92-9ac05ae8f723"
-   }
+   },
+   "after": {
+    "known": "I'm not ready to write yet",
+    "target": "Ich bin noch nicht bereit zu schreiben"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0063L02U09",
@@ -293,7 +302,7 @@
    "lego_target": "warum willst du aufhören",
    "role": "use",
    "action": "R",
-   "why": "diese taught at 85",
+   "why": "diese taught at 85 (shortened to fit the 16k cap)",
    "before": {
     "known": "Why do you want to stop reading this very interesting story before you understand what happens?",
     "target": "Warum willst du aufhören, diese sehr interessante Geschichte zu lesen, bevor du verstehst, was passiert?",
@@ -302,8 +311,8 @@
     "target2_audio_id": "77ae0a40-c171-45c8-8dda-3c6e0d73587c"
    },
    "after": {
-    "known": "Why do you want to stop reading the very interesting story before you understand what happens?",
-    "target": "Warum willst du aufhören, die sehr interessante Geschichte zu lesen, bevor du verstehst, was passiert?"
+    "known": "Why do you want to stop reading the story?",
+    "target": "Warum willst du aufhören, die Geschichte zu lesen?"
    },
    "clips_needed": [
     "target1",
@@ -343,70 +352,13 @@
    "lego_target": "über deinen Freund",
    "role": "use",
    "action": "H",
-   "why": "SEED SENTENCE row of seed 83 (human-authored split-verb seed): dem is in the seed but no LEGO teaches it — an L27 gap at seed 83, not a phrase fix",
+   "why": "SEED SENTENCE of seed 83: dem is in the seed, no LEGO teaches it. Kai 10:14Z says add it as a LEGO here, but seed 83 is the ruled split-teaching seed whose LEGO and explanation are Kai's own wording (separable-verbs.cjs clause 3) - held for Kai",
    "before": {
     "known": "I agree with what you said about your friend",
     "target": "Ich stimme dem zu, was du über deinen Freund gesagt hast",
     "known_audio_id": "585f75cf-aaba-4c59-8f26-0921753a7e0e",
     "target1_audio_id": "cdc946da-e0b7-494f-abb6-f384ab2e9319",
     "target2_audio_id": "60bf2dde-2b41-4a5d-91b7-a540b3f52f27"
-   }
-  },
-  {
-   "id": "S0084L01U03",
-   "phrase_id": "deu_for_eng:S0084L01U03",
-   "lego": "S0084L01",
-   "lego_target": "über meinen Freund",
-   "role": "use",
-   "action": "D",
-   "why": "dem taught at 95; basket U7/5",
-   "before": {
-    "known": "I agree with what you said about my friend",
-    "target": "Ich stimme dem zu, was du über meinen Freund gesagt hast",
-    "known_audio_id": "02059561-a1be-46c0-ae1c-f0a6f03b18cd",
-    "target1_audio_id": "764a453b-32ab-41ca-8713-e8ac2ab12591",
-    "target2_audio_id": "c5f96ffe-0d33-4982-af7c-3364fabf45fc"
-   }
-  },
-  {
-   "id": "S0084L02U08",
-   "phrase_id": "deu_for_eng:S0084L02U08",
-   "lego": "S0084L02",
-   "lego_target": "er gesagt hat",
-   "role": "use",
-   "action": "R",
-   "why": "dem taught at 95; \"stimme dem nicht zu\" cannot lose dem",
-   "before": {
-    "known": "I don't agree with what he said",
-    "target": "Ich stimme dem nicht zu was er gesagt hat",
-    "known_audio_id": "e1a9776a-c843-47b9-8e2c-106d4c69b8cb",
-    "target1_audio_id": "08a57215-2ab1-483c-bcd7-f52e54f6376e",
-    "target2_audio_id": "717bd979-792b-4bcc-98e9-5e5d27e3125e"
-   },
-   "after": {
-    "known": "I don't know what he said",
-    "target": "Ich weiß nicht, was er gesagt hat"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
-   "id": "S0084L02U09",
-   "phrase_id": "deu_for_eng:S0084L02U09",
-   "lego": "S0084L02",
-   "lego_target": "er gesagt hat",
-   "role": "use",
-   "action": "H",
-   "why": "SEED SENTENCE row of seed 84: dem is in the seed but no LEGO teaches it — L27 gap at seed 84",
-   "before": {
-    "known": "I don't agree with what he said about my friend",
-    "target": "Ich stimme dem nicht zu, was er über meinen Freund gesagt hat",
-    "known_audio_id": "27d36cc7-ae16-4ea4-80d9-e3536422fca0",
-    "target1_audio_id": "4476c2b8-3bcf-4d43-8294-a809af7a7c0d",
-    "target2_audio_id": "d88b8230-85e8-4c91-98cd-5ab05a6a873b"
    }
   },
   {
@@ -440,15 +392,24 @@
    "lego": "S0088L01",
    "lego_target": "mit Leuten",
    "role": "use",
-   "action": "D",
-   "why": "reden only at S0088L02, later in this seed; basket U6/5",
+   "action": "R",
+   "why": "reden only at S0088L02, later in this seed",
    "before": {
     "known": "I'm very happy with talking to people",
     "target": "ich bin sehr zufrieden damit, mit Leuten zu reden",
     "known_audio_id": "c4caf327-f8d1-4453-b7a0-c1bd30d110bd",
     "target1_audio_id": "54a1a43a-93a7-4fb0-aa59-3f2db7764afa",
     "target2_audio_id": "f669f82f-5182-48d1-93c5-88e0422c7069"
-   }
+   },
+   "after": {
+    "known": "I'm very happy to speak with people",
+    "target": "Ich bin sehr zufrieden damit, mit Leuten zu sprechen"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0088L01U12",
@@ -641,8 +602,8 @@
     "target2_audio_id": "5817b731-df75-4196-810b-545b710bb4f0"
    },
    "after": {
-    "known": "I was surprised when she said it is time to go",
-    "target": "Ich war überrascht, als sie gesagt hat, es ist Zeit zu gehen"
+    "known": "She said it is time to go",
+    "target": "Sie hat gesagt, es ist Zeit zu gehen"
    },
    "clips_needed": [
     "target1",
@@ -1021,7 +982,7 @@
    "lego_target": "ich dachte",
    "role": "use",
    "action": "D",
-   "why": "würde taught at 201; basket U7/5",
+   "why": "würde taught at 201; basket U7, 14 varied rows (delete, 16k cap)",
    "before": {
     "known": "I thought it would not be so difficult",
     "target": "Ich dachte es würde nicht so schwierig sein",
@@ -1062,7 +1023,7 @@
    "lego_target": "Ideen",
    "role": "use",
    "action": "D",
-   "why": "meinem only at S0131L04, later in this seed; basket U7/5",
+   "why": "meinem only at S0131L04; basket B5/U7, 11 varied rows (delete under Kai 10:20Z, 16k cap)",
    "before": {
     "known": "I have too many ideas in my brain",
     "target": "Ich habe zu viele Ideen in meinem Gehirn",
@@ -1137,8 +1098,8 @@
     "target2_audio_id": "7cb3e3f9-34f9-4147-a6c0-ae9aafe4b058"
    },
    "after": {
-    "known": "It was less exciting than I thought but still interesting",
-    "target": "Es war weniger aufregend, als ich dachte, aber noch interessant"
+    "known": "It was less exciting than I thought",
+    "target": "Es war weniger aufregend, als ich dachte"
    },
    "clips_needed": [
     "target1",
@@ -1162,8 +1123,8 @@
     "target2_audio_id": "5297bd8b-8fd0-4d24-b31f-8ba2a6a6dfd4"
    },
    "after": {
-    "known": "It was less exciting than I thought but it was okay",
-    "target": "Es war weniger aufregend, als ich dachte, aber es war okay"
+    "known": "It was less exciting but okay",
+    "target": "Es war weniger aufregend, aber okay"
    },
    "clips_needed": [
     "target1",
@@ -1212,8 +1173,8 @@
     "target2_audio_id": "e271ddcd-b45b-47ac-b451-b1ff78f5034a"
    },
    "after": {
-    "known": "you get to know people when you speak German",
-    "target": "man lernt Leute kennen, wenn man Deutsch spricht"
+    "known": "you get to know people when you are here",
+    "target": "man lernt Leute kennen, wenn man hier ist"
    },
    "clips_needed": [
     "target1",
@@ -1227,66 +1188,18 @@
    "lego": "S0133L01",
    "lego_target": "kennenlernen",
    "role": "use",
-   "action": "D",
-   "why": "jemanden/zusammen only later in this seed + plain lernt never taught; basket U8/5 counting split rows",
+   "action": "R",
+   "why": "jemanden/zusammen only later in this seed",
    "before": {
     "known": "you get to know someone well when you learn together",
     "target": "man lernt jemanden gut kennen, wenn man zusammen lernt",
     "known_audio_id": "17bdcba1-5e11-43e6-8e16-ab0ab44fcb2a",
     "target1_audio_id": "9638dfc3-ea20-4d35-a588-230bfa987160",
     "target2_audio_id": "262efd5f-e05d-4cf2-b210-55e0d9ff905b"
-   }
-  },
-  {
-   "id": "S0133L01U05",
-   "phrase_id": "deu_for_eng:S0133L01U05",
-   "lego": "S0133L01",
-   "lego_target": "kennenlernen",
-   "role": "use",
-   "action": "D",
-   "why": "zusammen/arbeitet only later in this seed; basket U8/5",
-   "before": {
-    "known": "you get to know something new when you work together",
-    "target": "man lernt etwas Neues kennen, wenn man zusammen arbeitet",
-    "known_audio_id": "e5dd9789-d071-42ec-91e5-51913240f1bc",
-    "target1_audio_id": "6dd993cb-625d-4358-ad3f-5cc8519c2564",
-    "target2_audio_id": "d55086a1-e6d2-4656-a985-3f21b9042d57"
-   }
-  },
-  {
-   "id": "S0134L01U07",
-   "phrase_id": "deu_for_eng:S0134L01U07",
-   "lego": "S0134L01",
-   "lego_target": "es ist kein Problem",
-   "role": "use",
-   "action": "D",
-   "why": "sagte never taught + für taught at 142; basket U7/5",
-   "before": {
-    "known": "She said it is not a problem for her",
-    "target": "Sie sagte es ist kein Problem für sie",
-    "known_audio_id": "6dc194ed-4802-4bbf-9ee1-545d4a0d9ada",
-    "target1_audio_id": "242992ad-607d-4d35-a205-361545be2955",
-    "target2_audio_id": "a24272c5-b42e-48ee-9dc7-f82d98c25d39"
-   }
-  },
-  {
-   "id": "S0134L02U02",
-   "phrase_id": "deu_for_eng:S0134L02U02",
-   "lego": "S0134L02",
-   "lego_target": "mit ihnen",
-   "role": "use",
-   "action": "R",
-   "why": "Aufregendes never taught (aufregend is)",
-   "before": {
-    "known": "When I talked with them yesterday they told me something very exciting and new",
-    "target": "Als ich gestern mit ihnen geredet habe haben sie mir etwas sehr Aufregendes und Neues gesagt",
-    "known_audio_id": "68b7d46e-55c3-419c-a425-ecf0cbfd2cbc",
-    "target1_audio_id": "82c8b64d-e34d-449e-ad53-fa443b26ca82",
-    "target2_audio_id": "9b220be9-bbcb-4561-80df-c50b98149968"
    },
    "after": {
-    "known": "When I talked with them yesterday they told me something new",
-    "target": "Als ich gestern mit ihnen geredet habe, haben sie mir etwas Neues gesagt"
+    "known": "you get to know people better when you speak German",
+    "target": "man lernt Leute besser kennen, wenn man Deutsch spricht"
    },
    "clips_needed": [
     "target1",
@@ -1295,20 +1208,79 @@
    ]
   },
   {
-   "id": "S0136L02U06",
-   "phrase_id": "deu_for_eng:S0136L02U06",
-   "lego": "S0136L02",
-   "lego_target": "Freundin",
+   "id": "S0133L01U05",
+   "phrase_id": "deu_for_eng:S0133L01U05",
+   "lego": "S0133L01",
+   "lego_target": "kennenlernen",
    "role": "use",
-   "action": "D",
-   "why": "lernt never taught; basket U11/5",
+   "action": "R",
+   "why": "zusammen/arbeitet only later in this seed",
    "before": {
-    "known": "My friend is learning German with me",
-    "target": "Meine Freundin lernt Deutsch mit mir",
-    "known_audio_id": "835a5afd-d08c-46c7-b523-fb1f0fcc1184",
-    "target1_audio_id": "8d8f4a42-14f6-4ab3-8f55-ddc4bef0ecbc",
-    "target2_audio_id": "7ae920af-46c4-4711-934f-88e3ef5efca2"
-   }
+    "known": "you get to know something new when you work together",
+    "target": "man lernt etwas Neues kennen, wenn man zusammen arbeitet",
+    "known_audio_id": "e5dd9789-d071-42ec-91e5-51913240f1bc",
+    "target1_audio_id": "6dd993cb-625d-4358-ad3f-5cc8519c2564",
+    "target2_audio_id": "d55086a1-e6d2-4656-a985-3f21b9042d57"
+   },
+   "after": {
+    "known": "you get to know something new when you are with friends",
+    "target": "man lernt etwas Neues kennen, wenn man mit Freunden ist"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "id": "S0134L01U07",
+   "phrase_id": "deu_for_eng:S0134L01U07",
+   "lego": "S0134L01",
+   "lego_target": "es ist kein Problem",
+   "role": "use",
+   "action": "R",
+   "why": "sagte never taught + für taught at 142",
+   "before": {
+    "known": "She said it is not a problem for her",
+    "target": "Sie sagte es ist kein Problem für sie",
+    "known_audio_id": "6dc194ed-4802-4bbf-9ee1-545d4a0d9ada",
+    "target1_audio_id": "242992ad-607d-4d35-a205-361545be2955",
+    "target2_audio_id": "a24272c5-b42e-48ee-9dc7-f82d98c25d39"
+   },
+   "after": {
+    "known": "She has said it is not a problem",
+    "target": "Sie hat gesagt, es ist kein Problem"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
+  },
+  {
+   "id": "S0134L02U02",
+   "phrase_id": "deu_for_eng:S0134L02U02",
+   "lego": "S0134L02",
+   "lego_target": "mit ihnen",
+   "role": "use",
+   "action": "R",
+   "why": "Aufregendes never taught",
+   "before": {
+    "known": "When I talked with them yesterday they told me something very exciting and new",
+    "target": "Als ich gestern mit ihnen geredet habe haben sie mir etwas sehr Aufregendes und Neues gesagt",
+    "known_audio_id": "68b7d46e-55c3-419c-a425-ecf0cbfd2cbc",
+    "target1_audio_id": "82c8b64d-e34d-449e-ad53-fa443b26ca82",
+    "target2_audio_id": "9b220be9-bbcb-4561-80df-c50b98149968"
+   },
+   "after": {
+    "known": "I talked with them yesterday",
+    "target": "Ich habe gestern mit ihnen geredet"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0142L01U08",
@@ -1316,15 +1288,24 @@
    "lego": "S0142L01",
    "lego_target": "nett von dir",
    "role": "use",
-   "action": "D",
-   "why": "für only at S0142L03, later in this seed; basket U6/5",
+   "action": "R",
+   "why": "für only at S0142L03, later in this seed",
    "before": {
     "known": "It is very kind of you to make everything in order for me today",
     "target": "Es ist sehr nett von dir heute alles in Ordnung für mich zu machen",
     "known_audio_id": "360e27b3-3a3b-4922-ab10-7d34309c6ace",
     "target1_audio_id": "18884f5d-2db0-4bb6-bd03-7cf6e8a75a11",
     "target2_audio_id": "bd89da94-1462-4572-91c8-f17a870f7027"
-   }
+   },
+   "after": {
+    "known": "It was very kind of you to say that",
+    "target": "Es war sehr nett von dir, das zu sagen"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0142L02U04",
@@ -1332,15 +1313,24 @@
    "lego": "S0142L02",
    "lego_target": "dankbar",
    "role": "use",
-   "action": "D",
-   "why": "für only at S0142L03, later in this seed; basket U6/5",
+   "action": "R",
+   "why": "für only at S0142L03",
    "before": {
     "known": "I am sorry but I am not grateful for what happened yesterday evening",
     "target": "Es tut mir leid aber ich bin nicht dankbar für was gestern Abend passiert ist",
     "known_audio_id": "3262db25-d119-4224-9d37-688c7cad7159",
     "target1_audio_id": "e77817c1-e756-4c7a-a832-e3301c9719cf",
     "target2_audio_id": "762c7e76-13fd-4ccb-8c83-155d17cafc90"
-   }
+   },
+   "after": {
+    "known": "I am grateful that you are here",
+    "target": "Ich bin dankbar, dass du hier bist"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0142L02U05",
@@ -1383,8 +1373,8 @@
     "target2_audio_id": "9adb1abd-6732-4c86-bcdb-7d6750eb72ec"
    },
    "after": {
-    "known": "My friend and I are very grateful that you wanted to be here so early",
-    "target": "Meine Freundin und ich sind sehr dankbar, dass du so früh hier sein wolltest"
+    "known": "We are very grateful that you wanted to help",
+    "target": "Wir sind sehr dankbar, dass du helfen wolltest"
    },
    "clips_needed": [
     "target1",
@@ -1408,8 +1398,8 @@
     "target2_audio_id": "6d238ff7-a24a-4a64-85e3-d4a24929c395"
    },
    "after": {
-    "known": "I wanted to say that I am grateful that you can help me",
-    "target": "Ich wollte sagen, dass ich dankbar bin, dass du mir helfen kannst"
+    "known": "I am grateful that you can help me",
+    "target": "Ich bin dankbar, dass du mir helfen kannst"
    },
    "clips_needed": [
     "target1",
@@ -1573,7 +1563,7 @@
    "lego_target": "es mir nichts ausmacht",
    "role": "use",
    "action": "D",
-   "why": "Minuten only at S0155L02, later in this seed; basket U8/5",
+   "why": "Minuten only at S0155L02; basket U8+, 12 varied rows (delete, 16k cap)",
    "before": {
     "known": "I don't mind working a few minutes more",
     "target": "es macht mir nichts aus, ein paar Minuten mehr zu arbeiten",
@@ -1589,7 +1579,7 @@
    "lego_target": "am Sonntagmorgen",
    "role": "use",
    "action": "D",
-   "why": "gehe never taught; basket U7/5",
+   "why": "gehe never taught; basket U7, 10 varied rows (delete, 16k cap)",
    "before": {
     "known": "on Sunday morning I go to a restaurant",
     "target": "am Sonntagmorgen gehe ich in ein Restaurant",
@@ -1655,7 +1645,7 @@
    "lego_target": "sage",
    "role": "use",
    "action": "D",
-   "why": "nachdenken never taught; basket U9/5",
+   "why": "nachdenken never taught; basket U9/5 with varied rows (kept as a delete under Kai 10:20Z)",
    "before": {
     "known": "That is a good idea so let me think about it and I will tell you tomorrow morning",
     "target": "Das ist eine gute Idee also lass mich darüber nachdenken und ich sage dir morgen früh",
@@ -1671,7 +1661,7 @@
    "lego_target": "dir stelle",
    "role": "use",
    "action": "R",
-   "why": "Frage taught at 202; Fragen is taught at 190",
+   "why": "Frage taught at 202",
    "before": {
     "known": "I know that the question I am asking you is very important",
     "target": "Ich weiß dass die Frage die ich dir stelle sehr wichtig ist",
@@ -1680,8 +1670,8 @@
     "target2_audio_id": "02f1522f-a462-4aad-ae2e-fe6909b740c7"
    },
    "after": {
-    "known": "I know that the questions I am asking you are very important",
-    "target": "Ich weiß, dass die Fragen, die ich dir stelle, sehr wichtig sind"
+    "known": "The questions I am asking you are important",
+    "target": "Die Fragen, die ich dir stelle, sind wichtig"
    },
    "clips_needed": [
     "target1",
@@ -1705,8 +1695,8 @@
     "target2_audio_id": "8a031b4d-40bb-475a-bcc8-872b37ed8c07"
    },
    "after": {
-    "known": "I hope that the questions I am asking you are not too difficult",
-    "target": "Ich hoffe, dass die Fragen, die ich dir stelle, nicht zu schwierig sind"
+    "known": "The questions I am asking you are not difficult",
+    "target": "Die Fragen, die ich dir stelle, sind nicht schwierig"
    },
    "clips_needed": [
     "target1",
@@ -1730,8 +1720,8 @@
     "target2_audio_id": "0547e6f7-683e-433b-8faf-e398f7f69562"
    },
    "after": {
-    "known": "I am sure that you can understand the questions I am asking you",
-    "target": "Ich bin sicher, dass du die Fragen, die ich dir stelle, verstehen kannst"
+    "known": "Can you understand the questions I am asking you?",
+    "target": "Kannst du die Fragen verstehen, die ich dir stelle?"
    },
    "clips_needed": [
     "target1",
@@ -1981,206 +1971,6 @@
    ]
   },
   {
-   "id": "S0226L01B01",
-   "phrase_id": "deu_for_eng:S0226L01B01",
-   "lego": "S0226L01",
-   "lego_target": "der Mann",
-   "role": "build",
-   "action": "R",
-   "why": "lernt never taught",
-   "before": {
-    "known": "The man is learning German",
-    "target": "Der Mann lernt Deutsch",
-    "known_audio_id": "519b85bf-82d8-4db9-9e62-ac6b96f46df0",
-    "target1_audio_id": "8ee97a03-de80-4f21-ab5c-b08cbcf6175e",
-    "target2_audio_id": "79e083c6-e1f8-4dc7-a207-ad197648069c"
-   },
-   "after": {
-    "known": "The man wants to learn German",
-    "target": "Der Mann will Deutsch lernen"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
-   "id": "S0226L01U01",
-   "phrase_id": "deu_for_eng:S0226L01U01",
-   "lego": "S0226L01",
-   "lego_target": "der Mann",
-   "role": "use",
-   "action": "R",
-   "why": "lernt never taught",
-   "before": {
-    "known": "The man is learning German at home with friends",
-    "target": "Der Mann lernt zu Hause Deutsch mit Freunden",
-    "known_audio_id": "e94cd1e3-4543-45ca-9094-e2eef5f2b39a",
-    "target1_audio_id": "e94becc5-47fd-4158-9d96-b49ffcd315dd",
-    "target2_audio_id": "3011978c-7e1a-4f89-b559-d34d5d82c7da"
-   },
-   "after": {
-    "known": "The man wants to learn German at home with friends",
-    "target": "Der Mann will zu Hause mit Freunden Deutsch lernen"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
-   "id": "S0227L01B01",
-   "phrase_id": "deu_for_eng:S0227L01B01",
-   "lego": "S0227L01",
-   "lego_target": "dieser Mann",
-   "role": "build",
-   "action": "R",
-   "why": "lernt never taught",
-   "before": {
-    "known": "That man is learning German",
-    "target": "Dieser Mann lernt Deutsch",
-    "known_audio_id": "79e2f33b-bc74-4232-a236-a45fb41110b8",
-    "target1_audio_id": "bcd54648-ef80-4ee8-8368-78ad22811ca9",
-    "target2_audio_id": "54a99a2e-65bf-4c13-b0bf-5ae89fd9d2c0"
-   },
-   "after": {
-    "known": "That man wants to learn German",
-    "target": "Dieser Mann will Deutsch lernen"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
-   "id": "S0227L01U01",
-   "phrase_id": "deu_for_eng:S0227L01U01",
-   "lego": "S0227L01",
-   "lego_target": "dieser Mann",
-   "role": "use",
-   "action": "R",
-   "why": "lernt never taught",
-   "before": {
-    "known": "That man is learning German at home with his friends",
-    "target": "Dieser Mann lernt zu Hause Deutsch mit seinen Freunden",
-    "known_audio_id": "59ab7fc4-935c-466c-99cc-c979dd9f32b4",
-    "target1_audio_id": "4bb3fdf6-bb10-4106-94b2-13904c9bda00",
-    "target2_audio_id": "f8e1c7ee-645c-4973-b473-76c0d66a8111"
-   },
-   "after": {
-    "known": "That man wants to learn German at home with his friends",
-    "target": "Dieser Mann will zu Hause mit seinen Freunden Deutsch lernen"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
-   "id": "S0227L01U07",
-   "phrase_id": "deu_for_eng:S0227L01U07",
-   "lego": "S0227L01",
-   "lego_target": "dieser Mann",
-   "role": "use",
-   "action": "R",
-   "why": "aus taught at 304",
-   "before": {
-    "known": "That man was at the restaurant yesterday evening with his friends from the office",
-    "target": "Dieser Mann war gestern Abend im Restaurant mit seinen Freunden aus dem Büro",
-    "known_audio_id": "53fbeeaf-182f-447c-bd70-e56c02f80202",
-    "target1_audio_id": "56da4980-1342-4bd9-9cc8-d8edb610461e",
-    "target2_audio_id": "b4f65db9-a16f-47d5-aa43-e14749ffd2bf"
-   },
-   "after": {
-    "known": "That man was at the restaurant yesterday evening with his friends from work",
-    "target": "Dieser Mann war gestern Abend im Restaurant mit seinen Freunden von der Arbeit"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
-   "id": "S0229L01B01",
-   "phrase_id": "deu_for_eng:S0229L01B01",
-   "lego": "S0229L01",
-   "lego_target": "diese Frau",
-   "role": "build",
-   "action": "R",
-   "why": "lernt never taught",
-   "before": {
-    "known": "That woman is learning German",
-    "target": "Diese Frau lernt Deutsch",
-    "known_audio_id": "f69e059b-8280-4655-84fb-6668e4c398e0",
-    "target1_audio_id": "93ab15dd-dbd5-4616-af1b-6823a48baa2b",
-    "target2_audio_id": "b2ba39dc-6988-4b20-8af0-18b44ac6af66"
-   },
-   "after": {
-    "known": "That woman wants to learn German",
-    "target": "Diese Frau will Deutsch lernen"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
-   "id": "S0229L01U01",
-   "phrase_id": "deu_for_eng:S0229L01U01",
-   "lego": "S0229L01",
-   "lego_target": "diese Frau",
-   "role": "use",
-   "action": "R",
-   "why": "lernt never taught",
-   "before": {
-    "known": "That woman is learning German at home with her friends",
-    "target": "Diese Frau lernt zu Hause Deutsch mit ihren Freunden",
-    "known_audio_id": "2b98a064-85b6-4e85-91b0-46047e86924f",
-    "target1_audio_id": "eaabdb57-27ee-4179-9ac2-8ee58820e2ae",
-    "target2_audio_id": "20ac5f2e-d0c7-4a85-87cb-ee29deaf5ee4"
-   },
-   "after": {
-    "known": "That woman wants to learn German at home with her friends",
-    "target": "Diese Frau will zu Hause mit ihren Freunden Deutsch lernen"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
-   "id": "S0229L01U07",
-   "phrase_id": "deu_for_eng:S0229L01U07",
-   "lego": "S0229L01",
-   "lego_target": "diese Frau",
-   "role": "use",
-   "action": "R",
-   "why": "aus taught at 304",
-   "before": {
-    "known": "That woman was at the restaurant yesterday evening with her friends from the office",
-    "target": "Diese Frau war gestern Abend im Restaurant mit ihren Freunden aus dem Büro",
-    "known_audio_id": "e80ae2b8-da4c-44d5-a229-3b0c8d313ed2",
-    "target1_audio_id": "63a254d7-9f0f-4c47-bec1-105afce5d44a",
-    "target2_audio_id": "1e66f0ce-427e-48ed-880a-5d583115a1a1"
-   },
-   "after": {
-    "known": "That woman was at the restaurant yesterday evening with her friends from work",
-    "target": "Diese Frau war gestern Abend im Restaurant mit ihren Freunden von der Arbeit"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
    "id": "S0233L01U09",
    "phrase_id": "deu_for_eng:S0233L01U09",
    "lego": "S0233L01",
@@ -2262,7 +2052,7 @@
    "lego_target": "etwas anderes",
    "role": "use",
    "action": "D",
-   "why": "nachdenke never taught; basket U10/5",
+   "why": "nachdenke never taught; basket U10/5, varied (delete under Kai 10:20Z)",
    "before": {
     "known": "This is something else that I have been thinking about for a long time now",
     "target": "Das ist etwas anderes über das ich schon lange nachdenke",
@@ -2312,8 +2102,8 @@
     "target2_audio_id": "d4429312-630e-4df4-8deb-a11e77b37fcf"
    },
    "after": {
-    "known": "I need a lot of time before I answer because I want to be sure",
-    "target": "Ich brauche viel Zeit, bevor ich antworte, weil ich sicher sein will"
+    "known": "I want to be sure before I answer",
+    "target": "Ich will sicher sein, bevor ich antworte"
    },
    "clips_needed": [
     "target1",
@@ -2327,15 +2117,24 @@
    "lego": "S0271L02",
    "lego_target": "nächsten Monat",
    "role": "use",
-   "action": "D",
-   "why": "nächstem never taught; basket U7/5",
+   "action": "R",
+   "why": "nächstem never taught",
    "before": {
     "known": "I told my teacher that I want to finish the work before next month if I can do that",
     "target": "Ich habe meinem Lehrer gesagt dass ich die Arbeit vor nächstem Monat fertig machen will wenn ich das machen kann",
     "known_audio_id": "86a832e3-7f19-4dac-be91-1bad7c6c5112",
     "target1_audio_id": "6ad854a2-fa9a-422a-8182-331966a06520",
     "target2_audio_id": "db16f075-b1a7-4a67-8fc4-1e51815e254a"
-   }
+   },
+   "after": {
+    "known": "I want to finish the work next month",
+    "target": "Ich will die Arbeit nächsten Monat fertig machen"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0271L02U11",
@@ -2343,15 +2142,24 @@
    "lego": "S0271L02",
    "lego_target": "nächsten Monat",
    "role": "use",
-   "action": "D",
-   "why": "nächstem never taught; basket U7/5",
+   "action": "R",
+   "why": "nächstem never taught",
    "before": {
     "known": "We are trying to finish this work before next month so we can have some time for ourselves",
     "target": "Wir versuchen diese Arbeit vor nächstem Monat fertig zu machen damit wir etwas Zeit für uns haben",
     "known_audio_id": "cd43deeb-3dff-42ce-a927-2730e900205c",
     "target1_audio_id": "eb93e0a9-cb4a-4e32-8195-db60b049e34c",
     "target2_audio_id": "fa17725c-3f78-4f89-9b65-610318dd8d0d"
-   }
+   },
+   "after": {
+    "known": "We are trying to finish this work next month",
+    "target": "Wir versuchen, diese Arbeit nächsten Monat fertig zu machen"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0280L03U03",
@@ -2360,7 +2168,7 @@
    "lego_target": "die wichtigste",
    "role": "use",
    "action": "D",
-   "why": "nachdenkst never taught; basket U11/5",
+   "why": "nachdenkst never taught; basket U11/5, varied (delete under Kai 10:20Z)",
    "before": {
     "known": "When you think about the things we talked about this is the most important one",
     "target": "Wenn du über die Sachen nachdenkst über die wir geredet haben ist das die wichtigste",
@@ -2401,7 +2209,7 @@
    "lego_target": "zur Party",
    "role": "use",
    "action": "D",
-   "why": "gehe never taught; basket U10/5",
+   "why": "gehe never taught; basket U10/5, varied (delete under Kai 10:20Z)",
    "before": {
     "known": "I finish and go to the party",
     "target": "ich trinke fertig und gehe zur Party",
@@ -2436,47 +2244,6 @@
    ]
   },
   {
-   "id": "S0294L03U09",
-   "phrase_id": "deu_for_eng:S0294L03U09",
-   "lego": "S0294L03",
-   "lego_target": "heute Abend",
-   "role": "use",
-   "action": "D",
-   "why": "aus taught at 304; basket U12/5",
-   "before": {
-    "known": "I do not want to be out too late tonight because I am tired",
-    "target": "Ich will heute Abend nicht zu spät aus sein, weil ich müde bin",
-    "known_audio_id": "76f387e0-49da-4e02-b35a-623f64877613",
-    "target1_audio_id": "25eb60ee-5163-45ad-9246-e9f408a7f292",
-    "target2_audio_id": "d00f3ed6-bb41-4843-bc10-6e5ba197fdfe"
-   }
-  },
-  {
-   "id": "S0297L02B04",
-   "phrase_id": "deu_for_eng:S0297L02B04",
-   "lego": "S0297L02",
-   "lego_target": "viele Leute",
-   "role": "build",
-   "action": "R",
-   "why": "kennen (plain) taught at 472",
-   "before": {
-    "known": "Many people know me",
-    "target": "Viele Leute kennen mich",
-    "known_audio_id": "2989c3a5-4b7c-4231-8e2b-ef79c170ca11",
-    "target1_audio_id": "774208cf-8500-400b-a6ba-891d2d43513f",
-    "target2_audio_id": "6b7deae5-8612-45ac-b131-39a010f3d6ef"
-   },
-   "after": {
-    "known": "Many people speak German",
-    "target": "Viele Leute sprechen Deutsch"
-   },
-   "clips_needed": [
-    "target1",
-    "target2",
-    "known"
-   ]
-  },
-  {
    "id": "S0300L02U10",
    "phrase_id": "deu_for_eng:S0300L02U10",
    "lego": "S0300L02",
@@ -2492,8 +2259,8 @@
     "target2_audio_id": "f218845a-b662-43fc-b581-b67cd39dc2e0"
    },
    "after": {
-    "known": "I don't want to seem nervous when I talk with people",
-    "target": "Ich will nicht nervös wirken, wenn ich mit Leuten spreche"
+    "known": "I don't want to seem nervous",
+    "target": "Ich will nicht nervös wirken"
    },
    "clips_needed": [
     "target1",
@@ -2900,15 +2667,24 @@
    "lego": "S0315L01",
    "lego_target": "sich leisten",
    "role": "use",
-   "action": "D",
-   "why": "Gutes taught at 407; basket U6/5",
+   "action": "R",
+   "why": "Gutes taught at 407",
    "before": {
     "known": "he wants to afford something good",
     "target": "er will sich etwas Gutes leisten",
     "known_audio_id": "d1ed63c6-c492-4ad7-946c-8f13f336120c",
     "target1_audio_id": "e5ca10fd-c118-4607-98d5-f5830fd693b2",
     "target2_audio_id": "f5c7a392-5d7b-436c-8a5a-f81fe7832eff"
-   }
+   },
+   "after": {
+    "known": "he can't afford that today",
+    "target": "er kann sich das heute nicht leisten"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0316L04U03",
@@ -2964,15 +2740,23 @@
    "lego": "S0379L01",
    "lego_target": "Glück",
    "role": "use",
-   "action": "D",
-   "why": "dort never taught; basket U6/5",
+   "action": "T",
+   "why": "dort only from seed 613; there = da is taught (S0157L01)",
    "before": {
     "known": "I thought it was luck that she was there",
     "target": "ich dachte, dass es Glück war, dass sie dort war",
     "known_audio_id": "9a016abf-fa18-4f44-b31b-ffdb93a4e97e",
     "target1_audio_id": "17a01c2a-c22c-4789-b260-6b2f414479f5",
     "target2_audio_id": "e0f07118-e79f-4855-a910-51ee59a09721"
-   }
+   },
+   "after": {
+    "known": "I thought it was luck that she was there",
+    "target": "ich dachte, dass es Glück war, dass sie da war"
+   },
+   "clips_needed": [
+    "target1",
+    "target2"
+   ]
   },
   {
    "id": "S0399L02U02",
@@ -2980,15 +2764,24 @@
    "lego": "S0399L02",
    "lego_target": "verlieren",
    "role": "use",
-   "action": "D",
-   "why": "dürfen never taught; basket U7/5",
+   "action": "R",
+   "why": "dürfen never taught",
    "before": {
     "known": "I think we need to not lose hope",
     "target": "ich denke, dass wir die Hoffnung nicht verlieren dürfen",
     "known_audio_id": "dba08e67-05b7-4521-9910-60e683606a01",
     "target1_audio_id": "8336ca5f-8cd6-4436-9a9f-931a56614bd3",
     "target2_audio_id": "ae2f5cc9-862b-488b-9bd6-465996a9bd1c"
-   }
+   },
+   "after": {
+    "known": "I think she does not want to lose hope",
+    "target": "ich denke, dass sie die Hoffnung nicht verlieren will"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0399L02U04",
@@ -2996,15 +2789,24 @@
    "lego": "S0399L02",
    "lego_target": "verlieren",
    "role": "use",
-   "action": "D",
-   "why": "durften never taught; basket U7/5",
+   "action": "R",
+   "why": "durften never taught",
    "before": {
     "known": "I thought we had to not lose hope",
     "target": "ich dachte, dass wir die Hoffnung nicht verlieren durften",
     "known_audio_id": "b62fc661-48c6-4a09-a4e5-ca63ea5bfbc3",
     "target1_audio_id": "dfe7abb8-0ff7-409e-b7da-52b26ec04ee9",
     "target2_audio_id": "fe893c02-ebb5-41cf-996d-1406bfb4a643"
-   }
+   },
+   "after": {
+    "known": "I knew she did not want to lose hope",
+    "target": "ich wusste, dass sie die Hoffnung nicht verlieren wollte"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0419L01U03",
@@ -3012,15 +2814,24 @@
    "lego": "S0419L01",
    "lego_target": "mögen",
    "role": "use",
-   "action": "D",
-   "why": "würden taught at 557; basket U6/5",
+   "action": "R",
+   "why": "würden taught at 557",
    "before": {
     "known": "I thought the people would like them",
     "target": "ich dachte, dass die Leute sie mögen würden",
     "known_audio_id": "0455960d-4593-429c-9263-31bc49fd124d",
     "target1_audio_id": "63f4249b-0c4b-4971-8c82-5c8c955b5900",
     "target2_audio_id": "1b0e03d6-8c61-415f-88a8-1d81b5c77de0"
-   }
+   },
+   "after": {
+    "known": "I hope the people like them",
+    "target": "ich hoffe, dass die Leute sie mögen"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0419L01U04",
@@ -3078,15 +2889,24 @@
    "lego": "S0424L01",
    "lego_target": "verschwenden",
    "role": "use",
-   "action": "D",
-   "why": "durften never taught; basket U6/5",
+   "action": "R",
+   "why": "durften never taught",
    "before": {
     "known": "I thought we had to not waste time",
     "target": "ich dachte, dass wir keine Zeit verschwenden durften",
     "known_audio_id": "a74239d5-3db0-4add-bbb8-ea298d58e538",
     "target1_audio_id": "cee52be6-b4dc-4a20-803b-8afb47109a40",
     "target2_audio_id": "8e2cda38-c939-42ab-9855-a0c37741c9d8"
-   }
+   },
+   "after": {
+    "known": "I thought we should not waste time",
+    "target": "ich dachte, dass wir keine Zeit verschwenden sollten"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0424L01U04",
@@ -3119,34 +2939,18 @@
    "lego": "S0424L03",
    "lego_target": "die Zeit von allen",
    "role": "use",
-   "action": "D",
-   "why": "mussten taught at 455; basket U6/5",
+   "action": "R",
+   "why": "mussten taught at 455",
    "before": {
     "known": "I thought we did not have to waste the time of everyone",
     "target": "ich dachte, dass wir die Zeit von allen nicht verschwenden mussten",
     "known_audio_id": "0b2e7b82-37eb-4c4c-aef8-9996e36c2f40",
     "target1_audio_id": "f3cf4abf-08bc-408b-afc1-065fd66f4b3c",
     "target2_audio_id": "1b6c8b89-634d-4149-8c5b-01b0a62bde0e"
-   }
-  },
-  {
-   "id": "S0424L03U06",
-   "phrase_id": "deu_for_eng:S0424L03U06",
-   "lego": "S0424L03",
-   "lego_target": "die Zeit von allen",
-   "role": "use",
-   "action": "R",
-   "why": "mussten taught at 455",
-   "before": {
-    "known": "I knew we did not have to waste everyone's time",
-    "target": "ich wusste, dass wir die Zeit von allen nicht verschwenden mussten",
-    "known_audio_id": "29e04667-578d-41be-9b3e-801de6d39ee7",
-    "target1_audio_id": "f5a7f337-ed3f-4d82-8740-402a3e8b2fc1",
-    "target2_audio_id": "a17802b0-acb0-4644-868c-715427e7198d"
    },
    "after": {
-    "known": "I knew we should not waste everyone's time",
-    "target": "ich wusste, dass wir die Zeit von allen nicht verschwenden sollten"
+    "known": "we should not waste everyone's time",
+    "target": "wir sollten die Zeit von allen nicht verschwenden"
    },
    "clips_needed": [
     "target1",
@@ -3155,20 +2959,45 @@
    ]
   },
   {
+   "id": "S0424L03U06",
+   "phrase_id": "deu_for_eng:S0424L03U06",
+   "lego": "S0424L03",
+   "lego_target": "die Zeit von allen",
+   "role": "use",
+   "action": "D",
+   "why": "mussten taught at 455; basket U5/5 after the reword of U03 (delete for the 16k cap)",
+   "before": {
+    "known": "I knew we did not have to waste everyone's time",
+    "target": "ich wusste, dass wir die Zeit von allen nicht verschwenden mussten",
+    "known_audio_id": "29e04667-578d-41be-9b3e-801de6d39ee7",
+    "target1_audio_id": "f5a7f337-ed3f-4d82-8740-402a3e8b2fc1",
+    "target2_audio_id": "a17802b0-acb0-4644-868c-715427e7198d"
+   }
+  },
+  {
    "id": "S0434L02U05",
    "phrase_id": "deu_for_eng:S0434L02U05",
    "lego": "S0434L02",
    "lego_target": "Studenten",
    "role": "use",
-   "action": "D",
-   "why": "dachten taught at 444; basket U6/5",
+   "action": "R",
+   "why": "dachten taught at 444",
    "before": {
     "known": "I think all thought the number of students was important",
     "target": "ich denke, dass alle dachten, dass die Zahl der Studenten wichtig war",
     "known_audio_id": "1f92f4e4-b0e6-4383-af69-4a496b4bf076",
     "target1_audio_id": "a771bd0e-9f1f-4576-9823-c3686b118452",
     "target2_audio_id": "dff7e59f-5ecd-43c1-b78d-641317f9f6fc"
-   }
+   },
+   "after": {
+    "known": "she said the number of students is important",
+    "target": "sie hat gesagt, dass die Zahl der Studenten wichtig ist"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0441L01U05",
@@ -3176,15 +3005,24 @@
    "lego": "S0441L01",
    "lego_target": "Ansatz",
    "role": "use",
-   "action": "D",
-   "why": "dachten taught at 444; basket U6/5",
+   "action": "R",
+   "why": "dachten taught at 444",
    "before": {
     "known": "I think all thought that was an approach",
     "target": "ich denke, dass alle dachten, dass das ein Ansatz war",
     "known_audio_id": "fc97893a-f25c-4443-9320-c18bcd9241d1",
     "target1_audio_id": "1f69d0bc-349c-4c28-b845-10542cb9fba6",
     "target2_audio_id": "e6903771-f428-4105-9139-fe24b8ee1d5c"
-   }
+   },
+   "after": {
+    "known": "I believe that is an approach",
+    "target": "ich glaube, dass das ein Ansatz ist"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0454L03B03",
@@ -3535,15 +3373,24 @@
    "lego": "S0486L02",
    "lego_target": "deine Augen",
    "role": "use",
-   "action": "D",
-   "why": "schauen never taught; basket U7/5",
+   "action": "R",
+   "why": "schauen never taught",
    "before": {
     "known": "I want to look into your eyes",
     "target": "ich will in deine Augen schauen",
     "known_audio_id": "f5756345-8510-4f1c-9f38-ed3fb90b027e",
     "target1_audio_id": "ec554c11-0db0-4ff1-82e7-071175adf6ec",
     "target2_audio_id": "e275e294-bc54-4216-8007-ccb6cf79edc5"
-   }
+   },
+   "after": {
+    "known": "I like your eyes",
+    "target": "ich mag deine Augen"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0496L01U03",
@@ -3552,7 +3399,7 @@
    "lego_target": "vorhaben",
    "role": "use",
    "action": "D",
-   "why": "wirklich only at S0496L03, later in this seed; basket U8/5 (vorhaben forms are ruled)",
+   "why": "wirklich only at S0496L03; basket 12 varied rows (delete, 16k cap)",
    "before": {
     "known": "I'm really not planning to lose today",
     "target": "ich habe heute wirklich nicht vor zu verlieren",
@@ -3567,15 +3414,24 @@
    "lego": "S0500L01",
    "lego_target": "zwischen",
    "role": "use",
-   "action": "D",
-   "why": "euch taught at 656; basket U7/5",
+   "action": "R",
+   "why": "euch taught at 656",
    "before": {
     "known": "I want to stand between you",
     "target": "ich will zwischen euch stehen",
     "known_audio_id": "e81dfca9-541f-419d-86e9-a9321828ad10",
     "target1_audio_id": "5ee6094f-3a77-430f-a51b-f35698a17951",
     "target2_audio_id": "bc3ec2af-f881-4a9d-9187-da3369124758"
-   }
+   },
+   "after": {
+    "known": "there is nothing between them",
+    "target": "da ist nichts zwischen ihnen"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0522L05B02",
@@ -3624,15 +3480,24 @@
    "lego": "S0527L03",
    "lego_target": "lustige",
    "role": "build",
-   "action": "D",
-   "why": "lustig never taught (the LEGO is lustige); row does not carry its LEGO, so the floor count is unchanged",
+   "action": "R",
+   "why": "lustig never taught (the LEGO is lustige)",
    "before": {
     "known": "she is funny",
     "target": "sie ist lustig",
     "known_audio_id": "4d78e229-7a3f-4f61-885f-e01426a9732f",
     "target1_audio_id": "e8c83cfb-054f-49b9-9f8c-fe254ba5f2f1",
     "target2_audio_id": "411ac443-6885-4ba9-bb8f-4213c31a181f"
-   }
+   },
+   "after": {
+    "known": "the funny story",
+    "target": "die lustige Geschichte"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0529L03U02",
@@ -3640,15 +3505,24 @@
    "lego": "S0529L03",
    "lego_target": "ihr",
    "role": "use",
-   "action": "D",
-   "why": "wollt taught at 658; basket U7/5",
+   "action": "R",
+   "why": "wollt taught at 658",
    "before": {
     "known": "you all want that",
     "target": "ihr alle wollt das",
     "known_audio_id": "8f20e8da-c735-4ab1-92a0-c082601682b8",
     "target1_audio_id": "65c026a4-b3d8-447c-bab0-25f22968dd52",
     "target2_audio_id": "b637aea3-0446-4324-aa1d-f021d306fad0"
-   }
+   },
+   "after": {
+    "known": "you all try it now",
+    "target": "ihr alle versucht es jetzt"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0529L03U03",
@@ -3681,15 +3555,24 @@
    "lego": "S0529L03",
    "lego_target": "ihr",
    "role": "use",
-   "action": "D",
-   "why": "findet never taught; basket U7/5",
+   "action": "R",
+   "why": "findet never taught",
    "before": {
     "known": "you all find it",
     "target": "ihr alle findet das",
     "known_audio_id": "23de8606-3ae6-4eab-b0b6-1561d75a35bd",
     "target1_audio_id": "ec2982ae-eb55-4d48-8599-8a65d756d53e",
     "target2_audio_id": "f3ad9860-d9c9-4c5e-a6b1-0d5421302604"
-   }
+   },
+   "after": {
+    "known": "you all do it here",
+    "target": "ihr macht das alle hier"
+   },
+   "clips_needed": [
+    "target1",
+    "target2",
+    "known"
+   ]
   },
   {
    "id": "S0529L03U06",
@@ -3747,55 +3630,24 @@
    "lego": "S0575L01",
    "lego_target": "beunruhigend",
    "role": "use",
-   "action": "D",
-   "why": "findet never taught; basket U7/5",
+   "action": "R",
+   "why": "findet never taught",
    "before": {
     "known": "she also finds it upsetting",
     "target": "sie findet es auch beunruhigend",
     "known_audio_id": "74c3e0af-e988-454a-9166-8a63edb0e63f",
     "target1_audio_id": "c9bdfd1f-4baa-47f6-898c-bb3a777522ff",
     "target2_audio_id": "e26595f8-4a60-4734-87d7-51e4e2dfdf3b"
-   }
-  },
-  {
-   "id": "S0622L01B02",
-   "phrase_id": "deu_for_eng:S0622L01B02",
-   "lego": "S0622L01",
-   "lego_target": "wusste",
-   "role": "build",
-   "action": "T",
-   "why": "dort never taught; da is",
-   "before": {
-    "known": "I also knew she was there",
-    "target": "ich wusste auch, dass sie dort war",
-    "known_audio_id": "c9d1df53-11dd-4e27-bddf-0820c5161d7f",
-    "target1_audio_id": "54a6ba92-e6ef-4ed9-b081-ba9347b865ea",
-    "target2_audio_id": "eb88ae4b-560a-4499-9f2b-55eaf12297b8"
    },
    "after": {
-    "known": "I also knew she was there",
-    "target": "ich wusste auch, dass sie da war"
+    "known": "it is also upsetting",
+    "target": "es ist auch beunruhigend"
    },
    "clips_needed": [
     "target1",
-    "target2"
+    "target2",
+    "known"
    ]
-  },
-  {
-   "id": "S0622L01U03",
-   "phrase_id": "deu_for_eng:S0622L01U03",
-   "lego": "S0622L01",
-   "lego_target": "wusste",
-   "role": "use",
-   "action": "D",
-   "why": "dort never taught; basket U10/5",
-   "before": {
-    "known": "I knew she was there",
-    "target": "ich wusste, dass sie dort war",
-    "known_audio_id": "e5785b39-7c52-4f4d-91ba-336aaaff3dec",
-    "target1_audio_id": "1cdc807f-3760-44ea-9c31-839abcc5f6e7",
-    "target2_audio_id": "381d153f-aea7-48a6-a9e6-fc89103698da"
-   }
   },
   {
    "id": "S0629L01U08",
@@ -3821,103 +3673,111 @@
     "target2",
     "known"
    ]
-  },
+  }
+ ],
+ "new_legos": [
   {
-   "id": "S0648L01B03",
-   "phrase_id": "deu_for_eng:S0648L01B03",
-   "lego": "S0648L01",
-   "lego_target": "gesagt",
-   "role": "build",
-   "action": "T",
-   "why": "dort never taught; da is",
-   "before": {
-    "known": "I also said she was there",
-    "target": "ich habe auch gesagt, sie war dort",
-    "known_audio_id": "2f479d16-2124-4547-bc08-ca5da1d7eebc",
-    "target1_audio_id": "cb6df212-1a0e-4241-8a58-fa000a8ba7a3",
-    "target2_audio_id": "b98f2962-3e45-4eb7-9903-1feebfa7ced2"
-   },
-   "after": {
-    "known": "I also said she was there",
-    "target": "ich habe auch gesagt, sie war da"
-   },
+   "lego_id": "S0613L03",
+   "seed": 613,
+   "known": "there",
+   "target": "dort",
+   "intro": "The German for: 'there', as in — 'we would have bought a house there', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
    "clips_needed": [
-    "target1",
-    "target2"
-   ]
-  },
-  {
-   "id": "S0648L01U07",
-   "phrase_id": "deu_for_eng:S0648L01U07",
-   "lego": "S0648L01",
-   "lego_target": "gesagt",
-   "role": "use",
-   "action": "D",
-   "why": "dort never taught; basket U11/5",
-   "before": {
-    "known": "she said she was there",
-    "target": "sie hat gesagt, sie war dort",
-    "known_audio_id": "d55bfc36-1e51-46b6-af36-1b0aac9b5f30",
-    "target1_audio_id": "7bb83dc4-7e1f-4163-bd84-f0677db1584b",
-    "target2_audio_id": "c6dba5d0-3d1a-42f7-a2f0-442774336005"
-   }
-  },
-  {
-   "id": "S0657L01B03",
-   "phrase_id": "deu_for_eng:S0657L01B03",
-   "lego": "S0657L01",
-   "lego_target": "ihr",
-   "role": "build",
-   "action": "R",
-   "why": "fühlt never taught",
-   "before": {
-    "known": "I also asked if you all feel it",
-    "target": "ich habe auch gefragt, ob ihr das fühlt",
-    "known_audio_id": "dabb5d49-b787-4381-8f75-844f27050e04",
-    "target1_audio_id": "b1d41b96-eb7e-4a12-90bb-ed2ce51f9caa",
-    "target2_audio_id": "9ba30adc-f2ed-460d-afb3-8281c1bed6c8"
-   },
-   "after": {
-    "known": "I also asked if you all try it",
-    "target": "ich habe auch gefragt, ob ihr das versucht"
-   },
-   "clips_needed": [
+    "known",
     "target1",
     "target2",
-    "known"
+    "presentation"
+   ],
+   "rows": [
+    {
+     "id": "deu_for_eng:S0613L03B01",
+     "role": "build",
+     "known": "I was there",
+     "target": "ich war dort",
+     "clips_needed": [
+      "known",
+      "target1",
+      "target2"
+     ]
+    },
+    {
+     "id": "deu_for_eng:S0613L03B02",
+     "role": "build",
+     "known": "she was there yesterday",
+     "target": "sie war gestern dort",
+     "clips_needed": [
+      "known",
+      "target1",
+      "target2"
+     ]
+    },
+    {
+     "id": "deu_for_eng:S0613L03B03",
+     "role": "build",
+     "known": "we want to be there",
+     "target": "wir wollen dort sein",
+     "clips_needed": [
+      "known",
+      "target1",
+      "target2"
+     ]
+    },
+    {
+     "id": "deu_for_eng:S0613L03U01",
+     "role": "use",
+     "known": "I would like to work there",
+     "target": "ich möchte dort arbeiten",
+     "clips_needed": [
+      "known",
+      "target1",
+      "target2"
+     ]
+    },
+    {
+     "id": "deu_for_eng:S0613L03U02",
+     "role": "use",
+     "known": "I think she is there now",
+     "target": "ich denke, dass sie jetzt dort ist",
+     "clips_needed": [
+      "known",
+      "target1",
+      "target2"
+     ]
+    },
+    {
+     "id": "deu_for_eng:S0613L03U03",
+     "role": "use",
+     "known": "can we meet there tomorrow?",
+     "target": "können wir uns morgen dort treffen?",
+     "clips_needed": [
+      "known",
+      "target1",
+      "target2"
+     ]
+    },
+    {
+     "id": "deu_for_eng:S0613L03U04",
+     "role": "use",
+     "known": "my friends were there at six o'clock",
+     "target": "meine Freunde waren um sechs dort",
+     "clips_needed": [
+      "known",
+      "target1",
+      "target2"
+     ]
+    },
+    {
+     "id": "deu_for_eng:S0613L03U05",
+     "role": "use",
+     "known": "we probably would have bought a house there",
+     "target": "wir hätten wahrscheinlich dort ein Haus gekauft",
+     "clips_needed": [
+      "known",
+      "target1",
+      "target2"
+     ]
+    }
    ]
-  },
-  {
-   "id": "S0657L01U01",
-   "phrase_id": "deu_for_eng:S0657L01U01",
-   "lego": "S0657L01",
-   "lego_target": "ihr",
-   "role": "use",
-   "action": "H",
-   "why": "SEED SENTENCE row of seed 657: fühlt is in the seed but no LEGO teaches it — L27 gap at seed 657",
-   "before": {
-    "known": "how do you all feel?",
-    "target": "wie fühlt ihr euch alle?",
-    "known_audio_id": "f863f61d-dd28-47d7-9f88-52aebee08c29",
-    "target1_audio_id": "0c57f5d3-9c17-4e02-ad0e-15e61e7db573",
-    "target2_audio_id": "24d8b2cf-43e0-41de-9f11-74e77dc610cf"
-   }
-  },
-  {
-   "id": "S0657L02U01",
-   "phrase_id": "deu_for_eng:S0657L02U01",
-   "lego": "S0657L02",
-   "lego_target": "alle",
-   "role": "use",
-   "action": "H",
-   "why": "SEED SENTENCE row of seed 657 (second copy): same L27 gap",
-   "before": {
-    "known": "how do you all feel?",
-    "target": "wie fühlt ihr euch alle?",
-    "known_audio_id": "f863f61d-dd28-47d7-9f88-52aebee08c29",
-    "target1_audio_id": "0c57f5d3-9c17-4e02-ad0e-15e61e7db573",
-    "target2_audio_id": "24d8b2cf-43e0-41de-9f11-74e77dc610cf"
-   }
   }
  ]
 }

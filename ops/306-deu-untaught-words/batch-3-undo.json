@@ -1,0 +1,70 @@
+[
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0613L03B01",
+  "expect": {
+   "known_text": "I was there",
+   "target_text": "ich war dort"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0613L03B02",
+  "expect": {
+   "known_text": "she was there yesterday",
+   "target_text": "sie war gestern dort"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0613L03B03",
+  "expect": {
+   "known_text": "we want to be there",
+   "target_text": "wir wollen dort sein"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0613L03U01",
+  "expect": {
+   "known_text": "I would like to work there",
+   "target_text": "ich möchte dort arbeiten"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0613L03U02",
+  "expect": {
+   "known_text": "I think she is there now",
+   "target_text": "ich denke, dass sie jetzt dort ist"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0613L03U03",
+  "expect": {
+   "known_text": "can we meet there tomorrow?",
+   "target_text": "können wir uns morgen dort treffen?"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0613L03U04",
+  "expect": {
+   "known_text": "my friends were there at six o'clock",
+   "target_text": "meine Freunde waren um sechs dort"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0613L03U05",
+  "expect": {
+   "known_text": "we probably would have bought a house there",
+   "target_text": "wir hätten wahrscheinlich dort ein Haus gekauft"
+  }
+ },
+ {
+  "op": "lego.delete",
+  "lego_id": "S0613L03"
+ }
+]

@@ -143,8 +143,15 @@
   }
  },
  {
-  "op": "phrase.delete",
+  "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0060L01U07",
+  "set": {
+   "known_text": "I'm not ready to write yet",
+   "target_text": "Ich bin noch nicht bereit zu schreiben",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
   "expect": {
    "known_text": "I'd like to write the interesting story but I do not know the words yet",
    "target_text": "Ich möchte die interessante Geschichte schreiben aber ich kenne die Wörter noch nicht"
@@ -169,8 +176,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0067L01U07",
   "set": {
-   "known_text": "Why do you want to stop reading the very interesting story before you understand what happens?",
-   "target_text": "Warum willst du aufhören, die sehr interessante Geschichte zu lesen, bevor du verstehst, was passiert?",
+   "known_text": "Why do you want to stop reading the story?",
+   "target_text": "Warum willst du aufhören, die Geschichte zu lesen?",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -196,29 +203,6 @@
   }
  },
  {
-  "op": "phrase.delete",
-  "phrase_id": "deu_for_eng:S0084L01U03",
-  "expect": {
-   "known_text": "I agree with what you said about my friend",
-   "target_text": "Ich stimme dem zu, was du über meinen Freund gesagt hast"
-  }
- },
- {
-  "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0084L02U08",
-  "set": {
-   "known_text": "I don't know what he said",
-   "target_text": "Ich weiß nicht, was er gesagt hat",
-   "target1_audio_id": null,
-   "target2_audio_id": null,
-   "known_audio_id": null
-  },
-  "expect": {
-   "known_text": "I don't agree with what he said",
-   "target_text": "Ich stimme dem nicht zu was er gesagt hat"
-  }
- },
- {
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0087L01U12",
   "set": {
@@ -234,8 +218,15 @@
   }
  },
  {
-  "op": "phrase.delete",
+  "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0088L01U11",
+  "set": {
+   "known_text": "I'm very happy to speak with people",
+   "target_text": "Ich bin sehr zufrieden damit, mit Leuten zu sprechen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
   "expect": {
    "known_text": "I'm very happy with talking to people",
    "target_text": "ich bin sehr zufrieden damit, mit Leuten zu reden"
@@ -350,8 +341,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0093L01U04",
   "set": {
-   "known_text": "I was surprised when she said it is time to go",
-   "target_text": "Ich war überrascht, als sie gesagt hat, es ist Zeit zu gehen",
+   "known_text": "She said it is time to go",
+   "target_text": "Sie hat gesagt, es ist Zeit zu gehen",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -634,8 +625,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0132L02U04",
   "set": {
-   "known_text": "It was less exciting than I thought but still interesting",
-   "target_text": "Es war weniger aufregend, als ich dachte, aber noch interessant",
+   "known_text": "It was less exciting than I thought",
+   "target_text": "Es war weniger aufregend, als ich dachte",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -649,8 +640,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0132L02U08",
   "set": {
-   "known_text": "It was less exciting than I thought but it was okay",
-   "target_text": "Es war weniger aufregend, als ich dachte, aber es war okay",
+   "known_text": "It was less exciting but okay",
+   "target_text": "Es war weniger aufregend, aber okay",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -679,8 +670,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0133L01U01",
   "set": {
-   "known_text": "you get to know people when you speak German",
-   "target_text": "man lernt Leute kennen, wenn man Deutsch spricht",
+   "known_text": "you get to know people when you are here",
+   "target_text": "man lernt Leute kennen, wenn man hier ist",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -691,24 +682,45 @@
   }
  },
  {
-  "op": "phrase.delete",
+  "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0133L01U03",
+  "set": {
+   "known_text": "you get to know people better when you speak German",
+   "target_text": "man lernt Leute besser kennen, wenn man Deutsch spricht",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
   "expect": {
    "known_text": "you get to know someone well when you learn together",
    "target_text": "man lernt jemanden gut kennen, wenn man zusammen lernt"
   }
  },
  {
-  "op": "phrase.delete",
+  "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0133L01U05",
+  "set": {
+   "known_text": "you get to know something new when you are with friends",
+   "target_text": "man lernt etwas Neues kennen, wenn man mit Freunden ist",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
   "expect": {
    "known_text": "you get to know something new when you work together",
    "target_text": "man lernt etwas Neues kennen, wenn man zusammen arbeitet"
   }
  },
  {
-  "op": "phrase.delete",
+  "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0134L01U07",
+  "set": {
+   "known_text": "She has said it is not a problem",
+   "target_text": "Sie hat gesagt, es ist kein Problem",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
   "expect": {
    "known_text": "She said it is not a problem for her",
    "target_text": "Sie sagte es ist kein Problem für sie"
@@ -718,8 +730,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0134L02U02",
   "set": {
-   "known_text": "When I talked with them yesterday they told me something new",
-   "target_text": "Als ich gestern mit ihnen geredet habe, haben sie mir etwas Neues gesagt",
+   "known_text": "I talked with them yesterday",
+   "target_text": "Ich habe gestern mit ihnen geredet",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -730,24 +742,30 @@
   }
  },
  {
-  "op": "phrase.delete",
-  "phrase_id": "deu_for_eng:S0136L02U06",
-  "expect": {
-   "known_text": "My friend is learning German with me",
-   "target_text": "Meine Freundin lernt Deutsch mit mir"
-  }
- },
- {
-  "op": "phrase.delete",
+  "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0142L01U08",
+  "set": {
+   "known_text": "It was very kind of you to say that",
+   "target_text": "Es war sehr nett von dir, das zu sagen",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
   "expect": {
    "known_text": "It is very kind of you to make everything in order for me today",
    "target_text": "Es ist sehr nett von dir heute alles in Ordnung für mich zu machen"
   }
  },
  {
-  "op": "phrase.delete",
+  "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0142L02U04",
+  "set": {
+   "known_text": "I am grateful that you are here",
+   "target_text": "Ich bin dankbar, dass du hier bist",
+   "target1_audio_id": null,
+   "target2_audio_id": null,
+   "known_audio_id": null
+  },
   "expect": {
    "known_text": "I am sorry but I am not grateful for what happened yesterday evening",
    "target_text": "Es tut mir leid aber ich bin nicht dankbar für was gestern Abend passiert ist"
@@ -772,8 +790,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0142L02U06",
   "set": {
-   "known_text": "My friend and I are very grateful that you wanted to be here so early",
-   "target_text": "Meine Freundin und ich sind sehr dankbar, dass du so früh hier sein wolltest",
+   "known_text": "We are very grateful that you wanted to help",
+   "target_text": "Wir sind sehr dankbar, dass du helfen wolltest",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -787,8 +805,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0142L02U07",
   "set": {
-   "known_text": "I wanted to say that I am grateful that you can help me",
-   "target_text": "Ich wollte sagen, dass ich dankbar bin, dass du mir helfen kannst",
+   "known_text": "I am grateful that you can help me",
+   "target_text": "Ich bin dankbar, dass du mir helfen kannst",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -945,8 +963,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0190L03U01",
   "set": {
-   "known_text": "I know that the questions I am asking you are very important",
-   "target_text": "Ich weiß, dass die Fragen, die ich dir stelle, sehr wichtig sind",
+   "known_text": "The questions I am asking you are important",
+   "target_text": "Die Fragen, die ich dir stelle, sind wichtig",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -960,8 +978,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0190L03U02",
   "set": {
-   "known_text": "I hope that the questions I am asking you are not too difficult",
-   "target_text": "Ich hoffe, dass die Fragen, die ich dir stelle, nicht zu schwierig sind",
+   "known_text": "The questions I am asking you are not difficult",
+   "target_text": "Die Fragen, die ich dir stelle, sind nicht schwierig",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -975,8 +993,8 @@
   "op": "phrase.update",
   "phrase_id": "deu_for_eng:S0190L03U03",
   "set": {
-   "known_text": "I am sure that you can understand the questions I am asking you",
-   "target_text": "Ich bin sicher, dass du die Fragen, die ich dir stelle, verstehen kannst",
+   "known_text": "Can you understand the questions I am asking you?",
+   "target_text": "Kannst du die Fragen verstehen, die ich dir stelle?",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
@@ -1123,122 +1141,146 @@
  },
  {
   "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0226L01B01",
+  "phrase_id": "deu_for_eng:S0233L01U09",
   "set": {
-   "known_text": "The man wants to learn German",
-   "target_text": "Der Mann will Deutsch lernen",
+   "known_text": "I saw a young woman today who speaks German",
+   "target_text": "Ich habe heute eine junge Frau gesehen, die Deutsch spricht",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
   },
   "expect": {
-   "known_text": "The man is learning German",
-   "target_text": "Der Mann lernt Deutsch"
+   "known_text": "I met a young woman today who is learning German",
+   "target_text": "Ich habe heute eine junge Frau getroffen die Deutsch lernt"
   }
  },
  {
   "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0226L01U01",
+  "phrase_id": "deu_for_eng:S0233L02U07",
   "set": {
-   "known_text": "The man wants to learn German at home with friends",
-   "target_text": "Der Mann will zu Hause mit Freunden Deutsch lernen",
+   "known_text": "I know a woman, and she knows my friend",
+   "target_text": "Ich kenne eine Frau, und die kennt meinen Freund",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
   },
   "expect": {
-   "known_text": "The man is learning German at home with friends",
-   "target_text": "Der Mann lernt zu Hause Deutsch mit Freunden"
+   "known_text": "I know a woman, and she knows my sister",
+   "target_text": "Ich kenne eine Frau, und die kennt meine Schwester"
   }
  },
  {
   "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0227L01B01",
+  "phrase_id": "deu_for_eng:S0237L01B02",
   "set": {
-   "known_text": "That man wants to learn German",
-   "target_text": "Dieser Mann will Deutsch lernen",
+   "known_text": "He wanted me to speak with you",
+   "target_text": "Er wollte, dass ich mit dir spreche",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
   },
   "expect": {
-   "known_text": "That man is learning German",
-   "target_text": "Dieser Mann lernt Deutsch"
+   "known_text": "He wanted me to wait for him",
+   "target_text": "Er wollte, dass ich auf ihn warte"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0250L02U06",
+  "expect": {
+   "known_text": "This is something else that I have been thinking about for a long time now",
+   "target_text": "Das ist etwas anderes über das ich schon lange nachdenke"
   }
  },
  {
   "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0227L01U01",
+  "phrase_id": "deu_for_eng:S0250L03B02",
   "set": {
-   "known_text": "That man wants to learn German at home with his friends",
-   "target_text": "Dieser Mann will zu Hause mit seinen Freunden Deutsch lernen",
+   "known_text": "I need time before I answer",
+   "target_text": "Ich brauche Zeit, bevor ich antworte",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
   },
   "expect": {
-   "known_text": "That man is learning German at home with his friends",
-   "target_text": "Dieser Mann lernt zu Hause Deutsch mit seinen Freunden"
+   "known_text": "I need to think before I answer",
+   "target_text": "Ich muss nachdenken bevor ich antworte"
   }
  },
  {
   "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0227L01U07",
+  "phrase_id": "deu_for_eng:S0250L03U06",
   "set": {
-   "known_text": "That man was at the restaurant yesterday evening with his friends from work",
-   "target_text": "Dieser Mann war gestern Abend im Restaurant mit seinen Freunden von der Arbeit",
+   "known_text": "I want to be sure before I answer",
+   "target_text": "Ich will sicher sein, bevor ich antworte",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
   },
   "expect": {
-   "known_text": "That man was at the restaurant yesterday evening with his friends from the office",
-   "target_text": "Dieser Mann war gestern Abend im Restaurant mit seinen Freunden aus dem Büro"
+   "known_text": "I need to think for a long time before I answer because I want to be sure",
+   "target_text": "Ich muss lange nachdenken bevor ich antworte weil ich sicher sein will"
   }
  },
  {
   "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0229L01B01",
+  "phrase_id": "deu_for_eng:S0271L02U05",
   "set": {
-   "known_text": "That woman wants to learn German",
-   "target_text": "Diese Frau will Deutsch lernen",
+   "known_text": "I want to finish the work next month",
+   "target_text": "Ich will die Arbeit nächsten Monat fertig machen",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
   },
   "expect": {
-   "known_text": "That woman is learning German",
-   "target_text": "Diese Frau lernt Deutsch"
+   "known_text": "I told my teacher that I want to finish the work before next month if I can do that",
+   "target_text": "Ich habe meinem Lehrer gesagt dass ich die Arbeit vor nächstem Monat fertig machen will wenn ich das machen kann"
   }
  },
  {
   "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0229L01U01",
+  "phrase_id": "deu_for_eng:S0271L02U11",
   "set": {
-   "known_text": "That woman wants to learn German at home with her friends",
-   "target_text": "Diese Frau will zu Hause mit ihren Freunden Deutsch lernen",
+   "known_text": "We are trying to finish this work next month",
+   "target_text": "Wir versuchen, diese Arbeit nächsten Monat fertig zu machen",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
   },
   "expect": {
-   "known_text": "That woman is learning German at home with her friends",
-   "target_text": "Diese Frau lernt zu Hause Deutsch mit ihren Freunden"
+   "known_text": "We are trying to finish this work before next month so we can have some time for ourselves",
+   "target_text": "Wir versuchen diese Arbeit vor nächstem Monat fertig zu machen damit wir etwas Zeit für uns haben"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0280L03U03",
+  "expect": {
+   "known_text": "When you think about the things we talked about this is the most important one",
+   "target_text": "Wenn du über die Sachen nachdenkst über die wir geredet haben ist das die wichtigste"
   }
  },
  {
   "op": "phrase.update",
-  "phrase_id": "deu_for_eng:S0229L01U07",
+  "phrase_id": "deu_for_eng:S0283L02U11",
   "set": {
-   "known_text": "That woman was at the restaurant yesterday evening with her friends from work",
-   "target_text": "Diese Frau war gestern Abend im Restaurant mit ihren Freunden von der Arbeit",
+   "known_text": "I think her friends speak German very well",
+   "target_text": "Ich denke, ihre Freunde sprechen sehr gut Deutsch",
    "target1_audio_id": null,
    "target2_audio_id": null,
    "known_audio_id": null
   },
   "expect": {
-   "known_text": "That woman was at the restaurant yesterday evening with her friends from the office",
-   "target_text": "Diese Frau war gestern Abend im Restaurant mit ihren Freunden aus dem Büro"
+   "known_text": "I think his friends speak German very well",
+   "target_text": "Ich denke seine Freunde sprechen sehr gut Deutsch"
+  }
+ },
+ {
+  "op": "phrase.delete",
+  "phrase_id": "deu_for_eng:S0292L02U09",
+  "expect": {
+   "known_text": "I finish and go to the party",
+   "target_text": "ich trinke fertig und gehe zur Party"
   }
  }
 ]

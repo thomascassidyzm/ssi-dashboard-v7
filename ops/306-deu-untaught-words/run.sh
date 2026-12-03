@@ -1,6 +1,6 @@
 #!/bin/bash
 # cs #306·AO: the live half, run as systemd unit cs-long-306-deu-untaught. Waits (bounded 4 h) for a writer slot, then
-# text apply (signed) → audio dry → audio (cap 16k chars) + links → readback → live re-scan into the evidence folder → wake.
+# text apply (signed) → audio (cap 16k chars) + links → readback → live re-scan into the evidence folder → wake.
 cd "$(dirname "$0")"; R=$(cd ../.. && pwd); E=$HOME/ssi-evidence/ssi-dashboard-v7/ops/306-deu-untaught-words
 M=""
 for i in $(seq 1 480); do ./writer-check.sh && break; sleep 30; done
@@ -9,7 +9,6 @@ if [ -z "$M" ]; then
   node apply.cjs precheck && node apply.cjs text || M="TEXT APPLY FAILED - see batch-*-apply-result.json"
 fi
 if [ -z "$M" ]; then
-  node apply.cjs audio --dry > audio-dry.log 2>&1
   ./writer-check.sh || sleep 120
   node apply.cjs audio > audio.log 2>&1
   node apply.cjs readback > readback.log 2>&1

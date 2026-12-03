@@ -21,14 +21,20 @@ const SEP = [
   { verb: 'zurückkommen', from: 92, pieces: ['zurückgekommen'] },
 ]
 const word = (w) => w.split('@')[0]
+// K29 (all languages, Aran/Tom 13 Oct) + Kai 3 Dec 10:14Z: a word in an EARLIER seed sentence counts as taught. Pass the live
+// route snapshot as a 3rd argument to apply it (the scanner itself only credits LEGO text).
+const snapF = process.argv[3] && !process.argv[3].startsWith('--') ? process.argv[3] : null
+const seedWords = []
+if (snapF) for (const s of JSON.parse(fs.readFileSync(snapF, 'utf8')).seeds) seedWords.push([s.seed_number, new Set(String(s.target_text || '').toLowerCase().replace(/[.,!?;:"„“]/g, ' ').split(/\s+/).filter(Boolean))])
+const inEarlierSeed = (w, n) => seedWords.some(([sn, set]) => sn < n && set.has(w))
 const out = { excluded: [], real: [] }
 for (const h of H.hits.untaught_target) {
   const ws = h.words.map(word)
   const covered = (w) => SEP.some((v) => h.seed >= v.from && v.pieces.includes(w) && (!v.needs || v.needs.test(h.target)))
-  const left = ws.filter((w) => !covered(w))
+  const left = ws.filter((w) => !covered(w) && !inEarlierSeed(w, h.seed))
   // a kennenlernen row may also carry a plain "lernt" (… wenn man zusammen lernt): count "lernt" twice only if it appears twice
   const plainLernt = (h.target.match(/\blernt\b/gi) || []).length > (h.target.match(/\blern\w*\b[^,]*\bkennen\b/gi) || []).length
-  if (plainLernt && !left.includes('lernt')) left.push('lernt')
+  if (plainLernt && !left.includes('lernt') && !inEarlierSeed('lernt', h.seed)) left.push('lernt')
   const rec = { ...h, left }
   if (left.length) out.real.push(rec); else out.excluded.push(rec)
 }

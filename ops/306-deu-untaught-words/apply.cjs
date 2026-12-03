@@ -22,7 +22,7 @@ const AGENT = 'kai-306-deu-untaught'
 const POPTY = 'http://localhost:3470'
 const PURPOSE = 'cs #306 deu_for_eng card 3 untaught-word rewords (Kai YES 3 Dec 10:08Z, d/4555de7f)'
 const APPROVAL = 'kai:2026-12-03:Kai YES 3 Dec 10:08Z card 3 (d/4555de7f) - re-record reworded deu_for_eng rows in the course voice (cs #306)'
-const VOICE = { known: 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9', target1: 'cartesia_b9de4a89-2257-424b-94c2-db18ba68c81a', target2: 'cartesia_afa425cf-5489-4a09-8a3f-d3cb1f82150d' } // Tom-006 / Viktoria / Nico (voice-config/resolved, 3 Dec)
+const VOICE = { known: 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9', target1: 'cartesia_b9de4a89-2257-424b-94c2-db18ba68c81a', target2: 'cartesia_afa425cf-5489-4a09-8a3f-d3cb1f82150d', presentation: '71a7ad14-091c-4e8e-a314-022ece01c121' } // Tom-006 / Viktoria / Nico (voice-config/resolved, 3 Dec)
 const CHAR_CAP = 16000
 const PLAN = JSON.parse(fs.readFileSync(path.join(OUT, 'plan.json'), 'utf8'))
 const J = (f) => JSON.parse(fs.readFileSync(path.join(OUT, f), 'utf8'))
@@ -42,7 +42,7 @@ function signedBatch(body) {
 }
 async function liveRows() {
   const S = await get(`/api/production/${COURSE}/seeds`)
-  const m = new Map(); for (const s of S.seeds) for (const l of s.legos || []) for (const p of l.basket_phrases || []) m.set(p.id, p)
+  const m = new Map(); for (const s of S.seeds) for (const l of s.legos || []) { m.set('LEGO:' + l.lego_id, l); for (const p of l.basket_phrases || []) m.set(p.id, p) }
   return m
 }
 const batchFiles = () => fs.readdirSync(OUT).filter((f) => /^batch-\d+-ops\.json$/.test(f)).sort()
@@ -52,6 +52,8 @@ async function precheck() {
   for (const f of batchFiles()) {
     const ops = J(f); const keep = []
     for (const o of ops) {
+      if (o.op === 'lego.insert') { const lid = `S${String(o.row.seed_number).padStart(4, '0')}L${String(o.row.lego_index).padStart(2, '0')}`; if (live.get('LEGO:' + lid)) held.push({ id: lid, why: 'lego_index already taken live' }); else keep.push(o); continue }
+      if (o.op === 'phrase.insert') { if (live.get(o.row.id)) held.push({ id: o.row.id, why: 'row id exists live' }); else keep.push(o); continue }
       const p = live.get(o.phrase_id)
       if (!p) { held.push({ id: o.phrase_id, why: 'row gone from live' }); continue }
       if (p.known_text !== o.expect.known_text || p.target_text !== o.expect.target_text) { held.push({ id: o.phrase_id, why: 'live text moved', live: [p.known_text, p.target_text], planned_from: [o.expect.known_text, o.expect.target_text] }); continue }
@@ -98,10 +100,17 @@ async function audio(real) {
     if (!p || p.known_text !== e.after.known || p.target_text !== e.after.target) { console.log(`skip ${e.id}: live row is not the planned text`); continue }
     for (const role of e.clips_needed) if (!p[`${role}_audio_id`]) needs.push({ id: e.id, phrase_id: e.phrase_id, role, text: role === 'known' ? e.after.known : e.after.target, known: e.after.known })
   }
+  for (const l of PLAN.new_legos || []) {
+    const L = live.get('LEGO:' + l.lego_id)
+    if (!L || L.known_text !== l.known || L.target_text !== l.target) { console.log(`skip ${l.lego_id}: not live as planned`); continue }
+    for (const role of l.clips_needed) if (!L[`${role}_audio_id`]) needs.push({ id: l.lego_id, lego_id: l.lego_id, role, text: role === 'presentation' ? l.intro : role === 'known' ? l.known : l.target, known: l.known })
+    for (const r of l.rows) { const p = live.get(r.id); if (!p) { console.log(`skip ${r.id}: not live`); continue }
+      for (const role of r.clips_needed) if (!p[`${role}_audio_id`]) needs.push({ id: r.id.split(':')[1], phrase_id: r.id, role, text: role === 'known' ? r.known : r.target, known: r.known }) }
+  }
   let chars = 0; const refused = []
   for (const n of needs) {
     const key = `${n.role}|${n.text}`; if (clips[key]) continue
-    const body = { courseCode: COURSE, role: n.role, text: n.text, voiceId: VOICE[n.role], purpose: `${PURPOSE} ${n.id}`, dryRun: !real, ...(n.role !== 'known' ? { knownText: n.known } : {}) }
+    const body = { courseCode: COURSE, role: n.role, text: n.text, voiceId: VOICE[n.role], purpose: `${PURPOSE} ${n.id}`, dryRun: !real, ...(n.role.startsWith('target') ? { knownText: n.known } : {}), ...(n.lego_id ? { legoId: n.lego_id } : {}) }
     if (real && chars + n.text.length > CHAR_CAP) { refused.push({ key, code: 'JOB_CHAR_CAP' }); console.log(`HOLD ${key}: job cap ${CHAR_CAP}`); continue }
     let res = await post('/api/audio/render', body); let b = res.body || {}
     if (b.code === 'EXISTS_IN_LANGUAGE') {
@@ -127,7 +136,9 @@ async function audio(real) {
   W(real ? 'audio-refused.json' : 'audio-dry.json', { chars, needs: needs.length, refused })
   console.log(`audio ${real ? 'spent' : 'would spend'} ${chars} chars over ${needs.length} slots; ${refused.length} refused`)
   if (!real) return
-  const links = needs.filter((n) => clips[`${n.role}|${n.text}`]).map((n) => ({ op: 'audio.link', target: 'phrase', phrase_id: n.phrase_id, slot: n.role, audio_id: clips[`${n.role}|${n.text}`] }))
+  const links = needs.filter((n) => clips[`${n.role}|${n.text}`]).map((n) => n.lego_id
+    ? { op: 'audio.link', target: 'lego', lego_id: n.lego_id, slot: n.role, audio_id: clips[`${n.role}|${n.text}`] }
+    : { op: 'audio.link', target: 'phrase', phrase_id: n.phrase_id, slot: n.role, audio_id: clips[`${n.role}|${n.text}`] })
   for (let i = 0; i < links.length; i += 90) {
     const ops = links.slice(i, i + 90)
     const d = await post(`/api/production/${COURSE}/edit-batch`, { ops, reason: `${PURPOSE} link clips` })
@@ -150,6 +161,13 @@ async function readback() {
     const t = p && p.known_text === e.after.known && p.target_text === e.after.target
     const rec = { id: e.id, text_ok: !!t, silent, known: p?.known_audio_id, t1: p?.target1_audio_id, t2: p?.target2_audio_id }
     ;(t && !silent.length ? ok : bad).push(rec)
+  }
+  for (const l of PLAN.new_legos || []) {
+    const L = live.get('LEGO:' + l.lego_id)
+    const ls = L ? ['known_audio_id', 'target1_audio_id', 'target2_audio_id', 'presentation_audio_id'].filter((k) => !L[k]) : ['missing']
+    ;(L && !ls.length && L.is_new ? ok : bad).push({ id: l.lego_id, silent: ls, is_new: L?.is_new })
+    for (const r of l.rows) { const p = live.get(r.id); const sl = p ? ['known_audio_id', 'target1_audio_id', 'target2_audio_id'].filter((k) => !p[k]) : ['missing']
+      ;(p && !sl.length && p.target_text === r.target ? ok : bad).push({ id: r.id.split(':')[1], silent: sl }) }
   }
   W('readback.json', { at: new Date().toISOString(), ok: ok.length, bad })
   console.log(`readback: ${ok.length} ok, ${bad.length} not ok`, bad.map((b) => b.id).join(' '))
