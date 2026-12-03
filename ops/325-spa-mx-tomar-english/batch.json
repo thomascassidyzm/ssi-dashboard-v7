@@ -1,0 +1,84 @@
+{
+ "ops": [
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0217L01U01",
+   "set": {
+    "known_text": "I took it yesterday"
+   },
+   "expect": {
+    "known_text": "I had it yesterday",
+    "target_text": "lo tomé ayer"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0217L01U03",
+   "set": {
+    "known_text": "I took it on Saturday"
+   },
+   "expect": {
+    "known_text": "I had it on Saturday",
+    "target_text": "lo tomé el sábado"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0217L01U04",
+   "set": {
+    "known_text": "I took it here and it was good"
+   },
+   "expect": {
+    "known_text": "I had it here and it was good",
+    "target_text": "lo tomé aquí y fue bien"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0155L02U04",
+   "set": {
+    "target_text": "debería tardar unos minutos"
+   },
+   "expect": {
+    "known_text": "it should take a few minutes",
+    "target_text": "debería tomar unos minutos"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0630L01U01",
+   "set": {
+    "known_text": "can I have something to drink?",
+    "target_text": "¿puedo tomar algo de beber?"
+   },
+   "expect": {
+    "known_text": "can I have something?",
+    "target_text": "¿puedo tomar algo?"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0630L01U02",
+   "set": {
+    "known_text": "I believe I can have something to drink",
+    "target_text": "creo que puedo tomar algo de beber"
+   },
+   "expect": {
+    "known_text": "I believe I can have something",
+    "target_text": "creo que puedo tomar algo"
+   }
+  },
+  {
+   "op": "phrase.update",
+   "phrase_id": "spa_mx_for_eng:S0630L01U03",
+   "set": {
+    "known_text": "I can't have anything to drink",
+    "target_text": "no puedo tomar nada de beber"
+   },
+   "expect": {
+    "known_text": "I can't have something",
+    "target_text": "no puedo tomar algo"
+   }
+  }
+ ]
+}
