@@ -23,8 +23,10 @@ const POPTY = 'http://localhost:3470'
 const PURPOSE = 'cs #306 deu_for_eng card 3 untaught-word rewords (Kai YES 3 Dec 10:08Z, d/4555de7f)'
 const APPROVAL = 'kai:2026-12-03:Kai YES 3 Dec 10:08Z card 3 (d/4555de7f) - re-record reworded deu_for_eng rows in the course voice (cs #306)'
 const VOICE = { known: 'cartesia_d293d509-eb96-4df4-8cfd-80a693aa49a9', target1: 'cartesia_b9de4a89-2257-424b-94c2-db18ba68c81a', target2: 'cartesia_afa425cf-5489-4a09-8a3f-d3cb1f82150d', presentation: '71a7ad14-091c-4e8e-a314-022ece01c121' } // Tom-006 / Viktoria / Nico (voice-config/resolved, 3 Dec)
-const CHAR_CAP = 16000
-const PLAN = JSON.parse(fs.readFileSync(path.join(OUT, 'plan.json'), 'utf8'))
+const CHAR_CAP = Number(process.env.CHAR_CAP || 16000) // Kai's assistant 3 Dec: 16k was an estimate; stop only past ~25k for the job
+// PLAN_FILE=replan2-plan.json (an array of rows) runs the same audio/readback over the 22-row re-plan; PFX keeps its outputs apart
+const PFX = process.env.PFX || ''
+const PLAN = (() => { const j = JSON.parse(fs.readFileSync(path.join(OUT, process.env.PLAN_FILE || 'plan.json'), 'utf8')); return Array.isArray(j) ? { rows: j } : j })()
 const J = (f) => JSON.parse(fs.readFileSync(path.join(OUT, f), 'utf8'))
 const W = (f, o) => fs.writeFileSync(path.join(OUT, f), JSON.stringify(o, null, 1))
 const norm = (s) => String(s || '').toLowerCase().replace(/[.,!?;:"]+/g, ' ').replace(/\s+/g, ' ').trim()
@@ -92,7 +94,7 @@ async function text() {
 async function audio(real) {
   const live = await liveRows()
   const held = new Set((J('precheck-held.json').held || []).map((h) => h.id))
-  const clipsF = path.join(OUT, 'clips.json'); const clips = fs.existsSync(clipsF) ? JSON.parse(fs.readFileSync(clipsF, 'utf8')) : {}
+  const clipsF = path.join(OUT, PFX + 'clips.json'); const clips = fs.existsSync(clipsF) ? JSON.parse(fs.readFileSync(clipsF, 'utf8')) : {}
   const needs = []
   for (const e of PLAN.rows) {
     if (!e.after || held.has(e.phrase_id)) continue
@@ -133,7 +135,7 @@ async function audio(real) {
     }
     if (!real) console.log(`DRY ${key} → ${b.source} ${spent}`)
   }
-  W(real ? 'audio-refused.json' : 'audio-dry.json', { chars, needs: needs.length, refused })
+  W(PFX + (real ? 'audio-refused.json' : 'audio-dry.json'), { chars, needs: needs.length, refused })
   console.log(`audio ${real ? 'spent' : 'would spend'} ${chars} chars over ${needs.length} slots; ${refused.length} refused`)
   if (!real) return
   const links = needs.filter((n) => clips[`${n.role}|${n.text}`]).map((n) => n.lego_id
@@ -142,10 +144,10 @@ async function audio(real) {
   for (let i = 0; i < links.length; i += 90) {
     const ops = links.slice(i, i + 90)
     const d = await post(`/api/production/${COURSE}/edit-batch`, { ops, reason: `${PURPOSE} link clips` })
-    W(`link-${i / 90 + 1}-dryrun.json`, d)
+    W(PFX + `link-${i / 90 + 1}-dryrun.json`, d)
     if (d.status !== 200 || d.body.ok === false) { console.log('link dry refused', d.status, d.body.error, d.body.code); continue }
     const r = signedBatch({ ops, apply: true, reason: `${PURPOSE} link clips` })
-    W(`link-${i / 90 + 1}-apply-result.json`, { ops, response: r })
+    W(PFX + `link-${i / 90 + 1}-apply-result.json`, { ops, response: r })
     console.log(`link batch ${i / 90 + 1}: ok=${r.ok} ${r.error || ''} (${ops.length})`)
   }
 }
@@ -169,7 +171,7 @@ async function readback() {
     for (const r of l.rows) { const p = live.get(r.id); const sl = p ? ['known_audio_id', 'target1_audio_id', 'target2_audio_id'].filter((k) => !p[k]) : ['missing']
       ;(p && !sl.length && p.target_text === r.target ? ok : bad).push({ id: r.id.split(':')[1], silent: sl }) }
   }
-  W('readback.json', { at: new Date().toISOString(), ok: ok.length, bad })
+  W(PFX + 'readback.json', { at: new Date().toISOString(), ok: ok.length, bad })
   console.log(`readback: ${ok.length} ok, ${bad.length} not ok`, bad.map((b) => b.id).join(' '))
 }
 
