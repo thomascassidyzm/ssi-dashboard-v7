@@ -1,6 +1,6 @@
 #!/bin/bash
-# cs #306·AO seed 83 (Kai 3 Dec 11:21Z): after cs-long-306-deu-followup ends and a writer slot is free, apply s83-apply-body.json
-# (new LEGO S0083L03 with that | dem + seed row moved + 7 rows), voice + link, read back, confirm S0083L01's human-authored
+# cs #306·AO seed 83 (Kai 3 Dec 11:28Z: split LEGO S0083L03 "I agree with that | ich stimme dem zu"; the 11:21Z "with that | dem" plan never wrote): after cs-long-306-deu-followup ends and a writer slot is free, apply s83-apply-body.json
+# (new LEGO + seed row moved + 9 rows), voice + link, read back, confirm S0083L01's human-authored
 # intro clip is unchanged (9e2908f1), re-scan, wake. Bounded 4 h.
 cd "$(dirname "$0")"; R=$(cd ../.. && pwd); E=$HOME/ssi-evidence/ssi-dashboard-v7/ops/306-deu-untaught-words
 M=""

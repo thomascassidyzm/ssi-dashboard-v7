@@ -5,8 +5,8 @@
    "phrase_id": "deu_for_eng:S0083L03B01",
    "action": "R",
    "after": {
-    "known": "with that",
-    "target": "dem"
+    "known": "I agree with that",
+    "target": "Ich stimme dem zu"
    },
    "clips_needed": [
     "known",
@@ -19,8 +19,8 @@
    "phrase_id": "deu_for_eng:S0083L03B02",
    "action": "R",
    "after": {
-    "known": "I agree with that",
-    "target": "Ich stimme dem zu"
+    "known": "I don't agree with that",
+    "target": "Ich stimme dem nicht zu"
    },
    "clips_needed": [
     "known",
@@ -33,8 +33,8 @@
    "phrase_id": "deu_for_eng:S0083L03B03",
    "action": "R",
    "after": {
-    "known": "I don't agree with that",
-    "target": "Ich stimme dem nicht zu"
+    "known": "do you agree with that?",
+    "target": "Stimmst du dem zu?"
    },
    "clips_needed": [
     "known",
@@ -47,8 +47,8 @@
    "phrase_id": "deu_for_eng:S0083L03U02",
    "action": "R",
    "after": {
-    "known": "I want to agree with that",
-    "target": "Ich will dem zustimmen"
+    "known": "he agrees with that",
+    "target": "Er stimmt dem zu"
    },
    "clips_needed": [
     "known",
@@ -61,8 +61,8 @@
    "phrase_id": "deu_for_eng:S0083L03U03",
    "action": "R",
    "after": {
-    "known": "do you agree with that?",
-    "target": "Stimmst du dem zu?"
+    "known": "I want to agree with that",
+    "target": "Ich will dem zustimmen"
    },
    "clips_needed": [
     "known",
@@ -75,8 +75,8 @@
    "phrase_id": "deu_for_eng:S0083L03U04",
    "action": "R",
    "after": {
-    "known": "he agrees with that",
-    "target": "Er stimmt dem zu"
+    "known": "I can agree with that",
+    "target": "Ich kann dem zustimmen"
    },
    "clips_needed": [
     "known",
@@ -89,8 +89,36 @@
    "phrase_id": "deu_for_eng:S0083L03U05",
    "action": "R",
    "after": {
-    "known": "I can agree with that",
-    "target": "Ich kann dem zustimmen"
+    "known": "I agree with that, and I want to help you",
+    "target": "Ich stimme dem zu, und ich will dir helfen"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  },
+  {
+   "id": "S0083L03U06",
+   "phrase_id": "deu_for_eng:S0083L03U06",
+   "action": "R",
+   "after": {
+    "known": "I think I agree with that",
+    "target": "Ich denke, ich stimme dem zu"
+   },
+   "clips_needed": [
+    "known",
+    "target1",
+    "target2"
+   ]
+  },
+  {
+   "id": "S0083L03U07",
+   "phrase_id": "deu_for_eng:S0083L03U07",
+   "action": "R",
+   "after": {
+    "known": "I agree with that, but not today",
+    "target": "Ich stimme dem zu, aber nicht heute"
    },
    "clips_needed": [
     "known",
@@ -102,9 +130,9 @@
  "new_legos": [
   {
    "lego_id": "S0083L03",
-   "known": "with that",
-   "target": "dem",
-   "intro": "The German for: 'with that', as in — 'I agree with what you said about your friend', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
+   "known": "I agree with that",
+   "target": "ich stimme dem zu",
+   "intro": "Now you'll hear that word split into two pieces: the first piece stays near the start, and the small last piece jumps to the very end of the sentence. The German for: 'I agree with that', is: <break time=\"300ms\"/> <break time=\"10ms\"/>",
    "clips_needed": [
     "known",
     "target1",
