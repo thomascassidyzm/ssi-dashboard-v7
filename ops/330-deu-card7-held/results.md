@@ -1,6 +1,6 @@
 # deu_for_eng card 7 held rows — results (cs #330)
 
-**Landed live (round 1):** 15 of the 18 held rows, in one edit-batch (60 ops: 15 inserts + 45 audio.link). Event `bc8f0944-ee4c-4548-a84b-00c91b594112`, undo file `2026-12-03T12-28-27-832Z-bc8f0944-ee4c-4548-a84b-00c91b594112.json` (in `~/ssi-evidence/ssi-dashboard-v7/ops/course-edit/undo/deu_for_eng/` as for #318). Kai-signed admin door, agent `kai-330-deu-card7-held`.
+**Landed live (round 1):** 15 of the 18 held rows, in one edit-batch (60 ops: 15 inserts + 45 audio.link). Event `bc8f0944-ee4c-4548-a84b-00c91b594112`, undo file `2026-12-03T12-28-27-832Z-bc8f0944-ee4c-4548-a84b-00c91b594112.json` (in `~/ssi-evidence/ssi-dashboard-v7/ops/course-edit-undo/deu_for_eng/` as for #318). Kai-signed admin door, agent `kai-330-deu-card7-held`.
 
 **Chars: 850** (cap ~1,000). English known 15 clips (Kai grant 3 Dec 10:41Z, course voice, no voiceId passed, no other course's clip linked). German reused from cs #318 for 9 rows (0 chars); German rendered fresh for 6 rows whose German #318 never made (S0103L01U08/U09, S0171L02U16, S0374L01U09, S0521L05U11, S0569L04U10).
 
