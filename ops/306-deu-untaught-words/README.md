@@ -13,6 +13,7 @@ Kai's 21 Sept split-verb ruling (split separable verbs after seed 92 are allowed
 - Audio 20,886 chars (renders.jsonl: main 15,555 · replan2 2,960 · follow-up 1,505 · seed 83 866), Cartesia course voices,
   intros voiced by Popty's resolved narrator; every clip linked; read-backs show no silent row. UNHEARD.
 - Table: https://watson.saysomethingin.app/k/kVMfP9GMywLY7bWCXjymIC/d/3524c277 (`table.md`, built by `table.cjs`).
+- Listening pages (562 clips, UNHEARD): https://watson.saysomethingin.app/k/0QyvkTpl9EWPlN5drDxKNj/d/ab1f8f61 and https://watson.saysomethingin.app/k/omYudIvwYTgX8UpXMj84Xu/d/1111996c (`listen.cjs`; review pages cap at 500 items, so two plain pages).
 
 ## History worth knowing
 - The first 167-op plan predated Kai's 10:14Z/10:20Z rules and was reverted (event 0b6acd3b). The replan still carried
