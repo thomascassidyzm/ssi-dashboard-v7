@@ -73,7 +73,7 @@ const {
   invalidateIntroSentenceInputs,
 } = require('./recordist-queue.cjs')
 const { seedTextGrant, seedTextGrantApplies, applySeedTextGrant } = require('./seed-text-grant.cjs')
-const { enableRewarmAfterInvalidate, onLanguageQueueInvalidated } = require('./recordist-queue-cache.cjs')
+const { enableRewarmAfterInvalidate, onLanguageQueueInvalidated, inHumanRequest } = require('./recordist-queue-cache.cjs')
 const { invalidateArtistSummaries } = require('./booth-artists-summary-cache.cjs')
 const { createBoothQueueCache } = require('./booth-queue-cache.cjs')
 const phraseQueue = require('./phrase-queue.cjs')
@@ -560,7 +560,7 @@ module.exports = function createRecordistRouter({
   // screen and the batch a card opens now share one cached build per voice
   // (booth-queue-cache.cjs says how fresh it is kept). Any write this process
   // makes for the voice drops it, and so does any invalidation of its language.
-  const boothQueue = createBoothQueueCache()
+  const boothQueue = createBoothQueueCache({ inHuman: inHumanRequest })
   onLanguageQueueInvalidated((language) => { boothQueue.invalidateLanguage(language); invalidateArtistSummaries() })
   router.use('/voice/:voiceId', (req, res, next) => {
     if (req.method !== 'GET' && req.method !== 'HEAD' && req.method !== 'OPTIONS') {

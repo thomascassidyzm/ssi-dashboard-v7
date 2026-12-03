@@ -157,7 +157,7 @@ const langService = require('../language-code-service.cjs')
  * canonicalSpeakerName — needs to invalidate it too, and requiring back into
  * this file would be a cycle.
  */
-const { invalidateLanguageQueueCache, cachedLanguageLines: cachedRead } = require('./recordist-queue-cache.cjs')
+const { invalidateLanguageQueueCache, cachedLanguageLines: cachedRead, inHumanRequest } = require('./recordist-queue-cache.cjs')
 
 function cachedLanguageLines(db, language, { quarryMaxSeed, cache } = {}) {
   return cachedRead(db, language, quarryMaxSeed, () => buildLanguageLines(db, language, { quarryMaxSeed, cache }))
@@ -2791,15 +2791,22 @@ function getPhrasePlan(db) {
   // plan in hand, every caller waited out a full build that hit the statement timeout (~5 s, twice per take), and
   // since nothing was cached the next take paid it again. Inside this window the failure is replayed at once.
   if (!e.plan && !e.building && e.failedAt && Date.now() - e.failedAt < PHRASE_PLAN_FAIL_COOLDOWN_MS) return Promise.reject(e.failure)
-  if (!e.building) {
+  // A PERSON NEVER WAITS BEHIND A HELD-BACK BUILD (cs #409·AO, 2026-12-03): the boot warm builds the plan from a
+  // timer, which the database governor holds back as background work; a booth request with no plan in hand that
+  // joined it waited with it (Aran's re-record batch: 108 s just after a restart). Such a request builds for itself,
+  // ungoverned; the reads already made are shared through the memo.
+  const human = inHumanRequest()
+  if (!e.building || (human && !e.plan && e.buildingInBackground)) {
     // The reads of a failed attempt are kept for five minutes so the next attempt resumes (buildPhrasePlan).
     if (!e.memo || Date.now() - e.memoAt > PHRASE_PLAN_TTL_MS) { e.memo = new Map(); e.memoAt = Date.now() }
-    e.building = buildPhrasePlan(db, e.memo).then((plan) => {
+    e.buildingInBackground = !human
+    const mine = e.building = buildPhrasePlan(db, e.memo).then((plan) => {
       // An edit that landed mid-build dropped this entry: hand the plan to its caller, keep nothing.
       if (PHRASE_PLANS.get(db) !== e) return plan
-      e.plan = plan; e.at = Date.now(); e.building = null; e.memo = null; e.failedAt = 0; e.failure = null
+      e.plan = plan; e.at = Date.now(); e.failedAt = 0; e.failure = null
+      if (e.building === mine) { e.building = null; e.memo = null }
       return plan
-    }, (err) => { e.building = null; e.failedAt = Date.now(); e.failure = err; throw err })
+    }, (err) => { if (e.building === mine) { e.building = null; e.failedAt = Date.now(); e.failure = err } throw err })
     // A background refresh that fails must not become an unhandled rejection.
     if (e.plan) e.building.catch((err) => console.warn(`[Recordist] phrase plan refresh failed: ${err.message}`))
   }

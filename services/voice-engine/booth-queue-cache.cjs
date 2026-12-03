@@ -25,7 +25,8 @@
  *      while the rebuild runs behind it (cs #409·AO: dropping it outright made every read after
  *      every take wait for a whole cold rebuild — 8-29 s for Aran's re-record batch while he
  *      recorded — and the page sat on "Getting your lines…"). A build that was already running
- *      when the write landed is handed to its own caller and never stored.
+ *      when the write landed is still stored, but dirty, so the next allowStale read is served
+ *      it at once and a fresh caller starts a new build.
  * A take made through ANOTHER process (production and staging share one database) is caught by
  * rule 1's age limit, and on the home screen by the client asking again when told `fresh: false`.
  *
@@ -37,13 +38,13 @@ const FRESH_MS = 60_000
 const STALE_MS = 15 * 60_000
 const MAX_ENTRIES = 64
 
-function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntries = MAX_ENTRIES, now = () => Date.now() } = {}) {
+function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntries = MAX_ENTRIES, now = () => Date.now(), inHuman = () => false } = {}) {
   const entries = new Map() // key -> { promise, value, at, language, voiceIds, generation }
   let generation = 0
 
   function start(key, build) {
     const gen = ++generation
-    const entry = { promise: null, value: null, at: 0, language: null, voiceIds: [key], generation: gen, building: true }
+    const entry = { promise: null, value: null, at: 0, language: null, voiceIds: [key], generation: gen, building: true, human: inHuman() }
     const prev = entries.get(key)
     // Keep serving the previous value (if any) to allowStale callers while this one builds.
     // ...marked dirty, so a failed rebuild never turns the old value back into a fresh one.
@@ -55,7 +56,8 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
         entry.value = value
         entry.at = now()
         entry.building = false
-        entry.dirty = false
+        entry.dirty = !!entry.dirtyOnArrival // a write landed mid-build: stored, but never fresh
+        entry.dirtyOnArrival = false
         entry.language = (value && value.recordist && value.recordist.language) || null
         entry.voiceIds = [key, ...((value && value.recordist && value.recordist.spellings) || []), value && value.recordist && value.recordist.voiceId].filter(Boolean)
       }
@@ -84,7 +86,12 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
       if (!hit.building) start(key, build).promise.catch(() => {})
       return { value: hit.value, fresh: false, ageMs: t - hit.at }
     }
-    const entry = hit && hit.building ? hit : start(key, build)
+    // A fresh caller never joins a build that a write has overtaken (dirtyOnArrival): it would be
+    // handed counts missing the take it just made. It starts its own; the old one is not stored.
+    // Nor does a PERSON join a background build (the boot warm runs from a timer, so the database
+    // governor holds its reads back: cs #409·AO measured 121 s for one voice's warm just after a
+    // restart) — `inHuman` is the db load gate's reading of the request context.
+    const entry = hit && hit.building && !hit.dirtyOnArrival && (hit.human || !inHuman()) ? hit : start(key, build)
     const value = await entry.promise
     return { value, fresh: true, ageMs: 0 }
   }
@@ -102,10 +109,14 @@ function createBoothQueueCache({ freshMs = FRESH_MS, staleMs = STALE_MS, maxEntr
     return null
   }
 
-  // A DIRTY HOLDER (cs #409·AO): the last value, kept for allowStale callers, never fresh. It
-  // REPLACES the entry, so a build in flight from before the write no longer owns the key and is
-  // not stored. No value to keep: the entry simply goes.
+  // A DIRTY HOLDER (cs #409·AO): the last value, kept for allowStale callers, never fresh.
+  // A BUILD IN FLIGHT IS KEPT, its result stored DIRTY (servable stale, never fresh): measured
+  // 2026-12-03, another artist's takes in the same language (Catrin, cym_nv2, one every ~10 s)
+  // invalidated the language faster than Aran's queue could rebuild under load (13-108 s), so
+  // discarding the in-flight build meant his cache never refilled and each read waited cold.
+  // Idle entry: replaced by a dirty holder of its value; no value to keep: the entry goes.
   function markDirty(key, e) {
+    if (e.building) { e.dirtyOnArrival = true; if (e.value) e.dirty = true; return }
     if (!e.value) { entries.delete(key); return }
     entries.set(key, { promise: null, value: e.value, at: e.at, language: e.language, voiceIds: e.voiceIds, generation: ++generation, building: false, dirty: true })
   }

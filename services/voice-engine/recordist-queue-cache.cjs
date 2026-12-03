@@ -84,13 +84,25 @@ function scheduleWarm(key) {
     // going through cachedLanguageLines, so it can never renew lastAskedAt.
     let promise
     try { promise = live.read() } catch { stopWarming(key); return }
-    forDb.set(key, { promise, expiresAt: Date.now() + LANGUAGE_LINES_TTL_MS })
+    forDb.set(key, backgroundEntry(promise))
     // A refresh that FAILS leaves nothing behind pretending to be fresh: the
     // entry is dropped and the next real request pays an honest cold read.
     promise.catch(() => { if (forDb.get(key)?.promise === promise) forDb.delete(key) })
     scheduleWarm(key)
   }, Math.max(1000, LANGUAGE_LINES_TTL_MS - KEEP_WARM_LEAD_MS))
   if (typeof w.timer.unref === 'function') w.timer.unref()
+}
+
+// Whether this call is serving a person (the booth routes, behind interactiveHumans) — the db
+// load gate's own reading of its request context. Tests and tools without the gate: never.
+function inHumanRequest() {
+  try { return require('../shared/db-load-gate.cjs').inHumanRequest() } catch { return false }
+}
+/** A timer's read: governed as background, so a person's request does not join it while it runs. */
+function backgroundEntry(promise) {
+  const entry = { promise, expiresAt: Date.now() + LANGUAGE_LINES_TTL_MS, background: true, settled: false }
+  promise.then(() => { entry.settled = true }, () => {})
+  return entry
 }
 
 function languageLinesCacheKey(language, quarryMaxSeed) {
@@ -141,9 +153,21 @@ function cachedLanguageLines(db, language, quarryMaxSeed, read) {
   if (warm) { warm.db = db; warm.read = read; warm.lastAskedAt = now }
   else { WARM.set(key, { db, read, lastAskedAt: now, timer: null }); scheduleWarm(key) }
   const hit = forDb.get(key)
-  if (hit && hit.expiresAt > now) return hit.promise
+  const human = inHumanRequest()
+  // A PERSON NEVER WAITS BEHIND A HELD-BACK READ (cs #409·AO, 2026-12-03): the keep-warm and
+  // after-take re-reads run from timers, so the database governor holds them back as background
+  // work (410 s of holding in one minute while Catrin recorded); a booth request that joined one
+  // waited with it — Aran's re-record batch took 108 s. A request finds a background read still
+  // running: it reads for itself, ungoverned, and its read replaces the entry.
+  if (hit && hit.expiresAt > now && !(human && hit.background && !hit.settled)) return hit.promise
+  return storeRead(forDb, key, read, now, !human)
+}
+
+function storeRead(forDb, key, read, now, background) {
   const promise = read()
-  forDb.set(key, { promise, expiresAt: now + LANGUAGE_LINES_TTL_MS })
+  const entry = { promise, expiresAt: now + LANGUAGE_LINES_TTL_MS, background, settled: false }
+  promise.then(() => { entry.settled = true }, () => {})
+  forDb.set(key, entry)
   promise.catch(() => { if (forDb.get(key)?.promise === promise) forDb.delete(key) })
   return promise
 }
@@ -174,7 +198,7 @@ function scheduleRewarm(language) {
       if (hit && hit.expiresAt > Date.now()) continue // a request got there first
       let promise
       try { promise = w.read() } catch { continue }
-      forDb.set(key, { promise, expiresAt: Date.now() + LANGUAGE_LINES_TTL_MS })
+      forDb.set(key, backgroundEntry(promise))
       promise.catch(() => { if (forDb.get(key)?.promise === promise) forDb.delete(key) })
       scheduleWarm(key)
     }
@@ -183,4 +207,4 @@ function scheduleRewarm(language) {
   REWARM_TIMERS.set(language, timer)
 }
 
-module.exports = { onLanguageQueueInvalidated, enableRewarmAfterInvalidate, invalidateLanguageQueueCache, cachedLanguageLines, stopAllWarming, LANGUAGE_LINES_TTL_MS, KEEP_WARM_LEAD_MS, KEEP_WARM_IDLE_MS }
+module.exports = { inHumanRequest, onLanguageQueueInvalidated, enableRewarmAfterInvalidate, invalidateLanguageQueueCache, cachedLanguageLines, stopAllWarming, LANGUAGE_LINES_TTL_MS, KEEP_WARM_LEAD_MS, KEEP_WARM_IDLE_MS }
