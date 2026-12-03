@@ -1,0 +1,1130 @@
+{
+ "scene": 19,
+ "podId": "cym_n_for_eng:health",
+ "readFrom": "GET http://localhost:3470/api/pods/cym_n_for_eng/health, 2026-12-03: speakers already recast (Nyrs Rhys / Gwen Hughes / Doctor / GP Patient); recast_text = the live text with #917's approved, still-pending wording swap applied where one exists",
+ "builtOn": [
+  "scene1-approved.json",
+  "scene2-approved.json",
+  "scene7-proposed.json",
+  "scene8-proposed.json",
+  "scene17-proposed.json",
+  "scene18-proposed.json"
+ ],
+ "practisedSpeaker": "Doctor",
+ "status": "proposed",
+ "flags": [],
+ "sentences": [
+  {
+   "id": "19.01",
+   "line": "SC19-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Mi faswn i'n licio'ch anfon chi am brawf gwaed, jesd i fedru diystyru cwpwl o betha.",
+   "en": "I'd like to send you for a blood test, just to rule out a couple of things.",
+   "builds": [
+    {
+     "id": "19.01a",
+     "cy": "Mi faswn i'n licio'ch anfon chi am brawf gwaed",
+     "en": "I'd like to send you for a blood test",
+     "pieces": [
+      {
+       "cy": "mi faswn i",
+       "en": "I would",
+       "intro": "The Welsh for I would is mi faswn i. Mi faswn i.",
+       "revisitOf": "18.18b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yn licio",
+       "en": "like",
+       "intro": "The Welsh for like is yn licio. Yn licio.",
+       "revisitOf": "8.01a",
+       "revisitScene": 8
+      },
+      {
+       "cy": "eich anfon chi",
+       "en": "send you",
+       "note": "said 'licio'ch anfon chi': Welsh says 'your sending'",
+       "intro": "The Welsh for send you is eich anfon chi. Eich anfon chi."
+      },
+      {
+       "cy": "am brawf gwaed",
+       "en": "for a blood test",
+       "note": "contains its trigger: 'am' softens prawf; kept whole like scene 8's 'am y sbwnj'",
+       "intro": "The Welsh for for a blood test is am brawf gwaed. Am brawf gwaed."
+      }
+     ],
+     "chains": [
+      "I'd like",
+      "I'd like to send you",
+      "I'd like to send you for a blood test"
+     ]
+    },
+    {
+     "id": "19.01b",
+     "cy": "jesd i fedru diystyru cwpwl o betha",
+     "en": "just to rule out a couple of things",
+     "pieces": [
+      {
+       "cy": "jesd",
+       "en": "just",
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "8.20b",
+       "revisitScene": 8
+      },
+      {
+       "cy": "i fedru",
+       "en": "to be able to",
+       "note": "contains its trigger: 'i' softens medru",
+       "intro": "The Welsh for to be able to is i fedru. I fedru."
+      },
+      {
+       "cy": "diystyru",
+       "en": "rule out",
+       "intro": "The Welsh for rule out is diystyru. Diystyru."
+      },
+      {
+       "cy": "cwpwl o betha",
+       "en": "a couple of things",
+       "note": "spoken 'petha'; contains its trigger: 'o' softens",
+       "intro": "The Welsh for a couple of things is cwpwl o betha. Cwpwl o betha."
+      }
+     ],
+     "chains": [
+      "just to be able to",
+      "just to be able to rule out",
+      "just to rule out a couple of things"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "The pod says 'jyst'; the build says 'jesd' (your ruling).",
+    "'mi faswn i' (I would) is scene 18's; 'yn licio' (like) is scene 8's."
+   ]
+  },
+  {
+   "id": "19.02",
+   "line": "SC19-F01-S01",
+   "speaker": "Doctor",
+   "cy": "Mi wneith y nyrs o heddiw, ac mi ddylen ni gael canlyniadau erbyn dydd Gwener.",
+   "en": "The nurse will do it today, and we should have results by Friday.",
+   "builds": [
+    {
+     "id": "19.02a",
+     "cy": "Mi wneith y nyrs o heddiw",
+     "en": "The nurse will do it today",
+     "pieces": [
+      {
+       "cy": "mi wneith",
+       "en": "will",
+       "intro": "The Welsh for will is mi wneith. Mi wneith.",
+       "revisitOf": "18.11a",
+       "revisitScene": 18
+      },
+      {
+       "cy": "y nyrs",
+       "en": "the nurse",
+       "intro": "The Welsh for the nurse is y nyrs. Y nyrs."
+      },
+      {
+       "cy": "o",
+       "en": "it",
+       "intro": "The Welsh for it is o. O.",
+       "revisitOf": "7.13b",
+       "revisitScene": 7
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw.",
+       "revisitOf": "t01b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "the nurse will",
+      "the nurse will do it",
+      "the nurse will do it today"
+     ]
+    },
+    {
+     "id": "19.02b",
+     "cy": "ac mi ddylen ni gael canlyniadau erbyn dydd Gwener",
+     "en": "and we should have results by Friday",
+     "pieces": [
+      {
+       "cy": "ac mi ddylen ni",
+       "en": "and we should",
+       "intro": "The Welsh for and we should is ac mi ddylen ni. Ac mi ddylen ni."
+      },
+      {
+       "cy": "gael",
+       "en": "have",
+       "introCy": "cael",
+       "note": "met as 'gael' after 'ddylen ni'; introduced unmutated as 'cael'",
+       "intro": "The Welsh for have is cael. Cael."
+      },
+      {
+       "cy": "canlyniadau",
+       "en": "results",
+       "intro": "The Welsh for results is canlyniadau. Canlyniadau."
+      },
+      {
+       "cy": "erbyn dydd Gwener",
+       "en": "by Friday",
+       "intro": "The Welsh for by Friday is erbyn dydd Gwener. Erbyn dydd Gwener.",
+       "revisitOf": "18.06e",
+       "revisitScene": 18
+      }
+     ],
+     "chains": [
+      "and we should have",
+      "and we should have results",
+      "and we should have results by Friday"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "'mi wneith' is scene 18's 'will'; here it carries 'do' ('the nurse will do it')."
+   ]
+  },
+  {
+   "id": "19.03",
+   "line": "SC19-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Da iawn.",
+   "en": "Good.",
+   "builds": [
+    {
+     "id": "19.03a",
+     "cy": "Da iawn",
+     "en": "Good",
+     "pieces": [
+      {
+       "cy": "da",
+       "en": "good",
+       "intro": "The Welsh for good is da. Da.",
+       "revisitOf": "s06",
+       "revisitScene": 1
+      },
+      {
+       "cy": "iawn",
+       "en": "very",
+       "intro": "The Welsh for very is iawn. Iawn.",
+       "revisitOf": "s03",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "very good"
+     ],
+     "duplicateOf": "s06",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "Scene 8's 'Da iawn' word for word: a revisit."
+   ]
+  },
+  {
+   "id": "19.04",
+   "line": "SC19-F01-S03",
+   "speaker": "Doctor",
+   "cy": "Un syml ydy o — dim angen ymprydio, ac mae o'n cymryd dau funud.",
+   "en": "It's a simple one, no fasting needed, and it takes two minutes.",
+   "builds": [
+    {
+     "id": "19.04a",
+     "cy": "Un syml ydy o",
+     "en": "It's a simple one",
+     "pieces": [
+      {
+       "cy": "un syml",
+       "en": "a simple one",
+       "intro": "The Welsh for a simple one is un syml. Un syml."
+      },
+      {
+       "cy": "ydy",
+       "en": "is",
+       "intro": "'Is' can be a bit complicated in Welsh - but don't worry, you'll get the hang of it just by hearing how other people use it, eventually. If you want to emphasise something in Welsh, you bring it to the front of the sentence, and you use ydy instead of mae for is - so for 'Welsh isn't' you'll say 'Dim Cymraeg ydy' - literally not Welsh is! Please don't worry about this - once you've heard it enough, it will seem normal, I promise. So for this bit of practice, the Welsh for is is ydy. Ydy.",
+       "revisitOf": "s18a",
+       "revisitScene": 1
+      },
+      {
+       "cy": "o",
+       "en": "it",
+       "intro": "The Welsh for it is o. O.",
+       "revisitOf": "7.13b",
+       "revisitScene": 7
+      }
+     ],
+     "chains": [
+      "a simple one, it is",
+      "it's a simple one"
+     ]
+    },
+    {
+     "id": "19.04b",
+     "cy": "dim angen ymprydio",
+     "en": "no fasting needed",
+     "pieces": [
+      {
+       "cy": "dim angen",
+       "en": "no need",
+       "intro": "The Welsh for no need is dim angen. Dim angen."
+      },
+      {
+       "cy": "ymprydio",
+       "en": "fasting",
+       "intro": "The Welsh for fasting is ymprydio. Ymprydio."
+      }
+     ],
+     "chains": [
+      "no fasting needed"
+     ]
+    },
+    {
+     "id": "19.04c",
+     "cy": "ac mae o'n cymryd dau funud",
+     "en": "and it takes two minutes",
+     "pieces": [
+      {
+       "cy": "ac",
+       "en": "and",
+       "intro": "The Welsh for and is ac. Ac.",
+       "revisitOf": "17.12a",
+       "revisitScene": 17
+      },
+      {
+       "cy": "mae o",
+       "en": "it's",
+       "intro": "The Welsh for it's is mae o. Mae o.",
+       "revisitOf": "t09",
+       "revisitScene": 2
+      },
+      {
+       "cy": "yn cymryd",
+       "en": "take",
+       "introCy": "cymryd",
+       "intro": "The Welsh for take is cymryd. Cymryd.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'mae o'n cymryd'"
+      },
+      {
+       "cy": "dau funud",
+       "en": "two minutes",
+       "note": "contains its trigger: 'dau' softens munud; Welsh counts with the singular",
+       "intro": "The Welsh for two minutes is dau funud. Dau funud."
+      }
+     ],
+     "chains": [
+      "and it's",
+      "and it takes",
+      "and it takes two minutes"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds at the dash and the comma.",
+    "Welsh says 'simple one is it'; the last chain is in English order."
+   ]
+  },
+  {
+   "id": "19.05",
+   "line": "SC19-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Yn union.",
+   "en": "Exactly.",
+   "builds": [
+    {
+     "id": "19.05a",
+     "cy": "Yn union",
+     "en": "Exactly",
+     "pieces": [
+      {
+       "cy": "yn union",
+       "en": "exactly",
+       "intro": "The Welsh for exactly is yn union. Yn union.",
+       "revisitOf": "17.06b",
+       "revisitScene": 17
+      }
+     ],
+     "chains": []
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "19.06",
+   "line": "SC19-F01-S05",
+   "speaker": "Doctor",
+   "cy": "Daliwch i gymryd y tabledi yn y cyfamser — peidiwch ag aros am y canlyniadau.",
+   "en": "Keep taking the tablets in the meantime, don't wait for the results.",
+   "builds": [
+    {
+     "id": "19.06a",
+     "cy": "Daliwch i gymryd y tabledi yn y cyfamser",
+     "en": "Keep taking the tablets in the meantime",
+     "pieces": [
+      {
+       "cy": "daliwch i",
+       "en": "keep",
+       "intro": "The Welsh for keep is daliwch i. Daliwch i.",
+       "revisitOf": "7.05a",
+       "revisitScene": 7
+      },
+      {
+       "cy": "gymryd",
+       "en": "take",
+       "introCy": "cymryd",
+       "intro": "The Welsh for take is cymryd. Cymryd.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'gymryd' after 'daliwch i'"
+      },
+      {
+       "cy": "y tabledi",
+       "en": "the tablets",
+       "intro": "The Welsh for the tablets is y tabledi. Y tabledi.",
+       "revisitOf": "7.12d",
+       "revisitScene": 7
+      },
+      {
+       "cy": "yn y cyfamser",
+       "en": "in the meantime",
+       "intro": "The Welsh for in the meantime is yn y cyfamser. Yn y cyfamser."
+      }
+     ],
+     "chains": [
+      "keep taking",
+      "keep taking the tablets",
+      "keep taking the tablets in the meantime"
+     ]
+    },
+    {
+     "id": "19.06b",
+     "cy": "peidiwch ag aros am y canlyniadau",
+     "en": "don't wait for the results",
+     "pieces": [
+      {
+       "cy": "peidiwch ag",
+       "en": "don't",
+       "introCy": "peidiwch â",
+       "intro": "The Welsh for don't is peidiwch â. Peidiwch â.",
+       "revisitOf": "t10a",
+       "revisitScene": 2,
+       "note": "'ag' before a vowel"
+      },
+      {
+       "cy": "aros am",
+       "en": "wait for",
+       "note": "'stay' is scene 1's 'aros'; this is 'aros am'",
+       "intro": "The Welsh for wait for is aros am. Aros am."
+      },
+      {
+       "cy": "y canlyniadau",
+       "en": "the results",
+       "intro": "The Welsh for the results is y canlyniadau. Y canlyniadau.",
+       "revisitOf": "7.08b",
+       "revisitScene": 7
+      }
+     ],
+     "chains": [
+      "don't wait for",
+      "don't wait for the results"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash."
+   ]
+  },
+  {
+   "id": "19.07",
+   "line": "SC19-F02-S01",
+   "speaker": "Doctor",
+   "cy": "Mi faswn i'n licio'ch anfon chi am brawf gwaed, jesd i fedru diystyru cwpwl o betha.",
+   "en": "I'd like to send you for a blood test, just to rule out a couple of things.",
+   "builds": [
+    {
+     "id": "19.07a",
+     "cy": "Mi faswn i'n licio'ch anfon chi am brawf gwaed",
+     "en": "I'd like to send you for a blood test",
+     "pieces": [
+      {
+       "cy": "mi faswn i",
+       "en": "I would",
+       "intro": "The Welsh for I would is mi faswn i. Mi faswn i.",
+       "revisitOf": "18.18b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yn licio",
+       "en": "like",
+       "intro": "The Welsh for like is yn licio. Yn licio.",
+       "revisitOf": "8.01a",
+       "revisitScene": 8
+      },
+      {
+       "cy": "eich anfon chi",
+       "en": "send you",
+       "note": "said 'licio'ch anfon chi': Welsh says 'your sending'",
+       "intro": "The Welsh for send you is eich anfon chi. Eich anfon chi."
+      },
+      {
+       "cy": "am brawf gwaed",
+       "en": "for a blood test",
+       "note": "contains its trigger: 'am' softens prawf; kept whole like scene 8's 'am y sbwnj'",
+       "intro": "The Welsh for for a blood test is am brawf gwaed. Am brawf gwaed."
+      }
+     ],
+     "chains": [
+      "I'd like",
+      "I'd like to send you",
+      "I'd like to send you for a blood test"
+     ],
+     "duplicateOf": "19.01a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "19.07b",
+     "cy": "jesd i fedru diystyru cwpwl o betha",
+     "en": "just to rule out a couple of things",
+     "pieces": [
+      {
+       "cy": "jesd",
+       "en": "just",
+       "intro": "The Welsh for just is jesd. Jesd.",
+       "revisitOf": "8.20b",
+       "revisitScene": 8
+      },
+      {
+       "cy": "i fedru",
+       "en": "to be able to",
+       "note": "contains its trigger: 'i' softens medru",
+       "intro": "The Welsh for to be able to is i fedru. I fedru."
+      },
+      {
+       "cy": "diystyru",
+       "en": "rule out",
+       "intro": "The Welsh for rule out is diystyru. Diystyru."
+      },
+      {
+       "cy": "cwpwl o betha",
+       "en": "a couple of things",
+       "note": "spoken 'petha'; contains its trigger: 'o' softens",
+       "intro": "The Welsh for a couple of things is cwpwl o betha. Cwpwl o betha."
+      }
+     ],
+     "chains": [
+      "just to be able to",
+      "just to be able to rule out",
+      "just to rule out a couple of things"
+     ],
+     "duplicateOf": "19.01b",
+     "autoDuplicate": true
+    }
+   ],
+   "notes": [
+    "19.01 word for word: both builds are revisits."
+   ]
+  },
+  {
+   "id": "19.08",
+   "line": "SC19-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Haint ac anemia, gan fwya.",
+   "en": "Infection and anaemia, mostly.",
+   "builds": [
+    {
+     "id": "19.08a",
+     "cy": "Haint ac anemia, gan fwya",
+     "en": "Infection and anaemia, mostly",
+     "pieces": [
+      {
+       "cy": "haint",
+       "en": "an infection",
+       "intro": "The Welsh for an infection is haint. Haint.",
+       "revisitOf": "18.09a",
+       "revisitScene": 18
+      },
+      {
+       "cy": "ac anemia",
+       "en": "and anaemia",
+       "intro": "The Welsh for and anaemia is ac anemia. Ac anemia."
+      },
+      {
+       "cy": "gan fwya",
+       "en": "mostly",
+       "intro": "The Welsh for mostly is gan fwya. Gan fwya.",
+       "revisitOf": "s09",
+       "revisitScene": 1
+      }
+     ],
+     "chains": [
+      "infection and anaemia",
+      "infection and anaemia, mostly"
+     ]
+    }
+   ],
+   "notes": [
+    "English 'mostly' (pod 'mainly'): 'gan fwya' is scene 1's 'mostly'."
+   ]
+  },
+  {
+   "id": "19.09",
+   "line": "SC19-F02-S03",
+   "speaker": "Doctor",
+   "cy": "Mi allai'r blinder fod yn haint yn unig, ond mae'n well gen i edrych a gwybod na dyfalu.",
+   "en": "The tiredness could just be an infection, but I'd rather look and know than guess.",
+   "builds": [
+    {
+     "id": "19.09a",
+     "cy": "Mi allai'r blinder fod yn haint yn unig",
+     "en": "The tiredness could just be an infection",
+     "pieces": [
+      {
+       "cy": "mi allai",
+       "en": "could",
+       "intro": "The Welsh for could is mi allai. Mi allai."
+      },
+      {
+       "cy": "y blinder",
+       "en": "the tiredness",
+       "note": "said 'allai'r blinder'",
+       "intro": "The Welsh for the tiredness is y blinder. Y blinder."
+      },
+      {
+       "cy": "fod",
+       "en": "be",
+       "introCy": "bod",
+       "intro": "The Welsh for be is bod. Bod.",
+       "revisitOf": "7.14a",
+       "revisitScene": 7,
+       "note": "said 'fod' after the subject"
+      },
+      {
+       "cy": "yn haint",
+       "en": "an infection",
+       "introCy": "haint",
+       "intro": "The Welsh for an infection is haint. Haint.",
+       "revisitOf": "18.09a",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yn unig",
+       "en": "alone",
+       "note": "'just' is 'jesd' and 'only' is 'dim ond'",
+       "intro": "The Welsh for alone is yn unig. Yn unig."
+      }
+     ],
+     "chains": [
+      "the tiredness could",
+      "the tiredness could be",
+      "the tiredness could be an infection",
+      "the tiredness could just be an infection"
+     ]
+    },
+    {
+     "id": "19.09b",
+     "cy": "ond mae'n well gen i edrych a gwybod na dyfalu",
+     "en": "but I'd rather look and know than guess",
+     "pieces": [
+      {
+       "cy": "ond",
+       "en": "but",
+       "intro": "The Welsh for but is ond. Ond.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "mae'n well gen i",
+       "en": "I'd rather",
+       "intro": "The Welsh for I'd rather is mae'n well gen i. Mae'n well gen i."
+      },
+      {
+       "cy": "edrych a gwybod",
+       "en": "look and know",
+       "note": "kept whole: 'look' alone is scene 2's 'ylwch'",
+       "intro": "The Welsh for look and know is edrych a gwybod. Edrych a gwybod."
+      },
+      {
+       "cy": "na dyfalu",
+       "en": "than guess",
+       "intro": "The Welsh for than guess is na dyfalu. Na dyfalu."
+      }
+     ],
+     "chains": [
+      "but I'd rather",
+      "but I'd rather look and know",
+      "but I'd rather look and know than guess"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma.",
+    "Welsh says 'the tiredness could be an infection alone'; the last chain says 'just'."
+   ]
+  },
+  {
+   "id": "19.10",
+   "line": "SC19-F02-S05",
+   "speaker": "Doctor",
+   "cy": "Mi fedar y nyrs ei neud o heddiw — ac mi wnawn ni decstio os ydy o'n normal, neu ffonio os oes 'na rywbeth angen sgwrs.",
+   "en": "The nurse can do it today, and we'll text if it's normal, or ring if anything needs a chat.",
+   "builds": [
+    {
+     "id": "19.10a",
+     "cy": "Mi fedar y nyrs ei neud o heddiw",
+     "en": "The nurse can do it today",
+     "pieces": [
+      {
+       "cy": "mi fedar",
+       "en": "can",
+       "intro": "The Welsh for can, as in someone can, is mi fedar. Mi fedar.",
+       "revisitOf": "t17b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "y nyrs",
+       "en": "the nurse",
+       "intro": "The Welsh for the nurse is y nyrs. Y nyrs."
+      },
+      {
+       "cy": "ei neud o",
+       "en": "do it",
+       "note": "contains its trigger: 'ei' softens gneud",
+       "intro": "The Welsh for do it is ei neud o. Ei neud o."
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw.",
+       "revisitOf": "t01b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "the nurse can",
+      "the nurse can do it",
+      "the nurse can do it today"
+     ]
+    },
+    {
+     "id": "19.10b",
+     "cy": "ac mi wnawn ni decstio os ydy o'n normal",
+     "en": "and we'll text if it's normal",
+     "pieces": [
+      {
+       "cy": "ac mi wnawn ni",
+       "en": "and we'll",
+       "intro": "The Welsh for and we'll is ac mi wnawn ni. Ac mi wnawn ni."
+      },
+      {
+       "cy": "decstio",
+       "en": "text",
+       "introCy": "tecstio",
+       "note": "met as 'decstio' after 'wnawn ni'; introduced unmutated as 'tecstio'",
+       "intro": "The Welsh for text is tecstio. Tecstio."
+      },
+      {
+       "cy": "os ydy o",
+       "en": "if it's",
+       "note": "said 'os ydy o'n'",
+       "intro": "The Welsh for if it's is os ydy o. Os ydy o."
+      },
+      {
+       "cy": "yn normal",
+       "en": "normally",
+       "intro": "The Welsh for normally is yn normal. Yn normal.",
+       "revisitOf": "17.19b",
+       "revisitScene": 17
+      }
+     ],
+     "chains": [
+      "and we'll text",
+      "and we'll text if it's",
+      "and we'll text if it's normal"
+     ]
+    },
+    {
+     "id": "19.10c",
+     "cy": "neu ffonio os oes 'na rywbeth angen sgwrs",
+     "en": "or ring if anything needs a chat",
+     "pieces": [
+      {
+       "cy": "neu ffonio",
+       "en": "or ring",
+       "note": "kept whole: 'or' alone is scene 8's ''ta'",
+       "intro": "The Welsh for or ring is neu ffonio. Neu ffonio."
+      },
+      {
+       "cy": "os",
+       "en": "if",
+       "intro": "The Welsh for if is os. Os.",
+       "revisitOf": "s01c",
+       "revisitScene": 1
+      },
+      {
+       "cy": "oes 'na",
+       "en": "is there",
+       "intro": "The Welsh for is there is oes 'na. Oes 'na.",
+       "revisitOf": "t12b",
+       "revisitScene": 2
+      },
+      {
+       "cy": "rywbeth",
+       "en": "something",
+       "introCy": "rhywbeth",
+       "intro": "The Welsh for something is rhywbeth. Rhywbeth.",
+       "revisitOf": "s04",
+       "revisitScene": 1,
+       "note": "said 'rywbeth' after ''na'"
+      },
+      {
+       "cy": "angen sgwrs",
+       "en": "needs a chat",
+       "intro": "The Welsh for needs a chat is angen sgwrs. Angen sgwrs."
+      }
+     ],
+     "chains": [
+      "or ring if",
+      "or ring if there's",
+      "or ring if there's something",
+      "or ring if anything needs a chat"
+     ]
+    }
+   ],
+   "notes": [
+    "3 builds at the dash and the comma.",
+    "'yn normal' is scene 17's 'normally'; the chain says 'normal'."
+   ]
+  },
+  {
+   "id": "19.11",
+   "line": "SC19-F03-S01",
+   "speaker": "Doctor",
+   "cy": "Mi faswn i'n licio i'r nyrs gymryd gwaed heddiw, ac mi gawn ni ganlyniadau erbyn dydd Gwener.",
+   "en": "I'd like the nurse to take some blood today, and we'll have results by Friday.",
+   "builds": [
+    {
+     "id": "19.11a",
+     "cy": "Mi faswn i'n licio i'r nyrs gymryd gwaed heddiw",
+     "en": "I'd like the nurse to take some blood today",
+     "pieces": [
+      {
+       "cy": "mi faswn i",
+       "en": "I would",
+       "intro": "The Welsh for I would is mi faswn i. Mi faswn i.",
+       "revisitOf": "18.18b",
+       "revisitScene": 18
+      },
+      {
+       "cy": "yn licio",
+       "en": "like",
+       "intro": "The Welsh for like is yn licio. Yn licio.",
+       "revisitOf": "8.01a",
+       "revisitScene": 8
+      },
+      {
+       "cy": "i'r nyrs",
+       "en": "for the nurse",
+       "intro": "The Welsh for for the nurse is i'r nyrs. I'r nyrs."
+      },
+      {
+       "cy": "gymryd",
+       "en": "take",
+       "introCy": "cymryd",
+       "intro": "The Welsh for take is cymryd. Cymryd.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'gymryd' after 'i'r nyrs'"
+      },
+      {
+       "cy": "gwaed",
+       "en": "blood",
+       "intro": "The Welsh for blood is gwaed. Gwaed.",
+       "revisitOf": "7.01a",
+       "revisitScene": 7
+      },
+      {
+       "cy": "heddiw",
+       "en": "today",
+       "intro": "The Welsh for today is heddiw. Heddiw.",
+       "revisitOf": "t01b",
+       "revisitScene": 2
+      }
+     ],
+     "chains": [
+      "I'd like",
+      "I'd like the nurse to",
+      "I'd like the nurse to take",
+      "I'd like the nurse to take some blood",
+      "I'd like the nurse to take some blood today"
+     ]
+    },
+    {
+     "id": "19.11b",
+     "cy": "ac mi gawn ni ganlyniadau erbyn dydd Gwener",
+     "en": "and we'll have results by Friday",
+     "pieces": [
+      {
+       "cy": "ac mi gawn ni",
+       "en": "and we'll have",
+       "intro": "The Welsh for and we'll have is ac mi gawn ni. Ac mi gawn ni."
+      },
+      {
+       "cy": "ganlyniadau",
+       "en": "results",
+       "introCy": "canlyniadau",
+       "note": "met as 'ganlyniadau' after 'gawn ni'",
+       "intro": "The Welsh for results is canlyniadau. Canlyniadau."
+      },
+      {
+       "cy": "erbyn dydd Gwener",
+       "en": "by Friday",
+       "intro": "The Welsh for by Friday is erbyn dydd Gwener. Erbyn dydd Gwener.",
+       "revisitOf": "18.06e",
+       "revisitScene": 18
+      }
+     ],
+     "chains": [
+      "and we'll have results",
+      "and we'll have results by Friday"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the comma."
+   ]
+  },
+  {
+   "id": "19.12",
+   "line": "SC19-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Mae fory'n iawn — archebwch wrth y ddesg ar eich ffordd allan.",
+   "en": "Tomorrow's fine, book at the desk on your way out.",
+   "builds": [
+    {
+     "id": "19.12a",
+     "cy": "Mae fory'n iawn",
+     "en": "Tomorrow's fine",
+     "pieces": [
+      {
+       "cy": "mae fory",
+       "en": "tomorrow is",
+       "note": "kept whole, like scene 17's 'mae'r frest'",
+       "intro": "The Welsh for tomorrow is is mae fory. Mae fory."
+      },
+      {
+       "cy": "yn iawn",
+       "en": "fine",
+       "intro": "The Welsh for fine is yn iawn. Yn iawn.",
+       "revisitOf": "18.16a",
+       "revisitScene": 18
+      }
+     ],
+     "chains": [
+      "tomorrow's fine"
+     ]
+    },
+    {
+     "id": "19.12b",
+     "cy": "archebwch wrth y ddesg ar eich ffordd allan",
+     "en": "book at the desk on your way out",
+     "pieces": [
+      {
+       "cy": "archebwch",
+       "en": "book",
+       "intro": "The Welsh for book is archebwch. Archebwch."
+      },
+      {
+       "cy": "wrth y ddesg",
+       "en": "at the desk",
+       "note": "contains its trigger: 'y' softens the feminine desg",
+       "intro": "The Welsh for at the desk is wrth y ddesg. Wrth y ddesg."
+      },
+      {
+       "cy": "ar eich ffordd allan",
+       "en": "on your way out",
+       "intro": "The Welsh for on your way out is ar eich ffordd allan. Ar eich ffordd allan."
+      }
+     ],
+     "chains": [
+      "book at the desk",
+      "book at the desk on your way out"
+     ]
+    }
+   ],
+   "notes": [
+    "2 builds at the dash.",
+    "'yn iawn' is scene 18's 'fine'."
+   ]
+  },
+  {
+   "id": "19.13",
+   "line": "SC19-F03-S03",
+   "speaker": "Doctor",
+   "cy": "Y boreau sy dawela.",
+   "en": "The mornings are quietest.",
+   "builds": [
+    {
+     "id": "19.13a",
+     "cy": "Y boreau sy dawela",
+     "en": "The mornings are quietest",
+     "pieces": [
+      {
+       "cy": "y boreau",
+       "en": "the mornings",
+       "intro": "The Welsh for the mornings is y boreau. Y boreau."
+      },
+      {
+       "cy": "sy dawela",
+       "en": "are quietest",
+       "note": "contains its trigger: 'sy' softens tawela",
+       "intro": "The Welsh for are quietest is sy dawela. Sy dawela."
+      }
+     ],
+     "chains": [
+      "the mornings are quietest"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "19.14",
+   "line": "SC19-F03-S05",
+   "speaker": "Doctor",
+   "cy": "Archebwch wrth y ddesg i fod yn saff.",
+   "en": "Book at the desk to be safe.",
+   "builds": [
+    {
+     "id": "19.14a",
+     "cy": "Archebwch wrth y ddesg i fod yn saff",
+     "en": "Book at the desk to be safe",
+     "pieces": [
+      {
+       "cy": "archebwch",
+       "en": "book",
+       "intro": "The Welsh for book is archebwch. Archebwch."
+      },
+      {
+       "cy": "wrth y ddesg",
+       "en": "at the desk",
+       "note": "contains its trigger: 'y' softens the feminine desg",
+       "intro": "The Welsh for at the desk is wrth y ddesg. Wrth y ddesg."
+      },
+      {
+       "cy": "i fod",
+       "en": "to be",
+       "intro": "The Welsh for to be is i fod. I fod."
+      },
+      {
+       "cy": "yn saff",
+       "en": "safe",
+       "intro": "The Welsh for safe is yn saff. Yn saff.",
+       "revisitOf": "8.11a",
+       "revisitScene": 8
+      }
+     ],
+     "chains": [
+      "book at the desk",
+      "book at the desk to be",
+      "book at the desk to be safe"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "19.15",
+   "line": "SC19-F03-S05",
+   "speaker": "Doctor",
+   "cy": "daliwch i gymryd y tabledi yn y cyfamser — peidiwch ag aros am ganlyniadau.",
+   "en": "Keep taking the tablets in the meantime, don't wait for results.",
+   "builds": [
+    {
+     "id": "19.15a",
+     "cy": "daliwch i gymryd y tabledi yn y cyfamser",
+     "en": "Keep taking the tablets in the meantime",
+     "pieces": [
+      {
+       "cy": "daliwch i",
+       "en": "keep",
+       "intro": "The Welsh for keep is daliwch i. Daliwch i.",
+       "revisitOf": "7.05a",
+       "revisitScene": 7
+      },
+      {
+       "cy": "gymryd",
+       "en": "take",
+       "introCy": "cymryd",
+       "intro": "The Welsh for take is cymryd. Cymryd.",
+       "revisitOf": "s07",
+       "revisitScene": 1,
+       "note": "said 'gymryd' after 'daliwch i'"
+      },
+      {
+       "cy": "y tabledi",
+       "en": "the tablets",
+       "intro": "The Welsh for the tablets is y tabledi. Y tabledi.",
+       "revisitOf": "7.12d",
+       "revisitScene": 7
+      },
+      {
+       "cy": "yn y cyfamser",
+       "en": "in the meantime",
+       "intro": "The Welsh for in the meantime is yn y cyfamser. Yn y cyfamser."
+      }
+     ],
+     "chains": [
+      "keep taking",
+      "keep taking the tablets",
+      "keep taking the tablets in the meantime"
+     ],
+     "duplicateOf": "19.06a",
+     "autoDuplicate": true
+    },
+    {
+     "id": "19.15b",
+     "cy": "peidiwch ag aros am ganlyniadau",
+     "en": "don't wait for results",
+     "pieces": [
+      {
+       "cy": "peidiwch ag",
+       "en": "don't",
+       "introCy": "peidiwch â",
+       "intro": "The Welsh for don't is peidiwch â. Peidiwch â.",
+       "revisitOf": "t10a",
+       "revisitScene": 2,
+       "note": "'ag' before a vowel"
+      },
+      {
+       "cy": "aros am",
+       "en": "wait for",
+       "note": "'stay' is scene 1's 'aros'; this is 'aros am'",
+       "intro": "The Welsh for wait for is aros am. Aros am."
+      },
+      {
+       "cy": "ganlyniadau",
+       "en": "results",
+       "introCy": "canlyniadau",
+       "note": "met as 'ganlyniadau' after 'am'",
+       "intro": "The Welsh for results is canlyniadau. Canlyniadau."
+      }
+     ],
+     "chains": [
+      "don't wait for",
+      "don't wait for results"
+     ]
+    }
+   ],
+   "notes": [
+    "The opening 'A' is left out as a filler, so the first build is 19.06's word for word."
+   ]
+  }
+ ]
+}
