@@ -13,7 +13,7 @@ WHAT IT DOES — Popty routes only, no database code, no provider key:
   1. GET  :3470/api/pods/cym_n_for_eng/health            live lines, read AFTER #893·AN's rewording has landed
   2. picks every line of Nyrs Rhys and Gwen Hughes, plus any other line whose English changed since baseline-2026-12-02.json
      (a reworded Doctor / GP Patient line); prints the reworded ones; refuses if the total is over --max-chars (17,500)
-  3. spot-check DRY RUN (POST :3470/api/audio/render dryRun) of at most --dry lines — the route allows 100 dry runs an hour
+  3. PLAN PASS ONLY (never with --go, cs #443·AO): spot-check DRY RUN (POST :3470/api/audio/render dryRun) of at most --dry lines — the route allows 100 dry runs an hour
      per caller (agent-rate-cap.cjs), so a full 234-line dry run is not possible; the voice is checked per line at step 4
   4. per line: ONE real render (no retries; any refusal stops the run and is printed verbatim), then link-clip DRY to read the
      voice the slot would hold — a voice that is not the character's stand-in stops the run BEFORE linking — then link-clip for
@@ -159,14 +159,20 @@ def main():
         if first(x) or seen.get(x['speaker'], 0) < DRY_N // 2:
             picked.append(x); seen[x['speaker']] = seen.get(x['speaker'], 0) + 1
     would = 0
+    # --go sends NO render dry runs (cs #443·AO, 3 Dec): BULK_DRY_RUN_ON_LIVE (agent-rate-cap.cjs, Tom 2026-11-05) gives a
+    # caller 100 dry-run /api/audio/render calls a rolling hour, and three 30-line plan passes spent them, so #435·AO's --go
+    # was refused on its first line. The plan pass already proved voice resolution; in --go each REAL render's returned
+    # voiceId is checked before anything is linked. link-clip / edit-batch dry runs are not render calls and are not
+    # counted by that cap (it lives only on /api/audio/render and phase8 /render). Render dry runs in --go: 0.
+    if GO: picked = []
     for x in picked:
         st, r = call('POST', f'{POPTY}/api/audio/render', {'courseCode': COURSE, 'role': 'known', 'text': x['known_text'], 'podSentenceId': x['id'],
                      'purpose': PURPOSE, 'approval': APPROVAL, 'dryRun': True}, auth)
         if st != 200 or not r.get('ok'): sys.exit(f'DRY RUN REFUSED on {x["id"]} ({st}): {json.dumps(r)[:600]} — stop, render nothing')
         if r.get('voiceId') and bare(r.get('voiceId')) != bare(VOICE[SEX[x['speaker']]]): sys.exit(f'DRY RUN on {x["id"]} names voice {r.get("voiceId")}, expected {VOICE[SEX[x["speaker"]]]} — stop, render nothing')
         would += r.get('wouldSpendChars') or 0
-    print(f'dry run ok on {len(picked)} lines, wouldSpendChars {would}')
-    if not GO: print('plan only — add --go to render'); return
+    if not GO: print(f'dry run ok on {len(picked)} lines, wouldSpendChars {would}'); print('plan only — add --go to render'); return
+    print('--go: no pre-render dry run (the plan pass proved voice resolution; each real render\'s voice is checked) — render dry runs this pass: 0')
 
     os.makedirs(os.path.dirname(LOG), exist_ok=True)
     log = open(LOG, 'a')
@@ -182,6 +188,10 @@ def main():
         if st != 200 or not r.get('ok') or not r.get('audioId'):
             log.write(json.dumps(rec) + '\n'); log.flush(); print('REFUSED — the answer, not retried:', json.dumps(r)); break
         spent[x['speaker']] = spent.get(x['speaker'], 0) + (r.get('charsSpent') or 0)
+        rec['renderVoice'] = r.get('voiceId')
+        if r.get('voiceId') and bare(r.get('voiceId')) != bare(want):
+            rec['stop'] = 'render answered the wrong voice — not linked'; log.write(json.dumps(rec) + '\n'); log.flush()
+            print(f'STOP: {x["id"]} render answered voice {r.get("voiceId")}, expected {want}; not linked'); break
         if x.get('reworded'):
             # NEW WORDS: pod.line.words carries the clip of the new words onto the line (make before break).
             if bare(r.get('voiceId')) != bare(want):
